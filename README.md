@@ -2,6 +2,20 @@
 
 ## Current guided learning handoff
 
+**29 November 2026: P4 coverage and readiness review is published.** [Review and application contract](planning/p4-coverage-review.md) · [Evidence](planning/p4-coverage-evidence.json).
+
+All **53 numbered objectives across 14 content units**, plus integrated inquiry, have teaching resources: **15 routes, 93 lessons, 837 practice tasks, 186 guided examples and 188 checks**. There are 15 topic investigations and two paper investigations. This is resource coverage, not pupil mastery.
+
+**32 topic checks exactly repeat earlier tasks**: area 8, shape families 8, cut/build 7 and directions 9. The P4 adult sample note now states that some tasks also appear in lessons. Existing questions, scores and saved work are preserved.
+
+**Next unfinished step: build the separate P4 application review—18 fresh screen tasks, nine practical stations and inquiry evidence—before P5.** The coverage audit specifies the contract; the learner review page is not implemented yet. [P4 queue](planning/p4-guided-learning-plan.md#delivery-queue) · [P4–P6 sequence](planning/p4-p6-guided-sequence.md).
+
+Classroom and independent reviews remain pending. Further general P1–P3 revision remains deferred. Historical notes below retain their original scope and next steps; this handoff supersedes them.
+
+## Guided release history
+
+### P4 mixed-calculation completion
+
 **29 November 2026: P4 mixed calculations is published and verified.** [Open lessons](https://kochiuyu.github.io/mathquiz/p4-learn.html?path=mixed) · [Release report](planning/p4-mixed-guided-release.md) · [Evidence](planning/p4-mixed-guided-evidence.json).
 
 Six bilingual lessons add **12 guided tasks, 54 practice tasks and 12 sample checks** for all four 4N5 objectives. Pupils split/join products, follow calculation order, use separate brackets and solve constant-price unitary problems.
@@ -12,7 +26,6 @@ P4 now has **93 guided lessons across fifteen topics**. Earlier saved work is pr
 
 Further general P1–P3 revision remains deferred. Historical notes below retain their original scope and next steps; this handoff supersedes them.
 
-## Guided release history
 
 ### P4 larger-bar-chart completion
 

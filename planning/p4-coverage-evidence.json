@@ -1,0 +1,3668 @@
+{
+  "date": "2026-11-29",
+  "baseline": "ad4d638b6b4ba8df06a4cc4d96eb685e5ef63e0e",
+  "type": "Content/source review; not a fresh whole-site regression or pupil assessment",
+  "totals": {
+    "contentUnits": 14,
+    "objectives": 53,
+    "topics": 15,
+    "lessons": 93,
+    "practice": 837,
+    "guided": 186,
+    "checks": 188,
+    "payloadRepeats": 32,
+    "visibleRepeats": 32,
+    "normalizedRepeats": 32,
+    "checkRepeatPairs": 0
+  },
+  "objectives": [
+    {
+      "objective": "4N1.1",
+      "lessons": [
+        {
+          "topic": "multiply",
+          "id": "p4-tensproduct",
+          "title": "Multiply by tens",
+          "url": "../p4-learn.html?path=multiply&lesson=p4-tensproduct&stage=learn",
+          "teach": [
+            [
+              "3 tens means 30. Multiply by 3, then by 10.",
+              "3個十就是30。先乘3，再乘10。"
+            ]
+          ],
+          "practical": [
+            "Build 24 with value cards. Show 3 groups, then 30 groups. Explain the change.",
+            "用數值卡組成24，表示3組，再表示30組，說說改變。"
+          ]
+        },
+        {
+          "topic": "multiply",
+          "id": "p4-splitproduct",
+          "title": "Split and multiply",
+          "url": "../p4-learn.html?path=multiply&lesson=p4-splitproduct&stage=learn",
+          "teach": [
+            [
+              "Split 14 into 10 and 4. Add both products.",
+              "把14拆成10和4，再把兩個積相加。"
+            ]
+          ],
+          "practical": [
+            "Draw a 23 by 14 array on squared paper. Split it into 10 rows and 4 rows. Label both products.",
+            "在方格紙畫23乘14的點陣，拆成10行和4行，標示兩個積。"
+          ]
+        },
+        {
+          "topic": "multiply",
+          "id": "p4-carryproduct",
+          "title": "Carry carefully",
+          "url": "../p4-learn.html?path=multiply&lesson=p4-carryproduct&stage=learn",
+          "teach": [
+            [
+              "Start at the ones. Keep each carry in its place.",
+              "從個位開始，把進位寫在正確數位。"
+            ]
+          ],
+          "practical": [
+            "Write 46 × 28 in columns. Point to each carry. Explain why the tens row ends in zero.",
+            "寫46 × 28的直式，指出每次進位，解釋十位那行為何以零結尾。"
+          ]
+        },
+        {
+          "topic": "multiply",
+          "id": "p4-threeproduct",
+          "title": "Multiply a larger number",
+          "url": "../p4-learn.html?path=multiply&lesson=p4-threeproduct&stage=learn",
+          "teach": [
+            [
+              "A zero still holds a place. Keep both partial rows aligned.",
+              "零也佔一個數位。兩行部分積要對齊。"
+            ]
+          ],
+          "practical": [
+            "Write 307 × 24 and 24 × 307. Explain a method for each.",
+            "寫307 × 24和24 × 307，分別解釋方法。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N1.2",
+      "lessons": [
+        {
+          "topic": "multiply",
+          "id": "p4-groupfactors",
+          "title": "Choose a useful pair",
+          "url": "../p4-learn.html?path=multiply&lesson=p4-groupfactors&stage=learn",
+          "teach": [
+            [
+              "Keep all three factors. Choose a pair that is easy to multiply.",
+              "保留三個因數，選容易相乘的一對。"
+            ]
+          ],
+          "practical": [
+            "Use three number cards. Try two different first pairs. Explain your choice.",
+            "用三張數卡試兩種先乘的一對，解釋你的選擇。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N1.3",
+      "lessons": [
+        {
+          "topic": "multiply",
+          "id": "p4-productstories",
+          "title": "Solve and check",
+          "url": "../p4-learn.html?path=multiply&lesson=p4-productstories&stage=learn",
+          "teach": [
+            [
+              "Draw equal groups. Find the total.",
+              "畫出相等的組，求總數。"
+            ]
+          ],
+          "practical": [
+            "Make an equal-group story. Draw it, write the calculation and check the unit.",
+            "編一道等組故事題，畫圖、列式，並核對單位。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N2.1",
+      "lessons": [
+        {
+          "topic": "division",
+          "id": "p4-trialquotient",
+          "title": "Choose a trial digit",
+          "url": "../p4-learn.html?path=division&lesson=p4-trialquotient&stage=learn",
+          "teach": [
+            [
+              "Try a digit. Multiply to see if it fits.",
+              "試一個數字，乘一乘，看是否合適。"
+            ]
+          ],
+          "practical": [
+            "Make groups of 12 with 84 counters. Try 6, 7 and 8 groups. Explain your choice.",
+            "用84粒圓片每12粒分一組，試6、7、8組，說明選擇。"
+          ]
+        },
+        {
+          "topic": "division",
+          "id": "p4-dividecolumns",
+          "title": "Divide in columns",
+          "url": "../p4-learn.html?path=division&lesson=p4-dividecolumns&stage=learn",
+          "teach": [
+            [
+              "Divide, multiply, subtract. Bring down the next digit.",
+              "除、乘、減，再把下一個數字移下。"
+            ]
+          ],
+          "practical": [
+            "Write 736 ÷ 23 in columns. Explain the exchange in 73 − 69. Keep your trial digits.",
+            "用直式算736 ÷ 23，解釋73 − 69的退位，保留試商紀錄。"
+          ]
+        },
+        {
+          "topic": "division",
+          "id": "p4-quotientzero",
+          "title": "Keep zeros and leftovers",
+          "url": "../p4-learn.html?path=division&lesson=p4-quotientzero&stage=learn",
+          "teach": [
+            [
+              "Write zero when no full group fits. The remainder must be smaller than the divisor.",
+              "不足一組時商寫零。餘數必須小於除數。"
+            ]
+          ],
+          "practical": [
+            "Write 309 ÷ 15. Explain the zero in 20. Check both the product and remainder.",
+            "寫309 ÷ 15，解釋商20中的零，核對乘積及餘數。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N2.2",
+      "lessons": [
+        {
+          "topic": "division",
+          "id": "p4-tests2510",
+          "title": "Divide exactly by 2, 5 or 10",
+          "url": "../p4-learn.html?path=division&lesson=p4-tests2510&stage=learn",
+          "teach": [
+            [
+              "No remainder means exact division. Check the last digit.",
+              "沒有餘數就是整除。看看個位數字。"
+            ]
+          ],
+          "practical": [
+            "Sort number cards using 2, 5 and 10. Include 0. Explain even and odd.",
+            "用2、5及10分類數卡，包括0，說明雙數和單數。"
+          ]
+        },
+        {
+          "topic": "division",
+          "id": "p4-testthree",
+          "title": "Divide exactly by 3",
+          "url": "../p4-learn.html?path=division&lesson=p4-testthree&stage=learn",
+          "teach": [
+            [
+              "Add the digits. Can that sum be divided exactly by 3?",
+              "把各位數字相加，所得的和能被3整除嗎？"
+            ]
+          ],
+          "practical": [
+            "Choose six whole numbers. Test division by 3 using digit sums, then check by grouping.",
+            "選六個整數，用各位數字的和測試能否被3整除，再分組核對。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N2.3",
+      "lessons": [
+        {
+          "topic": "division",
+          "id": "p4-fullpacks",
+          "title": "Full packs and leftovers",
+          "url": "../p4-learn.html?path=division&lesson=p4-fullpacks&stage=learn",
+          "teach": [
+            [
+              "Count full packs. Keep the leftover items separate.",
+              "數出整包，把餘下物品分開。"
+            ]
+          ],
+          "practical": [
+            "Pack 157 counters in groups of 12. Label full packs and leftovers. Draw or write your method.",
+            "把157粒圓片每12粒裝一包，標示整包數及餘下粒數，畫或寫方法。"
+          ]
+        },
+        {
+          "topic": "division",
+          "id": "p4-capacitydivision",
+          "title": "Enough for everyone",
+          "url": "../p4-learn.html?path=division&lesson=p4-capacitydivision&stage=learn",
+          "teach": [
+            [
+              "Everyone needs a seat. Do you need one more vehicle?",
+              "每人都需要座位，要多一輛車嗎？"
+            ]
+          ],
+          "practical": [
+            "Draw seats for 127 people in 24-seat vehicles. Then try 120 people. Explain when an extra vehicle is needed.",
+            "畫圖把127人安排在每輛24座的車上，再試120人，說明何時要多一輛。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N3.1",
+      "lessons": [
+        {
+          "topic": "factors",
+          "id": "p4-positivemultiples",
+          "title": "Make multiples",
+          "url": "../p4-learn.html?path=factors&lesson=p4-positivemultiples&stage=learn",
+          "teach": [
+            [
+              "Start with the number. Add the same number each time.",
+              "從該數開始，每次加上相同的數。"
+            ]
+          ],
+          "practical": [
+            "Build 3, 6, 9, 12 with equal groups. Explain what comes next.",
+            "用相等組別組成3、6、9、12，說明下一個數。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N3.2",
+      "lessons": [
+        {
+          "topic": "factors",
+          "id": "p4-factorpairs",
+          "title": "Find factor pairs",
+          "url": "../p4-learn.html?path=factors&lesson=p4-factorpairs&stage=learn",
+          "teach": [
+            [
+              "Make equal rows. Each exact rectangle gives a factor pair.",
+              "排成等長的行，每個完整長方形給出一對因數。"
+            ]
+          ],
+          "practical": [
+            "Arrange 24 counters into every different rectangle. Record each pair.",
+            "把24粒圓片排成各種不同長方形，記錄每對因數。"
+          ]
+        },
+        {
+          "topic": "factors",
+          "id": "p4-allfactors",
+          "title": "Find every factor",
+          "url": "../p4-learn.html?path=factors&lesson=p4-allfactors&stage=learn",
+          "teach": [
+            [
+              "Try divisors in order. Keep each factor once.",
+              "依次試除數，每個因數只記一次。"
+            ]
+          ],
+          "practical": [
+            "Find every factor of 36 on blank paper. Explain why 6 appears only once.",
+            "在白紙找齊36的因數，解釋為何6只寫一次。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N3.3",
+      "lessons": [
+        {
+          "topic": "factors",
+          "id": "p4-factorrelations",
+          "title": "Factors and multiples",
+          "url": "../p4-learn.html?path=factors&lesson=p4-factorrelations&stage=learn",
+          "teach": [
+            [
+              "If 4 × 6 = 24, then 4 is a factor of 24. 24 is a multiple of 4.",
+              "4 × 6 = 24，所以4是24的因數，24是4的倍數。"
+            ]
+          ],
+          "practical": [
+            "Use 3 × 17 = 51. Say a factor statement, a multiple statement and an exact division.",
+            "用3 × 17 = 51，說一句因數關係、一句倍數關係及一條整除算式。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N3.4",
+      "lessons": [
+        {
+          "topic": "factors",
+          "id": "p4-primecomposite",
+          "title": "Prime, composite or neither",
+          "url": "../p4-learn.html?path=factors&lesson=p4-primecomposite&stage=learn",
+          "teach": [
+            [
+              "A prime has exactly two factors. A composite has more than two.",
+              "質數恰有兩個因數，合成數有多於兩個因數。"
+            ]
+          ],
+          "practical": [
+            "Compare 1, 2 and 9 using rectangles. Explain each classification.",
+            "用長方形比較1、2、9，解釋各自分類。"
+          ]
+        },
+        {
+          "topic": "factors",
+          "id": "p4-sievehundred",
+          "title": "Make a sieve to 100",
+          "url": "../p4-learn.html?path=factors&lesson=p4-sievehundred&stage=learn",
+          "teach": [
+            [
+              "Keep each prime. Cross out its larger multiples. Mark 1 as neither.",
+              "保留每個質數，劃去它較大的倍數，把1標為兩者皆非。"
+            ]
+          ],
+          "practical": [
+            "On paper, make a sieve from 1 to 100. Keep your crossing-out decisions and explain one.",
+            "在紙上製作1至100的篩法表，保留劃去紀錄並解釋其中一次決定。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N4.1",
+      "lessons": [
+        {
+          "topic": "common",
+          "id": "p4-commonmultiples",
+          "title": "Find common multiples",
+          "url": "../p4-learn.html?path=common&lesson=p4-commonmultiples&stage=learn",
+          "teach": [
+            [
+              "Common multiples appear in both lists. Start above zero.",
+              "公倍數在兩個列表中都有，從大於0的數開始。"
+            ]
+          ],
+          "practical": [
+            "Use two coloured strips to mark jumps of 4 and 6. Find the first three shared stops.",
+            "用兩色紙條標出每次跳4和6的落點，找首三個共同落點。"
+          ]
+        },
+        {
+          "topic": "common",
+          "id": "p4-commonfactors",
+          "title": "Find common factors",
+          "url": "../p4-learn.html?path=common&lesson=p4-commonfactors&stage=learn",
+          "teach": [
+            [
+              "Common factors divide both numbers exactly.",
+              "公因數能整除這兩個數。"
+            ]
+          ],
+          "practical": [
+            "Make rectangles for 12 and 18 counters. List all possible shared row counts.",
+            "用12粒和18粒圓片排長方形，列出兩者共有的所有行數。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N4.2",
+      "lessons": [
+        {
+          "topic": "common",
+          "id": "p4-comparecommon",
+          "title": "Choose and compare",
+          "url": "../p4-learn.html?path=common&lesson=p4-comparecommon&stage=learn",
+          "teach": [
+            [
+              "Use the meaning of the problem. Check with another method.",
+              "按題意選方法，再用另一方法核對。"
+            ]
+          ],
+          "practical": [
+            "Compare an equal pair, a multiple pair and a pair with only 1 in common. Keep both methods.",
+            "比較相同數、一個是另一個倍數，以及只有公因數1的數對，保留兩種方法。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N4.3",
+      "lessons": [
+        {
+          "topic": "common",
+          "id": "p4-listlcm",
+          "title": "List to find the L.C.M.",
+          "url": "../p4-learn.html?path=common&lesson=p4-listlcm&stage=learn",
+          "teach": [
+            [
+              "The least common multiple (L.C.M.) is the smallest positive common multiple.",
+              "最小公倍數（L.C.M.）是最小的正公倍數。"
+            ]
+          ],
+          "practical": [
+            "Write both multiple lists on blank paper. Circle common entries and explain the least one.",
+            "在白紙列出兩個倍數表，圈公倍數並解釋最小的一個。"
+          ]
+        },
+        {
+          "topic": "common",
+          "id": "p4-listhcf",
+          "title": "List to find the H.C.F.",
+          "url": "../p4-learn.html?path=common&lesson=p4-listhcf&stage=learn",
+          "teach": [
+            [
+              "The highest common factor (H.C.F.) is the greatest common factor.",
+              "最大公因數（H.C.F.）是最大的公因數。"
+            ]
+          ],
+          "practical": [
+            "Write all factors of two numbers. Circle shared entries and explain the greatest one.",
+            "列出兩個數的所有因數，圈公因數並解釋最大的一個。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N4.4",
+      "lessons": [
+        {
+          "topic": "common",
+          "id": "p4-shortdivision",
+          "title": "Use short division",
+          "url": "../p4-learn.html?path=common&lesson=p4-shortdivision&stage=learn",
+          "teach": [
+            [
+              "Divide both numbers by a shared factor greater than 1.",
+              "用大於1的公因數同時除這兩個數。"
+            ]
+          ],
+          "practical": [
+            "Write your own short-division ladder. Keep each row and correction. Explain which numbers you multiply.",
+            "自行寫短除法，保留每行和修正，解釋要把哪些數相乘。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N5.1",
+      "lessons": [
+        {
+          "topic": "mixed",
+          "id": "p4-splitjoinproducts",
+          "title": "Split or join a product",
+          "url": "../p4-learn.html?path=mixed&lesson=p4-splitjoinproducts&stage=learn",
+          "teach": [
+            [
+              "Multiply both parts. Join products with the same factor.",
+              "兩部分都要乘；有相同因數可合併。"
+            ]
+          ],
+          "practical": [
+            "Draw two joined arrays. Explain why both parts need the same multiplier.",
+            "畫兩幅相連點陣，說明為何兩部分都要乘相同的數。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N5.2",
+      "lessons": [
+        {
+          "topic": "mixed",
+          "id": "p4-divisionmix",
+          "title": "Combine with division",
+          "url": "../p4-learn.html?path=mixed&lesson=p4-divisionmix&stage=learn",
+          "teach": [
+            [
+              "Do brackets first, then multiplication and division.",
+              "先算括號，再乘除。"
+            ]
+          ],
+          "practical": [
+            "Write one step per line. Explain what each division finds.",
+            "每行寫一步，解釋每次除法求甚麼。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N5.3",
+      "lessons": [
+        {
+          "topic": "mixed",
+          "id": "p4-equalpriority",
+          "title": "Follow equal-priority steps",
+          "url": "../p4-learn.html?path=mixed&lesson=p4-equalpriority&stage=learn",
+          "teach": [
+            [
+              "× and ÷: left to right. + and −: left to right.",
+              "乘除同級，從左至右；加減也一樣。"
+            ]
+          ],
+          "practical": [
+            "Compare an expression with and without brackets. Explain why the answers differ.",
+            "比較有括號及沒有括號的算式，解釋答案為何不同。"
+          ]
+        },
+        {
+          "topic": "mixed",
+          "id": "p4-fivenumbers",
+          "title": "Use brackets and five numbers",
+          "url": "../p4-learn.html?path=mixed&lesson=p4-fivenumbers&stage=learn",
+          "teach": [
+            [
+              "Brackets first. Then × and ÷; finally + and −.",
+              "先括號，後乘除，最後加減。"
+            ]
+          ],
+          "practical": [
+            "Arrange five number cards with two separate bracket pairs. Keep all working.",
+            "用五張數字卡及兩對分開的括號組算式，保留所有步驟。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N5.4",
+      "lessons": [
+        {
+          "topic": "mixed",
+          "id": "p4-findonefirst",
+          "title": "Find one first",
+          "url": "../p4-learn.html?path=mixed&lesson=p4-findonefirst&stage=learn",
+          "teach": [
+            [
+              "At a constant price, find the cost of one first.",
+              "單價不變時，先求一件的價錢。"
+            ]
+          ],
+          "practical": [
+            "Use pretend price cards with a fixed price per item. Write the cost of one, then the requested cost or quantity.",
+            "用單價固定的模擬價錢卡，先寫一件的價錢，再求所需總價或數量。"
+          ]
+        },
+        {
+          "topic": "mixed",
+          "id": "p4-linkedproblems",
+          "title": "Solve in parts",
+          "url": "../p4-learn.html?path=mixed&lesson=p4-linkedproblems&stage=learn",
+          "teach": [
+            [
+              "Name each quantity. Estimate, then calculate.",
+              "說出每步求甚麼，先估計再計算。"
+            ]
+          ],
+          "practical": [
+            "Solve a new story without an operation heading. Keep the estimate, equations, units and corrections.",
+            "解一道沒有運算提示的新題，保留估計、算式、單位及修訂。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N6.1",
+      "lessons": [
+        {
+          "topic": "fractions",
+          "id": "p4-fractionforms",
+          "title": "Fractions and mixed numbers",
+          "url": "../p4-learn.html?path=fractions&lesson=p4-fractionforms&stage=learn",
+          "teach": [
+            [
+              "Keep each whole the same size. Look at how the number is written.",
+              "每個整體要同樣大，看看數的寫法。"
+            ]
+          ],
+          "practical": [
+            "Fold equal strips into quarters. Show 3/4, 4/4 and 1 3/4. Name each written form.",
+            "把同樣長的紙帶摺成四等份，表示3/4、4/4和1 3/4，說出各種寫法的名稱。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N6.2",
+      "lessons": [
+        {
+          "topic": "fractions",
+          "id": "p4-fractionregroup",
+          "title": "Group parts into wholes",
+          "url": "../p4-learn.html?path=fractions&lesson=p4-fractionregroup&stage=learn",
+          "teach": [
+            [
+              "Each full group of parts makes one whole.",
+              "每組完整的小份合成一個整體。"
+            ]
+          ],
+          "practical": [
+            "Use seven thirds. Group them into whole strips and keep the leftover part.",
+            "用七個三分之一合成完整紙帶，保留餘下的一份。"
+          ]
+        },
+        {
+          "topic": "fractions",
+          "id": "p4-fractionimproper",
+          "title": "Write an improper fraction",
+          "url": "../p4-learn.html?path=fractions&lesson=p4-fractionimproper&stage=learn",
+          "teach": [
+            [
+              "Count the parts in the wholes, then the parts left over.",
+              "先數整體裡的小份，再數餘下的小份。"
+            ]
+          ],
+          "practical": [
+            "Show 2 1/4 with equal strips. Count every quarter without changing the whole size.",
+            "用同樣長的紙帶表示2 1/4，保持整體大小，數所有四分之一。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N6.3",
+      "lessons": [
+        {
+          "topic": "fractions",
+          "id": "p4-fractionexpand",
+          "title": "Split into smaller parts",
+          "url": "../p4-learn.html?path=fractions&lesson=p4-fractionexpand&stage=learn",
+          "teach": [
+            [
+              "Multiply the numerator and denominator by the same number.",
+              "分子和分母乘同一個數。"
+            ]
+          ],
+          "practical": [
+            "Show 3/2. Split every half in two. Explain what changed and what stayed the same.",
+            "表示3/2，把每半份再分兩份，說明甚麼改變、甚麼不變。"
+          ]
+        },
+        {
+          "topic": "fractions",
+          "id": "p4-fractionreduce",
+          "title": "Reduce to lowest terms",
+          "url": "../p4-learn.html?path=fractions&lesson=p4-fractionreduce&stage=learn",
+          "teach": [
+            [
+              "Divide the numerator and denominator by their highest common factor.",
+              "分子和分母同除以最大公因數。"
+            ]
+          ],
+          "practical": [
+            "Show 6/4. Group the quarters in pairs. Explain why the amount is still 3/2.",
+            "表示6/4，把四分之一兩份一組，解釋為何數量仍是3/2。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N6.4",
+      "lessons": [
+        {
+          "topic": "fractions",
+          "id": "p4-fractioncompare",
+          "title": "Compare equal-sized parts",
+          "url": "../p4-learn.html?path=fractions&lesson=p4-fractioncompare&stage=learn",
+          "teach": [
+            [
+              "Use the same-sized whole and the same denominator.",
+              "使用同樣大的整體和相同分母。"
+            ]
+          ],
+          "practical": [
+            "Mark 7/4, 2 and 2 1/4 on one number line. Explain their order.",
+            "在同一數線標出7/4、2和2 1/4，解釋排列次序。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N6.5",
+      "lessons": [
+        {
+          "topic": "fractionops",
+          "id": "p4-addlikeparts",
+          "title": "Add equal-sized parts",
+          "url": "../p4-learn.html?path=fractionops&lesson=p4-addlikeparts&stage=learn",
+          "teach": [
+            [
+              "Count parts. Keep their size unchanged.",
+              "數小份，保持每份大小不變。"
+            ]
+          ],
+          "practical": [
+            "Join 3/4 and 2/4 with equal strips. Explain why the denominator stays 4.",
+            "用同樣長的紙帶把3/4和2/4合起來，解釋為何分母仍是4。"
+          ]
+        },
+        {
+          "topic": "fractionops",
+          "id": "p4-subtractlikeparts",
+          "title": "Subtract equal-sized parts",
+          "url": "../p4-learn.html?path=fractionops&lesson=p4-subtractlikeparts&stage=learn",
+          "teach": [
+            [
+              "Take away parts. Keep the same denominator.",
+              "減去小份，分母不變。"
+            ]
+          ],
+          "practical": [
+            "Show 7/6, then remove 2/6 and 1/6. Keep a full blank strip to show the size of one whole.",
+            "表示7/6，再移去2/6和1/6，保留一條空白紙帶表示整體大小。"
+          ]
+        },
+        {
+          "topic": "fractionops",
+          "id": "p4-regroupwholeparts",
+          "title": "Regroup a whole",
+          "url": "../p4-learn.html?path=fractionops&lesson=p4-regroupwholeparts&stage=learn",
+          "teach": [
+            [
+              "Exchange one whole for a full set of parts.",
+              "把一個整體換成完整的一組小份。"
+            ]
+          ],
+          "practical": [
+            "Show 2 1/4 − 3/4. Exchange one whole for four quarters. Explain what stayed equal.",
+            "表示2 1/4 − 3/4，把一個整體換成四個四分之一，解釋甚麼保持相等。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N6.6",
+      "lessons": [
+        {
+          "topic": "fractionops",
+          "id": "p4-mixfractionsteps",
+          "title": "Add and subtract in order",
+          "url": "../p4-learn.html?path=fractionops&lesson=p4-mixfractionsteps&stage=learn",
+          "teach": [
+            [
+              "Work from left to right. Reduce the final answer.",
+              "由左至右計算，把答案約成最簡分數。"
+            ]
+          ],
+          "practical": [
+            "Model 2 − 3/5 + 1/5 from left to right. Show each intermediate amount.",
+            "由左至右用模型表示2 − 3/5 + 1/5，展示每一步的量。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N6.7",
+      "lessons": [
+        {
+          "topic": "fractionops",
+          "id": "p4-fractiononestory",
+          "title": "Solve one-step fraction stories",
+          "url": "../p4-learn.html?path=fractionops&lesson=p4-fractiononestory&stage=learn",
+          "teach": [
+            [
+              "Decide what is joined, left or different.",
+              "先看是合起來、餘下，還是相差。"
+            ]
+          ],
+          "practical": [
+            "Draw strips for 1 3/4 m and 3/4 m of ribbon. Invent a joining story and a difference story.",
+            "畫紙帶表示1 3/4米和3/4米絲帶，自編合起來及相差的故事。"
+          ]
+        },
+        {
+          "topic": "fractionops",
+          "id": "p4-fractiontwostory",
+          "title": "Solve two-step fraction stories",
+          "url": "../p4-learn.html?path=fractionops&lesson=p4-fractiontwostory&stage=learn",
+          "teach": [
+            [
+              "Show each change, then check the final amount.",
+              "表示每次變化，再檢查最後的量。"
+            ]
+          ],
+          "practical": [
+            "Estimate the ribbon left from 3 m after cutting 1 3/8 m and 3/8 m. Then model and calculate. Keep your estimate.",
+            "先估計3米絲帶剪去1 3/8米及3/8米後餘下多少，再用模型計算，保留原估計。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N7.1",
+      "lessons": [
+        {
+          "topic": "decimals",
+          "id": "p4-tenths",
+          "title": "Meet tenths",
+          "url": "../p4-learn.html?path=decimals&lesson=p4-tenths&stage=learn",
+          "teach": [
+            [
+              "One whole split into ten equal parts: each is 0.1.",
+              "一個整體分成十等份，每份是0.1。"
+            ]
+          ],
+          "practical": [
+            "Fold one equal strip into ten parts. Shade some; say the fraction and decimal.",
+            "把一條紙帶分成十等份，塗色後說出分數及小數。"
+          ]
+        },
+        {
+          "topic": "decimals",
+          "id": "p4-hundredths",
+          "title": "Meet hundredths",
+          "url": "../p4-learn.html?path=decimals&lesson=p4-hundredths&stage=learn",
+          "teach": [
+            [
+              "One whole split into 100 equal parts: each is 0.01.",
+              "一個整體分成100等份，每份是0.01。"
+            ]
+          ],
+          "practical": [
+            "Use one 100-square grid as a whole. Show a decimal, then read an unseen decimal card aloud.",
+            "用一張百格圖作整體，表示小數，再朗讀一張未見過的小數卡。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N7.2",
+      "lessons": [
+        {
+          "topic": "decimals",
+          "id": "p4-fourdecimalplaces",
+          "title": "Read four decimal places",
+          "url": "../p4-learn.html?path=decimals&lesson=p4-fourdecimalplaces&stage=learn",
+          "teach": [
+            [
+              "Each place to the right is one tenth of the previous place.",
+              "右邊每一位是左邊一位的十分之一。"
+            ]
+          ],
+          "practical": [
+            "Make a four-place chart. Read each decimal digit aloud, including zeros. Ask an adult to record what you said.",
+            "製作四個小數位的數位表，逐一朗讀小數數字，包括零，請成人記錄你的說法。"
+          ]
+        },
+        {
+          "topic": "decimals",
+          "id": "p4-decimalzeros",
+          "title": "Keep the zeros in place",
+          "url": "../p4-learn.html?path=decimals&lesson=p4-decimalzeros&stage=learn",
+          "teach": [
+            [
+              "End zeros keep the value. Zeros inside hold a place.",
+              "小數末端的零不改變數值，中間的零有佔位作用。"
+            ]
+          ],
+          "practical": [
+            "Make two cards with equal values but different written decimal places. Explain which zero can be removed.",
+            "製作數值相等但小數位數不同的兩張卡，解釋哪個零可刪去。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N7.3",
+      "lessons": [
+        {
+          "topic": "decimals",
+          "id": "p4-comparedecimals",
+          "title": "Compare decimal amounts",
+          "url": "../p4-learn.html?path=decimals&lesson=p4-comparedecimals&stage=learn",
+          "teach": [
+            [
+              "Compare equal places, starting from the whole-number part.",
+              "由整數部分開始，比較相同數位。"
+            ]
+          ],
+          "practical": [
+            "Order new decimal, whole-number and fraction cards. Explain a comparison without using the number of digits.",
+            "排列新的小數、整數及分數卡，不以數字多少判斷大小，解釋一次比較。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N7.4",
+      "lessons": [
+        {
+          "topic": "decimals",
+          "id": "p4-dailydecimals",
+          "title": "Use decimals every day",
+          "url": "../p4-learn.html?path=decimals&lesson=p4-dailydecimals&stage=learn",
+          "teach": [
+            [
+              "Name the whole unit before reading a decimal amount.",
+              "先指出整體單位，再讀小數量。"
+            ]
+          ],
+          "practical": [
+            "Read a real price or measured length/capacity. Record the instrument or label, amount, original unit and converted unit. A screen picture is not a measurement.",
+            "讀取實際價錢或量度長度／容量，記錄儀器或標籤、數量、原單位及換算單位。螢幕圖片不是實際量度。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N8.1",
+      "lessons": [
+        {
+          "topic": "decimalops",
+          "id": "p4-aligndecimals",
+          "title": "Line up decimals",
+          "url": "../p4-learn.html?path=decimalops&lesson=p4-aligndecimals&stage=learn",
+          "teach": [
+            [
+              "Match equal places. Add end zeros when needed.",
+              "相同數位對齊，需要時補上末端零。"
+            ]
+          ],
+          "practical": [
+            "Write 6.4 + 0.27 in columns. Point to the ones, tenths and hundredths.",
+            "用直式寫6.4 + 0.27，指出個位、十分位及百分位。"
+          ]
+        },
+        {
+          "topic": "decimalops",
+          "id": "p4-adddecimals",
+          "title": "Add and exchange",
+          "url": "../p4-learn.html?path=decimalops&lesson=p4-adddecimals&stage=learn",
+          "teach": [
+            [
+              "Start on the right. Ten hundredths make one tenth.",
+              "從右邊開始加，十個百分之一換成一個十分之一。"
+            ]
+          ],
+          "practical": [
+            "Use place-value counters for 2.76 + 1.58. Show every exchange and write the matching columns.",
+            "用數位籌碼表示2.76 + 1.58，展示每次進位，寫出相應直式。"
+          ]
+        },
+        {
+          "topic": "decimalops",
+          "id": "p4-subtractdecimals",
+          "title": "Subtract and exchange",
+          "url": "../p4-learn.html?path=decimalops&lesson=p4-subtractdecimals&stage=learn",
+          "teach": [
+            [
+              "Exchange one larger unit for ten smaller units.",
+              "把一個較大的單位換成十個較小的單位。"
+            ]
+          ],
+          "practical": [
+            "Use place-value counters for 5 − 2.38. Record each exchange without changing the total.",
+            "用數位籌碼表示5 − 2.38，記下每次退位，總量不變。"
+          ]
+        },
+        {
+          "topic": "decimalops",
+          "id": "p4-groupdecimaladd",
+          "title": "Add three amounts",
+          "url": "../p4-learn.html?path=decimalops&lesson=p4-groupdecimaladd&stage=learn",
+          "teach": [
+            [
+              "For addition, change the order or group a useful pair.",
+              "加法可交換次序，或先把方便的一對相加。"
+            ]
+          ],
+          "practical": [
+            "Make three decimal cards. Try two addition orders and two groupings. Explain why their totals agree.",
+            "製作三張小數卡，嘗試兩種相加次序及兩種組合，解釋總和為何相同。"
+          ]
+        },
+        {
+          "topic": "decimalops",
+          "id": "p4-mixeddecimalsteps",
+          "title": "Follow the two steps",
+          "url": "../p4-learn.html?path=decimalops&lesson=p4-mixeddecimalsteps&stage=learn",
+          "teach": [
+            [
+              "Add and subtract from left to right.",
+              "加減混合運算由左至右計算。"
+            ]
+          ],
+          "practical": [
+            "Write both steps for 8.5 − 2.75 + 0.6. Test whether regrouping subtraction always works.",
+            "寫出8.5 − 2.75 + 0.6的兩步計算，測試減法是否總能改變組合。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N8.2",
+      "lessons": [
+        {
+          "topic": "decimalops",
+          "id": "p4-mixeddecimalsteps",
+          "title": "Follow the two steps",
+          "url": "../p4-learn.html?path=decimalops&lesson=p4-mixeddecimalsteps&stage=learn",
+          "teach": [
+            [
+              "Add and subtract from left to right.",
+              "加減混合運算由左至右計算。"
+            ]
+          ],
+          "practical": [
+            "Write both steps for 8.5 − 2.75 + 0.6. Test whether regrouping subtraction always works.",
+            "寫出8.5 − 2.75 + 0.6的兩步計算，測試減法是否總能改變組合。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4N8.3",
+      "lessons": [
+        {
+          "topic": "decimalops",
+          "id": "p4-decimalstories",
+          "title": "Choose, estimate and solve",
+          "url": "../p4-learn.html?path=decimalops&lesson=p4-decimalstories&stage=learn",
+          "teach": [
+            [
+              "Choose the operations. Estimate before the exact answer.",
+              "先選運算，估計後才求準確答案。"
+            ]
+          ],
+          "practical": [
+            "Use the notebook below for a new story. Keep the original aligned columns, estimate, unit and help received.",
+            "用下方筆記解新故事題，保留原直式、估計、單位及所獲協助。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4M1.1",
+      "lessons": [
+        {
+          "topic": "perimeter",
+          "id": "p4-traceboundary",
+          "title": "Trace the whole boundary",
+          "url": "../p4-learn.html?path=perimeter&lesson=p4-traceboundary&stage=learn",
+          "teach": [
+            [
+              "Perimeter is the distance once around a shape.",
+              "周界是沿圖形邊界走一圈的長度。"
+            ]
+          ],
+          "practical": [
+            "Trace a card’s whole boundary with thread. Straighten and measure the thread.",
+            "用線沿卡紙的整條邊界圍一圈，把線拉直後量度。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4M1.2",
+      "lessons": [
+        {
+          "topic": "perimeter",
+          "id": "p4-measureboundary",
+          "title": "Measure and compare",
+          "url": "../p4-learn.html?path=perimeter&lesson=p4-measureboundary&stage=learn",
+          "teach": [
+            [
+              "Measure every edge once. Use the same unit.",
+              "每條邊量度一次，使用相同單位。"
+            ]
+          ],
+          "practical": [
+            "Measure a familiar shape first. Then estimate and measure two new outlines below.",
+            "先量度一個熟悉圖形，再估計及量度下方兩個新圖形。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4M1.3",
+      "lessons": [
+        {
+          "topic": "perimeter",
+          "id": "p4-squareboundary",
+          "title": "Find a square’s perimeter",
+          "url": "../p4-learn.html?path=perimeter&lesson=p4-squareboundary&stage=learn",
+          "teach": [
+            [
+              "Four equal sides: add them or multiply by 4.",
+              "四邊等長：把邊長相加，或乘4。"
+            ]
+          ],
+          "practical": [
+            "Measure all four sides of three paper squares. Record each sum. What repeats?",
+            "量度三個紙正方形的四邊，記錄各邊的總和，有甚麼規律？"
+          ]
+        },
+        {
+          "topic": "perimeter",
+          "id": "p4-rectangleboundary",
+          "title": "Find a rectangle’s perimeter",
+          "url": "../p4-learn.html?path=perimeter&lesson=p4-rectangleboundary&stage=learn",
+          "teach": [
+            [
+              "Two lengths and two widths make the boundary.",
+              "邊界包括兩條長和兩條闊。"
+            ]
+          ],
+          "practical": [
+            "Measure three rectangles. Record length, width and all four sides’ sum. Explain 2 × (length + width).",
+            "量度三個長方形，記錄長、闊及四邊總和，解釋2 ×（長＋闊）。"
+          ]
+        },
+        {
+          "topic": "perimeter",
+          "id": "p4-joinedboundary",
+          "title": "Trace joined shapes",
+          "url": "../p4-learn.html?path=perimeter&lesson=p4-joinedboundary&stage=learn",
+          "teach": [
+            [
+              "Count outside edges. Leave out internal joins.",
+              "計算外面的邊，不計內部接縫。"
+            ]
+          ],
+          "practical": [
+            "Join two paper rectangles without overlap. Trace the outside. Explain why the join is not counted.",
+            "把兩個紙長方形拼在一起，不重疊。沿外邊界走一圈，解釋為何不計接縫。"
+          ]
+        },
+        {
+          "topic": "perimeter",
+          "id": "p4-boundaryproblems",
+          "title": "Solve perimeter stories",
+          "url": "../p4-learn.html?path=perimeter&lesson=p4-boundaryproblems&stage=learn",
+          "teach": [
+            [
+              "Find the boundary, then answer the story.",
+              "先求周界，再回答故事問題。"
+            ]
+          ],
+          "practical": [
+            "Draw a garden with a gate. Label every edge and the gate. Explain the fencing length.",
+            "畫一個有門口的花園，標示每條邊及門口長度，解釋所需圍欄長度。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4M2.1",
+      "lessons": [
+        {
+          "topic": "area",
+          "id": "p4-coversurface",
+          "title": "See the covered surface",
+          "url": "../p4-learn.html?path=area&lesson=p4-coversurface&stage=learn",
+          "teach": [
+            [
+              "Area measures the surface covered. Perimeter measures the boundary.",
+              "面積量度覆蓋的表面，周界量度邊界長度。"
+            ]
+          ],
+          "practical": [
+            "Compare a book cover and a small card by sight. Trace a boundary, then touch the whole surface.",
+            "憑目測比較書面和小卡紙，先沿邊界走，再指出整個表面。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4M2.2",
+      "lessons": [
+        {
+          "topic": "area",
+          "id": "p4-coversurface",
+          "title": "See the covered surface",
+          "url": "../p4-learn.html?path=area&lesson=p4-coversurface&stage=learn",
+          "teach": [
+            [
+              "Area measures the surface covered. Perimeter measures the boundary.",
+              "面積量度覆蓋的表面，周界量度邊界長度。"
+            ]
+          ],
+          "practical": [
+            "Compare a book cover and a small card by sight. Trace a boundary, then touch the whole surface.",
+            "憑目測比較書面和小卡紙，先沿邊界走，再指出整個表面。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4M2.3",
+      "lessons": [
+        {
+          "topic": "area",
+          "id": "p4-overlapareas",
+          "title": "Compare by overlapping",
+          "url": "../p4-learn.html?path=area&lesson=p4-overlapareas&stage=learn",
+          "teach": [
+            [
+              "Move shapes without resizing. Check complete coverage.",
+              "移動圖形但不改大小，檢查能否完全覆蓋。"
+            ]
+          ],
+          "practical": [
+            "Overlay two paper shapes without folding or resizing. Try full coverage, an exact match and partial overlap.",
+            "把兩個紙圖形重疊，不摺疊或改大小，試完全覆蓋、完全重合及局部重疊。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4M2.4",
+      "lessons": [
+        {
+          "topic": "area",
+          "id": "p4-equaltilearea",
+          "title": "Cover with equal tiles",
+          "url": "../p4-learn.html?path=area&lesson=p4-equaltilearea&stage=learn",
+          "teach": [
+            [
+              "Use equal tiles. Leave no gaps or overlaps.",
+              "用相同大小的紙片，不留空隙，也不重疊。"
+            ]
+          ],
+          "practical": [
+            "Cover a card with equal paper tiles. Choose a useful tile size. Check gaps and overlaps before counting.",
+            "選合適大小的相同紙片覆蓋卡紙，數紙片前檢查空隙及重疊。"
+          ]
+        },
+        {
+          "topic": "area",
+          "id": "p4-comparethroughthird",
+          "title": "Compare through another shape",
+          "url": "../p4-learn.html?path=area&lesson=p4-comparethroughthird&stage=learn",
+          "teach": [
+            [
+              "Use every clue. Some comparisons cannot be decided.",
+              "用每條線索，有些大小關係不能確定。"
+            ]
+          ],
+          "practical": [
+            "Use a third paper shape to compare two shapes that cannot be moved together. Keep the evidence for each comparison.",
+            "用第三個紙圖形比較兩個不能放在一起的圖形，保留每次比較的證據。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4M2.5",
+      "lessons": [
+        {
+          "topic": "area",
+          "id": "p4-squareunits",
+          "title": "Build square units",
+          "url": "../p4-learn.html?path=area&lesson=p4-squareunits&stage=learn",
+          "teach": [
+            [
+              "A square unit measures surface, not side length.",
+              "平方單位量度表面，不是邊長。"
+            ]
+          ],
+          "practical": [
+            "Use a real ruler to make a 1 cm square. With an adult, mark a 1 m square on the floor. Label side and area units.",
+            "用真實直尺製作邊長1厘米的正方形，再與成人在地上標示邊長1米的正方形，標示邊長及面積單位。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4M2.6",
+      "lessons": [
+        {
+          "topic": "area",
+          "id": "p4-measurearea",
+          "title": "Measure and estimate area",
+          "url": "../p4-learn.html?path=area&lesson=p4-measurearea&stage=learn",
+          "teach": [
+            [
+              "Count standard squares. Estimate new shapes before measuring.",
+              "數標準正方形格，對新圖形先估計再量度。"
+            ]
+          ],
+          "practical": [
+            "Measure a familiar paper shape on centimetre grid paper. Then estimate and measure two new shapes below.",
+            "先用厘米方格紙量度熟悉的紙圖形，再估計及量度下方兩個新圖形。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4M2.7",
+      "lessons": [
+        {
+          "topic": "area",
+          "id": "p4-rectanglearea",
+          "title": "Find square and rectangle areas",
+          "url": "../p4-learn.html?path=area&lesson=p4-rectanglearea&stage=learn",
+          "teach": [
+            [
+              "Equal rows give area = length × width.",
+              "各行格數相同，面積＝長 × 闊。"
+            ]
+          ],
+          "practical": [
+            "Cover three rectangles with equal squares. Record rows, squares per row and totals. Explain the multiplication rule.",
+            "用相同正方形覆蓋三個長方形，記錄行數、每行格數及總數，解釋乘法公式。"
+          ]
+        },
+        {
+          "topic": "area",
+          "id": "p4-joinedarea",
+          "title": "Split and compare areas",
+          "url": "../p4-learn.html?path=area&lesson=p4-joinedarea&stage=learn",
+          "teach": [
+            [
+              "Split into rectangles. Count every part once.",
+              "分成長方形，每部分只計算一次。"
+            ]
+          ],
+          "practical": [
+            "Join paper rectangles. Draw a split and measure both area and perimeter. Keep the units different.",
+            "拼合紙長方形，畫出分割線，量度面積及周界，分清兩者單位。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4S1.1",
+      "lessons": [
+        {
+          "topic": "shapes",
+          "id": "p4-spotrhombus",
+          "title": "Spot a rhombus",
+          "url": "../p4-learn.html?path=shapes&lesson=p4-spotrhombus&stage=learn",
+          "teach": [
+            [
+              "A rhombus has four equal sides.",
+              "菱形有四條等長的邊。"
+            ]
+          ],
+          "practical": [
+            "Sort real paper shapes. Check four sides with a ruler.",
+            "分類紙圖形，用直尺檢查四條邊。"
+          ]
+        },
+        {
+          "topic": "shapes",
+          "id": "p4-rhombusproperties",
+          "title": "Check its properties",
+          "url": "../p4-learn.html?path=shapes&lesson=p4-rhombusproperties&stage=learn",
+          "teach": [
+            [
+              "A rhombus has two pairs of parallel opposite sides.",
+              "菱形有兩對平行的對邊。"
+            ]
+          ],
+          "practical": [
+            "Check opposite sides using a ruler and set square. Turn the paper and check again.",
+            "用直尺和三角尺檢查對邊，轉動紙張再檢查。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4S1.2",
+      "lessons": [
+        {
+          "topic": "shapes",
+          "id": "p4-drawrhombus",
+          "title": "Draw different rhombuses",
+          "url": "../p4-learn.html?path=shapes&lesson=p4-drawrhombus&stage=learn",
+          "teach": [
+            [
+              "Join four corners in order. Keep all sides equal.",
+              "依次連接四個頂點，四邊保持等長。"
+            ]
+          ],
+          "practical": [
+            "Draw rhombuses on dot, grid and blank paper. Vary size and shape; keep the originals.",
+            "在點子紙、方格紙及白紙上畫大小和形狀不同的菱形，保留原作。"
+          ]
+        },
+        {
+          "topic": "shapes",
+          "id": "p4-makerhombus",
+          "title": "Make a rhombus",
+          "url": "../p4-learn.html?path=shapes&lesson=p4-makerhombus&stage=learn",
+          "teach": [
+            [
+              "Join four equal strips. Change the shape without bending them.",
+              "連接四條等長紙條，不把紙條屈曲，改變圖形形狀。"
+            ]
+          ],
+          "practical": [
+            "Make rhombuses with equal strips, straws or string. Record materials and actual side checks.",
+            "用等長紙條、飲管或繩製作菱形，記錄材料及實際檢查邊長的方法。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4S1.3",
+      "lessons": [
+        {
+          "topic": "shapes",
+          "id": "p4-allshapenames",
+          "title": "Choose every shape name",
+          "url": "../p4-learn.html?path=shapes&lesson=p4-allshapenames&stage=learn",
+          "teach": [
+            [
+              "A square has more than one correct name.",
+              "正方形有多個適用的圖形名稱。"
+            ]
+          ],
+          "practical": [
+            "Give each paper shape every suitable name. Explain why a square has several names.",
+            "為每個紙圖形選出所有適用名稱，解釋正方形為何有多個名稱。"
+          ]
+        },
+        {
+          "topic": "shapes",
+          "id": "p4-shapeclaims",
+          "title": "Test a shape claim",
+          "url": "../p4-learn.html?path=shapes&lesson=p4-shapeclaims&stage=learn",
+          "teach": [
+            [
+              "One counterexample can show that a claim is false.",
+              "一個反例就可以推翻不正確的說法。"
+            ]
+          ],
+          "practical": [
+            "Draw a counterexample to “Every rectangle is a square”. Check its sides and corners.",
+            "畫反例推翻「每個長方形都是正方形」，檢查邊和角。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4S2.1",
+      "lessons": [
+        {
+          "topic": "cutbuild",
+          "id": "p4-tracepolygon",
+          "title": "Trace the outside",
+          "url": "../p4-learn.html?path=cutbuild&lesson=p4-tracepolygon&stage=learn",
+          "teach": [
+            [
+              "A polygon is a closed outline of at least three straight sides.",
+              "多邊形由至少三條線段首尾相接圍成。"
+            ]
+          ],
+          "practical": [
+            "Trace paper polygons, including an indented one. Point out sides and corners.",
+            "沿紙多邊形外邊描畫，包括凹入的圖形，指出邊和頂點。"
+          ]
+        },
+        {
+          "topic": "cutbuild",
+          "id": "p4-cutcorners",
+          "title": "Cut corner to corner",
+          "url": "../p4-learn.html?path=cutbuild&lesson=p4-cutcorners&stage=learn",
+          "teach": [
+            [
+              "A corner-to-corner cut in a rectangle makes two right-angled triangles.",
+              "長方形由頂點剪到對角頂點，可得兩個直角三角形。"
+            ]
+          ],
+          "practical": [
+            "With adult help, cut a rectangle and a square corner to corner. Keep both pairs; check right angles and equal sides.",
+            "在成人協助下，把長方形及正方形由頂點剪到對角頂點。保留兩組小圖形，檢查直角及等長邊。"
+          ]
+        },
+        {
+          "topic": "cutbuild",
+          "id": "p4-choosecuts",
+          "title": "Plan different cuts",
+          "url": "../p4-learn.html?path=cutbuild&lesson=p4-choosecuts&stage=learn",
+          "teach": [
+            [
+              "Predict the pieces. Then cut and check.",
+              "先預測會得到甚麼圖形，再剪開檢查。"
+            ]
+          ],
+          "practical": [
+            "Predict two different cuts in a paper polygon. Draw each cut, then cut and keep all pieces.",
+            "預測紙多邊形的兩種不同剪法，畫出剪線，再剪開並保留全部小圖形。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4S2.2",
+      "lessons": [
+        {
+          "topic": "cutbuild",
+          "id": "p4-jointriangles",
+          "title": "Join triangle pieces",
+          "url": "../p4-learn.html?path=cutbuild&lesson=p4-jointriangles&stage=learn",
+          "teach": [
+            [
+              "Turn and slide pieces. Trace only the outside.",
+              "轉動及平移小圖形，只沿外邊描畫。"
+            ]
+          ],
+          "practical": [
+            "Use two matching paper triangles. Make two different polygons; trace each outside edge.",
+            "用兩個形狀及大小相同的紙三角形，拼出兩種多邊形，描出各自外邊。"
+          ]
+        },
+        {
+          "topic": "cutbuild",
+          "id": "p4-jointrapeziums",
+          "title": "Join trapezium pieces",
+          "url": "../p4-learn.html?path=cutbuild&lesson=p4-jointrapeziums&stage=learn",
+          "teach": [
+            [
+              "Two matching right-angled trapeziums can make a rectangle.",
+              "兩個形狀及大小相同的直角梯形可以拼成長方形。"
+            ]
+          ],
+          "practical": [
+            "Cut out two matching right-angled trapeziums. Turn one to make a rectangle; explain its right angles.",
+            "剪出兩個形狀及大小相同的直角梯形，轉動其中一塊拼成長方形，解釋它的直角。"
+          ]
+        },
+        {
+          "topic": "cutbuild",
+          "id": "p4-repairfitting",
+          "title": "Check the fit",
+          "url": "../p4-learn.html?path=cutbuild&lesson=p4-repairfitting&stage=learn",
+          "teach": [
+            [
+              "Use every piece once. Leave no gaps or overlaps.",
+              "每塊用一次，不留空隙，也不重疊。"
+            ]
+          ],
+          "practical": [
+            "Make a gap and an overlap in an assembly. Repair them without stretching or trimming pieces.",
+            "在拼圖中製造空隙和重疊，不拉長或剪去小圖形，把它們修正。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4S3.1",
+      "lessons": [
+        {
+          "topic": "directions",
+          "id": "p4-eightpoints",
+          "title": "Find eight directions",
+          "url": "../p4-learn.html?path=directions&lesson=p4-eightpoints&stage=learn",
+          "teach": [
+            [
+              "Northeast lies between north and east. Find the other in-between directions.",
+              "東北在北與東之間，找出其他中間方向。"
+            ]
+          ],
+          "practical": [
+            "Make an eight-direction card. Say and write NE, SE, SW and NW.",
+            "製作八方向卡，說出及寫出NE、SE、SW、NW。"
+          ]
+        },
+        {
+          "topic": "directions",
+          "id": "p4-fromaplace",
+          "title": "Start from a named place",
+          "url": "../p4-learn.html?path=directions&lesson=p4-fromaplace&stage=learn",
+          "teach": [
+            [
+              "Start at the reference place. Look towards the other place.",
+              "由參照地點望向另一地點。"
+            ]
+          ],
+          "practical": [
+            "Name two real places. Say where the second is from the first.",
+            "指出兩個實際地點，說明第二個在第一個的哪一方。"
+          ]
+        },
+        {
+          "topic": "directions",
+          "id": "p4-reversedirection",
+          "title": "Swap the reference place",
+          "url": "../p4-learn.html?path=directions&lesson=p4-reversedirection&stage=learn",
+          "teach": [
+            [
+              "Swap the two places: the direction becomes opposite.",
+              "交換兩個地點，方向便相反。"
+            ]
+          ],
+          "practical": [
+            "From the same two places, describe the direction both ways.",
+            "用同一對地點，交換參照，說出兩個相反方向。"
+          ]
+        },
+        {
+          "topic": "directions",
+          "id": "p4-turnthemap",
+          "title": "Turn the map",
+          "url": "../p4-learn.html?path=directions&lesson=p4-turnthemap&stage=learn",
+          "teach": [
+            [
+              "Read the north arrow. North need not be at the top.",
+              "先看北方箭咀，北不一定在上方。"
+            ]
+          ],
+          "practical": [
+            "Turn a paper map and your body separately. Keep its north arrow aligned with real north.",
+            "分別轉動紙地圖及身體，把地圖北方箭咀對準實際北方。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4S3.2",
+      "lessons": [
+        {
+          "topic": "directions",
+          "id": "p4-usecompass",
+          "title": "Use a compass",
+          "url": "../p4-learn.html?path=directions&lesson=p4-usecompass&stage=learn",
+          "teach": [
+            [
+              "Use the north-seeking end. Let the compass settle before reading.",
+              "按指北端判斷，待指南針穩定才讀取方向。"
+            ]
+          ],
+          "practical": [
+            "Use a real compass with an adult. Keep it level, let it settle and avoid interference. Use ‘Record real compass readings’ for your results.",
+            "與成人使用真正指南針，保持水平、待它穩定並避開干擾。用「記錄實際指南針讀數」保留結果。"
+          ]
+        },
+        {
+          "topic": "directions",
+          "id": "p4-followdirectionroute",
+          "title": "Turn and follow a route",
+          "url": "../p4-learn.html?path=directions&lesson=p4-followdirectionroute&stage=learn",
+          "teach": [
+            [
+              "A right-angle turn moves two steps around the eight directions.",
+              "轉一個直角，在八方向上移兩格。"
+            ]
+          ],
+          "practical": [
+            "With an adult, choose a clear, safe route. Stop before each compass reading; put the compass down before walking. Record help received.",
+            "與成人選擇暢通安全的路線，每次讀指南針前先停下，走路前放下指南針，記錄得到的協助。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4D1.1",
+      "lessons": [
+        {
+          "topic": "bars",
+          "id": "p4-largerscales",
+          "title": "Use a larger scale",
+          "url": "../p4-learn.html?path=bars&lesson=p4-largerscales&stage=learn",
+          "teach": [
+            [
+              "One interval can stand for 10, 50 or 100.",
+              "一格可代表10、50或100。"
+            ]
+          ],
+          "practical": [
+            "Draw 300 tiny squares, then six intervals of 50. Explain which is easier to read.",
+            "畫300小格，再畫每格50的六格圖，說明哪個較易閱讀。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4D1.2",
+      "lessons": [
+        {
+          "topic": "bars",
+          "id": "p4-readlargebars",
+          "title": "Read the bars",
+          "url": "../p4-learn.html?path=bars&lesson=p4-readlargebars&stage=learn",
+          "teach": [
+            [
+              "Read the scale. Count from zero.",
+              "先讀刻度，從零開始數。"
+            ]
+          ],
+          "practical": [
+            "Read a new horizontal and vertical chart aloud. Point to the unit and zero.",
+            "讀出新的橫向及直向圖，指出單位及零點。"
+          ]
+        },
+        {
+          "topic": "bars",
+          "id": "p4-comparelargebars",
+          "title": "Compare the counts",
+          "url": "../p4-learn.html?path=bars&lesson=p4-comparelargebars&stage=learn",
+          "teach": [
+            [
+              "Read both counts before adding or subtracting.",
+              "先讀兩個數量，再加或減。"
+            ]
+          ],
+          "practical": [
+            "Ask a partner a total and a difference question about your chart.",
+            "就自己的圖，向同伴各問一道總和及相差題。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4D1.3",
+      "lessons": [
+        {
+          "topic": "bars",
+          "id": "p4-roundcounts",
+          "title": "Round the counts",
+          "url": "../p4-learn.html?path=bars&lesson=p4-roundcounts&stage=learn",
+          "teach": [
+            [
+              "Keep the exact count beside the rounded count.",
+              "保留準確數量，旁邊寫近似值。"
+            ]
+          ],
+          "practical": [
+            "Record exact counts, then round to tens and hundreds. Explain what detail is lost.",
+            "記下準確數量，再取十位及百位近似值，說明失去甚麼細節。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "4D1.4",
+      "lessons": [
+        {
+          "topic": "bars",
+          "id": "p4-classifycounts",
+          "title": "Sort and count",
+          "url": "../p4-learn.html?path=bars&lesson=p4-classifycounts&stage=learn",
+          "teach": [
+            [
+              "Count each item once. Keep clear categories.",
+              "每件只數一次，類別要清楚。"
+            ]
+          ],
+          "practical": [
+            "Collect anonymous counts of objects or choices. Record the source and classification rule; make a frequency table.",
+            "收集物件或選擇的匿名數量，記下來源及分類準則，製作次數表。"
+          ]
+        },
+        {
+          "topic": "bars",
+          "id": "p4-buildlargecharts",
+          "title": "Build my charts",
+          "url": "../p4-learn.html?path=bars&lesson=p4-buildlargecharts&stage=learn",
+          "teach": [
+            [
+              "Choose labels, scale and bar lengths. Start from zero.",
+              "自選標籤、刻度及棒長，從零開始。"
+            ]
+          ],
+          "practical": [
+            "Make both chart orientations from your frequency table. Keep raw counts, rounding, labels and scale choice. Ask a partner to read them.",
+            "用次數表製作橫向及直向圖，保留原數量、近似值、標籤及刻度選擇，請同伴讀圖。"
+          ]
+        }
+      ],
+      "status": "Teaching and practical opportunity present; pupil application unobserved"
+    }
+  ],
+  "inquiry": [
+    {
+      "topic": "multiply",
+      "title": [
+        "Which pair first?",
+        "先乘哪一對？"
+      ],
+      "prompt": [
+        "Try 25 × 18 × 4. Predict a useful first pair. Keep your prediction before testing two methods.",
+        "試25 × 18 × 4。預測先乘哪一對較方便。保留預測，再試兩種方法。"
+      ],
+      "url": "../p4-learn.html?path=multiply&stage=investigate"
+    },
+    {
+      "topic": "division",
+      "title": [
+        "Which trial digit fits?",
+        "哪個試商合適？"
+      ],
+      "prompt": [
+        "Try 672 ÷ 21. Predict the tens digit of the quotient. Test a smaller and a larger digit. Keep every trial.",
+        "試672 ÷ 21，預測商的十位數字，試較小和較大的數字，保留每次試驗。"
+      ],
+      "url": "../p4-learn.html?path=division&stage=investigate"
+    },
+    {
+      "topic": "factors",
+      "title": [
+        "Odd numbers of factors?",
+        "因數個數是單數？"
+      ],
+      "prompt": [
+        "Predict: which numbers have an odd number of factors? Choose your own numbers up to 36. Keep your prediction, then test factor pairs on paper.",
+        "預測哪些數的因數個數是單數。自選36以內的數，保留預測，再在紙上試因數對。"
+      ],
+      "url": "../p4-learn.html?path=factors&stage=investigate"
+    },
+    {
+      "topic": "common",
+      "title": [
+        "When one number is a multiple of the other",
+        "當一個數是另一個數的倍數"
+      ],
+      "prompt": [
+        "Choose two numbers where one is a multiple of the other. Predict the H.C.F. and L.C.M. Try equal numbers and a pair containing 1 too.",
+        "選兩個數，使一個是另一個的倍數。預測最大公因數和最小公倍數，再試相同數和含1的數對。"
+      ],
+      "url": "../p4-learn.html?path=common&stage=investigate"
+    },
+    {
+      "topic": "mixed",
+      "title": [
+        "Can brackets change the answer?",
+        "括號會改變答案嗎？"
+      ],
+      "prompt": [
+        "Keep the numbers and signs. Predict, then move one pair of brackets.",
+        "保留數字及運算符號，先預測，再移動一對括號。"
+      ],
+      "url": "../p4-learn.html?path=mixed&stage=investigate"
+    },
+    {
+      "topic": "fractions",
+      "title": [
+        "Does adding one keep the same fraction?",
+        "分子分母各加1，分數會相等嗎？"
+      ],
+      "prompt": [
+        "Predict whether adding 1 to both numbers keeps a fraction unchanged. Test 1/2, 3/2 and a fraction you choose, using equal wholes.",
+        "預測分子分母各加1後，分數是否不變。用同樣大的整體測試1/2、3/2和你自選的分數。"
+      ],
+      "url": "../p4-learn.html?path=fractions&stage=investigate"
+    },
+    {
+      "topic": "fractionops",
+      "title": [
+        "Does the order of subtraction matter?",
+        "減法的次序重要嗎？"
+      ],
+      "prompt": [
+        "Compare 2 − 1/4 + 1/4 and 2 − (1/4 + 1/4). Predict first. Use strips, then choose new numbers.",
+        "比較2 − 1/4 + 1/4與2 − (1/4 + 1/4)。先預測，用紙帶測試，再自選新數。"
+      ],
+      "url": "../p4-learn.html?path=fractionops&stage=investigate"
+    },
+    {
+      "topic": "decimals",
+      "title": [
+        "Which zeros can move?",
+        "哪些零可以改動？"
+      ],
+      "prompt": [
+        "Choose a decimal card. Predict which zero changes keep its value. Keep the first prediction, then test with place-value cards or equal-part models.",
+        "選一張小數卡，預測怎樣改零而數值不變，保留原預測，再用數位卡或等份模型測試。"
+      ],
+      "url": "../p4-learn.html?path=decimals&stage=investigate"
+    },
+    {
+      "topic": "decimalops",
+      "title": [
+        "Can the order change?",
+        "可以改變次序嗎？"
+      ],
+      "prompt": [
+        "Try three decimal cards. Predict when changing order or grouping keeps the answer. Test addition and subtraction.",
+        "用三張小數卡，預測何時改次序或組合而答案不變，再測試加法和減法。"
+      ],
+      "url": "../p4-learn.html?path=decimalops&stage=investigate"
+    },
+    {
+      "topic": "perimeter",
+      "title": [
+        "Same perimeter, different shapes?",
+        "周界相同，形狀不同？"
+      ],
+      "prompt": [
+        "Use 24 cm of string. Predict which rectangles you can make. Record sides, test, then explain.",
+        "用24厘米長的線，預測能圍成哪些長方形。記錄邊長、測試，再解釋。"
+      ],
+      "url": "../p4-learn.html?path=perimeter&stage=investigate"
+    },
+    {
+      "topic": "area",
+      "title": [
+        "Same boundary, same area?",
+        "周界相同，面積相同嗎？"
+      ],
+      "prompt": [
+        "Make rectangles with a 24 cm boundary. Predict their areas. Use grid paper, record trials, then explain.",
+        "製作周界24厘米的長方形，預測它們的面積。用方格紙測試、記錄，再解釋。"
+      ],
+      "url": "../p4-learn.html?path=area&stage=investigate"
+    },
+    {
+      "topic": "shapes",
+      "title": [
+        "Four equal strips: what can change?",
+        "四條等長紙條：甚麼可以改變？"
+      ],
+      "prompt": [
+        "Predict, then make shapes with four equal strips. Keep sides straight and uncrossed. Record what changes and what stays the same.",
+        "先預測，再用四條等長紙條製作圖形。邊要直，不可交叉，記錄甚麼改變及保持不變。"
+      ],
+      "url": "../p4-learn.html?path=shapes&stage=investigate"
+    },
+    {
+      "topic": "cutbuild",
+      "title": [
+        "Same pieces, different outlines?",
+        "相同小圖形，不同外邊？"
+      ],
+      "prompt": [
+        "Predict two shapes you can make from the same pieces. Cut, turn and fit. Keep both successful and unsuccessful trials.",
+        "預測相同小圖形能拼成的兩種圖形，剪開、轉動並拼合，保留成功及不成功的試驗。"
+      ],
+      "url": "../p4-learn.html?path=cutbuild&stage=investigate"
+    },
+    {
+      "topic": "directions",
+      "title": [
+        "Turn yourself, turn the map",
+        "轉動身體，轉動地圖"
+      ],
+      "prompt": [
+        "Choose two places. Predict what changes when you turn yourself or the map. Use a real compass, then record both reference directions.",
+        "選兩個地點，預測轉動身體或地圖時甚麼會改變。用真正指南針測試，再記錄交換參照後的兩個方向。"
+      ],
+      "url": "../p4-learn.html?path=directions&stage=investigate"
+    },
+    {
+      "topic": "bars",
+      "title": [
+        "Can rounding hide a difference?",
+        "取近似值會隱藏差別嗎？"
+      ],
+      "prompt": [
+        "Predict. Try two close counts; round to tens, then hundreds. Compare both charts.",
+        "先預測，再把兩個接近的數取十位及百位近似值，比較兩幅圖。"
+      ],
+      "url": "../p4-learn.html?path=bars&stage=investigate"
+    }
+  ],
+  "reuse": [
+    {
+      "topic": "multiply",
+      "checks": 12,
+      "payload": [],
+      "visible": [],
+      "normalized": [],
+      "responseTypes": {
+        "number": 7,
+        "fields": 5
+      }
+    },
+    {
+      "topic": "division",
+      "checks": 16,
+      "payload": [],
+      "visible": [],
+      "normalized": [],
+      "responseTypes": {
+        "fields": 8,
+        "choice": 6,
+        "number": 2
+      }
+    },
+    {
+      "topic": "factors",
+      "checks": 12,
+      "payload": [],
+      "visible": [],
+      "normalized": [],
+      "responseTypes": {
+        "fields": 2,
+        "number": 2,
+        "factorlist": 2,
+        "choice": 6
+      }
+    },
+    {
+      "topic": "common",
+      "checks": 12,
+      "payload": [],
+      "visible": [],
+      "normalized": [],
+      "responseTypes": {
+        "fields": 4,
+        "factorlist": 2,
+        "number": 6
+      }
+    },
+    {
+      "topic": "mixed",
+      "checks": 12,
+      "payload": [],
+      "visible": [],
+      "normalized": [],
+      "responseTypes": {
+        "choice": 2,
+        "number": 8,
+        "fields": 2
+      }
+    },
+    {
+      "topic": "fractions",
+      "checks": 12,
+      "payload": [],
+      "visible": [],
+      "normalized": [],
+      "responseTypes": {
+        "choice": 4,
+        "fraction": 8
+      }
+    },
+    {
+      "topic": "fractionops",
+      "checks": 12,
+      "payload": [],
+      "visible": [],
+      "normalized": [],
+      "responseTypes": {
+        "fraction": 12
+      }
+    },
+    {
+      "topic": "decimals",
+      "checks": 12,
+      "payload": [],
+      "visible": [],
+      "normalized": [],
+      "responseTypes": {
+        "decimal": 8,
+        "choice": 4
+      }
+    },
+    {
+      "topic": "decimalops",
+      "checks": 12,
+      "payload": [],
+      "visible": [],
+      "normalized": [],
+      "responseTypes": {
+        "choice": 3,
+        "decimal": 9
+      }
+    },
+    {
+      "topic": "perimeter",
+      "checks": 12,
+      "payload": [],
+      "visible": [],
+      "normalized": [],
+      "responseTypes": {
+        "choice": 3,
+        "number": 9
+      }
+    },
+    {
+      "topic": "area",
+      "checks": 16,
+      "payload": [
+        {
+          "check": "p4-archeck-1",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "together",
+              "id": "p4-coversurface-together-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-2",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "together",
+              "id": "p4-coversurface-together-1"
+            },
+            {
+              "topic": "area",
+              "stage": "normal",
+              "id": "p4-coversurface-normal-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-7",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "normal",
+              "id": "p4-comparethroughthird-normal-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-8",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "together",
+              "id": "p4-comparethroughthird-together-1"
+            },
+            {
+              "topic": "area",
+              "stage": "normal",
+              "id": "p4-comparethroughthird-normal-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-9",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "easy",
+              "id": "p4-squareunits-easy-2"
+            },
+            {
+              "topic": "area",
+              "stage": "normal",
+              "id": "p4-squareunits-normal-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-10",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "together",
+              "id": "p4-squareunits-together-1"
+            },
+            {
+              "topic": "area",
+              "stage": "easy",
+              "id": "p4-squareunits-easy-3"
+            },
+            {
+              "topic": "area",
+              "stage": "difficult",
+              "id": "p4-squareunits-difficult-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-14",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "together",
+              "id": "p4-rectanglearea-together-1"
+            },
+            {
+              "topic": "area",
+              "stage": "normal",
+              "id": "p4-rectanglearea-normal-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-16",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "easy",
+              "id": "p4-joinedarea-easy-3"
+            },
+            {
+              "topic": "area",
+              "stage": "difficult",
+              "id": "p4-joinedarea-difficult-1"
+            }
+          ]
+        }
+      ],
+      "visible": [
+        {
+          "check": "p4-archeck-1",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "together",
+              "id": "p4-coversurface-together-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-2",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "together",
+              "id": "p4-coversurface-together-1"
+            },
+            {
+              "topic": "area",
+              "stage": "normal",
+              "id": "p4-coversurface-normal-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-7",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "normal",
+              "id": "p4-comparethroughthird-normal-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-8",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "together",
+              "id": "p4-comparethroughthird-together-1"
+            },
+            {
+              "topic": "area",
+              "stage": "normal",
+              "id": "p4-comparethroughthird-normal-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-9",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "easy",
+              "id": "p4-squareunits-easy-2"
+            },
+            {
+              "topic": "area",
+              "stage": "normal",
+              "id": "p4-squareunits-normal-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-10",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "together",
+              "id": "p4-squareunits-together-1"
+            },
+            {
+              "topic": "area",
+              "stage": "easy",
+              "id": "p4-squareunits-easy-3"
+            },
+            {
+              "topic": "area",
+              "stage": "difficult",
+              "id": "p4-squareunits-difficult-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-14",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "together",
+              "id": "p4-rectanglearea-together-1"
+            },
+            {
+              "topic": "area",
+              "stage": "normal",
+              "id": "p4-rectanglearea-normal-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-16",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "easy",
+              "id": "p4-joinedarea-easy-3"
+            },
+            {
+              "topic": "area",
+              "stage": "difficult",
+              "id": "p4-joinedarea-difficult-1"
+            }
+          ]
+        }
+      ],
+      "normalized": [
+        {
+          "check": "p4-archeck-1",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "together",
+              "id": "p4-coversurface-together-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-2",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "together",
+              "id": "p4-coversurface-together-1"
+            },
+            {
+              "topic": "area",
+              "stage": "normal",
+              "id": "p4-coversurface-normal-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-7",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "normal",
+              "id": "p4-comparethroughthird-normal-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-8",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "together",
+              "id": "p4-comparethroughthird-together-1"
+            },
+            {
+              "topic": "area",
+              "stage": "normal",
+              "id": "p4-comparethroughthird-normal-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-9",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "easy",
+              "id": "p4-squareunits-easy-2"
+            },
+            {
+              "topic": "area",
+              "stage": "normal",
+              "id": "p4-squareunits-normal-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-10",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "together",
+              "id": "p4-squareunits-together-1"
+            },
+            {
+              "topic": "area",
+              "stage": "easy",
+              "id": "p4-squareunits-easy-3"
+            },
+            {
+              "topic": "area",
+              "stage": "difficult",
+              "id": "p4-squareunits-difficult-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-14",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "together",
+              "id": "p4-rectanglearea-together-1"
+            },
+            {
+              "topic": "area",
+              "stage": "normal",
+              "id": "p4-rectanglearea-normal-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-archeck-16",
+          "matches": [
+            {
+              "topic": "area",
+              "stage": "easy",
+              "id": "p4-joinedarea-easy-3"
+            },
+            {
+              "topic": "area",
+              "stage": "difficult",
+              "id": "p4-joinedarea-difficult-1"
+            }
+          ]
+        }
+      ],
+      "responseTypes": {
+        "choice": 12,
+        "number": 3,
+        "fields": 1
+      }
+    },
+    {
+      "topic": "shapes",
+      "checks": 12,
+      "payload": [
+        {
+          "check": "p4-shcheck-1",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-spotrhombus-easy-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-2",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-spotrhombus-easy-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-5",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-drawrhombus-easy-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-6",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "together",
+              "id": "p4-drawrhombus-together-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-9",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-allshapenames-easy-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-10",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-allshapenames-easy-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-11",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-shapeclaims-easy-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-12",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-shapeclaims-easy-3"
+            }
+          ]
+        }
+      ],
+      "visible": [
+        {
+          "check": "p4-shcheck-1",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-spotrhombus-easy-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-2",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-spotrhombus-easy-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-5",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-drawrhombus-easy-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-6",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "together",
+              "id": "p4-drawrhombus-together-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-9",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-allshapenames-easy-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-10",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-allshapenames-easy-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-11",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-shapeclaims-easy-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-12",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-shapeclaims-easy-3"
+            }
+          ]
+        }
+      ],
+      "normalized": [
+        {
+          "check": "p4-shcheck-1",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-spotrhombus-easy-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-2",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-spotrhombus-easy-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-5",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-drawrhombus-easy-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-6",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "together",
+              "id": "p4-drawrhombus-together-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-9",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-allshapenames-easy-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-10",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-allshapenames-easy-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-11",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-shapeclaims-easy-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-shcheck-12",
+          "matches": [
+            {
+              "topic": "shapes",
+              "stage": "easy",
+              "id": "p4-shapeclaims-easy-3"
+            }
+          ]
+        }
+      ],
+      "responseTypes": {
+        "choice": 9,
+        "number": 1,
+        "names": 2
+      }
+    },
+    {
+      "topic": "cutbuild",
+      "checks": 12,
+      "payload": [
+        {
+          "check": "p4-cbcheck-2",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "together",
+              "id": "p4-tracepolygon-together-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-cbcheck-4",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "together",
+              "id": "p4-cutcorners-together-1"
+            },
+            {
+              "topic": "cutbuild",
+              "stage": "easy",
+              "id": "p4-cutcorners-easy-3"
+            },
+            {
+              "topic": "cutbuild",
+              "stage": "difficult",
+              "id": "p4-cutcorners-difficult-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-cbcheck-7",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "easy",
+              "id": "p4-jointriangles-easy-2"
+            },
+            {
+              "topic": "cutbuild",
+              "stage": "normal",
+              "id": "p4-jointriangles-normal-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-cbcheck-8",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "together",
+              "id": "p4-jointriangles-together-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-cbcheck-10",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "together",
+              "id": "p4-jointrapeziums-together-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-cbcheck-11",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "together",
+              "id": "p4-repairfitting-together-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-cbcheck-12",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "easy",
+              "id": "p4-repairfitting-easy-1"
+            }
+          ]
+        }
+      ],
+      "visible": [
+        {
+          "check": "p4-cbcheck-2",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "together",
+              "id": "p4-tracepolygon-together-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-cbcheck-4",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "together",
+              "id": "p4-cutcorners-together-1"
+            },
+            {
+              "topic": "cutbuild",
+              "stage": "easy",
+              "id": "p4-cutcorners-easy-3"
+            },
+            {
+              "topic": "cutbuild",
+              "stage": "difficult",
+              "id": "p4-cutcorners-difficult-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-cbcheck-7",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "easy",
+              "id": "p4-jointriangles-easy-2"
+            },
+            {
+              "topic": "cutbuild",
+              "stage": "normal",
+              "id": "p4-jointriangles-normal-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-cbcheck-8",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "together",
+              "id": "p4-jointriangles-together-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-cbcheck-10",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "together",
+              "id": "p4-jointrapeziums-together-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-cbcheck-11",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "together",
+              "id": "p4-repairfitting-together-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-cbcheck-12",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "easy",
+              "id": "p4-repairfitting-easy-1"
+            }
+          ]
+        }
+      ],
+      "normalized": [
+        {
+          "check": "p4-cbcheck-2",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "together",
+              "id": "p4-tracepolygon-together-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-cbcheck-4",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "together",
+              "id": "p4-cutcorners-together-1"
+            },
+            {
+              "topic": "cutbuild",
+              "stage": "easy",
+              "id": "p4-cutcorners-easy-3"
+            },
+            {
+              "topic": "cutbuild",
+              "stage": "difficult",
+              "id": "p4-cutcorners-difficult-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-cbcheck-7",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "easy",
+              "id": "p4-jointriangles-easy-2"
+            },
+            {
+              "topic": "cutbuild",
+              "stage": "normal",
+              "id": "p4-jointriangles-normal-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-cbcheck-8",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "together",
+              "id": "p4-jointriangles-together-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-cbcheck-10",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "together",
+              "id": "p4-jointrapeziums-together-1"
+            }
+          ]
+        },
+        {
+          "check": "p4-cbcheck-11",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "together",
+              "id": "p4-repairfitting-together-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-cbcheck-12",
+          "matches": [
+            {
+              "topic": "cutbuild",
+              "stage": "easy",
+              "id": "p4-repairfitting-easy-1"
+            }
+          ]
+        }
+      ],
+      "responseTypes": {
+        "number": 5,
+        "choice": 7
+      }
+    },
+    {
+      "topic": "directions",
+      "checks": 12,
+      "payload": [
+        {
+          "check": "p4-dircheck-1",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "together",
+              "id": "p4-eightpoints-together-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-2",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "together",
+              "id": "p4-eightpoints-together-1"
+            },
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-eightpoints-easy-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-3",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-fromaplace-easy-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-4",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-fromaplace-easy-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-5",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-reversedirection-easy-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-6",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-reversedirection-easy-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-7",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-turnthemap-easy-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-8",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-turnthemap-easy-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-9",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-usecompass-easy-2"
+            }
+          ]
+        }
+      ],
+      "visible": [
+        {
+          "check": "p4-dircheck-1",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "together",
+              "id": "p4-eightpoints-together-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-2",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "together",
+              "id": "p4-eightpoints-together-1"
+            },
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-eightpoints-easy-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-3",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-fromaplace-easy-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-4",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-fromaplace-easy-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-5",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-reversedirection-easy-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-6",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-reversedirection-easy-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-7",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-turnthemap-easy-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-8",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-fromaplace-easy-1"
+            },
+            {
+              "topic": "directions",
+              "stage": "difficult",
+              "id": "p4-fromaplace-difficult-3"
+            },
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-turnthemap-easy-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-9",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-usecompass-easy-2"
+            }
+          ]
+        }
+      ],
+      "normalized": [
+        {
+          "check": "p4-dircheck-1",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "together",
+              "id": "p4-eightpoints-together-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-2",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "together",
+              "id": "p4-eightpoints-together-1"
+            },
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-eightpoints-easy-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-3",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-fromaplace-easy-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-4",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-fromaplace-easy-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-5",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-reversedirection-easy-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-6",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-reversedirection-easy-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-7",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-turnthemap-easy-2"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-8",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-fromaplace-easy-1"
+            },
+            {
+              "topic": "directions",
+              "stage": "difficult",
+              "id": "p4-fromaplace-difficult-3"
+            },
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-turnthemap-easy-3"
+            }
+          ]
+        },
+        {
+          "check": "p4-dircheck-9",
+          "matches": [
+            {
+              "topic": "directions",
+              "stage": "easy",
+              "id": "p4-usecompass-easy-2"
+            }
+          ]
+        }
+      ],
+      "responseTypes": {
+        "choice": 12
+      }
+    },
+    {
+      "topic": "bars",
+      "checks": 12,
+      "payload": [],
+      "visible": [],
+      "normalized": [],
+      "responseTypes": {
+        "choice": 2,
+        "number": 10
+      }
+    }
+  ],
+  "checkRepeats": [],
+  "methods": {
+    "mapping": "Question objective tags locate lessons; teaching/practical prompts were then read against the official notes. Tags are not attainment evidence.",
+    "payload": "All question properties except id, lesson and objective.",
+    "visible": "Bilingual prompt, response type, answer/accepted forms, options, field labels, formatting/marking constraints and both-language HTML returned by the actual question diagram functions.",
+    "normalized": "Visible comparison after NFKC/space normalization and removal of only enumerated initial Example/Trial/Check/New record/New application labels.",
+    "limits": "Does not equate arbitrary paraphrases, reordering options, visually equivalent rotations or different numerical cases. Worked models, practice-bank and activity exposure require separate review; these counts are not a uniqueness certificate."
+  },
+  "sources": [
+    {
+      "file": "p4-learn-data.js",
+      "sha256": "22332a8336d678bd2b96b18a6b0341f713dd66890f31f32320e68849f53dd024"
+    },
+    {
+      "file": "p4-division-data.js",
+      "sha256": "d802eee5e22b41e242a23d027de4250d3abec17d3dc52cb93283c345f9ee758f"
+    },
+    {
+      "file": "p4-factors-data.js",
+      "sha256": "e0674f8f3edc9871c5b2b7a883e9d22e46f72b3e188e3173f7eef5589fabbbcd"
+    },
+    {
+      "file": "p4-common-data.js",
+      "sha256": "633a63970d4cc6d9da03abd8f538fcee2cc25c14e5064238d2a26384bd4f8bd0"
+    },
+    {
+      "file": "p4-mixed-data.js",
+      "sha256": "3b2ee706086876a655be5e4ae2344d6b46479768f396c1426dbf08847f4bb100"
+    },
+    {
+      "file": "p4-fractions-data.js",
+      "sha256": "74052161af7ab5ca2d149dc62e5681466cb304e7e7a692e7a61ffebbb7712496"
+    },
+    {
+      "file": "p4-fractionops-data.js",
+      "sha256": "1b497b04fa615ff5d72523084e12ab371a13cabdcc760b4aeab556371380f89b"
+    },
+    {
+      "file": "p4-decimals-data.js",
+      "sha256": "1b412fbd42243356da49e3e190595c881ba8687f4632dc3f9a13d61768abbda7"
+    },
+    {
+      "file": "p4-decimalops-data.js",
+      "sha256": "df008405eb90f2d261cbc2e6dc367b5f4d6deff2afc6e86f9ffdd38960fd8058"
+    },
+    {
+      "file": "p4-perimeter-data.js",
+      "sha256": "1aaef99c066fef033bd41fa8331cf4176d1e8baeb93c03cb086ba60f641dbd4a"
+    },
+    {
+      "file": "p4-area-data.js",
+      "sha256": "37d43e607b90c19c29867cde384f52a477170bd61f7d2905ee2f15f8693e21f0"
+    },
+    {
+      "file": "p4-shapes-data.js",
+      "sha256": "a088d004d901a4018de999b6a9afb2b73977bd4c5a17922cf5b217c89f6c0760"
+    },
+    {
+      "file": "p4-cutbuild-data.js",
+      "sha256": "314f41d713e8748b54679bcb9b58c118650fd92a871f77642f7cdfd60c8d32b4"
+    },
+    {
+      "file": "p4-directions-data.js",
+      "sha256": "12b1f2e9c4bb98b5273bf24c71df3ce1665211fbe4d0062ba12ae2673b39e14b"
+    },
+    {
+      "file": "p4-bars-data.js",
+      "sha256": "0d7330b4e0a20d871d05fa8ac25f524c5f57521bf833d33ca24ffc880519a96c"
+    },
+    {
+      "file": "p4-mixed-models.js",
+      "sha256": "34517014935d2f71fe2c58c7ffdd7bed221fe0b7967e72ff8364486396949a00"
+    },
+    {
+      "file": "p4-decimalops-models.js",
+      "sha256": "8a1fe7e9836e60f132759ea787402aabe9c681b38679470902c7908697faa851"
+    },
+    {
+      "file": "p4-decimals-models.js",
+      "sha256": "e97aa19b3aff4ac89b47407ed327323b2dc480947806efe5a2429b4a2ed2e96e"
+    },
+    {
+      "file": "p4-directions-models.js",
+      "sha256": "98017b6c1833e44ce3e03d029ca31611ff7279e4b7e6daf4aad52055b8776dc5"
+    },
+    {
+      "file": "p4-cutbuild-models.js",
+      "sha256": "13913f177ee446673359996e8fd39913e0675bfce935767d9fa90c9614efb6fc"
+    },
+    {
+      "file": "p4-shapes-models.js",
+      "sha256": "5f281a44ae46b7facc0596b6c455ccfafd55016248dc12074aa064ad41d93ffa"
+    },
+    {
+      "file": "p4-area-models.js",
+      "sha256": "03ba77537faf9aacc8d1bcf83c827e94a9b0f70eaf04c7feca1fbe79a95e18f6"
+    },
+    {
+      "file": "p4-perimeter-models.js",
+      "sha256": "3f3826b6d2c60c75d73d0e8c65c5f29f2d3c352d6985fbbf24dfddd422a349b4"
+    },
+    {
+      "file": "p4-bars-models.js",
+      "sha256": "c78fd8fa407bbce2f43d4fb97a0c2e34615046eed11d834a52f7a3d677f97488"
+    },
+    {
+      "file": "p4-learn.js",
+      "sha256": "3c80581079a625d5f557a5c8c14cc2404cf9493208b69b50ab52fb65cd9e748f"
+    },
+    {
+      "file": "p4-learn-store.js",
+      "sha256": "5f6313f4470ac1a02670cde9220bdb1919b3f714be85b16328e1da6f6d7067a0"
+    },
+    {
+      "file": "activities/p4-inquiry.html",
+      "sha256": "a9e4e8ea08183f4e6229d8e414f1ca61b8a083926b99dabc3b8b23cbed5f91d5"
+    }
+  ],
+  "limits": [
+    "No pupil records read.",
+    "No new full browser/math regression, physical tool use, print, screen-reader listening or independent language review.",
+    "Historical release test counts are not new evidence."
+  ],
+  "officialSource": {
+    "url": "https://www.edb.gov.hk/attachment/en/curriculum-development/kla/ma/curr/EN_KS2_e.pdf",
+    "pdfPages": "7–29",
+    "printedPages": "1–23",
+    "sha256": "eb9f4d12b508874f2b4d9224bab734570e6ba33f67336b48c35bb1d67c5a39df",
+    "read": "Downloaded PDF and extracted full P4 text; no independent visual or translation review claimed."
+  },
+  "localValidation": {
+    "baseline": "ad4d638b6b4ba8df06a4cc4d96eb685e5ef63e0e",
+    "inheritedFiles": 1085,
+    "unchangedInheritedFiles": 1080,
+    "changed": [
+      "README.md",
+      "p4-learn.html",
+      "p4-learn.js",
+      "planning/p4-guided-learning-plan.md",
+      "planning/p4-p6-guided-sequence.md"
+    ],
+    "added": [
+      "planning/p4-coverage-evidence.json",
+      "planning/p4-coverage-review.md",
+      "tests/p4-coverage-audit.cjs"
+    ],
+    "deleted": [],
+    "runtimeChange": "Exact bilingual adult-note substitution and one app query version; no data/store/scoring change.",
+    "relativeLinks": 582,
+    "objectiveRows": 53,
+    "repeatRows": 32,
+    "focusedBrowser": {
+      "cases": 30,
+      "passed": 30,
+      "width": 375,
+      "namespace": "learnTest=1; learner=2",
+      "checks": [
+        "Current topic and language",
+        "Correct bilingual note",
+        "Adult note collapsed",
+        "Expected 12/16 question cards",
+        "Old freshness claim absent",
+        "No horizontal page overflow",
+        "Exact versioned app loaded"
+      ],
+      "casesByTopic": [
+        {
+          "topic": "multiply",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "division",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "factors",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "common",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "mixed",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "fractions",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "fractionops",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "decimals",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "decimalops",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "perimeter",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "area",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "shapes",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "cutbuild",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "directions",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "bars",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        }
+      ],
+      "interaction": "Read-only navigations, no answers or normal pupil records inspected/submitted."
+    }
+  },
+  "publication": {
+    "status": "Local/source checks complete; deployment, public reads and rendered document checks pending."
+  },
+  "corrections": [
+    {
+      "issue": "Initial exact runtime-preservation assertion detected unintended CRLF line endings in p4-learn.js.",
+      "resolution": "Restored original LF formatting, regenerated audit and passed exact substitution-only comparison. No data or scoring change."
+    }
+  ]
+}
