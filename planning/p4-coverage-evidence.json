@@ -3657,7 +3657,249 @@
     }
   },
   "publication": {
-    "status": "Local/source checks complete; deployment, public reads and rendered document checks pending."
+    "status": "Runtime/review deployed and public reads passed. Final evidence-only commit follows; final deployment/readbacks retained in the completion artifact.",
+    "runtimeCommit": "93b182ef33ac20d06844d994f18ac1987a2b8de6",
+    "deployment": [
+      {
+        "id": 46195324725,
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46195324725"
+      }
+    ],
+    "publicFiles": [
+      {
+        "path": "README.md",
+        "match": true,
+        "sha256": "9050932ad17684bdd8910b2a6cb916cfd1ab003f7e28a8682707416b22baf043"
+      },
+      {
+        "path": "p4-learn.html",
+        "match": true,
+        "sha256": "66d74bfa673b072e98ec3fdc12c4517aa38ab05d75b9e4f9bbbc5c548172ab61"
+      },
+      {
+        "path": "p4-learn.js",
+        "match": true,
+        "sha256": "3c80581079a625d5f557a5c8c14cc2404cf9493208b69b50ab52fb65cd9e748f"
+      },
+      {
+        "path": "planning/p4-guided-learning-plan.md",
+        "match": true,
+        "sha256": "f5be4f410b49a16a579eb4d027b5d49646bd91b67a820d87c899721a55240523"
+      },
+      {
+        "path": "planning/p4-p6-guided-sequence.md",
+        "match": true,
+        "sha256": "abcbfca64f979e680e207c76d0e3f187f2b4fcb8f4259e7af1c648cd20984188"
+      },
+      {
+        "path": "planning/p4-coverage-evidence.json",
+        "match": true,
+        "sha256": "9f1b750f7a67232aef1a065c360dc63bdc263e15e34d78ea9360b36e88a88164"
+      },
+      {
+        "path": "planning/p4-coverage-review.md",
+        "match": true,
+        "sha256": "f7cb400fc405babe1501ebccc4556651364d0180404351b95fffeda53bcab298"
+      },
+      {
+        "path": "tests/p4-coverage-audit.cjs",
+        "match": true,
+        "sha256": "d119fbc8eca9766d267e6e75db918742e91afedc89091c1aecf2d6d064caa6d9"
+      }
+    ],
+    "versionedAsset": {
+      "url": "p4-learn.js?v=coverage-note-r1",
+      "match": true
+    },
+    "repositoryReadbacks": [
+      {
+        "path": "README.md",
+        "match": true
+      },
+      {
+        "path": "p4-learn.html",
+        "match": true
+      },
+      {
+        "path": "p4-learn.js",
+        "match": true
+      },
+      {
+        "path": "planning/p4-guided-learning-plan.md",
+        "match": true
+      },
+      {
+        "path": "planning/p4-p6-guided-sequence.md",
+        "match": true
+      },
+      {
+        "path": "planning/p4-coverage-evidence.json",
+        "match": true
+      },
+      {
+        "path": "planning/p4-coverage-review.md",
+        "match": true
+      },
+      {
+        "path": "tests/p4-coverage-audit.cjs",
+        "match": true
+      }
+    ],
+    "focusedPublicBrowser": {
+      "cases": 30,
+      "passed": 30,
+      "width": 375,
+      "namespace": "learnTest=1; learner=2",
+      "checks": [
+        "Current topic and language",
+        "Correct bilingual note",
+        "Adult note collapsed",
+        "Expected 12/16 question cards",
+        "Old freshness claim absent",
+        "No horizontal page overflow",
+        "Exact versioned app loaded"
+      ],
+      "casesByTopic": [
+        {
+          "topic": "multiply",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "division",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "factors",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "common",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "mixed",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "fractions",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "fractionops",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "decimals",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "decimalops",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "perimeter",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "area",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "shapes",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "cutbuild",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "directions",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        },
+        {
+          "topic": "bars",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "passed": 2
+        }
+      ],
+      "interaction": "Read-only navigations, no answers or normal pupil records inspected/submitted."
+    },
+    "renderedMarkdown": {
+      "reviewObjectiveRows": 53,
+      "repeatRows": 32,
+      "applicationSessions": 9,
+      "practicalStations": 9,
+      "malformedTables": 0,
+      "contractAnchor": true,
+      "handoffs": [
+        "README.md",
+        "planning/p4-guided-learning-plan.md",
+        "planning/p4-p6-guided-sequence.md"
+      ],
+      "allHandoffsNameApplicationReview": true,
+      "p4DeliveryQueueAnchor": true
+    }
   },
   "corrections": [
     {
