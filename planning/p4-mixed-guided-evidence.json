@@ -7095,5 +7095,667 @@
   "preservation": {
     "unchangedInheritedFiles": 1006,
     "deletedInheritedFiles": []
-  }
+  },
+  "public": {
+    "core": {
+      "total": 1597,
+      "passed": 1597
+    },
+    "interface": {
+      "total": 105,
+      "passed": 104,
+      "failed": [
+        {
+          "name": "en p4-equalpriority normal",
+          "error": "navigation timeout"
+        }
+      ]
+    },
+    "interfaceRerun": [
+      {
+        "name": "en p4-equalpriority normal",
+        "pass": true
+      }
+    ],
+    "wording": {
+      "total": 208,
+      "passed": 207,
+      "failed": [
+        {
+          "name": "Topic en P1 partstart",
+          "error": "Navigation timeout learn.html lang=en path=partstart"
+        }
+      ]
+    },
+    "wordingRerun": [
+      {
+        "name": "Topic en P1 partstart",
+        "pass": true
+      }
+    ],
+    "badges": {
+      "total": 7,
+      "passed": 7,
+      "ctaContrast": 6.65
+    },
+    "distinctVerified": 1917,
+    "normalRecordsUnchanged": true,
+    "visual": {
+      "viewportWidth": 375,
+      "contentWidth": 360,
+      "englishFirstUnitaryAnswerTop": 737.03125,
+      "chineseSplitModelInspected": true,
+      "optionalTextCollapsed": true
+    },
+    "runtimeCommit": "53b6bf0a8b718006604ae9830465c76309e2b475"
+  },
+  "runtimeRelease": {
+    "sha": "53b6bf0a8b718006604ae9830465c76309e2b475",
+    "deployments": [
+      {
+        "id": 46193466137,
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46193466137"
+      }
+    ],
+    "files": [
+      {
+        "path": "badges-data.js",
+        "match": true,
+        "sha256": "663ccd46f5003c5a6cf78a61f899474366b168d2cfcde6c80e409afc195c13ff"
+      },
+      {
+        "path": "index.html",
+        "match": true,
+        "sha256": "f0800129d150bd4e7a9d4074a33d1279bcbb1be3de175ecd4c4e5230df806c45"
+      },
+      {
+        "path": "learn.html",
+        "match": true,
+        "sha256": "afee158c29ba0347b00c320f5105fd43153a40a41f692e3a83fac382fba7e11b"
+      },
+      {
+        "path": "learner-catalog.js",
+        "match": true,
+        "sha256": "2aeccf2b58777f6858f99551d42f54f1b3c186ac1cb6e751839348549fb75c80"
+      },
+      {
+        "path": "p1-levels.html",
+        "match": true,
+        "sha256": "512f581681b865292864b77b60074bb51cd1692a44d360fdf7df0c2d8ab1f0d8"
+      },
+      {
+        "path": "p1-review.html",
+        "match": true,
+        "sha256": "a7a04b3ffeaa10fb25aaa8a3a3d3a1c45251927703f71a4bf6655cc896e3cf8c"
+      },
+      {
+        "path": "p2-investigate.html",
+        "match": true,
+        "sha256": "4b0a3c2aa50f74888e3bd60fc93be052751ba57e6dea153fbcdc2b89049c4f94"
+      },
+      {
+        "path": "p2-learn.html",
+        "match": true,
+        "sha256": "23ec1cf79d51befa838978b7dbb766e66ba81c171ffa9fda702ce1ad2f022633"
+      },
+      {
+        "path": "p2-review.html",
+        "match": true,
+        "sha256": "02f55499d277838eb329a2ffd5428d28164fdaa5e516f163060a1204b2a6c081"
+      },
+      {
+        "path": "p2-skill-levels.html",
+        "match": true,
+        "sha256": "65c5bd9dd8798b52b4066f1ebca7ccbcbe11671ebe942a82ce17959bebd3e9dd"
+      },
+      {
+        "path": "p3-learn.html",
+        "match": true,
+        "sha256": "8f28953690136c93349eee00ba9f95b73d2738c0cbf5b9adff76dc341801582c"
+      },
+      {
+        "path": "p3-review.html",
+        "match": true,
+        "sha256": "4d25451ea45bf922c7ccf3e290d5a613bf4c92ad98734caf93529156ff487e92"
+      },
+      {
+        "path": "p3-skill-levels.html",
+        "match": true,
+        "sha256": "790f627eaa0b5147159c3c976d0d179a1ce69f541f6d3518c716d482ed00e247"
+      },
+      {
+        "path": "p4-learn-store.js",
+        "match": true,
+        "sha256": "5f6313f4470ac1a02670cde9220bdb1919b3f714be85b16328e1da6f6d7067a0"
+      },
+      {
+        "path": "p4-learn.css",
+        "match": true,
+        "sha256": "a410b8b6d44badacafb7796ee7d8b8061c93cb1bee334bd13a0af5dfb21761b9"
+      },
+      {
+        "path": "p4-learn.html",
+        "match": true,
+        "sha256": "beed6ca370f66bb5fff862287c2249da892f04fb715dea1969b5af24c10b5ca3"
+      },
+      {
+        "path": "p4-learn.js",
+        "match": true,
+        "sha256": "6fdf530df0c6a9765e252a798cef4f6619a65219bc0ae1a7d8fdbd0ac02f43d7"
+      },
+      {
+        "path": "p4-mixed-data.js",
+        "match": true,
+        "sha256": "3b2ee706086876a655be5e4ae2344d6b46479768f396c1426dbf08847f4bb100"
+      },
+      {
+        "path": "p4-mixed-models.js",
+        "match": true,
+        "sha256": "34517014935d2f71fe2c58c7ffdd7bed221fe0b7967e72ff8364486396949a00"
+      },
+      {
+        "path": "progress.html",
+        "match": true,
+        "sha256": "815e20449e682523a32a1cb561768ec078a6c36c73615ae952d01e345a30e3b7"
+      },
+      {
+        "path": "README.md",
+        "match": true,
+        "sha256": "0bc9081df645051cc5b13748e7731404244d0902168b29263bd63b9e21fdb49a"
+      },
+      {
+        "path": "planning/p4-guided-learning-plan.md",
+        "match": true,
+        "sha256": "86c5899d8c0a7fd4b57a29a71520a268fd6625bdaf67427b06852a74ed521629"
+      },
+      {
+        "path": "planning/p4-mixed-guided-evidence.json",
+        "match": true,
+        "sha256": "9dfe58eba6a74efe304e30148201785cdf221de331717544ff567fb297c18c5a"
+      },
+      {
+        "path": "planning/p4-mixed-guided-release.md",
+        "match": true,
+        "sha256": "a4e2419531ff3a75ca2e6e71d2c460abe08d769b88d4b728ab9f3e7bd909254f"
+      },
+      {
+        "path": "planning/p4-p6-guided-sequence.md",
+        "match": true,
+        "sha256": "c61550521e0cbf8745ef93388b0cbb0235902b161e5bbd91e819cf9e74c11e78"
+      },
+      {
+        "path": "tests/badges-static.cjs",
+        "match": true,
+        "sha256": "61e2bdeebeb934e11164088582954d2d3dc3b8a14f3fda2414fed5983ad3fef0"
+      },
+      {
+        "path": "tests/learner-ui.html",
+        "match": true,
+        "sha256": "aac57ba74b13ba3d83ac7aee496aaa26f42a1f5494c78073e0265b4f809144aa"
+      },
+      {
+        "path": "tests/learner-wording.html",
+        "match": true,
+        "sha256": "03a00ed60e56c4e6efa25574e3d0ea4096d981e5b5c95258ed54e583c414f97f"
+      },
+      {
+        "path": "tests/p4-area-guided.html",
+        "match": true,
+        "sha256": "4ef8f45b7ec0fe7db352844f512ddfecd9dab82b44a6f5b3f8272971ec1dfe69"
+      },
+      {
+        "path": "tests/p4-area-interface.html",
+        "match": true,
+        "sha256": "5a5d7745b56bed4f5628b6d986b06465dedf7676fb72fe2354c1977a3e824b5b"
+      },
+      {
+        "path": "tests/p4-area-interface.js",
+        "match": true,
+        "sha256": "e2d06c737bc1a2824373fab62c5b9e1dd21a11b5e12083b474adae3ad430ba75"
+      },
+      {
+        "path": "tests/p4-bars-guided.html",
+        "match": true,
+        "sha256": "ce7921ec02b21db22a770ba476a3066323ffc1179196f4cd8c6802e5f9a5bd5c"
+      },
+      {
+        "path": "tests/p4-bars-guided.js",
+        "match": true,
+        "sha256": "6c8cf642e307781faad8981c5b28c3e16c74c438e841f0727fdf46cc33fe3b2c"
+      },
+      {
+        "path": "tests/p4-bars-interface.html",
+        "match": true,
+        "sha256": "889f692d6b2d44de9e3084ee3f745e7b0a48436a76fca6df267632465f55297a"
+      },
+      {
+        "path": "tests/p4-bars-interface.js",
+        "match": true,
+        "sha256": "74a6c9651d91f8bcd3440168cb4a780c3d6a1e6761692bcc342727bc877a5dea"
+      },
+      {
+        "path": "tests/p4-common-guided.html",
+        "match": true,
+        "sha256": "4b55de3e209a1096862edcecf82326ea8f12c70ffb0fb30ae2821499f89665e5"
+      },
+      {
+        "path": "tests/p4-common-interface.html",
+        "match": true,
+        "sha256": "190cd397a1e38c6fd207ed71b397101cf2e7560406f51b5a05f8cd8e8d0fd636"
+      },
+      {
+        "path": "tests/p4-common-interface.js",
+        "match": true,
+        "sha256": "6a6f1ab099f4294cd5a9b762c0c6f47a04628a622dccbdfcd96f17a1040902f3"
+      },
+      {
+        "path": "tests/p4-cutbuild-guided.html",
+        "match": true,
+        "sha256": "e6d0a9445abd129dba033eceedc391852b5b18facffd688bbcce05d61441c4ae"
+      },
+      {
+        "path": "tests/p4-cutbuild-guided.js",
+        "match": true,
+        "sha256": "0606e444728bbcda9116d98e9a3df8014f6fbaf8138bd93bc9ef2858844b6df7"
+      },
+      {
+        "path": "tests/p4-cutbuild-interface.html",
+        "match": true,
+        "sha256": "f6678725d16b4989d686c334109731f3db9d34135f169bba22ebab4e735c4278"
+      },
+      {
+        "path": "tests/p4-cutbuild-interface.js",
+        "match": true,
+        "sha256": "63c439088242569882c08ff73837589247211277f5492bf90fc1ffb5fe75b753"
+      },
+      {
+        "path": "tests/p4-decimalops-guided.html",
+        "match": true,
+        "sha256": "d08b6dff68ebe957cf0dd48acf066c00964315516cd94d818070f60b3cd1d3a3"
+      },
+      {
+        "path": "tests/p4-decimalops-guided.js",
+        "match": true,
+        "sha256": "a1c0eef7cfa9e78a050b9f1e39e31573e7662c229f57447c3fc122159dc748cb"
+      },
+      {
+        "path": "tests/p4-decimalops-interface.html",
+        "match": true,
+        "sha256": "924621dd9c65c8862af67283d3cff47ca437c12f483d0fa7b27f7714543aecfd"
+      },
+      {
+        "path": "tests/p4-decimalops-interface.js",
+        "match": true,
+        "sha256": "c9daacc09833077b276470db2a5f8b8b4785f56c43c0724a1a8c52c99a702e51"
+      },
+      {
+        "path": "tests/p4-decimals-guided.html",
+        "match": true,
+        "sha256": "3d7e48e8b2783500c0f1a1d7a5b8954a3849b3a99efe2e0dd74d411c3baa35b4"
+      },
+      {
+        "path": "tests/p4-decimals-guided.js",
+        "match": true,
+        "sha256": "7605eaaa62f241343c7aae1ef5d981c8e84568a97e5c40a97d33028e4df486c8"
+      },
+      {
+        "path": "tests/p4-decimals-interface.html",
+        "match": true,
+        "sha256": "5198283c2ddeb02dd5fcd6bcb50a723d6c96e3853824f385eab4fe9a2519516d"
+      },
+      {
+        "path": "tests/p4-decimals-interface.js",
+        "match": true,
+        "sha256": "e722ca051e5e7bdce548e238c5b5897f820744035bdebd9b25531215c4486584"
+      },
+      {
+        "path": "tests/p4-directions-guided.html",
+        "match": true,
+        "sha256": "7f402dfa631fa25e5080b1966fd30aa0ace7d3ac3515e0e28778a8cca5d511b3"
+      },
+      {
+        "path": "tests/p4-directions-guided.js",
+        "match": true,
+        "sha256": "8aecc01461dcc088c41f9099dfb165541a571a1f1fc47443a0e804f83e1a8603"
+      },
+      {
+        "path": "tests/p4-directions-interface.html",
+        "match": true,
+        "sha256": "164f2a55b61d456cce72458f84ba7824145b6bc834e49a042205f2384e894eef"
+      },
+      {
+        "path": "tests/p4-directions-interface.js",
+        "match": true,
+        "sha256": "cea8be85de1a24c1e82a77c648f0927cb36d099132d4fce7aee477bb8127bb3f"
+      },
+      {
+        "path": "tests/p4-division-guided.html",
+        "match": true,
+        "sha256": "d269486222517b3c50b74f7b5d23fb1b7c1c073f5df4128c64ab784243f277a6"
+      },
+      {
+        "path": "tests/p4-division-interface.html",
+        "match": true,
+        "sha256": "e504edaee11237e2eba3782544e729757bb809ef8b781cd7358199eb9aad7172"
+      },
+      {
+        "path": "tests/p4-division-interface.js",
+        "match": true,
+        "sha256": "6a32816cb4d84ae06c9181cc49295e5791c8b001f9bd22904728e0573444d8d8"
+      },
+      {
+        "path": "tests/p4-factors-guided.html",
+        "match": true,
+        "sha256": "ab7eb398780055f88795ab2b0bd3f60d3192763a135a53aed541b395c6efac8b"
+      },
+      {
+        "path": "tests/p4-factors-interface.html",
+        "match": true,
+        "sha256": "94cafd419af6e5e0a6aa5e05c2656f50653dabc91a8ee077f96f9e70c71c1c70"
+      },
+      {
+        "path": "tests/p4-factors-interface.js",
+        "match": true,
+        "sha256": "f8141d6677c46c9379dab48056eb71dc49b1ba05e095c1f717102da34f795046"
+      },
+      {
+        "path": "tests/p4-fractionops-guided.html",
+        "match": true,
+        "sha256": "801d05b53eb80240d6cb8e084b85399aa1d23be6f55fa269743aa574b473d36c"
+      },
+      {
+        "path": "tests/p4-fractionops-interface.html",
+        "match": true,
+        "sha256": "3394ba1967271194fdb3a5b51903f67e45641178265f714c008dd1c6be51b111"
+      },
+      {
+        "path": "tests/p4-fractionops-interface.js",
+        "match": true,
+        "sha256": "fed9c3e5e64e1b60ee602e2cfec0f5ced467ad173343197f31c9cc2f1df2841b"
+      },
+      {
+        "path": "tests/p4-fractions-guided.html",
+        "match": true,
+        "sha256": "38fbf68df3cecf22b3c55d977ccbb8590569234010840495f9ce93f39964b507"
+      },
+      {
+        "path": "tests/p4-fractions-interface.html",
+        "match": true,
+        "sha256": "5d35c6083333b6f0da6bbbe5452fc7e65c6bd989ef15f82397e28d26c7310e08"
+      },
+      {
+        "path": "tests/p4-fractions-interface.js",
+        "match": true,
+        "sha256": "c23b2928a346cf276537c4281651294b9cafb2277283fb07e173a48305a7224d"
+      },
+      {
+        "path": "tests/p4-mixed-guided.html",
+        "match": true,
+        "sha256": "068c40ffc9e559625e5f3893cd185a9800ad0133e3c4cb034b6aa11816b1c8ef"
+      },
+      {
+        "path": "tests/p4-mixed-guided.js",
+        "match": true,
+        "sha256": "96968dab6c2bd0fa8221054e252736b04a76ee73b35e30a07bcf822968953207"
+      },
+      {
+        "path": "tests/p4-mixed-interface.html",
+        "match": true,
+        "sha256": "e07d925c5aa366e808c738627af7d9bdb8f3e3ae845d579bb1bb1a50ad2fe570"
+      },
+      {
+        "path": "tests/p4-mixed-interface.js",
+        "match": true,
+        "sha256": "2061de0eb98b78536ed8298e16cae26a8de8f5d79e905f7caa55586a1dc58c08"
+      },
+      {
+        "path": "tests/p4-multiply-guided.html",
+        "match": true,
+        "sha256": "0bfee55945fbf49e23bc40856ee51c219f044e141538d00792364d5d184214d2"
+      },
+      {
+        "path": "tests/p4-multiply-interface.html",
+        "match": true,
+        "sha256": "177168c8f4a557e96d382c7ee51424142c395f1df578d58cbb0a5ec028a4c9a9"
+      },
+      {
+        "path": "tests/p4-perimeter-guided.html",
+        "match": true,
+        "sha256": "02728a3d1e2af94fa701c7cb8e42dc8a37abb2ad2cba11a1e65c9a0f3abad8dd"
+      },
+      {
+        "path": "tests/p4-perimeter-interface.html",
+        "match": true,
+        "sha256": "484afbd4900cb1bc623f0c9d0ecf0b43af2ca1b6debd4737da3f963a63a50917"
+      },
+      {
+        "path": "tests/p4-perimeter-interface.js",
+        "match": true,
+        "sha256": "ecc379389be04f23411d039f1ae9304ed46eb0cfdcef079828e7907f85931640"
+      },
+      {
+        "path": "tests/p4-shapes-guided.html",
+        "match": true,
+        "sha256": "181c4ac4c7aa2ca59f5b60b4fbfdd6e33d981a77a5e0d47207fed6fc28002a4f"
+      },
+      {
+        "path": "tests/p4-shapes-guided.js",
+        "match": true,
+        "sha256": "0f454232dcbb9df219e35f6d69204fe6b4aef6d187384c72ccde4d1820bf253a"
+      },
+      {
+        "path": "tests/p4-shapes-interface.html",
+        "match": true,
+        "sha256": "0295ea608818fb73255eef56816d3deee727ef708f8193869869c4f384cb84af"
+      },
+      {
+        "path": "tests/p4-shapes-interface.js",
+        "match": true,
+        "sha256": "a8bf0076c30bdc1684566139834c4788068a772be12bb88fab42ac80448ad0d7"
+      }
+    ],
+    "versionedAssets": [
+      {
+        "url": "p3-learn.css?v=6",
+        "match": true
+      },
+      {
+        "url": "learner-ui.css?v=wording-r1",
+        "match": true
+      },
+      {
+        "url": "badges.css?v=badges-v1",
+        "match": true
+      },
+      {
+        "url": "p4-learn.css?v=guided-mixed-r1",
+        "match": true
+      },
+      {
+        "url": "p4-learn-data.js?v=multiply-r1",
+        "match": true
+      },
+      {
+        "url": "p4-division-data.js?v=division-r1",
+        "match": true
+      },
+      {
+        "url": "p4-division-models.js?v=division-r1",
+        "match": true
+      },
+      {
+        "url": "p4-factors-data.js?v=factors-r1",
+        "match": true
+      },
+      {
+        "url": "p4-factors-models.js?v=factors-r2",
+        "match": true
+      },
+      {
+        "url": "p4-common-data.js?v=common-r1",
+        "match": true
+      },
+      {
+        "url": "p4-common-models.js?v=common-r1",
+        "match": true
+      },
+      {
+        "url": "marking.js?v=fractions-r1",
+        "match": true
+      },
+      {
+        "url": "fractions4.js?v=fractions-r1",
+        "match": true
+      },
+      {
+        "url": "p4-fractions-data.js?v=fractions-r1",
+        "match": true
+      },
+      {
+        "url": "p4-fractions-models.js?v=fractions-r1",
+        "match": true
+      },
+      {
+        "url": "p4-fractionops-data.js?v=fractionops-r1",
+        "match": true
+      },
+      {
+        "url": "p4-fractionops-models.js?v=fractionops-r1",
+        "match": true
+      },
+      {
+        "url": "p4-perimeter-data.js?v=perimeter-r2",
+        "match": true
+      },
+      {
+        "url": "p4-perimeter-models.js?v=perimeter-r1",
+        "match": true
+      },
+      {
+        "url": "p4-area-data.js?v=area-r2",
+        "match": true
+      },
+      {
+        "url": "p4-area-models.js?v=area-r2",
+        "match": true
+      },
+      {
+        "url": "p4-shapes-data.js?v=shapes-r1",
+        "match": true
+      },
+      {
+        "url": "p4-shapes-models.js?v=shapes-r1",
+        "match": true
+      },
+      {
+        "url": "p4-cutbuild-data.js?v=cutbuild-r1",
+        "match": true
+      },
+      {
+        "url": "p4-cutbuild-models.js?v=cutbuild-r1",
+        "match": true
+      },
+      {
+        "url": "p4-directions-data.js?v=guided-directions-r1",
+        "match": true
+      },
+      {
+        "url": "p4-directions-models.js?v=guided-directions-r1",
+        "match": true
+      },
+      {
+        "url": "p4-decimals-data.js?v=decimals-r1",
+        "match": true
+      },
+      {
+        "url": "p4-decimals-models.js?v=decimals-r1",
+        "match": true
+      },
+      {
+        "url": "p4-decimalops-data.js?v=decimalops-r1",
+        "match": true
+      },
+      {
+        "url": "p4-decimalops-models.js?v=decimalops-r1",
+        "match": true
+      },
+      {
+        "url": "p4-bars-data.js?v=bars-r1",
+        "match": true
+      },
+      {
+        "url": "p4-bars-models.js?v=bars-r1",
+        "match": true
+      },
+      {
+        "url": "p4-mixed-data.js?v=mixed-r1",
+        "match": true
+      },
+      {
+        "url": "p4-mixed-models.js?v=mixed-r1",
+        "match": true
+      },
+      {
+        "url": "p4-learn-store.js?v=guided-mixed-r1",
+        "match": true
+      },
+      {
+        "url": "p4-multiply-models.js?v=multiply-r1",
+        "match": true
+      },
+      {
+        "url": "p4-learn.js?v=guided-mixed-r1",
+        "match": true
+      },
+      {
+        "url": "learner-catalog.js?v=p4-mixed-r1",
+        "match": true
+      },
+      {
+        "url": "badges-data.js?v=p4-mixed-r1",
+        "match": true
+      },
+      {
+        "url": "badges-store.js?v=p4-fractions-r1",
+        "match": true
+      },
+      {
+        "url": "badges-ui.js?v=badges-v1",
+        "match": true
+      },
+      {
+        "url": "learner-ui.js?v=p4-multiply-r1",
+        "match": true
+      }
+    ]
+  },
+  "repositoryReadbacks": [
+    {
+      "path": "p4-mixed-data.js",
+      "match": true
+    },
+    {
+      "path": "p4-mixed-models.js",
+      "match": true
+    },
+    {
+      "path": "p4-learn-store.js",
+      "match": true
+    },
+    {
+      "path": "p4-learn.js",
+      "match": true
+    },
+    {
+      "path": "learner-catalog.js",
+      "match": true
+    },
+    {
+      "path": "badges-data.js",
+      "match": true
+    }
+  ],
+  "distinctLocalAndPublicVerified": 3834
 }
