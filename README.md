@@ -2,6 +2,20 @@
 
 ## Current guided learning handoff
 
+**29 November 2026: P4 larger bar charts is implemented; final verification is in progress.** [Open lessons](https://kochiuyu.github.io/mathquiz/p4-learn.html?path=bars) · [Release report](planning/p4-bars-guided-release.md) · [Evidence](planning/p4-bars-guided-evidence.json).
+
+Six bilingual lessons add **12 guided tasks, 54 practice tasks and 12 sample checks** for all four 4D1 objectives. Pupils use scales 10/50/100, read both orientations, compare counts, round to tens/hundreds, classify data and build their own charts.
+
+P4 now has **87 guided lessons across fourteen topics**. Earlier saved work is preserved. Raw counts, rounded counts, original charts, supported revisions and actual collection records remain separate from quiz marks. Local/public verification is recorded in the evidence; classroom trials and independent review remain pending.
+
+**Next unfinished step: P4 mixed calculations and unitary problems**, then the whole-P4 coverage and application review. Follow the [P4 delivery queue](planning/p4-guided-learning-plan.md#delivery-queue), then [P5](planning/p5-guided-learning-plan.md) and [P6](planning/p6-guided-learning-plan.md). [Cross-year sequence](planning/p4-p6-guided-sequence.md).
+
+Further general P1–P3 revision remains deferred. Historical notes below retain their original scope and next steps; this handoff supersedes them.
+
+## Guided release history
+
+### P4 decimal-operation completion
+
 **29 November 2026: P4 decimal addition and subtraction is published and verified.** [Open lessons](https://kochiuyu.github.io/mathquiz/p4-learn.html?path=decimalops) · [Release report](planning/p4-decimalops-guided-release.md) · [Evidence](planning/p4-decimalops-guided-evidence.json).
 
 Six bilingual lessons add **12 guided tasks, 54 practice tasks and 12 sample checks** for all three 4N8 objectives. Pupils align places, add/carry, subtract/borrow, group three addends, follow mixed steps and choose operations in money/measurement stories. Arithmetic uses at most two decimal places within the aligned four-digit scope.
@@ -12,7 +26,6 @@ P4 now has **81 guided lessons across thirteen topics**. Earlier saved work is p
 
 Further general P1–P3 revision remains deferred. Historical notes below retain their original scope and next steps; this handoff supersedes them.
 
-## Guided release history
 
 ### P4 decimal-meaning completion
 

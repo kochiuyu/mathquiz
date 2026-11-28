@@ -2585,6 +2585,57 @@ window.MathQuizLearnerCatalog={
           ]
         }
       ]
+    },
+    {
+      "id": "bars",
+      "title": [
+        "Larger bar charts",
+        "較大數量的棒形圖"
+      ],
+      "lessons": [
+        {
+          "id": "p4-largerscales",
+          "title": [
+            "Use a larger scale",
+            "用較大的刻度"
+          ]
+        },
+        {
+          "id": "p4-readlargebars",
+          "title": [
+            "Read the bars",
+            "讀棒形圖"
+          ]
+        },
+        {
+          "id": "p4-comparelargebars",
+          "title": [
+            "Compare the counts",
+            "比較數量"
+          ]
+        },
+        {
+          "id": "p4-roundcounts",
+          "title": [
+            "Round the counts",
+            "取近似值"
+          ]
+        },
+        {
+          "id": "p4-classifycounts",
+          "title": [
+            "Sort and count",
+            "分類及點算"
+          ]
+        },
+        {
+          "id": "p4-buildlargecharts",
+          "title": [
+            "Build my charts",
+            "製作我的棒形圖"
+          ]
+        }
+      ]
     }
   ]
 };
