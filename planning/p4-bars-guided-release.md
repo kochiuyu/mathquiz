@@ -33,7 +33,7 @@ Charts and collection records do not award quiz marks. Original quiz answers and
 
 ## Verification
 
-**1,818 selected local browser cases verified**, with exact timeout reruns and phone-layout corrections retained. These comprise 1,493 core, 112 new interface, 206 shared wording/navigation and seven badge cases. Public verification and deployment readback remain pending.
+**1,818 local and 1,818 public selected browser cases verified — 3,636 across both origins.** Each origin covers 1,493 core, 112 new interface, 206 shared wording/navigation and seven badge cases. Original outcomes, fixes and exact timeout reruns are retained; repeated confirmation cases are not counted twice. Runtime deployment succeeded, all 74 changed/new public files and 41 exact versioned assets matched, and six repository source readbacks matched. There are 107 checked relative report/handoff links and 1,003 unchanged inherited files, with none deleted. Final documentation deployment/readback is checked in the completion report.
 
 The new core suite independently derives all 78 task answers, checks exact SVG ticks, endpoints and equal widths, and compares rounding with an adjacent-distance oracle over 20,000 cases. Store checks cover blank drafts, originals/revisions, raw-versus-rounded values, mistakes retained, collection evidence, isolation, malformed/future/oversized records and blocked storage. Browser checks exercise both languages, all lesson stages, live preview, both saved orientations, correction/reload, first/retry, phones, inquiry, resets and earlier topics. Shared navigation/wording and badge suites also run.
 
