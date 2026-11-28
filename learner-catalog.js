@@ -2636,6 +2636,57 @@ window.MathQuizLearnerCatalog={
           ]
         }
       ]
+    },
+    {
+      "id": "mixed",
+      "title": [
+        "Mixed calculations",
+        "混合計算"
+      ],
+      "lessons": [
+        {
+          "id": "p4-splitjoinproducts",
+          "title": [
+            "Split or join a product",
+            "拆開或合併乘積"
+          ]
+        },
+        {
+          "id": "p4-divisionmix",
+          "title": [
+            "Combine with division",
+            "除法混合計算"
+          ]
+        },
+        {
+          "id": "p4-equalpriority",
+          "title": [
+            "Follow equal-priority steps",
+            "同級運算依次算"
+          ]
+        },
+        {
+          "id": "p4-fivenumbers",
+          "title": [
+            "Use brackets and five numbers",
+            "括號與五個數"
+          ]
+        },
+        {
+          "id": "p4-findonefirst",
+          "title": [
+            "Find one first",
+            "先求一份"
+          ]
+        },
+        {
+          "id": "p4-linkedproblems",
+          "title": [
+            "Solve in parts",
+            "分步解題"
+          ]
+        }
+      ]
     }
   ]
 };

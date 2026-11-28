@@ -35,3 +35,6 @@ article:has(.ba-chart) .ba-chart{max-width:290px}article:has(.ba-chart) h3{font-
 .ba-chart svg{font-size:20px}article:has(.ba-chart)>.ba-chart{margin:4px 0}article:has(.ba-chart)>details{margin:4px 0}
 article:has(.ba-chart) form>label:first-of-type{margin-top:0}
 article:has(.ba-chart)>h3,article:has(.ba-chart)>.ba-chart,article:has(.ba-chart)>details{margin-top:0;margin-bottom:0}
+
+/* Mixed calculations: short steps and wrapping written evidence. */
+.mx-array{display:block;width:100%;max-width:380px;margin:auto}.mx-array text{font-size:16px;fill:#142f48}.mx-expression{font-size:1.35rem;font-weight:700;overflow-wrap:anywhere}.mx-step{min-height:110px}.mx-work{white-space:pre-wrap;overflow-wrap:anywhere;font-family:inherit}.mx-notebook,.mx-estimates{margin:1rem 0}.mx-model select{max-width:6rem}
