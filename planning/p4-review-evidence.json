@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-29",
+  "baseline": "d9d9c1b7a1a8c2da97c7946ffb5251ffdb26996c",
+  "scope": {
+    "tasks": 18,
+    "sessions": 9,
+    "practicalStations": 9,
+    "mappedObjectives": 53,
+    "newNamespace": "mathquiz-p4-review-v1-<learner>",
+    "noAttainmentClaim": true
+  },
+  "staticGates": 14,
+  "localBrowser": {
+    "distinctFinalCases": 159,
+    "initialFinalRunPassed": 158,
+    "failure": {
+      "name": "Map link zh decimals",
+      "error": "Navigation timeout lang=zh&path=decimals"
+    },
+    "exactRerun": {
+      "name": "Map link zh decimals",
+      "pass": true
+    },
+    "testRecordsRestored": true,
+    "allNonReviewStorageUnchanged": true
+  },
+  "preliminaryFindings": [
+    {
+      "run": "Initial draft, not final evidence",
+      "cases": 157,
+      "failed": "Blocked storage usable with notice",
+      "reason": "Test route opened default Trip session but expected Orders answer field; corrected fixture."
+    },
+    {
+      "run": "Intermediate draft",
+      "failed": "Map link zh multiply",
+      "reason": "Navigation timeout; exact rerun passed."
+    },
+    {
+      "finding": "Visual check exposed cached old shape graphic alongside revised question.",
+      "resolution": "Versioned final assets r2; added current-diagram and version assertions; final source and browser checks used them."
+    }
+  ],
+  "visualChecks": [
+    "375 px Traditional Chinese two-frame/three-piece task",
+    "375 px English horizontal chart and rounded vertical chart"
+  ],
+  "preservation": {
+    "inheritedFiles": 1088,
+    "unchangedInheritedFiles": 1080,
+    "changed": [
+      "README.md",
+      "learner-ui.js",
+      "p4-learn.html",
+      "p4-learn.js",
+      "planning/p4-coverage-review.md",
+      "planning/p4-guided-learning-plan.md",
+      "planning/p4-p6-guided-sequence.md",
+      "planning/p5-guided-learning-plan.md"
+    ],
+    "addedBeforeEvidence": [
+      "p4-review-data.js",
+      "p4-review-models.js",
+      "p4-review-store.js",
+      "p4-review.css",
+      "p4-review.html",
+      "p4-review.js",
+      "planning/p4-review-novelty.json",
+      "planning/p4-review-release.md",
+      "tests/p4-review-blocked.html",
+      "tests/p4-review-browser.js",
+      "tests/p4-review-novelty.cjs",
+      "tests/p4-review-static.cjs",
+      "tests/p4-review.html"
+    ],
+    "deleted": [],
+    "oldLessonDataModelsStores": "All byte-identical to baseline; only p4-learn.js availability note and shared navigation changed."
+  },
+  "publication": {
+    "status": "Local verification complete; public deployment and checks pending."
+  },
+  "limits": [
+    "No pupil trial or observed practical performance.",
+    "No independent mathematics/Traditional Chinese review.",
+    "No physical print or screen-reader listening validation.",
+    "Exposure screening is not a guarantee of individual unseen experience."
+  ],
+  "relativeLinksChecked": 389
+}

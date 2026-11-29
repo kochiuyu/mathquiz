@@ -2,6 +2,8 @@
 
 29 November 2026 · baseline `ad4d638b6b4ba8df06a4cc4d96eb685e5ef63e0e`. [Evidence and repeat pairs](p4-coverage-evidence.json) · [Reproducible source audit](../tests/p4-coverage-audit.cjs) · [P4 learning plan](p4-guided-learning-plan.md).
 
+**Implementation update, 29 November 2026:** the [separate application review is now available](../p4-review.html); [release and verification](p4-review-release.md). The audit and original contract below retain their review-date scope. Next implementation: P5 large numbers and estimation.
+
 ## Decision
 
 All **53 numbered objectives in 14 content units**, plus integrated **4F1 inquiry**, have teaching resources. The guided site contains **15 routes, 93 lessons, 837 practice tasks, 186 guided examples and 188 topic-check items**. Fractions uses two routes. Division has sixteen checks despite seven lessons; the totals are counted from source rather than inferred from a fixed ratio.

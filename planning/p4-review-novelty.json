@@ -1,0 +1,1186 @@
+{
+  "counts": {
+    "guidedPracticeAndChecks": 1211,
+    "bank": 1836,
+    "activitiesAndModels": 30
+  },
+  "method": "Both-language normalized prompts screened against all P4 guided/practice/check/bank strings and activities/models. Numeric candidates contain all represented operands in any order; these require manual review and are not automatically duplicates.",
+  "items": [
+    {
+      "id": "a1",
+      "tuple": [
+        137,
+        24
+      ],
+      "promptMatches": [],
+      "textPromptMatches": [],
+      "numericCandidates": [
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimeterformula4a-easy-11",
+          "prompt": [
+            "Find the perimeter of the composite shape using all labelled outer edges. Any dashed seam is internal, not boundary. Guided step: Trace the entire outside boundary once. Add the supplied side lengths; an internal shared edge is not part of the perimeter.",
+            "用標示的所有外邊長求拼合圖形周界。虛線接縫在內部，不屬於邊界。 引導：沿整個外邊界走一圈，把標示的邊長相加；內部共用邊不屬於周界。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimeterformula4a-normal-11",
+          "prompt": [
+            "Find the perimeter of the composite shape using all labelled outer edges. Any dashed seam is internal, not boundary.",
+            "用標示的所有外邊長求拼合圖形周界。虛線接縫在內部，不屬於邊界。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimeterformula4a-difficult-11",
+          "prompt": [
+            "Find the perimeter of the composite shape using all labelled outer edges. Any dashed seam is internal, not boundary. Complete the answer and the extra checks below.",
+            "用標示的所有外邊長求拼合圖形周界。虛線接縫在內部，不屬於邊界。 完成答案及下方的額外核對。"
+          ]
+        }
+      ],
+      "textNumberCandidates": [],
+      "qualitativeReview": null
+    },
+    {
+      "id": "a2",
+      "tuple": [
+        587,
+        28
+      ],
+      "promptMatches": [],
+      "textPromptMatches": [],
+      "numericCandidates": [],
+      "textNumberCandidates": [],
+      "qualitativeReview": null
+    },
+    {
+      "id": "b1",
+      "tuple": [
+        46,
+        69
+      ],
+      "promptMatches": [],
+      "textPromptMatches": [],
+      "numericCandidates": [],
+      "textNumberCandidates": [
+        "activities/p4-area-i.html",
+        "activities/p4-decimals-ii.html",
+        "activities/p4-division-ii.html",
+        "activities/p4-multiples-factors.html",
+        "activities/p4-quadrilaterals-iii.html"
+      ],
+      "qualitativeReview": null
+    },
+    {
+      "id": "b2",
+      "tuple": [
+        18,
+        28
+      ],
+      "promptMatches": [],
+      "textPromptMatches": [],
+      "numericCandidates": [
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimetercompare4a-easy-4",
+          "prompt": [
+            "Compare the perimeter of A with the perimeter of B using the labelled lengths in cm. Do not measure the screen. Guided step: Trace the entire outside boundary once. Add the supplied side lengths; an internal shared edge is not part of the perimeter.",
+            "用標示的厘米邊長，比較A的周界與B的周界。不要量度螢幕。 引導：沿整個外邊界走一圈，把標示的邊長相加；內部共用邊不屬於周界。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimetercompare4a-easy-10",
+          "prompt": [
+            "Compare the perimeter of A with the perimeter of B using the labelled lengths in cm. Do not measure the screen. Guided step: Trace the entire outside boundary once. Add the supplied side lengths; an internal shared edge is not part of the perimeter.",
+            "用標示的厘米邊長，比較A的周界與B的周界。不要量度螢幕。 引導：沿整個外邊界走一圈，把標示的邊長相加；內部共用邊不屬於周界。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimetercompare4a-easy-12",
+          "prompt": [
+            "Compare the perimeter of A with the perimeter of B using the labelled lengths in cm. Do not measure the screen. Guided step: Trace the entire outside boundary once. Add the supplied side lengths; an internal shared edge is not part of the perimeter.",
+            "用標示的厘米邊長，比較A的周界與B的周界。不要量度螢幕。 引導：沿整個外邊界走一圈，把標示的邊長相加；內部共用邊不屬於周界。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimetercompare4a-normal-4",
+          "prompt": [
+            "Compare the perimeter of A with the perimeter of B using the labelled lengths in cm. Do not measure the screen.",
+            "用標示的厘米邊長，比較A的周界與B的周界。不要量度螢幕。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimetercompare4a-normal-10",
+          "prompt": [
+            "Compare the perimeter of A with the perimeter of B using the labelled lengths in cm. Do not measure the screen.",
+            "用標示的厘米邊長，比較A的周界與B的周界。不要量度螢幕。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimetercompare4a-normal-12",
+          "prompt": [
+            "Compare the perimeter of A with the perimeter of B using the labelled lengths in cm. Do not measure the screen.",
+            "用標示的厘米邊長，比較A的周界與B的周界。不要量度螢幕。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimetercompare4a-difficult-4",
+          "prompt": [
+            "Compare the perimeter of A with the perimeter of B using the labelled lengths in cm. Do not measure the screen. Complete the answer and the extra checks below.",
+            "用標示的厘米邊長，比較A的周界與B的周界。不要量度螢幕。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimetercompare4a-difficult-10",
+          "prompt": [
+            "Compare the perimeter of A with the perimeter of B using the labelled lengths in cm. Do not measure the screen. Complete the answer and the extra checks below.",
+            "用標示的厘米邊長，比較A的周界與B的周界。不要量度螢幕。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimetercompare4a-difficult-12",
+          "prompt": [
+            "Compare the perimeter of A with the perimeter of B using the labelled lengths in cm. Do not measure the screen. Complete the answer and the extra checks below.",
+            "用標示的厘米邊長，比較A的周界與B的周界。不要量度螢幕。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimeterformula4a-easy-4",
+          "prompt": [
+            "Find the perimeter of this square with side 7 cm. Guided step: Trace the entire outside boundary once. Add the supplied side lengths; an internal shared edge is not part of the perimeter.",
+            "這個正方形邊長7厘米，求周界。 引導：沿整個外邊界走一圈，把標示的邊長相加；內部共用邊不屬於周界。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimeterformula4a-easy-9",
+          "prompt": [
+            "Find the perimeter of the composite shape using all labelled outer edges. Any dashed seam is internal, not boundary. Guided step: Trace the entire outside boundary once. Add the supplied side lengths; an internal shared edge is not part of the perimeter.",
+            "用標示的所有外邊長求拼合圖形周界。虛線接縫在內部，不屬於邊界。 引導：沿整個外邊界走一圈，把標示的邊長相加；內部共用邊不屬於周界。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimeterformula4a-easy-10",
+          "prompt": [
+            "Find the perimeter of the composite shape using all labelled outer edges. Any dashed seam is internal, not boundary. Guided step: Trace the entire outside boundary once. Add the supplied side lengths; an internal shared edge is not part of the perimeter.",
+            "用標示的所有外邊長求拼合圖形周界。虛線接縫在內部，不屬於邊界。 引導：沿整個外邊界走一圈，把標示的邊長相加；內部共用邊不屬於周界。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimeterformula4a-easy-11",
+          "prompt": [
+            "Find the perimeter of the composite shape using all labelled outer edges. Any dashed seam is internal, not boundary. Guided step: Trace the entire outside boundary once. Add the supplied side lengths; an internal shared edge is not part of the perimeter.",
+            "用標示的所有外邊長求拼合圖形周界。虛線接縫在內部，不屬於邊界。 引導：沿整個外邊界走一圈，把標示的邊長相加；內部共用邊不屬於周界。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimeterformula4a-normal-4",
+          "prompt": [
+            "Find the perimeter of this square with side 7 cm.",
+            "這個正方形邊長7厘米，求周界。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimeterformula4a-normal-9",
+          "prompt": [
+            "Find the perimeter of the composite shape using all labelled outer edges. Any dashed seam is internal, not boundary.",
+            "用標示的所有外邊長求拼合圖形周界。虛線接縫在內部，不屬於邊界。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimeterformula4a-normal-10",
+          "prompt": [
+            "Find the perimeter of the composite shape using all labelled outer edges. Any dashed seam is internal, not boundary.",
+            "用標示的所有外邊長求拼合圖形周界。虛線接縫在內部，不屬於邊界。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimeterformula4a-normal-11",
+          "prompt": [
+            "Find the perimeter of the composite shape using all labelled outer edges. Any dashed seam is internal, not boundary.",
+            "用標示的所有外邊長求拼合圖形周界。虛線接縫在內部，不屬於邊界。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimeterformula4a-difficult-4",
+          "prompt": [
+            "Find the perimeter of this square with side 7 cm. Complete the answer and the extra checks below.",
+            "這個正方形邊長7厘米，求周界。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimeterformula4a-difficult-9",
+          "prompt": [
+            "Find the perimeter of the composite shape using all labelled outer edges. Any dashed seam is internal, not boundary. Complete the answer and the extra checks below.",
+            "用標示的所有外邊長求拼合圖形周界。虛線接縫在內部，不屬於邊界。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimeterformula4a-difficult-10",
+          "prompt": [
+            "Find the perimeter of the composite shape using all labelled outer edges. Any dashed seam is internal, not boundary. Complete the answer and the extra checks below.",
+            "用標示的所有外邊長求拼合圖形周界。虛線接縫在內部，不屬於邊界。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimeterformula4a-difficult-11",
+          "prompt": [
+            "Find the perimeter of the composite shape using all labelled outer edges. Any dashed seam is internal, not boundary. Complete the answer and the extra checks below.",
+            "用標示的所有外邊長求拼合圖形周界。虛線接縫在內部，不屬於邊界。 完成答案及下方的額外核對。"
+          ]
+        }
+      ],
+      "textNumberCandidates": [
+        "activities/p4-area-i.html",
+        "activities/p4-bar-charts-ii.html",
+        "activities/p4-common-multiples-factors.html",
+        "activities/p4-decimals-i.html",
+        "activities/p4-decimals-ii.html",
+        "activities/p4-directions-iii.html",
+        "activities/p4-dissecting-forming.html",
+        "activities/p4-four-operations-ii.html",
+        "activities/p4-fractions-ii.html",
+        "activities/p4-inquiry.html",
+        "activities/p4-multiples-factors.html",
+        "activities/p4-perimeter-i.html",
+        "activities/p4-quadrilaterals-iii.html",
+        "p4-directions-models.js",
+        "p4-multiply-models.js"
+      ],
+      "qualitativeReview": null
+    },
+    {
+      "id": "c1",
+      "tuple": [
+        11,
+        187,
+        16
+      ],
+      "promptMatches": [],
+      "textPromptMatches": [],
+      "numericCandidates": [],
+      "textNumberCandidates": [],
+      "qualitativeReview": null
+    },
+    {
+      "id": "c2",
+      "tuple": [
+        125,
+        8,
+        16,
+        900,
+        3
+      ],
+      "promptMatches": [],
+      "textPromptMatches": [],
+      "numericCandidates": [],
+      "textNumberCandidates": [],
+      "qualitativeReview": null
+    },
+    {
+      "id": "d1",
+      "tuple": [
+        23,
+        8
+      ],
+      "promptMatches": [],
+      "textPromptMatches": [],
+      "numericCandidates": [
+        {
+          "file": "p4-division-data.js",
+          "id": "p4-tests2510-easy-1",
+          "prompt": [
+            "Can 46 be divided exactly by 2?",
+            "46能被2整除嗎？"
+          ]
+        },
+        {
+          "file": "p4-division-data.js",
+          "id": "p4-dcheck-8",
+          "prompt": [
+            "Can 235 be divided exactly by 10?",
+            "235能被10整除嗎？"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaformula4a-easy-9",
+          "prompt": [
+            "Each grid square is 1 cm². Find the area of the composite region, excluding the empty notch. Guided step: Area measures the covered surface, not the boundary. Use equal units with no gaps or overlaps, and keep the same unit when comparing.",
+            "每個方格是1平方厘米，求拼合圖形面積，不計空缺部分。 引導：面積量度覆蓋的表面，不是邊界。使用相同單位，不留空隙或重疊；比較時用相同單位。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaformula4a-normal-9",
+          "prompt": [
+            "Each grid square is 1 cm². Find the area of the composite region, excluding the empty notch.",
+            "每個方格是1平方厘米，求拼合圖形面積，不計空缺部分。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaformula4a-difficult-9",
+          "prompt": [
+            "Each grid square is 1 cm². Find the area of the composite region, excluding the empty notch. Complete the answer and the extra checks below.",
+            "每個方格是1平方厘米，求拼合圖形面積，不計空缺部分。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-decimalmeaning4a-easy-8",
+          "prompt": [
+            "Which decimal equals 23/10000? Guided step: Read the place values carefully. Write digits, not fractions or calculations.",
+            "哪個小數等於23/10000？ 引導：仔細看數位，用數字作答，不用分數或計算式。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-decimalmeaning4a-normal-8",
+          "prompt": [
+            "Which decimal equals 23/10000?",
+            "哪個小數等於23/10000？"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-decimalmeaning4a-difficult-8",
+          "prompt": [
+            "Which decimal equals 23/10000? Complete the answer and the extra checks below.",
+            "哪個小數等於23/10000？ 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-decimaladdsub4a-easy-7",
+          "prompt": [
+            "Calculate 1.2 + 2.3 + 1. Write the answer as a decimal or whole number. Guided step: Align decimal points. Add or subtract equal place values, from left to right for mixed operations.",
+            "計算1.2 + 2.3 + 1，用小數或整數作答。 引導：對齊小數點，按相同數位加減；混合運算由左至右計算。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-decimaladdsub4a-easy-12",
+          "prompt": [
+            "Calculate 0.1 − 0.05 − 0.05. Write the answer as a decimal or whole number. Guided step: Align decimal points. Add or subtract equal place values, from left to right for mixed operations.",
+            "計算0.1 − 0.05 − 0.05，用小數或整數作答。 引導：對齊小數點，按相同數位加減；混合運算由左至右計算。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-decimaladdsub4a-normal-7",
+          "prompt": [
+            "Calculate 1.2 + 2.3 + 1. Write the answer as a decimal or whole number.",
+            "計算1.2 + 2.3 + 1，用小數或整數作答。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-decimaladdsub4a-normal-12",
+          "prompt": [
+            "Calculate 0.1 − 0.05 − 0.05. Write the answer as a decimal or whole number.",
+            "計算0.1 − 0.05 − 0.05，用小數或整數作答。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-decimaladdsub4a-difficult-7",
+          "prompt": [
+            "Calculate 1.2 + 2.3 + 1. Write the answer as a decimal or whole number. Complete the answer and the extra checks below.",
+            "計算1.2 + 2.3 + 1，用小數或整數作答。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-decimaladdsub4a-difficult-12",
+          "prompt": [
+            "Calculate 0.1 − 0.05 − 0.05. Write the answer as a decimal or whole number. Complete the answer and the extra checks below.",
+            "計算0.1 − 0.05 − 0.05，用小數或整數作答。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-permissing4a-easy-12",
+          "prompt": [
+            "A rectangle has a perimeter of 62 cm. One short side is 8 cm. What is the length of the missing long side? Use the diagram. Guided step: Half the perimeter is one length plus one width; subtract the known side.",
+            "一個長方形的周界是62厘米。一條短邊長8厘米。根據圖示，求未知的長邊長。 引導：周界的一半是長加闊，再減已知邊。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-permissing4a-normal-12",
+          "prompt": [
+            "A rectangle has a perimeter of 62 cm. One short side is 8 cm. What is the length of the missing long side? Use the diagram.",
+            "一個長方形的周界是62厘米。一條短邊長8厘米。根據圖示，求未知的長邊長。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-permissing4a-difficult-12",
+          "prompt": [
+            "A rectangle has a perimeter of 62 cm. One short side is 8 cm. What is the length of the missing long side? Use the diagram. Complete the answer and the extra checks below.",
+            "一個長方形的周界是62厘米。一條短邊長8厘米。根據圖示，求未知的長邊長。 完成答案及下方的額外核對。"
+          ]
+        }
+      ],
+      "textNumberCandidates": [
+        "activities/p4-area-i.html",
+        "activities/p4-common-multiples-factors.html",
+        "activities/p4-decimals-i.html",
+        "activities/p4-decimals-ii.html",
+        "activities/p4-directions-iii.html",
+        "activities/p4-dissecting-forming.html",
+        "activities/p4-division-ii.html",
+        "activities/p4-four-operations-ii.html",
+        "activities/p4-fractions-ii.html",
+        "activities/p4-inquiry.html",
+        "activities/p4-multiples-factors.html",
+        "activities/p4-multiplication-ii.html",
+        "activities/p4-perimeter-i.html",
+        "activities/p4-quadrilaterals-iii.html",
+        "p4-division-models.js"
+      ],
+      "qualitativeReview": null
+    },
+    {
+      "id": "d2",
+      "tuple": [
+        3,
+        7,
+        12,
+        1,
+        11,
+        5
+      ],
+      "promptMatches": [],
+      "textPromptMatches": [],
+      "numericCandidates": [
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-directionrelative4a-easy-5",
+          "prompt": [
+            "Use the marked N (north) arrow. In which direction is P from O? This is a map, not a real compass reading. Guided step: Use the marked north arrow and the stated reference object. Screen top and body left/right are not automatically north/east.",
+            "根據N（北）箭頭，以O為參照，P在O的哪一方？這是地圖，不是實際指南針讀數。 引導：根據指北箭頭及指定參照物。屏幕上方及身體左右不一定代表北或東。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-directionrelative4a-easy-11",
+          "prompt": [
+            "Use the marked N (north) arrow. In which direction is O from P? This is a map, not a real compass reading. Guided step: Use the marked north arrow and the stated reference object. Screen top and body left/right are not automatically north/east.",
+            "根據N（北）箭頭，以P為參照，O在P的哪一方？這是地圖，不是實際指南針讀數。 引導：根據指北箭頭及指定參照物。屏幕上方及身體左右不一定代表北或東。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-directionrelative4a-normal-5",
+          "prompt": [
+            "Use the marked N (north) arrow. In which direction is P from O? This is a map, not a real compass reading.",
+            "根據N（北）箭頭，以O為參照，P在O的哪一方？這是地圖，不是實際指南針讀數。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-directionrelative4a-normal-11",
+          "prompt": [
+            "Use the marked N (north) arrow. In which direction is O from P? This is a map, not a real compass reading.",
+            "根據N（北）箭頭，以P為參照，O在P的哪一方？這是地圖，不是實際指南針讀數。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-directionrelative4a-difficult-5",
+          "prompt": [
+            "Use the marked N (north) arrow. In which direction is P from O? This is a map, not a real compass reading. Complete the answer and the extra checks below.",
+            "根據N（北）箭頭，以O為參照，P在O的哪一方？這是地圖，不是實際指南針讀數。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-directionrelative4a-difficult-11",
+          "prompt": [
+            "Use the marked N (north) arrow. In which direction is O from P? This is a map, not a real compass reading. Complete the answer and the extra checks below.",
+            "根據N（北）箭頭，以P為參照，O在P的哪一方？這是地圖，不是實際指南針讀數。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-formpolygons4a-easy-4",
+          "prompt": [
+            "The dashed outline is the target parallelogram. Do the two solid pieces in THIS shown placement fill it exactly, with no gap, overlap or part outside? Guided step: Follow the specified cut or shown placement. Check the outside boundary, piece properties, gaps and overlaps.",
+            "虛線輪廓是目標平行四邊形。按圖示擺法，兩塊實線拼塊是否恰好填滿目標，沒有空隙、重疊或超出部分？ 引導：根據指定分割線或圖示擺法，檢查外邊界、各塊性質、空隙及重疊。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-formpolygons4a-easy-12",
+          "prompt": [
+            "The dashed outline is the target rectangle. Do the two solid pieces in THIS shown placement fill it exactly, with no gap, overlap or part outside? Guided step: Follow the specified cut or shown placement. Check the outside boundary, piece properties, gaps and overlaps.",
+            "虛線輪廓是目標長方形。按圖示擺法，兩塊實線拼塊是否恰好填滿目標，沒有空隙、重疊或超出部分？ 引導：根據指定分割線或圖示擺法，檢查外邊界、各塊性質、空隙及重疊。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-formpolygons4a-normal-4",
+          "prompt": [
+            "The dashed outline is the target parallelogram. Do the two solid pieces in THIS shown placement fill it exactly, with no gap, overlap or part outside?",
+            "虛線輪廓是目標平行四邊形。按圖示擺法，兩塊實線拼塊是否恰好填滿目標，沒有空隙、重疊或超出部分？"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-formpolygons4a-normal-12",
+          "prompt": [
+            "The dashed outline is the target rectangle. Do the two solid pieces in THIS shown placement fill it exactly, with no gap, overlap or part outside?",
+            "虛線輪廓是目標長方形。按圖示擺法，兩塊實線拼塊是否恰好填滿目標，沒有空隙、重疊或超出部分？"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-formpolygons4a-difficult-4",
+          "prompt": [
+            "The dashed outline is the target parallelogram. Do the two solid pieces in THIS shown placement fill it exactly, with no gap, overlap or part outside? Complete the answer and the extra checks below.",
+            "虛線輪廓是目標平行四邊形。按圖示擺法，兩塊實線拼塊是否恰好填滿目標，沒有空隙、重疊或超出部分？ 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-formpolygons4a-difficult-12",
+          "prompt": [
+            "The dashed outline is the target rectangle. Do the two solid pieces in THIS shown placement fill it exactly, with no gap, overlap or part outside? Complete the answer and the extra checks below.",
+            "虛線輪廓是目標長方形。按圖示擺法，兩塊實線拼塊是否恰好填滿目標，沒有空隙、重疊或超出部分？ 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-rhombusproperties4a-easy-11",
+          "prompt": [
+            "The four side lengths are given in the same unit. Does this quadrilateral have four equal sides, so is it a rhombus? Guided step: Use exact properties, not orientation. A square is both a rectangle and a rhombus.",
+            "四條邊長以相同單位標示。這個四邊形的四邊是否相等，因此是菱形？ 引導：根據性質，不看方向。正方形同時是長方形和菱形。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-rhombusproperties4a-easy-12",
+          "prompt": [
+            "The four side lengths are given in the same unit. Does this quadrilateral have four equal sides, so is it a rhombus? Guided step: Use exact properties, not orientation. A square is both a rectangle and a rhombus.",
+            "四條邊長以相同單位標示。這個四邊形的四邊是否相等，因此是菱形？ 引導：根據性質，不看方向。正方形同時是長方形和菱形。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-rhombusproperties4a-normal-11",
+          "prompt": [
+            "The four side lengths are given in the same unit. Does this quadrilateral have four equal sides, so is it a rhombus?",
+            "四條邊長以相同單位標示。這個四邊形的四邊是否相等，因此是菱形？"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-rhombusproperties4a-normal-12",
+          "prompt": [
+            "The four side lengths are given in the same unit. Does this quadrilateral have four equal sides, so is it a rhombus?",
+            "四條邊長以相同單位標示。這個四邊形的四邊是否相等，因此是菱形？"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-rhombusproperties4a-difficult-11",
+          "prompt": [
+            "The four side lengths are given in the same unit. Does this quadrilateral have four equal sides, so is it a rhombus? Complete the answer and the extra checks below.",
+            "四條邊長以相同單位標示。這個四邊形的四邊是否相等，因此是菱形？ 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-rhombusproperties4a-difficult-12",
+          "prompt": [
+            "The four side lengths are given in the same unit. Does this quadrilateral have four equal sides, so is it a rhombus? Complete the answer and the extra checks below.",
+            "四條邊長以相同單位標示。這個四邊形的四邊是否相等，因此是菱形？ 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-quadrelations4a-easy-11",
+          "prompt": [
+            "Choose the COMPLETE list of all valid names from: quadrilateral, parallelogram, rectangle, rhombus, square. Do not omit any true name. Guided step: Use exact properties, not orientation. A square is both a rectangle and a rhombus.",
+            "從四邊形、平行四邊形、長方形、菱形、正方形中，選出所有適用名稱的完整列表，不可漏掉正確名稱。 引導：根據性質，不看方向。正方形同時是長方形和菱形。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-quadrelations4a-easy-12",
+          "prompt": [
+            "Choose the COMPLETE list of all valid names from: quadrilateral, parallelogram, rectangle, rhombus, square. Do not omit any true name. Guided step: Use exact properties, not orientation. A square is both a rectangle and a rhombus.",
+            "從四邊形、平行四邊形、長方形、菱形、正方形中，選出所有適用名稱的完整列表，不可漏掉正確名稱。 引導：根據性質，不看方向。正方形同時是長方形和菱形。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-quadrelations4a-normal-11",
+          "prompt": [
+            "Choose the COMPLETE list of all valid names from: quadrilateral, parallelogram, rectangle, rhombus, square. Do not omit any true name.",
+            "從四邊形、平行四邊形、長方形、菱形、正方形中，選出所有適用名稱的完整列表，不可漏掉正確名稱。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-quadrelations4a-normal-12",
+          "prompt": [
+            "Choose the COMPLETE list of all valid names from: quadrilateral, parallelogram, rectangle, rhombus, square. Do not omit any true name.",
+            "從四邊形、平行四邊形、長方形、菱形、正方形中，選出所有適用名稱的完整列表，不可漏掉正確名稱。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-quadrelations4a-difficult-11",
+          "prompt": [
+            "Choose the COMPLETE list of all valid names from: quadrilateral, parallelogram, rectangle, rhombus, square. Do not omit any true name. Complete the answer and the extra checks below.",
+            "從四邊形、平行四邊形、長方形、菱形、正方形中，選出所有適用名稱的完整列表，不可漏掉正確名稱。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-quadrelations4a-difficult-12",
+          "prompt": [
+            "Choose the COMPLETE list of all valid names from: quadrilateral, parallelogram, rectangle, rhombus, square. Do not omit any true name. Complete the answer and the extra checks below.",
+            "從四邊形、平行四邊形、長方形、菱形、正方形中，選出所有適用名稱的完整列表，不可漏掉正確名稱。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaunits4a-easy-2",
+          "prompt": [
+            "The whole surface is covered by equal tiles without gaps or overlaps. How many of these tiles measure its area? Guided step: Area measures the covered surface, not the boundary. Use equal units with no gaps or overlaps, and keep the same unit when comparing.",
+            "整個表面用相同拼塊覆蓋，沒有空隙或重疊。面積相當於多少塊這樣的拼塊？ 引導：面積量度覆蓋的表面，不是邊界。使用相同單位，不留空隙或重疊；比較時用相同單位。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaunits4a-easy-6",
+          "prompt": [
+            "The whole surface is covered by equal tiles without gaps or overlaps. How many of these tiles measure its area? Guided step: Area measures the covered surface, not the boundary. Use equal units with no gaps or overlaps, and keep the same unit when comparing.",
+            "整個表面用相同拼塊覆蓋，沒有空隙或重疊。面積相當於多少塊這樣的拼塊？ 引導：面積量度覆蓋的表面，不是邊界。使用相同單位，不留空隙或重疊；比較時用相同單位。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaunits4a-normal-2",
+          "prompt": [
+            "The whole surface is covered by equal tiles without gaps or overlaps. How many of these tiles measure its area?",
+            "整個表面用相同拼塊覆蓋，沒有空隙或重疊。面積相當於多少塊這樣的拼塊？"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaunits4a-normal-6",
+          "prompt": [
+            "The whole surface is covered by equal tiles without gaps or overlaps. How many of these tiles measure its area?",
+            "整個表面用相同拼塊覆蓋，沒有空隙或重疊。面積相當於多少塊這樣的拼塊？"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaunits4a-difficult-2",
+          "prompt": [
+            "The whole surface is covered by equal tiles without gaps or overlaps. How many of these tiles measure its area? Complete the answer and the extra checks below.",
+            "整個表面用相同拼塊覆蓋，沒有空隙或重疊。面積相當於多少塊這樣的拼塊？ 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaunits4a-difficult-6",
+          "prompt": [
+            "The whole surface is covered by equal tiles without gaps or overlaps. How many of these tiles measure its area? Complete the answer and the extra checks below.",
+            "整個表面用相同拼塊覆蓋，沒有空隙或重疊。面積相當於多少塊這樣的拼塊？ 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areacompare4a-easy-3",
+          "prompt": [
+            "Every grid cell on BOTH shapes is 1 cm². Compare the area of A with B. Guided step: Area measures the covered surface, not the boundary. Use equal units with no gaps or overlaps, and keep the same unit when comparing.",
+            "兩圖每個方格都是1平方厘米，比較A與B的面積。 引導：面積量度覆蓋的表面，不是邊界。使用相同單位，不留空隙或重疊；比較時用相同單位。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areacompare4a-normal-3",
+          "prompt": [
+            "Every grid cell on BOTH shapes is 1 cm². Compare the area of A with B.",
+            "兩圖每個方格都是1平方厘米，比較A與B的面積。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areacompare4a-difficult-3",
+          "prompt": [
+            "Every grid cell on BOTH shapes is 1 cm². Compare the area of A with B. Complete the answer and the extra checks below.",
+            "兩圖每個方格都是1平方厘米，比較A與B的面積。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaformula4a-easy-7",
+          "prompt": [
+            "Find the area of the 5 m by 4 m rectangle. Guided step: Area measures the covered surface, not the boundary. Use equal units with no gaps or overlaps, and keep the same unit when comparing.",
+            "求長5米、闊4米的長方形面積。 引導：面積量度覆蓋的表面，不是邊界。使用相同單位，不留空隙或重疊；比較時用相同單位。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaformula4a-easy-9",
+          "prompt": [
+            "Each grid square is 1 cm². Find the area of the composite region, excluding the empty notch. Guided step: Area measures the covered surface, not the boundary. Use equal units with no gaps or overlaps, and keep the same unit when comparing.",
+            "每個方格是1平方厘米，求拼合圖形面積，不計空缺部分。 引導：面積量度覆蓋的表面，不是邊界。使用相同單位，不留空隙或重疊；比較時用相同單位。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaformula4a-easy-12",
+          "prompt": [
+            "Each grid square is 1 cm². Find the area of the composite region, excluding the empty notch. Guided step: Area measures the covered surface, not the boundary. Use equal units with no gaps or overlaps, and keep the same unit when comparing.",
+            "每個方格是1平方厘米，求拼合圖形面積，不計空缺部分。 引導：面積量度覆蓋的表面，不是邊界。使用相同單位，不留空隙或重疊；比較時用相同單位。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaformula4a-normal-7",
+          "prompt": [
+            "Find the area of the 5 m by 4 m rectangle.",
+            "求長5米、闊4米的長方形面積。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaformula4a-normal-9",
+          "prompt": [
+            "Each grid square is 1 cm². Find the area of the composite region, excluding the empty notch.",
+            "每個方格是1平方厘米，求拼合圖形面積，不計空缺部分。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaformula4a-normal-12",
+          "prompt": [
+            "Each grid square is 1 cm². Find the area of the composite region, excluding the empty notch.",
+            "每個方格是1平方厘米，求拼合圖形面積，不計空缺部分。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaformula4a-difficult-7",
+          "prompt": [
+            "Find the area of the 5 m by 4 m rectangle. Complete the answer and the extra checks below.",
+            "求長5米、闊4米的長方形面積。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaformula4a-difficult-9",
+          "prompt": [
+            "Each grid square is 1 cm². Find the area of the composite region, excluding the empty notch. Complete the answer and the extra checks below.",
+            "每個方格是1平方厘米，求拼合圖形面積，不計空缺部分。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaformula4a-difficult-12",
+          "prompt": [
+            "Each grid square is 1 cm². Find the area of the composite region, excluding the empty notch. Complete the answer and the extra checks below.",
+            "每個方格是1平方厘米，求拼合圖形面積，不計空缺部分。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimeterformula4a-easy-12",
+          "prompt": [
+            "Find the perimeter of the composite shape using all labelled outer edges. Any dashed seam is internal, not boundary. Guided step: Trace the entire outside boundary once. Add the supplied side lengths; an internal shared edge is not part of the perimeter.",
+            "用標示的所有外邊長求拼合圖形周界。虛線接縫在內部，不屬於邊界。 引導：沿整個外邊界走一圈，把標示的邊長相加；內部共用邊不屬於周界。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimeterformula4a-normal-12",
+          "prompt": [
+            "Find the perimeter of the composite shape using all labelled outer edges. Any dashed seam is internal, not boundary.",
+            "用標示的所有外邊長求拼合圖形周界。虛線接縫在內部，不屬於邊界。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-perimeterformula4a-difficult-12",
+          "prompt": [
+            "Find the perimeter of the composite shape using all labelled outer edges. Any dashed seam is internal, not boundary. Complete the answer and the extra checks below.",
+            "用標示的所有外邊長求拼合圖形周界。虛線接縫在內部，不屬於邊界。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-allfactors4a-easy-12",
+          "prompt": [
+            "Write ALL positive factors of 100, in increasing order, one number in each box. Do not repeat a factor. Guided step: Find multiplication pairs that make the number exactly. Include 1 and the number itself; count a repeated square-pair factor only once.",
+            "按由小至大寫出100的所有正因數，每格填一個數，不要重複。 引導：找出相乘剛好得這個數的因數配對。包括1和本身；平方配對中相同的因數只列一次。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-allfactors4a-normal-12",
+          "prompt": [
+            "Write ALL positive factors of 100, in increasing order, one number in each box. Do not repeat a factor.",
+            "按由小至大寫出100的所有正因數，每格填一個數，不要重複。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-allfactors4a-difficult-12",
+          "prompt": [
+            "Write ALL positive factors of 100, in increasing order, one number in each box. Do not repeat a factor. Complete the answer and the extra checks below.",
+            "按由小至大寫出100的所有正因數，每格填一個數，不要重複。 完成答案及下方的額外核對。"
+          ]
+        }
+      ],
+      "textNumberCandidates": [
+        "activities/p4-division-ii.html",
+        "activities/p4-fractions-ii.html",
+        "activities/p4-inquiry.html",
+        "activities/p4-multiples-factors.html",
+        "p4-directions-models.js",
+        "p4-fractionops-models.js",
+        "p4-fractions-models.js",
+        "p4-mixed-models.js"
+      ],
+      "qualitativeReview": null
+    },
+    {
+      "id": "e1",
+      "tuple": [
+        0.68,
+        17,
+        25
+      ],
+      "promptMatches": [],
+      "textPromptMatches": [],
+      "numericCandidates": [],
+      "textNumberCandidates": [],
+      "qualitativeReview": null
+    },
+    {
+      "id": "e2",
+      "tuple": [
+        96.45,
+        28.7,
+        17.85
+      ],
+      "promptMatches": [],
+      "textPromptMatches": [],
+      "numericCandidates": [],
+      "textNumberCandidates": [],
+      "qualitativeReview": null
+    },
+    {
+      "id": "f1",
+      "tuple": [
+        11,
+        4,
+        3,
+        15,
+        7
+      ],
+      "promptMatches": [],
+      "textPromptMatches": [],
+      "numericCandidates": [
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-rhombusproperties4a-easy-11",
+          "prompt": [
+            "The four side lengths are given in the same unit. Does this quadrilateral have four equal sides, so is it a rhombus? Guided step: Use exact properties, not orientation. A square is both a rectangle and a rhombus.",
+            "四條邊長以相同單位標示。這個四邊形的四邊是否相等，因此是菱形？ 引導：根據性質，不看方向。正方形同時是長方形和菱形。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-rhombusproperties4a-easy-12",
+          "prompt": [
+            "The four side lengths are given in the same unit. Does this quadrilateral have four equal sides, so is it a rhombus? Guided step: Use exact properties, not orientation. A square is both a rectangle and a rhombus.",
+            "四條邊長以相同單位標示。這個四邊形的四邊是否相等，因此是菱形？ 引導：根據性質，不看方向。正方形同時是長方形和菱形。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-rhombusproperties4a-normal-11",
+          "prompt": [
+            "The four side lengths are given in the same unit. Does this quadrilateral have four equal sides, so is it a rhombus?",
+            "四條邊長以相同單位標示。這個四邊形的四邊是否相等，因此是菱形？"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-rhombusproperties4a-normal-12",
+          "prompt": [
+            "The four side lengths are given in the same unit. Does this quadrilateral have four equal sides, so is it a rhombus?",
+            "四條邊長以相同單位標示。這個四邊形的四邊是否相等，因此是菱形？"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-rhombusproperties4a-difficult-11",
+          "prompt": [
+            "The four side lengths are given in the same unit. Does this quadrilateral have four equal sides, so is it a rhombus? Complete the answer and the extra checks below.",
+            "四條邊長以相同單位標示。這個四邊形的四邊是否相等，因此是菱形？ 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-rhombusproperties4a-difficult-12",
+          "prompt": [
+            "The four side lengths are given in the same unit. Does this quadrilateral have four equal sides, so is it a rhombus? Complete the answer and the extra checks below.",
+            "四條邊長以相同單位標示。這個四邊形的四邊是否相等，因此是菱形？ 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-quadrelations4a-easy-12",
+          "prompt": [
+            "Choose the COMPLETE list of all valid names from: quadrilateral, parallelogram, rectangle, rhombus, square. Do not omit any true name. Guided step: Use exact properties, not orientation. A square is both a rectangle and a rhombus.",
+            "從四邊形、平行四邊形、長方形、菱形、正方形中，選出所有適用名稱的完整列表，不可漏掉正確名稱。 引導：根據性質，不看方向。正方形同時是長方形和菱形。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-quadrelations4a-normal-12",
+          "prompt": [
+            "Choose the COMPLETE list of all valid names from: quadrilateral, parallelogram, rectangle, rhombus, square. Do not omit any true name.",
+            "從四邊形、平行四邊形、長方形、菱形、正方形中，選出所有適用名稱的完整列表，不可漏掉正確名稱。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-quadrelations4a-difficult-12",
+          "prompt": [
+            "Choose the COMPLETE list of all valid names from: quadrilateral, parallelogram, rectangle, rhombus, square. Do not omit any true name. Complete the answer and the extra checks below.",
+            "從四邊形、平行四邊形、長方形、菱形、正方形中，選出所有適用名稱的完整列表，不可漏掉正確名稱。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaunits4a-easy-5",
+          "prompt": [
+            "The whole surface is covered by equal tiles without gaps or overlaps. How many of these tiles measure its area? Guided step: Area measures the covered surface, not the boundary. Use equal units with no gaps or overlaps, and keep the same unit when comparing.",
+            "整個表面用相同拼塊覆蓋，沒有空隙或重疊。面積相當於多少塊這樣的拼塊？ 引導：面積量度覆蓋的表面，不是邊界。使用相同單位，不留空隙或重疊；比較時用相同單位。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaunits4a-normal-5",
+          "prompt": [
+            "The whole surface is covered by equal tiles without gaps or overlaps. How many of these tiles measure its area?",
+            "整個表面用相同拼塊覆蓋，沒有空隙或重疊。面積相當於多少塊這樣的拼塊？"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaunits4a-difficult-5",
+          "prompt": [
+            "The whole surface is covered by equal tiles without gaps or overlaps. How many of these tiles measure its area? Complete the answer and the extra checks below.",
+            "整個表面用相同拼塊覆蓋，沒有空隙或重疊。面積相當於多少塊這樣的拼塊？ 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaformula4a-easy-11",
+          "prompt": [
+            "Each grid square is 1 cm². Find the area of the composite region, excluding the empty notch. Guided step: Area measures the covered surface, not the boundary. Use equal units with no gaps or overlaps, and keep the same unit when comparing.",
+            "每個方格是1平方厘米，求拼合圖形面積，不計空缺部分。 引導：面積量度覆蓋的表面，不是邊界。使用相同單位，不留空隙或重疊；比較時用相同單位。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaformula4a-normal-11",
+          "prompt": [
+            "Each grid square is 1 cm². Find the area of the composite region, excluding the empty notch.",
+            "每個方格是1平方厘米，求拼合圖形面積，不計空缺部分。"
+          ]
+        },
+        {
+          "file": "p4-skill-data.js",
+          "id": "p4s-areaformula4a-difficult-11",
+          "prompt": [
+            "Each grid square is 1 cm². Find the area of the composite region, excluding the empty notch. Complete the answer and the extra checks below.",
+            "每個方格是1平方厘米，求拼合圖形面積，不計空缺部分。 完成答案及下方的額外核對。"
+          ]
+        }
+      ],
+      "textNumberCandidates": [
+        "activities/p4-division-ii.html",
+        "activities/p4-fractions-ii.html",
+        "activities/p4-multiples-factors.html",
+        "p4-fractions-models.js"
+      ],
+      "qualitativeReview": null
+    },
+    {
+      "id": "f2",
+      "tuple": [
+        238,
+        17
+      ],
+      "promptMatches": [],
+      "textPromptMatches": [],
+      "numericCandidates": [],
+      "textNumberCandidates": [],
+      "qualitativeReview": null
+    },
+    {
+      "id": "g1",
+      "tuple": [
+        9
+      ],
+      "promptMatches": [],
+      "textPromptMatches": [],
+      "numericCandidates": [],
+      "textNumberCandidates": [],
+      "qualitativeReview": "Requires semantic review of shape/direction tasks and diagrams."
+    },
+    {
+      "id": "g2",
+      "tuple": [
+        6
+      ],
+      "promptMatches": [],
+      "textPromptMatches": [],
+      "numericCandidates": [],
+      "textNumberCandidates": [],
+      "qualitativeReview": "Requires semantic review of shape/direction tasks and diagrams."
+    },
+    {
+      "id": "h1",
+      "tuple": [],
+      "promptMatches": [],
+      "textPromptMatches": [],
+      "numericCandidates": [],
+      "textNumberCandidates": [],
+      "qualitativeReview": "Requires semantic review of shape/direction tasks and diagrams."
+    },
+    {
+      "id": "h2",
+      "tuple": [],
+      "promptMatches": [],
+      "textPromptMatches": [],
+      "numericCandidates": [],
+      "textNumberCandidates": [],
+      "qualitativeReview": "Requires semantic review of shape/direction tasks and diagrams."
+    },
+    {
+      "id": "i1",
+      "tuple": [
+        450,
+        250,
+        600
+      ],
+      "promptMatches": [],
+      "textPromptMatches": [],
+      "numericCandidates": [],
+      "textNumberCandidates": [
+        "activities/p4-bar-charts-ii.html"
+      ],
+      "qualitativeReview": null
+    },
+    {
+      "id": "i2",
+      "tuple": [
+        146,
+        149
+      ],
+      "promptMatches": [],
+      "textPromptMatches": [],
+      "numericCandidates": [],
+      "textNumberCandidates": [],
+      "qualitativeReview": null
+    }
+  ],
+  "hashes": {
+    "p4-learn-data.js": "22332a8336d678bd2b96b18a6b0341f713dd66890f31f32320e68849f53dd024",
+    "p4-division-data.js": "d802eee5e22b41e242a23d027de4250d3abec17d3dc52cb93283c345f9ee758f",
+    "p4-factors-data.js": "e0674f8f3edc9871c5b2b7a883e9d22e46f72b3e188e3173f7eef5589fabbbcd",
+    "p4-common-data.js": "633a63970d4cc6d9da03abd8f538fcee2cc25c14e5064238d2a26384bd4f8bd0",
+    "p4-mixed-data.js": "3b2ee706086876a655be5e4ae2344d6b46479768f396c1426dbf08847f4bb100",
+    "p4-fractions-data.js": "74052161af7ab5ca2d149dc62e5681466cb304e7e7a692e7a61ffebbb7712496",
+    "p4-fractionops-data.js": "1b497b04fa615ff5d72523084e12ab371a13cabdcc760b4aeab556371380f89b",
+    "p4-decimals-data.js": "1b412fbd42243356da49e3e190595c881ba8687f4632dc3f9a13d61768abbda7",
+    "p4-decimalops-data.js": "df008405eb90f2d261cbc2e6dc367b5f4d6deff2afc6e86f9ffdd38960fd8058",
+    "p4-perimeter-data.js": "1aaef99c066fef033bd41fa8331cf4176d1e8baeb93c03cb086ba60f641dbd4a",
+    "p4-area-data.js": "37d43e607b90c19c29867cde384f52a477170bd61f7d2905ee2f15f8693e21f0",
+    "p4-shapes-data.js": "a088d004d901a4018de999b6a9afb2b73977bd4c5a17922cf5b217c89f6c0760",
+    "p4-cutbuild-data.js": "314f41d713e8748b54679bcb9b58c118650fd92a871f77642f7cdfd60c8d32b4",
+    "p4-directions-data.js": "12b1f2e9c4bb98b5273bf24c71df3ce1665211fbe4d0062ba12ae2673b39e14b",
+    "p4-bars-data.js": "0d7330b4e0a20d871d05fa8ac25f524c5f57521bf833d33ca24ffc880519a96c",
+    "p4-skill-data.js": "4d4b5782c8ae7568fb44c6e25d84b6567bf7df86577e2d139ec1f247350b49e1",
+    "p4-skill-seeds.js": "c6ac77940fd21ef5c02010600fff29d61aadf0a697d8bbee4ca0b3744b6091a2",
+    "activities/p4-area-i.html": "4bdece95162205ad7cb82c8a7b9fb07d91585362430bc9c2210baf68c061e35d",
+    "activities/p4-bar-charts-ii.html": "6323f5cdd2c68a70beff396f8eb07a30b7b61f59fd04318c60087b4e662f4ec6",
+    "activities/p4-common-multiples-factors.html": "89ff73ef5bf4d6d7b57194907daa97c759ce97eeb377dd278bc64e926522d14d",
+    "activities/p4-decimals-i.html": "d3bb6264bd06910e4ef90ebb1d09abc0ea4f6faa477730ceb38094ff7fd292ff",
+    "activities/p4-decimals-ii.html": "dc2c6ceb21772ed2256e0cd4451fe4abb617ebd52352c9c3e007165916d42e10",
+    "activities/p4-directions-iii.html": "55d9d8886db7f1e08285fb65ed15470bfb4a5153e363c35281912c51df49188c",
+    "activities/p4-dissecting-forming.html": "0b4a4c994f9f5b674c8c452c212169c939423bef03984ce023e54d1da0ebae1e",
+    "activities/p4-division-ii.html": "bf21b6d7dfa6a43ce124e32a964e3ddd43641b984c59458f05c1a7a9aa1a82fe",
+    "activities/p4-four-operations-ii.html": "632022550c2b806fa4b15ac3ffd160f61104cb27c529c15b402e42959cea8f62",
+    "activities/p4-fractions-ii.html": "cae6d59a1bede45227705be2e38f0304c7564c0a8a887b7f311f3329134aaa73",
+    "activities/p4-inquiry.html": "a9e4e8ea08183f4e6229d8e414f1ca61b8a083926b99dabc3b8b23cbed5f91d5",
+    "activities/p4-multiples-factors.html": "158edaeb606c44768b9cf35c6a0b001eae0e6cf81c3a35f7ca4378bb15b29543",
+    "activities/p4-multiplication-ii.html": "51dfad4afec0c3aaeb8aaa8db78d5267c4be30f1302f85ada817f8ed473f24b3",
+    "activities/p4-perimeter-i.html": "959d945e8941c4f2195dfb423f33e094fc2f0fb1580f821d22f7a950ea70d685",
+    "activities/p4-quadrilaterals-iii.html": "ca622401c9c47968dd8aa614dfb2d781bc8b43cc3655e7706106cb67575615eb",
+    "p4-area-models.js": "03ba77537faf9aacc8d1bcf83c827e94a9b0f70eaf04c7feca1fbe79a95e18f6",
+    "p4-bars-models.js": "c78fd8fa407bbce2f43d4fb97a0c2e34615046eed11d834a52f7a3d677f97488",
+    "p4-common-models.js": "a64ac9c62e08dadc18608c22383e0848cc128a7496c8659a8efebfba390ba785",
+    "p4-cutbuild-models.js": "13913f177ee446673359996e8fd39913e0675bfce935767d9fa90c9614efb6fc",
+    "p4-decimalops-models.js": "8a1fe7e9836e60f132759ea787402aabe9c681b38679470902c7908697faa851",
+    "p4-decimals-models.js": "e97aa19b3aff4ac89b47407ed327323b2dc480947806efe5a2429b4a2ed2e96e",
+    "p4-directions-models.js": "98017b6c1833e44ce3e03d029ca31611ff7279e4b7e6daf4aad52055b8776dc5",
+    "p4-division-models.js": "46269caee27693fdb90b610df0b267423e1ad7e6005fef610c52be0b8c032dd8",
+    "p4-factors-models.js": "8caee7c7b98b5f93ea8bf1375f64906a8da3434bede99db811c797006e96028d",
+    "p4-fractionops-models.js": "fdfc10227c3a7d1acb83f8e27c6b160adc0d6c6865e4f182e2515e99c986c807",
+    "p4-fractions-models.js": "4d63892760e7f7aa57f18735c57647324fd0aa91b6ea415682fd9800cec153d6",
+    "p4-mixed-models.js": "34517014935d2f71fe2c58c7ffdd7bed221fe0b7967e72ff8364486396949a00",
+    "p4-multiply-models.js": "51ce6577059f634a96d45a2062461040859af3769921892bb095da4e03f59b5e",
+    "p4-perimeter-models.js": "3f3826b6d2c60c75d73d0e8c65c5f29f2d3c352d6985fbbf24dfddd422a349b4",
+    "p4-shapes-models.js": "5f281a44ae46b7facc0596b6c455ccfafd55016248dc12074aa064ad41d93ffa"
+  },
+  "limits": "Does not prove individual unseen exposure, exhaust paraphrases, or infer geometry from raw model code. Content/diagram review is recorded separately.",
+  "contentReview": {
+    "date": "2026-11-29",
+    "decision": "No duplicate complete task identified in the screened current repository. These are newly authored transfer samples; familiar facts and strategies recur. They are not certified unseen for an individual pupil.",
+    "numericCandidates": "All 104 broad numeric candidates were in other mathematical contexts (including diagram coordinates, answers and distractors). a1/b2 candidates were perimeter items; d1 candidates were division, area, decimals and missing perimeter; d2/f1 candidates were other shape, direction, factor or measurement tasks. None reproduced the review operation with the represented operands and response demand.",
+    "activityAndModelCandidates": "Checked the relevant unit activities and models, including the 4/6 and 12/18 common-number examples, 7/3 and 9/4 fraction models, ribbon subtraction, and supplied charts (20/40/60, 100/200/300, 200/400/600). Scattered numerals in file-wide matches do not form a matching task.",
+    "qualitativeChanges": {
+      "g1": "Compares the names common to two equal-strip frames, one oblique and one square; no degree-reading demand.",
+      "g2": "Two cuts AC and AD partition the new hexagon into two triangles and one quadrilateral; counts all three boundaries.",
+      "h1": "New three-place map with north right; uses the garden, not the fountain, as reference.",
+      "h2": "Two equal compass-guided legs west then north, followed by reversal of the start/end reference."
+    },
+    "limits": "Manual source/content review by the implementing agent, not independent validation. Raw SVG/code candidate screening is conservative and cannot prove absence of every paraphrase or any pupil’s outside exposure."
+  }
+}

@@ -295,4 +295,4 @@ Before moving beyond P5, audit every objective against actual lessons and practi
 
 Planning only. [Verification evidence](p5-p6-guided-planning-evidence.json) records the inventory, objective/lesson mappings, links and unchanged source files. No new pupil page, question, score or storage record is introduced here.
 
-**Next: implement P4 multiplication by two digits under the [P4 contract](p4-guided-learning-plan.md#first-implementation-contract).** Follow the [cross-year handoff](p4-p6-guided-sequence.md) after that.
+**Next: implement P5 large numbers and estimation (5N1).** [P4 coverage and its separate application review are implemented](p4-review-release.md). Follow the [cross-year handoff](p4-p6-guided-sequence.md).

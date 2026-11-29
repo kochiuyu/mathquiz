@@ -2,6 +2,20 @@
 
 ## Current guided learning handoff
 
+**29 November 2026: the separate P4 application review is published.** [Open P4 review](p4-review.html) · [Release and verification](planning/p4-review-release.md) · [Evidence](planning/p4-review-evidence.json).
+
+**18 bilingual screen tasks, nine practical stations and inquiry records** now complement the 93 P4 guided lessons. Original estimates, first answers, one supported retry and practical/inquiry evidence remain separate. Earlier saved work is preserved. There is no pass score or year-access gate.
+
+The [P4 coverage review](planning/p4-coverage-review.md) maps all 53 objectives and documents the 32 repeated topic checks. The separate review supplies newly authored application samples; repeated visits still reuse the same tasks. Pupil trials and independent reviews remain pending.
+
+**Next unfinished step: P5 large numbers and estimation (5N1), beginning the separate P5 guided entry.** Follow the [P5 plan](planning/p5-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Further general P1–P3 revision remains deferred.
+
+Historical handoffs below retain their original scope; this current handoff supersedes their next steps.
+
+## Guided release history
+
+### P4 coverage and readiness review
+
 **29 November 2026: P4 coverage and readiness review is published.** [Review and application contract](planning/p4-coverage-review.md) · [Evidence](planning/p4-coverage-evidence.json).
 
 All **53 numbered objectives across 14 content units**, plus integrated inquiry, have teaching resources: **15 routes, 93 lessons, 837 practice tasks, 186 guided examples and 188 checks**. There are 15 topic investigations and two paper investigations. This is resource coverage, not pupil mastery.
@@ -12,7 +26,6 @@ All **53 numbered objectives across 14 content units**, plus integrated inquiry,
 
 Classroom and independent reviews remain pending. Further general P1–P3 revision remains deferred. Historical notes below retain their original scope and next steps; this handoff supersedes them.
 
-## Guided release history
 
 ### P4 mixed-calculation completion
 
