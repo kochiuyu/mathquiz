@@ -1,5 +1,5 @@
 {
-  "stage": "local verified; public pending",
+  "stage": "Published; final runtime verified locally and publicly",
   "baseline": "c78c27934b40d3f8c68ec8e36707114bf1ad916a",
   "counts": {
     "lessons": 6,
@@ -239,7 +239,42 @@
       "output": "PASS 5N2 activity: six bilingual tasks, four blank objective records,32 empty fields;14 visible model rows,4 order chains,4 strict estimate bounds independently checked with BigInt rationals; borrowed-whole inverse and denominator-error rejection. Browser/print pending."
     }
   },
-  "public": "pending",
+  "public": {
+    "unlike": {
+      "count": 92,
+      "fullRunPassed": 91,
+      "fullRunFailed": [
+        {
+          "name": "Answers and retries en p5-equalparts easy",
+          "error": "Navigation timeout lang=en&lesson=p5-equalparts&stage=easy"
+        }
+      ],
+      "exactReruns": [
+        {
+          "name": "Answers and retries en p5-equalparts easy",
+          "pass": true
+        }
+      ],
+      "verifiedDistinct": 92,
+      "restored": true
+    },
+    "numbers": {
+      "count": 115,
+      "fullRunPassed": 115,
+      "fullRunFailed": [],
+      "exactReruns": [],
+      "verifiedDistinct": 115,
+      "restored": true
+    },
+    "visual": {
+      "viewport": 375,
+      "lang": "zh",
+      "horizontalOverflow": false,
+      "regroupingAndReducedMixedResultVisible": true,
+      "pupilAttempts": 0,
+      "screenshot": "screenshot-2026-11-29T14-04-28-880Z-b59bcbf8.png"
+    }
+  },
   "limits": [
     "Classroom and independent review pending",
     "Actual reasoning and practical observation require human review",
@@ -293,5 +328,256 @@
   "links": {
     "count": 318,
     "broken": []
-  }
+  },
+  "runtimeCommit": "24132cc8ceee58dab07256dd226de513b2acb49b",
+  "runtimeDeployment": [
+    {
+      "id": 46270458261,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46270458261"
+    }
+  ],
+  "verifiedDistinctLocalPublic": 414,
+  "publicFiles": [
+    {
+      "path": "index.html",
+      "match": true,
+      "sha256": "d572466b740e123722c3f6689a807809e1a9fa4f86e4bc391e0abb509c40dee5"
+    },
+    {
+      "path": "learn.html",
+      "match": true,
+      "sha256": "948ade65ed8213ab81e3de70e27ef537c0dd3963390a15d17b2e75d4100969dc"
+    },
+    {
+      "path": "learner-catalog.js",
+      "match": true,
+      "sha256": "2ff3c3181fd143222ddebde3b89646af2a50597154dae760e0ab0ccba25f4c25"
+    },
+    {
+      "path": "p1-levels.html",
+      "match": true,
+      "sha256": "99ad62abde04f0268567073e850a8b8182ec0499a5f3a38805c2b07d0fad7a0d"
+    },
+    {
+      "path": "p1-review.html",
+      "match": true,
+      "sha256": "95e768b52697869fcbefc13deabd84c630c3c44b83b22b15ae639a756c594c2d"
+    },
+    {
+      "path": "p2-investigate.html",
+      "match": true,
+      "sha256": "af676d3b4682fc3ee6530f2d9879cc38cdb9f6cad6702d6c860f8aaf7e0f9c2c"
+    },
+    {
+      "path": "p2-learn.html",
+      "match": true,
+      "sha256": "4b8612e318b9d0934c9bcc6b74fb6b9b6a0ff29cc99bf6c6d8645d203339c330"
+    },
+    {
+      "path": "p2-review.html",
+      "match": true,
+      "sha256": "7d2c82e10aa9ca125bb160e1c499d6a7f5d04b1c1140383a738cdd09d8472e16"
+    },
+    {
+      "path": "p2-skill-levels.html",
+      "match": true,
+      "sha256": "7851c11ecedfd797aad8842d96c294ffc840693774b169d62547ed6646285829"
+    },
+    {
+      "path": "p3-learn.html",
+      "match": true,
+      "sha256": "59cdb23de319fe29343b522de9ec11445945738819de378a142cbab7574995b5"
+    },
+    {
+      "path": "p3-review.html",
+      "match": true,
+      "sha256": "b479f0c4e3e142f0b5f3e4c2cba0ee7b6ac8ae7bb2ff9bc3809662f9c99be9d8"
+    },
+    {
+      "path": "p3-skill-levels.html",
+      "match": true,
+      "sha256": "b78d1206436bad1a8c445e62bb1782bf8125e6f4a8c2a0e5381316a0e71b0c06"
+    },
+    {
+      "path": "p4-learn.html",
+      "match": true,
+      "sha256": "0a2a97811b4af50d1fca8c61349991569ed329563348d6c6ad9fb6125ec796b5"
+    },
+    {
+      "path": "p4-review.html",
+      "match": true,
+      "sha256": "e00a93461e709a8565ed4f326e397a97f744e85bcdf93dc9eb55124efee3c8da"
+    },
+    {
+      "path": "p5-learn-store.js",
+      "match": true,
+      "sha256": "7564840762c647ab9de66f50e2ad58d9b4c863297dcb298adb8a25189080787b"
+    },
+    {
+      "path": "p5-learn.css",
+      "match": true,
+      "sha256": "db9114a7f8f3145d8675be07f14523a56bdc65efc0aa4beb972934d7ebc92885"
+    },
+    {
+      "path": "p5-learn.html",
+      "match": true,
+      "sha256": "fc47a3c57ce9f378b0b6e6eef70be1344f3d2bc56b67947880bde038723a753d"
+    },
+    {
+      "path": "p5-learn.js",
+      "match": true,
+      "sha256": "8d77f65a6ba06df05fae7be2a1fe025812fdd8e0261d3b1d42fb7ee075df1e15"
+    },
+    {
+      "path": "p5-unlike-data.js",
+      "match": true,
+      "sha256": "6047ea2d5409893ae7cde3fb7e73a9eedd200af0430f67eea7e0cdc8e7f247e7"
+    },
+    {
+      "path": "p5-unlike-models.js",
+      "match": true,
+      "sha256": "7f071afac48f819291a2275253c3758817c2b403847eedb010b1fb73568a0f63"
+    },
+    {
+      "path": "p5-unlike-store.js",
+      "match": true,
+      "sha256": "927d894965b9d698a794a88773c6e575fcc0fe367bb7d440ad468facb63cb00c"
+    },
+    {
+      "path": "progress.html",
+      "match": true,
+      "sha256": "2b7a27c964fcc25f9954f25b98a0277f220fd45a23f06db612a30a43e7175282"
+    },
+    {
+      "path": "README.md",
+      "match": true,
+      "sha256": "de99a125afe5c6fae545824bfdd37f3edb54458cc9bf82c7021869464a6b7239"
+    },
+    {
+      "path": "planning/p4-p6-guided-sequence.md",
+      "match": true,
+      "sha256": "d78504343687873a45a2bc74030971b9d4f69cd58012a3f44339454141c0c4ff"
+    },
+    {
+      "path": "planning/p5-guided-learning-plan.md",
+      "match": true,
+      "sha256": "be37bd9f71069fa7355d20e40935e6799b1927ba9ab6f23262ec827021b541ed"
+    },
+    {
+      "path": "planning/p5-unlike-exposure.json",
+      "match": true,
+      "sha256": "0e7e6bf90113bd61c6cd0b77c544f274e7689b9e4764ea5fe4a816ec8b841c48"
+    },
+    {
+      "path": "planning/p5-unlike-guided-evidence.json",
+      "match": true,
+      "sha256": "fe42b105e0801ae389f2a82d3bfd59bc87003ce4f63177f0e81d3bf9b2a3dda5"
+    },
+    {
+      "path": "planning/p5-unlike-guided-release.md",
+      "match": true,
+      "sha256": "73c5b5c44a708dee72ca3890e15e36a1a114c35a49a52166a60920df68178784"
+    },
+    {
+      "path": "tests/p5-numbers-blocked.html",
+      "match": true,
+      "sha256": "51a874c6810d0b75373aa1acec96c6db5a7981f50bb31c61c28cdf1e116acc99"
+    },
+    {
+      "path": "tests/p5-numbers-static.cjs",
+      "match": true,
+      "sha256": "8c8bde576d6a436aa5d6d0eca2b210b5c36349e50bc6c2b78cb4e6174b6e4e84"
+    },
+    {
+      "path": "tests/p5-unlike-blocked.html",
+      "match": true,
+      "sha256": "51a874c6810d0b75373aa1acec96c6db5a7981f50bb31c61c28cdf1e116acc99"
+    },
+    {
+      "path": "tests/p5-unlike-browser.js",
+      "match": true,
+      "sha256": "33f2b0bbe1eba435e51b68f6212ee83da0117b2d9b5657e28b762748c7052169"
+    },
+    {
+      "path": "tests/p5-unlike-static.cjs",
+      "match": true,
+      "sha256": "2b7c8a4ea6e1dd86f493a20084db57f821506b0fbe8f13e27c6ab6481c825be0"
+    },
+    {
+      "path": "tests/p5-unlike.html",
+      "match": true,
+      "sha256": "dcd1d5ffb99cd9690e1fd8fe06fd115bd480e07efe53e0da53a6b10e23b91dfd"
+    }
+  ],
+  "versionedAssets": [
+    {
+      "url": "p3-learn.css?v=6",
+      "match": true
+    },
+    {
+      "url": "learner-ui.css?v=wording-r1",
+      "match": true
+    },
+    {
+      "url": "p5-learn.css?v=unlike-r1",
+      "match": true
+    },
+    {
+      "url": "p5-learn-data.js?v=p5-numbers-r1",
+      "match": true
+    },
+    {
+      "url": "p5-unlike-data.js?v=p5-unlike-r1",
+      "match": true
+    },
+    {
+      "url": "p5-unlike-store.js?v=p5-unlike-r1",
+      "match": true
+    },
+    {
+      "url": "p5-learn-store.js?v=p5-unlike-r1",
+      "match": true
+    },
+    {
+      "url": "p5-numbers-models.js?v=p5-numbers-r1",
+      "match": true
+    },
+    {
+      "url": "p5-unlike-models.js?v=p5-unlike-r1",
+      "match": true
+    },
+    {
+      "url": "p5-learn.js?v=p5-unlike-r1",
+      "match": true
+    },
+    {
+      "url": "learner-catalog.js?v=p5-unlike-r1",
+      "match": true
+    },
+    {
+      "url": "learner-ui.js?v=p5-numbers-r1",
+      "match": true
+    }
+  ],
+  "repositoryReadbacks": [
+    {
+      "path": "p5-unlike-data.js",
+      "match": true
+    },
+    {
+      "path": "p5-unlike-store.js",
+      "match": true
+    },
+    {
+      "path": "p5-learn.js",
+      "match": true
+    },
+    {
+      "path": "learner-catalog.js",
+      "match": true
+    }
+  ],
+  "documentationNote": "Final documentation commit and deployment readbacks are retained in the attached completion/live artifacts to avoid a self-referential commit hash."
 }

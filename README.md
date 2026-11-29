@@ -2,11 +2,11 @@
 
 ## Current guided learning handoff
 
-**29 November 2026: P5 unlike fractions is implemented.** [Open lessons](p5-learn.html?path=unlike) · [Release and verification](planning/p5-unlike-guided-release.md) · [Evidence](planning/p5-unlike-guided-evidence.json).
+**29 November 2026: P5 unlike fractions is published and verified.** [Open lessons](p5-learn.html?path=unlike) · [Release and verification](planning/p5-unlike-guided-release.md) · [Evidence](planning/p5-unlike-guided-evidence.json).
 
 Six bilingual lessons provide **12 guided tasks, 54 practice tasks and 12 sample checks** for 5N2.1–4. Equal-whole strips support comparison, addition/subtraction, regrouping and three-term work. Original estimates, first answers, written methods and supported revisions stay separate. Earlier saved work is preserved. P5 now has **12 lessons across two topics**.
 
-Local browser and static verification is complete; public verification is pending. Pupil trials and independent review remain pending. P5's other 35 numbered objectives are not yet guided lessons.
+**414 distinct local/public browser cases verified**, with the test-selector correction and exact timeout reruns documented. Forty-four static gates and the existing fraction-activity suite passed. Pupil trials and independent review remain pending. P5's other 35 numbered objectives are not yet guided lessons.
 
 **Next unfinished step: P5 fraction multiplication (5N3), five planned lessons.** Follow the [P5 queue](planning/p5-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Further general P1–P3 revisions remain deferred.
 
