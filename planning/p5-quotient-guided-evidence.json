@@ -1,5 +1,5 @@
 {
-  "status": "507 selected local browser cases verified; runtime publication and public checks pending",
+  "status": "Runtime published and all selected local/public cases verified; final documentation publication readback is recorded in the separate completion artifact.",
   "baseline": "a1630757beba156ba215e457450d17eeb3f446af",
   "scope": {
     "objectives": [
@@ -73,7 +73,116 @@
       }
     }
   },
-  "public": {},
+  "public": {
+    "quotient": {
+      "cases": 120,
+      "passed": 120,
+      "failed": [],
+      "restored": true,
+      "storage": {
+        "count": 24,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    },
+    "decimalproduct": {
+      "cases": 98,
+      "passed": 97,
+      "failed": [
+        {
+          "name": "Answers and retries en p5-decscaleup easy",
+          "pass": false,
+          "error": "Navigation timeout lang=en&lesson=p5-decscaleup&stage=easy"
+        }
+      ],
+      "exactReruns": [
+        {
+          "name": "Answers and retries en p5-decscaleup easy",
+          "pass": true,
+          "restored": true
+        }
+      ],
+      "restored": true,
+      "storage": {
+        "count": 24,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    },
+    "product": {
+      "cases": 82,
+      "passed": 81,
+      "failed": [
+        {
+          "name": "Answers and retries en p5-fractionof easy",
+          "pass": false,
+          "error": "Navigation timeout lang=en&lesson=p5-fractionof&stage=easy"
+        }
+      ],
+      "exactReruns": [
+        {
+          "name": "Answers and retries en p5-fractionof easy",
+          "pass": true,
+          "restored": true
+        }
+      ],
+      "restored": true,
+      "storage": {
+        "count": 24,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    },
+    "unlike": {
+      "cases": 92,
+      "passed": 91,
+      "failed": [
+        {
+          "name": "Answers and retries en p5-unlikecompare easy",
+          "pass": false,
+          "error": "Navigation timeout lang=en&lesson=p5-unlikecompare&stage=easy"
+        }
+      ],
+      "exactReruns": [
+        {
+          "name": "Answers and retries en p5-unlikecompare easy",
+          "pass": true,
+          "restored": true
+        }
+      ],
+      "restored": true,
+      "storage": {
+        "count": 24,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    },
+    "numbers": {
+      "cases": 115,
+      "passed": 114,
+      "failed": [
+        {
+          "name": "Answers and retries en p5-readzeros easy",
+          "pass": false,
+          "error": "Navigation timeout lang=en&lesson=p5-readzeros&stage=easy"
+        }
+      ],
+      "exactReruns": [
+        {
+          "name": "Answers and retries en p5-readzeros easy",
+          "pass": true,
+          "restored": true
+        }
+      ],
+      "restored": true,
+      "storage": {
+        "count": 24,
+        "sameKeys": true,
+        "sameValues": true,
+        "orderChanged": true
+      }
+    }
+  },
   "pending": [
     "classroom trials",
     "independent mathematics and Traditional Chinese review",
@@ -137,6 +246,29 @@
       "result": "3/4 ÷ 3 = 1/4",
       "noOverflow": true,
       "screenshot": "screenshot-2026-11-29T15-43-14-998Z-0a18ea76.png"
+    },
+    "public": {
+      "viewport": "375 × 844",
+      "lang": [
+        "en",
+        "zh"
+      ],
+      "noOverflow": true,
+      "sharing": {
+        "cells": 12,
+        "marked": 9,
+        "result": "3/4 ÷ 3 = 1/4"
+      },
+      "reciprocal": {
+        "equalUnitCounts": "10 ÷ 12",
+        "scaledDivisor": "4/5 × 5/4 = 1",
+        "result": "5/6"
+      },
+      "threeDivision": {
+        "leftToRight": "1/2",
+        "bracketed": "9/2"
+      },
+      "screenshot": "screenshot-2026-11-29T15-51-14-595Z-ceccc22e.png"
     }
   },
   "localSelected": 507,
@@ -169,5 +301,115 @@
     "checks": 14,
     "matchingPromptsOrExpressions": 0,
     "note": "See full screening output; no claim of individual unseen exposure."
-  }
+  },
+  "publicSelected": 507,
+  "selectedTotal": 1014,
+  "runtimeCommit": "aaad02713cf655d778a2066bd1cab7393cc79ac1",
+  "runtimeDeployment": [
+    {
+      "id": 46280434852,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46280434852"
+    }
+  ],
+  "runtimeReadbacks": {
+    "publicFiles": 43,
+    "exactVersionedAssets": 21,
+    "repository": [
+      {
+        "path": "p5-quotient-data.js",
+        "match": true
+      },
+      {
+        "path": "p5-quotient-store.js",
+        "match": true
+      },
+      {
+        "path": "p5-quotient-models.js",
+        "match": true
+      },
+      {
+        "path": "p5-learn.html",
+        "match": true
+      },
+      {
+        "path": "p5-learn.js",
+        "match": true
+      }
+    ]
+  },
+  "preservation": {
+    "baselineFiles": 1145,
+    "unchanged": 1112,
+    "modified": [
+      "index.html",
+      "learn.html",
+      "learner-catalog.js",
+      "p1-levels.html",
+      "p1-review.html",
+      "p2-investigate.html",
+      "p2-learn.html",
+      "p2-review.html",
+      "p2-skill-levels.html",
+      "p3-learn.html",
+      "p3-review.html",
+      "p3-skill-levels.html",
+      "p4-learn.html",
+      "p4-review.html",
+      "p5-learn-store.js",
+      "p5-learn.css",
+      "p5-learn.html",
+      "p5-learn.js",
+      "progress.html",
+      "README.md",
+      "planning/p4-p6-guided-sequence.md",
+      "planning/p5-guided-learning-plan.md",
+      "tests/p5-decimalproduct-blocked.html",
+      "tests/p5-decimalproduct-browser.js",
+      "tests/p5-decimalproduct.html",
+      "tests/p5-numbers-blocked.html",
+      "tests/p5-numbers-static.cjs",
+      "tests/p5-product-blocked.html",
+      "tests/p5-product-browser.js",
+      "tests/p5-product.html",
+      "tests/p5-unlike-blocked.html",
+      "tests/p5-unlike-browser.js",
+      "tests/p5-unlike.html"
+    ],
+    "added": [
+      "p5-quotient-data.js",
+      "p5-quotient-models.js",
+      "p5-quotient-store.js",
+      "planning/p5-quotient-exposure.json",
+      "planning/p5-quotient-guided-evidence.json",
+      "planning/p5-quotient-guided-release.md",
+      "tests/p5-quotient-blocked.html",
+      "tests/p5-quotient-browser.js",
+      "tests/p5-quotient-static.cjs",
+      "tests/p5-quotient.html"
+    ],
+    "removed": [],
+    "protected": [
+      "p5-learn-data.js",
+      "p5-unlike-data.js",
+      "p5-unlike-store.js",
+      "p5-product-data.js",
+      "p5-product-store.js",
+      "p5-product-models.js",
+      "p5-decimalproduct-data.js",
+      "p5-decimalproduct-store.js",
+      "p5-decimalproduct-models.js",
+      "p5-skill-data.js",
+      "marking.js"
+    ],
+    "sharedNumberStoreOnlyDispatcherChanged": true
+  },
+  "links": {
+    "count": 341,
+    "broken": []
+  },
+  "publicFullRunPassed": 503,
+  "publicExactRerunsPassed": 4,
+  "storageEnumerationNote": "Public number suite recorded orderChanged=true with identical 24-key set and exact per-key values."
 }
