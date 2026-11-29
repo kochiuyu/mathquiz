@@ -44,7 +44,7 @@ Fourteen static gates passed: independent arithmetic, fraction/value/form rules,
 
 The final local browser suite verified 159 distinct cases, including both languages, answer/retry flows, practical/inquiry forms, required reasoning, preserved drafts, separate summaries, phone/tablet layouts, current diagrams/assets, all 15 P4 map links and earlier review navigation. One navigation timeout passed its exact rerun; original results are retained. An earlier blocked-storage test opened the wrong session and was corrected. A visual check caught cached draft graphics; asset versions were refreshed before the final suite.
 
-Phone screenshots were visually inspected for the two-frame task and both chart orientations. Public checks and deployment/readbacks are pending and will be recorded in the evidence/completion.
+Phone screenshots were visually inspected for the two-frame task and both chart orientations. The public suite also verified all 159 cases, with one exact rerun after a navigation timeout. Thus 318 distinct final local/public cases are verified; draft runs and reruns do not inflate that count. Test records were restored and other storage remained unchanged. The runtime deployment succeeded, all 22 public files and nine exact versioned assets matched, and eight repository readbacks matched. The final live phone diagrams were inspected. Final evidence-only deployment/readbacks are retained in the completion artifact.
 
 Pupil usability trials, actual practical performance, independent mathematics/Traditional Chinese review, screen-reader listening and physical printing remain pending. No pupil attainment claim is made.
 

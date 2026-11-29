@@ -77,7 +77,179 @@
     "oldLessonDataModelsStores": "All byte-identical to baseline; only p4-learn.js availability note and shared navigation changed."
   },
   "publication": {
-    "status": "Local verification complete; public deployment and checks pending."
+    "status": "Runtime release deployed and live checks passed. Final evidence-only deployment/readbacks are retained in the completion artifact.",
+    "runtimeCommit": "ede782adba815f808fb02416e464b38122b1e899",
+    "deployment": [
+      {
+        "id": 46262690206,
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46262690206"
+      }
+    ],
+    "publicFiles": [
+      {
+        "path": "README.md",
+        "match": true,
+        "sha256": "ca2db921eba58033c402a2c7005d4cf72289664b7d954d905abfd29987df7219"
+      },
+      {
+        "path": "learner-ui.js",
+        "match": true,
+        "sha256": "0fa09565e573bf0963ea4ce64aa2f9b5642c3f7f16f44f2504eaf5c8481b4334"
+      },
+      {
+        "path": "p4-learn.html",
+        "match": true,
+        "sha256": "90bb3afee6f0c5657ff6150be08648318ab9a9ea4d1daa52ae016d97b7cecd2c"
+      },
+      {
+        "path": "p4-learn.js",
+        "match": true,
+        "sha256": "fd5606ae9c3baf27f9f04f2907fa6327b1743ad893f5864002ca416b006ad965"
+      },
+      {
+        "path": "p4-review-data.js",
+        "match": true,
+        "sha256": "e0774e34f26b23555e9f0c19552f76d6f45fbf69eb67b196fd985208a93071ca"
+      },
+      {
+        "path": "p4-review-models.js",
+        "match": true,
+        "sha256": "eb824fd1ebb65f6deaf7b49e91f4d847b90993e4db0c5c1c15cbbe3188b46cd6"
+      },
+      {
+        "path": "p4-review-store.js",
+        "match": true,
+        "sha256": "69068adf75c5e4de5f0900aca5ed7184c0fa52816ad3bb123507f5ceb222f0e4"
+      },
+      {
+        "path": "p4-review.css",
+        "match": true,
+        "sha256": "71b9e26aa3395c845b180373eecf83bdf57cda17b8835b223e55c423d80038c4"
+      },
+      {
+        "path": "p4-review.html",
+        "match": true,
+        "sha256": "71f06aa585e03ceb95de25657a081bc1bc51bb64d1b73efe5da0d6859b42d842"
+      },
+      {
+        "path": "p4-review.js",
+        "match": true,
+        "sha256": "260102c53494ad4a02956dbe8712e03703f06407f858da3e86f361de825a6d03"
+      },
+      {
+        "path": "planning/p4-coverage-review.md",
+        "match": true,
+        "sha256": "3737ef6ae375206bd64356e3d66a788a6d060395dc9848f0b5265a12bc81157f"
+      },
+      {
+        "path": "planning/p4-guided-learning-plan.md",
+        "match": true,
+        "sha256": "d365e0beef3cb93683ca3620af6c657855a187b6a4793d313bffe069c1c2de50"
+      },
+      {
+        "path": "planning/p4-p6-guided-sequence.md",
+        "match": true,
+        "sha256": "1823de5458ee2cbd45030f7540164137e768b8ba53cbb202d5fd26ce4afa0725"
+      },
+      {
+        "path": "planning/p4-review-evidence.json",
+        "match": true,
+        "sha256": "48566d18e385ebba0657d18bbdbcdcc6821a29b56083b553a5b334681a4d1be3"
+      },
+      {
+        "path": "planning/p4-review-novelty.json",
+        "match": true,
+        "sha256": "fc5c6d87b56adca4e1e001665de30b552720765cda7b6c0b3e0b259ffac3c423"
+      },
+      {
+        "path": "planning/p4-review-release.md",
+        "match": true,
+        "sha256": "2d871efd334a550d9ef44ebf57cce2a0c7c345068234d6c61ea318d1f60485c6"
+      },
+      {
+        "path": "planning/p5-guided-learning-plan.md",
+        "match": true,
+        "sha256": "252085330026db09d9d6035b105af81024beef143adce4044bb2284c39afb64b"
+      },
+      {
+        "path": "tests/p4-review-blocked.html",
+        "match": true,
+        "sha256": "e91aaffffe405f7e753a9273ce28dfa5ccf0d7041e1979c2e547ca7bd6871cd3"
+      },
+      {
+        "path": "tests/p4-review-browser.js",
+        "match": true,
+        "sha256": "fc9fa5b5100a52c0ab6180a88d6798c41d377ab731a64fc49629b1b0301218f5"
+      },
+      {
+        "path": "tests/p4-review-novelty.cjs",
+        "match": true,
+        "sha256": "e1d0e9ffb2abcfa5fd03f193e4e8e0f93a4530c5d072fcf6778c35cfd3c064a6"
+      },
+      {
+        "path": "tests/p4-review-static.cjs",
+        "match": true,
+        "sha256": "91c8cff27545bd07acae0c718f36fa6da5ae99ea5b5eaa1630f29152c347c778"
+      },
+      {
+        "path": "tests/p4-review.html",
+        "match": true,
+        "sha256": "aabb8b953c520d793e72e9d13cad376daba3a45fc57ee95acbcf63a73c5a00e6"
+      }
+    ],
+    "versionedAssets": [
+      {
+        "url": "learn.css?v=student-r19-final",
+        "match": true
+      },
+      {
+        "url": "p4-review.css?v=p4-review-r2",
+        "match": true
+      },
+      {
+        "url": "learner-ui.css?v=wording-r1",
+        "match": true
+      },
+      {
+        "url": "p4-review-data.js?v=p4-review-r2",
+        "match": true
+      },
+      {
+        "url": "p4-review-store.js?v=p4-review-r2",
+        "match": true
+      },
+      {
+        "url": "p4-review-models.js?v=p4-review-r2",
+        "match": true
+      },
+      {
+        "url": "p4-review.js?v=p4-review-r2",
+        "match": true
+      },
+      {
+        "url": "learner-catalog.js?v=p4-mixed-r1",
+        "match": true
+      },
+      {
+        "url": "learner-ui.js?v=p4-review-r2",
+        "match": true
+      }
+    ],
+    "repositoryReadbacks": {
+      "matched": 8,
+      "paths": [
+        "README.md",
+        "p4-review.html",
+        "p4-review.js",
+        "p4-review-data.js",
+        "p4-review-store.js",
+        "learner-ui.js",
+        "planning/p4-review-release.md",
+        "planning/p4-review-evidence.json"
+      ]
+    }
   },
   "limits": [
     "No pupil trial or observed practical performance.",
@@ -85,5 +257,21 @@
     "No physical print or screen-reader listening validation.",
     "Exposure screening is not a guarantee of individual unseen experience."
   ],
-  "relativeLinksChecked": 389
+  "relativeLinksChecked": 389,
+  "publicBrowser": {
+    "distinctFinalCases": 159,
+    "fullRunPassed": 158,
+    "failure": {
+      "name": "First retry originals zh shapes",
+      "error": "Navigation timeout lang=en&session=shapes"
+    },
+    "exactRerun": {
+      "name": "First retry originals zh shapes",
+      "pass": true
+    },
+    "testRecordsRestored": true,
+    "allNonReviewStorageUnchanged": true,
+    "visiblePageCheck": "375 px live Traditional Chinese two-frame and two-cut diagrams inspected; no page overflow."
+  },
+  "browserRunnerNotes": "Full-suite navigation calls exceeded the browser navigation wait while iframe cases continued. Results were read after the runner completed. Only named case failures required exact reruns; preliminary draft runs are excluded from the 318 distinct final local/public cases."
 }
