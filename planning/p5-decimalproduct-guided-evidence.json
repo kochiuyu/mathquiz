@@ -1,0 +1,498 @@
+{
+  "stage": "Locally verified; publication pending",
+  "baseline": "19ec80da260347652991bac8d5d0072d97a2d5f1",
+  "counts": {
+    "lessons": 6,
+    "guided": 12,
+    "practice": 54,
+    "checks": 12,
+    "p5Lessons": 23,
+    "topics": 4,
+    "remainingObjectives": 29
+  },
+  "static": {
+    "p5-decimalproduct-static.cjs": {
+      "cases": [
+        {
+          "name": "Six lessons, 54 practice, 12 guided, 12 checks and four objectives",
+          "pass": true
+        },
+        {
+          "name": "Every authored product and rounding answer independently reconstructed",
+          "pass": true
+        },
+        {
+          "name": "Ordinary operands respect decimal places and three-by-two digit burden",
+          "pass": true
+        },
+        {
+          "name": "Scaling factors and zero cases cover both objectives",
+          "pass": true
+        },
+        {
+          "name": "Every model exact result and both operand orders agree with rational oracle",
+          "pass": true
+        },
+        {
+          "name": "Partial products recover exact integer product and place scaling",
+          "pass": true
+        },
+        {
+          "name": "Digit-card positions reconstruct original and scaled values",
+          "pass": true
+        },
+        {
+          "name": "Actual hundredth grid has 100 unique equal cells and 24 intersections",
+          "pass": true
+        },
+        {
+          "name": "Nearest-distance rounding handles ties carry tiny and exact values",
+          "pass": true
+        },
+        {
+          "name": "Decimal syntax caps fullwidth zero and value equivalence",
+          "pass": true
+        },
+        {
+          "name": "Rounding value and explicit written precision are separate conditions",
+          "pass": true
+        },
+        {
+          "name": "Story estimates precede answers and retain originals after retry",
+          "pass": true
+        },
+        {
+          "name": "Written work practical observations and inquiry preserve originals",
+          "pass": true
+        },
+        {
+          "name": "Three pupils and previous topics isolated with stale writes and resets blocked",
+          "pass": true
+        },
+        {
+          "name": "Damaged future oversized records and concurrent repairs protected",
+          "pass": true
+        },
+        {
+          "name": "Blocked quota storage retains temporary work with warning",
+          "pass": true
+        },
+        {
+          "name": "Check factor sets differ from lessons and models after value normalization",
+          "pass": true
+        },
+        {
+          "name": "Bilingual Chinese text and actual multiplication approximation signs intact",
+          "pass": true
+        },
+        {
+          "name": "Current scripts parse and path dispatch includes all four topics",
+          "pass": true
+        }
+      ],
+      "passed": 19,
+      "failed": []
+    },
+    "p5-product-static.cjs": {
+      "cases": [
+        {
+          "name": "Five lessons, 45 practice, 10 guided, 10 checks and two objectives",
+          "pass": true
+        },
+        {
+          "name": "All authored products independently reconstructed and reduced",
+          "pass": true
+        },
+        {
+          "name": "No more than three factors; at most one mixed number in triples",
+          "pass": true
+        },
+        {
+          "name": "Question overlap cells and model geometry preserve the original whole",
+          "pass": true
+        },
+        {
+          "name": "All model products and both three-factor groupings agree independently",
+          "pass": true
+        },
+        {
+          "name": "Cross-simplification divides one numerator and one denominator equally",
+          "pass": true
+        },
+        {
+          "name": "Multiplier smaller/equal/larger and zero boundary properties",
+          "pass": true
+        },
+        {
+          "name": "Fraction syntax, mixed/improper forms and reduction are separate",
+          "pass": true
+        },
+        {
+          "name": "Estimates precede answers and stay unchanged after one retry",
+          "pass": true
+        },
+        {
+          "name": "Written work, observation and inquiry retain originals",
+          "pass": true
+        },
+        {
+          "name": "Three pupils and earlier topics isolated, stale writes/resets refused",
+          "pass": true
+        },
+        {
+          "name": "Malformed future oversized records and concurrent repair protected",
+          "pass": true
+        },
+        {
+          "name": "Blocked/quota storage warns and retains temporary work",
+          "pass": true
+        },
+        {
+          "name": "Bilingual text, story reasoning and check exposure against lessons/models",
+          "pass": true
+        },
+        {
+          "name": "Scripts parse and all three topic APIs are selected explicitly",
+          "pass": true
+        },
+        {
+          "name": "Check factor sets differ even after swapping or renaming factors",
+          "pass": true
+        },
+        {
+          "name": "Chinese teaching and feedback survive encoding",
+          "pass": true
+        }
+      ],
+      "passed": 17,
+      "failed": []
+    },
+    "p5-unlike-static.cjs": {
+      "cases": [
+        {
+          "name": "Six lessons, 54 practice, 12 guided and 12 checks, all objectives",
+          "pass": true
+        },
+        {
+          "name": "All calculation answers independently reconstructed with nonnegative steps",
+          "pass": true
+        },
+        {
+          "name": "Each comparison choice has exactly one true order, including ties and wholes",
+          "pass": true
+        },
+        {
+          "name": "Equivalence and non-least common denominator tasks valid",
+          "pass": true
+        },
+        {
+          "name": "Three-term denominators <=12; fractions include mixed, whole and pairwise work",
+          "pass": true
+        },
+        {
+          "name": "Parser accepts full-width, improper, mixed and whole without conflating lowest terms",
+          "pass": true
+        },
+        {
+          "name": "Original estimate required before first answer and immutable",
+          "pass": true
+        },
+        {
+          "name": "Original written steps, one supported revision, observation and inquiry retained",
+          "pass": true
+        },
+        {
+          "name": "Topic/pupil namespaces, immutable attempts and stale writes/reset",
+          "pass": true
+        },
+        {
+          "name": "Damaged future oversized nested records and concurrent repair protected",
+          "pass": true
+        },
+        {
+          "name": "Blocked/quota storage keeps temporary work with warning",
+          "pass": true
+        },
+        {
+          "name": "Every interactive demo arithmetic agrees with independent oracle",
+          "pass": true
+        },
+        {
+          "name": "Rational combinations exhaustive over small positive pairs",
+          "pass": true
+        },
+        {
+          "name": "Bilingual prompts, required story reasoning and estimates, fresh check text",
+          "pass": true
+        },
+        {
+          "name": "Scripts parse, dynamic topic scope and versioned entry",
+          "pass": true
+        },
+        {
+          "name": "Check calculations differ from every interactive demonstration",
+          "pass": true
+        },
+        {
+          "name": "Chinese feedback, teaching and operation symbols survive encoding",
+          "pass": true
+        }
+      ],
+      "passed": 17,
+      "failed": []
+    },
+    "p5-numbers-static.cjs": {
+      "cases": [
+        {
+          "name": "Six lessons, 54 practice tasks, 12 guided tasks and 12 checks",
+          "pass": true
+        },
+        {
+          "name": "Independent arithmetic, sequences, comparison, parity and rounding",
+          "pass": true
+        },
+        {
+          "name": "All six rounding places and billion carry",
+          "pass": true
+        },
+        {
+          "name": "Named numeral fixtures and distinct English/Chinese groupings",
+          "pass": true
+        },
+        {
+          "name": "Numeric syntax, full width, commas and bounds",
+          "pass": true
+        },
+        {
+          "name": "Original attempt and one retry cannot be overwritten",
+          "pass": true
+        },
+        {
+          "name": "Sampling original, reveal gate and post-reveal revision",
+          "pass": true
+        },
+        {
+          "name": "Real collection original and first check retained",
+          "pass": true
+        },
+        {
+          "name": "Observation evidence and original inquiry retained",
+          "pass": true
+        },
+        {
+          "name": "Stale writes and stale reset refused",
+          "pass": true
+        },
+        {
+          "name": "Pupil namespaces, earlier keys and scoped reset",
+          "pass": true
+        },
+        {
+          "name": "Malformed future oversized and impossible nested records protected",
+          "pass": true
+        },
+        {
+          "name": "Blocked and quota storage keep temporary work with warning",
+          "pass": true
+        },
+        {
+          "name": "Check prompt novelty, required reasons and no automatic estimate mark",
+          "pass": true
+        },
+        {
+          "name": "Scripts parse and new grade navigation is bounded",
+          "pass": true
+        },
+        {
+          "name": "Shared navigation versioned on every consumer without record writes",
+          "pass": true
+        },
+        {
+          "name": "Protected record stale reset cannot erase another tab repair",
+          "pass": true
+        }
+      ],
+      "passed": 17,
+      "failed": []
+    },
+    "badges-static.cjs": {
+      "passed": true,
+      "output": "ok Sixteen guided badges, bilingual copy, no mastery wording\nok Rules follow the approved thresholds\nok Year groups need every listed lesson, and later-year groups also need both checks\nok Awarding is idempotent, isolated, and a waived reset stays off\nok Unreadable records stay on disk until a real award\nok Bad fields are dropped and a blocked store does not throw\nok Official P2 check answers still score correct\nok Check id tables match the question banks, and a perfect screen score still counts\nok A saved P1 check can be re-scored from the existing marker\nok Badge files make no network calls and the pages keep the old script order\nok Existing progress stores were not rewritten\n11 badge gates passed\n"
+    },
+    "p5-decimal-products-activity-static.cjs": {
+      "passed": true,
+      "output": "PASS5N4 activity: bilingual six pupil tasks/five sheets/four blank objectives; exact product/rounding models and teacher evidence separated.\n"
+    }
+  },
+  "local": {
+    "decimalproduct": {
+      "count": 98,
+      "fullRunPassed": 96,
+      "fullRunFailed": [
+        {
+          "name": "Answers and retries en p5-decround easy",
+          "error": "original wrong"
+        },
+        {
+          "name": "Answers and retries zh p5-decround easy",
+          "error": "original wrong"
+        }
+      ],
+      "exactReruns": [
+        {
+          "name": "Answers and retries en p5-decround easy",
+          "pass": true
+        },
+        {
+          "name": "Answers and retries zh p5-decround easy",
+          "pass": true
+        }
+      ],
+      "verifiedDistinct": 98,
+      "restored": true,
+      "correction": "Wrong-answer fixture used 0 against expected 0.0. The application correctly treats these as equivalent. Fixed the fixture to choose a semantically wrong value."
+    },
+    "product": {
+      "count": 82,
+      "fullRunPassed": 81,
+      "fullRunFailed": [
+        {
+          "name": "Answers and retries en p5-fractionof together",
+          "error": "Navigation timeout lang=en&lesson=p5-fractionof&stage=together"
+        }
+      ],
+      "exactReruns": [
+        {
+          "name": "Answers and retries en p5-fractionof together",
+          "pass": true
+        }
+      ],
+      "verifiedDistinct": 82,
+      "restored": true
+    },
+    "unlike": {
+      "count": 92,
+      "fullRunPassed": 91,
+      "fullRunFailed": [
+        {
+          "name": "Answers and retries en p5-unlikecompare normal",
+          "error": "Navigation timeout lang=en&lesson=p5-unlikecompare&stage=normal"
+        }
+      ],
+      "exactReruns": [
+        {
+          "name": "Answers and retries en p5-unlikecompare normal",
+          "pass": true
+        }
+      ],
+      "verifiedDistinct": 92,
+      "restored": true
+    },
+    "numbers": {
+      "count": 115,
+      "fullRunPassed": 114,
+      "fullRunFailed": [
+        {
+          "name": "Answers and retries en p5-readzeros difficult",
+          "error": "Navigation timeout lang=en&lesson=p5-readzeros&stage=difficult"
+        }
+      ],
+      "exactReruns": [
+        {
+          "name": "Answers and retries en p5-readzeros difficult",
+          "pass": true
+        }
+      ],
+      "verifiedDistinct": 115,
+      "restored": true
+    }
+  },
+  "public": {},
+  "corrections": [
+    "The initial blocked-storage fixture generator doubled path prefixes and retained tag punctuation. Rebuilt each fixture directly from the current entry, preserving the explicit storage-blocking setup.",
+    "An inherited cache-version expectation still named the previous catalogue. Refreshed it and reran the suite.",
+    "Two local browser cases failed because their wrong-answer fixture chose 0 against rounded answer 0.0. The application correctly accepted the equivalent value. The fixture now checks semantic value; both cases passed exact reruns."
+  ],
+  "scope": "5N4.1-4; general products use at most one/two decimal-place operands and a three-by-two integer digit burden. Scaling objectives are exceptions. No decimal division or general three-factor products.",
+  "preservation": {
+    "baselineFiles": 1135,
+    "unchanged": 1107,
+    "modified": [
+      "index.html",
+      "learn.html",
+      "learner-catalog.js",
+      "p1-levels.html",
+      "p1-review.html",
+      "p2-investigate.html",
+      "p2-learn.html",
+      "p2-review.html",
+      "p2-skill-levels.html",
+      "p3-learn.html",
+      "p3-review.html",
+      "p3-skill-levels.html",
+      "p4-learn.html",
+      "p4-review.html",
+      "p5-learn-store.js",
+      "p5-learn.css",
+      "p5-learn.html",
+      "p5-learn.js",
+      "progress.html",
+      "README.md",
+      "planning/p4-p6-guided-sequence.md",
+      "planning/p5-guided-learning-plan.md",
+      "tests/p5-numbers-blocked.html",
+      "tests/p5-numbers-static.cjs",
+      "tests/p5-product-blocked.html",
+      "tests/p5-product-browser.js",
+      "tests/p5-unlike-blocked.html",
+      "tests/p5-unlike-browser.js"
+    ],
+    "added": [
+      "p5-decimalproduct-data.js",
+      "p5-decimalproduct-models.js",
+      "p5-decimalproduct-store.js",
+      "planning/p5-decimalproduct-exposure.json",
+      "planning/p5-decimalproduct-guided-evidence.json",
+      "planning/p5-decimalproduct-guided-release.md",
+      "tests/p5-decimalproduct-blocked.html",
+      "tests/p5-decimalproduct-browser.js",
+      "tests/p5-decimalproduct-static.cjs",
+      "tests/p5-decimalproduct.html"
+    ],
+    "removed": [],
+    "protected": [
+      "p5-learn-data.js",
+      "p5-unlike-data.js",
+      "p5-unlike-store.js",
+      "p5-product-data.js",
+      "p5-product-store.js",
+      "p5-product-models.js",
+      "p5-skill-data.js",
+      "marking.js"
+    ]
+  },
+  "humanPending": [
+    "Classroom trials",
+    "Independent mathematics/translation review",
+    "Screen-reader listening",
+    "Physical printing"
+  ],
+  "next": "P5 fraction division and mixed applications (5N5), seven planned lessons",
+  "visualLocal": {
+    "language": "zh",
+    "viewport": 375,
+    "cells": 100,
+    "marked": 24,
+    "horizontalOverflow": false,
+    "screenshot": "screenshot-2026-11-29T14-57-10-568Z-d10d0ff7.png",
+    "additionalModels": {
+      "smallScale": "0.03 × 0.001 = 0.00003",
+      "rounding": "1.99 × 0.5 = 0.995 ≈ 1.00",
+      "horizontalOverflow": false
+    }
+  },
+  "links": {
+    "count": 334,
+    "broken": []
+  }
+}

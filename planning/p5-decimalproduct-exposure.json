@@ -1,0 +1,163 @@
+{
+  "guideItems": 66,
+  "bankItems": 1908,
+  "items": [
+    {
+      "id": "p5-dpcheck-1",
+      "prompt": [
+        "4.073 × 100 = ?",
+        "4.073 × 100 = ？"
+      ],
+      "expression": "4.073 × 100",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "equivalentFactorSet": [],
+      "modelFactorSet": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-dpcheck-2",
+      "prompt": [
+        "0.082 × 1000 = ?",
+        "0.082 × 1000 = ？"
+      ],
+      "expression": "0.082 × 1000",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "equivalentFactorSet": [],
+      "modelFactorSet": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-dpcheck-3",
+      "prompt": [
+        "93.5 × 0.01 = ?",
+        "93.5 × 0.01 = ？"
+      ],
+      "expression": "93.5 × 0.01",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "equivalentFactorSet": [],
+      "modelFactorSet": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-dpcheck-4",
+      "prompt": [
+        "2.76 × 0.001 = ?",
+        "2.76 × 0.001 = ？"
+      ],
+      "expression": "2.76 × 0.001",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "equivalentFactorSet": [],
+      "modelFactorSet": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-dpcheck-5",
+      "prompt": [
+        "3.17 × 8 = ?",
+        "3.17 × 8 = ？"
+      ],
+      "expression": "3.17 × 8",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "equivalentFactorSet": [],
+      "modelFactorSet": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-dpcheck-6",
+      "prompt": [
+        "23 × 1.36 = ?",
+        "23 × 1.36 = ？"
+      ],
+      "expression": "23 × 1.36",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "equivalentFactorSet": [],
+      "modelFactorSet": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-dpcheck-7",
+      "prompt": [
+        "2.8 × 3.7 = ?",
+        "2.8 × 3.7 = ？"
+      ],
+      "expression": "2.8 × 3.7",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "equivalentFactorSet": [],
+      "modelFactorSet": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-dpcheck-8",
+      "prompt": [
+        "0.26 × 0.35 = ?",
+        "0.26 × 0.35 = ？"
+      ],
+      "expression": "0.26 × 0.35",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "equivalentFactorSet": [],
+      "modelFactorSet": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-dpcheck-9",
+      "prompt": [
+        "1.47 × 1.5 = ? Round to the nearest hundredth.",
+        "1.47 × 1.5 = ？ 四捨五入至百分位。"
+      ],
+      "expression": "1.47 × 1.5",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "equivalentFactorSet": [],
+      "modelFactorSet": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-dpcheck-10",
+      "prompt": [
+        "3.64 × 0.8 = ? Round to the nearest tenth.",
+        "3.64 × 0.8 = ？ 四捨五入至十分位。"
+      ],
+      "expression": "3.64 × 0.8",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "equivalentFactorSet": [],
+      "modelFactorSet": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-dpcheck-11",
+      "prompt": [
+        "A bottle holds 2.35 L. A tank holds 4.6 times as much. Tank volume (L)?",
+        "瓶有2.35升，水箱容量是它的4.6倍。水箱有多少升？"
+      ],
+      "expression": "2.35 × 4.6",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "equivalentFactorSet": [],
+      "modelFactorSet": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-dpcheck-12",
+      "prompt": [
+        "Cloth costs $3.95 per metre. Cost of 2.7 m to the nearest cent ($)?",
+        "布每米3.95元，2.7米多少元？四捨五入至分。"
+      ],
+      "expression": "3.95 × 2.7",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "equivalentFactorSet": [],
+      "modelFactorSet": [],
+      "activityExpression": false
+    }
+  ],
+  "limits": "Exact prompt/expression screening plus reduced factor-multiset comparison against new lessons and models; not proof of individual unseen exposure. Activity keys and candidate bank contexts need content review."
+}

@@ -2835,6 +2835,57 @@ window.MathQuizLearnerCatalog = {
           ]
         }
       ]
+    },
+    {
+      "id": "decimalproduct",
+      "title": [
+        "Multiply decimals",
+        "小數乘法"
+      ],
+      "lessons": [
+        {
+          "id": "p5-decscaleup",
+          "title": [
+            "Multiply by 10, 100 and 1000",
+            "乘10、100及1000"
+          ]
+        },
+        {
+          "id": "p5-decscaledown",
+          "title": [
+            "Multiply by 0.1, 0.01 and 0.001",
+            "乘0.1、0.01及0.001"
+          ]
+        },
+        {
+          "id": "p5-decwhole",
+          "title": [
+            "Decimals and whole numbers",
+            "小數與整數相乘"
+          ]
+        },
+        {
+          "id": "p5-decbydecimal",
+          "title": [
+            "Multiply two decimals",
+            "兩個小數相乘"
+          ]
+        },
+        {
+          "id": "p5-decround",
+          "title": [
+            "Exact and rounded answers",
+            "準確值與近似值"
+          ]
+        },
+        {
+          "id": "p5-decstories",
+          "title": [
+            "Solve and estimate",
+            "解題與估算"
+          ]
+        }
+      ]
     }
   ]
 };

@@ -2,6 +2,20 @@
 
 ## Current guided learning handoff
 
+**29 November 2026: P5 decimal multiplication is implemented.** [Open lessons](p5-learn.html?path=decimalproduct) · [Release and verification](planning/p5-decimalproduct-guided-release.md) · [Evidence](planning/p5-decimalproduct-guided-evidence.json).
+
+Six bilingual lessons provide **12 guided tasks, 54 practice tasks and 12 sample checks** for 5N4.1-4. Digit-place charts, partial products, hundredth grids and rounding models accompany short instructions. Original estimates, first answers and revisions stay separate. Earlier saved work is preserved; P5 now has **23 lessons across four topics**.
+
+All **387 selected local browser cases are verified**; live verification is pending. **81 static gates and the inherited decimal practical-sheet suite passed.** Classroom trials and independent reviews remain pending. P5's other 29 objectives await guided lessons.
+
+**Next unfinished step: P5 fraction division and mixed applications (5N5), seven planned lessons.** Follow the [P5 queue](planning/p5-guided-learning-plan.md#delivery-order) and [P4-P6 sequence](planning/p4-p6-guided-sequence.md). Further general P1-P3 revisions remain deferred.
+
+Historical handoffs below retain their original scope; this current handoff supersedes their next steps.
+
+## Guided release history
+
+### P5 fraction-multiplication completion
+
 **29 November 2026: P5 fraction multiplication is published and verified.** [Open lessons](p5-learn.html?path=product) · [Release and verification](planning/p5-product-guided-release.md) · [Evidence](planning/p5-product-guided-evidence.json).
 
 Five bilingual lessons provide **10 guided tasks, 45 practice tasks and 10 sample checks** for 5N3.1–2. Equal groups, overlap grids, simplification and three-factor models support short instructions and practical work. Original estimates, first answers and revisions stay separate. Earlier saved work is preserved; P5 now has **17 lessons across three topics**.
@@ -12,7 +26,6 @@ Five bilingual lessons provide **10 guided tasks, 45 practice tasks and 10 sampl
 
 Historical handoffs below retain their original scope; this current handoff supersedes their next steps.
 
-## Guided release history
 
 ### P5 unlike-fraction completion
 
