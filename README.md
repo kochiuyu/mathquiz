@@ -2,11 +2,11 @@
 
 ## Current guided learning handoff
 
-**29 November 2026: P5 decimal multiplication is implemented.** [Open lessons](p5-learn.html?path=decimalproduct) · [Release and verification](planning/p5-decimalproduct-guided-release.md) · [Evidence](planning/p5-decimalproduct-guided-evidence.json).
+**29 November 2026: P5 decimal multiplication is published and verified.** [Open lessons](p5-learn.html?path=decimalproduct) · [Release and verification](planning/p5-decimalproduct-guided-release.md) · [Evidence](planning/p5-decimalproduct-guided-evidence.json).
 
 Six bilingual lessons provide **12 guided tasks, 54 practice tasks and 12 sample checks** for 5N4.1-4. Digit-place charts, partial products, hundredth grids and rounding models accompany short instructions. Original estimates, first answers and revisions stay separate. Earlier saved work is preserved; P5 now has **23 lessons across four topics**.
 
-All **387 selected local browser cases are verified**; live verification is pending. **81 static gates and the inherited decimal practical-sheet suite passed.** Classroom trials and independent reviews remain pending. P5's other 29 objectives await guided lessons.
+**774 selected local/public browser cases verified**, with fixture corrections and exact reruns documented. **81 static gates and the inherited decimal practical-sheet suite passed.** Classroom trials and independent reviews remain pending. P5's other 29 objectives await guided lessons.
 
 **Next unfinished step: P5 fraction division and mixed applications (5N5), seven planned lessons.** Follow the [P5 queue](planning/p5-guided-learning-plan.md#delivery-order) and [P4-P6 sequence](planning/p4-p6-guided-sequence.md). Further general P1-P3 revisions remain deferred.
 

@@ -1,5 +1,5 @@
 {
-  "stage": "Locally verified; publication pending",
+  "stage": "Published; verified locally and publicly",
   "baseline": "19ec80da260347652991bac8d5d0072d97a2d5f1",
   "counts": {
     "lessons": 6,
@@ -404,19 +404,98 @@
         }
       ],
       "verifiedDistinct": 115,
-      "restored": true
+      "restored": true,
+      "postCorrectionFullRun": {
+        "count": 115,
+        "failed": [
+          {
+            "name": "Answers and retries en p5-countcompare easy",
+            "error": "Navigation timeout lang=en&lesson=p5-countcompare&stage=easy"
+          }
+        ],
+        "reruns": [
+          {
+            "name": "Answers and retries en p5-countcompare easy",
+            "pass": true
+          }
+        ],
+        "restored": true,
+        "storage": {
+          "count": 0,
+          "orderChanged": false,
+          "sameKeys": true,
+          "sameValues": true
+        }
+      }
     }
   },
-  "public": {},
+  "public": {
+    "decimalproduct": {
+      "count": 98,
+      "fullRunPassed": 98,
+      "fullRunFailed": [],
+      "exactReruns": [],
+      "verifiedDistinct": 98,
+      "restored": true
+    },
+    "product": {
+      "count": 82,
+      "fullRunPassed": 82,
+      "fullRunFailed": [],
+      "exactReruns": [],
+      "verifiedDistinct": 82,
+      "restored": true
+    },
+    "unlike": {
+      "count": 92,
+      "fullRunPassed": 92,
+      "fullRunFailed": [],
+      "exactReruns": [],
+      "verifiedDistinct": 92,
+      "restored": true
+    },
+    "numbers": {
+      "count": 115,
+      "fullRunPassed": 114,
+      "fullRunFailed": [
+        {
+          "name": "Other saved work unchanged",
+          "error": "non-P5 storage"
+        }
+      ],
+      "exactReruns": [
+        {
+          "name": "Other saved work unchanged",
+          "pass": true,
+          "verifiedDuringFullRerun": true
+        }
+      ],
+      "verifiedDistinct": 115,
+      "restored": true,
+      "postCorrectionFullRun": {
+        "count": 115,
+        "failed": [],
+        "reruns": [],
+        "restored": true,
+        "storage": {
+          "count": 24,
+          "orderChanged": false,
+          "sameKeys": true,
+          "sameValues": true
+        }
+      }
+    }
+  },
   "corrections": [
     "The initial blocked-storage fixture generator doubled path prefixes and retained tag punctuation. Rebuilt each fixture directly from the current entry, preserving the explicit storage-blocking setup.",
     "An inherited cache-version expectation still named the previous catalogue. Refreshed it and reran the suite.",
-    "Two local browser cases failed because their wrong-answer fixture chose 0 against rounded answer 0.0. The application correctly accepted the equivalent value. The fixture now checks semantic value; both cases passed exact reruns."
+    "Two local browser cases failed because their wrong-answer fixture chose 0 against rounded answer 0.0. The application correctly accepted the equivalent value. The fixture now checks semantic value; both cases passed exact reruns.",
+    "The initial public large-number run flagged its non-owned storage check, which compared JSON enumeration order. Replaced this with an identical-key-set and exact-per-key-value comparison, retaining order diagnostics. Full local/public large-number suites were repeated; their before/after key/value results and any exact navigation reruns are recorded. Original snapshots from the first failing check were not exposed."
   ],
   "scope": "5N4.1-4; general products use at most one/two decimal-place operands and a three-by-two integer digit burden. Scaling objectives are exceptions. No decimal division or general three-factor products.",
   "preservation": {
     "baselineFiles": 1135,
-    "unchanged": 1107,
+    "unchanged": 1103,
     "modified": [
       "index.html",
       "learn.html",
@@ -441,11 +520,15 @@
       "planning/p4-p6-guided-sequence.md",
       "planning/p5-guided-learning-plan.md",
       "tests/p5-numbers-blocked.html",
+      "tests/p5-numbers-browser.js",
       "tests/p5-numbers-static.cjs",
+      "tests/p5-numbers.html",
       "tests/p5-product-blocked.html",
       "tests/p5-product-browser.js",
+      "tests/p5-product.html",
       "tests/p5-unlike-blocked.html",
-      "tests/p5-unlike-browser.js"
+      "tests/p5-unlike-browser.js",
+      "tests/p5-unlike.html"
     ],
     "added": [
       "p5-decimalproduct-data.js",
@@ -494,5 +577,445 @@
   "links": {
     "count": 334,
     "broken": []
+  },
+  "runtimeCommit": "e66050ad05c76f13da183b2f2cdc740db2d96a05",
+  "runtimeDeployment": [
+    {
+      "id": 46277175565,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46277175565"
+    }
+  ],
+  "verifiedDistinctLocalPublic": 774,
+  "publicFiles": [
+    {
+      "path": "index.html",
+      "match": true,
+      "sha256": "533abdf1adcd0c2b94d41fef80b0aa00e7c48d564e7b3313836da0a1f1ea00b0"
+    },
+    {
+      "path": "learn.html",
+      "match": true,
+      "sha256": "ddb943db32a7a1a857a142a9ff888e55ba19055e03f1addb798bf19825a33109"
+    },
+    {
+      "path": "learner-catalog.js",
+      "match": true,
+      "sha256": "c31fb99d9280bc883a0fa3550a521f2cd1cf56ae3f0f973aae83e0b5e412152a"
+    },
+    {
+      "path": "p1-levels.html",
+      "match": true,
+      "sha256": "e8fe7ae94cdc0298924da9b69d67b72da031cd1dbe207a5506525999f97349e9"
+    },
+    {
+      "path": "p1-review.html",
+      "match": true,
+      "sha256": "ca5fe71838dd9bf78a5947252c1104a428b39ecb33901f9e8cf7567d529c66e7"
+    },
+    {
+      "path": "p2-investigate.html",
+      "match": true,
+      "sha256": "229120b48d20593a3287505ddf62a7bd67baa3705cd78f91bf801ae3cd979a80"
+    },
+    {
+      "path": "p2-learn.html",
+      "match": true,
+      "sha256": "995fe389870c0db0ea569533064ff3b438c76433141b4b6ba4537d47976d0c1a"
+    },
+    {
+      "path": "p2-review.html",
+      "match": true,
+      "sha256": "de8bc2765a31a56625a8e07683bcc654bd2b73bbb6b83bc6147c45b857954f85"
+    },
+    {
+      "path": "p2-skill-levels.html",
+      "match": true,
+      "sha256": "536de1ca02bd6d2007e289ff2158322f1803a58a604d2932bedf71638ef9e285"
+    },
+    {
+      "path": "p3-learn.html",
+      "match": true,
+      "sha256": "8022a6d51e7bb89047f02e30e1d63fd15fb21aa47500bbf9aa0ed938a1750ff3"
+    },
+    {
+      "path": "p3-review.html",
+      "match": true,
+      "sha256": "60c573200657acbc981375cac800061921b5795202fdd60a1460b897d1ba082e"
+    },
+    {
+      "path": "p3-skill-levels.html",
+      "match": true,
+      "sha256": "e9bba14fbec2632801506aee79a35e1aa660a738a95381140a6b1229320ff805"
+    },
+    {
+      "path": "p4-learn.html",
+      "match": true,
+      "sha256": "d701797e8e832e31b3655fbf3aa1519dfc3b8df2cbbaca61e396253c4f760c87"
+    },
+    {
+      "path": "p4-review.html",
+      "match": true,
+      "sha256": "5e81676ae37ef1e8040e2520ab07e0dfdbcb678b6bffe66fc456cde3d21353db"
+    },
+    {
+      "path": "p5-decimalproduct-data.js",
+      "match": true,
+      "sha256": "c8655e4881dc59531d50d1b50e965ec429f140f8d46a97ee7a22f361ec433ad9"
+    },
+    {
+      "path": "p5-decimalproduct-models.js",
+      "match": true,
+      "sha256": "f72192ce43f86686b24eaa6ef0c08e73f8a12338af3ae88203bd4fcb6c0b5d8b"
+    },
+    {
+      "path": "p5-decimalproduct-store.js",
+      "match": true,
+      "sha256": "e321a0e5ddce94dd715a1f8a65f353d49f7fc8da1108e70b7732d5fbd1572c2c"
+    },
+    {
+      "path": "p5-learn-store.js",
+      "match": true,
+      "sha256": "5265b4c1f3e07dc26d228774c1ec66ac57bb94a64357021f3a87af7d411bd49a"
+    },
+    {
+      "path": "p5-learn.css",
+      "match": true,
+      "sha256": "c606ae118823c810eb152623c222603d1199cde1bde476325a18465c0ca2af46"
+    },
+    {
+      "path": "p5-learn.html",
+      "match": true,
+      "sha256": "b0126c2b444a715a172ac787c3677314b909fdbe3b336b8ef44eb588b7aaf2fd"
+    },
+    {
+      "path": "p5-learn.js",
+      "match": true,
+      "sha256": "304ac34f0ce059eac173fa7544bc76f9a4486dffc4ea54a236b9a936665e4df2"
+    },
+    {
+      "path": "progress.html",
+      "match": true,
+      "sha256": "154e9ddeb03de2ea7543a4f84aff68826ae0617685beba96dedb678796a65273"
+    },
+    {
+      "path": "README.md",
+      "match": true,
+      "sha256": "27af63bfd58f3fd25606bb23e45a7bcec765b8bdac1f3cdbbad83fc7ac0dbe06"
+    },
+    {
+      "path": "planning/p4-p6-guided-sequence.md",
+      "match": true,
+      "sha256": "f27e275f7c553f9812a26e42fd3c03ab9f1c7912f675758d2f2a26a750c9bbdd"
+    },
+    {
+      "path": "planning/p5-decimalproduct-exposure.json",
+      "match": true,
+      "sha256": "df30e2decb054b926715bf36133c9696a827aa8c562834109bb0111b218ac2a1"
+    },
+    {
+      "path": "planning/p5-decimalproduct-guided-evidence.json",
+      "match": true,
+      "sha256": "3969b4ac6468909c1749634492d997ef15df110d237517fab82937d54b164d79"
+    },
+    {
+      "path": "planning/p5-decimalproduct-guided-release.md",
+      "match": true,
+      "sha256": "27a75b7857cfbb74be3058ed4d74bc1d63725abd84b96bdab90a51f4321a19b3"
+    },
+    {
+      "path": "planning/p5-guided-learning-plan.md",
+      "match": true,
+      "sha256": "1ca32a06bbd6cf48e664874b735f1e27667fc9ca3b4a4918fca4cef3f4ff262b"
+    },
+    {
+      "path": "tests/p5-decimalproduct-blocked.html",
+      "match": true,
+      "sha256": "33735bd111bfcdfc56f451c7135fa05d53fa7678e7a281fa0134bb8ff7e173c3"
+    },
+    {
+      "path": "tests/p5-decimalproduct-browser.js",
+      "match": true,
+      "sha256": "01cb13a968ef808ac7093facd058f6252b9fa0cf853514279ff7acf55617a64b"
+    },
+    {
+      "path": "tests/p5-decimalproduct-static.cjs",
+      "match": true,
+      "sha256": "1faf4e0a95bdbf44823e577cf27b5442c4bab55c926573355482577c9d23a4e1"
+    },
+    {
+      "path": "tests/p5-decimalproduct.html",
+      "match": true,
+      "sha256": "f9a79a19af14f83d2b8dcd83d24478948a717cfbbb8597a46be0c664b44069cf"
+    },
+    {
+      "path": "tests/p5-numbers-blocked.html",
+      "match": true,
+      "sha256": "33735bd111bfcdfc56f451c7135fa05d53fa7678e7a281fa0134bb8ff7e173c3"
+    },
+    {
+      "path": "tests/p5-numbers-browser.js",
+      "match": true,
+      "sha256": "1bebc09c432ec7ef832c35a83d5aeaf4f0843b5ae24cd9c24303d4193621478d"
+    },
+    {
+      "path": "tests/p5-numbers-static.cjs",
+      "match": true,
+      "sha256": "79c8eacd554a48c8ae0c981750fdde932377b460004366f1c15102926c5ff012"
+    },
+    {
+      "path": "tests/p5-numbers.html",
+      "match": true,
+      "sha256": "ea0f9170d3e039bc9b7c88048deba8ec579e87d99a65691a7e8eaa44e9443fa7"
+    },
+    {
+      "path": "tests/p5-product-blocked.html",
+      "match": true,
+      "sha256": "33735bd111bfcdfc56f451c7135fa05d53fa7678e7a281fa0134bb8ff7e173c3"
+    },
+    {
+      "path": "tests/p5-product-browser.js",
+      "match": true,
+      "sha256": "d6087499eb7fbb159aca1b0286aa210da56bd000c4df65e2de1449abdbf9f4fe"
+    },
+    {
+      "path": "tests/p5-product.html",
+      "match": true,
+      "sha256": "0bd698fd3cfd3db3fcbe7346e1742e6b27d74d31a100e5fcdb12daf1d5c36670"
+    },
+    {
+      "path": "tests/p5-unlike-blocked.html",
+      "match": true,
+      "sha256": "33735bd111bfcdfc56f451c7135fa05d53fa7678e7a281fa0134bb8ff7e173c3"
+    },
+    {
+      "path": "tests/p5-unlike-browser.js",
+      "match": true,
+      "sha256": "ec08e8346508a02cc2385dc7ec39cc04824a0dc9eb6230b788b27027e9bd6428"
+    },
+    {
+      "path": "tests/p5-unlike.html",
+      "match": true,
+      "sha256": "5c8430a66c628704a31bbb703a2597c403a171184f256ffabe81e95ccd78c3a4"
+    }
+  ],
+  "versionedAssets": [
+    {
+      "url": "p3-learn.css?v=6",
+      "match": true
+    },
+    {
+      "url": "learner-ui.css?v=wording-r1",
+      "match": true
+    },
+    {
+      "url": "p5-learn.css?v=decimalproduct-r1",
+      "match": true
+    },
+    {
+      "url": "p5-learn-data.js?v=p5-numbers-r1",
+      "match": true
+    },
+    {
+      "url": "p5-unlike-data.js?v=p5-unlike-text-r2",
+      "match": true
+    },
+    {
+      "url": "p5-unlike-store.js?v=p5-unlike-r1",
+      "match": true
+    },
+    {
+      "url": "p5-product-data.js?v=p5-product-r1",
+      "match": true
+    },
+    {
+      "url": "p5-product-store.js?v=p5-product-r1",
+      "match": true
+    },
+    {
+      "url": "p5-decimalproduct-data.js?v=p5-decimalproduct-r1",
+      "match": true
+    },
+    {
+      "url": "p5-decimalproduct-store.js?v=p5-decimalproduct-r1",
+      "match": true
+    },
+    {
+      "url": "p5-learn-store.js?v=p5-decimalproduct-r1",
+      "match": true
+    },
+    {
+      "url": "p5-numbers-models.js?v=p5-numbers-r1",
+      "match": true
+    },
+    {
+      "url": "p5-unlike-models.js?v=p5-unlike-r1",
+      "match": true
+    },
+    {
+      "url": "p5-product-models.js?v=p5-product-r1",
+      "match": true
+    },
+    {
+      "url": "p5-decimalproduct-models.js?v=p5-decimalproduct-r1",
+      "match": true
+    },
+    {
+      "url": "p5-learn.js?v=p5-decimalproduct-r1",
+      "match": true
+    },
+    {
+      "url": "learner-catalog.js?v=p5-decimalproduct-r1",
+      "match": true
+    },
+    {
+      "url": "learner-ui.js?v=p5-numbers-r1",
+      "match": true
+    }
+  ],
+  "runtimeReadbacks": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "p5-decimalproduct-data.js",
+        "commit": "e9c3623edf8758889b299de5cdb435ee32844a3e",
+        "match": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "p5-decimalproduct-store.js",
+        "commit": "e9c3623edf8758889b299de5cdb435ee32844a3e",
+        "match": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "p5-decimalproduct-models.js",
+        "commit": "e9c3623edf8758889b299de5cdb435ee32844a3e",
+        "match": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "p5-learn.html",
+        "commit": "e9c3623edf8758889b299de5cdb435ee32844a3e",
+        "match": true
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "path": "p5-learn.js",
+        "commit": "e9c3623edf8758889b299de5cdb435ee32844a3e",
+        "match": true
+      }
+    }
+  ],
+  "visualPublic": {
+    "viewport": 375,
+    "languageGridAndRounding": "zh",
+    "scale": {
+      "display": "0.03 × 0.001 = 0.00003",
+      "digitPlaces": [
+        [
+          "0",
+          "1",
+          "0.001"
+        ],
+        [
+          "0",
+          "0.1",
+          "0.0001"
+        ],
+        [
+          "3",
+          "0.01",
+          "0.00001"
+        ]
+      ],
+      "horizontalOverflow": false
+    },
+    "rounding": {
+      "exact": "1.99 × 0.5 = 0.995",
+      "approximation": "0.995 ≈ 1.00",
+      "stepComplete": true,
+      "horizontalOverflow": false
+    },
+    "grid": {
+      "cells": 100,
+      "markedCells": 24,
+      "exact": "24/100 = 0.24",
+      "aria": "一個整體有100等格，先選0.6。已標記24格。",
+      "horizontalOverflow": false
+    },
+    "screenshot": "screenshot-2026-11-29T15-05-26-549Z-9da72be4.png"
+  },
+  "testVersioning": "The inherited product/unlike test-script URLs were advanced with their four-topic assertions. Runtime source was unchanged by that test-URL commit.",
+  "documentationNote": "Final documentation commit, deployment and readbacks are retained in the completion artifact to avoid self-reference.",
+  "storageComparisonOriginal": {
+    "count": 115,
+    "fullRunPassed": 114,
+    "fullRunFailed": [
+      {
+        "name": "Other saved work unchanged",
+        "error": "non-P5 storage"
+      }
+    ],
+    "restored": true,
+    "diagnosticLimitation": "Original harness compared JSON object enumeration order as well as values; original before/after snapshots were not exposed."
+  },
+  "storageOrderProbe": {
+    "purpose": "Reproduce an enumeration-order false alarm without changing pre-existing saved values",
+    "phases": [
+      {
+        "temporaryKeys": 1,
+        "orderChanged": false,
+        "sameKeys": true,
+        "sameValues": true
+      },
+      {
+        "temporaryKeys": 4,
+        "orderChanged": false,
+        "sameKeys": true,
+        "sameValues": true
+      },
+      {
+        "temporaryKeys": 8,
+        "orderChanged": false,
+        "sameKeys": true,
+        "sameValues": true
+      },
+      {
+        "temporaryKeys": 16,
+        "orderChanged": false,
+        "sameKeys": true,
+        "sameValues": true
+      },
+      {
+        "temporaryKeys": 32,
+        "orderChanged": false,
+        "sameKeys": true,
+        "sameValues": true
+      },
+      {
+        "temporaryKeys": 64,
+        "orderChanged": true,
+        "sameKeys": true,
+        "sameValues": true
+      },
+      {
+        "temporaryKeys": 0,
+        "orderChanged": true,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    ],
+    "temporaryKeysRemoved": true,
+    "countedInSelectedCaseTotal": false
   }
 }
