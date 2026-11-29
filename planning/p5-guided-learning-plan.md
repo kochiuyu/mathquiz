@@ -2,7 +2,7 @@
 
 25 November 2026 plan; updated 29 November 2026. **The six 5N1 large-number lessons are implemented.** [Release](p5-numbers-guided-release.md). This teaching sequence maps 43 objectives; the other 39 numbered objectives remain planned guided work.
 
-**43 numbered objectives in 12 content units, plus integrated 5F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 teaching and its application review are implemented. Next is **P5 fraction multiplication (5N3)**, followed by the rest of P5 and its review, then P6. Further general P1–P3 revision stays deferred.
+**43 numbered objectives in 12 content units, plus integrated 5F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 teaching and its application review are implemented. Next is **P5 decimal multiplication (5N4)**, followed by the rest of P5 and its review, then P6. Further general P1–P3 revision stays deferred.
 
 ## Sources and existing resources
 
@@ -76,6 +76,8 @@ Practical evidence: Partition equal-length strips, show two valid common denomin
 Scope: Whole and mixed quantities are included. When comparing or calculating with three fractions, given denominators are at most 12; do not turn this into a blanket rule for every later fraction unit. A common denominator need not be the least. A three-number L.C.M. algorithm is not required. Accept lowest-term improper or mixed results and retain estimates before exact work.
 
 ### 5N3 Multiply fractions / 分數乘法
+
+**Implemented: five bilingual lessons, 45 practice tasks, ten guided tasks and ten sample checks.** [Release and evidence](p5-product-guided-release.md). Classroom/independent validation remains pending.
 
 Useful first: P4 fraction forms and reduction; whole-number multiplication meaning.
 
@@ -269,7 +271,7 @@ Possible investigations: compare two large-collection estimation methods; find d
 ## Delivery order
 
 1. **Implemented:** [Large numbers and estimation (5N1), six lessons](p5-numbers-guided-release.md), establishing the separate P5 entry.
-2. **Implemented:** [Unlike fractions (5N2), six lessons](p5-unlike-guided-release.md). **Next:** fraction multiplication (5N3), five lessons.
+2. **Implemented:** [Unlike fractions (5N2), six lessons](p5-unlike-guided-release.md). **Implemented:** [fraction multiplication (5N3), five lessons](p5-product-guided-release.md).
 3. Decimal multiplication (5N4), then fraction division and mixed applications (5N5).
 4. Letters and expressions (5A1), then equations (5A2); these may be brought forward when prerequisites are secure.
 5. Circles (5S1), then solids (5S2); separate cross-sections/frameworks from nets/spheres if sessions become crowded.
@@ -295,6 +297,6 @@ Before moving beyond P5, audit every objective against actual lessons and practi
 
 ## Status and next action
 
-[Original planning evidence](p5-p6-guided-planning-evidence.json) records the planning-only inventory and mappings. [5N1 implementation evidence](p5-numbers-guided-evidence.json) separately records the first P5 learner release. [5N2 implementation evidence](p5-unlike-guided-evidence.json) records the six unlike-fraction lessons. The remaining 35 objectives await guided lessons.
+[Original planning evidence](p5-p6-guided-planning-evidence.json) records the planning-only inventory and mappings. [5N1 implementation evidence](p5-numbers-guided-evidence.json) separately records the first P5 learner release. [5N2 implementation evidence](p5-unlike-guided-evidence.json) records the six unlike-fraction lessons. [5N3 implementation evidence](p5-product-guided-evidence.json) records five multiplication lessons. The remaining 33 objectives await guided lessons.
 
-**Next: implement P5 fraction multiplication (5N3), five planned lessons.** [P4 coverage and its separate application review are implemented](p4-review-release.md). Follow the [cross-year handoff](p4-p6-guided-sequence.md).
+**Next: implement P5 decimal multiplication (5N4), six planned lessons.** [P4 coverage and its separate application review are implemented](p4-review-release.md). Follow the [cross-year handoff](p4-p6-guided-sequence.md).

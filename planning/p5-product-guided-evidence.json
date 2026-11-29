@@ -1,0 +1,374 @@
+{
+  "stage": "local verified; publication pending",
+  "baseline": "3e28d5ac8ffd5c37d23b6ca9b94b96f6e70cd274",
+  "counts": {
+    "lessons": 5,
+    "guided": 10,
+    "practice": 45,
+    "checks": 10,
+    "p5Lessons": 17
+  },
+  "preliminary": {
+    "count": 82,
+    "failed": [],
+    "restored": true,
+    "reviewChanges": [
+      "Check 9 reversed a prior factor set; replaced before final verification.",
+      "Fixed phase-specific grid alternative text.",
+      "Repaired previous unlike check 7 and one teaching line: PowerShell stdin had replaced Unicode characters. UTF-8 file scripts and new character/operator checks prevent recurrence."
+    ],
+    "finalRerunRequired": true
+  },
+  "local": {
+    "product": {
+      "count": 82,
+      "fullRunPassed": 82,
+      "fullRunFailed": [],
+      "exactReruns": [],
+      "verifiedDistinct": 82,
+      "restored": true
+    },
+    "unlike": {
+      "count": 92,
+      "fullRunPassed": 91,
+      "fullRunFailed": [
+        {
+          "name": "Answers and retries en p5-unlikecompare difficult",
+          "error": "Navigation timeout lang=en&lesson=p5-unlikecompare&stage=difficult"
+        }
+      ],
+      "exactReruns": [
+        {
+          "name": "Answers and retries en p5-unlikecompare difficult",
+          "pass": true
+        }
+      ],
+      "verifiedDistinct": 92,
+      "restored": true
+    },
+    "numbers": {
+      "count": 115,
+      "fullRunPassed": 114,
+      "fullRunFailed": [
+        {
+          "name": "Answers and retries en p5-readzeros difficult",
+          "error": "Navigation timeout lang=en&lesson=p5-readzeros&stage=difficult"
+        }
+      ],
+      "exactReruns": [
+        {
+          "name": "Answers and retries en p5-readzeros difficult",
+          "pass": true
+        }
+      ],
+      "verifiedDistinct": 115,
+      "restored": true
+    }
+  },
+  "public": {},
+  "static": {
+    "p5-product-static.cjs": {
+      "cases": [
+        {
+          "name": "Five lessons, 45 practice, 10 guided, 10 checks and two objectives",
+          "pass": true
+        },
+        {
+          "name": "All authored products independently reconstructed and reduced",
+          "pass": true
+        },
+        {
+          "name": "No more than three factors; at most one mixed number in triples",
+          "pass": true
+        },
+        {
+          "name": "Question overlap cells and model geometry preserve the original whole",
+          "pass": true
+        },
+        {
+          "name": "All model products and both three-factor groupings agree independently",
+          "pass": true
+        },
+        {
+          "name": "Cross-simplification divides one numerator and one denominator equally",
+          "pass": true
+        },
+        {
+          "name": "Multiplier smaller/equal/larger and zero boundary properties",
+          "pass": true
+        },
+        {
+          "name": "Fraction syntax, mixed/improper forms and reduction are separate",
+          "pass": true
+        },
+        {
+          "name": "Estimates precede answers and stay unchanged after one retry",
+          "pass": true
+        },
+        {
+          "name": "Written work, observation and inquiry retain originals",
+          "pass": true
+        },
+        {
+          "name": "Three pupils and earlier topics isolated, stale writes/resets refused",
+          "pass": true
+        },
+        {
+          "name": "Malformed future oversized records and concurrent repair protected",
+          "pass": true
+        },
+        {
+          "name": "Blocked/quota storage warns and retains temporary work",
+          "pass": true
+        },
+        {
+          "name": "Bilingual text, story reasoning and check exposure against lessons/models",
+          "pass": true
+        },
+        {
+          "name": "Scripts parse and all three topic APIs are selected explicitly",
+          "pass": true
+        },
+        {
+          "name": "Check factor sets differ even after swapping or renaming factors",
+          "pass": true
+        },
+        {
+          "name": "Chinese teaching and feedback survive encoding",
+          "pass": true
+        }
+      ],
+      "passed": 17,
+      "failed": []
+    },
+    "p5-unlike-static.cjs": {
+      "cases": [
+        {
+          "name": "Six lessons, 54 practice, 12 guided and 12 checks, all objectives",
+          "pass": true
+        },
+        {
+          "name": "All calculation answers independently reconstructed with nonnegative steps",
+          "pass": true
+        },
+        {
+          "name": "Each comparison choice has exactly one true order, including ties and wholes",
+          "pass": true
+        },
+        {
+          "name": "Equivalence and non-least common denominator tasks valid",
+          "pass": true
+        },
+        {
+          "name": "Three-term denominators <=12; fractions include mixed, whole and pairwise work",
+          "pass": true
+        },
+        {
+          "name": "Parser accepts full-width, improper, mixed and whole without conflating lowest terms",
+          "pass": true
+        },
+        {
+          "name": "Original estimate required before first answer and immutable",
+          "pass": true
+        },
+        {
+          "name": "Original written steps, one supported revision, observation and inquiry retained",
+          "pass": true
+        },
+        {
+          "name": "Topic/pupil namespaces, immutable attempts and stale writes/reset",
+          "pass": true
+        },
+        {
+          "name": "Damaged future oversized nested records and concurrent repair protected",
+          "pass": true
+        },
+        {
+          "name": "Blocked/quota storage keeps temporary work with warning",
+          "pass": true
+        },
+        {
+          "name": "Every interactive demo arithmetic agrees with independent oracle",
+          "pass": true
+        },
+        {
+          "name": "Rational combinations exhaustive over small positive pairs",
+          "pass": true
+        },
+        {
+          "name": "Bilingual prompts, required story reasoning and estimates, fresh check text",
+          "pass": true
+        },
+        {
+          "name": "Scripts parse, dynamic topic scope and versioned entry",
+          "pass": true
+        },
+        {
+          "name": "Check calculations differ from every interactive demonstration",
+          "pass": true
+        },
+        {
+          "name": "Chinese feedback, teaching and operation symbols survive encoding",
+          "pass": true
+        }
+      ],
+      "passed": 17,
+      "failed": []
+    },
+    "p5-numbers-static.cjs": {
+      "cases": [
+        {
+          "name": "Six lessons, 54 practice tasks, 12 guided tasks and 12 checks",
+          "pass": true
+        },
+        {
+          "name": "Independent arithmetic, sequences, comparison, parity and rounding",
+          "pass": true
+        },
+        {
+          "name": "All six rounding places and billion carry",
+          "pass": true
+        },
+        {
+          "name": "Named numeral fixtures and distinct English/Chinese groupings",
+          "pass": true
+        },
+        {
+          "name": "Numeric syntax, full width, commas and bounds",
+          "pass": true
+        },
+        {
+          "name": "Original attempt and one retry cannot be overwritten",
+          "pass": true
+        },
+        {
+          "name": "Sampling original, reveal gate and post-reveal revision",
+          "pass": true
+        },
+        {
+          "name": "Real collection original and first check retained",
+          "pass": true
+        },
+        {
+          "name": "Observation evidence and original inquiry retained",
+          "pass": true
+        },
+        {
+          "name": "Stale writes and stale reset refused",
+          "pass": true
+        },
+        {
+          "name": "Pupil namespaces, earlier keys and scoped reset",
+          "pass": true
+        },
+        {
+          "name": "Malformed future oversized and impossible nested records protected",
+          "pass": true
+        },
+        {
+          "name": "Blocked and quota storage keep temporary work with warning",
+          "pass": true
+        },
+        {
+          "name": "Check prompt novelty, required reasons and no automatic estimate mark",
+          "pass": true
+        },
+        {
+          "name": "Scripts parse and new grade navigation is bounded",
+          "pass": true
+        },
+        {
+          "name": "Shared navigation versioned on every consumer without record writes",
+          "pass": true
+        },
+        {
+          "name": "Protected record stale reset cannot erase another tab repair",
+          "pass": true
+        }
+      ],
+      "passed": 17,
+      "failed": []
+    },
+    "badges-static.cjs": {
+      "passed": true,
+      "output": "ok Sixteen guided badges, bilingual copy, no mastery wording\nok Rules follow the approved thresholds\nok Year groups need every listed lesson, and later-year groups also need both checks\nok Awarding is idempotent, isolated, and a waived reset stays off\nok Unreadable records stay on disk until a real award\nok Bad fields are dropped and a blocked store does not throw\nok Official P2 check answers still score correct\nok Check id tables match the question banks, and a perfect screen score still counts\nok A saved P1 check can be re-scored from the existing marker\nok Badge files make no network calls and the pages keep the old script order\nok Existing progress stores were not rewritten\n11 badge gates passed"
+    },
+    "p5-fractions-product-activity-static.cjs": {
+      "passed": true,
+      "output": "PASS5N3 activity: six bilingual tasks/two objectives,28 empty fields;20 visible product models,exact conversions/bounds,finite-cell overlap and positive/zero multiplier counterexamples. Browser/print pending."
+    }
+  },
+  "limits": [
+    "Classroom and independent review pending",
+    "Actual reasoning and practical evidence need human review",
+    "P5 badge aggregation deferred"
+  ],
+  "preservation": {
+    "baselineFiles": 1125,
+    "added": [
+      "p5-product-data.js",
+      "p5-product-models.js",
+      "p5-product-store.js",
+      "planning/p5-product-exposure.json",
+      "planning/p5-product-guided-evidence.json",
+      "planning/p5-product-guided-release.md",
+      "tests/p5-product-blocked.html",
+      "tests/p5-product-browser.js",
+      "tests/p5-product-static.cjs",
+      "tests/p5-product.html"
+    ],
+    "modified": [
+      "index.html",
+      "learn.html",
+      "learner-catalog.js",
+      "p1-levels.html",
+      "p1-review.html",
+      "p2-investigate.html",
+      "p2-learn.html",
+      "p2-review.html",
+      "p2-skill-levels.html",
+      "p3-learn.html",
+      "p3-review.html",
+      "p3-skill-levels.html",
+      "p4-learn.html",
+      "p4-review.html",
+      "p5-learn-store.js",
+      "p5-learn.css",
+      "p5-learn.html",
+      "p5-learn.js",
+      "p5-unlike-data.js",
+      "progress.html",
+      "README.md",
+      "planning/p4-p6-guided-sequence.md",
+      "planning/p5-guided-learning-plan.md",
+      "planning/p5-unlike-guided-release.md",
+      "tests/p5-numbers-blocked.html",
+      "tests/p5-numbers-static.cjs",
+      "tests/p5-unlike-blocked.html",
+      "tests/p5-unlike-browser.js",
+      "tests/p5-unlike-static.cjs",
+      "tests/p5-unlike.html"
+    ],
+    "removed": [],
+    "inheritedIdentical": 1095,
+    "totalFiles": 1135
+  },
+  "links": {
+    "count": 334,
+    "broken": []
+  },
+  "unlikeAnswerPreservation": {
+    "sameIDsAndAnswers": true,
+    "tasks": 78
+  },
+  "visualLocal": {
+    "language": "zh",
+    "viewport": 375,
+    "cells": 12,
+    "markedCells": 6,
+    "display": "6/12 = 1/2",
+    "horizontalOverflow": false,
+    "screenshot": "screenshot-2026-11-29T14-25-21-766Z-b5aaea94.png",
+    "toolingNote": "One inspection expression referenced a sandbox variable from page scope and failed. The model click had succeeded; a corrected readback verified the displayed state."
+  }
+}

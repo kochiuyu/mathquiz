@@ -42,3 +42,7 @@ The [exposure screen](p5-unlike-exposure.json) compares the 12 checks with 66 ne
 Classroom trials, independent mathematics/translation review, screen-reader listening and physical printing remain pending. Writing is escaped and retained, but no automated mark assesses the quality of a drawing, estimate or explanation. Earlier P1–P4 teaching and P5 number payloads are unchanged. P5 badge aggregation remains deferred.
 
 **Next: P5 fraction multiplication (5N3), five planned lessons.** Finish P5 and its application review, then P6; defer general P1–P3 revision.
+
+## Later text repair
+
+The [P5 multiplication release](p5-product-guided-release.md#corrections-found-during-this-release) repairs a lost minus symbol and Chinese feedback in check `p5-ucheck-7`, plus one addition teaching line. The cause was Unicode loss while piping a maintenance script through PowerShell. The answer remains 29/20; IDs, records and scoring are unchanged. New character/operator assertions and a visible-symbol browser check accompany the repair. The original release evidence above is historical and did not catch this display defect.

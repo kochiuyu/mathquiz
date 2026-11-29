@@ -2791,6 +2791,50 @@ window.MathQuizLearnerCatalog = {
           ]
         }
       ]
+    },
+    {
+      "id": "product",
+      "title": [
+        "Multiply fractions",
+        "分數乘法"
+      ],
+      "lessons": [
+        {
+          "id": "p5-fractiongroups",
+          "title": [
+            "Equal groups of fractions",
+            "分數的相等組"
+          ]
+        },
+        {
+          "id": "p5-fractionof",
+          "title": [
+            "A fraction of a fraction",
+            "分數的一部分"
+          ]
+        },
+        {
+          "id": "p5-productsimplify",
+          "title": [
+            "Convert and simplify",
+            "化假分數與約簡"
+          ]
+        },
+        {
+          "id": "p5-threeproducts",
+          "title": [
+            "Multiply three quantities",
+            "三個數相乘"
+          ]
+        },
+        {
+          "id": "p5-productstories",
+          "title": [
+            "Solve and check size",
+            "解題與檢查大小"
+          ]
+        }
+      ]
     }
   ]
 };
