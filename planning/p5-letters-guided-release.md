@@ -31,9 +31,33 @@ New saved key: `mathquiz-p5-guided-v1-letters-<slot>`. Browser tests use only `m
 
 ## Verification
 
-**583 distinct local browser cases verified**, with two original page-load timeouts retained and their exact reruns passed. All 76 final letters cases passed together. **116 static gates passed**, plus the inherited algebra and activity checks. Public verification is pending. [Structured evidence](p5-letters-guided-evidence.json).
+**1,166 distinct selected browser cases verified: 583 local and 583 public.** All final letters cases passed in both languages. Original failures and exact reruns remain in the [structured evidence](p5-letters-guided-evidence.json). Counts exclude repeat runs and the pre-correction diagnostic run.
+
+| Suite | Local cases | Public cases |
+| --- | ---: | ---: |
+| letters | 76 | 76 |
+| quotient | 120 | 120 |
+| decimalproduct | 98 | 98 |
+| product | 82 | 82 |
+| unlike | 92 | 92 |
+| numbers | 115 | 115 |
+
+All suites restored their owned test records. Public runs preserved all 24 non-owned keys and their values. **116 static gates passed**, plus inherited algebra/activity checks. The runtime deployment succeeded; all **46 changed public files**, **25 exact versioned asset URLs** and five selected repository readbacks matched. Final documentation publication is checked separately in the completion report. All 350 selected relative documentation links resolved. Against the 1,155-file baseline, 1,119 files are byte-identical, 36 are modified and ten are added; none are removed. Existing algebra, marking, bank and earlier topic content/store/model files are pinned unchanged. The shared number store differs only by its new dispatcher branch.
+
+Exact page-load reruns:
+
+- local / decimalproduct: `Answers and retries en p5-decscaledown together` — Navigation timeout; exact rerun passed.
+- local / product: `Answers and retries en p5-fractionof together` — Navigation timeout; exact rerun passed.
+- public / letters: `Answers and retries en p5-letternumber easy` — Navigation timeout lang=en&lesson=p5-letternumber&stage=easy; exact rerun passed.
+
+An intermediate public run loaded cached r1 lesson HTML alongside r2 check data. The final fixture adds a release parameter to iframe URLs and asserts that the displayed check data matches the test dataset. That diagnostic run is excluded from final counts; the full current letters suite was run again.
+
+Local and public Chinese phone views showed the ribbon in equal thirds, readable stacked fraction notation, two-value table and disabled final reveal control without horizontal overflow. Screenshot and structured details are retained with the completion artifacts.
+
 
 The focused static suite checks all authored answer keys against an independent Python rational-expression evaluator and the story operations. It checks equivalent notation, wrong subtraction/division/order, a false match at one substituted value, malformed inputs, model arithmetic and record protections. Existing P5 and badge suites are retained. Inherited algebra checks also verify 96 bank answers, 576 rendered HTML variants, 24 bilingual model paragraphs and 3,009 predecessor payloads.
+
+Release-review correction: the first sample check now asks pupils to infer what k means from k + k for two equal boxes, rather than repeating a definition question with a new object name. The changed bilingual checks are rerun on the final data version.
 
 Pre-release corrections: added a short explanatory Chinese sentence to multiplication feedback; corrected the independent perimeter fixture to read the stated width rather than expecting its formula coefficient in the prompt; updated the inherited catalog version expectation; accepted the legitimate four-character Chinese diagram label in the browser fixture. The inherited Python subprocess needed UTF-8 mode on Windows; the test harness now supplies it locally, without changing those repository suites. These are automated checks, not independent mathematical or language reviews.
 

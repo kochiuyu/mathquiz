@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "status": "local verified; public verification pending",
+  "status": "local and public verified",
   "baseline": "7b232fc569b6ba8f574704d89fee7220adede4de",
   "scope": {
     "lessons": 4,
@@ -648,6 +648,17 @@
       "finalButtonDisabled": true,
       "horizontalOverflow": false,
       "screenshot": "browser-screenshots/screenshot-2026-11-29T23-02-31-999Z-5cbdac08.png"
+    },
+    "publicPhone": {
+      "viewport": "375×819",
+      "language": "zh",
+      "lesson": "p5-readnotation",
+      "fractionBar": true,
+      "equalThirds": true,
+      "twoTrials": true,
+      "finalButtonDisabled": true,
+      "horizontalOverflow": false,
+      "screenshot": "browser-screenshots/screenshot-2026-11-29T23-11-45-484Z-f4a3c415.png"
     }
   },
   "sources": {
@@ -659,5 +670,248 @@
     "Independent mathematics and Traditional Chinese review",
     "Screen-reader listening",
     "Physical printing"
-  ]
+  ],
+  "public": [
+    {
+      "suite": "letters",
+      "cases": 76,
+      "firstRunPassed": 75,
+      "originalFailures": [
+        {
+          "name": "Answers and retries en p5-letternumber easy",
+          "error": "Navigation timeout lang=en&lesson=p5-letternumber&stage=easy"
+        }
+      ],
+      "exactReruns": [
+        {
+          "name": "Answers and retries en p5-letternumber easy",
+          "pass": true,
+          "restored": true
+        }
+      ],
+      "verified": 76,
+      "restored": true,
+      "storage": {
+        "count": 24,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    },
+    {
+      "suite": "quotient",
+      "cases": 120,
+      "firstRunPassed": 120,
+      "originalFailures": [],
+      "exactReruns": [],
+      "verified": 120,
+      "restored": true,
+      "storage": {
+        "count": 24,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    },
+    {
+      "suite": "decimalproduct",
+      "cases": 98,
+      "firstRunPassed": 98,
+      "originalFailures": [],
+      "exactReruns": [],
+      "verified": 98,
+      "restored": true,
+      "storage": {
+        "count": 24,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    },
+    {
+      "suite": "product",
+      "cases": 82,
+      "firstRunPassed": 82,
+      "originalFailures": [],
+      "exactReruns": [],
+      "verified": 82,
+      "restored": true,
+      "storage": {
+        "count": 24,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    },
+    {
+      "suite": "unlike",
+      "cases": 92,
+      "firstRunPassed": 92,
+      "originalFailures": [],
+      "exactReruns": [],
+      "verified": 92,
+      "restored": true,
+      "storage": {
+        "count": 24,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    },
+    {
+      "suite": "numbers",
+      "cases": 115,
+      "firstRunPassed": 115,
+      "originalFailures": [],
+      "exactReruns": [],
+      "verified": 115,
+      "restored": true,
+      "storage": {
+        "count": 24,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    }
+  ],
+  "publicDistinct": 583,
+  "totalDistinct": 1166,
+  "runtimeCommit": "fe9d722c362ba99011e5a97e7bd2587c25b5f330",
+  "questionRevisionCommit": "ccde68a64b4cc0bb7112d88521d1872f49134db6",
+  "originalRuntimeCommit": "9dabd36290bb9ebd16ed2aabe8b888848c4942bb",
+  "originalRuntimeDeployment": "https://github.com/kochiuyu/mathquiz/actions/runs/46321711173",
+  "runtimeDeployment": "https://github.com/kochiuyu/mathquiz/actions/runs/46322789216",
+  "runtimePublicFiles": 46,
+  "versionedAssets": 25,
+  "preservation": {
+    "baselineFiles": 1155,
+    "unchanged": 1119,
+    "modified": [
+      "index.html",
+      "learn.html",
+      "learner-catalog.js",
+      "p1-levels.html",
+      "p1-review.html",
+      "p2-investigate.html",
+      "p2-learn.html",
+      "p2-review.html",
+      "p2-skill-levels.html",
+      "p3-learn.html",
+      "p3-review.html",
+      "p3-skill-levels.html",
+      "p4-learn.html",
+      "p4-review.html",
+      "p5-learn-store.js",
+      "p5-learn.css",
+      "p5-learn.html",
+      "p5-learn.js",
+      "progress.html",
+      "README.md",
+      "planning/p4-p6-guided-sequence.md",
+      "planning/p5-guided-learning-plan.md",
+      "tests/p5-decimalproduct-blocked.html",
+      "tests/p5-decimalproduct-browser.js",
+      "tests/p5-decimalproduct.html",
+      "tests/p5-numbers-blocked.html",
+      "tests/p5-numbers-static.cjs",
+      "tests/p5-product-blocked.html",
+      "tests/p5-product-browser.js",
+      "tests/p5-product.html",
+      "tests/p5-quotient-blocked.html",
+      "tests/p5-quotient-browser.js",
+      "tests/p5-quotient.html",
+      "tests/p5-unlike-blocked.html",
+      "tests/p5-unlike-browser.js",
+      "tests/p5-unlike.html"
+    ],
+    "added": [
+      "p5-letters-data.js",
+      "p5-letters-models.js",
+      "p5-letters-store.js",
+      "planning/p5-letters-exposure.json",
+      "planning/p5-letters-guided-evidence.json",
+      "planning/p5-letters-guided-release.md",
+      "tests/p5-letters-blocked.html",
+      "tests/p5-letters-browser.js",
+      "tests/p5-letters-static.cjs",
+      "tests/p5-letters.html"
+    ],
+    "removed": [],
+    "protected": [
+      "algebra5.js",
+      "marking.js",
+      "p5-skill-data.js",
+      "p5-learn-data.js",
+      "p5-unlike-data.js",
+      "p5-unlike-store.js",
+      "p5-unlike-models.js",
+      "p5-product-data.js",
+      "p5-product-store.js",
+      "p5-product-models.js",
+      "p5-decimalproduct-data.js",
+      "p5-decimalproduct-store.js",
+      "p5-decimalproduct-models.js",
+      "p5-quotient-data.js",
+      "p5-quotient-store.js",
+      "p5-quotient-models.js"
+    ],
+    "sharedNumberStoreOnlyDispatcherChanged": true
+  },
+  "documentationLinks": {
+    "count": 350,
+    "broken": []
+  },
+  "runtimeRepositoryReadbacks": [
+    {
+      "path": "p5-letters-data.js",
+      "match": true
+    },
+    {
+      "path": "p5-letters-store.js",
+      "match": true
+    },
+    {
+      "path": "p5-letters-models.js",
+      "match": true
+    },
+    {
+      "path": "p5-learn.html",
+      "match": true
+    },
+    {
+      "path": "planning/p5-guided-learning-plan.md",
+      "match": true
+    }
+  ],
+  "sampleCheckRevision": {
+    "reason": "Infer letter meaning from k + k for two equal boxes, rather than repeat a definition with renamed objects.",
+    "finalLocalLettersCases": 76,
+    "finalPublicLettersCases": 76,
+    "bothPassed": true,
+    "priorVersionRunsExcludedFromDistinctCount": true
+  },
+  "cacheDiagnostic": {
+    "cases": 76,
+    "firstRunPassed": 75,
+    "originalFailures": [
+      {
+        "name": "Answers and retries en p5-readnotation together",
+        "error": "Navigation timeout lang=en&lesson=p5-readnotation&stage=together"
+      }
+    ],
+    "iframeAsset": "p5-letters-data.js?v=p5-letters-r1",
+    "harnessAsset": "p5-letters-data.js?v=p5-letters-r2",
+    "resolution": "Versioned fixture URL forces current HTML; check cases assert exact prompt equality. Full final suite rerun.",
+    "excludedFromDistinctCount": true
+  },
+  "correctionRepositoryReadbacks": [
+    {
+      "path": "p5-letters-data.js",
+      "match": true
+    },
+    {
+      "path": "p5-learn.html",
+      "match": true
+    }
+  ],
+  "publicStorage": {
+    "nonOwnedKeys": 24,
+    "sameKeys": true,
+    "sameValues": true,
+    "testRecordsRestored": true
+  }
 }
