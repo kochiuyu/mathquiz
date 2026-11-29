@@ -1,0 +1,139 @@
+{
+  "guideItems": 66,
+  "bankItems": 1908,
+  "items": [
+    {
+      "id": "p5-ucheck-1",
+      "prompt": [
+        "5/8 = ?/24. Find the missing numerator.",
+        "5/8 = ?/24。填分子。"
+      ],
+      "expression": null,
+      "exactPrompt": [],
+      "sameExpression": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-ucheck-2",
+      "prompt": [
+        "1/6 and 1/9: choose a common denominator.",
+        "分母是6和9，哪個可作公分母？"
+      ],
+      "expression": null,
+      "exactPrompt": [],
+      "sameExpression": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-ucheck-3",
+      "prompt": [
+        "A = 5/6, B = 7/9, C = 8/12. Choose the correct order.",
+        "A = 5/6, B = 7/9, C = 8/12. 選正確次序。"
+      ],
+      "expression": null,
+      "exactPrompt": [],
+      "sameExpression": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-ucheck-4",
+      "prompt": [
+        "A = 1 1/2, B = 9/6, C = 7/4. Choose the correct order.",
+        "A = 1 1/2, B = 9/6, C = 7/4. 選正確次序。"
+      ],
+      "expression": null,
+      "exactPrompt": [],
+      "sameExpression": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-ucheck-5",
+      "prompt": [
+        "3/7 + 1/2 = ?",
+        "3/7 + 1/2 = ？"
+      ],
+      "expression": "3/7+1/2",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-ucheck-6",
+      "prompt": [
+        "1 3/8 + 5/6 = ?",
+        "1 3/8 + 5/6 = ？"
+      ],
+      "expression": "1 3/8+5/6",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-ucheck-7",
+      "prompt": [
+        "3 1/5 ? 1 3/4 = ?",
+        "3 1/5 ? 1 3/4 = ?"
+      ],
+      "expression": "3 1/5?1 3/4",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-ucheck-8",
+      "prompt": [
+        "2 1/6 − 7/8 = ?",
+        "2 1/6 − 7/8 = ？"
+      ],
+      "expression": "2 1/6−7/8",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-ucheck-9",
+      "prompt": [
+        "1 2/3 + 3/4 − 5/8 = ?",
+        "1 2/3 + 3/4 − 5/8 = ？"
+      ],
+      "expression": "1 2/3+3/4−5/8",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-ucheck-10",
+      "prompt": [
+        "4 − 7/9 − 5/6 = ?",
+        "4 − 7/9 − 5/6 = ？"
+      ],
+      "expression": "4−7/9−5/6",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-ucheck-11",
+      "prompt": [
+        "A bottle has 2 3/4 L. Use 5/6 L, then refill 1/3 L. Final volume (L)?",
+        "瓶中有2 3/4升，用去5/6升，再加1/3升。最後多少升？"
+      ],
+      "expression": "2 3/4−5/6+1/3",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-ucheck-12",
+      "prompt": [
+        "A trail is 1 4/5 km. After walking 7/12 km, how far remains (km)?",
+        "小徑長1 4/5公里，走了7/12公里，還有多少公里？"
+      ],
+      "expression": "1 4/5−7/12",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "activityExpression": false
+    }
+  ],
+  "limits": "Exact text and contiguous expression screening only; this does not certify independent novelty or individual unseen exposure. Adult sampling still matters."
+}

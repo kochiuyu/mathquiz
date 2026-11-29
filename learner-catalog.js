@@ -2740,6 +2740,57 @@ window.MathQuizLearnerCatalog = {
           ]
         }
       ]
+    },
+    {
+      "id": "unlike",
+      "title": [
+        "Unlike fractions",
+        "異分母分數"
+      ],
+      "lessons": [
+        {
+          "id": "p5-equalparts",
+          "title": [
+            "Make equal-sized parts",
+            "化成同樣大小的部分"
+          ]
+        },
+        {
+          "id": "p5-unlikecompare",
+          "title": [
+            "Compare and order",
+            "比較和排序"
+          ]
+        },
+        {
+          "id": "p5-unlikeadd",
+          "title": [
+            "Add unlike fractions",
+            "異分母分數加法"
+          ]
+        },
+        {
+          "id": "p5-unlikesubtract",
+          "title": [
+            "Regroup to subtract",
+            "退一來減"
+          ]
+        },
+        {
+          "id": "p5-threefractions",
+          "title": [
+            "Use three quantities",
+            "計算三個數"
+          ]
+        },
+        {
+          "id": "p5-fractionstories",
+          "title": [
+            "Solve and estimate",
+            "解題與估算"
+          ]
+        }
+      ]
     }
   ]
 };
