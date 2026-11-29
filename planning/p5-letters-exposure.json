@@ -5,8 +5,8 @@
     {
       "id": "p5-lcheck-1",
       "prompt": [
-        "k is the number of buttons in a box. What does k represent?",
-        "k代表盒內鈕扣的數目。k代表甚麼？"
+        "Two boxes have equal numbers of buttons. Their total is k + k. What does k count?",
+        "兩盒鈕扣數目相同，用k + k表示總數。k代表哪個數目？"
       ],
       "answer": "0",
       "exactPrompt": [],

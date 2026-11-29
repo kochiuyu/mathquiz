@@ -1270,40 +1270,40 @@
     {
       "type": "choice",
       "prompt": [
-        "k is the number of buttons in a box. What does k represent?",
-        "k代表盒內鈕扣的數目。k代表甚麼？"
+        "Two boxes have equal numbers of buttons. Their total is k + k. What does k count?",
+        "兩盒鈕扣數目相同，用k + k表示總數。k代表哪個數目？"
       ],
       "options": [
         [
           "0",
           [
-            "The number of buttons",
-            "鈕扣的數目"
+            "Buttons in one box",
+            "一盒鈕扣的數目"
           ]
         ],
         [
           "1",
           [
-            "The box",
-            "盒子"
+            "Buttons in both boxes together",
+            "兩盒鈕扣的總數"
           ]
         ],
         [
           "2",
           [
-            "Always 1",
-            "一定是1"
+            "The number of boxes",
+            "盒子的數目"
           ]
         ]
       ],
       "answer": "0",
       "feedback": [
-        "The letter represents a number, not the object. Its value is not given yet.",
-        "字母代表數目，不是物件；這裏尚未知道它的數值。"
+        "Each k is the button count in one box. Add the same count twice to get the total.",
+        "每個k代表一盒鈕扣的數目，把相同數目加兩次便得總數。"
       ],
       "hint": [
-        "Read what the letter represents.",
-        "先看字母代表甚麼。"
+        "Each term stands for one of the equal groups.",
+        "每一項表示其中一組的數目。"
       ],
       "id": "p5-lcheck-1",
       "lesson": "p5-letternumber",
