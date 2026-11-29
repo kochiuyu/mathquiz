@@ -1,5 +1,5 @@
 {
-  "stage": "local verified; publication pending",
+  "stage": "Published; runtime verified locally and publicly",
   "baseline": "3e28d5ac8ffd5c37d23b6ca9b94b96f6e70cd274",
   "counts": {
     "lessons": 5,
@@ -65,7 +65,42 @@
       "restored": true
     }
   },
-  "public": {},
+  "public": {
+    "product": {
+      "count": 82,
+      "fullRunPassed": 81,
+      "fullRunFailed": [
+        {
+          "name": "Answers and retries en p5-fractionof difficult",
+          "error": "Navigation timeout lang=en&lesson=p5-fractionof&stage=difficult"
+        }
+      ],
+      "exactReruns": [
+        {
+          "name": "Answers and retries en p5-fractionof difficult",
+          "pass": true
+        }
+      ],
+      "verifiedDistinct": 82,
+      "restored": true
+    },
+    "unlike": {
+      "count": 92,
+      "fullRunPassed": 92,
+      "fullRunFailed": [],
+      "exactReruns": [],
+      "verifiedDistinct": 92,
+      "restored": true
+    },
+    "numbers": {
+      "count": 115,
+      "fullRunPassed": 115,
+      "fullRunFailed": [],
+      "exactReruns": [],
+      "verifiedDistinct": 115,
+      "restored": true
+    }
+  },
   "static": {
     "p5-product-static.cjs": {
       "cases": [
@@ -370,5 +405,315 @@
     "horizontalOverflow": false,
     "screenshot": "screenshot-2026-11-29T14-25-21-766Z-b5aaea94.png",
     "toolingNote": "One inspection expression referenced a sandbox variable from page scope and failed. The model click had succeeded; a corrected readback verified the displayed state."
-  }
+  },
+  "runtimeCommit": "2a9613cb5bd90d99a99f45e9fbe52121fa1d9639",
+  "runtimeDeployment": [
+    {
+      "id": 46272906838,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46272906838"
+    }
+  ],
+  "verifiedDistinctLocalPublic": 578,
+  "publicFiles": [
+    {
+      "path": "index.html",
+      "match": true,
+      "sha256": "8e43cd80290cfe29b1df14fda6d9bdf115fd626d3504b94d0ebd3fd6a399a336"
+    },
+    {
+      "path": "learn.html",
+      "match": true,
+      "sha256": "4c28e9d07b7f660dc197c8bf134f0b94a4bfa83e58cd8bfe72ea2be3c39cf065"
+    },
+    {
+      "path": "learner-catalog.js",
+      "match": true,
+      "sha256": "273d512ea0e05dd767b27df502cb9ddd5636322a615b9fa2b4dff5442aee4d94"
+    },
+    {
+      "path": "p1-levels.html",
+      "match": true,
+      "sha256": "b0ffcae79fd1be515ff9e32bf29f022ae2f6888ffcbafa81b83f16c69dac617b"
+    },
+    {
+      "path": "p1-review.html",
+      "match": true,
+      "sha256": "ec87825e4c7396071aecd84864950ff56cabd2a3d8e0b890fe4cc2b5770bb532"
+    },
+    {
+      "path": "p2-investigate.html",
+      "match": true,
+      "sha256": "c4cf7083aeff6dc97ed24c33bb01bdc70aa5ac9040a86f855379ea07b4ee38c3"
+    },
+    {
+      "path": "p2-learn.html",
+      "match": true,
+      "sha256": "09ce941e086e236b1b9d08fe351113eb67928172f64636c8e6886bd1da851bde"
+    },
+    {
+      "path": "p2-review.html",
+      "match": true,
+      "sha256": "1cee4222e49fe009194350849ee33245daa0e7df78c360b768855e6504ab21c9"
+    },
+    {
+      "path": "p2-skill-levels.html",
+      "match": true,
+      "sha256": "6536aa56b165cd03e0e754936e3b7bb5edd89078982665769ac45034a70ba0ac"
+    },
+    {
+      "path": "p3-learn.html",
+      "match": true,
+      "sha256": "67b97ce793005e74b5b1e3a2bbb2e07a70b2a264d34f3800633b814198a252cf"
+    },
+    {
+      "path": "p3-review.html",
+      "match": true,
+      "sha256": "0965009095437b01eac6525bac68732d20fa5489058c2578f113df707416e5f7"
+    },
+    {
+      "path": "p3-skill-levels.html",
+      "match": true,
+      "sha256": "0aa8b9107597902a86c9948a026bf8141375ce1ebe61fd17799b643203ed1195"
+    },
+    {
+      "path": "p4-learn.html",
+      "match": true,
+      "sha256": "89149b934bcceb882d4c89768057429b3589378c6be70f0ac2a3e1e6e2f33960"
+    },
+    {
+      "path": "p4-review.html",
+      "match": true,
+      "sha256": "c460e4bf00821bfa5a6370f3f4b94cdccb8ab4b114519b53deb7dd56e851017f"
+    },
+    {
+      "path": "p5-learn-store.js",
+      "match": true,
+      "sha256": "85e99571791201c699bdb92d3e2842e08631fda09aa79651625a1b033a3afbb1"
+    },
+    {
+      "path": "p5-learn.css",
+      "match": true,
+      "sha256": "94547b7ffe40afebb61683f89fd29467f9758a376f185c337e5bd5513df4fb37"
+    },
+    {
+      "path": "p5-learn.html",
+      "match": true,
+      "sha256": "bb8185b62e0945f388e55f6e94dc1a31e31e39ea2829597d2847a666836c6f96"
+    },
+    {
+      "path": "p5-learn.js",
+      "match": true,
+      "sha256": "f410a58c5ea7292e22e3bf980aa356d1203b159efbaba41b4f250e0c7101232c"
+    },
+    {
+      "path": "p5-product-data.js",
+      "match": true,
+      "sha256": "33bd48aefb8b96f297f542b74a636353c3fc7a73f7db3abbae9ae799aaee4491"
+    },
+    {
+      "path": "p5-product-models.js",
+      "match": true,
+      "sha256": "8037760895ee0d1c504a483837a991d16a021a4a6c825765ef9a7502115302f6"
+    },
+    {
+      "path": "p5-product-store.js",
+      "match": true,
+      "sha256": "1fb7f475318d0ded8fe7cd70bfd9a2c68746245e8865b2217d7bb5049c376daf"
+    },
+    {
+      "path": "p5-unlike-data.js",
+      "match": true,
+      "sha256": "9779a6b7580f824ccefb3e585a363ad7a0c9aa85245a995bfb5fd3900f999406"
+    },
+    {
+      "path": "progress.html",
+      "match": true,
+      "sha256": "7d82938cb15293d465df7a2279bf2fae901fe67cbd1784a0cc2205446dcc289a"
+    },
+    {
+      "path": "README.md",
+      "match": true,
+      "sha256": "103f6972fb933223961e5344a3a01f8c9e5c0e8c3782aea3f5ebb93eb61a190e"
+    },
+    {
+      "path": "planning/p4-p6-guided-sequence.md",
+      "match": true,
+      "sha256": "9a28fca359be95e8bfb2da85835e4a8e5498f4ea29b81a195d530ff7a70f8612"
+    },
+    {
+      "path": "planning/p5-guided-learning-plan.md",
+      "match": true,
+      "sha256": "092865716844a5f287942cc3d63d1747a95a0d8ac82c1d78367de22dcbb5c261"
+    },
+    {
+      "path": "planning/p5-product-exposure.json",
+      "match": true,
+      "sha256": "9a9e76340dd3e52bc88272362bf2f18826acb11a00dbdaa4e005a4ccc4bb24bb"
+    },
+    {
+      "path": "planning/p5-product-guided-evidence.json",
+      "match": true,
+      "sha256": "2b4eeb95c3cb53a3e9dd19024177253a6c3730e967f41a5bc67ffc5b54db4e54"
+    },
+    {
+      "path": "planning/p5-product-guided-release.md",
+      "match": true,
+      "sha256": "014bd0b8bfc3cdcf96b8cabf3193b37f91bdeeefb04b1704b7440f37ac7faf19"
+    },
+    {
+      "path": "planning/p5-unlike-guided-release.md",
+      "match": true,
+      "sha256": "089090c415a7456638b7db8eb7b04600093680ca65299fc10062a6d1ee2ecbe7"
+    },
+    {
+      "path": "tests/p5-numbers-blocked.html",
+      "match": true,
+      "sha256": "18eebc69c84049281d85994d9c66d952914552337dba8fdbb5e39402e4ab83e2"
+    },
+    {
+      "path": "tests/p5-numbers-static.cjs",
+      "match": true,
+      "sha256": "8eadc3a626f4388b309d5bec87c0bc3f5832f26d24175bf46d4c8ec4414b999b"
+    },
+    {
+      "path": "tests/p5-product-blocked.html",
+      "match": true,
+      "sha256": "18eebc69c84049281d85994d9c66d952914552337dba8fdbb5e39402e4ab83e2"
+    },
+    {
+      "path": "tests/p5-product-browser.js",
+      "match": true,
+      "sha256": "b2eeef75cb7526cd6b4b9291d99c3d7ad3b3a851534ed57c88b14f8c1013ea2e"
+    },
+    {
+      "path": "tests/p5-product-static.cjs",
+      "match": true,
+      "sha256": "15611caa24909dc00cc369c57289e1222771ed05f61ab304bc147c54b9648ffd"
+    },
+    {
+      "path": "tests/p5-product.html",
+      "match": true,
+      "sha256": "f6cf95ded7cccc9b3e8fb4e7fe9caca8a731b6b9752031475311be7d5ba2afca"
+    },
+    {
+      "path": "tests/p5-unlike-blocked.html",
+      "match": true,
+      "sha256": "18eebc69c84049281d85994d9c66d952914552337dba8fdbb5e39402e4ab83e2"
+    },
+    {
+      "path": "tests/p5-unlike-browser.js",
+      "match": true,
+      "sha256": "abd2a32531df3ca81d71d62e3bef98f5e0984ce2870d40ea4625c961c43b219d"
+    },
+    {
+      "path": "tests/p5-unlike-static.cjs",
+      "match": true,
+      "sha256": "e81a8be52f2ff7d4e4fadd6ef4685ac516c7172919e763162ac71e574cb0c8e2"
+    },
+    {
+      "path": "tests/p5-unlike.html",
+      "match": true,
+      "sha256": "e36d7a4367d8bd92b78e666c94a855b2281df4af4286442112fea381599db3b6"
+    }
+  ],
+  "versionedAssets": [
+    {
+      "url": "p3-learn.css?v=6",
+      "match": true
+    },
+    {
+      "url": "learner-ui.css?v=wording-r1",
+      "match": true
+    },
+    {
+      "url": "p5-learn.css?v=product-r1",
+      "match": true
+    },
+    {
+      "url": "p5-learn-data.js?v=p5-numbers-r1",
+      "match": true
+    },
+    {
+      "url": "p5-unlike-data.js?v=p5-unlike-text-r2",
+      "match": true
+    },
+    {
+      "url": "p5-unlike-store.js?v=p5-unlike-r1",
+      "match": true
+    },
+    {
+      "url": "p5-product-data.js?v=p5-product-r1",
+      "match": true
+    },
+    {
+      "url": "p5-product-store.js?v=p5-product-r1",
+      "match": true
+    },
+    {
+      "url": "p5-learn-store.js?v=p5-product-r1",
+      "match": true
+    },
+    {
+      "url": "p5-numbers-models.js?v=p5-numbers-r1",
+      "match": true
+    },
+    {
+      "url": "p5-unlike-models.js?v=p5-unlike-r1",
+      "match": true
+    },
+    {
+      "url": "p5-product-models.js?v=p5-product-r1",
+      "match": true
+    },
+    {
+      "url": "p5-learn.js?v=p5-product-r1",
+      "match": true
+    },
+    {
+      "url": "learner-catalog.js?v=p5-product-r1",
+      "match": true
+    },
+    {
+      "url": "learner-ui.js?v=p5-numbers-r1",
+      "match": true
+    }
+  ],
+  "repositoryReadbacks": [
+    {
+      "path": "p5-product-data.js",
+      "match": true
+    },
+    {
+      "path": "p5-product-store.js",
+      "match": true
+    },
+    {
+      "path": "p5-product-models.js",
+      "match": true
+    },
+    {
+      "path": "p5-unlike-data.js",
+      "match": true
+    },
+    {
+      "path": "p5-learn.js",
+      "match": true
+    }
+  ],
+  "visualPublic": {
+    "language": "zh",
+    "viewport": 375,
+    "cells": 12,
+    "markedCells": 6,
+    "horizontalOverflow": false,
+    "screenshot": "screenshot-2026-11-29T14-29-01-005Z-60973f29.png",
+    "unlikeRepair": {
+      "prompt": "3 1/5 − 1 3/4 = ？",
+      "feedback": "3 1/5 − 1 3/4 = 29/20 = 1 9/20。通分後退一來減。",
+      "operator": "−"
+    }
+  },
+  "documentationNote": "Final documentation commit/deployment readbacks are retained in the completion artifact, avoiding self-reference."
 }

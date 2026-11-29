@@ -2,11 +2,11 @@
 
 ## Current guided learning handoff
 
-**29 November 2026: P5 fraction multiplication is implemented.** [Open lessons](p5-learn.html?path=product) · [Release and verification](planning/p5-product-guided-release.md) · [Evidence](planning/p5-product-guided-evidence.json).
+**29 November 2026: P5 fraction multiplication is published and verified.** [Open lessons](p5-learn.html?path=product) · [Release and verification](planning/p5-product-guided-release.md) · [Evidence](planning/p5-product-guided-evidence.json).
 
 Five bilingual lessons provide **10 guided tasks, 45 practice tasks and 10 sample checks** for 5N3.1–2. Equal groups, overlap grids, simplification and three-factor models support short instructions and practical work. Original estimates, first answers and revisions stay separate. Earlier saved work is preserved; P5 now has **17 lessons across three topics**.
 
-All 289 selected local browser cases are verified; live verification is pending. The release also repairs lost Chinese text and a minus symbol in the previous unlike-fraction topic, without changing its answer or saved records. Classroom trials and independent reviews remain pending. P5's other 33 objectives await guided lessons.
+**578 distinct local/public browser cases verified**, with exact timeout reruns documented. Sixty-two static gates and the inherited multiplication-activity suite passed. The release also repairs lost Chinese text and a minus symbol in the previous unlike-fraction topic, without changing its answer or saved records. Classroom trials and independent reviews remain pending. P5's other 33 objectives await guided lessons.
 
 **Next unfinished step: P5 decimal multiplication (5N4), six planned lessons.** Follow the [P5 queue](planning/p5-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Further general P1–P3 revisions remain deferred.
 

@@ -1,6 +1,6 @@
 # P5 fraction multiplication: guided release
 
-29 November 2026. **Locally verified; public verification pending.** [Open lessons](../p5-learn.html?path=product) · [Evidence](p5-product-guided-evidence.json) · [P5 plan](p5-guided-learning-plan.md).
+29 November 2026. **Published and verified locally and publicly.** [Open lessons](../p5-learn.html?path=product) · [Evidence](p5-product-guided-evidence.json) · [P5 plan](p5-guided-learning-plan.md).
 
 Five bilingual lessons add **10 guided tasks, 45 practice tasks and 10 sample checks** for 5N3.1–2. P5 now has 17 lessons across three topics. The other 33 P5 numbered objectives still await guided lessons; resource availability does not establish pupil mastery.
 
@@ -34,9 +34,9 @@ The preliminary product suite passed 82 cases. Content review then found check 9
 
 ## Verification and limits
 
-Final selected suites exercise every new answer control in both languages, wrong answers and retries, estimates, rational notation, required reasons, grids, multiplication boundaries, original/revised notes, practical/inquiry records, 320/768-pixel layouts, storage failures and cross-topic/pupil isolation. Existing unlike-fraction and large-number suites are rerun against the shared entry, including earlier-grade navigation. All **289 distinct local cases are verified**: 82 multiplication, 92 unlike-fraction and 115 number-regression cases. Exact outcomes and navigation-timeout reruns are in the evidence.
+Final selected suites exercise every new answer control in both languages, wrong answers and retries, estimates, rational notation, required reasons, grids, multiplication boundaries, original/revised notes, practical/inquiry records, 320/768-pixel layouts, storage failures and cross-topic/pupil isolation. Existing unlike-fraction and large-number suites are rerun against the shared entry, including earlier-grade navigation. All **289 distinct local cases are verified**: 82 multiplication, 92 unlike-fraction and 115 number-regression cases. The same **289 distinct public cases** are verified, giving **578 final local/public cases**. Exact outcomes and navigation-timeout reruns are retained in the evidence; preliminary runs and repeated reruns are not added to that count.
 
-Static oracles use independent BigInt fractions for every authored product, three-factor constraints, all model products, both groupings, grid cell geometry, cancellation steps and positive/zero size boundaries. **62 static gates passed**, covering the new topic, existing P5 number/unlike contracts and badges; the fraction-multiplication practical-sheet suite also passed. Static checks supplement browser checks; none establishes classroom success.
+Static oracles use independent BigInt fractions for every authored product, three-factor constraints, all model products, both groupings, grid cell geometry, cancellation steps and positive/zero size boundaries. **62 static gates passed**, covering the new topic, existing P5 number/unlike contracts and badges; the fraction-multiplication practical-sheet suite also passed. Both runtime publication and its readbacks succeeded: **40 changed public files and 15 exact versioned assets** matched, as did five runtime repository readbacks. All **334 selected relative document links** resolved. Final documentation readbacks are retained in the completion artifact. Static checks supplement browser checks; none establishes classroom success.
 
 The [exposure audit](p5-product-exposure.json) compares ten checks against 55 new guided/practice tasks, 1,908 existing P5 bank tasks, model factor sets and the activity key. Matching factors are compared after reduction and reordering for the new lesson/model set. Zero exact matches after repair does not guarantee individual unseen exposure or replace independent review; repeated visits reuse the same check.
 
