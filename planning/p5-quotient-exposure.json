@@ -1,0 +1,173 @@
+{
+  "guideItems": 77,
+  "bankItems": 1908,
+  "items": [
+    {
+      "id": "p5-qcheck-1",
+      "prompt": [
+        "Share 7 equal loaves among 5 people. Loaves each?",
+        "7個相同麵包平均分給5人，每人多少個麵包？"
+      ],
+      "expression": "7 ÷ 5",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "sameModel": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-qcheck-2",
+      "prompt": [
+        "8 red counters, 3 blue. The red count is what fraction of the blue count?",
+        "8粒紅珠、3粒藍珠。紅珠數是藍珠數的幾分之幾？"
+      ],
+      "expression": "8 ÷ 3",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "sameModel": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-qcheck-3",
+      "prompt": [
+        "7/9 ÷ 7 = ?",
+        "7/9 ÷ 7 = ？"
+      ],
+      "expression": "7/9 ÷ 7",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "sameModel": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-qcheck-4",
+      "prompt": [
+        "2 2/5 ÷ 8 = ?",
+        "2 2/5 ÷ 8 = ？"
+      ],
+      "expression": "2 2/5 ÷ 8",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "sameModel": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-qcheck-5",
+      "prompt": [
+        "4/3 ÷ 2/9 = ?",
+        "4/3 ÷ 2/9 = ？"
+      ],
+      "expression": "4/3 ÷ 2/9",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "sameModel": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-qcheck-6",
+      "prompt": [
+        "7/10 ÷ 1/4 = ?",
+        "7/10 ÷ 1/4 = ？"
+      ],
+      "expression": "7/10 ÷ 1/4",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "sameModel": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-qcheck-7",
+      "prompt": [
+        "8/9 ÷ 4/7 = ?",
+        "8/9 ÷ 4/7 = ？"
+      ],
+      "expression": "8/9 ÷ 4/7",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "sameModel": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-qcheck-8",
+      "prompt": [
+        "1 3/5 ÷ 6/7 = ?",
+        "1 3/5 ÷ 6/7 = ？"
+      ],
+      "expression": "1 3/5 ÷ 6/7",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "sameModel": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-qcheck-9",
+      "prompt": [
+        "7/9 ÷ 2/3 ÷ 7/8 = ?",
+        "7/9 ÷ 2/3 ÷ 7/8 = ？"
+      ],
+      "expression": "7/9 ÷ 2/3 ÷ 7/8",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "sameModel": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-qcheck-10",
+      "prompt": [
+        "5/8 ÷ (3/4 ÷ 2) = ?",
+        "5/8 ÷ (3/4 ÷ 2) = ？"
+      ],
+      "expression": "5/8 ÷ (3/4 ÷ 2)",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "sameModel": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-qcheck-11",
+      "prompt": [
+        "2/5 + 3/4 ÷ 5 = ?",
+        "2/5 + 3/4 ÷ 5 = ？"
+      ],
+      "expression": "2/5 + 3/4 ÷ 5",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "sameModel": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-qcheck-12",
+      "prompt": [
+        "(7/8 − 1/2) × 2/3 = ?",
+        "(7/8 − 1/2) × 2/3 = ？"
+      ],
+      "expression": "(7/8 − 1/2) × 2/3",
+      "exactPrompt": [],
+      "sameExpression": [],
+      "sameModel": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-qcheck-13",
+      "prompt": [
+        "Cut 6 1/4 m of ribbon into 2/3 m pieces. Length left after making all complete pieces (m)?",
+        "6 1/4米絲帶，每段2/3米。剪出最多完整段後，餘下多少米？"
+      ],
+      "exactPrompt": [],
+      "sameExpression": [],
+      "sameModel": [],
+      "activityExpression": false
+    },
+    {
+      "id": "p5-qcheck-14",
+      "prompt": [
+        "8 identical notebooks cost $13 in all. At the same price each, cost of 6 notebooks ($)?",
+        "8本相同筆記簿共13元，每本單價相同。6本共多少元？"
+      ],
+      "exactPrompt": [],
+      "sameExpression": [],
+      "sameModel": [],
+      "activityExpression": false
+    }
+  ],
+  "limits": "Exact prompt/expression screening and normalized model expressions. This does not prove an individual pupil has never seen a similar question. Historical bank contexts and activity examples remain available."
+}

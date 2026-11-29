@@ -2886,6 +2886,64 @@ window.MathQuizLearnerCatalog = {
           ]
         }
       ]
+    },
+    {
+      "id": "quotient",
+      "title": [
+        "Divide fractions",
+        "分數除法"
+      ],
+      "lessons": [
+        {
+          "id": "p5-fractionquotient",
+          "title": [
+            "Fractions as division and comparison",
+            "分數、除法與比較"
+          ]
+        },
+        {
+          "id": "p5-sharefraction",
+          "title": [
+            "Share a fraction",
+            "把分數平均分"
+          ]
+        },
+        {
+          "id": "p5-fractiongroupsdiv",
+          "title": [
+            "Count fractional groups",
+            "數分數組"
+          ]
+        },
+        {
+          "id": "p5-reciprocal",
+          "title": [
+            "Why the reciprocal works",
+            "為甚麼乘倒數"
+          ]
+        },
+        {
+          "id": "p5-threedivisions",
+          "title": [
+            "Divide three quantities",
+            "三個數連除"
+          ]
+        },
+        {
+          "id": "p5-fractionmixed",
+          "title": [
+            "Mix three quantities",
+            "三個數混合運算"
+          ]
+        },
+        {
+          "id": "p5-quotientstories",
+          "title": [
+            "Leftovers and unit prices",
+            "餘量與單價"
+          ]
+        }
+      ]
     }
   ]
 };

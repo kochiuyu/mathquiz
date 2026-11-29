@@ -1,0 +1,173 @@
+{
+  "status": "507 selected local browser cases verified; runtime publication and public checks pending",
+  "baseline": "a1630757beba156ba215e457450d17eeb3f446af",
+  "scope": {
+    "objectives": [
+      "5N5.1",
+      "5N5.2",
+      "5N5.3",
+      "5N5.4"
+    ],
+    "lessons": 7,
+    "guided": 14,
+    "practice": 63,
+    "checks": 14,
+    "p5Lessons": 30,
+    "p5Objectives": 18
+  },
+  "local": {
+    "quotient": {
+      "cases": 120,
+      "passed": 120,
+      "failed": [],
+      "restored": true,
+      "storage": {
+        "count": 0,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    },
+    "decimalproduct": {
+      "cases": 98,
+      "passed": 98,
+      "failed": [],
+      "restored": true,
+      "storage": {
+        "count": 0,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    },
+    "product": {
+      "cases": 82,
+      "passed": 82,
+      "failed": [],
+      "restored": true,
+      "storage": {
+        "count": 0,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    },
+    "unlike": {
+      "cases": 92,
+      "passed": 92,
+      "failed": [],
+      "restored": true,
+      "storage": {
+        "count": 0,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    },
+    "numbers": {
+      "cases": 115,
+      "passed": 115,
+      "failed": [],
+      "restored": true,
+      "storage": {
+        "count": 0,
+        "sameKeys": true,
+        "sameValues": true,
+        "orderChanged": false
+      }
+    }
+  },
+  "public": {},
+  "pending": [
+    "classroom trials",
+    "independent mathematics and Traditional Chinese review",
+    "screen-reader listening",
+    "physical printing"
+  ],
+  "static": {
+    "suites": [
+      {
+        "suite": "p5-quotient-static.cjs",
+        "passed": 19,
+        "failed": []
+      },
+      {
+        "suite": "p5-decimalproduct-static.cjs",
+        "passed": 19,
+        "failed": []
+      },
+      {
+        "suite": "p5-product-static.cjs",
+        "passed": 17,
+        "failed": []
+      },
+      {
+        "suite": "p5-unlike-static.cjs",
+        "passed": 17,
+        "failed": []
+      },
+      {
+        "suite": "p5-numbers-static.cjs",
+        "passed": 17,
+        "failed": []
+      },
+      {
+        "suite": "badges-static.cjs",
+        "passed": 11,
+        "failed": []
+      }
+    ],
+    "gates": 100,
+    "activity": {
+      "passed": true,
+      "output": "PASS12 bilingual actual model keys: independent fraction arithmetic/remainders/rate table;10 blank observations perlanguage.",
+      "environment": "Local launcher maps python3 to installed Python; repository activity suite unchanged."
+    }
+  },
+  "corrections": [
+    "Integration script expected the same diagnostic label in all inherited storage checks; decimal test uses a different label. Completed its update before testing.",
+    "Symbol-preservation gate wrongly required a multiplication/division symbol in comparison-only feedback; narrowed to calculation feedback.",
+    "Inherited catalog-version expectation updated to the new catalog cache token.",
+    "Inherited activity test required python3; local launcher maps it to installed Python.",
+    "Exposure screening initially matched 8 ÷ 3 inside 7/8 ÷ 3/4 and 9/8 ÷ 3/4; token boundaries now exclude these false matches."
+  ],
+  "visual": {
+    "local": {
+      "viewport": "375 × 844",
+      "lang": "zh",
+      "lesson": "p5-sharefraction",
+      "cells": 12,
+      "markedCells": 9,
+      "result": "3/4 ÷ 3 = 1/4",
+      "noOverflow": true,
+      "screenshot": "screenshot-2026-11-29T15-43-14-998Z-0a18ea76.png"
+    }
+  },
+  "localSelected": 507,
+  "localPolishRechecks": [
+    {
+      "name": "Answers and retries en p5-fractionquotient easy",
+      "pass": true,
+      "restored": true
+    },
+    {
+      "name": "Answers and retries zh p5-fractionquotient easy",
+      "pass": true,
+      "restored": true
+    },
+    {
+      "name": "Fraction syntax equivalence and whole counts en",
+      "pass": true,
+      "restored": true
+    },
+    {
+      "name": "Fraction syntax equivalence and whole counts zh",
+      "pass": true,
+      "restored": true
+    }
+  ],
+  "polish": "Singular loaf wording and whole-count invalid-input limit aligned with the topic parser; four affected browser cases passed again. Repeated checks excluded from distinct total.",
+  "exposure": {
+    "guideTasks": 77,
+    "bankTasks": 1908,
+    "checks": 14,
+    "matchingPromptsOrExpressions": 0,
+    "note": "See full screening output; no claim of individual unseen exposure."
+  }
+}
