@@ -6,7 +6,7 @@
 
 Six bilingual lessons provide **12 guided tasks, 54 practice tasks and 12 sample checks** for 5N1.1–4. Place-value, counting and rounding models accompany original sampling estimates, real collection records and inquiry. Instructions stay short; required explanations remain visible. Earlier saved work is preserved.
 
-Local verification is complete; final public verification is recorded in the linked evidence. Pupil trials and independent review remain pending. P5's other 39 numbered objectives are not yet guided lessons.
+**230 distinct final local/public browser cases verified**, plus 17 focused static and 11 badge-regression gates. Final public file and deployment checks are recorded in the linked evidence. Pupil trials and independent review remain pending. P5's other 39 numbered objectives are not yet guided lessons.
 
 **Next unfinished step: P5 unlike fractions (5N2), six planned lessons.** Follow the [P5 queue](planning/p5-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Further general P1–P3 revisions remain deferred.
 

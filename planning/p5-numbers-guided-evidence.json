@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "baseline": "a41325fc36af55ec1bed9bfd46af94fa3b2f96e6",
-  "stage": "local verified; public checks pending",
+  "stage": "published; final local and public runtime verified",
   "inventory": {
     "lessons": 6,
     "guidedTasks": 12,
@@ -101,7 +101,14 @@
     "note": "Final full run after protected-record stale-reset repair. All earlier runs and reruns are excluded from this count."
   },
   "public": {
-    "status": "pending"
+    "done": true,
+    "count": 115,
+    "failed": [],
+    "restored": true,
+    "verifiedDistinct": 115,
+    "url": "https://kochiuyu.github.io/mathquiz/tests/p5-numbers.html?release=be0573c3",
+    "runtime": "store and controller p5-numbers-r2",
+    "nonP5StorageUnchanged": true
   },
   "exposure": {
     "guideItems": 66,
@@ -213,6 +220,238 @@
     }
   ],
   "runtimeCommits": [
-    "f0c071e34c404e3bcf72552bf63a7a93ed429a76"
-  ]
+    "f0c071e34c404e3bcf72552bf63a7a93ed429a76",
+    "be0573c3f6560c23f529dbb38cd691c7e33c73d5"
+  ],
+  "verifiedDistinctTotal": 230,
+  "liveRuntime": {
+    "sha": "be0573c3f6560c23f529dbb38cd691c7e33c73d5",
+    "deployments": [
+      {
+        "id": 46265634038,
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46265634038"
+      }
+    ],
+    "files": [
+      {
+        "path": "index.html",
+        "match": true,
+        "sha256": "726022e0e465e6954ac089c316f7813f5ee9624c6a9cfc7680c1b5c487381222"
+      },
+      {
+        "path": "learn.html",
+        "match": true,
+        "sha256": "bcbb721e08f090712417ce6e9247ed8bbabe80e8241e87e4ed029bbb6c975981"
+      },
+      {
+        "path": "learner-catalog.js",
+        "match": true,
+        "sha256": "e8fb8df6c4663db9c6251bc0464a07073ef04f63e43b807dbc429de0ce45bd04"
+      },
+      {
+        "path": "learner-ui.js",
+        "match": true,
+        "sha256": "f0ac6f7cf994e1d9bcd0aacd5750e75739449671c1d9d5a41c504a27f69118a2"
+      },
+      {
+        "path": "p1-levels.html",
+        "match": true,
+        "sha256": "ab69f2364a451efd1a5cbc59af4cb3f345d57370473804f1e7006fb03aba86f5"
+      },
+      {
+        "path": "p1-review.html",
+        "match": true,
+        "sha256": "b7aa6d464562c92127de7cdaeef7ab6b0c33b6de0079523c7cef89e57c904617"
+      },
+      {
+        "path": "p2-investigate.html",
+        "match": true,
+        "sha256": "7dcb90d939f4bc0a8b023d5d61903ed26d81275be65d55aeee8a1228a64c0d25"
+      },
+      {
+        "path": "p2-learn.html",
+        "match": true,
+        "sha256": "7de0b0fdf5f671b00594b8450be458ff3ac60e174eac7e5d8229bfc0a23743c7"
+      },
+      {
+        "path": "p2-review.html",
+        "match": true,
+        "sha256": "0ef476d870aa061b6604a3c9e221d95270d94df50542a9c1648dfbea025b449a"
+      },
+      {
+        "path": "p2-skill-levels.html",
+        "match": true,
+        "sha256": "0fb58f87c76f12431c2993909be9957d921101a6d782e07be60a49d276499c33"
+      },
+      {
+        "path": "p3-learn.html",
+        "match": true,
+        "sha256": "86e28a455e1ccb33a40e859ff861184477810d7d48a74d317907f86fa050287b"
+      },
+      {
+        "path": "p3-review.html",
+        "match": true,
+        "sha256": "ddb9cf39ad0c35e33b4f796c658984620fc76c7c6a5f0980b9126378df6f6deb"
+      },
+      {
+        "path": "p3-skill-levels.html",
+        "match": true,
+        "sha256": "586a15a62453aac8569038f929911d6ef698e7c2fe0ed64a66ed6af2f0bebfef"
+      },
+      {
+        "path": "p4-learn.html",
+        "match": true,
+        "sha256": "dd191d2a082458936f5e8b28da8957ffa1d76506d477aa65f4cb258a63791ef2"
+      },
+      {
+        "path": "p4-review.html",
+        "match": true,
+        "sha256": "8f0d8db68d7d56b6a4f9445795211ecf16ff127644e9c2da87a952535bde9578"
+      },
+      {
+        "path": "p5-learn-data.js",
+        "match": true,
+        "sha256": "aef0b8d35effcb6e199d25e9591aae5b2aae85d1132b4f3a397ea288cb164e6e"
+      },
+      {
+        "path": "p5-learn-store.js",
+        "match": true,
+        "sha256": "70cd6ba1202d3f071abb5f36b71b793da2dba8e9a27fc8b857abee6068cd0ab6"
+      },
+      {
+        "path": "p5-learn.css",
+        "match": true,
+        "sha256": "33ace673ec39a2113a5450fbbdf52015fc1fce1f16849d2046f53d8539f39112"
+      },
+      {
+        "path": "p5-learn.html",
+        "match": true,
+        "sha256": "cd5280add4b345c811b2fdfb51c9bd2dff6f1d10b980744bead30908c8b24c18"
+      },
+      {
+        "path": "p5-learn.js",
+        "match": true,
+        "sha256": "e96cc5b8a6674fac4f98312ffa56307772ed2ee8e5082648b8b2eec1a1758d2d"
+      },
+      {
+        "path": "p5-numbers-models.js",
+        "match": true,
+        "sha256": "2eb5fcbb1a9c1c61a81eadbdb3e98f729a08b20b400787aef5e711b0dc45d713"
+      },
+      {
+        "path": "progress.html",
+        "match": true,
+        "sha256": "23cd5fe4a6299c470ec61b44a088c63985b31d428442c0b805ccf6d2831282b7"
+      },
+      {
+        "path": "README.md",
+        "match": true,
+        "sha256": "0369749c624b090f5f03e72b0fae0c81348dc4556e209b71109516247f5304e6"
+      },
+      {
+        "path": "planning/p4-p6-guided-sequence.md",
+        "match": true,
+        "sha256": "d1de1565a0466f8874a1eca5dd7bbbab2c1088908422eb92a5900c8639febc75"
+      },
+      {
+        "path": "planning/p5-guided-learning-plan.md",
+        "match": true,
+        "sha256": "db9f90e43cd0b33cfe72a63c298b0c7452234df4d49a6c4fa6ab97775c266c6d"
+      },
+      {
+        "path": "planning/p5-numbers-exposure.json",
+        "match": true,
+        "sha256": "682b83dd3fcc40efa0e95295a4190a939490154fd5a3263eef91b0157b1da233"
+      },
+      {
+        "path": "planning/p5-numbers-guided-evidence.json",
+        "match": true,
+        "sha256": "51db2ce6064bab430d22c889cba6a249e670622e53cc485fffbe4f79bcd7dd3d"
+      },
+      {
+        "path": "planning/p5-numbers-guided-release.md",
+        "match": true,
+        "sha256": "dc6bf24111ec3cb35b137c782c09606540d104e589ec32d0f30c5d4f95542558"
+      },
+      {
+        "path": "tests/p5-numbers-blocked.html",
+        "match": true,
+        "sha256": "43245fcfd57449669808b2bcf87ccc15b6e12a10651b862da5ad12aa73eca79f"
+      },
+      {
+        "path": "tests/p5-numbers-browser.js",
+        "match": true,
+        "sha256": "18a20afc0ffacb39a4749f97bd748d4df210721d1664049ce592c53d545d9fa2"
+      },
+      {
+        "path": "tests/p5-numbers-static.cjs",
+        "match": true,
+        "sha256": "61ce9cbd67d68e7acda5bb9e878adf39d50e8c90eb02b2e025b6e217e6ffb848"
+      },
+      {
+        "path": "tests/p5-numbers.html",
+        "match": true,
+        "sha256": "9af51d4d1bd793ee9baa697018d2a7a06d7f163008ea7e2d1c00994ecac5d741"
+      }
+    ],
+    "versionedAssets": [
+      {
+        "url": "p3-learn.css?v=6",
+        "match": true
+      },
+      {
+        "url": "learner-ui.css?v=wording-r1",
+        "match": true
+      },
+      {
+        "url": "p5-learn.css?v=numbers-r1",
+        "match": true
+      },
+      {
+        "url": "p5-learn-data.js?v=p5-numbers-r1",
+        "match": true
+      },
+      {
+        "url": "p5-learn-store.js?v=p5-numbers-r2",
+        "match": true
+      },
+      {
+        "url": "p5-numbers-models.js?v=p5-numbers-r1",
+        "match": true
+      },
+      {
+        "url": "p5-learn.js?v=p5-numbers-r2",
+        "match": true
+      },
+      {
+        "url": "learner-catalog.js?v=p5-numbers-r1",
+        "match": true
+      },
+      {
+        "url": "learner-ui.js?v=p5-numbers-r1",
+        "match": true
+      }
+    ]
+  },
+  "repositoryReadbacks": {
+    "status": "matched",
+    "initialFiles": [
+      "p5-learn.html",
+      "p5-learn-data.js",
+      "p5-learn-store.js",
+      "p5-numbers-models.js",
+      "p5-learn.js",
+      "learner-ui.js",
+      "README.md",
+      "planning/p5-numbers-guided-release.md"
+    ],
+    "repairFiles": [
+      "p5-learn-store.js",
+      "p5-learn.js",
+      "p5-learn.html"
+    ]
+  },
+  "verificationCorrection": "The preliminary first-deployment hash check compared local CRLF bytes with published LF text and also encountered the local repair while the old deployment was being checked. Three unchanged-content files were confirmed equal after LF normalization. Changed release files were normalized to the published LF bytes; all 32 files and nine exact versioned asset URLs matched on the repaired deployment. The preliminary check is retained locally and excluded from final release proof."
 }

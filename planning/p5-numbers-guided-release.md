@@ -1,6 +1,6 @@
 # P5 large numbers and estimation — guided release
 
-29 November 2026. **Six lessons implemented; local verification complete, publication checks pending.** [Open the P5 route](../p5-learn.html?path=numbers). This starts guided P5; its other 39 numbered objectives remain in the queue. The existing practice bank and activities remain available.
+29 November 2026. **Six lessons published and verified locally and live.** [Open the P5 route](../p5-learn.html?path=numbers). This starts guided P5; its other 39 numbered objectives remain in the queue. The existing practice bank and activities remain available.
 
 ## Teaching and scope
 
@@ -37,7 +37,7 @@ Seventeen focused static gates and eleven unchanged badge gates passed: independ
 
 **115 final local browser cases passed with no failed cases.** An earlier 114-case run had one navigation timeout that passed an exact rerun. A subsequent code review found that a tab opened on an invalid record could reset work repaired by another tab. The store now retains the raw read token even on validation failure and compares it before reset; the controller shows the conflict. The new static and browser regression cases pass. Only the complete final 115-case run is counted. They exercise every new question in both languages, wrong first answers and correct retries, required reasoning, all six model layouts at 320/768 pixels, exchange/count/rounding boundaries, original samples and later counts, practical and inquiry records, malformed records, blocked storage, draft preservation, learner Continue/reset and P1–P4 navigation. Test records were restored and all non-P5 saved data was unchanged. [Evidence](p5-numbers-guided-evidence.json).
 
-All 309 selected relative documentation links resolve. Of 1,102 inherited files, 1,083 remain byte-identical; 19 inherited files change and 13 are added, with none deleted. Public execution, repository readbacks and deployment checks are pending in this candidate record. They will be recorded after publication. Human classroom trials, independent translation/mathematical review, screen-reader listening and actual physical measurement/printing remain pending. Screen matches do not establish mastery.
+All 309 selected relative documentation links resolve. Of 1,102 inherited files, 1,083 remain byte-identical; 19 inherited files change and 13 are added, with none deleted. **115 final public browser cases passed**, giving **230 distinct final local/public cases**. Both full final runs restored test records and left all non-P5 saved data unchanged. The initial and repair deployments succeeded; the repaired runtime commit is `be0573c3f6560c23f529dbb38cd691c7e33c73d5`. All 32 published files and nine exact versioned asset URLs matched, with selected GitHub connector readbacks also matching. A preliminary hash mismatch was traced to local Windows CRLF versus published LF line endings, alongside the in-progress local repair; it is excluded from final proof. Final comparisons use identical LF bytes. Final documentation deployment is checked in the completion handoff. Human classroom trials, independent translation/mathematical review, screen-reader listening and actual physical measurement/printing remain pending. Screen matches do not establish mastery.
 
 ## Handoff
 
