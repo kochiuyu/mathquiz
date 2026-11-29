@@ -79,33 +79,26 @@
       {
         "name": "Shared navigation versioned on every consumer without record writes",
         "pass": true
+      },
+      {
+        "name": "Protected record stale reset cannot erase another tab repair",
+        "pass": true
       }
     ],
-    "passed": 16,
+    "passed": 17,
     "failed": []
   },
   "local": {
     "done": true,
-    "count": 114,
-    "initialPassed": 113,
-    "initialFailures": [
-      {
-        "name": "Answers and retries en p5-readzeros together",
-        "error": "Navigation timeout lang=en&lesson=p5-readzeros&stage=together"
-      }
-    ],
-    "exactReruns": [
-      {
-        "name": "Answers and retries en p5-readzeros together",
-        "pass": true,
-        "restored": true
-      }
-    ],
-    "verifiedDistinct": 114,
+    "count": 115,
+    "passed": 115,
+    "failed": [],
+    "verifiedDistinct": 115,
     "restored": true,
     "nonP5StorageUnchanged": true,
-    "url": "http://127.0.0.1:8789/tests/p5-numbers.html?final=1",
-    "note": "The browser wait expired while the suite continued. The complete result was then read. One navigation timeout passed an exact isolated rerun. No runtime fix was needed. Earlier 104-case passing run excluded from final count."
+    "url": "http://127.0.0.1:8789/tests/p5-numbers.html?final=2",
+    "runtime": "store and controller p5-numbers-r2",
+    "note": "Final full run after protected-record stale-reset repair. All earlier runs and reruns are excluded from this count."
   },
   "public": {
     "status": "pending"
@@ -188,5 +181,38 @@
       "tests/p5-numbers.html"
     ],
     "removed": []
-  }
+  },
+  "preliminaryLocal": {
+    "done": true,
+    "count": 114,
+    "initialPassed": 113,
+    "initialFailures": [
+      {
+        "name": "Answers and retries en p5-readzeros together",
+        "error": "Navigation timeout lang=en&lesson=p5-readzeros&stage=together"
+      }
+    ],
+    "exactReruns": [
+      {
+        "name": "Answers and retries en p5-readzeros together",
+        "pass": true,
+        "restored": true
+      }
+    ],
+    "verifiedDistinct": 114,
+    "restored": true,
+    "nonP5StorageUnchanged": true,
+    "url": "http://127.0.0.1:8789/tests/p5-numbers.html?final=1",
+    "note": "The browser wait expired while the suite continued. The complete result was then read. One navigation timeout passed an exact isolated rerun. No runtime fix was needed. Earlier 104-case passing run excluded from final count."
+  },
+  "fixes": [
+    {
+      "issue": "An invalid-record tab could reset work repaired by another tab.",
+      "fix": "Retain the raw read token even when validation fails, compare it before every nonvolatile reset, and display conflict ahead of invalid-record notices.",
+      "checks": "New static gate and browser case Protected stale reset retains repaired work passed."
+    }
+  ],
+  "runtimeCommits": [
+    "f0c071e34c404e3bcf72552bf63a7a93ed429a76"
+  ]
 }
