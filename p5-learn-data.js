@@ -1,0 +1,2356 @@
+window.MathQuizP5Data={
+  "path": "numbers",
+  "title": [
+    "Large numbers and estimation",
+    "大數與估計"
+  ],
+  "lessons": [
+    {
+      "id": "p5-nextplace",
+      "title": [
+        "Build the next place",
+        "建立下一數位"
+      ],
+      "teach": [
+        [
+          "Ten of one place make one of the next.",
+          "十個同一數位的單位可換成下一數位的一個單位。"
+        ]
+      ],
+      "practical": [
+        "Exchange value cards through 100,000,000. Explain each ten-for-one trade.",
+        "用數值卡換算至一億，解釋每次十換一。"
+      ],
+      "model": 0,
+      "together": [
+        {
+          "id": "p5-nextplace-together-1",
+          "lesson": "p5-nextplace",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "10 × 10,000 = ?",
+            "10 × 10,000 = ？"
+          ],
+          "answer": "100000",
+          "feedback": [
+            "10 groups of 10,000 make 100,000.",
+            "10組10,000是100,000。"
+          ],
+          "hint": [
+            "Ten of one place make one of the next.",
+            "十個同一數位的單位可換成下一數位的一個單位。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            10,
+            10000
+          ]
+        },
+        {
+          "id": "p5-nextplace-together-2",
+          "lesson": "p5-nextplace",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "10 × 100,000 = ?",
+            "10 × 100,000 = ？"
+          ],
+          "answer": "1000000",
+          "feedback": [
+            "10 groups of 100,000 make 1,000,000.",
+            "10組100,000是1,000,000。"
+          ],
+          "hint": [
+            "Ten of one place make one of the next.",
+            "十個同一數位的單位可換成下一數位的一個單位。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            10,
+            100000
+          ]
+        }
+      ],
+      "easy": [
+        {
+          "id": "p5-nextplace-easy-1",
+          "lesson": "p5-nextplace",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "10 × 1,000,000 = ?",
+            "10 × 1,000,000 = ？"
+          ],
+          "answer": "10000000",
+          "feedback": [
+            "10 groups of 1,000,000 make 10,000,000.",
+            "10組1,000,000是10,000,000。"
+          ],
+          "hint": [
+            "Ten of one place make one of the next.",
+            "十個同一數位的單位可換成下一數位的一個單位。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            10,
+            1000000
+          ]
+        },
+        {
+          "id": "p5-nextplace-easy-2",
+          "lesson": "p5-nextplace",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "10 × 10,000,000 = ?",
+            "10 × 10,000,000 = ？"
+          ],
+          "answer": "100000000",
+          "feedback": [
+            "10 groups of 10,000,000 make 100,000,000.",
+            "10組10,000,000是100,000,000。"
+          ],
+          "hint": [
+            "Ten of one place make one of the next.",
+            "十個同一數位的單位可換成下一數位的一個單位。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            10,
+            10000000
+          ]
+        },
+        {
+          "id": "p5-nextplace-easy-3",
+          "lesson": "p5-nextplace",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "6 × 100,000 = ?",
+            "6 × 100,000 = ？"
+          ],
+          "answer": "600000",
+          "feedback": [
+            "6 groups of 100,000 make 600,000.",
+            "6組100,000是600,000。"
+          ],
+          "hint": [
+            "Ten of one place make one of the next.",
+            "十個同一數位的單位可換成下一數位的一個單位。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            6,
+            100000
+          ]
+        }
+      ],
+      "normal": [
+        {
+          "id": "p5-nextplace-normal-1",
+          "lesson": "p5-nextplace",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "4 × 1,000,000 = ?",
+            "4 × 1,000,000 = ？"
+          ],
+          "answer": "4000000",
+          "feedback": [
+            "4 groups of 1,000,000 make 4,000,000.",
+            "4組1,000,000是4,000,000。"
+          ],
+          "hint": [
+            "Ten of one place make one of the next.",
+            "十個同一數位的單位可換成下一數位的一個單位。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            4,
+            1000000
+          ]
+        },
+        {
+          "id": "p5-nextplace-normal-2",
+          "lesson": "p5-nextplace",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "8 × 10,000,000 = ?",
+            "8 × 10,000,000 = ？"
+          ],
+          "answer": "80000000",
+          "feedback": [
+            "8 groups of 10,000,000 make 80,000,000.",
+            "8組10,000,000是80,000,000。"
+          ],
+          "hint": [
+            "Ten of one place make one of the next.",
+            "十個同一數位的單位可換成下一數位的一個單位。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            8,
+            10000000
+          ]
+        },
+        {
+          "id": "p5-nextplace-normal-3",
+          "lesson": "p5-nextplace",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "3 × 100,000,000 = ?",
+            "3 × 100,000,000 = ？"
+          ],
+          "answer": "300000000",
+          "feedback": [
+            "3 groups of 100,000,000 make 300,000,000.",
+            "3組100,000,000是300,000,000。"
+          ],
+          "hint": [
+            "Ten of one place make one of the next.",
+            "十個同一數位的單位可換成下一數位的一個單位。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            3,
+            100000000
+          ]
+        }
+      ],
+      "difficult": [
+        {
+          "id": "p5-nextplace-difficult-1",
+          "lesson": "p5-nextplace",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "7 × 100,000,000 = ?",
+            "7 × 100,000,000 = ？"
+          ],
+          "answer": "700000000",
+          "feedback": [
+            "7 groups of 100,000,000 make 700,000,000.",
+            "7組100,000,000是700,000,000。"
+          ],
+          "hint": [
+            "Ten of one place make one of the next.",
+            "十個同一數位的單位可換成下一數位的一個單位。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            7,
+            100000000
+          ]
+        },
+        {
+          "id": "p5-nextplace-difficult-2",
+          "lesson": "p5-nextplace",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "9 × 1,000,000 = ?",
+            "9 × 1,000,000 = ？"
+          ],
+          "answer": "9000000",
+          "feedback": [
+            "9 groups of 1,000,000 make 9,000,000.",
+            "9組1,000,000是9,000,000。"
+          ],
+          "hint": [
+            "Ten of one place make one of the next.",
+            "十個同一數位的單位可換成下一數位的一個單位。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            9,
+            1000000
+          ]
+        },
+        {
+          "id": "p5-nextplace-difficult-3",
+          "lesson": "p5-nextplace",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "5 × 10,000,000 = ?",
+            "5 × 10,000,000 = ？"
+          ],
+          "answer": "50000000",
+          "feedback": [
+            "5 groups of 10,000,000 make 50,000,000.",
+            "5組10,000,000是50,000,000。"
+          ],
+          "hint": [
+            "Ten of one place make one of the next.",
+            "十個同一數位的單位可換成下一數位的一個單位。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            5,
+            10000000
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5-readzeros",
+      "title": [
+        "Read and write zeros",
+        "讀寫含零的數"
+      ],
+      "teach": [
+        [
+          "Zeros keep the empty places. Read in groups.",
+          "零保留空的數位。分組讀數。"
+        ]
+      ],
+      "practical": [
+        "Read two new number cards aloud. Write two numbers that a partner says.",
+        "朗讀兩張新數卡，寫出同伴讀的兩個數。"
+      ],
+      "model": 1,
+      "together": [
+        {
+          "id": "p5-readzeros-together-1",
+          "lesson": "p5-readzeros",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "Write in digits: two hundred and four million, six thousand and thirty.",
+            "用數字寫：二億零四百萬六千零三十。"
+          ],
+          "answer": "204006030",
+          "feedback": [
+            "two hundred and four million, six thousand and thirty: 204,006,030.",
+            "二億零四百萬六千零三十：204,006,030。"
+          ],
+          "hint": [
+            "Zeros keep the empty places. Read in groups.",
+            "零保留空的數位。分組讀數。"
+          ],
+          "maxAnswer": 1000000000,
+          "named": [
+            "two hundred and four million, six thousand and thirty",
+            "二億零四百萬六千零三十"
+          ]
+        },
+        {
+          "id": "p5-readzeros-together-2",
+          "lesson": "p5-readzeros",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "Write in digits: five hundred million, seventy thousand and eight.",
+            "用數字寫：五億零七萬零八。"
+          ],
+          "answer": "500070008",
+          "feedback": [
+            "five hundred million, seventy thousand and eight: 500,070,008.",
+            "五億零七萬零八：500,070,008。"
+          ],
+          "hint": [
+            "Zeros keep the empty places. Read in groups.",
+            "零保留空的數位。分組讀數。"
+          ],
+          "maxAnswer": 1000000000,
+          "named": [
+            "five hundred million, seventy thousand and eight",
+            "五億零七萬零八"
+          ]
+        }
+      ],
+      "easy": [
+        {
+          "id": "p5-readzeros-easy-1",
+          "lesson": "p5-readzeros",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "Write in digits: six hundred and thirty thousand and four.",
+            "用數字寫：六十三萬零四。"
+          ],
+          "answer": "630004",
+          "feedback": [
+            "six hundred and thirty thousand and four: 630,004.",
+            "六十三萬零四：630,004。"
+          ],
+          "hint": [
+            "Zeros keep the empty places. Read in groups.",
+            "零保留空的數位。分組讀數。"
+          ],
+          "maxAnswer": 1000000000,
+          "named": [
+            "six hundred and thirty thousand and four",
+            "六十三萬零四"
+          ]
+        },
+        {
+          "id": "p5-readzeros-easy-2",
+          "lesson": "p5-readzeros",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "Write in digits: two million and fifty.",
+            "用數字寫：二百萬零五十。"
+          ],
+          "answer": "2000050",
+          "feedback": [
+            "two million and fifty: 2,000,050.",
+            "二百萬零五十：2,000,050。"
+          ],
+          "hint": [
+            "Zeros keep the empty places. Read in groups.",
+            "零保留空的數位。分組讀數。"
+          ],
+          "maxAnswer": 1000000000,
+          "named": [
+            "two million and fifty",
+            "二百萬零五十"
+          ]
+        },
+        {
+          "id": "p5-readzeros-easy-3",
+          "lesson": "p5-readzeros",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "Write in digits: seven million and sixty thousand.",
+            "用數字寫：七百零六萬。"
+          ],
+          "answer": "7060000",
+          "feedback": [
+            "seven million and sixty thousand: 7,060,000.",
+            "七百零六萬：7,060,000。"
+          ],
+          "hint": [
+            "Zeros keep the empty places. Read in groups.",
+            "零保留空的數位。分組讀數。"
+          ],
+          "maxAnswer": 1000000000,
+          "named": [
+            "seven million and sixty thousand",
+            "七百零六萬"
+          ]
+        }
+      ],
+      "normal": [
+        {
+          "id": "p5-readzeros-normal-1",
+          "lesson": "p5-readzeros",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "Write in digits: thirty million, forty thousand and two.",
+            "用數字寫：三千零四萬零二。"
+          ],
+          "answer": "30040002",
+          "feedback": [
+            "thirty million, forty thousand and two: 30,040,002.",
+            "三千零四萬零二：30,040,002。"
+          ],
+          "hint": [
+            "Zeros keep the empty places. Read in groups.",
+            "零保留空的數位。分組讀數。"
+          ],
+          "maxAnswer": 1000000000,
+          "named": [
+            "thirty million, forty thousand and two",
+            "三千零四萬零二"
+          ]
+        },
+        {
+          "id": "p5-readzeros-normal-2",
+          "lesson": "p5-readzeros",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "Write in digits: four hundred million and nine hundred.",
+            "用數字寫：四億零九百。"
+          ],
+          "answer": "400000900",
+          "feedback": [
+            "four hundred million and nine hundred: 400,000,900.",
+            "四億零九百：400,000,900。"
+          ],
+          "hint": [
+            "Zeros keep the empty places. Read in groups.",
+            "零保留空的數位。分組讀數。"
+          ],
+          "maxAnswer": 1000000000,
+          "named": [
+            "four hundred million and nine hundred",
+            "四億零九百"
+          ]
+        },
+        {
+          "id": "p5-readzeros-normal-3",
+          "lesson": "p5-readzeros",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "Write in digits: eight hundred and twenty million, thirty thousand and four.",
+            "用數字寫：八億二千零三萬零四。"
+          ],
+          "answer": "820030004",
+          "feedback": [
+            "eight hundred and twenty million, thirty thousand and four: 820,030,004.",
+            "八億二千零三萬零四：820,030,004。"
+          ],
+          "hint": [
+            "Zeros keep the empty places. Read in groups.",
+            "零保留空的數位。分組讀數。"
+          ],
+          "maxAnswer": 1000000000,
+          "named": [
+            "eight hundred and twenty million, thirty thousand and four",
+            "八億二千零三萬零四"
+          ]
+        }
+      ],
+      "difficult": [
+        {
+          "id": "p5-readzeros-difficult-1",
+          "lesson": "p5-readzeros",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "Write in digits: nine hundred and nine million, nine thousand and ninety.",
+            "用數字寫：九億零九百萬九千零九十。"
+          ],
+          "answer": "909009090",
+          "feedback": [
+            "nine hundred and nine million, nine thousand and ninety: 909,009,090.",
+            "九億零九百萬九千零九十：909,009,090。"
+          ],
+          "hint": [
+            "Zeros keep the empty places. Read in groups.",
+            "零保留空的數位。分組讀數。"
+          ],
+          "maxAnswer": 1000000000,
+          "named": [
+            "nine hundred and nine million, nine thousand and ninety",
+            "九億零九百萬九千零九十"
+          ]
+        },
+        {
+          "id": "p5-readzeros-difficult-2",
+          "lesson": "p5-readzeros",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "Write in digits: one hundred million and one.",
+            "用數字寫：一億零一。"
+          ],
+          "answer": "100000001",
+          "feedback": [
+            "one hundred million and one: 100,000,001.",
+            "一億零一：100,000,001。"
+          ],
+          "hint": [
+            "Zeros keep the empty places. Read in groups.",
+            "零保留空的數位。分組讀數。"
+          ],
+          "maxAnswer": 1000000000,
+          "named": [
+            "one hundred million and one",
+            "一億零一"
+          ]
+        },
+        {
+          "id": "p5-readzeros-difficult-3",
+          "lesson": "p5-readzeros",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "Write in digits: seven hundred and eight million, twenty thousand and sixty.",
+            "用數字寫：七億零八百零二萬零六十。"
+          ],
+          "answer": "708020060",
+          "feedback": [
+            "seven hundred and eight million, twenty thousand and sixty: 708,020,060.",
+            "七億零八百零二萬零六十：708,020,060。"
+          ],
+          "hint": [
+            "Zeros keep the empty places. Read in groups.",
+            "零保留空的數位。分組讀數。"
+          ],
+          "maxAnswer": 1000000000,
+          "named": [
+            "seven hundred and eight million, twenty thousand and sixty",
+            "七億零八百零二萬零六十"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5-countcompare",
+      "title": [
+        "Count and compare",
+        "數數與比較"
+      ],
+      "teach": [
+        [
+          "Compare from the highest place. The ones digit tells odd or even.",
+          "從最高位比較。個位數可判斷奇偶。"
+        ]
+      ],
+      "practical": [
+        "Count forwards and backwards across a boundary. Compare two new numbers and explain odd or even.",
+        "跨數位界線順數和倒數。比較兩個新數，解釋奇偶。"
+      ],
+      "model": 2,
+      "together": [
+        {
+          "id": "p5-countcompare-together-1",
+          "lesson": "p5-countcompare",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "From 999,999, count forward by 1. What comes next?",
+            "從999,999順數1，下一個數是甚麼？"
+          ],
+          "answer": "1000000",
+          "feedback": [
+            "999,999 + 1 = 1,000,000.",
+            "999,999 + 1 = 1,000,000。"
+          ],
+          "hint": [
+            "Compare from the highest place. The ones digit tells odd or even.",
+            "從最高位比較。個位數可判斷奇偶。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "sum",
+            999999,
+            1
+          ]
+        },
+        {
+          "id": "p5-countcompare-together-2",
+          "lesson": "p5-countcompare",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "From 100,000,000, count back by 1. What comes next?",
+            "從100,000,000倒數1，下一個數是甚麼？"
+          ],
+          "answer": "99999999",
+          "feedback": [
+            "100,000,000 − 1 = 99,999,999.",
+            "100,000,000 − 1 = 99,999,999。"
+          ],
+          "hint": [
+            "Compare from the highest place. The ones digit tells odd or even.",
+            "從最高位比較。個位數可判斷奇偶。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "sum",
+            100000000,
+            -1
+          ]
+        }
+      ],
+      "easy": [
+        {
+          "id": "p5-countcompare-easy-1",
+          "lesson": "p5-countcompare",
+          "objective": "5N1.2",
+          "type": "choice",
+          "prompt": [
+            "6,800,001 □ 6,799,999. Choose a sign.",
+            "6,800,001 □ 6,799,999，選符號。"
+          ],
+          "answer": ">",
+          "feedback": [
+            "6,800,001 > 6,799,999. Compare the highest differing place.",
+            "6,800,001 > 6,799,999。比較最高的不同數位。"
+          ],
+          "hint": [
+            "Compare from the highest place. The ones digit tells odd or even.",
+            "從最高位比較。個位數可判斷奇偶。"
+          ],
+          "maxAnswer": 1000000000,
+          "options": [
+            [
+              "<",
+              [
+                "<",
+                "<"
+              ]
+            ],
+            [
+              "=",
+              [
+                "=",
+                "="
+              ]
+            ],
+            [
+              ">",
+              [
+                ">",
+                ">"
+              ]
+            ]
+          ],
+          "calc": [
+            "compare",
+            6800001,
+            6799999
+          ]
+        },
+        {
+          "id": "p5-countcompare-easy-2",
+          "lesson": "p5-countcompare",
+          "objective": "5N1.1",
+          "type": "choice",
+          "prompt": [
+            "Is 73,000,008 odd or even?",
+            "73,000,008是奇數還是偶數？"
+          ],
+          "answer": "even",
+          "feedback": [
+            "The ones digit is 8. The number is even.",
+            "個位是8，所以是偶數。"
+          ],
+          "hint": [
+            "Compare from the highest place. The ones digit tells odd or even.",
+            "從最高位比較。個位數可判斷奇偶。"
+          ],
+          "maxAnswer": 1000000000,
+          "options": [
+            [
+              "odd",
+              [
+                "Odd",
+                "奇數"
+              ]
+            ],
+            [
+              "even",
+              [
+                "Even",
+                "偶數"
+              ]
+            ]
+          ],
+          "calc": [
+            "parity",
+            73000008
+          ]
+        },
+        {
+          "id": "p5-countcompare-easy-3",
+          "lesson": "p5-countcompare",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "From 999,000, count forward by 1,000. What comes next?",
+            "從999,000順數1,000，下一個數是甚麼？"
+          ],
+          "answer": "1000000",
+          "feedback": [
+            "999,000 + 1,000 = 1,000,000.",
+            "999,000 + 1,000 = 1,000,000。"
+          ],
+          "hint": [
+            "Compare from the highest place. The ones digit tells odd or even.",
+            "從最高位比較。個位數可判斷奇偶。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "sum",
+            999000,
+            1000
+          ]
+        }
+      ],
+      "normal": [
+        {
+          "id": "p5-countcompare-normal-1",
+          "lesson": "p5-countcompare",
+          "objective": "5N1.2",
+          "type": "choice",
+          "prompt": [
+            "40,000,500 □ 40,005,000. Choose a sign.",
+            "40,000,500 □ 40,005,000，選符號。"
+          ],
+          "answer": "<",
+          "feedback": [
+            "40,000,500 < 40,005,000. Compare the highest differing place.",
+            "40,000,500 < 40,005,000。比較最高的不同數位。"
+          ],
+          "hint": [
+            "Compare from the highest place. The ones digit tells odd or even.",
+            "從最高位比較。個位數可判斷奇偶。"
+          ],
+          "maxAnswer": 1000000000,
+          "options": [
+            [
+              "<",
+              [
+                "<",
+                "<"
+              ]
+            ],
+            [
+              "=",
+              [
+                "=",
+                "="
+              ]
+            ],
+            [
+              ">",
+              [
+                ">",
+                ">"
+              ]
+            ]
+          ],
+          "calc": [
+            "compare",
+            40000500,
+            40005000
+          ]
+        },
+        {
+          "id": "p5-countcompare-normal-2",
+          "lesson": "p5-countcompare",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "From 100,000,000, count back by 1,000,000. What comes next?",
+            "從100,000,000倒數1,000,000，下一個數是甚麼？"
+          ],
+          "answer": "99000000",
+          "feedback": [
+            "100,000,000 − 1,000,000 = 99,000,000.",
+            "100,000,000 − 1,000,000 = 99,000,000。"
+          ],
+          "hint": [
+            "Compare from the highest place. The ones digit tells odd or even.",
+            "從最高位比較。個位數可判斷奇偶。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "sum",
+            100000000,
+            -1000000
+          ]
+        },
+        {
+          "id": "p5-countcompare-normal-3",
+          "lesson": "p5-countcompare",
+          "objective": "5N1.2",
+          "type": "choice",
+          "prompt": [
+            "220,040,000 □ 220,040,000. Choose a sign.",
+            "220,040,000 □ 220,040,000，選符號。"
+          ],
+          "answer": "=",
+          "feedback": [
+            "220,040,000 = 220,040,000. Compare the highest differing place.",
+            "220,040,000 = 220,040,000。比較最高的不同數位。"
+          ],
+          "hint": [
+            "Compare from the highest place. The ones digit tells odd or even.",
+            "從最高位比較。個位數可判斷奇偶。"
+          ],
+          "maxAnswer": 1000000000,
+          "options": [
+            [
+              "<",
+              [
+                "<",
+                "<"
+              ]
+            ],
+            [
+              "=",
+              [
+                "=",
+                "="
+              ]
+            ],
+            [
+              ">",
+              [
+                ">",
+                ">"
+              ]
+            ]
+          ],
+          "calc": [
+            "compare",
+            220040000,
+            220040000
+          ]
+        }
+      ],
+      "difficult": [
+        {
+          "id": "p5-countcompare-difficult-1",
+          "lesson": "p5-countcompare",
+          "objective": "5N1.1",
+          "type": "choice",
+          "prompt": [
+            "Is 600,000,001 odd or even?",
+            "600,000,001是奇數還是偶數？"
+          ],
+          "answer": "odd",
+          "feedback": [
+            "The ones digit is 1. The number is odd.",
+            "個位是1，所以是奇數。"
+          ],
+          "hint": [
+            "Compare from the highest place. The ones digit tells odd or even.",
+            "從最高位比較。個位數可判斷奇偶。"
+          ],
+          "maxAnswer": 1000000000,
+          "options": [
+            [
+              "odd",
+              [
+                "Odd",
+                "奇數"
+              ]
+            ],
+            [
+              "even",
+              [
+                "Even",
+                "偶數"
+              ]
+            ]
+          ],
+          "calc": [
+            "parity",
+            600000001
+          ]
+        },
+        {
+          "id": "p5-countcompare-difficult-2",
+          "lesson": "p5-countcompare",
+          "objective": "5N1.1",
+          "type": "number",
+          "prompt": [
+            "From 99,900,000, count forward by 100,000. What comes next?",
+            "從99,900,000順數100,000，下一個數是甚麼？"
+          ],
+          "answer": "100000000",
+          "feedback": [
+            "99,900,000 + 100,000 = 100,000,000.",
+            "99,900,000 + 100,000 = 100,000,000。"
+          ],
+          "hint": [
+            "Compare from the highest place. The ones digit tells odd or even.",
+            "從最高位比較。個位數可判斷奇偶。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "sum",
+            99900000,
+            100000
+          ]
+        },
+        {
+          "id": "p5-countcompare-difficult-3",
+          "lesson": "p5-countcompare",
+          "objective": "5N1.2",
+          "type": "choice",
+          "prompt": [
+            "908,070,060 □ 908,007,600. Choose a sign.",
+            "908,070,060 □ 908,007,600，選符號。"
+          ],
+          "answer": ">",
+          "feedback": [
+            "908,070,060 > 908,007,600. Compare the highest differing place.",
+            "908,070,060 > 908,007,600。比較最高的不同數位。"
+          ],
+          "hint": [
+            "Compare from the highest place. The ones digit tells odd or even.",
+            "從最高位比較。個位數可判斷奇偶。"
+          ],
+          "maxAnswer": 1000000000,
+          "options": [
+            [
+              "<",
+              [
+                "<",
+                "<"
+              ]
+            ],
+            [
+              "=",
+              [
+                "=",
+                "="
+              ]
+            ],
+            [
+              ">",
+              [
+                ">",
+                ">"
+              ]
+            ]
+          ],
+          "calc": [
+            "compare",
+            908070060,
+            908007600
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5-roundlarge",
+      "title": [
+        "Round large numbers",
+        "大數四捨五入"
+      ],
+      "teach": [
+        [
+          "Find the two neighbouring multiples. Halfway rounds up.",
+          "找出左右相鄰的倍數。在中間就進上去。"
+        ]
+      ],
+      "practical": [
+        "Draw neighbouring multiples for all six rounding places. Test below, at and above halfway.",
+        "為六種四捨五入數位畫出相鄰倍數，測試中點前、正中及中點後。"
+      ],
+      "model": 3,
+      "together": [
+        {
+          "id": "p5-roundlarge-together-1",
+          "lesson": "p5-roundlarge",
+          "objective": "5N1.3",
+          "type": "number",
+          "prompt": [
+            "Round 123,456,789 to the nearest ten thousand.",
+            "把123,456,789四捨五入至最接近的萬位。"
+          ],
+          "answer": "123460000",
+          "feedback": [
+            "Neighbours: 123,450,000, 123,460,000. 123,456,789 ≈ 123,460,000.",
+            "相鄰倍數：123,450,000、123,460,000。123,456,789 ≈ 123,460,000。"
+          ],
+          "hint": [
+            "Find the two neighbouring multiples. Halfway rounds up.",
+            "找出左右相鄰的倍數。在中間就進上去。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "round",
+            123456789,
+            10000
+          ]
+        },
+        {
+          "id": "p5-roundlarge-together-2",
+          "lesson": "p5-roundlarge",
+          "objective": "5N1.3",
+          "type": "number",
+          "prompt": [
+            "Round 950,000,000 to the nearest hundred million.",
+            "把950,000,000四捨五入至最接近的億位。"
+          ],
+          "answer": "1000000000",
+          "feedback": [
+            "Neighbours: 900,000,000, 1,000,000,000. 950,000,000 ≈ 1,000,000,000.",
+            "相鄰倍數：900,000,000、1,000,000,000。950,000,000 ≈ 1,000,000,000。"
+          ],
+          "hint": [
+            "Find the two neighbouring multiples. Halfway rounds up.",
+            "找出左右相鄰的倍數。在中間就進上去。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "round",
+            950000000,
+            100000000
+          ]
+        }
+      ],
+      "easy": [
+        {
+          "id": "p5-roundlarge-easy-1",
+          "lesson": "p5-roundlarge",
+          "objective": "5N1.3",
+          "type": "number",
+          "prompt": [
+            "Round 273,499 to the nearest thousand.",
+            "把273,499四捨五入至最接近的千位。"
+          ],
+          "answer": "273000",
+          "feedback": [
+            "Neighbours: 273,000, 274,000. 273,499 ≈ 273,000.",
+            "相鄰倍數：273,000、274,000。273,499 ≈ 273,000。"
+          ],
+          "hint": [
+            "Find the two neighbouring multiples. Halfway rounds up.",
+            "找出左右相鄰的倍數。在中間就進上去。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "round",
+            273499,
+            1000
+          ]
+        },
+        {
+          "id": "p5-roundlarge-easy-2",
+          "lesson": "p5-roundlarge",
+          "objective": "5N1.3",
+          "type": "number",
+          "prompt": [
+            "Round 273,500 to the nearest thousand.",
+            "把273,500四捨五入至最接近的千位。"
+          ],
+          "answer": "274000",
+          "feedback": [
+            "Neighbours: 273,000, 274,000. 273,500 ≈ 274,000.",
+            "相鄰倍數：273,000、274,000。273,500 ≈ 274,000。"
+          ],
+          "hint": [
+            "Find the two neighbouring multiples. Halfway rounds up.",
+            "找出左右相鄰的倍數。在中間就進上去。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "round",
+            273500,
+            1000
+          ]
+        },
+        {
+          "id": "p5-roundlarge-easy-3",
+          "lesson": "p5-roundlarge",
+          "objective": "5N1.3",
+          "type": "number",
+          "prompt": [
+            "Round 634,999 to the nearest ten thousand.",
+            "把634,999四捨五入至最接近的萬位。"
+          ],
+          "answer": "630000",
+          "feedback": [
+            "Neighbours: 630,000, 640,000. 634,999 ≈ 630,000.",
+            "相鄰倍數：630,000、640,000。634,999 ≈ 630,000。"
+          ],
+          "hint": [
+            "Find the two neighbouring multiples. Halfway rounds up.",
+            "找出左右相鄰的倍數。在中間就進上去。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "round",
+            634999,
+            10000
+          ]
+        }
+      ],
+      "normal": [
+        {
+          "id": "p5-roundlarge-normal-1",
+          "lesson": "p5-roundlarge",
+          "objective": "5N1.3",
+          "type": "number",
+          "prompt": [
+            "Round 4,750,000 to the nearest hundred thousand.",
+            "把4,750,000四捨五入至最接近的十萬位。"
+          ],
+          "answer": "4800000",
+          "feedback": [
+            "Neighbours: 4,700,000, 4,800,000. 4,750,000 ≈ 4,800,000.",
+            "相鄰倍數：4,700,000、4,800,000。4,750,000 ≈ 4,800,000。"
+          ],
+          "hint": [
+            "Find the two neighbouring multiples. Halfway rounds up.",
+            "找出左右相鄰的倍數。在中間就進上去。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "round",
+            4750000,
+            100000
+          ]
+        },
+        {
+          "id": "p5-roundlarge-normal-2",
+          "lesson": "p5-roundlarge",
+          "objective": "5N1.3",
+          "type": "number",
+          "prompt": [
+            "Round 81,500,000 to the nearest million.",
+            "把81,500,000四捨五入至最接近的百萬位。"
+          ],
+          "answer": "82000000",
+          "feedback": [
+            "Neighbours: 81,000,000, 82,000,000. 81,500,000 ≈ 82,000,000.",
+            "相鄰倍數：81,000,000、82,000,000。81,500,000 ≈ 82,000,000。"
+          ],
+          "hint": [
+            "Find the two neighbouring multiples. Halfway rounds up.",
+            "找出左右相鄰的倍數。在中間就進上去。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "round",
+            81500000,
+            1000000
+          ]
+        },
+        {
+          "id": "p5-roundlarge-normal-3",
+          "lesson": "p5-roundlarge",
+          "objective": "5N1.3",
+          "type": "number",
+          "prompt": [
+            "Round 234,999,999 to the nearest ten million.",
+            "把234,999,999四捨五入至最接近的千萬位。"
+          ],
+          "answer": "230000000",
+          "feedback": [
+            "Neighbours: 230,000,000, 240,000,000. 234,999,999 ≈ 230,000,000.",
+            "相鄰倍數：230,000,000、240,000,000。234,999,999 ≈ 230,000,000。"
+          ],
+          "hint": [
+            "Find the two neighbouring multiples. Halfway rounds up.",
+            "找出左右相鄰的倍數。在中間就進上去。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "round",
+            234999999,
+            10000000
+          ]
+        }
+      ],
+      "difficult": [
+        {
+          "id": "p5-roundlarge-difficult-1",
+          "lesson": "p5-roundlarge",
+          "objective": "5N1.3",
+          "type": "number",
+          "prompt": [
+            "Round 350,000,000 to the nearest hundred million.",
+            "把350,000,000四捨五入至最接近的億位。"
+          ],
+          "answer": "400000000",
+          "feedback": [
+            "Neighbours: 300,000,000, 400,000,000. 350,000,000 ≈ 400,000,000.",
+            "相鄰倍數：300,000,000、400,000,000。350,000,000 ≈ 400,000,000。"
+          ],
+          "hint": [
+            "Find the two neighbouring multiples. Halfway rounds up.",
+            "找出左右相鄰的倍數。在中間就進上去。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "round",
+            350000000,
+            100000000
+          ]
+        },
+        {
+          "id": "p5-roundlarge-difficult-2",
+          "lesson": "p5-roundlarge",
+          "objective": "5N1.3",
+          "type": "number",
+          "prompt": [
+            "Round 400,000,000 to the nearest hundred million.",
+            "把400,000,000四捨五入至最接近的億位。"
+          ],
+          "answer": "400000000",
+          "feedback": [
+            "Neighbours: 400,000,000, 500,000,000. 400,000,000 ≈ 400,000,000.",
+            "相鄰倍數：400,000,000、500,000,000。400,000,000 ≈ 400,000,000。"
+          ],
+          "hint": [
+            "Find the two neighbouring multiples. Halfway rounds up.",
+            "找出左右相鄰的倍數。在中間就進上去。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "round",
+            400000000,
+            100000000
+          ]
+        },
+        {
+          "id": "p5-roundlarge-difficult-3",
+          "lesson": "p5-roundlarge",
+          "objective": "5N1.3",
+          "type": "number",
+          "prompt": [
+            "Round 999,999,999 to the nearest hundred million.",
+            "把999,999,999四捨五入至最接近的億位。"
+          ],
+          "answer": "1000000000",
+          "feedback": [
+            "Neighbours: 900,000,000, 1,000,000,000. 999,999,999 ≈ 1,000,000,000.",
+            "相鄰倍數：900,000,000、1,000,000,000。999,999,999 ≈ 1,000,000,000。"
+          ],
+          "hint": [
+            "Find the two neighbouring multiples. Halfway rounds up.",
+            "找出左右相鄰的倍數。在中間就進上去。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "round",
+            999999999,
+            100000000
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5-estimatecollection",
+      "title": [
+        "Estimate a collection",
+        "估計一大批物件"
+      ],
+      "teach": [
+        [
+          "Count a sample. Use it to estimate the whole.",
+          "數一個樣本，用它估計全部。"
+        ]
+      ],
+      "practical": [
+        "Choose a large collection. Record your samples and estimate before counting more.",
+        "選一大批物件，先記錄樣本及估計，再多數一些。"
+      ],
+      "model": 4,
+      "together": [
+        {
+          "id": "p5-estimatecollection-together-1",
+          "lesson": "p5-estimatecollection",
+          "objective": "5N1.4",
+          "type": "number",
+          "prompt": [
+            "Example: 60 pages. A representative sample suggests about 180 items per page. Estimate the total.",
+            "例子：共有60頁，具代表性的樣本顯示每頁約180件，估計總數。"
+          ],
+          "answer": "10800",
+          "feedback": [
+            "60 × 180 ≈ 10,800 items. This assumes similar groups; the exact total is unknown.",
+            "60 × 180 ≈ 10,800件。假設各組相近，實際總數仍未知。"
+          ],
+          "hint": [
+            "Count a sample. Use it to estimate the whole.",
+            "數一個樣本，用它估計全部。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            60,
+            180
+          ]
+        },
+        {
+          "id": "p5-estimatecollection-together-2",
+          "lesson": "p5-estimatecollection",
+          "objective": "5N1.4",
+          "type": "number",
+          "prompt": [
+            "Example: 24 trays. A representative sample suggests about 75 items per tray. Estimate the total.",
+            "例子：共有24盤，具代表性的樣本顯示每盤約75件，估計總數。"
+          ],
+          "answer": "1800",
+          "feedback": [
+            "24 × 75 ≈ 1,800 items. This assumes similar groups; the exact total is unknown.",
+            "24 × 75 ≈ 1,800件。假設各組相近，實際總數仍未知。"
+          ],
+          "hint": [
+            "Count a sample. Use it to estimate the whole.",
+            "數一個樣本，用它估計全部。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            24,
+            75
+          ]
+        }
+      ],
+      "easy": [
+        {
+          "id": "p5-estimatecollection-easy-1",
+          "lesson": "p5-estimatecollection",
+          "objective": "5N1.4",
+          "type": "number",
+          "prompt": [
+            "Example: 30 pages. A representative sample suggests about 120 items per page. Estimate the total.",
+            "例子：共有30頁，具代表性的樣本顯示每頁約120件，估計總數。"
+          ],
+          "answer": "3600",
+          "feedback": [
+            "30 × 120 ≈ 3,600 items. This assumes similar groups; the exact total is unknown.",
+            "30 × 120 ≈ 3,600件。假設各組相近，實際總數仍未知。"
+          ],
+          "hint": [
+            "Count a sample. Use it to estimate the whole.",
+            "數一個樣本，用它估計全部。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            30,
+            120
+          ]
+        },
+        {
+          "id": "p5-estimatecollection-easy-2",
+          "lesson": "p5-estimatecollection",
+          "objective": "5N1.4",
+          "type": "number",
+          "prompt": [
+            "Example: 40 boxes. A representative sample suggests about 80 items per boxe. Estimate the total.",
+            "例子：共有40箱，具代表性的樣本顯示每箱約80件，估計總數。"
+          ],
+          "answer": "3200",
+          "feedback": [
+            "40 × 80 ≈ 3,200 items. This assumes similar groups; the exact total is unknown.",
+            "40 × 80 ≈ 3,200件。假設各組相近，實際總數仍未知。"
+          ],
+          "hint": [
+            "Count a sample. Use it to estimate the whole.",
+            "數一個樣本，用它估計全部。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            40,
+            80
+          ]
+        },
+        {
+          "id": "p5-estimatecollection-easy-3",
+          "lesson": "p5-estimatecollection",
+          "objective": "5N1.4",
+          "type": "number",
+          "prompt": [
+            "Example: 50 pages. A representative sample suggests about 150 items per page. Estimate the total.",
+            "例子：共有50頁，具代表性的樣本顯示每頁約150件，估計總數。"
+          ],
+          "answer": "7500",
+          "feedback": [
+            "50 × 150 ≈ 7,500 items. This assumes similar groups; the exact total is unknown.",
+            "50 × 150 ≈ 7,500件。假設各組相近，實際總數仍未知。"
+          ],
+          "hint": [
+            "Count a sample. Use it to estimate the whole.",
+            "數一個樣本，用它估計全部。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            50,
+            150
+          ]
+        }
+      ],
+      "normal": [
+        {
+          "id": "p5-estimatecollection-normal-1",
+          "lesson": "p5-estimatecollection",
+          "objective": "5N1.4",
+          "type": "number",
+          "prompt": [
+            "Example: 72 shelves. A representative sample suggests about 90 items per shelf. Estimate the total.",
+            "例子：共有72層書架，具代表性的樣本顯示每層書架約90件，估計總數。"
+          ],
+          "answer": "6480",
+          "feedback": [
+            "72 × 90 ≈ 6,480 items. This assumes similar groups; the exact total is unknown.",
+            "72 × 90 ≈ 6,480件。假設各組相近，實際總數仍未知。"
+          ],
+          "hint": [
+            "Count a sample. Use it to estimate the whole.",
+            "數一個樣本，用它估計全部。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            72,
+            90
+          ]
+        },
+        {
+          "id": "p5-estimatecollection-normal-2",
+          "lesson": "p5-estimatecollection",
+          "objective": "5N1.4",
+          "type": "number",
+          "prompt": [
+            "Example: 80 pages. A representative sample suggests about 220 items per page. Estimate the total.",
+            "例子：共有80頁，具代表性的樣本顯示每頁約220件，估計總數。"
+          ],
+          "answer": "17600",
+          "feedback": [
+            "80 × 220 ≈ 17,600 items. This assumes similar groups; the exact total is unknown.",
+            "80 × 220 ≈ 17,600件。假設各組相近，實際總數仍未知。"
+          ],
+          "hint": [
+            "Count a sample. Use it to estimate the whole.",
+            "數一個樣本，用它估計全部。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            80,
+            220
+          ]
+        },
+        {
+          "id": "p5-estimatecollection-normal-3",
+          "lesson": "p5-estimatecollection",
+          "objective": "5N1.4",
+          "type": "number",
+          "prompt": [
+            "Example: 36 sections. A representative sample suggests about 140 items per section. Estimate the total.",
+            "例子：共有36區，具代表性的樣本顯示每區約140件，估計總數。"
+          ],
+          "answer": "5040",
+          "feedback": [
+            "36 × 140 ≈ 5,040 items. This assumes similar groups; the exact total is unknown.",
+            "36 × 140 ≈ 5,040件。假設各組相近，實際總數仍未知。"
+          ],
+          "hint": [
+            "Count a sample. Use it to estimate the whole.",
+            "數一個樣本，用它估計全部。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            36,
+            140
+          ]
+        }
+      ],
+      "difficult": [
+        {
+          "id": "p5-estimatecollection-difficult-1",
+          "lesson": "p5-estimatecollection",
+          "objective": "5N1.4",
+          "type": "number",
+          "prompt": [
+            "Example: 120 pages. A representative sample suggests about 210 items per page. Estimate the total.",
+            "例子：共有120頁，具代表性的樣本顯示每頁約210件，估計總數。"
+          ],
+          "answer": "25200",
+          "feedback": [
+            "120 × 210 ≈ 25,200 items. This assumes similar groups; the exact total is unknown.",
+            "120 × 210 ≈ 25,200件。假設各組相近，實際總數仍未知。"
+          ],
+          "hint": [
+            "Count a sample. Use it to estimate the whole.",
+            "數一個樣本，用它估計全部。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            120,
+            210
+          ]
+        },
+        {
+          "id": "p5-estimatecollection-difficult-2",
+          "lesson": "p5-estimatecollection",
+          "objective": "5N1.4",
+          "type": "number",
+          "prompt": [
+            "Example: 64 sections. A representative sample suggests about 250 items per section. Estimate the total.",
+            "例子：共有64區，具代表性的樣本顯示每區約250件，估計總數。"
+          ],
+          "answer": "16000",
+          "feedback": [
+            "64 × 250 ≈ 16,000 items. This assumes similar groups; the exact total is unknown.",
+            "64 × 250 ≈ 16,000件。假設各組相近，實際總數仍未知。"
+          ],
+          "hint": [
+            "Count a sample. Use it to estimate the whole.",
+            "數一個樣本，用它估計全部。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            64,
+            250
+          ]
+        },
+        {
+          "id": "p5-estimatecollection-difficult-3",
+          "lesson": "p5-estimatecollection",
+          "objective": "5N1.4",
+          "type": "number",
+          "prompt": [
+            "Example: 150 pages. A representative sample suggests about 160 items per page. Estimate the total.",
+            "例子：共有150頁，具代表性的樣本顯示每頁約160件，估計總數。"
+          ],
+          "answer": "24000",
+          "feedback": [
+            "150 × 160 ≈ 24,000 items. This assumes similar groups; the exact total is unknown.",
+            "150 × 160 ≈ 24,000件。假設各組相近，實際總數仍未知。"
+          ],
+          "hint": [
+            "Count a sample. Use it to estimate the whole.",
+            "數一個樣本，用它估計全部。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "product",
+            150,
+            160
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5-compareestimates",
+      "title": [
+        "Compare estimation methods",
+        "比較估計方法"
+      ],
+      "teach": [
+        [
+          "Check how the sample was chosen. Keep both estimates.",
+          "檢查怎樣選樣本，保留兩次估計。"
+        ]
+      ],
+      "practical": [
+        "Try a second sampling method. Check a feasible part or the whole. Explain what is still unknown.",
+        "試另一抽樣方法，核對可數的一部分或全部，說明仍未知道的地方。"
+      ],
+      "model": 5,
+      "together": [
+        {
+          "id": "p5-compareestimates-together-1",
+          "lesson": "p5-compareestimates",
+          "objective": "5N1.4",
+          "type": "choice",
+          "prompt": [
+            "Estimate words in a book. Which sample is more useful?",
+            "估計一本書的字數，哪個樣本較有用？"
+          ],
+          "answer": "spread",
+          "feedback": [
+            "Pages from different parts include more of the variation. Check blank and picture pages too.",
+            "不同部分的頁數可反映更多差異，也要留意空白頁和圖片頁。"
+          ],
+          "hint": [
+            "Check how the sample was chosen. Keep both estimates.",
+            "檢查怎樣選樣本，保留兩次估計。"
+          ],
+          "maxAnswer": 1000000000,
+          "options": [
+            [
+              "title",
+              [
+                "Only the title page",
+                "只看封面頁"
+              ]
+            ],
+            [
+              "spread",
+              [
+                "Pages from different parts",
+                "不同部分的頁"
+              ]
+            ]
+          ],
+          "requiredReason": true
+        },
+        {
+          "id": "p5-compareestimates-together-2",
+          "lesson": "p5-compareestimates",
+          "objective": "5N1.4",
+          "type": "choice",
+          "prompt": [
+            "Estimates are 18,000 and 19,200. The actual total is unknown. Which is closer?",
+            "兩次估計是18,000和19,200，實際總數未知，哪個較接近？"
+          ],
+          "answer": "unknown",
+          "feedback": [
+            "We need a reliable count or other evidence. The difference is between estimates, not measured error.",
+            "需要可靠的數算或其他證據。兩次估計的差不等於實際誤差。"
+          ],
+          "hint": [
+            "Check how the sample was chosen. Keep both estimates.",
+            "檢查怎樣選樣本，保留兩次估計。"
+          ],
+          "maxAnswer": 1000000000,
+          "options": [
+            [
+              "first",
+              [
+                "18,000",
+                "18,000"
+              ]
+            ],
+            [
+              "second",
+              [
+                "19,200",
+                "19,200"
+              ]
+            ],
+            [
+              "unknown",
+              [
+                "Cannot tell yet",
+                "暫時不能判斷"
+              ]
+            ]
+          ],
+          "requiredReason": true
+        }
+      ],
+      "easy": [
+        {
+          "id": "p5-compareestimates-easy-1",
+          "lesson": "p5-compareestimates",
+          "objective": "5N1.4",
+          "type": "number",
+          "prompt": [
+            "Estimate: 10,400. Actual count: 10,150. How far apart are they?",
+            "估計10,400件，實際數算10,150件，相差多少件？"
+          ],
+          "answer": "250",
+          "feedback": [
+            "The difference is 250. The actual count is supplied.",
+            "相差250。已提供實際數算。"
+          ],
+          "hint": [
+            "Check how the sample was chosen. Keep both estimates.",
+            "檢查怎樣選樣本，保留兩次估計。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "difference",
+            10400,
+            10150
+          ]
+        },
+        {
+          "id": "p5-compareestimates-easy-2",
+          "lesson": "p5-compareestimates",
+          "objective": "5N1.4",
+          "type": "number",
+          "prompt": [
+            "Estimate: 18,000. Actual count: 18,480. How far apart are they?",
+            "估計18,000件，實際數算18,480件，相差多少件？"
+          ],
+          "answer": "480",
+          "feedback": [
+            "The difference is 480. The actual count is supplied.",
+            "相差480。已提供實際數算。"
+          ],
+          "hint": [
+            "Check how the sample was chosen. Keep both estimates.",
+            "檢查怎樣選樣本，保留兩次估計。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "difference",
+            18000,
+            18480
+          ]
+        },
+        {
+          "id": "p5-compareestimates-easy-3",
+          "lesson": "p5-compareestimates",
+          "objective": "5N1.4",
+          "type": "choice",
+          "prompt": [
+            "A hall has crowded and quiet sections. What should you sample?",
+            "禮堂有擠迫和稀疏的區域，應怎樣抽樣？"
+          ],
+          "answer": "both",
+          "feedback": [
+            "Include both kinds and allow for their different sizes.",
+            "包括兩種區域，並考慮它們的大小。"
+          ],
+          "hint": [
+            "Check how the sample was chosen. Keep both estimates.",
+            "檢查怎樣選樣本，保留兩次估計。"
+          ],
+          "maxAnswer": 1000000000,
+          "options": [
+            [
+              "dense",
+              [
+                "Only crowded sections",
+                "只選擠迫的區域"
+              ]
+            ],
+            [
+              "both",
+              [
+                "Both kinds of section",
+                "兩種區域都選"
+              ]
+            ]
+          ],
+          "requiredReason": true
+        }
+      ],
+      "normal": [
+        {
+          "id": "p5-compareestimates-normal-1",
+          "lesson": "p5-compareestimates",
+          "objective": "5N1.4",
+          "type": "number",
+          "prompt": [
+            "Two estimates: 24,300 and 25,600. How far apart are the estimates?",
+            "兩次估計是24,300和25,600件，兩次估計相差多少件？"
+          ],
+          "answer": "1300",
+          "feedback": [
+            "The difference is 1,300. This is not a measured error; the actual total is unknown.",
+            "相差1,300。實際總數未知，這不是實際誤差。"
+          ],
+          "hint": [
+            "Check how the sample was chosen. Keep both estimates.",
+            "檢查怎樣選樣本，保留兩次估計。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "difference",
+            24300,
+            25600
+          ]
+        },
+        {
+          "id": "p5-compareestimates-normal-2",
+          "lesson": "p5-compareestimates",
+          "objective": "5N1.4",
+          "type": "choice",
+          "prompt": [
+            "Three sampled pages have 150–170 words. Must every page have 150–170 words?",
+            "抽到的三頁有150至170字，每頁一定在這範圍內嗎？"
+          ],
+          "answer": "no",
+          "feedback": [
+            "Unsampled pages can differ. The sample range is not a proven bound for all pages.",
+            "未抽到的頁可能不同，樣本範圍不是全書每頁的保證範圍。"
+          ],
+          "hint": [
+            "Check how the sample was chosen. Keep both estimates.",
+            "檢查怎樣選樣本，保留兩次估計。"
+          ],
+          "maxAnswer": 1000000000,
+          "options": [
+            [
+              "yes",
+              [
+                "Yes",
+                "是"
+              ]
+            ],
+            [
+              "no",
+              [
+                "No",
+                "不是"
+              ]
+            ]
+          ],
+          "requiredReason": true
+        },
+        {
+          "id": "p5-compareestimates-normal-3",
+          "lesson": "p5-compareestimates",
+          "objective": "5N1.4",
+          "type": "number",
+          "prompt": [
+            "Estimate: 32,000. Actual count: 31,520. How far apart are they?",
+            "估計32,000件，實際數算31,520件，相差多少件？"
+          ],
+          "answer": "480",
+          "feedback": [
+            "The difference is 480. The actual count is supplied.",
+            "相差480。已提供實際數算。"
+          ],
+          "hint": [
+            "Check how the sample was chosen. Keep both estimates.",
+            "檢查怎樣選樣本，保留兩次估計。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "difference",
+            32000,
+            31520
+          ]
+        }
+      ],
+      "difficult": [
+        {
+          "id": "p5-compareestimates-difficult-1",
+          "lesson": "p5-compareestimates",
+          "objective": "5N1.4",
+          "type": "number",
+          "prompt": [
+            "Two estimates: 42,000 and 39,600. How far apart are the estimates?",
+            "兩次估計是42,000和39,600件，兩次估計相差多少件？"
+          ],
+          "answer": "2400",
+          "feedback": [
+            "The difference is 2,400. This is not a measured error; the actual total is unknown.",
+            "相差2,400。實際總數未知，這不是實際誤差。"
+          ],
+          "hint": [
+            "Check how the sample was chosen. Keep both estimates.",
+            "檢查怎樣選樣本，保留兩次估計。"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "difference",
+            42000,
+            39600
+          ]
+        },
+        {
+          "id": "p5-compareestimates-difficult-2",
+          "lesson": "p5-compareestimates",
+          "objective": "5N1.4",
+          "type": "choice",
+          "prompt": [
+            "Which method is guaranteed to be better: a bigger biased sample or a smaller varied sample?",
+            "哪種方法保證較好：較大但偏側的樣本，還是較小但多樣的樣本？"
+          ],
+          "answer": "neither",
+          "feedback": [
+            "Size alone is not enough. Selection and variation matter; check the estimates against evidence.",
+            "只看大小並不足夠，選法及差異也重要，要用證據核對估計。"
+          ],
+          "hint": [
+            "Check how the sample was chosen. Keep both estimates.",
+            "檢查怎樣選樣本，保留兩次估計。"
+          ],
+          "maxAnswer": 1000000000,
+          "options": [
+            [
+              "large",
+              [
+                "The bigger sample",
+                "較大的樣本"
+              ]
+            ],
+            [
+              "small",
+              [
+                "The smaller sample",
+                "較小的樣本"
+              ]
+            ],
+            [
+              "neither",
+              [
+                "Neither is guaranteed",
+                "兩者都不保證"
+              ]
+            ]
+          ],
+          "requiredReason": true
+        },
+        {
+          "id": "p5-compareestimates-difficult-3",
+          "lesson": "p5-compareestimates",
+          "objective": "5N1.4",
+          "type": "choice",
+          "prompt": [
+            "You round a supplied exact count. Have you sampled an unknown collection?",
+            "把已知的實際數量四捨五入，等於抽樣估計未知數量嗎？"
+          ],
+          "answer": "no",
+          "feedback": [
+            "Rounding starts with a known number. Sampling gathers evidence about an unknown collection.",
+            "四捨五入從已知數開始；抽樣是蒐集證據估計未知數量。"
+          ],
+          "hint": [
+            "Check how the sample was chosen. Keep both estimates.",
+            "檢查怎樣選樣本，保留兩次估計。"
+          ],
+          "maxAnswer": 1000000000,
+          "options": [
+            [
+              "yes",
+              [
+                "Yes",
+                "是"
+              ]
+            ],
+            [
+              "no",
+              [
+                "No",
+                "不是"
+              ]
+            ]
+          ],
+          "requiredReason": true
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "p5-ncheck-1",
+      "lesson": "p5-nextplace",
+      "objective": "5N1.1",
+      "type": "number",
+      "prompt": [
+        "2 × 100,000,000 = ?",
+        "2 × 100,000,000 = ？"
+      ],
+      "answer": "200000000",
+      "feedback": [
+        "2 groups of 100,000,000 make 200,000,000.",
+        "2組100,000,000是200,000,000。"
+      ],
+      "hint": [
+        "Ten of one place make one of the next.",
+        "十個同一數位的單位可換成下一數位的一個單位。"
+      ],
+      "maxAnswer": 1000000000,
+      "calc": [
+        "product",
+        2,
+        100000000
+      ]
+    },
+    {
+      "id": "p5-ncheck-2",
+      "lesson": "p5-nextplace",
+      "objective": "5N1.1",
+      "type": "number",
+      "prompt": [
+        "7 × 10,000,000 = ?",
+        "7 × 10,000,000 = ？"
+      ],
+      "answer": "70000000",
+      "feedback": [
+        "7 groups of 10,000,000 make 70,000,000.",
+        "7組10,000,000是70,000,000。"
+      ],
+      "hint": [
+        "Ten of one place make one of the next.",
+        "十個同一數位的單位可換成下一數位的一個單位。"
+      ],
+      "maxAnswer": 1000000000,
+      "calc": [
+        "product",
+        7,
+        10000000
+      ]
+    },
+    {
+      "id": "p5-ncheck-3",
+      "lesson": "p5-readzeros",
+      "objective": "5N1.1",
+      "type": "number",
+      "prompt": [
+        "Write in digits: six hundred and five million, thirty thousand and forty.",
+        "用數字寫：六億零五百零三萬零四十。"
+      ],
+      "answer": "605030040",
+      "feedback": [
+        "six hundred and five million, thirty thousand and forty: 605,030,040.",
+        "六億零五百零三萬零四十：605,030,040。"
+      ],
+      "hint": [
+        "Zeros keep the empty places. Read in groups.",
+        "零保留空的數位。分組讀數。"
+      ],
+      "maxAnswer": 1000000000,
+      "named": [
+        "six hundred and five million, thirty thousand and forty",
+        "六億零五百零三萬零四十"
+      ]
+    },
+    {
+      "id": "p5-ncheck-4",
+      "lesson": "p5-readzeros",
+      "objective": "5N1.1",
+      "type": "number",
+      "prompt": [
+        "Write in digits: nine hundred million, sixty thousand and seven.",
+        "用數字寫：九億零六萬零七。"
+      ],
+      "answer": "900060007",
+      "feedback": [
+        "nine hundred million, sixty thousand and seven: 900,060,007.",
+        "九億零六萬零七：900,060,007。"
+      ],
+      "hint": [
+        "Zeros keep the empty places. Read in groups.",
+        "零保留空的數位。分組讀數。"
+      ],
+      "maxAnswer": 1000000000,
+      "named": [
+        "nine hundred million, sixty thousand and seven",
+        "九億零六萬零七"
+      ]
+    },
+    {
+      "id": "p5-ncheck-5",
+      "lesson": "p5-countcompare",
+      "objective": "5N1.1",
+      "type": "number",
+      "prompt": [
+        "From 70,000,000, count back by 1,000. What comes next?",
+        "從70,000,000倒數1,000，下一個數是甚麼？"
+      ],
+      "answer": "69999000",
+      "feedback": [
+        "70,000,000 − 1,000 = 69,999,000.",
+        "70,000,000 − 1,000 = 69,999,000。"
+      ],
+      "hint": [
+        "Compare from the highest place. The ones digit tells odd or even.",
+        "從最高位比較。個位數可判斷奇偶。"
+      ],
+      "maxAnswer": 1000000000,
+      "calc": [
+        "sum",
+        70000000,
+        -1000
+      ]
+    },
+    {
+      "id": "p5-ncheck-6",
+      "lesson": "p5-countcompare",
+      "objective": "5N1.2",
+      "type": "choice",
+      "prompt": [
+        "508,040,009 □ 508,004,900. Choose a sign.",
+        "508,040,009 □ 508,004,900，選符號。"
+      ],
+      "answer": ">",
+      "feedback": [
+        "508,040,009 > 508,004,900. Compare the highest differing place.",
+        "508,040,009 > 508,004,900。比較最高的不同數位。"
+      ],
+      "hint": [
+        "Compare from the highest place. The ones digit tells odd or even.",
+        "從最高位比較。個位數可判斷奇偶。"
+      ],
+      "maxAnswer": 1000000000,
+      "options": [
+        [
+          "<",
+          [
+            "<",
+            "<"
+          ]
+        ],
+        [
+          "=",
+          [
+            "=",
+            "="
+          ]
+        ],
+        [
+          ">",
+          [
+            ">",
+            ">"
+          ]
+        ]
+      ],
+      "calc": [
+        "compare",
+        508040009,
+        508004900
+      ]
+    },
+    {
+      "id": "p5-ncheck-7",
+      "lesson": "p5-roundlarge",
+      "objective": "5N1.3",
+      "type": "number",
+      "prompt": [
+        "Round 876,543,210 to the nearest hundred thousand.",
+        "把876,543,210四捨五入至最接近的十萬位。"
+      ],
+      "answer": "876500000",
+      "feedback": [
+        "Neighbours: 876,500,000, 876,600,000. 876,543,210 ≈ 876,500,000.",
+        "相鄰倍數：876,500,000、876,600,000。876,543,210 ≈ 876,500,000。"
+      ],
+      "hint": [
+        "Find the two neighbouring multiples. Halfway rounds up.",
+        "找出左右相鄰的倍數。在中間就進上去。"
+      ],
+      "maxAnswer": 1000000000,
+      "calc": [
+        "round",
+        876543210,
+        100000
+      ]
+    },
+    {
+      "id": "p5-ncheck-8",
+      "lesson": "p5-roundlarge",
+      "objective": "5N1.3",
+      "type": "number",
+      "prompt": [
+        "Round 64,500,000 to the nearest million.",
+        "把64,500,000四捨五入至最接近的百萬位。"
+      ],
+      "answer": "65000000",
+      "feedback": [
+        "Neighbours: 64,000,000, 65,000,000. 64,500,000 ≈ 65,000,000.",
+        "相鄰倍數：64,000,000、65,000,000。64,500,000 ≈ 65,000,000。"
+      ],
+      "hint": [
+        "Find the two neighbouring multiples. Halfway rounds up.",
+        "找出左右相鄰的倍數。在中間就進上去。"
+      ],
+      "maxAnswer": 1000000000,
+      "calc": [
+        "round",
+        64500000,
+        1000000
+      ]
+    },
+    {
+      "id": "p5-ncheck-9",
+      "lesson": "p5-estimatecollection",
+      "objective": "5N1.4",
+      "type": "number",
+      "prompt": [
+        "Example: 90 pages. A representative sample suggests about 230 items per page. Estimate the total.",
+        "例子：共有90頁，具代表性的樣本顯示每頁約230件，估計總數。"
+      ],
+      "answer": "20700",
+      "feedback": [
+        "90 × 230 ≈ 20,700 items. This assumes similar groups; the exact total is unknown.",
+        "90 × 230 ≈ 20,700件。假設各組相近，實際總數仍未知。"
+      ],
+      "hint": [
+        "Count a sample. Use it to estimate the whole.",
+        "數一個樣本，用它估計全部。"
+      ],
+      "maxAnswer": 1000000000,
+      "calc": [
+        "product",
+        90,
+        230
+      ]
+    },
+    {
+      "id": "p5-ncheck-10",
+      "lesson": "p5-estimatecollection",
+      "objective": "5N1.4",
+      "type": "number",
+      "prompt": [
+        "Example: 48 sections. A representative sample suggests about 130 items per section. Estimate the total.",
+        "例子：共有48區，具代表性的樣本顯示每區約130件，估計總數。"
+      ],
+      "answer": "6240",
+      "feedback": [
+        "48 × 130 ≈ 6,240 items. This assumes similar groups; the exact total is unknown.",
+        "48 × 130 ≈ 6,240件。假設各組相近，實際總數仍未知。"
+      ],
+      "hint": [
+        "Count a sample. Use it to estimate the whole.",
+        "數一個樣本，用它估計全部。"
+      ],
+      "maxAnswer": 1000000000,
+      "calc": [
+        "product",
+        48,
+        130
+      ]
+    },
+    {
+      "id": "p5-ncheck-11",
+      "lesson": "p5-compareestimates",
+      "objective": "5N1.4",
+      "type": "number",
+      "prompt": [
+        "Estimate: 27,500. Actual count: 26,840. How far apart are they?",
+        "估計27,500件，實際數算26,840件，相差多少件？"
+      ],
+      "answer": "660",
+      "feedback": [
+        "The difference is 660. The actual count is supplied.",
+        "相差660。已提供實際數算。"
+      ],
+      "hint": [
+        "Check how the sample was chosen. Keep both estimates.",
+        "檢查怎樣選樣本，保留兩次估計。"
+      ],
+      "maxAnswer": 1000000000,
+      "calc": [
+        "difference",
+        27500,
+        26840
+      ]
+    },
+    {
+      "id": "p5-ncheck-12",
+      "lesson": "p5-compareestimates",
+      "objective": "5N1.4",
+      "type": "choice",
+      "prompt": [
+        "Estimate visitors across a whole day. Is counting only the busiest hour enough?",
+        "估計全日訪客人數，只數最繁忙的一小時足夠嗎？"
+      ],
+      "answer": "no",
+      "feedback": [
+        "Sample different times and account for their lengths. One busy hour may overestimate quieter hours.",
+        "應抽樣不同時段，並考慮時段長短。繁忙一小時可能高估清閒時段。"
+      ],
+      "hint": [
+        "Check how the sample was chosen. Keep both estimates.",
+        "檢查怎樣選樣本，保留兩次估計。"
+      ],
+      "maxAnswer": 1000000000,
+      "options": [
+        [
+          "yes",
+          [
+            "Yes",
+            "是"
+          ]
+        ],
+        [
+          "no",
+          [
+            "No",
+            "不是"
+          ]
+        ]
+      ],
+      "requiredReason": true
+    }
+  ],
+  "activity": "activities/p5-multi-digit-numbers.html",
+  "inquiryTitle": [
+    "Which sample helps?",
+    "哪個樣本有幫助？"
+  ],
+  "inquiryIntro": [
+    "Choose a collection and two sampling methods. Predict, test, then explain what you can and cannot tell.",
+    "選一批物件和兩種抽樣方法，先預測再測試，說明能和不能判斷的事。"
+  ]
+};

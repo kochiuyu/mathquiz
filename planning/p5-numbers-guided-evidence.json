@@ -1,0 +1,192 @@
+{
+  "date": "2026-11-29",
+  "baseline": "a41325fc36af55ec1bed9bfd46af94fa3b2f96e6",
+  "stage": "local verified; public checks pending",
+  "inventory": {
+    "lessons": 6,
+    "guidedTasks": 12,
+    "practiceTasks": 54,
+    "checks": 12,
+    "objectives": [
+      "5N1.1",
+      "5N1.2",
+      "5N1.3",
+      "5N1.4"
+    ]
+  },
+  "static": {
+    "cases": [
+      {
+        "name": "Six lessons, 54 practice tasks, 12 guided tasks and 12 checks",
+        "pass": true
+      },
+      {
+        "name": "Independent arithmetic, sequences, comparison, parity and rounding",
+        "pass": true
+      },
+      {
+        "name": "All six rounding places and billion carry",
+        "pass": true
+      },
+      {
+        "name": "Named numeral fixtures and distinct English/Chinese groupings",
+        "pass": true
+      },
+      {
+        "name": "Numeric syntax, full width, commas and bounds",
+        "pass": true
+      },
+      {
+        "name": "Original attempt and one retry cannot be overwritten",
+        "pass": true
+      },
+      {
+        "name": "Sampling original, reveal gate and post-reveal revision",
+        "pass": true
+      },
+      {
+        "name": "Real collection original and first check retained",
+        "pass": true
+      },
+      {
+        "name": "Observation evidence and original inquiry retained",
+        "pass": true
+      },
+      {
+        "name": "Stale writes and stale reset refused",
+        "pass": true
+      },
+      {
+        "name": "Pupil namespaces, earlier keys and scoped reset",
+        "pass": true
+      },
+      {
+        "name": "Malformed future oversized and impossible nested records protected",
+        "pass": true
+      },
+      {
+        "name": "Blocked and quota storage keep temporary work with warning",
+        "pass": true
+      },
+      {
+        "name": "Check prompt novelty, required reasons and no automatic estimate mark",
+        "pass": true
+      },
+      {
+        "name": "Scripts parse and new grade navigation is bounded",
+        "pass": true
+      },
+      {
+        "name": "Shared navigation versioned on every consumer without record writes",
+        "pass": true
+      }
+    ],
+    "passed": 16,
+    "failed": []
+  },
+  "local": {
+    "done": true,
+    "count": 114,
+    "initialPassed": 113,
+    "initialFailures": [
+      {
+        "name": "Answers and retries en p5-readzeros together",
+        "error": "Navigation timeout lang=en&lesson=p5-readzeros&stage=together"
+      }
+    ],
+    "exactReruns": [
+      {
+        "name": "Answers and retries en p5-readzeros together",
+        "pass": true,
+        "restored": true
+      }
+    ],
+    "verifiedDistinct": 114,
+    "restored": true,
+    "nonP5StorageUnchanged": true,
+    "url": "http://127.0.0.1:8789/tests/p5-numbers.html?final=1",
+    "note": "The browser wait expired while the suite continued. The complete result was then read. One navigation timeout passed an exact isolated rerun. No runtime fix was needed. Earlier 104-case passing run excluded from final count."
+  },
+  "public": {
+    "status": "pending"
+  },
+  "exposure": {
+    "guideItems": 66,
+    "bankItems": 1908,
+    "checks": 12,
+    "exactPromptMatches": 0,
+    "numericCandidates": 13,
+    "report": "p5-numbers-exposure.json"
+  },
+  "manualLimitations": [
+    "Pupil trials",
+    "Independent mathematical and bilingual review",
+    "Screen-reader listening",
+    "Physical practical work and printing"
+  ],
+  "next": "P5 unlike fractions (5N2)",
+  "badgeRegression": {
+    "gates": 11,
+    "passed": 11,
+    "command": "node tests/badges-static.cjs",
+    "status": "passed"
+  },
+  "links": {
+    "checked": 309,
+    "broken": 0
+  },
+  "preservation": {
+    "baselineFiles": 1102,
+    "unchangedInherited": 1083,
+    "changed": [
+      "index.html",
+      "learn.html",
+      "learner-catalog.js",
+      "learner-ui.js",
+      "p1-levels.html",
+      "p1-review.html",
+      "p2-investigate.html",
+      "p2-learn.html",
+      "p2-review.html",
+      "p2-skill-levels.html",
+      "p3-learn.html",
+      "p3-review.html",
+      "p3-skill-levels.html",
+      "p4-learn.html",
+      "p4-review.html",
+      "p5-learn-data.js",
+      "p5-learn-store.js",
+      "p5-learn.css",
+      "p5-learn.html",
+      "p5-learn.js",
+      "p5-numbers-models.js",
+      "progress.html",
+      "README.md",
+      "planning/p4-p6-guided-sequence.md",
+      "planning/p5-guided-learning-plan.md",
+      "planning/p5-numbers-exposure.json",
+      "planning/p5-numbers-guided-evidence.json",
+      "planning/p5-numbers-guided-release.md",
+      "tests/p5-numbers-blocked.html",
+      "tests/p5-numbers-browser.js",
+      "tests/p5-numbers-static.cjs",
+      "tests/p5-numbers.html"
+    ],
+    "added": [
+      "p5-learn-data.js",
+      "p5-learn-store.js",
+      "p5-learn.css",
+      "p5-learn.html",
+      "p5-learn.js",
+      "p5-numbers-models.js",
+      "planning/p5-numbers-exposure.json",
+      "planning/p5-numbers-guided-evidence.json",
+      "planning/p5-numbers-guided-release.md",
+      "tests/p5-numbers-blocked.html",
+      "tests/p5-numbers-browser.js",
+      "tests/p5-numbers-static.cjs",
+      "tests/p5-numbers.html"
+    ],
+    "removed": []
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "guideItems": 66,
+  "bankItems": 1908,
+  "activity": "activities/p5-multi-digit-numbers.html",
+  "items": [
+    {
+      "id": "p5-ncheck-1",
+      "prompt": [
+        "2 × 100,000,000 = ?",
+        "2 × 100,000,000 = ？"
+      ],
+      "operands": [
+        2,
+        100000000
+      ],
+      "exact": [],
+      "numericCandidates": [
+        {
+          "source": "guide",
+          "id": "p5-nextplace-easy-2",
+          "prompt": [
+            "10 × 10,000,000 = ?",
+            "10 × 10,000,000 = ？"
+          ]
+        },
+        {
+          "source": "guide",
+          "id": "p5-countcompare-together-2",
+          "prompt": [
+            "From 100,000,000, count back by 1. What comes next?",
+            "從100,000,000倒數1，下一個數是甚麼？"
+          ]
+        },
+        {
+          "source": "guide",
+          "id": "p5-countcompare-normal-2",
+          "prompt": [
+            "From 100,000,000, count back by 1,000,000. What comes next?",
+            "從100,000,000倒數1,000,000，下一個數是甚麼？"
+          ]
+        },
+        {
+          "source": "guide",
+          "id": "p5-countcompare-difficult-2",
+          "prompt": [
+            "From 99,900,000, count forward by 100,000. What comes next?",
+            "從99,900,000順數100,000，下一個數是甚麼？"
+          ]
+        },
+        {
+          "source": "bank",
+          "id": "p5s-multidigitplace5a-easy-3",
+          "prompt": [
+            "Ten groups of 1000000 make what number? Guided step: Read each place carefully. Keep zero placeholders and check the requested operation.",
+            "10組1000000是多少？ 引導：看清楚每個數位，保留零佔位，並核對題目要求。"
+          ]
+        },
+        {
+          "source": "bank",
+          "id": "p5s-multidigitplace5a-normal-3",
+          "prompt": [
+            "Ten groups of 1000000 make what number?",
+            "10組1000000是多少？"
+          ]
+        },
+        {
+          "source": "bank",
+          "id": "p5s-multidigitplace5a-difficult-3",
+          "prompt": [
+            "Ten groups of 1000000 make what number? Complete the answer and the extra checks below.",
+            "10組1000000是多少？ 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "source": "bank",
+          "id": "p5s-multidigitsequence5a-easy-6",
+          "prompt": [
+            "Continue the sequence: 100002000, 100001000, 100000000, __. Guided step: Read each place carefully. Keep zero placeholders and check the requested operation.",
+            "續寫數列：100002000，100001000，100000000，__。 引導：看清楚每個數位，保留零佔位，並核對題目要求。"
+          ]
+        },
+        {
+          "source": "bank",
+          "id": "p5s-multidigitsequence5a-normal-6",
+          "prompt": [
+            "Continue the sequence: 100002000, 100001000, 100000000, __.",
+            "續寫數列：100002000，100001000，100000000，__。"
+          ]
+        },
+        {
+          "source": "bank",
+          "id": "p5s-multidigitsequence5a-difficult-6",
+          "prompt": [
+            "Continue the sequence: 100002000, 100001000, 100000000, __. Complete the answer and the extra checks below.",
+            "續寫數列：100002000，100001000，100000000，__。 完成答案及下方的額外核對。"
+          ]
+        },
+        {
+          "source": "bank",
+          "id": "p5s-multidigitround5a-easy-12",
+          "prompt": [
+            "Round 300000000 to the nearest 100000000 using the round-half-up rule. Guided step: Read each place carefully. Keep zero placeholders and check the requested operation.",
+            "把300000000四捨五入至最接近的100000000。 引導：看清楚每個數位，保留零佔位，並核對題目要求。"
+          ]
+        },
+        {
+          "source": "bank",
+          "id": "p5s-multidigitround5a-normal-12",
+          "prompt": [
+            "Round 300000000 to the nearest 100000000 using the round-half-up rule.",
+            "把300000000四捨五入至最接近的100000000。"
+          ]
+        },
+        {
+          "source": "bank",
+          "id": "p5s-multidigitround5a-difficult-12",
+          "prompt": [
+            "Round 300000000 to the nearest 100000000 using the round-half-up rule. Complete the answer and the extra checks below.",
+            "把300000000四捨五入至最接近的100000000。 完成答案及下方的額外核對。"
+          ]
+        }
+      ],
+      "activityNumericCandidate": true
+    },
+    {
+      "id": "p5-ncheck-2",
+      "prompt": [
+        "7 × 10,000,000 = ?",
+        "7 × 10,000,000 = ？"
+      ],
+      "operands": [
+        7,
+        10000000
+      ],
+      "exact": [],
+      "numericCandidates": [],
+      "activityNumericCandidate": true
+    },
+    {
+      "id": "p5-ncheck-3",
+      "prompt": [
+        "Write in digits: six hundred and five million, thirty thousand and forty.",
+        "用數字寫：六億零五百零三萬零四十。"
+      ],
+      "operands": [
+        605030040
+      ],
+      "exact": [],
+      "numericCandidates": [],
+      "activityNumericCandidate": false
+    },
+    {
+      "id": "p5-ncheck-4",
+      "prompt": [
+        "Write in digits: nine hundred million, sixty thousand and seven.",
+        "用數字寫：九億零六萬零七。"
+      ],
+      "operands": [
+        900060007
+      ],
+      "exact": [],
+      "numericCandidates": [],
+      "activityNumericCandidate": false
+    },
+    {
+      "id": "p5-ncheck-5",
+      "prompt": [
+        "From 70,000,000, count back by 1,000. What comes next?",
+        "從70,000,000倒數1,000，下一個數是甚麼？"
+      ],
+      "operands": [
+        70000000,
+        -1000
+      ],
+      "exact": [],
+      "numericCandidates": [],
+      "activityNumericCandidate": false
+    },
+    {
+      "id": "p5-ncheck-6",
+      "prompt": [
+        "508,040,009 □ 508,004,900. Choose a sign.",
+        "508,040,009 □ 508,004,900，選符號。"
+      ],
+      "operands": [
+        508040009,
+        508004900
+      ],
+      "exact": [],
+      "numericCandidates": [],
+      "activityNumericCandidate": false
+    },
+    {
+      "id": "p5-ncheck-7",
+      "prompt": [
+        "Round 876,543,210 to the nearest hundred thousand.",
+        "把876,543,210四捨五入至最接近的十萬位。"
+      ],
+      "operands": [
+        876543210,
+        100000
+      ],
+      "exact": [],
+      "numericCandidates": [],
+      "activityNumericCandidate": false
+    },
+    {
+      "id": "p5-ncheck-8",
+      "prompt": [
+        "Round 64,500,000 to the nearest million.",
+        "把64,500,000四捨五入至最接近的百萬位。"
+      ],
+      "operands": [
+        64500000,
+        1000000
+      ],
+      "exact": [],
+      "numericCandidates": [],
+      "activityNumericCandidate": false
+    },
+    {
+      "id": "p5-ncheck-9",
+      "prompt": [
+        "Example: 90 pages. A representative sample suggests about 230 items per page. Estimate the total.",
+        "例子：共有90頁，具代表性的樣本顯示每頁約230件，估計總數。"
+      ],
+      "operands": [
+        90,
+        230
+      ],
+      "exact": [],
+      "numericCandidates": [],
+      "activityNumericCandidate": false
+    },
+    {
+      "id": "p5-ncheck-10",
+      "prompt": [
+        "Example: 48 sections. A representative sample suggests about 130 items per section. Estimate the total.",
+        "例子：共有48區，具代表性的樣本顯示每區約130件，估計總數。"
+      ],
+      "operands": [
+        48,
+        130
+      ],
+      "exact": [],
+      "numericCandidates": [],
+      "activityNumericCandidate": false
+    },
+    {
+      "id": "p5-ncheck-11",
+      "prompt": [
+        "Estimate: 27,500. Actual count: 26,840. How far apart are they?",
+        "估計27,500件，實際數算26,840件，相差多少件？"
+      ],
+      "operands": [
+        27500,
+        26840
+      ],
+      "exact": [],
+      "numericCandidates": [],
+      "activityNumericCandidate": false
+    },
+    {
+      "id": "p5-ncheck-12",
+      "prompt": [
+        "Estimate visitors across a whole day. Is counting only the busiest hour enough?",
+        "估計全日訪客人數，只數最繁忙的一小時足夠嗎？"
+      ],
+      "operands": [],
+      "exact": [],
+      "numericCandidates": [],
+      "activityNumericCandidate": false
+    }
+  ],
+  "limits": "Normalized text and numeric candidate screen, not proof of individual prior exposure. Similar methods are expected. Qualitative item and model review must be recorded separately.",
+  "contentReview": {
+    "reviewer": "implementer, not independent",
+    "numericCandidates": "Thirteen candidates for ncheck-1 contain common place values, IDs or auxiliary data. Their full demands are other exchanges, counting, or rounding; none asks for 2 × 100,000,000. Two whole-activity candidate hits contain common magnitudes in unrelated tasks. ncheck-2 asks for 7 × 10,000,000, absent as a complete activity demand.",
+    "qualitativeReview": "ncheck-12 uses visitors over a day and a busiest-hour bias. Teaching uses book pages, mixed-density hall sections and sample size; the activity contrasts book words and spatial samples. This is transfer of a familiar sampling principle, not a new principle or a guarantee of unseen exposure.",
+    "activityKey": "Reviewed visible tasks and teacher key: 100010001/203004050 readings; counting from 999998/10000002; 123456789 at six places; 149999999/150000000/150000001/300000000 rounding; fictional 80 pages and 240/250/260-word samples. None is a new check situation. Some introductory teaching deliberately revisits these ideas.",
+    "limits": "Exact-prompt matching does not exhaust paraphrases. Repeat visits reuse all twelve checks. Individual prior exposure, actual oral reading, representative sampling and physical work require human observation."
+  }
+}

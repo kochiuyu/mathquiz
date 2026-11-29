@@ -1,4 +1,4 @@
-window.MathQuizLearnerCatalog={
+window.MathQuizLearnerCatalog = {
   "1": [
     {
       "id": "first",
@@ -2684,6 +2684,59 @@ window.MathQuizLearnerCatalog={
           "title": [
             "Solve in parts",
             "分步解題"
+          ]
+        }
+      ]
+    }
+  ],
+  "5": [
+    {
+      "id": "numbers",
+      "title": [
+        "Large numbers and estimation",
+        "大數與估計"
+      ],
+      "lessons": [
+        {
+          "id": "p5-nextplace",
+          "title": [
+            "Build the next place",
+            "建立下一數位"
+          ]
+        },
+        {
+          "id": "p5-readzeros",
+          "title": [
+            "Read and write zeros",
+            "讀寫含零的數"
+          ]
+        },
+        {
+          "id": "p5-countcompare",
+          "title": [
+            "Count and compare",
+            "數數與比較"
+          ]
+        },
+        {
+          "id": "p5-roundlarge",
+          "title": [
+            "Round large numbers",
+            "大數四捨五入"
+          ]
+        },
+        {
+          "id": "p5-estimatecollection",
+          "title": [
+            "Estimate a collection",
+            "估計一大批物件"
+          ]
+        },
+        {
+          "id": "p5-compareestimates",
+          "title": [
+            "Compare estimation methods",
+            "比較估計方法"
           ]
         }
       ]

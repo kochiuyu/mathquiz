@@ -2,6 +2,20 @@
 
 ## Current guided learning handoff
 
+**29 November 2026: P5 large numbers and estimation starts the separate P5 guided entry.** [Open P5 lessons](p5-learn.html?path=numbers) · [Release and verification](planning/p5-numbers-guided-release.md) · [Evidence](planning/p5-numbers-guided-evidence.json).
+
+Six bilingual lessons provide **12 guided tasks, 54 practice tasks and 12 sample checks** for 5N1.1–4. Place-value, counting and rounding models accompany original sampling estimates, real collection records and inquiry. Instructions stay short; required explanations remain visible. Earlier saved work is preserved.
+
+Local verification is complete; final public verification is recorded in the linked evidence. Pupil trials and independent review remain pending. P5's other 39 numbered objectives are not yet guided lessons.
+
+**Next unfinished step: P5 unlike fractions (5N2), six planned lessons.** Follow the [P5 queue](planning/p5-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Further general P1–P3 revisions remain deferred.
+
+Historical handoffs below retain their original scope; this current handoff supersedes their next steps.
+
+## Guided release history
+
+### P4 application review completion
+
 **29 November 2026: the separate P4 application review is published.** [Open P4 review](p4-review.html) · [Release and verification](planning/p4-review-release.md) · [Evidence](planning/p4-review-evidence.json).
 
 **18 bilingual screen tasks, nine practical stations and inquiry records** now complement the 93 P4 guided lessons. Original estimates, first answers, one supported retry and practical/inquiry evidence remain separate. Earlier saved work is preserved. There is no pass score or year-access gate.
@@ -12,7 +26,6 @@ The [P4 coverage review](planning/p4-coverage-review.md) maps all 53 objectives 
 
 Historical handoffs below retain their original scope; this current handoff supersedes their next steps.
 
-## Guided release history
 
 ### P4 coverage and readiness review
 

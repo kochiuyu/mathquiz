@@ -1,8 +1,8 @@
 # P5 guided learning plan
 
-25 November 2026. **Planning complete; guided P5 lessons are not implemented.** This is a teaching sequence and objective map, with practical evidence and scope boundaries. Individual questions and detailed scripts will be written during implementation.
+25 November 2026 plan; updated 29 November 2026. **The six 5N1 large-number lessons are implemented.** [Release](p5-numbers-guided-release.md). This teaching sequence maps 43 objectives; the other 39 numbered objectives remain planned guided work.
 
-**43 numbered objectives in 12 content units, plus integrated 5F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). The next implementation remains **P4 multiplication by two digits**, followed by the remaining P4 lessons and review, then P5 and P6. Further general P1–P3 revision stays deferred.
+**43 numbered objectives in 12 content units, plus integrated 5F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 teaching and its application review are implemented. Next is **P5 unlike fractions (5N2)**, followed by the rest of P5 and its review, then P6. Further general P1–P3 revision stays deferred.
 
 ## Sources and existing resources
 
@@ -266,7 +266,7 @@ Possible investigations: compare two large-collection estimation methods; find d
 
 ## Delivery order
 
-1. Large numbers and estimation (5N1), establishing the separate P5 entry.
+1. **Implemented:** [Large numbers and estimation (5N1), six lessons](p5-numbers-guided-release.md), establishing the separate P5 entry.
 2. Unlike fractions (5N2), then fraction multiplication (5N3).
 3. Decimal multiplication (5N4), then fraction division and mixed applications (5N5).
 4. Letters and expressions (5A1), then equations (5A2); these may be brought forward when prerequisites are secure.
@@ -293,6 +293,6 @@ Before moving beyond P5, audit every objective against actual lessons and practi
 
 ## Status and next action
 
-Planning only. [Verification evidence](p5-p6-guided-planning-evidence.json) records the inventory, objective/lesson mappings, links and unchanged source files. No new pupil page, question, score or storage record is introduced here.
+[Original planning evidence](p5-p6-guided-planning-evidence.json) records the planning-only inventory and mappings. [5N1 implementation evidence](p5-numbers-guided-evidence.json) separately records the first P5 learner release. The rest of this sequence remains planned.
 
-**Next: implement P5 large numbers and estimation (5N1).** [P4 coverage and its separate application review are implemented](p4-review-release.md). Follow the [cross-year handoff](p4-p6-guided-sequence.md).
+**Next: implement P5 unlike fractions (5N2).** [P4 coverage and its separate application review are implemented](p4-review-release.md). Follow the [cross-year handoff](p4-p6-guided-sequence.md).
