@@ -1,0 +1,87 @@
+{
+  "guideItems": 44,
+  "bankItems": 1908,
+  "items": [
+    {
+      "id": "p5-lcheck-1",
+      "prompt": [
+        "k is the number of buttons in a box. What does k represent?",
+        "k代表盒內鈕扣的數目。k代表甚麼？"
+      ],
+      "answer": "0",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    },
+    {
+      "id": "p5-lcheck-2",
+      "prompt": [
+        "n is the number of counters in a bag. If n is 17, how many counters are in the bag?",
+        "n代表袋中珠子的數目。若n是17，袋中有多少粒珠？"
+      ],
+      "answer": "17",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    },
+    {
+      "id": "p5-lcheck-3",
+      "prompt": [
+        "A bag has k counters. Add 13. Write the new count.",
+        "袋中有k粒珠，加入13粒。用代數式表示新數目。"
+      ],
+      "answer": "k+13",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    },
+    {
+      "id": "p5-lcheck-4",
+      "prompt": [
+        "A box holds 24 pencils. It has n pencils, no more than 24. Write the number of empty spaces.",
+        "盒可放24枝筆，已有n枝（不多於24枝）。用代數式表示空位數目。"
+      ],
+      "answer": "24-n",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    },
+    {
+      "id": "p5-lcheck-5",
+      "prompt": [
+        "Each of 7 bags has x counters. Write the total count.",
+        "7袋珠，每袋有x粒。用代數式表示總數。"
+      ],
+      "answer": "7x",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    },
+    {
+      "id": "p5-lcheck-6",
+      "prompt": [
+        "Share k metres of ribbon equally among 8 people. Write the metres each receives.",
+        "k米絲帶平均分給8人。用代數式表示每人所得米數。"
+      ],
+      "answer": "k/8",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    },
+    {
+      "id": "p5-lcheck-7",
+      "prompt": [
+        "One notebook costs $n. Buy 7 and pay $3 delivery. Write the total cost ($).",
+        "每本筆記簿n元，買7本，另付運費3元。用代數式表示總費用（元）。"
+      ],
+      "answer": "7n+3",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    },
+    {
+      "id": "p5-lcheck-8",
+      "prompt": [
+        "Share x metres of ribbon equally among 5 people. Each gets 4 more metres. Write the metres each has.",
+        "x米絲帶平均分給5人，每人再獲4米。用代數式表示每人共有的米數。"
+      ],
+      "answer": "x/5+4",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    }
+  ],
+  "limits": "Exact full prompt screening against guided tasks and the current bank. Shared algebraic forms are expected; this is not a claim of unseen pupil exposure. Existing activity and model contexts remain available."
+}

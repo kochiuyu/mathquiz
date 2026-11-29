@@ -2,6 +2,20 @@
 
 ## Current guided learning handoff
 
+**30 November 2026: P5 letters and expressions is implemented; publication verification is in progress.** [Open lessons](p5-learn.html?path=letters) · [Release and verification](planning/p5-letters-guided-release.md) · [Evidence](planning/p5-letters-guided-evidence.json).
+
+Four bilingual lessons provide **8 guided tasks, 36 practice tasks and 8 sample checks** for 5A1.1–2. Equal bags, shared ribbons and two-value tables connect letters, quantities and expression notation. First responses, supported retries and practical/inquiry records stay separate. Earlier saved work is preserved; P5 now has **34 lessons across six topics**.
+
+Classroom trials and independent reviews remain pending. P5's other 23 objectives await guided lessons.
+
+**Next unfinished step: P5 balance and simple equations (5A2), six planned lessons.** Follow the [P5 queue](planning/p5-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Further general P1–P3 revisions remain deferred.
+
+Historical handoffs below retain their original scope; this current handoff supersedes their next steps.
+
+## Guided release history
+
+### P5 fraction-division completion
+
 **29 November 2026: P5 fraction division and mixed applications is published and verified.** [Open lessons](p5-learn.html?path=quotient) · [Release and verification](planning/p5-quotient-guided-release.md) · [Evidence](planning/p5-quotient-guided-evidence.json).
 
 Seven bilingual lessons provide **14 guided tasks, 63 practice tasks and 14 sample checks** for 5N5.1–4. Sharing, equal-unit counting, reciprocal reasoning, calculation order, leftovers and unit prices accompany short instructions. Original estimates, first answers and revisions stay separate. Earlier saved work is preserved; P5 now has **30 lessons across five topics**.
@@ -12,7 +26,7 @@ Seven bilingual lessons provide **14 guided tasks, 63 practice tasks and 14 samp
 
 Historical handoffs below retain their original scope; this current handoff supersedes their next steps.
 
-## Guided release history
+
 
 ### P5 decimal-multiplication completion
 

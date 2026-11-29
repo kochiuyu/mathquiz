@@ -2944,6 +2944,43 @@ window.MathQuizLearnerCatalog = {
           ]
         }
       ]
+    },
+    {
+      "id": "letters",
+      "title": [
+        "Letters and expressions",
+        "字母與代數式"
+      ],
+      "lessons": [
+        {
+          "id": "p5-letternumber",
+          "title": [
+            "A letter stands for a number",
+            "字母代表數"
+          ]
+        },
+        {
+          "id": "p5-writequantity",
+          "title": [
+            "Write a quantity",
+            "表示一個量"
+          ]
+        },
+        {
+          "id": "p5-readnotation",
+          "title": [
+            "Read multiplication and division notation",
+            "讀乘除的寫法"
+          ]
+        },
+        {
+          "id": "p5-describerelation",
+          "title": [
+            "Describe a relationship",
+            "表示數量關係"
+          ]
+        }
+      ]
     }
   ]
 };

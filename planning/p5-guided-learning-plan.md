@@ -1,8 +1,8 @@
 # P5 guided learning plan
 
-25 November 2026 plan; updated 29 November 2026. **The first five units (5N1-5N5), 30 lessons and 18 numbered objectives are implemented.** [Latest release](p5-quotient-guided-release.md). This sequence maps 43 objectives; the other 25 remain planned guided work.
+25 November 2026 plan; updated 30 November 2026. **The first six units (5N1–5N5 and 5A1), 34 lessons and 20 numbered objectives are implemented.** [Latest release](p5-letters-guided-release.md). This sequence maps 43 objectives; the other 23 remain planned guided work.
 
-**43 numbered objectives in 12 content units, plus integrated 5F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 teaching and its application review are implemented. Next is **P5 letters and expressions (5A1)**, followed by the rest of P5 and its review, then P6. Further general P1–P3 revision stays deferred.
+**43 numbered objectives in 12 content units, plus integrated 5F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 teaching and its application review are implemented. Next is **P5 balance and simple equations (5A2)**, followed by the rest of P5 and its review, then P6. Further general P1–P3 revision stays deferred.
 
 ## Sources and existing resources
 
@@ -133,6 +133,8 @@ Practical evidence: Use strips or measured lengths to show how many fractional g
 Scope: Three-fraction division and three-fraction multiplication/division contain at most one mixed number. No required ratio-colon notation. Finding an original amount from a given fraction belongs in equations (5A2/6A1), not this route. Fractional relative difference and fractional increase/decrease problems are excluded. General mixed expressions contain three quantities, not an arbitrary long chain.
 
 ### 5A1 Letters for numbers / 用字母表示數
+
+**Implemented: four bilingual lessons, 36 practice tasks, eight guided tasks and eight sample checks.** [Release and evidence](p5-letters-guided-release.md). Classroom/independent validation remains pending.
 
 Useful first: Whole-number operations and quantity relationships; fraction notation for division.
 
@@ -273,7 +275,7 @@ Possible investigations: compare two large-collection estimation methods; find d
 1. **Implemented:** [Large numbers and estimation (5N1), six lessons](p5-numbers-guided-release.md), establishing the separate P5 entry.
 2. **Implemented:** [Unlike fractions (5N2), six lessons](p5-unlike-guided-release.md). **Implemented:** [fraction multiplication (5N3), five lessons](p5-product-guided-release.md).
 3. **Implemented:** [Decimal multiplication (5N4), six lessons](p5-decimalproduct-guided-release.md). **Implemented:** [Fraction division and mixed applications (5N5), seven lessons](p5-quotient-guided-release.md).
-4. **Next:** Letters and expressions (5A1), then equations (5A2); these may be brought forward when prerequisites are secure.
+4. **Implemented:** [Letters and expressions (5A1), four lessons](p5-letters-guided-release.md). **Next:** balance and equations (5A2), six lessons; prerequisites are expressions and inverse operations.
 5. Circles (5S1), then solids (5S2); separate cross-sections/frameworks from nets/spheres if sessions become crowded.
 6. Polygon area (5M1), then volume (5M2), with the cube/cuboid prerequisite already taught.
 7. Compound bar charts (5D1), with large-number scales and original data.
@@ -297,6 +299,6 @@ Before moving beyond P5, audit every objective against actual lessons and practi
 
 ## Status and next action
 
-[Original planning evidence](p5-p6-guided-planning-evidence.json) records the planning-only inventory and mappings. [5N1 implementation evidence](p5-numbers-guided-evidence.json) separately records the first P5 learner release. [5N2 implementation evidence](p5-unlike-guided-evidence.json) records the six unlike-fraction lessons. [5N3 implementation evidence](p5-product-guided-evidence.json) records five multiplication lessons. [5N4 implementation evidence](p5-decimalproduct-guided-evidence.json) records six decimal-multiplication lessons. The remaining 29 objectives await guided lessons.
+[Original planning evidence](p5-p6-guided-planning-evidence.json) records the planning-only inventory and mappings. [5N1 implementation evidence](p5-numbers-guided-evidence.json) separately records the first P5 learner release. [5N2 implementation evidence](p5-unlike-guided-evidence.json) records the six unlike-fraction lessons. [5N3 implementation evidence](p5-product-guided-evidence.json) records five multiplication lessons. [5N4 implementation evidence](p5-decimalproduct-guided-evidence.json) records six decimal-multiplication lessons. [5N5 implementation evidence](p5-quotient-guided-evidence.json) records seven fraction-division lessons. [5A1 implementation evidence](p5-letters-guided-evidence.json) records four expression lessons. The remaining 23 objectives await guided lessons.
 
-**Next: implement P5 fraction division and mixed applications (5N5), seven planned lessons.** [P4 coverage and its separate application review are implemented](p4-review-release.md). Follow the [cross-year handoff](p4-p6-guided-sequence.md).
+**Next: implement P5 balance and simple equations (5A2), six planned lessons.** [P4 coverage and its separate application review are implemented](p4-review-release.md). Follow the [cross-year handoff](p4-p6-guided-sequence.md).
