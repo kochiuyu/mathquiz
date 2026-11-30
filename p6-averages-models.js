@@ -12,7 +12,7 @@ return `<figure class="av-chart"><svg viewBox="0 0 360 270" role="img" aria-labe
 const presets=[
  [{values:['1','4','7']},{values:['0','4','8']},{values:['2','4','6','8']}],
  [{values:['3','7','8','6']},{values:['0','5','9','10']},{values:['4','6','7','9','10','12']}],
- [{values:['0','4','8']},{values:['4','6','8','10','12','14']},{values:['1.5','2.5','3.5','4.5']}],
+ [{values:['0','4','8']},{values:['4','6','8','10','12','14']},{values:['1.5','2.5','3.5','4.5'],unit:['Length (cm)','長度（厘米）']}],
  [{operation:'missing',known:['8','12','16'],count:4,mean:'11'},{operation:'missing',known:['6','12'],count:3,mean:'6'},{operation:'missing',known:['3','5','7','9','11'],count:6,mean:'7'}],
  [{values:['0','3','6','9','12','18'],unit:['Visitors','訪客數']},{operation:'total',mean:'4.5',count:4,unit:['Books','本數']},{values:['1','4'],unit:['Apples','蘋果數']}]
 ];

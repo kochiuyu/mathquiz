@@ -1364,16 +1364,16 @@ window.MathQuizP6AveragesData={
           "operation": "mean",
           "answer": "2.4",
           "unitLabel": [
-            "counters",
-            "粒"
+            "cm",
+            "厘米"
           ],
           "feedback": [
             "1.2 + 2.4 + 3.6 = 7.2; 7.2 ÷ 3 = 2.4.",
             "1.2 + 2.4 + 3.6 = 7.2；7.2 ÷ 3 = 2.4。"
           ],
           "prompt": [
-            "Counts: 1.2, 2.4, 3.6. Find the average.",
-            "數量：1.2、2.4、3.6，求平均數。"
+            "Lengths (cm): 1.2, 2.4, 3.6. Find the average.",
+            "長度（厘米）：1.2、2.4、3.6，求平均數。"
           ],
           "estimate": true
         }
@@ -1440,16 +1440,16 @@ window.MathQuizP6AveragesData={
           "operation": "mean",
           "answer": "4",
           "unitLabel": [
-            "counters",
-            "粒"
+            "cm",
+            "厘米"
           ],
           "feedback": [
             "2.5 + 3.5 + 4.5 + 5.5 = 16; 16 ÷ 4 = 4.",
             "2.5 + 3.5 + 4.5 + 5.5 = 16；16 ÷ 4 = 4。"
           ],
           "prompt": [
-            "Counts: 2.5, 3.5, 4.5, 5.5. Find the average.",
-            "數量：2.5、3.5、4.5、5.5，求平均數。"
+            "Lengths (cm): 2.5, 3.5, 4.5, 5.5. Find the average.",
+            "長度（厘米）：2.5、3.5、4.5、5.5，求平均數。"
           ],
           "estimate": true
         },
@@ -1828,8 +1828,8 @@ window.MathQuizP6AveragesData={
           "operation": "missing",
           "answer": "4.5",
           "unitLabel": [
-            "counters",
-            "粒"
+            "cm",
+            "厘米"
           ],
           "feedback": [
             "3 × 4 − (1.5 + 2.5 + 3.5) = 4.5. Substitute to check.",
@@ -1843,8 +1843,8 @@ window.MathQuizP6AveragesData={
           "count": 4,
           "mean": "3",
           "prompt": [
-            "1.5, 2.5, 3.5, ?. Average 3. Find ?.",
-            "1.5、2.5、3.5、?，平均數是3，求？。"
+            "Lengths (cm): 1.5, 2.5, 3.5, ?. Average 3. Find ?.",
+            "長度（厘米）：1.5、2.5、3.5、?，平均數是3，求？。"
           ]
         }
       ],
@@ -2670,16 +2670,16 @@ window.MathQuizP6AveragesData={
       "operation": "mean",
       "answer": "2.9",
       "unitLabel": [
-        "counters",
-        "粒"
+        "cm",
+        "厘米"
       ],
       "feedback": [
         "1.1 + 2.3 + 3.5 + 4.7 = 11.6; 11.6 ÷ 4 = 2.9.",
         "1.1 + 2.3 + 3.5 + 4.7 = 11.6；11.6 ÷ 4 = 2.9。"
       ],
       "prompt": [
-        "Counts: 1.1, 2.3, 3.5, 4.7. Find the average.",
-        "數量：1.1、2.3、3.5、4.7，求平均數。"
+        "Lengths (cm): 1.1, 2.3, 3.5, 4.7. Find the average.",
+        "長度（厘米）：1.1、2.3、3.5、4.7，求平均數。"
       ],
       "estimate": true
     },
@@ -2752,8 +2752,8 @@ window.MathQuizP6AveragesData={
       "operation": "missing",
       "answer": "2.2",
       "unitLabel": [
-        "counters",
-        "粒"
+        "cm",
+        "厘米"
       ],
       "feedback": [
         "4 × 4 − (3.4 + 4.6 + 5.8) = 2.2. Substitute to check.",
@@ -2767,8 +2767,8 @@ window.MathQuizP6AveragesData={
       "count": 4,
       "mean": "4",
       "prompt": [
-        "?, 3.4, 4.6, 5.8. Average 4. Find ?.",
-        "?、3.4、4.6、5.8，平均數是4，求？。"
+        "Lengths (cm): ?, 3.4, 4.6, 5.8. Average 4. Find ?.",
+        "長度（厘米）：?、3.4、4.6、5.8，平均數是4，求？。"
       ]
     },
     {

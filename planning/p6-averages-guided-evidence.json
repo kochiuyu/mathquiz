@@ -47,12 +47,80 @@
       ]
     }
   },
-  "public": {},
-  "fixes": [],
+  "public": {
+    "averages": {
+      "count": 119,
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 23,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-equalgroups easy",
+          "error": "Navigation timeout lang=en&lesson=p6-equalgroups&stage=easy",
+          "exactRerunPassed": true,
+          "rerunCases": 1,
+          "restored": true
+        }
+      ]
+    },
+    "circlearea": {
+      "count": 115,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 23
+    },
+    "circumference": {
+      "count": 133,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 23
+    }
+  },
+  "fixes": [
+    {
+      "issue": "Decimal measurements were labelled as counter counts",
+      "resolution": "Use centimetre length labels for fractional data and their model; retain fractional averages of whole-object counts",
+      "affectedTasks": [
+        "p6-totalcount-normal-3",
+        "p6-totalcount-difficult-2",
+        "p6-avcheck-6",
+        "p6-missingdatum-normal-3",
+        "p6-avcheck-8"
+      ],
+      "staticRegressionPassed": true,
+      "browserReverification": "pending"
+    }
+  ],
   "limits": [
     "Classroom trials",
     "Independent mathematics and Traditional Chinese review",
     "Screen-reader listening",
     "Physical printing and actual counter/paper activities"
-  ]
+  ],
+  "preCorrectionBrowser": {
+    "local": {
+      "count": 119,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 0
+    },
+    "public": {
+      "count": 119,
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 23,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-equalgroups easy",
+          "error": "Navigation timeout lang=en&lesson=p6-equalgroups&stage=easy",
+          "exactRerunPassed": true,
+          "rerunCases": 1,
+          "restored": true
+        }
+      ]
+    }
+  }
 }
