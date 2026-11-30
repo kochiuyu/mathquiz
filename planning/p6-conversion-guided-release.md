@@ -40,7 +40,7 @@ All 65 authored calculations and 976 rounding cases were independently checked w
 
 Local conversion and division suites cover every response stage in both languages, 320/768-pixel lesson layouts, all model choices, syntax, lowest terms, precision, required estimates/reasons, original work, practical and inquiry records, stale/protected/blocked storage, pupil navigation, earlier-grade lessons/reviews and preservation of all non-owned storage. Test fixtures back up and restore their exact keys; no real pupil answers are submitted. The current local results are recorded in [release evidence](p6-conversion-guided-evidence.json).
 
-Public deployment, exact file readbacks and public browser runs are pending at this pre-publication checkpoint. Final results will replace this paragraph after verification.
+**522 local/public browser executions passed:** 114 conversion cases and 147 division-compatibility cases on each origin. No case reruns were needed. All 23 non-owned public storage keys remained unchanged and owned test fixtures were restored. The runtime Pages deployment succeeded; all 41 changed/added public files and ten exact versioned assets matched, with three exact repository readbacks. All 400 selected documentation links resolved; 1,240 inherited files were unchanged, 28 were modified, 13 added and none removed. The release table rendered five lessons; the plan rendered 43 objective rows and both next-step anchors. The first plan preview returned a transient GitHub Unicorn error page and timed out waiting for tables; its exact URL passed on retry. Final documentation deployment/readbacks are recorded separately in the completion report.
 
 ## Limits and next step
 

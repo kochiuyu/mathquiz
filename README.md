@@ -1,10 +1,10 @@
 # MathQuiz · Hong Kong primary mathematics
 
-**30 November 2026: P6 fraction–decimal conversion is implemented; public verification is pending.** [Open lessons](p6-learn.html?path=conversion) · [Release](planning/p6-conversion-guided-release.md) · [Evidence](planning/p6-conversion-guided-evidence.json).
+**30 November 2026: P6 fraction–decimal conversion is published and verified.** [Open lessons](p6-learn.html?path=conversion) · [Release](planning/p6-conversion-guided-release.md) · [Evidence](planning/p6-conversion-guided-evidence.json).
 
 **Five bilingual lessons, 10 guided examples, 45 practice tasks and 10 topic checks** support 6N2.1–2. Equivalent forms, expansion, division, rounding and comparison use exact values. First answers, supported retries, estimates and practical/inquiry records remain separate. P6 now has **12 lessons across two topics**; earlier saved work is preserved.
 
-Local browser suites and independent arithmetic checks passed. Final local/public totals will be recorded after deployment. Classroom trials and independent reviews remain pending.
+**522 local/public browser executions passed**, alongside 29 static gates, 65 independent task calculations and 976 rounding cases. All 41 release files, ten versioned assets and 400 selected documentation links verified. The transient GitHub plan-preview error passed its exact retry. Classroom trials and independent reviews remain pending.
 
 **Next unfinished step: P6 percentage meaning (6N3).** Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). General P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
 

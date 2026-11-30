@@ -1,5 +1,5 @@
 {
-  "status": "local validation; public deployment pending",
+  "status": "published and verified",
   "date": "2026-11-30",
   "baseline": "b80a6dcd96ec0a9340d217dc19c5b00cb87414a6",
   "topic": "conversion",
@@ -14,10 +14,10 @@
   "local": {
     "conversion": {
       "cases": 114,
-      "failed": [],
       "done": true,
+      "failed": [],
       "restored": true,
-      "nonOwnedStorage": {
+      "storage": {
         "count": 0,
         "sameKeys": true,
         "sameValues": true
@@ -25,10 +25,10 @@
     },
     "division": {
       "cases": 147,
-      "failed": [],
       "done": true,
+      "failed": [],
       "restored": true,
-      "nonOwnedStorage": {
+      "storage": {
         "count": 0,
         "sameKeys": true,
         "sameValues": true
@@ -53,5 +53,127 @@
     "Independent mathematics and Traditional Chinese review pending",
     "Screen-reader listening pending",
     "Actual practical work pending"
+  ],
+  "public": {
+    "conversion": {
+      "cases": 114,
+      "done": true,
+      "failed": [],
+      "restored": true,
+      "storage": {
+        "count": 23,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    },
+    "division": {
+      "done": true,
+      "restored": true,
+      "cases": 147,
+      "failed": [],
+      "storage": {
+        "sameValues": true,
+        "count": 23,
+        "sameKeys": true
+      }
+    }
+  },
+  "browserExecutions": 522,
+  "runtimeCommit": "b66a53a18ecf31d2600b7d365eb0700eee50cd63",
+  "runtimeDeployment": [
+    {
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46399171487",
+      "id": 46399171487
+    }
+  ],
+  "readback": {
+    "files": 41,
+    "allMatched": true,
+    "versionedAssets": 10,
+    "allVersionedMatched": true
+  },
+  "repositoryReadbacks": [
+    {
+      "path": "p6-conversion-data.js",
+      "match": true
+    },
+    {
+      "path": "p6-conversion-store.js",
+      "match": true
+    },
+    {
+      "path": "p6-learn-topics.js",
+      "match": true
+    }
+  ],
+  "renderedDocuments": {
+    "releaseLessonRows": 5,
+    "planObjectiveRows": 43,
+    "deliveryAnchor": true,
+    "percentageAnchor": true,
+    "initialPlanPreview": "GitHub Unicorn error page; wait for tables timed out",
+    "exactRetry": "Same commit and path rendered 43 objective rows and both anchors"
+  },
+  "inventory": {
+    "baselineFiles": 1268,
+    "unchanged": 1240,
+    "modified": [
+      "index.html",
+      "learn.html",
+      "learner-catalog.js",
+      "p1-levels.html",
+      "p1-review.html",
+      "p2-investigate.html",
+      "p2-learn.html",
+      "p2-review.html",
+      "p2-skill-levels.html",
+      "p3-learn.html",
+      "p3-review.html",
+      "p3-skill-levels.html",
+      "p4-learn.html",
+      "p4-review.html",
+      "p5-learn.html",
+      "p5-review.html",
+      "p6-learn-store.js",
+      "p6-learn.css",
+      "p6-learn.html",
+      "p6-learn.js",
+      "progress.html",
+      "README.md",
+      "planning/p4-p6-guided-sequence.md",
+      "planning/p6-guided-learning-plan.md",
+      "tests/p6-division-blocked.html",
+      "tests/p6-division-browser.js",
+      "tests/p6-division-static.cjs",
+      "tests/p6-division.html"
+    ],
+    "added": [
+      "p6-conversion-data.js",
+      "p6-conversion-models.js",
+      "p6-conversion-store.js",
+      "p6-learn-topics.js",
+      "planning/p6-conversion-guided-evidence.json",
+      "planning/p6-conversion-guided-release.md",
+      "planning/p6-conversion-independent-evidence.json",
+      "tests/p6-conversion-blocked.html",
+      "tests/p6-conversion-browser.js",
+      "tests/p6-conversion-oracle-input.json",
+      "tests/p6-conversion-oracle.py",
+      "tests/p6-conversion-static.cjs",
+      "tests/p6-conversion.html"
+    ],
+    "removed": [],
+    "links": 400
+  },
+  "screenshots": [
+    "English live 360px conversion model inspected, no overflow",
+    "Traditional Chinese local 360px false-tie comparison inspected, no overflow"
+  ],
+  "publicationNotes": [
+    "Browser suites passed without case reruns.",
+    "GitHub plan preview initially returned its Unicorn error page; the exact same URL rendered successfully on retry.",
+    "Final documentation deployment and readbacks are recorded in the external completion report."
   ]
 }
