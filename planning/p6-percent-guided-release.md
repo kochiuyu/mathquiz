@@ -44,7 +44,9 @@ Fourteen percentage static gates, twelve conversion gates and seventeen division
 
 Browser suites cover both languages, all response stages and model choices, 320/768-pixel layouts, keyboard grids, original/revised patterns, named-whole requirements, draft warnings, reset/reload/language behavior, syntax and reduction, stale/protected/blocked storage, observations, inquiry, pupil navigation and earlier lessons/reviews. All fixture keys are backed up and restored; non-owned storage is compared without exposing pupil answers.
 
-Local and public totals, publication and file readbacks will be recorded after verification. See [release evidence](p6-percent-guided-evidence.json).
+**752 selected local/public cases verified**: 115 percentage, 114 conversion and 147 division cases on each origin. Two local inherited cases timed out while loading a page (conversion: expand-fraction Difficult; division: small-units Together); each passed its exact rerun. The original failures and reruns are retained. The final full percentage suite passed after the draft-protection fix. Public result details, including any exact reruns, are retained in [release evidence](p6-percent-guided-evidence.json). All fixture keys were restored and non-owned storage kept the same keys and values.
+
+The runtime [deployment succeeded](https://github.com/kochiuyu/mathquiz/actions/runs/46404708817). All 44 release files and ten exact versioned assets matched the local source, and the three new runtime files matched repository readbacks. All 409 selected relative documentation links resolved; 1,249 inherited files were unchanged. Final documentation deployment/readbacks are recorded separately in the attached completion report.
 
 ## Limits and handoff
 

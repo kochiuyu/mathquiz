@@ -1,5 +1,5 @@
 {
-  "status": "376 selected local cases verified; public validation pending",
+  "status": "published; 752 selected local/public cases verified, with original failures and exact reruns retained",
   "date": "2026-11-30",
   "baseline": "245ed9f2f002e2268b9f288196601c62ad633d69",
   "topic": "percent",
@@ -110,7 +110,41 @@
       }
     }
   },
-  "public": {},
+  "public": {
+    "percent": {
+      "cases": 115,
+      "done": true,
+      "failed": [],
+      "restored": true,
+      "storage": {
+        "count": 23,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    },
+    "conversion": {
+      "cases": 114,
+      "done": true,
+      "failed": [],
+      "restored": true,
+      "storage": {
+        "count": 23,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    },
+    "division": {
+      "cases": 147,
+      "done": true,
+      "failed": [],
+      "restored": true,
+      "storage": {
+        "count": 23,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    }
+  },
   "limitations": [
     "Classroom trials pending",
     "Independent mathematics/Traditional Chinese review pending",
@@ -131,5 +165,320 @@
       "hiddenDraftInvisible": true,
       "overflow": false
     }
+  },
+  "runtimePublication": {
+    "sha": "2c6b17083fab0539db7d6a7f9c920719e1f623d8",
+    "deployments": [
+      {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46404708817",
+        "id": 46404708817
+      }
+    ],
+    "files": [
+      {
+        "path": "index.html",
+        "match": true
+      },
+      {
+        "path": "learn.html",
+        "match": true
+      },
+      {
+        "path": "learner-catalog.js",
+        "match": true
+      },
+      {
+        "path": "p1-levels.html",
+        "match": true
+      },
+      {
+        "path": "p1-review.html",
+        "match": true
+      },
+      {
+        "path": "p2-investigate.html",
+        "match": true
+      },
+      {
+        "path": "p2-learn.html",
+        "match": true
+      },
+      {
+        "path": "p2-review.html",
+        "match": true
+      },
+      {
+        "path": "p2-skill-levels.html",
+        "match": true
+      },
+      {
+        "path": "p3-learn.html",
+        "match": true
+      },
+      {
+        "path": "p3-review.html",
+        "match": true
+      },
+      {
+        "path": "p3-skill-levels.html",
+        "match": true
+      },
+      {
+        "path": "p4-learn.html",
+        "match": true
+      },
+      {
+        "path": "p4-review.html",
+        "match": true
+      },
+      {
+        "path": "p5-learn.html",
+        "match": true
+      },
+      {
+        "path": "p5-review.html",
+        "match": true
+      },
+      {
+        "path": "p6-learn-topics.js",
+        "match": true
+      },
+      {
+        "path": "p6-learn.css",
+        "match": true
+      },
+      {
+        "path": "p6-learn.html",
+        "match": true
+      },
+      {
+        "path": "p6-learn.js",
+        "match": true
+      },
+      {
+        "path": "progress.html",
+        "match": true
+      },
+      {
+        "path": "README.md",
+        "match": true
+      },
+      {
+        "path": "planning/p4-p6-guided-sequence.md",
+        "match": true
+      },
+      {
+        "path": "planning/p6-guided-learning-plan.md",
+        "match": true
+      },
+      {
+        "path": "tests/p6-conversion-blocked.html",
+        "match": true
+      },
+      {
+        "path": "tests/p6-conversion-browser.js",
+        "match": true
+      },
+      {
+        "path": "tests/p6-conversion-static.cjs",
+        "match": true
+      },
+      {
+        "path": "tests/p6-conversion.html",
+        "match": true
+      },
+      {
+        "path": "tests/p6-division-blocked.html",
+        "match": true
+      },
+      {
+        "path": "tests/p6-division-browser.js",
+        "match": true
+      },
+      {
+        "path": "tests/p6-division-static.cjs",
+        "match": true
+      },
+      {
+        "path": "tests/p6-division.html",
+        "match": true
+      },
+      {
+        "path": "p6-percent-data.js",
+        "match": true
+      },
+      {
+        "path": "p6-percent-models.js",
+        "match": true
+      },
+      {
+        "path": "p6-percent-store.js",
+        "match": true
+      },
+      {
+        "path": "planning/p6-percent-guided-evidence.json",
+        "match": true
+      },
+      {
+        "path": "planning/p6-percent-guided-release.md",
+        "match": true
+      },
+      {
+        "path": "planning/p6-percent-independent-evidence.json",
+        "match": true
+      },
+      {
+        "path": "tests/p6-percent-blocked.html",
+        "match": true
+      },
+      {
+        "path": "tests/p6-percent-browser.js",
+        "match": true
+      },
+      {
+        "path": "tests/p6-percent-oracle-input.json",
+        "match": true
+      },
+      {
+        "path": "tests/p6-percent-oracle.py",
+        "match": true
+      },
+      {
+        "path": "tests/p6-percent-static.cjs",
+        "match": true
+      },
+      {
+        "path": "tests/p6-percent.html",
+        "match": true
+      }
+    ],
+    "versionedAssets": [
+      {
+        "url": "p6-percent-data.js?v=p6-percent-r1",
+        "match": true
+      },
+      {
+        "url": "p6-percent-store.js?v=p6-percent-r1",
+        "match": true
+      },
+      {
+        "url": "p6-percent-models.js?v=p6-percent-r1",
+        "match": true
+      },
+      {
+        "url": "p6-learn-topics.js?v=p6-percent-r1",
+        "match": true
+      },
+      {
+        "url": "p6-learn.js?v=p6-percent-r1",
+        "match": true
+      },
+      {
+        "url": "p6-learn.css?v=p6-percent-r1",
+        "match": true
+      },
+      {
+        "url": "learner-catalog.js?v=p6-percent-r1",
+        "match": true
+      },
+      {
+        "url": "tests/p6-division-browser.js?v=p6-percent-r1",
+        "match": true
+      },
+      {
+        "url": "tests/p6-conversion-browser.js?v=p6-percent-r1",
+        "match": true
+      },
+      {
+        "url": "tests/p6-percent-browser.js?v=p6-percent-r1",
+        "match": true
+      }
+    ]
+  },
+  "sourceInventory": {
+    "baselineFiles": 1281,
+    "unchanged": 1249,
+    "modified": [
+      "index.html",
+      "learn.html",
+      "learner-catalog.js",
+      "p1-levels.html",
+      "p1-review.html",
+      "p2-investigate.html",
+      "p2-learn.html",
+      "p2-review.html",
+      "p2-skill-levels.html",
+      "p3-learn.html",
+      "p3-review.html",
+      "p3-skill-levels.html",
+      "p4-learn.html",
+      "p4-review.html",
+      "p5-learn.html",
+      "p5-review.html",
+      "p6-learn-topics.js",
+      "p6-learn.css",
+      "p6-learn.html",
+      "p6-learn.js",
+      "progress.html",
+      "README.md",
+      "planning/p4-p6-guided-sequence.md",
+      "planning/p6-guided-learning-plan.md",
+      "tests/p6-conversion-blocked.html",
+      "tests/p6-conversion-browser.js",
+      "tests/p6-conversion-static.cjs",
+      "tests/p6-conversion.html",
+      "tests/p6-division-blocked.html",
+      "tests/p6-division-browser.js",
+      "tests/p6-division-static.cjs",
+      "tests/p6-division.html"
+    ],
+    "added": [
+      "p6-percent-data.js",
+      "p6-percent-models.js",
+      "p6-percent-store.js",
+      "planning/p6-percent-guided-evidence.json",
+      "planning/p6-percent-guided-release.md",
+      "planning/p6-percent-independent-evidence.json",
+      "tests/p6-percent-blocked.html",
+      "tests/p6-percent-browser.js",
+      "tests/p6-percent-oracle-input.json",
+      "tests/p6-percent-oracle.py",
+      "tests/p6-percent-static.cjs",
+      "tests/p6-percent.html"
+    ],
+    "removed": [],
+    "links": 409
+  },
+  "repositoryRuntimeReadbacks": [
+    {
+      "path": "p6-percent-data.js",
+      "match": true
+    },
+    {
+      "path": "p6-percent-store.js",
+      "match": true
+    },
+    {
+      "path": "p6-percent-models.js",
+      "match": true
+    }
+  ],
+  "distinctSelectedCases": {
+    "local": 376,
+    "public": 376,
+    "total": 752,
+    "rerunsCountedAsReplacement": true
+  },
+  "liveVisual": {
+    "width": 360,
+    "language": "en",
+    "lesson": "p6-percentbeyond",
+    "example": "0.5%",
+    "equation": "0.5% = 1/200 = 0.005",
+    "overflow": false,
+    "zoomLabel": "one 1% cell",
+    "screenshot": "browser-screenshots/screenshot-2026-11-30T11-01-30-839Z-fb4b1425.png"
   }
 }
