@@ -1,0 +1,63 @@
+{
+  "topic": "P6 circumference",
+  "status": "validation-in-progress",
+  "baseline": "3cd7c7fc582143ab15e0b1e72e1ac8b909653ca3",
+  "lessons": 6,
+  "guided": 12,
+  "practice": 54,
+  "checks": 12,
+  "objectives": [
+    "6M3.1",
+    "6M3.2"
+  ],
+  "staticGates": 116,
+  "independentTaskCases": 78,
+  "independentModelCases": 75,
+  "local": {
+    "circumference": {
+      "count": 133,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "finalAffectedReruns": [
+        "Circumference models en p6-circleboundary",
+        "Circumference models zh p6-circleboundary"
+      ]
+    },
+    "volume": {
+      "count": 133,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-litrecube difficult",
+          "error": "Navigation timeout lang=en&lesson=p6-litrecube&stage=difficult",
+          "exactRerunPassed": true,
+          "rerunCases": 1,
+          "restored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "angles": {
+      "count": 130,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    }
+  },
+  "public": {},
+  "fixes": [
+    {
+      "stage": "diagram review",
+      "failure": "Composite caps used different horizontal and vertical radii, drawing an ellipse instead of a semicircle.",
+      "resolution": "Use equal SVG radii for both curved ends; add a geometry assertion and inspect phone rendering.",
+      "affectedLocalRerunsPassed": true
+    }
+  ],
+  "limits": [
+    "Classroom trials",
+    "Independent mathematics and Traditional Chinese review",
+    "Screen-reader listening",
+    "Physical printing and actual string/rolling measurements"
+  ]
+}

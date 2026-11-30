@@ -3632,6 +3632,57 @@ window.MathQuizLearnerCatalog ={
           ]
         }
       ]
+    },
+    {
+      "id": "circumference",
+      "title": [
+        "Circumference",
+        "圓周"
+      ],
+      "lessons": [
+        {
+          "id": "p6-circlemeasure",
+          "title": [
+            "Measure around a circle",
+            "量度圓周"
+          ]
+        },
+        {
+          "id": "p6-piratio",
+          "title": [
+            "Compare circumference and diameter",
+            "比較圓周與直徑"
+          ]
+        },
+        {
+          "id": "p6-circumference",
+          "title": [
+            "Use pi to find circumference",
+            "用圓周率求圓周"
+          ]
+        },
+        {
+          "id": "p6-inversecircle",
+          "title": [
+            "Find a radius or diameter",
+            "求半徑或直徑"
+          ]
+        },
+        {
+          "id": "p6-partcircle",
+          "title": [
+            "Trace part-circle boundaries",
+            "描出部分圓的邊界"
+          ]
+        },
+        {
+          "id": "p6-circleboundary",
+          "title": [
+            "Combine curved and straight edges",
+            "合併曲邊與直邊"
+          ]
+        }
+      ]
     }
   ]
 };

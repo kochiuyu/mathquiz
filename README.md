@@ -1,5 +1,16 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**30 November 2026: P6 circumference is implemented; release verification is in progress.** [Open lessons](p6-learn.html?path=circumference) · [Release](planning/p6-circumference-guided-release.md) · [Evidence](planning/p6-circumference-guided-evidence.json).
+
+**Six bilingual lessons, twelve guided examples, 54 practice tasks and twelve sample checks** support 6M3.1–2. Circle ratios, direct/inverse circumference, part-circle boundaries and exposed composite edges use short instructions and diagrams. A separate notebook keeps predictions and actual measurements of three circles, with one repeat per object. P6 now has **47 lessons across eight topics**, supporting twenty numbered objectives. Earlier saved work is preserved.
+
+Classroom trials, independent reviews and actual circle measurements remain pending. Supplied calculations do not certify physical measuring skill.
+
+**Next unfinished step: P6 circle area (6M5), after this release is verified.** Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Broad P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
+
+## Previous P6 volume handoff
+
+
 **30 November 2026: P6 volume and capacity is published and verified.** [Open lessons](p6-learn.html?path=volume) · [Release](planning/p6-volume-guided-release.md) · [Evidence](planning/p6-volume-guided-evidence.json).
 
 **Six bilingual lessons, twelve guided examples, 54 practice tasks and twelve sample checks** support 6M2.1–2. Capacity conversions, measuring-cup scales, tank rise and overflow models lead to separate actual measurement records. Original estimates, first readings and one repeat remain separate. P6 now has **41 lessons across seven topics**, supporting eighteen numbered objectives. Earlier saved work is preserved.

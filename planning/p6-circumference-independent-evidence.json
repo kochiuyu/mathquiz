@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "taskCases": 78,
+  "modelCases": 75,
+  "method": "Python Fraction reconstructs circle fractions plus exposed straight edges, inverse values, and rounded measured ratios. Classification checks do not verify actual physical measurements."
+}
