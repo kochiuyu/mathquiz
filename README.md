@@ -1,5 +1,16 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**1 December 2026: P6 line graphs is implemented; release verification is in progress.** [Open lessons](p6-learn.html?path=linegraphs) · [Release](planning/p6-linegraphs-guided-release.md) · [Evidence](planning/p6-linegraphs-guided-evidence.json).
+
+**Five bilingual lessons, ten guided examples, 45 practice tasks and ten sample checks** support 6D2.1–3. Read change over time, compare two series and construct graphs from a source table. Blank graph builders keep first and later drawings separately. P6 now has **62 lessons across eleven topics**, supporting 28 numbered objectives. Earlier saved work is preserved.
+
+Classroom trials, independent reviews and actual data collection remain pending.
+
+**Next unfinished step: P6 time and speed (6M4), after this release is verified.** Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Broad P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
+
+## Previous P6 averages handoff
+
+
 **1 December 2026: P6 averages is published and verified.** [Open lessons](p6-learn.html?path=averages) · [Release](planning/p6-averages-guided-release.md) · [Evidence](planning/p6-averages-guided-evidence.json).
 
 **Five bilingual lessons, ten guided examples, 45 practice tasks and ten sample checks** support 6D1.1–3. Move counters, estimate an average line, calculate from total/count, recover missing data and explain averages in context. Original estimates and actual investigation records remain separate. P6 now has **57 lessons across ten topics**, supporting 25 numbered objectives. Earlier saved work is preserved.

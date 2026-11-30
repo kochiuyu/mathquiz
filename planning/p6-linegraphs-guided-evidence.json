@@ -1,0 +1,76 @@
+{
+  "topic": "P6 line graphs",
+  "status": "validation-in-progress",
+  "baseline": "bc467a66d8aa44949695d0334667f20c1e8cbb7a",
+  "lessons": 5,
+  "guided": 10,
+  "practice": 45,
+  "checks": 10,
+  "objectives": [
+    "6D2.1",
+    "6D2.2",
+    "6D2.3"
+  ],
+  "staticGates": 157,
+  "independentTaskCases": 31,
+  "independentCoordinateCases": 16,
+  "local": {
+    "linegraphs": {
+      "count": 116,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 0,
+      "finalAffectedReruns": [
+        "Line models en p6-twolines",
+        "Line models zh p6-twolines"
+      ]
+    },
+    "averages": {
+      "count": 119,
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 0,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-averagebars normal",
+          "error": "Navigation timeout lang=en&lesson=p6-averagebars&stage=normal",
+          "exactRerunPassed": true,
+          "rerunCases": 1,
+          "restored": true
+        }
+      ]
+    },
+    "circlearea": {
+      "count": 115,
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 0,
+      "failures": []
+    }
+  },
+  "public": {},
+  "fixes": [
+    "The comparison caption now identifies a single-series example and points to example 2 for two-series comparison. Both-language affected model cases passed again."
+  ],
+  "limits": [
+    "Classroom trials",
+    "Independent mathematics and Traditional Chinese review",
+    "Screen-reader listening",
+    "Physical printing and actual data collection"
+  ],
+  "manualLocal": {
+    "viewport": 360,
+    "effectiveViewport": 345,
+    "englishBuilderNoOverflow": true,
+    "previewDidNotSave": true,
+    "nativeEnterSavedFirstAndLater": true,
+    "firstPointRetained": "13",
+    "laterPoint": "12",
+    "laterFieldsBlank": true,
+    "recordsRestored": true,
+    "chineseTwoSeriesPoints": 8,
+    "chineseTwoSeriesSegments": 6,
+    "chineseNoOverflow": true
+  }
+}

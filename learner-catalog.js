@@ -3771,6 +3771,50 @@ window.MathQuizLearnerCatalog ={
           ]
         }
       ]
+    },
+    {
+      "id": "linegraphs",
+      "title": [
+        "Line graphs",
+        "折線圖"
+      ],
+      "lessons": [
+        {
+          "id": "p6-barslines",
+          "title": [
+            "From bars to lines",
+            "從棒形圖到折線圖"
+          ]
+        },
+        {
+          "id": "p6-readchange",
+          "title": [
+            "Read values and changes",
+            "讀數值及變化"
+          ]
+        },
+        {
+          "id": "p6-twolines",
+          "title": [
+            "Compare two lines",
+            "比較兩條折線"
+          ]
+        },
+        {
+          "id": "p6-plotpoints",
+          "title": [
+            "Choose scales and plot",
+            "選刻度及標點"
+          ]
+        },
+        {
+          "id": "p6-checklines",
+          "title": [
+            "Join and check",
+            "連線及核對"
+          ]
+        }
+      ]
     }
   ]
 };

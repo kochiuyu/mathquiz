@@ -1,8 +1,8 @@
 # P6 guided learning plan
 
-1 December 2026. **The plan is complete; fifty-seven lessons cover decimal division (6N1.1–5), fraction–decimal conversion (6N2.1–2), percentage meaning (6N3.1–3), applications (6N4.1), equations (6A1.1–2), angle measurement (6M1.1–3), volume/capacity (6M2.1–2), circumference (6M3.1–2), circle area (6M5.1–2) and averages (6D1.1–3).** [Open lessons](../p6-learn.html?path=averages) · [Release](p6-averages-guided-release.md). This is a teaching sequence and objective map, with practical evidence and scope boundaries. Individual questions and detailed scripts are written during implementation.
+1 December 2026. **The plan is complete; sixty-two lessons cover decimal division (6N1.1–5), fraction–decimal conversion (6N2.1–2), percentage meaning (6N3.1–3), applications (6N4.1), equations (6A1.1–2), angle measurement (6M1.1–3), volume/capacity (6M2.1–2), circumference (6M3.1–2), circle area (6M5.1–2), averages (6D1.1–3) and line graphs (6D2.1–3).** [Open lessons](../p6-learn.html?path=linegraphs) · [Release](p6-linegraphs-guided-release.md). This is a teaching sequence and objective map, with practical evidence and scope boundaries. Individual questions and detailed scripts are written during implementation.
 
-**43 numbered objectives in 15 content units, plus integrated 6F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 and P5 resources, coverage and application reviews are complete. The next implementation is **P6 line graphs (6D2)**. P6 has ten of fifteen content units implemented, supporting twenty-five of its 43 numbered objectives; the remaining 18 and later units are pending. Further general P1–P3 revision stays deferred.
+**43 numbered objectives in 15 content units, plus integrated 6F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 and P5 resources, coverage and application reviews are complete. The next implementation is **P6 time and speed (6M4)**. P6 has eleven of fifteen content units implemented, supporting twenty-eight of its 43 numbered objectives; the remaining 15 and later units are pending. Further general P1–P3 revision stays deferred.
 
 ## Sources and existing resources
 
@@ -271,6 +271,8 @@ Scope: Name the number of data values and retain any zero entries. Do not silent
 
 ### 6D2 Read change on line graphs / 折線圖
 
+**Implemented:** [five guided lessons](../p6-learn.html?path=linegraphs), [release and boundaries](p6-linegraphs-guided-release.md), [evidence](p6-linegraphs-guided-evidence.json). Separate first/later graph constructions and actual source records are retained.
+
 Useful first: P4–P5 chart axes, scales and paired data.
 
 L1 From bars to change over time → L2 Read values and trends → L3 Compare two series → L4 Choose axes and plot points → L5 Join and check against the table.
@@ -333,7 +335,7 @@ Possible investigations: test when rounded conversions hide a difference; measur
 2. **Implemented:** fraction–decimal conversion (6N2), five lessons. [Release](p6-conversion-guided-release.md). **Implemented:** percentage meaning (6N3), five lessons. [Release](p6-percent-guided-release.md). **Implemented:** percentage applications (6N4), five lessons. [Release](p6-percentuse-guided-release.md).
 3. **Implemented:** equations (6A1), seven lessons with direct story relations and substitution checks. [Release](p6-equations-guided-release.md).
 4. **Implemented:** angle measurement (6M1), volume/capacity (6M2), and circumference (6M3), six lessons each. Circle area (6M5), five lessons, is also implemented.
-5. **Implemented:** averages (6D1), five lessons. **Next:** line graphs (6D2). Line-graph reading will then support travel graphs.
+5. **Implemented:** averages (6D1) and line graphs (6D2), five lessons each. Line-graph reading will then support travel graphs.
 6. Time and speed (6M4), in the three releases specified in its route.
 7. Symmetry (6S1), pie interpretation (6D3), then chart choice and critique (6D4).
 8. Whole-P6 coverage and fresh application review, including cumulative P4–P6 connections and practical/inquiry evidence. Keep TSA-style practice separate from curriculum completion. After that review, return to broader revision informed by pupil use.
@@ -356,9 +358,9 @@ Before moving beyond P6, audit every objective against actual lessons and practi
 
 ## Status and next action
 
-Seven decimal-division lessons, five conversion lessons, five percentage-meaning lessons, five percentage-application lessons, seven equation lessons, six angle lessons, six volume/capacity lessons, six circumference lessons, five circle-area lessons and five averages lessons, with separate checks, are implemented for 6N1.1–5, 6N2.1–2, 6N3.1–3, 6N4.1, 6A1.1–2, 6M1.1–3, 6M2.1–2, 6M3.1–2, 6M5.1–2 and 6D1.1–3. [Averages evidence](p6-averages-guided-evidence.json). [Circle-area evidence](p6-circlearea-guided-evidence.json). [Circumference evidence](p6-circumference-guided-evidence.json). [Volume evidence](p6-volume-guided-evidence.json). [Angle evidence](p6-angles-guided-evidence.json). [Equation evidence](p6-equations-guided-evidence.json). [Application evidence](p6-percentuse-guided-evidence.json). [Percentage evidence](p6-percent-guided-evidence.json). [Conversion evidence](p6-conversion-guided-evidence.json). [Release evidence](p6-division-guided-evidence.json) records the current validation; the [original planning evidence](p5-p6-guided-planning-evidence.json) remains historical. Other P6 content units are planned, not taught by this release. Pupil and independent review remain pending.
+Seven decimal-division lessons, five conversion lessons, five percentage-meaning lessons, five percentage-application lessons, seven equation lessons, six angle lessons, six volume/capacity lessons, six circumference lessons, five circle-area lessons, five averages lessons and five line-graph lessons, with separate checks, are implemented for 6N1.1–5, 6N2.1–2, 6N3.1–3, 6N4.1, 6A1.1–2, 6M1.1–3, 6M2.1–2, 6M3.1–2, 6M5.1–2, 6D1.1–3 and 6D2.1–3. [Line-graph evidence](p6-linegraphs-guided-evidence.json). [Averages evidence](p6-averages-guided-evidence.json). [Circle-area evidence](p6-circlearea-guided-evidence.json). [Circumference evidence](p6-circumference-guided-evidence.json). [Volume evidence](p6-volume-guided-evidence.json). [Angle evidence](p6-angles-guided-evidence.json). [Equation evidence](p6-equations-guided-evidence.json). [Application evidence](p6-percentuse-guided-evidence.json). [Percentage evidence](p6-percent-guided-evidence.json). [Conversion evidence](p6-conversion-guided-evidence.json). [Release evidence](p6-division-guided-evidence.json) records the current validation; the [original planning evidence](p5-p6-guided-planning-evidence.json) remains historical. Other P6 content units are planned, not taught by this release. Pupil and independent review remain pending.
 
-**Next: line graphs (6D2), following its planned route above.** Follow the [cross-year handoff](p4-p6-guided-sequence.md). No score gate is imposed.
+**Next: time and speed (6M4), following its planned releases above.** Follow the [cross-year handoff](p4-p6-guided-sequence.md). No score gate is imposed.
 
 Current equation release validation: 1,276 selected local/public cases verified, with fixes and exact reruns retained. The equation release evidence records the checks. Classroom and independent reviews remain pending.
 
@@ -386,3 +388,8 @@ Five circle-area lessons bring P6 to **52 lessons across nine topics**, supporti
 ## P6 averages handoff
 
 Five averages lessons bring P6 to **57 lessons across ten topics**, supporting **25 of 43 numbered objectives**. Next: **line graphs (6D2)**. Actual investigations and classroom readiness require human observation.
+
+
+## P6 line-graph handoff
+
+Five line-graph lessons bring P6 to **62 lessons across eleven topics**, supporting **28 of 43 numbered objectives**. Next: **time and speed (6M4)**. Actual construction and data collection require human observation.

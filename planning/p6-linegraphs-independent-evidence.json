@@ -1,0 +1,243 @@
+{
+  "taskCases": [
+    {
+      "id": "p6-readchange-together-1",
+      "passed": true
+    },
+    {
+      "id": "p6-readchange-together-2",
+      "passed": true
+    },
+    {
+      "id": "p6-readchange-easy-1",
+      "passed": true
+    },
+    {
+      "id": "p6-readchange-easy-2",
+      "passed": true
+    },
+    {
+      "id": "p6-readchange-easy-3",
+      "passed": true
+    },
+    {
+      "id": "p6-readchange-normal-1",
+      "passed": true
+    },
+    {
+      "id": "p6-readchange-normal-2",
+      "passed": true
+    },
+    {
+      "id": "p6-readchange-normal-3",
+      "passed": true
+    },
+    {
+      "id": "p6-readchange-difficult-1",
+      "passed": true
+    },
+    {
+      "id": "p6-readchange-difficult-2",
+      "passed": true
+    },
+    {
+      "id": "p6-readchange-difficult-3",
+      "passed": true
+    },
+    {
+      "id": "p6-twolines-together-1",
+      "passed": true
+    },
+    {
+      "id": "p6-twolines-together-2",
+      "passed": true
+    },
+    {
+      "id": "p6-twolines-easy-1",
+      "passed": true
+    },
+    {
+      "id": "p6-twolines-easy-2",
+      "passed": true
+    },
+    {
+      "id": "p6-twolines-easy-3",
+      "passed": true
+    },
+    {
+      "id": "p6-twolines-normal-1",
+      "passed": true
+    },
+    {
+      "id": "p6-twolines-normal-2",
+      "passed": true
+    },
+    {
+      "id": "p6-twolines-normal-3",
+      "passed": true
+    },
+    {
+      "id": "p6-twolines-difficult-1",
+      "passed": true
+    },
+    {
+      "id": "p6-twolines-difficult-2",
+      "passed": true
+    },
+    {
+      "id": "p6-twolines-difficult-3",
+      "passed": true
+    },
+    {
+      "id": "p6-checklines-together-1",
+      "passed": true
+    },
+    {
+      "id": "p6-checklines-easy-1",
+      "passed": true
+    },
+    {
+      "id": "p6-checklines-normal-1",
+      "passed": true
+    },
+    {
+      "id": "p6-checklines-difficult-1",
+      "passed": true
+    },
+    {
+      "id": "p6-lgcheck-3",
+      "passed": true
+    },
+    {
+      "id": "p6-lgcheck-4",
+      "passed": true
+    },
+    {
+      "id": "p6-lgcheck-5",
+      "passed": true
+    },
+    {
+      "id": "p6-lgcheck-6",
+      "passed": true
+    },
+    {
+      "id": "p6-lgcheck-9",
+      "passed": true
+    }
+  ],
+  "coordinateCases": [
+    {
+      "example": 0,
+      "series": 0,
+      "point": 0,
+      "x": "50",
+      "y": "164"
+    },
+    {
+      "example": 0,
+      "series": 0,
+      "point": 1,
+      "x": "430/3",
+      "y": "131"
+    },
+    {
+      "example": 0,
+      "series": 0,
+      "point": 2,
+      "x": "710/3",
+      "y": "295/2"
+    },
+    {
+      "example": 0,
+      "series": 0,
+      "point": 3,
+      "x": "330",
+      "y": "229/2"
+    },
+    {
+      "example": 1,
+      "series": 0,
+      "point": 0,
+      "x": "50",
+      "y": "295/2"
+    },
+    {
+      "example": 1,
+      "series": 0,
+      "point": 1,
+      "x": "290/3",
+      "y": "1015/8"
+    },
+    {
+      "example": 1,
+      "series": 0,
+      "point": 2,
+      "x": "190",
+      "y": "425/4"
+    },
+    {
+      "example": 1,
+      "series": 0,
+      "point": 3,
+      "x": "330",
+      "y": "1015/8"
+    },
+    {
+      "example": 1,
+      "series": 1,
+      "point": 0,
+      "x": "50",
+      "y": "1015/8"
+    },
+    {
+      "example": 1,
+      "series": 1,
+      "point": 1,
+      "x": "290/3",
+      "y": "295/2"
+    },
+    {
+      "example": 1,
+      "series": 1,
+      "point": 2,
+      "x": "190",
+      "y": "1015/8"
+    },
+    {
+      "example": 1,
+      "series": 1,
+      "point": 3,
+      "x": "330",
+      "y": "425/4"
+    },
+    {
+      "example": 2,
+      "series": 0,
+      "point": 0,
+      "x": "50",
+      "y": "230"
+    },
+    {
+      "example": 2,
+      "series": 0,
+      "point": 1,
+      "x": "430/3",
+      "y": "755/4"
+    },
+    {
+      "example": 2,
+      "series": 0,
+      "point": 2,
+      "x": "710/3",
+      "y": "295/2"
+    },
+    {
+      "example": 2,
+      "series": 0,
+      "point": 3,
+      "x": "330",
+      "y": "425/4"
+    }
+  ],
+  "passed": true
+}
