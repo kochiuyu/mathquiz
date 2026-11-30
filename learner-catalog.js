@@ -3727,6 +3727,50 @@ window.MathQuizLearnerCatalog ={
           ]
         }
       ]
+    },
+    {
+      "id": "averages",
+      "title": [
+        "Averages",
+        "平均數"
+      ],
+      "lessons": [
+        {
+          "id": "p6-equalgroups",
+          "title": [
+            "Level unequal groups",
+            "把各組調成一樣多"
+          ]
+        },
+        {
+          "id": "p6-averagebars",
+          "title": [
+            "Estimate from bars",
+            "從棒形圖估計"
+          ]
+        },
+        {
+          "id": "p6-totalcount",
+          "title": [
+            "Total, then divide",
+            "求總數，再相除"
+          ]
+        },
+        {
+          "id": "p6-missingdatum",
+          "title": [
+            "Find a missing value",
+            "求缺少的數據"
+          ]
+        },
+        {
+          "id": "p6-averagecontext",
+          "title": [
+            "Explain an average",
+            "解釋平均數"
+          ]
+        }
+      ]
     }
   ]
 };

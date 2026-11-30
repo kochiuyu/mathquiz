@@ -1,0 +1,58 @@
+{
+  "topic": "P6 averages",
+  "status": "validation-in-progress",
+  "baseline": "d64b6462fa538e6854e46797ad03ad401cec245c",
+  "lessons": 5,
+  "guided": 10,
+  "practice": 45,
+  "checks": 10,
+  "objectives": [
+    "6D1.1",
+    "6D1.2",
+    "6D1.3"
+  ],
+  "staticGates": 143,
+  "independentTaskCases": 48,
+  "independentModelCases": 15,
+  "independentRedistributions": 22,
+  "independentBalances": 11,
+  "local": {
+    "averages": {
+      "count": 119,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 0
+    },
+    "circlearea": {
+      "count": 115,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 0
+    },
+    "circumference": {
+      "count": 133,
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 0,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-piratio difficult",
+          "error": "Navigation timeout lang=en&lesson=p6-piratio&stage=difficult",
+          "exactRerunPassed": true,
+          "rerunCases": 1,
+          "restored": true
+        }
+      ]
+    }
+  },
+  "public": {},
+  "fixes": [],
+  "limits": [
+    "Classroom trials",
+    "Independent mathematics and Traditional Chinese review",
+    "Screen-reader listening",
+    "Physical printing and actual counter/paper activities"
+  ]
+}

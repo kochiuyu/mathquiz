@@ -1,0 +1,8 @@
+{
+  "numericTasks": 48,
+  "modelCalculations": 15,
+  "independentRedistributions": 22,
+  "independentBalances": 11,
+  "passed": true,
+  "method": "Python Fraction arithmetic, reconstructed missing totals, redistribution conservation and excess-gap equality"
+}
