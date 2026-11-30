@@ -1,6 +1,6 @@
 # P5 explore and draw circles guided release
 
-30 November 2026. Implementation ready; local and public verification in progress.
+30 November 2026. Published runtime; selected local and public verification completed.
 
 [Open lessons](../p5-learn.html?path=circles) · [Evidence](p5-circles-guided-evidence.json) · [P5 plan](p5-guided-learning-plan.md#5s1-circles--圓)
 
@@ -37,11 +37,32 @@ Earlier topic teaching data, stores/models, marking.js, algebra5.js and the P5 p
 
 ## Verification
 
-Selected local and public checks are in progress. Independent Decimal calculations verify radius/diameter/opening values; geometry checks cover centre choices, equal distances, boundary endpoints, rotated diameters, longest joining segments and the generated compass paths. Conceptual language also receives author review; this is not independent teaching validation.
+**1,972 distinct selected browser cases verified: 986 local and 986 public.** Exact retries count once; original failures remain in [evidence](p5-circles-guided-evidence.json).
 
-Initial corrections retained in evidence: full-width compass values needed normalization before storage-bound checks; hidden input values reflected into their defaults and did not trigger draft warnings; the blank centre option needed an explicit default to avoid a false warning. The reload fixture now distinguishes a blank new builder from saved drawing previews. Model notes were made specific to the selected example, including the two-diameter case. Initial diagnostic runs are excluded from the final distinct count.
+| Suite | Local cases verified | Public cases verified |
+| --- | --- | --- |
+| circles | 77 | 77 |
+| volume | 118 | 118 |
+| area | 104 | 104 |
+| equations | 104 | 104 |
+| letters | 76 | 76 |
+| quotient | 120 | 120 |
+| decimalproduct | 98 | 98 |
+| product | 82 | 82 |
+| unlike | 92 | 92 |
+| numbers | 115 | 115 |
 
-Eight sample checks are screened against 44 lesson tasks and the existing 1,908-item bank. Two checks reuse generic wording with different diagrams; no exact lesson prompt-plus-figure pair duplicates. See the [exposure audit](p5-circles-exposure.json). Shared structures, repeated visits and accessible activity/model contexts prevent a claim of unseen pupil exposure.
+All suite-owned test records were restored. Local suites preserved zero non-owned keys; public suites preserved 24 non-owned keys and their exact values. The new suite covers both languages, all stages, phone/tablet layouts, every model, drawing original/revision/reload, incomplete constructions, draft warnings, full-width decimal answers, three pupils, stale writes/resets, damaged/blocked storage, practical records, inquiry and notebook revisions.
+
+**185 static gates passed, including 19 new circle gates.** Independent Python Decimal calculations verify 19 radius/diameter/opening tasks. Geometric calculations verify 21 choice tasks. The remaining 12 conceptual tasks received author review, not an independent semantic oracle. Geometric checks cover rotated diameters and boundary endpoints, equal radii, centred and non-centred joining segments, and blank/partial/complete compass paths.
+
+Inherited measures/activity checks passed: 108 independent coordinate/lattice/unit answers, 192 bilingual SVGs, 120 mutation traps, 3,009 pinned predecessor payloads and 648 production HTML parses, plus 24 activity groups and 18 blank objective records. These do not establish observed pupil performance.
+
+The runtime deployment succeeded. Five repository readbacks, all 65 changed public files and 37 exact versioned assets matched. The public API was rate limited; the GitHub Actions run page showed Success and the exact runtime commit. Final documentation publication/readbacks are recorded in the attached completion report. Selected English/Chinese phone models and the ten-topic map were inspected; the compass starts blank, a construction triggers the draft warning, restart clears that draft and reveal controls stop. Selected layouts have no horizontal overflow.
+
+Corrections retained in evidence: full-width compass openings are normalized before bounds validation; the construction-state input keeps its default separate so unsaved work triggers the draft warning; the blank centre option has an explicit default. A reload fixture was narrowed to the new builder because saved previews are correctly nonblank. Model notes now match the selected example, including two centred diameters; long pencil labels align inward. Both 77-case diagnostic runs are excluded. 4 local and 2 public page-load timeouts passed exact reruns.
+
+Eight sample checks were screened against 44 lesson tasks and 1,908 bank tasks. Two checks repeat generic prompts with different figures; no exact prompt-plus-figure duplicate was found. Shared structures, repeat visits and accessible models/activities prevent a claim of unseen exposure. See the [exposure audit](p5-circles-exposure.json).
 
 ## Limits and next step
 
