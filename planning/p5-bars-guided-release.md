@@ -1,6 +1,6 @@
 # P5 compound bar charts guided release
 
-30 November 2026. Implementation ready; local and public verification in progress.
+30 November 2026. Published runtime; selected local and public verification completed.
 
 [Open lessons](../p5-learn.html?path=bars) · [Evidence](p5-bars-guided-evidence.json) · [P5 plan](p5-guided-learning-plan.md#5d1-compare-two-groups-in-bar-charts--複合棒形圖)
 
@@ -40,13 +40,26 @@ Earlier topic teaching data, stores and models, marking.js, algebra5.js and the 
 
 ## Verification
 
-Selected local and public checks are in progress. Static checks independently recompute all 65 task answers, verify plotted bar geometry and common origins in both orientations, test halfway rounding at every required step and exercise original/revision/source preservation. Conceptual rule assertions do not replace independent mathematical or language review.
+**486 distinct selected browser cases verified: 243 local and 243 public.** Exact retries count once; original failures remain in [evidence](p5-bars-guided-evidence.json).
 
-The existing shape/data checks passed: 138 cases, 18 net decisions, 288 bilingual chart geometries, 48 mutation traps and 828 production HTML parses; 3,009 predecessor payloads and marking remain pinned.
+| Suite | Local cases verified | Public cases verified |
+| --- | --- | --- |
+| bars | 111 | 111 |
+| solids | 132 | 132 |
 
-An initial static check found a sample question whose prompt and figure repeated an earlier lesson task. The sample dataset was replaced and the answer oracle rerun. Phone inspection found unnecessary figure margins and crowded axis labels; the chart now uses the card width, larger text and angled labels. Models identify rounded examples, revision buttons name/limit the remaining save, and stage buttons focus the next input. Diagnostic/superseded runs are retained separately and excluded from final totals.
+All suite-owned records were restored. Local suites preserved zero non-owned keys; public suites preserved 24 non-owned keys and their exact values. The bars suite covers both languages, all stages, phone/tablet layouts, all question figures, models, every required scale in both builder orientations, original/revision/reload, incomplete data, real source/date, full-width counts, draft preservation, stale writes, blocked storage, observations, inquiry and notes. Eleven earlier-topic dispatches and the full selected solids suite exercise shared presentation. This is not a full browser rerun of every earlier topic.
 
-An exposure audit compares the ten sample checks with 55 lesson tasks and the 1,908-item bank. Shared mathematical structures and repeat access prevent a claim of unseen pupil exposure. See the [exposure audit](p5-bars-exposure.json).
+**223 static gates passed, including 19 chart gates.** Independent Python arithmetic/structure rules recompute all 65 answers. Independent bar-coordinate checks cover both orientations, every represented value and a shared zero; halfway rounding is checked at all required steps. Blank bars differ from selected zero bars. Records retain incorrect complete charts without overwriting exact counts. Conceptual rule assertions do not replace independent human semantic review.
+
+Existing shape/data checks passed: 138 cases, 18 net decisions, 288 bilingual chart geometries, 48 mutation traps, 828 production HTML parses and 3,009 pinned predecessor payloads/marking. These do not establish observed pupil performance.
+
+Runtime deployment succeeded. Five repository readbacks, all 73 changed public files and 43 exact versioned assets matched. The public status API was rate-limited; the GitHub Actions page showed Success and the exact runtime commit. A transient connector read failure recovered before publication. Final documentation publication/readbacks are recorded in the attached completion report.
+
+Selected English/Chinese phone models, blank chart controls and the twelve-topic map were inspected. Builders start clean, six entered lengths create six bars, changing stages retains exact/plotted counts, and restart clears the draft. Selected layouts have no horizontal overflow. No normal learner chart, answer, observation or completion was saved during visual inspection.
+
+An initial static check detected a repeated sample prompt-plus-figure; its dataset and affected answers were replaced and rechecked. Phone inspection led to wider figures, larger text and angled ticks. Rounded model examples are labelled, save buttons distinguish originals/revisions, third saves are disabled and stage buttons focus the next input. Accessible descriptions now distinguish total-only charts from compound charts. Diagnostic/superseded runs are excluded. 1 local and 1 public page-load timeouts passed exact reruns.
+
+Ten sample checks were screened against 55 lesson tasks and 1,908 bank tasks. Eight reuse generic wording; no exact lesson prompt-plus-figure duplicate was found. Shared mathematical structures and repeated access prevent an unseen-exposure claim. See the [exposure audit](p5-bars-exposure.json).
 
 ## Limits and next step
 
