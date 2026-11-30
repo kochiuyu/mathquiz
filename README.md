@@ -1,10 +1,10 @@
 # MathQuiz · Hong Kong primary mathematics
 
-**30 November 2026: P6 equations with fractions and decimals are implemented; release validation is in progress.** [Open lessons](p6-learn.html?path=equations) · [Release](planning/p6-equations-guided-release.md) · [Evidence](planning/p6-equations-guided-evidence.json).
+**30 November 2026: P6 equations with fractions and decimals are published and verified.** [Open lessons](p6-learn.html?path=equations) · [Release](planning/p6-equations-guided-release.md) · [Evidence](planning/p6-equations-guided-evidence.json).
 
 **Seven bilingual lessons, fourteen guided examples, 63 practice tasks and fourteen sample checks** support 6A1.1–2. Equality models keep each transformation visible. Story equations and numerical solutions have separate fields; original methods and supported retries stay separate. P6 now has **29 lessons across five topics**, supporting thirteen numbered objectives. Earlier saved work is preserved.
 
-Classroom trials and independent reviews remain pending. Resource coverage is not pupil mastery.
+**1,276 selected local/public browser cases verified**, with initial fixes and exact timeout reruns retained. All 71 static gates, 91 independent task calculations, 135 model cases, 52 public files, thirteen versioned assets and 430 selected documentation links checked. Classroom trials and independent reviews remain pending. Resource coverage is not pupil mastery.
 
 **Next unfinished step: P6 angle measurement (6M1).** Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Broad P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
 

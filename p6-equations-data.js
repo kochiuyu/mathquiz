@@ -368,8 +368,8 @@ window.MathQuizP6EquationsData={
       ],
       "teach": [
         [
-          "Undo the added amount first. Then divide both sides by the coefficient.",
-          "先消去加上的數，再把兩邊除以係數。"
+          "Undo + or − first. Then divide both sides by the coefficient.",
+          "先處理加減，再把兩邊除以係數。"
         ]
       ],
       "practical": [
@@ -392,8 +392,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo the added amount first. Then divide both sides by the coefficient.",
-            "先消去加上的數，再把兩邊除以係數。"
+            "Undo + or − first. Then divide both sides by the coefficient.",
+            "先處理加減，再把兩邊除以係數。"
           ],
           "prompt": [
             "Solve 0.5 × x+0.7=37/10. Find x.",
@@ -418,8 +418,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo the added amount first. Then divide both sides by the coefficient.",
-            "先消去加上的數，再把兩邊除以係數。"
+            "Undo + or − first. Then divide both sides by the coefficient.",
+            "先處理加減，再把兩邊除以係數。"
           ],
           "prompt": [
             "Solve 2/3 × x-1/3=3. Find x.",
@@ -446,8 +446,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo the added amount first. Then divide both sides by the coefficient.",
-            "先消去加上的數，再把兩邊除以係數。"
+            "Undo + or − first. Then divide both sides by the coefficient.",
+            "先處理加減，再把兩邊除以係數。"
           ],
           "prompt": [
             "Solve 0.2 × x+0.4=2. Find x.",
@@ -472,8 +472,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo the added amount first. Then divide both sides by the coefficient.",
-            "先消去加上的數，再把兩邊除以係數。"
+            "Undo + or − first. Then divide both sides by the coefficient.",
+            "先處理加減，再把兩邊除以係數。"
           ],
           "prompt": [
             "Solve 1/2 × x-1/4=7/4. Find x.",
@@ -498,8 +498,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo the added amount first. Then divide both sides by the coefficient.",
-            "先消去加上的數，再把兩邊除以係數。"
+            "Undo + or − first. Then divide both sides by the coefficient.",
+            "先處理加減，再把兩邊除以係數。"
           ],
           "prompt": [
             "Solve 1.5 × x+0.5=5. Find x.",
@@ -526,8 +526,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo the added amount first. Then divide both sides by the coefficient.",
-            "先消去加上的數，再把兩邊除以係數。"
+            "Undo + or − first. Then divide both sides by the coefficient.",
+            "先處理加減，再把兩邊除以係數。"
           ],
           "prompt": [
             "Solve 3/4 × x+1/2=5. Find x.",
@@ -552,8 +552,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo the added amount first. Then divide both sides by the coefficient.",
-            "先消去加上的數，再把兩邊除以係數。"
+            "Undo + or − first. Then divide both sides by the coefficient.",
+            "先處理加減，再把兩邊除以係數。"
           ],
           "prompt": [
             "Solve 0.8 × x-1.2=22/5. Find x.",
@@ -578,8 +578,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo the added amount first. Then divide both sides by the coefficient.",
-            "先消去加上的數，再把兩邊除以係數。"
+            "Undo + or − first. Then divide both sides by the coefficient.",
+            "先處理加減，再把兩邊除以係數。"
           ],
           "prompt": [
             "Solve 25% × x+0.3=23/10. Find x.",
@@ -606,8 +606,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo the added amount first. Then divide both sides by the coefficient.",
-            "先消去加上的數，再把兩邊除以係數。"
+            "Undo + or − first. Then divide both sides by the coefficient.",
+            "先處理加減，再把兩邊除以係數。"
           ],
           "prompt": [
             "Solve 1.25 × x-0.75=9/4. Find x.",
@@ -637,8 +637,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo the added amount first. Then divide both sides by the coefficient.",
-            "先消去加上的數，再把兩邊除以係數。"
+            "Undo + or − first. Then divide both sides by the coefficient.",
+            "先處理加減，再把兩邊除以係數。"
           ],
           "prompt": [
             "Solve 2/5 × x+0.1=2/5. Find x.",
@@ -668,8 +668,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo the added amount first. Then divide both sides by the coefficient.",
-            "先消去加上的數，再把兩邊除以係數。"
+            "Undo + or − first. Then divide both sides by the coefficient.",
+            "先處理加減，再把兩邊除以係數。"
           ],
           "prompt": [
             "Solve 40% × x+20%=2/5. Find x.",
@@ -2983,8 +2983,8 @@ window.MathQuizP6EquationsData={
       "lesson": "p6-coefficients",
       "objective": "6A1.1",
       "hint": [
-        "Undo the added amount first. Then divide both sides by the coefficient.",
-        "先消去加上的數，再把兩邊除以係數。"
+        "Undo + or − first. Then divide both sides by the coefficient.",
+        "先處理加減，再把兩邊除以係數。"
       ],
       "prompt": [
         "Solve 0.6 × x+0.9=18/5. Find x.",
@@ -3014,8 +3014,8 @@ window.MathQuizP6EquationsData={
       "lesson": "p6-coefficients",
       "objective": "6A1.1",
       "hint": [
-        "Undo the added amount first. Then divide both sides by the coefficient.",
-        "先消去加上的數，再把兩邊除以係數。"
+        "Undo + or − first. Then divide both sides by the coefficient.",
+        "先處理加減，再把兩邊除以係數。"
       ],
       "prompt": [
         "Solve 5/8 × x-1/4=7/4. Find x.",
