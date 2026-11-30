@@ -33,7 +33,7 @@ These are copy examples, not released questions. Written explanations are option
 
 ## Proposed lesson routes and objective map
 
-6N1 has seven implemented lessons; 6N2 and 6N3 each have five. Other lesson labels below remain provisional local references, not deployed IDs or fixed lesson durations. Split a long route into short sessions; do not force a pupil to read the whole sequence at once. Useful-first links are revisits, not score locks.
+6N1 has seven implemented lessons; 6N2, 6N3 and 6N4 each have five. Other lesson labels below remain provisional local references, not deployed IDs or fixed lesson durations. Split a long route into short sessions; do not force a pupil to read the whole sequence at once. Useful-first links are revisits, not score locks.
 
 ### 6N1 Divide decimals / 小數除法
 
@@ -95,6 +95,8 @@ Practical evidence: Show 100% as one whole, compare representations using a stat
 Scope: Include percentages above 100 and fractional/decimal percentages with manageable arithmetic. Reduce fraction results. Always name the base quantity. Conversion practice alone does not teach percentage-change problems.
 
 ### 6N4 Use a percentage / 百分數應用
+
+Implemented: five lessons. [Open topic](../p6-learn.html?path=percentuse) · [Release](p6-percentuse-guided-release.md).
 
 Useful first: 6N3 percentage meaning and conversions.
 

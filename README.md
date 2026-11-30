@@ -1,10 +1,10 @@
 # MathQuiz · Hong Kong primary mathematics
 
-**30 November 2026: P6 percentage applications are implemented; publication checks are in progress.** [Open lessons](p6-learn.html?path=percentuse) · [Release](planning/p6-percentuse-guided-release.md) · [Evidence](planning/p6-percentuse-guided-evidence.json).
+**30 November 2026: P6 percentage applications are published and verified.** [Open lessons](p6-learn.html?path=percentuse) · [Release](planning/p6-percentuse-guided-release.md) · [Evidence](planning/p6-percentuse-guided-evidence.json).
 
 **Five bilingual lessons, ten guided examples, 45 practice tasks and ten sample checks** support 6N4.1: part/base percentage, a stated percentage amount, given-rate increase/decrease, and estimation. Change and new total have separate fields. A blank bar builder preserves original plans, estimates and one revision. P6 now has **22 lessons across four topics**; earlier saved work is preserved.
 
-Static and independent arithmetic checks passed. Final browser totals and publication readbacks will be recorded after verification. Classroom trials and independent reviews remain pending.
+**986 selected local/public browser cases verified**, with original timeout and exact rerun retained. All 57 static gates, 65 independent task calculations, 208 model cases, 48 public files, eleven versioned assets and 420 selected documentation links checked. Classroom trials and independent reviews remain pending.
 
 **Next unfinished step: P6 equations with fractions and decimals (6A1).** Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Broad P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
 

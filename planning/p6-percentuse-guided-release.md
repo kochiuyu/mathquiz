@@ -36,7 +36,9 @@ Fourteen new static gates passed, along with seventeen division, twelve conversi
 
 Browser suites cover both languages, all lessons and practice stages, required estimates and explanations, separate decimal change/total fields, blank builder, saved original/revision, stale/protected/blocked storage, drafts, scoped resets, observations, inquiry, older routes and phone/tablet widths. Fixture records are backed up and restored and non-owned storage is compared without exposing pupil work.
 
-Local/public totals and deployment readbacks will be added after verification. See [release evidence](p6-percentuse-guided-evidence.json) and [independent arithmetic evidence](p6-percentuse-independent-evidence.json).
+**986 selected local/public browser cases verified**: 117 application, 115 percentage-meaning, 114 conversion and 147 division cases per origin. One local inherited conversion case (expand-fraction Difficult) timed out while loading and passed its exact rerun; both results are retained. All final application cases passed. Public details and any exact reruns are retained in the evidence. Fixture records were restored and non-owned keys and values stayed unchanged.
+
+The runtime [deployment succeeded](https://github.com/kochiuyu/mathquiz/actions/runs/46415042905). All 48 release files and eleven exact versioned assets matched local bytes, and three new runtime files matched repository readbacks. All 420 selected relative documentation links resolved; 1,257 inherited files were unchanged. Final documentation deployment/readbacks are recorded in the separate completion report. See [release evidence](p6-percentuse-guided-evidence.json) and [independent arithmetic evidence](p6-percentuse-independent-evidence.json).
 
 ## Limits and handoff
 
