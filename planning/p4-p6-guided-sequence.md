@@ -1,4 +1,4 @@
-**Current handoff: P6 circle area implemented; verification in progress.** P6 has 52 lessons across nine topics, supporting 22/43 objectives. Next: averages (6D1). [Release](p6-circlearea-guided-release.md).
+**Current handoff: P6 circle area published and verified.** P6 has 52 lessons across nine topics, supporting 22/43 objectives. Next: averages (6D1). [Release](p6-circlearea-guided-release.md).
 
 **Previous handoff: P6 circumference published and verified.** P6 has 47 lessons across eight topics, supporting 20/43 objectives. Next: circle area (6M5). [Release](p6-circumference-guided-release.md).
 
