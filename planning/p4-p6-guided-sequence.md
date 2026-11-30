@@ -1,4 +1,4 @@
-**Current handoff: P6 averages implemented; verification in progress.** P6 has 57 lessons across ten topics, supporting 25/43 objectives. Next: line graphs (6D2). [Release](p6-averages-guided-release.md).
+**Current handoff: P6 averages published and verified.** P6 has 57 lessons across ten topics, supporting 25/43 objectives. Next: line graphs (6D2). [Release](p6-averages-guided-release.md).
 
 **Previous handoff: P6 circle area published and verified.** P6 has 52 lessons across nine topics, supporting 22/43 objectives. Next: averages (6D1). [Release](p6-circlearea-guided-release.md).
 

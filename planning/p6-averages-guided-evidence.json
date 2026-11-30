@@ -1,6 +1,6 @@
 {
   "topic": "P6 averages",
-  "status": "validation-in-progress",
+  "status": "published-and-verified",
   "baseline": "d64b6462fa538e6854e46797ad03ad401cec245c",
   "lessons": 5,
   "guided": 10,
@@ -22,7 +22,8 @@
       "failures": [],
       "restored": true,
       "nonOwnedStorageUnchanged": true,
-      "nonOwnedStorageKeys": 0
+      "nonOwnedStorageKeys": 0,
+      "correctedMeasurementLabels": true
     },
     "circlearea": {
       "count": 115,
@@ -53,10 +54,11 @@
       "restored": true,
       "nonOwnedStorageUnchanged": true,
       "nonOwnedStorageKeys": 23,
+      "correctedMeasurementLabels": true,
       "failures": [
         {
-          "name": "Answers and retries en p6-equalgroups easy",
-          "error": "Navigation timeout lang=en&lesson=p6-equalgroups&stage=easy",
+          "name": "Answers and retries en p6-totalcount normal",
+          "error": "Navigation timeout lang=en&lesson=p6-totalcount&stage=normal",
           "exactRerunPassed": true,
           "rerunCases": 1,
           "restored": true
@@ -90,7 +92,7 @@
         "p6-avcheck-8"
       ],
       "staticRegressionPassed": true,
-      "browserReverification": "pending"
+      "browserReverification": "All 119 averages cases rerun locally and publicly; exact timeout rerun retained"
     }
   ],
   "limits": [
@@ -122,5 +124,73 @@
         }
       ]
     }
-  }
+  },
+  "verificationScope": {
+    "averages": "Final corrected measurement labels and model verified in the complete 119-case suite on each origin",
+    "circleareaAndCircumference": "Selected regression suites verified before the measurement-label correction; their runtime code and shared controller were unchanged by that correction",
+    "preCorrectionBrowser": "Retained historical runs, not counted twice",
+    "initialRuntimeCommit": "6ab0adbd517183d88244f89f65d73b84f3f22259",
+    "correctedRuntimeCommit": "180457e87ca90ec4075e3e5ac223ee3a10b52b5b"
+  },
+  "runtimeCommit": "180457e87ca90ec4075e3e5ac223ee3a10b52b5b",
+  "selectedDistinctBrowserCases": 734,
+  "publicFiles": 72,
+  "versionedAssets": 17,
+  "manual": {
+    "local": {
+      "width": 360,
+      "noOverflow": true,
+      "languages": [
+        "en",
+        "zh"
+      ],
+      "counterTransferWithNativeControls": true,
+      "counterValuesAfterTransfers": [
+        4,
+        4,
+        4
+      ],
+      "counterTotalAfterTransfers": 12,
+      "estimatedLineKeyboardEnter": true,
+      "equalExcessAndGaps": [
+        3,
+        3
+      ],
+      "keyboardEnterSavedFirstAndLater": true,
+      "blankLaterRecord": true,
+      "firstRetained": true,
+      "openPanelRetainedAfterModelAndSave": true,
+      "actualRecordsRestored": true,
+      "realPupilEvidence": false
+    },
+    "public": {
+      "width": 360,
+      "noOverflow": true,
+      "languages": [
+        "en",
+        "zh"
+      ],
+      "zeroGroupRetained": true,
+      "fractionalDataLabelledCentimetres": true,
+      "missingValueShownAsQuestionMark": true,
+      "estimatedLineKeyboardEnter": true,
+      "equalExcessAndGaps": [
+        3,
+        3
+      ],
+      "savedWorkUnchanged": true,
+      "realPupilEvidence": false,
+      "screenshot": "browser-screenshots/screenshot-2026-11-30T16-38-27-804Z-6ff4cb4a.png"
+    }
+  },
+  "deploymentVerification": "Exact commit link and Success status read from public GitHub Actions run pages.",
+  "httpReruns": [
+    {
+      "path": "tests/p6-division.html",
+      "match": true,
+      "initialFailure": "HTTP Error 503: Service Unavailable",
+      "exactRerunPassed": true
+    }
+  ],
+  "documentationLinks": 490
 }

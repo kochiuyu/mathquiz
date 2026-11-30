@@ -1,12 +1,14 @@
 # MathQuiz · Hong Kong primary mathematics
 
-**1 December 2026: P6 averages is implemented; release verification is in progress.** [Open lessons](p6-learn.html?path=averages) · [Release](planning/p6-averages-guided-release.md) · [Evidence](planning/p6-averages-guided-evidence.json).
+**1 December 2026: P6 averages is published and verified.** [Open lessons](p6-learn.html?path=averages) · [Release](planning/p6-averages-guided-release.md) · [Evidence](planning/p6-averages-guided-evidence.json).
 
 **Five bilingual lessons, ten guided examples, 45 practice tasks and ten sample checks** support 6D1.1–3. Move counters, estimate an average line, calculate from total/count, recover missing data and explain averages in context. Original estimates and actual investigation records remain separate. P6 now has **57 lessons across ten topics**, supporting 25 numbered objectives. Earlier saved work is preserved.
 
+**734 selected local/live browser cases verified**, with exact reruns retained. All 143 static gates, 48 independent numerical task checks and 15 model calculations passed.
+
 Classroom trials, independent reviews and actual counter/paper activities remain pending.
 
-**Next unfinished step: P6 line graphs (6D2), after this release is verified.** Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Broad P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
+**Next unfinished step: P6 line graphs (6D2).** Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Broad P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
 
 ## Previous P6 circle-area handoff
 
