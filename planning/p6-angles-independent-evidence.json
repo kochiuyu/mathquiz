@@ -1,0 +1,6 @@
+{
+  "taskCases": 78,
+  "independentGeometryCases": 126,
+  "passed": true,
+  "method": "Vector dot product reconstructs the smaller angle from independent Cartesian endpoints; reflex targets use its complement to 360. This checks digital geometry, not physical drawing."
+}

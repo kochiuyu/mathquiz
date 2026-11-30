@@ -3530,6 +3530,57 @@ window.MathQuizLearnerCatalog ={
           ]
         }
       ]
+    },
+    {
+      "id": "angles",
+      "title": [
+        "Measure and draw angles",
+        "量角與畫角"
+      ],
+      "lessons": [
+        {
+          "id": "p6-degree",
+          "title": [
+            "A standard angle unit",
+            "角的標準單位"
+          ]
+        },
+        {
+          "id": "p6-protractor",
+          "title": [
+            "Read a protractor",
+            "讀量角器"
+          ]
+        },
+        {
+          "id": "p6-anglescale",
+          "title": [
+            "Choose the correct scale",
+            "選正確刻度"
+          ]
+        },
+        {
+          "id": "p6-reflex",
+          "title": [
+            "Measure reflex angles",
+            "量度優角"
+          ]
+        },
+        {
+          "id": "p6-anglename",
+          "title": [
+            "Name and compare angles",
+            "命名及比較角"
+          ]
+        },
+        {
+          "id": "p6-drawangle",
+          "title": [
+            "Draw and check an angle",
+            "畫角及檢查"
+          ]
+        }
+      ]
     }
   ]
 };

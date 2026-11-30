@@ -1,3 +1,5 @@
+**Current handoff: P6 angle measurement implemented; verification in progress.** P6 has 35 lessons across six topics, supporting 16/43 objectives. Next: volume and capacity (6M2). [Release](p6-angles-guided-release.md).
+
 # P4 to P6 guided teaching sequence
 
 ## Latest P6 handoff - 30 November 2026

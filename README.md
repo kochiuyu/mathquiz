@@ -1,5 +1,16 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**30 November 2026: P6 angle measurement is implemented; release verification is in progress.** [Open lessons](p6-learn.html?path=angles) · [Release](planning/p6-angles-guided-release.md) · [Evidence](planning/p6-angles-guided-evidence.json).
+
+**Six bilingual lessons, twelve guided examples, 54 practice tasks and twelve sample checks** support 6M1.1–3. Rotated dual-scale protractors, reflex angles, naming, comparisons and a blank drawing builder use short instructions. Original estimates, drawings and one revision remain separate. P6 now has **35 lessons across six topics**, supporting sixteen numbered objectives. Earlier saved work is preserved.
+
+Classroom trials, independent reviews and real protractor construction remain pending. Digital answers do not certify physical drawing skill.
+
+**Next unfinished step: P6 volume and capacity (6M2), after this release is verified.** Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Broad P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
+
+## Previous P6 equations handoff
+
+
 **30 November 2026: P6 equations with fractions and decimals are published and verified.** [Open lessons](p6-learn.html?path=equations) · [Release](planning/p6-equations-guided-release.md) · [Evidence](planning/p6-equations-guided-evidence.json).
 
 **Seven bilingual lessons, fourteen guided examples, 63 practice tasks and fourteen sample checks** support 6A1.1–2. Equality models keep each transformation visible. Story equations and numerical solutions have separate fields; original methods and supported retries stay separate. P6 now has **29 lessons across five topics**, supporting thirteen numbered objectives. Earlier saved work is preserved.

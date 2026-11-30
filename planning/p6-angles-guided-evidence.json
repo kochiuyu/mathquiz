@@ -1,0 +1,56 @@
+{
+  "topic": "P6 angles",
+  "status": "local-validation-in-progress",
+  "baseline": "616a6d274edb81ebc72a8a62ca477e7cf5947437",
+  "lessons": 6,
+  "guided": 12,
+  "practice": 54,
+  "checks": 12,
+  "objectives": [
+    "6M1.1",
+    "6M1.2",
+    "6M1.3"
+  ],
+  "staticGates": 86,
+  "independentGeometryCases": 126,
+  "local": {
+    "angles": {
+      "count": 130,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "equations": {
+      "count": 145,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-coefficients difficult",
+          "error": "Navigation timeout",
+          "exactRerunPassed": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "percentuse": {
+      "count": 117,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    }
+  },
+  "public": {},
+  "fixes": [
+    {
+      "stage": "static",
+      "failure": "Inherited division fixture expected five topics and 29 lessons.",
+      "resolution": "Updated current catalog counts to six topics and 35 lessons and matching asset version; all six static suites passed."
+    }
+  ],
+  "limits": [
+    "Classroom trials",
+    "Independent mathematics and Traditional Chinese review",
+    "Screen-reader listening",
+    "Physical printing and real protractor construction"
+  ]
+}
