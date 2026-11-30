@@ -195,7 +195,7 @@ Scope: Use only 3.14 or 22/7 as specified approximations to π. Circles, semicir
 
 Useful first: P3 time/length; P5–P6 fraction and decimal operations; line-graph reading before travel-graph lessons.
 
-L1 Change a single time unit → L2 Find start, finish or duration → L3 Describe how fast → L4 Compare by watching → L5 Compare in a fair trial → L6 Use an informal rate → L7 Read m/s and km/h → L8 Tell a travel-graph story → L9 Solve distance, time and speed problems.
+Original concept sequence (the first two concepts now expand into five time lessons): L1 Change a single time unit → L2 Find start, finish or duration → L3 Describe how fast → L4 Compare by watching → L5 Compare in a fair trial → L6 Use an informal rate → L7 Read m/s and km/h → L8 Tell a travel-graph story → L9 Solve distance, time and speed problems.
 
 [Unit audit](p6-speed.md) · [Practical activity](../activities/p6-speed.html) · [EDB notes](https://www.edb.gov.hk/attachment/en/curriculum-development/kla/ma/curr/EN_KS2_e.pdf#page=60)
 

@@ -1,6 +1,6 @@
 {
   "topic": "P6 time conversions and intervals",
-  "status": "validation-in-progress",
+  "status": "published-and-verified",
   "baseline": "0d8b7f54ba98c828dcad138bd340baa78816bb78",
   "lessons": 5,
   "guided": 10,
@@ -53,7 +53,45 @@
       "nonOwnedStorageKeys": 0
     }
   },
-  "public": {},
+  "public": {
+    "time": {
+      "count": 117,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-hourminute easy",
+          "error": "Navigation timeout lang=en&lesson=p6-hourminute&stage=easy",
+          "exactRerunPassed": true,
+          "rerunCount": 1,
+          "rerunRestored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 23
+    },
+    "linegraphs": {
+      "count": 116,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-barslines easy",
+          "error": "Navigation timeout lang=en&lesson=p6-barslines&stage=easy",
+          "exactRerunPassed": true,
+          "rerunCount": 1,
+          "rerunRestored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 23
+    },
+    "averages": {
+      "count": 119,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 23
+    }
+  },
   "fixes": [],
   "limits": [
     "Classroom trials",
@@ -88,5 +126,28 @@
     "recordsRestored": true,
     "remainingStorageKeys": 0,
     "screenshot": "browser-screenshots/screenshot-2026-11-30T23-35-54-775Z-2c1facb7.png"
-  }
+  },
+  "manualPublic": {
+    "viewport": {
+      "width": 360,
+      "height": 800,
+      "effectiveWidth": 345
+    },
+    "languages": [
+      "en",
+      "zh-HK"
+    ],
+    "noOverflow": true,
+    "midnight": "Day 1 23:00 +60 minutes = Day 2 00:00",
+    "undoAndMethodReadOnly": true,
+    "storageUnchanged": true,
+    "observedStorageKeys": 24,
+    "screenshot": "browser-screenshots/screenshot-2026-11-30T23-42-35-617Z-f221a163.png"
+  },
+  "runtimeCommit": "8c7f563941eee149f5bfb9ef1f9b143dc9ac7216",
+  "selectedDistinctBrowserCases": 704,
+  "publicFiles": 79,
+  "versionedAssets": 20,
+  "deploymentVerification": "Exact commit link and Success status observed on public GitHub Actions run page.",
+  "documentationLinks": 512
 }

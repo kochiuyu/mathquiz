@@ -1,12 +1,14 @@
 # MathQuiz · Hong Kong primary mathematics
 
-**1 December 2026: P6 time conversions and intervals are implemented; release verification is in progress.** [Open lessons](p6-learn.html?path=time) · [Release](planning/p6-time-guided-release.md) · [Evidence](planning/p6-time-guided-evidence.json).
+**1 December 2026: P6 time conversions and intervals are published and verified.** [Open lessons](p6-learn.html?path=time) · [Release](planning/p6-time-guided-release.md) · [Evidence](planning/p6-time-guided-evidence.json).
 
 **Five bilingual lessons, ten guided examples, 45 practice tasks and ten sample checks** support 6M4.1–2. Convert single time units, find durations and recover start/finish times with clear day labels. Controllable time lines and separate actual-activity records preserve first and later work. P6 now has **67 lessons across twelve topic routes**, supporting 30 numbered objectives. Earlier saved work is preserved.
 
+**704 selected local/live cases verified.** All 172 static gates, 65 independent task calculations, 15 model calculations and nine jump-path checks passed.
+
 The speed unit is partly implemented: objectives 6M4.3–9 remain pending. Classroom trials, independent reviews and actual timed activities remain pending.
 
-**Next unfinished step: P6 speed comparisons and units (6M4.3–7), after this release is verified.** Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Broad P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
+**Next unfinished step: P6 speed comparisons and units (6M4.3–7).** Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Broad P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
 
 ## Previous P6 line-graph handoff
 
