@@ -20,5 +20,5 @@ test('Traditional Chinese pupil text and short core teaching preserved',()=>{for
 
 
 
-test('Eleven-topic catalog and current asset links',()=>{const s=fs.readFileSync(path.join(root,'learner-catalog.js'),'utf8'),a=JSON.parse(s.slice(s.indexOf('{'),s.lastIndexOf('}')+1));A(a['5'].length===11,'nine');A(a['5'].find(t=>t.id==='volume').lessons.length===7,'seven');const h=fs.readFileSync(path.join(root,'p5-learn.html'),'utf8');A(h.includes('p5-volume-data.js?v=p5-volume-r1')&&h.includes('p5-volume-models.js?v=p5-volume-r2'),'versions');});
+test('Twelve-topic catalog and current asset links',()=>{const s=fs.readFileSync(path.join(root,'learner-catalog.js'),'utf8'),a=JSON.parse(s.slice(s.indexOf('{'),s.lastIndexOf('}')+1));A(a['5'].length===12,'nine');A(a['5'].find(t=>t.id==='volume').lessons.length===7,'seven');const h=fs.readFileSync(path.join(root,'p5-learn.html'),'utf8');A(h.includes('p5-volume-data.js?v=p5-volume-r1')&&h.includes('p5-volume-models.js?v=p5-volume-r2'),'versions');});
 console.log(JSON.stringify({cases,passed:cases.filter(x=>x.pass).length,failed:cases.filter(x=>!x.pass)},null,2));if(cases.some(x=>!x.pass))process.exitCode=1;

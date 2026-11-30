@@ -1,0 +1,14 @@
+{
+  "status": "verification in progress",
+  "date": "2026-11-30",
+  "baseline": "e74562c0befc7ed85098ac8081142b017a941720",
+  "lessons": 5,
+  "guided": 10,
+  "practice": 45,
+  "checks": 10,
+  "objectives": [
+    "5D1.1",
+    "5D1.2",
+    "5D1.3"
+  ]
+}

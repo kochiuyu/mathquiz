@@ -25,5 +25,5 @@ test('Traditional Chinese pupil text and short core teaching preserved',()=>{for
 
 
 
-test('Eleven-topic catalog and versioned solids assets',()=>{const t=fs.readFileSync(path.join(root,'learner-catalog.js'),'utf8'),a=JSON.parse(t.slice(t.indexOf('{'),t.lastIndexOf('}')+1));assert.equal(a['5'].length,11);assert.equal(a['5'].find(t=>t.id==='solids').lessons.length,7);const h=fs.readFileSync(path.join(root,'p5-learn.html'),'utf8');for(const kind of ['data','store','models'])assert(h.includes(`p5-solids-${kind}.js?v=p5-solids-${kind==='models'?'r3':'r1'}`));assert(h.includes('p5-learn.js?v=p5-solids-r2'))});
+test('Twelve-topic catalog and versioned solids assets',()=>{const t=fs.readFileSync(path.join(root,'learner-catalog.js'),'utf8'),a=JSON.parse(t.slice(t.indexOf('{'),t.lastIndexOf('}')+1));assert.equal(a['5'].length,12);assert.equal(a['5'].find(t=>t.id==='solids').lessons.length,7);const h=fs.readFileSync(path.join(root,'p5-learn.html'),'utf8');for(const kind of ['data','store','models'])assert(h.includes(`p5-solids-${kind}.js?v=p5-solids-${kind==='models'?'r3':'r1'}`));assert(h.includes('p5-learn.js?v=p5-bars-r1'))});
 console.log(JSON.stringify({cases,passed:cases.filter(x=>x.pass).length,failed:cases.filter(x=>!x.pass)},null,2));if(cases.some(x=>!x.pass))process.exitCode=1;

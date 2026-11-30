@@ -1,0 +1,717 @@
+{
+  "guideItems": 55,
+  "bankItems": 1908,
+  "items": [
+    {
+      "id": "p5-bcheck-1",
+      "prompt": [
+        "Can this total-only chart tell which museum had most 2024 visits?",
+        "只有總數的圖，能否找出2024年入場人次最多的館？"
+      ],
+      "figure": {
+        "kind": "chart",
+        "title": [
+          "Museum visits — example data",
+          "博物館入場人次——示例資料"
+        ],
+        "unit": [
+          "visits",
+          "人次"
+        ],
+        "categories": [
+          [
+            "North",
+            "北館"
+          ],
+          [
+            "East",
+            "東館"
+          ],
+          [
+            "West",
+            "西館"
+          ]
+        ],
+        "series": [
+          [
+            "2024",
+            "2024年"
+          ],
+          [
+            "2025",
+            "2025年"
+          ]
+        ],
+        "values": [
+          [
+            0,
+            20000
+          ],
+          [
+            80000,
+            30000
+          ],
+          [
+            100000,
+            50000
+          ]
+        ],
+        "scale": 10000,
+        "orientation": "h",
+        "intervals": 10,
+        "totalOnly": true
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-twoseries-together-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-twoseries-easy-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-twoseries-normal-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-twoseries-difficult-3"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-bcheck-2",
+      "prompt": [
+        "What does bar A represent?",
+        "A棒表示甚麼？"
+      ],
+      "figure": {
+        "kind": "chart",
+        "title": [
+          "Museum visits — example data",
+          "博物館入場人次——示例資料"
+        ],
+        "unit": [
+          "visits",
+          "人次"
+        ],
+        "categories": [
+          [
+            "North",
+            "北館"
+          ],
+          [
+            "East",
+            "東館"
+          ],
+          [
+            "West",
+            "西館"
+          ]
+        ],
+        "series": [
+          [
+            "2024",
+            "2024年"
+          ],
+          [
+            "2025",
+            "2025年"
+          ]
+        ],
+        "values": [
+          [
+            0,
+            200000
+          ],
+          [
+            800000,
+            300000
+          ],
+          [
+            1000000,
+            500000
+          ]
+        ],
+        "scale": 100000,
+        "orientation": "v",
+        "intervals": 10
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-twoseries-easy-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-twoseries-difficult-1"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-bcheck-3",
+      "prompt": [
+        "How many 2025 visits were at North?",
+        "北館在2025年有多少入場人次？"
+      ],
+      "figure": {
+        "kind": "chart",
+        "title": [
+          "Museum visits — example data",
+          "博物館入場人次——示例資料"
+        ],
+        "unit": [
+          "visits",
+          "人次"
+        ],
+        "categories": [
+          [
+            "North",
+            "北館"
+          ],
+          [
+            "East",
+            "東館"
+          ],
+          [
+            "West",
+            "西館"
+          ]
+        ],
+        "series": [
+          [
+            "2024",
+            "2024年"
+          ],
+          [
+            "2025",
+            "2025年"
+          ]
+        ],
+        "values": [
+          [
+            0,
+            200000
+          ],
+          [
+            800000,
+            300000
+          ],
+          [
+            1000000,
+            500000
+          ]
+        ],
+        "scale": 100000,
+        "orientation": "h",
+        "intervals": 10
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-bcheck-4",
+      "prompt": [
+        "How many intervals long is the 2024 bar at East?",
+        "東館在2024年的棒長是多少格？"
+      ],
+      "figure": {
+        "kind": "chart",
+        "title": [
+          "Museum visits — example data",
+          "博物館入場人次——示例資料"
+        ],
+        "unit": [
+          "visits",
+          "人次"
+        ],
+        "categories": [
+          [
+            "North",
+            "北館"
+          ],
+          [
+            "East",
+            "東館"
+          ],
+          [
+            "West",
+            "西館"
+          ]
+        ],
+        "series": [
+          [
+            "2024",
+            "2024年"
+          ],
+          [
+            "2025",
+            "2025年"
+          ]
+        ],
+        "values": [
+          [
+            0,
+            20000
+          ],
+          [
+            80000,
+            30000
+          ],
+          [
+            100000,
+            50000
+          ]
+        ],
+        "scale": 10000,
+        "orientation": "v",
+        "intervals": 10
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-buildpaired-together-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-buildpaired-normal-2"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-bcheck-5",
+      "prompt": [
+        "In 2025, how many more or fewer visits were at West than North?",
+        "2025年，西館與北館相差多少入場人次？"
+      ],
+      "figure": {
+        "kind": "chart",
+        "title": [
+          "Museum visits — example data",
+          "博物館入場人次——示例資料"
+        ],
+        "unit": [
+          "visits",
+          "人次"
+        ],
+        "categories": [
+          [
+            "North",
+            "北館"
+          ],
+          [
+            "East",
+            "東館"
+          ],
+          [
+            "West",
+            "西館"
+          ]
+        ],
+        "series": [
+          [
+            "2024",
+            "2024年"
+          ],
+          [
+            "2025",
+            "2025年"
+          ]
+        ],
+        "values": [
+          [
+            0,
+            2000
+          ],
+          [
+            8000,
+            3000
+          ],
+          [
+            10000,
+            5000
+          ]
+        ],
+        "scale": 1000,
+        "orientation": "h",
+        "intervals": 10
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-comparepaired-normal-2"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-bcheck-6",
+      "prompt": [
+        "Find the total 2024 visits at all three museums.",
+        "求三個館在2024年的總入場人次。"
+      ],
+      "figure": {
+        "kind": "chart",
+        "title": [
+          "Museum visits — example data",
+          "博物館入場人次——示例資料"
+        ],
+        "unit": [
+          "visits",
+          "人次"
+        ],
+        "categories": [
+          [
+            "North",
+            "北館"
+          ],
+          [
+            "East",
+            "東館"
+          ],
+          [
+            "West",
+            "西館"
+          ]
+        ],
+        "series": [
+          [
+            "2024",
+            "2024年"
+          ],
+          [
+            "2025",
+            "2025年"
+          ]
+        ],
+        "values": [
+          [
+            0,
+            200000
+          ],
+          [
+            800000,
+            300000
+          ],
+          [
+            1000000,
+            500000
+          ]
+        ],
+        "scale": 100000,
+        "orientation": "v",
+        "intervals": 10
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-comparepaired-together-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparepaired-normal-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparepaired-difficult-2"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-bcheck-7",
+      "prompt": [
+        "Round the North 2024 count 1,750,000 to the nearest 100,000.",
+        "北館2024年的準確數量是1,750,000，取至最接近的100,000。"
+      ],
+      "figure": {
+        "kind": "chart",
+        "title": [
+          "Museum visits — example data",
+          "博物館入場人次——示例資料"
+        ],
+        "unit": [
+          "visits",
+          "人次"
+        ],
+        "categories": [
+          [
+            "North",
+            "北館"
+          ],
+          [
+            "East",
+            "東館"
+          ],
+          [
+            "West",
+            "西館"
+          ]
+        ],
+        "series": [
+          [
+            "2024",
+            "2024年"
+          ],
+          [
+            "2025",
+            "2025年"
+          ]
+        ],
+        "values": [
+          [
+            1750000,
+            600000
+          ],
+          [
+            200000,
+            800000
+          ],
+          [
+            500000,
+            100000
+          ]
+        ],
+        "scale": 100000,
+        "orientation": "v",
+        "intervals": 10,
+        "tableOnly": true,
+        "raw": true
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-bcheck-8",
+      "prompt": [
+        "Keep exact counts. Which scale fits 10 intervals and gives the most detail?",
+        "保留準確數量，哪個刻度放得進10格，又最細緻？"
+      ],
+      "figure": {
+        "kind": "chart",
+        "title": [
+          "Museum visits — example data",
+          "博物館入場人次——示例資料"
+        ],
+        "unit": [
+          "visits",
+          "人次"
+        ],
+        "categories": [
+          [
+            "North",
+            "北館"
+          ],
+          [
+            "East",
+            "東館"
+          ],
+          [
+            "West",
+            "西館"
+          ]
+        ],
+        "series": [
+          [
+            "2024",
+            "2024年"
+          ],
+          [
+            "2025",
+            "2025年"
+          ]
+        ],
+        "values": [
+          [
+            0,
+            20000
+          ],
+          [
+            80000,
+            30000
+          ],
+          [
+            100000,
+            50000
+          ]
+        ],
+        "scale": 10000,
+        "orientation": "v",
+        "intervals": 10,
+        "tableOnly": true
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-chartscale-together-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-chartscale-easy-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-chartscale-normal-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-chartscale-difficult-3"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-bcheck-9",
+      "prompt": [
+        "How many intervals long is the 2025 bar at North?",
+        "北館在2025年的棒長是多少格？"
+      ],
+      "figure": {
+        "kind": "chart",
+        "title": [
+          "Museum visits — example data",
+          "博物館入場人次——示例資料"
+        ],
+        "unit": [
+          "visits",
+          "人次"
+        ],
+        "categories": [
+          [
+            "North",
+            "北館"
+          ],
+          [
+            "East",
+            "東館"
+          ],
+          [
+            "West",
+            "西館"
+          ]
+        ],
+        "series": [
+          [
+            "2024",
+            "2024年"
+          ],
+          [
+            "2025",
+            "2025年"
+          ]
+        ],
+        "values": [
+          [
+            0,
+            200000
+          ],
+          [
+            800000,
+            300000
+          ],
+          [
+            1000000,
+            500000
+          ]
+        ],
+        "scale": 100000,
+        "orientation": "h",
+        "intervals": 10
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-readpaired-easy-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-readpaired-difficult-3"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-bcheck-10",
+      "prompt": [
+        "You turn this chart sideways. What must stay the same?",
+        "把圖改成橫向，甚麼必須保持不變？"
+      ],
+      "figure": {
+        "kind": "chart",
+        "title": [
+          "Museum visits — example data",
+          "博物館入場人次——示例資料"
+        ],
+        "unit": [
+          "visits",
+          "人次"
+        ],
+        "categories": [
+          [
+            "North",
+            "北館"
+          ],
+          [
+            "East",
+            "東館"
+          ],
+          [
+            "West",
+            "西館"
+          ]
+        ],
+        "series": [
+          [
+            "2024",
+            "2024年"
+          ],
+          [
+            "2025",
+            "2025年"
+          ]
+        ],
+        "values": [
+          [
+            0,
+            20000
+          ],
+          [
+            80000,
+            30000
+          ],
+          [
+            100000,
+            50000
+          ]
+        ],
+        "scale": 10000,
+        "orientation": "v",
+        "intervals": 10
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-buildpaired-together-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-buildpaired-easy-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-buildpaired-normal-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-buildpaired-difficult-3"
+        }
+      ],
+      "samePromptAndFigure": []
+    }
+  ],
+  "limits": "Exact prompt screening against lessons and the current bank; separate prompt-plus-figure check against lesson tasks. Generic key, comparison and chart-construction wording can repeat while dimensions or geometry change. Equivalent mathematical structures and existing activity/model contexts remain; no unseen pupil exposure claim."
+}

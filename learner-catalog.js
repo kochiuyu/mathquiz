@@ -3236,6 +3236,50 @@ window.MathQuizLearnerCatalog = {
           ]
         }
       ]
+    },
+    {
+      "id": "bars",
+      "title": [
+        "Compare two groups in bar charts",
+        "複合棒形圖"
+      ],
+      "lessons": [
+        {
+          "id": "p5-twoseries",
+          "title": [
+            "Why two series?",
+            "為何分兩組？"
+          ]
+        },
+        {
+          "id": "p5-readpaired",
+          "title": [
+            "Read paired bars",
+            "讀成對棒形"
+          ]
+        },
+        {
+          "id": "p5-comparepaired",
+          "title": [
+            "Compare two groups",
+            "比較兩組資料"
+          ]
+        },
+        {
+          "id": "p5-chartscale",
+          "title": [
+            "Choose a large scale",
+            "選擇大數刻度"
+          ]
+        },
+        {
+          "id": "p5-buildpaired",
+          "title": [
+            "Make a compound chart",
+            "製作複合棒形圖"
+          ]
+        }
+      ]
     }
   ]
 };
