@@ -4,7 +4,7 @@
 
 All **43 objectives plus inquiry** have teaching resources: **69 lessons, 138 guided examples, 621 practice tasks and 138 topic checks**. No exact check-to-lesson match was found by the source audit; this does not certify unseen exposure or pupil readiness. Twelve topic investigations and two cross-topic paper choices already exist.
 
-Two inquiry helper links now reach their own net/chart builders. Adult notes accurately describe the completed resource map and sampled checks. Questions, saved work and marking remain unchanged. Classroom and independent review remain pending.
+Two inquiry helper links now reach their own net/chart builders. Adult notes accurately describe the completed resource map and sampled checks. Questions, saved work and marking remain unchanged. **50 focused local/live browser cases passed**, and all 528 selected documentation links resolve. Classroom and independent review remain pending.
 
 **Next unfinished step: build the separate P5 application review—20 fresh screen tasks, nine practical stations and inquiry evidence—before P6.** Follow the [review contract](planning/p5-coverage-review.md#separate-application-review-implementation-contract) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). General P1–P3 revisions remain deferred.
 

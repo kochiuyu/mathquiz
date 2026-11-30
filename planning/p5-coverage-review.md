@@ -291,6 +291,10 @@ The adult review should show sampled strengths, specific revisits and missing ob
 
 ## Release validation
 
-Source audit, all objective links and preservation checks are recorded in the evidence. Focused local/public browser validation checks all twelve topic maps, sample-note wording, original inquiry predictions and the matching helper lesson in both languages. It uses test records and restores them. Historical full mathematics/browser totals are not counted as fresh evidence for this review. Final publication, file matching and rendered-table checks are recorded in the attached completion report.
+**50 focused browser cases passed: 25 local and 25 public**, with no failures or reruns. Each language/topic case checks its map and sample note, item count, original inquiry prediction and correct helper lesson; the additional case checks other saved work. All test-owned records were restored. Local checks preserved zero non-owned keys; public checks preserved 24 non-owned keys and exact values. No normal learner answer, completion or observation was submitted.
+
+The reproducible source audit covers all 43 objectives and compares 138 checks with 759 guided/practice tasks. All 528 selected documentation links resolve. Of 1,231 inherited files, 1,226 remain byte-identical; five existing files changed and five were added, none removed. Runtime changes are confined to three controller lines and its entry version; all teaching data, models, stores, marking and algebra code are unchanged.
+
+Runtime deployment succeeded; three repository readbacks, ten changed public files and two exact versioned assets matched. GitHub rendered all 43 objective rows, twelve repetition rows, twelve inquiry rows, ten two-task sessions and nine practical stations, plus the application-contract anchor. An initial GitHub rendering error passed a fresh rendered-view request. Final documentation publication/readbacks are recorded in the attached completion report. Historical full mathematics/browser totals are not counted as fresh evidence for this review.
 
 Classroom trials, independent mathematics and Traditional Chinese review, screen-reader listening and actual physical construction/printing remain pending. This review does not perform those manual steps or infer their outcomes.

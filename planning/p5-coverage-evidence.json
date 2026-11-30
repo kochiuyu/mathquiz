@@ -1955,7 +1955,7 @@
     }
   ],
   "limits": [
-    "No pupil records inspected.",
+    "No pupil performance interpreted.",
     "No new full mathematical/browser sweep or independent translation review.",
     "Physical activity, printing and screen-reader listening remain pending."
   ],
@@ -2009,9 +2009,46 @@
       }
     },
     "public": {
-      "status": "pending"
+      "cases": 25,
+      "passed": 25,
+      "restored": true,
+      "storage": {
+        "count": 24,
+        "sameKeys": true,
+        "sameValues": true
+      }
     },
-    "scope": "Twelve topics in both languages: map and check notes, counts, prediction save and correct helper destination; plus preservation case. Synthetic test namespace only; existing values compared for preservation, no pupil performance interpreted."
+    "scope": "Twelve topics in both languages: map and check notes, counts, prediction save and correct helper destination; plus preservation case. Synthetic test namespace only; existing values compared for preservation, no pupil performance interpreted.",
+    "distinctSelectedCases": 50,
+    "caseNames": [
+      "Review handoff numbers en",
+      "Review handoff unlike en",
+      "Review handoff product en",
+      "Review handoff decimalproduct en",
+      "Review handoff quotient en",
+      "Review handoff letters en",
+      "Review handoff equations en",
+      "Review handoff area en",
+      "Review handoff volume en",
+      "Review handoff circles en",
+      "Review handoff solids en",
+      "Review handoff bars en",
+      "Review handoff numbers zh",
+      "Review handoff unlike zh",
+      "Review handoff product zh",
+      "Review handoff decimalproduct zh",
+      "Review handoff quotient zh",
+      "Review handoff letters zh",
+      "Review handoff equations zh",
+      "Review handoff area zh",
+      "Review handoff volume zh",
+      "Review handoff circles zh",
+      "Review handoff solids zh",
+      "Review handoff bars zh",
+      "Other saved work unchanged"
+    ],
+    "failures": [],
+    "reruns": []
   },
   "changes": [
     "Corrected inquiry helper destination for solids to p5-makenets and bars to p5-buildpaired, with bilingual labels.",
@@ -2026,6 +2063,29 @@
     "status": "specified, not implemented"
   },
   "publication": {
-    "status": "Local checks passed; runtime and documentation deployment/public readback pending."
+    "runtimeCommit": "18746d92c0f7e61e07d8d68b354fe958e1f919d6",
+    "runtimeDeployments": [
+      {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46354716938",
+        "id": 46354716938
+      }
+    ],
+    "runtimeRepositoryReadbacks": 3,
+    "runtimePublicFiles": 10,
+    "runtimeVersionedAssets": 2,
+    "allMatched": true,
+    "finalDocumentation": "Publication and final hashes are recorded in the attached completion report."
+  },
+  "renderedDocuments": {
+    "objectiveRows": 43,
+    "topicRepeatRows": 12,
+    "inquiryRows": 12,
+    "screenSessionRows": 10,
+    "practicalStationRows": 9,
+    "applicationContractAnchor": true,
+    "source": "GitHub rendered Markdown at master after runtime publication",
+    "recovery": "First GitHub page returned Unicorn; a fresh rendered-view URL succeeded. No content change was needed."
   }
 }
