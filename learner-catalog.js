@@ -3683,6 +3683,50 @@ window.MathQuizLearnerCatalog ={
           ]
         }
       ]
+    },
+    {
+      "id": "circlearea",
+      "title": [
+        "Circle area",
+        "圓面積"
+      ],
+      "lessons": [
+        {
+          "id": "p6-rearrangecircle",
+          "title": [
+            "Rearrange circle pieces",
+            "重排圓形小塊"
+          ]
+        },
+        {
+          "id": "p6-arearule",
+          "title": [
+            "Explain the area rule",
+            "解釋面積公式"
+          ]
+        },
+        {
+          "id": "p6-radiusarea",
+          "title": [
+            "Use radius to find area",
+            "用半徑求面積"
+          ]
+        },
+        {
+          "id": "p6-fractionarea",
+          "title": [
+            "Find part-circle areas",
+            "求部分圓的面積"
+          ]
+        },
+        {
+          "id": "p6-compositearea",
+          "title": [
+            "Combine shaded areas",
+            "合併陰影面積"
+          ]
+        }
+      ]
     }
   ]
 };

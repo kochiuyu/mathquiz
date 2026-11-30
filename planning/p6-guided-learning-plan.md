@@ -1,8 +1,8 @@
 # P6 guided learning plan
 
-30 November 2026. **The plan is complete; forty-seven lessons cover decimal division (6N1.1–5), fraction–decimal conversion (6N2.1–2), percentage meaning (6N3.1–3), applications (6N4.1), equations (6A1.1–2), angle measurement (6M1.1–3), volume/capacity (6M2.1–2) and circumference (6M3.1–2).** [Open lessons](../p6-learn.html?path=circumference) · [Release](p6-circumference-guided-release.md). This is a teaching sequence and objective map, with practical evidence and scope boundaries. Individual questions and detailed scripts are written during implementation.
+30 November 2026. **The plan is complete; fifty-two lessons cover decimal division (6N1.1–5), fraction–decimal conversion (6N2.1–2), percentage meaning (6N3.1–3), applications (6N4.1), equations (6A1.1–2), angle measurement (6M1.1–3), volume/capacity (6M2.1–2), circumference (6M3.1–2) and circle area (6M5.1–2).** [Open lessons](../p6-learn.html?path=circlearea) · [Release](p6-circlearea-guided-release.md). This is a teaching sequence and objective map, with practical evidence and scope boundaries. Individual questions and detailed scripts are written during implementation.
 
-**43 numbered objectives in 15 content units, plus integrated 6F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 and P5 resources, coverage and application reviews are complete. The next implementation is **P6 circle area (6M5)**. P6 has eight of fifteen content units implemented, supporting twenty of its 43 numbered objectives; the remaining 23 and later units are pending. Further general P1–P3 revision stays deferred.
+**43 numbered objectives in 15 content units, plus integrated 6F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 and P5 resources, coverage and application reviews are complete. The next implementation is **P6 averages (6D1)**. P6 has nine of fifteen content units implemented, supporting twenty-two of its 43 numbered objectives; the remaining 21 and later units are pending. Further general P1–P3 revision stays deferred.
 
 ## Sources and existing resources
 
@@ -215,6 +215,8 @@ Scope: Split delivery into time (objectives 1–2), speed comparisons/units (3�
 
 ### 6M5 Area inside circles / 圓面積
 
+**Implemented:** [five guided lessons](../p6-learn.html?path=circlearea), [release and boundaries](p6-circlearea-guided-release.md), [evidence](p6-circlearea-guided-evidence.json). Actual paper work remains separate from digital models.
+
 Useful first: P5 area and circles; 6M3 π/circumference; fraction parts.
 
 L1 Cut and rearrange equal circle pieces → L2 Explain the area rule → L3 Use radius rather than diameter → L4 Find simple fractional-circle areas → L5 Combine areas and check units.
@@ -328,8 +330,8 @@ Possible investigations: test when rounded conversions hide a difference; measur
 1. **Implemented:** decimal division (6N1), seven lessons establishing the separate P6 entry. [Release](p6-division-guided-release.md).
 2. **Implemented:** fraction–decimal conversion (6N2), five lessons. [Release](p6-conversion-guided-release.md). **Implemented:** percentage meaning (6N3), five lessons. [Release](p6-percent-guided-release.md). **Implemented:** percentage applications (6N4), five lessons. [Release](p6-percentuse-guided-release.md).
 3. **Implemented:** equations (6A1), seven lessons with direct story relations and substitution checks. [Release](p6-equations-guided-release.md).
-4. **Implemented:** angle measurement (6M1), volume/capacity (6M2), and circumference (6M3), six lessons each. **Next:** circle area (6M5).
-5. Averages (6D1) and line graphs (6D2). Line-graph reading will then support travel graphs.
+4. **Implemented:** angle measurement (6M1), volume/capacity (6M2), and circumference (6M3), six lessons each. Circle area (6M5), five lessons, is also implemented.
+5. **Next:** averages (6D1), then line graphs (6D2). Line-graph reading will then support travel graphs.
 6. Time and speed (6M4), in the three releases specified in its route.
 7. Symmetry (6S1), pie interpretation (6D3), then chart choice and critique (6D4).
 8. Whole-P6 coverage and fresh application review, including cumulative P4–P6 connections and practical/inquiry evidence. Keep TSA-style practice separate from curriculum completion. After that review, return to broader revision informed by pupil use.
@@ -352,9 +354,9 @@ Before moving beyond P6, audit every objective against actual lessons and practi
 
 ## Status and next action
 
-Seven decimal-division lessons, five conversion lessons, five percentage-meaning lessons, five percentage-application lessons, seven equation lessons, six angle lessons, six volume/capacity lessons and six circumference lessons, with separate checks, are implemented for 6N1.1–5, 6N2.1–2, 6N3.1–3, 6N4.1, 6A1.1–2, 6M1.1–3, 6M2.1–2 and 6M3.1–2. [Circumference evidence](p6-circumference-guided-evidence.json). [Volume evidence](p6-volume-guided-evidence.json). [Angle evidence](p6-angles-guided-evidence.json). [Equation evidence](p6-equations-guided-evidence.json). [Application evidence](p6-percentuse-guided-evidence.json). [Percentage evidence](p6-percent-guided-evidence.json). [Conversion evidence](p6-conversion-guided-evidence.json). [Release evidence](p6-division-guided-evidence.json) records the current validation; the [original planning evidence](p5-p6-guided-planning-evidence.json) remains historical. Other P6 content units are planned, not taught by this release. Pupil and independent review remain pending.
+Seven decimal-division lessons, five conversion lessons, five percentage-meaning lessons, five percentage-application lessons, seven equation lessons, six angle lessons, six volume/capacity lessons, six circumference lessons and five circle-area lessons, with separate checks, are implemented for 6N1.1–5, 6N2.1–2, 6N3.1–3, 6N4.1, 6A1.1–2, 6M1.1–3, 6M2.1–2, 6M3.1–2 and 6M5.1–2. [Circle-area evidence](p6-circlearea-guided-evidence.json). [Circumference evidence](p6-circumference-guided-evidence.json). [Volume evidence](p6-volume-guided-evidence.json). [Angle evidence](p6-angles-guided-evidence.json). [Equation evidence](p6-equations-guided-evidence.json). [Application evidence](p6-percentuse-guided-evidence.json). [Percentage evidence](p6-percent-guided-evidence.json). [Conversion evidence](p6-conversion-guided-evidence.json). [Release evidence](p6-division-guided-evidence.json) records the current validation; the [original planning evidence](p5-p6-guided-planning-evidence.json) remains historical. Other P6 content units are planned, not taught by this release. Pupil and independent review remain pending.
 
-**Next: circle area (6M5), following its planned route above.** Follow the [cross-year handoff](p4-p6-guided-sequence.md). No score gate is imposed.
+**Next: averages (6D1), following its planned route above.** Follow the [cross-year handoff](p4-p6-guided-sequence.md). No score gate is imposed.
 
 Current equation release validation: 1,276 selected local/public cases verified, with fixes and exact reruns retained. The equation release evidence records the checks. Classroom and independent reviews remain pending.
 
@@ -372,3 +374,8 @@ Six volume/capacity lessons bring P6 to **41 lessons across seven topics**, supp
 ## P6 circumference handoff
 
 Six circumference lessons bring P6 to **47 lessons across eight topics**, supporting **20 of 43 numbered objectives**. Next: **circle area (6M5)**. Physical measurement and classroom readiness require human observation.
+
+
+## P6 circle-area handoff
+
+Five circle-area lessons bring P6 to **52 lessons across nine topics**, supporting **22 of 43 numbered objectives**. Next: **averages (6D1)**. Physical paper work and classroom readiness require human observation.

@@ -1,0 +1,78 @@
+{
+  "topic": "P6 circle area",
+  "status": "validation-in-progress",
+  "baseline": "9c51d91d0e775d82b6860013b0fd03814fce7112",
+  "lessons": 5,
+  "guided": 10,
+  "practice": 45,
+  "checks": 10,
+  "objectives": [
+    "6M5.1",
+    "6M5.2"
+  ],
+  "staticGates": 129,
+  "independentTaskCases": 39,
+  "independentModelCases": 42,
+  "local": {
+    "circlearea": {
+      "count": 115,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 0,
+      "finalAffectedReruns": [
+        "Paper record and draft en",
+        "Circle area models en p6-rearrangecircle",
+        "Circle area models en p6-radiusarea",
+        "Circle area models en p6-compositearea",
+        "Paper record and draft zh",
+        "Circle area models zh p6-rearrangecircle",
+        "Circle area models zh p6-radiusarea",
+        "Circle area models zh p6-compositearea"
+      ]
+    },
+    "circumference": {
+      "count": 133,
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 0,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-piratio difficult",
+          "error": "Navigation timeout lang=en&lesson=p6-piratio&stage=difficult",
+          "exactRerunPassed": true,
+          "rerunCases": 1,
+          "restored": true
+        }
+      ]
+    },
+    "volume": {
+      "count": 133,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 0
+    }
+  },
+  "public": {},
+  "fixes": [
+    {
+      "issue": "Changing a model closed an open paper-work panel, leaving the draft hidden",
+      "resolution": "Keep that panel open across model changes and saved records",
+      "localRegressionPassed": true,
+      "keyboardCheckPassed": true
+    },
+    {
+      "issue": "Composite shape conditions were only in the accessible description",
+      "resolution": "Show square tangency and rectangle/semicircle joins in visible captions",
+      "staticRegressionPassed": true,
+      "localAffectedModelChecksPassed": true
+    }
+  ],
+  "limits": [
+    "Classroom trials",
+    "Independent mathematics and Traditional Chinese review",
+    "Screen-reader listening",
+    "Physical printing and actual cutting/folding"
+  ]
+}

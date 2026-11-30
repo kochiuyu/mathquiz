@@ -1,0 +1,32 @@
+{
+  "numericTaskCases": 39,
+  "modelCases": 42,
+  "allPassed": true,
+  "pieceGeometry": [
+    {
+      "pieces": 8,
+      "halfChord": 29.083940859746825,
+      "height": 70.2148444708578,
+      "sagitta": 5.785155529142202,
+      "baseChordTotal": 232.6715268779746,
+      "targetHalfCircumference": 238.76104167282426
+    },
+    {
+      "pieces": 16,
+      "halfChord": 14.826864473225747,
+      "height": 74.5396813106455,
+      "sagitta": 1.4603186893544944,
+      "baseChordTotal": 237.22983157161195,
+      "targetHalfCircumference": 238.76104167282426
+    },
+    {
+      "pieces": 32,
+      "halfChord": 7.449302665046606,
+      "height": 75.63403922708697,
+      "sagitta": 0.3659607729130272,
+      "baseChordTotal": 238.37768528149138,
+      "targetHalfCircumference": 238.76104167282426
+    }
+  ],
+  "limitations": "Independent arithmetic and geometry calculations, not classroom or physical cutting evidence."
+}
