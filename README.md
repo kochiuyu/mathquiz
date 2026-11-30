@@ -1,12 +1,12 @@
 # MathQuiz · Hong Kong primary mathematics
 
-**30 November 2026: P5 inside and around solids is implemented; release verification is in progress.** [Open lessons](p5-learn.html?path=solids) · [Release](planning/p5-solids-guided-release.md) · [Evidence](planning/p5-solids-guided-evidence.json).
+**30 November 2026: P5 inside and around solids is published and verified.** [Open lessons](p5-learn.html?path=solids) · [Release](planning/p5-solids-guided-release.md) · [Evidence](planning/p5-solids-guided-evidence.json).
 
 Seven bilingual lessons add **14 guided tasks, 63 practice tasks and 14 sample checks** for 5S2.1–6. Cross-sections, vertices, edges, frameworks, nets and spheres connect diagrams with physical construction. Blank framework and net builders keep an original construction and one separate revision. P5 now has **64 lessons across eleven topics**, supporting 40 of 43 objectives. Earlier saved work is preserved.
 
-Local and public verification is being recorded in the release report. Classroom trials, independent mathematics/Traditional Chinese review, screen-reader listening and physical construction/printing remain pending. Computer models do not establish physical construction skill.
+**418 selected local/public browser cases verified**, plus **204 static gates and inherited geometry/activity checks**. Original failures and exact reruns are documented. Classroom trials, independent mathematics/Traditional Chinese review, screen-reader listening and physical construction/printing remain pending. Computer models do not establish physical construction skill.
 
-**Next unfinished step after this release: P5 compound bar charts (5D1), five planned lessons.** Follow the [P5 queue](planning/p5-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Complete P5 and its separate application review before P6; general P1–P3 revisions remain deferred.
+**Next unfinished step: P5 compound bar charts (5D1), five planned lessons.** Follow the [P5 queue](planning/p5-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Complete P5 and its separate application review before P6; general P1–P3 revisions remain deferred.
 
 ## Previous circles handoff
 
