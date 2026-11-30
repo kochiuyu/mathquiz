@@ -1,6 +1,6 @@
 # P5 area from cutting and rearranging guided release
 
-30 November 2026. Implementation ready; local and public verification in progress.
+30 November 2026. Published runtime; selected local and public verification completed.
 
 [Open lessons](../p5-learn.html?path=area) · [Evidence](p5-area-guided-evidence.json) · [P5 plan](p5-guided-learning-plan.md#5m1-area-from-cutting-and-rearranging--剪拼求面積)
 
@@ -37,9 +37,30 @@ The shared number store only gains an area dispatch branch. Earlier topic data, 
 
 ## Verification
 
-Verification is in progress. The focused suite covers both languages, all task stages, 320/768 px layouts, each model, all base/corner choices, rotation, external heights, equal-area rearrangements, exact inputs and storage protections. Independent Fraction/shoelace calculations reconstruct all 78 answers from vertices, verify conservation in 135 model scenes and test piece intersections. Inherited measures/activity checks remain applicable to the unchanged bank.
+**1,582 distinct selected browser cases verified: 791 local and 791 public.** Exact retries count once; original failures remain in [evidence](p5-area-guided-evidence.json).
 
-The initial novelty assertion compared wording alone and flagged a repeated generic height instruction. It now compares the prompt and its diagram together; the exposure audit reports both kinds of overlap rather than claiming every sentence is new. Initial failures and exact navigation-timeout retries will be retained in final evidence.
+| Suite | Local cases verified | Public cases verified |
+| --- | --- | --- |
+| area | 104 | 104 |
+| equations | 104 | 104 |
+| letters | 76 | 76 |
+| quotient | 120 | 120 |
+| decimalproduct | 98 | 98 |
+| product | 82 | 82 |
+| unlike | 92 | 92 |
+| numbers | 115 | 115 |
+
+All suite-owned test records were restored. Local suites preserved zero non-owned keys; public suites preserved all 24 non-owned keys and exact values. The new suite covers both languages, all task stages, 320/768 px layouts, every model, all base/corner choices, rotations and external heights, fixed-base/height triangle movement, three L-shape methods, fractional/decimal input, stale writes/resets, damaged and blocked storage, learner isolation, practical observations, inquiry and notebook revisions.
+
+**149 static gates passed**, including a final 17-gate area rerun after the position labels and independent method-choice arithmetic check were refined. Independent Fraction/shoelace calculations verify all 78 authored tasks, including 13 height tasks, plus 135 conserved model scenes. Polygon clipping checks that paired pieces do not overlap. SVG-area ratios check display transformations. Both arithmetic expressions in each method-choice answer are independently parsed and compared with the target area.
+
+Inherited measures/activity checks passed: 108 independent coordinate/lattice/unit answers, 192 bilingual SVGs, 120 mutation traps, 3,009 pinned predecessor payloads and 648 actual production HTML parses. These cover the existing bank's area and volume resources; they do not mean guided volume lessons are implemented.
+
+The runtime deployment succeeded. Five repository readbacks, all 57 changed public files and 31 exact versioned asset URLs matched. Final documentation publication/readbacks are recorded in the attached completion report. Local English/Chinese phone diagrams and the public Chinese trapezium model were inspected, including external height, completed rectangle, paired pieces and labelled question lines. The eight-topic live map was checked.
+
+Corrections retained in evidence: the novelty fixture initially compared generic wording alone; it now checks prompt plus diagram. Three sample-check prompts repeat generic instructions with different figures, as shown in the [exposure audit](p5-area-exposure.json). Numeric triangle-position labels were replaced with inside/outside wording. One static runner invocation used the wrong working directory and was corrected. 6 local and 0 public page-load timeouts passed exact reruns. The initial area browser run before the label refinement is excluded from the distinct count.
+
+Twelve sample checks were screened against 66 lesson tasks and 1,908 bank tasks. No exact lesson prompt-plus-figure duplicate was found. Shared mathematical structures, repeat visits and accessible models/activities prevent a claim of unseen pupil exposure.
 
 ## Limits and next step
 

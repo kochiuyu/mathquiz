@@ -2,13 +2,13 @@
 
 ## Current guided learning handoff
 
-**30 November 2026: P5 area from cutting and rearranging is implemented; release verification is in progress.** [Open lessons](p5-learn.html?path=area) · [Release and verification](planning/p5-area-guided-release.md) · [Evidence](planning/p5-area-guided-evidence.json).
+**30 November 2026: P5 area from cutting and rearranging is published and verified.** [Open lessons](p5-learn.html?path=area) · [Release and verification](planning/p5-area-guided-release.md) · [Evidence](planning/p5-area-guided-evidence.json).
 
 Six bilingual lessons add **12 guided tasks, 54 practice tasks and 12 sample checks** for 5M1.1–3. Perpendicular heights, rearranged parallelograms, paired triangles/trapeziums and split polygons connect pictures to area formulae. Earlier saved work is preserved; P5 now has **46 lessons across eight topics**, supporting 26 of 43 objectives.
 
-Local and public verification is being recorded in the release report. Classroom trials and independent reviews remain pending; 17 objectives still await guided lessons.
+**1,582 selected local/public browser cases verified**, plus **149 static gates and inherited measures/activity checks**. Exact reruns and fixture corrections are documented. Classroom trials and independent reviews remain pending; 17 objectives still await guided lessons.
 
-**Next unfinished step after this release: P5 build and measure volume (5M2), seven planned lessons.** Follow the [P5 queue](planning/p5-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Further general P1–P3 revisions remain deferred.
+**Next unfinished step: P5 build and measure volume (5M2), seven planned lessons.** Follow the [P5 queue](planning/p5-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Further general P1–P3 revisions remain deferred.
 
 Historical handoffs below retain their original scope; this current handoff supersedes their next steps.
 
