@@ -1,4 +1,4 @@
-**Current handoff: P6 volume and capacity implemented; verification in progress.** P6 has 41 lessons across seven topics, supporting 18/43 objectives. Next: circumference (6M3). [Release](p6-volume-guided-release.md).
+**Current handoff: P6 volume and capacity published and verified.** P6 has 41 lessons across seven topics, supporting 18/43 objectives. Next: circumference (6M3). [Release](p6-volume-guided-release.md).
 
 **Previous handoff: P6 angle measurement published and verified.** P6 has 35 lessons across six topics, supporting 16/43 objectives. Next: volume and capacity (6M2). [Release](p6-angles-guided-release.md).
 

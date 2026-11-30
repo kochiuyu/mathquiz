@@ -1,6 +1,6 @@
 {
   "topic": "P6 volume and capacity",
-  "status": "validation-in-progress",
+  "status": "published-and-verified",
   "baseline": "c0e6a0a5ce55a347e3773b6f4809187f3e9f68c8",
   "lessons": 6,
   "guided": 12,
@@ -41,7 +41,35 @@
       "nonOwnedStorageUnchanged": true
     }
   },
-  "public": {},
+  "public": {
+    "volume": {
+      "count": 133,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-cubicmillilitre easy",
+          "error": "Navigation timeout lang=en&lesson=p6-cubicmillilitre&stage=easy",
+          "exactRerunPassed": true,
+          "rerunCases": 1,
+          "restored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 23
+    },
+    "angles": {
+      "count": 130,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "conversion": {
+      "count": 114,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    }
+  },
   "fixes": [
     {
       "stage": "static fixture",
@@ -51,7 +79,14 @@
     {
       "stage": "local browser",
       "failure": "Estimate before detailed scale en and zh found the full scale before the coarse scale.",
-      "resolution": "Removed the duplicate detailed diagram before estimates; strengthened the check to require one coarse diagram."
+      "resolution": "Removed the duplicate detailed diagram before estimates; strengthened the check to require one coarse diagram.",
+      "finalLocalFullSuitePassed": true,
+      "publicEstimateCasesPassed": true
+    },
+    {
+      "stage": "measurement records",
+      "failure": "An after-reading lower than the before-reading should remain recordable as an unsuccessful trial.",
+      "resolution": "Retain both readings; show no solid-volume claim. Static cases cover this alongside unsuitable conditions and zero readings."
     }
   ],
   "limits": [
@@ -59,5 +94,58 @@
     "Independent mathematics and Traditional Chinese review",
     "Screen-reader listening",
     "Physical printing and actual displacement observations"
-  ]
+  ],
+  "runtimeCommit": "47fca6558aae3f410d9808e9fe8644d0e51f908f",
+  "selectedDistinctBrowserCases": 754,
+  "publicFiles": 60,
+  "versionedAssets": 14,
+  "manual": {
+    "localEnglishPhone": {
+      "width": 360,
+      "noOverflow": true,
+      "pairedScaleLabelsInspected": true,
+      "meniscusBottomAtReading": true
+    },
+    "localChinesePhone": {
+      "width": 360,
+      "noOverflow": true,
+      "planInputsBlank": true,
+      "readingsHiddenUntilPlan": true
+    },
+    "localEnglishKeyboard": {
+      "estimate": 60,
+      "before": 110,
+      "after": 170,
+      "calculatedVolume": 60,
+      "units": "cm3",
+      "planSubmittedWithEnter": true,
+      "readingsSubmittedWithEnter": true,
+      "repeatFieldsBlank": true,
+      "originalEstimateRetained": true,
+      "testFixturesRestored": true,
+      "realObservation": false
+    },
+    "publicPhone": {
+      "width": 360,
+      "language": "zh-HK",
+      "noOverflow": true,
+      "pairedScaleInspected": true,
+      "planInputsBlank": true,
+      "readingsHiddenUntilPlan": true,
+      "profileRestored": true,
+      "volumeRecordsRemainAbsent": true,
+      "screenshot": "browser-screenshots/screenshot-2026-11-30T14-33-26-241Z-024ccb14.png"
+    }
+  },
+  "deploymentVerification": "Exact commit link and Success status read from public GitHub Actions run pages.",
+  "httpReruns": [
+    {
+      "path": "tests/p6-percent.html",
+      "match": true,
+      "initialFailure": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>",
+      "exactRerunPassed": true
+    }
+  ],
+  "documentationLinks": 458,
+  "documentationLinkScope": "Relative destinations in four selected documents resolve to files. The delivery-order anchor and rendered table rows are checked separately in final completion evidence."
 }
