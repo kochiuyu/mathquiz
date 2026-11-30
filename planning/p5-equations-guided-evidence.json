@@ -1,0 +1,60 @@
+{
+  "status": "verification in progress",
+  "baseline": "8ce52dfcab388a5ccbd92b9faa7d3a79d34d0e78",
+  "lessons": 6,
+  "guided": 12,
+  "practice": 54,
+  "checks": 12,
+  "p5Lessons": 40,
+  "objectives": [
+    "5A2.1",
+    "5A2.2",
+    "5A2.3"
+  ],
+  "diagnostics": {
+    "stage": "initial local equations",
+    "cases": 104,
+    "passed": 96,
+    "failures": [
+      {
+        "name": "Answers and retries en p5-equationstories together",
+        "error": "Cannot read properties of undefined (reading 'first')"
+      },
+      {
+        "name": "Answers and retries en p5-equationstories easy",
+        "error": "Cannot read properties of undefined (reading 'first')"
+      },
+      {
+        "name": "Answers and retries en p5-equationstories normal",
+        "error": "Cannot read properties of undefined (reading 'first')"
+      },
+      {
+        "name": "Answers and retries en p5-equationstories difficult",
+        "error": "Cannot read properties of undefined (reading 'first')"
+      },
+      {
+        "name": "Answers and retries zh p5-equationstories together",
+        "error": "Cannot read properties of undefined (reading 'first')"
+      },
+      {
+        "name": "Answers and retries zh p5-equationstories easy",
+        "error": "Cannot read properties of undefined (reading 'first')"
+      },
+      {
+        "name": "Answers and retries zh p5-equationstories normal",
+        "error": "Cannot read properties of undefined (reading 'first')"
+      },
+      {
+        "name": "Answers and retries zh p5-equationstories difficult",
+        "error": "Cannot read properties of undefined (reading 'first')"
+      }
+    ],
+    "cause": "The generic wrong-answer fixture sent a bare 0 for equation questions. It was correctly rejected as malformed, so no first record existed. Changed the fixture to a syntactically valid wrong equation x=0, n=0 or k=0.",
+    "restored": true,
+    "storage": {
+      "count": 0,
+      "sameKeys": true,
+      "sameValues": true
+    }
+  }
+}

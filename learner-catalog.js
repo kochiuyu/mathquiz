@@ -2981,6 +2981,57 @@ window.MathQuizLearnerCatalog = {
           ]
         }
       ]
+    },
+    {
+      "id": "equations",
+      "title": [
+        "Balance and simple equations",
+        "平衡與簡易方程"
+      ],
+      "lessons": [
+        {
+          "id": "p5-equality",
+          "title": [
+            "Both sides are equal",
+            "兩邊相等"
+          ]
+        },
+        {
+          "id": "p5-undoadd",
+          "title": [
+            "Undo addition or subtraction",
+            "撤銷加減"
+          ]
+        },
+        {
+          "id": "p5-undomultiply",
+          "title": [
+            "Undo multiplication or division",
+            "撤銷乘除"
+          ]
+        },
+        {
+          "id": "p5-twostep",
+          "title": [
+            "Solve two-step equations",
+            "解兩步方程"
+          ]
+        },
+        {
+          "id": "p5-equationstories",
+          "title": [
+            "Write an equation from a story",
+            "按故事列方程"
+          ]
+        },
+        {
+          "id": "p5-substitute",
+          "title": [
+            "Substitute and check",
+            "代入檢查"
+          ]
+        }
+      ]
     }
   ]
 };
