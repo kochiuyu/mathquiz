@@ -1,0 +1,11 @@
+{
+  "authoredTaskContracts": 65,
+  "independentNumericalTasks": 52,
+  "meaningTasksReviewed": 13,
+  "modelConversions": 808,
+  "checks": 10,
+  "bankTasksScreened": 108,
+  "fixedSourceMatches": [],
+  "activityLiteralCandidates": [],
+  "limitations": "Exact value and fixed-context screen only. The blank grid can produce any 0\u2013100% pattern. Personal non-exposure and all paraphrases are not certified. Classroom and independent human reviews pending."
+}

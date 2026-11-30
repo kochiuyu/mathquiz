@@ -1,8 +1,8 @@
 # P6 guided learning plan
 
-30 November 2026. **The plan is complete; twelve lessons cover decimal division (6N1.1–5) and fraction–decimal conversion (6N2.1–2).** [Open lessons](../p6-learn.html?path=division) · [Release](p6-division-guided-release.md). This is a teaching sequence and objective map, with practical evidence and scope boundaries. Individual questions and detailed scripts will be written during implementation.
+30 November 2026. **The plan is complete; seventeen lessons cover decimal division (6N1.1–5), fraction–decimal conversion (6N2.1–2) and percentage meaning (6N3.1–3).** [Open lessons](../p6-learn.html?path=division) · [Release](p6-division-guided-release.md). This is a teaching sequence and objective map, with practical evidence and scope boundaries. Individual questions and detailed scripts will be written during implementation.
 
-**43 numbered objectives in 15 content units, plus integrated 6F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 and P5 resources, coverage and application reviews are complete. The next implementation is **P6 percentage meaning (6N3)**. P6 has two of fifteen content units implemented, supporting seven of its 43 numbered objectives; the remaining 36 and later units are pending. Further general P1–P3 revision stays deferred.
+**43 numbered objectives in 15 content units, plus integrated 6F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 and P5 resources, coverage and application reviews are complete. The next implementation is **P6 percentage applications (6N4)**. P6 has three of fifteen content units implemented, supporting ten of its 43 numbered objectives; the remaining 33 and later units are pending. Further general P1–P3 revision stays deferred.
 
 ## Sources and existing resources
 
@@ -33,7 +33,7 @@ These are copy examples, not released questions. Written explanations are option
 
 ## Proposed lesson routes and objective map
 
-6N1 has seven implemented lessons and 6N2 has five. Other lesson labels below remain provisional local references, not deployed IDs or fixed lesson durations. Split a long route into short sessions; do not force a pupil to read the whole sequence at once. Useful-first links are revisits, not score locks.
+6N1 has seven implemented lessons; 6N2 and 6N3 each have five. Other lesson labels below remain provisional local references, not deployed IDs or fixed lesson durations. Split a long route into short sessions; do not force a pupil to read the whole sequence at once. Useful-first links are revisits, not score locks.
 
 ### 6N1 Divide decimals / 小數除法
 
@@ -75,6 +75,8 @@ Practical evidence: Represent the same amount in both forms and compare a close 
 Scope: Decimal-to-fraction examples use denominators 10, 100 or 1000, then reduce. Round to tenths/hundredths when needed. Recurring-decimal notation and theory are not required. Keep exact rational values for comparisons and feedback; rounded approximations must not create false equalities.
 
 ### 6N3 Percent means out of 100 / 百分數
+
+**Implemented: five lessons.** [Open topic](../p6-learn.html?path=percent) · [Release](p6-percent-guided-release.md).
 
 Useful first: 6N2 fraction–decimal conversion and identifying the whole.
 
@@ -314,7 +316,7 @@ Possible investigations: test when rounded conversions hide a difference; measur
 ## Delivery order
 
 1. **Implemented:** decimal division (6N1), seven lessons establishing the separate P6 entry. [Release](p6-division-guided-release.md).
-2. **Implemented:** fraction–decimal conversion (6N2), five lessons. [Release](p6-conversion-guided-release.md). Next: percentage meaning (6N3), then applications (6N4).
+2. **Implemented:** fraction–decimal conversion (6N2), five lessons. [Release](p6-conversion-guided-release.md). **Implemented:** percentage meaning (6N3), five lessons. [Release](p6-percent-guided-release.md). Next: percentage applications (6N4).
 3. Equations (6A1), including direct story relations and substitution checks.
 4. Angle measurement (6M1), volume/capacity (6M2), circumference (6M3), then circle area (6M5).
 5. Averages (6D1) and line graphs (6D2). Line-graph reading is now available for travel graphs.
@@ -340,6 +342,6 @@ Before moving beyond P6, audit every objective against actual lessons and practi
 
 ## Status and next action
 
-Seven decimal-division lessons and five conversion lessons, with separate checks, are implemented for 6N1.1–5 and 6N2.1–2. [Conversion evidence](p6-conversion-guided-evidence.json). [Release evidence](p6-division-guided-evidence.json) records the current validation; the [original planning evidence](p5-p6-guided-planning-evidence.json) remains historical. Other P6 content units are planned, not taught by this release. Pupil and independent review remain pending.
+Seven decimal-division lessons, five conversion lessons and five percentage-meaning lessons, with separate checks, are implemented for 6N1.1–5, 6N2.1–2 and 6N3.1–3. [Percentage evidence](p6-percent-guided-evidence.json). [Conversion evidence](p6-conversion-guided-evidence.json). [Release evidence](p6-division-guided-evidence.json) records the current validation; the [original planning evidence](p5-p6-guided-planning-evidence.json) remains historical. Other P6 content units are planned, not taught by this release. Pupil and independent review remain pending.
 
-**Next: percentage meaning (6N3), following its five-lesson route above.** Follow the [cross-year handoff](p4-p6-guided-sequence.md). No score gate is imposed.
+**Next: percentage applications (6N4), following its five-lesson route above.** Follow the [cross-year handoff](p4-p6-guided-sequence.md). No score gate is imposed.

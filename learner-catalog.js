@@ -3384,6 +3384,50 @@ window.MathQuizLearnerCatalog = {
           ]
         }
       ]
+    },
+    {
+      "id": "percent",
+      "title": [
+        "Percent means out of 100",
+        "百分數：每100份"
+      ],
+      "lessons": [
+        {
+          "id": "p6-percentwhole",
+          "title": [
+            "Name the whole",
+            "指出整體"
+          ]
+        },
+        {
+          "id": "p6-hundredgrid",
+          "title": [
+            "Build a hundred grid",
+            "製作百格圖"
+          ]
+        },
+        {
+          "id": "p6-percentdecimal",
+          "title": [
+            "Percent and decimal",
+            "百分數與小數"
+          ]
+        },
+        {
+          "id": "p6-percentfraction",
+          "title": [
+            "Percent and fraction",
+            "百分數與分數"
+          ]
+        },
+        {
+          "id": "p6-percentbeyond",
+          "title": [
+            "Beyond 100% and below 1%",
+            "超過100%及小於1%"
+          ]
+        }
+      ]
     }
   ]
 };
