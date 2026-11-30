@@ -3815,6 +3815,50 @@ window.MathQuizLearnerCatalog ={
           ]
         }
       ]
+    },
+    {
+      "id": "time",
+      "title": [
+        "Time conversions and intervals",
+        "時間換算與間隔"
+      ],
+      "lessons": [
+        {
+          "id": "p6-hourminute",
+          "title": [
+            "Change hours and minutes",
+            "換算小時和分鐘"
+          ]
+        },
+        {
+          "id": "p6-minutesecond",
+          "title": [
+            "Change minutes and seconds",
+            "換算分鐘和秒"
+          ]
+        },
+        {
+          "id": "p6-elapsedtime",
+          "title": [
+            "Find the time taken",
+            "求經過時間"
+          ]
+        },
+        {
+          "id": "p6-finishtime",
+          "title": [
+            "Find the finish time",
+            "求結束時刻"
+          ]
+        },
+        {
+          "id": "p6-starttime",
+          "title": [
+            "Find the start time",
+            "求開始時刻"
+          ]
+        }
+      ]
     }
   ]
 };

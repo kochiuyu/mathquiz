@@ -1,0 +1,92 @@
+{
+  "topic": "P6 time conversions and intervals",
+  "status": "validation-in-progress",
+  "baseline": "0d8b7f54ba98c828dcad138bd340baa78816bb78",
+  "lessons": 5,
+  "guided": 10,
+  "practice": 45,
+  "checks": 10,
+  "objectives": [
+    "6M4.1",
+    "6M4.2"
+  ],
+  "staticGates": 172,
+  "independentTasks": 65,
+  "independentModels": 15,
+  "independentJumpPaths": 9,
+  "local": {
+    "time": {
+      "count": 117,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 0
+    },
+    "linegraphs": {
+      "count": 116,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-readchange normal",
+          "error": "Navigation timeout lang=en&lesson=p6-readchange&stage=normal",
+          "exactRerunPassed": true,
+          "rerunCount": 1,
+          "rerunRestored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 0
+    },
+    "averages": {
+      "count": 119,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-averagebars normal",
+          "error": "Navigation timeout lang=en&lesson=p6-averagebars&stage=normal",
+          "exactRerunPassed": true,
+          "rerunCount": 1,
+          "rerunRestored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 0
+    }
+  },
+  "public": {},
+  "fixes": [],
+  "limits": [
+    "Classroom trials",
+    "Independent mathematics and Traditional Chinese review",
+    "Screen-reader listening",
+    "Physical printing and actual timed activities"
+  ],
+  "sampleCheckAudit": {
+    "existingBankFamilies": [
+      "timeconvert6a",
+      "timeinterval6a"
+    ],
+    "existingBankRows": 24,
+    "activity": "activities/p6-speed.html time tasks 1\u20132",
+    "sampleChecks": 10,
+    "matchingTasks": 0,
+    "scope": "Compared the specified time-unit quantities and given start/finish/duration pairs. This is a bounded audit, not a whole-site repetition audit."
+  },
+  "manualLocal": {
+    "viewport": {
+      "width": 360,
+      "height": 800,
+      "effectiveWidth": 345
+    },
+    "noOverflow": true,
+    "forwardMidnight": "Day 1 23:00 +60 minutes = Day 2 00:00",
+    "backwardMidnight": "Day 2 00:40 -60 -15 minutes = Day 1 23:25",
+    "nativeEnterFirstAndLater": true,
+    "firstRetained": true,
+    "laterInputsInitiallyBlank": true,
+    "draftAndPanelPreservedAfterModelAction": true,
+    "recordsRestored": true,
+    "remainingStorageKeys": 0,
+    "screenshot": "browser-screenshots/screenshot-2026-11-30T23-35-54-775Z-2c1facb7.png"
+  }
+}
