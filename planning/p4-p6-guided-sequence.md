@@ -1,4 +1,4 @@
-**Current handoff: P6 circumference implemented; verification in progress.** P6 has 47 lessons across eight topics, supporting 20/43 objectives. Next: circle area (6M5). [Release](p6-circumference-guided-release.md).
+**Current handoff: P6 circumference published and verified.** P6 has 47 lessons across eight topics, supporting 20/43 objectives. Next: circle area (6M5). [Release](p6-circumference-guided-release.md).
 
 **Previous handoff: P6 volume and capacity published and verified.** P6 has 41 lessons across seven topics, supporting 18/43 objectives. Next: circumference (6M3). [Release](p6-volume-guided-release.md).
 

@@ -1,6 +1,6 @@
 {
   "topic": "P6 circumference",
-  "status": "validation-in-progress",
+  "status": "published-and-verified",
   "baseline": "3cd7c7fc582143ab15e0b1e72e1ac8b909653ca3",
   "lessons": 6,
   "guided": 12,
@@ -21,7 +21,13 @@
       "nonOwnedStorageUnchanged": true,
       "finalAffectedReruns": [
         "Circumference models en p6-circleboundary",
-        "Circumference models zh p6-circleboundary"
+        "Circumference models zh p6-circleboundary",
+        "Three actual circles en string",
+        "Three actual circles en roll",
+        "Three actual circles zh string",
+        "Three actual circles zh roll",
+        "Circumference models en p6-partcircle",
+        "Circumference models zh p6-partcircle"
       ]
     },
     "volume": {
@@ -45,7 +51,57 @@
       "nonOwnedStorageUnchanged": true
     }
   },
-  "public": {},
+  "public": {
+    "circumference": {
+      "count": 133,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-circumference easy",
+          "error": "Navigation timeout lang=en&lesson=p6-circumference&stage=easy",
+          "exactRerunPassed": true,
+          "rerunCases": 1,
+          "restored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "runtime": "5f045bb194f833219fc9bf0be18e5db4e8ea6401",
+      "nonOwnedStorageKeys": 23,
+      "finalAffectedReruns": [
+        "Circumference models en p6-partcircle",
+        "Circumference models zh p6-partcircle"
+      ]
+    },
+    "volume": {
+      "count": 133,
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 23,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-cubicmillilitre easy",
+          "error": "Navigation timeout lang=en&lesson=p6-cubicmillilitre&stage=easy",
+          "exactRerunPassed": true,
+          "rerunCases": 1,
+          "restored": true
+        },
+        {
+          "name": "Earlier grade navigation en 5",
+          "error": "Navigation timeout lang=en&learner=2",
+          "exactRerunPassed": true,
+          "rerunCases": 1,
+          "restored": true
+        }
+      ]
+    },
+    "angles": {
+      "count": 130,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 23
+    }
+  },
   "fixes": [
     {
       "stage": "diagram review",
@@ -56,7 +112,52 @@
     {
       "stage": "measurement input review",
       "failure": "Full-width readings accepted by validation were saved without normalization, which could fail in the ratio renderer.",
-      "resolution": "Save canonical decimal readings; a full-width save/reload/ratio regression passes. Bump the store asset URL so browsers load the correction."
+      "resolution": "Save canonical decimal readings; a full-width save/reload/ratio regression passes. Bump the store asset URL so browsers load the correction.",
+      "affectedLocalRerunsPassed": true,
+      "publicFullWidthCheck": {
+        "accepted": true,
+        "reloadedDiameter": "5",
+        "reloadedCircumference": "15.60",
+        "ratio": "3.120",
+        "asset": "p6-circumference-store.js?v=p6-circumference-r2",
+        "storage": "in-memory fixture only"
+      }
+    },
+    {
+      "issue": "Semicircle radius label overlapped its dotted radius line at phone width",
+      "change": "Moved label to the right of the radius; model URL versioned again",
+      "staticGates": 15,
+      "localVisual": {
+        "phoneWidth": 360,
+        "labelX": 230,
+        "clearOfRadiusAndArc": true,
+        "screenshot": "screenshot-2026-11-30T15-28-12-739Z-fda277fa.png",
+        "intermediateX250": "Overlapped curved edge; rejected after screenshot review"
+      },
+      "publicVisual": {
+        "width": 360,
+        "language": "zh-HK",
+        "noOverflow": true,
+        "lessons": [
+          "p6-circlemeasure",
+          "p6-circleboundary",
+          "p6-partcircle"
+        ],
+        "predictionBlank": true,
+        "actualReadingsHiddenUntilPrediction": true,
+        "radiusLabelClearOfBothLines": true,
+        "modelAsset": "p6-circumference-models.js?v=p6-circumference-r3",
+        "storageUnchanged": true,
+        "screenshot": "screenshot-2026-11-30T15-30-49-253Z-0b5530cd.png"
+      },
+      "affectedLocalReruns": [
+        "Circumference models en p6-partcircle",
+        "Circumference models zh p6-partcircle"
+      ],
+      "affectedPublicReruns": [
+        "Circumference models en p6-partcircle",
+        "Circumference models zh p6-partcircle"
+      ]
     }
   ],
   "limits": [
@@ -64,5 +165,79 @@
     "Independent mathematics and Traditional Chinese review",
     "Screen-reader listening",
     "Physical printing and actual string/rolling measurements"
-  ]
+  ],
+  "initialPublicRun": {
+    "runtime": "2a6d3c88c799f0f109b808bc9023275998d19a65",
+    "count": 133,
+    "restored": true,
+    "nonOwnedStorageKeys": 23,
+    "nonOwnedStorageUnchanged": true,
+    "failures": [
+      {
+        "name": "Earlier review navigation en 5",
+        "error": "Navigation timeout lang=en&learner=2",
+        "exactRerunPassed": true,
+        "rerun": "Included in corrected full 133-case run; its only failure was the different calculation case recorded above."
+      }
+    ],
+    "followup": "Final full suite repeated against corrected store asset; see public results."
+  },
+  "runtimeCommit": "ef73d432bcd175c6792ddce828ab29221deb2558",
+  "selectedDistinctBrowserCases": 792,
+  "publicFiles": 64,
+  "versionedAssets": 15,
+  "manual": {
+    "localEnglishPhone": {
+      "width": 360,
+      "noOverflow": true,
+      "equalRadiusSemicirclesInspected": true,
+      "sharedJoinsInside": true,
+      "shortQuestionWithOptionalClosedHint": true
+    },
+    "localChinesePhone": {
+      "width": 360,
+      "noOverflow": true,
+      "predictionBlank": true,
+      "actualReadingsHiddenUntilPrediction": true
+    },
+    "localKeyboard": {
+      "predictionSubmittedWithEnter": true,
+      "readingsSubmittedWithEnter": true,
+      "diameter": 5,
+      "circumference": 15.6,
+      "displayedRatio": "3.120",
+      "firstReadingFieldsBlank": true,
+      "repeatFieldsBlank": true,
+      "secondObjectFieldsBlank": true,
+      "originalPredictionRetained": true,
+      "fixturesRestored": true,
+      "realObservation": false
+    },
+    "publicPhone": {
+      "width": 360,
+      "language": "zh-HK",
+      "noOverflow": true,
+      "lessons": [
+        "p6-circlemeasure",
+        "p6-circleboundary",
+        "p6-partcircle"
+      ],
+      "predictionBlank": true,
+      "actualReadingsHiddenUntilPrediction": true,
+      "radiusLabelClearOfBothLines": true,
+      "modelAsset": "p6-circumference-models.js?v=p6-circumference-r3",
+      "storageUnchanged": true,
+      "screenshot": "screenshot-2026-11-30T15-30-49-253Z-0b5530cd.png"
+    },
+    "localRadiusLabel": {
+      "phoneWidth": 360,
+      "clearOfRadiusAndArc": true,
+      "bboxLeft": 202.13125610351562,
+      "bboxRight": 257.8687553405762
+    }
+  },
+  "deploymentVerification": "Exact commit link and Success status read from public GitHub Actions run pages.",
+  "httpReruns": [],
+  "documentationLinks": 469,
+  "documentationLinkScope": "Relative destinations in four documents resolve to files. Rendered tables and the delivery-order anchor are checked separately."
 }
