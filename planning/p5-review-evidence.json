@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "baseline": "654f3ccde73a1dbbe68285d603cb52be9925b90e",
-  "stage": "local validated; publication pending",
+  "stage": "runtime published and verified locally/publicly; final documentation publication follows",
   "counts": {
     "tasks": 20,
     "sessions": 10,
@@ -114,5 +114,236 @@
     "screen-reader listening",
     "physical construction and printing"
   ],
-  "public": null
+  "public": {
+    "total": 172,
+    "passed": 172,
+    "failures": [],
+    "restored": true,
+    "normalCount": 24,
+    "normalUnchanged": true,
+    "done": true,
+    "transportNote": "Initial snapshot frame detached and bounded wait expired while the harness ran. Completed result read afterward; no browser-case failures."
+  },
+  "preservation": {
+    "baselineFiles": 1236,
+    "unchanged": 1226,
+    "modified": [
+      "learner-ui.js",
+      "p5-learn.html",
+      "p5-learn.js",
+      "p5-skill-levels.html",
+      "p5-skill-levels.js",
+      "README.md",
+      "planning/p4-p6-guided-sequence.md",
+      "planning/p5-coverage-review.md",
+      "planning/p5-guided-learning-plan.md",
+      "tests/p5-algebra-independent-static.cjs"
+    ],
+    "added": [
+      "p5-review-data.js",
+      "p5-review-models.js",
+      "p5-review-store.js",
+      "p5-review.css",
+      "p5-review.html",
+      "p5-review.js",
+      "planning/p5-review-demand-screen.json",
+      "planning/p5-review-evidence.json",
+      "planning/p5-review-novelty.json",
+      "planning/p5-review-release.md",
+      "tests/p5-review-blocked.html",
+      "tests/p5-review-browser.js",
+      "tests/p5-review-demand-screen.cjs",
+      "tests/p5-review-navigation-static.cjs",
+      "tests/p5-review-novelty.cjs",
+      "tests/p5-review-static.cjs",
+      "tests/p5-review.html"
+    ],
+    "removed": [],
+    "links": {
+      "checked": 545,
+      "errors": []
+    },
+    "newReviewResources": 17
+  },
+  "runtimePublication": {
+    "sha": "84a2eefb62c121c4c3f3213349d561b74788b1d8",
+    "deployments": [
+      {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46358050525",
+        "id": 46358050525
+      }
+    ],
+    "files": [
+      {
+        "path": "learner-ui.js",
+        "match": true
+      },
+      {
+        "path": "p5-learn.html",
+        "match": true
+      },
+      {
+        "path": "p5-learn.js",
+        "match": true
+      },
+      {
+        "path": "p5-skill-levels.html",
+        "match": true
+      },
+      {
+        "path": "p5-skill-levels.js",
+        "match": true
+      },
+      {
+        "path": "README.md",
+        "match": true
+      },
+      {
+        "path": "planning/p4-p6-guided-sequence.md",
+        "match": true
+      },
+      {
+        "path": "planning/p5-coverage-review.md",
+        "match": true
+      },
+      {
+        "path": "planning/p5-guided-learning-plan.md",
+        "match": true
+      },
+      {
+        "path": "tests/p5-algebra-independent-static.cjs",
+        "match": true
+      },
+      {
+        "path": "p5-review-data.js",
+        "match": true
+      },
+      {
+        "path": "p5-review-models.js",
+        "match": true
+      },
+      {
+        "path": "p5-review-store.js",
+        "match": true
+      },
+      {
+        "path": "p5-review.css",
+        "match": true
+      },
+      {
+        "path": "p5-review.html",
+        "match": true
+      },
+      {
+        "path": "p5-review.js",
+        "match": true
+      },
+      {
+        "path": "planning/p5-review-demand-screen.json",
+        "match": true
+      },
+      {
+        "path": "planning/p5-review-evidence.json",
+        "match": true
+      },
+      {
+        "path": "planning/p5-review-novelty.json",
+        "match": true
+      },
+      {
+        "path": "planning/p5-review-release.md",
+        "match": true
+      },
+      {
+        "path": "tests/p5-review-blocked.html",
+        "match": true
+      },
+      {
+        "path": "tests/p5-review-browser.js",
+        "match": true
+      },
+      {
+        "path": "tests/p5-review-demand-screen.cjs",
+        "match": true
+      },
+      {
+        "path": "tests/p5-review-navigation-static.cjs",
+        "match": true
+      },
+      {
+        "path": "tests/p5-review-novelty.cjs",
+        "match": true
+      },
+      {
+        "path": "tests/p5-review-static.cjs",
+        "match": true
+      },
+      {
+        "path": "tests/p5-review.html",
+        "match": true
+      }
+    ],
+    "versionedAssets": [
+      {
+        "url": "p5-review-data.js?v=p5-review-r1",
+        "match": true
+      },
+      {
+        "url": "p5-review-store.js?v=p5-review-r1",
+        "match": true
+      },
+      {
+        "url": "p5-review-models.js?v=p5-review-r1",
+        "match": true
+      },
+      {
+        "url": "p5-review.js?v=p5-review-r1",
+        "match": true
+      },
+      {
+        "url": "p5-review.css?v=p5-review-r1",
+        "match": true
+      },
+      {
+        "url": "p5-learn.js?v=p5-review-r1",
+        "match": true
+      },
+      {
+        "url": "p5-skill-levels.js?v=p5-review-r1",
+        "match": true
+      },
+      {
+        "url": "learner-ui.js?v=p5-review-r1",
+        "match": true
+      },
+      {
+        "url": "tests/p5-review-browser.js?v=p5-review-r1",
+        "match": true
+      }
+    ]
+  },
+  "repositoryReadbacks": [
+    {
+      "path": "p5-review-data.js",
+      "match": true
+    },
+    {
+      "path": "p5-review-store.js",
+      "match": true
+    },
+    {
+      "path": "p5-review.js",
+      "match": true
+    }
+  ],
+  "readbackCorrection": {
+    "initial": "23 of 27 byte hashes and all nine asset byte comparisons differed because local changed files used CRLF but push_files received normalized LF text.",
+    "resolution": "Manifest rebuilt from the exact pushed UTF-8 text; changed local files normalized to LF. All 27 public files and nine exact versioned assets matched. No runtime content change was needed."
+  },
+  "visual": [
+    "Local Chinese phone entry and unit-cube question inspected; required explanation visible, 7×4×5 geometry and no overflow.",
+    "Local English phone chart inspected; six bar lengths, axes/units and key agree with data."
+  ]
 }

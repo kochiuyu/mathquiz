@@ -1,10 +1,10 @@
 # MathQuiz · Hong Kong primary mathematics
 
-**30 November 2026: the [separate P5 application review](p5-review.html) is implemented.** [Release](planning/p5-review-release.md) · [Evidence](planning/p5-review-evidence.json).
+**30 November 2026: the [separate P5 application review](p5-review.html) is published and verified.** [Release](planning/p5-review-release.md) · [Evidence](planning/p5-review-evidence.json).
 
 **20 bilingual tasks in ten short sessions**, nine practical stations and inquiry records. Original estimates, first answers and supported retries stay separate. Reasoning has its own human observation status; an answer match does not certify practical skill. Earlier saved work is preserved.
 
-172 local browser cases verified with an exact timeout rerun; public release verification follows below in the release evidence. Classroom and independent reviews remain pending.
+**344 selected local/public browser cases verified**, including one documented exact timeout rerun. All 545 selected documentation links resolve; 22 current static gates and independent algebra checks passed. Classroom and independent reviews remain pending.
 
 **Next unfinished step: P6 decimal division (6N1), establishing the separate P6 learning entry.** Follow the [P6 plan](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). General P1–P3 revisions remain deferred.
 
