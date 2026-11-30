@@ -3269,7 +3269,7 @@ window.MathQuizP6EquationsData={
         "設未知長度為x，用周界或面積公式列方程。"
       ],
       "prompt": [
-        "A rectangle has width 1.5 cm and area 63/5 cm?. Its length is x cm. Write an equation and find x.",
+        "A rectangle has width 1.5 cm and area 63/5 cm². Its length is x cm. Write an equation and find x.",
         "長方形闊1.5厘米，面積63/5平方厘米，長x厘米。列方程及求x。"
       ],
       "feedback": [
