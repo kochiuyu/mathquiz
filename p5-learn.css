@@ -24,3 +24,6 @@
 
 /* P5 volume models */
 .volume-svg{display:block;width:100%;max-width:460px;margin:auto}.volume-svg polygon,.volume-svg rect{stroke:#245564;stroke-width:1.1;stroke-linejoin:round}.volume-svg text{font-size:18px;font-weight:700;fill:#163b4c;stroke:#fff;stroke-width:3px;paint-order:stroke}.volume-svg .volume-frame{stroke:#326d72;stroke-width:2;stroke-dasharray:5 3}.volume-question{margin:1rem 0;max-width:500px}.volume-question figcaption,.volume-dimensions{font-size:1rem}.volume-question details{margin-top:.7rem}.volume-result{padding:.7rem;background:#e9f4f1;border-left:4px solid #326d72;font-size:1.15rem;font-weight:700;overflow-wrap:anywhere}
+
+/* P5 circle models */
+.circle-svg{display:block;width:100%;max-width:460px;margin:auto}.circle-outline{fill:none;stroke:#326d72;stroke-width:2}.circle-line{stroke:#485e68;stroke-width:2;fill:none}.circle-bold,.circle-bold-boundary{stroke:#245564;stroke-width:5;fill:none}.circle-dashed,.circle-fold{stroke-dasharray:6 4}.circle-fold{stroke:#777}.circle-dot{fill:#203f4e}.circle-svg text{font-size:17px;fill:#163b4c;stroke:#fff;stroke-width:3px;paint-order:stroke}.circle-trace{fill:none;stroke:#a95718;stroke-width:3}.circle-question{margin:1rem 0;max-width:480px}.circle-question figcaption{font-size:1rem}.circle-saved{padding:.5rem;border-top:1px solid #aabdb8}

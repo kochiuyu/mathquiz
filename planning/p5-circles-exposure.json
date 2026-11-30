@@ -1,0 +1,163 @@
+{
+  "guideItems": 44,
+  "bankItems": 1908,
+  "items": [
+    {
+      "id": "p5-ccheck-1",
+      "prompt": [
+        "Which labelled point is the centre?",
+        "哪個標示點是圓心？"
+      ],
+      "figure": {
+        "kind": "centre",
+        "labels": [
+          "J",
+          "K",
+          "L"
+        ],
+        "centreIndex": 2,
+        "rotation": 157,
+        "folds": false
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-circlecentre-together-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-circlecentre-easy-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-circlecentre-easy-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-circlecentre-normal-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-circlecentre-normal-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-circlecentre-difficult-1"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-ccheck-2",
+      "prompt": [
+        "A traced outline looks oval. What can reveal that it is not a circle?",
+        "描出的外框像橢圓，怎樣發現它不是圓？"
+      ],
+      "figure": {
+        "kind": "circleOval"
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-ccheck-3",
+      "prompt": [
+        "The diameter is 12.5 cm. Find the radius (cm).",
+        "直徑是12.5厘米，求半徑（厘米）。"
+      ],
+      "figure": {
+        "kind": "length",
+        "given": "12.5",
+        "mode": "radius",
+        "rotation": 53,
+        "radius": 6.25
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-ccheck-4",
+      "prompt": [
+        "Which joining segment is longest?",
+        "哪條連接圓上兩點的線段最長？"
+      ],
+      "figure": {
+        "kind": "chord",
+        "rotation": 259,
+        "offset": 0.5
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-circleparts-difficult-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-circledistances-normal-3"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-ccheck-5",
+      "prompt": [
+        "The radius is 14 cm. Which point is on the circle?",
+        "半徑是14厘米，哪一點在圓上？"
+      ],
+      "figure": {
+        "kind": "distance",
+        "radius": 14,
+        "distances": [
+          15,
+          13,
+          14
+        ],
+        "rotation": 319
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-ccheck-6",
+      "prompt": [
+        "OA is 8.5 cm. B is also on this circle. Find OB (cm).",
+        "OA長8.5厘米，B也在同一圓上，求OB（厘米）。"
+      ],
+      "figure": {
+        "kind": "length",
+        "given": "8.5",
+        "mode": "equal",
+        "rotation": 143,
+        "radius": 8.5
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-ccheck-7",
+      "prompt": [
+        "Draw a circle of diameter 13 cm. What compass opening is needed (cm)?",
+        "畫直徑13厘米的圓，圓規應張開多少厘米？"
+      ],
+      "figure": {
+        "kind": "length",
+        "given": "13",
+        "mode": "openingDiameter",
+        "rotation": 0,
+        "radius": 6.5
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-ccheck-8",
+      "prompt": [
+        "The pivot slipped while drawing. What should you do?",
+        "畫圓時針尖滑動了，應怎樣做？"
+      ],
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    }
+  ],
+  "limits": "Exact prompt screening against lessons and the current bank; separate prompt-plus-figure check against lesson tasks. Generic circle-part/distance wording can repeat while dimensions or geometry change. Equivalent mathematical structures and existing activity/model contexts remain; no unseen pupil exposure claim."
+}

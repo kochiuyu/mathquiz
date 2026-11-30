@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**30 November 2026: P5 explore and draw circles is implemented; release verification is in progress.** [Open lessons](p5-learn.html?path=circles) · [Release](planning/p5-circles-guided-release.md) · [Evidence](planning/p5-circles-guided-evidence.json).
+
+Four bilingual lessons add **8 guided tasks, 36 practice tasks and 8 sample checks** for 5S1.1–2. Circle parts, equal radii, longest joining segments and controlled compass construction connect models with physical drawing. The blank compass model retains an original drawing and one separate revision. P5 now has **57 lessons across ten topics**, supporting 34 of 43 objectives. Earlier saved work is preserved.
+
+Local and public verification is being recorded in the release report. Classroom trials, independent mathematics/Traditional Chinese review, screen-reader listening and physical printing remain pending. Model construction does not establish physical compass skill.
+
+**Next unfinished step after this release: P5 inside and around solids (5S2), seven planned lessons.** Follow the [P5 queue](planning/p5-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Further general P1–P3 revisions remain deferred.
+
+
+
 ## Current guided learning handoff
 
 **30 November 2026: P5 build and measure volume is published and verified.** [Open lessons](p5-learn.html?path=volume) · [Release](planning/p5-volume-guided-release.md) · [Evidence](planning/p5-volume-guided-evidence.json).

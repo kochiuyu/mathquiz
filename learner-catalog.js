@@ -3141,6 +3141,43 @@ window.MathQuizLearnerCatalog = {
           ]
         }
       ]
+    },
+    {
+      "id": "circles",
+      "title": [
+        "Explore and draw circles",
+        "探索及畫圓"
+      ],
+      "lessons": [
+        {
+          "id": "p5-circlecentre",
+          "title": [
+            "Find the centre",
+            "找圓心"
+          ]
+        },
+        {
+          "id": "p5-circleparts",
+          "title": [
+            "Radius, diameter and boundary",
+            "半徑、直徑及圓周"
+          ]
+        },
+        {
+          "id": "p5-circledistances",
+          "title": [
+            "Compare distances",
+            "比較距離"
+          ]
+        },
+        {
+          "id": "p5-drawcircles",
+          "title": [
+            "Draw a circle",
+            "畫圓"
+          ]
+        }
+      ]
     }
   ]
 };
