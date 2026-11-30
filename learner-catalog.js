@@ -3428,6 +3428,50 @@ window.MathQuizLearnerCatalog = {
           ]
         }
       ]
+    },
+    {
+      "id": "percentuse",
+      "title": [
+        "Use percentages",
+        "百分數應用"
+      ],
+      "lessons": [
+        {
+          "id": "p6-partpercent",
+          "title": [
+            "Find the percentage",
+            "求百分比"
+          ]
+        },
+        {
+          "id": "p6-percentamount",
+          "title": [
+            "Find a percentage amount",
+            "求指定百分數的量"
+          ]
+        },
+        {
+          "id": "p6-percentincrease",
+          "title": [
+            "Increase by a percentage",
+            "按百分數增加"
+          ]
+        },
+        {
+          "id": "p6-percentdecrease",
+          "title": [
+            "Decrease by a percentage",
+            "按百分數減少"
+          ]
+        },
+        {
+          "id": "p6-percentestimate",
+          "title": [
+            "Estimate and name the base",
+            "估算並指出基準"
+          ]
+        }
+      ]
     }
   ]
 };

@@ -1,8 +1,8 @@
 # P6 guided learning plan
 
-30 November 2026. **The plan is complete; seventeen lessons cover decimal division (6N1.1–5), fraction–decimal conversion (6N2.1–2) and percentage meaning (6N3.1–3).** [Open lessons](../p6-learn.html?path=division) · [Release](p6-division-guided-release.md). This is a teaching sequence and objective map, with practical evidence and scope boundaries. Individual questions and detailed scripts will be written during implementation.
+30 November 2026. **The plan is complete; twenty-two lessons cover decimal division (6N1.1–5), fraction–decimal conversion (6N2.1–2), percentage meaning (6N3.1–3) and applications (6N4.1).** [Open lessons](../p6-learn.html?path=percentuse) · [Release](p6-percentuse-guided-release.md). This is a teaching sequence and objective map, with practical evidence and scope boundaries. Individual questions and detailed scripts will be written during implementation.
 
-**43 numbered objectives in 15 content units, plus integrated 6F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 and P5 resources, coverage and application reviews are complete. The next implementation is **P6 percentage applications (6N4)**. P6 has three of fifteen content units implemented, supporting ten of its 43 numbered objectives; the remaining 33 and later units are pending. Further general P1–P3 revision stays deferred.
+**43 numbered objectives in 15 content units, plus integrated 6F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 and P5 resources, coverage and application reviews are complete. The next implementation is **P6 equations with fractions and decimals (6A1)**. P6 has four of fifteen content units implemented, supporting eleven of its 43 numbered objectives; the remaining 32 and later units are pending. Further general P1–P3 revision stays deferred.
 
 ## Sources and existing resources
 
@@ -316,8 +316,8 @@ Possible investigations: test when rounded conversions hide a difference; measur
 ## Delivery order
 
 1. **Implemented:** decimal division (6N1), seven lessons establishing the separate P6 entry. [Release](p6-division-guided-release.md).
-2. **Implemented:** fraction–decimal conversion (6N2), five lessons. [Release](p6-conversion-guided-release.md). **Implemented:** percentage meaning (6N3), five lessons. [Release](p6-percent-guided-release.md). Next: percentage applications (6N4).
-3. Equations (6A1), including direct story relations and substitution checks.
+2. **Implemented:** fraction–decimal conversion (6N2), five lessons. [Release](p6-conversion-guided-release.md). **Implemented:** percentage meaning (6N3), five lessons. [Release](p6-percent-guided-release.md). **Implemented:** percentage applications (6N4), five lessons. [Release](p6-percentuse-guided-release.md).
+3. **Next:** equations (6A1), including direct story relations and substitution checks.
 4. Angle measurement (6M1), volume/capacity (6M2), circumference (6M3), then circle area (6M5).
 5. Averages (6D1) and line graphs (6D2). Line-graph reading is now available for travel graphs.
 6. Time and speed (6M4), in the three releases specified in its route.
@@ -342,6 +342,6 @@ Before moving beyond P6, audit every objective against actual lessons and practi
 
 ## Status and next action
 
-Seven decimal-division lessons, five conversion lessons and five percentage-meaning lessons, with separate checks, are implemented for 6N1.1–5, 6N2.1–2 and 6N3.1–3. [Percentage evidence](p6-percent-guided-evidence.json). [Conversion evidence](p6-conversion-guided-evidence.json). [Release evidence](p6-division-guided-evidence.json) records the current validation; the [original planning evidence](p5-p6-guided-planning-evidence.json) remains historical. Other P6 content units are planned, not taught by this release. Pupil and independent review remain pending.
+Seven decimal-division lessons, five conversion lessons, five percentage-meaning lessons and five percentage-application lessons, with separate checks, are implemented for 6N1.1–5, 6N2.1–2, 6N3.1–3 and 6N4.1. [Application evidence](p6-percentuse-guided-evidence.json). [Percentage evidence](p6-percent-guided-evidence.json). [Conversion evidence](p6-conversion-guided-evidence.json). [Release evidence](p6-division-guided-evidence.json) records the current validation; the [original planning evidence](p5-p6-guided-planning-evidence.json) remains historical. Other P6 content units are planned, not taught by this release. Pupil and independent review remain pending.
 
-**Next: percentage applications (6N4), following its five-lesson route above.** Follow the [cross-year handoff](p4-p6-guided-sequence.md). No score gate is imposed.
+**Next: equations with fractions and decimals (6A1), following its seven-lesson route above.** Follow the [cross-year handoff](p4-p6-guided-sequence.md). No score gate is imposed.

@@ -1,0 +1,10 @@
+{
+  "numericalTasks": 65,
+  "modelCases": 208,
+  "freshChecks": 10,
+  "bankTasksScreened": 144,
+  "legacyBankTasksParsed": 36,
+  "fixedOperandMatches": [],
+  "activityOperandCandidates": [],
+  "limits": "Operand/type screen includes teaching tasks, fixed models and all 6N4 bank tasks. User-entered bars can reproduce any values; personal non-exposure and all paraphrases are not certified. Human review and classroom trials remain pending."
+}

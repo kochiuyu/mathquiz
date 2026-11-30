@@ -1,0 +1,107 @@
+{
+    "status":  "493 selected local cases verified; public release pending",
+    "date":  "2026-11-30",
+    "baseline":  "5f032b18d2c30ba58fb191cbb15735c1cebeea0e",
+    "topic":  "percentuse",
+    "objectives":  [
+                       "6N4.1"
+                   ],
+    "lessons":  5,
+    "guided":  10,
+    "practice":  45,
+    "checks":  10,
+    "static":  {
+                   "percentuse":  14,
+                   "percent":  14,
+                   "conversion":  12,
+                   "division":  17
+               },
+    "independent":  {
+                        "numericalTasks":  65,
+                        "modelCases":  208,
+                        "freshChecks":  10,
+                        "bankTasksScreened":  144,
+                        "legacyBankTasksParsed":  36,
+                        "fixedOperandMatches":  [
+
+                                                ],
+                        "activityOperandCandidates":  [
+
+                                                      ],
+                        "limits":  "Operand/type screen includes teaching tasks, fixed models and all 6N4 bank tasks. User-entered bars can reproduce any values; personal non-exposure and all paraphrases are not certified. Human review and classroom trials remain pending."
+                    },
+    "local":  {
+                  "percentuse":  {
+                                     "cases":  117,
+                                     "done":  true,
+                                     "failed":  [
+
+                                                ],
+                                     "restored":  true,
+                                     "storage":  {
+                                                     "count":  0,
+                                                     "sameKeys":  true,
+                                                     "sameValues":  true
+                                                 }
+                                 },
+                  "percent":  {
+                                  "cases":  115,
+                                  "done":  true,
+                                  "failed":  [
+
+                                             ],
+                                  "restored":  true,
+                                  "storage":  {
+                                                  "count":  0,
+                                                  "sameKeys":  true,
+                                                  "sameValues":  true
+                                              }
+                              },
+                  "conversion":  {
+                                     "cases":  114,
+                                     "done":  true,
+                                     "failed":  [
+                                                    {
+                                                        "name":  "Answers and retries en p6-expandfraction difficult",
+                                                        "error":  "Navigation timeout lang=en\u0026lesson=p6-expandfraction\u0026stage=difficult"
+                                                    }
+                                                ],
+                                     "restored":  true,
+                                     "storage":  {
+                                                     "count":  0,
+                                                     "sameKeys":  true,
+                                                     "sameValues":  true
+                                                 },
+                                     "reruns":  [
+                                                    {
+                                                        "name":  "Answers and retries en p6-expandfraction difficult",
+                                                        "pass":  true,
+                                                        "done":  true,
+                                                        "restored":  true
+                                                    }
+                                                ]
+                                 },
+                  "division":  {
+                                   "cases":  147,
+                                   "done":  true,
+                                   "failed":  [
+
+                                              ],
+                                   "restored":  true,
+                                   "storage":  {
+                                                   "count":  0,
+                                                   "sameKeys":  true,
+                                                   "sameValues":  true
+                                               }
+                               }
+              },
+    "public":  {
+
+               },
+    "limitations":  [
+                        "Classroom trials pending",
+                        "Independent mathematics/Traditional Chinese review pending",
+                        "Screen-reader listening pending",
+                        "Physical paper work pending"
+                    ]
+}
