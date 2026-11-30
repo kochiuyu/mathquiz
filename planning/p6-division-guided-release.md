@@ -65,9 +65,11 @@ Earlier runs are retained in the evidence. The first harness concatenated a defa
 
 Seventeen current static gates passed. An independent Python Fraction oracle checked all 91 authored calculations, digit bounds and 1,134 model rounding cases; the JavaScript checks verify column remainder conservation. The unchanged P6 core-bank suite passed 1,872 tasks and 24,282 malformed probes. These are static checks, not additional browser cases.
 
-The Chinese phone scaling/column model was inspected at 360 pixels: no horizontal overflow, the three quotient steps and inverse check agree, and no ordinary P6 record was created. Public checks and deployment readbacks follow publication and will be recorded in the final evidence/completion report.
+The Chinese phone scaling/column model was inspected at 360 pixels: no horizontal overflow, the three quotient steps and inverse check agree, and no ordinary P6 record was created. All **147 public browser cases passed**, with all test-owned keys restored and all 23 non-owned storage keys retaining their exact values. Together, **294 distinct local/public cases passed** on the final runtime. Runtime deployment succeeded; all **38 changed public files**, **nine exact versioned assets** and **three repository readbacks** matched. The final documentation deployment is recorded in the attached completion report. The public English phone purchase task was inspected at 360 pixels: estimate controls precede calculation and there is no horizontal overflow.
 
 Classroom trials, physical printing, independent mathematics/Traditional Chinese review and screen-reader listening remain pending. Resource coverage and sampled answers do not establish mastery.
+
+All 390 selected relative documentation links resolve. Of 1253 inherited files, 1230 remain byte-for-byte unchanged; 23 changed and 15 were added. None were removed. GitHub rendered seven lesson rows, fourteen check rows and all 43 P6 plan objective rows; both next-step anchors resolve.
 
 ## Next
 

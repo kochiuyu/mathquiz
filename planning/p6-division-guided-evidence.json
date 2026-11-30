@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "stage": "implemented; final local checks passed; publication pending",
+  "stage": "runtime published and verified locally/publicly; final documentation publication follows",
   "baseline": "6e8e4df23be114f55b0b1f22d79116e424a6673e",
   "scope": {
     "objectives": [
@@ -144,6 +144,12 @@
       "columns": 3,
       "focus": "dd-display",
       "ordinaryP6RecordCreated": false
+    },
+    "publicEnglishPhone": {
+      "width": 360,
+      "overflow": false,
+      "ordinaryP6RecordCreated": false,
+      "observed": "Whole-item estimate fields precede answer controls; P6 grade and three-step flow present."
     }
   },
   "limits": [
@@ -152,5 +158,288 @@
     "Browser cases use synthetic records, restored afterward.",
     "A topic check is a sample and repeats on revisit; it is not a mastery certificate.",
     "Old five-grade asset-pinned navigation suites are historical; the current six-grade contract is tested by p6-division-static.cjs and the browser harness."
-  ]
+  ],
+  "public": {
+    "done": true,
+    "total": 147,
+    "passed": 147,
+    "failures": [],
+    "restored": true,
+    "storage": {
+      "count": 23,
+      "sameKeys": true,
+      "sameValues": true
+    }
+  },
+  "runtimePublication": {
+    "sha": "2eea9340270c20898e03d4142e674a1ea5e6d615",
+    "deployments": [
+      {
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46394725630",
+        "id": 46394725630
+      }
+    ],
+    "files": [
+      {
+        "path": "index.html",
+        "match": true
+      },
+      {
+        "path": "learn.html",
+        "match": true
+      },
+      {
+        "path": "learner-catalog.js",
+        "match": true
+      },
+      {
+        "path": "learner-ui.js",
+        "match": true
+      },
+      {
+        "path": "p1-levels.html",
+        "match": true
+      },
+      {
+        "path": "p1-review.html",
+        "match": true
+      },
+      {
+        "path": "p2-investigate.html",
+        "match": true
+      },
+      {
+        "path": "p2-learn.html",
+        "match": true
+      },
+      {
+        "path": "p2-review.html",
+        "match": true
+      },
+      {
+        "path": "p2-skill-levels.html",
+        "match": true
+      },
+      {
+        "path": "p3-learn.html",
+        "match": true
+      },
+      {
+        "path": "p3-review.html",
+        "match": true
+      },
+      {
+        "path": "p3-skill-levels.html",
+        "match": true
+      },
+      {
+        "path": "p4-learn.html",
+        "match": true
+      },
+      {
+        "path": "p4-review.html",
+        "match": true
+      },
+      {
+        "path": "p5-learn.html",
+        "match": true
+      },
+      {
+        "path": "p5-review.html",
+        "match": true
+      },
+      {
+        "path": "p6-skill-levels.html",
+        "match": true
+      },
+      {
+        "path": "p6-skill-levels.js",
+        "match": true
+      },
+      {
+        "path": "progress.html",
+        "match": true
+      },
+      {
+        "path": "README.md",
+        "match": true
+      },
+      {
+        "path": "planning/p4-p6-guided-sequence.md",
+        "match": true
+      },
+      {
+        "path": "planning/p6-guided-learning-plan.md",
+        "match": true
+      },
+      {
+        "path": "p6-division-models.js",
+        "match": true
+      },
+      {
+        "path": "p6-learn-data.js",
+        "match": true
+      },
+      {
+        "path": "p6-learn-store.js",
+        "match": true
+      },
+      {
+        "path": "p6-learn.css",
+        "match": true
+      },
+      {
+        "path": "p6-learn.html",
+        "match": true
+      },
+      {
+        "path": "p6-learn.js",
+        "match": true
+      },
+      {
+        "path": "planning/p6-division-guided-evidence.json",
+        "match": true
+      },
+      {
+        "path": "planning/p6-division-guided-release.md",
+        "match": true
+      },
+      {
+        "path": "planning/p6-division-independent-evidence.json",
+        "match": true
+      },
+      {
+        "path": "tests/p6-division-blocked.html",
+        "match": true
+      },
+      {
+        "path": "tests/p6-division-browser.js",
+        "match": true
+      },
+      {
+        "path": "tests/p6-division-oracle-input.json",
+        "match": true
+      },
+      {
+        "path": "tests/p6-division-oracle.py",
+        "match": true
+      },
+      {
+        "path": "tests/p6-division-static.cjs",
+        "match": true
+      },
+      {
+        "path": "tests/p6-division.html",
+        "match": true
+      }
+    ],
+    "versionedAssets": [
+      {
+        "url": "p6-learn-data.js?v=p6-division-r1",
+        "match": true
+      },
+      {
+        "url": "p6-learn-store.js?v=p6-division-r1",
+        "match": true
+      },
+      {
+        "url": "p6-division-models.js?v=p6-division-r1",
+        "match": true
+      },
+      {
+        "url": "p6-learn.js?v=p6-division-r1",
+        "match": true
+      },
+      {
+        "url": "p6-learn.css?v=p6-division-r1",
+        "match": true
+      },
+      {
+        "url": "learner-catalog.js?v=p6-division-r1",
+        "match": true
+      },
+      {
+        "url": "learner-ui.js?v=p6-division-r1",
+        "match": true
+      },
+      {
+        "url": "p6-skill-levels.js?v=p6-division-r1",
+        "match": true
+      },
+      {
+        "url": "tests/p6-division-browser.js?v=p6-division-r1",
+        "match": true
+      }
+    ]
+  },
+  "repositoryReadbacks": [
+    {
+      "path": "p6-learn-data.js",
+      "match": true
+    },
+    {
+      "path": "p6-learn-store.js",
+      "match": true
+    },
+    {
+      "path": "p6-division-models.js",
+      "match": true
+    }
+  ],
+  "preservation": {
+    "baselineFiles": 1253,
+    "unchanged": 1230,
+    "modified": [
+      "index.html",
+      "learn.html",
+      "learner-catalog.js",
+      "learner-ui.js",
+      "p1-levels.html",
+      "p1-review.html",
+      "p2-investigate.html",
+      "p2-learn.html",
+      "p2-review.html",
+      "p2-skill-levels.html",
+      "p3-learn.html",
+      "p3-review.html",
+      "p3-skill-levels.html",
+      "p4-learn.html",
+      "p4-review.html",
+      "p5-learn.html",
+      "p5-review.html",
+      "p6-skill-levels.html",
+      "p6-skill-levels.js",
+      "progress.html",
+      "README.md",
+      "planning/p4-p6-guided-sequence.md",
+      "planning/p6-guided-learning-plan.md"
+    ],
+    "added": [
+      "p6-division-models.js",
+      "p6-learn-data.js",
+      "p6-learn-store.js",
+      "p6-learn.css",
+      "p6-learn.html",
+      "p6-learn.js",
+      "planning/p6-division-guided-evidence.json",
+      "planning/p6-division-guided-release.md",
+      "planning/p6-division-independent-evidence.json",
+      "tests/p6-division-blocked.html",
+      "tests/p6-division-browser.js",
+      "tests/p6-division-oracle-input.json",
+      "tests/p6-division-oracle.py",
+      "tests/p6-division-static.cjs",
+      "tests/p6-division.html"
+    ],
+    "removed": [],
+    "links": 390
+  },
+  "renderedDocumentation": {
+    "lessonRows": 7,
+    "checkRows": 14,
+    "planObjectiveRows": 43,
+    "nextAndDeliveryAnchors": true
+  }
 }
