@@ -1,8 +1,8 @@
 # P6 guided learning plan
 
-25 November 2026. **Planning complete; guided P6 lessons are not implemented.** This is a teaching sequence and objective map, with practical evidence and scope boundaries. Individual questions and detailed scripts will be written during implementation.
+30 November 2026. **The plan is complete; seven decimal-division lessons (6N1.1–5) are implemented.** [Open lessons](../p6-learn.html?path=division) · [Release](p6-division-guided-release.md). This is a teaching sequence and objective map, with practical evidence and scope boundaries. Individual questions and detailed scripts will be written during implementation.
 
-**43 numbered objectives in 15 content units, plus integrated 6F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). The next implementation remains **P4 multiplication by two digits**, followed by the remaining P4 lessons and review, then P5 and P6. Further general P1–P3 revision stays deferred.
+**43 numbered objectives in 15 content units, plus integrated 6F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 and P5 resources, coverage and application reviews are complete. The next implementation is **P6 fraction–decimal conversion (6N2)**. P6 has one of fifteen content units implemented, supporting five of its 43 numbered objectives; the remaining 38 and later units are pending. Further general P1–P3 revision stays deferred.
 
 ## Sources and existing resources
 
@@ -33,7 +33,7 @@ These are copy examples, not released questions. Written explanations are option
 
 ## Proposed lesson routes and objective map
 
-All lesson labels below are provisional local references, not deployed IDs or fixed lesson durations. Split a long route into short sessions; do not force a pupil to read the whole sequence at once. Useful-first links are revisits, not score locks.
+6N1 now has the seven deployed lessons listed in its release. Other lesson labels below remain provisional local references, not deployed IDs or fixed lesson durations. Split a long route into short sessions; do not force a pupil to read the whole sequence at once. Useful-first links are revisits, not score locks.
 
 ### 6N1 Divide decimals / 小數除法
 
@@ -311,7 +311,7 @@ Possible investigations: test when rounded conversions hide a difference; measur
 
 ## Delivery order
 
-1. Decimal division (6N1), establishing the separate P6 entry; split scaling/division from mixed applications if needed.
+1. **Implemented:** decimal division (6N1), seven lessons establishing the separate P6 entry. [Release](p6-division-guided-release.md).
 2. Fraction–decimal conversion (6N2), then percentage meaning (6N3) and applications (6N4).
 3. Equations (6A1), including direct story relations and substitution checks.
 4. Angle measurement (6M1), volume/capacity (6M2), circumference (6M3), then circle area (6M5).
@@ -338,6 +338,6 @@ Before moving beyond P6, audit every objective against actual lessons and practi
 
 ## Status and next action
 
-Planning only. [Verification evidence](p5-p6-guided-planning-evidence.json) records the inventory, objective/lesson mappings, links and unchanged source files. No new pupil page, question, score or storage record is introduced here.
+Seven decimal-division lessons and their separate check are implemented for 6N1.1–5. [Release evidence](p6-division-guided-evidence.json) records the current validation; the [original planning evidence](p5-p6-guided-planning-evidence.json) remains historical. Other P6 content units are planned, not taught by this release. Pupil and independent review remain pending.
 
-**Next: implement P4 multiplication by two digits under the [P4 contract](p4-guided-learning-plan.md#first-implementation-contract).** Follow the [cross-year handoff](p4-p6-guided-sequence.md) after that.
+**Next: fraction–decimal conversion (6N2), following its five-lesson route above.** Follow the [cross-year handoff](p4-p6-guided-sequence.md). No score gate is imposed.

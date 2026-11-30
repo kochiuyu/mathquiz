@@ -1,0 +1,93 @@
+{
+  "taskCalculations": 91,
+  "modelRoundingCalculations": 1134,
+  "scope": "All authored operations checked against exact fractions and general digit bounds; power-of-ten scaling exempt.",
+  "bankQuestions": 216,
+  "checks": [
+    {
+      "id": "p6-ddcheck-1",
+      "lessonMatches": [],
+      "bankOperandMatches": [],
+      "activityBroadNumberCandidate": false
+    },
+    {
+      "id": "p6-ddcheck-2",
+      "lessonMatches": [],
+      "bankOperandMatches": [],
+      "activityBroadNumberCandidate": false
+    },
+    {
+      "id": "p6-ddcheck-3",
+      "lessonMatches": [],
+      "bankOperandMatches": [],
+      "activityBroadNumberCandidate": false
+    },
+    {
+      "id": "p6-ddcheck-4",
+      "lessonMatches": [],
+      "bankOperandMatches": [],
+      "activityBroadNumberCandidate": false
+    },
+    {
+      "id": "p6-ddcheck-5",
+      "lessonMatches": [],
+      "bankOperandMatches": [],
+      "activityBroadNumberCandidate": false
+    },
+    {
+      "id": "p6-ddcheck-6",
+      "lessonMatches": [],
+      "bankOperandMatches": [],
+      "activityBroadNumberCandidate": false
+    },
+    {
+      "id": "p6-ddcheck-7",
+      "lessonMatches": [],
+      "bankOperandMatches": [],
+      "activityBroadNumberCandidate": false
+    },
+    {
+      "id": "p6-ddcheck-8",
+      "lessonMatches": [],
+      "bankOperandMatches": [],
+      "activityBroadNumberCandidate": false
+    },
+    {
+      "id": "p6-ddcheck-9",
+      "lessonMatches": [],
+      "bankOperandMatches": [],
+      "activityBroadNumberCandidate": false
+    },
+    {
+      "id": "p6-ddcheck-10",
+      "lessonMatches": [],
+      "bankOperandMatches": [],
+      "activityBroadNumberCandidate": false
+    },
+    {
+      "id": "p6-ddcheck-11",
+      "lessonMatches": [],
+      "bankOperandMatches": [],
+      "activityBroadNumberCandidate": false
+    },
+    {
+      "id": "p6-ddcheck-12",
+      "lessonMatches": [],
+      "bankOperandMatches": [],
+      "activityBroadNumberCandidate": false
+    },
+    {
+      "id": "p6-ddcheck-13",
+      "lessonMatches": [],
+      "bankOperandMatches": [],
+      "activityBroadNumberCandidate": false
+    },
+    {
+      "id": "p6-ddcheck-14",
+      "lessonMatches": [],
+      "bankOperandMatches": [],
+      "activityBroadNumberCandidate": false
+    }
+  ],
+  "limits": "The activity number screen is broad co-occurrence, not proof of duplicate demand. No claim of personal unseen exposure."
+}

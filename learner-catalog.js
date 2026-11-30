@@ -3281,5 +3281,65 @@ window.MathQuizLearnerCatalog = {
         }
       ]
     }
+  ],
+  "6": [
+    {
+      "id": "division",
+      "title": [
+        "Divide decimals",
+        "小數除法"
+      ],
+      "lessons": [
+        {
+          "id": "p6-scaledown",
+          "title": [
+            "Divide by 10, 100 and 1000",
+            "除以10、100及1000"
+          ]
+        },
+        {
+          "id": "p6-smallunits",
+          "title": [
+            "Count tenths and smaller units",
+            "數十分之一及更小的單位"
+          ]
+        },
+        {
+          "id": "p6-wholedivisor",
+          "title": [
+            "Divide into whole-number groups",
+            "除以整數"
+          ]
+        },
+        {
+          "id": "p6-wholedivisorize",
+          "title": [
+            "Make the divisor whole",
+            "把除數變成整數"
+          ]
+        },
+        {
+          "id": "p6-roundquotient",
+          "title": [
+            "Check and round the quotient",
+            "核對商及取近似值"
+          ]
+        },
+        {
+          "id": "p6-mixeddivision",
+          "title": [
+            "Choose the calculation order",
+            "選擇運算次序"
+          ]
+        },
+        {
+          "id": "p6-leftovers",
+          "title": [
+            "Whole items and leftovers",
+            "完整物件與餘量"
+          ]
+        }
+      ]
+    }
   ]
 };

@@ -1,0 +1,156 @@
+{
+  "date": "2026-11-30",
+  "stage": "implemented; final local checks passed; publication pending",
+  "baseline": "6e8e4df23be114f55b0b1f22d79116e424a6673e",
+  "scope": {
+    "objectives": [
+      "6N1.1",
+      "6N1.2",
+      "6N1.3",
+      "6N1.4",
+      "6N1.5"
+    ],
+    "lessons": 7,
+    "guidedTasks": 14,
+    "practiceTasks": 63,
+    "sampleChecks": 14
+  },
+  "localInitial": {
+    "total": 137,
+    "passed": 121,
+    "restored": true,
+    "storage": {
+      "count": 0,
+      "sameKeys": true,
+      "sameValues": true
+    },
+    "failures": [
+      {
+        "name": "Pupil route en 1",
+        "error": "slot"
+      },
+      {
+        "name": "Pupil route en 2",
+        "error": "slot"
+      },
+      {
+        "name": "Pupil route zh 1",
+        "error": "slot"
+      },
+      {
+        "name": "Pupil route zh 2",
+        "error": "slot"
+      },
+      {
+        "name": "Earlier grade navigation en 1",
+        "error": "context"
+      },
+      {
+        "name": "Earlier grade navigation en 2",
+        "error": "context"
+      },
+      {
+        "name": "Earlier grade navigation en 3",
+        "error": "context"
+      },
+      {
+        "name": "Earlier grade navigation en 4",
+        "error": "context"
+      },
+      {
+        "name": "Earlier grade navigation en 5",
+        "error": "context"
+      },
+      {
+        "name": "Earlier grade navigation zh 1",
+        "error": "context"
+      },
+      {
+        "name": "Earlier grade navigation zh 2",
+        "error": "context"
+      },
+      {
+        "name": "Earlier grade navigation zh 3",
+        "error": "context"
+      },
+      {
+        "name": "Earlier grade navigation zh 4",
+        "error": "context"
+      },
+      {
+        "name": "Earlier grade navigation zh 5",
+        "error": "context"
+      },
+      {
+        "name": "P6 bank link en",
+        "error": "pupil"
+      },
+      {
+        "name": "P6 bank link zh",
+        "error": "pupil"
+      }
+    ],
+    "cause": "Harness concatenated learner=0 before the requested pupil, so URLSearchParams returned the fixture default. The page did not receive the requested pupil.",
+    "fix": "Build one parameter map, allowing the requested pupil to override the default. All three pupil routes will be rerun."
+  },
+  "localSecond": {
+    "total": 137,
+    "passed": 135,
+    "failures": [
+      {
+        "name": "Answers and retries en p6-smallunits difficult",
+        "error": "Navigation timeout lang=en&lesson=p6-smallunits&stage=difficult"
+      },
+      {
+        "name": "Other saved work unchanged",
+        "error": "non-owned storage"
+      }
+    ],
+    "restoredOwnedP6": true,
+    "normalCountBefore": 0,
+    "finding": "Earlier P1 pupil navigation updates its test-only active-pupil setting mathquiz-learning-test-v1. This was mistakenly classified as non-owned. No real pupil storage was present or changed.",
+    "fix": "Include this exact test key in the backup/restore set on both local and public runs. Remove the key created by the local test, whose initial baseline was empty. Run the final 147-case harness including review navigation and focus checks."
+  },
+  "localFinal": {
+    "total": 147,
+    "passed": 147,
+    "failures": [],
+    "restored": true,
+    "storage": {
+      "count": 0,
+      "sameKeys": true,
+      "sameValues": true
+    },
+    "stage": "final runtime and harness after focus, wording, bank-context and fixture corrections"
+  },
+  "static": {
+    "currentGates": 17,
+    "independentTaskCalculations": 91,
+    "independentModelRoundingCases": 1134,
+    "inheritedP6Practice": {
+      "skills": 52,
+      "contexts": 624,
+      "tasks": 1872,
+      "fields": 2698,
+      "contextualExtras": 718,
+      "malformedProbes": 24282
+    }
+  },
+  "visual": {
+    "localChinesePhone": {
+      "width": 360,
+      "overflow": false,
+      "scaledDivision": "7.56 / 0.6 = 75.6 / 6 = 12.6",
+      "columns": 3,
+      "focus": "dd-display",
+      "ordinaryP6RecordCreated": false
+    }
+  },
+  "limits": [
+    "Physical classroom tasks and printing not performed.",
+    "Independent mathematics/Traditional Chinese review and screen-reader listening pending.",
+    "Browser cases use synthetic records, restored afterward.",
+    "A topic check is a sample and repeats on revisit; it is not a mastery certificate.",
+    "Old five-grade asset-pinned navigation suites are historical; the current six-grade contract is tested by p6-division-static.cjs and the browser harness."
+  ]
+}
