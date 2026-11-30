@@ -2,13 +2,13 @@
 
 ## Current guided learning handoff
 
-**30 November 2026: P5 build and measure volume is implemented; release verification is in progress.** [Open lessons](p5-learn.html?path=volume) · [Release](planning/p5-volume-guided-release.md) · [Evidence](planning/p5-volume-guided-evidence.json).
+**30 November 2026: P5 build and measure volume is published and verified.** [Open lessons](p5-learn.html?path=volume) · [Release](planning/p5-volume-guided-release.md) · [Evidence](planning/p5-volume-guided-evidence.json).
 
 Seven bilingual lessons add **14 guided tasks, 63 practice tasks and 14 sample checks** for 5M2.1–6. Unit cubes, hidden layers, cubic metres and simple composite solids connect physical measurement to volume rules. P5 now has **53 lessons across nine topics**, supporting 32 of 43 objectives. Earlier saved work is preserved.
 
 Local and public verification is in progress. Classroom trials and independent reviews remain pending; 11 objectives await guided lessons.
 
-**Next unfinished step after this release: P5 circles (5S1), four planned lessons.** Follow the [P5 queue](planning/p5-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Further general P1–P3 revisions remain deferred.
+**Next unfinished step: P5 circles (5S1), four planned lessons.** Follow the [P5 queue](planning/p5-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Further general P1–P3 revisions remain deferred.
 
 Historical handoffs below retain their original scope; this current handoff supersedes their next steps.
 

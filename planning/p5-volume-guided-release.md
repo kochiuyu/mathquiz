@@ -1,6 +1,6 @@
 # P5 build and measure volume guided release
 
-30 November 2026. Implementation ready; local and public verification in progress.
+30 November 2026. Published runtime; selected local and public verification completed.
 
 [Open lessons](../p5-learn.html?path=volume) · [Evidence](p5-volume-guided-evidence.json) · [P5 plan](p5-guided-learning-plan.md#5m2-build-and-measure-volume--砌出和量度體積)
 
@@ -38,9 +38,31 @@ Volume records use mathquiz-p5-guided-v1-volume-0/1/2 and a separate test namesp
 
 ## Verification
 
-Selected local/public checks are in progress. Independent coordinate enumeration verifies numerical answers, comparisons, layer inventories and visible-face selection. Actual SVG face areas test equal drawing scale. Unit choices and the metre frame are checked. Conceptual prompts also receive author review; these checks do not replace independent review.
+**1,818 distinct selected browser cases verified: 909 local and 909 public.** Exact retries count once; original failures remain in [evidence](p5-volume-guided-evidence.json).
 
-Initial corrections retained in evidence: copied record tests needed their helper aliases; the long shape/formula introduction was split into two short lines; a source-review correction called the new figure renderer correctly; a broad fixture rename changed textarea into textvolume, causing draft protection to block navigation. The fixture was corrected and its diagnostic run excluded. Repeated frame wording was shortened without removing the rods/space distinction.
+| Suite | Local cases verified | Public cases verified |
+| --- | --- | --- |
+| volume | 118 | 118 |
+| area | 104 | 104 |
+| equations | 104 | 104 |
+| letters | 76 | 76 |
+| quotient | 120 | 120 |
+| decimalproduct | 98 | 98 |
+| product | 82 | 82 |
+| unlike | 92 | 92 |
+| numbers | 115 | 115 |
+
+All suite-owned test records were restored. Local suites preserved zero non-owned keys; public suites preserved 24 non-owned keys and their exact values. The new suite covers both languages, all stages, 320/768 px layouts, every model, hidden layers and comparison scale, cubic units, immutable first estimates, answer/retry separation, three pupils, stale writes/resets, damaged/blocked storage, practical records, inquiry and notebook revisions.
+
+**166 static gates passed.** Independent integer-coordinate enumeration checks 54 numerical tasks, 13 comparison choices, 7 cubic-unit choices and 27 model solids. It verifies occupied cubes, each layer and exposed faces; comparison SVG unit-face areas agree at a common drawing scale. Other conceptual prompts received author review. No claim is made that arithmetic checks alone validate every question's language or pedagogy.
+
+Inherited measures/activity checks passed: 108 independent coordinate/lattice/unit answers, 192 bilingual SVGs, 120 mutation traps, 3,009 pinned predecessor payloads and 648 production HTML parses, plus 24 activity groups and 18 blank objective records. These cover the existing bank/activity resources and do not establish observed pupil performance.
+
+The runtime deployment succeeded. Five repository readbacks, all 61 changed public files and 34 exact versioned assets matched. Final documentation publication/readbacks are recorded in the attached completion report. Selected English/Chinese phone whole-cube, layer, composite and metre-frame diagrams were inspected; the live map shows nine topics and seven volume lessons. Reveal controls stop at the final step and selected layouts have no horizontal overflow.
+
+Corrections retained in evidence: copied static helpers were supplied; the long shape/formula introduction was split; the figure renderer invocation was corrected during source review. A fixture rename changed textarea into textvolume, so draft protection blocked navigation; that diagnostic run was excluded and the suite rerun. Another fixture tried an invalid numeric value in a choice select; the exact case passed with a valid option and confirmed that the other draft stayed unsubmitted. Repeated frame wording was shortened. The standalone count-report helper's browser globals and UTF-8 input were corrected. The static oracle uses the configured Python interpreter, matching the existing test runners; its 17 gates passed again. 5 local and 0 public page-load timeouts passed exact reruns.
+
+Fourteen sample checks were screened against 77 lesson tasks and 1,908 bank tasks. Eight checks repeat generic prompts with different figures, as shown in the [exposure audit](p5-volume-exposure.json); no exact prompt-plus-figure duplicate was found. Shared structures, repeat visits and accessible models/activities prevent a claim of unseen exposure.
 
 ## Limits and next step
 
