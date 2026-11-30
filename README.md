@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**30 November 2026: P6 equations with fractions and decimals are implemented; release validation is in progress.** [Open lessons](p6-learn.html?path=equations) · [Release](planning/p6-equations-guided-release.md) · [Evidence](planning/p6-equations-guided-evidence.json).
+
+**Seven bilingual lessons, fourteen guided examples, 63 practice tasks and fourteen sample checks** support 6A1.1–2. Equality models keep each transformation visible. Story equations and numerical solutions have separate fields; original methods and supported retries stay separate. P6 now has **29 lessons across five topics**, supporting thirteen numbered objectives. Earlier saved work is preserved.
+
+Classroom trials and independent reviews remain pending. Resource coverage is not pupil mastery.
+
+**Next unfinished step: P6 angle measurement (6M1).** Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Broad P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
+
+## Previous P6 percentage-application handoff
+
 **30 November 2026: P6 percentage applications are published and verified.** [Open lessons](p6-learn.html?path=percentuse) · [Release](planning/p6-percentuse-guided-release.md) · [Evidence](planning/p6-percentuse-guided-evidence.json).
 
 **Five bilingual lessons, ten guided examples, 45 practice tasks and ten sample checks** support 6N4.1: part/base percentage, a stated percentage amount, given-rate increase/decrease, and estimation. Change and new total have separate fields. A blank bar builder preserves original plans, estimates and one revision. P6 now has **22 lessons across four topics**; earlier saved work is preserved.

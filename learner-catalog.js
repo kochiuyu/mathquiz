@@ -1,4 +1,4 @@
-window.MathQuizLearnerCatalog = {
+window.MathQuizLearnerCatalog ={
   "1": [
     {
       "id": "first",
@@ -3469,6 +3469,64 @@ window.MathQuizLearnerCatalog = {
           "title": [
             "Estimate and name the base",
             "估算並指出基準"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "equations",
+      "title": [
+        "Equations with fractions and decimals",
+        "分數和小數方程"
+      ],
+      "lessons": [
+        {
+          "id": "p6-keepequal",
+          "title": [
+            "Keep both sides equal",
+            "保持兩邊相等"
+          ]
+        },
+        {
+          "id": "p6-coefficients",
+          "title": [
+            "Fraction and decimal coefficients",
+            "分數及小數係數"
+          ]
+        },
+        {
+          "id": "p6-brackets",
+          "title": [
+            "Solve a bracketed group",
+            "解有括號的方程"
+          ]
+        },
+        {
+          "id": "p6-liketerms",
+          "title": [
+            "Combine like terms",
+            "合併同類項"
+          ]
+        },
+        {
+          "id": "p6-originalamount",
+          "title": [
+            "Find an original amount",
+            "求原數"
+          ]
+        },
+        {
+          "id": "p6-shapeequation",
+          "title": [
+            "Solve a shape problem",
+            "用方程解圖形題"
+          ]
+        },
+        {
+          "id": "p6-substitute",
+          "title": [
+            "Substitute and interpret",
+            "代入檢查及解釋"
           ]
         }
       ]

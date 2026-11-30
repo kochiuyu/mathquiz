@@ -4,3 +4,5 @@
 .pc-builder [hidden]{display:none!important}
 
 .pu-bar{margin:1rem 0}.pu-bar svg{display:block;width:100%;max-width:36rem;height:auto}.pu-bar figcaption{font-weight:700}.pu-equation{font-size:1.1rem;font-weight:700;overflow-wrap:anywhere}.pu-builder #pu-saved>section{border-top:1px solid #9ab6ac;margin-top:1rem;padding-top:1rem}.pu-builder input,.pu-builder select{max-width:100%}.pu-builder small{display:block;margin:.5rem 0}
+
+.qe-values{display:flex;align-items:center;justify-content:space-around;gap:.7rem;flex-wrap:wrap}.qe-values strong{overflow-wrap:anywhere}.qe-balance{width:100%;max-width:360px;display:block;margin:auto}.qe-original,.qe-check{font-size:1.1rem;overflow-wrap:anywhere}.qe-steps{padding-left:1.5rem}.qe-steps li{margin:.7rem 0}.qe-model input,.qe-model select{max-width:100%;box-sizing:border-box}.qe-model button{min-height:44px}.qe-work .saved{white-space:pre-wrap;overflow-wrap:anywhere}
