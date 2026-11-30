@@ -2,7 +2,7 @@
 
 1 December 2026. **The plan is complete; sixty-two lessons cover decimal division (6N1.1–5), fraction–decimal conversion (6N2.1–2), percentage meaning (6N3.1–3), applications (6N4.1), equations (6A1.1–2), angle measurement (6M1.1–3), volume/capacity (6M2.1–2), circumference (6M3.1–2), circle area (6M5.1–2), averages (6D1.1–3) and line graphs (6D2.1–3).** [Open lessons](../p6-learn.html?path=linegraphs) · [Release](p6-linegraphs-guided-release.md). This is a teaching sequence and objective map, with practical evidence and scope boundaries. Individual questions and detailed scripts are written during implementation.
 
-**43 numbered objectives in 15 content units, plus integrated 6F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 and P5 resources, coverage and application reviews are complete. The next implementation is **P6 time and speed (6M4)**. P6 has eleven of fifteen content units implemented, supporting twenty-eight of its 43 numbered objectives; the remaining 15 and later units are pending. Further general P1–P3 revision stays deferred.
+**43 numbered objectives in 15 content units, plus integrated 6F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 and P5 resources, coverage and application reviews are complete. The next implementation is **P6 time conversions and intervals (6M4.1–2)**, the first of three planned time/speed releases. P6 has eleven of fifteen content units implemented, supporting twenty-eight of its 43 numbered objectives; the remaining 15 and later units are pending. Further general P1–P3 revision stays deferred.
 
 ## Sources and existing resources
 
@@ -336,7 +336,7 @@ Possible investigations: test when rounded conversions hide a difference; measur
 3. **Implemented:** equations (6A1), seven lessons with direct story relations and substitution checks. [Release](p6-equations-guided-release.md).
 4. **Implemented:** angle measurement (6M1), volume/capacity (6M2), and circumference (6M3), six lessons each. Circle area (6M5), five lessons, is also implemented.
 5. **Implemented:** averages (6D1) and line graphs (6D2), five lessons each. Line-graph reading will then support travel graphs.
-6. Time and speed (6M4), in the three releases specified in its route.
+6. **Next:** time conversions and intervals (6M4.1–2), followed by speed comparisons/units (3–7) and travel graphs/problems (8–9), as specified in the time/speed route.
 7. Symmetry (6S1), pie interpretation (6D3), then chart choice and critique (6D4).
 8. Whole-P6 coverage and fresh application review, including cumulative P4–P6 connections and practical/inquiry evidence. Keep TSA-style practice separate from curriculum completion. After that review, return to broader revision informed by pupil use.
 

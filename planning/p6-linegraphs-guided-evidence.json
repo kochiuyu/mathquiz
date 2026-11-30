@@ -1,6 +1,6 @@
 {
   "topic": "P6 line graphs",
-  "status": "validation-in-progress",
+  "status": "published-and-verified",
   "baseline": "bc467a66d8aa44949695d0334667f20c1e8cbb7a",
   "lessons": 5,
   "guided": 10,
@@ -49,7 +49,37 @@
       "failures": []
     }
   },
-  "public": {},
+  "public": {
+    "linegraphs": {
+      "count": 116,
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 23,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-barslines easy",
+          "error": "Navigation timeout lang=en&lesson=p6-barslines&stage=easy",
+          "exactRerunPassed": true,
+          "rerunCases": 1,
+          "restored": true
+        }
+      ]
+    },
+    "averages": {
+      "count": 119,
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 23,
+      "failures": []
+    },
+    "circlearea": {
+      "count": 115,
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 23,
+      "failures": []
+    }
+  },
   "fixes": [
     "The comparison caption now identifies a single-series example and points to example 2 for two-series comparison. Both-language affected model cases passed again."
   ],
@@ -72,5 +102,55 @@
     "chineseTwoSeriesPoints": 8,
     "chineseTwoSeriesSegments": 6,
     "chineseNoOverflow": true
-  }
+  },
+  "runtimeReadbacks": [
+    {
+      "path": "p6-linegraphs-data.js",
+      "match": true
+    },
+    {
+      "path": "p6-linegraphs-store.js",
+      "match": true
+    },
+    {
+      "path": "p6-linegraphs-models.js",
+      "match": true
+    },
+    {
+      "path": "p6-learn-topics.js",
+      "match": true
+    },
+    {
+      "path": "p6-learn.js",
+      "match": true
+    },
+    {
+      "path": "p6-learn.html",
+      "match": true
+    },
+    {
+      "path": "tests/p6-linegraphs-browser.js",
+      "match": true
+    }
+  ],
+  "manualPublic": {
+    "noOverflow": true,
+    "languages": [
+      "en",
+      "zh-HK"
+    ],
+    "viewport": 360,
+    "effectiveViewport": 345,
+    "twoSeriesPoints": 8,
+    "twoSeriesSegments": 6,
+    "topics": 11,
+    "savedWorkUnchanged": true,
+    "screenshot": "browser-screenshots/screenshot-2026-11-30T23-16-42-259Z-5bd84f9f.png"
+  },
+  "runtimeCommit": "0e6970b98bc3c2f2719a09547e5eaf55285ff867",
+  "selectedDistinctBrowserCases": 700,
+  "publicFiles": 75,
+  "versionedAssets": 19,
+  "deploymentVerification": "Exact commit link and Success status observed on public GitHub Actions run page.",
+  "documentationLinks": 500
 }

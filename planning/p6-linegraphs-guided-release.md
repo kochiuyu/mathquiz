@@ -31,7 +31,7 @@ Records use `mathquiz-p6-guided-v1-linegraphs-{0|1|2}`; browser fixtures use the
 
 P6 now has **62 lessons across eleven topics**, supporting **28 of 43 numbered objectives**. Fifteen objectives and four content units remain pending. The separate P6 application review remains unavailable.
 
-Local/public validation is in progress. [Machine evidence](p6-linegraphs-guided-evidence.json) retains results and reruns. [Independent checks](p6-linegraphs-independent-evidence.json) cover 31 graph answers and 16 exact model coordinates. Sample checks differ from this topic’s teaching/practice; this is not an audit of every earlier bank or paraphrase.
+**700 selected local/public browser cases verified**: 116 line-graph, 119 averages and 115 circle-area cases per origin. All 157 static gates, 31 independent graph-answer checks, 16 exact coordinate comparisons, 75 published files and 19 exact versioned asset URLs passed. Navigation timeouts are retained with exact reruns. Fixture records were restored; other saved work stayed unchanged. Phone graphs and native keyboard first/later construction saves were inspected. [Machine evidence](p6-linegraphs-guided-evidence.json) retains results and reruns. [Independent checks](p6-linegraphs-independent-evidence.json) cover 31 graph answers and 16 exact model coordinates. Sample checks differ from this topic’s teaching/practice; this is not an audit of every earlier bank or paraphrase.
 
 Classroom trials, independent mathematics/Traditional Chinese review, screen-reader listening, physical printing and actual data collection remain pending. Software fixtures do not certify pupil mastery. Broad P1–P3 revisions remain deferred.
 
