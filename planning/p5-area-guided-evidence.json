@@ -1,0 +1,14 @@
+{
+  "status": "verification in progress",
+  "baseline": "910e8c90e41d1d8b86298c0df4705c4c39aa0c56",
+  "lessons": 6,
+  "guided": 12,
+  "practice": 54,
+  "checks": 12,
+  "p5Lessons": 46,
+  "objectives": [
+    "5M1.1",
+    "5M1.2",
+    "5M1.3"
+  ]
+}

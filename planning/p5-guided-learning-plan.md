@@ -1,8 +1,8 @@
 # P5 guided learning plan
 
-25 November 2026 plan; updated 30 November 2026. **The first seven units (5N1–5N5 and 5A1–5A2), 40 lessons and 23 numbered objectives are implemented.** [Latest release](p5-equations-guided-release.md). This sequence maps 43 objectives; the other 20 remain planned guided work.
+25 November 2026 plan; updated 30 November 2026. **The first eight units (5N1–5N5, 5A1–5A2 and 5M1), 46 lessons and 26 numbered objectives are implemented.** [Latest release](p5-area-guided-release.md). This sequence maps 43 objectives; the other 17 remain planned guided work.
 
-**43 numbered objectives in 12 content units, plus integrated 5F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 teaching and its application review are implemented. Next is **P5 area from cutting and rearranging (5M1)**, followed by the rest of P5 and its review, then P6. Further general P1–P3 revision stays deferred.
+**43 numbered objectives in 12 content units, plus integrated 5F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 teaching and its application review are implemented. Next is **P5 build and measure volume (5M2)**, followed by the rest of P5 and its review, then P6. Further general P1–P3 revision stays deferred.
 
 ## Sources and existing resources
 
@@ -173,6 +173,8 @@ Scope: Forms: x+b=c, x−b=c, ax=b, x/a=b, ax+b=c, ax−b=c, x/a+b=c, x/a−b=c;
 
 ### 5M1 Area from cutting and rearranging / 剪拼求面積
 
+**Implemented:** [Six lessons](../p5-learn.html?path=area) · [Release](p5-area-guided-release.md). Classroom evidence remains pending.
+
 Useful first: P4 rectangle area and dissection; perpendicular lines; fraction multiplication.
 
 L1 Choose a base and its height → L2 Rearrange a parallelogram → L3 Pair triangles → L4 Pair trapeziums → L5 Split a polygon → L6 Compare two area methods.
@@ -303,4 +305,4 @@ Before moving beyond P5, audit every objective against actual lessons and practi
 
 [Original planning evidence](p5-p6-guided-planning-evidence.json) records the planning-only inventory and mappings. [5N1 implementation evidence](p5-numbers-guided-evidence.json) separately records the first P5 learner release. [5N2 implementation evidence](p5-unlike-guided-evidence.json) records the six unlike-fraction lessons. [5N3 implementation evidence](p5-product-guided-evidence.json) records five multiplication lessons. [5N4 implementation evidence](p5-decimalproduct-guided-evidence.json) records six decimal-multiplication lessons. [5N5 implementation evidence](p5-quotient-guided-evidence.json) records seven fraction-division lessons. [5A1 implementation evidence](p5-letters-guided-evidence.json) records four expression lessons. The remaining 23 objectives await guided lessons.
 
-**Next: implement P5 area from cutting and rearranging (5M1), six planned lessons.** [P4 coverage and its separate application review are implemented](p4-review-release.md). Follow the [cross-year handoff](p4-p6-guided-sequence.md).
+**Next: implement P5 build and measure volume (5M2), seven planned lessons.** [P4 coverage and its separate application review are implemented](p4-review-release.md). Follow the [cross-year handoff](p4-p6-guided-sequence.md).

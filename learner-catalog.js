@@ -3032,6 +3032,57 @@ window.MathQuizLearnerCatalog = {
           ]
         }
       ]
+    },
+    {
+      "id": "area",
+      "title": [
+        "Cut, rearrange and find area",
+        "剪拼求面積"
+      ],
+      "lessons": [
+        {
+          "id": "p5-baseheight",
+          "title": [
+            "Choose a base and its height",
+            "選底和對應的高"
+          ]
+        },
+        {
+          "id": "p5-parallelogram",
+          "title": [
+            "Rearrange a parallelogram",
+            "剪拼平行四邊形"
+          ]
+        },
+        {
+          "id": "p5-trianglearea",
+          "title": [
+            "Pair triangles",
+            "拼合兩個三角形"
+          ]
+        },
+        {
+          "id": "p5-trapeziumarea",
+          "title": [
+            "Pair trapeziums",
+            "拼合兩個梯形"
+          ]
+        },
+        {
+          "id": "p5-polygonarea",
+          "title": [
+            "Split a polygon",
+            "分割多邊形"
+          ]
+        },
+        {
+          "id": "p5-areamethods",
+          "title": [
+            "Compare two area methods",
+            "比較兩種求面積方法"
+          ]
+        }
+      ]
     }
   ]
 };

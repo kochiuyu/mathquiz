@@ -1,0 +1,287 @@
+{
+  "guideItems": 66,
+  "bankItems": 1908,
+  "items": [
+    {
+      "id": "p5-acheck-1",
+      "prompt": [
+        "Which line is the height from D to base BC?",
+        "以BC為底，哪條線是從D畫出的高？"
+      ],
+      "figure": {
+        "kind": "height",
+        "vertices": [
+          [
+            0,
+            0
+          ],
+          [
+            8,
+            0
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "base": [
+          1,
+          2
+        ],
+        "vertex": 3,
+        "correct": 1,
+        "rotate": -40
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-baseheight-normal-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-baseheight-difficult-1"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-acheck-2",
+      "prompt": [
+        "Which line is the height from A to base CD?",
+        "以CD為底，哪條線是從A畫出的高？"
+      ],
+      "figure": {
+        "kind": "height",
+        "vertices": [
+          [
+            0,
+            0
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "base": [
+          2,
+          3
+        ],
+        "vertex": 0,
+        "correct": 0,
+        "rotate": 90
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-baseheight-normal-3"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-acheck-3",
+      "prompt": [
+        "A parallelogram has base 13 cm and height 6 cm. Find its area (cm²).",
+        "平行四邊形底13厘米、高6厘米，求面積（cm²）。"
+      ],
+      "figure": {
+        "kind": "para",
+        "b": 13,
+        "h": 6,
+        "s": 4,
+        "unit": "cm",
+        "rotate": 0
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-acheck-4",
+      "prompt": [
+        "A parallelogram has base 17 m and height 4 m. Find its area (m²).",
+        "平行四邊形底17米、高4米，求面積（m²）。"
+      ],
+      "figure": {
+        "kind": "para",
+        "b": 17,
+        "h": 4,
+        "s": 2,
+        "unit": "m",
+        "rotate": 0
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-acheck-5",
+      "prompt": [
+        "A triangle has base 17 cm and height 7 cm. Find its area (cm²).",
+        "三角形底17厘米、高7厘米，求面積（cm²）。"
+      ],
+      "figure": {
+        "kind": "tri",
+        "b": 17,
+        "h": 7,
+        "s": 19,
+        "unit": "cm",
+        "rotate": 0
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-acheck-6",
+      "prompt": [
+        "A triangle has base 18 m and height 5 m. Find its area (m²).",
+        "三角形底18米、高5米，求面積（m²）。"
+      ],
+      "figure": {
+        "kind": "tri",
+        "b": 18,
+        "h": 5,
+        "s": 2,
+        "unit": "m",
+        "rotate": 0
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-acheck-7",
+      "prompt": [
+        "A trapezium has parallel sides 8 and 17 cm, height 5 cm. Find its area (cm²).",
+        "梯形兩條平行邊長8及17厘米、高5厘米，求面積（cm²）。"
+      ],
+      "figure": {
+        "kind": "trap",
+        "b": 17,
+        "h": 5,
+        "s": 2,
+        "unit": "cm",
+        "rotate": 0,
+        "a": 8
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-acheck-8",
+      "prompt": [
+        "A trapezium has parallel sides 9 and 19 m, height 6 m. Find its area (m²).",
+        "梯形兩條平行邊長9及19米、高6米，求面積（m²）。"
+      ],
+      "figure": {
+        "kind": "trap",
+        "b": 19,
+        "h": 6,
+        "s": 2,
+        "unit": "m",
+        "rotate": 0,
+        "a": 9
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-acheck-9",
+      "prompt": [
+        "Remove a 7 × 5 cm corner from a 16 × 12 cm rectangle. Find the remaining area (cm²).",
+        "從16 × 12厘米的長方形剪去7 × 5厘米的一角，求餘下面積（cm²）。"
+      ],
+      "figure": {
+        "kind": "L",
+        "W": 16,
+        "H": 12,
+        "cw": 7,
+        "ch": 5,
+        "unit": "cm"
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-acheck-10",
+      "prompt": [
+        "A panel joins a 15 × 6 cm rectangle and a triangle of base 15 cm, height 7 cm. Find its area (cm²).",
+        "一塊板由15 × 6厘米長方形與底15厘米、高7厘米三角形拼成，求面積（cm²）。"
+      ],
+      "figure": {
+        "kind": "house",
+        "W": 15,
+        "H": 6,
+        "rise": 7,
+        "unit": "cm"
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-acheck-11",
+      "prompt": [
+        "Which two methods find the shaded area?",
+        "哪兩種方法都能求出有色部分的面積？"
+      ],
+      "figure": {
+        "kind": "L",
+        "W": 21,
+        "H": 16,
+        "cw": 9,
+        "ch": 7,
+        "unit": "cm"
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-areamethods-together-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-areamethods-easy-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-areamethods-normal-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-areamethods-normal-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-areamethods-difficult-3"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-acheck-12",
+      "prompt": [
+        "Remove a 8 × 6 cm corner from a 23 × 17 cm rectangle. Find the remaining area (cm²).",
+        "從23 × 17厘米的長方形剪去8 × 6厘米的一角，求餘下面積（cm²）。"
+      ],
+      "figure": {
+        "kind": "L",
+        "W": 23,
+        "H": 17,
+        "cw": 8,
+        "ch": 6,
+        "unit": "cm"
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    }
+  ],
+  "limits": "Exact prompt screening against lessons and the current bank; separate prompt-plus-figure check against lesson tasks. Generic height/method wording can repeat while dimensions or geometry change. Equivalent mathematical structures and existing activity/model contexts remain; no unseen pupil exposure claim."
+}
