@@ -17,7 +17,7 @@ const response=v=>fields(v,['answer','reason','help']),obs=v=>fields(v,['status'
 const observed=v=>obj(v)&&statuses.includes(v.status)&&(v.status==='unobserved'||date(v.date)&&full(v,['task','words','help']));
 const plan=v=>full(v,['prediction','reason']),planfields=v=>fields(v,['prediction','reason','help']);
 const measurement=v=>obj(v)&&['string','roll'].includes(v.method)&&full(v,['object','notes'])&&['diameter','circumference'].every(k=>{const d=decimal(v[k]);return d&&d.n>0n&&d.places<=3&&d.n<=10000n*d.d;});
-const measurefields=v=>fields(v,['object','method','diameter','circumference','notes','help']);
+const measurefields=v=>({...fields(v,['object','method','diameter','circumference','notes','help']),diameter:decimal(v.diameter).text,circumference:decimal(v.circumference).text});
 const empty=()=>({version:1,revision:0,cursor:{lesson:ids[0],stage:'learn'},seen:{},attempts:{},notes:{},inquiry:{},estimates:{},work:{},measurements:{}});
 function clean(x){if(!obj(x)||x.version!==1||!Number.isSafeInteger(x.revision)||x.revision<0||!['cursor','seen','attempts','notes','inquiry','estimates','work','measurements'].every(k=>obj(x[k])))throw Error('format');const s=empty();s.revision=x.revision;if(ids.includes(x.cursor.lesson)&&stages.includes(x.cursor.stage))s.cursor={lesson:x.cursor.lesson,stage:x.cursor.stage};
 for(const id of ids){if(x.seen[id]===true)s.seen[id]=true;if(x.notes[id]){const v=x.notes[id];if(!observed(v)||v.first&&(!observed(v.first)||v.first.status==='unobserved'))throw Error('observation');s.notes[id]={...obs(v),...(v.first?{first:obs(v.first)}:{})};}}

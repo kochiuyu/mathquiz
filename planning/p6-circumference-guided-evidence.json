@@ -52,6 +52,11 @@
       "failure": "Composite caps used different horizontal and vertical radii, drawing an ellipse instead of a semicircle.",
       "resolution": "Use equal SVG radii for both curved ends; add a geometry assertion and inspect phone rendering.",
       "affectedLocalRerunsPassed": true
+    },
+    {
+      "stage": "measurement input review",
+      "failure": "Full-width readings accepted by validation were saved without normalization, which could fail in the ratio renderer.",
+      "resolution": "Save canonical decimal readings; a full-width save/reload/ratio regression passes. Bump the store asset URL so browsers load the correction."
     }
   ],
   "limits": [
