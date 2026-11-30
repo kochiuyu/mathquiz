@@ -45,6 +45,11 @@
       "stage": "static",
       "failure": "Inherited division fixture expected five topics and 29 lessons.",
       "resolution": "Updated current catalog counts to six topics and 35 lessons and matching asset version; all six static suites passed."
+    },
+    {
+      "stage": "manual phone keyboard check",
+      "failure": "Native selects without explicit default selected options marked a blank drawing form dirty.",
+      "resolution": "Explicit baseline and arc defaults; added untouched/reset cleanliness checks. Corrected model and harness URLs refreshed before public validation."
     }
   ],
   "limits": [
