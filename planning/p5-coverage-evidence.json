@@ -1,0 +1,2031 @@
+{
+  "date": "2026-11-30",
+  "baseline": "2d99d9b52734cabcd8302fc5d572d6d0b9032454",
+  "type": "Source/content audit; not pupil assessment or a fresh whole-site regression",
+  "totals": {
+    "contentUnits": 12,
+    "objectives": 43,
+    "topics": 12,
+    "lessons": 69,
+    "guided": 138,
+    "practice": 621,
+    "checks": 138,
+    "payloadRepeats": 0,
+    "visibleRepeats": 0,
+    "normalizedRepeats": 0,
+    "checkRepeatPairs": 0
+  },
+  "objectives": [
+    {
+      "objective": "5N1.1",
+      "lessons": [
+        {
+          "topic": "numbers",
+          "id": "p5-nextplace",
+          "title": [
+            "Build the next place",
+            "建立下一數位"
+          ],
+          "url": "../p5-learn.html?path=numbers&lesson=p5-nextplace&stage=learn",
+          "teach": [
+            [
+              "Ten of one place make one of the next.",
+              "十個同一數位的單位可換成下一數位的一個單位。"
+            ]
+          ],
+          "practical": [
+            "Exchange value cards through 100,000,000. Explain each ten-for-one trade.",
+            "用數值卡換算至一億，解釋每次十換一。"
+          ]
+        },
+        {
+          "topic": "numbers",
+          "id": "p5-readzeros",
+          "title": [
+            "Read and write zeros",
+            "讀寫含零的數"
+          ],
+          "url": "../p5-learn.html?path=numbers&lesson=p5-readzeros&stage=learn",
+          "teach": [
+            [
+              "Zeros keep the empty places. Read in groups.",
+              "零保留空的數位。分組讀數。"
+            ]
+          ],
+          "practical": [
+            "Read two new number cards aloud. Write two numbers that a partner says.",
+            "朗讀兩張新數卡，寫出同伴讀的兩個數。"
+          ]
+        },
+        {
+          "topic": "numbers",
+          "id": "p5-countcompare",
+          "title": [
+            "Count and compare",
+            "數數與比較"
+          ],
+          "url": "../p5-learn.html?path=numbers&lesson=p5-countcompare&stage=learn",
+          "teach": [
+            [
+              "Compare from the highest place. The ones digit tells odd or even.",
+              "從最高位比較。個位數可判斷奇偶。"
+            ]
+          ],
+          "practical": [
+            "Count forwards and backwards across a boundary. Compare two new numbers and explain odd or even.",
+            "跨數位界線順數和倒數。比較兩個新數，解釋奇偶。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5N1.2",
+      "lessons": [
+        {
+          "topic": "numbers",
+          "id": "p5-countcompare",
+          "title": [
+            "Count and compare",
+            "數數與比較"
+          ],
+          "url": "../p5-learn.html?path=numbers&lesson=p5-countcompare&stage=learn",
+          "teach": [
+            [
+              "Compare from the highest place. The ones digit tells odd or even.",
+              "從最高位比較。個位數可判斷奇偶。"
+            ]
+          ],
+          "practical": [
+            "Count forwards and backwards across a boundary. Compare two new numbers and explain odd or even.",
+            "跨數位界線順數和倒數。比較兩個新數，解釋奇偶。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5N1.3",
+      "lessons": [
+        {
+          "topic": "numbers",
+          "id": "p5-roundlarge",
+          "title": [
+            "Round large numbers",
+            "大數四捨五入"
+          ],
+          "url": "../p5-learn.html?path=numbers&lesson=p5-roundlarge&stage=learn",
+          "teach": [
+            [
+              "Find the two neighbouring multiples. Halfway rounds up.",
+              "找出左右相鄰的倍數。在中間就進上去。"
+            ]
+          ],
+          "practical": [
+            "Draw neighbouring multiples for all six rounding places. Test below, at and above halfway.",
+            "為六種四捨五入數位畫出相鄰倍數，測試中點前、正中及中點後。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5N1.4",
+      "lessons": [
+        {
+          "topic": "numbers",
+          "id": "p5-estimatecollection",
+          "title": [
+            "Estimate a collection",
+            "估計一大批物件"
+          ],
+          "url": "../p5-learn.html?path=numbers&lesson=p5-estimatecollection&stage=learn",
+          "teach": [
+            [
+              "Count a sample. Use it to estimate the whole.",
+              "數一個樣本，用它估計全部。"
+            ]
+          ],
+          "practical": [
+            "Choose a large collection. Record your samples and estimate before counting more.",
+            "選一大批物件，先記錄樣本及估計，再多數一些。"
+          ]
+        },
+        {
+          "topic": "numbers",
+          "id": "p5-compareestimates",
+          "title": [
+            "Compare estimation methods",
+            "比較估計方法"
+          ],
+          "url": "../p5-learn.html?path=numbers&lesson=p5-compareestimates&stage=learn",
+          "teach": [
+            [
+              "Check how the sample was chosen. Keep both estimates.",
+              "檢查怎樣選樣本，保留兩次估計。"
+            ]
+          ],
+          "practical": [
+            "Try a second sampling method. Check a feasible part or the whole. Explain what is still unknown.",
+            "試另一抽樣方法，核對可數的一部分或全部，說明仍未知道的地方。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5N2.1",
+      "lessons": [
+        {
+          "topic": "unlike",
+          "id": "p5-equalparts",
+          "title": [
+            "Make equal-sized parts",
+            "化成同樣大小的部分"
+          ],
+          "url": "../p5-learn.html?path=unlike&lesson=p5-equalparts&stage=learn",
+          "teach": [
+            [
+              "Keep the whole the same. Rename the parts.",
+              "整體大小不變，把部分通分。"
+            ]
+          ],
+          "practical": [
+            "Fold two equal-length strips. Show 2/3 using sixths and twelfths. Explain why unequal wholes cannot be compared this way.",
+            "摺兩條等長紙條，用六等份和十二等份表示2/3。解釋為何不能這樣比較不同大小的整體。"
+          ]
+        },
+        {
+          "topic": "unlike",
+          "id": "p5-unlikecompare",
+          "title": [
+            "Compare and order",
+            "比較和排序"
+          ],
+          "url": "../p5-learn.html?path=unlike&lesson=p5-unlikecompare&stage=learn",
+          "teach": [
+            [
+              "Use equal parts. Equal values can share a place.",
+              "用同樣大小的部分比較，相等的數排在一起。"
+            ]
+          ],
+          "practical": [
+            "Place 3/4, 5/6 and 1 on a strip. Invent a second set with a tie.",
+            "在紙條上標示3/4、5/6和1。另作一組含相等數值的例子。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5N2.2",
+      "lessons": [
+        {
+          "topic": "unlike",
+          "id": "p5-unlikeadd",
+          "title": [
+            "Add unlike fractions",
+            "異分母分數加法"
+          ],
+          "url": "../p5-learn.html?path=unlike&lesson=p5-unlikeadd&stage=learn",
+          "teach": [
+            [
+              "Rename, add the numerators, then reduce.",
+              "先通分，分子相加，再約至最簡。"
+            ],
+            [
+              "1/2 + 1/3 = 3/6 + 2/6, not 2/5.",
+              "1/2 + 1/3 = 3/6 + 2/6，不是2/5。"
+            ]
+          ],
+          "practical": [
+            "Show 3/4 + 1/6 using twelfths and twenty-fourths. Explain why both work.",
+            "用十二等份及二十四等份表示3/4 + 1/6，解釋為何兩者皆可。"
+          ]
+        },
+        {
+          "topic": "unlike",
+          "id": "p5-unlikesubtract",
+          "title": [
+            "Regroup to subtract",
+            "退一來減"
+          ],
+          "url": "../p5-learn.html?path=unlike&lesson=p5-unlikesubtract&stage=learn",
+          "teach": [
+            [
+              "Exchange one whole when you need more parts.",
+              "部分不夠減時，把一個整體退成分數。"
+            ]
+          ],
+          "practical": [
+            "Build 2 1/3 with paper strips. Remove 3/4. Show the exchanged whole and check by addition.",
+            "用紙條表示2 1/3，拿走3/4。展示退一過程，再用加法驗算。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5N2.3",
+      "lessons": [
+        {
+          "topic": "unlike",
+          "id": "p5-threefractions",
+          "title": [
+            "Use three quantities",
+            "計算三個數"
+          ],
+          "url": "../p5-learn.html?path=unlike&lesson=p5-threefractions&stage=learn",
+          "teach": [
+            [
+              "Work from left to right. You can rename two numbers at a time.",
+              "從左到右計算，可以每次先把兩個數通分。"
+            ]
+          ],
+          "practical": [
+            "Make a three-quantity example. Try one common denominator and then pairwise renaming. Keep both sets of steps.",
+            "作一道三個數的題目，試一次過通分，再試逐對通分，保留兩種步驟。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5N2.4",
+      "lessons": [
+        {
+          "topic": "unlike",
+          "id": "p5-fractionstories",
+          "title": [
+            "Solve and estimate",
+            "解題與估算"
+          ],
+          "url": "../p5-learn.html?path=unlike&lesson=p5-fractionstories&stage=learn",
+          "teach": [
+            [
+              "Estimate first. Write a calculation and keep the unit.",
+              "先估算，再列式，記得單位。"
+            ]
+          ],
+          "practical": [
+            "Invent a length or capacity story. Keep your estimate before calculating. Explain the unit and whether the result is reasonable.",
+            "自創長度或容量題，計算前保留估算。解釋單位及答案是否合理。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5N3.1",
+      "lessons": [
+        {
+          "topic": "product",
+          "id": "p5-fractiongroups",
+          "title": [
+            "Equal groups of fractions",
+            "分數的相等組"
+          ],
+          "url": "../p5-learn.html?path=product&lesson=p5-fractiongroups&stage=learn",
+          "teach": [
+            [
+              "Three groups of 2/5 means 2/5 + 2/5 + 2/5.",
+              "三組2/5就是2/5 + 2/5 + 2/5。"
+            ]
+          ],
+          "practical": [
+            "Build four equal groups of 3/5 with strips. Show repeated addition and multiplication. Include a zero-groups example.",
+            "用紙條作四組3/5，同時寫出連加及乘法，再作零組的例子。"
+          ]
+        },
+        {
+          "topic": "product",
+          "id": "p5-fractionof",
+          "title": [
+            "A fraction of a fraction",
+            "分數的一部分"
+          ],
+          "url": "../p5-learn.html?path=product&lesson=p5-fractionof&stage=learn",
+          "teach": [
+            [
+              "Keep the same whole. Find a part of the selected part.",
+              "整體不變，找已選部分的其中一部分。"
+            ]
+          ],
+          "practical": [
+            "Fold one whole into fifths, shade 4/5, then mark 1/2 of that part. Explain the overlap using the original whole.",
+            "把一個整體摺成五等份，塗4/5，再標記其中的1/2。用原來整體解釋重疊部分。"
+          ]
+        },
+        {
+          "topic": "product",
+          "id": "p5-productsimplify",
+          "title": [
+            "Convert and simplify",
+            "化假分數與約簡"
+          ],
+          "url": "../p5-learn.html?path=product&lesson=p5-productsimplify&stage=learn",
+          "teach": [
+            [
+              "Convert mixed numbers first. Simplify a numerator with a denominator.",
+              "先把帶分數化假分數，分子可與分母約簡。"
+            ]
+          ],
+          "practical": [
+            "Model 1 1/2 × 4/5. Keep a full product and a cross-simplified method. Explain which numerator and denominator share a factor.",
+            "示範1 1/2 × 4/5，保留直接相乘及先約簡兩種方法。解釋哪個分子和分母有公因數。"
+          ]
+        },
+        {
+          "topic": "product",
+          "id": "p5-threeproducts",
+          "title": [
+            "Multiply three quantities",
+            "三個數相乘"
+          ],
+          "url": "../p5-learn.html?path=product&lesson=p5-threeproducts&stage=learn",
+          "teach": [
+            [
+              "You may group the factors in either order.",
+              "可選先把哪兩個因數相乘。"
+            ]
+          ],
+          "practical": [
+            "Choose three factors, with at most one mixed number. Try both groupings and keep your steps.",
+            "選三個因數，最多一個帶分數。試兩種分組次序，保留步驟。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5N3.2",
+      "lessons": [
+        {
+          "topic": "product",
+          "id": "p5-productstories",
+          "title": [
+            "Solve and check size",
+            "解題與檢查大小"
+          ],
+          "url": "../p5-learn.html?path=product&lesson=p5-productstories&stage=learn",
+          "teach": [
+            [
+              "Estimate first. Check the starting amount and the unit.",
+              "先估算，檢查起始量及單位。"
+            ]
+          ],
+          "practical": [
+            "Invent a length or capacity story. Keep an estimate before calculating. Try multipliers below 1, equal to 1 and above 1; test zero separately.",
+            "自創長度或容量題，計算前保留估算。試小於1、等於1及大於1的乘數，另測試0。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5N4.1",
+      "lessons": [
+        {
+          "topic": "decimalproduct",
+          "id": "p5-decscaleup",
+          "title": [
+            "Multiply by 10, 100 and 1000",
+            "乘10、100及1000"
+          ],
+          "url": "../p5-learn.html?path=decimalproduct&lesson=p5-decscaleup&stage=learn",
+          "teach": [
+            [
+              "Each digit moves to a place worth 10, 100 or 1000 times as much.",
+              "各數字移到數值是原來10、100或1000倍的數位。"
+            ]
+          ],
+          "practical": [
+            "Use digit cards and a fixed decimal point. Show 3.206 × 100. Explain the value of each digit before and after.",
+            "用數字卡及固定的小數點，表示3.206 × 100。解釋各數字前後的數值。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5N4.2",
+      "lessons": [
+        {
+          "topic": "decimalproduct",
+          "id": "p5-decscaledown",
+          "title": [
+            "Multiply by 0.1, 0.01 and 0.001",
+            "乘0.1、0.01及0.001"
+          ],
+          "url": "../p5-learn.html?path=decimalproduct&lesson=p5-decscaledown&stage=learn",
+          "teach": [
+            [
+              "Each digit becomes one tenth, one hundredth or one thousandth of its value.",
+              "各數字的數值變成原來的十分之一、百分之一或千分之一。"
+            ]
+          ],
+          "practical": [
+            "Use a place-value chart for 6.4 × 0.01. Explain why zeros are needed.",
+            "用數位表表示6.4 × 0.01，解釋為甚麼需要0。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5N4.3",
+      "lessons": [
+        {
+          "topic": "decimalproduct",
+          "id": "p5-decwhole",
+          "title": [
+            "Decimals and whole numbers",
+            "小數與整數相乘"
+          ],
+          "url": "../p5-learn.html?path=decimalproduct&lesson=p5-decwhole&stage=learn",
+          "teach": [
+            [
+              "Multiply equal groups. Keep track of tenths and hundredths.",
+              "把相等的組相乘，留意十分位和百分位。"
+            ]
+          ],
+          "practical": [
+            "Build five strips of length 0.24 m. Show repeated addition and multiplication. Keep your first written work.",
+            "作五段長0.24米的紙條，表示連加及乘法，保留首次筆算。"
+          ]
+        },
+        {
+          "topic": "decimalproduct",
+          "id": "p5-decbydecimal",
+          "title": [
+            "Multiply two decimals",
+            "兩個小數相乘"
+          ],
+          "url": "../p5-learn.html?path=decimalproduct&lesson=p5-decbydecimal&stage=learn",
+          "teach": [
+            [
+              "Tenths × tenths gives hundredths. Check the size of the product.",
+              "十分之一乘十分之一得百分之一，檢查積的大小。"
+            ]
+          ],
+          "practical": [
+            "Mark 0.3 of 0.7 on one whole grid. Explain the overlap, then calculate a different decimal product in columns.",
+            "在同一整體方格上標記0.7的0.3，解釋重疊部分，再用直式計算另一小數乘法。"
+          ]
+        },
+        {
+          "topic": "decimalproduct",
+          "id": "p5-decround",
+          "title": [
+            "Exact and rounded answers",
+            "準確值與近似值"
+          ],
+          "url": "../p5-learn.html?path=decimalproduct&lesson=p5-decround&stage=learn",
+          "teach": [
+            [
+              "Calculate exactly first. Use ≈ for the rounded result.",
+              "先準確計算，用≈表示四捨五入後的近似值。"
+            ]
+          ],
+          "practical": [
+            "Choose a valid two-factor product. Keep its exact value and round it to tenths and hundredths. Explain = and ≈.",
+            "選一題兩數相乘，保留準確值，再四捨五入至十分位和百分位，解釋=與≈。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5N4.4",
+      "lessons": [
+        {
+          "topic": "decimalproduct",
+          "id": "p5-decstories",
+          "title": [
+            "Solve and estimate",
+            "解題與估算"
+          ],
+          "url": "../p5-learn.html?path=decimalproduct&lesson=p5-decstories&stage=learn",
+          "teach": [
+            [
+              "Estimate first. Write the calculation and unit.",
+              "先估算，再寫算式及單位。"
+            ]
+          ],
+          "practical": [
+            "Create a length or price problem. Record an estimate first, calculate, then compare. Say whether the answer is exact or rounded.",
+            "自創長度或價錢題，先記錄估算，計算後比較，說明答案是準確值還是近似值。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5N5.1",
+      "lessons": [
+        {
+          "topic": "quotient",
+          "id": "p5-fractionquotient",
+          "title": [
+            "Fractions as division and comparison",
+            "分數、除法與比較"
+          ],
+          "url": "../p5-learn.html?path=quotient&lesson=p5-fractionquotient&stage=learn",
+          "teach": [
+            [
+              "A fraction can describe a share or compare two named amounts.",
+              "分數可表示平均分，也可比較兩個指定的量。"
+            ]
+          ],
+          "practical": [
+            "Share equal paper strips. Then compare 4 red and 7 blue counters. Explain which amount you compare with.",
+            "平均分紙條，再比較4粒紅珠和7粒藍珠，說明以哪個量作比較。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5N5.2",
+      "lessons": [
+        {
+          "topic": "quotient",
+          "id": "p5-sharefraction",
+          "title": [
+            "Share a fraction",
+            "把分數平均分"
+          ],
+          "url": "../p5-learn.html?path=quotient&lesson=p5-sharefraction&stage=learn",
+          "teach": [
+            [
+              "Split the amount into equal shares. Keep the same whole.",
+              "把指定的量平均分，整體保持相同。"
+            ]
+          ],
+          "practical": [
+            "Share 3/4 of one paper strip among 3 people. Mark each share on the original whole strip.",
+            "把一條紙條的3/4平均分給3人，在原來整條紙條上標示每人的份。"
+          ]
+        },
+        {
+          "topic": "quotient",
+          "id": "p5-fractiongroupsdiv",
+          "title": [
+            "Count fractional groups",
+            "數分數組"
+          ],
+          "url": "../p5-learn.html?path=quotient&lesson=p5-fractiongroupsdiv&stage=learn",
+          "teach": [
+            [
+              "How many groups fit? Count using the same-sized parts.",
+              "能放多少組？用相同大小的份來數。"
+            ]
+          ],
+          "practical": [
+            "Measure how many 2/5 m pieces fit in 1 m. Show both complete pieces and the remaining part of a group.",
+            "量度1米可放多少段2/5米，表示完整段及不足一組的部分。"
+          ]
+        },
+        {
+          "topic": "quotient",
+          "id": "p5-reciprocal",
+          "title": [
+            "Why the reciprocal works",
+            "為甚麼乘倒數"
+          ],
+          "url": "../p5-learn.html?path=quotient&lesson=p5-reciprocal&stage=learn",
+          "teach": [
+            [
+              "Scale both amounts equally until the divisor is 1.",
+              "把兩個量乘相同倍數，令除數變成1。"
+            ]
+          ],
+          "practical": [
+            "Choose a fraction division. Use equal units to explain it, then check the quotient by multiplication.",
+            "自選分數除法，用同樣大小的單位解釋，再用乘法檢查商。"
+          ]
+        },
+        {
+          "topic": "quotient",
+          "id": "p5-threedivisions",
+          "title": [
+            "Divide three quantities",
+            "三個數連除"
+          ],
+          "url": "../p5-learn.html?path=quotient&lesson=p5-threedivisions&stage=learn",
+          "teach": [
+            [
+              "Without brackets, divide from left to right.",
+              "沒有括號，從左至右計算除法。"
+            ]
+          ],
+          "practical": [
+            "Use three number cards. Compare left-to-right division with brackets around the last two numbers. Keep both results.",
+            "用三張數字卡，比較由左至右連除與把後兩數括起來，保留兩個結果。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5N5.3",
+      "lessons": [
+        {
+          "topic": "quotient",
+          "id": "p5-fractionmixed",
+          "title": [
+            "Mix three quantities",
+            "三個數混合運算"
+          ],
+          "url": "../p5-learn.html?path=quotient&lesson=p5-fractionmixed&stage=learn",
+          "teach": [
+            [
+              "Brackets first. Then × and ÷; then + and −.",
+              "先括號，再乘除，最後加減。"
+            ]
+          ],
+          "practical": [
+            "Arrange three quantities and two operations. Add brackets and explain when the answer changes.",
+            "排列三個數和兩個運算符號，加入括號，解釋答案何時改變。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5N5.4",
+      "lessons": [
+        {
+          "topic": "quotient",
+          "id": "p5-quotientstories",
+          "title": [
+            "Leftovers and unit prices",
+            "餘量與單價"
+          ],
+          "url": "../p5-learn.html?path=quotient&lesson=p5-quotientstories&stage=learn",
+          "teach": [
+            [
+              "Estimate first. Keep complete items and leftover amounts separate.",
+              "先估算，分清完整件數與餘下的量。"
+            ]
+          ],
+          "practical": [
+            "Cut a measured strip into equal pieces. Record complete pieces and leftover length. Make a constant-price table for identical items.",
+            "把量好的紙條剪成等長段，記錄完整段數及餘長，再為相同物品製作固定單價表。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5A1.1",
+      "lessons": [
+        {
+          "topic": "letters",
+          "id": "p5-letternumber",
+          "title": [
+            "A letter stands for a number",
+            "字母代表數"
+          ],
+          "url": "../p5-learn.html?path=letters&lesson=p5-letternumber&stage=learn",
+          "teach": [
+            [
+              "A letter represents a number. Read its meaning in this problem.",
+              "字母代表一個數，先看它在這題的意思。"
+            ]
+          ],
+          "practical": [
+            "Hide counters in a bag. Name the unknown count x. Try two different counts in two separate trials. Explain what x means.",
+            "把珠子藏進袋，以x表示未知數目。做兩次不同數目的試驗，說明x的意思。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5A1.2",
+      "lessons": [
+        {
+          "topic": "letters",
+          "id": "p5-writequantity",
+          "title": [
+            "Write a quantity",
+            "表示一個量"
+          ],
+          "url": "../p5-learn.html?path=letters&lesson=p5-writequantity&stage=learn",
+          "teach": [
+            [
+              "Keep the letter. Show what is added or taken away.",
+              "保留字母，表示加入或取走的量。"
+            ]
+          ],
+          "practical": [
+            "Make a story for x + 4 and for 18 − x. Use counters to check the order. Keep the meaning of x clear.",
+            "為x + 4及18 − x各編一個故事，用珠子檢查次序，說清楚x的意思。"
+          ]
+        },
+        {
+          "topic": "letters",
+          "id": "p5-readnotation",
+          "title": [
+            "Read multiplication and division notation",
+            "讀乘除的寫法"
+          ],
+          "url": "../p5-learn.html?path=letters&lesson=p5-readnotation&stage=learn",
+          "teach": [
+            [
+              "3x means 3 × x. x/3 means x ÷ 3.",
+              "3x表示3 × x；x/3表示x ÷ 3。"
+            ]
+          ],
+          "practical": [
+            "Use equal bags to show 3x. Split one strip of length x into three equal parts to show x/3. Explain both.",
+            "用相同袋表示3x，再把長x的紙條分成三等份表示x/3，解釋兩種寫法。"
+          ]
+        },
+        {
+          "topic": "letters",
+          "id": "p5-describerelation",
+          "title": [
+            "Describe a relationship",
+            "表示數量關係"
+          ],
+          "url": "../p5-learn.html?path=letters&lesson=p5-describerelation&stage=learn",
+          "teach": [
+            [
+              "Name the unknown. Show how the quantities are related.",
+              "先說明未知量，再表示數量之間的關係。"
+            ]
+          ],
+          "practical": [
+            "Write one expression for a price or length story. Test two possible values of the letter. Record the units and any help.",
+            "為價錢或長度故事寫一個代數式，用字母的兩個可能數值測試，記錄單位及協助。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5A2.1",
+      "lessons": [
+        {
+          "topic": "equations",
+          "id": "p5-equality",
+          "title": [
+            "Both sides are equal",
+            "兩邊相等"
+          ],
+          "url": "../p5-learn.html?path=equations&lesson=p5-equality&stage=learn",
+          "teach": [
+            [
+              "The equals sign says both sides have the same value.",
+              "等號表示兩邊的值相同。"
+            ]
+          ],
+          "practical": [
+            "Use a balance, identical bags and counters. Show two equal amounts. Change only one side, then restore the balance.",
+            "用天平、相同袋及珠子表示相等的量。只改變一邊，再恢復平衡。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5A2.2",
+      "lessons": [
+        {
+          "topic": "equations",
+          "id": "p5-undoadd",
+          "title": [
+            "Undo addition or subtraction",
+            "撤銷加減"
+          ],
+          "url": "../p5-learn.html?path=equations&lesson=p5-undoadd&stage=learn",
+          "teach": [
+            [
+              "Add or subtract the same number on both sides.",
+              "兩邊同時加上或減去相同的數。"
+            ]
+          ],
+          "practical": [
+            "Model x + 4 = 10 with a bag and counters. Remove four counters from each side. Explain why the balance stays level.",
+            "用袋及珠子表示x + 4 = 10，兩邊各取走4粒，說明為何仍平衡。"
+          ]
+        },
+        {
+          "topic": "equations",
+          "id": "p5-undomultiply",
+          "title": [
+            "Undo multiplication or division",
+            "撤銷乘除"
+          ],
+          "url": "../p5-learn.html?path=equations&lesson=p5-undomultiply&stage=learn",
+          "teach": [
+            [
+              "Multiply or divide both sides by the same nonzero number.",
+              "兩邊同時乘或除以相同的非零數。"
+            ]
+          ],
+          "practical": [
+            "Model 3x = 12 with three equal bags. Share both sides into three equal groups. Use paper lengths for fractional answers.",
+            "用三個相同袋表示3x = 12，兩邊各分成3等份。用紙條長度表示分數答案。"
+          ]
+        },
+        {
+          "topic": "equations",
+          "id": "p5-twostep",
+          "title": [
+            "Solve two-step equations",
+            "解兩步方程"
+          ],
+          "url": "../p5-learn.html?path=equations&lesson=p5-twostep&stage=learn",
+          "teach": [
+            [
+              "Undo addition or subtraction first, then multiplication or division.",
+              "先撤銷加減，再撤銷乘除。"
+            ]
+          ],
+          "practical": [
+            "Model 2x + 3 = 11. Remove three from both sides, then halve both sides. Record each equation.",
+            "表示2x + 3 = 11，兩邊各減3，再各除以2，記錄每一步方程。"
+          ]
+        },
+        {
+          "topic": "equations",
+          "id": "p5-substitute",
+          "title": [
+            "Substitute and check",
+            "代入檢查"
+          ],
+          "url": "../p5-learn.html?path=equations&lesson=p5-substitute&stage=learn",
+          "teach": [
+            [
+              "Put your answer into the original equation. Compare both sides.",
+              "把答案代入原方程，比較兩邊的值。"
+            ]
+          ],
+          "practical": [
+            "Try a correct and an incorrect answer in the same original equation. Record the left and right values and explain your decision.",
+            "把一個正確及一個錯誤答案代入同一原方程，記錄左右兩邊的值及理由。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5A2.3",
+      "lessons": [
+        {
+          "topic": "equations",
+          "id": "p5-equationstories",
+          "title": [
+            "Write an equation from a story",
+            "按故事列方程"
+          ],
+          "url": "../p5-learn.html?path=equations&lesson=p5-equationstories&stage=learn",
+          "teach": [
+            [
+              "Name the unknown. Write two equal amounts. Then solve.",
+              "說明未知量，列出兩個相等的量，再求解。"
+            ]
+          ],
+          "practical": [
+            "Make a ribbon story. Define x, write its equation, solve it and check the length. Ask a partner to explain the equation.",
+            "編一個絲帶故事，說明x、列方程、求解及檢查長度，請同伴解釋方程。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5M1.1",
+      "lessons": [
+        {
+          "topic": "area",
+          "id": "p5-baseheight",
+          "title": [
+            "Choose a base and its height",
+            "選底和對應的高"
+          ],
+          "url": "../p5-learn.html?path=area&lesson=p5-baseheight&stage=learn",
+          "teach": [
+            [
+              "A height meets the chosen base, or its extension, at a right angle.",
+              "高與所選的底或底的延長線成直角。"
+            ]
+          ],
+          "practical": [
+            "Choose each side of a paper triangle as a base. Draw its perpendicular height, extending the base if needed. Repeat on a quadrilateral and name the opposite corner used.",
+            "把紙三角形每條邊輪流作底，畫垂直的高，必要時延長底。再選四邊形的邊作底，說明從哪個對面頂點畫高。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5M1.2",
+      "lessons": [
+        {
+          "topic": "area",
+          "id": "p5-parallelogram",
+          "title": [
+            "Rearrange a parallelogram",
+            "剪拼平行四邊形"
+          ],
+          "url": "../p5-learn.html?path=area&lesson=p5-parallelogram&stage=learn",
+          "teach": [
+            [
+              "Cut and slide. The rectangle has the same area: base × height.",
+              "剪開再平移，面積不變：底 × 高。"
+            ]
+          ],
+          "practical": [
+            "Cut a parallelogram along a height and slide the end piece. Check that the rectangle has no gaps or overlaps. Label base, height and square units.",
+            "沿高剪開平行四邊形，平移端部，檢查長方形沒有空隙或重疊，標示底、高及平方單位。"
+          ]
+        },
+        {
+          "topic": "area",
+          "id": "p5-trianglearea",
+          "title": [
+            "Pair triangles",
+            "拼合兩個三角形"
+          ],
+          "url": "../p5-learn.html?path=area&lesson=p5-trianglearea&stage=learn",
+          "teach": [
+            [
+              "Two equal triangles make a parallelogram. Take half its area.",
+              "兩個全等三角形拼成平行四邊形，面積取一半。"
+            ]
+          ],
+          "practical": [
+            "Trace and cut two equal triangles. Turn one to form a parallelogram. Explain why one triangle has half the paired area.",
+            "描畫並剪下兩個全等三角形，轉動其中一個拼成平行四邊形，解釋為何一個的面積是拼合後的一半。"
+          ]
+        },
+        {
+          "topic": "area",
+          "id": "p5-trapeziumarea",
+          "title": [
+            "Pair trapeziums",
+            "拼合兩個梯形"
+          ],
+          "url": "../p5-learn.html?path=area&lesson=p5-trapeziumarea&stage=learn",
+          "teach": [
+            [
+              "Pair two equal trapeziums: (parallel side + parallel side) × height ÷ 2.",
+              "拼合兩個全等梯形：（上底 + 下底）× 高 ÷ 2。"
+            ]
+          ],
+          "practical": [
+            "Pair two identical trapeziums. Show how their parallel side lengths make the new base. Measure the unchanged perpendicular height.",
+            "拼合兩個全等梯形，指出兩條平行邊如何拼成新底，量度不變的垂直高度。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5M1.3",
+      "lessons": [
+        {
+          "topic": "area",
+          "id": "p5-polygonarea",
+          "title": [
+            "Split a polygon",
+            "分割多邊形"
+          ],
+          "url": "../p5-learn.html?path=area&lesson=p5-polygonarea&stage=learn",
+          "teach": [
+            [
+              "Split into familiar shapes. Add each part once.",
+              "分成熟悉的圖形，每部分的面積只加一次。"
+            ]
+          ],
+          "practical": [
+            "Draw an L-shaped region on squared paper. Split it in two different ways. Count squares to check both calculations.",
+            "在方格紙畫L形範圍，用兩種方法分割，數方格檢查兩個計算。"
+          ]
+        },
+        {
+          "topic": "area",
+          "id": "p5-areamethods",
+          "title": [
+            "Compare two area methods",
+            "比較兩種求面積方法"
+          ],
+          "url": "../p5-learn.html?path=area&lesson=p5-areamethods&stage=learn",
+          "teach": [
+            [
+              "Split or complete the shape. Both methods must cover the same region.",
+              "分割或補成圖形，兩種方法都要對應同一範圍。"
+            ]
+          ],
+          "practical": [
+            "Choose a polygon. Keep your first estimate and sketch. Find the area in two ways, then explain any difference and keep a revision separately.",
+            "自選多邊形，保留首次估算及草圖，用兩種方法求面積，解釋差異，另存修訂。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5M2.1",
+      "lessons": [
+        {
+          "topic": "volume",
+          "id": "p5-occupied",
+          "title": [
+            "Space occupied",
+            "佔據的空間"
+          ],
+          "url": "../p5-learn.html?path=volume&lesson=p5-occupied&stage=learn",
+          "teach": [
+            [
+              "Volume is the space a solid occupies.",
+              "體積是立體佔據的空間。"
+            ]
+          ],
+          "practical": [
+            "Hold a solid block and trace one face. Explain the difference between its occupied space and the flat face. Reshape clay without adding or losing any.",
+            "拿起實心方塊，描畫一個面，分辨所佔空間和平面。把泥膠改形，不增加或減少材料。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5M2.2",
+      "lessons": [
+        {
+          "topic": "volume",
+          "id": "p5-comparevolume",
+          "title": [
+            "Compare volumes",
+            "比較體積"
+          ],
+          "url": "../p5-learn.html?path=volume&lesson=p5-comparevolume&stage=learn",
+          "teach": [
+            [
+              "Use the same unit and scale. Height alone is not enough.",
+              "用相同單位及比例，只看高度並不足夠。"
+            ]
+          ],
+          "practical": [
+            "Compare two very different solids first. Then build a tall thin solid and a low wide one from equal cubes; check your first judgement.",
+            "先比較體積明顯不同的立體，再用相同小方塊砌高而窄、低而闊的立體，檢查最初判斷。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5M2.3",
+      "lessons": [
+        {
+          "topic": "volume",
+          "id": "p5-unitcube",
+          "title": [
+            "Build cubic centimetres",
+            "砌出立方厘米"
+          ],
+          "url": "../p5-learn.html?path=volume&lesson=p5-unitcube&stage=learn",
+          "teach": [
+            [
+              "A cube with every edge 1 cm occupies 1 cm³.",
+              "每條棱長1厘米的正方體，體積是1 cm³。"
+            ]
+          ],
+          "practical": [
+            "Measure the edges of a real 1 cm cube. Pack two small solids with these cubes, without gaps, and record both measured volumes.",
+            "量度真正1厘米小方塊的棱。用它們無空隙地砌兩個小立體，記錄兩個量度結果。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5M2.4",
+      "lessons": [
+        {
+          "topic": "volume",
+          "id": "p5-unitcube",
+          "title": [
+            "Build cubic centimetres",
+            "砌出立方厘米"
+          ],
+          "url": "../p5-learn.html?path=volume&lesson=p5-unitcube&stage=learn",
+          "teach": [
+            [
+              "A cube with every edge 1 cm occupies 1 cm³.",
+              "每條棱長1厘米的正方體，體積是1 cm³。"
+            ]
+          ],
+          "practical": [
+            "Measure the edges of a real 1 cm cube. Pack two small solids with these cubes, without gaps, and record both measured volumes.",
+            "量度真正1厘米小方塊的棱。用它們無空隙地砌兩個小立體，記錄兩個量度結果。"
+          ]
+        },
+        {
+          "topic": "volume",
+          "id": "p5-hiddenlayers",
+          "title": [
+            "Count hidden cubes and layers",
+            "數隱藏方塊及分層"
+          ],
+          "url": "../p5-learn.html?path=volume&lesson=p5-hiddenlayers&stage=learn",
+          "teach": [
+            [
+              "Count every layer, including cubes you cannot see.",
+              "每一層都要數，包括看不見的方塊。"
+            ]
+          ],
+          "practical": [
+            "After measuring examples, estimate a new solid. Keep the estimate first, then dismantle its layers and count every cube. Record hidden cubes and any help.",
+            "量度過例子後，先估算另一立體並記錄，再逐層拆開數齊方塊，記錄隱藏方塊及協助。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5M2.5",
+      "lessons": [
+        {
+          "topic": "volume",
+          "id": "p5-cubicmetre",
+          "title": [
+            "Picture a cubic metre",
+            "認識一立方米"
+          ],
+          "url": "../p5-learn.html?path=volume&lesson=p5-cubicmetre&stage=learn",
+          "teach": [
+            [
+              "A cube with every edge 1 m marks 1 m³ of space.",
+              "每條棱長1米的正方體，標示1 m³的空間。"
+            ]
+          ],
+          "practical": [
+            "With adult help, mark a 1 m square on the floor and a height of 1 m. Imagine the cube. Use safe supports; do not climb. The frame marks space, not the volume of its rods.",
+            "在成人協助下，地上標出邊長1米的正方形及1米高度，想像正方體。支架須穩固，不要攀爬。框架標示空間，不是幼杆的體積。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5M2.6",
+      "lessons": [
+        {
+          "topic": "volume",
+          "id": "p5-volumerule",
+          "title": [
+            "Cube and cuboid volume",
+            "正方體及長方體體積"
+          ],
+          "url": "../p5-learn.html?path=volume&lesson=p5-volumerule&stage=learn",
+          "teach": [
+            [
+              "Cube: six equal square faces. Cuboid: rectangular faces.",
+              "正方體有六個相同正方形面，長方體各面是長方形。"
+            ],
+            [
+              "Count one layer, then multiply by the number of layers.",
+              "先數一層，再乘層數。"
+            ]
+          ],
+          "practical": [
+            "Identify a cube and a non-cube cuboid. Measure three perpendicular edges. Build their layers with equal cubes and explain length × width × height.",
+            "辨認正方體及不是正方體的長方體，量三條互相垂直的棱，用相同小方塊砌分層，解釋長 × 闊 × 高。"
+          ]
+        },
+        {
+          "topic": "volume",
+          "id": "p5-compositevolume",
+          "title": [
+            "Combine simple solids",
+            "拼合簡單立體"
+          ],
+          "url": "../p5-learn.html?path=volume&lesson=p5-compositevolume&stage=learn",
+          "teach": [
+            [
+              "Add parts without overlap, or subtract a missing part.",
+              "把不重疊部分相加，或減去缺少部分。"
+            ]
+          ],
+          "practical": [
+            "Join two filled cuboids along a face. Sketch dimensions, split it in two ways and check the total. Keep original work before a revision.",
+            "把兩個實心長方體沿一個面拼合，畫草圖及標長度，用兩種分法檢查總體積，修訂前保留原作。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5S1.1",
+      "lessons": [
+        {
+          "topic": "circles",
+          "id": "p5-circlecentre",
+          "title": [
+            "Find the centre",
+            "找圓心"
+          ],
+          "url": "../p5-learn.html?path=circles&lesson=p5-circlecentre&stage=learn",
+          "teach": [
+            [
+              "Every point on a circle is equally far from its centre.",
+              "圓上每一點至圓心的距離相同。"
+            ]
+          ],
+          "practical": [
+            "Trace a round object. Cut out the paper circle. Match its halves and fold twice in different directions; mark where the folds meet.",
+            "描畫圓形物件並剪出紙圓，對摺使兩半重合，再沿不同方向對摺，標出摺痕交點。"
+          ]
+        },
+        {
+          "topic": "circles",
+          "id": "p5-circleparts",
+          "title": [
+            "Radius, diameter and boundary",
+            "半徑、直徑及圓周"
+          ],
+          "url": "../p5-learn.html?path=circles&lesson=p5-circleparts&stage=learn",
+          "teach": [
+            [
+              "A diameter goes through the centre. It is two radii long.",
+              "直徑通過圓心，長度是半徑的兩倍。"
+            ]
+          ],
+          "practical": [
+            "Draw two radii, a diameter and another joining segment. Label the boundary. Measure and compare the segments.",
+            "畫兩條半徑、一條直徑及另一條連接圓上兩點的線段，標出圓周，量度並比較各線段。"
+          ]
+        },
+        {
+          "topic": "circles",
+          "id": "p5-circledistances",
+          "title": [
+            "Compare distances",
+            "比較距離"
+          ],
+          "url": "../p5-learn.html?path=circles&lesson=p5-circledistances&stage=learn",
+          "teach": [
+            [
+              "Compare distances from the same centre to the circle.",
+              "比較同一圓心至圓上各點的距離。"
+            ]
+          ],
+          "practical": [
+            "Use a ruler or string to compare five centre-to-circle distances. Try a point inside and outside. Keep your measurements and any help.",
+            "用尺或繩比較五條圓心至圓上點的距離，再試圓內、圓外的點，保留量度及協助紀錄。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5S1.2",
+      "lessons": [
+        {
+          "topic": "circles",
+          "id": "p5-drawcircles",
+          "title": [
+            "Draw a circle",
+            "畫圓"
+          ],
+          "url": "../p5-learn.html?path=circles&lesson=p5-drawcircles&stage=learn",
+          "teach": [
+            [
+              "Fix the centre. Set one radius. Turn all the way around.",
+              "固定圓心，張開一條半徑，轉完整一圈。"
+            ]
+          ],
+          "practical": [
+            "Use real compasses and a ruler: draw radius 4 cm, then diameter 7 cm. Mark each centre. Keep the first drawing and a correction; record help.",
+            "用真正圓規及尺，畫半徑4厘米、直徑7厘米的圓，標出圓心，保留原圖及修訂，記錄協助。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5S2.1",
+      "lessons": [
+        {
+          "topic": "solids",
+          "id": "p5-prismcuts",
+          "title": [
+            "Slice prisms and cylinders",
+            "切開柱體及圓柱體"
+          ],
+          "url": "../p5-learn.html?path=solids&lesson=p5-prismcuts&stage=learn",
+          "teach": [
+            [
+              "Cut parallel to the base. The shape and size stay the same.",
+              "平行底面切開，切面形狀及大小與底面相同。"
+            ]
+          ],
+          "practical": [
+            "Use adult-prepared cuts or soft models. Compare two base-parallel cuts in a prism and a cylinder with their bases. Trace the cut faces.",
+            "用成人預備的切面或軟模型，比較柱體及圓柱體兩個平行底面的切面，描出形狀。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5S2.2",
+      "lessons": [
+        {
+          "topic": "solids",
+          "id": "p5-pyramidcuts",
+          "title": [
+            "Slice pyramids and cones",
+            "切開錐體及圓錐體"
+          ],
+          "url": "../p5-learn.html?path=solids&lesson=p5-pyramidcuts&stage=learn",
+          "teach": [
+            [
+              "Cut parallel to the base. The shape stays the same, but gets smaller near the tip.",
+              "平行底面切開，形狀相同，越近頂點越小。"
+            ]
+          ],
+          "practical": [
+            "Compare adult-prepared cuts near the base and near the tip of a pyramid and cone. Keep the cuts parallel to the base.",
+            "比較錐體和圓錐體近底面、近頂點的預備切面，切面須平行底面。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5S2.3",
+      "lessons": [
+        {
+          "topic": "solids",
+          "id": "p5-verticesedges",
+          "title": [
+            "Vertices and edges",
+            "頂點及棱"
+          ],
+          "url": "../p5-learn.html?path=solids&lesson=p5-verticesedges&stage=learn",
+          "teach": [
+            [
+              "A vertex is a corner. A straight edge joins two faces.",
+              "頂點是角的位置，直棱是兩個面的交線。"
+            ]
+          ],
+          "practical": [
+            "Touch each corner and each straight edge on a prism and a pyramid. Mark counted parts, turn the solid and check hidden parts.",
+            "摸柱體及錐體各頂點和直棱，標記已數部分，轉動後檢查隱藏部分。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5S2.4",
+      "lessons": [
+        {
+          "topic": "solids",
+          "id": "p5-buildframes",
+          "title": [
+            "Build cube and cuboid frames",
+            "砌正方體及長方體框架"
+          ],
+          "url": "../p5-learn.html?path=solids&lesson=p5-buildframes&stage=learn",
+          "teach": [
+            [
+              "Join rods at vertices. Check the hidden edges too.",
+              "在頂點連接幼杆，也要檢查隱藏的棱。"
+            ]
+          ],
+          "practical": [
+            "Use safe rods and connectors to make a cube and a non-cube cuboid. Keep a drawing, rod lengths, first attempt and changes.",
+            "用安全幼杆及接頭砌正方體和不是正方體的長方體，保留草圖、杆長、首次嘗試及改動。"
+          ]
+        },
+        {
+          "topic": "solids",
+          "id": "p5-makenets",
+          "title": [
+            "Make cube and cuboid nets",
+            "製作正方體及長方體展開圖"
+          ],
+          "url": "../p5-learn.html?path=solids&lesson=p5-makenets&stage=learn",
+          "teach": [
+            [
+              "Join six faces. They must fold without gaps or overlap.",
+              "連接六個面，摺起後不能有空隙或重疊。"
+            ]
+          ],
+          "practical": [
+            "Draw and cut your own cube and cuboid nets on paper. Fold them, test the joins and keep original and corrected nets. Ask an adult to help with cutting.",
+            "在紙上畫出自己的正方體及長方體展開圖，請成人協助剪開，摺起檢查接合，保留原圖及修訂。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5S2.5",
+      "lessons": [
+        {
+          "topic": "solids",
+          "id": "p5-wrapcylinder",
+          "title": [
+            "Wrap a cylinder",
+            "包圓柱體"
+          ],
+          "url": "../p5-learn.html?path=solids&lesson=p5-wrapcylinder&stage=learn",
+          "teach": [
+            [
+              "Use two equal circles and a rectangle that wraps once.",
+              "用兩個相同圓形，和剛好包一圈的長方形。"
+            ]
+          ],
+          "practical": [
+            "Measure a cylinder’s height and one full wrap with string. Make its rectangle and two circles. Test both ends; record measurements and help.",
+            "用線量圓柱體高度及一圈長度，製作長方形及兩個圓形，檢查兩端，記錄量度及協助。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5S2.6",
+      "lessons": [
+        {
+          "topic": "solids",
+          "id": "p5-spheres",
+          "title": [
+            "Explore spheres",
+            "探索球體"
+          ],
+          "url": "../p5-learn.html?path=solids&lesson=p5-spheres&stage=learn",
+          "teach": [
+            [
+              "Every point on a sphere is the same distance from its centre.",
+              "球面每一點到球心的距離都相同。"
+            ]
+          ],
+          "practical": [
+            "Use a ball model and adult-prepared circular sections. Compare centre-to-surface distances in several directions and sections at different positions.",
+            "用球體模型及成人預備的圓形切面，比較不同方向的球心至球面距離，和不同位置的切面。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5D1.1",
+      "lessons": [
+        {
+          "topic": "bars",
+          "id": "p5-twoseries",
+          "title": [
+            "Why two series?",
+            "為何分兩組？"
+          ],
+          "url": "../p5-learn.html?path=bars&lesson=p5-twoseries&stage=learn",
+          "teach": [
+            [
+              "Keep two comparable groups separate. Use the key to tell them apart.",
+              "分開兩組可比較的資料，用圖例分辨。"
+            ]
+          ],
+          "practical": [
+            "Split example totals into two groups in two different ways. Explain what a total-only chart cannot tell you.",
+            "把示例總數用兩種方法分成兩組，說明只有總數的圖不能告訴你甚麼。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5D1.2",
+      "lessons": [
+        {
+          "topic": "bars",
+          "id": "p5-readpaired",
+          "title": [
+            "Read paired bars",
+            "讀成對棒形"
+          ],
+          "url": "../p5-learn.html?path=bars&lesson=p5-readpaired&stage=learn",
+          "teach": [
+            [
+              "Find the category and group. Count from zero using the scale.",
+              "找類別和組別，按刻度由零起讀。"
+            ]
+          ],
+          "practical": [
+            "Read a printed compound chart aloud. Point to its key, category, scale and zero. Use patterns or A/B as well as colour.",
+            "朗讀印出的複合棒形圖，指出圖例、類別、刻度和零點，除顏色外也用紋理或A/B分辨。"
+          ]
+        },
+        {
+          "topic": "bars",
+          "id": "p5-comparepaired",
+          "title": [
+            "Compare two groups",
+            "比較兩組資料"
+          ],
+          "url": "../p5-learn.html?path=bars&lesson=p5-comparepaired&stage=learn",
+          "teach": [
+            [
+              "Compare matching bars. Say which group and category you mean.",
+              "比較相應棒形，說清楚組別和類別。"
+            ]
+          ],
+          "practical": [
+            "Ask and answer a comparison within one category and across two categories. Keep the chart and explanation.",
+            "提出並回答同一類別和不同類別的比較，保留圖表及解釋。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    },
+    {
+      "objective": "5D1.3",
+      "lessons": [
+        {
+          "topic": "bars",
+          "id": "p5-chartscale",
+          "title": [
+            "Choose a large scale",
+            "選擇大數刻度"
+          ],
+          "url": "../p5-learn.html?path=bars&lesson=p5-chartscale&stage=learn",
+          "teach": [
+            [
+              "Choose a scale that fits. Keep exact and rounded counts separately.",
+              "選放得下的刻度，分開保留準確數量及近似值。"
+            ]
+          ],
+          "practical": [
+            "Choose comparable public data. Record the source and date, keep exact counts and round separately to fit your chosen scale.",
+            "選可比較的公開資料，記錄來源及日期，保留準確數量，另取近似值配合刻度。"
+          ]
+        },
+        {
+          "topic": "bars",
+          "id": "p5-buildpaired",
+          "title": [
+            "Make a compound chart",
+            "製作複合棒形圖"
+          ],
+          "url": "../p5-learn.html?path=bars&lesson=p5-buildpaired&stage=learn",
+          "teach": [
+            [
+              "Label your chart. Choose a scale, then draw both groups from zero.",
+              "加上標籤，選刻度，再由零起畫兩組棒形。"
+            ]
+          ],
+          "practical": [
+            "Draw both a horizontal and a vertical compound chart from the same table. Keep the table, first charts and corrections.",
+            "用同一次數表畫橫向和直向複合棒形圖，保留次數表、原圖及修訂。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; pupil application unobserved"
+    }
+  ],
+  "inquiry": [
+    {
+      "topic": "numbers",
+      "title": [
+        "Which sample helps?",
+        "哪個樣本有幫助？"
+      ],
+      "prompt": [
+        "Choose a collection and two sampling methods. Predict, test, then explain what you can and cannot tell.",
+        "選一批物件和兩種抽樣方法，先預測再測試，說明能和不能判斷的事。"
+      ],
+      "url": "../p5-learn.html?path=numbers&stage=investigate"
+    },
+    {
+      "topic": "unlike",
+      "title": [
+        "Investigate: different parts, same result?",
+        "探究：等份不同，結果相同？"
+      ],
+      "prompt": [
+        "Choose two fractions. Predict whether two common denominators give the same sum. Test with equal strips, then change your example.",
+        "選兩個分數，預測用兩個不同公分母相加，結果會否相同。用等長紙條測試，再換新例子。"
+      ],
+      "url": "../p5-learn.html?path=unlike&stage=investigate"
+    },
+    {
+      "topic": "product",
+      "title": [
+        "Investigate: when does a product grow?",
+        "探究：積何時變大？"
+      ],
+      "prompt": [
+        "Choose a positive starting amount. Predict what multiplying by 0, 1/2, 1 and 3/2 will do. Test, then try a starting amount of 0.",
+        "選一個大於0的起始量，預測乘0、1/2、1及3/2會怎樣。測試後，再把起始量改為0。"
+      ],
+      "url": "../p5-learn.html?path=product&stage=investigate"
+    },
+    {
+      "topic": "decimalproduct",
+      "title": [
+        "Investigate: which multipliers change the size?",
+        "探究：哪些乘數令數值改變？"
+      ],
+      "prompt": [
+        "Choose a positive amount. Predict what multiplying by 0, 0.1, 0.5, 1 and 2 will do. Test, then try a starting amount of 0.",
+        "選一個大於0的量，預測乘0、0.1、0.5、1和2會怎樣。測試後，再把起始量改為0。"
+      ],
+      "url": "../p5-learn.html?path=decimalproduct&stage=investigate"
+    },
+    {
+      "topic": "quotient",
+      "title": [
+        "Investigate: does division make it smaller?",
+        "探究：除法會令數值變小嗎？"
+      ],
+      "prompt": [
+        "Choose a positive amount. Predict division by 1/2, 1 and 2. Test with strips. Then try 0 as the starting amount. Do not divide by 0.",
+        "選一個正數，預測除以1/2、1和2的結果。用紙條測試，再把起始量改為0。不可除以0。"
+      ],
+      "url": "../p5-learn.html?path=quotient&stage=investigate"
+    },
+    {
+      "topic": "letters",
+      "title": [
+        "Investigate: do these mean the same?",
+        "探究：意思相同嗎？"
+      ],
+      "prompt": [
+        "Compare 3x and x + 3. Predict when they differ. Test x = 0, 2 and 5 with counters. Then choose your own pair of expressions.",
+        "比較3x和x + 3，先預測何時不同，再用珠子測試x = 0、2及5，然後自選一對代數式。"
+      ],
+      "url": "../p5-learn.html?path=letters&stage=investigate"
+    },
+    {
+      "topic": "equations",
+      "title": [
+        "Investigate: keep it balanced",
+        "探究：保持平衡"
+      ],
+      "prompt": [
+        "Start with x + 4 = 10. Predict what changes keep the same solution. Test adding 2 to both sides, removing 2 from one side and doubling both sides. Then choose another equation.",
+        "由x + 4 = 10開始，預測哪些改動保持同一解。試兩邊各加2、只在一邊減2及兩邊各乘2，再自選另一方程。"
+      ],
+      "url": "../p5-learn.html?path=equations&stage=investigate"
+    },
+    {
+      "topic": "area",
+      "title": [
+        "Investigate: same base, same height?",
+        "探究：同底等高？"
+      ],
+      "prompt": [
+        "Keep a triangle’s base and perpendicular height fixed. Predict what happens to its area when the top corner slides. Test three positions, including one outside the base. Then change one condition.",
+        "固定三角形的底及垂直高度，預測移動頂點時面積會怎樣。測試三個位置，包括底以外的位置，再改變一項條件。"
+      ],
+      "url": "../p5-learn.html?path=area&stage=investigate"
+    },
+    {
+      "topic": "volume",
+      "title": [
+        "Investigate: rebuild with 24 cubes",
+        "探究：用24個方塊重砌"
+      ],
+      "prompt": [
+        "Predict what stays the same when 24 equal cubes make different filled cuboids. Build three examples; keep all cubes, including hidden ones. Compare their heights and base areas. Then change one condition.",
+        "預測用24個相同方塊砌不同實心長方體時，甚麼保持不變。砌三個例子，保留全部方塊，包括隱藏的。比較高度及底面積，再改變一項條件。"
+      ],
+      "url": "../p5-learn.html?path=volume&stage=investigate"
+    },
+    {
+      "topic": "circles",
+      "title": [
+        "Investigate: patterns made with circles",
+        "探究：用圓拼圖案"
+      ],
+      "prompt": [
+        "Predict what changes when you move the centre but keep the opening. Draw three circles. Then change the opening. Keep the first prediction and drawings.",
+        "預測只移動圓心而不改張開長度會怎樣。畫三個圓，再改張開長度。保留原來預測及圖畫。"
+      ],
+      "url": "../p5-learn.html?path=circles&stage=investigate"
+    },
+    {
+      "topic": "solids",
+      "title": [
+        "Investigate: which nets fold?",
+        "探究：哪些展開圖能摺成？"
+      ],
+      "prompt": [
+        "Predict whether six connected squares make a cube. Draw three arrangements, fold or test them, and explain any overlap. Keep your first prediction. Then try a cuboid.",
+        "預測六個相連正方形能否摺成正方體。畫三種排列，摺起或測試，解釋重疊原因，保留首次預測，再試長方體。"
+      ],
+      "url": "../p5-learn.html?path=solids&stage=investigate"
+    },
+    {
+      "topic": "bars",
+      "title": [
+        "Investigate: which scale keeps the detail?",
+        "探究：哪個刻度保留細節？"
+      ],
+      "prompt": [
+        "Keep one exact table. Predict which scale will show differences clearly. Make two charts, compare rounding and explain what disappears. Keep your first prediction, then try another dataset.",
+        "保留同一準確次數表，預測哪個刻度能清楚顯示差別。製作兩幅圖，比較近似值，解釋哪些細節消失。保留首次預測，再試另一組資料。"
+      ],
+      "url": "../p5-learn.html?path=bars&stage=investigate"
+    }
+  ],
+  "reuse": [
+    {
+      "topic": "numbers",
+      "checks": 12,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "unlike",
+      "checks": 12,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "product",
+      "checks": 10,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "decimalproduct",
+      "checks": 12,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "quotient",
+      "checks": 14,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "letters",
+      "checks": 8,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "equations",
+      "checks": 12,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "area",
+      "checks": 12,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "volume",
+      "checks": 14,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "circles",
+      "checks": 8,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "solids",
+      "checks": 14,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "bars",
+      "checks": 10,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    }
+  ],
+  "checkRepeats": [],
+  "methods": {
+    "mapping": "Objective tags locate lessons. Actual bilingual teaching and practical prompts were read against scope. Tags are not attainment.",
+    "payload": "All properties except id, lesson and objective.",
+    "visible": "Bilingual prompt, actual rendered question figure/grid and response constraints including estimate, required explanation, units, variable and written places. Hints and later feedback do not make an exposed question new.",
+    "normalized": "Visible comparison after NFKC/spacing and only enumerated initial Example/Trial/Check/New record/New application label removal. SVG hatch serial identifiers are canonicalized; geometry remains exact.",
+    "limits": "Does not equate arbitrary paraphrases, option reordering or visually equivalent rotations. Models, bank tasks and exposed activity keys require separate screening before a fresh application release. No match is not proof of unseen exposure."
+  },
+  "sources": [
+    {
+      "file": "p5-learn-data.js",
+      "sha256": "aef0b8d35effcb6e199d25e9591aae5b2aae85d1132b4f3a397ea288cb164e6e"
+    },
+    {
+      "file": "p5-unlike-data.js",
+      "sha256": "9779a6b7580f824ccefb3e585a363ad7a0c9aa85245a995bfb5fd3900f999406"
+    },
+    {
+      "file": "p5-product-data.js",
+      "sha256": "33bd48aefb8b96f297f542b74a636353c3fc7a73f7db3abbae9ae799aaee4491"
+    },
+    {
+      "file": "p5-decimalproduct-data.js",
+      "sha256": "c8655e4881dc59531d50d1b50e965ec429f140f8d46a97ee7a22f361ec433ad9"
+    },
+    {
+      "file": "p5-quotient-data.js",
+      "sha256": "339a3c627d6aaba0a2ca16842b8f71628aaaa5c9415d0ed1b927b740e98a0b63"
+    },
+    {
+      "file": "p5-letters-data.js",
+      "sha256": "130b2dbd21bbe35bb32ba43a45b4141660270331a30a2b397073e05d1d9796b5"
+    },
+    {
+      "file": "p5-equations-data.js",
+      "sha256": "8a3cddf2e2926aeffbd8ae35214048f826f09fd786580cc069280d76377d5acf"
+    },
+    {
+      "file": "p5-area-data.js",
+      "sha256": "1bec8fbd41edb0f895c90b611de67624befd11f3e876b34f88f116ccc1d26ba7"
+    },
+    {
+      "file": "p5-volume-data.js",
+      "sha256": "ee1b1b356c09b3e02595d5c92d5d0201c35f01b04a6b1b76a4ffe66655c4e7fa"
+    },
+    {
+      "file": "p5-circles-data.js",
+      "sha256": "0672dc9230e24e95036cef23ea17eaa5b25ac4022310af6a31a8fe564886758c"
+    },
+    {
+      "file": "p5-solids-data.js",
+      "sha256": "78f080244af92d1470896d4e4bbba60a33015874b21028bb19a524f52ffebc88"
+    },
+    {
+      "file": "p5-bars-data.js",
+      "sha256": "756b76deb96d1904baac2883238b73f96e79c8195e12b76d18741f880165509b"
+    },
+    {
+      "file": "p5-area-models.js",
+      "sha256": "183e23fa238318790194cd10602481286402bd42395c803ee4a7b8e115dbc024"
+    },
+    {
+      "file": "p5-volume-models.js",
+      "sha256": "62494871cafdc0c61277dbc4afc853f836b7b75f687a47a856c853e93f9e1d29"
+    },
+    {
+      "file": "p5-circles-models.js",
+      "sha256": "a6235aca44ae04bd85049a652f2819384c185b7ecc82305c4202c25ac622e830"
+    },
+    {
+      "file": "p5-solids-models.js",
+      "sha256": "e903113c8e8a2b8328a9831f3582a0f1b4ae0588cf058ce357fbb3b02c85758c"
+    },
+    {
+      "file": "p5-bars-models.js",
+      "sha256": "7268594b68c1c1889bf3adc7eb9d239ed46e880ad4195f4f709fc102c12d5b48"
+    },
+    {
+      "file": "p5-product-models.js",
+      "sha256": "8037760895ee0d1c504a483837a991d16a021a4a6c825765ef9a7502115302f6"
+    },
+    {
+      "file": "p5-learn.js",
+      "sha256": "b2b60e32e032345a0c0954f3a7f898fb8275d3e0637dfab5ca267365b2c61590"
+    },
+    {
+      "file": "activities/p5-inquiry.html",
+      "sha256": "1527b7b004e6eba444532632a36e9bad0509289a339e086a889b7e37506d21b5"
+    }
+  ],
+  "limits": [
+    "No pupil records inspected.",
+    "No new full mathematical/browser sweep or independent translation review.",
+    "Physical activity, printing and screen-reader listening remain pending."
+  ],
+  "validation": {
+    "baseline": "2d99d9b52734cabcd8302fc5d572d6d0b9032454",
+    "baselineFiles": 1231,
+    "unchanged": 1226,
+    "modified": [
+      "README.md",
+      "p5-learn.html",
+      "p5-learn.js",
+      "planning/p4-p6-guided-sequence.md",
+      "planning/p5-guided-learning-plan.md"
+    ],
+    "added": [
+      "planning/p5-coverage-evidence.json",
+      "planning/p5-coverage-review.md",
+      "tests/p5-coverage-audit.cjs",
+      "tests/p5-coverage-browser.js",
+      "tests/p5-coverage.html"
+    ],
+    "removed": [],
+    "controllerChangedLines": [
+      20,
+      22,
+      23
+    ],
+    "protectedTeachingFiles": true,
+    "objectiveRows": 43,
+    "screenSessions": 10,
+    "screenTasksPlanned": 20,
+    "practicalStations": 9,
+    "links": 528,
+    "broken": []
+  },
+  "officialSource": {
+    "url": "https://www.edb.gov.hk/attachment/en/curriculum-development/kla/ma/curr/EN_KS2_e.pdf",
+    "pdfPages": "30–49",
+    "printedPages": "24–43",
+    "method": "Official PDF text read fresh through web access. No new curriculum revision or independent translation review claimed."
+  },
+  "browser": {
+    "local": {
+      "cases": 25,
+      "passed": 25,
+      "restored": true,
+      "storage": {
+        "count": 0,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    },
+    "public": {
+      "status": "pending"
+    },
+    "scope": "Twelve topics in both languages: map and check notes, counts, prediction save and correct helper destination; plus preservation case. Synthetic test namespace only; existing values compared for preservation, no pupil performance interpreted."
+  },
+  "changes": [
+    "Corrected inquiry helper destination for solids to p5-makenets and bars to p5-buildpaired, with bilingual labels.",
+    "Updated adult map and sample notes.",
+    "No questions, answers, models, stores or scoring changes."
+  ],
+  "reviewContract": {
+    "screenTasks": 20,
+    "sessions": 10,
+    "practicalStations": 9,
+    "inquiry": "two existing cross-topic choices or an adapted question",
+    "status": "specified, not implemented"
+  },
+  "publication": {
+    "status": "Local checks passed; runtime and documentation deployment/public readback pending."
+  }
+}

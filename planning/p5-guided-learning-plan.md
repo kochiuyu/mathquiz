@@ -1,8 +1,8 @@
 # P5 guided learning plan
 
-25 November 2026 plan; updated 30 November 2026. **All twelve content units (5N1–5N5, 5A1–5A2, 5M1–5M2, 5S1–5S2 and 5D1), 69 lessons and 43 numbered objectives have guided resources.** [Latest release](p5-bars-guided-release.md). This sequence maps 43 objectives. Whole-year coverage, readiness and application reviews remain pending.
+25 November 2026 plan; updated 30 November 2026. **All twelve content units (5N1–5N5, 5A1–5A2, 5M1–5M2, 5S1–5S2 and 5D1), 69 lessons and 43 numbered objectives have guided resources.** [Latest release](p5-bars-guided-release.md). This sequence maps 43 objectives. The [coverage/inquiry/readiness review](p5-coverage-review.md) is complete; the separate application review remains to be built.
 
-**43 numbered objectives in 12 content units, plus integrated 5F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 teaching and its application review are implemented. Next is **whole-P5 coverage, inquiry and readiness review**, followed by a separate application review, then P6. Further general P1–P3 revision stays deferred.
+**43 numbered objectives in 12 content units, plus integrated 5F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 teaching and its application review are implemented. Next is the **separate P5 application review: 20 fresh tasks, nine practical stations and inquiry evidence**, then P6. Further general P1–P3 revision stays deferred.
 
 ## Sources and existing resources
 
@@ -33,7 +33,7 @@ These are copy examples, not released questions. Written explanations are option
 
 ## Proposed lesson routes and objective map
 
-All lesson labels below are provisional local references, not deployed IDs or fixed lesson durations. Split a long route into short sessions; do not force a pupil to read the whole sequence at once. Useful-first links are revisits, not score locks.
+The route labels below describe the plan. The [coverage review](p5-coverage-review.md#objective-coverage-and-evidence-still-needed) links each objective to deployed lesson IDs; these are not fixed lesson durations. Split a long route into short sessions; do not force a pupil to read the whole sequence at once. Useful-first links are revisits, not score locks.
 
 ### 5N1 Large numbers / 大數
 
@@ -291,7 +291,7 @@ Possible investigations: compare two large-collection estimation methods; find d
 5. **Implemented:** [Circles (5S1), four lessons](p5-circles-guided-release.md). **Implemented:** [Solids (5S2), seven lessons](p5-solids-guided-release.md); separate cross-sections/frameworks from nets/spheres if sessions become crowded.
 6. **Implemented:** [Polygon area (5M1), six lessons](p5-area-guided-release.md) and [volume (5M2), seven lessons](p5-volume-guided-release.md). Volume includes a short cube/cuboid recognition bridge; the full 5S2 unit is now implemented.
 7. **Implemented:** [Compound bar charts (5D1), five lessons](p5-bars-guided-release.md), with large-number scales, original data and both chart orientations.
-8. Whole-P5 coverage, fresh application and practical/inquiry review; then start the planned P6 entry.
+8. **Coverage, inquiry and readiness audit complete:** [review](p5-coverage-review.md). **Next:** implement the separate 20-task/nine-station application review and inquiry records; then start the planned P6 entry.
 
 This is an authoring order. Shape, measure and data routes remain available when their prerequisites are known; completion of every earlier arithmetic topic is not required. Partial releases must name the objectives covered and leave the remaining objectives visibly pending.
 
@@ -313,4 +313,4 @@ Before moving beyond P5, audit every objective against actual lessons and practi
 
 [Original planning evidence](p5-p6-guided-planning-evidence.json) records the planning-only inventory and mappings. [5N1 implementation evidence](p5-numbers-guided-evidence.json) separately records the first P5 learner release. [5N2 implementation evidence](p5-unlike-guided-evidence.json) records the six unlike-fraction lessons. [5N3 implementation evidence](p5-product-guided-evidence.json) records five multiplication lessons. [5N4 implementation evidence](p5-decimalproduct-guided-evidence.json) records six decimal-multiplication lessons. [5N5 implementation evidence](p5-quotient-guided-evidence.json) records seven fraction-division lessons. [5A1 implementation evidence](p5-letters-guided-evidence.json) records four expression lessons. [5A2 equations](p5-equations-guided-evidence.json), [5M1 area](p5-area-guided-evidence.json), [5M2 volume](p5-volume-guided-evidence.json) and [5S1 circles](p5-circles-guided-evidence.json) are also implemented. [5S2 solids](p5-solids-guided-evidence.json) is implemented. [5D1 compound bar charts](p5-bars-guided-evidence.json) completes guided resource coverage of all 43 objectives. This does not establish pupil readiness.
 
-**Next: whole-P5 coverage, inquiry and readiness review; then a separate application review before P6.** [P4 coverage and its separate application review are implemented](p4-review-release.md). Follow the [cross-year handoff](p4-p6-guided-sequence.md).
+**Next: the separate P5 application review—20 fresh tasks, nine practical stations and inquiry records—before P6.** The [coverage review](p5-coverage-review.md) found resources for all 43 objectives; pupil application remains unobserved. [P4 coverage and its separate application review are implemented](p4-review-release.md). Follow the [cross-year handoff](p4-p6-guided-sequence.md).
