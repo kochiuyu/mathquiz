@@ -1,5 +1,16 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**30 November 2026: P5 inside and around solids is implemented; release verification is in progress.** [Open lessons](p5-learn.html?path=solids) · [Release](planning/p5-solids-guided-release.md) · [Evidence](planning/p5-solids-guided-evidence.json).
+
+Seven bilingual lessons add **14 guided tasks, 63 practice tasks and 14 sample checks** for 5S2.1–6. Cross-sections, vertices, edges, frameworks, nets and spheres connect diagrams with physical construction. Blank framework and net builders keep an original construction and one separate revision. P5 now has **64 lessons across eleven topics**, supporting 40 of 43 objectives. Earlier saved work is preserved.
+
+Local and public verification is being recorded in the release report. Classroom trials, independent mathematics/Traditional Chinese review, screen-reader listening and physical construction/printing remain pending. Computer models do not establish physical construction skill.
+
+**Next unfinished step after this release: P5 compound bar charts (5D1), five planned lessons.** Follow the [P5 queue](planning/p5-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Complete P5 and its separate application review before P6; general P1–P3 revisions remain deferred.
+
+## Previous circles handoff
+
+
 **30 November 2026: P5 explore and draw circles is published and verified.** [Open lessons](p5-learn.html?path=circles) · [Release](planning/p5-circles-guided-release.md) · [Evidence](planning/p5-circles-guided-evidence.json).
 
 Four bilingual lessons add **8 guided tasks, 36 practice tasks and 8 sample checks** for 5S1.1–2. Circle parts, equal radii, longest joining segments and controlled compass construction connect models with physical drawing. The blank compass model retains an original drawing and one separate revision. P5 now has **57 lessons across ten topics**, supporting 34 of 43 objectives. Earlier saved work is preserved.
@@ -20,7 +31,7 @@ The volume release verified 1,818 selected local/public cases. Classroom trials 
 
 **Next unfinished step: P5 circles (5S1), four planned lessons.** Follow the [P5 queue](planning/p5-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Further general P1–P3 revisions remain deferred.
 
-Historical handoffs below retain their original scope; the circles handoff at the top supersedes their next steps.
+Historical handoffs below retain their original scope; the solids handoff at the top supersedes their next steps.
 
 ## Guided release history
 

@@ -3178,6 +3178,64 @@ window.MathQuizLearnerCatalog = {
           ]
         }
       ]
+    },
+    {
+      "id": "solids",
+      "title": [
+        "Inside and around solids",
+        "立體圖形內外"
+      ],
+      "lessons": [
+        {
+          "id": "p5-prismcuts",
+          "title": [
+            "Slice prisms and cylinders",
+            "切開柱體及圓柱體"
+          ]
+        },
+        {
+          "id": "p5-pyramidcuts",
+          "title": [
+            "Slice pyramids and cones",
+            "切開錐體及圓錐體"
+          ]
+        },
+        {
+          "id": "p5-verticesedges",
+          "title": [
+            "Vertices and edges",
+            "頂點及棱"
+          ]
+        },
+        {
+          "id": "p5-buildframes",
+          "title": [
+            "Build cube and cuboid frames",
+            "砌正方體及長方體框架"
+          ]
+        },
+        {
+          "id": "p5-makenets",
+          "title": [
+            "Make cube and cuboid nets",
+            "製作正方體及長方體展開圖"
+          ]
+        },
+        {
+          "id": "p5-wrapcylinder",
+          "title": [
+            "Wrap a cylinder",
+            "包圓柱體"
+          ]
+        },
+        {
+          "id": "p5-spheres",
+          "title": [
+            "Explore spheres",
+            "探索球體"
+          ]
+        }
+      ]
     }
   ]
 };

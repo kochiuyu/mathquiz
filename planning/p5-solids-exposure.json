@@ -1,0 +1,504 @@
+{
+  "guideItems": 77,
+  "bankItems": 1908,
+  "items": [
+    {
+      "id": "p5-scheck-1",
+      "prompt": [
+        "This cut is parallel to the base of the prism. What shape is the cut face?",
+        "切面與柱體底面平行，切面是甚麼形狀？"
+      ],
+      "figure": {
+        "kind": "section",
+        "solid": "prism",
+        "n": 6,
+        "t": 0.35
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-prismcuts-together-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-prismcuts-easy-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-prismcuts-difficult-2"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-scheck-2",
+      "prompt": [
+        "Cut inside this cylinder, parallel to its base. Compare the cut face with the base.",
+        "在圓柱體內切開，切面與底面平行。切面與底面相比怎樣？"
+      ],
+      "figure": {
+        "kind": "section",
+        "solid": "cylinder",
+        "n": 0,
+        "t": 0.45
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-prismcuts-together-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-prismcuts-normal-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-prismcuts-difficult-3"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-scheck-3",
+      "prompt": [
+        "Cut inside this pyramid, parallel to its base. Compare the cut face with the base.",
+        "在錐體內切開，切面與底面平行。切面與底面相比怎樣？"
+      ],
+      "figure": {
+        "kind": "section",
+        "solid": "pyramid",
+        "n": 5,
+        "t": 0.35
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-pyramidcuts-easy-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-pyramidcuts-normal-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-pyramidcuts-normal-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-pyramidcuts-difficult-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-pyramidcuts-difficult-3"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-scheck-4",
+      "prompt": [
+        "This cut is parallel to the base of the cone. What shape is the cut face?",
+        "切面與圓錐體底面平行，切面是甚麼形狀？"
+      ],
+      "figure": {
+        "kind": "section",
+        "solid": "cone",
+        "n": 0,
+        "t": 0.55
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-pyramidcuts-easy-2"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-scheck-5",
+      "prompt": [
+        "Count all the straight edges.",
+        "數出所有直棱。"
+      ],
+      "figure": {
+        "kind": "poly",
+        "solid": "prism",
+        "n": 6,
+        "highlight": "edges"
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-verticesedges-together-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-verticesedges-easy-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-verticesedges-normal-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-verticesedges-difficult-1"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-scheck-6",
+      "prompt": [
+        "Count all the straight edges.",
+        "數出所有直棱。"
+      ],
+      "figure": {
+        "kind": "poly",
+        "solid": "pyramid",
+        "n": 5,
+        "highlight": "edges"
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-verticesedges-together-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-verticesedges-easy-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-verticesedges-normal-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-verticesedges-difficult-1"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-scheck-7",
+      "prompt": [
+        "A frame has edge lengths 9, 4, 2 cm. Find the total rod length (cm).",
+        "框架三個方向的棱長是9、4、2厘米，求幼杆總長（厘米）。"
+      ],
+      "figure": {
+        "kind": "frame",
+        "dims": [
+          9,
+          4,
+          2
+        ]
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-scheck-8",
+      "prompt": [
+        "How many 7 cm rods are needed for this frame?",
+        "這個框架需要多少條7厘米幼杆？"
+      ],
+      "figure": {
+        "kind": "frame",
+        "dims": [
+          7,
+          7,
+          7
+        ]
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-scheck-9",
+      "prompt": [
+        "Can these six faces fold into the stated solid, without overlap or gaps?",
+        "這六個面能否摺成指定立體，沒有重疊或空隙？"
+      ],
+      "figure": {
+        "kind": "net",
+        "dims": [
+          7,
+          4,
+          2
+        ],
+        "rects": [
+          [
+            2,
+            2,
+            4,
+            7
+          ],
+          [
+            2,
+            0,
+            4,
+            2
+          ],
+          [
+            2,
+            9,
+            4,
+            2
+          ],
+          [
+            0,
+            2,
+            2,
+            7
+          ],
+          [
+            6,
+            2,
+            2,
+            7
+          ],
+          [
+            8,
+            2,
+            4,
+            7
+          ]
+        ],
+        "tag": "check A"
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-makenets-together-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-together-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-easy-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-easy-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-easy-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-normal-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-normal-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-normal-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-difficult-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-difficult-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-difficult-3"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-scheck-10",
+      "prompt": [
+        "Can these six faces fold into the stated solid, without overlap or gaps?",
+        "這六個面能否摺成指定立體，沒有重疊或空隙？"
+      ],
+      "figure": {
+        "kind": "net",
+        "dims": [
+          6,
+          3,
+          2
+        ],
+        "rects": [
+          [
+            2,
+            2,
+            6,
+            3
+          ],
+          [
+            0,
+            2,
+            2,
+            3
+          ],
+          [
+            8,
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            0,
+            6,
+            2
+          ],
+          [
+            2,
+            5,
+            6,
+            2
+          ],
+          [
+            2,
+            7,
+            7,
+            3
+          ]
+        ],
+        "tag": "check B"
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-makenets-together-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-together-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-easy-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-easy-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-easy-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-normal-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-normal-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-normal-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-difficult-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-difficult-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-makenets-difficult-3"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-scheck-11",
+      "prompt": [
+        "A string measures 35 cm around the base. What rectangle length wraps once (cm)?",
+        "用線量得底面一圈長35厘米，包一圈的長方形要多長（厘米）？"
+      ],
+      "figure": {
+        "kind": "wrap",
+        "around": 35,
+        "height": 11,
+        "width": 35,
+        "rectHeight": 11,
+        "circles": 2,
+        "sameSide": false
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-scheck-12",
+      "prompt": [
+        "The base measures 36 cm around; height is 12 cm. Does this net fit?",
+        "底面一圈長36厘米，高12厘米。這個展開圖合適嗎？"
+      ],
+      "figure": {
+        "kind": "wrap",
+        "around": 36,
+        "height": 12,
+        "width": 36,
+        "rectHeight": 12,
+        "circles": 2,
+        "sameSide": true
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-scheck-13",
+      "prompt": [
+        "One centre-to-surface distance is 13 cm. Find another one (cm).",
+        "一條球心至球面的距離是13厘米，另一條長多少厘米？"
+      ],
+      "figure": {
+        "kind": "sphere",
+        "radius": 13,
+        "offset": 0.45
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-scheck-14",
+      "prompt": [
+        "A flat cut passes through the inside of a sphere. What shape is the cut face?",
+        "平面切過球體內部，切面是甚麼形狀？"
+      ],
+      "figure": {
+        "kind": "sphere",
+        "radius": 14,
+        "offset": 0.75
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-spheres-together-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-spheres-easy-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-spheres-easy-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-spheres-normal-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-spheres-difficult-3"
+        }
+      ],
+      "samePromptAndFigure": []
+    }
+  ],
+  "limits": "Exact prompt screening against lessons and the current bank; separate prompt-plus-figure check against lesson tasks. Generic section, vertex/edge and net wording can repeat while dimensions or geometry change. Equivalent mathematical structures and existing activity/model contexts remain; no unseen pupil exposure claim."
+}
