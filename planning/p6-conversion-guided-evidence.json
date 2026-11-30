@@ -1,0 +1,57 @@
+{
+  "status": "local validation; public deployment pending",
+  "date": "2026-11-30",
+  "baseline": "b80a6dcd96ec0a9340d217dc19c5b00cb87414a6",
+  "topic": "conversion",
+  "objectives": [
+    "6N2.1",
+    "6N2.2"
+  ],
+  "lessons": 5,
+  "guided": 10,
+  "practice": 45,
+  "checks": 10,
+  "local": {
+    "conversion": {
+      "cases": 114,
+      "failed": [],
+      "done": true,
+      "restored": true,
+      "nonOwnedStorage": {
+        "count": 0,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    },
+    "division": {
+      "cases": 147,
+      "failed": [],
+      "done": true,
+      "restored": true,
+      "nonOwnedStorage": {
+        "count": 0,
+        "sameKeys": true,
+        "sameValues": true
+      }
+    }
+  },
+  "static": {
+    "conversion": 12,
+    "division": 17
+  },
+  "independent": {
+    "authoredTasks": 65,
+    "roundingCases": 976,
+    "checks": 10,
+    "bankTasksScreened": 108,
+    "checkConversionOrComparisonMatches": [],
+    "activityLiteralCandidates": [],
+    "limits": "Exact rational source/operation screen; does not establish personal non-exposure or detect every paraphrase. Classroom and independent human reviews pending."
+  },
+  "limitations": [
+    "Classroom trials pending",
+    "Independent mathematics and Traditional Chinese review pending",
+    "Screen-reader listening pending",
+    "Actual practical work pending"
+  ]
+}

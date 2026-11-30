@@ -3340,6 +3340,50 @@ window.MathQuizLearnerCatalog = {
           ]
         }
       ]
+    },
+    {
+      "id": "conversion",
+      "title": [
+        "Fractions and decimals",
+        "分數與小數"
+      ],
+      "lessons": [
+        {
+          "id": "p6-decimalfraction",
+          "title": [
+            "Decimals as fractions",
+            "把小數化為分數"
+          ]
+        },
+        {
+          "id": "p6-expandfraction",
+          "title": [
+            "Expand to 10, 100 or 1000",
+            "擴分至10、100或1000"
+          ]
+        },
+        {
+          "id": "p6-fractiondivision",
+          "title": [
+            "Divide the numerator by the denominator",
+            "用分子除以分母"
+          ]
+        },
+        {
+          "id": "p6-exactorrounded",
+          "title": [
+            "Exact or rounded?",
+            "準確值還是近似值？"
+          ]
+        },
+        {
+          "id": "p6-comparedecimals",
+          "title": [
+            "Compare without false ties",
+            "比較時避免誤判相等"
+          ]
+        }
+      ]
     }
   ]
 };
