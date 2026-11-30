@@ -2,13 +2,13 @@
 
 ## Current guided learning handoff
 
-**30 November 2026: P5 balance and simple equations is implemented; release verification is in progress.** [Open lessons](p5-learn.html?path=equations) · [Release and verification](planning/p5-equations-guided-release.md) · [Evidence](planning/p5-equations-guided-evidence.json).
+**30 November 2026: P5 balance and simple equations is published and verified.** [Open lessons](p5-learn.html?path=equations) · [Release and verification](planning/p5-equations-guided-release.md) · [Evidence](planning/p5-equations-guided-evidence.json).
 
 Six bilingual lessons provide **12 guided tasks, 54 practice tasks and 12 sample checks** for 5A2.1–3. Balance models, inverse operations, story equations and substitution connect all eight equation forms. First responses, supported retries and practical/inquiry records stay separate. Earlier saved work is preserved; P5 now has **40 lessons across seven topics**.
 
-Local and public verification is being recorded in the linked release report. Classroom trials and independent reviews remain pending. P5's other 20 objectives await guided lessons.
+**1,374 selected local/public browser cases verified**, plus **132 static gates and inherited algebra/activity checks**. Exact reruns and fixture corrections are documented. Classroom trials and independent reviews remain pending. P5's other 20 objectives await guided lessons.
 
-**Next unfinished step after this release: P5 area from cutting and rearranging (5M1), six planned lessons.** Follow the [P5 queue](planning/p5-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Further general P1–P3 revisions remain deferred.
+**Next unfinished step: P5 area from cutting and rearranging (5M1), six planned lessons.** Follow the [P5 queue](planning/p5-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Further general P1–P3 revisions remain deferred.
 
 Historical handoffs below retain their original scope; this current handoff supersedes their next steps.
 

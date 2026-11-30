@@ -1,17 +1,310 @@
 {
-  "status": "verification in progress",
+  "status": "selected local and public checks verified; final documentation publication follows",
+  "date": "2026-11-30",
   "baseline": "8ce52dfcab388a5ccbd92b9faa7d3a79d34d0e78",
-  "lessons": 6,
-  "guided": 12,
-  "practice": 54,
-  "checks": 12,
-  "p5Lessons": 40,
-  "objectives": [
-    "5A2.1",
-    "5A2.2",
-    "5A2.3"
+  "runtimeCommit": "5d115ba64ad6f9904947932e57caa9b862082036",
+  "runtimeDeployment": [
+    {
+      "id": 46327037417,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46327037417"
+    }
   ],
-  "diagnostics": {
+  "scope": {
+    "lessons": 6,
+    "guided": 12,
+    "practice": 54,
+    "checks": 12,
+    "p5Lessons": 40,
+    "p5Topics": 7,
+    "objectives": [
+      "5A2.1",
+      "5A2.2",
+      "5A2.3"
+    ],
+    "p5SupportedObjectives": 23,
+    "p5PlannedObjectives": 20
+  },
+  "browser": {
+    "distinctVerified": 1374,
+    "local": {
+      "equations": {
+        "cases": 104,
+        "initialPassed": 101,
+        "originalFailures": [
+          {
+            "name": "Answers and retries en p5-undoadd difficult",
+            "error": "Navigation timeout lang=en&lesson=p5-undoadd&stage=difficult"
+          },
+          {
+            "name": "Every balance example en p5-substitute",
+            "error": "fresh example",
+            "cause": "Fixture expected an enabled reveal button; direct substitution now displays its whole model immediately."
+          },
+          {
+            "name": "Every balance example zh p5-substitute",
+            "error": "fresh example",
+            "cause": "Same fixture correction."
+          }
+        ],
+        "exactReruns": [
+          {
+            "name": "Answers and retries en p5-undoadd difficult",
+            "pass": true,
+            "restored": true
+          },
+          {
+            "name": "Every balance example en p5-substitute",
+            "pass": true,
+            "restored": true
+          },
+          {
+            "name": "Every balance example zh p5-substitute",
+            "pass": true,
+            "restored": true
+          }
+        ],
+        "distinctVerified": 104,
+        "restored": true,
+        "storage": {
+          "count": 0,
+          "sameKeys": true,
+          "sameValues": true
+        }
+      },
+      "letters": {
+        "cases": 76,
+        "initialPassed": 75,
+        "originalFailures": [
+          {
+            "name": "Answers and retries en p5-writequantity difficult",
+            "error": "Navigation timeout lang=en&lesson=p5-writequantity&stage=difficult"
+          }
+        ],
+        "exactReruns": [
+          {
+            "name": "Answers and retries en p5-writequantity difficult",
+            "pass": true,
+            "restored": true
+          }
+        ],
+        "distinctVerified": 76,
+        "restored": true,
+        "storage": {
+          "count": 0,
+          "sameKeys": true,
+          "sameValues": true
+        }
+      },
+      "quotient": {
+        "cases": 120,
+        "initialPassed": 119,
+        "originalFailures": [
+          {
+            "name": "Answers and retries en p5-sharefraction difficult",
+            "error": "Navigation timeout lang=en&lesson=p5-sharefraction&stage=difficult"
+          }
+        ],
+        "exactReruns": [
+          {
+            "name": "Answers and retries en p5-sharefraction difficult",
+            "pass": true,
+            "restored": true
+          }
+        ],
+        "distinctVerified": 120,
+        "restored": true,
+        "storage": {
+          "count": 0,
+          "sameKeys": true,
+          "sameValues": true
+        }
+      },
+      "decimalproduct": {
+        "cases": 98,
+        "initialPassed": 98,
+        "originalFailures": [],
+        "exactReruns": [],
+        "distinctVerified": 98,
+        "restored": true,
+        "storage": {
+          "count": 0,
+          "sameKeys": true,
+          "sameValues": true
+        }
+      },
+      "product": {
+        "cases": 82,
+        "initialPassed": 81,
+        "originalFailures": [
+          {
+            "name": "Answers and retries en p5-fractionof difficult",
+            "error": "Navigation timeout lang=en&lesson=p5-fractionof&stage=difficult"
+          }
+        ],
+        "exactReruns": [
+          {
+            "name": "Answers and retries en p5-fractionof difficult",
+            "pass": true,
+            "restored": true
+          }
+        ],
+        "distinctVerified": 82,
+        "restored": true,
+        "storage": {
+          "count": 0,
+          "sameKeys": true,
+          "sameValues": true
+        }
+      },
+      "unlike": {
+        "cases": 92,
+        "initialPassed": 91,
+        "originalFailures": [
+          {
+            "name": "Answers and retries en p5-unlikecompare together",
+            "error": "Navigation timeout lang=en&lesson=p5-unlikecompare&stage=together"
+          }
+        ],
+        "exactReruns": [
+          {
+            "name": "Answers and retries en p5-unlikecompare together",
+            "pass": true,
+            "restored": true
+          }
+        ],
+        "distinctVerified": 92,
+        "restored": true,
+        "storage": {
+          "count": 0,
+          "sameKeys": true,
+          "sameValues": true
+        }
+      },
+      "numbers": {
+        "cases": 115,
+        "initialPassed": 115,
+        "originalFailures": [],
+        "exactReruns": [],
+        "distinctVerified": 115,
+        "restored": true,
+        "storage": {
+          "count": 0,
+          "sameKeys": true,
+          "sameValues": true,
+          "orderChanged": false
+        }
+      }
+    },
+    "public": {
+      "equations": {
+        "cases": 104,
+        "initialPassed": 103,
+        "originalFailures": [
+          {
+            "name": "Answers and retries en p5-equality easy",
+            "error": "Navigation timeout lang=en&lesson=p5-equality&stage=easy"
+          }
+        ],
+        "exactReruns": [
+          {
+            "name": "Answers and retries en p5-equality easy",
+            "pass": true,
+            "restored": true
+          }
+        ],
+        "distinctVerified": 104,
+        "restored": true,
+        "storage": {
+          "count": 24,
+          "sameKeys": true,
+          "sameValues": true
+        }
+      },
+      "letters": {
+        "cases": 76,
+        "initialPassed": 76,
+        "originalFailures": [],
+        "exactReruns": [],
+        "distinctVerified": 76,
+        "restored": true,
+        "storage": {
+          "count": 24,
+          "sameKeys": true,
+          "sameValues": true
+        }
+      },
+      "quotient": {
+        "cases": 120,
+        "initialPassed": 120,
+        "originalFailures": [],
+        "exactReruns": [],
+        "distinctVerified": 120,
+        "restored": true,
+        "storage": {
+          "count": 24,
+          "sameKeys": true,
+          "sameValues": true
+        }
+      },
+      "decimalproduct": {
+        "cases": 98,
+        "initialPassed": 98,
+        "originalFailures": [],
+        "exactReruns": [],
+        "distinctVerified": 98,
+        "restored": true,
+        "storage": {
+          "count": 24,
+          "sameKeys": true,
+          "sameValues": true
+        }
+      },
+      "product": {
+        "cases": 82,
+        "initialPassed": 82,
+        "originalFailures": [],
+        "exactReruns": [],
+        "distinctVerified": 82,
+        "restored": true,
+        "storage": {
+          "count": 24,
+          "sameKeys": true,
+          "sameValues": true
+        }
+      },
+      "unlike": {
+        "cases": 92,
+        "initialPassed": 92,
+        "originalFailures": [],
+        "exactReruns": [],
+        "distinctVerified": 92,
+        "restored": true,
+        "storage": {
+          "count": 24,
+          "sameKeys": true,
+          "sameValues": true
+        }
+      },
+      "numbers": {
+        "cases": 115,
+        "initialPassed": 115,
+        "originalFailures": [],
+        "exactReruns": [],
+        "distinctVerified": 115,
+        "restored": true,
+        "storage": {
+          "count": 24,
+          "sameKeys": true,
+          "sameValues": true,
+          "orderChanged": false
+        }
+      }
+    },
+    "counting": "Each named case counts once per origin. Initial diagnostic runs and exact retries do not add to the count."
+  },
+  "initialBrowserDiagnostic": {
     "stage": "initial local equations",
     "cases": 104,
     "passed": 96,
@@ -56,5 +349,718 @@
       "sameKeys": true,
       "sameValues": true
     }
-  }
+  },
+  "static": {
+    "gates": 132,
+    "results": [
+      {
+        "suite": "equations",
+        "exit": 0,
+        "result": {
+          "cases": [
+            {
+              "name": "Six lessons 54 practice 12 guided 12 checks three objectives",
+              "pass": true
+            },
+            {
+              "name": "Independent rational equation substitution and all eight forms",
+              "pass": true
+            },
+            {
+              "name": "Story equations retain stated relation and reversed equality",
+              "pass": true
+            },
+            {
+              "name": "All authored answers accepted including zero and fractional solutions",
+              "pass": true
+            },
+            {
+              "name": "Fullwidth equation normalization stays consistent",
+              "pass": true
+            },
+            {
+              "name": "Bounded equation parser rejects unsafe malformed syntax",
+              "pass": true
+            },
+            {
+              "name": "Model intermediate equations preserve the same solution",
+              "pass": true
+            },
+            {
+              "name": "Model directions and original substitution explicitly distinguished",
+              "pass": true
+            },
+            {
+              "name": "First answers one retry and first notebook record retained",
+              "pass": true
+            },
+            {
+              "name": "Actual observation and original inquiry prediction remain distinct",
+              "pass": true
+            },
+            {
+              "name": "Three pupils earlier topics stale writes and resets isolated",
+              "pass": true
+            },
+            {
+              "name": "Damaged future oversized records and concurrent repair protected",
+              "pass": true
+            },
+            {
+              "name": "Blocked and quota storage keeps temporary work with notice",
+              "pass": true
+            },
+            {
+              "name": "Checks have distinct authored prompts and numbers",
+              "pass": true
+            },
+            {
+              "name": "Traditional Chinese pupil text and short core teaching preserved",
+              "pass": true
+            },
+            {
+              "name": "Seven topic catalog matches six equation lessons",
+              "pass": true
+            }
+          ],
+          "passed": 16,
+          "failed": []
+        }
+      },
+      {
+        "suite": "letters",
+        "exit": 0,
+        "result": {
+          "cases": [
+            {
+              "name": "Four lessons 36 practice eight guided eight checks two objectives",
+              "pass": true
+            },
+            {
+              "name": "Independent rational AST and story operations",
+              "pass": true
+            },
+            {
+              "name": "All official notation equivalents accepted exactly",
+              "pass": true
+            },
+            {
+              "name": "Expression equivalence is not a single substituted value",
+              "pass": true
+            },
+            {
+              "name": "Fullwidth notation normalizes consistently",
+              "pass": true
+            },
+            {
+              "name": "Bounded parser rejects unsafe malformed and out of scope syntax",
+              "pass": true
+            },
+            {
+              "name": "Authored answer types and one unknown stay within 5A1",
+              "pass": true
+            },
+            {
+              "name": "Models explain values with two trials and correct operations",
+              "pass": true
+            },
+            {
+              "name": "First answers one retry and first notebook record retained",
+              "pass": true
+            },
+            {
+              "name": "Actual observation and original inquiry prediction remain distinct",
+              "pass": true
+            },
+            {
+              "name": "Three pupils earlier topics stale writes and resets isolated",
+              "pass": true
+            },
+            {
+              "name": "Damaged future oversized records and concurrent repair protected",
+              "pass": true
+            },
+            {
+              "name": "Blocked and quota storage keeps temporary work with notice",
+              "pass": true
+            },
+            {
+              "name": "Checks have distinct authored prompts and numbers",
+              "pass": true
+            },
+            {
+              "name": "Traditional Chinese pupil text and short core teaching preserved",
+              "pass": true
+            },
+            {
+              "name": "Current scripts parse and letters catalog topic matches lessons",
+              "pass": true
+            }
+          ],
+          "passed": 16,
+          "failed": []
+        }
+      },
+      {
+        "suite": "quotient",
+        "exit": 0,
+        "result": {
+          "cases": [
+            {
+              "name": "Seven lessons 63 practice 14 guided 14 checks and four objectives",
+              "pass": true
+            },
+            {
+              "name": "Every expression parsed independently from displayed text",
+              "pass": true
+            },
+            {
+              "name": "Quotients and comparisons name the intended reference",
+              "pass": true
+            },
+            {
+              "name": "Remainders independently reconstructed by repeated subtraction",
+              "pass": true
+            },
+            {
+              "name": "Constant unit prices reconstructed independently",
+              "pass": true
+            },
+            {
+              "name": "Operand count mixed-number restriction and nonnegative results",
+              "pass": true
+            },
+            {
+              "name": "Mutation traps reject reversed reciprocal associative division and lost brackets",
+              "pass": true
+            },
+            {
+              "name": "Model quotient cross-products and equal-unit counts",
+              "pass": true
+            },
+            {
+              "name": "Every displayed mixed model step preserves the exact result",
+              "pass": true
+            },
+            {
+              "name": "Model remainder has original units and maximal whole-piece count",
+              "pass": true
+            },
+            {
+              "name": "Parser fullwidth equivalence reduced forms and rejected syntax",
+              "pass": true
+            },
+            {
+              "name": "Story estimates precede first answers and remain after retries",
+              "pass": true
+            },
+            {
+              "name": "First work observation and inquiry preserved separately",
+              "pass": true
+            },
+            {
+              "name": "Three pupils old topics stale writes and resets isolated",
+              "pass": true
+            },
+            {
+              "name": "Damaged future oversized records and concurrent repair protected",
+              "pass": true
+            },
+            {
+              "name": "Blocked and quota storage keeps temporary work with notice",
+              "pass": true
+            },
+            {
+              "name": "Checks differ from authored lesson expressions and prompts",
+              "pass": true
+            },
+            {
+              "name": "Chinese and calculation symbols survive output",
+              "pass": true
+            },
+            {
+              "name": "Current scripts parse and five topic dispatches remain available",
+              "pass": true
+            }
+          ],
+          "passed": 19,
+          "failed": []
+        }
+      },
+      {
+        "suite": "decimalproduct",
+        "exit": 0,
+        "result": {
+          "cases": [
+            {
+              "name": "Six lessons, 54 practice, 12 guided, 12 checks and four objectives",
+              "pass": true
+            },
+            {
+              "name": "Every authored product and rounding answer independently reconstructed",
+              "pass": true
+            },
+            {
+              "name": "Ordinary operands respect decimal places and three-by-two digit burden",
+              "pass": true
+            },
+            {
+              "name": "Scaling factors and zero cases cover both objectives",
+              "pass": true
+            },
+            {
+              "name": "Every model exact result and both operand orders agree with rational oracle",
+              "pass": true
+            },
+            {
+              "name": "Partial products recover exact integer product and place scaling",
+              "pass": true
+            },
+            {
+              "name": "Digit-card positions reconstruct original and scaled values",
+              "pass": true
+            },
+            {
+              "name": "Actual hundredth grid has 100 unique equal cells and 24 intersections",
+              "pass": true
+            },
+            {
+              "name": "Nearest-distance rounding handles ties carry tiny and exact values",
+              "pass": true
+            },
+            {
+              "name": "Decimal syntax caps fullwidth zero and value equivalence",
+              "pass": true
+            },
+            {
+              "name": "Rounding value and explicit written precision are separate conditions",
+              "pass": true
+            },
+            {
+              "name": "Story estimates precede answers and retain originals after retry",
+              "pass": true
+            },
+            {
+              "name": "Written work practical observations and inquiry preserve originals",
+              "pass": true
+            },
+            {
+              "name": "Three pupils and previous topics isolated with stale writes and resets blocked",
+              "pass": true
+            },
+            {
+              "name": "Damaged future oversized records and concurrent repairs protected",
+              "pass": true
+            },
+            {
+              "name": "Blocked quota storage retains temporary work with warning",
+              "pass": true
+            },
+            {
+              "name": "Check factor sets differ from lessons and models after value normalization",
+              "pass": true
+            },
+            {
+              "name": "Bilingual Chinese text and actual multiplication approximation signs intact",
+              "pass": true
+            },
+            {
+              "name": "Current scripts parse and path dispatch includes all four topics",
+              "pass": true
+            }
+          ],
+          "passed": 19,
+          "failed": []
+        }
+      },
+      {
+        "suite": "product",
+        "exit": 0,
+        "result": {
+          "cases": [
+            {
+              "name": "Five lessons, 45 practice, 10 guided, 10 checks and two objectives",
+              "pass": true
+            },
+            {
+              "name": "All authored products independently reconstructed and reduced",
+              "pass": true
+            },
+            {
+              "name": "No more than three factors; at most one mixed number in triples",
+              "pass": true
+            },
+            {
+              "name": "Question overlap cells and model geometry preserve the original whole",
+              "pass": true
+            },
+            {
+              "name": "All model products and both three-factor groupings agree independently",
+              "pass": true
+            },
+            {
+              "name": "Cross-simplification divides one numerator and one denominator equally",
+              "pass": true
+            },
+            {
+              "name": "Multiplier smaller/equal/larger and zero boundary properties",
+              "pass": true
+            },
+            {
+              "name": "Fraction syntax, mixed/improper forms and reduction are separate",
+              "pass": true
+            },
+            {
+              "name": "Estimates precede answers and stay unchanged after one retry",
+              "pass": true
+            },
+            {
+              "name": "Written work, observation and inquiry retain originals",
+              "pass": true
+            },
+            {
+              "name": "Three pupils and earlier topics isolated, stale writes/resets refused",
+              "pass": true
+            },
+            {
+              "name": "Malformed future oversized records and concurrent repair protected",
+              "pass": true
+            },
+            {
+              "name": "Blocked/quota storage warns and retains temporary work",
+              "pass": true
+            },
+            {
+              "name": "Bilingual text, story reasoning and check exposure against lessons/models",
+              "pass": true
+            },
+            {
+              "name": "Scripts parse and all three topic APIs are selected explicitly",
+              "pass": true
+            },
+            {
+              "name": "Check factor sets differ even after swapping or renaming factors",
+              "pass": true
+            },
+            {
+              "name": "Chinese teaching and feedback survive encoding",
+              "pass": true
+            }
+          ],
+          "passed": 17,
+          "failed": []
+        }
+      },
+      {
+        "suite": "unlike",
+        "exit": 0,
+        "result": {
+          "cases": [
+            {
+              "name": "Six lessons, 54 practice, 12 guided and 12 checks, all objectives",
+              "pass": true
+            },
+            {
+              "name": "All calculation answers independently reconstructed with nonnegative steps",
+              "pass": true
+            },
+            {
+              "name": "Each comparison choice has exactly one true order, including ties and wholes",
+              "pass": true
+            },
+            {
+              "name": "Equivalence and non-least common denominator tasks valid",
+              "pass": true
+            },
+            {
+              "name": "Three-term denominators <=12; fractions include mixed, whole and pairwise work",
+              "pass": true
+            },
+            {
+              "name": "Parser accepts full-width, improper, mixed and whole without conflating lowest terms",
+              "pass": true
+            },
+            {
+              "name": "Original estimate required before first answer and immutable",
+              "pass": true
+            },
+            {
+              "name": "Original written steps, one supported revision, observation and inquiry retained",
+              "pass": true
+            },
+            {
+              "name": "Topic/pupil namespaces, immutable attempts and stale writes/reset",
+              "pass": true
+            },
+            {
+              "name": "Damaged future oversized nested records and concurrent repair protected",
+              "pass": true
+            },
+            {
+              "name": "Blocked/quota storage keeps temporary work with warning",
+              "pass": true
+            },
+            {
+              "name": "Every interactive demo arithmetic agrees with independent oracle",
+              "pass": true
+            },
+            {
+              "name": "Rational combinations exhaustive over small positive pairs",
+              "pass": true
+            },
+            {
+              "name": "Bilingual prompts, required story reasoning and estimates, fresh check text",
+              "pass": true
+            },
+            {
+              "name": "Scripts parse, dynamic topic scope and versioned entry",
+              "pass": true
+            },
+            {
+              "name": "Check calculations differ from every interactive demonstration",
+              "pass": true
+            },
+            {
+              "name": "Chinese feedback, teaching and operation symbols survive encoding",
+              "pass": true
+            }
+          ],
+          "passed": 17,
+          "failed": []
+        }
+      },
+      {
+        "suite": "numbers",
+        "exit": 0,
+        "result": {
+          "cases": [
+            {
+              "name": "Six lessons, 54 practice tasks, 12 guided tasks and 12 checks",
+              "pass": true
+            },
+            {
+              "name": "Independent arithmetic, sequences, comparison, parity and rounding",
+              "pass": true
+            },
+            {
+              "name": "All six rounding places and billion carry",
+              "pass": true
+            },
+            {
+              "name": "Named numeral fixtures and distinct English/Chinese groupings",
+              "pass": true
+            },
+            {
+              "name": "Numeric syntax, full width, commas and bounds",
+              "pass": true
+            },
+            {
+              "name": "Original attempt and one retry cannot be overwritten",
+              "pass": true
+            },
+            {
+              "name": "Sampling original, reveal gate and post-reveal revision",
+              "pass": true
+            },
+            {
+              "name": "Real collection original and first check retained",
+              "pass": true
+            },
+            {
+              "name": "Observation evidence and original inquiry retained",
+              "pass": true
+            },
+            {
+              "name": "Stale writes and stale reset refused",
+              "pass": true
+            },
+            {
+              "name": "Pupil namespaces, earlier keys and scoped reset",
+              "pass": true
+            },
+            {
+              "name": "Malformed future oversized and impossible nested records protected",
+              "pass": true
+            },
+            {
+              "name": "Blocked and quota storage keep temporary work with warning",
+              "pass": true
+            },
+            {
+              "name": "Check prompt novelty, required reasons and no automatic estimate mark",
+              "pass": true
+            },
+            {
+              "name": "Scripts parse and new grade navigation is bounded",
+              "pass": true
+            },
+            {
+              "name": "Shared navigation versioned on every consumer without record writes",
+              "pass": true
+            },
+            {
+              "name": "Protected record stale reset cannot erase another tab repair",
+              "pass": true
+            }
+          ],
+          "passed": 17,
+          "failed": []
+        }
+      },
+      {
+        "suite": "badges",
+        "exit": 0,
+        "result": {
+          "stdout": "ok Sixteen guided badges, bilingual copy, no mastery wording\nok Rules follow the approved thresholds\nok Year groups need every listed lesson, and later-year groups also need both checks\nok Awarding is idempotent, isolated, and a waived reset stays off\nok Unreadable records stay on disk until a real award\nok Bad fields are dropped and a blocked store does not throw\nok Official P2 check answers still score correct\nok Check id tables match the question banks, and a perfect screen score still counts\nok A saved P1 check can be re-scored from the existing marker\nok Badge files make no network calls and the pages keep the old script order\nok Existing progress stores were not rewritten\n11 badge gates passed\n",
+          "stderr": ""
+        }
+      }
+    ],
+    "newTopicRerun": "16 focused gates passed after model and fixture refinements",
+    "inherited": "96 exact algebra answers, all eight forms, 576 actual production HTML parses, 3009 predecessor payloads and 24 bilingual model paragraphs passed."
+  },
+  "corrections": [
+    {
+      "issue": "Balance tilt pointed toward the lighter side",
+      "resolution": "Corrected before initial browser runs; public DOM readback verified one-sided addition rotate(-8) and equal additions rotate(0)."
+    },
+    {
+      "issue": "Navigation static fixture expected p5-letters-r1",
+      "original": "Shared navigation versioned on every consumer without record writes: index.html",
+      "resolution": "Expected catalog token updated; full 17-gate suite passed."
+    },
+    {
+      "issue": "Local runner referred to nonexistent tests/p5-badges-static.cjs",
+      "resolution": "Corrected runner to tests/badges-static.cjs; 11 gates passed."
+    },
+    {
+      "issue": "Generic wrong-answer fixture submitted bare 0 for equation answers",
+      "resolution": "Bare numbers were correctly refused. Use a syntactically valid wrong equation and retain first/retry checks."
+    },
+    {
+      "issue": "Substitution model did not need reveal steps",
+      "resolution": "Removed redundant reveals; exact English/Chinese model tests passed with the correct disabled-state assertion."
+    }
+  ],
+  "preservation": {
+    "baselineFiles": 1165,
+    "unchanged": 1123,
+    "modified": [
+      "index.html",
+      "learn.html",
+      "learner-catalog.js",
+      "p1-levels.html",
+      "p1-review.html",
+      "p2-investigate.html",
+      "p2-learn.html",
+      "p2-review.html",
+      "p2-skill-levels.html",
+      "p3-learn.html",
+      "p3-review.html",
+      "p3-skill-levels.html",
+      "p4-learn.html",
+      "p4-review.html",
+      "p5-learn-store.js",
+      "p5-learn.css",
+      "p5-learn.html",
+      "p5-learn.js",
+      "progress.html",
+      "README.md",
+      "planning/p4-p6-guided-sequence.md",
+      "planning/p5-guided-learning-plan.md",
+      "tests/p5-decimalproduct-blocked.html",
+      "tests/p5-decimalproduct-browser.js",
+      "tests/p5-decimalproduct.html",
+      "tests/p5-letters-blocked.html",
+      "tests/p5-letters-browser.js",
+      "tests/p5-letters-static.cjs",
+      "tests/p5-letters.html",
+      "tests/p5-numbers-blocked.html",
+      "tests/p5-numbers-browser.js",
+      "tests/p5-numbers-static.cjs",
+      "tests/p5-numbers.html",
+      "tests/p5-product-blocked.html",
+      "tests/p5-product-browser.js",
+      "tests/p5-product.html",
+      "tests/p5-quotient-blocked.html",
+      "tests/p5-quotient-browser.js",
+      "tests/p5-quotient.html",
+      "tests/p5-unlike-blocked.html",
+      "tests/p5-unlike-browser.js",
+      "tests/p5-unlike.html"
+    ],
+    "added": [
+      "p5-equations-data.js",
+      "p5-equations-models.js",
+      "p5-equations-store.js",
+      "planning/p5-equations-exposure.json",
+      "planning/p5-equations-guided-evidence.json",
+      "planning/p5-equations-guided-release.md",
+      "tests/p5-equations-blocked.html",
+      "tests/p5-equations-browser.js",
+      "tests/p5-equations-independent.py",
+      "tests/p5-equations-static.cjs",
+      "tests/p5-equations.html"
+    ],
+    "removed": [],
+    "protected": [
+      "algebra5.js",
+      "marking.js",
+      "p5-skill-data.js",
+      "p5-learn-data.js",
+      "p5-unlike-data.js",
+      "p5-unlike-store.js",
+      "p5-unlike-models.js",
+      "p5-product-data.js",
+      "p5-product-store.js",
+      "p5-product-models.js",
+      "p5-decimalproduct-data.js",
+      "p5-decimalproduct-store.js",
+      "p5-decimalproduct-models.js",
+      "p5-quotient-data.js",
+      "p5-quotient-store.js",
+      "p5-quotient-models.js",
+      "p5-letters-data.js",
+      "p5-letters-store.js",
+      "p5-letters-models.js"
+    ],
+    "sharedNumberStoreOnlyDispatcherChanged": true
+  },
+  "runtimeReadback": {
+    "repositoryFiles": 5,
+    "allMatched": true,
+    "publicFiles": 52,
+    "versionedAssets": 28,
+    "allMatchedPublic": true
+  },
+  "exposure": {
+    "guidedCompared": 66,
+    "bankCompared": 1908,
+    "checks": 12,
+    "exactFullPromptMatches": 0,
+    "limit": "Shared equation forms are expected. Repeated visits and existing model/activity contexts prevent any claim of unseen exposure."
+  },
+  "visual": {
+    "localChinesePhone": true,
+    "publicChinesePhone": true,
+    "publicEnglishMap": {
+      "topics": 7,
+      "lessons": 6,
+      "unfinishedReviewLink": false
+    },
+    "noHorizontalOverflow": true,
+    "finalRevealDisabled": true,
+    "liveBalanceTilt": {
+      "leftOnly": "rotate(-8 180 30)",
+      "bothSides": "rotate(0 180 30)"
+    }
+  },
+  "pending": [
+    "Classroom trials",
+    "Independent mathematical review",
+    "Independent Traditional Chinese review",
+    "Screen-reader listening",
+    "Physical printing"
+  ],
+  "next": "P5 area from cutting and rearranging (5M1), six lessons"
 }

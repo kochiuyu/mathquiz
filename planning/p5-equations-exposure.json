@@ -1,0 +1,127 @@
+{
+  "guideItems": 66,
+  "bankItems": 1908,
+  "items": [
+    {
+      "id": "p5-echeck-1",
+      "prompt": [
+        "11 + 6 = 9 + □. What goes in the box?",
+        "11 + 6 = 9 + □，□應填哪個數？"
+      ],
+      "answer": "0",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    },
+    {
+      "id": "p5-echeck-2",
+      "prompt": [
+        "A balanced model shows x + 5 = 14. Which change keeps it balanced?",
+        "平衡模型表示x + 5 = 14，哪個改動保持平衡？"
+      ],
+      "answer": "0",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    },
+    {
+      "id": "p5-echeck-3",
+      "prompt": [
+        "Solve n+17=46. Write the value of n.",
+        "解n+17=46，寫出n的值。"
+      ],
+      "answer": "29",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    },
+    {
+      "id": "p5-echeck-4",
+      "prompt": [
+        "Solve k-19=34. Write the value of k.",
+        "解k-19=34，寫出k的值。"
+      ],
+      "answer": "53",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    },
+    {
+      "id": "p5-echeck-5",
+      "prompt": [
+        "Solve 7n=24. Write the value of n.",
+        "解7n=24，寫出n的值。"
+      ],
+      "answer": "24/7",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    },
+    {
+      "id": "p5-echeck-6",
+      "prompt": [
+        "Solve k/9=11. Write the value of k.",
+        "解k/9=11，寫出k的值。"
+      ],
+      "answer": "99",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    },
+    {
+      "id": "p5-echeck-7",
+      "prompt": [
+        "Solve 5x-7=16. Write the value of x.",
+        "解5x-7=16，寫出x的值。"
+      ],
+      "answer": "23/5",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    },
+    {
+      "id": "p5-echeck-8",
+      "prompt": [
+        "Solve n/7+3=12. Write the value of n.",
+        "解n/7+3=12，寫出n的值。"
+      ],
+      "answer": "63",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    },
+    {
+      "id": "p5-echeck-9",
+      "prompt": [
+        "5 ribbons each measure k m. An extra 4 m makes 24 m in total. Write the equation described.",
+        "5條絲帶，每條長k米，另加4米後共長24米。按故事寫出方程。"
+      ],
+      "answer": "5k+4=24",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    },
+    {
+      "id": "p5-echeck-10",
+      "prompt": [
+        "Share n m of ribbon equally among 6 people. Each uses 2 m and has 9 m left. Find n.",
+        "n米絲帶平均分給6人，每人用去2米後餘下9米。求n。"
+      ],
+      "answer": "66",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    },
+    {
+      "id": "p5-echeck-11",
+      "prompt": [
+        "Does x = 5 satisfy 3x+4=17?",
+        "x = 5符合3x+4=17嗎？"
+      ],
+      "answer": "1",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    },
+    {
+      "id": "p5-echeck-12",
+      "prompt": [
+        "Does x = 7/2 satisfy 6x-5=16?",
+        "x = 7/2符合6x-5=16嗎？"
+      ],
+      "answer": "0",
+      "exactPrompt": [],
+      "sameGuideAnswer": []
+    }
+  ],
+  "limits": "Exact full prompt screening against guided tasks and the current bank. Shared algebraic forms are expected; this is not a claim of unseen pupil exposure. Existing activity and model contexts remain available."
+}

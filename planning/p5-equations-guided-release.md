@@ -1,6 +1,6 @@
 # P5 balance and simple equations guided release
 
-30 November 2026. Implementation ready; local and public verification in progress.
+30 November 2026. Published runtime; selected local and public verification completed.
 
 [Open lessons](../p5-learn.html?path=equations) · [Evidence](p5-equations-guided-evidence.json) · [P5 plan](p5-guided-learning-plan.md#5a2-balance-and-equations--平衡與方程)
 
@@ -37,9 +37,27 @@ The shared number store only gains the equations dispatch branch. Earlier lesson
 
 ## Verification
 
-Final results are pending. The focused suite covers both languages, all lesson stages, 320/768 px layouts, every model, story-equation traps, fractional and zero solutions, record protections, learner isolation, inquiry and notebook preservation. Independent Python AST/Fraction calculations verify all equation answers and all eight forms; inherited algebra checks exercise the production parser and frozen predecessor payloads.
+**1,374 distinct selected browser cases verified: 687 local and 687 public.** Exact reruns are counted once; original failures remain in [evidence](p5-equations-guided-evidence.json).
 
-Initial corrections: the balance tilt direction was corrected during source review; the generic wrong-answer browser fixture was changed from a bare numeral to a syntactically valid wrong equation; obsolete navigation-version expectations were updated. Removing redundant reveal steps required the substitution-model test to expect an already-complete control. Original failures and exact navigation-timeout reruns are retained in evidence, not silently dropped.
+| Suite | Local cases verified | Public cases verified |
+| --- | --- | --- |
+| equations | 104 | 104 |
+| letters | 76 | 76 |
+| quotient | 120 | 120 |
+| decimalproduct | 98 | 98 |
+| product | 82 | 82 |
+| unlike | 92 | 92 |
+| numbers | 115 | 115 |
+
+All suite-owned test records were restored. Local suites preserved zero non-owned keys; public suites preserved all 24 non-owned keys and their exact values. The new suite covers both languages, all task stages, 320/768 px layouts, every balance example, construction/solving distinctions, fractional and zero solutions, stale writes/resets, damaged records, blocked storage, learner isolation, original observations, inquiry and notebook revisions.
+
+**132 static gates passed.** Independent Python AST/Fraction calculations check the 78 authored tasks and all eight equation forms. Inherited checks verify 96 algebra answers, 576 production HTML parses, 3,009 predecessor payloads and 24 bilingual teacher model paragraphs. Actual balance directions, current phone controls and the seven-topic map were also inspected publicly.
+
+The runtime deployment succeeded. Five repository readbacks, all 52 initial changed public files and 28 exact versioned asset URLs matched. The final documentation adds the exposure audit; final publication/readbacks are recorded in the attached completion report.
+
+Corrections retained in evidence: wrong-way balance tilt fixed during author review; a bare-numeral wrong-answer fixture corrected to a valid wrong equation; stale navigation-version expectation and local badge-suite path corrected; redundant model reveal steps removed and the corresponding fixture updated. Five local and one public page-load timeouts passed exact reruns. Initial diagnostic runs are excluded from the distinct count.
+
+[Exposure audit](p5-equations-exposure.json): 12 checks screened against 66 lesson tasks and 1,908 bank tasks, with no exact full-prompt overlap. Shared equation forms and reused model/activity contexts remain; this is not a claim of unseen pupil exposure.
 
 ## Limits and next step
 
