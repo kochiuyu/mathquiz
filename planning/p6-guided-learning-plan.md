@@ -1,8 +1,8 @@
 # P6 guided learning plan
 
-30 November 2026. **The plan is complete; thirty-five lessons cover decimal division (6N1.1–5), fraction–decimal conversion (6N2.1–2), percentage meaning (6N3.1–3), applications (6N4.1) equations (6A1.1–2) and angle measurement (6M1.1–3).** [Open lessons](../p6-learn.html?path=angles) · [Release](p6-angles-guided-release.md). This is a teaching sequence and objective map, with practical evidence and scope boundaries. Individual questions and detailed scripts are written during implementation.
+30 November 2026. **The plan is complete; forty-one lessons cover decimal division (6N1.1–5), fraction–decimal conversion (6N2.1–2), percentage meaning (6N3.1–3), applications (6N4.1), equations (6A1.1–2), angle measurement (6M1.1–3) and volume/capacity (6M2.1–2).** [Open lessons](../p6-learn.html?path=volume) · [Release](p6-volume-guided-release.md). This is a teaching sequence and objective map, with practical evidence and scope boundaries. Individual questions and detailed scripts are written during implementation.
 
-**43 numbered objectives in 15 content units, plus integrated 6F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 and P5 resources, coverage and application reviews are complete. The next implementation is **P6 volume and capacity (6M2)**. P6 has six of fifteen content units implemented, supporting sixteen of its 43 numbered objectives; the remaining 27 and later units are pending. Further general P1–P3 revision stays deferred.
+**43 numbered objectives in 15 content units, plus integrated 6F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 and P5 resources, coverage and application reviews are complete. The next implementation is **P6 circumference (6M3)**. P6 has seven of fifteen content units implemented, supporting eighteen of its 43 numbered objectives; the remaining 25 and later units are pending. Further general P1–P3 revision stays deferred.
 
 ## Sources and existing resources
 
@@ -152,6 +152,8 @@ Practical evidence: Fold reference angles, place a real protractor at the vertex
 Scope: Measure and draw strictly between 0° and 360°; recognise straight, reflex and round angles even though measuring/drawing 0° and 360° is not required. Use angle notation with the vertex in the middle of a three-letter name. Arm length does not determine angle size.
 
 ### 6M2 Volume and displaced water / 體積與排水
+
+**Implemented:** [six guided lessons](../p6-learn.html?path=volume), [release and boundaries](p6-volume-guided-release.md), [evidence](p6-volume-guided-evidence.json). Actual displacement and supplied model calculations remain separate evidence.
 
 Useful first: P3 capacity and scale reading; P5 cubic units and cuboid volume.
 
@@ -324,7 +326,7 @@ Possible investigations: test when rounded conversions hide a difference; measur
 1. **Implemented:** decimal division (6N1), seven lessons establishing the separate P6 entry. [Release](p6-division-guided-release.md).
 2. **Implemented:** fraction–decimal conversion (6N2), five lessons. [Release](p6-conversion-guided-release.md). **Implemented:** percentage meaning (6N3), five lessons. [Release](p6-percent-guided-release.md). **Implemented:** percentage applications (6N4), five lessons. [Release](p6-percentuse-guided-release.md).
 3. **Implemented:** equations (6A1), seven lessons with direct story relations and substitution checks. [Release](p6-equations-guided-release.md).
-4. **Next:** volume/capacity (6M2), circumference (6M3), then circle area (6M5).
+4. **Next:** circumference (6M3), then circle area (6M5).
 5. Averages (6D1) and line graphs (6D2). Line-graph reading is now available for travel graphs.
 6. Time and speed (6M4), in the three releases specified in its route.
 7. Symmetry (6S1), pie interpretation (6D3), then chart choice and critique (6D4).
@@ -348,9 +350,9 @@ Before moving beyond P6, audit every objective against actual lessons and practi
 
 ## Status and next action
 
-Seven decimal-division lessons, five conversion lessons, five percentage-meaning lessons, five percentage-application lessons seven equation lessons and six angle lessons, with separate checks, are implemented for 6N1.1–5, 6N2.1–2, 6N3.1–3, 6N4.1, 6A1.1–2 and 6M1.1–3. [Angle evidence](p6-angles-guided-evidence.json). [Equation evidence](p6-equations-guided-evidence.json). [Application evidence](p6-percentuse-guided-evidence.json). [Percentage evidence](p6-percent-guided-evidence.json). [Conversion evidence](p6-conversion-guided-evidence.json). [Release evidence](p6-division-guided-evidence.json) records the current validation; the [original planning evidence](p5-p6-guided-planning-evidence.json) remains historical. Other P6 content units are planned, not taught by this release. Pupil and independent review remain pending.
+Seven decimal-division lessons, five conversion lessons, five percentage-meaning lessons, five percentage-application lessons, seven equation lessons, six angle lessons and six volume/capacity lessons, with separate checks, are implemented for 6N1.1–5, 6N2.1–2, 6N3.1–3, 6N4.1, 6A1.1–2, 6M1.1–3 and 6M2.1–2. [Volume evidence](p6-volume-guided-evidence.json). [Angle evidence](p6-angles-guided-evidence.json). [Equation evidence](p6-equations-guided-evidence.json). [Application evidence](p6-percentuse-guided-evidence.json). [Percentage evidence](p6-percent-guided-evidence.json). [Conversion evidence](p6-conversion-guided-evidence.json). [Release evidence](p6-division-guided-evidence.json) records the current validation; the [original planning evidence](p5-p6-guided-planning-evidence.json) remains historical. Other P6 content units are planned, not taught by this release. Pupil and independent review remain pending.
 
-**Next: volume and capacity (6M2), following its planned route above.** Follow the [cross-year handoff](p4-p6-guided-sequence.md). No score gate is imposed.
+**Next: circumference (6M3), following its planned route above.** Follow the [cross-year handoff](p4-p6-guided-sequence.md). No score gate is imposed.
 
 Current equation release validation: 1,276 selected local/public cases verified, with fixes and exact reruns retained. The equation release evidence records the checks. Classroom and independent reviews remain pending.
 
@@ -358,3 +360,8 @@ Current equation release validation: 1,276 selected local/public cases verified,
 ## P6 angle handoff
 
 Six angle lessons bring P6 to **35 lessons across six topics**, supporting **16 of 43 numbered objectives**. Continue with **volume and capacity (6M2)**. Actual measurement and classroom readiness still require human observation.
+
+
+## P6 volume handoff
+
+Six volume/capacity lessons bring P6 to **41 lessons across seven topics**, supporting **18 of 43 numbered objectives**. Next: **circumference (6M3)**. Actual displacement skill and classroom readiness require human observation.

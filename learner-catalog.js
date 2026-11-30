@@ -3581,6 +3581,57 @@ window.MathQuizLearnerCatalog ={
           ]
         }
       ]
+    },
+    {
+      "id": "volume",
+      "title": [
+        "Volume and capacity",
+        "體積與容量"
+      ],
+      "lessons": [
+        {
+          "id": "p6-cubicmillilitre",
+          "title": [
+            "Cubic centimetres and millilitres",
+            "立方厘米與毫升"
+          ]
+        },
+        {
+          "id": "p6-litrecube",
+          "title": [
+            "Litres and cubic units",
+            "升與立方單位"
+          ]
+        },
+        {
+          "id": "p6-waterlevels",
+          "title": [
+            "Read before and after",
+            "讀前後水位"
+          ]
+        },
+        {
+          "id": "p6-tankrise",
+          "title": [
+            "Use the rise in a tank",
+            "用水箱的上升水位"
+          ]
+        },
+        {
+          "id": "p6-overflow",
+          "title": [
+            "Collect overflow water",
+            "收集溢出的水"
+          ]
+        },
+        {
+          "id": "p6-suitablesolid",
+          "title": [
+            "Choose a suitable solid",
+            "選擇合適的固體"
+          ]
+        }
+      ]
     }
   ]
 };

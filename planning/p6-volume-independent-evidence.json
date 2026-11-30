@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "taskCases": 78,
+  "modelCases": 100,
+  "method": "Independent Python Fraction arithmetic reconstructs all conversion, capacity, cup, tank-rise and overflow results. It does not verify physical observations."
+}

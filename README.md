@@ -1,5 +1,16 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**30 November 2026: P6 volume and capacity is implemented; release verification is in progress.** [Open lessons](p6-learn.html?path=volume) · [Release](planning/p6-volume-guided-release.md) · [Evidence](planning/p6-volume-guided-evidence.json).
+
+**Six bilingual lessons, twelve guided examples, 54 practice tasks and twelve sample checks** support 6M2.1–2. Capacity conversions, measuring-cup scales, tank rise and overflow models lead to separate actual measurement records. Original estimates, first readings and one repeat remain separate. P6 now has **41 lessons across seven topics**, supporting eighteen numbered objectives. Earlier saved work is preserved.
+
+Classroom trials, independent reviews and actual displacement observations remain pending. Supplied calculations do not certify physical measuring skill.
+
+**Next unfinished step: P6 circumference (6M3), after this release is verified.** Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Broad P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
+
+## Previous P6 angle handoff
+
+
 **30 November 2026: P6 angle measurement is published and verified.** [Open lessons](p6-learn.html?path=angles) · [Release](planning/p6-angles-guided-release.md) · [Evidence](planning/p6-angles-guided-evidence.json).
 
 **Six bilingual lessons, twelve guided examples, 54 practice tasks and twelve sample checks** support 6M1.1–3. Rotated dual-scale protractors, reflex angles, naming, comparisons and a blank drawing builder use short instructions. Original estimates, drawings and one revision remain separate. P6 now has **35 lessons across six topics**, supporting sixteen numbered objectives. Earlier saved work is preserved.

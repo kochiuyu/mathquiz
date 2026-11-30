@@ -1,0 +1,63 @@
+{
+  "topic": "P6 volume and capacity",
+  "status": "validation-in-progress",
+  "baseline": "c0e6a0a5ce55a347e3773b6f4809187f3e9f68c8",
+  "lessons": 6,
+  "guided": 12,
+  "practice": 54,
+  "checks": 12,
+  "objectives": [
+    "6M2.1",
+    "6M2.2"
+  ],
+  "staticGates": 101,
+  "independentTaskCases": 78,
+  "independentModelCases": 100,
+  "local": {
+    "volume": {
+      "count": 133,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "angles": {
+      "count": 130,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "conversion": {
+      "count": 114,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-expandfraction difficult",
+          "error": "Navigation timeout lang=en&lesson=p6-expandfraction&stage=difficult",
+          "exactRerunPassed": true,
+          "rerunCases": 1,
+          "restored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    }
+  },
+  "public": {},
+  "fixes": [
+    {
+      "stage": "static fixture",
+      "failure": "A tank validation fixture reused 150/215 mL cup readings as cm depths beyond the notebook limit.",
+      "resolution": "Used actual tank-depth values 3/5 cm; all seven static suites passed."
+    },
+    {
+      "stage": "local browser",
+      "failure": "Estimate before detailed scale en and zh found the full scale before the coarse scale.",
+      "resolution": "Removed the duplicate detailed diagram before estimates; strengthened the check to require one coarse diagram."
+    }
+  ],
+  "limits": [
+    "Classroom trials",
+    "Independent mathematics and Traditional Chinese review",
+    "Screen-reader listening",
+    "Physical printing and actual displacement observations"
+  ]
+}
