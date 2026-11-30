@@ -1,0 +1,130 @@
+{
+  "scope": {
+    "guidedPracticeAndChecks": 897,
+    "bank": 1908
+  },
+  "method": "Exact fraction operands, contextual algebra relations, dimension sets and chart counts narrow the broad number co-occurrence screen. Every result is a candidate, not an automatic duplicate verdict.",
+  "items": [
+    {
+      "id": "a1",
+      "candidates": []
+    },
+    {
+      "id": "a2",
+      "candidates": []
+    },
+    {
+      "id": "b1",
+      "candidates": []
+    },
+    {
+      "id": "b2",
+      "candidates": []
+    },
+    {
+      "id": "c1",
+      "candidates": []
+    },
+    {
+      "id": "c2",
+      "candidates": []
+    },
+    {
+      "id": "d1",
+      "candidates": []
+    },
+    {
+      "id": "d2",
+      "candidates": []
+    },
+    {
+      "id": "e1",
+      "candidates": []
+    },
+    {
+      "id": "e2",
+      "candidates": []
+    },
+    {
+      "id": "f1",
+      "candidates": []
+    },
+    {
+      "id": "f2",
+      "candidates": []
+    },
+    {
+      "id": "g1",
+      "candidates": [
+        {
+          "file": "p5-area-data.js",
+          "id": "p5-trapeziumarea-difficult-1",
+          "prompt": "A trapezium has parallel sides 6 and 13 cm height 7 cm. Find its area (cm2).",
+          "figure": {
+            "kind": "trap",
+            "b": 13,
+            "h": 7,
+            "s": 2,
+            "unit": "cm",
+            "rotate": 0,
+            "a": 6
+          }
+        },
+        {
+          "file": "p5-area-data.js",
+          "id": "p5-polygonarea-difficult-3",
+          "prompt": "Remove a 7 × 6 m corner from a 18 × 13 m rectangle. Find the remaining area (m2).",
+          "figure": {
+            "kind": "L",
+            "W": 18,
+            "H": 13,
+            "cw": 7,
+            "ch": 6,
+            "unit": "m"
+          }
+        },
+        {
+          "file": "p5-area-data.js",
+          "id": "p5-areamethods-difficult-2",
+          "prompt": "A panel joins a 13 × 7 cm rectangle and a triangle of base 13 cm height 5 cm. Find its area (cm2).",
+          "figure": {
+            "kind": "house",
+            "W": 13,
+            "H": 7,
+            "rise": 5,
+            "unit": "cm"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "candidates": []
+    },
+    {
+      "id": "h1",
+      "candidates": []
+    },
+    {
+      "id": "h2",
+      "candidates": []
+    },
+    {
+      "id": "i1",
+      "candidates": []
+    },
+    {
+      "id": "i2",
+      "candidates": []
+    },
+    {
+      "id": "j1",
+      "candidates": []
+    },
+    {
+      "id": "j2",
+      "candidates": []
+    }
+  ],
+  "limits": "The full bilingual task, figure, response demands and activity/model overlap decisions are documented in the release. Variable teacher-selected model inputs may reproduce quantities. Personal exposure cannot be established."
+}

@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**30 November 2026: the [separate P5 application review](p5-review.html) is implemented.** [Release](planning/p5-review-release.md) · [Evidence](planning/p5-review-evidence.json).
+
+**20 bilingual tasks in ten short sessions**, nine practical stations and inquiry records. Original estimates, first answers and supported retries stay separate. Reasoning has its own human observation status; an answer match does not certify practical skill. Earlier saved work is preserved.
+
+172 local browser cases verified with an exact timeout rerun; public release verification follows below in the release evidence. Classroom and independent reviews remain pending.
+
+**Next unfinished step: P6 decimal division (6N1), establishing the separate P6 learning entry.** Follow the [P6 plan](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). General P1–P3 revisions remain deferred.
+
+## Previous P5 coverage handoff
+
 **30 November 2026: the [P5 coverage, inquiry and readiness review](planning/p5-coverage-review.md) is published.** [Evidence](planning/p5-coverage-evidence.json).
 
 All **43 objectives plus inquiry** have teaching resources: **69 lessons, 138 guided examples, 621 practice tasks and 138 topic checks**. No exact check-to-lesson match was found by the source audit; this does not certify unseen exposure or pupil readiness. Twelve topic investigations and two cross-topic paper choices already exist.

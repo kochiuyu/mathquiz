@@ -244,6 +244,8 @@ The shared notebook retains original question/prediction/plan, then trials, what
 
 ## Separate application-review implementation contract
 
+**Implementation update, 30 November 2026:** the [separate review](../p5-review.html) and [release evidence](p5-review-release.md) now implement this contract. The original design below remains as its rationale; human observation is still pending.
+
 Create **20 fresh bilingual screen tasks in ten freely chosen two-task sessions**, **nine practical stations**, and an inquiry record. Use short pupil actions and optional adult interpretation. Required answers, estimates and reasoning stay visible; optional writing must not hide what is assessed. Allow oral/drawn evidence with labelled transcription and recorded help.
 
 ### Screen sample

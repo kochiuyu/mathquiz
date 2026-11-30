@@ -1,0 +1,118 @@
+{
+  "date": "2026-11-30",
+  "baseline": "654f3ccde73a1dbbe68285d603cb52be9925b90e",
+  "stage": "local validated; publication pending",
+  "counts": {
+    "tasks": 20,
+    "sessions": 10,
+    "stations": 9,
+    "objectivesMapped": 43
+  },
+  "local": {
+    "total": 172,
+    "passedInitially": 171,
+    "failures": [
+      {
+        "name": "Inquiry zh",
+        "error": "Navigation timeout lang=zh"
+      }
+    ],
+    "exactRerun": {
+      "name": "Inquiry zh",
+      "pass": true
+    },
+    "verifiedDistinct": 172,
+    "restored": true,
+    "normalCount": 0,
+    "normalUnchanged": true,
+    "transportNote": "Browser navigation returned a timeout while the harness kept running; its completed result and exact case rerun were read separately."
+  },
+  "earlierRuns": [
+    {
+      "total": 164,
+      "passed": 160,
+      "restored": true,
+      "failures": [
+        {
+          "name": "Layout en 320 designs",
+          "error": "Cannot read properties of null (reading required)",
+          "cause": "Test expected the required reason field before the mandated original estimate was saved. Fixed test to save original before checking answer controls."
+        },
+        {
+          "name": "Layout en 768 designs",
+          "error": "Cannot read properties of null (reading required)",
+          "cause": "Test expected the required reason field before the mandated original estimate was saved. Fixed test to save original before checking answer controls."
+        },
+        {
+          "name": "Layout zh 320 designs",
+          "error": "Cannot read properties of null (reading required)",
+          "cause": "Test expected the required reason field before the mandated original estimate was saved. Fixed test to save original before checking answer controls."
+        },
+        {
+          "name": "Layout zh 768 designs",
+          "error": "Cannot read properties of null (reading required)",
+          "cause": "Test expected the required reason field before the mandated original estimate was saved. Fixed test to save original before checking answer controls."
+        }
+      ]
+    },
+    {
+      "total": 172,
+      "passed": 162,
+      "restored": true,
+      "normalCount": 0,
+      "normalUnchanged": true,
+      "failures": {
+        "timeout": [
+          "Layout en 320 designs"
+        ],
+        "afterEstimateRenderMicrotask": [
+          "Layout en 768 designs",
+          "Layout zh 320 designs",
+          "Layout zh 768 designs"
+        ],
+        "duplicateLearnerParameter": [
+          "Profile navigation en 1",
+          "Profile navigation en 2",
+          "Profile navigation zh 1",
+          "Profile navigation zh 2"
+        ],
+        "missingBankLink": [
+          "Bank review link en",
+          "Bank review link zh"
+        ]
+      },
+      "resolution": "Wait for presentation remount after estimate, use unique pupil parameter, add native bank review link. Transport navigation timeout did not stop harness."
+    }
+  ],
+  "static": {
+    "reviewGates": 19,
+    "navigationGates": 3,
+    "independentAlgebraCases": 96,
+    "productionHTMLParses": 576,
+    "preservedAlgebraPredecessors": 3009,
+    "routeHelper": "40 bilingual algebra fixtures/80 mark calls and 144 numeric-family cases/288 mark calls"
+  },
+  "staticCorrections": [
+    "Incorrect cross-multiplication assertion in new test corrected; unitary answer 70/3 unchanged.",
+    "Old learner-ui-static pins a three-grade catalog. Recorded as obsolete and replaced for this release by a scoped five-grade suite.",
+    "Independent oracle accepts PYTHON and forces UTF-8; Windows alias/encoding failures resolved."
+  ],
+  "exposure": {
+    "guidedPracticeCheck": 897,
+    "bank": 1908,
+    "activityModelSupportFiles": 27,
+    "exactPromptMatches": 0,
+    "narrowCandidates": 3,
+    "candidateDecision": "All three are different area figures/responses; see release ledger.",
+    "replacedDraft": "5×3×4 volume dimensions repeated old bank dimensions under rotation; replaced by 7×4×5. Height/circle demands strengthened.",
+    "limits": "Not proof of personal unseen exposure or exhaustive semantic equivalence."
+  },
+  "manualPending": [
+    "classroom trials",
+    "independent mathematics",
+    "independent Traditional Chinese",
+    "screen-reader listening",
+    "physical construction and printing"
+  ],
+  "public": null
+}

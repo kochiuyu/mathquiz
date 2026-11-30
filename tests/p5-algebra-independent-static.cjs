@@ -68,7 +68,7 @@ for q in obj['html']:
  else:assert len(v.inputs)==1 and v.inputs[0]['name']=='q0f0',q
 print('PASS96 independent exact AST answers/eight forms and576 actual production HTML parses;3009known predecessor payloads unchanged.')
 `;
-const result=cp.spawnSync('python3',['-c',oracle],{input:JSON.stringify({rows,html}),encoding:'utf8'});a.equal(result.status,0,result.stdout+result.stderr);console.log(result.stdout.trim());
+const result=cp.spawnSync(process.env.PYTHON||'python3',['-c',oracle],{input:JSON.stringify({rows,html}),encoding:'utf8',env:{...process.env,PYTHONUTF8:'1'}});a.equal(result.status,0,result.stdout+result.stderr);console.log(result.stdout.trim());
 // Input grammar and equivalence mutations: safe and specifically scoped to the new handlers.
 a(c.scoreAlgebra5('-x+9',{mode:'expression',variable:'x',expected:'9-x'}));a(c.scoreAlgebra5('x+x+x',{mode:'expression',variable:'x',expected:'3*x'}));a(!c.scoreAlgebra5('3+x',{mode:'expression',variable:'x',expected:'3*x'}));a(!c.scoreAlgebra5('x=4',{mode:'equation',variable:'x',expected:'2*x+3=11'}));a(!c.scoreAlgebra5('2*x=11',{mode:'equation',variable:'x',expected:'2*x+3=11'}));
 for(let k=1;k<=8;k++)for(let b=0;b<=8;b++){a(c.scoreAlgebra5(`${k}x+${b}`,{mode:'expression',variable:'x',expected:`${b}+x*${k}`}));a(!c.scoreAlgebra5(`${k}x+${b+1}`,{mode:'expression',variable:'x',expected:`${b}+x*${k}`}));}
