@@ -1,8 +1,8 @@
 # P5 guided learning plan
 
-25 November 2026 plan; updated 30 November 2026. **The first eight units (5N1–5N5, 5A1–5A2 and 5M1), 46 lessons and 26 numbered objectives are implemented.** [Latest release](p5-area-guided-release.md). This sequence maps 43 objectives; the other 17 remain planned guided work.
+25 November 2026 plan; updated 30 November 2026. **The first nine units (5N1–5N5, 5A1–5A2 and 5M1–5M2), 53 lessons and 32 numbered objectives are implemented.** [Latest release](p5-volume-guided-release.md). This sequence maps 43 objectives; the other 11 remain planned guided work.
 
-**43 numbered objectives in 12 content units, plus integrated 5F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 teaching and its application review are implemented. Next is **P5 build and measure volume (5M2)**, followed by the rest of P5 and its review, then P6. Further general P1–P3 revision stays deferred.
+**43 numbered objectives in 12 content units, plus integrated 5F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 teaching and its application review are implemented. Next is **P5 circles (5S1)**, followed by the rest of P5 and its review, then P6. Further general P1–P3 revision stays deferred.
 
 ## Sources and existing resources
 
@@ -193,6 +193,8 @@ Scope: Height refers to the selected base; a sloping side is not automatically t
 
 ### 5M2 Build and measure volume / 砌出和量度體積
 
+**Implemented:** [Seven lessons](../p5-learn.html?path=volume) · [Release](p5-volume-guided-release.md). A short cube/cuboid recognition bridge precedes the volume rules; this does not claim completion of the later 5S2 route. Classroom evidence remains pending.
+
 Useful first: P4 arrays/area; cube and cuboid recognition from 5S2 before formula work.
 
 L1 Space occupied → L2 Compare obvious volumes → L3 Build cubic centimetres → L4 Count hidden cubes and layers → L5 Make a cubic-metre reference → L6 Derive cube and cuboid rules → L7 Combine simple solids.
@@ -305,4 +307,4 @@ Before moving beyond P5, audit every objective against actual lessons and practi
 
 [Original planning evidence](p5-p6-guided-planning-evidence.json) records the planning-only inventory and mappings. [5N1 implementation evidence](p5-numbers-guided-evidence.json) separately records the first P5 learner release. [5N2 implementation evidence](p5-unlike-guided-evidence.json) records the six unlike-fraction lessons. [5N3 implementation evidence](p5-product-guided-evidence.json) records five multiplication lessons. [5N4 implementation evidence](p5-decimalproduct-guided-evidence.json) records six decimal-multiplication lessons. [5N5 implementation evidence](p5-quotient-guided-evidence.json) records seven fraction-division lessons. [5A1 implementation evidence](p5-letters-guided-evidence.json) records four expression lessons. The remaining 23 objectives await guided lessons.
 
-**Next: implement P5 build and measure volume (5M2), seven planned lessons.** [P4 coverage and its separate application review are implemented](p4-review-release.md). Follow the [cross-year handoff](p4-p6-guided-sequence.md).
+**Next: implement P5 circles (5S1), four planned lessons.** [P4 coverage and its separate application review are implemented](p4-review-release.md). Follow the [cross-year handoff](p4-p6-guided-sequence.md).

@@ -1,0 +1,649 @@
+{
+  "guideItems": 77,
+  "bankItems": 1908,
+  "items": [
+    {
+      "id": "p5-vcheck-1",
+      "prompt": [
+        "A clay model is flattened with no clay lost. Does its total volume change?",
+        "泥膠模型壓扁而沒有損失材料，總體積改變嗎？"
+      ],
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-vcheck-2",
+      "prompt": [
+        "Which measurement includes the hidden interior of a filled block?",
+        "哪項量度包括實心方塊隱藏的內部？"
+      ],
+      "figure": {
+        "kind": "block",
+        "size": [
+          4,
+          3,
+          2
+        ],
+        "unit": "cm",
+        "grid": true
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-vcheck-3",
+      "prompt": [
+        "Which filled solid has the greater volume?",
+        "哪個實心立體的體積較大？"
+      ],
+      "figure": {
+        "kind": "pair",
+        "a": {
+          "kind": "block",
+          "size": [
+            2,
+            2,
+            5
+          ],
+          "unit": "cm",
+          "grid": true
+        },
+        "b": {
+          "kind": "block",
+          "size": [
+            4,
+            3,
+            2
+          ],
+          "unit": "cm",
+          "grid": true
+        },
+        "unit": "cm"
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-together-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-together-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-easy-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-easy-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-easy-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-normal-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-normal-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-normal-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-difficult-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-difficult-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-difficult-3"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-vcheck-4",
+      "prompt": [
+        "Which filled solid has the greater volume?",
+        "哪個實心立體的體積較大？"
+      ],
+      "figure": {
+        "kind": "pair",
+        "a": {
+          "kind": "block",
+          "size": [
+            5,
+            2,
+            2
+          ],
+          "unit": "cm",
+          "grid": true
+        },
+        "b": {
+          "kind": "block",
+          "size": [
+            2,
+            2,
+            5
+          ],
+          "unit": "cm",
+          "grid": true
+        },
+        "unit": "cm"
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-together-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-together-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-easy-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-easy-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-easy-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-normal-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-normal-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-normal-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-difficult-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-difficult-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-comparevolume-difficult-3"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-vcheck-5",
+      "prompt": [
+        "A unit cube measures 1 cm along each of three perpendicular edges. Choose its volume.",
+        "單位正方體三條互相垂直的棱都長1厘米，選出它的體積。"
+      ],
+      "figure": {
+        "kind": "block",
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "unit": "cm",
+        "grid": true
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-vcheck-6",
+      "prompt": [
+        "Each small cube is 1 cm³. Find the whole solid’s volume (cm³).",
+        "每個小方塊是1cm³，求整個立體的體積（cm³）。"
+      ],
+      "figure": {
+        "kind": "block",
+        "size": [
+          4,
+          3,
+          1
+        ],
+        "unit": "cm",
+        "grid": true
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-unitcube-together-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-unitcube-easy-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-unitcube-easy-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-unitcube-normal-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-unitcube-normal-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-unitcube-difficult-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-unitcube-difficult-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-unitcube-difficult-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-together-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-together-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-easy-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-easy-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-easy-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-normal-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-normal-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-normal-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-difficult-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-difficult-2"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-vcheck-7",
+      "prompt": [
+        "Each small cube is 1 cm³. Find the whole solid’s volume (cm³).",
+        "每個小方塊是1cm³，求整個立體的體積（cm³）。"
+      ],
+      "figure": {
+        "kind": "composite",
+        "parts": [
+          {
+            "size": [
+              5,
+              2,
+              1
+            ],
+            "at": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "size": [
+              3,
+              2,
+              2
+            ],
+            "at": [
+              0,
+              0,
+              1
+            ]
+          }
+        ],
+        "unit": "cm"
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-unitcube-together-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-unitcube-easy-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-unitcube-easy-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-unitcube-normal-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-unitcube-normal-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-unitcube-difficult-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-unitcube-difficult-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-unitcube-difficult-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-together-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-together-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-easy-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-easy-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-easy-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-normal-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-normal-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-normal-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-difficult-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-difficult-2"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-vcheck-8",
+      "prompt": [
+        "After measuring 8 cm³ and 12 cm³ examples, estimate this solid first. Then count (cm³).",
+        "量度過8 cm³和12 cm³的例子後，先估算此立體，再數方塊（cm³）。"
+      ],
+      "figure": {
+        "kind": "block",
+        "size": [
+          4,
+          3,
+          2
+        ],
+        "unit": "cm",
+        "grid": true
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-hiddenlayers-difficult-3"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-vcheck-9",
+      "prompt": [
+        "A floor square is 1 m by 1 m. Mark 1 m above it. What space does this cube mark?",
+        "地上正方形是1米 × 1米，向上標1米，這正方體標示多少空間？"
+      ],
+      "figure": {
+        "kind": "block",
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "unit": "m",
+        "grid": true,
+        "frame": true
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-vcheck-10",
+      "prompt": [
+        "Each small cube is 1 m³. Find the whole solid’s volume (m³).",
+        "每個小方塊是1m³，求整個立體的體積（m³）。"
+      ],
+      "figure": {
+        "kind": "block",
+        "size": [
+          5,
+          2,
+          2
+        ],
+        "unit": "m",
+        "grid": true
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-cubicmetre-easy-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-cubicmetre-normal-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-cubicmetre-normal-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-cubicmetre-difficult-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-cubicmetre-difficult-3"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-vcheck-11",
+      "prompt": [
+        "A filled solid is 7 × 7 × 7 cm. Find its volume (cm³).",
+        "實心立體長、闊、高是7、7、7厘米，求體積（cm³）。"
+      ],
+      "figure": {
+        "kind": "block",
+        "size": [
+          7,
+          7,
+          7
+        ],
+        "unit": "cm",
+        "grid": false
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-vcheck-12",
+      "prompt": [
+        "A filled solid is 9 × 5 × 4 cm. Find its volume (cm³).",
+        "實心立體長、闊、高是9、5、4厘米，求體積（cm³）。"
+      ],
+      "figure": {
+        "kind": "block",
+        "size": [
+          9,
+          5,
+          4
+        ],
+        "unit": "cm",
+        "grid": false
+      },
+      "exactPrompt": [],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-vcheck-13",
+      "prompt": [
+        "Two filled blocks join without overlap. Find the total volume (cm³).",
+        "兩個實心方塊拼合，沒有重疊，求總體積（cm³）。"
+      ],
+      "figure": {
+        "kind": "composite",
+        "parts": [
+          {
+            "size": [
+              7,
+              3,
+              2
+            ],
+            "at": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "size": [
+              2,
+              3,
+              4
+            ],
+            "at": [
+              0,
+              0,
+              2
+            ]
+          }
+        ],
+        "unit": "cm"
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-compositevolume-together-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-compositevolume-easy-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-compositevolume-easy-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-compositevolume-normal-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-compositevolume-normal-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-compositevolume-difficult-2"
+        }
+      ],
+      "samePromptAndFigure": []
+    },
+    {
+      "id": "p5-vcheck-14",
+      "prompt": [
+        "A corner is removed from a filled cuboid. Find the remaining volume (cm³).",
+        "從實心長方體移走一角，求餘下體積（cm³）。"
+      ],
+      "figure": {
+        "kind": "remove",
+        "size": [
+          9,
+          5,
+          4
+        ],
+        "cut": [
+          4,
+          2,
+          3
+        ],
+        "cutAt": [
+          5,
+          3,
+          1
+        ],
+        "unit": "cm"
+      },
+      "exactPrompt": [
+        {
+          "source": "guide",
+          "id": "p5-compositevolume-together-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-compositevolume-easy-3"
+        },
+        {
+          "source": "guide",
+          "id": "p5-compositevolume-normal-2"
+        },
+        {
+          "source": "guide",
+          "id": "p5-compositevolume-difficult-1"
+        },
+        {
+          "source": "guide",
+          "id": "p5-compositevolume-difficult-3"
+        }
+      ],
+      "samePromptAndFigure": []
+    }
+  ],
+  "limits": "Exact prompt screening against lessons and the current bank; separate prompt-plus-figure check against lesson tasks. Generic volume/counting wording can repeat while dimensions or geometry change. Equivalent mathematical structures and existing activity/model contexts remain; no unseen pupil exposure claim."
+}

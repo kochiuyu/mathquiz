@@ -3083,6 +3083,64 @@ window.MathQuizLearnerCatalog = {
           ]
         }
       ]
+    },
+    {
+      "id": "volume",
+      "title": [
+        "Build and measure volume",
+        "砌出和量度體積"
+      ],
+      "lessons": [
+        {
+          "id": "p5-occupied",
+          "title": [
+            "Space occupied",
+            "佔據的空間"
+          ]
+        },
+        {
+          "id": "p5-comparevolume",
+          "title": [
+            "Compare volumes",
+            "比較體積"
+          ]
+        },
+        {
+          "id": "p5-unitcube",
+          "title": [
+            "Build cubic centimetres",
+            "砌出立方厘米"
+          ]
+        },
+        {
+          "id": "p5-hiddenlayers",
+          "title": [
+            "Count hidden cubes and layers",
+            "數隱藏方塊及分層"
+          ]
+        },
+        {
+          "id": "p5-cubicmetre",
+          "title": [
+            "Picture a cubic metre",
+            "認識一立方米"
+          ]
+        },
+        {
+          "id": "p5-volumerule",
+          "title": [
+            "Cube and cuboid volume",
+            "正方體及長方體體積"
+          ]
+        },
+        {
+          "id": "p5-compositevolume",
+          "title": [
+            "Combine simple solids",
+            "拼合簡單立體"
+          ]
+        }
+      ]
     }
   ]
 };
