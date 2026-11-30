@@ -1,6 +1,6 @@
 {
   "topic": "P6 angles",
-  "status": "local-validation-in-progress",
+  "status": "published-and-verified",
   "baseline": "616a6d274edb81ebc72a8a62ca477e7cf5947437",
   "lessons": 6,
   "guided": 12,
@@ -18,7 +18,12 @@
       "count": 130,
       "failures": [],
       "restored": true,
-      "nonOwnedStorageUnchanged": true
+      "nonOwnedStorageUnchanged": true,
+      "finalAffectedReruns": [
+        "Drawing original and one revision en",
+        "Drawing original and one revision zh",
+        "Reset clears preview only after successful save check"
+      ]
     },
     "equations": {
       "count": 145,
@@ -39,7 +44,26 @@
       "nonOwnedStorageUnchanged": true
     }
   },
-  "public": {},
+  "public": {
+    "angles": {
+      "count": 130,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "equations": {
+      "count": 145,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "percentuse": {
+      "count": 117,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    }
+  },
   "fixes": [
     {
       "stage": "static",
@@ -50,6 +74,16 @@
       "stage": "manual phone keyboard check",
       "failure": "Native selects without explicit default selected options marked a blank drawing form dirty.",
       "resolution": "Explicit baseline and arc defaults; added untouched/reset cleanliness checks. Corrected model and harness URLs refreshed before public validation."
+    },
+    {
+      "stage": "public file verification",
+      "failure": "Raw comparisons used Windows CRLF working files while the connector published LF text.",
+      "resolution": "Confirmed text identity, normalized intended files to LF and repeated strict byte comparisons. Original failed report retained locally."
+    },
+    {
+      "stage": "deployment status",
+      "failure": "Unauthenticated GitHub Actions API rate limited with HTTP 403.",
+      "resolution": "Exact corrected runtime commit link and Status Success observed on the public Actions run page."
     }
   ],
   "limits": [
@@ -57,5 +91,25 @@
     "Independent mathematics and Traditional Chinese review",
     "Screen-reader listening",
     "Physical printing and real protractor construction"
-  ]
+  ],
+  "runtimeCommit": "32dc782369647861f82621eb1d04a9cfd1500420",
+  "selectedDistinctBrowserCases": 784,
+  "publicFiles": 65,
+  "versionedAssets": 13,
+  "documentationLinks": 446,
+  "manual": {
+    "localChinesePhone": {
+      "width": 360,
+      "overflow": false,
+      "scaleLabelsMovedClear": true
+    },
+    "localEnglishKeyboard": {
+      "reflexTarget": 247,
+      "smallMark": 113,
+      "previewMatched": true,
+      "previewSavedAutomatically": false,
+      "unsavedPreviewProtected": true
+    },
+    "finalLivePhone": "See completion evidence after final document deployment"
+  }
 }

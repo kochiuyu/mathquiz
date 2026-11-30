@@ -35,7 +35,11 @@ Explicit topic paths and inferred lesson links select the correct data/store/mod
 
 ## Verification
 
-Local checks are complete; public deployment verification remains in progress. All 86 static gates, 78 authored task contracts and 126 independent geometry cases passed. The selected browser suites cover angles, equations, percentage applications, earlier-grade navigation and record protection. An equation-suite navigation timeout passed its exact rerun. [Machine evidence](p6-angles-guided-evidence.json) and [independent geometry evidence](p6-angles-independent-evidence.json) distinguish selected checks from human observation.
+**784 selected local/public browser cases verified**: 130 angle, 145 equation and 117 percentage-application cases on each origin. The one local equation navigation timeout passed its exact rerun. The final drawing-default checks passed exact local reruns and the public angle suite. Test records were restored; earlier non-owned storage remained unchanged.
+
+All **86 static gates**, **78 authored task contracts**, **126 independent geometry cases**, **65 published-file readbacks**, **13 exact versioned asset URLs** and **446 selected documentation links** passed. Source comparisons preserve earlier data, stores and the practice bank. Repository readbacks matched the corrected runtime files.
+
+The phone keyboard check exposed default select options being treated as dirty on an untouched builder; explicit defaults fixed this, with an added reset/draft regression. Protractor endpoint letters were moved outside the number scales. Initial raw file comparisons found Windows/GitHub line-ending differences; normalization and strict byte rechecks resolved them. The rate-limited public Actions API was replaced by an exact-commit check on the public Actions run page. [Machine evidence](p6-angles-guided-evidence.json) and [independent geometry evidence](p6-angles-independent-evidence.json) retain the scope and fixes.
 
 The independent geometry check reconstructs angles from Cartesian ray endpoints using a vector dot product. It covers both baseline directions, rotations, acute/obtuse/straight/reflex angles and near-boundary values. Exact check signatures are compared with the new lesson tasks; this does not certify unseen exposure to every earlier question or paraphrase.
 
