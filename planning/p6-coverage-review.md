@@ -311,6 +311,8 @@ All seventeen model-helper destinations resolve to a lesson in their own topic. 
 
 ## Separate application-review contract
 
+**Implementation update, 1 December 2026:** [P6 application review](p6-review-release.md) implements the contract below. See that release for current validation status; this document retains the original resource review findings.
+
 Build **24 fresh bilingual screen tasks in twelve freely chosen two-task sessions**, **ten practical stations**, and a cross-topic inquiry record. These counts are a manageable design choice, not a curriculum requirement. Keep pupil instructions short, one action at a time, with optional hints and adult interpretation. Required estimates and reasoning stay visible. Permit oral/drawn evidence with labelled transcription and actual help recorded.
 
 ### Screen sample

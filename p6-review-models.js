@@ -1,0 +1,35 @@
+((root)=>{'use strict';
+const E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function diagram(q,lang='en'){
+ const T=(a,b)=>lang==='zh'?b:a,txt=(x,y,s,extra='')=>`<text x="${x}" y="${y}" font-size="15" fill="#173f49" ${extra}>${E(s)}</text>`,path=(d,fill='none',extra='')=>`<path d="${d}" fill="${fill}" stroke="#173f49" stroke-width="2" ${extra}/>`,svg=(label,body,height=300,caption='')=>`<figure class="review-figure"><svg viewBox="0 0 460 ${height}" role="img" aria-label="${E(label)}">${body}</svg>${caption?'<figcaption>'+E(caption)+'</figcaption>':''}</figure>`;
+ if(q.diagram==='protractor'){
+ const p=(a,r)=>[200+Math.sin(a*Math.PI/180)*r,175-Math.cos(a*Math.PI/180)*r],line=(a,r1,r2)=>{const u=p(a,r1),v=p(a,r2);return path(`M${u}L${v}`);};
+ let b=path('M200 25 A150 150 0 0 1 200 325')+path('M200 25V325','none','stroke-dasharray="4 4"');
+ for(let a=0;a<=180;a+=10){b+=line(a,a%30?143:136,150);if(a%30===0){const[x,y]=p(a,119);b+=txt(x,y+5,String(a),'text-anchor="middle"');}}
+ b+=line(0,0,164)+line(120,0,164)+txt(185,183,'O')+txt(185,15,'A')+txt(350,272,'B')+path('M200 125 A50 50 0 0 1 243.301 200');
+ return svg(T('Rotated protractor centred at O. Zero and OA point up. The numbered scale increases clockwise on the right, through 90 to 180 below. OB meets the 120 tick. Find the small and reflex openings.','量角器中心O，0及OA向上；右邊刻度順時針由0經90至下方180。OB通過120刻度。找較小角和反角。'),b,350);
+ }
+ if(q.diagram==='tank')return svg(T('Example readings in a tank with inside base 12 by 8 cm: dashed original water depth 3.5 cm, first depth 5 cm and final depth 5.75 cm after a second stone. No overflow.','示例水槽內底12乘8厘米，虛線原水深3.5厘米，第一石後5厘米，第二石後5.75厘米，無溢漏。'),path('M100 30V230H335V30')+path('M101 57.5H334V229H101Z','#c5e7ec')+path('M100 80H335','none','stroke-dasharray="3 3"')+path('M100 125H335','none','stroke-dasharray="6 4"')+path('M170 220Q140 180 200 165Q265 175 240 220Z','#dbbd91')+`<ellipse cx="285" cy="209" rx="23" ry="17" fill="#d9a66b" stroke="#173f49"/>`+txt(195,207,'1')+txt(280,214,'2')+txt(345,59,'5.75 cm')+txt(345,86,'5 cm')+txt(345,131,'3.5 cm')+txt(140,260,'12 cm × 8 cm'),285,T('Example record, not your measurement.','示例紀錄，並非你的實測。'));
+ if(q.diagram==='boundary')return svg(T('An 18 by 8 cm rectangle with a semicircle attached on the right along the 8 cm side. On the left a rectangular notch is 3 cm high and 2 cm deep. Trace the complete exposed boundary including the notch.','18乘8厘米長方形右邊8厘米邊接半圓；左邊凹口高3厘米、深2厘米。沿整個外邊，包括凹口。'),path('M60 50H330A60 60 0 0 1 330 170H60V132.5H90V87.5H60Z','#dcefed')+path('M330 50V170','none','stroke-dasharray="5 5"')+txt(180,35,'18 cm')+txt(340,115,'8 cm')+txt(1,117,'3 cm')+txt(65,153,'2 cm'),210,T('Not actual size. Dashed diameter is inside.','非實際大小，虛線直徑在內部。'));
+ if(q.diagram==='cutouts')return svg(T('A 14 cm square with two disjoint circles inside. Each circle radius is 3 cm. The square outside both circles is shaded.','14厘米正方形內有兩個不重疊圓，每圓半徑3厘米；兩圓外正方形部分有陰影。'),path('M100 25H310V235H100Z','#c5e7ec')+`<circle cx="155" cy="80" r="45" fill="white" stroke="#173f49" stroke-width="2"/><circle cx="255" cy="180" r="45" fill="white" stroke="#173f49" stroke-width="2"/>`+path('M155 80H200')+path('M255 180H300')+txt(155,72,'3 cm')+txt(255,172,'3 cm')+txt(170,262,'14 cm'),285);
+ const graph=(times,series,maximum,ylab,xlab)=>{
+ const x=t=>60+t/times.at(-1)*340,y=n=>245-n/maximum*200;
+ let b=path('M60 35V245H400');for(let i=0;i<=5;i++){const n=maximum*i/5;b+=path(`M60 ${y(n)}H400`,'none','stroke-opacity=".15"')+txt(50,y(n)+5,String(n),'text-anchor="end"');}
+ for(const t of times)b+=path(`M${x(t)} 245v5`)+txt(x(t),269,String(t),'text-anchor="middle"');
+ series.forEach((s,j)=>{const color=j?'#9b4b10':'#176a7b';b+=`<polyline data-series="${j}" points="${times.map((t,i)=>x(t)+','+y(s.values[i])).join(' ')}" fill="none" stroke="${color}" stroke-width="3" ${j?'stroke-dasharray="7 4"':''}/>`;times.forEach((t,i)=>b+=`<circle cx="${x(t)}" cy="${y(s.values[i])}" r="4" fill="${color}"/>`);b+=txt(170+j*120,20,s.name);});return b+txt(60,38,ylab)+txt(170,297,xlab);
+ };
+ if(q.diagram==='journey')return svg(T('Example distance from start graph. Minutes: 0, 6, 10, 13, 15. Distances in metres: 0, 180, 180, 60, 60. Straight segments connect the points.','離起點距離示例圖：第0、6、10、13、15分鐘，分別0、180、180、60、60米，各點用直線連接。'),graph([0,6,10,13,15],[{name:T('Distance from start','離起點距離'),values:[0,180,180,60,60]}],200,T('m','米'),T('Time (min)','時間（分鐘）')),320);
+ if(q.diagram==='falseaxis')return svg(T('Parallelogram vertices (60,180), (300,180), (380,60), (140,60) in drawing coordinates. Dashed diagonal joins (60,180) to (380,60). Opposite sides are parallel. P is this parallelogram. R below is a 240 by 120 rectangle with a horizontal midline. Both shapes have equal area.','平行四邊形頂點依圖座標為(60,180)、(300,180)、(380,60)、(140,60)。虛線連(60,180)至(380,60)，對邊平行。這是P；下方R為240乘120長方形，有橫中線。兩圖面積相等。'),path('M60 180H300L380 60H140Z','#dcefed')+path('M60 180L380 60','none','stroke-dasharray="7 5"')+txt(60,35,'P')+path('M60 270H300V390H60Z','#dcefed')+path('M60 330H300','none','stroke-dasharray="7 5"')+txt(60,250,'R'),420,T('P and R have equal base lengths and equal perpendicular heights.','P與R底長相同，垂直高相同。'));
+ if(q.diagram==='mirror'){
+ const cells=['A1','B1','B2','C2','C3','D3'];let b='';for(let c=0;c<5;c++)b+=txt(105+c*48,20,'ABCDE'[c],'text-anchor="middle"');
+ for(let r=1;r<=6;r++){b+=txt(57,18+r*40,String(r));for(let c=0;c<5;c++)b+=`<rect data-cell="${'ABCDE'[c]+r}" x="${81+c*48}" y="${30+(r-1)*40}" width="48" height="40" fill="${cells.includes('ABCDE'[c]+r)?'#3c8993':'white'}" stroke="#173f49"/>`;}
+ b+=path('M65 150H338','none','stroke-dasharray="8 4"');return svg(T('Grid columns A to E, rows 1 to 6 from top. Shaded cells A1, B1, B2, C2, C3, D3. Horizontal mirror line lies between rows 3 and 4. Lower half is blank.','格列A至E，行由上至下1至6；已塗A1、B1、B2、C2、C3、D3。橫對稱軸在第3與4行之間，下半留白。'),b,295);
+ }
+ if(q.diagram==='lines')return svg(T('Example temperature graph. At minutes 0, 2, 5, 9: A is 18,22,23,21 degrees C; B is 20,21,25,22 degrees C. Solid blue A; dashed orange B. Actual time spacing is used.','示例溫度圖，第0、2、5、9分鐘：A為18、22、23、21°C，B為20、21、25、22°C。A藍實線，B橙虛線，按實際時間間距。'),graph([0,2,5,9],[{name:'A ━',values:[18,22,23,21]},{name:'B ┄',values:[20,21,25,22]}],30,'°C',T('Time (min)','時間（分鐘）')),320);
+ if(q.diagram==='pies'){
+ let b='';[[130,30,'A',80],[330,45,'B','?']].forEach(([cx,p,name,total])=>{const a=p/100*Math.PI*2,x=cx+70*Math.sin(a),y=115-70*Math.cos(a);b+=`<circle cx="${cx}" cy="115" r="70" fill="#f1f3ed" stroke="#173f49"/>`+path(`M${cx} 115V45A70 70 0 0 1 ${x} ${y}Z`,'#70afb5')+txt(cx,25,name+' · '+T('total ','總數 ')+total,'text-anchor="middle"')+txt(cx,215,p+'% '+T('walk','步行'),'text-anchor="middle"');});return svg(T('Example pies. A total 80, walking 30%. B total unknown, walking 45%. The other sectors mean not walking.','示例圓形圖：A總數80，步行30%；B總數不詳，步行45%。其餘部分為非步行。'),b,245);
+ }
+ return '';
+}
+root.MathQuizP6ReviewModels={diagram};if(typeof module!=='undefined')module.exports=root.MathQuizP6ReviewModels;
+})(typeof window!=='undefined'?window:globalThis);

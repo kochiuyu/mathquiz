@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-01",
+  "baseline": "725b89037e1f00abf65b94648cdef0f2c72bdcc4",
+  "scope": {
+    "tasks": 24,
+    "sessions": 12,
+    "stations": 10,
+    "objectiveObservationFields": 43,
+    "pupilProfiles": 3
+  },
+  "initialLocal": {
+    "count": 202,
+    "failed": [
+      {
+        "name": "Bank review link en",
+        "error": "bank links to review"
+      },
+      {
+        "name": "Bank review link zh",
+        "error": "bank links to review"
+      }
+    ],
+    "restored": true,
+    "normalUnchanged": true
+  },
+  "local": {
+    "count": 202,
+    "passedInitially": 201,
+    "failed": [
+      {
+        "name": "Fresh expected response zh a1",
+        "error": "Navigation timeout lang=zh&session=packs"
+      }
+    ],
+    "reruns": [
+      {
+        "name": "Fresh expected response zh a1",
+        "pass": true,
+        "restored": true,
+        "normalUnchanged": true
+      }
+    ],
+    "verifiedDistinct": 202,
+    "restored": true,
+    "normalUnchanged": true,
+    "normalCount": 0
+  },
+  "public": null,
+  "staticGates": 12,
+  "sourceScreen": {
+    "guided": 1209,
+    "bank": 6156,
+    "modelActivitySeedFiles": 94,
+    "exactPromptMatches": 0
+  },
+  "manual": {
+    "phone": [
+      360,
+      800
+    ],
+    "language": "zh-HK",
+    "noHorizontalOverflow": true,
+    "screenshot": "browser-screenshots/screenshot-2026-12-01T15-19-22-158Z-71a34061.png"
+  },
+  "limits": [
+    "No actual pupil performance read or inferred",
+    "Classroom/physical/print trials pending",
+    "Independent mathematical and Traditional Chinese review pending",
+    "Screen-reader listening pending",
+    "Personal prior exposure unknown"
+  ],
+  "publication": "pending",
+  "intermediateLocal": {
+    "count": 202,
+    "passedInitially": 201,
+    "failed": [
+      {
+        "name": "Fresh expected response zh b1",
+        "error": "Navigation timeout lang=zh&session=matching"
+      }
+    ],
+    "reruns": [
+      {
+        "name": "Fresh expected response zh b1",
+        "pass": true,
+        "restored": true,
+        "normalUnchanged": true
+      }
+    ],
+    "verifiedDistinct": 202,
+    "restored": true,
+    "normalUnchanged": true,
+    "normalCount": 0
+  },
+  "validation": {
+    "baseline": "725b89037e1f00abf65b94648cdef0f2c72bdcc4",
+    "baselineFiles": 1459,
+    "unchanged": 1450,
+    "modified": [
+      "README.md",
+      "learner-ui.js",
+      "p6-learn.html",
+      "p6-learn.js",
+      "p6-skill-levels.html",
+      "p6-skill-levels.js",
+      "planning/p4-p6-guided-sequence.md",
+      "planning/p6-coverage-review.md",
+      "planning/p6-guided-learning-plan.md"
+    ],
+    "added": [
+      "p6-review-data.js",
+      "p6-review-models.js",
+      "p6-review-store.js",
+      "p6-review.css",
+      "p6-review.html",
+      "p6-review.js",
+      "planning/p6-review-demand-screen.json",
+      "planning/p6-review-evidence.json",
+      "planning/p6-review-novelty.json",
+      "planning/p6-review-release.md",
+      "tests/p6-review-blocked.html",
+      "tests/p6-review-browser.js",
+      "tests/p6-review-demand-screen.cjs",
+      "tests/p6-review-novelty.cjs",
+      "tests/p6-review-static.cjs",
+      "tests/p6-review.html"
+    ],
+    "removed": [],
+    "links": 741,
+    "sourceHashesMatched": 114,
+    "existingTeachingAndStoresUnchanged": true
+  }
+}

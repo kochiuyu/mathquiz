@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**1 December 2026: separate P6 application review built.** [Open review](p6-review.html) · [Release](planning/p6-review-release.md) · [Evidence](planning/p6-review-evidence.json).
+
+**24 bilingual tasks in twelve short sessions, ten practical stations and inquiry records.** First responses, supported retries and original predictions remain separate. Per-objective observations cover all 43 P6 objectives without automatically certifying attainment. Earlier saved work is preserved.
+
+Local checks verified; publication and live verification are in progress. Classroom trials and independent reviews remain pending.
+
+**Next unfinished step after this release: broader learner revisions informed by pupil use, starting with P1–P3 reading load and navigation.** P4–P6 teaching sequences and separate application reviews are implemented. No automatic year-readiness gate is added.
+
+## Previous whole-P6 review handoff
+
 **1 December 2026: whole-P6 coverage, inquiry and readiness review completed.** [Read the review](planning/p6-coverage-review.md) · [Evidence](planning/p6-coverage-evidence.json).
 
 All **43 objectives across fifteen content units** have resources in **93 lessons and seventeen routes**. Seventeen topic investigations and the paper inquiry support integrated inquiry. No exact repeat was found between the **186 sample checks** and **1,023 guided/practice tasks** under the documented comparisons; this does not prove unseen transfer.

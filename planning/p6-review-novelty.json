@@ -1,0 +1,2368 @@
+{
+  "counts": {
+    "guided": 1209,
+    "bank": 6156,
+    "modelActivitySeedFiles": 94
+  },
+  "method": "Both language complete prompts compared with all 1,209 P6 tasks, P4/P5/P6 banks, model/preset/seed code and activity sheets/keys. Five nearest lexical candidates retained per item for semantic response-demand review. Same underlying mathematical skills are expected; exact text matching alone is not freshness.",
+  "items": [
+    {
+      "id": "a1",
+      "prompt": [
+        "There is 19.8 m of ribbon. Keep at least 1.2 m unused. Each display uses 2.4 m. How many complete displays can you make? How much ribbon remains?",
+        "有19.8米絲帶，最少保留1.2米不用。每個展示用2.4米。最多做多少個完整展示？剩下多少米？"
+      ],
+      "response": {
+        "kind": "pair",
+        "parts": [
+          {
+            "kind": "number"
+          },
+          {
+            "kind": "decimal"
+          }
+        ],
+        "reason": true,
+        "estimate": true
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-decdivide6a-normal-7",
+          "similarity": 0.25,
+          "question": {
+            "prompt": [
+              "There is 9 kg of clay. Each equal portion measures 0.25 kg. How many complete portions can be made? There is no remainder.",
+              "共有9公斤黏土，每份為0.25公斤，可分成多少完整份？沒有餘量。"
+            ],
+            "payloadSha256": "a258ab24af091b2ddf2a6ea7f8fe449639a19e2b25bbaf733ac75def94ddbab6"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-decdivide6a-normal-8",
+          "similarity": 0.25,
+          "question": {
+            "prompt": [
+              "There is 11 m of wire. Each equal portion measures 0.5 m. How many complete portions can be made? There is no remainder.",
+              "共有11米電線，每份為0.5米，可分成多少完整份？沒有餘量。"
+            ],
+            "payloadSha256": "6d1a617ed6515bf82a42375a46593f6090afc249839c5f884735209924e73ed7"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-decdivide6a-normal-9",
+          "similarity": 0.25,
+          "question": {
+            "prompt": [
+              "There is 8 L of paint. Each equal portion measures 0.25 L. How many complete portions can be made? There is no remainder.",
+              "共有8升顏料，每份為0.25升，可分成多少完整份？沒有餘量。"
+            ],
+            "payloadSha256": "2bffd0851efb04db0cc174be8c4922a08209ad1d2ddc5d074f9451079aba5f1f"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-decdivide6a-normal-10",
+          "similarity": 0.25,
+          "question": {
+            "prompt": [
+              "There is 17 kg of rice. Each equal portion measures 0.5 kg. How many complete portions can be made? There is no remainder.",
+              "共有17公斤米，每份為0.5公斤，可分成多少完整份？沒有餘量。"
+            ],
+            "payloadSha256": "81c66fbdfec0f4d69d11bbca17999f9cdbeb6b3f53393433bd289eb0a9dab09e"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-decdivide6a-normal-11",
+          "similarity": 0.25,
+          "question": {
+            "prompt": [
+              "There is 8.1 L of oil. Each equal portion measures 0.9 L. How many complete portions can be made? There is no remainder.",
+              "共有8.1升油，每份為0.9升，可分成多少完整份？沒有餘量。"
+            ],
+            "payloadSha256": "c60e279f40b578ac5e071581530406716a331f7e009bea80cee14e1589288d2b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "a2",
+      "prompt": [
+        "Share three 1.8 L jugs equally among four pots. Then remove 0.25 L from each pot. Find the amount in one pot and the total left.",
+        "三壺各1.8升水平均分入四個盆，再從每盆取走0.25升。每盆及四盆合共剩多少升？"
+      ],
+      "response": {
+        "kind": "pair",
+        "parts": [
+          {
+            "kind": "decimal"
+          },
+          {
+            "kind": "decimal"
+          }
+        ],
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-equationcontext5a-normal-12",
+          "similarity": 0.23529411764705882,
+          "question": {
+            "prompt": [
+              "x counters are shared equally among 4 pupils. Each gives away 5 counters and has 1 left. Use the original relationship to find the missing value x, then check both sides.",
+              "x個棋子平均分給4名學生，每人送出5個後餘1個。用原來關係求出x，再驗算兩邊。"
+            ],
+            "payloadSha256": "f03c49d6aba2073fd808b36e5f7894febdc926cc8bd753e09f3d27b591192f22"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-equationcontext5a-normal-10",
+          "similarity": 0.2222222222222222,
+          "question": {
+            "prompt": [
+              "x counters are shared equally among 3 pupils. Each gets 5 counters. Find x and check the original relationship.",
+              "x個棋子平均分給3名學生，每人得5個。求x並驗算原來關係。"
+            ],
+            "payloadSha256": "8cdeabb35db63247d7d34018276cdeae25ad13fe2c70e2fbe9749053d6f0f958"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-equationcontext5a-easy-10",
+          "similarity": 0.21621621621621623,
+          "question": {
+            "prompt": [
+              "x counters are shared equally among 3 pupils. Each gets 5 counters. Find x and check the original relationship. Guided step: State the unknown, represent the stated total or remaining quantity, then check using the context.",
+              "x個棋子平均分給3名學生，每人得5個。求x並驗算原來關係。 引導：先確定未知數，表示已知總量或餘量，最後按情境驗算。"
+            ],
+            "payloadSha256": "93f31bca7e08d3aa4ee54761ecae50ce2a513e6858afde510cbdfd7298c71f89"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-productstory5b-normal-1",
+          "similarity": 0.20833333333333334,
+          "question": {
+            "prompt": [
+              "3 equal amounts each measure 1/2 m. Find the total amount in lowest terms.",
+              "3份相同的量，每份是1/2米。求總量，以最簡形式作答。"
+            ],
+            "payloadSha256": "0be1038e4c03c6c178be09a00da10ca469b31106b9d64920059455178e324d08"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-productstory5b-normal-2",
+          "similarity": 0.20833333333333334,
+          "question": {
+            "prompt": [
+              "4 equal amounts each measure 2/3 L. Find the total amount in lowest terms.",
+              "4份相同的量，每份是2/3升。求總量，以最簡形式作答。"
+            ],
+            "payloadSha256": "8a9c2ec932d610177493e0c36959ceed0630a3edffd766f194bd801f73c0db0e"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b1",
+      "prompt": [
+        "Share 0.65 L equally between two cups. Write one cup’s amount as a fraction of a litre in lowest terms, then as a decimal.",
+        "0.65升平均分入兩杯。把每杯的升數寫成最簡分數，再寫成小數。"
+      ],
+      "response": {
+        "kind": "pair",
+        "parts": [
+          {
+            "kind": "fraction"
+          },
+          {
+            "kind": "decimal"
+          }
+        ],
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-conversion-data.js",
+          "id": "p6-decimalfraction-easy-1",
+          "similarity": 0.2777777777777778,
+          "question": {
+            "prompt": [
+              "Write 0.8 as a fraction in lowest terms. Count the decimal places.",
+              "把0.8化為最簡分數。數小數位數。"
+            ],
+            "kind": "fraction",
+            "payloadSha256": "6a2da6a52548d5a65ad004650290e54c53a6c745be9298c5de8ef6d6adb3b54a"
+          }
+        },
+        {
+          "file": "p6-conversion-data.js",
+          "id": "p6-decimalfraction-easy-2",
+          "similarity": 0.2777777777777778,
+          "question": {
+            "prompt": [
+              "Write 0.45 as a fraction in lowest terms. Count the decimal places.",
+              "把0.45化為最簡分數。數小數位數。"
+            ],
+            "kind": "fraction",
+            "payloadSha256": "63517d8ce5427d2b36dd39cdc7b0764eb93f3877281d9ac5d6283e519e6c2d53"
+          }
+        },
+        {
+          "file": "p6-conversion-data.js",
+          "id": "p6-decimalfraction-easy-3",
+          "similarity": 0.2777777777777778,
+          "question": {
+            "prompt": [
+              "Write 0.125 as a fraction in lowest terms. Count the decimal places.",
+              "把0.125化為最簡分數。數小數位數。"
+            ],
+            "kind": "fraction",
+            "payloadSha256": "c23d7568e49e7200cd23686870bb2533bf4e71481879342a4d3878b5663e3e3a"
+          }
+        },
+        {
+          "file": "p6-conversion-data.js",
+          "id": "p6-decimalfraction-together-1",
+          "similarity": 0.26666666666666666,
+          "question": {
+            "prompt": [
+              "Write 0.7 as a fraction in lowest terms.",
+              "把0.7化為最簡分數。"
+            ],
+            "kind": "fraction",
+            "payloadSha256": "80c8b0f1fe0bdd8bfa16ac76ea92b67c30435bcc2a2406d999842d8e308d212c"
+          }
+        },
+        {
+          "file": "p6-conversion-data.js",
+          "id": "p6-decimalfraction-together-2",
+          "similarity": 0.26666666666666666,
+          "question": {
+            "prompt": [
+              "Write 0.24 as a fraction in lowest terms.",
+              "把0.24化為最簡分數。"
+            ],
+            "kind": "fraction",
+            "payloadSha256": "d6fbf138708b722fe1060265a4dcc03ee14f94ca1d8a051e7ee0bf7e27a0317e"
+          }
+        }
+      ]
+    },
+    {
+      "id": "b2",
+      "prompt": [
+        "Strip A is 3/8 m; strip B is 0.38 m. Rounded to hundredths, both labels say 0.38 m. Which is longer, and by how many metres? Explain why the labels hide the difference.",
+        "A帶長3/8米，B帶長0.38米。取至百分位，兩標籤均為0.38米。哪條較長，差多少米？解釋標籤為何隱藏差異。"
+      ],
+      "response": {
+        "kind": "pair",
+        "parts": [
+          {
+            "kind": "label"
+          },
+          {
+            "kind": "decimal"
+          }
+        ],
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-piecharts-data.js",
+          "id": "p6-piepercent-easy-3",
+          "similarity": 0.23809523809523808,
+          "question": {
+            "prompt": [
+              "How many pupils is the difference between Stories and Comics?",
+              "故事和漫畫的人數相差多少？"
+            ],
+            "kind": "value",
+            "payloadSha256": "84587221c8695548ce678e3bde39646681e1f5c4a675946d063de22c6ca2dc0f"
+          }
+        },
+        {
+          "file": "p6-piecharts-data.js",
+          "id": "p6-piepercent-difficult-1",
+          "similarity": 0.23809523809523808,
+          "question": {
+            "prompt": [
+              "How many pupils is the difference between Park and Museum?",
+              "公園和博物館的人數相差多少？"
+            ],
+            "kind": "value",
+            "payloadSha256": "3c92274790541ca13e8f39e5da26ce4d2a035172d6500b6989e2a522bf608b0b"
+          }
+        },
+        {
+          "file": "p6-piecharts-data.js",
+          "id": "p6-picheck-4",
+          "similarity": 0.23809523809523808,
+          "question": {
+            "prompt": [
+              "How many pupils is the difference between Badminton and Basketball?",
+              "羽毛球和籃球的人數相差多少？"
+            ],
+            "kind": "value",
+            "payloadSha256": "dfe42bca604af06b95c58d06e72a6876fa59774573b58cb926a9968367fd1138"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-compoundcompare5a-normal-1",
+          "similarity": 0.21739130434782608,
+          "question": {
+            "prompt": [
+              "Supplied example data. In category A, how many visits is the difference between X and Y?",
+              "提供的示例數據。類別A中，X、Y兩組相差多少次到訪？"
+            ],
+            "payloadSha256": "13f7e91bd806528a36a7255c1d4a9700defe8c7c4426f389b826740c67bd28dd"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-compoundcompare5a-normal-2",
+          "similarity": 0.21739130434782608,
+          "question": {
+            "prompt": [
+              "Supplied example data. In category B, how many visits is the difference between X and Y?",
+              "提供的示例數據。類別B中，X、Y兩組相差多少次到訪？"
+            ],
+            "payloadSha256": "bbeaf7d0720ed0dfa76b2637550770300782bace8abea0c16cd255f931097d3f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c1",
+      "prompt": [
+        "A sample label says 0.4% of 2,500 seeds sprouted. A pupil used 0.4 × 2,500. Repair the decimal multiplier and find the number of seeds.",
+        "示例標籤：2 500粒種子有0.4%發芽。有人列式0.4 × 2 500。改正小數乘數，再找發芽粒數。"
+      ],
+      "response": {
+        "kind": "pair",
+        "parts": [
+          {
+            "kind": "decimal"
+          },
+          {
+            "kind": "number"
+          }
+        ],
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-pctfraction6a-normal-2",
+          "similarity": 0.21052631578947367,
+          "question": {
+            "prompt": [
+              "In a seeds comparison, convert 1/125 to a percentage. Enter the number before % as a decimal.",
+              "比較種子時，把1/125化成百分數，填百分號前的小數。"
+            ],
+            "payloadSha256": "0d550fc8b9bd14c43820b61d14e50375a48c6f46efe0f3e7b77001479c6b2649"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-lettermeaning5a-difficult-1",
+          "similarity": 0.2,
+          "question": {
+            "prompt": [
+              "x represents a number, not a unit label. For this case x=2. Find 2*x. Complete the answer and the extra checks below.",
+              "x代表一個數，不是單位標籤。這次x=2，求2*x。 完成答案及下方的額外核對。"
+            ],
+            "payloadSha256": "9eadd87c54f5e35b0f339435074739a103c4373514e1c9b481580af30ca3a727"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-lettermeaning5a-difficult-2",
+          "similarity": 0.2,
+          "question": {
+            "prompt": [
+              "x represents a number, not a unit label. For this case x=3. Find x+2. Complete the answer and the extra checks below.",
+              "x代表一個數，不是單位標籤。這次x=3，求x+2。 完成答案及下方的額外核對。"
+            ],
+            "payloadSha256": "2ad232884f6d6e943399b2717176664c31db19fc709a92edd79171726996411c"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-lettermeaning5a-difficult-3",
+          "similarity": 0.2,
+          "question": {
+            "prompt": [
+              "x represents a number, not a unit label. For this case x=4. Find x-3. Complete the answer and the extra checks below.",
+              "x代表一個數，不是單位標籤。這次x=4，求x-3。 完成答案及下方的額外核對。"
+            ],
+            "payloadSha256": "a27b4f36d740ef31adf3894e70d63a60a5a3eed329c1c438f01a481187ca5be1"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-lettermeaning5a-difficult-4",
+          "similarity": 0.2,
+          "question": {
+            "prompt": [
+              "x represents a number, not a unit label. For this case x=5. Find 2*x. Complete the answer and the extra checks below.",
+              "x代表一個數，不是單位標籤。這次x=5，求2*x。 完成答案及下方的額外核對。"
+            ],
+            "payloadSha256": "c33b97e7d9816d0f8a2a58fdbd90c7d1c88af59c4df0bc63672c3f851aa8bcab"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "prompt": [
+        "A game starts with 80 points. Add 25% of those 80 points, then subtract 12 points. Find the increase and the final score. Name the reference whole.",
+        "遊戲開始有80分，先加原來80分的25%，再扣12分。增加多少分？最後有多少分？說明百分數的整體。"
+      ],
+      "response": {
+        "kind": "pair",
+        "parts": [
+          {
+            "kind": "number"
+          },
+          {
+            "kind": "number"
+          }
+        ],
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-percentuse-data.js",
+          "id": "p6-percentincrease-easy-1",
+          "similarity": 0.2,
+          "question": {
+            "prompt": [
+              "The clay mass is 50 kg. It is increased by 10%. Find the change and new amount. Find the increase from the original amount. Add it to the original.",
+              "黏土重量原有50公斤，增加10%。求改變量及新數量。用原數求增加量，再加回原數。"
+            ],
+            "kind": "fields",
+            "payloadSha256": "27ac8d9bd8b2df4169bf1107bd610f178984252cfcdac6f8d3fa4298c8d99d5a"
+          }
+        },
+        {
+          "file": "p6-percentuse-data.js",
+          "id": "p6-percentincrease-easy-2",
+          "similarity": 0.2,
+          "question": {
+            "prompt": [
+              "The ribbon length is 80 cm. It is increased by 20%. Find the change and new amount. Find the increase from the original amount. Add it to the original.",
+              "絲帶長度原有80厘米，增加20%。求改變量及新數量。用原數求增加量，再加回原數。"
+            ],
+            "kind": "fields",
+            "payloadSha256": "7b0c0ff0141c40b6e05aeddd8e3a59d899a4ef41e283fe216f0d52bc7bd6404a"
+          }
+        },
+        {
+          "file": "p6-percentuse-data.js",
+          "id": "p6-percentincrease-easy-3",
+          "similarity": 0.2,
+          "question": {
+            "prompt": [
+              "The water volume is 24 L. It is increased by 50%. Find the change and new amount. Find the increase from the original amount. Add it to the original.",
+              "水量原有24升，增加50%。求改變量及新數量。用原數求增加量，再加回原數。"
+            ],
+            "kind": "fields",
+            "payloadSha256": "8c9f1de6ebf953862ab70e3e90f5abeec36b1a4e117ddca6eecf79cf52847a34"
+          }
+        },
+        {
+          "file": "p6-percentuse-data.js",
+          "id": "p6-percentestimate-easy-1",
+          "similarity": 0.2,
+          "question": {
+            "prompt": [
+              "The reference clay mass is 98 kg. Find 49% of it. Keep an estimate first. Then calculate using the original whole.",
+              "參考黏土重量是98公斤，求它的49%。先保留估算，再用原來整體計算。"
+            ],
+            "kind": "decimal",
+            "payloadSha256": "e263a42d20f62d6d5887f41b4e4422cf39346a2e6815658562bc2950098fc809"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-tsamodel6a-normal-1",
+          "similarity": 0.2,
+          "question": {
+            "prompt": [
+              "A pupil starts with $5 and saves $2 a day for x days. The total is $13. Choose the equation and find x.",
+              "學生原有5元，每天儲2元，x天後共有13元。選出方程並求x。"
+            ],
+            "payloadSha256": "6012a1d7b8fa57afe555d12dd1ecf4d70c740f90730cc918bcb576858884fdaa"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d1",
+      "prompt": [
+        "Use 35% of a strip, then cut 6 cm from what remains. Now 20 cm is left. Let x be the original length in cm. Write the direct equation for the final piece, solve and substitute.",
+        "紙帶先用了35%，再從餘下部分剪去6厘米，最後剩20厘米。設原長x厘米。列出最後餘長的直接方程，求解並代入。"
+      ],
+      "response": {
+        "kind": "pair",
+        "parts": [
+          {
+            "kind": "equation"
+          },
+          {
+            "kind": "decimal"
+          }
+        ],
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-equationmodel6a-normal-2",
+          "similarity": 0.2571428571428571,
+          "question": {
+            "prompt": [
+              "1/2 of an original ribbon length is 4.5 m. Let x be its original length in metres. Write the direct equation from these quantities, not just x equal to a solved number. Use * or ×, / or ÷; fractions may use parentheses.",
+              "原來絲帶長度的1/2是4.5米，設原長為x米。直接列出題目數量的方程，不只寫x等於已求出的數；乘除可用*、×、/、÷，分數可加括號。"
+            ],
+            "payloadSha256": "013e0e567fde97ab6fd4a25706e8f8328dcf974ae95962f4a5a52391385ad144"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-equationmodel6a-normal-6",
+          "similarity": 0.2571428571428571,
+          "question": {
+            "prompt": [
+              "3/4 of an original ribbon length is 9.75 m. Let x be its original length in metres. Write the direct equation from these quantities, not just x equal to a solved number. Use * or ×, / or ÷; fractions may use parentheses.",
+              "原來絲帶長度的3/4是9.75米，設原長為x米。直接列出題目數量的方程，不只寫x等於已求出的數；乘除可用*、×、/、÷，分數可加括號。"
+            ],
+            "payloadSha256": "eb16dbca49c7cc21f09f5ac7e491229ab9a006b68216ce018608e4d4a01bce0a"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-equationmodel6a-normal-10",
+          "similarity": 0.2571428571428571,
+          "question": {
+            "prompt": [
+              "1/4 of an original ribbon length is 4.25 m. Let x be its original length in metres. Write the direct equation from these quantities, not just x equal to a solved number. Use * or ×, / or ÷; fractions may use parentheses.",
+              "原來絲帶長度的1/4是4.25米，設原長為x米。直接列出題目數量的方程，不只寫x等於已求出的數；乘除可用*、×、/、÷，分數可加括號。"
+            ],
+            "payloadSha256": "09d9b7eb1b5515b82c5f6e0e439e8112ca5fea80a440642da0079df5cf870eb0"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-equationmodel6a-difficult-2",
+          "similarity": 0.25,
+          "question": {
+            "prompt": [
+              "1/2 of an original ribbon length is 4.5 m. Let x be its original length in metres. Write the direct equation from these quantities, not just x equal to a solved number. Use * or ×, / or ÷; fractions may use parentheses. Complete the original task AND the additional checks below.",
+              "原來絲帶長度的1/2是4.5米，設原長為x米。直接列出題目數量的方程，不只寫x等於已求出的數；乘除可用*、×、/、÷，分數可加括號。 完成原題及以下額外核對。"
+            ],
+            "payloadSha256": "55dd79c1e85a198f4ed49093d7073055a44b9463778da9669f4f1ccdc9f4f3a7"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-equationmodel6a-difficult-6",
+          "similarity": 0.25,
+          "question": {
+            "prompt": [
+              "3/4 of an original ribbon length is 9.75 m. Let x be its original length in metres. Write the direct equation from these quantities, not just x equal to a solved number. Use * or ×, / or ÷; fractions may use parentheses. Complete the original task AND the additional checks below.",
+              "原來絲帶長度的3/4是9.75米，設原長為x米。直接列出題目數量的方程，不只寫x等於已求出的數；乘除可用*、×、/、÷，分數可加括號。 完成原題及以下額外核對。"
+            ],
+            "payloadSha256": "4a3df585a5295e36d88f2386a4f8dd76591d7a014f2d66ba1cdec16b7d5271e7"
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2",
+      "prompt": [
+        "A rectangle is (x + 2) cm long and 1.5x cm wide. Its perimeter is 19 cm. Write a perimeter equation, solve for x, and check both side lengths.",
+        "長方形長(x + 2)厘米、闊1.5x厘米，周界19厘米。列周界方程、求x，並檢查兩邊長。"
+      ],
+      "response": {
+        "kind": "pair",
+        "parts": [
+          {
+            "kind": "equation"
+          },
+          {
+            "kind": "decimal"
+          }
+        ],
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-equations-data.js",
+          "id": "p6-shapeequation-easy-1",
+          "similarity": 0.3333333333333333,
+          "question": {
+            "prompt": [
+              "A rectangle has width 2.5 cm and perimeter 12 cm. Its length is x cm. Write an equation and find x.",
+              "長方形闊2.5厘米，周界12厘米，長x厘米。列方程及求x。"
+            ],
+            "kind": 2,
+            "payloadSha256": "a0b0ee51022099c0fd87bb43220e8b4a5d44414b2b7e6e0e952ce8585af9618a"
+          }
+        },
+        {
+          "file": "p6-equations-data.js",
+          "id": "p6-shapeequation-normal-2",
+          "similarity": 0.3333333333333333,
+          "question": {
+            "prompt": [
+              "A rectangle has width 2.5 cm and perimeter 16 cm. Its length is x cm. Write an equation and find x.",
+              "長方形闊2.5厘米，周界16厘米，長x厘米。列方程及求x。"
+            ],
+            "kind": 2,
+            "payloadSha256": "5cdf79f6b3d32e3961d79c69aa09bc0efdf683edb0ad501f13d1fc6079faf695"
+          }
+        },
+        {
+          "file": "p6-equations-data.js",
+          "id": "p6-shapeequation-difficult-3",
+          "similarity": 0.3333333333333333,
+          "question": {
+            "prompt": [
+              "A rectangle has width 2.5 cm and perimeter 20 cm. Its length is x cm. Write an equation and find x.",
+              "長方形闊2.5厘米，周界20厘米，長x厘米。列方程及求x。"
+            ],
+            "kind": 2,
+            "payloadSha256": "5d9a6906b40b5eabc824299099a55b9571b76cea737b8456b9f0804e9fcef805"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-equationcheck6a-normal-3",
+          "similarity": 0.2916666666666667,
+          "question": {
+            "prompt": [
+              "A rectangle has width 1.5 cm and perimeter 23 cm. Let x be its length in centimetres. A correct model is 2*(x+1.5)=23. Solve for x and check the original condition.",
+              "長方形闊1.5厘米，周界23厘米，設長為x厘米。正確模型為2*(x+1.5)=23，求x並驗算原條件。"
+            ],
+            "payloadSha256": "a5399a33a98fffb912a60ec0119fa1dec6b2b5b6fcd2d7efcb0ca8ead354a58b"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-equationcheck6a-normal-7",
+          "similarity": 0.2916666666666667,
+          "question": {
+            "prompt": [
+              "A rectangle has width 0.5 cm and perimeter 29 cm. Let x be its length in centimetres. A correct model is 2*(x+0.5)=29. Solve for x and check the original condition.",
+              "長方形闊0.5厘米，周界29厘米，設長為x厘米。正確模型為2*(x+0.5)=29，求x並驗算原條件。"
+            ],
+            "payloadSha256": "01d534ddbdd4be8ece7715f34a4508469561c1b31103572f3fd3f884849acdbe"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e1",
+      "prompt": [
+        "Read the smaller and reflex openings from OA to OB. A pupil turns the whole page upside down and says the smaller opening becomes 60°. Is that claim right? Explain.",
+        "讀OA至OB的較小角和反角。有人把整頁倒轉後，說較小角變成60°。這說法對嗎？解釋。"
+      ],
+      "response": {
+        "kind": "pair",
+        "parts": [
+          {
+            "kind": "number"
+          },
+          {
+            "kind": "number"
+          }
+        ],
+        "diagram": "protractor",
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-learn-data.js",
+          "id": "p6-scaledown-difficult-1",
+          "similarity": 0.16666666666666666,
+          "question": {
+            "prompt": [
+              "A pupil writes 600 ÷ 1000 = 6. Correct it and explain the place value.",
+              "學生寫600 ÷ 1000 = 6。改正並解釋數位。"
+            ],
+            "kind": "decimal",
+            "payloadSha256": "3833159a6d9a685890f36145095ec52af109d9f7042ce9b2712d4c8e913d32db"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-protractor6a-easy-7",
+          "similarity": 0.16279069767441862,
+          "question": {
+            "prompt": [
+              "Read the marked clockwise turn from ray A to ray B on the rotated dual-scale protractor. Find the reflex angle in degrees. Do not use ray length. Guided step: Find the centre and starting ray. Start at the zero on that ray, follow the marked turn, and distinguish the reflex turn from the smaller one.",
+              "在旋轉的雙刻度量角器上，從射線A沿順時針標記讀至射線B，求反角度數，不以射線長短判斷。 引導：找出頂點及起始射線，從該射線的零度刻度開始，沿標示方向讀數，分清反角及較小的角。"
+            ],
+            "payloadSha256": "dd5ac918403e2b09d3251e49e870c8642c37f5ee510566972d1fab1f78a5571f"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-protractor6a-easy-8",
+          "similarity": 0.16279069767441862,
+          "question": {
+            "prompt": [
+              "Read the marked anticlockwise turn from ray A to ray B on the rotated dual-scale protractor. Find the reflex angle in degrees. Do not use ray length. Guided step: Find the centre and starting ray. Start at the zero on that ray, follow the marked turn, and distinguish the reflex turn from the smaller one.",
+              "在旋轉的雙刻度量角器上，從射線A沿逆時針標記讀至射線B，求反角度數，不以射線長短判斷。 引導：找出頂點及起始射線，從該射線的零度刻度開始，沿標示方向讀數，分清反角及較小的角。"
+            ],
+            "payloadSha256": "baf77ae199271618f322550d0f977f7c3c90194c6fa2df1ebe4c49563f626fbb"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-protractor6a-easy-9",
+          "similarity": 0.16279069767441862,
+          "question": {
+            "prompt": [
+              "Read the marked clockwise turn from ray A to ray B on the rotated dual-scale protractor. Find the reflex angle in degrees. Do not use ray length. Guided step: Find the centre and starting ray. Start at the zero on that ray, follow the marked turn, and distinguish the reflex turn from the smaller one.",
+              "在旋轉的雙刻度量角器上，從射線A沿順時針標記讀至射線B，求反角度數，不以射線長短判斷。 引導：找出頂點及起始射線，從該射線的零度刻度開始，沿標示方向讀數，分清反角及較小的角。"
+            ],
+            "payloadSha256": "609266ea9ad07db103f1ed032ea593983aad58b82704864d075e2e620a27c42a"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-protractor6a-easy-10",
+          "similarity": 0.16279069767441862,
+          "question": {
+            "prompt": [
+              "Read the marked anticlockwise turn from ray A to ray B on the rotated dual-scale protractor. Find the reflex angle in degrees. Do not use ray length. Guided step: Find the centre and starting ray. Start at the zero on that ray, follow the marked turn, and distinguish the reflex turn from the smaller one.",
+              "在旋轉的雙刻度量角器上，從射線A沿逆時針標記讀至射線B，求反角度數，不以射線長短判斷。 引導：找出頂點及起始射線，從該射線的零度刻度開始，沿標示方向讀數，分清反角及較小的角。"
+            ],
+            "payloadSha256": "11d32cbe4f6bce46dbb915eef7f37d318f3d1e5da3e09e5dc7840be143650eb2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e2",
+      "prompt": [
+        "Asked to draw ∠ABC, a pupil draws rays AB and AC from A. Tick both ways to make the name agree with the drawing. Explain the vertex in each repair.",
+        "要畫∠ABC，有人從A畫AB及AC射線。勾選兩個使名稱與圖吻合的方法，分別說明頂點。"
+      ],
+      "response": {
+        "kind": "names",
+        "options": [
+          [
+            "move",
+            [
+              "Redraw from B with rays BA and BC; keep ∠ABC",
+              "從B重畫BA及BC，保留名稱∠ABC"
+            ]
+          ],
+          [
+            "rename",
+            [
+              "Keep the rays and rename it ∠BAC",
+              "保留原射線，改名∠BAC"
+            ]
+          ],
+          [
+            "scale",
+            [
+              "Keep the rays and name; use the other scale",
+              "射線和名稱不變，只換刻度"
+            ]
+          ]
+        ],
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-angleconcept6a-normal-3",
+          "similarity": 0.2,
+          "question": {
+            "prompt": [
+              "In ∠ABC, rays BA and BC meet. Which named point is the vertex?",
+              "∠ABC的射線BA及BC相交，哪一點是頂點？"
+            ],
+            "payloadSha256": "f3b32842b549816a4da0eb9b1df8f457aa530bde073be7749e8ae3d9bc1d83a5"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-angleconcept6a-difficult-3",
+          "similarity": 0.16129032258064516,
+          "question": {
+            "prompt": [
+              "In ∠ABC, rays BA and BC meet. Which named point is the vertex? Complete the original task AND the additional checks below.",
+              "∠ABC的射線BA及BC相交，哪一點是頂點？ 完成原題及以下額外核對。"
+            ],
+            "payloadSha256": "0a70aab98d30b27158b0683c3435e708231c132e2edde0195504221c145b950b"
+          }
+        },
+        {
+          "file": "p6-learn-data.js",
+          "id": "p6-scaledown-difficult-1",
+          "similarity": 0.16,
+          "question": {
+            "prompt": [
+              "A pupil writes 600 ÷ 1000 = 6. Correct it and explain the place value.",
+              "學生寫600 ÷ 1000 = 6。改正並解釋數位。"
+            ],
+            "kind": "decimal",
+            "payloadSha256": "3833159a6d9a685890f36145095ec52af109d9f7042ce9b2712d4c8e913d32db"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-angleconcept6a-normal-7",
+          "similarity": 0.15384615384615385,
+          "question": {
+            "prompt": [
+              "In ∠PQR, rays QP and QR meet. Which named point is the vertex?",
+              "∠PQR的射線QP及QR相交，哪一點是頂點？"
+            ],
+            "payloadSha256": "e4fdb0cee1f30b7b31fb96fc94728a5cacaa6298d6149d7f33498e7564b147b7"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-angleconcept6a-normal-11",
+          "similarity": 0.15384615384615385,
+          "question": {
+            "prompt": [
+              "In ∠XYZ, rays YX and YZ meet. Which named point is the vertex?",
+              "∠XYZ的射線YX及YZ相交，哪一點是頂點？"
+            ],
+            "payloadSha256": "0ede0b647052d62f5e4f5ab5d3af4fcecc1c2a7f760aa3ae3e99478232ba8925"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f1",
+      "prompt": [
+        "Example tank: inside base 12 cm × 8 cm. The first stone raises water from 3.5 to 5 cm. Adding a second raises it to 5.75 cm. Both are fully submerged; no spills. Find the first stone’s volume in cm³ and both stones’ total in L.",
+        "示例水槽內底12 × 8厘米。第一石令水深由3.5升至5厘米；再放第二石升至5.75厘米。兩石完全浸沒且無溢水。第一石體積多少立方厘米？兩石合共多少升？"
+      ],
+      "response": {
+        "kind": "pair",
+        "parts": [
+          {
+            "kind": "number"
+          },
+          {
+            "kind": "decimal"
+          }
+        ],
+        "diagram": "tank",
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-volume-data.js",
+          "id": "p6-tankrise-together-1",
+          "similarity": 0.25925925925925924,
+          "question": {
+            "prompt": [
+              "Tank inside base: 10 × 6 cm. Water depth: 3 → 5 cm after full immersion. Find the solid’s volume.",
+              "水箱內底：10 × 6厘米。完全浸沒後水深由3變成5厘米，求固體體積。"
+            ],
+            "kind": "decimal",
+            "payloadSha256": "4159d79c5a4f75d0b47532e7f4307e7a04ee0f494df797fa6c3554f442362f79"
+          }
+        },
+        {
+          "file": "p6-volume-data.js",
+          "id": "p6-tankrise-together-2",
+          "similarity": 0.25925925925925924,
+          "question": {
+            "prompt": [
+              "Tank inside base: 12 × 5 cm. Water depth: 4 → 7 cm after full immersion. Find the solid’s volume.",
+              "水箱內底：12 × 5厘米。完全浸沒後水深由4變成7厘米，求固體體積。"
+            ],
+            "kind": "decimal",
+            "payloadSha256": "9b08269866b11ba51f9f56e5f14bbc045b2003b193f8e9b0262df28f50b9665d"
+          }
+        },
+        {
+          "file": "p6-volume-data.js",
+          "id": "p6-tankrise-normal-1",
+          "similarity": 0.25925925925925924,
+          "question": {
+            "prompt": [
+              "Tank inside base: 10 × 12 cm. Water depth: 4 → 5.5 cm after full immersion. Find the solid’s volume.",
+              "水箱內底：10 × 12厘米。完全浸沒後水深由4變成5.5厘米，求固體體積。"
+            ],
+            "kind": "decimal",
+            "payloadSha256": "ced335d6b29fb00961c09e63a3585c84452a772b706204baf562c6453a5cabe4"
+          }
+        },
+        {
+          "file": "p6-volume-data.js",
+          "id": "p6-tankrise-normal-2",
+          "similarity": 0.25925925925925924,
+          "question": {
+            "prompt": [
+              "Tank inside base: 16 × 5 cm. Water depth: 2 → 4.5 cm after full immersion. Find the solid’s volume.",
+              "水箱內底：16 × 5厘米。完全浸沒後水深由2變成4.5厘米，求固體體積。"
+            ],
+            "kind": "decimal",
+            "payloadSha256": "8b4b16a514efdbacbbda43a4f381bc8455156fae69aa6f840f225e34669a3b50"
+          }
+        },
+        {
+          "file": "p6-volume-data.js",
+          "id": "p6-tankrise-normal-3",
+          "similarity": 0.25925925925925924,
+          "question": {
+            "prompt": [
+              "Tank inside base: 12 × 9 cm. Water depth: 5 → 6.5 cm after full immersion. Find the solid’s volume.",
+              "水箱內底：12 × 9厘米。完全浸沒後水深由5變成6.5厘米，求固體體積。"
+            ],
+            "kind": "decimal",
+            "payloadSha256": "e7d0930338a8f38044be66b234a87b3fe559e799f627f00fc58949156570e22f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "f2",
+      "prompt": [
+        "Cork floats. Tie it to a 20 cm³ sinker so both are fully underwater. A full overflow cup collects 52 mL; ignore the thread volume. Find the cork’s volume. Would this repair work for dissolving salt? Explain.",
+        "軟木會浮起，把它綁在20立方厘米沉物上，使兩者完全浸沒。滿溢水杯收集52毫升水，忽略線的體積。軟木體積多少？此方法適用於會溶解的鹽嗎？解釋。"
+      ],
+      "response": {
+        "kind": "number",
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-displacementmethod6a-normal-9",
+          "similarity": 0.19444444444444445,
+          "question": {
+            "prompt": [
+              "A steel nut lies fully underwater without dissolving; both water levels are read. Can displaced water measure its full volume?",
+              "鋼螺帽不溶解且完全在水下，前後水位均已讀取。排開的水能量度整件物件的體積嗎？"
+            ],
+            "payloadSha256": "4cd40694206f4a9faf4f34345a9dc311db81764bb895893c12e720f71c479eda"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-displacementmethod6a-difficult-9",
+          "similarity": 0.18604651162790697,
+          "question": {
+            "prompt": [
+              "A steel nut lies fully underwater without dissolving; both water levels are read. Can displaced water measure its full volume? Complete the original task AND the additional checks below.",
+              "鋼螺帽不溶解且完全在水下，前後水位均已讀取。排開的水能量度整件物件的體積嗎？ 完成原題及以下額外核對。"
+            ],
+            "payloadSha256": "74048762ba04d83946e6db4948e945a69ab05ab398d72dd2871c19efec539cd8"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-displacementmethod6a-easy-9",
+          "similarity": 0.1702127659574468,
+          "question": {
+            "prompt": [
+              "A steel nut lies fully underwater without dissolving; both water levels are read. Can displaced water measure its full volume? Guided step: Check whether the water replaces all the solid space and whether the object changes in water.",
+              "鋼螺帽不溶解且完全在水下，前後水位均已讀取。排開的水能量度整件物件的體積嗎？ 引導：檢查水是否被整件固體排開，以及物件會否在水中改變。"
+            ],
+            "payloadSha256": "4718c34bdf1aead26bdb6fe8921575b68dff430bc3f4546544394411a68d8daa"
+          }
+        },
+        {
+          "file": "p6-percent-data.js",
+          "id": "p6-percentwhole-difficult-3",
+          "similarity": 0.15625,
+          "question": {
+            "prompt": [
+              "A full strip is 100%. Half the strip is 50%. If both are drawn twice as long, what is the half-strip percentage? Explain.",
+              "整條紙條是100%，半條是50%。兩條都畫成兩倍長，半條的百分比是多少？請解釋。"
+            ],
+            "kind": "choice",
+            "payloadSha256": "b691bd40c5e0876ad58637088dbd81ae1d2d57234c426f4d54600351648490a1"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-displacementmethod6a-normal-2",
+          "similarity": 0.15151515151515152,
+          "question": {
+            "prompt": [
+              "A sealed cork floats partly above the water. Can displaced water measure its full volume?",
+              "密封軟木部分浮在水面。排開的水能量度整件物件的體積嗎？"
+            ],
+            "payloadSha256": "fb2c4b2ee9dd6afc84424ba00f2838b4c9399f4828b5c345f6b22355ff791573"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g1",
+      "prompt": [
+        "Trace the outside of this sign, including the notch. Use π = 3.14. What is its perimeter? Explain which straight edges and arc you counted.",
+        "沿招牌外邊（包括凹口）走一圈。取π = 3.14。周界是多少？說明所算直邊及圓弧。"
+      ],
+      "response": {
+        "kind": "decimal",
+        "diagram": "boundary",
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-circleboundary6a-normal-1",
+          "similarity": 0.2222222222222222,
+          "question": {
+            "prompt": [
+              "Find the complete outside perimeter of the semicircle. Radius r=2 cm. Include straight outside edges, not interior joins. Use π=3.14.",
+              "求半圓完整外周界。半徑r＝2cm。包括外圍直邊，不計內部接縫，用π＝3.14。"
+            ],
+            "payloadSha256": "97a77ae8e2debb874bca533c19e9a789a8c6f1f5d2ed06e5c3037940eae10700"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-circleboundary6a-normal-5",
+          "similarity": 0.2222222222222222,
+          "question": {
+            "prompt": [
+              "Find the complete outside perimeter of the semicircle. Radius r=6 cm. Include straight outside edges, not interior joins. Use π=3.14.",
+              "求半圓完整外周界。半徑r＝6cm。包括外圍直邊，不計內部接縫，用π＝3.14。"
+            ],
+            "payloadSha256": "2ec25cf19b0fb1f0a9ed1e664940ea26e4f0f5ddbca1c194084089898151ed56"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-circleboundary6a-normal-9",
+          "similarity": 0.2222222222222222,
+          "question": {
+            "prompt": [
+              "Find the complete outside perimeter of the semicircle. Radius r=10 cm. Include straight outside edges, not interior joins. Use π=3.14.",
+              "求半圓完整外周界。半徑r＝10cm。包括外圍直邊，不計內部接縫，用π＝3.14。"
+            ],
+            "payloadSha256": "1fabb63962317a9d770d9306512bbb74c3f10b7a1292ae32ca85008419d957cd"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-circleboundary6a-difficult-1",
+          "similarity": 0.21875,
+          "question": {
+            "prompt": [
+              "Find the complete outside perimeter of the semicircle. Radius r=2 cm. Include straight outside edges, not interior joins. Use π=3.14. Complete the original task AND the additional checks below.",
+              "求半圓完整外周界。半徑r＝2cm。包括外圍直邊，不計內部接縫，用π＝3.14。 完成原題及以下額外核對。"
+            ],
+            "payloadSha256": "a76dc8946c4e5a795d4f6efd294488db6b2c874fda2f958a2395053d5b7fe98f"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-circleboundary6a-difficult-5",
+          "similarity": 0.21875,
+          "question": {
+            "prompt": [
+              "Find the complete outside perimeter of the semicircle. Radius r=6 cm. Include straight outside edges, not interior joins. Use π=3.14. Complete the original task AND the additional checks below.",
+              "求半圓完整外周界。半徑r＝6cm。包括外圍直邊，不計內部接縫，用π＝3.14。 完成原題及以下額外核對。"
+            ],
+            "payloadSha256": "2acf9b9fbf9cd42a5ecc64f7d0f03fd2d39709d7454707e0af9170c4ce02b60b"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "prompt": [
+        "Cut two circles of radius 3 cm from a 14 cm square. They do not overlap and lie inside it. Find the remaining area, using π = 3.14. Does that area alone prove that 46 labels of area 3 cm² will fit? Explain.",
+        "從邊長14厘米的正方形內剪去兩個半徑3厘米的圓，兩圓不重疊。取π = 3.14，剩餘面積是多少？只憑面積可否保證放得下46張各3平方厘米的標籤？解釋。"
+      ],
+      "response": {
+        "kind": "decimal",
+        "diagram": "cutouts",
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-paraarea5a-normal-1",
+          "similarity": 0.17647058823529413,
+          "question": {
+            "prompt": [
+              "Find the area: base 6 cm and perpendicular height 4 cm. Use the stated dimensions; diagram orientation does not change area.",
+              "求面積：底6厘米及垂直高4厘米。使用所給尺寸，圖形方向不改變面積。"
+            ],
+            "payloadSha256": "90f59f6a231a433e035b28c92ac0c0012ff4f5495b8bffcf1ba53b9417c74a57"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-paraarea5a-normal-2",
+          "similarity": 0.17647058823529413,
+          "question": {
+            "prompt": [
+              "Find the area: base 7 cm and perpendicular height 4 cm. Use the stated dimensions; diagram orientation does not change area.",
+              "求面積：底7厘米及垂直高4厘米。使用所給尺寸，圖形方向不改變面積。"
+            ],
+            "payloadSha256": "b7b84ad299b39a686cb685e05b6bd3a26062b433463f84a1ea3e94105099e99e"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-paraarea5a-normal-3",
+          "similarity": 0.17647058823529413,
+          "question": {
+            "prompt": [
+              "Find the area: base 8 cm and perpendicular height 4 cm. Use the stated dimensions; diagram orientation does not change area.",
+              "求面積：底8厘米及垂直高4厘米。使用所給尺寸，圖形方向不改變面積。"
+            ],
+            "payloadSha256": "c8564c9d1cb10d35623d4f92a96abf43a258e60fc6fa9f26715d5d74760ae4b6"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-paraarea5a-normal-4",
+          "similarity": 0.17647058823529413,
+          "question": {
+            "prompt": [
+              "Find the area: base 9 cm and perpendicular height 4 cm. Use the stated dimensions; diagram orientation does not change area.",
+              "求面積：底9厘米及垂直高4厘米。使用所給尺寸，圖形方向不改變面積。"
+            ],
+            "payloadSha256": "405220d004a1836ceb84910520f3a01e97adba8a01c36f0de3cd2b9238e93c76"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-paraarea5a-normal-5",
+          "similarity": 0.17647058823529413,
+          "question": {
+            "prompt": [
+              "Find the area: base 10 cm and perpendicular height 4 cm. Use the stated dimensions; diagram orientation does not change area.",
+              "求面積：底10厘米及垂直高4厘米。使用所給尺寸，圖形方向不改變面積。"
+            ],
+            "payloadSha256": "04972b34280864fb2ec86cae7bc0e0babca5651324e8896f7b9f87490b59c37f"
+          }
+        }
+      ]
+    },
+    {
+      "id": "h1",
+      "prompt": [
+        "A timer starts on Tuesday at 23:42 and runs for 58 minutes. Its warning sounds 15 minutes before it ends. When does the warning sound?",
+        "計時器星期二23:42開始，運作58分鐘，結束前15分鐘響起提示。提示在何時響？"
+      ],
+      "response": {
+        "kind": "choice",
+        "options": [
+          [
+            "tue25",
+            [
+              "Tuesday 00:25",
+              "星期二00:25"
+            ]
+          ],
+          [
+            "wed25",
+            [
+              "Wednesday 00:25",
+              "星期三00:25"
+            ]
+          ],
+          [
+            "wed40",
+            [
+              "Wednesday 00:40",
+              "星期三00:40"
+            ]
+          ]
+        ],
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-timeinterval6a-normal-1",
+          "similarity": 0.20833333333333334,
+          "question": {
+            "prompt": [
+              "A journey starts at 07:10 and finishes at 07:45 on the same day. Give its duration as hours and remaining minutes.",
+              "同日行程由07:10至07:45，求經過幾小時及餘下幾分鐘。"
+            ],
+            "payloadSha256": "39f33b3d1614883f2347d442bdb418cbc35ff06f4ebc95bd670d3cf0b3013fca"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-timeinterval6a-normal-4",
+          "similarity": 0.20833333333333334,
+          "question": {
+            "prompt": [
+              "A journey starts at 10:55 and finishes at 12:15 on the same day. Give its duration as hours and remaining minutes.",
+              "同日行程由10:55至12:15，求經過幾小時及餘下幾分鐘。"
+            ],
+            "payloadSha256": "b7af925f84b5d4a1c7e8f4999eae7eae47ae1544fa45933fc2b3dba990c7d411"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-timeinterval6a-normal-7",
+          "similarity": 0.20833333333333334,
+          "question": {
+            "prompt": [
+              "A journey starts at 08:40 and finishes at 09:45 on the same day. Give its duration as hours and remaining minutes.",
+              "同日行程由08:40至09:45，求經過幾小時及餘下幾分鐘。"
+            ],
+            "payloadSha256": "70c99f74e4004338366a5cb453fcc7c1cd1a84357116ee9987e1ac7b86913388"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-timeinterval6a-normal-10",
+          "similarity": 0.20833333333333334,
+          "question": {
+            "prompt": [
+              "A journey starts at 11:25 and finishes at 12:15 on the same day. Give its duration as hours and remaining minutes.",
+              "同日行程由11:25至12:15，求經過幾小時及餘下幾分鐘。"
+            ],
+            "payloadSha256": "040df0ec0f1b3e93f3df084ffda6c499184634564da8eb80f2f28329163c3475"
+          }
+        },
+        {
+          "file": "p6-symmetry-data.js",
+          "id": "p6-completehalf-together-1",
+          "similarity": 0.18181818181818182,
+          "question": {
+            "prompt": [
+              "Place the matching point for P. Give its column and row.",
+              "把P的對應點放在哪裏？填直行及橫行。"
+            ],
+            "kind": "fields",
+            "payloadSha256": "2059e124aebd654c64dc825e393eb0a18bc5aa30b6c19442f8d1f29212d5c166"
+          }
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "prompt": [
+        "Example trials: A moves 44 m in 10 s; B moves 63 m in 15 s. Which is faster? Describe an equal-time trial that would check your comparison.",
+        "示例試驗：A在10秒行44米；B在15秒行63米。誰較快？描述一個時間相同的試驗來檢查比較。"
+      ],
+      "response": {
+        "kind": "choice",
+        "options": [
+          [
+            "a",
+            [
+              "A",
+              "A"
+            ]
+          ],
+          [
+            "b",
+            [
+              "B",
+              "B"
+            ]
+          ],
+          [
+            "same",
+            [
+              "Same speed",
+              "一樣快"
+            ]
+          ]
+        ],
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-speedcompare6a-easy-1",
+          "similarity": 0.13333333333333333,
+          "question": {
+            "prompt": [
+              "Model A travels 4 m and B travels 6 m in the same 3 s. Which is faster? Guided step: A fair comparison holds time or distance fixed. A longer time for the same distance means slower travel.",
+              "同樣3秒，模型A走4米、B走6米，誰較快？ 引導：公平比較要固定時間或距離；相同距離用時較長表示較慢。"
+            ],
+            "payloadSha256": "456d493f8a0da820999ab7e06cf7b10fdaa4b063fe9fd67a596f22b5ce86a1bd"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-speedcompare6a-easy-4",
+          "similarity": 0.13333333333333333,
+          "question": {
+            "prompt": [
+              "Model A travels 7 m and B travels 10 m in the same 6 s. Which is faster? Guided step: A fair comparison holds time or distance fixed. A longer time for the same distance means slower travel.",
+              "同樣6秒，模型A走7米、B走10米，誰較快？ 引導：公平比較要固定時間或距離；相同距離用時較長表示較慢。"
+            ],
+            "payloadSha256": "11840ada49e4b9d30d09bf62cd4c53a1ee26288b20ef9938666c9755cc617085"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-speedcompare6a-easy-7",
+          "similarity": 0.13333333333333333,
+          "question": {
+            "prompt": [
+              "Model A travels 10 m and B travels 10 m in the same 5 s. Which is faster? Guided step: A fair comparison holds time or distance fixed. A longer time for the same distance means slower travel.",
+              "同樣5秒，模型A走10米、B走10米，誰較快？ 引導：公平比較要固定時間或距離；相同距離用時較長表示較慢。"
+            ],
+            "payloadSha256": "b6784c63191f4595d53d947540891daa6fc17371e3ead21ac6f714938e58ffe9"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-speedcompare6a-easy-10",
+          "similarity": 0.13333333333333333,
+          "question": {
+            "prompt": [
+              "Model A travels 13 m and B travels 11 m in the same 4 s. Which is faster? Guided step: A fair comparison holds time or distance fixed. A longer time for the same distance means slower travel.",
+              "同樣4秒，模型A走13米、B走11米，誰較快？ 引導：公平比較要固定時間或距離；相同距離用時較長表示較慢。"
+            ],
+            "payloadSha256": "9118ea13a21fd1d7a106321ff0e692a4b25bf532d7903f1dd3797b923959bd50"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-speedcompare6a-easy-2",
+          "similarity": 0.125,
+          "question": {
+            "prompt": [
+              "Both models cover 20 m. A takes 5 s and B takes 3 s. Which is faster? Guided step: A fair comparison holds time or distance fixed. A longer time for the same distance means slower travel.",
+              "兩模型均走20米，A需5秒、B需3秒，誰較快？ 引導：公平比較要固定時間或距離；相同距離用時較長表示較慢。"
+            ],
+            "payloadSha256": "829daab713c9af171f953c4aa4d4fbfc98ac3dfa0ea4f55fc1a5d8aa0925b1eb"
+          }
+        }
+      ]
+    },
+    {
+      "id": "i1",
+      "prompt": [
+        "The graph shows distance from the start. How many minutes were spent stopped? How far did the traveller move back towards the start?",
+        "圖示離起點的距離。合共停了多少分鐘？向起點返回了多少米？"
+      ],
+      "response": {
+        "kind": "pair",
+        "parts": [
+          {
+            "kind": "number"
+          },
+          {
+            "kind": "number"
+          }
+        ],
+        "diagram": "journey",
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-travel-data.js",
+          "id": "p6-travelreturn-easy-1",
+          "similarity": 0.2631578947368421,
+          "question": {
+            "prompt": [
+              "At 9 s, how far is the toy from the start?",
+              "在9秒時，玩具離起點多少米？"
+            ],
+            "kind": "value",
+            "payloadSha256": "99b9cb75d79772491299feb0defd684340a2d705b5f5baf496781dcdb57f5872"
+          }
+        },
+        {
+          "file": "p6-travel-data.js",
+          "id": "p6-travelreturn-normal-2",
+          "similarity": 0.2631578947368421,
+          "question": {
+            "prompt": [
+              "At 9 s, how far is the toy from the start?",
+              "在9秒時，玩具離起點多少米？"
+            ],
+            "kind": "value",
+            "payloadSha256": "2804a51a8fa4a65dacf3751f297bf91a64bb98c57e49ecd594538adf83f06e38"
+          }
+        },
+        {
+          "file": "p6-travel-data.js",
+          "id": "p6-travelreturn-difficult-3",
+          "similarity": 0.2631578947368421,
+          "question": {
+            "prompt": [
+              "At 9 s, how far is the toy from the start?",
+              "在9秒時，玩具離起點多少米？"
+            ],
+            "kind": "value",
+            "payloadSha256": "71df42a5d332c69754478771bb1107efbb87c7f1d626624c45249c1a03b556e4"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-speedgraph6a-normal-1",
+          "similarity": 0.20689655172413793,
+          "question": {
+            "prompt": [
+              "The distance-time graph shows motion away from the start, with no return. Find the distance from the start after 3 seconds. Read axis units.",
+              "距離時間圖顯示物件離起點前進，沒有返回，求第3秒離起點距離（米），留意坐標軸單位。"
+            ],
+            "payloadSha256": "131d33b8b572349ce4296ca151393487d6e397b38c7319ca94963c54f49290c6"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-speedgraph6a-normal-5",
+          "similarity": 0.20689655172413793,
+          "question": {
+            "prompt": [
+              "The distance-time graph shows motion away from the start, with no return. Find the distance from the start after 3 seconds. Read axis units.",
+              "距離時間圖顯示物件離起點前進，沒有返回，求第3秒離起點距離（米），留意坐標軸單位。"
+            ],
+            "payloadSha256": "d67141a81881ec491cdc4e027b2ef34f23c321d9cdb98f6abacf68e4be50e82e"
+          }
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "prompt": [
+        "A 3.6 km walk takes 30 minutes moving and 6 minutes resting. Find the average speed for the whole trip and for moving time only. Explain why they differ.",
+        "步行3.6公里，行走30分鐘，休息6分鐘。求全程平均速率及只計行走時間的速率，說明不同原因。"
+      ],
+      "response": {
+        "kind": "pair",
+        "parts": [
+          {
+            "kind": "decimal"
+          },
+          {
+            "kind": "decimal"
+          }
+        ],
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-percent-data.js",
+          "id": "p6-percentwhole-difficult-1",
+          "similarity": 0.21739130434782608,
+          "question": {
+            "prompt": [
+              "The same 10 cards are 25% of 40 cards and 10% of 100 cards. Why do the percentages differ? Explain.",
+              "同樣10張卡，是40張的25%，也是100張的10%。百分數為何不同？請解釋。"
+            ],
+            "kind": "choice",
+            "payloadSha256": "1dc72a0eddf490229240c03e2b30f3ddf1facc9cba8f481db117ecc5ac4399a6"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-speedproblem6a-difficult-1",
+          "similarity": 0.18518518518518517,
+          "question": {
+            "prompt": [
+              "A model travels 6 m in 3 s. Find average speed in m/s. Complete the original task AND the additional checks below.",
+              "模型在3s內走6m，求平均速率m/s。 完成原題及以下額外核對。"
+            ],
+            "payloadSha256": "9068d580b4e763d019ceaa5a46cd5f3716d7ff4a1afca6ee3db3b93469a07bf1"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-speedproblem6a-difficult-3",
+          "similarity": 0.18518518518518517,
+          "question": {
+            "prompt": [
+              "A model travels 15 m in 5 s. Find average speed in m/s. Complete the original task AND the additional checks below.",
+              "模型在5s內走15m，求平均速率m/s。 完成原題及以下額外核對。"
+            ],
+            "payloadSha256": "60703633babd2e740987b5cf562b90cf01e2107b23ddf1e7bf54964aefb972e0"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-speedproblem6a-difficult-6",
+          "similarity": 0.18518518518518517,
+          "question": {
+            "prompt": [
+              "A model travels 160 km in 4 h. Find average speed in km/h. Complete the original task AND the additional checks below.",
+              "模型在4h內走160km，求平均速率km/h。 完成原題及以下額外核對。"
+            ],
+            "payloadSha256": "65b1d7aa64f57440f95dda34cb0386230802ccbd30913d8ac8e34cb4ae31d802"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-speedproblem6a-difficult-8",
+          "similarity": 0.18518518518518517,
+          "question": {
+            "prompt": [
+              "A model travels 120 km in 6 h. Find average speed in km/h. Complete the original task AND the additional checks below.",
+              "模型在6h內走120km，求平均速率km/h。 完成原題及以下額外核對。"
+            ],
+            "payloadSha256": "4f3d02dd573a4a0ac49258529b7b6b3ae127b07b4b083dd95fe0ac9f3f02e2f7"
+          }
+        }
+      ]
+    },
+    {
+      "id": "j1",
+      "prompt": [
+        "P and R have equal areas. Tick every dashed line that is an axis of symmetry. Explain why equal area does not settle the question; describe a matching or non-matching vertex.",
+        "P與R面積相等。勾選所有是對稱軸的虛線。說明面積相等為何不足以判斷，並描述一個重合或不重合的頂點。"
+      ],
+      "response": {
+        "kind": "names",
+        "options": [
+          [
+            "P",
+            [
+              "P: the parallelogram’s diagonal",
+              "P：平行四邊形對角線"
+            ]
+          ],
+          [
+            "R",
+            [
+              "R: the rectangle’s horizontal midline",
+              "R：長方形橫中線"
+            ]
+          ]
+        ],
+        "diagram": "falseaxis",
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-axesym6a-easy-2",
+          "similarity": 0.22727272727272727,
+          "question": {
+            "prompt": [
+              "Outline 2 is a non-square rectangle. Ignore labels and decorations. How many axes of symmetry does its outline have? Guided step: Imagine folding the outline on each possible axis. Both halves must coincide, not merely have equal area.",
+              "輪廓2是非正方形的長方形，不考慮文字和裝飾。它有多少條對稱軸？ 引導：想像沿每條可能的對稱軸摺合，兩邊須完全重疊，不只是面積相同。"
+            ],
+            "payloadSha256": "63327928ce5d857e6ac25d2cb3626b7dea572985ab5bb73ee10aba4e9da6fd74"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-axesym6a-easy-5",
+          "similarity": 0.22727272727272727,
+          "question": {
+            "prompt": [
+              "Outline 5 is a non-square rhombus. Ignore labels and decorations. How many axes of symmetry does its outline have? Guided step: Imagine folding the outline on each possible axis. Both halves must coincide, not merely have equal area.",
+              "輪廓5是非正方形的菱形，不考慮文字和裝飾。它有多少條對稱軸？ 引導：想像沿每條可能的對稱軸摺合，兩邊須完全重疊，不只是面積相同。"
+            ],
+            "payloadSha256": "2a6c652867a79d3cc673787a86667dc72df3bf6fb98d2a416c03984fa0f2de23"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-axesym6a-easy-8",
+          "similarity": 0.22727272727272727,
+          "question": {
+            "prompt": [
+              "Outline 8 is a non-square rectangle. Ignore labels and decorations. How many axes of symmetry does its outline have? Guided step: Imagine folding the outline on each possible axis. Both halves must coincide, not merely have equal area.",
+              "輪廓8是非正方形的長方形，不考慮文字和裝飾。它有多少條對稱軸？ 引導：想像沿每條可能的對稱軸摺合，兩邊須完全重疊，不只是面積相同。"
+            ],
+            "payloadSha256": "3c0ec14d235edf7d505da0a027ff299c8d8f459e27a4ca93f4f633375a0e97a0"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-axesym6a-easy-11",
+          "similarity": 0.22727272727272727,
+          "question": {
+            "prompt": [
+              "Outline 11 is a non-square rhombus. Ignore labels and decorations. How many axes of symmetry does its outline have? Guided step: Imagine folding the outline on each possible axis. Both halves must coincide, not merely have equal area.",
+              "輪廓11是非正方形的菱形，不考慮文字和裝飾。它有多少條對稱軸？ 引導：想像沿每條可能的對稱軸摺合，兩邊須完全重疊，不只是面積相同。"
+            ],
+            "payloadSha256": "fd6d58118c6047b235b1b961a2402db2f5bc08f4973920d8381cf3b3dc5cebcf"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-tsasymmetry6a-normal-2",
+          "similarity": 0.22580645161290322,
+          "question": {
+            "prompt": [
+              "Every card shows the same non-square rectangle. Judge whether EACH dashed line is an axis of symmetry.",
+              "每張卡都是同一個非正方形的長方形。判斷每條虛線是否對稱軸。"
+            ],
+            "payloadSha256": "9668d971a2d55c0ba63269b1672907526bb51743b48d0be1e6c2fa7a646e4b7d"
+          }
+        }
+      ]
+    },
+    {
+      "id": "j2",
+      "prompt": [
+        "Complete the shaded shape by reflecting it in the horizontal dashed line. Tick every square to shade below the line. Explain one matching pair.",
+        "以橫虛線作對稱軸，完成陰影圖形。勾選軸下所有應塗格，並解釋一對對應格。"
+      ],
+      "response": {
+        "kind": "names",
+        "options": [
+          [
+            "A4",
+            [
+              "A4",
+              "A4"
+            ]
+          ],
+          [
+            "B4",
+            [
+              "B4",
+              "B4"
+            ]
+          ],
+          [
+            "C4",
+            [
+              "C4",
+              "C4"
+            ]
+          ],
+          [
+            "D4",
+            [
+              "D4",
+              "D4"
+            ]
+          ],
+          [
+            "E4",
+            [
+              "E4",
+              "E4"
+            ]
+          ],
+          [
+            "A5",
+            [
+              "A5",
+              "A5"
+            ]
+          ],
+          [
+            "B5",
+            [
+              "B5",
+              "B5"
+            ]
+          ],
+          [
+            "C5",
+            [
+              "C5",
+              "C5"
+            ]
+          ],
+          [
+            "D5",
+            [
+              "D5",
+              "D5"
+            ]
+          ],
+          [
+            "E5",
+            [
+              "E5",
+              "E5"
+            ]
+          ],
+          [
+            "A6",
+            [
+              "A6",
+              "A6"
+            ]
+          ],
+          [
+            "B6",
+            [
+              "B6",
+              "B6"
+            ]
+          ],
+          [
+            "C6",
+            [
+              "C6",
+              "C6"
+            ]
+          ],
+          [
+            "D6",
+            [
+              "D6",
+              "D6"
+            ]
+          ],
+          [
+            "E6",
+            [
+              "E6",
+              "E6"
+            ]
+          ]
+        ],
+        "diagram": "mirror",
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-tsasymmetry6a-easy-1",
+          "similarity": 0.24242424242424243,
+          "question": {
+            "prompt": [
+              "Every card shows the same square. Judge whether EACH dashed line is an axis of symmetry. Hint: Reflect the entire shape across the dashed line. Matching one corner or one side is not enough.",
+              "每張卡都是同一個正方形。判斷每條虛線是否對稱軸。 提示：把整個圖形沿虛線反射；只有一角或一邊吻合並不足夠。"
+            ],
+            "payloadSha256": "b143b940507ba213a46c1f52c7671acf14af8a2487bf3697d4d4a37e0c635763"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-tsasymmetry6a-easy-3",
+          "similarity": 0.24242424242424243,
+          "question": {
+            "prompt": [
+              "Every card shows the same square. Judge whether EACH dashed line is an axis of symmetry. Hint: Reflect the entire shape across the dashed line. Matching one corner or one side is not enough.",
+              "每張卡都是同一個正方形。判斷每條虛線是否對稱軸。 提示：把整個圖形沿虛線反射；只有一角或一邊吻合並不足夠。"
+            ],
+            "payloadSha256": "f51cfd378ddfe98f18c191431898e54275e4c7f6d8cab1a769d48851271d4619"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-tsasymmetry6a-easy-5",
+          "similarity": 0.24242424242424243,
+          "question": {
+            "prompt": [
+              "Every card shows the same square. Judge whether EACH dashed line is an axis of symmetry. Hint: Reflect the entire shape across the dashed line. Matching one corner or one side is not enough.",
+              "每張卡都是同一個正方形。判斷每條虛線是否對稱軸。 提示：把整個圖形沿虛線反射；只有一角或一邊吻合並不足夠。"
+            ],
+            "payloadSha256": "bf6b891228685ecbdfd715f5ffed40b6a3459f2cdde49c9e7736b72b8d2c8f72"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-tsasymmetry6a-easy-7",
+          "similarity": 0.24242424242424243,
+          "question": {
+            "prompt": [
+              "Every card shows the same square. Judge whether EACH dashed line is an axis of symmetry. Hint: Reflect the entire shape across the dashed line. Matching one corner or one side is not enough.",
+              "每張卡都是同一個正方形。判斷每條虛線是否對稱軸。 提示：把整個圖形沿虛線反射；只有一角或一邊吻合並不足夠。"
+            ],
+            "payloadSha256": "6da6a2000fc5983fb7e42a59e35fd8b2067f4493bf3710d00312ffa30c0c386c"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-tsasymmetry6a-easy-9",
+          "similarity": 0.24242424242424243,
+          "question": {
+            "prompt": [
+              "Every card shows the same square. Judge whether EACH dashed line is an axis of symmetry. Hint: Reflect the entire shape across the dashed line. Matching one corner or one side is not enough.",
+              "每張卡都是同一個正方形。判斷每條虛線是否對稱軸。 提示：把整個圖形沿虛線反射；只有一角或一邊吻合並不足夠。"
+            ],
+            "payloadSha256": "c657ea0842448bd8b5316ee61688374411fac4c8ee34eefbcd0aaed4973bbbce"
+          }
+        }
+      ]
+    },
+    {
+      "id": "k1",
+      "prompt": [
+        "Four visits recorded 0, 6, ?, 10 birds. Their average was 5 birds. Find the missing count. Then find the new average if the zero is corrected to 8.",
+        "四次觀察記錄0、6、?、10隻鳥，平均5隻。找未知數；若把0修正為8，新平均是多少？"
+      ],
+      "response": {
+        "kind": "pair",
+        "parts": [
+          {
+            "kind": "number"
+          },
+          {
+            "kind": "number"
+          }
+        ],
+        "reason": true,
+        "estimate": true
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-averages-data.js",
+          "id": "p6-averagecontext-normal-2",
+          "similarity": 0.2631578947368421,
+          "question": {
+            "prompt": [
+              "A recorded day has zero visitors. Should it count in the average?",
+              "一天記錄有零位訪客，求平均數時要計這天嗎？"
+            ],
+            "kind": "choice",
+            "payloadSha256": "ed343124bd551009435afb8928a9886c273ef99f4002f8f79502fcfc479054c0"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-pctchange6a-normal-1",
+          "similarity": 0.19047619047619047,
+          "question": {
+            "prompt": [
+              "The store had 40 books. Its count is increased by 10% of the original count. Find the new count.",
+              "原有40件書本，數量按原數增加10%，求新數量。"
+            ],
+            "payloadSha256": "8f411fd2cbe46d958a6a11fcdb1ec31d035f881059b2edb39010056a6ee1acfa"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-pctchange6a-normal-2",
+          "similarity": 0.19047619047619047,
+          "question": {
+            "prompt": [
+              "The store had 60 seeds. Its count is decreased by 25% of the original count. Find the new count.",
+              "原有60件種子，數量按原數減少25%，求新數量。"
+            ],
+            "payloadSha256": "55d028f67124db9b04242a374a04fc02ddcca549ece63b0e6e56bc6ce4ae8370"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-pctchange6a-normal-3",
+          "similarity": 0.19047619047619047,
+          "question": {
+            "prompt": [
+              "The store had 80 tickets. Its count is increased by 40% of the original count. Find the new count.",
+              "原有80件票，數量按原數增加40%，求新數量。"
+            ],
+            "payloadSha256": "72d3ab9047cbe424724b77beb60d640656971df7186e451ce9efb0ede4e99963"
+          }
+        },
+        {
+          "file": "p6-skill-data.js",
+          "id": "p6s-pctchange6a-normal-4",
+          "similarity": 0.19047619047619047,
+          "question": {
+            "prompt": [
+              "The store had 100 bottles. Its count is decreased by 50% of the original count. Find the new count.",
+              "原有100件瓶，數量按原數減少50%，求新數量。"
+            ],
+            "payloadSha256": "c546138ab3612f50bebcbc24217153f86a12000f01e34eec35476cc4283653ad"
+          }
+        }
+      ]
+    },
+    {
+      "id": "k2",
+      "prompt": [
+        "The graph uses example temperatures at 0, 2, 5 and 9 minutes. When is the gap between A and B greatest? Explain how you compared both series.",
+        "圖示第0、2、5及9分鐘的示例溫度。A與B在哪些時間相差最大？說明怎樣比較兩線。"
+      ],
+      "response": {
+        "kind": "choice",
+        "options": [
+          [
+            "zero",
+            [
+              "Only 0 minutes",
+              "只有第0分鐘"
+            ]
+          ],
+          [
+            "five",
+            [
+              "Only 5 minutes",
+              "只有第5分鐘"
+            ]
+          ],
+          [
+            "zero-five",
+            [
+              "0 and 5 minutes",
+              "第0及5分鐘"
+            ]
+          ],
+          [
+            "two-nine",
+            [
+              "2 and 9 minutes",
+              "第2及9分鐘"
+            ]
+          ]
+        ],
+        "diagram": "lines",
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-compoundcompare5a-normal-1",
+          "similarity": 0.21739130434782608,
+          "question": {
+            "prompt": [
+              "Supplied example data. In category A, how many visits is the difference between X and Y?",
+              "提供的示例數據。類別A中，X、Y兩組相差多少次到訪？"
+            ],
+            "payloadSha256": "13f7e91bd806528a36a7255c1d4a9700defe8c7c4426f389b826740c67bd28dd"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-compoundcompare5a-normal-2",
+          "similarity": 0.21739130434782608,
+          "question": {
+            "prompt": [
+              "Supplied example data. In category B, how many visits is the difference between X and Y?",
+              "提供的示例數據。類別B中，X、Y兩組相差多少次到訪？"
+            ],
+            "payloadSha256": "bbeaf7d0720ed0dfa76b2637550770300782bace8abea0c16cd255f931097d3f"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-compoundcompare5a-normal-3",
+          "similarity": 0.21739130434782608,
+          "question": {
+            "prompt": [
+              "Supplied example data. In category C, how many visits is the difference between X and Y?",
+              "提供的示例數據。類別C中，X、Y兩組相差多少次到訪？"
+            ],
+            "payloadSha256": "6d59b1a9571e4ab693f35a65c15da3a489b1e84937c754fbc3eb34140f66ce51"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-compoundcompare5a-normal-4",
+          "similarity": 0.21739130434782608,
+          "question": {
+            "prompt": [
+              "Supplied example data. In category A, how many visits is the difference between X and Y?",
+              "提供的示例數據。類別A中，X、Y兩組相差多少次到訪？"
+            ],
+            "payloadSha256": "bc403e2cb6f6e0fd8e652f40ebb9e3d949fdc5a3a7491054efdf335e5319da2b"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-compoundcompare5a-normal-5",
+          "similarity": 0.21739130434782608,
+          "question": {
+            "prompt": [
+              "Supplied example data. In category B, how many visits is the difference between X and Y?",
+              "提供的示例數據。類別B中，X、Y兩組相差多少次到訪？"
+            ],
+            "payloadSha256": "a328cd99ce84703913bfadaab4de037ad01da54aba87d39c29f676c106cc2279"
+          }
+        }
+      ]
+    },
+    {
+      "id": "l1",
+      "prompt": [
+        "Example surveys: A has 80 pupils, with 30% choosing walking. B has 45% choosing walking, but its total is missing. Which conclusion is supported? Give two possible B totals: one with fewer walkers than A, one with more.",
+        "示例調查：A有80人，30%步行；B有45%步行，總數不詳。哪個結論有根據？舉兩個可能B總數，一個令B步行人數較少，一個較多。"
+      ],
+      "response": {
+        "kind": "choice",
+        "options": [
+          [
+            "b",
+            [
+              "B must have more walkers",
+              "B步行人數必較多"
+            ]
+          ],
+          [
+            "a",
+            [
+              "A must have more walkers",
+              "A步行人數必較多"
+            ]
+          ],
+          [
+            "unknown",
+            [
+              "We cannot decide the counts from these shares alone",
+              "單憑份額不能比較人數"
+            ]
+          ]
+        ],
+        "diagram": "pies",
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p6-piecharts-data.js",
+          "id": "p6-piecompare-together-2",
+          "similarity": 0.25,
+          "question": {
+            "prompt": [
+              "Which group has more pupils choosing Walking?",
+              "哪組選步行的人數較多？"
+            ],
+            "kind": "choice",
+            "payloadSha256": "b9dc06dfaf9470787d5f8fc0246c0aee500946803644c2d1f74d57c341b0fc56"
+          }
+        },
+        {
+          "file": "p6-piecharts-data.js",
+          "id": "p6-piecompare-together-1",
+          "similarity": 0.2,
+          "question": {
+            "prompt": [
+              "Which group has more pupils choosing Reading?",
+              "哪組選閱讀的人數較多？"
+            ],
+            "kind": "choice",
+            "payloadSha256": "655dad92dcade5eb2bced8ca74b78e3f0dfaacda948bdc5b111e0b26808866cd"
+          }
+        },
+        {
+          "file": "p6-piecharts-data.js",
+          "id": "p6-piecompare-easy-1",
+          "similarity": 0.2,
+          "question": {
+            "prompt": [
+              "Which group has more pupils choosing Fruit?",
+              "哪組選水果的人數較多？"
+            ],
+            "kind": "choice",
+            "payloadSha256": "ae8e442e727aa0d72adf89c24baa6dcd5532aa836195e669f1c5a1bb03a97454"
+          }
+        },
+        {
+          "file": "p6-piecharts-data.js",
+          "id": "p6-piecompare-easy-2",
+          "similarity": 0.2,
+          "question": {
+            "prompt": [
+              "Which group has more pupils choosing Football?",
+              "哪組選足球的人數較多？"
+            ],
+            "kind": "choice",
+            "payloadSha256": "06680dd5edc6fffa8cf02e4f863be5bbf773bc4e95048c259ef90bc2c35e1270"
+          }
+        },
+        {
+          "file": "p6-piecharts-data.js",
+          "id": "p6-piecompare-easy-3",
+          "similarity": 0.2,
+          "question": {
+            "prompt": [
+              "Which group has more pupils choosing Stories?",
+              "哪組選故事的人數較多？"
+            ],
+            "kind": "choice",
+            "payloadSha256": "094fce7c5744d57cfaaa10c35c978e6219bb3f201489c8039879be881a3a4bd9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "l2",
+      "prompt": [
+        "Example counts: Tuesday 5, Wednesday 7, Saturday 6. A bar chart starting at 4 makes Wednesday look three times Tuesday. Tick both valid repairs for showing change. Explain a supported conclusion.",
+        "示例數據：星期二5、星期三7、星期六6。棒形圖由4起畫，使星期三看似星期二的三倍。勾選兩個可用來顯示變化的修正，並說一個有根據結論。"
+      ],
+      "response": {
+        "kind": "names",
+        "options": [
+          [
+            "bars",
+            [
+              "Bars from zero; keep 5, 7, 6",
+              "棒形圖由0開始，保留5、7、6"
+            ]
+          ],
+          [
+            "line",
+            [
+              "Line graph; use real day gaps and keep all values",
+              "折線圖按實際日距，保留原數"
+            ]
+          ],
+          [
+            "round",
+            [
+              "Change the counts to 5, 10, 5",
+              "把數據改成5、10、5"
+            ]
+          ]
+        ],
+        "reason": true,
+        "estimate": false
+      },
+      "exact": [],
+      "textExact": [],
+      "nearest": [
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-expressionwords5a-normal-3",
+          "similarity": 0.1,
+          "question": {
+            "prompt": [
+              "Write an expression for three times x. Use only the unknown x. Do not write an equation.",
+              "用代數式表示「x的3倍」。只用未知數x，不用列方程。"
+            ],
+            "payloadSha256": "c3f2a6db839dfa006e82633dcd1637898cfaef9bdf56a6785b06647c25eb92a1"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-expressionwords5a-normal-6",
+          "similarity": 0.09090909090909091,
+          "question": {
+            "prompt": [
+              "Write an expression for two less than three times x. Use only the unknown x. Do not write an equation.",
+              "用代數式表示「x的3倍少2」。只用未知數x，不用列方程。"
+            ],
+            "payloadSha256": "36c0e3bd1ecd608162f9705eef4d68f861cc23200072d75e4e63e69ee46a0151"
+          }
+        },
+        {
+          "file": "p5-skill-data.js",
+          "id": "p5s-expressionwords5a-difficult-3",
+          "similarity": 0.08333333333333333,
+          "question": {
+            "prompt": [
+              "Write an expression for three times x. Use only the unknown x. Do not write an equation. Complete the answer and the extra checks below.",
+              "用代數式表示「x的3倍」。只用未知數x，不用列方程。 完成答案及下方的額外核對。"
+            ],
+            "payloadSha256": "1048141bacecc56ba3018c3c76f52520cefc22d63b1a96361add2bcdd84a6ea0"
+          }
+        },
+        {
+          "file": "p6-learn-data.js",
+          "id": "p6-scaledown-difficult-3",
+          "similarity": 0.08,
+          "question": {
+            "prompt": [
+              "0 ÷ 1000 = ? Does the amount change? Explain.",
+              "0 ÷ 1000 = ？大小有改變嗎？請解釋。"
+            ],
+            "kind": "decimal",
+            "payloadSha256": "1e3806fcf1a3e045027d8c527711a5e4d16ed38d3d3f1d4c8add00ba2a0f99fd"
+          }
+        },
+        {
+          "file": "p6-statistics-data.js",
+          "id": "p6-chartclaims-together-1",
+          "similarity": 0.08,
+          "question": {
+            "prompt": [
+              "Which conclusion is supported by these data?",
+              "這些數據支持哪個結論？"
+            ],
+            "kind": "choice",
+            "payloadSha256": "5c39e2f5e43c51a83bed165873469169ac69ce0b56595dd1c95b5e9bbbd8729f"
+          }
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "p6-angles-data.js": "a21b7170286a2bcc33e75ca334941e28188403556e5eae7b3f7ba12ba788dcf0",
+    "p6-averages-data.js": "50cade85035d7888a357757a298f5e356e4092a075f8c5e719df98de0cbce45e",
+    "p6-circlearea-data.js": "97b61ef09ce59b90b84968fd03d4e489fa043bc49f736d51af1f01901123e096",
+    "p6-circumference-data.js": "b931a0a6b4f6f2444ecea07b24f2e537425c4599d608b563f2de0f0860278846",
+    "p6-conversion-data.js": "0f2326977fae60dc494f6bd6b0c2adb1681d6ebf4df8b4b7017cb0d6891610df",
+    "p6-equations-data.js": "844a3e004ffe4d33708133e74e6b9b417431ce4c59d3ba36c2bde66764b9d89b",
+    "p6-learn-data.js": "b3ffa4205265b82fbcd2153bd7482b879f18bfbc5fc5dccfb78b0a57b23038cd",
+    "p6-linegraphs-data.js": "3e3d9efb0d84425dc9479e056a65b604510feede7d14fb6fb13eb2373b7a324f",
+    "p6-percent-data.js": "f40979b04d50c16426dbec788c38bc40956443a5d5cfe0175fc48389f521aba1",
+    "p6-percentuse-data.js": "13467adf9169719e442f486176732a1af7fe21e139cc71465bb842c66d5f2e84",
+    "p6-piecharts-data.js": "703857263393cf26f3a25a14088e082eb3eb6b55d6ab36024bb5621442c964b2",
+    "p6-speed-data.js": "1cbaf0dacfb05159ae0522a4061041d054a84debcc5c62ea8546cb7c8a587109",
+    "p6-statistics-data.js": "1649cd5716f8e0c5d2fe668e53499689ab8c2b082abc8c8aad3d95f6375636bc",
+    "p6-symmetry-data.js": "a655093cd758cc18baea290c6142ba8e35f49bb508fefd1b654415489d776b35",
+    "p6-time-data.js": "17c0ca727a3837dc74aca8d985540b22a351775464e45eb02ab4fc8c357468cf",
+    "p6-travel-data.js": "4ee3d2d277db30430fafb35c9309ac57c18d0e09d282e160a37d0c6efb641363",
+    "p6-volume-data.js": "3eb6141424e5a8aad151e93eaff6a2b1ad1ca4f62843c1c3e5a688f3ea3a6e03",
+    "p4-skill-data.js": "4d4b5782c8ae7568fb44c6e25d84b6567bf7df86577e2d139ec1f247350b49e1",
+    "p5-skill-data.js": "ee39b9b47a17f524b34f2d62c6156f209f20d0c06f92a14de0bc6a8b293e423d",
+    "p6-skill-data.js": "ccb5871ba3f6f8d2918cfbaeea798deb696c5a9d5397356fe68841234439fe88",
+    "p4-area-models.js": "03ba77537faf9aacc8d1bcf83c827e94a9b0f70eaf04c7feca1fbe79a95e18f6",
+    "p4-bars-models.js": "c78fd8fa407bbce2f43d4fb97a0c2e34615046eed11d834a52f7a3d677f97488",
+    "p4-common-models.js": "a64ac9c62e08dadc18608c22383e0848cc128a7496c8659a8efebfba390ba785",
+    "p4-cutbuild-models.js": "13913f177ee446673359996e8fd39913e0675bfce935767d9fa90c9614efb6fc",
+    "p4-decimalops-models.js": "8a1fe7e9836e60f132759ea787402aabe9c681b38679470902c7908697faa851",
+    "p4-decimals-models.js": "e97aa19b3aff4ac89b47407ed327323b2dc480947806efe5a2429b4a2ed2e96e",
+    "p4-directions-models.js": "98017b6c1833e44ce3e03d029ca31611ff7279e4b7e6daf4aad52055b8776dc5",
+    "p4-division-models.js": "46269caee27693fdb90b610df0b267423e1ad7e6005fef610c52be0b8c032dd8",
+    "p4-factors-models.js": "8caee7c7b98b5f93ea8bf1375f64906a8da3434bede99db811c797006e96028d",
+    "p4-fractionops-models.js": "fdfc10227c3a7d1acb83f8e27c6b160adc0d6c6865e4f182e2515e99c986c807",
+    "p4-fractions-models.js": "4d63892760e7f7aa57f18735c57647324fd0aa91b6ea415682fd9800cec153d6",
+    "p4-mixed-models.js": "34517014935d2f71fe2c58c7ffdd7bed221fe0b7967e72ff8364486396949a00",
+    "p4-multiply-models.js": "51ce6577059f634a96d45a2062461040859af3769921892bb095da4e03f59b5e",
+    "p4-perimeter-models.js": "3f3826b6d2c60c75d73d0e8c65c5f29f2d3c352d6985fbbf24dfddd422a349b4",
+    "p4-shapes-models.js": "5f281a44ae46b7facc0596b6c455ccfafd55016248dc12074aa064ad41d93ffa",
+    "p4-skill-pictures.js": "f4edbedbb039d5d4d9ac5d226091996479cca210872e1051d7dd46a83aa483d8",
+    "p4-skill-seeds.js": "c6ac77940fd21ef5c02010600fff29d61aadf0a697d8bbee4ca0b3744b6091a2",
+    "p5-area-models.js": "183e23fa238318790194cd10602481286402bd42395c803ee4a7b8e115dbc024",
+    "p5-bars-models.js": "7268594b68c1c1889bf3adc7eb9d239ed46e880ad4195f4f709fc102c12d5b48",
+    "p5-circles-models.js": "a6235aca44ae04bd85049a652f2819384c185b7ecc82305c4202c25ac622e830",
+    "p5-decimalproduct-models.js": "f72192ce43f86686b24eaa6ef0c08e73f8a12338af3ae88203bd4fcb6c0b5d8b",
+    "p5-equations-models.js": "30e48a95e5a097e0d51476b7780e12ac829d1e625f5ace6baeeb4dfc70011741",
+    "p5-letters-models.js": "bec308c1f70320cada30de395128595c75d419494976ffe43afa723f4a683495",
+    "p5-numbers-models.js": "2eb5fcbb1a9c1c61a81eadbdb3e98f729a08b20b400787aef5e711b0dc45d713",
+    "p5-product-models.js": "8037760895ee0d1c504a483837a991d16a021a4a6c825765ef9a7502115302f6",
+    "p5-quotient-models.js": "e461b09c2b70d2bbd7d4cb886c699a725491a91a24fab017a3946915b5cf88e9",
+    "p5-skill-pictures.js": "59851aed0daea620180a5ec0c2d2754642765d635e23d9f4c276a649bafde0d7",
+    "p5-skill-seeds.js": "47456e491235b904ea1ad5c38c57bbe2128677444c33464d5279599326326984",
+    "p5-solids-models.js": "e903113c8e8a2b8328a9831f3582a0f1b4ae0588cf058ce357fbb3b02c85758c",
+    "p5-unlike-models.js": "7f071afac48f819291a2275253c3758817c2b403847eedb010b1fb73568a0f63",
+    "p5-volume-models.js": "62494871cafdc0c61277dbc4afc853f836b7b75f687a47a856c853e93f9e1d29",
+    "p6-angles-models.js": "66f62f3cfdfb8b7d4db1313d6109ebccd196634f75c371d1a734176209b42e98",
+    "p6-averages-models.js": "67015bc96a678ac3d39c46c1c9cbda35ba43ba5934e9164d4d6a4ae01eb43aa2",
+    "p6-circlearea-models.js": "597e8f3f8fc668bff13cf6841903eb8c2f336d7ad6b9765a19c76b3c9684c0a7",
+    "p6-circumference-models.js": "e7d719a142324303a7c967c05a5494d93f30b0948608745afeeab0b321613643",
+    "p6-conversion-models.js": "2a88d019f8633c2c12e0a1144de312be8d67ba3b9d42a84053acddc281e6a270",
+    "p6-division-models.js": "b559bf74d4fa355c458f4a8255a7f6f8cd536d3e7028efd84d399138da07f00d",
+    "p6-equations-models.js": "502a910b7b604a4571b2946affc13c2ff23811efafae8d71c491e4fd0b86dbc1",
+    "p6-linegraphs-models.js": "f90e351a74197c6cacbc3a2d931d235edd0fc5242fb67145151a8271f95d0310",
+    "p6-percent-models.js": "fb21ef8229c2ba8b58e65477bd41ef20e54d4d9c1069692b12a997ff99bdc70d",
+    "p6-percentuse-models.js": "0cac791e54dd74fb681509e1f053db1ffabd3588015cba947382cf8daa5e2f3e",
+    "p6-piecharts-models.js": "c8f30fb9ea447e8960598e4a2c7786c8b491acb29ed9e4609ab458fd427af531",
+    "p6-skill-pictures.js": "1a8187ec14d6c55810b0bb23153e6357eadacd63551df7735b80b3fb4c0f76fa",
+    "p6-skill-seeds.js": "d6a2f2b84ff4a59d7f089242df416f27233ab9e1ff984426378ec440bced30d5",
+    "p6-speed-models.js": "831b75f18a6e89c93aa4185dc0ea3ce6920ac9163e0ed1394a1185b2287cc367",
+    "p6-statistics-models.js": "8e04c88ed5ad9a6ce08a4b515172e3001332489325bb9c8d257e55461dfd42c9",
+    "p6-symmetry-models.js": "567b48fe79cec5ca6cca9c7476e56d6817ad8b49e57e7bade8d35b58ef622790",
+    "p6-time-models.js": "5bef23c763ba90715a8c532aedd8916343ea25af92d9df0b3936cc5b17a9c2f8",
+    "p6-travel-models.js": "9704c6e2e4bcfc179624ae242fa5aa484da64348436f14a83fd92ddeb64d97d0",
+    "p6-volume-models.js": "7c77688331623ff6e1b473e2eda4e82c11b5716e8f2c4adf539c89f0de8e3355",
+    "activities/p4-area-i.html": "4bdece95162205ad7cb82c8a7b9fb07d91585362430bc9c2210baf68c061e35d",
+    "activities/p4-bar-charts-ii.html": "6323f5cdd2c68a70beff396f8eb07a30b7b61f59fd04318c60087b4e662f4ec6",
+    "activities/p4-common-multiples-factors.html": "89ff73ef5bf4d6d7b57194907daa97c759ce97eeb377dd278bc64e926522d14d",
+    "activities/p4-decimals-i.html": "d3bb6264bd06910e4ef90ebb1d09abc0ea4f6faa477730ceb38094ff7fd292ff",
+    "activities/p4-decimals-ii.html": "dc2c6ceb21772ed2256e0cd4451fe4abb617ebd52352c9c3e007165916d42e10",
+    "activities/p4-directions-iii.html": "55d9d8886db7f1e08285fb65ed15470bfb4a5153e363c35281912c51df49188c",
+    "activities/p4-dissecting-forming.html": "0b4a4c994f9f5b674c8c452c212169c939423bef03984ce023e54d1da0ebae1e",
+    "activities/p4-division-ii.html": "bf21b6d7dfa6a43ce124e32a964e3ddd43641b984c59458f05c1a7a9aa1a82fe",
+    "activities/p4-four-operations-ii.html": "632022550c2b806fa4b15ac3ffd160f61104cb27c529c15b402e42959cea8f62",
+    "activities/p4-fractions-ii.html": "cae6d59a1bede45227705be2e38f0304c7564c0a8a887b7f311f3329134aaa73",
+    "activities/p4-inquiry.html": "a9e4e8ea08183f4e6229d8e414f1ca61b8a083926b99dabc3b8b23cbed5f91d5",
+    "activities/p4-multiples-factors.html": "158edaeb606c44768b9cf35c6a0b001eae0e6cf81c3a35f7ca4378bb15b29543",
+    "activities/p4-multiplication-ii.html": "51dfad4afec0c3aaeb8aaa8db78d5267c4be30f1302f85ada817f8ed473f24b3",
+    "activities/p4-perimeter-i.html": "959d945e8941c4f2195dfb423f33e094fc2f0fb1580f821d22f7a950ea70d685",
+    "activities/p4-quadrilaterals-iii.html": "ca622401c9c47968dd8aa614dfb2d781bc8b43cc3655e7706106cb67575615eb",
+    "activities/p5-3d-shapes-iii.html": "a0b5477cc5bfef1097864f2118d7db80e095ec5005ae4b06342e049ae4fc4912",
+    "activities/p5-area-ii.html": "4d5a2d3d9fabcf1354b04d80dbd239ba33ba9eac6b18e528ae890f2eccc39307",
+    "activities/p5-bar-charts-iii.html": "f45169def5f24c5e44de60701e10d524ee2b1f021d67a36491e94d2b31895a2c",
+    "activities/p5-circles.html": "eced665eebd5cf500095434ada8f9a81fa65cb62efbbee1c8b659985d22c8711",
+    "activities/p5-decimals-iii.html": "5b3777b06aec9a948732a5df210610d7e31f81fab420c7ba5dfc3383ed0e8c2c",
+    "activities/p5-elementary-algebra.html": "54afc9d6af9ddee7df9cf433b612b2c646da4936b7189d4c7762f9b61efa5059",
+    "activities/p5-fractions-iii.html": "8da9245a9f961a6953cd4e2d7360adb95d9090cc128db580aa41923d46951e2f",
+    "activities/p5-fractions-iv.html": "7a55fb17f6a1574fd38204e587d536c751115221f340061bb6f6d7598e0673e9",
+    "activities/p5-fractions-v.html": "82034f9d2b57736ba2ea6a9a0af4edf9185f26c967768eaef061dbed88022c31",
+    "activities/p5-inquiry.html": "1527b7b004e6eba444532632a36e9bad0509289a339e086a889b7e37506d21b5",
+    "activities/p5-multi-digit-numbers.html": "175b3bacc161525c895df7c0ad2675b4440be121412ce0c18225c1287a2f855b",
+    "activities/p5-simple-equations-i.html": "734669b370a7adc887e807f633f1d5ed93453e6b97fb22d420a5d8b76d7af051",
+    "activities/p5-volume-i.html": "6f60d47544fafb885ae8bf002a15f1ab824d713485dcfc8645bfc8d3487ebdcb",
+    "activities/p6-angle-degree.html": "80440a609145ecf1b0ed121e65392abd3e15efb64ce5e3323e78d6f2348fb3eb",
+    "activities/p6-area-iii.html": "52f726da7da534d47def9792f5f212469bf9969079bc52b53bb102f6ee7511c5",
+    "activities/p6-averages.html": "c828a5d8264f2099b9418043f6eedc5a57fb6d55834f9196da553f03c082c52d",
+    "activities/p6-broken-line-graphs.html": "12a5701f390f7f832d4f6a3fbcdbcde4bec401f5db8c09aceded46618b5fcfbf",
+    "activities/p6-decimals-iv.html": "0f5bb634eec97867f8f1c8223f9c252e5e94a5d6867c70f3297f5bf0741bfc32",
+    "activities/p6-decimals-v.html": "4643be1da6ca3a404d3fadca1f8e562d6c3654b5f20620d34a88c13bdacc15e1",
+    "activities/p6-inquiry.html": "cf8d1b30d624a024aef69d660e5dd4f3dec74e5ca714e93ff514644c7aceb676",
+    "activities/p6-percentages-i.html": "34f14aa843965f03d36631177147f67b867ba6080c43a1fa810c975474a3758b",
+    "activities/p6-percentages-ii.html": "e214d1535ff09b2b6e21507e3d28b009320090bf49cd48f6b6dac16dd4e7b33a",
+    "activities/p6-perimeter-ii.html": "d979102f89047755d569438d68821ddf373ef107822e80c748578035623a181b",
+    "activities/p6-pie-charts.html": "21005e465ea29dc040e3f5bbe3369f48716affe52f61c19e697ff760569eff6f",
+    "activities/p6-simple-equations-ii.html": "6a12c516d052c4ee656e6979dbd28683f60a3d8f09478e8e2cb4ed627c2bcca6",
+    "activities/p6-speed.html": "c0f27fa377fc331bae48d634434106bd9b4c1d574aa6c16cfb7774ba50674161",
+    "activities/p6-statistics.html": "32f6d275fa3698c9814087b2e25bf45964a574fa3a9896f4716be169d1fe8a98",
+    "activities/p6-symmetry.html": "fe033cdbdd87dd56c0298b9d3a3dc774d4027e58acac67bcb2fbb34f800a5059",
+    "activities/p6-volume-ii.html": "7c3fba1ada77d22ce381fe710c297fba56d8079ed959acc6bef008bf66f60cbf"
+  },
+  "limits": "Lexical candidates do not exhaust semantic similarity or every generated preset. Manual demand screening and geometry review are required separately. No individual unseen-exposure claim."
+}
