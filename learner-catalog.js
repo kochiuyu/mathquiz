@@ -3954,6 +3954,50 @@ window.MathQuizLearnerCatalog ={
           ]
         }
       ]
+    },
+    {
+      "id": "symmetry",
+      "title": [
+        "Axial symmetry",
+        "軸對稱"
+      ],
+      "lessons": [
+        {
+          "id": "p6-foldmatch",
+          "title": [
+            "Fold to match",
+            "摺合重疊"
+          ]
+        },
+        {
+          "id": "p6-countaxes",
+          "title": [
+            "Find every symmetry axis",
+            "找出所有對稱軸"
+          ]
+        },
+        {
+          "id": "p6-testaxis",
+          "title": [
+            "Test a proposed axis",
+            "驗證對稱軸"
+          ]
+        },
+        {
+          "id": "p6-completehalf",
+          "title": [
+            "Complete the other half",
+            "補畫另一半"
+          ]
+        },
+        {
+          "id": "p6-makesymmetric",
+          "title": [
+            "Draw and make a symmetric shape",
+            "畫出及製作對稱圖形"
+          ]
+        }
+      ]
     }
   ]
 };

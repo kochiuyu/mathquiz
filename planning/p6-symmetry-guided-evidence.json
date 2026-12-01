@@ -1,0 +1,197 @@
+{
+  "topic": "P6 axial symmetry",
+  "status": "validation-in-progress",
+  "baseline": "40e684b455aba8f2bf482b53ed79c1ba41048521",
+  "lessons": 5,
+  "guided": 10,
+  "practice": 45,
+  "checks": 10,
+  "objectives": [
+    "6S1.1",
+    "6S1.2"
+  ],
+  "staticGates": 219,
+  "independent": {
+    "passed": true,
+    "taskAnswers": 65,
+    "operations": {
+      "axis": 13,
+      "count": 13,
+      "candidate": 13,
+      "reflect": 26
+    },
+    "rotatedVertices": 120,
+    "method": "Separate Python projection reflection, edge coincidence and independently enumerated candidate axes through vertex-centroid/edge-midpoint lines; direct integer grid reflections. Not independent language or classroom review."
+  },
+  "initialLocalRun": {
+    "count": 121,
+    "failures": [
+      {
+        "name": "Answers and retries en p6-completehalf together",
+        "error": "Cannot read properties of undefined (reading 'first')",
+        "sameCasePassedAfterFixtureFix": true
+      },
+      {
+        "name": "Answers and retries en p6-completehalf easy",
+        "error": "Cannot read properties of undefined (reading 'first')",
+        "sameCasePassedAfterFixtureFix": true
+      },
+      {
+        "name": "Answers and retries en p6-completehalf normal",
+        "error": "Cannot read properties of undefined (reading 'first')",
+        "sameCasePassedAfterFixtureFix": true
+      },
+      {
+        "name": "Answers and retries en p6-completehalf difficult",
+        "error": "Cannot read properties of undefined (reading 'first')",
+        "sameCasePassedAfterFixtureFix": true
+      },
+      {
+        "name": "Answers and retries en p6-makesymmetric together",
+        "error": "Cannot read properties of undefined (reading 'first')",
+        "sameCasePassedAfterFixtureFix": true
+      },
+      {
+        "name": "Answers and retries en p6-makesymmetric easy",
+        "error": "Cannot read properties of undefined (reading 'first')",
+        "sameCasePassedAfterFixtureFix": true
+      },
+      {
+        "name": "Answers and retries en p6-makesymmetric normal",
+        "error": "Cannot read properties of undefined (reading 'first')",
+        "sameCasePassedAfterFixtureFix": true
+      },
+      {
+        "name": "Answers and retries en p6-makesymmetric difficult",
+        "error": "Cannot read properties of undefined (reading 'first')",
+        "sameCasePassedAfterFixtureFix": true
+      },
+      {
+        "name": "Answers and retries zh p6-completehalf together",
+        "error": "Cannot read properties of undefined (reading 'first')",
+        "sameCasePassedAfterFixtureFix": true
+      },
+      {
+        "name": "Answers and retries zh p6-completehalf easy",
+        "error": "Cannot read properties of undefined (reading 'first')",
+        "sameCasePassedAfterFixtureFix": true
+      },
+      {
+        "name": "Answers and retries zh p6-completehalf normal",
+        "error": "Cannot read properties of undefined (reading 'first')",
+        "sameCasePassedAfterFixtureFix": true
+      },
+      {
+        "name": "Answers and retries zh p6-completehalf difficult",
+        "error": "Cannot read properties of undefined (reading 'first')",
+        "sameCasePassedAfterFixtureFix": true
+      },
+      {
+        "name": "Answers and retries zh p6-makesymmetric together",
+        "error": "Cannot read properties of undefined (reading 'first')",
+        "sameCasePassedAfterFixtureFix": true
+      },
+      {
+        "name": "Answers and retries zh p6-makesymmetric easy",
+        "error": "Cannot read properties of undefined (reading 'first')",
+        "sameCasePassedAfterFixtureFix": true
+      },
+      {
+        "name": "Answers and retries zh p6-makesymmetric normal",
+        "error": "Cannot read properties of undefined (reading 'first')",
+        "sameCasePassedAfterFixtureFix": true
+      },
+      {
+        "name": "Answers and retries zh p6-makesymmetric difficult",
+        "error": "Cannot read properties of undefined (reading 'first')",
+        "sameCasePassedAfterFixtureFix": true
+      }
+    ],
+    "restored": true,
+    "nonOwnedStorageUnchanged": true
+  },
+  "local": {
+    "symmetry": {
+      "count": 121,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-countaxes difficult",
+          "error": "Navigation timeout lang=en&lesson=p6-countaxes&stage=difficult",
+          "exactRerunPassed": true,
+          "restored": true
+        },
+        {
+          "name": "Answers and retries en p6-countaxes together",
+          "error": "Navigation timeout lang=en&lesson=p6-countaxes&stage=together",
+          "exactRerunPassed": true,
+          "restored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "travel": {
+      "count": 133,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "linegraphs": {
+      "count": 116,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    }
+  },
+  "public": {},
+  "fixes": [
+    {
+      "kind": "test-fixture",
+      "detail": "The initial wrong-answer fixture used 0,0, outside the accepted grid positions 1\u20137. Replaced it with a valid incorrect position before the final local/public runs."
+    },
+    {
+      "kind": "record-validation",
+      "detail": "Restored drawings must use the drawing mode belonging to their lesson."
+    },
+    {
+      "kind": "accessibility",
+      "detail": "Figure descriptions include shape rotation and any proposed-line angle/offset; count-only figures do not invent a proposed line."
+    },
+    {
+      "kind": "geometry",
+      "detail": "Free outlines ignore extra collinear points when comparing reflected edges; crossing/degenerate outlines remain unsuccessful."
+    },
+    {
+      "kind": "accessibility",
+      "detail": "Grid descriptions include supplied point/half-outline positions and pupil vertices; arrow keys stay in their column at top/bottom borders."
+    }
+  ],
+  "sampleCheckAudit": {
+    "distinctWithinRelease": true,
+    "scope": "10 sample checks against 55 guided/practice tasks; no whole-site semantic novelty claim"
+  },
+  "limits": [
+    "Classroom trials",
+    "Independent mathematics and Traditional Chinese review",
+    "Screen-reader listening",
+    "Physical printing and actual paper folding/cutting"
+  ],
+  "manualLocal": {
+    "noOverflow": true,
+    "recordsRestored": true,
+    "viewport": {
+      "requestedWidth": 360,
+      "height": 800,
+      "reducedMotion": true
+    },
+    "checks": [
+      "English and Traditional Chinese phone drawing controls",
+      "Blank sloping grid and completed outline visually inspected",
+      "Native arrow/Enter grid drawing plus labelled row/column input",
+      "First and later drawing values retained separately",
+      "Actual paper test fixture saved separately with native Enter",
+      "Only owned fixture key restored; all localStorage keys/values matched backup"
+    ],
+    "actualPaperWorkObserved": false
+  }
+}
