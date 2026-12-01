@@ -1,12 +1,12 @@
 # MathQuiz · Hong Kong primary mathematics
 
-**2 December 2026: P1–P3 focused learner view built and locally checked.** [P1](learn.html) · [P2](p2-learn.html) · [P3](p3-learn.html) · [Release](planning/p1-p3-focus-release.md) · [Evidence](planning/p1-p3-focus-evidence.json).
+**2 December 2026: P1–P3 focused learner view published.** [P1](learn.html) · [P2](p2-learn.html) · [P3](p3-learn.html) · [Release](planning/p1-p3-focus-release.md) · [Evidence](planning/p1-p3-focus-evidence.json).
 
 Compact navigation keeps the current pupil visible. Questions open **one at a time**, with free previous/next controls and **Show all**. Current difficulty remains separate from the pupil choice. Batch checking reveals all answers, and existing questions, required estimates, reasoning, feedback and saved-work rules are preserved.
 
-**249 focused local browser cases verified**, including one exact timeout rerun. Six source-check gates passed. Publication and live verification are in progress; pupil usability and independent reviews remain pending.
+**498 distinct local/live browser cases verified**, with exact timeout reruns retained. Six source-check gates passed; all 1,466 protected inherited files remain identical. Pupil usability and independent reviews remain pending.
 
-**Next unfinished step after publication: P4–P6 navigation and reading-load review**, retaining their required multi-part reasoning and original-evidence fields. Revise P1–P3 further when pupil feedback is available.
+**Next unfinished step: P4–P6 navigation and reading-load review**, retaining their required multi-part reasoning and original-evidence fields. Revise P1–P3 further when pupil feedback is available.
 
 ## Previous P6 application-review handoff
 

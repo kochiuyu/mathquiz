@@ -55,7 +55,29 @@
     "normalUnchanged": true,
     "normalCount": 0
   },
-  "public": null,
+  "public": {
+    "count": 249,
+    "passedInitially": 248,
+    "failed": [
+      {
+        "name": "Other focused page index.html",
+        "error": "Navigation timeout index.html {}"
+      }
+    ],
+    "reruns": [
+      {
+        "name": "Other focused page index.html",
+        "pass": true,
+        "restored": true,
+        "normalUnchanged": true,
+        "normalCount": 21
+      }
+    ],
+    "verifiedDistinct": 249,
+    "restored": true,
+    "normalUnchanged": true,
+    "normalCount": 21
+  },
   "staticGates": 6,
   "manual": {
     "viewport": [
@@ -87,7 +109,19 @@
       "firstAnswerFeedback": "Correct",
       "unansweredFocus": "answer-1"
     },
-    "manualTestKeysRestored": true
+    "manualTestKeysRestored": true,
+    "publicP3Chinese": {
+      "viewport": [
+        360,
+        800
+      ],
+      "horizontalOverflow": false,
+      "visibleQuestions": 1,
+      "pupil": 1,
+      "nextPreviousWorks": true,
+      "answerTop": 528.5859375,
+      "screenshot": "browser-screenshots/screenshot-2026-12-01T16-20-47-964Z-f3ae7a00.png"
+    }
   },
   "limits": [
     "No pupil usability improvement inferred from layout measurements",
@@ -95,7 +129,192 @@
     "Screen-reader listening pending",
     "Independent language review pending"
   ],
-  "publication": "pending",
+  "publication": {
+    "runtime": "6b7e0ccefb5689c85f52695d2d98f11a4884e5dc",
+    "deployment": {
+      "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46688555280",
+      "conclusion": "success",
+      "exactCommitLinkObserved": true
+    },
+    "repositoryReadbacks": [
+      {
+        "path": "README.md",
+        "match": true
+      },
+      {
+        "path": "index.html",
+        "match": true
+      },
+      {
+        "path": "learn.html",
+        "match": true
+      },
+      {
+        "path": "p1-review.html",
+        "match": true
+      },
+      {
+        "path": "p2-investigate.html",
+        "match": true
+      },
+      {
+        "path": "p2-learn.html",
+        "match": true
+      },
+      {
+        "path": "p2-review.html",
+        "match": true
+      },
+      {
+        "path": "p3-learn.html",
+        "match": true
+      },
+      {
+        "path": "p3-review.html",
+        "match": true
+      },
+      {
+        "path": "learner-focus.css",
+        "match": true
+      },
+      {
+        "path": "learner-focus.js",
+        "match": true
+      },
+      {
+        "path": "planning/p1-p3-focus-evidence.json",
+        "match": true
+      },
+      {
+        "path": "planning/p1-p3-focus-release.md",
+        "match": true
+      },
+      {
+        "path": "tests/learner-focus-browser.js",
+        "match": true
+      },
+      {
+        "path": "tests/learner-focus-preserved.json",
+        "match": true
+      },
+      {
+        "path": "tests/learner-focus-static.cjs",
+        "match": true
+      },
+      {
+        "path": "tests/learner-focus.html",
+        "match": true
+      }
+    ],
+    "publicReadbacks": {
+      "sha": "6b7e0ccefb5689c85f52695d2d98f11a4884e5dc",
+      "files": [
+        {
+          "path": "README.md",
+          "url": "README.md?release=6b7e0ccefb",
+          "match": true
+        },
+        {
+          "path": "index.html",
+          "url": "index.html?release=6b7e0ccefb",
+          "match": true
+        },
+        {
+          "path": "learn.html",
+          "url": "learn.html?release=6b7e0ccefb",
+          "match": true
+        },
+        {
+          "path": "p1-review.html",
+          "url": "p1-review.html?release=6b7e0ccefb",
+          "match": true
+        },
+        {
+          "path": "p2-investigate.html",
+          "url": "p2-investigate.html?release=6b7e0ccefb",
+          "match": true
+        },
+        {
+          "path": "p2-learn.html",
+          "url": "p2-learn.html?release=6b7e0ccefb",
+          "match": true
+        },
+        {
+          "path": "p2-review.html",
+          "url": "p2-review.html?release=6b7e0ccefb",
+          "match": true
+        },
+        {
+          "path": "p3-learn.html",
+          "url": "p3-learn.html?release=6b7e0ccefb",
+          "match": true
+        },
+        {
+          "path": "p3-review.html",
+          "url": "p3-review.html?release=6b7e0ccefb",
+          "match": true
+        },
+        {
+          "path": "learner-focus.css",
+          "url": "learner-focus.css?release=6b7e0ccefb",
+          "match": true
+        },
+        {
+          "path": "learner-focus.js",
+          "url": "learner-focus.js?release=6b7e0ccefb",
+          "match": true
+        },
+        {
+          "path": "planning/p1-p3-focus-evidence.json",
+          "url": "planning/p1-p3-focus-evidence.json?release=6b7e0ccefb",
+          "match": true
+        },
+        {
+          "path": "planning/p1-p3-focus-release.md",
+          "url": "planning/p1-p3-focus-release.md?release=6b7e0ccefb",
+          "match": true
+        },
+        {
+          "path": "tests/learner-focus-browser.js",
+          "url": "tests/learner-focus-browser.js?release=6b7e0ccefb",
+          "match": true
+        },
+        {
+          "path": "tests/learner-focus-preserved.json",
+          "url": "tests/learner-focus-preserved.json?release=6b7e0ccefb",
+          "match": true
+        },
+        {
+          "path": "tests/learner-focus-static.cjs",
+          "url": "tests/learner-focus-static.cjs?release=6b7e0ccefb",
+          "match": true
+        },
+        {
+          "path": "tests/learner-focus.html",
+          "url": "tests/learner-focus.html?release=6b7e0ccefb",
+          "match": true
+        }
+      ],
+      "assets": [
+        {
+          "path": "learner-focus.js",
+          "url": "learner-focus.js?v=focus-r1",
+          "match": true
+        },
+        {
+          "path": "learner-focus.css",
+          "url": "learner-focus.css?v=focus-r1",
+          "match": true
+        },
+        {
+          "path": "tests/learner-focus-browser.js",
+          "url": "tests/learner-focus-browser.js?v=focus-r1",
+          "match": true
+        }
+      ]
+    },
+    "status": "Runtime published and verified. Final documentation deployment/readbacks are recorded separately in the completion report."
+  },
   "validation": {
     "baseline": "dbd1b5741d235482766e3432a37f52746ff5c9b7",
     "baseFiles": 1475,
@@ -124,5 +343,11 @@
     "removed": [],
     "relativeLinks": 402,
     "protectedHashes": 1466
+  },
+  "totals": {
+    "localDistinct": 249,
+    "publicDistinct": 249,
+    "combinedDistinct": 498,
+    "note": "Exact reruns and earlier development cases are not counted twice."
   }
 }
