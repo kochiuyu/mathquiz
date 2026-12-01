@@ -4042,6 +4042,50 @@ window.MathQuizLearnerCatalog ={
           ]
         }
       ]
+    },
+    {
+      "id": "statistics",
+      "title": [
+        "Choose and question charts",
+        "選擇與判讀統計圖"
+      ],
+      "lessons": [
+        {
+          "id": "p6-chartpurpose",
+          "title": [
+            "Choose for a purpose",
+            "按目的選圖"
+          ]
+        },
+        {
+          "id": "p6-chartalternatives",
+          "title": [
+            "Explain another choice",
+            "解釋另一選擇"
+          ]
+        },
+        {
+          "id": "p6-chartscales",
+          "title": [
+            "Compare chart scales",
+            "比較圖表刻度"
+          ]
+        },
+        {
+          "id": "p6-chartrepair",
+          "title": [
+            "Repair a misleading chart",
+            "修正誤導的圖表"
+          ]
+        },
+        {
+          "id": "p6-chartclaims",
+          "title": [
+            "Make a supported conclusion",
+            "作有根據的結論"
+          ]
+        }
+      ]
     }
   ]
 };

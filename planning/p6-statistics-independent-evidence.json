@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "taskAnswers": 65,
+  "chartConfigurations": 78,
+  "plottedPoints": 248,
+  "operations": {
+    "purpose-category": 5,
+    "purpose-time": 4,
+    "purpose-whole": 4,
+    "alternative": 13,
+    "change": 7,
+    "same-data": 6,
+    "repair-baseline": 5,
+    "repair-unit": 4,
+    "repair-key": 4,
+    "claim": 13
+  },
+  "method": "Separate Python rational differences and coordinates, source identity, missing-label/scale conditions and supported-claim checks. Qualitative choices and translations still need independent human review."
+}

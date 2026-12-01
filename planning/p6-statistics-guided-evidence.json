@@ -1,0 +1,129 @@
+{
+  "topic": "P6 chart choice and critique",
+  "status": "validation-in-progress",
+  "baseline": "e19a4a946d9e01068a5817e4186776dc1fa271e6",
+  "lessons": 5,
+  "guided": 10,
+  "practice": 45,
+  "checks": 10,
+  "objectives": [
+    "6D4.1",
+    "6D4.2"
+  ],
+  "staticGates": 251,
+  "independent": {
+    "passed": true,
+    "taskAnswers": 65,
+    "chartConfigurations": 78,
+    "plottedPoints": 248,
+    "operations": {
+      "purpose-category": 5,
+      "purpose-time": 4,
+      "purpose-whole": 4,
+      "alternative": 13,
+      "change": 7,
+      "same-data": 6,
+      "repair-baseline": 5,
+      "repair-unit": 4,
+      "repair-key": 4,
+      "claim": 13
+    },
+    "method": "Separate Python rational differences and coordinates, source identity, missing-label/scale conditions and supported-claim checks. Qualitative choices and translations still need independent human review."
+  },
+  "local": {
+    "statistics": {
+      "count": 116,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "piecharts": {
+      "count": 117,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "linegraphs": {
+      "count": 116,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-readchange normal",
+          "error": "Navigation timeout lang=en&lesson=p6-readchange&stage=normal",
+          "exactRerunPassed": true,
+          "restored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    }
+  },
+  "public": {},
+  "fixes": [
+    {
+      "kind": "construction-scope",
+      "detail": "Repair source and builder use the same dataset; first saved source stays locked."
+    },
+    {
+      "kind": "exact-pie-labels",
+      "detail": "Pie labels use exact part/whole counts instead of rounding arbitrary shares."
+    },
+    {
+      "kind": "verification-encoding",
+      "detail": "Independent verifier explicitly reads UTF-8 on Windows; initial decode failure corrected."
+    },
+    {
+      "kind": "blank-form-navigation",
+      "detail": "The blank chart choice now has an explicit selected default, so an untouched construction form does not trigger the unsaved-work guard. Browser checks assert both select defaults and model draft state."
+    }
+  ],
+  "sampleCheckAudit": {
+    "distinctWithinRelease": true,
+    "scope": "10 checks against 55 guided/practice tasks, no whole-site novelty claim"
+  },
+  "limits": [
+    "Classroom trials",
+    "Independent mathematics and Traditional Chinese review",
+    "Screen-reader listening",
+    "Physical printing and actual pupil presentations"
+  ],
+  "initialLocalRun": {
+    "count": 116,
+    "failures": [],
+    "restored": true,
+    "nonOwnedStorageUnchanged": true
+  },
+  "manualLocal": {
+    "noOverflow": true,
+    "recordsRestored": true,
+    "viewport": {
+      "requestedWidth": 360,
+      "height": 800,
+      "reducedMotion": true
+    },
+    "checks": [
+      "English and Traditional Chinese phone charts, scales and source tables inspected",
+      "Native chart choice, preview and keyboard save exercised",
+      "First chart and later different display retain the same source",
+      "Original explanation and later explanation remain separate",
+      "Required misleading chart remains visible",
+      "Notebook drafts survive scale changes",
+      "Owned fixture restored; all localStorage keys and values matched backup"
+    ],
+    "actualPupilWorkObserved": false,
+    "untouchedFormNavigationVerified": true
+  },
+  "intermediateLocalRun": {
+    "count": 116,
+    "failures": [
+      {
+        "name": "Answers and retries en p6-chartalternatives normal",
+        "error": "Navigation timeout lang=en&lesson=p6-chartalternatives&stage=normal",
+        "exactRerunPassed": true,
+        "restored": true
+      }
+    ],
+    "restored": true,
+    "notes": "Before the empty-form navigation fix; exact timed-out case passed. Final version reran all 116 cases without failure."
+  },
+  "staticFollowup": "The 16 chart-choice static gates passed again after construction restrictions and blank-form navigation fixes; other topic implementations stayed unchanged."
+}

@@ -1,5 +1,16 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**1 December 2026: P6 chart choice and critique is implemented; release verification is in progress.** [Open lessons](p6-learn.html?path=statistics) · [Release](planning/p6-statistics-guided-release.md) · [Evidence](planning/p6-statistics-guided-evidence.json).
+
+**Five bilingual lessons, ten guided examples, 45 practice tasks and ten sample checks** support 6D4.1–2. Compare chart choices and scales, repair misleading displays and make supported conclusions. Blank chart tools keep first and later displays separately. P6 now has **93 lessons across seventeen routes**, with guided resources for all **43 numbered objectives**. Earlier saved work is preserved.
+
+Classroom trials, independent reviews and actual pupil presentations remain pending.
+
+**Next unfinished step: whole-P6 coverage, inquiry and readiness review, after this release is verified.** A separate fresh application review follows. Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). General P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
+
+## Previous P6 pie-chart handoff
+
+
 **1 December 2026: P6 pie-chart interpretation is published and verified.** [Open lessons](p6-learn.html?path=piecharts) · [Release](planning/p6-piecharts-guided-release.md) · [Evidence](planning/p6-piecharts-guided-evidence.json).
 
 **Five bilingual lessons, ten guided examples, 45 practice tasks and ten sample checks** support 6D3.1–2. Labelled pies teach wholes, percentages, angles, different totals and limits on conclusions. First reading records and original inquiry predictions stay separate from later work. P6 now has **88 lessons across sixteen routes**, supporting 41 numbered objectives. Earlier saved work is preserved.
