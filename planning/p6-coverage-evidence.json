@@ -1,0 +1,2854 @@
+{
+  "date": "2026-12-01",
+  "baseline": "15e6c717444b8825ce8afe61b8e5ab37c92c836f",
+  "type": "Resource and source audit; not pupil assessment or a fresh full-site regression",
+  "totals": {
+    "contentUnits": 15,
+    "objectives": 43,
+    "topics": 17,
+    "lessons": 93,
+    "guided": 186,
+    "practice": 837,
+    "checks": 186,
+    "payloadRepeats": 0,
+    "visibleRepeats": 0,
+    "normalizedRepeats": 0,
+    "checkRepeatPairs": 0
+  },
+  "objectives": [
+    {
+      "objective": "6N1.1",
+      "lessons": [
+        {
+          "topic": "division",
+          "id": "p6-scaledown",
+          "title": [
+            "Divide by 10, 100 and 1000",
+            "除以10、100及1000"
+          ],
+          "url": "../p6-learn.html?path=division&lesson=p6-scaledown&stage=learn",
+          "teach": [
+            [
+              "The digits move to smaller place values. Keep the place-holding zeros.",
+              "數字移到較小的數位，保留佔位的0。"
+            ]
+          ],
+          "practical": [
+            "Use digit cards and a fixed decimal point to show 5.06 ÷ 100. Explain each digit’s new value.",
+            "用數字卡及固定的小數點表示5.06 ÷ 100，解釋各數字的新數值。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6N1.2",
+      "lessons": [
+        {
+          "topic": "division",
+          "id": "p6-smallunits",
+          "title": [
+            "Count tenths and smaller units",
+            "數十分之一及更小的單位"
+          ],
+          "url": "../p6-learn.html?path=division&lesson=p6-smallunits&stage=learn",
+          "teach": [
+            [
+              "How many small units fit? Dividing by 0.1 counts tenths.",
+              "能放多少個小單位？除以0.1就是數十分之一。"
+            ]
+          ],
+          "practical": [
+            "Use a unit strip split into tenths. Show how many 0.1 units fit in 1.3. Then rename them as hundredths.",
+            "用分成十等份的單位條表示1.3包含多少個0.1，再改用百分之一為單位。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6N1.3",
+      "lessons": [
+        {
+          "topic": "division",
+          "id": "p6-wholedivisor",
+          "title": [
+            "Divide into whole-number groups",
+            "除以整數"
+          ],
+          "url": "../p6-learn.html?path=division&lesson=p6-wholedivisor&stage=learn",
+          "teach": [
+            [
+              "Share each place in turn. Exchange a remainder for smaller units.",
+              "逐個數位分，將餘量換成較小單位。"
+            ]
+          ],
+          "practical": [
+            "Write columns for 5.28 ÷ 4 and 19 ÷ 8. Explain exchanging a remainder and check by multiplication.",
+            "列直式計算5.28 ÷ 4和19 ÷ 8，解釋餘量換單位，再用乘法核對。"
+          ]
+        },
+        {
+          "topic": "division",
+          "id": "p6-wholedivisorize",
+          "title": [
+            "Make the divisor whole",
+            "把除數變成整數"
+          ],
+          "url": "../p6-learn.html?path=division&lesson=p6-wholedivisorize&stage=learn",
+          "teach": [
+            [
+              "Multiply both numbers by the same power of ten. The quotient stays the same.",
+              "兩個數同乘10、100或1000，商不變。"
+            ]
+          ],
+          "practical": [
+            "Use matching units to show why 4.62 ÷ 0.7 and 46.2 ÷ 7 have the same quotient. Explain why changing just one number fails.",
+            "用相同單位表示4.62 ÷ 0.7與46.2 ÷ 7的商相同，解釋只改一個數為何不對。"
+          ]
+        },
+        {
+          "topic": "division",
+          "id": "p6-roundquotient",
+          "title": [
+            "Check and round the quotient",
+            "核對商及取近似值"
+          ],
+          "url": "../p6-learn.html?path=division&lesson=p6-roundquotient&stage=learn",
+          "teach": [
+            [
+              "Use the next digit to round. Write ≈ for a rounded answer.",
+              "用下一位數字四捨五入，近似答案用≈表示。"
+            ]
+          ],
+          "practical": [
+            "Write 13 ÷ 6 in columns. Keep the unrounded calculation and give tenths and hundredths approximations.",
+            "列直式計算13 ÷ 6，保留未取近似值的計算，再寫至十分位及百分位的近似值。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6N1.4",
+      "lessons": [
+        {
+          "topic": "division",
+          "id": "p6-mixeddivision",
+          "title": [
+            "Choose the calculation order",
+            "選擇運算次序"
+          ],
+          "url": "../p6-learn.html?path=division&lesson=p6-mixeddivision&stage=learn",
+          "teach": [
+            [
+              "Brackets first. Then × and ÷ from left to right, then + and −.",
+              "先括號；乘除由左至右，再算加減。"
+            ]
+          ],
+          "practical": [
+            "Write two calculations using the same four decimal numbers but different brackets. Predict and compare their results.",
+            "用相同的四個小數，加不同括號寫兩個算式，先預測再比較結果。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6N1.5",
+      "lessons": [
+        {
+          "topic": "division",
+          "id": "p6-leftovers",
+          "title": [
+            "Whole items and leftovers",
+            "完整物件與餘量"
+          ],
+          "url": "../p6-learn.html?path=division&lesson=p6-leftovers&stage=learn",
+          "teach": [
+            [
+              "Count only whole items. Check: cost + leftover = starting money.",
+              "只計完整物件。核對：總價＋餘款＝原有金額。"
+            ]
+          ],
+          "practical": [
+            "Use pretend money and a new price. Estimate, buy only whole items, record the count and leftover, and check the original amount.",
+            "用模擬金錢及新定價，先估算，只買完整物件，記下數量及餘款，再核對原有金額。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6N2.1",
+      "lessons": [
+        {
+          "topic": "conversion",
+          "id": "p6-decimalfraction",
+          "title": [
+            "Decimals as fractions",
+            "把小數化為分數"
+          ],
+          "url": "../p6-learn.html?path=conversion&lesson=p6-decimalfraction&stage=learn",
+          "teach": [
+            [
+              "Read tenths, hundredths or thousandths. Then reduce.",
+              "讀出十分位、百分位或千分位，再約分。"
+            ]
+          ],
+          "practical": [
+            "Show 0.36 on a hundred grid. Write its simplest fraction.",
+            "在百格圖表示0.36，再寫最簡分數。"
+          ]
+        },
+        {
+          "topic": "conversion",
+          "id": "p6-expandfraction",
+          "title": [
+            "Expand to 10, 100 or 1000",
+            "擴分至10、100或1000"
+          ],
+          "url": "../p6-learn.html?path=conversion&lesson=p6-expandfraction&stage=learn",
+          "teach": [
+            [
+              "Multiply the numerator and denominator by the same number.",
+              "分子和分母乘相同的數。"
+            ]
+          ],
+          "practical": [
+            "Use equal strips to show 7/20 and 35/100 cover the same amount.",
+            "用等長紙條表示7/20和35/100一樣大。"
+          ]
+        },
+        {
+          "topic": "conversion",
+          "id": "p6-fractiondivision",
+          "title": [
+            "Divide the numerator by the denominator",
+            "用分子除以分母"
+          ],
+          "url": "../p6-learn.html?path=conversion&lesson=p6-fractiondivision&stage=learn",
+          "teach": [
+            [
+              "The fraction bar means divide. Keep the whole-number part too.",
+              "分數線表示除，別忘記整數部分。"
+            ]
+          ],
+          "practical": [
+            "Share 3 strips equally among 8 people. Record the fraction and decimal per person.",
+            "把3條紙條平均分給8人，記錄每人所得的分數和小數。"
+          ]
+        },
+        {
+          "topic": "conversion",
+          "id": "p6-exactorrounded",
+          "title": [
+            "Exact or rounded?",
+            "準確值還是近似值？"
+          ],
+          "url": "../p6-learn.html?path=conversion&lesson=p6-exactorrounded&stage=learn",
+          "teach": [
+            [
+              "Use = for an exact value. Use ≈ when rounding changes it.",
+              "準確值用=；四捨五入後改變了數值，就用≈。"
+            ]
+          ],
+          "practical": [
+            "Calculate 2/3. Record the digits, then round to tenths and hundredths. Explain the symbols.",
+            "計算2/3，記下數字，再取至十分位及百分位，解釋所用符號。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6N2.2",
+      "lessons": [
+        {
+          "topic": "conversion",
+          "id": "p6-comparedecimals",
+          "title": [
+            "Compare without false ties",
+            "比較時避免誤判相等"
+          ],
+          "url": "../p6-learn.html?path=conversion&lesson=p6-comparedecimals&stage=learn",
+          "teach": [
+            [
+              "Equal rounded displays may hide different values. Keep more digits.",
+              "近似值相同，原數可以不同。保留更多小數位。"
+            ]
+          ],
+          "practical": [
+            "Compare 2/3 and 67/100 using decimals. Explain why rounding both to hundredths can hide the order.",
+            "把2/3及67/100化為小數比較，解釋為何只看百分位近似值會掩蓋大小關係。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6N3.1",
+      "lessons": [
+        {
+          "topic": "percent",
+          "id": "p6-percentwhole",
+          "title": [
+            "Name the whole",
+            "指出整體"
+          ],
+          "url": "../p6-learn.html?path=percent&lesson=p6-percentwhole&stage=learn",
+          "teach": [
+            [
+              "100% means the reference whole. Compare quantities of the same kind.",
+              "100%表示參考整體。比較同類的量。"
+            ]
+          ],
+          "practical": [
+            "Choose a collection. Name the whole before describing its coloured part.",
+            "選一組物件，先指出整體，再描述有顏色的部分。"
+          ]
+        },
+        {
+          "topic": "percent",
+          "id": "p6-hundredgrid",
+          "title": [
+            "Build a hundred grid",
+            "製作百格圖"
+          ],
+          "url": "../p6-learn.html?path=percent&lesson=p6-hundredgrid&stage=learn",
+          "teach": [
+            [
+              "One whole has 100 equal parts. Each cell is 1%.",
+              "一個整體分成100等份，每格是1%。"
+            ]
+          ],
+          "practical": [
+            "Shade a paper hundred grid. Label the whole and explain the percentage.",
+            "在紙上的百格圖塗色，標明整體並解釋百分數。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6N3.2",
+      "lessons": [
+        {
+          "topic": "percent",
+          "id": "p6-percentdecimal",
+          "title": [
+            "Percent and decimal",
+            "百分數與小數"
+          ],
+          "url": "../p6-learn.html?path=percent&lesson=p6-percentdecimal&stage=learn",
+          "teach": [
+            [
+              "Percent means out of 100: 1% = 0.01.",
+              "百分數表示每100份中的份數：1% = 0.01。"
+            ]
+          ],
+          "practical": [
+            "Make matching decimal and percentage cards. Explain one match using the same whole.",
+            "製作相配的小數及百分數卡，用同一整體解釋其中一對。"
+          ]
+        },
+        {
+          "topic": "percent",
+          "id": "p6-percentbeyond",
+          "title": [
+            "Beyond 100% and below 1%",
+            "超過100%及小於1%"
+          ],
+          "url": "../p6-learn.html?path=percent&lesson=p6-percentbeyond&stage=learn",
+          "teach": [
+            [
+              "Keep the same whole. More than one whole can exceed 100%.",
+              "保持同一整體。多於一個整體可超過100%。"
+            ]
+          ],
+          "practical": [
+            "Use equal grids to show 150%. Then show half of one cell as 0.5%.",
+            "用相同百格圖表示150%，再用半格表示0.5%。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6N3.3",
+      "lessons": [
+        {
+          "topic": "percent",
+          "id": "p6-percentfraction",
+          "title": [
+            "Percent and fraction",
+            "百分數與分數"
+          ],
+          "url": "../p6-learn.html?path=percent&lesson=p6-percentfraction&stage=learn",
+          "teach": [
+            [
+              "Write the percent number over 100. Reduce the fraction.",
+              "把百分數的數值放在分子，分母是100，再約分。"
+            ]
+          ],
+          "practical": [
+            "Match fraction strips with percentage labels. Keep all wholes the same size.",
+            "把分數紙條配上百分數標籤，各整體須一樣大。"
+          ]
+        },
+        {
+          "topic": "percent",
+          "id": "p6-percentbeyond",
+          "title": [
+            "Beyond 100% and below 1%",
+            "超過100%及小於1%"
+          ],
+          "url": "../p6-learn.html?path=percent&lesson=p6-percentbeyond&stage=learn",
+          "teach": [
+            [
+              "Keep the same whole. More than one whole can exceed 100%.",
+              "保持同一整體。多於一個整體可超過100%。"
+            ]
+          ],
+          "practical": [
+            "Use equal grids to show 150%. Then show half of one cell as 0.5%.",
+            "用相同百格圖表示150%，再用半格表示0.5%。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6N4.1",
+      "lessons": [
+        {
+          "topic": "percentuse",
+          "id": "p6-partpercent",
+          "title": [
+            "Find the percentage",
+            "求百分比"
+          ],
+          "url": "../p6-learn.html?path=percentuse&lesson=p6-partpercent&stage=learn",
+          "teach": [
+            [
+              "Name the whole. Divide the part by the whole, then multiply by 100%.",
+              "先指出整體，再用部分除以整體，乘100%。"
+            ]
+          ],
+          "practical": [
+            "Measure a marked part and its whole ribbon. Explain which length is 100%.",
+            "量度絲帶的標記部分及全長，解釋哪個長度是100%。"
+          ]
+        },
+        {
+          "topic": "percentuse",
+          "id": "p6-percentamount",
+          "title": [
+            "Find a percentage amount",
+            "求指定百分數的量"
+          ],
+          "url": "../p6-learn.html?path=percentuse&lesson=p6-percentamount&stage=learn",
+          "teach": [
+            [
+              "Multiply the whole by the percentage.",
+              "用整體乘指定的百分數。"
+            ]
+          ],
+          "practical": [
+            "Use equal strips to build 25%, 50% and 125% of one reference strip.",
+            "用相等紙條製作參考紙條的25%、50%及125%。"
+          ]
+        },
+        {
+          "topic": "percentuse",
+          "id": "p6-percentincrease",
+          "title": [
+            "Increase by a percentage",
+            "按百分數增加"
+          ],
+          "url": "../p6-learn.html?path=percentuse&lesson=p6-percentincrease&stage=learn",
+          "teach": [
+            [
+              "Find the increase from the original amount. Add it to the original.",
+              "用原數求增加量，再加回原數。"
+            ]
+          ],
+          "practical": [
+            "Draw an original bar and an added piece. Label the increase and new total.",
+            "畫出原來長條及增加部分，標明增加量及新總數。"
+          ]
+        },
+        {
+          "topic": "percentuse",
+          "id": "p6-percentdecrease",
+          "title": [
+            "Decrease by a percentage",
+            "按百分數減少"
+          ],
+          "url": "../p6-learn.html?path=percentuse&lesson=p6-percentdecrease&stage=learn",
+          "teach": [
+            [
+              "Find the decrease from the original amount. Subtract it from the original.",
+              "用原數求減少量，再從原數減去。"
+            ]
+          ],
+          "practical": [
+            "Cross out a stated percentage of a paper bar. Label the removed and remaining parts.",
+            "在紙上長條劃去指定百分比，標明減去及剩餘部分。"
+          ]
+        },
+        {
+          "topic": "percentuse",
+          "id": "p6-percentestimate",
+          "title": [
+            "Estimate and name the base",
+            "估算並指出基準"
+          ],
+          "url": "../p6-learn.html?path=percentuse&lesson=p6-percentestimate&stage=learn",
+          "teach": [
+            [
+              "Keep an estimate first. Then calculate using the original whole.",
+              "先保留估算，再用原來整體計算。"
+            ]
+          ],
+          "practical": [
+            "Choose an original amount and percentage. Estimate, build a bar, then compare with the result.",
+            "自選原數及百分數，先估算，再製作長條圖，與結果比較。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6A1.1",
+      "lessons": [
+        {
+          "topic": "equations",
+          "id": "p6-keepequal",
+          "title": [
+            "Keep both sides equal",
+            "保持兩邊相等"
+          ],
+          "url": "../p6-learn.html?path=equations&lesson=p6-keepequal&stage=learn",
+          "teach": [
+            [
+              "Do the same operation on both sides. Keep the equality.",
+              "兩邊做相同運算，保持相等。"
+            ]
+          ],
+          "practical": [
+            "Model an equation with a balance or paper cards. Show each equal change on both sides.",
+            "用天平或紙卡表示方程，展示兩邊每次相同的改動。"
+          ]
+        },
+        {
+          "topic": "equations",
+          "id": "p6-coefficients",
+          "title": [
+            "Fraction and decimal coefficients",
+            "分數及小數係數"
+          ],
+          "url": "../p6-learn.html?path=equations&lesson=p6-coefficients&stage=learn",
+          "teach": [
+            [
+              "Undo + or − first. Then divide both sides by the coefficient.",
+              "先處理加減，再把兩邊除以係數。"
+            ]
+          ],
+          "practical": [
+            "Use equal strips to show a fraction of x. Explain each step in your solution.",
+            "用等長紙條表示x的一部分，解釋每個解題步驟。"
+          ]
+        },
+        {
+          "topic": "equations",
+          "id": "p6-brackets",
+          "title": [
+            "Solve a bracketed group",
+            "解有括號的方程"
+          ],
+          "url": "../p6-learn.html?path=equations&lesson=p6-brackets&stage=learn",
+          "teach": [
+            [
+              "Divide both sides by the number outside the brackets first.",
+              "先把兩邊除以括號外的數。"
+            ]
+          ],
+          "practical": [
+            "Group counters in equal bags. Explain why you divide before opening the brackets.",
+            "把珠子放入相同的袋，解釋為何先除再處理括號。"
+          ]
+        },
+        {
+          "topic": "equations",
+          "id": "p6-liketerms",
+          "title": [
+            "Combine like terms",
+            "合併同類項"
+          ],
+          "url": "../p6-learn.html?path=equations&lesson=p6-liketerms&stage=learn",
+          "teach": [
+            [
+              "Combine the x terms on one side. Then divide both sides.",
+              "把同一邊的x項合併，再把兩邊同除。"
+            ]
+          ],
+          "practical": [
+            "Use identical x cards. Combine or remove whole cards on one side.",
+            "用相同的x紙卡，在同一邊合併或移走整張紙卡。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6A1.2",
+      "lessons": [
+        {
+          "topic": "equations",
+          "id": "p6-originalamount",
+          "title": [
+            "Find an original amount",
+            "求原數"
+          ],
+          "url": "../p6-learn.html?path=equations&lesson=p6-originalamount&stage=learn",
+          "teach": [
+            [
+              "Let x be the original amount. Write the given relationship.",
+              "設原數為x，按題意列方程。"
+            ]
+          ],
+          "practical": [
+            "Choose a ribbon. Give only a fraction or percentage of its length; ask a partner to find the whole.",
+            "選一條絲帶，只告知部分長度及其分數或百分比，讓同伴求全長。"
+          ]
+        },
+        {
+          "topic": "equations",
+          "id": "p6-shapeequation",
+          "title": [
+            "Solve a shape problem",
+            "用方程解圖形題"
+          ],
+          "url": "../p6-learn.html?path=equations&lesson=p6-shapeequation&stage=learn",
+          "teach": [
+            [
+              "Name the unknown length x. Use the perimeter or area rule.",
+              "設未知長度為x，用周界或面積公式列方程。"
+            ]
+          ],
+          "practical": [
+            "Draw a rectangle, triangle or trapezium. Hide one length; use an equation to recover it.",
+            "畫長方形、三角形或梯形，隱去一個長度，再用方程求出。"
+          ]
+        },
+        {
+          "topic": "equations",
+          "id": "p6-substitute",
+          "title": [
+            "Substitute and interpret",
+            "代入檢查及解釋"
+          ],
+          "url": "../p6-learn.html?path=equations&lesson=p6-substitute&stage=learn",
+          "teach": [
+            [
+              "Put your answer into the original equation. Check both sides and the unit.",
+              "把答案代入原方程，核對兩邊及單位。"
+            ]
+          ],
+          "practical": [
+            "Check a correct and an incorrect candidate. Record the two substituted values and explain the unit.",
+            "檢查一個正確及一個錯誤的候選值，記錄代入後兩邊的值，並解釋單位。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6M1.1",
+      "lessons": [
+        {
+          "topic": "angles",
+          "id": "p6-degree",
+          "title": [
+            "A standard angle unit",
+            "角的標準單位"
+          ],
+          "url": "../p6-learn.html?path=angles&lesson=p6-degree&stage=learn",
+          "teach": [
+            [
+              "One degree is 1 of 360 equal parts of a full turn. A right angle is 90°.",
+              "把一周平均分成360份，每份是1°。直角是90°。"
+            ]
+          ],
+          "practical": [
+            "Fold a paper circle into halves, quarters and eighths. Label 180°, 90° and 45°.",
+            "把圓紙對摺、再對摺，再對摺，標出180°、90°及45°。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6M1.2",
+      "lessons": [
+        {
+          "topic": "angles",
+          "id": "p6-protractor",
+          "title": [
+            "Read a protractor",
+            "讀量角器"
+          ],
+          "url": "../p6-learn.html?path=angles&lesson=p6-protractor&stage=learn",
+          "teach": [
+            [
+              "Put the centre on the vertex. Start from the baseline’s 0.",
+              "中心對準頂點，由底邊的0起讀。"
+            ]
+          ],
+          "practical": [
+            "Measure three paper angles with a real protractor. Show its centre and zero.",
+            "用真正量角器量三個紙上角，指出中心及0刻度。"
+          ]
+        },
+        {
+          "topic": "angles",
+          "id": "p6-anglescale",
+          "title": [
+            "Choose the correct scale",
+            "選正確刻度"
+          ],
+          "url": "../p6-learn.html?path=angles&lesson=p6-anglescale&stage=learn",
+          "teach": [
+            [
+              "Follow the scale that starts at 0 on your baseline.",
+              "選底邊由0起的刻度。"
+            ]
+          ],
+          "practical": [
+            "Measure the same angle with its baseline facing left, then right. Explain your scale.",
+            "把同一角的底邊轉向左、再轉向右量度，解釋選哪組刻度。"
+          ]
+        },
+        {
+          "topic": "angles",
+          "id": "p6-reflex",
+          "title": [
+            "Measure reflex angles",
+            "量度優角"
+          ],
+          "url": "../p6-learn.html?path=angles&lesson=p6-reflex&stage=learn",
+          "teach": [
+            [
+              "Measure the smaller angle. Subtract it from 360°.",
+              "量度較小的角，再用360°減去它。"
+            ]
+          ],
+          "practical": [
+            "After measuring some examples, estimate a fresh reflex angle. Measure its small angle and check.",
+            "量過一些例子後，先估計一個新優角，再量較小角並檢查。"
+          ]
+        },
+        {
+          "topic": "angles",
+          "id": "p6-anglename",
+          "title": [
+            "Name and compare angles",
+            "命名及比較角"
+          ],
+          "url": "../p6-learn.html?path=angles&lesson=p6-anglename&stage=learn",
+          "teach": [
+            [
+              "Put the vertex in the middle. Compare openings, not arm lengths.",
+              "頂點字母放中間，比較張開大小，不是邊長。"
+            ]
+          ],
+          "practical": [
+            "Draw two equal angles with different arm lengths. Name each and ask a partner to compare.",
+            "畫兩個邊長不同但大小相等的角，命名後請同伴比較。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6M1.3",
+      "lessons": [
+        {
+          "topic": "angles",
+          "id": "p6-drawangle",
+          "title": [
+            "Draw and check an angle",
+            "畫角及檢查"
+          ],
+          "url": "../p6-learn.html?path=angles&lesson=p6-drawangle&stage=learn",
+          "teach": [
+            [
+              "Draw a baseline. Centre, align, mark, then join.",
+              "先畫底邊，對準中心及0刻度，標點，再連線。"
+            ]
+          ],
+          "practical": [
+            "Draw 73° and 247° on paper with a protractor. Ask a partner to measure them without seeing your targets.",
+            "用量角器在紙上畫73°及247°，請同伴不看目標度數重新量度。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6M2.1",
+      "lessons": [
+        {
+          "topic": "volume",
+          "id": "p6-cubicmillilitre",
+          "title": [
+            "Cubic centimetres and millilitres",
+            "立方厘米與毫升"
+          ],
+          "url": "../p6-learn.html?path=volume&lesson=p6-cubicmillilitre&stage=learn",
+          "teach": [
+            [
+              "1 cm³ of water is 1 mL. Capacity is the space inside a container.",
+              "1立方厘米的水是1毫升，容量是容器內可盛載的體積。"
+            ]
+          ],
+          "practical": [
+            "Compare a 1 cm³ cube with 1 mL of water. Use adult-supported apparatus.",
+            "在成人協助下，用量具比較1立方厘米積木和1毫升水。"
+          ]
+        },
+        {
+          "topic": "volume",
+          "id": "p6-litrecube",
+          "title": [
+            "Litres and cubic units",
+            "升與立方單位"
+          ],
+          "url": "../p6-learn.html?path=volume&lesson=p6-litrecube&stage=learn",
+          "teach": [
+            [
+              "1000 cm³ = 1 L. 1 m³ = 1000 L. Use inside dimensions.",
+              "1000立方厘米 = 1升，1立方米 = 1000升。用內部尺寸。"
+            ]
+          ],
+          "practical": [
+            "Measure a box inside. Compare its calculated capacity with measured water.",
+            "量盒的內部尺寸，把計算容量與實際盛水量比較。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6M2.2",
+      "lessons": [
+        {
+          "topic": "volume",
+          "id": "p6-waterlevels",
+          "title": [
+            "Read before and after",
+            "讀前後水位"
+          ],
+          "url": "../p6-learn.html?path=volume&lesson=p6-waterlevels&stage=learn",
+          "teach": [
+            [
+              "Read at eye level. Subtract before from after.",
+              "視線與水面同高，用之後讀數減去之前讀數。"
+            ]
+          ],
+          "practical": [
+            "Record your estimate. Measure before and after fully immersing a safe solid.",
+            "先記錄估計，再完全浸沒安全固體，記下前後讀數。"
+          ]
+        },
+        {
+          "topic": "volume",
+          "id": "p6-tankrise",
+          "title": [
+            "Use the rise in a tank",
+            "用水箱的上升水位"
+          ],
+          "url": "../p6-learn.html?path=volume&lesson=p6-tankrise&stage=learn",
+          "teach": [
+            [
+              "Solid volume = inside base area × rise in water depth.",
+              "固體體積 = 水箱內底面積 × 水深上升量。"
+            ]
+          ],
+          "practical": [
+            "Measure a tank inside. Record both water depths and calculate the rise.",
+            "量水箱內長及內闊，記錄前後水深，計算上升量。"
+          ]
+        },
+        {
+          "topic": "volume",
+          "id": "p6-overflow",
+          "title": [
+            "Collect overflow water",
+            "收集溢出的水"
+          ],
+          "url": "../p6-learn.html?path=volume&lesson=p6-overflow&stage=learn",
+          "teach": [
+            [
+              "Fill to the spout and wait. Then collect all the displaced water.",
+              "加水至出口並待滴水停止，然後收集全部排水。"
+            ]
+          ],
+          "practical": [
+            "With an adult, collect all overflow from a ready vessel. Keep filling water separate.",
+            "由成人協助，從準備好的溢水杯收集全部排水，不計原本加水。"
+          ]
+        },
+        {
+          "topic": "volume",
+          "id": "p6-suitablesolid",
+          "title": [
+            "Choose a suitable solid",
+            "選擇合適的固體"
+          ],
+          "url": "../p6-learn.html?path=volume&lesson=p6-suitablesolid&stage=learn",
+          "teach": [
+            [
+              "Use a sinking, insoluble solid. Immerse it fully; avoid trapped air and spills.",
+              "用會下沉且不溶解的固體，完全浸沒，避免氣泡及灑水。"
+            ]
+          ],
+          "practical": [
+            "Compare a stone, cork and sugar cube without tasting them. Explain which direct measurement is suitable.",
+            "比較石塊、軟木和方糖，不品嘗材料，解釋哪些適合直接量度。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6M3.1",
+      "lessons": [
+        {
+          "topic": "circumference",
+          "id": "p6-circlemeasure",
+          "title": [
+            "Measure around a circle",
+            "量度圓周"
+          ],
+          "url": "../p6-learn.html?path=circumference&lesson=p6-circlemeasure&stage=learn",
+          "teach": [
+            [
+              "Measure once around the edge. Measure the diameter through the centre.",
+              "沿邊量一周，再量通過圓心的直徑。"
+            ]
+          ],
+          "practical": [
+            "Measure three safe circular objects with string or one roll. Keep your own readings.",
+            "用繩或滾動一周量三件安全圓形物件，保留自己的讀數。"
+          ]
+        },
+        {
+          "topic": "circumference",
+          "id": "p6-piratio",
+          "title": [
+            "Compare circumference and diameter",
+            "比較圓周與直徑"
+          ],
+          "url": "../p6-learn.html?path=circumference&lesson=p6-piratio&stage=learn",
+          "teach": [
+            [
+              "Circumference ÷ diameter is π. 3.14 and 22/7 are approximations. Real measurements may vary.",
+              "圓周 ÷ 直徑是π。3.14和22/7是近似值，實測結果可能有偏差。"
+            ]
+          ],
+          "practical": [
+            "Compare your three circumference ÷ diameter results. Explain any differences.",
+            "比較三次圓周除以直徑的結果，解釋差異。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6M3.2",
+      "lessons": [
+        {
+          "topic": "circumference",
+          "id": "p6-circumference",
+          "title": [
+            "Use pi to find circumference",
+            "用圓周率求圓周"
+          ],
+          "url": "../p6-learn.html?path=circumference&lesson=p6-circumference&stage=learn",
+          "teach": [
+            [
+              "Circumference = π × diameter = 2 × π × radius.",
+              "圓周 = π × 直徑 = 2 × π × 半徑。"
+            ]
+          ],
+          "practical": [
+            "Estimate a circular lid’s circumference. Calculate, then check with string.",
+            "估計圓蓋的圓周，計算後用繩核對。"
+          ]
+        },
+        {
+          "topic": "circumference",
+          "id": "p6-inversecircle",
+          "title": [
+            "Find a radius or diameter",
+            "求半徑或直徑"
+          ],
+          "url": "../p6-learn.html?path=circumference&lesson=p6-inversecircle&stage=learn",
+          "teach": [
+            [
+              "Diameter = circumference ÷ π. Radius is half the diameter.",
+              "直徑 = 圓周 ÷ π，半徑是直徑的一半。"
+            ]
+          ],
+          "practical": [
+            "Measure a circle’s circumference. Find its diameter, then check across the centre.",
+            "量圓周並求直徑，再量通過圓心的距離核對。"
+          ]
+        },
+        {
+          "topic": "circumference",
+          "id": "p6-partcircle",
+          "title": [
+            "Trace part-circle boundaries",
+            "描出部分圓的邊界"
+          ],
+          "url": "../p6-learn.html?path=circumference&lesson=p6-partcircle&stage=learn",
+          "teach": [
+            [
+              "Trace every outside edge. A half-circle boundary includes its diameter.",
+              "沿每條外邊走一周，半圓周界也包括直徑。"
+            ]
+          ],
+          "practical": [
+            "Trace a paper semicircle and quarter-circle with string. Include the straight sides.",
+            "用繩沿紙半圓和四分之一圓走一周，包括直邊。"
+          ]
+        },
+        {
+          "topic": "circumference",
+          "id": "p6-circleboundary",
+          "title": [
+            "Combine curved and straight edges",
+            "合併曲邊與直邊"
+          ],
+          "url": "../p6-learn.html?path=circumference&lesson=p6-circleboundary&stage=learn",
+          "teach": [
+            [
+              "Add only exposed edges. Shared inside edges are not part of the perimeter.",
+              "只加外露邊界，共用的內邊不計入周界。"
+            ]
+          ],
+          "practical": [
+            "Join paper shapes. Trace only the outside boundary and explain each piece.",
+            "拼合紙形，描出外邊界，解釋每一段。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6M4.1",
+      "lessons": [
+        {
+          "topic": "time",
+          "id": "p6-hourminute",
+          "title": [
+            "Change hours and minutes",
+            "換算小時和分鐘"
+          ],
+          "url": "../p6-learn.html?path=time&lesson=p6-hourminute&stage=learn",
+          "teach": [
+            [
+              "1 hour = 60 minutes. Multiply or divide by 60.",
+              "1小時=60分鐘，乘或除以60。"
+            ]
+          ],
+          "practical": [
+            "Make cards showing the same time in hours and minutes. Explain a pair.",
+            "製作小時和分鐘配對卡，解釋一對。"
+          ]
+        },
+        {
+          "topic": "time",
+          "id": "p6-minutesecond",
+          "title": [
+            "Change minutes and seconds",
+            "換算分鐘和秒"
+          ],
+          "url": "../p6-learn.html?path=time&lesson=p6-minutesecond&stage=learn",
+          "teach": [
+            [
+              "1 minute = 60 seconds. Multiply or divide by 60.",
+              "1分鐘=60秒，乘或除以60。"
+            ]
+          ],
+          "practical": [
+            "Use a timer record. Express the same duration in minutes and seconds.",
+            "用計時紀錄，把相同時間分別寫成分鐘和秒。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6M4.2",
+      "lessons": [
+        {
+          "topic": "time",
+          "id": "p6-elapsedtime",
+          "title": [
+            "Find the time taken",
+            "求經過時間"
+          ],
+          "url": "../p6-learn.html?path=time&lesson=p6-elapsedtime&stage=learn",
+          "teach": [
+            [
+              "Count forward from the start to the finish.",
+              "從開始時刻向前數到結束時刻。"
+            ]
+          ],
+          "practical": [
+            "Record the start and finish of a real activity. Check the time taken.",
+            "記錄真實活動的開始和結束時刻，核對經過時間。"
+          ]
+        },
+        {
+          "topic": "time",
+          "id": "p6-finishtime",
+          "title": [
+            "Find the finish time",
+            "求結束時刻"
+          ],
+          "url": "../p6-learn.html?path=time&lesson=p6-finishtime&stage=learn",
+          "teach": [
+            [
+              "Add the time taken to the start.",
+              "開始時刻加上經過時間。"
+            ]
+          ],
+          "practical": [
+            "Choose a start and a duration. Predict the finish, then check with a clock.",
+            "選開始時刻及時長，預測結束時刻，再用鐘核對。"
+          ]
+        },
+        {
+          "topic": "time",
+          "id": "p6-starttime",
+          "title": [
+            "Find the start time",
+            "求開始時刻"
+          ],
+          "url": "../p6-learn.html?path=time&lesson=p6-starttime&stage=learn",
+          "teach": [
+            [
+              "Count back from the finish.",
+              "從結束時刻倒數。"
+            ]
+          ],
+          "practical": [
+            "Use a real finish and duration. Find the start and check forward.",
+            "用真實結束時刻及時長，求開始時刻，再向前核對。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6M4.3",
+      "lessons": [
+        {
+          "topic": "speed",
+          "id": "p6-speedmeaning",
+          "title": [
+            "What speed means",
+            "速率的意思"
+          ],
+          "url": "../p6-learn.html?path=speed&lesson=p6-speedmeaning&stage=learn",
+          "teach": [
+            [
+              "Speed tells how far something travels in a unit of time.",
+              "速率表示每單位時間走多遠。"
+            ]
+          ],
+          "practical": [
+            "Watch a toy move. Explain what its speed describes.",
+            "觀察玩具移動，說出速率表示甚麼。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6M4.4",
+      "lessons": [
+        {
+          "topic": "speed",
+          "id": "p6-watchspeed",
+          "title": [
+            "Compare by watching",
+            "觀察快慢"
+          ],
+          "url": "../p6-learn.html?path=speed&lesson=p6-watchspeed&stage=learn",
+          "teach": [
+            [
+              "Watch both objects over the same time.",
+              "觀察兩物體在相同時間內的移動。"
+            ]
+          ],
+          "practical": [
+            "Watch two safely moved toys with clearly different speeds. Say which is faster.",
+            "觀察兩件安全移動、快慢明顯不同的玩具，說出哪件較快。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6M4.5",
+      "lessons": [
+        {
+          "topic": "speed",
+          "id": "p6-fairspeed",
+          "title": [
+            "Make a fair comparison",
+            "公平比較快慢"
+          ],
+          "url": "../p6-learn.html?path=speed&lesson=p6-fairspeed&stage=learn",
+          "teach": [
+            [
+              "Use the same time or the same distance.",
+              "用相同時間或相同距離比較。"
+            ]
+          ],
+          "practical": [
+            "Compare toy movements using the same time, then the same distance. Repeat and record.",
+            "先用相同時間，再用相同距離比較玩具移動，重做並記錄。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6M4.6",
+      "lessons": [
+        {
+          "topic": "speed",
+          "id": "p6-informalspeed",
+          "title": [
+            "Use equal tiles and beats",
+            "用相同方格和節拍"
+          ],
+          "url": "../p6-learn.html?path=speed&lesson=p6-informalspeed&stage=learn",
+          "teach": [
+            [
+              "Use equal tiles and equally spaced beats for both trials.",
+              "兩次試驗用相同方格及等長節拍。"
+            ]
+          ],
+          "practical": [
+            "Mark equal tiles. Use one steady beat for both toys. Repeat and compare tiles per beat.",
+            "畫相同方格，用同一穩定節拍比較兩玩具，重做並比較每拍方格數。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6M4.7",
+      "lessons": [
+        {
+          "topic": "speed",
+          "id": "p6-speedunits",
+          "title": [
+            "Read m/s and km/h",
+            "認識米每秒和公里每小時"
+          ],
+          "url": "../p6-learn.html?path=speed&lesson=p6-speedunits&stage=learn",
+          "teach": [
+            [
+              "m/s means metres per second. km/h means kilometres per hour.",
+              "m/s是米每秒，km/h是公里每小時。"
+            ]
+          ],
+          "practical": [
+            "Find a speed written in m/s or km/h. Record the source and explain one time unit.",
+            "找一個用m/s或km/h表示的速率，記錄來源並解釋每單位時間的意思。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6M4.8",
+      "lessons": [
+        {
+          "topic": "travel",
+          "id": "p6-travelread",
+          "title": [
+            "Read a travel story",
+            "讀行程故事"
+          ],
+          "url": "../p6-learn.html?path=travel&lesson=p6-travelread&stage=learn",
+          "teach": [
+            [
+              "Read the time, then the labelled distance.",
+              "先讀時間，再讀標示的距離。"
+            ]
+          ],
+          "practical": [
+            "Tell a partner the story of a supplied travel graph. Name both axes.",
+            "向同伴講述所給行程圖的故事，說出兩軸的意思。"
+          ]
+        },
+        {
+          "topic": "travel",
+          "id": "p6-travelreturn",
+          "title": [
+            "Stops and return journeys",
+            "停留與回程"
+          ],
+          "url": "../p6-learn.html?path=travel&lesson=p6-travelreturn&stage=learn",
+          "teach": [
+            [
+              "Read the vertical label. A flat part means no movement in this model.",
+              "先讀縱軸標籤，本模型的水平部分表示停下。"
+            ]
+          ],
+          "practical": [
+            "Move a toy along a straight track, stop, then return. Draw distance from the start.",
+            "讓玩具沿直線走、停下、回程，畫出離起點距離圖。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6M4.9",
+      "lessons": [
+        {
+          "topic": "travel",
+          "id": "p6-findspeed",
+          "title": [
+            "Find speed",
+            "求速率"
+          ],
+          "url": "../p6-learn.html?path=travel&lesson=p6-findspeed&stage=learn",
+          "teach": [
+            [
+              "Speed = distance ÷ time. Match the time unit first.",
+              "速率＝距離÷時間，先統一時間單位。"
+            ]
+          ],
+          "practical": [
+            "Measure a safe toy journey twice. Record distance, time and calculated speed.",
+            "安全量度玩具行程兩次，記錄距離、時間及算出的速率。"
+          ]
+        },
+        {
+          "topic": "travel",
+          "id": "p6-finddistance",
+          "title": [
+            "Find distance",
+            "求距離"
+          ],
+          "url": "../p6-learn.html?path=travel&lesson=p6-finddistance&stage=learn",
+          "teach": [
+            [
+              "At a steady speed, distance = speed × time.",
+              "速率穩定時，距離＝速率×時間。"
+            ]
+          ],
+          "practical": [
+            "Predict a toy’s distance from a measured steady speed. Test and compare.",
+            "用量得的穩定速率預測玩具走的距離，試驗並比較。"
+          ]
+        },
+        {
+          "topic": "travel",
+          "id": "p6-findtime",
+          "title": [
+            "Find time",
+            "求時間"
+          ],
+          "url": "../p6-learn.html?path=travel&lesson=p6-findtime&stage=learn",
+          "teach": [
+            [
+              "Time = distance ÷ speed. State the time unit.",
+              "時間＝距離÷速率，寫清時間單位。"
+            ]
+          ],
+          "practical": [
+            "Predict a travel time. Measure it and explain any difference.",
+            "預測行程時間，實際量度並解釋差異。"
+          ]
+        },
+        {
+          "topic": "travel",
+          "id": "p6-journeyproblems",
+          "title": [
+            "Connect the journey",
+            "連起整段行程"
+          ],
+          "url": "../p6-learn.html?path=travel&lesson=p6-journeyproblems&stage=learn",
+          "teach": [
+            [
+              "Add the distances and times. Include any stop in the whole journey.",
+              "把各段距離和時間相加，整段時間包括停留。"
+            ]
+          ],
+          "practical": [
+            "Record two moving stages and a stop. Keep total distance and total time.",
+            "記錄兩段移動及一次停留，保留總距離和總時間。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6M5.1",
+      "lessons": [
+        {
+          "topic": "circlearea",
+          "id": "p6-rearrangecircle",
+          "title": [
+            "Rearrange circle pieces",
+            "重排圓形小塊"
+          ],
+          "url": "../p6-learn.html?path=circlearea&lesson=p6-rearrangecircle&stage=learn",
+          "teach": [
+            [
+              "Keep every piece. Narrower pieces make the curved edges look straighter.",
+              "保留每一塊，分得越細，曲邊看來越接近直線。"
+            ]
+          ],
+          "practical": [
+            "Fold equal paper circles into 8 and 16 pieces. Rearrange all pieces. Describe what changed.",
+            "把同樣大的紙圓分成8和16等份，重排所有小塊，說說甚麼改變了。"
+          ]
+        },
+        {
+          "topic": "circlearea",
+          "id": "p6-arearule",
+          "title": [
+            "Explain the area rule",
+            "解釋面積公式"
+          ],
+          "url": "../p6-learn.html?path=circlearea&lesson=p6-arearule&stage=learn",
+          "teach": [
+            [
+              "Area = π × radius × radius. Use square units.",
+              "面積 = π × 半徑 × 半徑，用平方單位。"
+            ]
+          ],
+          "practical": [
+            "Show which parts become about πr long and r high. Explain why the unit is squared.",
+            "指出哪部分長約πr、高約r，解釋為何用平方單位。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6M5.2",
+      "lessons": [
+        {
+          "topic": "circlearea",
+          "id": "p6-radiusarea",
+          "title": [
+            "Use radius to find area",
+            "用半徑求面積"
+          ],
+          "url": "../p6-learn.html?path=circlearea&lesson=p6-radiusarea&stage=learn",
+          "teach": [
+            [
+              "Halve the diameter first. Then use π × radius × radius.",
+              "先把直徑減半，再用π × 半徑 × 半徑。"
+            ]
+          ],
+          "practical": [
+            "Measure a paper circle’s diameter. Find its area and label the square units.",
+            "量紙圓直徑，求面積並寫上平方單位。"
+          ]
+        },
+        {
+          "topic": "circlearea",
+          "id": "p6-fractionarea",
+          "title": [
+            "Find part-circle areas",
+            "求部分圓的面積"
+          ],
+          "url": "../p6-learn.html?path=circlearea&lesson=p6-fractionarea&stage=learn",
+          "teach": [
+            [
+              "Find the whole circle area, then take the required fraction.",
+              "先求整個圓的面積，再取所需分數。"
+            ]
+          ],
+          "practical": [
+            "Fold a paper circle into quarters. Compare one, two and three quarters.",
+            "把紙圓分成四等份，比較四分之一、二分之一及四分之三。"
+          ]
+        },
+        {
+          "topic": "circlearea",
+          "id": "p6-compositearea",
+          "title": [
+            "Combine shaded areas",
+            "合併陰影面積"
+          ],
+          "url": "../p6-learn.html?path=circlearea&lesson=p6-compositearea&stage=learn",
+          "teach": [
+            [
+              "Add adjoining parts, or subtract the unshaded part.",
+              "相鄰部分相加，或減去沒有陰影的部分。"
+            ]
+          ],
+          "practical": [
+            "Join a paper rectangle and semicircle without overlap. Explain how to find the total area.",
+            "把紙長方形和半圓拼合，不要重疊，解釋怎樣求總面積。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6S1.1",
+      "lessons": [
+        {
+          "topic": "symmetry",
+          "id": "p6-foldmatch",
+          "title": [
+            "Fold to match",
+            "摺合重疊"
+          ],
+          "url": "../p6-learn.html?path=symmetry&lesson=p6-foldmatch&stage=learn",
+          "teach": [
+            [
+              "Fold along the line. The two sides must match exactly.",
+              "沿線摺合，兩邊必須完全重疊。"
+            ]
+          ],
+          "practical": [
+            "Fold paper outlines along a proposed line. Record whether the edges coincide.",
+            "沿建議直線摺紙圖形，記錄邊緣能否重疊。"
+          ]
+        },
+        {
+          "topic": "symmetry",
+          "id": "p6-countaxes",
+          "title": [
+            "Find every symmetry axis",
+            "找出所有對稱軸"
+          ],
+          "url": "../p6-learn.html?path=symmetry&lesson=p6-countaxes&stage=learn",
+          "teach": [
+            [
+              "Find every line that makes the outline match when folded.",
+              "找出每條摺合後使輪廓完全重疊的直線。"
+            ]
+          ],
+          "practical": [
+            "Fold a square, rectangle, triangle, rhombus and circle. Find every axis.",
+            "摺正方形、長方形、三角形、菱形和圓，找出所有對稱軸。"
+          ]
+        },
+        {
+          "topic": "symmetry",
+          "id": "p6-testaxis",
+          "title": [
+            "Test a proposed axis",
+            "驗證對稱軸"
+          ],
+          "url": "../p6-learn.html?path=symmetry&lesson=p6-testaxis&stage=learn",
+          "teach": [
+            [
+              "Equal areas alone are not enough. Check the whole outline.",
+              "面積相等並不足夠，要核對整個輪廓。"
+            ]
+          ],
+          "practical": [
+            "Test a diagonal of a non-square rectangle. Explain what fails to match.",
+            "測試非正方形長方形的對角線，解釋哪處不能重疊。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6S1.2",
+      "lessons": [
+        {
+          "topic": "symmetry",
+          "id": "p6-completehalf",
+          "title": [
+            "Complete the other half",
+            "補畫另一半"
+          ],
+          "url": "../p6-learn.html?path=symmetry&lesson=p6-completehalf&stage=learn",
+          "teach": [
+            [
+              "Count equal squares on opposite sides of the mirror line.",
+              "在對稱軸兩邊數相同格數。"
+            ]
+          ],
+          "practical": [
+            "Complete a half-outline on paper across vertical, horizontal and sloping axes.",
+            "在紙上沿垂直、水平及斜對稱軸補畫半邊輪廓。"
+          ]
+        },
+        {
+          "topic": "symmetry",
+          "id": "p6-makesymmetric",
+          "title": [
+            "Draw and make a symmetric shape",
+            "畫出及製作對稱圖形"
+          ],
+          "url": "../p6-learn.html?path=symmetry&lesson=p6-makesymmetric&stage=learn",
+          "teach": [
+            [
+              "Draw the outline, then fold or reflect it to check.",
+              "先畫輪廓，再摺合或映照核對。"
+            ]
+          ],
+          "practical": [
+            "Design a shape, fold paper, and cut with adult help. Open and check the outline.",
+            "設計圖形、摺紙，由成人協助剪裁，打開並核對輪廓。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6D1.1",
+      "lessons": [
+        {
+          "topic": "averages",
+          "id": "p6-equalgroups",
+          "title": [
+            "Level unequal groups",
+            "把各組調成一樣多"
+          ],
+          "url": "../p6-learn.html?path=averages&lesson=p6-equalgroups&stage=learn",
+          "teach": [
+            [
+              "Move counters. Keep the total and the number of groups.",
+              "移動棋子，總數和組數不變。"
+            ]
+          ],
+          "practical": [
+            "Move counters between trays without adding or removing any. Record before and after.",
+            "不增減棋子，把棋子移到不同盤，記錄前後數量。"
+          ]
+        },
+        {
+          "topic": "averages",
+          "id": "p6-averagebars",
+          "title": [
+            "Estimate from bars",
+            "從棒形圖估計"
+          ],
+          "url": "../p6-learn.html?path=averages&lesson=p6-averagebars&stage=learn",
+          "teach": [
+            [
+              "Estimate a level. Move the parts above it into the gaps below.",
+              "估一個水平，把線上多出的部分填到線下空位。"
+            ]
+          ],
+          "practical": [
+            "Draw bars for your own small dataset. Draw an estimated level, then check it.",
+            "用自己的一組小數據畫棒形圖，先畫估計水平，再核對。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6D1.2",
+      "lessons": [
+        {
+          "topic": "averages",
+          "id": "p6-totalcount",
+          "title": [
+            "Total, then divide",
+            "求總數，再相除"
+          ],
+          "url": "../p6-learn.html?path=averages&lesson=p6-totalcount&stage=learn",
+          "teach": [
+            [
+              "Average = total ÷ number of values. Count any zero.",
+              "平均數 = 總數 ÷ 數據個數，零也要計入個數。"
+            ]
+          ],
+          "practical": [
+            "Count books on six shelves, including empty shelves. Find the average.",
+            "數六層書架上的書，包括空層，求平均數。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6D1.3",
+      "lessons": [
+        {
+          "topic": "averages",
+          "id": "p6-missingdatum",
+          "title": [
+            "Find a missing value",
+            "求缺少的數據"
+          ],
+          "url": "../p6-learn.html?path=averages&lesson=p6-missingdatum&stage=learn",
+          "teach": [
+            [
+              "Find the total: average × count. Subtract the known values.",
+              "先用平均數乘個數求總數，再減去已知數據。"
+            ]
+          ],
+          "practical": [
+            "Hide one value in a dataset. Give its average to a partner and check their answer.",
+            "遮住一個數據，告訴同伴平均數，再核對他們找出的缺數。"
+          ]
+        },
+        {
+          "topic": "averages",
+          "id": "p6-averagecontext",
+          "title": [
+            "Explain an average",
+            "解釋平均數"
+          ],
+          "url": "../p6-learn.html?path=averages&lesson=p6-averagecontext&stage=learn",
+          "teach": [
+            [
+              "Say what the average describes. Keep the unit.",
+              "說明平均數描述甚麼，保留單位。"
+            ]
+          ],
+          "practical": [
+            "Use your actual counts. Explain the total, count and average to a partner.",
+            "用實際數據，向同伴解釋總數、個數及平均數。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6D2.1",
+      "lessons": [
+        {
+          "topic": "linegraphs",
+          "id": "p6-barslines",
+          "title": [
+            "From bars to lines",
+            "從棒形圖到折線圖"
+          ],
+          "url": "../p6-learn.html?path=linegraphs&lesson=p6-barslines&stage=learn",
+          "teach": [
+            [
+              "Put time in order. Join neighbouring observations.",
+              "時間依次排列，連接相鄰的觀測點。"
+            ]
+          ],
+          "practical": [
+            "Record the same plant’s height on four dates. Compare bars and a line graph.",
+            "記錄同一植物四天的高度，比較棒形圖及折線圖。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6D2.2",
+      "lessons": [
+        {
+          "topic": "linegraphs",
+          "id": "p6-readchange",
+          "title": [
+            "Read values and changes",
+            "讀數值及變化"
+          ],
+          "url": "../p6-learn.html?path=linegraphs&lesson=p6-readchange&stage=learn",
+          "teach": [
+            [
+              "Read the axes and units before the points.",
+              "先看坐標軸及單位，再讀數據點。"
+            ]
+          ],
+          "practical": [
+            "Read two neighbouring values on your graph. Describe the change with a unit.",
+            "讀自己圖上兩個相鄰數值，用單位描述變化。"
+          ]
+        },
+        {
+          "topic": "linegraphs",
+          "id": "p6-twolines",
+          "title": [
+            "Compare two lines",
+            "比較兩條折線"
+          ],
+          "url": "../p6-learn.html?path=linegraphs&lesson=p6-twolines&stage=learn",
+          "teach": [
+            [
+              "Use the key. Compare the same time.",
+              "先看圖例，比較同一時間。"
+            ]
+          ],
+          "practical": [
+            "Record two plants on the same dates. Use a key to compare them.",
+            "在相同日期記錄兩株植物，用圖例比較。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6D2.3",
+      "lessons": [
+        {
+          "topic": "linegraphs",
+          "id": "p6-plotpoints",
+          "title": [
+            "Choose scales and plot",
+            "選刻度及標點"
+          ],
+          "url": "../p6-learn.html?path=linegraphs&lesson=p6-plotpoints&stage=learn",
+          "teach": [
+            [
+              "Use equal scale steps. Match each time and value.",
+              "刻度等距等量，標出每個時間及數值。"
+            ]
+          ],
+          "practical": [
+            "Keep a source table. Choose axes and a scale, then plot each point.",
+            "保留原始表格，選坐標軸及刻度，再逐點標出。"
+          ]
+        },
+        {
+          "topic": "linegraphs",
+          "id": "p6-checklines",
+          "title": [
+            "Join and check",
+            "連線及核對"
+          ],
+          "url": "../p6-learn.html?path=linegraphs&lesson=p6-checklines&stage=learn",
+          "teach": [
+            [
+              "Join each series in time order. Check every point against the table.",
+              "每組數據依時間連線，逐點與表格核對。"
+            ]
+          ],
+          "practical": [
+            "Draw a line graph from your own table. Ask a partner to check it.",
+            "用自己的表格畫折線圖，請同伴核對。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6D3.1",
+      "lessons": [
+        {
+          "topic": "piecharts",
+          "id": "p6-piewhole",
+          "title": [
+            "Identify the whole",
+            "認清整體"
+          ],
+          "url": "../p6-learn.html?path=piecharts&lesson=p6-piewhole&stage=learn",
+          "teach": [
+            [
+              "A pie shows parts of one whole. All its parts make 100%.",
+              "圓形圖顯示同一整體的各部分，合共100%。"
+            ]
+          ],
+          "practical": [
+            "Explain a supplied chart: name its whole and each part.",
+            "解釋一幅所給圖表，說出整體及各部分。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6D3.2",
+      "lessons": [
+        {
+          "topic": "piecharts",
+          "id": "p6-piepercent",
+          "title": [
+            "Read percentages",
+            "讀百分數"
+          ],
+          "url": "../p6-learn.html?path=piecharts&lesson=p6-piepercent&stage=learn",
+          "teach": [
+            [
+              "Find the whole, then calculate the part.",
+              "先認清整體，再計算部分。"
+            ]
+          ],
+          "practical": [
+            "Read a supplied percentage chart. Record its total and a part calculation.",
+            "閱讀所給百分數圖，記錄總數及部分的計算。"
+          ]
+        },
+        {
+          "topic": "piecharts",
+          "id": "p6-pieangle",
+          "title": [
+            "Read labelled angles",
+            "讀標示角度"
+          ],
+          "url": "../p6-learn.html?path=piecharts&lesson=p6-pieangle&stage=learn",
+          "teach": [
+            [
+              "Use the labelled angle out of 360°. Do not measure it.",
+              "用標示角度除以360°，不用量角。"
+            ]
+          ],
+          "practical": [
+            "Use labelled angles to calculate a part. Keep the chart and your working.",
+            "用標示角度計算部分，保留圖表及算式。"
+          ]
+        },
+        {
+          "topic": "piecharts",
+          "id": "p6-piecompare",
+          "title": [
+            "Compare different totals",
+            "比較不同總數"
+          ],
+          "url": "../p6-learn.html?path=piecharts&lesson=p6-piecompare&stage=learn",
+          "teach": [
+            [
+              "Compare the numbers of pupils, using each group’s own total.",
+              "用各組自己的總數，計算並比較人數。"
+            ]
+          ],
+          "practical": [
+            "Compare two supplied charts with different totals. Explain your calculation.",
+            "比較兩幅總數不同的圖，解釋計算方法。"
+          ]
+        },
+        {
+          "topic": "piecharts",
+          "id": "p6-pielimits",
+          "title": [
+            "Know what the chart cannot tell",
+            "知道圖表不能說明甚麼"
+          ],
+          "url": "../p6-learn.html?path=piecharts&lesson=p6-pielimits&stage=learn",
+          "teach": [
+            [
+              "A larger percentage need not mean more pupils. Check the totals.",
+              "百分比較大，不一定人數較多，要看總數。"
+            ]
+          ],
+          "practical": [
+            "Find a claim that needs missing totals. Explain what extra information is needed.",
+            "找出需要欠缺總數才能判斷的說法，說明所需資料。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6D4.1",
+      "lessons": [
+        {
+          "topic": "statistics",
+          "id": "p6-chartpurpose",
+          "title": [
+            "Choose for a purpose",
+            "按目的選圖"
+          ],
+          "url": "../p6-learn.html?path=statistics&lesson=p6-chartpurpose&stage=learn",
+          "teach": [
+            [
+              "Start with the question and the data. More than one chart may work.",
+              "先看問題和數據，有時不只一種圖適合。"
+            ]
+          ],
+          "practical": [
+            "Use the table and a question to make a chart. Explain your choice.",
+            "按表格及問題製圖，解釋選擇。"
+          ]
+        },
+        {
+          "topic": "statistics",
+          "id": "p6-chartalternatives",
+          "title": [
+            "Explain another choice",
+            "解釋另一選擇"
+          ],
+          "url": "../p6-learn.html?path=statistics&lesson=p6-chartalternatives&stage=learn",
+          "teach": [
+            [
+              "Explain what your chart makes easy to compare.",
+              "說明你的圖方便比較甚麼。"
+            ]
+          ],
+          "practical": [
+            "Present the same data in another suitable way. Compare what is clearer.",
+            "用另一合適方法呈現相同數據，比較哪方面較清楚。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    },
+    {
+      "objective": "6D4.2",
+      "lessons": [
+        {
+          "topic": "statistics",
+          "id": "p6-chartscales",
+          "title": [
+            "Compare chart scales",
+            "比較圖表刻度"
+          ],
+          "url": "../p6-learn.html?path=statistics&lesson=p6-chartscales&stage=learn",
+          "teach": [
+            [
+              "Read the scale. A steeper-looking line can show the same change.",
+              "讀清刻度，看來較陡的線可以表示相同變化。"
+            ]
+          ],
+          "practical": [
+            "Draw the same observations with two labelled ranges. Explain the effect.",
+            "用兩個有標示的範圍繪出相同觀測，解釋觀感的變化。"
+          ]
+        },
+        {
+          "topic": "statistics",
+          "id": "p6-chartrepair",
+          "title": [
+            "Repair a misleading chart",
+            "修正誤導的圖表"
+          ],
+          "url": "../p6-learn.html?path=statistics&lesson=p6-chartrepair&stage=learn",
+          "teach": [
+            [
+              "Keep the raw values. Repair the labels, key or scale.",
+              "保留原始數值，修正標籤、圖例或刻度。"
+            ]
+          ],
+          "practical": [
+            "Repair a supplied chart without changing its data. Keep both versions.",
+            "修正所給圖表，數據不變，保留兩個版本。"
+          ]
+        },
+        {
+          "topic": "statistics",
+          "id": "p6-chartclaims",
+          "title": [
+            "Make a supported conclusion",
+            "作有根據的結論"
+          ],
+          "url": "../p6-learn.html?path=statistics&lesson=p6-chartclaims&stage=learn",
+          "teach": [
+            [
+              "Say what these data show. Do not invent causes or missing information.",
+              "說明這些數據顯示甚麼，不要猜測原因或欠缺的資料。"
+            ]
+          ],
+          "practical": [
+            "Keep a source, chart and supported conclusion. State one limit.",
+            "保留來源、圖表及有根據的結論，說出一項限制。"
+          ]
+        }
+      ],
+      "status": "Teaching opportunity present; fresh pupil application unobserved"
+    }
+  ],
+  "inquiry": [
+    {
+      "topic": "division",
+      "title": [
+        "Investigate: can division make a number larger?",
+        "探究：除法會令數變大嗎？"
+      ],
+      "prompt": [
+        "Choose a positive amount. Predict the effect of dividing by 0.1, 0.5, 1 and 2. Test, then change the starting amount to 0. Never divide by 0.",
+        "選一個正數，預測除以0.1、0.5、1和2的結果。測試後把起始量改為0。不能除以0。"
+      ],
+      "modelLesson": "p6-smallunits",
+      "url": "../p6-learn.html?path=division&stage=investigate"
+    },
+    {
+      "topic": "conversion",
+      "title": [
+        "Investigate: same rounded display?",
+        "探究：近似值相同？"
+      ],
+      "prompt": [
+        "Choose two different fractions. Can they round to the same tenth? Predict, test and explain.",
+        "選兩個不同的分數。取至十分位後可以相同嗎？先預測，再試驗和解釋。"
+      ],
+      "modelLesson": "p6-comparedecimals",
+      "url": "../p6-learn.html?path=conversion&stage=investigate"
+    },
+    {
+      "topic": "percent",
+      "title": [
+        "Investigate: same percent, different amounts?",
+        "探究：相同百分數，不同數量？"
+      ],
+      "prompt": [
+        "Choose two different wholes. Predict what stays the same when the shaded fraction is equal. Build, compare and explain.",
+        "選兩個不同的整體，預測塗色部分所佔分數相同時甚麼不變，再製作、比較和解釋。"
+      ],
+      "modelLesson": "p6-hundredgrid",
+      "url": "../p6-learn.html?path=percent&stage=investigate"
+    },
+    {
+      "topic": "percentuse",
+      "title": [
+        "Investigate: same rate, different increases?",
+        "探究：相同百分率，不同增加量？"
+      ],
+      "prompt": [
+        "Choose two original amounts and one increase rate. Predict which increase is larger. Build bars and explain.",
+        "選兩個原數及同一增加百分率。預測哪個增加量較大，再畫長條圖及解釋。"
+      ],
+      "modelLesson": "p6-percentestimate",
+      "url": "../p6-learn.html?path=percentuse&stage=investigate"
+    },
+    {
+      "topic": "equations",
+      "title": [
+        "Investigate: which changes keep the same solution?",
+        "探究：哪些改動保持相同的解？"
+      ],
+      "prompt": [
+        "Create an equation. Predict what happens if you change both sides in the same way. Test a change to one side too.",
+        "自設一條方程，預測兩邊作相同改動後的解，再試只改一邊。"
+      ],
+      "modelLesson": "p6-keepequal",
+      "url": "../p6-learn.html?path=equations&stage=investigate"
+    },
+    {
+      "topic": "angles",
+      "title": [
+        "Investigate: longer arms, bigger angle?",
+        "探究：邊長一點，角會更大嗎？"
+      ],
+      "prompt": [
+        "Predict what changes when only the arms get longer. Keep the opening fixed. Test several rotations too.",
+        "只把角的邊延長，預測甚麼會改變。保持張開大小不變，再轉動測試。"
+      ],
+      "modelLesson": "p6-anglename",
+      "url": "../p6-learn.html?path=angles&stage=investigate"
+    },
+    {
+      "topic": "volume",
+      "title": [
+        "Investigate: same solid, different water level?",
+        "探究：同一固體，不同初始水位？"
+      ],
+      "prompt": [
+        "Predict whether the same fully immersed solid displaces the same volume from different starting levels. Plan safe trials and keep unsuccessful results too.",
+        "預測同一固體完全浸沒時，不同初始水位的排水體積會否相同。計劃安全試驗，也保留不成功結果。"
+      ],
+      "modelLesson": "p6-waterlevels",
+      "url": "../p6-learn.html?path=volume&stage=investigate"
+    },
+    {
+      "topic": "circumference",
+      "title": [
+        "Investigate: same ratio for different circles?",
+        "探究：不同圓的比值相同嗎？"
+      ],
+      "prompt": [
+        "Predict circumference ÷ diameter for different circles. Keep actual readings, repeats and measurement problems.",
+        "預測不同圓的圓周除以直徑的結果，保留實測、重測及量度問題。"
+      ],
+      "modelLesson": "p6-circlemeasure",
+      "url": "../p6-learn.html?path=circumference&stage=investigate"
+    },
+    {
+      "topic": "circlearea",
+      "title": [
+        "Investigate: more pieces, same area?",
+        "探究：份數更多，面積相同？"
+      ],
+      "prompt": [
+        "Predict what changes when equal circles have 8, 16 or 32 pieces. Rearrange all pieces. Keep your paper trials and explain.",
+        "預測把同樣大的圓分成8、16或32份有甚麼改變，重排所有小塊，保留紙上試驗並解釋。"
+      ],
+      "modelLesson": "p6-rearrangecircle",
+      "url": "../p6-learn.html?path=circlearea&stage=investigate"
+    },
+    {
+      "topic": "averages",
+      "title": [
+        "Investigate: move counters, same average?",
+        "探究：移動棋子，平均數相同？"
+      ],
+      "prompt": [
+        "Predict what happens when counters move between trays. Keep the total and tray count. Record your own trials.",
+        "預測在盤之間移動棋子會怎樣，總數和盤數不變，記錄自己的試驗。"
+      ],
+      "modelLesson": "p6-equalgroups",
+      "url": "../p6-learn.html?path=averages&stage=investigate"
+    },
+    {
+      "topic": "linegraphs",
+      "title": [
+        "Investigate: same data, different scale?",
+        "探究：相同數據，不同刻度？"
+      ],
+      "prompt": [
+        "Predict how a taller vertical scale changes a graph. Draw both from the same table. Compare the values and appearance.",
+        "預測縱軸範圍增大會怎樣，用同一表格畫兩圖，比較數值及外觀。"
+      ],
+      "modelLesson": "p6-plotpoints",
+      "url": "../p6-learn.html?path=linegraphs&stage=investigate"
+    },
+    {
+      "topic": "time",
+      "title": [
+        "Investigate: different jumps, same interval?",
+        "探究：不同跳法，相同時長？"
+      ],
+      "prompt": [
+        "Choose two times. Predict the duration. Try two sets of jumps and compare.",
+        "選兩個時刻，預測時長，用兩種跳法並比較。"
+      ],
+      "modelLesson": "p6-elapsedtime",
+      "url": "../p6-learn.html?path=time&stage=investigate"
+    },
+    {
+      "topic": "speed",
+      "title": [
+        "Investigate: do two fair methods agree?",
+        "探究：兩種公平方法結果相同嗎？"
+      ],
+      "prompt": [
+        "Predict which toy is faster. Try equal times, then equal distances. Repeat and explain any difference.",
+        "預測哪件玩具較快，試相同時間及相同距離，重做並解釋不同結果。"
+      ],
+      "modelLesson": "p6-fairspeed",
+      "url": "../p6-learn.html?path=speed&stage=investigate"
+    },
+    {
+      "topic": "travel",
+      "title": [
+        "Investigate: what does a stop change?",
+        "探究：停留改變甚麼？"
+      ],
+      "prompt": [
+        "Predict the effect of a stop. Repeat one toy route with and without a stop. Compare total distance and total time.",
+        "預測停留的影響，讓玩具重做同一路線，一次停留，一次不停，比較總距離及總時間。"
+      ],
+      "modelLesson": "p6-journeyproblems",
+      "url": "../p6-learn.html?path=travel&stage=investigate"
+    },
+    {
+      "topic": "symmetry",
+      "title": [
+        "Investigate: does equal area guarantee a match?",
+        "探究：面積相等就能重疊嗎？"
+      ],
+      "prompt": [
+        "Predict. Fold several outlines along lines that split their area equally. Record which edges match.",
+        "先預測，沿把面積平分的直線摺幾個圖形，記錄哪些邊緣能重疊。"
+      ],
+      "modelLesson": "p6-testaxis",
+      "url": "../p6-learn.html?path=symmetry&stage=investigate"
+    },
+    {
+      "topic": "piecharts",
+      "title": [
+        "Investigate: can a smaller share mean more?",
+        "探究：比例較小，人數可以較多嗎？"
+      ],
+      "prompt": [
+        "Predict. Keep the percentages fixed and try different totals. Record examples and explain what changes.",
+        "先預測，保持百分數不變，嘗試不同總數，記錄例子並解釋變化。"
+      ],
+      "modelLesson": "p6-pielimits",
+      "url": "../p6-learn.html?path=piecharts&stage=investigate"
+    },
+    {
+      "topic": "statistics",
+      "title": [
+        "Investigate: can a scale change the story?",
+        "探究：刻度會改變觀感嗎？"
+      ],
+      "prompt": [
+        "Predict. Keep the data fixed and change the scale. Record the effect and check a new example.",
+        "先預測，保持數據不變，改變刻度，記錄效果，再核對新例子。"
+      ],
+      "modelLesson": "p6-chartscales",
+      "url": "../p6-learn.html?path=statistics&stage=investigate"
+    }
+  ],
+  "reuse": [
+    {
+      "topic": "division",
+      "checks": 14,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "conversion",
+      "checks": 10,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "percent",
+      "checks": 10,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "percentuse",
+      "checks": 10,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "equations",
+      "checks": 14,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "angles",
+      "checks": 12,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "volume",
+      "checks": 12,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "circumference",
+      "checks": 12,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "circlearea",
+      "checks": 10,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "averages",
+      "checks": 10,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "linegraphs",
+      "checks": 10,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "time",
+      "checks": 10,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "speed",
+      "checks": 10,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "travel",
+      "checks": 12,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "symmetry",
+      "checks": 10,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "piecharts",
+      "checks": 10,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    },
+    {
+      "topic": "statistics",
+      "checks": 10,
+      "payload": [],
+      "visible": [],
+      "normalized": []
+    }
+  ],
+  "checkRepeats": [],
+  "methods": {
+    "mapping": "Tags locate candidate lessons. Actual bilingual teaching and practical prompts were read against the unit scope; tags do not prove attainment.",
+    "payload": "All properties except id, lesson and objective.",
+    "visible": "Actual shared question renderer in both languages, with both estimate stages when applicable. Fixed item id, empty hint, no saved attempts. Includes figures, data tables, input types, choices, units and response requirements; excludes hidden answers, feedback and hint content.",
+    "normalized": "Visible comparison with NFKC, whitespace and only enumerated initial Example/Trial/Check/New record/New application labels removed from prompts.",
+    "limits": "No paraphrase equivalence, choice reorder equivalence, rotated-figure equivalence or numerical-structure matching. Does not screen model examples, bank tasks or exposed activity keys for unseen transfer. No exact match does not prove freshness."
+  },
+  "sources": [
+    {
+      "file": "p6-learn-data.js",
+      "sha256": "b3ffa4205265b82fbcd2153bd7482b879f18bfbc5fc5dccfb78b0a57b23038cd"
+    },
+    {
+      "file": "p6-conversion-data.js",
+      "sha256": "0f2326977fae60dc494f6bd6b0c2adb1681d6ebf4df8b4b7017cb0d6891610df"
+    },
+    {
+      "file": "p6-percent-data.js",
+      "sha256": "f40979b04d50c16426dbec788c38bc40956443a5d5cfe0175fc48389f521aba1"
+    },
+    {
+      "file": "p6-percentuse-data.js",
+      "sha256": "13467adf9169719e442f486176732a1af7fe21e139cc71465bb842c66d5f2e84"
+    },
+    {
+      "file": "p6-equations-data.js",
+      "sha256": "844a3e004ffe4d33708133e74e6b9b417431ce4c59d3ba36c2bde66764b9d89b"
+    },
+    {
+      "file": "p6-angles-data.js",
+      "sha256": "a21b7170286a2bcc33e75ca334941e28188403556e5eae7b3f7ba12ba788dcf0"
+    },
+    {
+      "file": "p6-volume-data.js",
+      "sha256": "3eb6141424e5a8aad151e93eaff6a2b1ad1ca4f62843c1c3e5a688f3ea3a6e03"
+    },
+    {
+      "file": "p6-circumference-data.js",
+      "sha256": "b931a0a6b4f6f2444ecea07b24f2e537425c4599d608b563f2de0f0860278846"
+    },
+    {
+      "file": "p6-circlearea-data.js",
+      "sha256": "97b61ef09ce59b90b84968fd03d4e489fa043bc49f736d51af1f01901123e096"
+    },
+    {
+      "file": "p6-averages-data.js",
+      "sha256": "50cade85035d7888a357757a298f5e356e4092a075f8c5e719df98de0cbce45e"
+    },
+    {
+      "file": "p6-linegraphs-data.js",
+      "sha256": "3e3d9efb0d84425dc9479e056a65b604510feede7d14fb6fb13eb2373b7a324f"
+    },
+    {
+      "file": "p6-time-data.js",
+      "sha256": "17c0ca727a3837dc74aca8d985540b22a351775464e45eb02ab4fc8c357468cf"
+    },
+    {
+      "file": "p6-speed-data.js",
+      "sha256": "1cbaf0dacfb05159ae0522a4061041d054a84debcc5c62ea8546cb7c8a587109"
+    },
+    {
+      "file": "p6-travel-data.js",
+      "sha256": "4ee3d2d277db30430fafb35c9309ac57c18d0e09d282e160a37d0c6efb641363"
+    },
+    {
+      "file": "p6-symmetry-data.js",
+      "sha256": "a655093cd758cc18baea290c6142ba8e35f49bb508fefd1b654415489d776b35"
+    },
+    {
+      "file": "p6-piecharts-data.js",
+      "sha256": "703857263393cf26f3a25a14088e082eb3eb6b55d6ab36024bb5621442c964b2"
+    },
+    {
+      "file": "p6-statistics-data.js",
+      "sha256": "1649cd5716f8e0c5d2fe668e53499689ab8c2b082abc8c8aad3d95f6375636bc"
+    },
+    {
+      "file": "p6-division-models.js",
+      "sha256": "b559bf74d4fa355c458f4a8255a7f6f8cd536d3e7028efd84d399138da07f00d"
+    },
+    {
+      "file": "p6-conversion-models.js",
+      "sha256": "2a88d019f8633c2c12e0a1144de312be8d67ba3b9d42a84053acddc281e6a270"
+    },
+    {
+      "file": "p6-percent-models.js",
+      "sha256": "fb21ef8229c2ba8b58e65477bd41ef20e54d4d9c1069692b12a997ff99bdc70d"
+    },
+    {
+      "file": "p6-percentuse-models.js",
+      "sha256": "0cac791e54dd74fb681509e1f053db1ffabd3588015cba947382cf8daa5e2f3e"
+    },
+    {
+      "file": "p6-equations-models.js",
+      "sha256": "502a910b7b604a4571b2946affc13c2ff23811efafae8d71c491e4fd0b86dbc1"
+    },
+    {
+      "file": "p6-angles-models.js",
+      "sha256": "66f62f3cfdfb8b7d4db1313d6109ebccd196634f75c371d1a734176209b42e98"
+    },
+    {
+      "file": "p6-volume-models.js",
+      "sha256": "7c77688331623ff6e1b473e2eda4e82c11b5716e8f2c4adf539c89f0de8e3355"
+    },
+    {
+      "file": "p6-circumference-models.js",
+      "sha256": "e7d719a142324303a7c967c05a5494d93f30b0948608745afeeab0b321613643"
+    },
+    {
+      "file": "p6-circlearea-models.js",
+      "sha256": "597e8f3f8fc668bff13cf6841903eb8c2f336d7ad6b9765a19c76b3c9684c0a7"
+    },
+    {
+      "file": "p6-averages-models.js",
+      "sha256": "67015bc96a678ac3d39c46c1c9cbda35ba43ba5934e9164d4d6a4ae01eb43aa2"
+    },
+    {
+      "file": "p6-linegraphs-models.js",
+      "sha256": "f90e351a74197c6cacbc3a2d931d235edd0fc5242fb67145151a8271f95d0310"
+    },
+    {
+      "file": "p6-time-models.js",
+      "sha256": "5bef23c763ba90715a8c532aedd8916343ea25af92d9df0b3936cc5b17a9c2f8"
+    },
+    {
+      "file": "p6-speed-models.js",
+      "sha256": "831b75f18a6e89c93aa4185dc0ea3ce6920ac9163e0ed1394a1185b2287cc367"
+    },
+    {
+      "file": "p6-travel-models.js",
+      "sha256": "9704c6e2e4bcfc179624ae242fa5aa484da64348436f14a83fd92ddeb64d97d0"
+    },
+    {
+      "file": "p6-symmetry-models.js",
+      "sha256": "567b48fe79cec5ca6cca9c7476e56d6817ad8b49e57e7bade8d35b58ef622790"
+    },
+    {
+      "file": "p6-piecharts-models.js",
+      "sha256": "c8f30fb9ea447e8960598e4a2c7786c8b491acb29ed9e4609ab458fd427af531"
+    },
+    {
+      "file": "p6-statistics-models.js",
+      "sha256": "8e04c88ed5ad9a6ce08a4b515172e3001332489325bb9c8d257e55461dfd42c9"
+    },
+    {
+      "file": "p6-learn.js",
+      "sha256": "6c210ad825acb953cbbf013a404b0c2cadc88f0a1a24abc1f2ec46ead97ebe33"
+    },
+    {
+      "file": "p6-learn-topics.js",
+      "sha256": "11bcea31980674264b1438a0e5e9c127a01d02a80a524cfabcfd3544a1c6b374"
+    },
+    {
+      "file": "activities/p6-inquiry.html",
+      "sha256": "cf8d1b30d624a024aef69d660e5dd4f3dec74e5ca714e93ff514644c7aceb676"
+    }
+  ],
+  "limits": [
+    "No pupil performance inspected.",
+    "No new whole-year mathematics or independent translation review.",
+    "Physical printing, apparatus use, classroom trials and screen-reader listening remain pending."
+  ],
+  "reviewContract": {
+    "screenTasks": 24,
+    "sessions": 12,
+    "practicalStations": 10,
+    "status": "specified; learner application review not implemented",
+    "stationObjectiveGroups": {
+      "P1": [
+        "6N1",
+        "6N2"
+      ],
+      "P2": [
+        "6N3",
+        "6N4"
+      ],
+      "P3": [
+        "6A1"
+      ],
+      "P4": [
+        "6M1"
+      ],
+      "P5": [
+        "6M2"
+      ],
+      "P6": [
+        "6M3",
+        "6M5"
+      ],
+      "P7": [
+        "6M4"
+      ],
+      "P8": [
+        "6S1"
+      ],
+      "P9": [
+        "6D1"
+      ],
+      "P10": [
+        "6D2",
+        "6D3",
+        "6D4"
+      ]
+    }
+  },
+  "officialSource": {
+    "url": "https://www.edb.gov.hk/attachment/en/curriculum-development/kla/ma/curr/EN_KS2_e.pdf",
+    "pdfPages": "50–69",
+    "printedPages": "44–63",
+    "method": "Fresh web read of official explanatory notes; project plan paraphrases retained."
+  },
+  "browser": {
+    "local": {
+      "cases": [
+        {
+          "name": "Review handoff division en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff conversion en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff percent en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff percentuse en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff equations en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff angles en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff volume en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff circumference en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff circlearea en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff averages en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff linegraphs en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff time en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff speed en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff travel en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff symmetry en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff piecharts en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff statistics en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff division zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff conversion zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff percent zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff percentuse zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff equations zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff angles zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff volume zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff circumference zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff circlearea zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff averages zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff linegraphs zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff time zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff speed zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff travel zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff symmetry zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff piecharts zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff statistics zh",
+          "pass": true
+        },
+        {
+          "name": "Other saved work unchanged",
+          "pass": true
+        }
+      ],
+      "done": true,
+      "restored": true,
+      "storage": {
+        "count": 0,
+        "sameKeys": true,
+        "sameValues": true
+      },
+      "scope": "Both languages across seventeen routes: current map note and topic counts, narrow layout, bounded check claim and unchanged check counts, synthetic prediction save and correct model destination, original prediction preserved, no navigation completion. Owned fixture keys restored; other values compared without interpreting pupil performance."
+    },
+    "public": {
+      "status": "pending"
+    }
+  },
+  "publication": {
+    "status": "Local audit and 35 focused browser cases passed; public deployment verification pending."
+  },
+  "validation": {
+    "baseline": "15e6c717444b8825ce8afe61b8e5ab37c92c836f",
+    "baselineFiles": 1454,
+    "unchanged": 1449,
+    "modified": [
+      "README.md",
+      "p6-learn.html",
+      "p6-learn.js",
+      "planning/p4-p6-guided-sequence.md",
+      "planning/p6-guided-learning-plan.md"
+    ],
+    "added": [
+      "planning/p6-coverage-evidence.json",
+      "planning/p6-coverage-review.md",
+      "tests/p6-coverage-audit.cjs",
+      "tests/p6-coverage-browser.js",
+      "tests/p6-coverage.html"
+    ],
+    "removed": [],
+    "controllerChangedLines": [
+      22
+    ],
+    "protectedTeachingFiles": true,
+    "objectiveRows": 43,
+    "screenSessions": 12,
+    "screenTasksPlanned": 24,
+    "practicalStations": 10,
+    "stationUnits": 15,
+    "links": 730,
+    "lessonLinks": 94,
+    "sourceHashes": {
+      "p6-learn-data.js": true,
+      "p6-conversion-data.js": true,
+      "p6-percent-data.js": true,
+      "p6-percentuse-data.js": true,
+      "p6-equations-data.js": true,
+      "p6-angles-data.js": true,
+      "p6-volume-data.js": true,
+      "p6-circumference-data.js": true,
+      "p6-circlearea-data.js": true,
+      "p6-averages-data.js": true,
+      "p6-linegraphs-data.js": true,
+      "p6-time-data.js": true,
+      "p6-speed-data.js": true,
+      "p6-travel-data.js": true,
+      "p6-symmetry-data.js": true,
+      "p6-piecharts-data.js": true,
+      "p6-statistics-data.js": true,
+      "p6-division-models.js": true,
+      "p6-conversion-models.js": true,
+      "p6-percent-models.js": true,
+      "p6-percentuse-models.js": true,
+      "p6-equations-models.js": true,
+      "p6-angles-models.js": true,
+      "p6-volume-models.js": true,
+      "p6-circumference-models.js": true,
+      "p6-circlearea-models.js": true,
+      "p6-averages-models.js": true,
+      "p6-linegraphs-models.js": true,
+      "p6-time-models.js": true,
+      "p6-speed-models.js": true,
+      "p6-travel-models.js": true,
+      "p6-symmetry-models.js": true,
+      "p6-piecharts-models.js": true,
+      "p6-statistics-models.js": true,
+      "p6-learn.js": true,
+      "p6-learn-topics.js": true,
+      "activities/p6-inquiry.html": true
+    },
+    "broken": []
+  },
+  "auditDevelopment": {
+    "fixed": "The standalone source-audit VM initially lacked a no-op visibility event listener needed by the speed model; added the stub. Learner code was not implicated. Final audit passed."
+  }
+}

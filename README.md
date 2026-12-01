@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**1 December 2026: whole-P6 coverage, inquiry and readiness review completed.** [Read the review](planning/p6-coverage-review.md) · [Evidence](planning/p6-coverage-evidence.json).
+
+All **43 objectives across fifteen content units** have resources in **93 lessons and seventeen routes**. Seventeen topic investigations and the paper inquiry support integrated inquiry. No exact repeat was found between the **186 sample checks** and **1,023 guided/practice tasks** under the documented comparisons; this does not prove unseen transfer.
+
+The adult map note now reflects complete topic coverage. Questions and saved-record contracts are unchanged. Pupil readiness, classroom trials and independent reviews remain unobserved.
+
+**Next unfinished step: implement the separate P6 application review—24 fresh bilingual tasks, ten practical stations and inquiry evidence.** Then return to broader revisions informed by pupil use. Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order). Historical handoffs below are superseded by this entry.
+
+## Previous P6 chart-choice handoff
+
 **1 December 2026: P6 chart choice and critique is published and verified.** [Open lessons](p6-learn.html?path=statistics) · [Release](planning/p6-statistics-guided-release.md) · [Evidence](planning/p6-statistics-guided-evidence.json).
 
 **Five bilingual lessons, ten guided examples, 45 practice tasks and ten sample checks** support 6D4.1–2. Compare chart choices and scales, repair misleading displays and make supported conclusions. Blank chart tools keep first and later displays separately. P6 now has **93 lessons across seventeen routes**, with guided resources for all **43 numbered objectives**. Earlier saved work is preserved.

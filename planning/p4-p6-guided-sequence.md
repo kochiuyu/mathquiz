@@ -1,4 +1,6 @@
-**Current handoff: P6 chart choice and critique published and verified.** P6 has 93 lessons across seventeen routes, with guided resources for 43/43 objectives. Next: whole-P6 coverage, inquiry and readiness review, then a separate application review. [Release](p6-statistics-guided-release.md).
+**Current handoff: whole-P6 coverage, inquiry and readiness review complete.** All 43 numbered objectives have resources across 93 lessons. Seventeen topic investigations and the paper inquiry support integrated 6F1; pupil readiness remains unobserved. Next: the separate P6 application review—24 fresh screen tasks, ten practical stations and inquiry evidence. [Review](p6-coverage-review.md).
+
+**Previous handoff: P6 chart choice and critique published and verified.** P6 has 93 lessons across seventeen routes, with guided resources for 43/43 objectives. Next: whole-P6 coverage, inquiry and readiness review, then a separate application review. [Release](p6-statistics-guided-release.md).
 
 **Previous handoff: P6 pie-chart interpretation published and verified.** P6 has 88 lessons across sixteen routes, supporting 41/43 objectives. Next: chart choice and critique (6D4). [Release](p6-piecharts-guided-release.md).
 
