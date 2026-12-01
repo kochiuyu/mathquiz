@@ -2771,11 +2771,209 @@
       "scope": "Both languages across seventeen routes: current map note and topic counts, narrow layout, bounded check claim and unchanged check counts, synthetic prediction save and correct model destination, original prediction preserved, no navigation completion. Owned fixture keys restored; other values compared without interpreting pupil performance."
     },
     "public": {
-      "status": "pending"
+      "cases": [
+        {
+          "name": "Review handoff division en",
+          "pass": false,
+          "error": "Navigation timeout division en learn"
+        },
+        {
+          "name": "Review handoff conversion en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff percent en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff percentuse en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff equations en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff angles en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff volume en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff circumference en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff circlearea en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff averages en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff linegraphs en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff time en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff speed en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff travel en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff symmetry en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff piecharts en",
+          "pass": true
+        },
+        {
+          "name": "Review handoff statistics en",
+          "pass": false,
+          "error": "Navigation timeout statistics en check"
+        },
+        {
+          "name": "Review handoff division zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff conversion zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff percent zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff percentuse zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff equations zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff angles zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff volume zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff circumference zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff circlearea zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff averages zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff linegraphs zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff time zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff speed zh",
+          "pass": false,
+          "error": "Navigation timeout speed zh investigate"
+        },
+        {
+          "name": "Review handoff travel zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff symmetry zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff piecharts zh",
+          "pass": true
+        },
+        {
+          "name": "Review handoff statistics zh",
+          "pass": true
+        },
+        {
+          "name": "Other saved work unchanged",
+          "pass": true
+        }
+      ],
+      "done": true,
+      "restored": true,
+      "storage": {
+        "count": 24,
+        "sameKeys": true,
+        "sameValues": true
+      },
+      "exactReruns": [
+        {
+          "cases": [
+            {
+              "name": "Review handoff division en",
+              "pass": true
+            }
+          ],
+          "done": true,
+          "restored": true
+        },
+        {
+          "cases": [
+            {
+              "name": "Review handoff statistics en",
+              "pass": true
+            }
+          ],
+          "done": true,
+          "restored": true
+        },
+        {
+          "cases": [
+            {
+              "name": "Review handoff speed zh",
+              "pass": true
+            }
+          ],
+          "done": true,
+          "restored": true
+        }
+      ],
+      "verifiedDistinctCases": 35
+    },
+    "toolReadbackTimeouts": {
+      "statusPage": "First navigation to the exact Actions run timed out; unchanged page observed; exact retry showed Success and exact commit.",
+      "publicHarness": "Initial navigation/readback timed out while the suite was still loading. No restart was attempted; the final result was retrieved after completion and its three failed cases were rerun exactly."
     }
   },
   "publication": {
-    "status": "Local audit and 35 focused browser cases passed; public deployment verification pending."
+    "runtimeSha": "da953cd5852ce020d70583cc1b4dba8e232ab111",
+    "deployment": {
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46669869822",
+      "method": "Exact commit link and Success status observed on public Actions page."
+    },
+    "repositoryFilesMatched": 10,
+    "publicFilesMatched": 10,
+    "versionedAssetsMatched": 2,
+    "status": "Runtime and initial documentation published and checked; final evidence documentation prepared for follow-up publication."
   },
   "validation": {
     "baseline": "15e6c717444b8825ce8afe61b8e5ab37c92c836f",
@@ -2846,9 +3044,23 @@
       "p6-learn-topics.js": true,
       "activities/p6-inquiry.html": true
     },
-    "broken": []
+    "broken": [],
+    "selectedLocalPublicCases": 70
   },
   "auditDevelopment": {
     "fixed": "The standalone source-audit VM initially lacked a no-op visibility event listener needed by the speed model; added the stub. Learner code was not implicated. Final audit passed."
+  },
+  "renderedDocuments": {
+    "review": {
+      "objectiveRows": 43,
+      "practicalStations": 10,
+      "inquiryRows": 17,
+      "contractAnchor": true
+    },
+    "plan": {
+      "objectiveRows": 43,
+      "queueAnchor": true,
+      "currentHandoff": true
+    }
   }
 }

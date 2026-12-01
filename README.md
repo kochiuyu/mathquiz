@@ -4,7 +4,7 @@
 
 All **43 objectives across fifteen content units** have resources in **93 lessons and seventeen routes**. Seventeen topic investigations and the paper inquiry support integrated inquiry. No exact repeat was found between the **186 sample checks** and **1,023 guided/practice tasks** under the documented comparisons; this does not prove unseen transfer.
 
-The adult map note now reflects complete topic coverage. Questions and saved-record contracts are unchanged. Pupil readiness, classroom trials and independent reviews remain unobserved.
+**70 selected local/live browser cases verified**, with exact timeout reruns retained; 730 relative links resolved. The adult map note now reflects complete topic coverage. Questions and saved-record contracts are unchanged. Pupil readiness, classroom trials and independent reviews remain unobserved.
 
 **Next unfinished step: implement the separate P6 application review—24 fresh bilingual tasks, ten practical stations and inquiry evidence.** Then return to broader revisions informed by pupil use. Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order). Historical handoffs below are superseded by this entry.
 
