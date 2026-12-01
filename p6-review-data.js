@@ -66,7 +66,7 @@
       "id": "a1",
       "session": "packs",
       "path": "division",
-      "lesson": "p6-scaledown",
+      "lesson": "p6-leftovers",
       "objectives": [
         "6N1.2",
         "6N1.4",
@@ -107,7 +107,7 @@
       "id": "a2",
       "session": "packs",
       "path": "division",
-      "lesson": "p6-scaledown",
+      "lesson": "p6-mixeddivision",
       "objectives": [
         "6N1.3",
         "6N1.5"
@@ -184,7 +184,7 @@
       "id": "b2",
       "session": "matching",
       "path": "conversion",
-      "lesson": "p6-decimalfraction",
+      "lesson": "p6-comparedecimals",
       "objectives": [
         "6N2.2"
       ],
@@ -222,11 +222,10 @@
       "id": "c1",
       "session": "changes",
       "path": "percent",
-      "lesson": "p6-percentwhole",
+      "lesson": "p6-percentbeyond",
       "objectives": [
         "6N3.1",
-        "6N3.2",
-        "6N3.3"
+        "6N3.2"
       ],
       "prompt": [
         "A sample label says 0.4% of 2,500 seeds sprouted. A pupil used 0.4 × 2,500. Repair the decimal multiplier and find the number of seeds.",
@@ -262,7 +261,7 @@
       "id": "c2",
       "session": "changes",
       "path": "percentuse",
-      "lesson": "p6-partpercent",
+      "lesson": "p6-percentincrease",
       "objectives": [
         "6N4.1"
       ],
@@ -300,7 +299,7 @@
       "id": "d1",
       "session": "hidden",
       "path": "equations",
-      "lesson": "p6-keepequal",
+      "lesson": "p6-originalamount",
       "objectives": [
         "6A1.1",
         "6A1.2"
@@ -339,7 +338,7 @@
       "id": "d2",
       "session": "hidden",
       "path": "equations",
-      "lesson": "p6-keepequal",
+      "lesson": "p6-shapeequation",
       "objectives": [
         "6A1.1",
         "6A1.2"
@@ -378,7 +377,7 @@
       "id": "e1",
       "session": "turns",
       "path": "angles",
-      "lesson": "p6-degree",
+      "lesson": "p6-reflex",
       "objectives": [
         "6M1.2"
       ],
@@ -417,9 +416,9 @@
       "id": "e2",
       "session": "turns",
       "path": "angles",
-      "lesson": "p6-degree",
+      "lesson": "p6-anglename",
       "objectives": [
-        "6M1.1",
+        "6M1.2",
         "6M1.3"
       ],
       "prompt": [
@@ -461,7 +460,7 @@
       "id": "f1",
       "session": "water",
       "path": "volume",
-      "lesson": "p6-cubicmillilitre",
+      "lesson": "p6-tankrise",
       "objectives": [
         "6M2.1",
         "6M2.2"
@@ -501,7 +500,7 @@
       "id": "f2",
       "session": "water",
       "path": "volume",
-      "lesson": "p6-cubicmillilitre",
+      "lesson": "p6-suitablesolid",
       "objectives": [
         "6M2.2"
       ],
@@ -525,7 +524,7 @@
       "id": "g1",
       "session": "round",
       "path": "circumference",
-      "lesson": "p6-circlemeasure",
+      "lesson": "p6-circleboundary",
       "objectives": [
         "6M3.2"
       ],
@@ -550,7 +549,7 @@
       "id": "g2",
       "session": "round",
       "path": "circlearea",
-      "lesson": "p6-rearrangecircle",
+      "lesson": "p6-compositearea",
       "objectives": [
         "6M5.2"
       ],
@@ -575,7 +574,7 @@
       "id": "h1",
       "session": "events",
       "path": "time",
-      "lesson": "p6-hourminute",
+      "lesson": "p6-finishtime",
       "objectives": [
         "6M4.1",
         "6M4.2"
@@ -619,7 +618,7 @@
       "id": "h2",
       "session": "events",
       "path": "speed",
-      "lesson": "p6-speedmeaning",
+      "lesson": "p6-fairspeed",
       "objectives": [
         "6M4.4",
         "6M4.5",
@@ -664,7 +663,7 @@
       "id": "i1",
       "session": "journeys",
       "path": "travel",
-      "lesson": "p6-travelread",
+      "lesson": "p6-travelreturn",
       "objectives": [
         "6M4.8",
         "6M4.9"
@@ -704,7 +703,7 @@
       "id": "i2",
       "session": "journeys",
       "path": "travel",
-      "lesson": "p6-travelread",
+      "lesson": "p6-journeyproblems",
       "objectives": [
         "6M4.1",
         "6M4.7",
@@ -744,7 +743,7 @@
       "id": "j1",
       "session": "folds",
       "path": "symmetry",
-      "lesson": "p6-foldmatch",
+      "lesson": "p6-testaxis",
       "objectives": [
         "6S1.1"
       ],
@@ -781,7 +780,7 @@
       "id": "j2",
       "session": "folds",
       "path": "symmetry",
-      "lesson": "p6-foldmatch",
+      "lesson": "p6-completehalf",
       "objectives": [
         "6S1.2"
       ],
@@ -909,7 +908,7 @@
       "id": "k1",
       "session": "observations",
       "path": "averages",
-      "lesson": "p6-equalgroups",
+      "lesson": "p6-missingdatum",
       "objectives": [
         "6D1.1",
         "6D1.2",
@@ -950,7 +949,7 @@
       "id": "k2",
       "session": "observations",
       "path": "linegraphs",
-      "lesson": "p6-barslines",
+      "lesson": "p6-twolines",
       "objectives": [
         "6D2.1",
         "6D2.3"
@@ -1002,7 +1001,7 @@
       "id": "l1",
       "session": "findings",
       "path": "piecharts",
-      "lesson": "p6-piewhole",
+      "lesson": "p6-pielimits",
       "objectives": [
         "6D3.1",
         "6D3.2"
@@ -1047,7 +1046,7 @@
       "id": "l2",
       "session": "findings",
       "path": "statistics",
-      "lesson": "p6-chartpurpose",
+      "lesson": "p6-chartrepair",
       "objectives": [
         "6D4.1",
         "6D4.2"
