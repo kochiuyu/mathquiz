@@ -1,0 +1,90 @@
+[
+  {
+    "file": "p2-money-data.js",
+    "grade": 2,
+    "path": "money",
+    "index": 0,
+    "en": "Compare values, not shapes or materials. Do not exchange money.",
+    "zh": "比較面值，不看形狀或物料，不用兌換。"
+  },
+  {
+    "file": "p2-money-data.js",
+    "grade": 2,
+    "path": "money",
+    "index": 1,
+    "en": "Count larger notes, then coins. 100 cents = 1 dollar. No calculation sentence needed.",
+    "zh": "先數大面值紙幣，再數硬幣。100分＝1元，不用寫算式。"
+  },
+  {
+    "file": "p2-money-data.js",
+    "grade": 2,
+    "path": "money",
+    "index": 2,
+    "en": "Read the token’s value. Find it on an adult-provided real note or official image.",
+    "zh": "讀卡上面值，再在成人提供的真鈔或官方圖片找出來。"
+  },
+  {
+    "file": "p2-money-data.js",
+    "grade": 2,
+    "path": "money",
+    "index": 3,
+    "en": "Match both tray totals. Use only the displayed note values.",
+    "zh": "兩盤總值要相同，只用所列紙幣面值。"
+  },
+  {
+    "file": "p2-thousands-data.js",
+    "grade": 2,
+    "path": "thousands",
+    "index": 0,
+    "en": "Use four places; put 0 in empty places. Write, then read aloud.",
+    "zh": "用四個數位，空位填0。寫後讀出。"
+  },
+  {
+    "file": "p2-thousands-data.js",
+    "grade": 2,
+    "path": "thousands",
+    "index": 1,
+    "en": "Point to each group. Count on by equal amounts. No multiplication sentence needed.",
+    "zh": "指着每組，每次加相同數量，不用寫乘法算式。"
+  },
+  {
+    "file": "p4-common-data.js",
+    "grade": 4,
+    "path": "common",
+    "index": 0,
+    "en": "Keep your ladder steps. Stop when 1 is the only common factor.",
+    "zh": "保留短除法步驟，直到公因數只有1。"
+  },
+  {
+    "file": "p4-factors-data.js",
+    "grade": 4,
+    "path": "factors",
+    "index": 0,
+    "en": "Pair small and large factors, starting at 1. List each once.",
+    "zh": "由1開始配大小因數，每個只寫一次。"
+  },
+  {
+    "file": "p5-equations-data.js",
+    "grade": 5,
+    "path": "equations",
+    "index": 0,
+    "en": "Write the described amount = its given value.",
+    "zh": "寫出：題目描述的量＝已知值。"
+  },
+  {
+    "file": "p6-circumference-data.js",
+    "grade": 6,
+    "path": "circumference",
+    "index": 0,
+    "en": "Add exposed edges only. Leave out shared inside edges.",
+    "zh": "只加外露邊界，不計共用內邊。"
+  },
+  {
+    "file": "p6-equations-data.js",
+    "grade": 6,
+    "path": "equations",
+    "index": 0,
+    "en": "Substitute into the original equation. Check both sides and units.",
+    "zh": "代入原方程，核對兩邊及單位。"
+  }
+]

@@ -715,8 +715,8 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "1,2,3,4,6,9,12,18,36",
           "hint": [
-            "Try 1 first. Pair small and large factors. Do not repeat a factor.",
-            "先試1，把小因數與大因數配對，不要重複。"
+            "Pair small and large factors, starting at 1. List each once.",
+            "由1開始配大小因數，每個只寫一次。"
           ],
           "feedback": [
             "Every factor: 1, 2, 3, 4, 6, 9, 12, 18, 36.",
@@ -736,8 +736,8 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "1,5,25",
           "hint": [
-            "Try 1 first. Pair small and large factors. Do not repeat a factor.",
-            "先試1，把小因數與大因數配對，不要重複。"
+            "Pair small and large factors, starting at 1. List each once.",
+            "由1開始配大小因數，每個只寫一次。"
           ],
           "feedback": [
             "Every factor: 1, 5, 25.",
@@ -759,8 +759,8 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "1",
           "hint": [
-            "Try 1 first. Pair small and large factors. Do not repeat a factor.",
-            "先試1，把小因數與大因數配對，不要重複。"
+            "Pair small and large factors, starting at 1. List each once.",
+            "由1開始配大小因數，每個只寫一次。"
           ],
           "feedback": [
             "Every factor: 1.",
@@ -780,8 +780,8 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "1,7",
           "hint": [
-            "Try 1 first. Pair small and large factors. Do not repeat a factor.",
-            "先試1，把小因數與大因數配對，不要重複。"
+            "Pair small and large factors, starting at 1. List each once.",
+            "由1開始配大小因數，每個只寫一次。"
           ],
           "feedback": [
             "Every factor: 1, 7.",
@@ -801,8 +801,8 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "1,3,9",
           "hint": [
-            "Try 1 first. Pair small and large factors. Do not repeat a factor.",
-            "先試1，把小因數與大因數配對，不要重複。"
+            "Pair small and large factors, starting at 1. List each once.",
+            "由1開始配大小因數，每個只寫一次。"
           ],
           "feedback": [
             "Every factor: 1, 3, 9.",
@@ -824,8 +824,8 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "1,2,7,14",
           "hint": [
-            "Try 1 first. Pair small and large factors. Do not repeat a factor.",
-            "先試1，把小因數與大因數配對，不要重複。"
+            "Pair small and large factors, starting at 1. List each once.",
+            "由1開始配大小因數，每個只寫一次。"
           ],
           "feedback": [
             "Every factor: 1, 2, 7, 14.",
@@ -845,8 +845,8 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "1,3,7,21",
           "hint": [
-            "Try 1 first. Pair small and large factors. Do not repeat a factor.",
-            "先試1，把小因數與大因數配對，不要重複。"
+            "Pair small and large factors, starting at 1. List each once.",
+            "由1開始配大小因數，每個只寫一次。"
           ],
           "feedback": [
             "Every factor: 1, 3, 7, 21.",
@@ -866,8 +866,8 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "1,2,4,7,14,28",
           "hint": [
-            "Try 1 first. Pair small and large factors. Do not repeat a factor.",
-            "先試1，把小因數與大因數配對，不要重複。"
+            "Pair small and large factors, starting at 1. List each once.",
+            "由1開始配大小因數，每個只寫一次。"
           ],
           "feedback": [
             "Every factor: 1, 2, 4, 7, 14, 28.",
@@ -889,8 +889,8 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "1,2,4,5,8,10,20,40",
           "hint": [
-            "Try 1 first. Pair small and large factors. Do not repeat a factor.",
-            "先試1，把小因數與大因數配對，不要重複。"
+            "Pair small and large factors, starting at 1. List each once.",
+            "由1開始配大小因數，每個只寫一次。"
           ],
           "feedback": [
             "Every factor: 1, 2, 4, 5, 8, 10, 20, 40.",
@@ -910,8 +910,8 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "1,2,3,4,5,6,10,12,15,20,30,60",
           "hint": [
-            "Try 1 first. Pair small and large factors. Do not repeat a factor.",
-            "先試1，把小因數與大因數配對，不要重複。"
+            "Pair small and large factors, starting at 1. List each once.",
+            "由1開始配大小因數，每個只寫一次。"
           ],
           "feedback": [
             "Every factor: 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60.",
@@ -931,8 +931,8 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "1,2,4,5,10,20,25,50,100",
           "hint": [
-            "Try 1 first. Pair small and large factors. Do not repeat a factor.",
-            "先試1，把小因數與大因數配對，不要重複。"
+            "Pair small and large factors, starting at 1. List each once.",
+            "由1開始配大小因數，每個只寫一次。"
           ],
           "feedback": [
             "Every factor: 1, 2, 4, 5, 10, 20, 25, 50, 100.",
@@ -2545,8 +2545,8 @@ window.MathQuizP4FactorsData={
       ],
       "answer": "1,2,4,17,34,68",
       "hint": [
-        "Try 1 first. Pair small and large factors. Do not repeat a factor.",
-        "先試1，把小因數與大因數配對，不要重複。"
+        "Pair small and large factors, starting at 1. List each once.",
+        "由1開始配大小因數，每個只寫一次。"
       ],
       "feedback": [
         "Every factor: 1, 2, 4, 17, 34, 68.",
@@ -2566,8 +2566,8 @@ window.MathQuizP4FactorsData={
       ],
       "answer": "1,2,4,23,46,92",
       "hint": [
-        "Try 1 first. Pair small and large factors. Do not repeat a factor.",
-        "先試1，把小因數與大因數配對，不要重複。"
+        "Pair small and large factors, starting at 1. List each once.",
+        "由1開始配大小因數，每個只寫一次。"
       ],
       "feedback": [
         "Every factor: 1, 2, 4, 23, 46, 92.",

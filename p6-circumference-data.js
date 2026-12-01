@@ -1858,8 +1858,8 @@ window.MathQuizP6CircumferenceData={
       ],
       "teach": [
         [
-          "Add only exposed edges. Shared inside edges are not part of the perimeter.",
-          "只加外露邊界，共用的內邊不計入周界。"
+          "Add exposed edges only. Leave out shared inside edges.",
+          "只加外露邊界，不計共用內邊。"
         ]
       ],
       "practical": [
@@ -1874,8 +1874,8 @@ window.MathQuizP6CircumferenceData={
           "objective": "6M3.2",
           "type": "decimal",
           "hint": [
-            "Add only exposed edges. Shared inside edges are not part of the perimeter.",
-            "只加外露邊界，共用的內邊不計入周界。"
+            "Add exposed edges only. Leave out shared inside edges.",
+            "只加外露邊界，不計共用內邊。"
           ],
           "requiredReason": false,
           "operation": "composite",
@@ -1906,8 +1906,8 @@ window.MathQuizP6CircumferenceData={
           "objective": "6M3.2",
           "type": "decimal",
           "hint": [
-            "Add only exposed edges. Shared inside edges are not part of the perimeter.",
-            "只加外露邊界，共用的內邊不計入周界。"
+            "Add exposed edges only. Leave out shared inside edges.",
+            "只加外露邊界，不計共用內邊。"
           ],
           "requiredReason": false,
           "operation": "composite",
@@ -1940,8 +1940,8 @@ window.MathQuizP6CircumferenceData={
           "objective": "6M3.2",
           "type": "decimal",
           "hint": [
-            "Add only exposed edges. Shared inside edges are not part of the perimeter.",
-            "只加外露邊界，共用的內邊不計入周界。"
+            "Add exposed edges only. Leave out shared inside edges.",
+            "只加外露邊界，不計共用內邊。"
           ],
           "requiredReason": false,
           "operation": "composite",
@@ -1972,8 +1972,8 @@ window.MathQuizP6CircumferenceData={
           "objective": "6M3.2",
           "type": "decimal",
           "hint": [
-            "Add only exposed edges. Shared inside edges are not part of the perimeter.",
-            "只加外露邊界，共用的內邊不計入周界。"
+            "Add exposed edges only. Leave out shared inside edges.",
+            "只加外露邊界，不計共用內邊。"
           ],
           "requiredReason": false,
           "operation": "composite",
@@ -2004,8 +2004,8 @@ window.MathQuizP6CircumferenceData={
           "objective": "6M3.2",
           "type": "decimal",
           "hint": [
-            "Add only exposed edges. Shared inside edges are not part of the perimeter.",
-            "只加外露邊界，共用的內邊不計入周界。"
+            "Add exposed edges only. Leave out shared inside edges.",
+            "只加外露邊界，不計共用內邊。"
           ],
           "requiredReason": false,
           "operation": "composite",
@@ -2038,8 +2038,8 @@ window.MathQuizP6CircumferenceData={
           "objective": "6M3.2",
           "type": "decimal",
           "hint": [
-            "Add only exposed edges. Shared inside edges are not part of the perimeter.",
-            "只加外露邊界，共用的內邊不計入周界。"
+            "Add exposed edges only. Leave out shared inside edges.",
+            "只加外露邊界，不計共用內邊。"
           ],
           "requiredReason": false,
           "operation": "composite",
@@ -2071,8 +2071,8 @@ window.MathQuizP6CircumferenceData={
           "objective": "6M3.2",
           "type": "decimal",
           "hint": [
-            "Add only exposed edges. Shared inside edges are not part of the perimeter.",
-            "只加外露邊界，共用的內邊不計入周界。"
+            "Add exposed edges only. Leave out shared inside edges.",
+            "只加外露邊界，不計共用內邊。"
           ],
           "requiredReason": false,
           "operation": "composite",
@@ -2104,8 +2104,8 @@ window.MathQuizP6CircumferenceData={
           "objective": "6M3.2",
           "type": "decimal",
           "hint": [
-            "Add only exposed edges. Shared inside edges are not part of the perimeter.",
-            "只加外露邊界，共用的內邊不計入周界。"
+            "Add exposed edges only. Leave out shared inside edges.",
+            "只加外露邊界，不計共用內邊。"
           ],
           "requiredReason": false,
           "operation": "composite",
@@ -2139,8 +2139,8 @@ window.MathQuizP6CircumferenceData={
           "objective": "6M3.2",
           "type": "decimal",
           "hint": [
-            "Add only exposed edges. Shared inside edges are not part of the perimeter.",
-            "只加外露邊界，共用的內邊不計入周界。"
+            "Add exposed edges only. Leave out shared inside edges.",
+            "只加外露邊界，不計共用內邊。"
           ],
           "requiredReason": true,
           "operation": "composite",
@@ -2176,8 +2176,8 @@ window.MathQuizP6CircumferenceData={
           "objective": "6M3.2",
           "type": "decimal",
           "hint": [
-            "Add only exposed edges. Shared inside edges are not part of the perimeter.",
-            "只加外露邊界，共用的內邊不計入周界。"
+            "Add exposed edges only. Leave out shared inside edges.",
+            "只加外露邊界，不計共用內邊。"
           ],
           "requiredReason": true,
           "operation": "composite",
@@ -2213,8 +2213,8 @@ window.MathQuizP6CircumferenceData={
           "objective": "6M3.2",
           "type": "decimal",
           "hint": [
-            "Add only exposed edges. Shared inside edges are not part of the perimeter.",
-            "只加外露邊界，共用的內邊不計入周界。"
+            "Add exposed edges only. Leave out shared inside edges.",
+            "只加外露邊界，不計共用內邊。"
           ],
           "requiredReason": true,
           "operation": "composite",
@@ -2603,8 +2603,8 @@ window.MathQuizP6CircumferenceData={
       "objective": "6M3.2",
       "type": "decimal",
       "hint": [
-        "Add only exposed edges. Shared inside edges are not part of the perimeter.",
-        "只加外露邊界，共用的內邊不計入周界。"
+        "Add exposed edges only. Leave out shared inside edges.",
+        "只加外露邊界，不計共用內邊。"
       ],
       "requiredReason": true,
       "operation": "composite",
@@ -2640,8 +2640,8 @@ window.MathQuizP6CircumferenceData={
       "objective": "6M3.2",
       "type": "decimal",
       "hint": [
-        "Add only exposed edges. Shared inside edges are not part of the perimeter.",
-        "只加外露邊界，共用的內邊不計入周界。"
+        "Add exposed edges only. Leave out shared inside edges.",
+        "只加外露邊界，不計共用內邊。"
       ],
       "requiredReason": true,
       "operation": "composite",

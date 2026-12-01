@@ -1302,8 +1302,8 @@ window.MathQuizP4CommonData={
           "objective": "4N4.4",
           "kind": "ladder",
           "hint": [
-            "Keep the ladder on paper or in the lesson notebook. Stop when only 1 is a common factor.",
-            "在紙上或課堂筆記保留短除法，直到公因數只有1。"
+            "Keep your ladder steps. Stop when 1 is the only common factor.",
+            "保留短除法步驟，直到公因數只有1。"
           ],
           "feedback": [
             "L.C.M. = 36; H.C.F. = 6.",
@@ -1335,8 +1335,8 @@ window.MathQuizP4CommonData={
           "objective": "4N4.4",
           "kind": "ladder",
           "hint": [
-            "Keep the ladder on paper or in the lesson notebook. Stop when only 1 is a common factor.",
-            "在紙上或課堂筆記保留短除法，直到公因數只有1。"
+            "Keep your ladder steps. Stop when 1 is the only common factor.",
+            "保留短除法步驟，直到公因數只有1。"
           ],
           "feedback": [
             "L.C.M. = 60; H.C.F. = 5.",
@@ -1370,8 +1370,8 @@ window.MathQuizP4CommonData={
           "objective": "4N4.4",
           "kind": "ladder",
           "hint": [
-            "Keep the ladder on paper or in the lesson notebook. Stop when only 1 is a common factor.",
-            "在紙上或課堂筆記保留短除法，直到公因數只有1。"
+            "Keep your ladder steps. Stop when 1 is the only common factor.",
+            "保留短除法步驟，直到公因數只有1。"
           ],
           "feedback": [
             "L.C.M. = 30; H.C.F. = 3.",
@@ -1403,8 +1403,8 @@ window.MathQuizP4CommonData={
           "objective": "4N4.4",
           "kind": "ladder",
           "hint": [
-            "Keep the ladder on paper or in the lesson notebook. Stop when only 1 is a common factor.",
-            "在紙上或課堂筆記保留短除法，直到公因數只有1。"
+            "Keep your ladder steps. Stop when 1 is the only common factor.",
+            "保留短除法步驟，直到公因數只有1。"
           ],
           "feedback": [
             "L.C.M. = 63; H.C.F. = 1.",
@@ -1436,8 +1436,8 @@ window.MathQuizP4CommonData={
           "objective": "4N4.4",
           "kind": "ladder",
           "hint": [
-            "Keep the ladder on paper or in the lesson notebook. Stop when only 1 is a common factor.",
-            "在紙上或課堂筆記保留短除法，直到公因數只有1。"
+            "Keep your ladder steps. Stop when 1 is the only common factor.",
+            "保留短除法步驟，直到公因數只有1。"
           ],
           "feedback": [
             "L.C.M. = 40; H.C.F. = 1.",
@@ -1471,8 +1471,8 @@ window.MathQuizP4CommonData={
           "objective": "4N4.4",
           "kind": "ladder",
           "hint": [
-            "Keep the ladder on paper or in the lesson notebook. Stop when only 1 is a common factor.",
-            "在紙上或課堂筆記保留短除法，直到公因數只有1。"
+            "Keep your ladder steps. Stop when 1 is the only common factor.",
+            "保留短除法步驟，直到公因數只有1。"
           ],
           "feedback": [
             "L.C.M. = 12; H.C.F. = 4.",
@@ -1504,8 +1504,8 @@ window.MathQuizP4CommonData={
           "objective": "4N4.4",
           "kind": "ladder",
           "hint": [
-            "Keep the ladder on paper or in the lesson notebook. Stop when only 1 is a common factor.",
-            "在紙上或課堂筆記保留短除法，直到公因數只有1。"
+            "Keep your ladder steps. Stop when 1 is the only common factor.",
+            "保留短除法步驟，直到公因數只有1。"
           ],
           "feedback": [
             "L.C.M. = 8; H.C.F. = 1.",
@@ -1537,8 +1537,8 @@ window.MathQuizP4CommonData={
           "objective": "4N4.4",
           "kind": "ladder",
           "hint": [
-            "Keep the ladder on paper or in the lesson notebook. Stop when only 1 is a common factor.",
-            "在紙上或課堂筆記保留短除法，直到公因數只有1。"
+            "Keep your ladder steps. Stop when 1 is the only common factor.",
+            "保留短除法步驟，直到公因數只有1。"
           ],
           "feedback": [
             "L.C.M. = 6; H.C.F. = 6.",
@@ -1572,8 +1572,8 @@ window.MathQuizP4CommonData={
           "objective": "4N4.4",
           "kind": "ladder",
           "hint": [
-            "Keep the ladder on paper or in the lesson notebook. Stop when only 1 is a common factor.",
-            "在紙上或課堂筆記保留短除法，直到公因數只有1。"
+            "Keep your ladder steps. Stop when 1 is the only common factor.",
+            "保留短除法步驟，直到公因數只有1。"
           ],
           "feedback": [
             "L.C.M. = 12; H.C.F. = 2.",
@@ -1605,8 +1605,8 @@ window.MathQuizP4CommonData={
           "objective": "4N4.4",
           "kind": "ladder",
           "hint": [
-            "Keep the ladder on paper or in the lesson notebook. Stop when only 1 is a common factor.",
-            "在紙上或課堂筆記保留短除法，直到公因數只有1。"
+            "Keep your ladder steps. Stop when 1 is the only common factor.",
+            "保留短除法步驟，直到公因數只有1。"
           ],
           "feedback": [
             "L.C.M. = 24; H.C.F. = 2.",
@@ -1638,8 +1638,8 @@ window.MathQuizP4CommonData={
           "objective": "4N4.4",
           "kind": "ladder",
           "hint": [
-            "Keep the ladder on paper or in the lesson notebook. Stop when only 1 is a common factor.",
-            "在紙上或課堂筆記保留短除法，直到公因數只有1。"
+            "Keep your ladder steps. Stop when 1 is the only common factor.",
+            "保留短除法步驟，直到公因數只有1。"
           ],
           "feedback": [
             "L.C.M. = 24; H.C.F. = 4.",
@@ -2225,8 +2225,8 @@ window.MathQuizP4CommonData={
       "objective": "4N4.4",
       "kind": "ladder",
       "hint": [
-        "Keep the ladder on paper or in the lesson notebook. Stop when only 1 is a common factor.",
-        "在紙上或課堂筆記保留短除法，直到公因數只有1。"
+        "Keep your ladder steps. Stop when 1 is the only common factor.",
+        "保留短除法步驟，直到公因數只有1。"
       ],
       "feedback": [
         "L.C.M. = 72; H.C.F. = 6.",
@@ -2258,8 +2258,8 @@ window.MathQuizP4CommonData={
       "objective": "4N4.4",
       "kind": "ladder",
       "hint": [
-        "Keep the ladder on paper or in the lesson notebook. Stop when only 1 is a common factor.",
-        "在紙上或課堂筆記保留短除法，直到公因數只有1。"
+        "Keep your ladder steps. Stop when 1 is the only common factor.",
+        "保留短除法步驟，直到公因數只有1。"
       ],
       "feedback": [
         "L.C.M. = 175; H.C.F. = 5.",

@@ -1,0 +1,187 @@
+{
+  "stage": "707 local cases verified; public verification pending",
+  "baseline": "6f7e25146ea147462dded18261fd9fc92469b352",
+  "development": {
+    "cases": 50,
+    "failed": [
+      {
+        "name": "Review feedback P2 en",
+        "error": "simple review specimen"
+      },
+      {
+        "name": "Review feedback P3 en",
+        "error": "simple review specimen"
+      },
+      {
+        "name": "Review feedback P2 zh",
+        "error": "simple review specimen"
+      },
+      {
+        "name": "Review feedback P3 zh",
+        "error": "simple review specimen"
+      }
+    ],
+    "normalCount": 0,
+    "normalUnchanged": true,
+    "restored": true,
+    "resolution": "Allow the default numeric review input when kind is absent; shorten remaining P2 matching feedback and Chinese retry text. Full rerun required."
+  },
+  "limitations": "Selected automated and source checks; no actual pupil trial, independent language review, screen-reader listening or physical printing.",
+  "local": {
+    "wording": {
+      "done": true,
+      "count": 50,
+      "failed": [
+        {
+          "error": "Navigation timeout p2-learn.html {\"lang\":\"en\",\"path\":\"numbers\"}",
+          "name": "P2 feedback en",
+          "pass": false
+        }
+      ],
+      "normalCount": 0,
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "lower": {
+      "done": true,
+      "count": 249,
+      "failed": [
+        {
+          "error": "Navigation timeout learn.html {\"lang\":\"en\",\"path\":\"ruler\"}",
+          "name": "Route en P1 ruler",
+          "pass": false
+        }
+      ],
+      "normalCount": 0,
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "upper": {
+      "done": true,
+      "count": 408,
+      "failed": [],
+      "normalCount": 0,
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "exactReruns": {
+      "wording": [
+        {
+          "cases": [
+            {
+              "name": "P2 feedback en",
+              "pass": true
+            }
+          ],
+          "done": true,
+          "normalCount": 0,
+          "normalUnchanged": true,
+          "restored": true
+        }
+      ],
+      "lower": [
+        {
+          "normalUnchanged": true,
+          "done": true,
+          "cases": [
+            {
+              "pass": true,
+              "name": "Route en P1 ruler"
+            }
+          ],
+          "restored": true,
+          "normalCount": 0
+        }
+      ],
+      "upper": []
+    },
+    "distinctCasesVerified": 707
+  },
+  "sourceValidation": {
+    "baseline": "6f7e25146ea147462dded18261fd9fc92469b352",
+    "modified": [
+      "README.md",
+      "index.html",
+      "learn-review.js",
+      "learn.html",
+      "learn.js",
+      "p1-review.html",
+      "p2-learn.html",
+      "p2-learn.js",
+      "p2-money-data.js",
+      "p2-review.html",
+      "p2-review.js",
+      "p2-thousands-data.js",
+      "p3-learn.html",
+      "p3-learn.js",
+      "p3-review.html",
+      "p3-review.js",
+      "p4-common-data.js",
+      "p4-factors-data.js",
+      "p4-learn.html",
+      "p4-learn.js",
+      "p4-review.html",
+      "p4-review.js",
+      "p5-equations-data.js",
+      "p5-learn.html",
+      "p5-learn.js",
+      "p5-review.html",
+      "p5-review.js",
+      "p6-circumference-data.js",
+      "p6-equations-data.js",
+      "p6-learn.html",
+      "p6-learn.js",
+      "p6-review.html",
+      "p6-review.js",
+      "progress.html",
+      "tests/learner-focus-preserved.json"
+    ],
+    "added": [
+      "planning/learner-hints-changes.json",
+      "planning/learner-hints-evidence.json",
+      "planning/learner-hints-release.md",
+      "tests/hint-wording-browser.js",
+      "tests/hint-wording-copy.json",
+      "tests/hint-wording.html"
+    ],
+    "removed": [],
+    "protectedFiles": 1452,
+    "relativeLinks": 422,
+    "gates": [
+      "Reversing only the listed whole-string edits exactly restores every changed JavaScript source",
+      "Edited JavaScript parses",
+      "HTML changes only version the exact changed scripts",
+      "All other inherited files are byte-identical, including every store and model",
+      "Answers, prompts, IDs, required fields and logic unchanged by the reversible edit list"
+    ],
+    "literalChanges": 127,
+    "occurrences": 505
+  },
+  "focusStaticGatesPassed": 6,
+  "manualLocal": {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "p2English": {
+      "correctFeedback": "Correct. How do you know?",
+      "hintLabel": "Hint",
+      "hintExpandedByClick": true,
+      "adultProvidedNotesConditionVisible": true,
+      "horizontalOverflow": false,
+      "screenshot": "screenshot-2026-12-01T23-50-40-113Z-00a9cdaf.png"
+    },
+    "p6Chinese": {
+      "bothAnswerPartsVisible": true,
+      "explanationVisibleAndRequired": true,
+      "reasonLabel": "說說或畫出原因。",
+      "wrongFeedback": "重溫相關課節，說說方法。",
+      "mathematicalExplanationRetained": true,
+      "horizontalOverflow": false,
+      "screenshot": "screenshot-2026-12-01T23-51-19-169Z-d70afcc0.png"
+    },
+    "removedOwnedTestKeys": 2,
+    "restored": true,
+    "limitations": "Selected browser inspection; no actual pupil trial."
+  }
+}

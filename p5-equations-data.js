@@ -1550,8 +1550,8 @@
             "兩邊表示同一總數或長度：3x+2=17。先列出題目的關係，再求解及檢查。"
           ],
           "hint": [
-            "Write the described amount on one side and its given value on the other.",
-            "一邊寫題目描述的量，另一邊寫它的已知值。"
+            "Write the described amount = its given value.",
+            "寫出：題目描述的量＝已知值。"
           ],
           "id": "p5-equationstories-together-1",
           "lesson": "p5-equationstories",
@@ -1607,8 +1607,8 @@
             "兩邊表示同一總數或長度：n+5=14。先列出題目的關係，再求解及檢查。"
           ],
           "hint": [
-            "Write the described amount on one side and its given value on the other.",
-            "一邊寫題目描述的量，另一邊寫它的已知值。"
+            "Write the described amount = its given value.",
+            "寫出：題目描述的量＝已知值。"
           ],
           "id": "p5-equationstories-easy-1",
           "lesson": "p5-equationstories",
@@ -1634,8 +1634,8 @@
             "兩邊表示同一總數或長度：k-7=9。先列出題目的關係，再求解及檢查。"
           ],
           "hint": [
-            "Write the described amount on one side and its given value on the other.",
-            "一邊寫題目描述的量，另一邊寫它的已知值。"
+            "Write the described amount = its given value.",
+            "寫出：題目描述的量＝已知值。"
           ],
           "id": "p5-equationstories-easy-2",
           "lesson": "p5-equationstories",
@@ -1691,8 +1691,8 @@
             "兩邊表示同一總數或長度：2x+3=14。先列出題目的關係，再求解及檢查。"
           ],
           "hint": [
-            "Write the described amount on one side and its given value on the other.",
-            "一邊寫題目描述的量，另一邊寫它的已知值。"
+            "Write the described amount = its given value.",
+            "寫出：題目描述的量＝已知值。"
           ],
           "id": "p5-equationstories-normal-1",
           "lesson": "p5-equationstories",
@@ -1718,8 +1718,8 @@
             "兩邊表示同一總數或長度：n/3+2=7。先列出題目的關係，再求解及檢查。"
           ],
           "hint": [
-            "Write the described amount on one side and its given value on the other.",
-            "一邊寫題目描述的量，另一邊寫它的已知值。"
+            "Write the described amount = its given value.",
+            "寫出：題目描述的量＝已知值。"
           ],
           "id": "p5-equationstories-normal-2",
           "lesson": "p5-equationstories",
@@ -1775,8 +1775,8 @@
             "兩邊表示同一總數或長度：n/4-3=8。先列出題目的關係，再求解及檢查。"
           ],
           "hint": [
-            "Write the described amount on one side and its given value on the other.",
-            "一邊寫題目描述的量，另一邊寫它的已知值。"
+            "Write the described amount = its given value.",
+            "寫出：題目描述的量＝已知值。"
           ],
           "id": "p5-equationstories-difficult-1",
           "lesson": "p5-equationstories",
@@ -1802,8 +1802,8 @@
             "兩邊表示同一總數或長度：4k-3=12。先列出題目的關係，再求解及檢查。"
           ],
           "hint": [
-            "Write the described amount on one side and its given value on the other.",
-            "一邊寫題目描述的量，另一邊寫它的已知值。"
+            "Write the described amount = its given value.",
+            "寫出：題目描述的量＝已知值。"
           ],
           "id": "p5-equationstories-difficult-2",
           "lesson": "p5-equationstories",
@@ -2621,8 +2621,8 @@
         "兩邊表示同一總數或長度：5k+4=24。先列出題目的關係，再求解及檢查。"
       ],
       "hint": [
-        "Write the described amount on one side and its given value on the other.",
-        "一邊寫題目描述的量，另一邊寫它的已知值。"
+        "Write the described amount = its given value.",
+        "寫出：題目描述的量＝已知值。"
       ],
       "id": "p5-echeck-9",
       "lesson": "p5-equationstories",

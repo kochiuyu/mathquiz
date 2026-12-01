@@ -1,0 +1,805 @@
+{
+  "baseline": "6f7e25146ea147462dded18261fd9fc92469b352",
+  "changes": [
+    {
+      "file": "learn.js",
+      "old": "You finished this practice. Well done taking time to think.",
+      "new": "Practice finished.",
+      "occurrences": 1
+    },
+    {
+      "file": "learn.js",
+      "old": "你完成了這次練習，謝謝你用心思考。",
+      "new": "完成練習了。",
+      "occurrences": 1
+    },
+    {
+      "file": "learn.js",
+      "old": "Use the explanations and try the marked answers again.",
+      "new": "Read the explanation. Retry the marked answers.",
+      "occurrences": 1
+    },
+    {
+      "file": "learn.js",
+      "old": "看看解說，再試有標記的答案。",
+      "new": "看解說，再試標記的答案。",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-review.js",
+      "old": "Revisit these lessons, explain your method, then try a different example with an adult.",
+      "new": "Revisit these lessons. Explain your method. Try a new example with an adult.",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-review.js",
+      "old": "重溫以下課堂，解釋方法，再和成人試另一個例子。",
+      "new": "重溫課堂，說說方法，再和成人試新例子。",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-review.js",
+      "old": "These six answers are correct. Now show your thinking with the practical tasks below. This does not certify all P1 learning.",
+      "new": "Six answers correct. Try the practical tasks below. This does not confirm all P1 learning.",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-review.js",
+      "old": "這六題答對了，接著用下方實作展示思考。這不能證明已掌握全部小一內容。",
+      "new": "六題答對了，再試下方實作。這不代表已掌握全部小一內容。",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-learn.js",
+      "old": "Correct. Explain how you know.",
+      "new": "Correct. How do you know?",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-learn.js",
+      "old": "正確，說說你怎樣知道。",
+      "new": "答對了。你怎樣知道？",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-learn.js",
+      "old": "Help me think",
+      "new": "Hint",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-learn.js",
+      "old": "思考提示",
+      "new": "提示",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-learn.js",
+      "old": "檢查答案",
+      "new": "核對答案",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-learn.js",
+      "old": "Revisit this idea.",
+      "new": "Check the steps.",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-learn.js",
+      "old": "重溫這個概念。",
+      "new": "核對步驟。",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-review.js",
+      "old": "Revisit this idea together; this response alone does not show why.",
+      "new": "Try the related lesson. Discuss your method.",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-review.js",
+      "old": "Who helped? Write “none” if nobody helped.",
+      "new": "Who helped? If nobody, write “none”.",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-review.js",
+      "old": "誰幫忙？沒有人幫忙就寫「沒有」。",
+      "new": "誰幫忙？無人幫忙就寫「沒有」。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-learn.js",
+      "old": "Revisit this idea",
+      "new": "Check the steps",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-learn.js",
+      "old": "重溫這個概念",
+      "new": "核對步驟",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-learn.js",
+      "old": "Help not recorded; independence unknown.",
+      "new": "Help unknown; independence unconfirmed.",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-learn.js",
+      "old": "未記錄協助，是否獨立完成未知。",
+      "new": "協助未知，未確認獨立完成。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-review.js",
+      "old": "Discuss this response with a person. No automatic judgement of this explanation.",
+      "new": "Discuss this explanation. It is not marked automatically.",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-review.js",
+      "old": "請與人討論作答，不自動判斷此解釋。",
+      "new": "請與人討論解釋，系統不自動評分。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-review.js",
+      "old": "Amount or reading matches; the explanation and practical skill still need discussion.",
+      "new": "Answer matches. Discuss your reasoning and practical work.",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-review.js",
+      "old": "數量或讀數符合；解釋及實作能力仍須討論。",
+      "new": "答案符合；推理及實作仍須討論。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-review.js",
+      "old": "Revisit this idea together; this response alone does not show why.",
+      "new": "Try the related lesson. Discuss your method.",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-review.js",
+      "old": "一起重溫概念，單憑此作答不知原因。",
+      "new": "重溫相關課節，說說方法。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-review.js",
+      "old": "Who helped? Write “none” if nobody helped.",
+      "new": "Who helped? If nobody, write “none”.",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-review.js",
+      "old": "誰幫忙？沒有人幫忙就寫「沒有」。",
+      "new": "誰幫忙？無人幫忙就寫「沒有」。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-review.js",
+      "old": "Keep your estimate and how you estimated BEFORE exact calculation.",
+      "new": "Before calculating, keep your estimate and method.",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-review.js",
+      "old": "精算前保留估算及估算方法。",
+      "new": "計算前記下估算及方法。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-review.js",
+      "old": "Say what happens first. Record your own words, or ask an adult to transcribe, before fraction notation.",
+      "new": "Say what happens. Record your words before writing fractions; an adult may transcribe.",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-review.js",
+      "old": "先說發生甚麼，在寫分數前記下原話，或請成人代記。",
+      "new": "先說發生甚麼，記下原話才寫分數；可請成人代記。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-review.js",
+      "old": "Keep original record before continuing",
+      "new": "Save original, then continue",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-review.js",
+      "old": "保留原紀錄再繼續",
+      "new": "儲存原紀錄，再繼續",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-learn.js",
+      "old": "Revisit this idea",
+      "new": "Check the steps",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-learn.js",
+      "old": "重溫這個概念",
+      "new": "核對步驟",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-learn.js",
+      "old": "Help not recorded; independence unknown.",
+      "new": "Help unknown; independence unconfirmed.",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-learn.js",
+      "old": "未記錄協助，是否獨立完成未知。",
+      "new": "協助未知，未確認獨立完成。",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-review.js",
+      "old": "Discuss this response with a person. No automatic judgement of this explanation.",
+      "new": "Discuss this explanation. It is not marked automatically.",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-review.js",
+      "old": "請與人討論作答，不自動判斷此解釋。",
+      "new": "請與人討論解釋，系統不自動評分。",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-review.js",
+      "old": "Amount or reading matches; the explanation and practical skill still need discussion.",
+      "new": "Answer matches. Discuss your reasoning and practical work.",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-review.js",
+      "old": "數量或讀數符合；解釋及實作能力仍須討論。",
+      "new": "答案符合；推理及實作仍須討論。",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-review.js",
+      "old": "Revisit this idea together; this response alone does not show why.",
+      "new": "Try the related lesson. Discuss your method.",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-review.js",
+      "old": "一起重溫概念，單憑此作答不知原因。",
+      "new": "重溫相關課節，說說方法。",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-review.js",
+      "old": "Explain. You can say or draw it.",
+      "new": "Say or draw why.",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-review.js",
+      "old": "請解釋，可說出來或畫出來。",
+      "new": "說說或畫出原因。",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-review.js",
+      "old": "Who helped? Write “none” if nobody helped.",
+      "new": "Who helped? If nobody, write “none”.",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-review.js",
+      "old": "誰幫忙？沒有人幫忙就寫「沒有」。",
+      "new": "誰幫忙？無人幫忙就寫「沒有」。",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-review.js",
+      "old": "Keep your estimate and how you estimated BEFORE exact calculation.",
+      "new": "Before calculating, keep your estimate and method.",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-review.js",
+      "old": "精算前保留估算及估算方法。",
+      "new": "計算前記下估算及方法。",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-review.js",
+      "old": "Say what happens first. Record your own words, or ask an adult to transcribe, before fraction notation.",
+      "new": "Say what happens. Record your words before writing fractions; an adult may transcribe.",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-review.js",
+      "old": "先說發生甚麼，在寫分數前記下原話，或請成人代記。",
+      "new": "先說發生甚麼，記下原話才寫分數；可請成人代記。",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-review.js",
+      "old": "Keep original record before continuing",
+      "new": "Save original, then continue",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-review.js",
+      "old": "保留原紀錄再繼續",
+      "new": "儲存原紀錄，再繼續",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-learn.js",
+      "old": "Revisit this idea",
+      "new": "Check the steps",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-learn.js",
+      "old": "重溫這個概念",
+      "new": "核對步驟",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-learn.js",
+      "old": "Help not recorded; independence unknown.",
+      "new": "Help unknown; independence unconfirmed.",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-learn.js",
+      "old": "未記錄協助，是否獨立完成未知。",
+      "new": "協助未知，未確認獨立完成。",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-learn.js",
+      "old": "The answer is checked. Discuss your calculation or explanation with an adult.",
+      "new": "Answer checked. Discuss your reasoning with an adult.",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-learn.js",
+      "old": "只核對答案；算式或解釋需與成人討論。",
+      "new": "只核對答案；請與成人討論推理。",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-review.js",
+      "old": "Revisit this idea",
+      "new": "Check the steps",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-review.js",
+      "old": "Discuss this response with a person. No automatic judgement of this explanation.",
+      "new": "Discuss this explanation. It is not marked automatically.",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-review.js",
+      "old": "請與人討論作答，不自動判斷此解釋。",
+      "new": "請與人討論解釋，系統不自動評分。",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-review.js",
+      "old": "Amount or reading matches; the explanation and practical skill still need discussion.",
+      "new": "Answer matches. Discuss your reasoning and practical work.",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-review.js",
+      "old": "數量或讀數符合；解釋及實作能力仍須討論。",
+      "new": "答案符合；推理及實作仍須討論。",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-review.js",
+      "old": "Revisit this idea together; this response alone does not show why.",
+      "new": "Try the related lesson. Discuss your method.",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-review.js",
+      "old": "一起重溫概念，單憑此作答不知原因。",
+      "new": "重溫相關課節，說說方法。",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-review.js",
+      "old": "Explain. You can say or draw it.",
+      "new": "Say or draw why.",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-review.js",
+      "old": "請解釋，可說出來或畫出來。",
+      "new": "說說或畫出原因。",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-review.js",
+      "old": "Who helped? Write “none” if nobody helped.",
+      "new": "Who helped? If nobody, write “none”.",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-review.js",
+      "old": "誰幫忙？沒有人幫忙就寫「沒有」。",
+      "new": "誰幫忙？無人幫忙就寫「沒有」。",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-review.js",
+      "old": "Keep your estimate and how you estimated BEFORE exact calculation.",
+      "new": "Before calculating, keep your estimate and method.",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-review.js",
+      "old": "精算前保留估算及估算方法。",
+      "new": "計算前記下估算及方法。",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-review.js",
+      "old": "Say what happens first. Record your own words, or ask an adult to transcribe, before fraction notation.",
+      "new": "Say what happens. Record your words before writing fractions; an adult may transcribe.",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-review.js",
+      "old": "先說發生甚麼，在寫分數前記下原話，或請成人代記。",
+      "new": "先說發生甚麼，記下原話才寫分數；可請成人代記。",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-review.js",
+      "old": "Keep original record before continuing",
+      "new": "Save original, then continue",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-review.js",
+      "old": "保留原紀錄再繼續",
+      "new": "儲存原紀錄，再繼續",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-learn.js",
+      "old": "Revisit this idea",
+      "new": "Check the steps",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-learn.js",
+      "old": "重溫這個概念",
+      "new": "核對步驟",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-learn.js",
+      "old": "Help not recorded; independence unknown.",
+      "new": "Help unknown; independence unconfirmed.",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-learn.js",
+      "old": "未記錄協助，是否獨立完成未知。",
+      "new": "協助未知，未確認獨立完成。",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-learn.js",
+      "old": "The answer is checked. Discuss your calculation or explanation with an adult.",
+      "new": "Answer checked. Discuss your reasoning with an adult.",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-learn.js",
+      "old": "只核對答案；算式或解釋需與成人討論。",
+      "new": "只核對答案；請與成人討論推理。",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-review.js",
+      "old": "Revisit this idea",
+      "new": "Check the steps",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-review.js",
+      "old": "Discuss this response with a person. No automatic judgement of this explanation.",
+      "new": "Discuss this explanation. It is not marked automatically.",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-review.js",
+      "old": "請與人討論作答，不自動判斷此解釋。",
+      "new": "請與人討論解釋，系統不自動評分。",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-review.js",
+      "old": "Amount or reading matches; the explanation and practical skill still need discussion.",
+      "new": "Answer matches. Discuss your reasoning and practical work.",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-review.js",
+      "old": "數量或讀數符合；解釋及實作能力仍須討論。",
+      "new": "答案符合；推理及實作仍須討論。",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-review.js",
+      "old": "Revisit this idea together; this response alone does not show why.",
+      "new": "Try the related lesson. Discuss your method.",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-review.js",
+      "old": "一起重溫概念，單憑此作答不知原因。",
+      "new": "重溫相關課節，說說方法。",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-review.js",
+      "old": "Explain. You can say or draw it.",
+      "new": "Say or draw why.",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-review.js",
+      "old": "請解釋，可說出來或畫出來。",
+      "new": "說說或畫出原因。",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-review.js",
+      "old": "Who helped? Write “none” if nobody helped.",
+      "new": "Who helped? If nobody, write “none”.",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-review.js",
+      "old": "誰幫忙？沒有人幫忙就寫「沒有」。",
+      "new": "誰幫忙？無人幫忙就寫「沒有」。",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-review.js",
+      "old": "Keep your estimate and how you estimated BEFORE exact calculation.",
+      "new": "Before calculating, keep your estimate and method.",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-review.js",
+      "old": "精算前保留估算及估算方法。",
+      "new": "計算前記下估算及方法。",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-review.js",
+      "old": "Say what happens first. Record your own words, or ask an adult to transcribe, before fraction notation.",
+      "new": "Say what happens. Record your words before writing fractions; an adult may transcribe.",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-review.js",
+      "old": "先說發生甚麼，在寫分數前記下原話，或請成人代記。",
+      "new": "先說發生甚麼，記下原話才寫分數；可請成人代記。",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-review.js",
+      "old": "Keep original record before continuing",
+      "new": "Save original, then continue",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-review.js",
+      "old": "保留原紀錄再繼續",
+      "new": "儲存原紀錄，再繼續",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-money-data.js",
+      "old": "Read both values. Shape or material does not decide the amount. This is a value comparison, not an exchange task.",
+      "new": "Compare values, not shapes or materials. Do not exchange money.",
+      "occurrences": 2
+    },
+    {
+      "file": "p2-money-data.js",
+      "old": "讀出兩個面值，形狀或物料不決定金額，這是比較價值，不是兌換題。",
+      "new": "比較面值，不看形狀或物料，不用兌換。",
+      "occurrences": 2
+    },
+    {
+      "file": "p2-money-data.js",
+      "old": "Start with larger notes, then count on with coins. One hundred cents make one dollar. No calculation sentence is needed.",
+      "new": "Count larger notes, then coins. 100 cents = 1 dollar. No calculation sentence needed.",
+      "occurrences": 26
+    },
+    {
+      "file": "p2-money-data.js",
+      "old": "先數較大面值紙幣，再數硬幣，一百分是一元，不需要寫計算算式。",
+      "new": "先數大面值紙幣，再數硬幣。100分＝1元，不用寫算式。",
+      "occurrences": 26
+    },
+    {
+      "file": "p2-money-data.js",
+      "old": "Read the value on the token. Then find this value on an adult-provided real note or official image.",
+      "new": "Read the token’s value. Find it on an adult-provided real note or official image.",
+      "occurrences": 18
+    },
+    {
+      "file": "p2-money-data.js",
+      "old": "讀卡上面值，再在成人提供的真紙幣或官方圖片找出這個面值。",
+      "new": "讀卡上面值，再在成人提供的真鈔或官方圖片找出來。",
+      "occurrences": 18
+    },
+    {
+      "file": "p2-money-data.js",
+      "old": "Count both trays. They must have the same value. Use only the note values in the displayed group.",
+      "new": "Match both tray totals. Use only the displayed note values.",
+      "occurrences": 42
+    },
+    {
+      "file": "p2-money-data.js",
+      "old": "點算兩盤，總值要相同，只用所列組別的紙幣面值。",
+      "new": "兩盤總值要相同，只用所列紙幣面值。",
+      "occurrences": 42
+    },
+    {
+      "file": "p2-thousands-data.js",
+      "old": "Use four places. A zero keeps a place with no units. Say the number after writing it.",
+      "new": "Use four places; put 0 in empty places. Write, then read aloud.",
+      "occurrences": 24
+    },
+    {
+      "file": "p2-thousands-data.js",
+      "old": "用四個數位，沒有單位的數位用零保留，寫後讀出。",
+      "new": "用四個數位，空位填0。寫後讀出。",
+      "occurrences": 24
+    },
+    {
+      "file": "p2-thousands-data.js",
+      "old": "Point to each group and count on by the same amount. No multiplication sentence is needed.",
+      "new": "Point to each group. Count on by equal amounts. No multiplication sentence needed.",
+      "occurrences": 26
+    },
+    {
+      "file": "p2-thousands-data.js",
+      "old": "指着每組，每次數同樣數量，不需要乘法算式。",
+      "new": "指着每組，每次加相同數量，不用寫乘法算式。",
+      "occurrences": 26
+    },
+    {
+      "file": "p4-common-data.js",
+      "old": "Keep the ladder on paper or in the lesson notebook. Stop when only 1 is a common factor.",
+      "new": "Keep your ladder steps. Stop when 1 is the only common factor.",
+      "occurrences": 13
+    },
+    {
+      "file": "p4-common-data.js",
+      "old": "在紙上或課堂筆記保留短除法，直到公因數只有1。",
+      "new": "保留短除法步驟，直到公因數只有1。",
+      "occurrences": 13
+    },
+    {
+      "file": "p4-factors-data.js",
+      "old": "Try 1 first. Pair small and large factors. Do not repeat a factor.",
+      "new": "Pair small and large factors, starting at 1. List each once.",
+      "occurrences": 13
+    },
+    {
+      "file": "p4-factors-data.js",
+      "old": "先試1，把小因數與大因數配對，不要重複。",
+      "new": "由1開始配大小因數，每個只寫一次。",
+      "occurrences": 13
+    },
+    {
+      "file": "p5-equations-data.js",
+      "old": "Write the described amount on one side and its given value on the other.",
+      "new": "Write the described amount = its given value.",
+      "occurrences": 8
+    },
+    {
+      "file": "p5-equations-data.js",
+      "old": "一邊寫題目描述的量，另一邊寫它的已知值。",
+      "new": "寫出：題目描述的量＝已知值。",
+      "occurrences": 8
+    },
+    {
+      "file": "p6-equations-data.js",
+      "old": "Put your answer into the original equation. Check both sides and the unit.",
+      "new": "Substitute into the original equation. Check both sides and units.",
+      "occurrences": 14
+    },
+    {
+      "file": "p6-equations-data.js",
+      "old": "把答案代入原方程，核對兩邊及單位。",
+      "new": "代入原方程，核對兩邊及單位。",
+      "occurrences": 14
+    },
+    {
+      "file": "p6-circumference-data.js",
+      "old": "Add only exposed edges. Shared inside edges are not part of the perimeter.",
+      "new": "Add exposed edges only. Leave out shared inside edges.",
+      "occurrences": 14
+    },
+    {
+      "file": "p6-circumference-data.js",
+      "old": "只加外露邊界，共用的內邊不計入周界。",
+      "new": "只加外露邊界，不計共用內邊。",
+      "occurrences": 14
+    },
+    {
+      "file": "p2-review.js",
+      "old": "Response matches the expected answer; explanation and practical skill still need discussion.",
+      "new": "Answer matches. Discuss your reasoning and practical work.",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-review.js",
+      "old": "作答符合預期答案；解釋及實作能力仍須討論。",
+      "new": "答案符合；推理及實作仍須討論。",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-review.js",
+      "old": "一起重溫此概念；單憑作答不能知道原因。",
+      "new": "重溫相關課節，說說方法。",
+      "occurrences": 1
+    }
+  ],
+  "sourceFiles": [
+    "learn-review.js",
+    "learn.js",
+    "p2-learn.js",
+    "p2-money-data.js",
+    "p2-review.js",
+    "p2-thousands-data.js",
+    "p3-learn.js",
+    "p3-review.js",
+    "p4-common-data.js",
+    "p4-factors-data.js",
+    "p4-learn.js",
+    "p4-review.js",
+    "p5-equations-data.js",
+    "p5-learn.js",
+    "p5-review.js",
+    "p6-circumference-data.js",
+    "p6-equations-data.js",
+    "p6-learn.js",
+    "p6-review.js"
+  ],
+  "entries": [
+    "index.html",
+    "learn.html",
+    "p1-review.html",
+    "p2-learn.html",
+    "p2-review.html",
+    "p3-learn.html",
+    "p3-review.html",
+    "p4-learn.html",
+    "p4-review.html",
+    "p5-learn.html",
+    "p5-review.html",
+    "p6-learn.html",
+    "p6-review.html",
+    "progress.html"
+  ],
+  "audit": "Literal hint/feedback inventory plus all six learn/review controllers. Long explanations containing mathematical steps were retained."
+}

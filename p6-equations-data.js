@@ -2366,8 +2366,8 @@ window.MathQuizP6EquationsData={
       ],
       "teach": [
         [
-          "Put your answer into the original equation. Check both sides and the unit.",
-          "把答案代入原方程，核對兩邊及單位。"
+          "Substitute into the original equation. Check both sides and units.",
+          "代入原方程，核對兩邊及單位。"
         ]
       ],
       "practical": [
@@ -2391,8 +2391,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Put your answer into the original equation. Check both sides and the unit.",
-            "把答案代入原方程，核對兩邊及單位。"
+            "Substitute into the original equation. Check both sides and units.",
+            "代入原方程，核對兩邊及單位。"
           ],
           "prompt": [
             "3/5 of a ribbon is 171/10 m. Let x be its whole length in metres. Write an equation and find x.",
@@ -2440,8 +2440,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Put your answer into the original equation. Check both sides and the unit.",
-            "把答案代入原方程，核對兩邊及單位。"
+            "Substitute into the original equation. Check both sides and units.",
+            "代入原方程，核對兩邊及單位。"
           ],
           "prompt": [
             "A trapezium has parallel sides x cm and 2.5 cm, height 4.5 cm and area 207/16 cm². Write an equation and find x.",
@@ -2488,8 +2488,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Put your answer into the original equation. Check both sides and the unit.",
-            "把答案代入原方程，核對兩邊及單位。"
+            "Substitute into the original equation. Check both sides and units.",
+            "代入原方程，核對兩邊及單位。"
           ],
           "prompt": [
             "1/4 of a ribbon is 43/8 m. Let x be its whole length in metres. Write an equation and find x.",
@@ -2537,8 +2537,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Put your answer into the original equation. Check both sides and the unit.",
-            "把答案代入原方程，核對兩邊及單位。"
+            "Substitute into the original equation. Check both sides and units.",
+            "代入原方程，核對兩邊及單位。"
           ],
           "prompt": [
             "A rectangle has width 1.5 cm and area 51/8 cm². Its length is x cm. Write an equation and find x.",
@@ -2583,8 +2583,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Put your answer into the original equation. Check both sides and the unit.",
-            "把答案代入原方程，核對兩邊及單位。"
+            "Substitute into the original equation. Check both sides and units.",
+            "代入原方程，核對兩邊及單位。"
           ],
           "prompt": [
             "75% of a ribbon is 105/8 m. Let x be its whole length in metres. Write an equation and find x.",
@@ -2634,8 +2634,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Put your answer into the original equation. Check both sides and the unit.",
-            "把答案代入原方程，核對兩邊及單位。"
+            "Substitute into the original equation. Check both sides and units.",
+            "代入原方程，核對兩邊及單位。"
           ],
           "prompt": [
             "A trapezium has parallel sides x cm and 2.5 cm, height 4.5 cm and area 279/16 cm². Write an equation and find x.",
@@ -2680,8 +2680,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Put your answer into the original equation. Check both sides and the unit.",
-            "把答案代入原方程，核對兩邊及單位。"
+            "Substitute into the original equation. Check both sides and units.",
+            "代入原方程，核對兩邊及單位。"
           ],
           "prompt": [
             "12.5% of a ribbon is 111/16 m. Let x be its whole length in metres. Write an equation and find x.",
@@ -2729,8 +2729,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Put your answer into the original equation. Check both sides and the unit.",
-            "把答案代入原方程，核對兩邊及單位。"
+            "Substitute into the original equation. Check both sides and units.",
+            "代入原方程，核對兩邊及單位。"
           ],
           "prompt": [
             "A rectangle has width 1.5 cm and area 75/8 cm². Its length is x cm. Write an equation and find x.",
@@ -2777,8 +2777,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Put your answer into the original equation. Check both sides and the unit.",
-            "把答案代入原方程，核對兩邊及單位。"
+            "Substitute into the original equation. Check both sides and units.",
+            "代入原方程，核對兩邊及單位。"
           ],
           "prompt": [
             "5/8 of a ribbon is 315/16 m. Let x be its whole length in metres. Write an equation and find x.",
@@ -2826,8 +2826,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Put your answer into the original equation. Check both sides and the unit.",
-            "把答案代入原方程，核對兩邊及單位。"
+            "Substitute into the original equation. Check both sides and units.",
+            "代入原方程，核對兩邊及單位。"
           ],
           "prompt": [
             "A trapezium has parallel sides x cm and 2.5 cm, height 4.5 cm and area 351/16 cm². Write an equation and find x.",
@@ -2872,8 +2872,8 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Put your answer into the original equation. Check both sides and the unit.",
-            "把答案代入原方程，核對兩邊及單位。"
+            "Substitute into the original equation. Check both sides and units.",
+            "代入原方程，核對兩邊及單位。"
           ],
           "prompt": [
             "7/10 of a ribbon is 819/20 m. Let x be its whole length in metres. Write an equation and find x.",
@@ -3363,8 +3363,8 @@ window.MathQuizP6EquationsData={
       "lesson": "p6-substitute",
       "objective": "6A1.2",
       "hint": [
-        "Put your answer into the original equation. Check both sides and the unit.",
-        "把答案代入原方程，核對兩邊及單位。"
+        "Substitute into the original equation. Check both sides and units.",
+        "代入原方程，核對兩邊及單位。"
       ],
       "prompt": [
         "A rectangle has width 1.5 cm and area 99/8 cm². Its length is x cm. Write an equation and find x.",
@@ -3409,8 +3409,8 @@ window.MathQuizP6EquationsData={
       "lesson": "p6-substitute",
       "objective": "6A1.2",
       "hint": [
-        "Put your answer into the original equation. Check both sides and the unit.",
-        "把答案代入原方程，核對兩邊及單位。"
+        "Substitute into the original equation. Check both sides and units.",
+        "代入原方程，核對兩邊及單位。"
       ],
       "prompt": [
         "3/8 of a ribbon is 285/16 m. Let x be its whole length in metres. Write an equation and find x.",
