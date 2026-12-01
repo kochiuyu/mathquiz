@@ -1,4 +1,4 @@
-**Current handoff: P6 pie-chart interpretation implemented; verification in progress.** P6 has 88 lessons across sixteen routes, supporting 41/43 objectives. Next: chart choice and critique (6D4). [Release](p6-piecharts-guided-release.md).
+**Current handoff: P6 pie-chart interpretation published and verified.** P6 has 88 lessons across sixteen routes, supporting 41/43 objectives. Next: chart choice and critique (6D4). [Release](p6-piecharts-guided-release.md).
 
 **Previous handoff: P6 axial symmetry published and verified.** P6 has 83 lessons across fifteen routes, supporting 39/43 objectives. Next: pie-chart interpretation (6D3). [Release](p6-symmetry-guided-release.md).
 

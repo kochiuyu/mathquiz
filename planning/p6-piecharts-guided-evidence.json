@@ -1,6 +1,6 @@
 {
   "topic": "P6 pie-chart interpretation",
-  "status": "validation-in-progress",
+  "status": "published-and-verified",
   "baseline": "40748b2ac7f762cb121e08a3455db5dacc0e1b9a",
   "lessons": 5,
   "guided": 10,
@@ -52,7 +52,47 @@
       "nonOwnedStorageUnchanged": true
     }
   },
-  "public": {},
+  "public": {
+    "piecharts": {
+      "count": 117,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-piewhole easy",
+          "error": "Navigation timeout lang=en&lesson=p6-piewhole&stage=easy",
+          "exactRerunPassed": true,
+          "restored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "symmetry": {
+      "count": 121,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-foldmatch easy",
+          "error": "Navigation timeout lang=en&lesson=p6-foldmatch&stage=easy",
+          "exactRerunPassed": true,
+          "restored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "linegraphs": {
+      "count": 116,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-barslines easy",
+          "error": "Navigation timeout lang=en&lesson=p6-barslines&stage=easy",
+          "exactRerunPassed": true,
+          "restored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    }
+  },
   "fixes": [
     {
       "kind": "data-design",
@@ -101,5 +141,30 @@
       "Only owned fixture key restored; all localStorage keys/values matched backup"
     ],
     "actualPupilWorkObserved": false
-  }
+  },
+  "manualPublic": {
+    "noOverflow": true,
+    "recordsRestored": true,
+    "viewport": {
+      "requestedWidth": 360,
+      "height": 800,
+      "reducedMotion": true
+    },
+    "checks": [
+      "English and Traditional Chinese phone charts and labels inspected",
+      "Labelled angles including a sector larger than half a circle",
+      "Next step focuses the new method and answer",
+      "Hypothetical totals stay distinct from unknown source totals",
+      "Notebook remains open and retains a draft when model controls change",
+      "Native Enter saves first and later reading records separately",
+      "Only owned fixture key restored; all localStorage keys/values matched backup"
+    ],
+    "actualPupilWorkObserved": false
+  },
+  "runtimeCommit": "43b6fa4cdc9e8d62ffbbadee2e76fccb91f8e16b",
+  "selectedDistinctBrowserCases": 708,
+  "publicFiles": 95,
+  "versionedAssets": 23,
+  "deploymentVerification": "Exact commit link and Success status observed on public GitHub Actions run page.",
+  "documentationLinks": 556
 }

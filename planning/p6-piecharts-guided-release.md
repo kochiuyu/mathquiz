@@ -30,7 +30,7 @@ Records use `mathquiz-p6-guided-v1-piecharts-{0|1|2}`; fixtures use the correspo
 
 P6 now has **88 lessons across sixteen routes**, supporting **41 of 43 numbered objectives**. Fourteen of fifteen content units have guided resources. The two remaining objectives belong to statistical chart choice/critique (6D4). Whole-P6 coverage and the separate application review remain pending.
 
-Local/public validation is in progress. [Machine evidence](p6-piecharts-guided-evidence.json) retains results and fixes. [Independent calculations](p6-piecharts-independent-evidence.json) verify 65 answers, 91 pie diagrams and 221 sector arcs using separate exact rational calculations and trigonometry.
+**708 selected local/public browser cases verified**: 117 pie-chart, 121 symmetry and 116 line-graph cases per origin. All 235 static gates, 65 independently calculated answers, 91 pie diagrams, 221 sector arcs, 95 published files and 23 exact versioned assets passed. Any initial navigation timeouts and exact reruns are retained in the evidence. Fixtures were restored; other saved work stayed unchanged. English and Traditional Chinese phone charts, new-step focus, hypothetical totals and native keyboard record saving were inspected. [Machine evidence](p6-piecharts-guided-evidence.json) retains results and fixes. [Independent calculations](p6-piecharts-independent-evidence.json) verify 65 answers, 91 pie diagrams and 221 sector arcs using separate exact rational calculations and trigonometry.
 
 Classroom trials, independent mathematics/Traditional Chinese review, screen-reader listening, physical printing and actual pupil chart-reading observations remain pending. Software checks do not certify pupil mastery. General P1–P3 revisions remain deferred.
 
