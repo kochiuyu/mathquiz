@@ -1,12 +1,14 @@
 # MathQuiz · Hong Kong primary mathematics
 
-**1 December 2026: P6 chart choice and critique is implemented; release verification is in progress.** [Open lessons](p6-learn.html?path=statistics) · [Release](planning/p6-statistics-guided-release.md) · [Evidence](planning/p6-statistics-guided-evidence.json).
+**1 December 2026: P6 chart choice and critique is published and verified.** [Open lessons](p6-learn.html?path=statistics) · [Release](planning/p6-statistics-guided-release.md) · [Evidence](planning/p6-statistics-guided-evidence.json).
 
 **Five bilingual lessons, ten guided examples, 45 practice tasks and ten sample checks** support 6D4.1–2. Compare chart choices and scales, repair misleading displays and make supported conclusions. Blank chart tools keep first and later displays separately. P6 now has **93 lessons across seventeen routes**, with guided resources for all **43 numbered objectives**. Earlier saved work is preserved.
 
+**698 selected local/live cases verified**, with exact timeout reruns retained. All 251 static gates and separate calculation/coordinate checks passed.
+
 Classroom trials, independent reviews and actual pupil presentations remain pending.
 
-**Next unfinished step: whole-P6 coverage, inquiry and readiness review, after this release is verified.** A separate fresh application review follows. Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). General P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
+**Next unfinished step: whole-P6 coverage, inquiry and readiness review.** A separate fresh application review follows. Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). General P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
 
 ## Previous P6 pie-chart handoff
 

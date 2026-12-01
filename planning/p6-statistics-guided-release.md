@@ -31,7 +31,7 @@ Records use `mathquiz-p6-guided-v1-statistics-{0|1|2}`; fixtures use the corresp
 
 P6 now has **93 lessons across seventeen routes**, with guided resources for **43 of 43 numbered objectives in fifteen content units**. This is resource coverage, not pupil mastery. Integrated inquiry, whole-year coverage and a separate application review still need review before broader revision.
 
-Local/public validation is in progress. [Machine evidence](p6-statistics-guided-evidence.json) records checks and fixes. [Separate calculations](p6-statistics-independent-evidence.json) check numerical differences, plotted coordinates, unchanged data and conditions for supported statements. They do not replace independent qualitative or language review.
+**698 selected local/public browser cases verified**: 116 chart-choice, 117 pie-chart and 116 line-graph cases per origin. All 251 static gates, 65 separately checked answers, 78 chart configurations, 248 plotted coordinates, 99 published files and 24 exact versioned assets passed. Initial navigation timeouts and exact reruns are retained. Fixtures were restored and other saved work stayed unchanged. English and Traditional Chinese phone charts and native keyboard chart saving were inspected. [Machine evidence](p6-statistics-guided-evidence.json) records checks and fixes. [Separate calculations](p6-statistics-independent-evidence.json) check numerical differences, plotted coordinates, unchanged data and conditions for supported statements. They do not replace independent qualitative or language review.
 
 Classroom trials, independent mathematics/Traditional Chinese review, screen-reader listening, physical printing and actual pupil chart presentations remain pending. General P1–P3 revisions remain deferred.
 
