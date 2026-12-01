@@ -1,6 +1,6 @@
 {
   "topic": "P6 axial symmetry",
-  "status": "validation-in-progress",
+  "status": "published-and-verified",
   "baseline": "40e684b455aba8f2bf482b53ed79c1ba41048521",
   "lessons": 5,
   "guided": 10,
@@ -143,7 +143,40 @@
       "nonOwnedStorageUnchanged": true
     }
   },
-  "public": {},
+  "public": {
+    "symmetry": {
+      "count": 121,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-foldmatch easy",
+          "error": "Navigation timeout lang=en&lesson=p6-foldmatch&stage=easy",
+          "exactRerunPassed": true,
+          "restored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "travel": {
+      "count": 133,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-travelreturn easy",
+          "error": "Navigation timeout lang=en&lesson=p6-travelreturn&stage=easy",
+          "exactRerunPassed": true,
+          "restored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "linegraphs": {
+      "count": 116,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    }
+  },
   "fixes": [
     {
       "kind": "test-fixture",
@@ -193,5 +226,29 @@
       "Only owned fixture key restored; all localStorage keys/values matched backup"
     ],
     "actualPaperWorkObserved": false
-  }
+  },
+  "manualPublic": {
+    "noOverflow": true,
+    "recordsRestored": true,
+    "viewport": {
+      "requestedWidth": 360,
+      "height": 800,
+      "reducedMotion": true
+    },
+    "checks": [
+      "English and Traditional Chinese phone drawing controls",
+      "Blank sloping grid and completed outline visually inspected",
+      "Native arrow/Enter grid drawing plus labelled row/column input",
+      "First and later drawing values retained separately",
+      "Actual paper test fixture saved separately with native Enter",
+      "Only owned fixture key restored; all localStorage keys/values matched backup"
+    ],
+    "actualPaperWorkObserved": false
+  },
+  "runtimeCommit": "7091b115d6caf1929f435609e43947f9d57cb764",
+  "selectedDistinctBrowserCases": 740,
+  "publicFiles": 91,
+  "versionedAssets": 22,
+  "deploymentVerification": "Exact commit link and Success status observed on public GitHub Actions run page.",
+  "documentationLinks": 544
 }

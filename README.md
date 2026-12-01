@@ -1,12 +1,14 @@
 # MathQuiz · Hong Kong primary mathematics
 
-**1 December 2026: P6 axial symmetry is implemented; release verification is in progress.** [Open lessons](p6-learn.html?path=symmetry) · [Release](planning/p6-symmetry-guided-release.md) · [Evidence](planning/p6-symmetry-guided-evidence.json).
+**1 December 2026: P6 axial symmetry is published and verified.** [Open lessons](p6-learn.html?path=symmetry) · [Release](planning/p6-symmetry-guided-release.md) · [Evidence](planning/p6-symmetry-guided-evidence.json).
 
 **Five bilingual lessons, ten guided examples, 45 practice tasks and ten sample checks** support 6S1.1–2. Fold-match models, all-axis comparisons, false axes and blank drawing tools support short questions. First and later drawings remain separate from actual paper folding/cutting records. P6 now has **83 lessons across fifteen routes**, supporting 39 numbered objectives. Earlier saved work is preserved.
 
+**740 selected local/live cases verified.** All 219 static gates and independent geometry checks passed.
+
 Classroom trials, independent reviews and actual paper work remain pending.
 
-**Next unfinished step: P6 pie-chart interpretation (6D3), after this release is verified.** Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Broad P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
+**Next unfinished step: P6 pie-chart interpretation (6D3).** Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Broad P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
 
 ## Previous P6 travel handoff
 
