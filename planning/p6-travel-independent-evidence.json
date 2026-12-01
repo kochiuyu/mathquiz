@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "taskAnswers": 78,
+  "timeConversions": 9,
+  "graphCoordinates": 12,
+  "interpolatedPositions": 9,
+  "modelRelations": 9,
+  "method": "Separate Python Fraction calculations from stated quantities and graph data; coordinate and interpolation reconstruction. No pupil or independent language validation."
+}

@@ -1,4 +1,6 @@
-**Current handoff: P6 speed comparisons and units published and verified.** P6 has 72 lessons across thirteen routes, supporting 35/43 objectives. 6M4.1–7 are implemented; travel graphs/problems (8–9) come next. [Release](p6-speed-guided-release.md).
+**Current handoff: P6 travel graphs and speed problems implemented; verification in progress.** P6 has 78 lessons across fourteen routes, supporting 37/43 objectives. All nine 6M4 objectives have guided resources. Next: axial symmetry (6S1). [Release](p6-travel-guided-release.md).
+
+**Previous handoff: P6 speed comparisons and units published and verified.** P6 has 72 lessons across thirteen routes, supporting 35/43 objectives. 6M4.1–7 are implemented; travel graphs/problems (8–9) come next. [Release](p6-speed-guided-release.md).
 
 **Previous handoff: P6 time conversions and intervals published and verified.** P6 has 67 lessons across twelve routes, supporting 30/43 objectives. Only 6M4.1–2 are implemented in the speed unit. Next: speed comparisons/units (6M4.3–7). [Release](p6-time-guided-release.md).
 

@@ -3903,6 +3903,57 @@ window.MathQuizLearnerCatalog ={
           ]
         }
       ]
+    },
+    {
+      "id": "travel",
+      "title": [
+        "Travel graphs and speed problems",
+        "行程圖與速率應用"
+      ],
+      "lessons": [
+        {
+          "id": "p6-travelread",
+          "title": [
+            "Read a travel story",
+            "讀行程故事"
+          ]
+        },
+        {
+          "id": "p6-travelreturn",
+          "title": [
+            "Stops and return journeys",
+            "停留與回程"
+          ]
+        },
+        {
+          "id": "p6-findspeed",
+          "title": [
+            "Find speed",
+            "求速率"
+          ]
+        },
+        {
+          "id": "p6-finddistance",
+          "title": [
+            "Find distance",
+            "求距離"
+          ]
+        },
+        {
+          "id": "p6-findtime",
+          "title": [
+            "Find time",
+            "求時間"
+          ]
+        },
+        {
+          "id": "p6-journeyproblems",
+          "title": [
+            "Connect the journey",
+            "連起整段行程"
+          ]
+        }
+      ]
     }
   ]
 };

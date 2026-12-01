@@ -1,0 +1,90 @@
+{
+  "topic": "P6 travel graphs and speed problems",
+  "status": "validation-in-progress",
+  "baseline": "103e49c51aec0ed2152ef65bd62499e47b6898ab",
+  "lessons": 6,
+  "guided": 12,
+  "practice": 54,
+  "checks": 12,
+  "objectives": [
+    "6M4.8",
+    "6M4.9"
+  ],
+  "staticGates": 201,
+  "independent": {
+    "passed": true,
+    "taskAnswers": 78,
+    "timeConversions": 9,
+    "graphCoordinates": 12,
+    "interpolatedPositions": 9,
+    "modelRelations": 9,
+    "method": "Separate Python Fraction calculations from stated quantities and graph data; coordinate and interpolation reconstruction. No pupil or independent language validation."
+  },
+  "local": {
+    "travel": {
+      "count": 133,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-travelreturn difficult",
+          "error": "Navigation timeout lang=en&lesson=p6-travelreturn&stage=difficult",
+          "exactRerunPassed": true,
+          "restored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "speed": {
+      "count": 120,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "linegraphs": {
+      "count": 116,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-twolines together",
+          "error": "Navigation timeout lang=en&lesson=p6-twolines&stage=together",
+          "exactRerunPassed": true,
+          "restored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    }
+  },
+  "public": {},
+  "fixes": [
+    {
+      "finding": "Phone inspection found time model omitted the intermediate hour result before a minute answer.",
+      "change": "Show requested minute unit, division result in hours and explicit hours-to-minutes equality.",
+      "verification": "English and Chinese targeted browser cases and final full travel suite."
+    }
+  ],
+  "sampleCheckAudit": {
+    "families": [
+      "speedgraph6a",
+      "speedproblem6a"
+    ],
+    "rows": 48,
+    "matchingExactPrompts": [],
+    "matchingGraphCoordinateSets": [],
+    "limits": "Exact prompt/coordinate comparison only; not a semantic repetition review"
+  },
+  "limits": [
+    "Classroom trials",
+    "Independent mathematics and Traditional Chinese review",
+    "Screen-reader listening",
+    "Physical printing and actual observations"
+  ],
+  "manualLocal": {
+    "noOverflow": true,
+    "englishReturnGraphAndTable": true,
+    "keyboardFirstAndLaterRecords": true,
+    "originalPreserved": true,
+    "openNotebookAndBlankLater": true,
+    "recordsRestored": true,
+    "chineseTimeModelInspected": true
+  }
+}
