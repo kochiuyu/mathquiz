@@ -1,4 +1,6 @@
-**Current handoff: P6 time conversions and intervals published and verified.** P6 has 67 lessons across twelve routes, supporting 30/43 objectives. Only 6M4.1–2 are implemented in the speed unit. Next: speed comparisons/units (6M4.3–7). [Release](p6-time-guided-release.md).
+**Current handoff: P6 speed comparisons and units implemented; verification in progress.** P6 has 72 lessons across thirteen routes, supporting 35/43 objectives. 6M4.1–7 are implemented; travel graphs/problems (8–9) come next. [Release](p6-speed-guided-release.md).
+
+**Previous handoff: P6 time conversions and intervals published and verified.** P6 has 67 lessons across twelve routes, supporting 30/43 objectives. Only 6M4.1–2 are implemented in the speed unit. Next: speed comparisons/units (6M4.3–7). [Release](p6-time-guided-release.md).
 
 **Previous handoff: P6 line graphs published and verified.** P6 has 62 lessons across eleven topics, supporting 28/43 objectives. Next: time conversions and intervals (6M4.1–2), the first of the planned time/speed releases. [Release](p6-linegraphs-guided-release.md).
 

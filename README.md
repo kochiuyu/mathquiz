@@ -1,5 +1,16 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**1 December 2026: P6 speed comparisons and units are implemented; release verification is in progress.** [Open lessons](p6-learn.html?path=speed) · [Release](planning/p6-speed-guided-release.md) · [Evidence](planning/p6-speed-guided-evidence.json).
+
+**Five bilingual lessons, ten guided examples, 45 practice tasks and ten sample checks** support 6M4.3–7. Play or step through labelled motion, compare equal times/distances and interpret informal units, m/s and km/h. Actual trial records remain separate from models. P6 now has **72 lessons across thirteen routes**, supporting 35 numbered objectives. Earlier saved work is preserved.
+
+The speed unit is partly implemented: travel graphs and speed problems (6M4.8–9) remain pending. Classroom trials, independent reviews and actual speed observations remain pending.
+
+**Next unfinished step: P6 travel graphs and speed problems (6M4.8–9), after this release is verified.** Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Broad P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
+
+## Previous P6 time handoff
+
+
 **1 December 2026: P6 time conversions and intervals are published and verified.** [Open lessons](p6-learn.html?path=time) · [Release](planning/p6-time-guided-release.md) · [Evidence](planning/p6-time-guided-evidence.json).
 
 **Five bilingual lessons, ten guided examples, 45 practice tasks and ten sample checks** support 6M4.1–2. Convert single time units, find durations and recover start/finish times with clear day labels. Controllable time lines and separate actual-activity records preserve first and later work. P6 now has **67 lessons across twelve topic routes**, supporting 30 numbered objectives. Earlier saved work is preserved.

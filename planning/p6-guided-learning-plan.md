@@ -1,8 +1,8 @@
 # P6 guided learning plan
 
-1 December 2026. **The plan is complete; sixty-seven lessons cover decimal division (6N1.1–5), fraction–decimal conversion (6N2.1–2), percentage meaning (6N3.1–3), applications (6N4.1), equations (6A1.1–2), angle measurement (6M1.1–3), volume/capacity (6M2.1–2), circumference (6M3.1–2), circle area (6M5.1–2), averages (6D1.1–3), line graphs (6D2.1–3) and time conversions/intervals (6M4.1–2).** [Open lessons](../p6-learn.html?path=time) · [Release](p6-time-guided-release.md). This is a teaching sequence and objective map, with practical evidence and scope boundaries. Individual questions and detailed scripts are written during implementation.
+1 December 2026. **The plan is complete; seventy-two lessons cover decimal division (6N1.1–5), fraction–decimal conversion (6N2.1–2), percentage meaning (6N3.1–3), applications (6N4.1), equations (6A1.1–2), angle measurement (6M1.1–3), volume/capacity (6M2.1–2), circumference (6M3.1–2), circle area (6M5.1–2), averages (6D1.1–3), line graphs (6D2.1–3), time conversions/intervals (6M4.1–2) and speed comparisons/units (6M4.3–7).** [Open lessons](../p6-learn.html?path=speed) · [Release](p6-speed-guided-release.md). This is a teaching sequence and objective map, with practical evidence and scope boundaries. Individual questions and detailed scripts are written during implementation.
 
-**43 numbered objectives in 15 content units, plus integrated 6F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 and P5 resources, coverage and application reviews are complete. The next implementation is **P6 speed comparisons and units (6M4.3–7)**. The first time/speed release (6M4.1–2) is implemented. P6 has eleven fully implemented content units and partial 6M4 coverage, supporting 30 of its 43 numbered objectives. The remaining thirteen objectives include seven in 6M4 and three other content units. Further general P1–P3 revision stays deferred.
+**43 numbered objectives in 15 content units, plus integrated 6F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 and P5 resources, coverage and application reviews are complete. The next implementation is **P6 travel graphs and speed problems (6M4.8–9)**. Time and speed comparisons/units (6M4.1–7) are implemented. P6 has eleven fully implemented content units and partial 6M4 coverage, supporting 35 of its 43 numbered objectives. The remaining eight objectives include two in 6M4 and three other content units. Further general P1–P3 revision stays deferred.
 
 ## Sources and existing resources
 
@@ -191,7 +191,7 @@ Scope: Use only 3.14 or 22/7 as specified approximations to π. Circles, semicir
 
 ### 6M4 Time and speed / 時間與速率
 
-**Partly implemented:** [five time lessons](../p6-learn.html?path=time) support objectives 1–2 only. [Release](p6-time-guided-release.md) · [Evidence](p6-time-guided-evidence.json). Objectives 3–9 remain pending.
+**Partly implemented:** [five time lessons](../p6-learn.html?path=time) support objectives 1–2; [five speed lessons](../p6-learn.html?path=speed) support 3–7. [Speed release](p6-speed-guided-release.md) · [Evidence](p6-speed-guided-evidence.json). Travel graphs/problems (8–9) remain pending.
 
 Useful first: P3 time/length; P5–P6 fraction and decimal operations; line-graph reading before travel-graph lessons.
 
@@ -203,11 +203,11 @@ Original concept sequence (the first two concepts now expand into five time less
 | --- | --- | --- |
 | 6M4.1 | Convert between the specified time units. | Time lessons 1–2 (implemented) |
 | 6M4.2 | Find an unknown start, finish or duration. | Time lessons 3–5 (implemented) |
-| 6M4.3 | Describe speed as distance travelled per time. | L3 |
-| 6M4.4 | Compare clearly different speeds intuitively. | L4 |
-| 6M4.5 | Compare speeds directly in a fair trial. | L5 |
-| 6M4.6 | Compare speeds using consistent informal units. | L6 |
-| 6M4.7 | Recognise and use m/s and km/h. | L7 |
+| 6M4.3 | Describe speed as distance travelled per time. | Speed lesson 1 (implemented) |
+| 6M4.4 | Compare clearly different speeds intuitively. | Speed lesson 2 (implemented) |
+| 6M4.5 | Compare speeds directly in a fair trial. | Speed lesson 3 (implemented) |
+| 6M4.6 | Compare speeds using consistent informal units. | Speed lesson 4 (implemented) |
+| 6M4.7 | Recognise and use m/s and km/h. | Speed lesson 5 (implemented) |
 | 6M4.8 | Interpret travel graphs. | L8 |
 | 6M4.9 | Solve speed-related problems. | L9 |
 
@@ -338,7 +338,7 @@ Possible investigations: test when rounded conversions hide a difference; measur
 3. **Implemented:** equations (6A1), seven lessons with direct story relations and substitution checks. [Release](p6-equations-guided-release.md).
 4. **Implemented:** angle measurement (6M1), volume/capacity (6M2), and circumference (6M3), six lessons each. Circle area (6M5), five lessons, is also implemented.
 5. **Implemented:** averages (6D1) and line graphs (6D2), five lessons each. Line-graph reading will then support travel graphs.
-6. **Implemented:** time conversions/intervals (6M4.1–2), five lessons. **Next:** speed comparisons/units (3–7), then travel graphs/problems (8–9). The speed unit remains partial.
+6. **Implemented:** time conversions/intervals (6M4.1–2), five lessons. **Implemented:** speed comparisons/units (3–7), five lessons. **Next:** travel graphs/problems (8–9). The speed unit remains partial.
 7. Symmetry (6S1), pie interpretation (6D3), then chart choice and critique (6D4).
 8. Whole-P6 coverage and fresh application review, including cumulative P4–P6 connections and practical/inquiry evidence. Keep TSA-style practice separate from curriculum completion. After that review, return to broader revision informed by pupil use.
 
@@ -360,7 +360,7 @@ Before moving beyond P6, audit every objective against actual lessons and practi
 
 ## Status and next action
 
-Seven decimal-division lessons, five conversion lessons, five percentage-meaning lessons, five percentage-application lessons, seven equation lessons, six angle lessons, six volume/capacity lessons, six circumference lessons, five circle-area lessons, five averages lessons, five line-graph lessons and five time lessons, with separate checks, are implemented for 6N1.1–5, 6N2.1–2, 6N3.1–3, 6N4.1, 6A1.1–2, 6M1.1–3, 6M2.1–2, 6M3.1–2, 6M5.1–2, 6D1.1–3, 6D2.1–3 and 6M4.1–2. [Time evidence](p6-time-guided-evidence.json). [Line-graph evidence](p6-linegraphs-guided-evidence.json). [Averages evidence](p6-averages-guided-evidence.json). [Circle-area evidence](p6-circlearea-guided-evidence.json). [Circumference evidence](p6-circumference-guided-evidence.json). [Volume evidence](p6-volume-guided-evidence.json). [Angle evidence](p6-angles-guided-evidence.json). [Equation evidence](p6-equations-guided-evidence.json). [Application evidence](p6-percentuse-guided-evidence.json). [Percentage evidence](p6-percent-guided-evidence.json). [Conversion evidence](p6-conversion-guided-evidence.json). [Release evidence](p6-division-guided-evidence.json) records the current validation; the [original planning evidence](p5-p6-guided-planning-evidence.json) remains historical. Other P6 content units are planned, not taught by this release. Pupil and independent review remain pending.
+Seven decimal-division lessons, five conversion lessons, five percentage-meaning lessons, five percentage-application lessons, seven equation lessons, six angle lessons, six volume/capacity lessons, six circumference lessons, five circle-area lessons, five averages lessons, five line-graph lessons five time lessons and five speed lessons, with separate checks, are implemented for 6N1.1–5, 6N2.1–2, 6N3.1–3, 6N4.1, 6A1.1–2, 6M1.1–3, 6M2.1–2, 6M3.1–2, 6M5.1–2, 6D1.1–3, 6D2.1–3 and 6M4.1–7. [Speed evidence](p6-speed-guided-evidence.json). [Time evidence](p6-time-guided-evidence.json). [Line-graph evidence](p6-linegraphs-guided-evidence.json). [Averages evidence](p6-averages-guided-evidence.json). [Circle-area evidence](p6-circlearea-guided-evidence.json). [Circumference evidence](p6-circumference-guided-evidence.json). [Volume evidence](p6-volume-guided-evidence.json). [Angle evidence](p6-angles-guided-evidence.json). [Equation evidence](p6-equations-guided-evidence.json). [Application evidence](p6-percentuse-guided-evidence.json). [Percentage evidence](p6-percent-guided-evidence.json). [Conversion evidence](p6-conversion-guided-evidence.json). [Release evidence](p6-division-guided-evidence.json) records the current validation; the [original planning evidence](p5-p6-guided-planning-evidence.json) remains historical. Other P6 content units are planned, not taught by this release. Pupil and independent review remain pending.
 
 **Next: speed comparisons and units (6M4.3–7), following the planned releases above.** Follow the [cross-year handoff](p4-p6-guided-sequence.md). No score gate is imposed.
 
@@ -397,6 +397,11 @@ Five averages lessons bring P6 to **57 lessons across ten topics**, supporting *
 Five line-graph lessons bring P6 to **62 lessons across eleven topics**, supporting **28 of 43 numbered objectives**. Next: **time and speed (6M4)**. Actual construction and data collection require human observation.
 
 
-## P6 time handoff
+## Previous P6 time handoff
 
 Five time lessons bring P6 to **67 lessons across twelve topic routes**, supporting **30/43 numbered objectives**. The 6M4 unit remains partial: only objectives 1–2 are implemented. Next: **speed comparisons and units (6M4.3–7)**. Actual timed activities and classroom readiness need human observation.
+
+
+## P6 speed-comparison handoff
+
+Five speed lessons bring P6 to **72 lessons across thirteen topic routes**, supporting **35/43 numbered objectives**. The 6M4 unit remains partial: objectives 1–7 are implemented; **travel graphs and speed problems (6M4.8–9)** come next. Actual speed observations and classroom readiness need human review. [Release](p6-speed-guided-release.md) · [Evidence](p6-speed-guided-evidence.json).

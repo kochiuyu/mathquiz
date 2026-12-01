@@ -1,0 +1,100 @@
+{
+  "topic": "P6 speed comparisons and units",
+  "status": "validation-in-progress",
+  "baseline": "256dff32dd5cc86e09d32ebeb5310808b684d206",
+  "lessons": 5,
+  "guided": 10,
+  "practice": 45,
+  "checks": 10,
+  "objectives": [
+    "6M4.3",
+    "6M4.4",
+    "6M4.5",
+    "6M4.6",
+    "6M4.7"
+  ],
+  "staticGates": 186,
+  "independentArithmeticAnswers": 41,
+  "semanticAnswerContracts": 24,
+  "independentPositionSamples": 36,
+  "local": {
+    "speed": {
+      "count": 120,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 0
+    },
+    "time": {
+      "count": 117,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 0
+    },
+    "linegraphs": {
+      "count": 116,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 0
+    }
+  },
+  "public": {},
+  "fixes": [
+    {
+      "finding": "Automatic playback completion could take focus from an answer or notebook field.",
+      "change": "Completion announces the final model position without moving focus.",
+      "check": "Animation completion does not take typing focus",
+      "initialCheckError": "animation finish timeout",
+      "cause": "Capping each animation frame to 100 ms slowed model time when an offscreen iframe was throttled.",
+      "timingChange": "Use elapsed frame time while visible; hidden-page playback still stops.",
+      "exactRerunPassed": true,
+      "rerunRestored": true
+    },
+    {
+      "finding": "Phone review found the Chinese label \u523b could be confused with a quarter-hour.",
+      "change": "Motion uses explicit model seconds in both languages; step buttons say Next second / \u4e0b\u4e00\u79d2. No answer or rate changed."
+    }
+  ],
+  "sampleCheckAudit": {
+    "bankFamilies": [
+      "speedmeaning6a",
+      "speedcompare6a"
+    ],
+    "rows": 24,
+    "matchingTasks": 0,
+    "scope": "Bounded audit of ten sample checks, not the whole site"
+  },
+  "limits": [
+    "Classroom trials",
+    "Independent mathematics and Traditional Chinese review",
+    "Screen-reader listening",
+    "Physical printing and actual speed observations"
+  ],
+  "manualLocal": {
+    "viewport": {
+      "width": 360,
+      "height": 800,
+      "effectiveWidth": 345
+    },
+    "languages": [
+      "en",
+      "zh-HK"
+    ],
+    "noOverflow": true,
+    "sameDistancePlayback": "Both reach 24 m; A takes 6 s and B takes 3 s",
+    "modelReadOnly": true,
+    "nativeEnterFirstAndLater": true,
+    "firstRetained": true,
+    "laterInputsInitiallyBlank": true,
+    "draftAndPanelPreservedAfterModelAction": true,
+    "recordsRestored": true,
+    "remainingStorageKeys": 0,
+    "explicitModelSecondsCheckedAfterWordingFix": true,
+    "screenshots": [
+      "browser-screenshots/screenshot-2026-12-01T00-06-18-404Z-887ec6b8.png"
+    ],
+    "note": "An initial Chinese screenshot prompted the model-second wording clarification; EN/ZH labels then read back correctly."
+  }
+}

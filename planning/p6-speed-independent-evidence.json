@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "arithmeticAnswers": 41,
+  "semanticAnswerContracts": 24,
+  "positionSamples": 36,
+  "method": "Independent exact Fraction rates and positions; explicit semantic answer contracts. This does not independently validate pedagogy or observation skill."
+}

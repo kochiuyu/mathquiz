@@ -3859,6 +3859,50 @@ window.MathQuizLearnerCatalog ={
           ]
         }
       ]
+    },
+    {
+      "id": "speed",
+      "title": [
+        "Compare speeds and units",
+        "比較速率與單位"
+      ],
+      "lessons": [
+        {
+          "id": "p6-speedmeaning",
+          "title": [
+            "What speed means",
+            "速率的意思"
+          ]
+        },
+        {
+          "id": "p6-watchspeed",
+          "title": [
+            "Compare by watching",
+            "觀察快慢"
+          ]
+        },
+        {
+          "id": "p6-fairspeed",
+          "title": [
+            "Make a fair comparison",
+            "公平比較快慢"
+          ]
+        },
+        {
+          "id": "p6-informalspeed",
+          "title": [
+            "Use equal tiles and beats",
+            "用相同方格和節拍"
+          ]
+        },
+        {
+          "id": "p6-speedunits",
+          "title": [
+            "Read m/s and km/h",
+            "認識米每秒和公里每小時"
+          ]
+        }
+      ]
     }
   ]
 };
