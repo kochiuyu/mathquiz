@@ -1,12 +1,14 @@
 # MathQuiz · Hong Kong primary mathematics
 
-**1 December 2026: P6 travel graphs and speed problems are implemented; release verification is in progress.** [Open lessons](p6-learn.html?path=travel) · [Release](planning/p6-travel-guided-release.md) · [Evidence](planning/p6-travel-guided-evidence.json).
+**1 December 2026: P6 travel graphs and speed problems are published and verified.** [Open lessons](p6-learn.html?path=travel) · [Release](planning/p6-travel-guided-release.md) · [Evidence](planning/p6-travel-guided-evidence.json).
 
 **Six bilingual lessons, twelve guided examples, 54 practice tasks and twelve sample checks** support 6M4.8–9. Labelled travel graphs, stops/returns, distance–speed–time relations and simple time conversions complete the time/speed teaching sequence. Original estimates and actual journey records stay separate. P6 now has **78 lessons across fourteen routes**, supporting 37 numbered objectives. Earlier saved work is preserved.
 
+**738 selected local/live cases verified.** All 201 static gates and independent arithmetic/graph checks passed.
+
 All nine time/speed objectives have guided teaching support. Classroom trials, independent reviews and actual journey observations remain pending.
 
-**Next unfinished step: P6 axial symmetry (6S1), after this release is verified.** Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Broad P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
+**Next unfinished step: P6 axial symmetry (6S1).** Follow the [P6 queue](planning/p6-guided-learning-plan.md#delivery-order) and [P4–P6 sequence](planning/p4-p6-guided-sequence.md). Broad P1–P3 revisions remain deferred. Historical handoffs below are superseded by this entry.
 
 ## Previous P6 speed-comparison handoff
 

@@ -1,6 +1,6 @@
 {
   "topic": "P6 travel graphs and speed problems",
-  "status": "validation-in-progress",
+  "status": "published-and-verified",
   "baseline": "103e49c51aec0ed2152ef65bd62499e47b6898ab",
   "lessons": 6,
   "guided": 12,
@@ -54,7 +54,33 @@
       "nonOwnedStorageUnchanged": true
     }
   },
-  "public": {},
+  "public": {
+    "travel": {
+      "count": 133,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-travelread easy",
+          "error": "Navigation timeout lang=en&lesson=p6-travelread&stage=easy",
+          "exactRerunPassed": true,
+          "restored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "speed": {
+      "count": 120,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "linegraphs": {
+      "count": 116,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    }
+  },
   "fixes": [
     {
       "finding": "Phone inspection found time model omitted the intermediate hour result before a minute answer.",
@@ -86,5 +112,20 @@
     "openNotebookAndBlankLater": true,
     "recordsRestored": true,
     "chineseTimeModelInspected": true
-  }
+  },
+  "manualPublic": {
+    "noOverflow": true,
+    "englishRequestedMinuteUnit": true,
+    "hourMinuteEquality": "3/4 h = 45 min",
+    "chineseReturnReading": "9 s: 0 m from start; returned 18 m in 4 s",
+    "labelsAndTable": true,
+    "modelControlsPreserveStorage": true,
+    "screenshot": "browser-screenshots/screenshot-2026-12-01T00-52-04-908Z-e15adb58.png"
+  },
+  "runtimeCommit": "b20df38e1700f31ae1fec4c8124cf775175ba918",
+  "selectedDistinctBrowserCases": 738,
+  "publicFiles": 87,
+  "versionedAssets": 21,
+  "deploymentVerification": "Exact commit link and Success status observed on public GitHub Actions run page.",
+  "documentationLinks": 533
 }
