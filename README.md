@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**2 December 2026: P4–P6 focused learner view implemented.** [P4](p4-learn.html) · [P5](p5-learn.html) · [P6](p6-learn.html) · [Release](planning/p4-p6-focus-release.md) · [Evidence](planning/p4-p6-focus-evidence.json).
+
+P1–P6 now share compact navigation and **one complete question at a time**, with free movement and **Show all**. Multipart answers, required explanations and original estimates remain together. Questions, interactive teaching models and saved-record rules are unchanged.
+
+**657 selected local browser cases verified**, with two exact timeout reruns retained. Public deployment and verification are in progress. Pupil trials and independent reviews remain pending.
+
+**Next unfinished step: P1–P6 hints and feedback wording review**, preserving mathematical conditions, required reasoning and saved-work notices. Further pupil-driven revisions await classroom feedback.
+
+## Previous P1–P3 focused-view handoff
+
 **2 December 2026: P1–P3 focused learner view published.** [P1](learn.html) · [P2](p2-learn.html) · [P3](p3-learn.html) · [Release](planning/p1-p3-focus-release.md) · [Evidence](planning/p1-p3-focus-evidence.json).
 
 Compact navigation keeps the current pupil visible. Questions open **one at a time**, with free previous/next controls and **Show all**. Current difficulty remains separate from the pupil choice. Batch checking reveals all answers, and existing questions, required estimates, reasoning, feedback and saved-work rules are preserved.

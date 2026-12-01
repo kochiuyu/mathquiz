@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-02",
+  "baseline": "c3bd9660dd24f23fa00ffd740df021ba31626814",
+  "stage": "Local verification complete; publication pending",
+  "scope": "Extend the existing focused presentation to P4-P6; preserve native tasks, models and records",
+  "development": {
+    "count": 408,
+    "passed": 229,
+    "failed": 179,
+    "yearLabelFailures": 163,
+    "yearLabelFix": "Extend the Chinese year-name array to include P4, P5 and P6. Full final suite repeated after correction.",
+    "fixtureFailures": 16,
+    "fixtureCauses": [
+      "Twelve second-language native cases reused already-submitted synthetic records; fixtures now clear only their test record before each native flow.",
+      "Two P5 required-reason fixtures selected equations, whose metadata has no required-reason task; use area.",
+      "Two P6 estimate fixtures selected speed, whose metadata has no estimate task; use travel."
+    ],
+    "restored": true,
+    "normalUnchanged": true,
+    "note": "Development run is retained as a summary and is excluded from the final distinct case count. Failures were not passes."
+  },
+  "local": {
+    "upper": {
+      "url": "http://127.0.0.1:8818/tests/upper-focus.html?run=final-local",
+      "done": true,
+      "count": 408,
+      "passed": 407,
+      "failed": [
+        {
+          "name": "Route en P4 area",
+          "error": "Navigation timeout p4-learn.html {\"lang\":\"en\",\"path\":\"area\",\"lesson\":\"p4-coversurface\",\"stage\":\"easy\"}"
+        }
+      ],
+      "groups": {
+        "Bank": 6,
+        "Check": 88,
+        "Estimate": 6,
+        "Inquiry": 3,
+        "Layout": 18,
+        "Lower": 6,
+        "Native": 16,
+        "Pupil": 3,
+        "Review": 68,
+        "Route": 88,
+        "Stage": 18,
+        "Teaching": 88
+      },
+      "normalCount": 0,
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "lowerRegression": {
+      "count": 249,
+      "passed": 248,
+      "done": true,
+      "failed": [
+        {
+          "name": "Route en P1 ruler",
+          "error": "Navigation timeout learn.html {\"lang\":\"en\",\"path\":\"ruler\"}"
+        }
+      ],
+      "normalCount": 0,
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "exactReruns": {
+      "upper": {
+        "cases": [
+          {
+            "name": "Route en P4 area",
+            "pass": true
+          }
+        ],
+        "done": true,
+        "normalCount": 0,
+        "normalUnchanged": true,
+        "restored": true
+      },
+      "lower": {
+        "cases": [
+          {
+            "name": "Route en P1 ruler",
+            "pass": true
+          }
+        ],
+        "done": true,
+        "normalCount": 0,
+        "normalUnchanged": true,
+        "restored": true
+      }
+    },
+    "distinctCasesVerified": 657
+  },
+  "public": {
+    "status": "pending"
+  },
+  "manual": {
+    "viewport": [
+      360,
+      800
+    ],
+    "grade": 6,
+    "path": "division",
+    "lesson": "p6-scaledown",
+    "before": {
+      "questionTop": 692.6640625,
+      "answerTop": 845.9765625
+    },
+    "after": {
+      "questionTop": 419.1953125,
+      "answerTop": 574.5078125
+    },
+    "overflow": false,
+    "nativeNextAndShowAll": true,
+    "navigationDirty": false,
+    "chineseEquationPartsVisible": true,
+    "baselinePublicRecordsUnchanged": true
+  },
+  "unobserved": [
+    "Pupil trials",
+    "Independent language review",
+    "Screen-reader listening",
+    "Physical printing"
+  ],
+  "next": "P1-P6 hints and feedback wording",
+  "sourceValidation": {
+    "baseline": "c3bd9660dd24f23fa00ffd740df021ba31626814",
+    "baseFiles": 1483,
+    "unchanged": 1462,
+    "modified": [
+      "README.md",
+      "index.html",
+      "learn.html",
+      "learner-focus.css",
+      "learner-focus.js",
+      "p1-review.html",
+      "p2-investigate.html",
+      "p2-learn.html",
+      "p2-review.html",
+      "p3-learn.html",
+      "p3-review.html",
+      "p4-learn.html",
+      "p4-review.html",
+      "p5-learn.html",
+      "p5-review.html",
+      "p6-learn.html",
+      "p6-review.html",
+      "tests/learner-focus-browser.js",
+      "tests/learner-focus-preserved.json",
+      "tests/learner-focus-static.cjs",
+      "tests/learner-focus.html"
+    ],
+    "added": [
+      "planning/p4-p6-focus-evidence.json",
+      "planning/p4-p6-focus-release.md",
+      "tests/upper-focus-browser.js",
+      "tests/upper-focus.html"
+    ],
+    "removed": [],
+    "relativeLinks": 413,
+    "protectedHashes": 1462,
+    "gates": [
+      "Only scoped presentation, entry assets and documentation changed; no removals",
+      "All 14 entries load the final shared view once after native controllers",
+      "All protected data, controllers, stores, models and banks match the baseline",
+      "All six year labels and whole upper-grade question containers supported",
+      "Presentation adds no persistence, requests or assessment writes",
+      "Print rule reveals every full question",
+      "Changed JavaScript parses"
+    ]
+  }
+}

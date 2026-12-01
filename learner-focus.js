@@ -1,15 +1,15 @@
-/* P1–P3 presentation only. Native forms, models and stores retain their handlers. */
+/* P1–P6 presentation only. Native forms, models and stores retain their handlers. */
 (()=>{'use strict';
 const views=new Map();let active=null;
 const make=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n;};
 function mount(){
  const ui=window.MathQuizLearnerUI,main=document.querySelector('main'),workspace=main?.querySelector(':scope > .mqui-workspace');
- if(!ui||ui.grade>3||ui.bank||!workspace||workspace.dataset.focusReady)return;
+ if(!ui||ui.grade>6||ui.bank||!workspace||workspace.dataset.focusReady)return;
  workspace.dataset.focusReady='1';document.body.classList.add('mq-focus');
  const T=(a,b)=>ui.lang==='zh'?b:a,p=new URLSearchParams(location.search),header=document.querySelector('.mqui-header');
  const more=make('details','mq-more'),summary=make('summary','',T('More','更多'));more.append(summary);
  const brand=header.querySelector('.mqui-brand'),select=header.querySelector('select'),label=header.querySelector('label'),row=make('div','mq-header-row');
- const grade=make('span','mq-year',T('P'+ui.grade,'小'+['','一','二','三'][ui.grade]));row.append(brand,grade);
+ const grade=make('span','mq-year',T('P'+ui.grade,'小'+['','一','二','三','四','五','六'][ui.grade]));row.append(brand,grade);
  const person=make('div','mq-person');if(label&&select)person.append(label,select);row.append(person,more);
  for(const n of [header.querySelector('.mqui-language'),header.querySelector('.mqui-grades'),workspace.querySelector('.mqui-modes'),header.querySelector('.mqui-badges')])if(n)more.append(n);
  const teacher=main.querySelector('.learn-top a[href*="view=teacher"]');if(teacher)more.append(teacher);
@@ -31,7 +31,7 @@ function mount(){
  if(setForm)cards=[...setForm.querySelectorAll(':scope > .learn-question')];
  else if(ui.review)cards=[...main.querySelectorAll(':scope > section[id^="item-"]')];
  else if(ui.grade===2){cards=[...main.querySelectorAll(':scope > .learn-question[data-question]')];if(!cards.length&&p.get('stage')==='learn'){cards=[...main.querySelectorAll(':scope > .learn-teaching')];kind='step';}}
- else if(ui.grade===3)cards=[...main.querySelectorAll(':scope > article[id^="item-"]')];
+ else if(ui.grade>=3)cards=[...main.querySelectorAll(':scope > article[id^="item-"]')];
  if(cards.length<2){active=null;return;}
  const key=[location.pathname,ui.slot,p.get('path'),p.get('lesson'),p.get('stage'),p.get('level'),p.get('session'),kind].join('|');
  const state=views.get(key)||{index:0,all:false};state.index=Math.min(state.index,cards.length-1);views.set(key,state);
