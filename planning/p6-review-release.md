@@ -55,9 +55,15 @@ P6 lesson maps, shared navigation and the P6 bank link to the new review with pu
 
 ## Validation
 
-Local validation: 202 selected browser cases verified; one navigation timeout passed an exact named rerun. An earlier 202-case development run found two missing bank-link cases, fixed before final validation. Source checks pass twelve gates covering independent mathematics, bilingual inventory, all 43 objective mappings, alternate/malformed responses, records, storage and figure geometry. The audit development sandbox needed URLSearchParams; this was a test setup fix.
+**452 distinct selected browser cases verified: 226 local and 226 public.** Each origin covers 202 base response, record, storage and navigation cases, followed by 24 targeted feedback-link cases after the lesson-specific link refinement. That refinement also corrected c1/e2 objective tags and two percentage labels; response, store, controller and model code stayed unchanged. Reruns and earlier development runs are not counted twice.
 
-Live deployment and final exact readbacks: pending. Final evidence will replace this status after publication. Manual phone inspection checked the Traditional Chinese boundary task at 360 × 800 with no horizontal overflow. Physical apparatus, print use, classroom/pupil trials, independent mathematical/Traditional Chinese review and screen-reader listening remain unobserved.
+The final local base run had one navigation timeout, and the public base run had three. The public 24-case link run had one navigation timeout. Every failed case passed its exact named rerun; originals and reruns remain in [the evidence](p6-review-evidence.json). An earlier development run found two missing bank-link cases, which were fixed; an intermediate run's one timeout and successful rerun are also retained. Test records were restored after each run, and non-test storage remained byte-for-byte unchanged (24 existing public normal keys; no pupil performance interpreted).
+
+Twelve source-check gates pass, covering independent mathematics, bilingual inventory, all 43 objective mappings, alternate/malformed responses, records, storage and figure geometry. All 114 exposure-source hashes match. The audit development sandbox needed URLSearchParams; this was a test setup fix. Documentation validation resolves 742 relative links. Against the prior whole-P6 release, 1,450 of 1,459 inherited files are unchanged; nine navigation/handoff files change, sixteen review files are added, and no files are removed. Existing teaching data, models and store files remain identical.
+
+The runtime and lesson-link refinement deployed successfully. Exact repository readbacks matched all 25 initial files and all five refined files. The refined public package matched all 25 files and ten versioned asset URLs; one interrupted TLS read passed an exact secure retry with certificate validation retained. The final documentation deployment and readbacks are recorded separately in the completion report to avoid self-referential publication claims.
+
+Manual phone inspection checked Traditional Chinese boundary and two-stone tasks at 360 × 800, with no horizontal overflow. The public water diagram shows both stones and all three readings; answer fields and required reasoning are visible. Physical apparatus, print use, classroom/pupil trials, independent mathematical/Traditional Chinese review and screen-reader listening remain unobserved.
 
 ## Next unfinished work
 

@@ -45,13 +45,56 @@
     "normalUnchanged": true,
     "normalCount": 0
   },
-  "public": null,
+  "public": {
+    "count": 202,
+    "passedInitially": 199,
+    "failed": [
+      {
+        "name": "First retry originals en water",
+        "error": "Navigation timeout lang=en&session=water"
+      },
+      {
+        "name": "Map link en division",
+        "error": "Navigation timeout lang=en&path=division"
+      },
+      {
+        "name": "Prior review navigation 1 en",
+        "error": "Navigation timeout lang=en"
+      }
+    ],
+    "reruns": [
+      {
+        "name": "First retry originals en water",
+        "pass": true,
+        "restored": true,
+        "normalUnchanged": true
+      },
+      {
+        "name": "Map link en division",
+        "pass": true,
+        "restored": true,
+        "normalUnchanged": true
+      },
+      {
+        "name": "Prior review navigation 1 en",
+        "pass": true,
+        "restored": true,
+        "normalUnchanged": true
+      }
+    ],
+    "verifiedDistinct": 202,
+    "restored": true,
+    "normalUnchanged": true,
+    "normalCount": 24,
+    "runtime": "b623d2ad0513755c76ae75034e7f740d0ea2e0a6"
+  },
   "staticGates": 12,
   "sourceScreen": {
     "guided": 1209,
     "bank": 6156,
     "modelActivitySeedFiles": 94,
-    "exactPromptMatches": 0
+    "exactPromptMatches": 0,
+    "sourceHashesMatched": 114
   },
   "manual": {
     "phone": [
@@ -60,7 +103,18 @@
     ],
     "language": "zh-HK",
     "noHorizontalOverflow": true,
-    "screenshot": "browser-screenshots/screenshot-2026-12-01T15-19-22-158Z-71a34061.png"
+    "screenshot": "browser-screenshots/screenshot-2026-12-01T15-19-22-158Z-71a34061.png",
+    "publicWater": {
+      "viewport": [
+        360,
+        800
+      ],
+      "documentWidth": 345,
+      "language": "zh-HK",
+      "twoStonesAndReadingsVisible": true,
+      "answersAndRequiredReasonVisible": true,
+      "screenshot": "browser-screenshots/screenshot-2026-12-01T15-43-55-414Z-48cf9fca.png"
+    }
   },
   "limits": [
     "No actual pupil performance read or inferred",
@@ -69,7 +123,394 @@
     "Screen-reader listening pending",
     "Personal prior exposure unknown"
   ],
-  "publication": "pending",
+  "publication": {
+    "runtime": "b623d2ad0513755c76ae75034e7f740d0ea2e0a6",
+    "links": "30dc02f7308c689517b38ba474babdcf34663a5f",
+    "deployments": [
+      {
+        "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46679552049",
+        "status": "success"
+      },
+      {
+        "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46681914358",
+        "status": "success"
+      }
+    ],
+    "repositoryReadbacks": {
+      "initialFiles": 25,
+      "linkRefinementFiles": 5,
+      "allMatch": true
+    },
+    "publicReadbacks": {
+      "initial": {
+        "sha": "b623d2ad0513755c76ae75034e7f740d0ea2e0a6",
+        "files": [
+          {
+            "path": "README.md",
+            "url": "README.md?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "learner-ui.js",
+            "url": "learner-ui.js?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "p6-learn.html",
+            "url": "p6-learn.html?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "p6-learn.js",
+            "url": "p6-learn.js?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "p6-skill-levels.html",
+            "url": "p6-skill-levels.html?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "p6-skill-levels.js",
+            "url": "p6-skill-levels.js?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "planning/p4-p6-guided-sequence.md",
+            "url": "planning/p4-p6-guided-sequence.md?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "planning/p6-coverage-review.md",
+            "url": "planning/p6-coverage-review.md?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "planning/p6-guided-learning-plan.md",
+            "url": "planning/p6-guided-learning-plan.md?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "p6-review-data.js",
+            "url": "p6-review-data.js?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "p6-review-models.js",
+            "url": "p6-review-models.js?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "p6-review-store.js",
+            "url": "p6-review-store.js?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "p6-review.css",
+            "url": "p6-review.css?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "p6-review.html",
+            "url": "p6-review.html?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "p6-review.js",
+            "url": "p6-review.js?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "planning/p6-review-demand-screen.json",
+            "url": "planning/p6-review-demand-screen.json?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "planning/p6-review-evidence.json",
+            "url": "planning/p6-review-evidence.json?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "planning/p6-review-novelty.json",
+            "url": "planning/p6-review-novelty.json?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "planning/p6-review-release.md",
+            "url": "planning/p6-review-release.md?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "tests/p6-review-blocked.html",
+            "url": "tests/p6-review-blocked.html?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "tests/p6-review-browser.js",
+            "url": "tests/p6-review-browser.js?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "tests/p6-review-demand-screen.cjs",
+            "url": "tests/p6-review-demand-screen.cjs?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "tests/p6-review-novelty.cjs",
+            "url": "tests/p6-review-novelty.cjs?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "tests/p6-review-static.cjs",
+            "url": "tests/p6-review-static.cjs?release=b623d2ad05",
+            "match": true
+          },
+          {
+            "path": "tests/p6-review.html",
+            "url": "tests/p6-review.html?release=b623d2ad05",
+            "match": true
+          }
+        ],
+        "assets": [
+          {
+            "path": "p6-review-data.js",
+            "url": "p6-review-data.js?v=p6-review-r1",
+            "match": true
+          },
+          {
+            "path": "p6-review-store.js",
+            "url": "p6-review-store.js?v=p6-review-r1",
+            "match": true
+          },
+          {
+            "path": "p6-review-models.js",
+            "url": "p6-review-models.js?v=p6-review-r1",
+            "match": true
+          },
+          {
+            "path": "p6-review.js",
+            "url": "p6-review.js?v=p6-review-r1",
+            "match": true
+          },
+          {
+            "path": "p6-review.css",
+            "url": "p6-review.css?v=p6-review-r1",
+            "match": true
+          },
+          {
+            "path": "p6-learn.js",
+            "url": "p6-learn.js?v=p6-review-r1",
+            "match": true
+          },
+          {
+            "path": "learner-ui.js",
+            "url": "learner-ui.js?v=p6-review-r1",
+            "match": true
+          },
+          {
+            "path": "p6-skill-levels.js",
+            "url": "p6-skill-levels.js?v=p6-review-r1",
+            "match": true
+          },
+          {
+            "path": "tests/p6-review-browser.js",
+            "url": "tests/p6-review-browser.js?v=p6-review-r1",
+            "match": true
+          }
+        ]
+      },
+      "linkRefinement": {
+        "sha": "30dc02f7308c689517b38ba474babdcf34663a5f",
+        "files": [
+          {
+            "path": "README.md",
+            "url": "README.md?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "learner-ui.js",
+            "url": "learner-ui.js?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "p6-learn.html",
+            "url": "p6-learn.html?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "p6-learn.js",
+            "url": "p6-learn.js?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "p6-skill-levels.html",
+            "url": "p6-skill-levels.html?release=30dc02f730",
+            "match": false,
+            "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>"
+          },
+          {
+            "path": "p6-skill-levels.js",
+            "url": "p6-skill-levels.js?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "planning/p4-p6-guided-sequence.md",
+            "url": "planning/p4-p6-guided-sequence.md?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "planning/p6-coverage-review.md",
+            "url": "planning/p6-coverage-review.md?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "planning/p6-guided-learning-plan.md",
+            "url": "planning/p6-guided-learning-plan.md?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "p6-review-data.js",
+            "url": "p6-review-data.js?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "p6-review-models.js",
+            "url": "p6-review-models.js?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "p6-review-store.js",
+            "url": "p6-review-store.js?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "p6-review.css",
+            "url": "p6-review.css?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "p6-review.html",
+            "url": "p6-review.html?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "p6-review.js",
+            "url": "p6-review.js?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "planning/p6-review-demand-screen.json",
+            "url": "planning/p6-review-demand-screen.json?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "planning/p6-review-evidence.json",
+            "url": "planning/p6-review-evidence.json?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "planning/p6-review-novelty.json",
+            "url": "planning/p6-review-novelty.json?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "planning/p6-review-release.md",
+            "url": "planning/p6-review-release.md?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "tests/p6-review-blocked.html",
+            "url": "tests/p6-review-blocked.html?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "tests/p6-review-browser.js",
+            "url": "tests/p6-review-browser.js?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "tests/p6-review-demand-screen.cjs",
+            "url": "tests/p6-review-demand-screen.cjs?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "tests/p6-review-novelty.cjs",
+            "url": "tests/p6-review-novelty.cjs?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "tests/p6-review-static.cjs",
+            "url": "tests/p6-review-static.cjs?release=30dc02f730",
+            "match": true
+          },
+          {
+            "path": "tests/p6-review.html",
+            "url": "tests/p6-review.html?release=30dc02f730",
+            "match": true
+          }
+        ],
+        "assets": [
+          {
+            "path": "p6-review-data.js",
+            "url": "p6-review-data.js?v=p6-review-r2",
+            "match": true
+          },
+          {
+            "path": "p6-review-store.js",
+            "url": "p6-review-store.js?v=p6-review-r2",
+            "match": true
+          },
+          {
+            "path": "p6-review-models.js",
+            "url": "p6-review-models.js?v=p6-review-r2",
+            "match": true
+          },
+          {
+            "path": "p6-review.js",
+            "url": "p6-review.js?v=p6-review-r2",
+            "match": true
+          },
+          {
+            "path": "p6-review.css",
+            "url": "p6-review.css?v=p6-review-r2",
+            "match": true
+          },
+          {
+            "path": "learner-ui.js",
+            "url": "learner-ui.js?v=p6-review-r2",
+            "match": true
+          },
+          {
+            "path": "tests/p6-review-browser.js",
+            "url": "tests/p6-review-browser.js?v=p6-review-r2",
+            "match": true
+          },
+          {
+            "path": "p6-learn.js",
+            "url": "p6-learn.js?v=p6-review-r1",
+            "match": true
+          },
+          {
+            "path": "learner-ui.js",
+            "url": "learner-ui.js?v=p6-review-r1",
+            "match": true
+          },
+          {
+            "path": "p6-skill-levels.js",
+            "url": "p6-skill-levels.js?v=p6-review-r1",
+            "match": true
+          }
+        ]
+      },
+      "exactRetry": {
+        "path": "p6-skill-levels.html",
+        "url": "p6-skill-levels.html?release=30dc02f730",
+        "match": true,
+        "note": "Exact secure retry of interrupted TLS read; certificate verification remained enabled."
+      }
+    },
+    "status": "Runtime and lesson-link refinement published and verified; final documentation deployment/readback recorded in the separate completion report."
+  },
   "intermediateLocal": {
     "count": 202,
     "passedInitially": 201,
@@ -126,8 +567,48 @@
       "tests/p6-review.html"
     ],
     "removed": [],
-    "links": 741,
+    "links": 742,
     "sourceHashesMatched": 114,
     "existingTeachingAndStoresUnchanged": true
+  },
+  "revisitLinks": {
+    "runtime": "30dc02f7308c689517b38ba474babdcf34663a5f",
+    "change": "Feedback now targets the specific taught lesson; c1/e2 objective tags and percentage label mappings corrected. New versioned review URLs. Response, store, controller and models unchanged.",
+    "local": {
+      "count": 24,
+      "passedInitially": 24,
+      "restored": true,
+      "normalUnchanged": true,
+      "normalCount": 0
+    },
+    "public": {
+      "count": 24,
+      "passedInitially": 23,
+      "failed": [
+        {
+          "name": "Revisit links zh matching",
+          "error": "Navigation timeout lang=zh&session=matching"
+        }
+      ],
+      "reruns": [
+        {
+          "name": "Revisit links zh matching",
+          "pass": true,
+          "restored": true,
+          "normalUnchanged": true,
+          "normalCount": 24
+        }
+      ],
+      "verifiedDistinct": 24,
+      "restored": true,
+      "normalUnchanged": true,
+      "normalCount": 24
+    }
+  },
+  "totals": {
+    "localDistinct": 226,
+    "publicDistinct": 226,
+    "combinedDistinct": 452,
+    "note": "202 base cases on the published runtime plus 24 targeted lesson-link cases after the link-only refinement. Reruns and intermediate development runs are not counted twice."
   }
 }
