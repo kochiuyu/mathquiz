@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "taskAnswers": 65,
+  "operations": {
+    "whole": 5,
+    "wholepercent": 4,
+    "largest": 4,
+    "part": 13,
+    "difference": 3,
+    "missing": 2,
+    "rest": 2,
+    "fraction": 4,
+    "angle": 2,
+    "compare": 18,
+    "sharecompare": 4,
+    "needed": 4
+  },
+  "pieCharts": 91,
+  "sectorArcs": 221,
+  "method": "Separate Python exact rational part/whole calculations and trigonometric sector endpoints; every labelled example pupil count is integral. This is not independent language or classroom review."
+}

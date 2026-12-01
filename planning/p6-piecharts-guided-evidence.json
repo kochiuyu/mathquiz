@@ -1,0 +1,105 @@
+{
+  "topic": "P6 pie-chart interpretation",
+  "status": "validation-in-progress",
+  "baseline": "40748b2ac7f762cb121e08a3455db5dacc0e1b9a",
+  "lessons": 5,
+  "guided": 10,
+  "practice": 45,
+  "checks": 10,
+  "objectives": [
+    "6D3.1",
+    "6D3.2"
+  ],
+  "staticGates": 235,
+  "independent": {
+    "passed": true,
+    "taskAnswers": 65,
+    "operations": {
+      "whole": 5,
+      "wholepercent": 4,
+      "largest": 4,
+      "part": 13,
+      "difference": 3,
+      "missing": 2,
+      "rest": 2,
+      "fraction": 4,
+      "angle": 2,
+      "compare": 18,
+      "sharecompare": 4,
+      "needed": 4
+    },
+    "pieCharts": 91,
+    "sectorArcs": 221,
+    "method": "Separate Python exact rational part/whole calculations and trigonometric sector endpoints; every labelled example pupil count is integral. This is not independent language or classroom review."
+  },
+  "local": {
+    "piecharts": {
+      "count": 117,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "symmetry": {
+      "count": 121,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    },
+    "linegraphs": {
+      "count": 116,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true
+    }
+  },
+  "public": {},
+  "fixes": [
+    {
+      "kind": "data-design",
+      "detail": "Compared pupil-group pies use two exhaustive categories so every given sector corresponds to a whole number of pupils."
+    },
+    {
+      "kind": "phone-focus",
+      "detail": "Next step focuses the new method or answer; Start again focuses the example selector."
+    },
+    {
+      "kind": "wording",
+      "detail": "Larger example populations are described as pupil groups rather than individual classes."
+    }
+  ],
+  "sampleCheckAudit": {
+    "distinctWithinRelease": true,
+    "scope": "10 sample checks against 55 guided/practice tasks; no whole-site semantic novelty claim"
+  },
+  "limits": [
+    "Classroom trials",
+    "Independent mathematics and Traditional Chinese review",
+    "Screen-reader listening",
+    "Physical printing and actual pupil chart-reading observations"
+  ],
+  "initialLocalRun": {
+    "count": 117,
+    "failures": [],
+    "restored": true,
+    "nonOwnedStorageUnchanged": true
+  },
+  "manualLocal": {
+    "noOverflow": true,
+    "recordsRestored": true,
+    "viewport": {
+      "requestedWidth": 360,
+      "height": 800,
+      "reducedMotion": true
+    },
+    "checks": [
+      "English and Traditional Chinese phone charts and labels inspected",
+      "Labelled angles including a sector larger than half a circle",
+      "Next step focuses the new method and answer",
+      "Hypothetical totals stay distinct from unknown source totals",
+      "Notebook remains open and retains a draft when model controls change",
+      "Native Enter saves first and later reading records separately",
+      "Only owned fixture key restored; all localStorage keys/values matched backup"
+    ],
+    "actualPupilWorkObserved": false
+  }
+}

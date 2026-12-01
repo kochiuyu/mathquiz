@@ -1,8 +1,8 @@
 # P6 guided learning plan
 
-1 December 2026. **The plan is complete; eighty-three lessons cover decimal division (6N1.1–5), fraction–decimal conversion (6N2.1–2), percentage meaning (6N3.1–3), applications (6N4.1), equations (6A1.1–2), angle measurement (6M1.1–3), volume/capacity (6M2.1–2), circumference (6M3.1–2), circle area (6M5.1–2), averages (6D1.1–3), line graphs (6D2.1–3), time conversions/intervals (6M4.1–2), speed comparisons/units (6M4.3–7) travel graphs/problems (6M4.8–9) and axial symmetry (6S1.1–2).** [Open lessons](../p6-learn.html?path=symmetry) · [Release](p6-symmetry-guided-release.md). This is a teaching sequence and objective map, with practical evidence and scope boundaries. Individual questions and detailed scripts are written during implementation.
+1 December 2026. **The plan is complete; eighty-eight lessons cover decimal division (6N1.1–5), fraction–decimal conversion (6N2.1–2), percentage meaning (6N3.1–3), applications (6N4.1), equations (6A1.1–2), angle measurement (6M1.1–3), volume/capacity (6M2.1–2), circumference (6M3.1–2), circle area (6M5.1–2), averages (6D1.1–3), line graphs (6D2.1–3), time conversions/intervals (6M4.1–2), speed comparisons/units (6M4.3–7), travel graphs/problems (6M4.8–9), axial symmetry (6S1.1–2) and pie-chart interpretation (6D3.1–2).** [Open lessons](../p6-learn.html?path=piecharts) · [Release](p6-piecharts-guided-release.md). This is a teaching sequence and objective map, with practical evidence and scope boundaries. Individual questions and detailed scripts are written during implementation.
 
-**43 numbered objectives in 15 content units, plus integrated 6F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 and P5 resources, coverage and application reviews are complete. The next implementation is **P6 pie-chart interpretation (6D3)**. P6 has thirteen fully implemented content units, supporting 39 of its 43 numbered objectives. Four objectives in two content units remain. Further general P1–P3 revision stays deferred.
+**43 numbered objectives in 15 content units, plus integrated 6F1 inquiry.** Follow the [P4–P6 sequence](p4-p6-guided-sequence.md). P4 and P5 resources, coverage and application reviews are complete. The next implementation is **P6 chart choice and critique (6D4)**. P6 has fourteen fully implemented content units, supporting 41 of its 43 numbered objectives. Two objectives in one content unit remain. Further general P1–P3 revision stays deferred.
 
 ## Sources and existing resources
 
@@ -295,6 +295,8 @@ Scope: Use at most two series as the source recommendation; scales have no fixed
 
 ### 6D3 Parts of a whole in pie charts / 圓形圖
 
+**Implemented:** [five guided lessons](../p6-learn.html?path=piecharts), [release and boundaries](p6-piecharts-guided-release.md), [evidence](p6-piecharts-guided-evidence.json). Reading records and original inquiry predictions stay separate from later work.
+
 Useful first: 6N3 percentages; angle meaning for angle-labelled charts.
 
 L1 Identify the whole → L2 Read a labelled percentage → L3 Read a labelled angle → L4 Compare shares with different totals → L5 Explain what cannot be concluded.
@@ -303,8 +305,8 @@ L1 Identify the whole → L2 Read a labelled percentage → L3 Read a labelled a
 
 | Objective | Planned teaching and response | Lessons |
 | --- | --- | --- |
-| 6D3.1 | Recognise pie charts as parts of a whole. | L1 |
-| 6D3.2 | Interpret pie charts using simple calculations. | L2–L5 |
+| 6D3.1 | Recognise pie charts as parts of a whole. | Lesson 1 (implemented) |
+| 6D3.2 | Interpret pie charts using simple calculations. | Lessons 2–5 (implemented) |
 
 Practical evidence: Translate a supplied chart into part/whole statements and challenge a comparison of two shares when the totals differ or are unknown.
 
@@ -341,7 +343,7 @@ Possible investigations: test when rounded conversions hide a difference; measur
 4. **Implemented:** angle measurement (6M1), volume/capacity (6M2), and circumference (6M3), six lessons each. Circle area (6M5), five lessons, is also implemented.
 5. **Implemented:** averages (6D1) and line graphs (6D2), five lessons each. Line-graph reading will then support travel graphs.
 6. **Implemented:** time conversions/intervals (6M4.1–2), five lessons. **Implemented:** speed comparisons/units (3–7), five lessons. **Implemented:** travel graphs/problems (8–9), six lessons. All nine time/speed objectives have guided resources.
-7. **Implemented:** symmetry (6S1), five lessons. **Next:** pie interpretation (6D3), then chart choice and critique (6D4).
+7. **Implemented:** symmetry (6S1), five lessons. **Implemented:** pie interpretation (6D3), five lessons. **Next:** chart choice and critique (6D4).
 8. Whole-P6 coverage and fresh application review, including cumulative P4–P6 connections and practical/inquiry evidence. Keep TSA-style practice separate from curriculum completion. After that review, return to broader revision informed by pupil use.
 
 This is an authoring order. Shape, measure and data routes remain available when their prerequisites are known; completion of every earlier arithmetic topic is not required. Partial releases must name the objectives covered and leave the remaining objectives visibly pending.
@@ -362,9 +364,9 @@ Before moving beyond P6, audit every objective against actual lessons and practi
 
 ## Status and next action
 
-Seven decimal-division lessons, five conversion lessons, five percentage-meaning lessons, five percentage-application lessons, seven equation lessons, six angle lessons, six volume/capacity lessons, six circumference lessons, five circle-area lessons, five averages lessons, five line-graph lessons, five time lessons, five speed lessons, six travel lessons and five symmetry lessons, with separate checks, are implemented for 6N1.1–5, 6N2.1–2, 6N3.1–3, 6N4.1, 6A1.1–2, 6M1.1–3, 6M2.1–2, 6M3.1–2, 6M5.1–2, 6D1.1–3, 6D2.1–3, 6M4.1–9 and 6S1.1–2. [Symmetry evidence](p6-symmetry-guided-evidence.json). [Travel evidence](p6-travel-guided-evidence.json). [Speed evidence](p6-speed-guided-evidence.json). [Time evidence](p6-time-guided-evidence.json). [Line-graph evidence](p6-linegraphs-guided-evidence.json). [Averages evidence](p6-averages-guided-evidence.json). [Circle-area evidence](p6-circlearea-guided-evidence.json). [Circumference evidence](p6-circumference-guided-evidence.json). [Volume evidence](p6-volume-guided-evidence.json). [Angle evidence](p6-angles-guided-evidence.json). [Equation evidence](p6-equations-guided-evidence.json). [Application evidence](p6-percentuse-guided-evidence.json). [Percentage evidence](p6-percent-guided-evidence.json). [Conversion evidence](p6-conversion-guided-evidence.json). [Release evidence](p6-division-guided-evidence.json) records the current validation; the [original planning evidence](p5-p6-guided-planning-evidence.json) remains historical. Other P6 content units are planned, not taught by this release. Pupil and independent review remain pending.
+Seven decimal-division lessons, five conversion lessons, five percentage-meaning lessons, five percentage-application lessons, seven equation lessons, six angle lessons, six volume/capacity lessons, six circumference lessons, five circle-area lessons, five averages lessons, five line-graph lessons, five time lessons, five speed lessons, six travel lessons, five symmetry lessons and five pie-chart lessons, with separate checks, are implemented for 6N1.1–5, 6N2.1–2, 6N3.1–3, 6N4.1, 6A1.1–2, 6M1.1–3, 6M2.1–2, 6M3.1–2, 6M5.1–2, 6D1.1–3, 6D2.1–3, 6M4.1–9, 6S1.1–2 and 6D3.1–2. [Pie-chart evidence](p6-piecharts-guided-evidence.json). [Symmetry evidence](p6-symmetry-guided-evidence.json). [Travel evidence](p6-travel-guided-evidence.json). [Speed evidence](p6-speed-guided-evidence.json). [Time evidence](p6-time-guided-evidence.json). [Line-graph evidence](p6-linegraphs-guided-evidence.json). [Averages evidence](p6-averages-guided-evidence.json). [Circle-area evidence](p6-circlearea-guided-evidence.json). [Circumference evidence](p6-circumference-guided-evidence.json). [Volume evidence](p6-volume-guided-evidence.json). [Angle evidence](p6-angles-guided-evidence.json). [Equation evidence](p6-equations-guided-evidence.json). [Application evidence](p6-percentuse-guided-evidence.json). [Percentage evidence](p6-percent-guided-evidence.json). [Conversion evidence](p6-conversion-guided-evidence.json). [Release evidence](p6-division-guided-evidence.json) records the current validation; the [original planning evidence](p5-p6-guided-planning-evidence.json) remains historical. Other P6 content units are planned, not taught by this release. Pupil and independent review remain pending.
 
-**Next: pie-chart interpretation (6D3), following the planned releases above.** Follow the [cross-year handoff](p4-p6-guided-sequence.md). No score gate is imposed.
+**Next: chart choice and critique (6D4), following the planned releases above.** Follow the [cross-year handoff](p4-p6-guided-sequence.md). No score gate is imposed.
 
 Historical equation release validation: 1,276 selected local/public cases verified, with fixes and exact reruns retained. The equation release evidence records the checks. Classroom and independent reviews remain pending.
 
@@ -414,6 +416,11 @@ Five speed lessons bring P6 to **72 lessons across thirteen topic routes**, supp
 Six travel lessons bring P6 to **78 lessons across fourteen routes**, supporting **37/43 numbered objectives**. All nine 6M4 objectives now have guided resources. Next: **axial symmetry (6S1)**. Classroom readiness still requires human review. [Release](p6-travel-guided-release.md) · [Evidence](p6-travel-guided-evidence.json).
 
 
-## P6 axial-symmetry handoff
+## Previous P6 axial-symmetry handoff
 
 Five symmetry lessons bring P6 to **83 lessons across fifteen routes**, supporting **39/43 numbered objectives**. Next: **pie-chart interpretation (6D3)**. Actual paper work and classroom readiness still require human review. [Release](p6-symmetry-guided-release.md) · [Evidence](p6-symmetry-guided-evidence.json).
+
+
+## P6 pie-chart handoff
+
+Five pie-chart lessons bring P6 to **88 lessons across sixteen routes**, supporting **41/43 numbered objectives**. Next: **chart choice and critique (6D4)**. Actual chart-reading responses and classroom readiness still require human review. [Release](p6-piecharts-guided-release.md) · [Evidence](p6-piecharts-guided-evidence.json).

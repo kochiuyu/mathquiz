@@ -3998,6 +3998,50 @@ window.MathQuizLearnerCatalog ={
           ]
         }
       ]
+    },
+    {
+      "id": "piecharts",
+      "title": [
+        "Pie charts",
+        "圓形圖"
+      ],
+      "lessons": [
+        {
+          "id": "p6-piewhole",
+          "title": [
+            "Identify the whole",
+            "認清整體"
+          ]
+        },
+        {
+          "id": "p6-piepercent",
+          "title": [
+            "Read percentages",
+            "讀百分數"
+          ]
+        },
+        {
+          "id": "p6-pieangle",
+          "title": [
+            "Read labelled angles",
+            "讀標示角度"
+          ]
+        },
+        {
+          "id": "p6-piecompare",
+          "title": [
+            "Compare different totals",
+            "比較不同總數"
+          ]
+        },
+        {
+          "id": "p6-pielimits",
+          "title": [
+            "Know what the chart cannot tell",
+            "知道圖表不能說明甚麼"
+          ]
+        }
+      ]
     }
   ]
 };
