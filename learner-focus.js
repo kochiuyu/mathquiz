@@ -1,0 +1,63 @@
+/* P1–P3 presentation only. Native forms, models and stores retain their handlers. */
+(()=>{'use strict';
+const views=new Map();let active=null;
+const make=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n;};
+function mount(){
+ const ui=window.MathQuizLearnerUI,main=document.querySelector('main'),workspace=main?.querySelector(':scope > .mqui-workspace');
+ if(!ui||ui.grade>3||ui.bank||!workspace||workspace.dataset.focusReady)return;
+ workspace.dataset.focusReady='1';document.body.classList.add('mq-focus');
+ const T=(a,b)=>ui.lang==='zh'?b:a,p=new URLSearchParams(location.search),header=document.querySelector('.mqui-header');
+ const more=make('details','mq-more'),summary=make('summary','',T('More','更多'));more.append(summary);
+ const brand=header.querySelector('.mqui-brand'),select=header.querySelector('select'),label=header.querySelector('label'),row=make('div','mq-header-row');
+ const grade=make('span','mq-year',T('P'+ui.grade,'小'+['','一','二','三'][ui.grade]));row.append(brand,grade);
+ const person=make('div','mq-person');if(label&&select)person.append(label,select);row.append(person,more);
+ for(const n of [header.querySelector('.mqui-language'),header.querySelector('.mqui-grades'),workspace.querySelector('.mqui-modes'),header.querySelector('.mqui-badges')])if(n)more.append(n);
+ const teacher=main.querySelector('.learn-top a[href*="view=teacher"]');if(teacher)more.append(teacher);
+ header.replaceChildren(row);
+ more.addEventListener('keydown',e=>{if(e.key==='Escape'){more.open=false;summary.focus();}});
+ const context=workspace.querySelector('.mqui-context'),topics=workspace.querySelector('.mqui-topics'),flow=main.querySelector('.mqui-flow');
+ if(context){const back=context.querySelector('a');if(flow&&back){back.textContent=T('All lessons','全部課節');back.className='mq-back';workspace.prepend(back);}context.remove();}
+ if(topics){topics.querySelector('summary').textContent=T('Topics','主題');topics.addEventListener('keydown',e=>{if(e.key==='Escape'){topics.open=false;topics.querySelector('summary').focus();}});}
+ const levels=flow?.querySelector('.mqui-levels');if(levels){const box=make('details','mq-difficulty');box.append(make('summary','',levels.querySelector('[aria-current]').textContent+' · '+T('Change difficulty','更改難度')));levels.before(box);box.append(levels);}
+ main.querySelectorAll('.learn-top').forEach(n=>n.classList.add('mq-duplicate'));
+ if(flow)main.querySelectorAll(':scope > .learn-eyebrow').forEach(n=>n.classList.add('mq-duplicate'));
+ // Keep session links available without placing every set before the first question.
+ const choices=ui.review?main.querySelector(':scope > nav.choices'):null;
+ if(choices){const box=make('details','mq-sessions'),current=choices.querySelector('[aria-current]');box.append(make('summary','',T('Set: ','題組：')+(current?.textContent||T('Choose a set','選一組'))));const heading=choices.previousElementSibling;if(heading?.tagName==='H2')heading.classList.add('mq-duplicate');choices.before(box);box.append(choices);const intros=main.querySelectorAll(':scope > .pupil-instruction');if(intros.length>1)intros[0].classList.add('mq-duplicate');}
+ // Only independent question containers or explicit teaching steps are paged.
+ // Workshops, inquiry, practical records and model controls are left intact.
+ let cards=[],kind='question';
+ const setForm=main.querySelector('#practice-form,#quiz-form,#review-form');
+ if(setForm)cards=[...setForm.querySelectorAll(':scope > .learn-question')];
+ else if(ui.review)cards=[...main.querySelectorAll(':scope > section[id^="item-"]')];
+ else if(ui.grade===2){cards=[...main.querySelectorAll(':scope > .learn-question[data-question]')];if(!cards.length&&p.get('stage')==='learn'){cards=[...main.querySelectorAll(':scope > .learn-teaching')];kind='step';}}
+ else if(ui.grade===3)cards=[...main.querySelectorAll(':scope > article[id^="item-"]')];
+ if(cards.length<2){active=null;return;}
+ const key=[location.pathname,ui.slot,p.get('path'),p.get('lesson'),p.get('stage'),p.get('level'),p.get('session'),kind].join('|');
+ const state=views.get(key)||{index:0,all:false};state.index=Math.min(state.index,cards.length-1);views.set(key,state);
+ const focused=cards.findIndex(c=>c.contains(document.activeElement));if(focused>=0)state.index=focused;
+ const hash=location.hash.slice(1);if(hash){const h=document.getElementById(hash),i=cards.findIndex(c=>c===h||c.contains(h));if(i>=0)state.index=i;}
+ cards.forEach((c,i)=>{c.classList.add('mq-focus-card');c.dataset.focusIndex=i;});
+ const top=make('nav','mq-pager'),bottom=make('nav','mq-pager mq-pager-bottom');top.setAttribute('aria-label',T('Choose a question or show the whole set','選題或顯示整組'));bottom.setAttribute('aria-label',T('Move through the set','題組導覽'));
+ const choose=make('select','mq-question-select'),chooseLabel=make('label','mq-question-label',kind==='step'?T('Step','步驟'):T('Question','題目'));choose.id='mq-question-select';chooseLabel.htmlFor=choose.id;
+ cards.forEach((_,i)=>{const opt=make('option','',kind==='step'?T('Step '+(i+1)+' of '+cards.length,'步驟'+(i+1)+'／'+cards.length):T('Question '+(i+1)+' of '+cards.length,'第'+(i+1)+'題／共'+cards.length+'題'));opt.value=i;choose.append(opt);});
+ const all=make('button','mq-show-all'),prev=make('button','',T('Previous','上一題')),next=make('button','',kind==='step'?T('Next step','下一步'):T('Next question','下一題'));
+ if(kind==='step')prev.textContent=T('Previous step','上一步');for(const b of [all,prev,next])b.type='button';
+ const status=make('span','mq-page-status');status.setAttribute('aria-live','polite');top.append(chooseLabel,choose,all);bottom.append(prev,status,next);
+ cards[0].before(top);cards.at(-1).after(bottom);
+ const batchButtons=setForm?[...setForm.querySelectorAll(':scope > button[type="submit"],:scope > button:not([type])')]:[...main.querySelectorAll(':scope > #submit-check')];
+ const paint=(focus=false)=>{cards.forEach((c,i)=>{c.hidden=!state.all&&i!==state.index;});batchButtons.forEach(b=>b.hidden=!state.all&&state.index!==cards.length-1);choose.value=state.index;all.textContent=state.all?T('One at a time','每次一題'):T('Show all','顯示全部');all.setAttribute('aria-pressed',String(state.all));bottom.hidden=state.all;prev.disabled=state.index===0;next.disabled=state.index===cards.length-1;status.textContent=(state.index+1)+' / '+cards.length;views.set(key,state);if(focus){const h=cards[state.index].querySelector('h2,h3')||cards[state.index];h.tabIndex=-1;h.focus({preventScroll:true});top.scrollIntoView({block:'start'});}};
+ const go=i=>{state.index=i;state.all=false;paint(true);};choose.addEventListener('input',e=>e.stopPropagation());choose.onchange=()=>go(+choose.value);prev.onclick=()=>go(Math.max(0,state.index-1));next.onclick=()=>go(Math.min(cards.length-1,state.index+1));all.onclick=()=>{state.all=!state.all;paint();};
+ active={cards,state,paint,key};paint();
+ if(setForm){const check=setForm.querySelector(':scope > button[type="submit"],:scope > button:not([type])');if(check)check.textContent=T('Check all answers','核對全部答案');}
+}
+// Reveal a whole form before native batch validation, including Enter submission.
+// Navigation never submits, marks a task complete, or changes a saved record.
+document.addEventListener('submit',e=>{if(!active)return;const i=active.cards.findIndex(c=>c.contains(e.target));if(i>=0)active.state.index=i;else if(active.cards.some(c=>e.target.contains(c))){active.state.all=true;active.paint();}},true);
+document.addEventListener('click',e=>{if(active&&e.target.closest('#submit-check,[data-finish]:not([data-finish="learn"])')){active.state.all=true;active.paint();}},true);
+document.addEventListener('focusin',e=>{if(!active)return;const i=active.cards.findIndex(c=>c.contains(e.target));if(i>=0&&active.cards[i].hidden){active.state.index=i;active.paint();}});
+addEventListener('hashchange',()=>{if(!active)return;const el=document.getElementById(location.hash.slice(1)),i=active.cards.findIndex(c=>c===el||c.contains(el));if(i>=0){active.state.index=i;active.paint();}});
+function start(){const main=document.querySelector('main');if(!main)return;new MutationObserver(mount).observe(main,{childList:true,subtree:true});mount();}
+window.MathQuizLearnerFocus={mount,get current(){return active?{index:active.state.index,all:active.state.all,count:active.cards.length}:null;}};
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();

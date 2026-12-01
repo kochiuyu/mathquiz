@@ -1,12 +1,22 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**2 December 2026: P1–P3 focused learner view built and locally checked.** [P1](learn.html) · [P2](p2-learn.html) · [P3](p3-learn.html) · [Release](planning/p1-p3-focus-release.md) · [Evidence](planning/p1-p3-focus-evidence.json).
+
+Compact navigation keeps the current pupil visible. Questions open **one at a time**, with free previous/next controls and **Show all**. Current difficulty remains separate from the pupil choice. Batch checking reveals all answers, and existing questions, required estimates, reasoning, feedback and saved-work rules are preserved.
+
+**249 focused local browser cases verified**, including one exact timeout rerun. Six source-check gates passed. Publication and live verification are in progress; pupil usability and independent reviews remain pending.
+
+**Next unfinished step after publication: P4–P6 navigation and reading-load review**, retaining their required multi-part reasoning and original-evidence fields. Revise P1–P3 further when pupil feedback is available.
+
+## Previous P6 application-review handoff
+
 **1 December 2026: separate P6 application review published.** [Open review](p6-review.html) · [Release](planning/p6-review-release.md) · [Evidence](planning/p6-review-evidence.json).
 
 **24 bilingual tasks in twelve short sessions, ten practical stations and inquiry records.** First responses, supported retries and original predictions remain separate. Per-objective observations cover all 43 P6 objectives without automatically certifying attainment. Earlier saved work is preserved.
 
 **452 distinct local/live browser checks verified**, with exact timeout reruns retained; twelve source-check gates passed. Classroom trials and independent reviews remain pending.
 
-**Next unfinished step: broader learner revisions informed by pupil use, starting with P1–P3 reading load and navigation.** P4–P6 teaching sequences and separate application reviews are implemented. No automatic year-readiness gate is added.
+**Previous next step: broader learner revisions informed by pupil use, starting with P1–P3 reading load and navigation.** P4–P6 teaching sequences and separate application reviews are implemented. No automatic year-readiness gate is added.
 
 ## Previous whole-P6 review handoff
 

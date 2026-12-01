@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-02",
+  "baseline": "dbd1b5741d235482766e3432a37f52746ff5c9b7",
+  "scope": {
+    "grades": [
+      1,
+      2,
+      3
+    ],
+    "topicRoutes": 45,
+    "entryPages": 8,
+    "questionsChanged": 0,
+    "nativeControllersChanged": 0,
+    "savedRecordSchemasChanged": 0
+  },
+  "initialLocal": {
+    "count": 241,
+    "passed": 240,
+    "failed": [
+      {
+        "name": "Pupil isolation P3",
+        "error": "pupil switch timeout",
+        "diagnosis": "Fixture attempted to switch away from an unsaved P3 draft; existing beforeunload warning intervened."
+      }
+    ],
+    "fix": "Save the native answer before exercising the pupil switch. The warning is unchanged.",
+    "rerun": {
+      "name": "Pupil isolation P3",
+      "pass": true,
+      "restored": true,
+      "normalUnchanged": true
+    },
+    "restored": true,
+    "normalUnchanged": true
+  },
+  "local": {
+    "count": 249,
+    "passedInitially": 248,
+    "failed": [
+      {
+        "name": "Route en P1 calculate",
+        "error": "Navigation timeout learn.html {\"lang\":\"en\",\"path\":\"calculate\",\"lesson\":\"columnadd\",\"stage\":\"practice\",\"level\":\"easy\"}"
+      }
+    ],
+    "reruns": [
+      {
+        "name": "Route en P1 calculate",
+        "pass": true,
+        "restored": true,
+        "normalUnchanged": true
+      }
+    ],
+    "verifiedDistinct": 249,
+    "restored": true,
+    "normalUnchanged": true,
+    "normalCount": 0
+  },
+  "public": null,
+  "staticGates": 6,
+  "manual": {
+    "viewport": [
+      360,
+      800
+    ],
+    "P3English": {
+      "beforeQuestionTop": 658.6640625,
+      "beforeAnswerTop": 793.703125,
+      "afterQuestionTop": 419.1953125,
+      "afterAnswerTop": 556.234375,
+      "horizontalOverflow": false
+    },
+    "P1Chinese": {
+      "firstAnswerVisible": true,
+      "nextPreviousVisible": true,
+      "wholeSetCheckOnlyOnLastOrShowAll": true,
+      "screenshot": "browser-screenshots/screenshot-2026-12-01T16-10-25-446Z-a0316f33.png"
+    },
+    "P2Chinese": {
+      "oneTeachingStep": true,
+      "allThreeStepsRetained": true,
+      "horizontalOverflow": false
+    },
+    "keyboardEnter": {
+      "page": "P1 practice",
+      "nativeSubmission": true,
+      "allQuestionsRevealed": true,
+      "firstAnswerFeedback": "Correct",
+      "unansweredFocus": "answer-1"
+    },
+    "manualTestKeysRestored": true
+  },
+  "limits": [
+    "No pupil usability improvement inferred from layout measurements",
+    "Physical/print trials pending",
+    "Screen-reader listening pending",
+    "Independent language review pending"
+  ],
+  "publication": "pending",
+  "validation": {
+    "baseline": "dbd1b5741d235482766e3432a37f52746ff5c9b7",
+    "baseFiles": 1475,
+    "unchanged": 1466,
+    "modified": [
+      "README.md",
+      "index.html",
+      "learn.html",
+      "p1-review.html",
+      "p2-investigate.html",
+      "p2-learn.html",
+      "p2-review.html",
+      "p3-learn.html",
+      "p3-review.html"
+    ],
+    "added": [
+      "learner-focus.css",
+      "learner-focus.js",
+      "planning/p1-p3-focus-evidence.json",
+      "planning/p1-p3-focus-release.md",
+      "tests/learner-focus-browser.js",
+      "tests/learner-focus-preserved.json",
+      "tests/learner-focus-static.cjs",
+      "tests/learner-focus.html"
+    ],
+    "removed": [],
+    "relativeLinks": 402,
+    "protectedHashes": 1466
+  }
+}
