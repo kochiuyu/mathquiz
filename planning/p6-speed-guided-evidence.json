@@ -1,6 +1,6 @@
 {
   "topic": "P6 speed comparisons and units",
-  "status": "validation-in-progress",
+  "status": "published-and-verified",
   "baseline": "256dff32dd5cc86e09d32ebeb5310808b684d206",
   "lessons": 5,
   "guided": 10,
@@ -40,7 +40,45 @@
       "nonOwnedStorageKeys": 0
     }
   },
-  "public": {},
+  "public": {
+    "speed": {
+      "count": 120,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-speedmeaning easy",
+          "error": "Navigation timeout lang=en&lesson=p6-speedmeaning&stage=easy",
+          "exactRerunPassed": true,
+          "rerunCount": 1,
+          "rerunRestored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 23
+    },
+    "time": {
+      "count": 117,
+      "failures": [
+        {
+          "name": "Answers and retries en p6-hourminute easy",
+          "error": "Navigation timeout lang=en&lesson=p6-hourminute&stage=easy",
+          "exactRerunPassed": true,
+          "rerunCount": 1,
+          "rerunRestored": true
+        }
+      ],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 23
+    },
+    "linegraphs": {
+      "count": 116,
+      "failures": [],
+      "restored": true,
+      "nonOwnedStorageUnchanged": true,
+      "nonOwnedStorageKeys": 23
+    }
+  },
   "fixes": [
     {
       "finding": "Automatic playback completion could take focus from an answer or notebook field.",
@@ -96,5 +134,29 @@
       "browser-screenshots/screenshot-2026-12-01T00-06-18-404Z-887ec6b8.png"
     ],
     "note": "An initial Chinese screenshot prompted the model-second wording clarification; EN/ZH labels then read back correctly."
-  }
+  },
+  "manualPublic": {
+    "viewport": {
+      "width": 360,
+      "height": 800,
+      "effectiveWidth": 345
+    },
+    "languages": [
+      "en",
+      "zh-HK"
+    ],
+    "noOverflow": true,
+    "fullPlayback": "At model time 4 s, A is at 4 and B at 20 model units",
+    "chineseModelSeconds": true,
+    "stepAndCheckReadOnly": true,
+    "storageUnchanged": true,
+    "observedStorageKeys": 24,
+    "screenshot": "browser-screenshots/screenshot-2026-12-01T00-15-41-426Z-ca30f157.png"
+  },
+  "runtimeCommit": "91e01e9319b0d9ac87dd0b9aaf334df4d612c4f2",
+  "selectedDistinctBrowserCases": 706,
+  "publicFiles": 83,
+  "versionedAssets": 20,
+  "deploymentVerification": "Exact commit link and Success status observed on public GitHub Actions run page.",
+  "documentationLinks": 522
 }
