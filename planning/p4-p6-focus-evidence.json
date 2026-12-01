@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "baseline": "c3bd9660dd24f23fa00ffd740df021ba31626814",
-  "stage": "Local verification complete; publication pending",
+  "stage": "Published; 657 local and 657 public cases verified",
   "scope": "Extend the existing focused presentation to P4-P6; preserve native tasks, models and records",
   "development": {
     "count": 408,
@@ -92,7 +92,47 @@
     "distinctCasesVerified": 657
   },
   "public": {
-    "status": "pending"
+    "upper": {
+      "count": 408,
+      "passed": 408,
+      "done": true,
+      "failed": [],
+      "normalCount": 21,
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "lowerRegression": {
+      "count": 249,
+      "passed": 248,
+      "done": true,
+      "failed": [
+        {
+          "name": "Route en P1 hundred",
+          "error": "Navigation timeout learn.html {\"lang\":\"en\",\"path\":\"hundred\"}"
+        }
+      ],
+      "normalCount": 21,
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "exactReruns": {
+      "upper": [],
+      "lowerRegression": [
+        {
+          "cases": [
+            {
+              "name": "Route en P1 hundred",
+              "pass": true
+            }
+          ],
+          "done": true,
+          "normalCount": 21,
+          "normalUnchanged": true,
+          "restored": true
+        }
+      ]
+    },
+    "distinctCasesVerified": 657
   },
   "manual": {
     "viewport": [
@@ -114,7 +154,9 @@
     "nativeNextAndShowAll": true,
     "navigationDirty": false,
     "chineseEquationPartsVisible": true,
-    "baselinePublicRecordsUnchanged": true
+    "baselinePublicRecordsUnchanged": true,
+    "publicChineseEquationPartsVisible": true,
+    "publicScreenshot": "screenshot-2026-12-01T23-19-08-194Z-b8c93ce8.png"
   },
   "unobserved": [
     "Pupil trials",
@@ -168,5 +210,297 @@
       "Print rule reveals every full question",
       "Changed JavaScript parses"
     ]
-  }
+  },
+  "runtimeDeployment": {
+    "sha": "4a1db7a01c12fed174f6f0e6be1dc8842c6e151d",
+    "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46767700064",
+    "status": "Success",
+    "duration": "51s",
+    "evidence": "Exact commit link and Success status read from the run page",
+    "publishRecovery": "Initial push returned fetch failed. HEAD remained at baseline; retry created one commit. Built-in GitHub cannot be tested by test_mcp_server; normal repository reads and retry succeeded."
+  },
+  "runtimeRepository": {
+    "sha": "4a1db7a01c12fed174f6f0e6be1dc8842c6e151d",
+    "files": [
+      {
+        "path": "README.md",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "index.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "learn.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "learner-focus.css",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "learner-focus.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p1-review.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p2-investigate.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p2-learn.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p2-review.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p3-learn.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p3-review.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p4-learn.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p4-review.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p5-learn.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p5-review.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p6-learn.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p6-review.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "tests/learner-focus-browser.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "tests/learner-focus-preserved.json",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "tests/learner-focus-static.cjs",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "tests/learner-focus.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "planning/p4-p6-focus-evidence.json",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "planning/p4-p6-focus-release.md",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "tests/upper-focus-browser.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "tests/upper-focus.html",
+        "match": true,
+        "error": false
+      }
+    ]
+  },
+  "runtimePublicFiles": {
+    "sha": "4a1db7a01c12fed174f6f0e6be1dc8842c6e151d",
+    "files": [
+      {
+        "path": "README.md",
+        "url": "README.md?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "index.html",
+        "url": "index.html?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "learn.html",
+        "url": "learn.html?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "learner-focus.css",
+        "url": "learner-focus.css?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "learner-focus.js",
+        "url": "learner-focus.js?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "p1-review.html",
+        "url": "p1-review.html?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "p2-investigate.html",
+        "url": "p2-investigate.html?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "p2-learn.html",
+        "url": "p2-learn.html?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "p2-review.html",
+        "url": "p2-review.html?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "p3-learn.html",
+        "url": "p3-learn.html?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "p3-review.html",
+        "url": "p3-review.html?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "p4-learn.html",
+        "url": "p4-learn.html?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "p4-review.html",
+        "url": "p4-review.html?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "p5-learn.html",
+        "url": "p5-learn.html?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "p5-review.html",
+        "url": "p5-review.html?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "p6-learn.html",
+        "url": "p6-learn.html?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "p6-review.html",
+        "url": "p6-review.html?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "tests/learner-focus-browser.js",
+        "url": "tests/learner-focus-browser.js?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "tests/learner-focus-preserved.json",
+        "url": "tests/learner-focus-preserved.json?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "tests/learner-focus-static.cjs",
+        "url": "tests/learner-focus-static.cjs?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "tests/learner-focus.html",
+        "url": "tests/learner-focus.html?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "planning/p4-p6-focus-evidence.json",
+        "url": "planning/p4-p6-focus-evidence.json?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "planning/p4-p6-focus-release.md",
+        "url": "planning/p4-p6-focus-release.md?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "tests/upper-focus-browser.js",
+        "url": "tests/upper-focus-browser.js?release=4a1db7a01c",
+        "match": true
+      },
+      {
+        "path": "tests/upper-focus.html",
+        "url": "tests/upper-focus.html?release=4a1db7a01c",
+        "match": true
+      }
+    ],
+    "assets": [
+      {
+        "path": "learner-focus.js",
+        "url": "learner-focus.js?v=focus-r2",
+        "match": true
+      },
+      {
+        "path": "learner-focus.css",
+        "url": "learner-focus.css?v=focus-r2",
+        "match": true
+      },
+      {
+        "path": "tests/learner-focus-browser.js",
+        "url": "tests/learner-focus-browser.js?v=focus-r2",
+        "match": true
+      },
+      {
+        "path": "tests/upper-focus-browser.js",
+        "url": "tests/upper-focus-browser.js?v=focus-r2",
+        "match": true
+      }
+    ]
+  },
+  "legacyStaticGatesPassed": 6,
+  "limitations": "Automated/source checks and selected browser inspection, not pupil trials or an independent accessibility assessment. Development results are excluded from passing totals."
 }

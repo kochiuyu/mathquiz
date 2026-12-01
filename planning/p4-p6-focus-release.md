@@ -37,7 +37,11 @@ Development checks caught an omitted Chinese label for the three upper years, wh
 
 At a 360×800 phone viewport, the first P6 decimal-division answer moved from about 846px to 575px from the page top. The question moved from about 693px to 419px. This is a layout measurement, not pupil usability evidence. Native next/Show all controls were clicked; navigation left the native dirty flag false. The Chinese equation example kept both its equation and answer fields visible with no horizontal overflow.
 
-Public verification and deployment are pending in this staged report. The final evidence will record their observed results.
+**Published and verified:** 408 upper-grade and 249 regression cases also verified publicly, for **1,314 selected local/public cases** in total. Original page-load failures and exact named reruns remain in the evidence; reruns are not additional cases. Both suites restored test records, and all 21 existing non-test public keys remained unchanged.
+
+Seven source-validation gates and six existing focused-view static gates passed. All 1,462 protected inherited files match the baseline; 413 relative documentation links resolve. The 25 runtime repository files, 25 public files and four exact versioned assets matched.
+
+The runtime deployment succeeded for commit `4a1db7a01c12fed174f6f0e6be1dc8842c6e151d` ([GitHub Actions](https://github.com/kochiuyu/mathquiz/actions/runs/46767700064)). The first publish request returned a connection error. The branch was checked and still pointed to the baseline before the successful retry. Final documentation publication is checked separately in the completion report.
 
 ## Remaining work
 
