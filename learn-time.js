@@ -7,7 +7,7 @@ const pic=(mode,extra={})=>({kind:'time',mode,...extra}),clock=(hour,minute=0,ex
 const item=(id,lesson,en,zh,answer,whyEn,whyZh,visual)=>({id,lesson,prompt:pair(en,zh),answer,why:pair(whyEn,whyZh),visual});
 const lessons=[
  {id:'readclock',title:pair('Read clocks','讀時鐘'),goal:pair('Use the two hands to read o’clock and half past.','看兩支指針，讀整點和半點。'),steps:[
-  {title:pair('Two different hands','兩支不同的針'),text:pair('The short hand tells the hour. The long hand is the minute hand. Here the long hand points to 12 and the short hand to 3: three o’clock.','短針是時針，長針是分針。這裏長針指12，短針指3，讀作三時。'),visual:clock(3)},
+  {title:pair('Two different hands','兩支不同的針'),text:pair('Short hand: hours. Long hand: minutes. Here the long hand points to 12 and the short hand to 3: three o’clock.','短針是時針，長針是分針。長針指12、短針指3，就是三時。'),visual:clock(3)},
   {title:pair('Half past','半點'),text:pair('The long hand points to 6. The short hand is halfway from 7 to 8. Seven has passed, so read half past seven.','長針指6，短針在7和8的中間。已過七時，讀作七時半。'),visual:clock(7,30)},
   {title:pair('Look at both hands','兩支針都要看'),text:pair('At half past twelve, the short hand is between 12 and 1. The long hand points to 6. Do not read it as one o’clock.','十二時半的短針在12和1之間，長針指6，不是一時。'),visual:clock(12,30)}
  ]},
@@ -17,7 +17,7 @@ const lessons=[
   {title:pair('Count the gaps','數間隔'),text:pair('Half past 4 to half past 7 takes three whole hours. Count the gaps: 5, 6, 7. Do not count the starting time as an hour.','四時半至七時半相隔三小時。數間隔：五時半、六時半、七時半，不把起點算作一小時。'),visual:pic('interval',{start:4,end:7,minute:30,steps:3})}
  ]},
  {id:'calendays',title:pair('Days and calendars','日子與月曆'),goal:pair('Know week and month names; use a calendar’s date columns.','認識星期、月份名稱，按月曆欄位找日子。'),steps:[
-  {title:pair('Seven days','七天一循環'),text:pair('A week has seven days. After Sunday comes Monday again. Calendars may put a different day in the first column; read the headings.','一星期有七天，星期日之後又是星期一。月曆首欄可不同，要看欄頂的星期名稱。'),visual:pic('week')},
+  {title:pair('Seven days','七天一循環'),text:pair('A week has seven days. After Sunday, Monday comes again. Read the calendar headings: the first day shown can differ.','一星期七天，星期日後又是星期一。先看月曆欄頂，首欄的星期可不同。'),visual:pic('week')},
   {title:pair('Twelve months','十二個月'),text:pair('A year has twelve months, in this order. A month has about four weeks, not always exactly four.','一年有十二個月，順序如下。一個月大約有四星期，不一定剛好四星期。'),visual:pic('months')},
   {title:pair('Find the date','看日期所在欄'),text:pair('Find 18, then read its column: Wednesday. This sample shows November 2026.','這個例子是2026年11月。找18，再往上看同一欄，是星期三。這是示例月份，不是今天的日期。'),visual:cal({highlight:18})}
  ]}

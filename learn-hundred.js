@@ -14,7 +14,7 @@ const lessons=[
   {title:pair('Think about the whole number','想想整個數'),text:pair('100 is ten tens. 99 is nine tens and nine ones. 100 comes after 99, so 100 is larger even though it ends in zero.','100是十個十，99是九個十和九個一。100在99之後，所以100較大，即使個位是零。'),visual:{kind:'comparison',a:100,b:99}}
  ]},
  {id:'order',title:pair('Order and continue','排列和接著數'),goal:pair('Order numbers and continue across a ten.','排列數字，跨過整十接著數。'),steps:[
-  {title:pair('Smallest to largest','由小至大'),text:pair('Order 42, 24 and 40. Two tens comes before four tens. Then compare 40 and 42: zero ones comes before two ones. The order is 24, 40, 42.','排列42、24和40。兩個十在四個十之前，再比較40和42：零個一在兩個一之前。次序是24、40、42。'),visual:{kind:'track',values:[24,40,42]}},
+  {title:pair('Smallest to largest','由小至大'),text:pair('Order 42, 24 and 40. Compare tens first: 24 is smallest. Then compare ones: 40 before 42. So: 24, 40, 42.','排列42、24、40。先比十位，24最小；再比個位，40在42前。次序：24、40、42。'),visual:{kind:'track',values:[24,40,42]}},
   {title:pair('Largest to smallest','由大至小'),text:pair('For largest to smallest, start with the largest. With 61, 16 and 60, compare the six tens, then the ones: 61, 60, 16.','由大至小時，先放最大的數。比較61、16和60，先看六個十，再看個位：61、60、16。'),visual:{kind:'track',values:[61,60,16]}},
   {title:pair('Cross a ten carefully','小心跨過整十'),text:pair('Count forwards: 38, 39, 40, 41. After nine ones, the next number has a new ten and zero ones. Backwards is 41, 40, 39, 38.','順數：38、39、40、41。個位是九後，下一個數多一個十，個位變成零。倒數是41、40、39、38。'),visual:{kind:'track',values:[38,39,40,41]}}
  ]}

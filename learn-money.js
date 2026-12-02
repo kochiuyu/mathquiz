@@ -12,12 +12,12 @@ const lessons=[
   {title:pair('Look at real coins','觀察真正的硬幣'),text:pair('With an adult, turn over a real coin. Find its number and words; compare its outline, thickness and weight. Do not guess its value from size alone.','和成人一起翻看真正硬幣的兩面，找數字和文字，比較外形、厚度及重量。不要只憑大小猜幣值。'),visual:pic([50,500])}
  ]},
  {id:'pricetags',title:pair('Read prices and count coins','讀價錢、數硬幣'),goal:pair('Say prices and coin totals in dollars and cents, up to $10.','用元和分讀價錢及硬幣總值，不超過十元。'),steps:[
-  {title:pair('Say dollars and cents','用元和分讀'),text:pair('Read $4.20 as four dollars and twenty cents. Say the price aloud. You do not need to write a price or explain decimal places.','把$4.20讀作四元二十分，也可說四元二毫。試讀出來，不用寫價錢或解釋小數位。'),visual:pic([],{price:420})},
+  {title:pair('Say dollars and cents','用元和分讀'),text:pair('Say $4.20 aloud: four dollars and twenty cents. No price writing or decimal-place explanation is needed.','讀出$4.20：四元二十分，或四元二毫。不用寫價錢或解釋小數位。'),visual:pic([],{price:420})},
   {title:pair('Zero cents is still a price','沒有零錢的價目'),text:pair('$6.00 means six dollars. $0.70 means seventy cents. Read the whole price, including both sides of the dot.',' $6.00表示六元；$0.70表示七十分（七毫）。看清楚點兩旁的數字，讀出完整價錢。'),visual:pic([],{tags:[600,70]})},
   {title:pair('Count each coin once','每枚只數一次'),text:pair('Count the dollar coins: two dollars and one dollar make three dollars. Then fifty cents and twenty cents make seventy cents. Total: three dollars and seventy cents.','先數元：二元和一元共三元。再數分：五十分和二十分共七十分。合共三元七十分。'),visual:pic([200,100,50,20])}
  ]},
  {id:'coinequal',title:pair('Exchange coins','換幣，總值不變'),goal:pair('Change the coins while keeping the same total value.','換用不同硬幣，保持總值相同。'),steps:[
-  {title:pair('Small coins can match one dollar','小幣也能湊一元'),text:pair('Two fifty-cent coins have the same value as one dollar. Here we exchange within 10¢, 20¢, 50¢ and $1. Count the value, not just the coins.','兩枚五毫的總值等於一元。這組換幣只用一毫、二毫、五毫及一元。要數幣值，不只是數枚數。'),visual:pic([50,50],{target:100})},
+  {title:pair('Small coins can match one dollar','小幣也能湊一元'),text:pair('Two 50¢ coins equal $1. Exchange only 10¢, 20¢, 50¢ and $1 here. Count their value, not just how many coins.','兩枚五毫等於一元。這裏只換一毫、二毫、五毫和一元，要數總值，不只數枚數。'),visual:pic([50,50],{target:100})},
   {title:pair('Make ten dollars','元幣湊出十元'),text:pair('These four coins make ten dollars. Exchange only within $1, $2, $5 and $10 in this group.','五元、二元、二元及一元合共十元。這組只用一元、二元、五元及十元換幣。'),visual:pic([500,200,200,100],{target:1000})},
   {title:pair('Same value','枚數多，不一定錢多'),text:pair('One $5 coin is worth the same as five $1 coins. Count both groups: the value stays five dollars.','一枚五元和五枚一元的總值相同。枚數改變，總值仍是五元。換幣前後都數一次，核對總值。'),visual:pic([100,100,100,100,100],{target:500})}
  ]}

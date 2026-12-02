@@ -3,7 +3,7 @@
 const pair=(en,zh)=>[en,zh],pic=(values,extra={})=>({kind:'ruler',mode:'scale',values,...extra}),ref=(unit,repeats,extra={})=>({kind:'ruler',mode:'reference',unit,repeats,...extra}),item=(id,lesson,en,zh,answer,whyEn,whyZh,visual)=>({id,lesson,prompt:pair(en,zh),answer,why:pair(whyEn,whyZh),visual});
 const lessons=[
  {id:'readcm',title:pair('Read centimetres','讀取厘米'),goal:pair('Start at zero and count centimetre spaces.','由零開始，數厘米的間隔。'),steps:[
-  {title:pair('One centimetre','一厘米'),text:pair('The space from 0 to 1 is one centimetre, written 1 cm. Equal centimetre spaces let people compare measurements. Use a real ruler to feel this size.','0至1的間隔是一厘米，寫作1 cm。相同的厘米單位讓大家比較量度結果。用真正的尺認識這個長度。'),visual:pic([1])},
+  {title:pair('One centimetre','一厘米'),text:pair('On a real ruler, find the space from 0 to 1: one centimetre (1 cm). Equal centimetre spaces let us compare lengths.','用真正的尺找0至1的間隔：一厘米（1 cm）。相同的厘米單位可比較長度。'),visual:pic([1])},
   {title:pair('Use the zero mark','對準零刻度'),text:pair('Place the left end at 0, not at the ruler’s edge. The other end meets 4, so the strip is 4 cm long.','把左端對準0，不是尺的邊緣。另一端對着4，所以紙條長4厘米。'),visual:pic([4])},
   {title:pair('Count the spaces','數間隔'),text:pair('From 0 to 3 there are three spaces, but four marks. Measure spaces, not marks: this strip is 3 cm long.','0至3有三個間隔，卻有四條刻度線。量長度要數間隔，不是數刻度線。紙條長3厘米。'),visual:pic([3])}
  ]},
@@ -13,7 +13,7 @@ const lessons=[
   {title:pair('Choose a useful tool','選合適的工具'),text:pair('For a 40 cm straight gap, a 60 cm tape can cover it in one placement. A 15 cm ruler would need moving. Keep the tool straight.','量40厘米的直線距離，用60厘米捲尺可一次量到；15厘米直尺需要移動。量度時把工具放直。'),visual:{kind:'ruler',mode:'tools'}}
  ]},
  {id:'estimatecm',title:pair('Estimate, then check','先估計，再核對'),goal:pair('Use a measured reference, estimate first, then measure.','用量過的參考長度，先估計，再量度。'),steps:[
-  {title:pair('Know your reference','認識參考長度'),text:pair('First measure your own thumb width or hand span. In this example, a pupil’s hand span is about 10 cm. Yours may be different.','先量自己的拇指闊度或手掌跨度。例子中，一位學生的手掌跨度約10厘米。你的可能不同。'),visual:ref(10,1)},
+  {title:pair('Know your reference','認識參考長度'),text:pair('Measure your thumb width or hand span first. This pupil’s hand span is about 10 cm; yours may differ.','先量自己的拇指闊度或手掌跨度。這位學生的手掌跨度約10厘米，你的可不同。'),visual:ref(10,1)},
   {title:pair('Estimate first','先作估計'),text:pair('The target looks about three reference lengths long. With a 2 cm reference, think 2 + 2 + 2: about 6 cm. This is an estimate.','目標看來約等於三個參考長度。每個參考長2厘米，想想2 + 2 + 2，估計約6厘米。'),visual:ref(2,3,{offset:.15})},
   {title:pair('Measure to check','用尺核對'),text:pair('Record your estimate before using the ruler. Then measure and compare. Keep your hand position consistent; do not assume another person has the same span.','用尺前先記下估計，再量度比較。手掌姿勢要一致，不要假定別人的跨度和自己相同。'),visual:ref(5,2,{offset:-.15})}
  ]}

@@ -14,7 +14,7 @@ const lessons=[
   {title:pair('Groups first, loose ones last','先數整組，後數散開的'),text:pair('Count the boxes: 10, 20, 30. Then count the loose counters: 31, 32, 33. A partial group is not a full ten.','先數框內：10、20、30。再數散開的：31、32、33。不足十個的一組不能當作十個。'),visual:group(10,3,3)}
  ]},
  {id:'estimate',title:pair('Estimate, then check','先估計，再核對'),goal:pair('Use a known group of ten to choose a reasonable estimate.','以已知的十個作參考，選擇合理的估計。'),steps:[
-  {title:pair('Use a known group','用已知數量作參考'),text:pair('The small reference group has ten counters. Look at the other collection before counting each counter. Imagine groups like the reference inside it.','小參考組有十個圓片。先觀察另一堆，不要立即逐個數。想像那裏可以放入多少組同樣的十個。'),visual:estimate(23)},
+  {title:pair('Use a known group','用已知數量作參考'),text:pair('The reference group has ten counters. Before counting the other collection, imagine how many groups of ten fit.','參考組有十個圓片。先別數另一堆，想想可分成多少組十個。'),visual:estimate(23)},
   {title:pair('An estimate is about how many','估計是大約多少'),text:pair('This looks a little more than two reference groups. About 20 is more reasonable than about 70. An estimate need not equal the exact count. Different nearby estimates can make sense.','這堆看來比兩個參考組多一點。大約20比大約70合理。估計不必等於確切數量，相近的不同估計也可以合理。'),visual:estimate(23)},
   {title:pair('Check after estimating','估計後再核對'),text:pair('After saying your estimate, count the counters to check: there are 23. Compare that with about 20. Try this with a small collection of real objects too.','先說出估計，再數圓片核對：共有23個。與大約20比較。也可以用一小堆實物試一試。'),visual:estimate(23)}
  ]}

@@ -31,7 +31,7 @@ const lessons=[
   step('Between two points','兩點之間','Two fixed points lie on one straight line. Different curves can pass through them. Thick ink still represents a line with no breadth.','兩個固定點只有一條直線通過，也可畫出不同曲線通過它們。粗墨跡仍表示沒有寬度的線。',pic('routes'))
  ]},
  {id:'flatnames',title:pair('Name flat shapes','認識平面圖形'),goal:pair('Recognise five types, even when turned.','辨認五種圖形，包括轉動後的圖形。'),steps:[
-  step('Follow the outside','沿外邊走一圈','A triangle has three straight sides joined into a closed shape. A quadrilateral has four. Start anywhere and count each side once.','三角形由三條直邊圍成，四邊形有四條。沿外邊走一圈，每條只數一次。',pic('gallery',{indices:[0,1],labels:true})),
+  step('Follow the outside','沿外邊走一圈','Count each side once. A triangle is closed with three straight sides; a quadrilateral has four. Start anywhere.','沿外邊數，每邊只數一次，可從任何邊開始。三條直邊圍成三角形，四邊形有四條。',pic('gallery',{indices:[0,1],labels:true})),
   step('Five, six or round','五邊、六邊或圓形','A pentagon has five straight sides; a hexagon has six. A circle has a round boundary, not straight sides.','五邊形有五條直邊，六邊形有六條。圓形的外邊是圓的，不是直邊。',pic('gallery',{indices:[2,3,4],labels:true})),
   step('Turning keeps the type','轉動不改變種類','This shape still has five sides, even with a dent. Turning it or changing its colour does not change its type.','這個圖形有凹入的部分，但仍有五條邊。轉動它或改顏色，不會改變種類。',shape(5,{turn:20}))
  ]},

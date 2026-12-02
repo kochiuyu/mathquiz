@@ -4,17 +4,17 @@
 const item=(id,lesson,prompt,answer,why,visual)=>({id,lesson,prompt,answer,why,visual});
 const lessons=[
  {id:'position',title:pair('Which position?','排在第幾？'),goal:pair('Distinguish how many from which position, up to twenty.','分清總數和次序，學習二十以內的位置。'),steps:[
-  {title:pair('How many, or which one?','有多少個，還是第幾個？'),text:pair('There are six tokens altogether. Counting from the left, the star is third: first, second, third. Six tells how many; third tells the star’s position.','共有六個圖案。由左邊數，星星排第三：第一、第二、第三。六表示總數，第三表示星星的位置。'),visual:row(6,3)},
+  {title:pair('How many, or which one?','有多少個，還是第幾個？'),text:pair('Count six tokens. From the left, the star is third: first, second, third. Six is the total; third is its position.','共有六個圖案。由左數：第一、第二、第三，星星排第三。六是總數，第三是位置。'),visual:row(6,3)},
   {title:pair('Choose the starting end','先確定從哪邊數'),text:pair('In the same row, count from the right: first, second, third, fourth. The star is fourth from the right. Always check which end the question names.','同一行改由右邊數：第一、第二、第三、第四。星星是右起第四個。先看清題目指定哪一邊。'),visual:row(6,3)},
   {title:pair('Position is not the total','位置不是總數'),text:pair('There are eight tokens. The star is second from the left, but eight tokens are still in the row. Point to each token once when checking its position.','共有八個圖案。星星是左起第二個，但整行仍有八個。核對位置時，每個圖案只指一次。'),visual:row(8,2)}
  ]},
  {id:'parity',title:pair('Odd or even?','單數還是雙數？'),goal:pair('Make pairs, then use the ones digit for larger numbers.','兩個配成一對，再看個位判斷較大的數。'),steps:[
-  {title:pair('Make pairs','兩個配成一對'),text:pair('Eight counters make complete pairs with none left alone: eight is even. Nine leaves one alone: nine is odd. Try pairing real counters too.','八個圓片全部能兩個一對，沒有單獨留下的，所以八是雙數。九個會剩一個單獨的，所以九是單數。也可用實物配對試試。'),visual:parity(8,9)},
+  {title:pair('Make pairs','兩個配成一對'),text:pair('Pair real counters. Eight makes complete pairs: even. Nine leaves one alone: odd.','用實物兩兩配對。八個剛好配完，是雙數；九個剩一個，是單數。'),visual:parity(8,9)},
   {title:pair('Zero is even','零也是雙數'),text:pair('Zero has no counters left alone, so zero is even. Even numbers end in 0, 2, 4, 6 or 8. Odd numbers end in 1, 3, 5, 7 or 9.','零沒有單獨留下的圓片，所以零也是雙數。雙數的個位是0、2、4、6或8；單數的個位是1、3、5、7或9。'),visual:parity(0,1)},
   {title:pair('Look at the ones','看個位'),text:pair('Each full ten can be paired with none left alone. For 23, the three ones leave one alone, so 23 is odd. For 32, the two ones pair up, so 32 is even. Look at the ones digit, not the tens digit.','每個完整的十都能配對，沒有單獨留下的。23的三個一會剩一個，所以23是單數。32的兩個一能配對，所以32是雙數。要看個位，不是十位。'),visual:parity(23,32)}
  ]},
  {id:'difference',title:pair('How many more or fewer?','多多少？少多少？'),goal:pair('Match two rows to find the difference.','把兩行一一對應，找出相差多少。'),steps:[
-  {title:pair('Match one to one','一一配對'),text:pair('Row A has eight counters and row B has five. Match the first five in each row. Three in A have no partner: A has three more than B. We can write 8 − 5 = 3.','A行有八個，B行有五個。先把兩行各五個一一配對。A行有三個沒有對應的，所以A比B多三個。可寫成8 − 5 = 3。'),visual:rows(8,5)},
+  {title:pair('Match one to one','一一配對'),text:pair('Match five counters in row A (eight) with row B (five). Three in A have no partner: A has three more. 8 − 5 = 3.','A行八個，B行五個。先配對五個，A行剩三個沒有配對，所以A比B多三個：8 − 5 = 3。'),visual:rows(8,5)},
   {title:pair('Fewer describes the same gap','少多少也是同一差距'),text:pair('Row B has three fewer than row A. The difference is still three. Do not count the matched counters again; count the ones without partners.','B行比A行少三個，相差仍是三個。不要把已配對的再數一次，要數沒有對應的。'),visual:rows(8,5)},
   {title:pair('Equal groups have no gap','一樣多就沒有差距'),text:pair('Both rows have six. Every counter has a partner, so the difference is zero. Comparing does not mean taking the objects away.','兩行都是六個，每個都有對應的，所以相差零。比較數量不代表真的把物件拿走。'),visual:rows(6,6)}
  ]}

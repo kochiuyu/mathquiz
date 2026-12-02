@@ -1,0 +1,541 @@
+{
+  "baseline": "99e47ba0330a3a968d7012c0d7814d1cc366010c",
+  "changes": [
+    {
+      "file": "learn-relations.js",
+      "old": "Row A has eight counters and row B has five. Match the first five in each row. Three in A have no partner: A has three more than B. We can write 8 − 5 = 3.",
+      "new": "Match five counters in row A (eight) with row B (five). Three in A have no partner: A has three more. 8 − 5 = 3.",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-relations.js",
+      "old": "A行有八個，B行有五個。先把兩行各五個一一配對。A行有三個沒有對應的，所以A比B多三個。可寫成8 − 5 = 3。",
+      "new": "A行八個，B行五個。先配對五個，A行剩三個沒有配對，所以A比B多三個：8 − 5 = 3。",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-relations.js",
+      "old": "There are six tokens altogether. Counting from the left, the star is third: first, second, third. Six tells how many; third tells the star’s position.",
+      "new": "Count six tokens. From the left, the star is third: first, second, third. Six is the total; third is its position.",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-relations.js",
+      "old": "共有六個圖案。由左邊數，星星排第三：第一、第二、第三。六表示總數，第三表示星星的位置。",
+      "new": "共有六個圖案。由左數：第一、第二、第三，星星排第三。六是總數，第三是位置。",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-groups.js",
+      "old": "The small reference group has ten counters. Look at the other collection before counting each counter. Imagine groups like the reference inside it.",
+      "new": "The reference group has ten counters. Before counting the other collection, imagine how many groups of ten fit.",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-groups.js",
+      "old": "小參考組有十個圓片。先觀察另一堆，不要立即逐個數。想像那裏可以放入多少組同樣的十個。",
+      "new": "參考組有十個圓片。先別數另一堆，想想可分成多少組十個。",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-ruler.js",
+      "old": "The space from 0 to 1 is one centimetre, written 1 cm. Equal centimetre spaces let people compare measurements. Use a real ruler to feel this size.",
+      "new": "On a real ruler, find the space from 0 to 1: one centimetre (1 cm). Equal centimetre spaces let us compare lengths.",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-ruler.js",
+      "old": "0至1的間隔是一厘米，寫作1 cm。相同的厘米單位讓大家比較量度結果。用真正的尺認識這個長度。",
+      "new": "用真正的尺找0至1的間隔：一厘米（1 cm）。相同的厘米單位可比較長度。",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-relations.js",
+      "old": "Eight counters make complete pairs with none left alone: eight is even. Nine leaves one alone: nine is odd. Try pairing real counters too.",
+      "new": "Pair real counters. Eight makes complete pairs: even. Nine leaves one alone: odd.",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-relations.js",
+      "old": "八個圓片全部能兩個一對，沒有單獨留下的，所以八是雙數。九個會剩一個單獨的，所以九是單數。也可用實物配對試試。",
+      "new": "用實物兩兩配對。八個剛好配完，是雙數；九個剩一個，是單數。",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-money.js",
+      "old": "Two fifty-cent coins have the same value as one dollar. Here we exchange within 10¢, 20¢, 50¢ and $1. Count the value, not just the coins.",
+      "new": "Two 50¢ coins equal $1. Exchange only 10¢, 20¢, 50¢ and $1 here. Count their value, not just how many coins.",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-money.js",
+      "old": "兩枚五毫的總值等於一元。這組換幣只用一毫、二毫、五毫及一元。要數幣值，不只是數枚數。",
+      "new": "兩枚五毫等於一元。這裏只換一毫、二毫、五毫和一元，要數總值，不只數枚數。",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-time.js",
+      "old": "The short hand tells the hour. The long hand is the minute hand. Here the long hand points to 12 and the short hand to 3: three o’clock.",
+      "new": "Short hand: hours. Long hand: minutes. Here the long hand points to 12 and the short hand to 3: three o’clock.",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-time.js",
+      "old": "短針是時針，長針是分針。這裏長針指12，短針指3，讀作三時。",
+      "new": "短針是時針，長針是分針。長針指12、短針指3，就是三時。",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-hundred.js",
+      "old": "Order 42, 24 and 40. Two tens comes before four tens. Then compare 40 and 42: zero ones comes before two ones. The order is 24, 40, 42.",
+      "new": "Order 42, 24 and 40. Compare tens first: 24 is smallest. Then compare ones: 40 before 42. So: 24, 40, 42.",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-hundred.js",
+      "old": "排列42、24和40。兩個十在四個十之前，再比較40和42：零個一在兩個一之前。次序是24、40、42。",
+      "new": "排列42、24、40。先比十位，24最小；再比個位，40在42前。次序：24、40、42。",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-flat.js",
+      "old": "A triangle has three straight sides joined into a closed shape. A quadrilateral has four. Start anywhere and count each side once.",
+      "new": "Count each side once. A triangle is closed with three straight sides; a quadrilateral has four. Start anywhere.",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-flat.js",
+      "old": "三角形由三條直邊圍成，四邊形有四條。沿外邊走一圈，每條只數一次。",
+      "new": "沿外邊數，每邊只數一次，可從任何邊開始。三條直邊圍成三角形，四邊形有四條。",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-time.js",
+      "old": "A week has seven days. After Sunday comes Monday again. Calendars may put a different day in the first column; read the headings.",
+      "new": "A week has seven days. After Sunday, Monday comes again. Read the calendar headings: the first day shown can differ.",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-time.js",
+      "old": "一星期有七天，星期日之後又是星期一。月曆首欄可不同，要看欄頂的星期名稱。",
+      "new": "一星期七天，星期日後又是星期一。先看月曆欄頂，首欄的星期可不同。",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-ruler.js",
+      "old": "First measure your own thumb width or hand span. In this example, a pupil’s hand span is about 10 cm. Yours may be different.",
+      "new": "Measure your thumb width or hand span first. This pupil’s hand span is about 10 cm; yours may differ.",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-ruler.js",
+      "old": "先量自己的拇指闊度或手掌跨度。例子中，一位學生的手掌跨度約10厘米。你的可能不同。",
+      "new": "先量自己的拇指闊度或手掌跨度。這位學生的手掌跨度約10厘米，你的可不同。",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-money.js",
+      "old": "Read $4.20 as four dollars and twenty cents. Say the price aloud. You do not need to write a price or explain decimal places.",
+      "new": "Say $4.20 aloud: four dollars and twenty cents. No price writing or decimal-place explanation is needed.",
+      "occurrences": 1
+    },
+    {
+      "file": "learn-money.js",
+      "old": "把$4.20讀作四元二十分，也可說四元二毫。試讀出來，不用寫價錢或解釋小數位。",
+      "new": "讀出$4.20：四元二十分，或四元二毫。不用寫價錢或解釋小數位。",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-minutes-data.js",
+      "old": "Use a real clock or stopwatch to measure a safe activity. Start at the adult’s signal and read the elapsed minutes at the stop signal. The adult chooses an exact whole-minute interval, at most 60, without giving you its value first.",
+      "new": "Time a safe activity with a real clock or stopwatch. Start and stop at an adult’s signals; read elapsed minutes. The adult secretly chooses a whole-minute interval of at most 60 minutes.",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-minutes-data.js",
+      "old": "用真正鐘或秒錶量安全活動，收到成人訊號便開始，停止時讀經過分鐘。成人選不超過60的整分鐘時距，事前不告訴你數值。",
+      "new": "用真鐘或秒錶量安全活動。按成人訊號開始、停止，讀經過分鐘。成人預選不超過60的整分鐘時距，先不說答案。",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-metres-data.js",
+      "old": "Choose a NEW long object and a NEW straight distance. Use your calibrated body reference to estimate before taking out the measuring tool. Say about how many reference lengths fit and record the estimate with a unit.",
+      "new": "Choose a new long object and straight distance. Before using tools, estimate with your measured body reference. Say how many reference lengths fit; record the estimate and unit.",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-metres-data.js",
+      "old": "選一件新的長物件和一段新的直線距離，先用已校準的身體參考估計，之後才用量具。說大約相當於多少個參考長度，附單位記下估計。",
+      "new": "選新的長物件和直線距離。未用量具前，用已量度的身體參考估計，說相當於多少個參考長度，記下估計及單位。",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-arithmetic-data.js",
+      "old": "After learning exact calculation, use easy nearby amounts to predict. For 287 + 196, think about 300 + 200, about 500. Both actual addends are smaller, so the exact sum must be below 500. This rules out 883.",
+      "new": "After exact calculation practice, estimate 287 + 196 using 300 + 200 = 500. Both addends were increased, so the exact sum is below 500. It cannot be 883.",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-arithmetic-data.js",
+      "old": "學會準確計算後，可用附近容易計算的數預測。287＋196可想作約300＋200，即約500。兩個實際加數都較小，準確答案必少於500，所以不可能是883。",
+      "new": "先學準確計算，再用300＋200＝500估287＋196。兩個加數都調大了，準確和必小於500，不會是883。",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-metres-data.js",
+      "old": "A metre ruler, suitable tape or metric trundle wheel can help with longer measurements. Choose from available tools and explain how your method fits the object or ground route. More than one choice can work.",
+      "new": "Choose a metre ruler, suitable tape or metric trundle wheel for a longer measurement. Explain how it suits the object or ground route. Several choices may work.",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-metres-data.js",
+      "old": "米尺、合適捲尺或公制測距輪可量較長的長度。按物件或地面路線，從現有量具中選擇並解釋方法，可有不止一種可行選擇。",
+      "new": "量較長的長度，可選米尺、合適捲尺或公制測距輪。說明怎樣配合物件或地面路線，可有多種可行選擇。",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-directions-data.js",
+      "old": "With an adult, read the instructions for your compass. Identify its north-seeking needle end: do not assume every instrument uses the same colour. Hold the compass level and wait for the needle to settle.",
+      "new": "Read the compass instructions with an adult. Find the north-seeking end; colours vary. Hold it level and wait for the needle to settle.",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-directions-data.js",
+      "old": "與成人看指南針說明，辨認指向北的指針端；不要假設各儀器顏色相同。拿平指南針，等指針穩定。",
+      "new": "與成人看指南針說明，找指北端；顏色可不同。拿平，等指針穩定。",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-directions-data.js",
+      "old": "Facing north, a quarter-turn right faces east. Facing south, a quarter-turn right faces west. Compass directions stay fixed while your facing direction changes. Try the buttons; the model gives no marks.",
+      "new": "Try a quarter-turn right: north → east; south → west. Your facing changes; compass directions stay fixed. The model gives no marks.",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-directions-data.js",
+      "old": "面北向右轉四分之一圈便面東，面南向右轉四分之一圈便面西。方位不變，面向改變。試按鈕，模型不給分。",
+      "new": "試向右轉四分之一圈：面北→面東，面南→面西。面向改變，方位不變；模型不給分。",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-metres-data.js",
+      "old": "After using real tools to measure lengths and distances, choose your arm span, arm length or a normal pace as a handy personal reference. People’s bodies differ; do not assume it is one metre.",
+      "new": "Measure lengths and distances with real tools first. Then choose your arm span, arm length or normal pace as a reference. Measure it: bodies differ, so it may not be one metre.",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-metres-data.js",
+      "old": "先用真正量具量過長度與距離，再選臂展、手臂長或正常步幅作方便的個人參考。人人身體不同，不要假定是一米。",
+      "new": "先用真量具量長度及距離，再選臂展、手臂長或正常步幅作參考。要量一量，人人不同，未必是一米。",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-change-data.js",
+      "old": "A library has 625 books. Pupils borrow 178, then return 96. After borrowing, 447 are on the shelves; after returning, 543 are there. Subtract for books leaving, then add for books returning.",
+      "new": "A library has 625 books. Borrow 178: 447 remain. Return 96: now 543. Subtract books leaving; add books returning.",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-change-data.js",
+      "old": "圖書館有625本書，學生借走178本，再歸還96本。借出後架上447本，歸還後543本。借走用減，歸還用加。",
+      "new": "圖書館有625本書，借走178本剩447本，歸還96本後有543本。借走用減，歸還用加。",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-faces-data.js",
+      "old": "First decide prism or pyramid. Then look at the selected base: triangle → triangular; quadrilateral → quadrilateral; pentagon → pentagonal; hexagon → hexagonal. Use both parts of the name.",
+      "new": "Choose prism or pyramid. Add the selected base name: triangle → triangular; quadrilateral → quadrilateral; pentagon → pentagonal; hexagon → hexagonal.",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-faces-data.js",
+      "old": "先辨認柱體或錐體，再看指定的底：三角形、四邊形、五邊形或六邊形，分別配上三角、四角、五角或六角。名稱要包括兩部分。",
+      "new": "先分柱體或錐體，再看指定的底是三角、四邊、五邊或六邊形，配上三角、四角、五角或六角。名稱包括兩部分。",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-quads-data.js",
+      "old": "Choose a square or a rectangle and draw its first side AB. On grid paper choose a length in grid steps; on blank paper use a ruler. For this rectangle example choose 6 steps by 3 steps.",
+      "new": "Choose a square or rectangle. Draw side AB using grid steps or, on blank paper, a ruler. This rectangle is 6 steps by 3 steps.",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-quads-data.js",
+      "old": "選正方形或長方形，先畫AB。在方格紙用格數選長度，白紙則用間尺。這長方形例子選6格乘3格。",
+      "new": "選正方形或長方形，先畫AB。方格紙用格數，白紙用間尺。這長方形是6格乘3格。",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-change-data.js",
+      "old": "After exact practice, try an estimate before calculating. For 798 − 296, nearby easy numbers 800 − 300 give about 500. Now calculate exactly: 502. The estimate helps check the size.",
+      "new": "After exact practice, estimate 798 − 296 with 800 − 300 = 500. Then calculate: 502. Use the estimate to check its size.",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-change-data.js",
+      "old": "練習準確計算後，試先估算。798－296可用附近容易算的800－300，約500，再準確計算得502。估算可檢查答案大小。",
+      "new": "先練準確計算，再用800－300＝500估798－296，然後精算得502。用估算檢查大小。",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-division-data.js",
+      "old": "In 14 ÷ 3 = 4 remainder 2, 14 is the dividend (starting total), ÷ the division sign, 3 the divisor, 4 the quotient and 2 the remainder. Say what those numbers mean for your objects.",
+      "new": "14 ÷ 3 = 4 remainder 2: 14 is the dividend (total), ÷ the division sign, 3 the divisor, 4 the quotient, 2 the remainder. Explain each using objects.",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-division-data.js",
+      "old": "14÷3＝4，餘2：14是被除數（起始總數），÷是除號，3是除數，4是商，2是餘數。用實物情境說明各數意思。",
+      "new": "14÷3＝4餘2：14是被除數（總數），÷是除號，3是除數，4是商，2是餘數。用實物解釋。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-fractions-data.js",
+      "old": "Take equal-sized strips. Mark one half on one. Fold another into fourths and mark two fourths. Align their ends and overlay: the marked amounts match, so 1/2 and 2/4 are equivalent fractions. Three sixths covers the same amount too.",
+      "new": "Use equal-sized strips. Mark 1/2 on one; fold another into fourths and mark 2/4. Align and overlay: the marked amounts match. They are equivalent fractions: 1/2 = 2/4 = 3/6.",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-fractions-data.js",
+      "old": "用同大的紙帶，一條標記二分之一，另一條摺成四等份並標記兩份。把兩端對齊重疊，標記的量相同，所以1/2和2/4是等值分數，3/6也覆蓋相同的量。",
+      "new": "用同大紙帶：一條標1/2，另一條摺四等份、標2/4。兩端對齊重疊，標記的量相同，是等值分數：1/2＝2/4＝3/6。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-mixed-data.js",
+      "old": "Use this lesson after you can explain the exact methods. Choose convenient nearby numbers and record an estimate and reason before your exact work. For 198 + 302 − 97, using 200 + 300 − 100 gives about 400; the exact answer is 403.",
+      "new": "After explaining exact methods, record an estimate and reason before calculating. For 198 + 302 − 97, use 200 + 300 − 100 = 400. Exact answer: 403.",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-mixed-data.js",
+      "old": "能解釋準確方法後才用這課。先選相近方便數，記估計及理由，再準確計算。198 + 302 − 97可估200 + 300 − 100，約400；準確答案403。",
+      "new": "先懂得解釋準確方法，再記估計及理由，然後精算。198 + 302 − 97可用200 + 300 − 100＝400估算，準確答案403。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-length-data.js",
+      "old": "Use units that suit the object and purpose: mm for a tiny detail, cm for a small object, m for a room, km for a long route. Other units can also be correct if the number and precision suit the purpose. Always record the unit.",
+      "new": "Choose units for the object and purpose: mm for tiny details, cm for small objects, m for rooms, km for long routes. Other units can work if the value and precision fit. Always write the unit.",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-length-data.js",
+      "old": "單位應配合物件及目的：毫米量微小部分、厘米量小物件、米量房間、公里量長路程。若數值及精確程度適合，其他單位也可正確。記錄時必須寫單位。",
+      "new": "按物件及目的選單位：毫米量細節、厘米量小物件、米量房間、公里量長路程。數值及精度適合時，也可用其他單位。必須寫單位。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-capacity-data.js",
+      "old": "Measure familiar containers first to build a reference. Then estimate a NEW container before measuring it. Keep your original estimate; measure, compare and explain any difference. An estimate is not an exact measured result.",
+      "new": "Measure familiar containers to build a reference. Estimate a new container before measuring. Keep the estimate; compare with the measurement and explain differences. An estimate is not an exact measurement.",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-capacity-data.js",
+      "old": "先量熟悉的容器建立參考，再估計新容器，然後才量度。保留原估計，量度後比較並解釋差異。估計並非準確量度結果。",
+      "new": "先量熟悉容器作參考，再估新容器才量度。保留估計，與實測比較，解釋差異。估計不是準確量度。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-length-data.js",
+      "old": "Compare numbers only after checking that their units match. A 4 km tunnel is longer than a 3 km tunnel; a 4 km route is farther than a 3 km route. Length of an object and distance along a route are different descriptions.",
+      "new": "Check that units match before comparing. A 4 km tunnel is longer than a 3 km tunnel; a 4 km route is farther than a 3 km route. Distinguish object length from route distance.",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-length-data.js",
+      "old": "先確認單位相同，再比較數字。4公里隧道比3公里隧道長；4公里路程比3公里路程遠。物件長度與沿路線的距離是不同描述。",
+      "new": "先核對單位相同。4公里隧道比3公里隧道長；4公里路程比3公里路程遠。分清物件長度與路程距離。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-multiply-data.js",
+      "old": "Use this lesson after you can calculate exact products. For 297 × 3, using 300 gives about 900; the exact product is 891. Using a larger positive factor makes a larger product, so this estimate is above the exact answer.",
+      "new": "Practise exact products first. For 297 × 3, estimate with 300 × 3 = 900; exact product: 891. The positive factor increased, so this estimate is too high.",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-multiply-data.js",
+      "old": "能計算準確的積後才用這一課。297 × 3可用300估算，約為900；準確積是891。正因數變大，積也變大，因此這個估計比準確答案大。",
+      "new": "先練準確乘法。297 × 3可用300 × 3＝900估算，準確積891。正因數調大了，估計便偏大。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-fractions-data.js",
+      "old": "Three marked parts out of four equal parts are three quarters, written 3/4. The numerator 3 counts the selected parts. The denominator 4 counts all equal parts of this whole. The fraction line separates the two numbers.",
+      "new": "3/4 means three quarters: three of four equal parts. Numerator 3: selected parts. Denominator 4: all equal parts of the whole. The fraction line separates them.",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-fractions-data.js",
+      "old": "四等份中選三份，讀作四分之三，寫作3/4。分子3表示選了多少份，分母4表示整體分成多少等份，分數線分開兩數。",
+      "new": "3/4讀作四分之三：四等份選三份。分子3是選取份數，分母4是整體的等份數，分數線分開兩數。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-quads-data.js",
+      "old": "Draw a straight line. Place an edge of a set square on it, then put a ruler against another edge as a guide. Hold the ruler fixed. Slide the set square along the ruler without turning it, and draw along the same edge.",
+      "new": "Draw a line. Put one set-square edge on it and a ruler against another edge. Hold the ruler still. Slide the set square without turning; draw along the same edge.",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-quads-data.js",
+      "old": "先畫一直線，把三角尺的一邊貼在線上，再把直尺貼住另一邊作導引。固定直尺，沿直尺滑動三角尺而不轉動它，再沿同一邊畫線。",
+      "new": "畫一直線，把三角尺一邊貼線，另一邊靠直尺。固定直尺，滑動三角尺而不轉動，沿同一邊畫線。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-bars-data.js",
+      "old": "Choose a familiar question and non-overlapping categories. Record each observation once, without names. Keep the raw responses. Group tally marks in fives or use the five strokes of 正, then write the frequency table.",
+      "new": "Choose a familiar question with non-overlapping categories. Record each observation once, without names; keep raw responses. Tally in fives or use the five strokes of 正, then write the frequency table.",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-bars-data.js",
+      "old": "選熟悉問題及不重疊類別，不記姓名，每項觀察只記一次，保留原回應。畫記每五個成組，或用「正」的五筆，再寫次數表。",
+      "new": "選熟悉問題及不重疊類別。每項只記一次，不記姓名，保留原回應。每五個成組畫記，或用「正」的五筆，再寫次數表。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-time-data.js",
+      "old": "A second is a short unit of time, written s. Watch a real clock or a teacher-set steady signal. The first signal marks the START: zero seconds have elapsed. The next signal one second later marks one elapsed second.",
+      "new": "A second is a short time unit (s). Watch a real clock or teacher-set steady signals. At the first signal, start at zero; the next signal one second later marks one second elapsed.",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-time-data.js",
+      "old": "秒是短時間單位，寫作s。觀察真時鐘或教師設定的穩定訊號。第一個訊號是開始，已過時間為零；一秒後的下一個訊號才表示過了一秒。",
+      "new": "秒是短時間單位（s）。看真鐘或教師設定的穩定訊號：首個訊號由零開始，一秒後下個訊號才過了一秒。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-division-data.js",
+      "old": "After practising exact division, use a nearby easily divided number. For 248 ÷ 5, 250 ÷ 5 = 50 is a useful estimate. Exact division gives 49 remainder 3. The estimate is near, not the exact quotient and remainder.",
+      "new": "Practise exact division first. Estimate 248 ÷ 5 with the nearby 250 ÷ 5 = 50. Exact result: 49 remainder 3. The estimate is close, but is not the exact quotient and remainder.",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-division-data.js",
+      "old": "練習準確除法後，選附近容易整除的數。248 ÷ 5可用250 ÷ 5 = 50估算；準確結果是49餘3。估計是接近值，並非準確商及餘數。",
+      "new": "先練準確除法，再用附近的250 ÷ 5 = 50估248 ÷ 5。準確結果49餘3。估計接近，但不是準確商及餘數。",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-fractions-data.js",
+      "old": "The outline names one whole set. If it contains 12 identical counters and 3 are marked, the marked part is 3/12 of this set. Count every counter inside the outline for the denominator, including unmarked counters.",
+      "new": "The outline shows one whole set: 12 identical counters, 3 marked. The marked part is 3/12. For the denominator, count all counters inside, marked and unmarked.",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-fractions-data.js",
+      "old": "框內一組就是整體。若有12粒相同圓片，其中3粒有標記，標記部分是這組的3/12。分母要數框內全部圓片，包括未標記的。",
+      "new": "框內12粒相同圓片是一個整體，3粒有標記，就是3/12。分母要數框內全部，包括有標記和未標記的。",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-learn.js",
+      "old": "Try it together",
+      "new": "Try together",
+      "occurrences": 1
+    },
+    {
+      "file": "p2-learn.js",
+      "old": "一起試試",
+      "new": "一起試",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-learn.js",
+      "old": "Try two guided examples",
+      "new": "Try together",
+      "occurrences": 1
+    },
+    {
+      "file": "p3-learn.js",
+      "old": "試兩道引導例題",
+      "new": "一起試",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-learn.js",
+      "old": "Try two guided examples",
+      "new": "Try together",
+      "occurrences": 1
+    },
+    {
+      "file": "p4-learn.js",
+      "old": "試兩道引導例題",
+      "new": "一起試",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-learn.js",
+      "old": "Try two guided examples",
+      "new": "Try together",
+      "occurrences": 1
+    },
+    {
+      "file": "p5-learn.js",
+      "old": "試兩道引導例題",
+      "new": "一起試",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-learn.js",
+      "old": "Try two guided examples",
+      "new": "Try together",
+      "occurrences": 1
+    },
+    {
+      "file": "p6-learn.js",
+      "old": "試兩道引導例題",
+      "new": "一起試",
+      "occurrences": 1
+    }
+  ],
+  "sourceFiles": [
+    "learn-flat.js",
+    "learn-groups.js",
+    "learn-hundred.js",
+    "learn-money.js",
+    "learn-relations.js",
+    "learn-ruler.js",
+    "learn-time.js",
+    "p2-arithmetic-data.js",
+    "p2-change-data.js",
+    "p2-directions-data.js",
+    "p2-division-data.js",
+    "p2-faces-data.js",
+    "p2-learn.js",
+    "p2-metres-data.js",
+    "p2-minutes-data.js",
+    "p2-quads-data.js",
+    "p3-bars-data.js",
+    "p3-capacity-data.js",
+    "p3-division-data.js",
+    "p3-fractions-data.js",
+    "p3-learn.js",
+    "p3-length-data.js",
+    "p3-mixed-data.js",
+    "p3-multiply-data.js",
+    "p3-quads-data.js",
+    "p3-time-data.js",
+    "p4-learn.js",
+    "p5-learn.js",
+    "p6-learn.js"
+  ],
+  "entries": [
+    "index.html",
+    "learn.html",
+    "p1-review.html",
+    "p2-learn.html",
+    "p3-learn.html",
+    "p4-learn.html",
+    "p5-learn.html",
+    "p6-learn.html",
+    "progress.html"
+  ],
+  "auditedLessons": 468,
+  "changedOpenings": 36
+}

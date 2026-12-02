@@ -1,0 +1,176 @@
+{
+  "stage": "739 local cases verified; public verification pending",
+  "baseline": "99e47ba0330a3a968d7012c0d7814d1cc366010c",
+  "audit": {
+    "lessons": 468,
+    "byGrade": {
+      "1": 45,
+      "2": 90,
+      "3": 78,
+      "4": 93,
+      "5": 69,
+      "6": 93
+    },
+    "loadErrors": []
+  },
+  "changedOpenings": 36,
+  "literalChanges": 82,
+  "development": {
+    "fullRun": {
+      "count": 82,
+      "failed": [
+        {
+          "name": "Opening zh pricetags",
+          "error": "next teaching step remains"
+        }
+      ],
+      "restored": true,
+      "normalUnchanged": true
+    },
+    "exactDiagnosticRerun": {
+      "name": "Opening zh pricetags",
+      "pass": false
+    },
+    "cause": "The unchanged second Chinese teaching step begins with a space. Rendered innerText trims it. The assertion now trims the expected text; native step navigation and wording were correct.",
+    "resolution": "Full suite rerun after fixture correction; no learner-source fix needed."
+  },
+  "limitations": "Source and selected browser checks; pupil trials, independent language review, screen-reader listening and physical printing remain unobserved.",
+  "local": {
+    "wording": {
+      "done": true,
+      "count": 82,
+      "failed": [],
+      "normalCount": 0,
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "lower": {
+      "done": true,
+      "count": 249,
+      "failed": [],
+      "normalCount": 0,
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "upper": {
+      "done": true,
+      "count": 408,
+      "failed": [],
+      "normalCount": 0,
+      "normalUnchanged": true,
+      "restored": true,
+      "note": "Fresh full run after earlier final result was lost to idle unload; interrupted run excluded."
+    },
+    "exactReruns": {
+      "wording": [],
+      "lower": [],
+      "upper": []
+    },
+    "distinctCasesVerified": 739
+  },
+  "sourceValidation": {
+    "baseline": "99e47ba0330a3a968d7012c0d7814d1cc366010c",
+    "modified": [
+      "README.md",
+      "index.html",
+      "learn-flat.js",
+      "learn-groups.js",
+      "learn-hundred.js",
+      "learn-money.js",
+      "learn-relations.js",
+      "learn-ruler.js",
+      "learn-time.js",
+      "learn.html",
+      "p1-review.html",
+      "p2-arithmetic-data.js",
+      "p2-change-data.js",
+      "p2-directions-data.js",
+      "p2-division-data.js",
+      "p2-faces-data.js",
+      "p2-learn.html",
+      "p2-learn.js",
+      "p2-metres-data.js",
+      "p2-minutes-data.js",
+      "p2-quads-data.js",
+      "p3-bars-data.js",
+      "p3-capacity-data.js",
+      "p3-division-data.js",
+      "p3-fractions-data.js",
+      "p3-learn.html",
+      "p3-learn.js",
+      "p3-length-data.js",
+      "p3-mixed-data.js",
+      "p3-multiply-data.js",
+      "p3-quads-data.js",
+      "p3-time-data.js",
+      "p4-learn.html",
+      "p4-learn.js",
+      "p5-learn.html",
+      "p5-learn.js",
+      "p6-learn.html",
+      "p6-learn.js",
+      "progress.html",
+      "tests/learner-focus-preserved.json"
+    ],
+    "added": [
+      "planning/teaching-openings-changes.json",
+      "planning/teaching-openings-evidence.json",
+      "planning/teaching-openings-release.md",
+      "tests/teaching-opening-browser.js",
+      "tests/teaching-opening-copy.json",
+      "tests/teaching-opening.html"
+    ],
+    "removed": [],
+    "protectedFiles": 1453,
+    "relativeLinks": 430,
+    "gates": [
+      "Reversing only the listed whole-string edits exactly restores every changed JavaScript source",
+      "Edited JavaScript parses",
+      "HTML changes only version the exact changed scripts",
+      "All other inherited files are byte-identical, including every store and model",
+      "Assessment questions, answers, IDs, required fields and logic unchanged by the reversible edit list"
+    ],
+    "literalChanges": 82,
+    "occurrences": 82
+  },
+  "focusStaticGatesPassed": 6,
+  "manualLocal": {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "p1English": {
+      "lesson": "parity",
+      "opening": "Pair real counters. Eight makes complete pairs: even. Nine leaves one alone: odd.",
+      "nextAndPreviousClicked": true,
+      "horizontalOverflow": false,
+      "screenshot": "screenshot-2026-12-02T05-35-12-456Z-2d308269.png"
+    },
+    "p3Chinese": {
+      "lesson": "p3-modelequivalence",
+      "equalSizedWholeAndEquivalencePreserved": true,
+      "modelUnpaged": true,
+      "tryTogetherClicked": true,
+      "nativeStageAfterClick": "together",
+      "horizontalOverflow": false,
+      "screenshot": "screenshot-2026-12-02T05-35-34-876Z-9b60fdcb.png"
+    },
+    "interruptedRunTestKeysRemoved": 4,
+    "knownEmptyLocalBaselineRestoredAfterInterruption": true,
+    "manualTestKeysRemoved": 1,
+    "restored": true
+  },
+  "interruptedRun": {
+    "suite": "upper",
+    "lastObservedCount": 205,
+    "lastObservedFailures": [
+      {
+        "name": "Route en P4 area",
+        "error": "Navigation timeout p4-learn.html {\"lang\":\"en\",\"path\":\"area\",\"lesson\":\"p4-coversurface\",\"stage\":\"easy\"}"
+      }
+    ],
+    "status": "Final result unavailable after unexpectedly long wait and browser idle unload. The page automatically reloaded and began a fresh full run. This interrupted run is excluded from final counts.",
+    "initialLocalOriginRecordCount": 0,
+    "cleanup": "After the fresh run, confirm the dedicated local origin is restored to its known empty baseline."
+  }
+}
