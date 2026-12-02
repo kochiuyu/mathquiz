@@ -30,6 +30,8 @@ function mount(){
    link.textContent=L(topic.lessons[i].title);
    let number=card.querySelector('.path-number');if(!number){number=make('span','path-number');card.prepend(number);}
    number.textContent=String(i+1).padStart(2,'0');number.setAttribute('aria-hidden','true');
+   const picture=window.MathQuizLessonGraphics?.render(topic.lessons[i].id);
+   if(picture){const art=make('span','mq-lesson-art'),seq=make('span','mq-lesson-seq',number.textContent);art.innerHTML=picture;number.replaceChildren(art,seq);number.classList.add('mq-illustrated-number');card.classList.add('mq-lesson-has-art');}
    const levels=card.querySelector('.path-levels');if(levels){const d=make('details','mq-tile-progress');d.append(make('summary','',T('Practice progress','練習進度')));levels.before(d);d.append(levels);}
   }
   const welcome=main.querySelector('.learn-welcome');
@@ -54,7 +56,7 @@ function mount(){
  const G=window.MathQuizGraphics;
  if(G){
   document.body.dataset.mqFamily=G.spec(ui.grade,topic.id).family;
-  const art=make('span','mq-title-art');art.setAttribute('aria-hidden','true');art.innerHTML=G.topic(ui.grade,topic.id);
+  const art=make('span','mq-title-art');art.setAttribute('aria-hidden','true');const lessonArt=index>=0&&['learn','together','practice','easy','normal','difficult'].includes(p.get('stage')||'learn')?window.MathQuizLessonGraphics?.render(topic.lessons[index].id):'';art.innerHTML=lessonArt||G.topic(ui.grade,topic.id);if(lessonArt)art.classList.add('mq-specific-lesson');
   const title=make('span','mq-title-text',heading.textContent);heading.replaceChildren(art,title);heading.classList.add('mq-illustrated-title');
   main.querySelectorAll('.mqui-steps a').forEach((a,i)=>{const picture=make('span','mq-stage-picture');picture.setAttribute('aria-hidden','true');picture.innerHTML=G.svg(['learn','together','practise'][i]);a.prepend(picture);});
   const select=document.querySelector('.mqui-header .mq-person select');

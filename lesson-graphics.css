@@ -1,0 +1,19 @@
+/* Lesson pictures keep the native card number and route. No status is inferred from artwork. */
+.mq-lesson-art{display:block;width:100%;height:100%;pointer-events:none}
+@media screen{
+.mq-topic .mq-lesson-grid>li.mq-lesson-has-art{grid-template-columns:72px minmax(0,1fr);column-gap:16px;padding:20px}
+.mq-topic .mq-lesson-grid .path-number.mq-illustrated-number{display:flex;flex-direction:column;align-items:center;gap:5px;width:72px;height:auto;border:0;background:transparent;border-radius:0;grid-row:1 / span 4}
+.mq-topic .mq-illustrated-number .mq-lesson-art{width:72px;height:65px;border-radius:16px;background:var(--mq-tint);padding:3px}
+.mq-topic .mq-lesson-seq{font-size:.72rem;font-weight:750;letter-spacing:.05em;line-height:1;color:#4b6471}
+.mq-topic .mq-title-art.mq-specific-lesson{width:72px;height:66px;padding:3px;border-radius:17px}
+.mq-topic .mq-lesson-has-art .mq-lesson-link{min-height:44px}
+.mq-topic .mq-lesson-has-art .mq-lesson-link:before{content:'';position:absolute;inset:0;z-index:1;border-radius:inherit}
+.mq-topic .mq-lesson-has-art .mq-tile-progress{position:relative;z-index:2}
+}
+@media screen and (max-width:520px){
+.mq-topic .mq-lesson-grid>li.mq-lesson-has-art{grid-template-columns:58px minmax(0,1fr);column-gap:12px;padding:15px}
+.mq-topic .mq-lesson-grid .path-number.mq-illustrated-number{width:58px}
+.mq-topic .mq-illustrated-number .mq-lesson-art{width:58px;height:54px;padding:1px;border-radius:13px}
+.mq-topic .mq-title-art.mq-specific-lesson{width:55px;height:51px;padding:1px;border-radius:13px}
+}
+@media print{.mq-lesson-art,.mq-lesson-illustration{display:none!important}.mq-illustrated-number{display:inline!important}.mq-lesson-seq{display:inline!important}}
