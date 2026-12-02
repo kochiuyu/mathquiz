@@ -1,0 +1,1447 @@
+{
+  "date": "2026-12-03",
+  "baseline": "e56c25dd3273bb6b9497ec93579be559b8e67541",
+  "scope": {
+    "rootHtml": 27,
+    "activityHtml": 85,
+    "publicHtmlTotal": 112,
+    "languages": [
+      "en",
+      "zh-HK"
+    ]
+  },
+  "findings": [
+    {
+      "issue": "Legacy practice/resource pages used a different serif heading, beige screen background and expanded navigation.",
+      "change": "Shared screen typography, colour, rounded controls, linked brand and compact More menu."
+    },
+    {
+      "issue": "Practice skill forms and paper links dropped the explicit pupil/test context.",
+      "change": "Native route builders carry valid pupil and test parameters without changing question generation or marking."
+    },
+    {
+      "issue": "The homepage badge link did not follow a newly selected year.",
+      "change": "Badge link includes the current year."
+    },
+    {
+      "issue": "Legacy quiz return navigation led to the resource library instead of the practice-skill chooser.",
+      "change": "Return link names and opens the skill chooser with year/unit/level context."
+    },
+    {
+      "issue": "Review pages repeated year/topic controls and generic learning-map links.",
+      "change": "Keep one compact header menu and a direct year-topics return; retain lesson-specific revisit links."
+    },
+    {
+      "issue": "The resource library's late rendering could miss the shared layer during iframe navigation.",
+      "change": "Boot as soon as the end-of-body script has a body; restore the shared body marker if a native renderer replaces it. Final asset URLs are refreshed."
+    }
+  ],
+  "initialLocalRun": {
+    "cases": 182,
+    "passed": 180,
+    "failures": [
+      {
+        "name": "coverage.html en",
+        "error": "Navigation timeout"
+      },
+      {
+        "name": "coverage.html zh",
+        "error": "Navigation timeout"
+      }
+    ],
+    "normalUnchanged": true,
+    "restored": true
+  },
+  "firstSelectiveRerun": {
+    "cases": 20,
+    "passed": 18,
+    "failures": [
+      "coverage.html en",
+      "coverage.html zh"
+    ],
+    "normalUnchanged": true,
+    "restored": true
+  },
+  "subsequentReadinessRerun": {
+    "cases": 20,
+    "passed": 18,
+    "failures": [
+      "coverage.html en",
+      "coverage.html zh"
+    ],
+    "normalUnchanged": true,
+    "restored": true
+  },
+  "bootCorrectionRerun": {
+    "cases": 2,
+    "passed": 1,
+    "failures": [
+      "coverage.html zh"
+    ],
+    "normalUnchanged": true,
+    "restored": true
+  },
+  "chineseExactRerun": {
+    "cases": [
+      {
+        "name": "coverage.html zh",
+        "pass": true
+      }
+    ],
+    "normalUnchanged": true,
+    "restored": true
+  },
+  "limits": [
+    "Browser-emulated phone and desktop layouts, not physical devices.",
+    "Keyboard menu closure and visible focus styling checked; full screen-reader listening and independent accessibility/language review remain pending.",
+    "Existing print rules and question/print markup preserved; physical printing and downloads were not re-certified.",
+    "All public HTML entries and representative dynamic states were reviewed; every generated question combination was not rerun.",
+    "Pupil usability trials are still needed."
+  ],
+  "runtimeCommit": "0dff996a21d3c1171b7182b7310f13921ec1b6b1",
+  "runtimeDeployment": {
+    "status": "success",
+    "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46946080401",
+    "exactCommitObserved": true
+  },
+  "sourceChecks": {
+    "gates": 437,
+    "passed": true,
+    "claims": [
+      "All 112 public HTML entries load exactly one shared screen layer",
+      "HTML text, questions and print markup preserved: coverage.html",
+      "HTML text, questions and print markup preserved: examples.html",
+      "HTML text, questions and print markup preserved: index.html",
+      "HTML text, questions and print markup preserved: learn.html",
+      "HTML text, questions and print markup preserved: p1-levels.html",
+      "HTML text, questions and print markup preserved: p1-review.html",
+      "HTML text, questions and print markup preserved: p1-skill-levels.html",
+      "HTML text, questions and print markup preserved: p2-investigate.html",
+      "HTML text, questions and print markup preserved: p2-learn.html",
+      "HTML text, questions and print markup preserved: p2-review.html",
+      "HTML text, questions and print markup preserved: p2-skill-levels.html",
+      "HTML text, questions and print markup preserved: p3-learn.html",
+      "HTML text, questions and print markup preserved: p3-review.html",
+      "HTML text, questions and print markup preserved: p3-skill-levels.html",
+      "HTML text, questions and print markup preserved: p4-learn.html",
+      "HTML text, questions and print markup preserved: p4-review.html",
+      "HTML text, questions and print markup preserved: p4-skill-levels.html",
+      "HTML text, questions and print markup preserved: p5-learn.html",
+      "HTML text, questions and print markup preserved: p5-review.html",
+      "HTML text, questions and print markup preserved: p5-skill-levels.html",
+      "HTML text, questions and print markup preserved: p6-learn.html",
+      "HTML text, questions and print markup preserved: p6-review.html",
+      "HTML text, questions and print markup preserved: p6-skill-levels.html",
+      "HTML text, questions and print markup preserved: progress.html",
+      "HTML text, questions and print markup preserved: reasoning.html",
+      "HTML text, questions and print markup preserved: skill-levels.html",
+      "HTML text, questions and print markup preserved: smart-practice.html",
+      "HTML text, questions and print markup preserved: activities/p1-2d-shapes.html",
+      "HTML text, questions and print markup preserved: activities/p1-3d-shapes.html",
+      "HTML text, questions and print markup preserved: activities/p1-addition-subtraction-review.html",
+      "HTML text, questions and print markup preserved: activities/p1-directions.html",
+      "HTML text, questions and print markup preserved: activities/p1-early-number-review.html",
+      "HTML text, questions and print markup preserved: activities/p1-inquiry.html",
+      "HTML text, questions and print markup preserved: activities/p1-length-distance-i.html",
+      "HTML text, questions and print markup preserved: activities/p1-length-distance-ii.html",
+      "HTML text, questions and print markup preserved: activities/p1-money.html",
+      "HTML text, questions and print markup preserved: activities/p1-number-sense-review.html",
+      "HTML text, questions and print markup preserved: activities/p1-numbers-oral.html",
+      "HTML text, questions and print markup preserved: activities/p1-time.html",
+      "HTML text, questions and print markup preserved: activities/p2-3d-shapes-ii.html",
+      "HTML text, questions and print markup preserved: activities/p2-3digit-numbers.html",
+      "HTML text, questions and print markup preserved: activities/p2-4digit-numbers.html",
+      "HTML text, questions and print markup preserved: activities/p2-addition-subtraction-ii.html",
+      "HTML text, questions and print markup preserved: activities/p2-addition-subtraction-iii.html",
+      "HTML text, questions and print markup preserved: activities/p2-angles.html",
+      "HTML text, questions and print markup preserved: activities/p2-basic-division.html",
+      "HTML text, questions and print markup preserved: activities/p2-basic-multiplication.html",
+      "HTML text, questions and print markup preserved: activities/p2-directions-ii.html",
+      "HTML text, questions and print markup preserved: activities/p2-inquiry.html",
+      "HTML text, questions and print markup preserved: activities/p2-length-distance-iii.html",
+      "HTML text, questions and print markup preserved: activities/p2-money.html",
+      "HTML text, questions and print markup preserved: activities/p2-pictograms.html",
+      "HTML text, questions and print markup preserved: activities/p2-quadrilaterals-i.html",
+      "HTML text, questions and print markup preserved: activities/p2-time-ii.html",
+      "HTML text, questions and print markup preserved: activities/p3-5digit-numbers.html",
+      "HTML text, questions and print markup preserved: activities/p3-bar-charts-i.html",
+      "HTML text, questions and print markup preserved: activities/p3-capacity.html",
+      "HTML text, questions and print markup preserved: activities/p3-division-i.html",
+      "HTML text, questions and print markup preserved: activities/p3-four-operations-i.html",
+      "HTML text, questions and print markup preserved: activities/p3-fractions-i.html",
+      "HTML text, questions and print markup preserved: activities/p3-inquiry.html",
+      "HTML text, questions and print markup preserved: activities/p3-length-distance-iv.html",
+      "HTML text, questions and print markup preserved: activities/p3-multiplication-i.html",
+      "HTML text, questions and print markup preserved: activities/p3-quadrilaterals-ii.html",
+      "HTML text, questions and print markup preserved: activities/p3-time-iii.html",
+      "HTML text, questions and print markup preserved: activities/p3-time-iv.html",
+      "HTML text, questions and print markup preserved: activities/p3-triangles.html",
+      "HTML text, questions and print markup preserved: activities/p3-weight.html",
+      "HTML text, questions and print markup preserved: activities/p4-area-i.html",
+      "HTML text, questions and print markup preserved: activities/p4-bar-charts-ii.html",
+      "HTML text, questions and print markup preserved: activities/p4-common-multiples-factors.html",
+      "HTML text, questions and print markup preserved: activities/p4-decimals-i.html",
+      "HTML text, questions and print markup preserved: activities/p4-decimals-ii.html",
+      "HTML text, questions and print markup preserved: activities/p4-directions-iii.html",
+      "HTML text, questions and print markup preserved: activities/p4-dissecting-forming.html",
+      "HTML text, questions and print markup preserved: activities/p4-division-ii.html",
+      "HTML text, questions and print markup preserved: activities/p4-four-operations-ii.html",
+      "HTML text, questions and print markup preserved: activities/p4-fractions-ii.html",
+      "HTML text, questions and print markup preserved: activities/p4-inquiry.html",
+      "HTML text, questions and print markup preserved: activities/p4-multiples-factors.html",
+      "HTML text, questions and print markup preserved: activities/p4-multiplication-ii.html",
+      "HTML text, questions and print markup preserved: activities/p4-perimeter-i.html",
+      "HTML text, questions and print markup preserved: activities/p4-quadrilaterals-iii.html",
+      "HTML text, questions and print markup preserved: activities/p5-3d-shapes-iii.html",
+      "HTML text, questions and print markup preserved: activities/p5-area-ii.html",
+      "HTML text, questions and print markup preserved: activities/p5-bar-charts-iii.html",
+      "HTML text, questions and print markup preserved: activities/p5-circles.html",
+      "HTML text, questions and print markup preserved: activities/p5-decimals-iii.html",
+      "HTML text, questions and print markup preserved: activities/p5-elementary-algebra.html",
+      "HTML text, questions and print markup preserved: activities/p5-fractions-iii.html",
+      "HTML text, questions and print markup preserved: activities/p5-fractions-iv.html",
+      "HTML text, questions and print markup preserved: activities/p5-fractions-v.html",
+      "HTML text, questions and print markup preserved: activities/p5-inquiry.html",
+      "HTML text, questions and print markup preserved: activities/p5-multi-digit-numbers.html",
+      "HTML text, questions and print markup preserved: activities/p5-simple-equations-i.html",
+      "HTML text, questions and print markup preserved: activities/p5-volume-i.html",
+      "HTML text, questions and print markup preserved: activities/p6-angle-degree.html",
+      "HTML text, questions and print markup preserved: activities/p6-area-iii.html",
+      "HTML text, questions and print markup preserved: activities/p6-averages.html",
+      "HTML text, questions and print markup preserved: activities/p6-broken-line-graphs.html",
+      "HTML text, questions and print markup preserved: activities/p6-decimals-iv.html",
+      "HTML text, questions and print markup preserved: activities/p6-decimals-v.html",
+      "HTML text, questions and print markup preserved: activities/p6-inquiry.html",
+      "HTML text, questions and print markup preserved: activities/p6-percentages-i.html",
+      "HTML text, questions and print markup preserved: activities/p6-percentages-ii.html",
+      "HTML text, questions and print markup preserved: activities/p6-perimeter-ii.html",
+      "HTML text, questions and print markup preserved: activities/p6-pie-charts.html",
+      "HTML text, questions and print markup preserved: activities/p6-simple-equations-ii.html",
+      "HTML text, questions and print markup preserved: activities/p6-speed.html",
+      "HTML text, questions and print markup preserved: activities/p6-statistics.html",
+      "HTML text, questions and print markup preserved: activities/p6-symmetry.html",
+      "HTML text, questions and print markup preserved: activities/p6-volume-ii.html",
+      "Native bank code differs only by navigation context: p1-levels.js",
+      "Native bank code differs only by navigation context: p1-skill-levels.js",
+      "Native bank code differs only by navigation context: p2-skill-levels.js",
+      "Native bank code differs only by navigation context: p3-skill-levels.js",
+      "Native bank code differs only by navigation context: p4-skill-levels.js",
+      "Native bank code differs only by navigation context: p5-skill-levels.js",
+      "Native bank code differs only by navigation context: p6-skill-levels.js",
+      "Native bank code differs only by navigation context: skill-session-ui.js",
+      "Protected native script: activity-ui.js",
+      "Protected native script: adaptation-bank-pictures.js",
+      "Protected native script: adaptation-banks.js",
+      "Protected native script: adaptation-examples.js",
+      "Protected native script: adaptation-pictures.js",
+      "Protected native script: algebra5.js",
+      "Protected native script: algebra6.js",
+      "Protected native script: answer-feedback.js",
+      "Protected native script: area4.js",
+      "Protected native script: badges-data.js",
+      "Protected native script: badges-store.js",
+      "Protected native script: badges-ui.js",
+      "Protected native script: builder-ui.js",
+      "Protected native script: builder.js",
+      "Protected native script: catalogue.js",
+      "Protected native script: data.js",
+      "Protected native script: decimals4.js",
+      "Protected native script: directions4.js",
+      "Protected native script: dissection4.js",
+      "Protected native script: examples-data.js",
+      "Protected native script: examples.js",
+      "Protected native script: fractions4.js",
+      "Protected native script: fractions5.js",
+      "Protected native script: learn-calculate.js",
+      "Protected native script: learn-data.js",
+      "Protected native script: learn-flat.js",
+      "Protected native script: learn-foundations.js",
+      "Protected native script: learn-groups.js",
+      "Protected native script: learn-hundred.js",
+      "Protected native script: learn-inquiry.js",
+      "Protected native script: learn-map.js",
+      "Protected native script: learn-measure.js",
+      "Protected native script: learn-money.js",
+      "Protected native script: learn-positions.js",
+      "Protected native script: learn-relations.js",
+      "Protected native script: learn-review.js",
+      "Protected native script: learn-ruler.js",
+      "Protected native script: learn-solids.js",
+      "Protected native script: learn-store.js",
+      "Protected native script: learn-subtract.js",
+      "Protected native script: learn-time.js",
+      "Protected native script: learn-transfer.js",
+      "Protected native script: learn.js",
+      "Protected native script: learner-catalog.js",
+      "Protected native script: learner-focus.js",
+      "Protected native script: learner-graphics.js",
+      "Protected native script: learner-ui.js",
+      "Protected native script: lesson-graphics-data.js",
+      "Protected native script: lesson-graphics.js",
+      "Protected native script: main.js",
+      "Protected native script: marking.js",
+      "Protected native script: math-format.js",
+      "Protected native script: measures5.js",
+      "Protected native script: measures6.js",
+      "Protected native script: number6.js",
+      "Protected native script: p1-level-data.js",
+      "Protected native script: p1-level-extension.js",
+      "Protected native script: p1-level-measures.js",
+      "Protected native script: p1-level-pictures.js",
+      "Protected native script: p1-level-shapes.js",
+      "Protected native script: p1-skill-data.js",
+      "Protected native script: p1-skill-measures.js",
+      "Protected native script: p1-skill-number.js",
+      "Protected native script: p1-skill-operations.js",
+      "Protected native script: p1-skill-pictures.js",
+      "Protected native script: p1-skill-shapes.js",
+      "Protected native script: p2-angles-data.js",
+      "Protected native script: p2-angles-visuals.js",
+      "Protected native script: p2-arithmetic-data.js",
+      "Protected native script: p2-calendar-data.js",
+      "Protected native script: p2-calendar-visuals.js",
+      "Protected native script: p2-change-data.js",
+      "Protected native script: p2-change-visuals.js",
+      "Protected native script: p2-directions-data.js",
+      "Protected native script: p2-directions-visuals.js",
+      "Protected native script: p2-division-data.js",
+      "Protected native script: p2-division-visuals.js",
+      "Protected native script: p2-faces-data.js",
+      "Protected native script: p2-faces-visuals.js",
+      "Protected native script: p2-facts-data.js",
+      "Protected native script: p2-facts-visuals.js",
+      "Protected native script: p2-inquiry-data.js",
+      "Protected native script: p2-inquiry-store.js",
+      "Protected native script: p2-inquiry.js",
+      "Protected native script: p2-learn-data.js",
+      "Protected native script: p2-learn-store.js",
+      "Protected native script: p2-learn-topics.js",
+      "Protected native script: p2-learn.js",
+      "Protected native script: p2-metres-data.js",
+      "Protected native script: p2-metres-notebook.js",
+      "Protected native script: p2-metres-visuals.js",
+      "Protected native script: p2-minutes-data.js",
+      "Protected native script: p2-minutes-notebook.js",
+      "Protected native script: p2-minutes-visuals.js",
+      "Protected native script: p2-money-data.js",
+      "Protected native script: p2-money-visuals.js",
+      "Protected native script: p2-multiply-data.js",
+      "Protected native script: p2-multiply-visuals.js",
+      "Protected native script: p2-pictograms-data.js",
+      "Protected native script: p2-pictograms-visuals.js",
+      "Protected native script: p2-quads-data.js",
+      "Protected native script: p2-quads-visuals.js",
+      "Protected native script: p2-review-data.js",
+      "Protected native script: p2-review-store.js",
+      "Protected native script: p2-review.js",
+      "Protected native script: p2-skill-data.js",
+      "Protected native script: p2-skill-pictures.js",
+      "Protected native script: p2-skill-seeds.js",
+      "Protected native script: p2-thousands-data.js",
+      "Protected native script: p2-thousands-visuals.js",
+      "Protected native script: p3-bars-data.js",
+      "Protected native script: p3-bars-models.js",
+      "Protected native script: p3-capacity-data.js",
+      "Protected native script: p3-capacity-models.js",
+      "Protected native script: p3-clock24-data.js",
+      "Protected native script: p3-clock24-models.js",
+      "Protected native script: p3-division-data.js",
+      "Protected native script: p3-division-models.js",
+      "Protected native script: p3-fractionops-data.js",
+      "Protected native script: p3-fractionops-models.js",
+      "Protected native script: p3-fractions-data.js",
+      "Protected native script: p3-fractions-models.js",
+      "Protected native script: p3-learn-data.js",
+      "Protected native script: p3-learn-store.js",
+      "Protected native script: p3-learn-topics.js",
+      "Protected native script: p3-learn.js",
+      "Protected native script: p3-length-data.js",
+      "Protected native script: p3-length-models.js",
+      "Protected native script: p3-mixed-data.js",
+      "Protected native script: p3-mixed-models.js",
+      "Protected native script: p3-multiply-data.js",
+      "Protected native script: p3-multiply-models.js",
+      "Protected native script: p3-quads-data.js",
+      "Protected native script: p3-quads-models.js",
+      "Protected native script: p3-review-data.js",
+      "Protected native script: p3-review-store.js",
+      "Protected native script: p3-review.js",
+      "Protected native script: p3-skill-data.js",
+      "Protected native script: p3-skill-pictures.js",
+      "Protected native script: p3-skill-seeds.js",
+      "Protected native script: p3-time-data.js",
+      "Protected native script: p3-time-models.js",
+      "Protected native script: p3-triangles-data.js",
+      "Protected native script: p3-triangles-models.js",
+      "Protected native script: p3-tsa.js",
+      "Protected native script: p3-weight-data.js",
+      "Protected native script: p3-weight-models.js",
+      "Protected native script: p4-area-data.js",
+      "Protected native script: p4-area-models.js",
+      "Protected native script: p4-bars-data.js",
+      "Protected native script: p4-bars-models.js",
+      "Protected native script: p4-common-data.js",
+      "Protected native script: p4-common-models.js",
+      "Protected native script: p4-cutbuild-data.js",
+      "Protected native script: p4-cutbuild-models.js",
+      "Protected native script: p4-decimalops-data.js",
+      "Protected native script: p4-decimalops-models.js",
+      "Protected native script: p4-decimals-data.js",
+      "Protected native script: p4-decimals-models.js",
+      "Protected native script: p4-directions-data.js",
+      "Protected native script: p4-directions-models.js",
+      "Protected native script: p4-division-data.js",
+      "Protected native script: p4-division-models.js",
+      "Protected native script: p4-factors-data.js",
+      "Protected native script: p4-factors-models.js",
+      "Protected native script: p4-fractionops-data.js",
+      "Protected native script: p4-fractionops-models.js",
+      "Protected native script: p4-fractions-data.js",
+      "Protected native script: p4-fractions-models.js",
+      "Protected native script: p4-learn-data.js",
+      "Protected native script: p4-learn-store.js",
+      "Protected native script: p4-learn.js",
+      "Protected native script: p4-mixed-data.js",
+      "Protected native script: p4-mixed-models.js",
+      "Protected native script: p4-multiply-models.js",
+      "Protected native script: p4-perimeter-data.js",
+      "Protected native script: p4-perimeter-models.js",
+      "Protected native script: p4-review-data.js",
+      "Protected native script: p4-review-models.js",
+      "Protected native script: p4-review-store.js",
+      "Protected native script: p4-review.js",
+      "Protected native script: p4-shapes-data.js",
+      "Protected native script: p4-shapes-models.js",
+      "Protected native script: p4-skill-data.js",
+      "Protected native script: p4-skill-pictures.js",
+      "Protected native script: p4-skill-seeds.js",
+      "Protected native script: p5-area-data.js",
+      "Protected native script: p5-area-models.js",
+      "Protected native script: p5-area-store.js",
+      "Protected native script: p5-bars-data.js",
+      "Protected native script: p5-bars-models.js",
+      "Protected native script: p5-bars-store.js",
+      "Protected native script: p5-circles-data.js",
+      "Protected native script: p5-circles-models.js",
+      "Protected native script: p5-circles-store.js",
+      "Protected native script: p5-decimalproduct-data.js",
+      "Protected native script: p5-decimalproduct-models.js",
+      "Protected native script: p5-decimalproduct-store.js",
+      "Protected native script: p5-equations-data.js",
+      "Protected native script: p5-equations-models.js",
+      "Protected native script: p5-equations-store.js",
+      "Protected native script: p5-learn-data.js",
+      "Protected native script: p5-learn-store.js",
+      "Protected native script: p5-learn.js",
+      "Protected native script: p5-letters-data.js",
+      "Protected native script: p5-letters-models.js",
+      "Protected native script: p5-letters-store.js",
+      "Protected native script: p5-numbers-models.js",
+      "Protected native script: p5-product-data.js",
+      "Protected native script: p5-product-models.js",
+      "Protected native script: p5-product-store.js",
+      "Protected native script: p5-quotient-data.js",
+      "Protected native script: p5-quotient-models.js",
+      "Protected native script: p5-quotient-store.js",
+      "Protected native script: p5-review-data.js",
+      "Protected native script: p5-review-models.js",
+      "Protected native script: p5-review-store.js",
+      "Protected native script: p5-review.js",
+      "Protected native script: p5-skill-data.js",
+      "Protected native script: p5-skill-pictures.js",
+      "Protected native script: p5-skill-seeds.js",
+      "Protected native script: p5-solids-data.js",
+      "Protected native script: p5-solids-models.js",
+      "Protected native script: p5-solids-store.js",
+      "Protected native script: p5-unlike-data.js",
+      "Protected native script: p5-unlike-models.js",
+      "Protected native script: p5-unlike-store.js",
+      "Protected native script: p5-volume-data.js",
+      "Protected native script: p5-volume-models.js",
+      "Protected native script: p5-volume-store.js",
+      "Protected native script: p6-angles-data.js",
+      "Protected native script: p6-angles-models.js",
+      "Protected native script: p6-angles-store.js",
+      "Protected native script: p6-averages-data.js",
+      "Protected native script: p6-averages-models.js",
+      "Protected native script: p6-averages-store.js",
+      "Protected native script: p6-circlearea-data.js",
+      "Protected native script: p6-circlearea-models.js",
+      "Protected native script: p6-circlearea-store.js",
+      "Protected native script: p6-circumference-data.js",
+      "Protected native script: p6-circumference-models.js",
+      "Protected native script: p6-circumference-store.js",
+      "Protected native script: p6-conversion-data.js",
+      "Protected native script: p6-conversion-models.js",
+      "Protected native script: p6-conversion-store.js",
+      "Protected native script: p6-division-models.js",
+      "Protected native script: p6-equations-data.js",
+      "Protected native script: p6-equations-models.js",
+      "Protected native script: p6-equations-store.js",
+      "Protected native script: p6-learn-data.js",
+      "Protected native script: p6-learn-store.js",
+      "Protected native script: p6-learn-topics.js",
+      "Protected native script: p6-learn.js",
+      "Protected native script: p6-linegraphs-data.js",
+      "Protected native script: p6-linegraphs-models.js",
+      "Protected native script: p6-linegraphs-store.js",
+      "Protected native script: p6-percent-data.js",
+      "Protected native script: p6-percent-models.js",
+      "Protected native script: p6-percent-store.js",
+      "Protected native script: p6-percentuse-data.js",
+      "Protected native script: p6-percentuse-models.js",
+      "Protected native script: p6-percentuse-store.js",
+      "Protected native script: p6-piecharts-data.js",
+      "Protected native script: p6-piecharts-models.js",
+      "Protected native script: p6-piecharts-store.js",
+      "Protected native script: p6-review-data.js",
+      "Protected native script: p6-review-models.js",
+      "Protected native script: p6-review-store.js",
+      "Protected native script: p6-review.js",
+      "Protected native script: p6-skill-data.js",
+      "Protected native script: p6-skill-pictures.js",
+      "Protected native script: p6-skill-seeds.js",
+      "Protected native script: p6-speed-data.js",
+      "Protected native script: p6-speed-models.js",
+      "Protected native script: p6-speed-store.js",
+      "Protected native script: p6-statistics-data.js",
+      "Protected native script: p6-statistics-models.js",
+      "Protected native script: p6-statistics-store.js",
+      "Protected native script: p6-symmetry-data.js",
+      "Protected native script: p6-symmetry-models.js",
+      "Protected native script: p6-symmetry-store.js",
+      "Protected native script: p6-time-data.js",
+      "Protected native script: p6-time-models.js",
+      "Protected native script: p6-time-store.js",
+      "Protected native script: p6-travel-data.js",
+      "Protected native script: p6-travel-models.js",
+      "Protected native script: p6-travel-store.js",
+      "Protected native script: p6-tsa.js",
+      "Protected native script: p6-volume-data.js",
+      "Protected native script: p6-volume-models.js",
+      "Protected native script: p6-volume-store.js",
+      "Protected native script: pdf-export.js",
+      "Protected native script: perimeter4.js",
+      "Protected native script: pupil-ui.js",
+      "Protected native script: quadrilateral4.js",
+      "Protected native script: questions.js",
+      "Protected native script: quiz.js",
+      "Protected native script: reasoning-catalogue.js",
+      "Protected native script: reasoning-data.js",
+      "Protected native script: reasoning.js",
+      "Protected native script: resource-browser.js",
+      "Protected native script: resources.js",
+      "Protected native script: session-ui.js",
+      "Protected native script: shapes-data5.js",
+      "Protected native script: shapes-data6.js",
+      "Protected native script: skill-directory.js",
+      "Protected native script: skill-levels-hub.js",
+      "Protected native script: smart-engine.js",
+      "Protected native script: smart-practice.js",
+      "Protected native script: topic-ui.js",
+      "Protected native script: ui.js",
+      "Existing styles and print rules byte-identical",
+      "Shared layer has no storage or answer side effects",
+      "Native homepage change is only the badge year link",
+      "Native presentation change is only the practice return link",
+      "All changed JavaScript parses"
+    ],
+    "protectedRootScripts": 311,
+    "allExistingStylesIdentical": true
+  },
+  "broadLocalSweep": {
+    "cases": 182,
+    "passed": 181,
+    "failures": [
+      {
+        "name": "coverage.html en",
+        "error": "Rendered page timeout"
+      }
+    ],
+    "normalUnchanged": true,
+    "restored": true,
+    "note": "Broad sweep during end-of-body boot correction and final asset URL refresh. Exact final-asset rerun is recorded separately."
+  },
+  "finalAssetLocalSelection": {
+    "cases": 20,
+    "passed": 19,
+    "failures": [
+      {
+        "name": "coverage.html zh",
+        "error": "Rendered page timeout"
+      }
+    ],
+    "normalUnchanged": true,
+    "restored": true,
+    "assets": "site-consistency-r2",
+    "note": "The exact Chinese resource route is rerun alone after its parallel-iframe timeout."
+  },
+  "finalAssetExactChineseRerun": {
+    "name": "coverage.html zh",
+    "pass": true,
+    "normalUnchanged": true,
+    "restored": true
+  },
+  "nativeLocalSaving": {
+    "source": "Local existing topic-ui browser suite, selected native save-and-remount cases",
+    "cases": [
+      {
+        "name": "P1 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P2 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P3 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P4 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P5 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P6 en save and remount",
+        "pass": true
+      }
+    ],
+    "normalUnchanged": true,
+    "restored": true,
+    "normalRecordCount": 0
+  },
+  "publicBrowser": {
+    "verified": 46,
+    "parallelSweep": {
+      "cases": 44,
+      "passed": 42,
+      "failures": [
+        {
+          "name": "examples.html en",
+          "error": "Rendered page timeout"
+        },
+        {
+          "name": "examples.html zh",
+          "error": "Rendered page timeout"
+        }
+      ],
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "directPageConfirmations": [
+      {
+        "name": "examples.html en",
+        "pass": true,
+        "heading": "Pick a topic. Try a quiz.",
+        "lang": "en",
+        "width": 360,
+        "scrollWidth": 345
+      },
+      {
+        "name": "examples.html zh",
+        "pass": true,
+        "heading": "選個主題，試做小測。",
+        "lang": "zh-HK",
+        "width": 360,
+        "scrollWidth": 345
+      },
+      {
+        "name": "coverage.html en",
+        "pass": true,
+        "heading": "Curriculum & resources",
+        "lang": "en",
+        "width": 360,
+        "scrollWidth": 345
+      },
+      {
+        "name": "coverage.html zh",
+        "pass": true,
+        "heading": "課程及資源",
+        "lang": "zh-HK",
+        "width": 360,
+        "scrollWidth": 345
+      }
+    ],
+    "directPredicates": [
+      "Shared screen layer present",
+      "Visible rendered heading",
+      "System heading font",
+      "No horizontal overflow",
+      "Linked brand retains learner=1",
+      "More menu opens without overflow",
+      "Escape closes the menu",
+      "Correct language and site-consistency-r2 URL observed"
+    ],
+    "additionalAttempt": {
+      "scope": "Sequential iframe examples rerun",
+      "toolBudgetExceeded": true,
+      "resultNotCounted": true,
+      "observedChineseCompletion": {
+        "name": "examples.html zh",
+        "pass": false,
+        "error": "Rendered page timeout",
+        "restored": true,
+        "normalUnchanged": true
+      }
+    },
+    "note": "42 passing parallel cases plus four top-level page confirmations cover 46 distinct routes. The top-level confirmations replace the two failed embedded examples checks and add both coverage languages. They are not described as passing iframe reruns."
+  },
+  "nativePublicSaving": {
+    "verified": 6,
+    "cases": [
+      {
+        "name": "P1 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P2 en save and remount",
+        "pass": false,
+        "error": "Navigation timeout"
+      },
+      {
+        "name": "P3 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P4 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P5 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P6 en save and remount",
+        "pass": true
+      }
+    ],
+    "exactReruns": [
+      {
+        "name": "P2 en save and remount",
+        "pass": true
+      }
+    ],
+    "normalCount": 24,
+    "normalUnchanged": true,
+    "restored": true
+  },
+  "repositoryReadback": {
+    "files": 127,
+    "matched": 127,
+    "onlyDeclaredFilesChanged": true
+  },
+  "publicReadback": {
+    "sha": "0dff996a21d3c1171b7182b7310f13921ec1b6b1",
+    "files": [
+      {
+        "path": "coverage.html",
+        "url": "coverage.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "examples.html",
+        "url": "examples.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "index.html",
+        "url": "index.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "learn.html",
+        "url": "learn.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p1-levels.html",
+        "url": "p1-levels.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p1-review.html",
+        "url": "p1-review.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p1-skill-levels.html",
+        "url": "p1-skill-levels.html?review=0dff996a21",
+        "match": false,
+        "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+      },
+      {
+        "path": "p2-investigate.html",
+        "url": "p2-investigate.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p2-learn.html",
+        "url": "p2-learn.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p2-review.html",
+        "url": "p2-review.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p2-skill-levels.html",
+        "url": "p2-skill-levels.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p3-learn.html",
+        "url": "p3-learn.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p3-review.html",
+        "url": "p3-review.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p3-skill-levels.html",
+        "url": "p3-skill-levels.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p4-learn.html",
+        "url": "p4-learn.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p4-review.html",
+        "url": "p4-review.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p4-skill-levels.html",
+        "url": "p4-skill-levels.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p5-learn.html",
+        "url": "p5-learn.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p5-review.html",
+        "url": "p5-review.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p5-skill-levels.html",
+        "url": "p5-skill-levels.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p6-learn.html",
+        "url": "p6-learn.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p6-review.html",
+        "url": "p6-review.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p6-skill-levels.html",
+        "url": "p6-skill-levels.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "progress.html",
+        "url": "progress.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "reasoning.html",
+        "url": "reasoning.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "skill-levels.html",
+        "url": "skill-levels.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "smart-practice.html",
+        "url": "smart-practice.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p1-2d-shapes.html",
+        "url": "activities/p1-2d-shapes.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p1-3d-shapes.html",
+        "url": "activities/p1-3d-shapes.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p1-addition-subtraction-review.html",
+        "url": "activities/p1-addition-subtraction-review.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p1-directions.html",
+        "url": "activities/p1-directions.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p1-early-number-review.html",
+        "url": "activities/p1-early-number-review.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p1-inquiry.html",
+        "url": "activities/p1-inquiry.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p1-length-distance-i.html",
+        "url": "activities/p1-length-distance-i.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p1-length-distance-ii.html",
+        "url": "activities/p1-length-distance-ii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p1-money.html",
+        "url": "activities/p1-money.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p1-number-sense-review.html",
+        "url": "activities/p1-number-sense-review.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p1-numbers-oral.html",
+        "url": "activities/p1-numbers-oral.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p1-time.html",
+        "url": "activities/p1-time.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p2-3d-shapes-ii.html",
+        "url": "activities/p2-3d-shapes-ii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p2-3digit-numbers.html",
+        "url": "activities/p2-3digit-numbers.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p2-4digit-numbers.html",
+        "url": "activities/p2-4digit-numbers.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p2-addition-subtraction-ii.html",
+        "url": "activities/p2-addition-subtraction-ii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p2-addition-subtraction-iii.html",
+        "url": "activities/p2-addition-subtraction-iii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p2-angles.html",
+        "url": "activities/p2-angles.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p2-basic-division.html",
+        "url": "activities/p2-basic-division.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p2-basic-multiplication.html",
+        "url": "activities/p2-basic-multiplication.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p2-directions-ii.html",
+        "url": "activities/p2-directions-ii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p2-inquiry.html",
+        "url": "activities/p2-inquiry.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p2-length-distance-iii.html",
+        "url": "activities/p2-length-distance-iii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p2-money.html",
+        "url": "activities/p2-money.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p2-pictograms.html",
+        "url": "activities/p2-pictograms.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p2-quadrilaterals-i.html",
+        "url": "activities/p2-quadrilaterals-i.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p2-time-ii.html",
+        "url": "activities/p2-time-ii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p3-5digit-numbers.html",
+        "url": "activities/p3-5digit-numbers.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p3-bar-charts-i.html",
+        "url": "activities/p3-bar-charts-i.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p3-capacity.html",
+        "url": "activities/p3-capacity.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p3-division-i.html",
+        "url": "activities/p3-division-i.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p3-four-operations-i.html",
+        "url": "activities/p3-four-operations-i.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p3-fractions-i.html",
+        "url": "activities/p3-fractions-i.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p3-inquiry.html",
+        "url": "activities/p3-inquiry.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p3-length-distance-iv.html",
+        "url": "activities/p3-length-distance-iv.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p3-multiplication-i.html",
+        "url": "activities/p3-multiplication-i.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p3-quadrilaterals-ii.html",
+        "url": "activities/p3-quadrilaterals-ii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p3-time-iii.html",
+        "url": "activities/p3-time-iii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p3-time-iv.html",
+        "url": "activities/p3-time-iv.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p3-triangles.html",
+        "url": "activities/p3-triangles.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p3-weight.html",
+        "url": "activities/p3-weight.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p4-area-i.html",
+        "url": "activities/p4-area-i.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p4-bar-charts-ii.html",
+        "url": "activities/p4-bar-charts-ii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p4-common-multiples-factors.html",
+        "url": "activities/p4-common-multiples-factors.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p4-decimals-i.html",
+        "url": "activities/p4-decimals-i.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p4-decimals-ii.html",
+        "url": "activities/p4-decimals-ii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p4-directions-iii.html",
+        "url": "activities/p4-directions-iii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p4-dissecting-forming.html",
+        "url": "activities/p4-dissecting-forming.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p4-division-ii.html",
+        "url": "activities/p4-division-ii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p4-four-operations-ii.html",
+        "url": "activities/p4-four-operations-ii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p4-fractions-ii.html",
+        "url": "activities/p4-fractions-ii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p4-inquiry.html",
+        "url": "activities/p4-inquiry.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p4-multiples-factors.html",
+        "url": "activities/p4-multiples-factors.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p4-multiplication-ii.html",
+        "url": "activities/p4-multiplication-ii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p4-perimeter-i.html",
+        "url": "activities/p4-perimeter-i.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p4-quadrilaterals-iii.html",
+        "url": "activities/p4-quadrilaterals-iii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p5-3d-shapes-iii.html",
+        "url": "activities/p5-3d-shapes-iii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p5-area-ii.html",
+        "url": "activities/p5-area-ii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p5-bar-charts-iii.html",
+        "url": "activities/p5-bar-charts-iii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p5-circles.html",
+        "url": "activities/p5-circles.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p5-decimals-iii.html",
+        "url": "activities/p5-decimals-iii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p5-elementary-algebra.html",
+        "url": "activities/p5-elementary-algebra.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p5-fractions-iii.html",
+        "url": "activities/p5-fractions-iii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p5-fractions-iv.html",
+        "url": "activities/p5-fractions-iv.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p5-fractions-v.html",
+        "url": "activities/p5-fractions-v.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p5-inquiry.html",
+        "url": "activities/p5-inquiry.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p5-multi-digit-numbers.html",
+        "url": "activities/p5-multi-digit-numbers.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p5-simple-equations-i.html",
+        "url": "activities/p5-simple-equations-i.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p5-volume-i.html",
+        "url": "activities/p5-volume-i.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p6-angle-degree.html",
+        "url": "activities/p6-angle-degree.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p6-area-iii.html",
+        "url": "activities/p6-area-iii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p6-averages.html",
+        "url": "activities/p6-averages.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p6-broken-line-graphs.html",
+        "url": "activities/p6-broken-line-graphs.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p6-decimals-iv.html",
+        "url": "activities/p6-decimals-iv.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p6-decimals-v.html",
+        "url": "activities/p6-decimals-v.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p6-inquiry.html",
+        "url": "activities/p6-inquiry.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p6-percentages-i.html",
+        "url": "activities/p6-percentages-i.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p6-percentages-ii.html",
+        "url": "activities/p6-percentages-ii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p6-perimeter-ii.html",
+        "url": "activities/p6-perimeter-ii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p6-pie-charts.html",
+        "url": "activities/p6-pie-charts.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p6-simple-equations-ii.html",
+        "url": "activities/p6-simple-equations-ii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p6-speed.html",
+        "url": "activities/p6-speed.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p6-statistics.html",
+        "url": "activities/p6-statistics.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p6-symmetry.html",
+        "url": "activities/p6-symmetry.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "activities/p6-volume-ii.html",
+        "url": "activities/p6-volume-ii.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "site-consistency.css",
+        "url": "site-consistency.css?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "site-consistency.js",
+        "url": "site-consistency.js?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "student-home.js",
+        "url": "student-home.js?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "site-ui.js",
+        "url": "site-ui.js?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p1-levels.js",
+        "url": "p1-levels.js?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p1-skill-levels.js",
+        "url": "p1-skill-levels.js?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p2-skill-levels.js",
+        "url": "p2-skill-levels.js?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p3-skill-levels.js",
+        "url": "p3-skill-levels.js?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p4-skill-levels.js",
+        "url": "p4-skill-levels.js?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p5-skill-levels.js",
+        "url": "p5-skill-levels.js?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "p6-skill-levels.js",
+        "url": "p6-skill-levels.js?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "skill-session-ui.js",
+        "url": "skill-session-ui.js?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "tests/site-consistency.html",
+        "url": "tests/site-consistency.html?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "tests/site-consistency-browser.js",
+        "url": "tests/site-consistency-browser.js?review=0dff996a21",
+        "match": true
+      },
+      {
+        "path": "tests/site-consistency-routes.json",
+        "url": "tests/site-consistency-routes.json?review=0dff996a21",
+        "match": true
+      }
+    ],
+    "assets": [
+      {
+        "path": "site-consistency.css",
+        "url": "site-consistency.css?v=site-consistency-r2",
+        "match": true
+      },
+      {
+        "path": "site-consistency.js",
+        "url": "site-consistency.js?v=site-consistency-r2",
+        "match": true
+      },
+      {
+        "path": "student-home.js",
+        "url": "student-home.js?v=site-consistency-r2",
+        "match": true
+      },
+      {
+        "path": "site-ui.js",
+        "url": "site-ui.js?v=site-consistency-r2",
+        "match": true
+      },
+      {
+        "path": "p1-levels.js",
+        "url": "p1-levels.js?v=site-consistency-r2",
+        "match": true
+      },
+      {
+        "path": "p1-skill-levels.js",
+        "url": "p1-skill-levels.js?v=site-consistency-r2",
+        "match": true
+      },
+      {
+        "path": "p2-skill-levels.js",
+        "url": "p2-skill-levels.js?v=site-consistency-r2",
+        "match": true
+      },
+      {
+        "path": "p3-skill-levels.js",
+        "url": "p3-skill-levels.js?v=site-consistency-r2",
+        "match": true
+      },
+      {
+        "path": "p4-skill-levels.js",
+        "url": "p4-skill-levels.js?v=site-consistency-r2",
+        "match": true
+      },
+      {
+        "path": "p5-skill-levels.js",
+        "url": "p5-skill-levels.js?v=site-consistency-r2",
+        "match": true
+      },
+      {
+        "path": "p6-skill-levels.js",
+        "url": "p6-skill-levels.js?v=site-consistency-r2",
+        "match": true
+      },
+      {
+        "path": "skill-session-ui.js",
+        "url": "skill-session-ui.js?v=site-consistency-r2",
+        "match": true
+      }
+    ],
+    "exactReruns": [
+      {
+        "path": "p1-skill-levels.html",
+        "url": "p1-skill-levels.html?review=0dff996a21",
+        "match": true
+      }
+    ]
+  }
+}

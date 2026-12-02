@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**3 December 2026: whole-site UI consistency review.** [Open MathQuiz](index.html) · [Review and release](planning/site-consistency-release.md) · [Evidence](planning/site-consistency-evidence.json).
+
+All **27 main pages and 85 activity sheets** now share the learner screen identity: matching fonts, headers, form controls and compact menus. Legacy practice, resources, reviews and printing routes keep pupil/language/year context. Duplicate review navigation is reduced; homepage badges follow the selected year. Existing illustrations and specialist mathematical models remain.
+
+437 source gates passed. All 182 selected local routes and 46 public routes were verified with timeout results, reruns and direct-page confirmations retained; native answer saving was checked for all six years locally and publicly. Questions, marking, saved-work stores and existing print CSS are preserved. Details and the scope of manual review are linked above.
+
+**Next unfinished step: pupil usability feedback on the consistent interface, illustrated lessons and revised badges.** Independent accessibility/language review, screen-reader listening, physical-device testing, physical printing and downloadable-PDF re-certification remain pending. This handoff supersedes historical next-step entries below.
+
+## Previous colourful-badge handoff
+
 **3 December 2026: brighter badge artwork across P1–P6.** [My badges](progress.html?year=6) · [Release](planning/badge-colour-release.md) · [Evidence](planning/badge-colour-evidence.json).
 
 All 45 badges have larger colourful pictures, six colour themes and three medal outlines. Earned badges have gold rims, ribbons and a sparkle; upcoming badges keep colourful pictures. Collection cards and badge notifications share the new artwork. Existing badge rules, saved dates, progress and separate pupil slots are preserved.
