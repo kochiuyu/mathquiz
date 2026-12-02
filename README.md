@@ -1,4 +1,14 @@
-# MathQuiz · Hong Kong primary mathematics
+# MathQuiz ? Hong Kong primary mathematics
+
+**2 December 2026: simpler topic and lesson navigation across P1?P6.** [Open MathQuiz](index.html) ? [Release](planning/simple-nav-release.md) ? [Evidence](planning/simple-nav-evidence.json).
+
+Follow **year?s topics ? topic?s lessons ? lesson**. Direct Topics and All lessons links replace the overlapping selectors. Continue names its destination, and the year menu opens the selected year?s topic overview. Pupil and language follow the links; existing lesson content, saved-work rules and Learn ? Try together ? Practise remain.
+
+**776 selected local/live navigation cases verified**, with original harness failures and exact reruns retained. Coverage includes all 89 topic maps and a middle lesson in both languages, complete journeys for each year and shared year menus. Six source gates passed; native curriculum, marking, models and stores are unchanged.
+
+**Next unfinished step: pupil trial of the simpler navigation.** Observe finding a topic, choosing a lesson, returning to all lessons and resuming work. Independent language/accessibility review and physical printing remain pending.
+
+## Previous topic-interior handoff
 
 **2 December 2026: topic interiors improved across all 89 P1–P6 topics.** [P1](learn.html) · [P2](p2-learn.html) · [P3](p3-learn.html) · [P4](p4-learn.html) · [P5](p5-learn.html) · [P6](p6-learn.html) · [Release](planning/topic-ui-release.md) · [Evidence](planning/topic-ui-evidence.json).
 

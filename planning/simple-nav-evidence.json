@@ -1,0 +1,203 @@
+{
+  "scope": "P1?P6 topic and lesson navigation; 89 topic maps and middle lessons in both languages, 12 complete journeys, 20 shared year menus",
+  "distinctCasesPerOrigin": 388,
+  "local": {
+    "normalCount": 0,
+    "normalUnchanged": true,
+    "testRecordsRestored": true,
+    "initial": {
+      "cases": 388,
+      "passed": 384,
+      "failed": [
+        {
+          "name": "P3 en complete journey",
+          "error": "Cannot read properties of null (reading 'click')"
+        },
+        {
+          "name": "P1 en complete journey",
+          "error": "Navigation timeout"
+        },
+        {
+          "name": "P3 zh complete journey",
+          "error": "Navigation timeout"
+        },
+        {
+          "name": "P1 zh complete journey",
+          "error": "Navigation timeout"
+        }
+      ]
+    },
+    "journeyReruns": [
+      {
+        "cases": 12,
+        "failed": [
+          "P1 en complete journey",
+          "P3 en complete journey",
+          "P2 en complete journey",
+          "P1 zh complete journey"
+        ],
+        "reason": "Removed parallel iframe history traversal; remaining timeouts retained."
+      },
+      {
+        "cases": 12,
+        "failed": [
+          "P1 en complete journey",
+          "P1 zh complete journey"
+        ],
+        "reason": "Serialized complete journeys."
+      },
+      {
+        "cases": 12,
+        "failed": [],
+        "reason": "Wait for P1 synchronous same-document route changes as well as document loads."
+      }
+    ],
+    "finalDistinctVerified": 388
+  },
+  "harnessCorrection": "Iframes share joint session history, so Back/Forward must be checked in a separate top-level tab. P1 uses synchronous pushState and rendering; waiting only for iframe load times out despite completed navigation. Runtime navigation code did not require a correction for either harness issue.",
+  "static": {
+    "gates": 6,
+    "protectedInheritedFiles": 1491,
+    "changedInheritedFiles": [
+      "index.html",
+      "learn.html",
+      "learner-ui.js",
+      "p1-levels.html",
+      "p1-review.html",
+      "p2-investigate.html",
+      "p2-learn.html",
+      "p2-review.html",
+      "p2-skill-levels.html",
+      "p3-learn.html",
+      "p3-review.html",
+      "p3-skill-levels.html",
+      "p4-learn.html",
+      "p4-review.html",
+      "p5-learn.html",
+      "p5-review.html",
+      "p6-learn.html",
+      "p6-review.html",
+      "topic-ui.css",
+      "topic-ui.js"
+    ],
+    "claims": [
+      "Only navigation presenters, styles, and entry-point asset versions change.",
+      "Reversing exact asset version replacements restores every HTML entry point.",
+      "Shared learner-ui changes only year destinations to the year topic overview.",
+      "All native lesson, marking, model, data and store files are byte-identical.",
+      "New topic navigation does not write records, submit forms, clone controls or override browser history.",
+      "The obsolete topic and lesson selectors are not constructed; JavaScript parses."
+    ]
+  },
+  "manualLocal": [
+    {
+      "grade": 1,
+      "language": "en",
+      "checks": [
+        "Count carefully lesson to practice",
+        "Back restores Learn",
+        "Forward restores Practise"
+      ]
+    },
+    {
+      "grade": 6,
+      "language": "zh",
+      "checks": [
+        "Circle area map to radius-area lesson",
+        "All lessons returns to same map",
+        "Back restores lesson",
+        "Forward restores map",
+        "No horizontal overflow at phone width"
+      ]
+    }
+  ],
+  "runtimeCommit": "ba4598e887a3ae3bb172c749b11b0f54939383f8",
+  "limitations": [
+    "Pupil usability trials",
+    "Independent language review",
+    "Screen-reader listening",
+    "Physical printing",
+    "Manual examination of all 468 lessons"
+  ],
+  "public": {
+    "initial": {
+      "cases": 388,
+      "passed": 385,
+      "failed": [
+        {
+          "name": "P1 hundred en lesson",
+          "error": "Navigation timeout"
+        },
+        {
+          "name": "P3 division en lesson",
+          "error": "Navigation timeout"
+        },
+        {
+          "name": "P2 faces en map",
+          "error": "Navigation timeout"
+        }
+      ]
+    },
+    "exactReruns": [
+      {
+        "name": "P1 hundred en lesson",
+        "pass": true
+      },
+      {
+        "name": "P3 division en lesson",
+        "pass": true
+      },
+      {
+        "name": "P2 faces en map",
+        "pass": true
+      }
+    ],
+    "finalDistinctVerified": 388,
+    "normalCount": 24,
+    "normalUnchanged": true,
+    "testRecordsRestored": true
+  },
+  "runtimeVerification": {
+    "repositoryHashes": 22,
+    "publicFiles": 22,
+    "versionedAssets": 4,
+    "allMatched": true,
+    "deployment": "success",
+    "deploymentURL": "https://github.com/kochiuyu/mathquiz/actions/runs/46909167426"
+  },
+  "manualPublic": {
+    "phone": {
+      "width": 360,
+      "language": "zh",
+      "topic": "P6 circle area",
+      "checks": [
+        "Map to radius-area lesson",
+        "Direct All lessons return",
+        "Back restores selected lesson",
+        "Forward restores map",
+        "Topics returns to P6 overview, pupil 2 and Chinese retained",
+        "No obsolete selectors",
+        "No horizontal overflow"
+      ]
+    },
+    "desktop": {
+      "width": 1366,
+      "language": "en",
+      "topic": "P4 multiplication",
+      "checks": [
+        "Six lesson cards",
+        "Direct P4 topics link",
+        "Continue names native destination",
+        "No horizontal overflow"
+      ]
+    },
+    "normalUnchanged": true,
+    "testRecordsRestored": true,
+    "temporarySnapshotRemoved": true
+  },
+  "manualToolRefusal": {
+    "action": "Click non-unique lesson-card selector",
+    "effect": "No input sent",
+    "resolution": "Used the exact Count carefully lesson link, then Back/Forward passed."
+  }
+}
