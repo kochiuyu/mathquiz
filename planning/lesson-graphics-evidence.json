@@ -1,0 +1,577 @@
+{
+  "date": "2026-12-03",
+  "baseline": "ef2e9df7b51938649bf9ca403411ee38bd109d3e",
+  "runtimeCommit": "293df0322bf631f3d6cdf551fe7fa75acc47f868",
+  "coverage": {
+    "lessons": 468,
+    "topics": 89,
+    "conceptDrawings": 118,
+    "actionSymbols": 11,
+    "graphicsCasesPerOrigin": 736,
+    "nativeCasesPerOrigin": 13
+  },
+  "static": {
+    "gates": 6,
+    "protectedInheritedFiles": 1513,
+    "changedInheritedFiles": [
+      "index.html",
+      "learn.html",
+      "p2-learn.html",
+      "p3-learn.html",
+      "p4-learn.html",
+      "p5-learn.html",
+      "p6-learn.html",
+      "topic-ui.js"
+    ],
+    "claims": [
+      "Seven entry points change only exact asset includes/versions.",
+      "All native lessons, stores, marking and mathematical models are byte-identical.",
+      "All new/changed JavaScript parses.",
+      "Artwork helper has no storage, network, timers or event effects.",
+      "All 468 explicit runtime identities match the bilingual mapping audit.",
+      "Print hides only the decorative artwork; lesson numbers remain."
+    ]
+  },
+  "local": {
+    "initial": {
+      "cases": 736,
+      "passed": 730,
+      "failures": [
+        {
+          "name": "P1 first en lesson cards",
+          "error": "Navigation timeout"
+        },
+        {
+          "name": "P2 numbers en lesson cards",
+          "error": "Navigation timeout"
+        },
+        {
+          "name": "P3 numbers en lesson cards",
+          "error": "Navigation timeout"
+        },
+        {
+          "name": "P1 first zh lesson cards",
+          "error": "Navigation timeout"
+        },
+        {
+          "name": "P2 numbers zh lesson cards",
+          "error": "Navigation timeout"
+        },
+        {
+          "name": "P3 numbers zh lesson cards",
+          "error": "Navigation timeout"
+        }
+      ],
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "refinedArtworkRerun": {
+      "cases": [
+        {
+          "name": "All 468 explicit lesson pictures",
+          "pass": true
+        },
+        {
+          "name": "P1 first en lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P2 numbers en lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P3 numbers en lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P1 first zh lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P2 numbers zh lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P3 numbers zh lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P1 fives en lesson heading",
+          "pass": true
+        },
+        {
+          "name": "P1 equalunits en lesson heading",
+          "pass": true
+        },
+        {
+          "name": "P3 p3-weightunits en lesson heading",
+          "pass": true
+        },
+        {
+          "name": "P3 p3-samedenominator en lesson heading",
+          "pass": true
+        },
+        {
+          "name": "P4 p4-equaltilearea en lesson heading",
+          "pass": true
+        },
+        {
+          "name": "P4 p4-squareunits en lesson heading",
+          "pass": true
+        },
+        {
+          "name": "P4 p4-addlikeparts en lesson heading",
+          "pass": true
+        },
+        {
+          "name": "P4 p4-fractionimproper en lesson heading",
+          "pass": true
+        },
+        {
+          "name": "P5 p5-equalparts en lesson heading",
+          "pass": true
+        },
+        {
+          "name": "P5 p5-unlikecompare en lesson heading",
+          "pass": true
+        },
+        {
+          "name": "P5 p5-unlikeadd en lesson heading",
+          "pass": true
+        },
+        {
+          "name": "P5 p5-threefractions en lesson heading",
+          "pass": true
+        },
+        {
+          "name": "P5 p5-decbydecimal en lesson heading",
+          "pass": true
+        },
+        {
+          "name": "P4 fractions en lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P4 area en lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P5 unlike en lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P5 decimalproduct en lesson cards",
+          "pass": true
+        }
+      ],
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "native": {
+      "cases": [
+        {
+          "name": "P1 en save and remount",
+          "pass": true
+        },
+        {
+          "name": "P1 zh save and remount",
+          "pass": true
+        },
+        {
+          "name": "P2 en save and remount",
+          "pass": true
+        },
+        {
+          "name": "P2 zh save and remount",
+          "pass": true
+        },
+        {
+          "name": "P3 en save and remount",
+          "pass": true
+        },
+        {
+          "name": "P3 zh save and remount",
+          "pass": true
+        },
+        {
+          "name": "P4 en save and remount",
+          "pass": true
+        },
+        {
+          "name": "P4 zh save and remount",
+          "pass": true
+        },
+        {
+          "name": "P5 en save and remount",
+          "pass": true
+        },
+        {
+          "name": "P5 zh save and remount",
+          "pass": true
+        },
+        {
+          "name": "P6 en save and remount",
+          "pass": true
+        },
+        {
+          "name": "P6 zh save and remount",
+          "pass": true
+        },
+        {
+          "name": "Circle model and paper record",
+          "pass": true
+        }
+      ],
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "nativeHitAreaRerun": {
+      "cases": [
+        {
+          "name": "P1 first en lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P1 first zh lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P2 numbers en lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P2 numbers zh lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P3 numbers en lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P3 numbers zh lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P4 multiply en lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P4 multiply zh lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P5 numbers en lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P5 numbers zh lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P6 division en lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P6 division zh lesson cards",
+          "pass": true
+        }
+      ],
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "distinctVerified": 749,
+    "manual": {
+      "P1ExpandedProgress": true,
+      "artworkHitTarget": "mq-lesson-link",
+      "artworkOpensLesson": "count",
+      "heading": "Count carefully"
+    },
+    "conceptContactSheets": {
+      "conceptsVisuallyInspected": 118,
+      "sheets": 4,
+      "findings": "Drawings render clearly as local vectors; local contact-sheet HTML removed after review."
+    }
+  },
+  "public": {
+    "initial": {
+      "cases": 736,
+      "passed": 730,
+      "failures": [
+        {
+          "name": "P2 numbers zh lesson cards",
+          "error": "Navigation timeout"
+        },
+        {
+          "name": "P3 numbers zh lesson cards",
+          "error": "Navigation timeout"
+        },
+        {
+          "name": "P6 division en lesson cards",
+          "error": "Navigation timeout"
+        },
+        {
+          "name": "P4 p4-rectangleboundary en lesson heading",
+          "error": "Navigation timeout"
+        },
+        {
+          "name": "P2 p2-measureminutes en lesson heading",
+          "error": "Navigation timeout"
+        },
+        {
+          "name": "P6 division zh lesson cards",
+          "error": "Navigation timeout"
+        }
+      ],
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "exactReruns": {
+      "cases": [
+        {
+          "name": "P2 numbers zh lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P3 numbers zh lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P6 division en lesson cards",
+          "pass": true
+        },
+        {
+          "name": "P4 p4-rectangleboundary en lesson heading",
+          "pass": true
+        },
+        {
+          "name": "P2 p2-measureminutes en lesson heading",
+          "pass": true
+        },
+        {
+          "name": "P6 division zh lesson cards",
+          "pass": true
+        }
+      ],
+      "normalCount": 24,
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "native": {
+      "cases": [
+        {
+          "name": "P1 en save and remount",
+          "pass": true
+        },
+        {
+          "name": "P1 zh save and remount",
+          "pass": true
+        },
+        {
+          "name": "P2 en save and remount",
+          "pass": true
+        },
+        {
+          "name": "P2 zh save and remount",
+          "pass": true
+        },
+        {
+          "name": "P3 en save and remount",
+          "pass": true
+        },
+        {
+          "name": "P3 zh save and remount",
+          "pass": true
+        },
+        {
+          "name": "P4 en save and remount",
+          "pass": true
+        },
+        {
+          "name": "P4 zh save and remount",
+          "pass": true
+        },
+        {
+          "name": "P5 en save and remount",
+          "pass": true
+        },
+        {
+          "name": "P5 zh save and remount",
+          "pass": true
+        },
+        {
+          "name": "P6 en save and remount",
+          "pass": true
+        },
+        {
+          "name": "P6 zh save and remount",
+          "pass": true
+        },
+        {
+          "name": "Circle model and paper record",
+          "pass": true
+        }
+      ],
+      "normalCount": 24,
+      "normalUnchanged": true,
+      "restored": true,
+      "originalFailures": [
+        {
+          "name": "P2 en save and remount",
+          "error": "Navigation timeout",
+          "attempts": 2
+        },
+        {
+          "name": "P2 zh save and remount",
+          "error": "Navigation timeout",
+          "attempts": 1
+        }
+      ],
+      "recovery": "The later exact P2 English attempt was interrupted by a browser crash and automatic reload. Fresh readback showed that reloaded exact case passed; the following exact P2 Chinese rerun passed. The complete passing runs verified normal records unchanged and test records restored to their own starting snapshots.",
+      "restorationLimit": "A browser crash loses an in-memory test snapshot, so restoration across that interrupted attempt is not independently proven; only dedicated test keys were exercised. Native pupil records were unchanged in all completed comparisons."
+    },
+    "harnessNotes": [
+      "Initial top-level navigation timed out but the suite was running on fresh readback; it was allowed to finish. One intermediate read timed out; later progress and final completion were read successfully.",
+      "One rerun command referenced a page variable outside evaluate and failed before navigation; the corrected read then reran the six exact cases."
+    ],
+    "distinctVerified": 749
+  },
+  "limits": [
+    "All 468 English lesson headings visited; Chinese cards cover all lessons, with one Chinese heading per topic.",
+    "Native saving/marking cases are selected compatibility checks, not every question.",
+    "Pupil trials, independent language/accessibility review, screen-reader listening and physical printing remain pending."
+  ],
+  "manualPublic": {
+    "desktop": {
+      "width": 1250,
+      "language": "en",
+      "checks": [
+        "P1 card illustrations and complete labels visible",
+        "Practice progress still expands separately",
+        "Native lesson link hit area includes the artwork",
+        "Card opens Count carefully with matching heading picture and the same Owl pupil"
+      ]
+    },
+    "phone": {
+      "widths": [
+        360,
+        320
+      ],
+      "language": "zh",
+      "checks": [
+        "All five P6 circle-area cards have matching lesson pictures",
+        "Third card opens the radius-area lesson with Otter pupil and Chinese language retained",
+        "Heading picture matches the card; native area model remains visible",
+        "Practice stage retains the lesson picture and native question",
+        "No horizontal overflow in map, teaching or practice"
+      ]
+    },
+    "normalUnchanged": true,
+    "testRecordsRestored": true,
+    "temporarySnapshotRemoved": true,
+    "navigationRecovery": "The first P6 phone navigation timed out and left an incomplete opening document. A fresh observation confirmed this before reloading; the reload rendered the complete map. A diagnostic queried the P1 selector ID on P6; the correct native P6 selector was then read."
+  },
+  "runtimeDeployment": {
+    "sha": "293df0322bf631f3d6cdf551fe7fa75acc47f868",
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46923517131",
+    "method": "Exact run from Actions page; commit and success verified by GitHub run API"
+  },
+  "runtimePublication": {
+    "sha": "293df0322bf631f3d6cdf551fe7fa75acc47f868",
+    "files": [
+      {
+        "path": "index.html",
+        "url": "index.html?release=293df0322b",
+        "match": true
+      },
+      {
+        "path": "learn.html",
+        "url": "learn.html?release=293df0322b",
+        "match": true
+      },
+      {
+        "path": "p2-learn.html",
+        "url": "p2-learn.html?release=293df0322b",
+        "match": true
+      },
+      {
+        "path": "p3-learn.html",
+        "url": "p3-learn.html?release=293df0322b",
+        "match": true
+      },
+      {
+        "path": "p4-learn.html",
+        "url": "p4-learn.html?release=293df0322b",
+        "match": true
+      },
+      {
+        "path": "p5-learn.html",
+        "url": "p5-learn.html?release=293df0322b",
+        "match": true
+      },
+      {
+        "path": "p6-learn.html",
+        "url": "p6-learn.html?release=293df0322b",
+        "match": true
+      },
+      {
+        "path": "topic-ui.js",
+        "url": "topic-ui.js?release=293df0322b",
+        "match": true
+      },
+      {
+        "path": "lesson-graphics-data.js",
+        "url": "lesson-graphics-data.js?release=293df0322b",
+        "match": true
+      },
+      {
+        "path": "lesson-graphics.js",
+        "url": "lesson-graphics.js?release=293df0322b",
+        "match": true
+      },
+      {
+        "path": "lesson-graphics.css",
+        "url": "lesson-graphics.css?release=293df0322b",
+        "match": true
+      },
+      {
+        "path": "tests/lesson-graphics.html",
+        "url": "tests/lesson-graphics.html?release=293df0322b",
+        "match": true
+      },
+      {
+        "path": "tests/lesson-graphics-browser.js",
+        "url": "tests/lesson-graphics-browser.js?release=293df0322b",
+        "match": true
+      }
+    ],
+    "assets": [
+      {
+        "path": "topic-ui.js",
+        "url": "topic-ui.js?v=lesson-art-r1",
+        "match": true
+      },
+      {
+        "path": "lesson-graphics-data.js",
+        "url": "lesson-graphics-data.js?v=lesson-art-r1",
+        "match": true
+      },
+      {
+        "path": "lesson-graphics.js",
+        "url": "lesson-graphics.js?v=lesson-art-r1",
+        "match": true
+      },
+      {
+        "path": "lesson-graphics.css",
+        "url": "lesson-graphics.css?v=lesson-art-r1",
+        "match": true
+      },
+      {
+        "path": "tests/lesson-graphics-browser.js",
+        "url": "tests/lesson-graphics-browser.js?v=lesson-art-r1",
+        "match": true
+      }
+    ]
+  }
+}

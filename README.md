@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**3 December 2026: pictures for all 468 P1–P6 lessons.** [Open MathQuiz](index.html) · [Release](planning/lesson-graphics-release.md) · [Evidence](planning/lesson-graphics-evidence.json) · [Lesson-picture mapping](planning/lesson-graphics-map.json).
+
+Every lesson card now has a picture of its concept and action, repeated beside the lesson heading. Tapping the picture opens the lesson. Original lesson numbers, full bilingual labels, the simpler navigation and separate P1 progress controls remain.
+
+**1,498 selected local/live cases verified**, with original timeouts and exact reruns retained. All 468 English lesson headings and all 89 bilingual topic maps were checked, with a Chinese heading from each topic and native answer-saving checks for every year. Six source gates passed; questions, mathematical models, marking and saved-work rules are preserved.
+
+**Next unfinished step: pupil trial of the illustrated lesson cards.** Observe whether the pictures help pupils recognise and choose lessons. Independent language/accessibility review, screen-reader listening and physical printing remain pending. Historical next-step entries below are superseded by this handoff.
+
+## Previous student-illustration handoff
+
 **2 December 2026: student illustrations across P1–P6.** [Open MathQuiz](index.html) · [Release](planning/student-graphics-release.md) · [Evidence](planning/student-graphics-evidence.json).
 
 Topic pictures now connect the homepage, topic maps and lesson headings. Fox, Owl and Otter have matching profile illustrations; book, paired-learner and pencil pictures accompany Learn → Try together → Practise. Gentle subject colours and clearer cards keep the text readable. The simple Year → Topic → Lesson route remains.

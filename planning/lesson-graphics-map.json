@@ -1,0 +1,5150 @@
+[
+  {
+    "grade": 1,
+    "topic": "first",
+    "lesson": "count",
+    "title": [
+      "Count carefully",
+      "逐一數清楚"
+    ],
+    "graphic": "dots",
+    "action": "inspect"
+  },
+  {
+    "grade": 1,
+    "topic": "first",
+    "lesson": "tens",
+    "title": [
+      "A ten and some ones",
+      "一個十和一些一"
+    ],
+    "graphic": "bundles",
+    "action": "build"
+  },
+  {
+    "grade": 1,
+    "topic": "first",
+    "lesson": "add",
+    "title": [
+      "Put groups together",
+      "把兩組合起來"
+    ],
+    "graphic": "groups",
+    "action": "join"
+  },
+  {
+    "grade": 1,
+    "topic": "subtract",
+    "lesson": "bonds",
+    "title": [
+      "Two parts, one whole",
+      "兩部分，一個整體"
+    ],
+    "graphic": "bonds",
+    "action": "split"
+  },
+  {
+    "grade": 1,
+    "topic": "subtract",
+    "lesson": "takeaway",
+    "title": [
+      "Take away and count what stays",
+      "拿走後，數數還有多少"
+    ],
+    "graphic": "takeaway",
+    "action": "count"
+  },
+  {
+    "grade": 1,
+    "topic": "subtract",
+    "lesson": "partsback",
+    "title": [
+      "Put the parts back together",
+      "把兩部分放回一起"
+    ],
+    "graphic": "bonds",
+    "action": "join"
+  },
+  {
+    "grade": 1,
+    "topic": "hundred",
+    "lesson": "bundles",
+    "title": [
+      "Tens, ones and one hundred",
+      "十、個與一百"
+    ],
+    "graphic": "bundles",
+    "action": "build"
+  },
+  {
+    "grade": 1,
+    "topic": "hundred",
+    "lesson": "compare",
+    "title": [
+      "Which number is larger?",
+      "哪個數較大？"
+    ],
+    "graphic": "compare",
+    "action": "compare"
+  },
+  {
+    "grade": 1,
+    "topic": "hundred",
+    "lesson": "order",
+    "title": [
+      "Order and continue",
+      "排列和接著數"
+    ],
+    "graphic": "countline",
+    "action": "count"
+  },
+  {
+    "grade": 1,
+    "topic": "groups",
+    "lesson": "twos",
+    "title": [
+      "Count in twos",
+      "兩個兩個數"
+    ],
+    "graphic": "pairs",
+    "action": "count"
+  },
+  {
+    "grade": 1,
+    "topic": "groups",
+    "lesson": "fives",
+    "title": [
+      "Count in fives and tens",
+      "五個、十個一組數"
+    ],
+    "graphic": "fives",
+    "action": "count"
+  },
+  {
+    "grade": 1,
+    "topic": "groups",
+    "lesson": "estimate",
+    "title": [
+      "Estimate, then check",
+      "先估計，再核對"
+    ],
+    "graphic": "dots",
+    "action": "estimate"
+  },
+  {
+    "grade": 1,
+    "topic": "relations",
+    "lesson": "position",
+    "title": [
+      "Which position?",
+      "排在第幾？"
+    ],
+    "graphic": "position",
+    "action": "inspect"
+  },
+  {
+    "grade": 1,
+    "topic": "relations",
+    "lesson": "parity",
+    "title": [
+      "Odd or even?",
+      "單數還是雙數？"
+    ],
+    "graphic": "pairs",
+    "action": "compare"
+  },
+  {
+    "grade": 1,
+    "topic": "relations",
+    "lesson": "difference",
+    "title": [
+      "How many more or fewer?",
+      "多多少？少多少？"
+    ],
+    "graphic": "compare",
+    "action": "compare"
+  },
+  {
+    "grade": 1,
+    "topic": "calculate",
+    "lesson": "columnadd",
+    "title": [
+      "Add tens and ones",
+      "十和個的加法"
+    ],
+    "graphic": "columns",
+    "action": "join"
+  },
+  {
+    "grade": 1,
+    "topic": "calculate",
+    "lesson": "addthree",
+    "title": [
+      "Add three numbers",
+      "三個數相加"
+    ],
+    "graphic": "groups",
+    "action": "join"
+  },
+  {
+    "grade": 1,
+    "topic": "calculate",
+    "lesson": "columnsubtract",
+    "title": [
+      "Subtract and check",
+      "減法與驗算"
+    ],
+    "graphic": "columns",
+    "action": "split"
+  },
+  {
+    "grade": 1,
+    "topic": "measure",
+    "lesson": "alignlength",
+    "title": [
+      "Compare lengths",
+      "比較長短"
+    ],
+    "graphic": "lengths",
+    "action": "compare"
+  },
+  {
+    "grade": 1,
+    "topic": "measure",
+    "lesson": "straightgap",
+    "title": [
+      "Compare distances",
+      "比較距離"
+    ],
+    "graphic": "distance",
+    "action": "compare"
+  },
+  {
+    "grade": 1,
+    "topic": "measure",
+    "lesson": "equalunits",
+    "title": [
+      "Measure with units",
+      "用單位量度"
+    ],
+    "graphic": "units",
+    "action": "measure"
+  },
+  {
+    "grade": 1,
+    "topic": "ruler",
+    "lesson": "readcm",
+    "title": [
+      "Read centimetres",
+      "讀取厘米"
+    ],
+    "graphic": "ruler",
+    "action": "inspect"
+  },
+  {
+    "grade": 1,
+    "topic": "ruler",
+    "lesson": "comparecm",
+    "title": [
+      "Compare in centimetres",
+      "用厘米比較"
+    ],
+    "graphic": "lengths",
+    "action": "measure"
+  },
+  {
+    "grade": 1,
+    "topic": "ruler",
+    "lesson": "estimatecm",
+    "title": [
+      "Estimate, then check",
+      "先估計，再核對"
+    ],
+    "graphic": "ruler",
+    "action": "estimate"
+  },
+  {
+    "grade": 1,
+    "topic": "money",
+    "lesson": "coinvalues",
+    "title": [
+      "Meet Hong Kong coins",
+      "認識香港硬幣"
+    ],
+    "graphic": "money",
+    "action": "inspect"
+  },
+  {
+    "grade": 1,
+    "topic": "money",
+    "lesson": "pricetags",
+    "title": [
+      "Read prices and count coins",
+      "讀價錢、數硬幣"
+    ],
+    "graphic": "price",
+    "action": "count"
+  },
+  {
+    "grade": 1,
+    "topic": "money",
+    "lesson": "coinequal",
+    "title": [
+      "Exchange coins",
+      "換幣，總值不變"
+    ],
+    "graphic": "money",
+    "action": "swap"
+  },
+  {
+    "grade": 1,
+    "topic": "time",
+    "lesson": "readclock",
+    "title": [
+      "Read clocks",
+      "讀時鐘"
+    ],
+    "graphic": "clock",
+    "action": "inspect"
+  },
+  {
+    "grade": 1,
+    "topic": "time",
+    "lesson": "elapsedhours",
+    "title": [
+      "Count the hours",
+      "數小時"
+    ],
+    "graphic": "clock",
+    "action": "count"
+  },
+  {
+    "grade": 1,
+    "topic": "time",
+    "lesson": "calendays",
+    "title": [
+      "Days and calendars",
+      "日子與月曆"
+    ],
+    "graphic": "calendar",
+    "action": "count"
+  },
+  {
+    "grade": 1,
+    "topic": "solids",
+    "lesson": "solidnames",
+    "title": [
+      "Meet solid shapes",
+      "認識立體"
+    ],
+    "graphic": "solid",
+    "action": "inspect"
+  },
+  {
+    "grade": 1,
+    "topic": "solids",
+    "lesson": "solidobjects",
+    "title": [
+      "Shapes around us",
+      "身邊的立體"
+    ],
+    "graphic": "solids",
+    "action": "inspect"
+  },
+  {
+    "grade": 1,
+    "topic": "solids",
+    "lesson": "solidexplore",
+    "title": [
+      "Roll, stack and look",
+      "滾動、堆疊和觀察"
+    ],
+    "graphic": "roll",
+    "action": "inspect"
+  },
+  {
+    "grade": 1,
+    "topic": "flat",
+    "lesson": "pointlines",
+    "title": [
+      "Points and lines",
+      "點和線"
+    ],
+    "graphic": "segments",
+    "action": "inspect"
+  },
+  {
+    "grade": 1,
+    "topic": "flat",
+    "lesson": "flatnames",
+    "title": [
+      "Name flat shapes",
+      "認識平面圖形"
+    ],
+    "graphic": "shapes",
+    "action": "inspect"
+  },
+  {
+    "grade": 1,
+    "topic": "flat",
+    "lesson": "joinshapes",
+    "title": [
+      "Put shapes together",
+      "拼合圖形"
+    ],
+    "graphic": "shapes",
+    "action": "join"
+  },
+  {
+    "grade": 1,
+    "topic": "positions",
+    "lesson": "leftright",
+    "title": [
+      "Left and right",
+      "左和右"
+    ],
+    "graphic": "leftright",
+    "action": "inspect"
+  },
+  {
+    "grade": 1,
+    "topic": "positions",
+    "lesson": "overunder",
+    "title": [
+      "Over and under",
+      "上和下"
+    ],
+    "graphic": "overunder",
+    "action": "inspect"
+  },
+  {
+    "grade": 1,
+    "topic": "positions",
+    "lesson": "frontbetween",
+    "title": [
+      "Front and between",
+      "前、後和中間"
+    ],
+    "graphic": "position",
+    "action": "inspect"
+  },
+  {
+    "grade": 1,
+    "topic": "numberstart",
+    "lesson": "countsteps",
+    "title": [
+      "Count on and back",
+      "順數和倒數"
+    ],
+    "graphic": "countline",
+    "action": "count"
+  },
+  {
+    "grade": 1,
+    "topic": "numberstart",
+    "lesson": "order20",
+    "title": [
+      "Which place? How many?",
+      "第幾個？多少個？"
+    ],
+    "graphic": "position",
+    "action": "count"
+  },
+  {
+    "grade": 1,
+    "topic": "numberstart",
+    "lesson": "pair20",
+    "title": [
+      "Make pairs",
+      "兩個配成一對"
+    ],
+    "graphic": "pairs",
+    "action": "build"
+  },
+  {
+    "grade": 1,
+    "topic": "partstart",
+    "lesson": "split18",
+    "title": [
+      "Make parts before adding",
+      "先分合，再加"
+    ],
+    "graphic": "bonds",
+    "action": "split"
+  },
+  {
+    "grade": 1,
+    "topic": "partstart",
+    "lesson": "swapjoin",
+    "title": [
+      "Swap the parts",
+      "交換兩部分"
+    ],
+    "graphic": "groups",
+    "action": "swap"
+  },
+  {
+    "grade": 1,
+    "topic": "partstart",
+    "lesson": "zeromoves",
+    "title": [
+      "What does zero change?",
+      "零改變了甚麼？"
+    ],
+    "graphic": "zero",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "numbers",
+    "lesson": "p2-hundred",
+    "title": [
+      "Build a hundred",
+      "建立一百的概念"
+    ],
+    "graphic": "hundred",
+    "action": "build"
+  },
+  {
+    "grade": 2,
+    "topic": "numbers",
+    "lesson": "p2-sequence",
+    "title": [
+      "Read, count and notice",
+      "讀數、數數與觀察"
+    ],
+    "graphic": "countline",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "numbers",
+    "lesson": "p2-compare",
+    "title": [
+      "Compare and order",
+      "比較與排列"
+    ],
+    "graphic": "compare",
+    "action": "compare"
+  },
+  {
+    "grade": 2,
+    "topic": "numbers",
+    "lesson": "p2-groups",
+    "title": [
+      "Count bigger groups",
+      "以較大的組數數"
+    ],
+    "graphic": "groups",
+    "action": "count"
+  },
+  {
+    "grade": 2,
+    "topic": "numbers",
+    "lesson": "p2-estimate",
+    "title": [
+      "Estimate then check",
+      "先估計，再驗證"
+    ],
+    "graphic": "dots",
+    "action": "estimate"
+  },
+  {
+    "grade": 2,
+    "topic": "arithmetic",
+    "lesson": "p2-carry",
+    "title": [
+      "Add with exchanges",
+      "進位加法"
+    ],
+    "graphic": "exchange",
+    "action": "join"
+  },
+  {
+    "grade": 2,
+    "topic": "arithmetic",
+    "lesson": "p2-smartadd",
+    "title": [
+      "Choose helpful addition pairs",
+      "選擇方便計算的加數"
+    ],
+    "graphic": "bonds",
+    "action": "join"
+  },
+  {
+    "grade": 2,
+    "topic": "arithmetic",
+    "lesson": "p2-borrow",
+    "title": [
+      "Exchange a ten to subtract",
+      "退位減法"
+    ],
+    "graphic": "exchange",
+    "action": "split"
+  },
+  {
+    "grade": 2,
+    "topic": "arithmetic",
+    "lesson": "p2-substeps",
+    "title": [
+      "Subtract in the stated order",
+      "按次序減去"
+    ],
+    "graphic": "countline",
+    "action": "split"
+  },
+  {
+    "grade": 2,
+    "topic": "arithmetic",
+    "lesson": "p2-stories",
+    "title": [
+      "Choose a calculation and explain",
+      "選擇算式並解釋"
+    ],
+    "graphic": "operations",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "arithmetic",
+    "lesson": "p2-roughcheck",
+    "title": [
+      "Estimate and check results",
+      "估算與驗算"
+    ],
+    "graphic": "operations",
+    "action": "estimate"
+  },
+  {
+    "grade": 2,
+    "topic": "faces",
+    "lesson": "p2-surfaces",
+    "title": [
+      "Touch flat and curved surfaces",
+      "觸摸平面與曲面"
+    ],
+    "graphic": "surfaces",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "faces",
+    "lesson": "p2-prismfaces",
+    "title": [
+      "Find a prism’s bases and lateral faces",
+      "找出柱體的底與側面"
+    ],
+    "graphic": "prism",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "faces",
+    "lesson": "p2-pyramidfaces",
+    "title": [
+      "Find a pyramid’s base and lateral faces",
+      "找出錐體的底與側面"
+    ],
+    "graphic": "pyramid",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "faces",
+    "lesson": "p2-basenames",
+    "title": [
+      "Name solids from their bases",
+      "按底的形狀命名"
+    ],
+    "graphic": "solids",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "faces",
+    "lesson": "p2-turnsolids",
+    "title": [
+      "Turn, compare and explain",
+      "轉動、比較與解釋"
+    ],
+    "graphic": "solid",
+    "action": "swap"
+  },
+  {
+    "grade": 2,
+    "topic": "multiply",
+    "lesson": "p2-equalgroups",
+    "title": [
+      "Look for equal groups",
+      "找出等量的組"
+    ],
+    "graphic": "groups",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "multiply",
+    "lesson": "p2-repeated",
+    "title": [
+      "From repeated addition to ×",
+      "從連加到乘法"
+    ],
+    "graphic": "groups",
+    "action": "join"
+  },
+  {
+    "grade": 2,
+    "topic": "multiply",
+    "lesson": "p2-arrays",
+    "title": [
+      "Turn rows and columns",
+      "轉動行與列"
+    ],
+    "graphic": "array",
+    "action": "swap"
+  },
+  {
+    "grade": 2,
+    "topic": "multiply",
+    "lesson": "p2-firstfacts",
+    "title": [
+      "Build facts with 2, 5 and 10",
+      "用2、5和10建立乘法算式"
+    ],
+    "graphic": "pairs",
+    "action": "build"
+  },
+  {
+    "grade": 2,
+    "topic": "multiply",
+    "lesson": "p2-multstories",
+    "title": [
+      "Explain equal-group stories",
+      "解釋等量分組情境"
+    ],
+    "graphic": "groups",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "facts",
+    "lesson": "p2-facts34",
+    "title": [
+      "Build the 3 and 4 facts",
+      "建立3和4的算式"
+    ],
+    "graphic": "array",
+    "action": "build"
+  },
+  {
+    "grade": 2,
+    "topic": "facts",
+    "lesson": "p2-facts68",
+    "title": [
+      "Double to build 6 and 8 facts",
+      "用加倍建立6和8的算式"
+    ],
+    "graphic": "array",
+    "action": "join"
+  },
+  {
+    "grade": 2,
+    "topic": "facts",
+    "lesson": "p2-facts79",
+    "title": [
+      "Use nearby facts for 7 and 9",
+      "用鄰近算式建立7和9"
+    ],
+    "graphic": "array",
+    "action": "split"
+  },
+  {
+    "grade": 2,
+    "topic": "facts",
+    "lesson": "p2-facttable",
+    "title": [
+      "Build the 2–10 table in sessions",
+      "分節建立2至10乘法表"
+    ],
+    "graphic": "hundred",
+    "action": "build"
+  },
+  {
+    "grade": 2,
+    "topic": "facts",
+    "lesson": "p2-timesone",
+    "title": [
+      "One group and one in each",
+      "一組與每組一個"
+    ],
+    "graphic": "groups",
+    "action": "count"
+  },
+  {
+    "grade": 2,
+    "topic": "facts",
+    "lesson": "p2-timeszero",
+    "title": [
+      "Empty groups and no groups",
+      "空組與沒有組"
+    ],
+    "graphic": "zero",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "facts",
+    "lesson": "p2-factuse",
+    "title": [
+      "Choose, explain and revisit facts",
+      "選方法、解釋及重溫"
+    ],
+    "graphic": "array",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "metres",
+    "lesson": "p2-onemetre",
+    "title": [
+      "Build and recognise one metre",
+      "製作及認識一米"
+    ],
+    "graphic": "ruler",
+    "action": "build"
+  },
+  {
+    "grade": 2,
+    "topic": "metres",
+    "lesson": "p2-measuretools",
+    "title": [
+      "Choose tools and measure carefully",
+      "選量具及小心量度"
+    ],
+    "graphic": "ruler",
+    "action": "measure"
+  },
+  {
+    "grade": 2,
+    "topic": "metres",
+    "lesson": "p2-lengthdistance",
+    "title": [
+      "Read and compare lengths and distances",
+      "讀取及比較長度與距離"
+    ],
+    "graphic": "lengths",
+    "action": "compare"
+  },
+  {
+    "grade": 2,
+    "topic": "metres",
+    "lesson": "p2-metrescm",
+    "title": [
+      "Record metres and centimetres",
+      "記錄米與厘米"
+    ],
+    "graphic": "ruler",
+    "action": "record"
+  },
+  {
+    "grade": 2,
+    "topic": "metres",
+    "lesson": "p2-bodyruler",
+    "title": [
+      "Measure a personal reference",
+      "量度個人參考長度"
+    ],
+    "graphic": "ruler",
+    "action": "measure"
+  },
+  {
+    "grade": 2,
+    "topic": "metres",
+    "lesson": "p2-metreestimate",
+    "title": [
+      "Estimate first, then measure",
+      "先估計，再量度"
+    ],
+    "graphic": "ruler",
+    "action": "estimate"
+  },
+  {
+    "grade": 2,
+    "topic": "pictograms",
+    "lesson": "p2-sortdata",
+    "title": [
+      "Organise a collection",
+      "整理資料集"
+    ],
+    "graphic": "sort",
+    "action": "build"
+  },
+  {
+    "grade": 2,
+    "topic": "pictograms",
+    "lesson": "p2-chartparts",
+    "title": [
+      "Title, categories and key",
+      "標題、類別與圖例"
+    ],
+    "graphic": "pictogram",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "pictograms",
+    "lesson": "p2-readrows",
+    "title": [
+      "Read horizontal pictograms",
+      "讀橫向象形圖"
+    ],
+    "graphic": "pictogram",
+    "action": "count"
+  },
+  {
+    "grade": 2,
+    "topic": "pictograms",
+    "lesson": "p2-readcolumns",
+    "title": [
+      "Read vertical pictograms",
+      "讀縱向象形圖"
+    ],
+    "graphic": "pictogram",
+    "action": "swap"
+  },
+  {
+    "grade": 2,
+    "topic": "pictograms",
+    "lesson": "p2-buildcharts",
+    "title": [
+      "Build and check both forms",
+      "製作及核對兩種圖"
+    ],
+    "graphic": "pictogram",
+    "action": "draw"
+  },
+  {
+    "grade": 2,
+    "topic": "thousands",
+    "lesson": "p2-thousand",
+    "title": [
+      "Ten hundreds make a thousand",
+      "十個百是一千"
+    ],
+    "graphic": "bundles",
+    "action": "build"
+  },
+  {
+    "grade": 2,
+    "topic": "thousands",
+    "lesson": "p2-readfour",
+    "title": [
+      "Read and write four-digit numbers",
+      "讀寫四位數"
+    ],
+    "graphic": "abacus",
+    "action": "record"
+  },
+  {
+    "grade": 2,
+    "topic": "thousands",
+    "lesson": "p2-crossfour",
+    "title": [
+      "Cross 1000 and notice odd or even",
+      "跨越1000及分辨單雙數"
+    ],
+    "graphic": "countline",
+    "action": "count"
+  },
+  {
+    "grade": 2,
+    "topic": "thousands",
+    "lesson": "p2-largegroups",
+    "title": [
+      "Count in larger groups",
+      "以較大組別數數"
+    ],
+    "graphic": "groups",
+    "action": "count"
+  },
+  {
+    "grade": 2,
+    "topic": "thousands",
+    "lesson": "p2-comparefour",
+    "title": [
+      "Compare and order four-digit numbers",
+      "比較及排列四位數"
+    ],
+    "graphic": "compare",
+    "action": "compare"
+  },
+  {
+    "grade": 2,
+    "topic": "money",
+    "lesson": "p2-notes",
+    "title": [
+      "Meet Hong Kong notes",
+      "認識香港紙幣"
+    ],
+    "graphic": "notes",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "money",
+    "lesson": "p2-prices",
+    "title": [
+      "Read higher prices",
+      "讀較大的標價"
+    ],
+    "graphic": "price",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "money",
+    "lesson": "p2-countmoney",
+    "title": [
+      "Count notes and coins",
+      "點算紙幣與硬幣"
+    ],
+    "graphic": "money",
+    "action": "count"
+  },
+  {
+    "grade": 2,
+    "topic": "money",
+    "lesson": "p2-smallexchange",
+    "title": [
+      "Exchange $10, $20, $50 and $100 notes",
+      "兌換$10、$20、$50及$100紙幣"
+    ],
+    "graphic": "notes",
+    "action": "swap"
+  },
+  {
+    "grade": 2,
+    "topic": "money",
+    "lesson": "p2-largemoney",
+    "title": [
+      "Larger exchanges and exact payment",
+      "較大面值兌換及剛好付款"
+    ],
+    "graphic": "money",
+    "action": "swap"
+  },
+  {
+    "grade": 2,
+    "topic": "change",
+    "lesson": "p2-subhundreds",
+    "title": [
+      "Exchange hundreds, tens and ones",
+      "百、十、個的交換"
+    ],
+    "graphic": "exchange",
+    "action": "split"
+  },
+  {
+    "grade": 2,
+    "topic": "change",
+    "lesson": "p2-subzeros",
+    "title": [
+      "Exchange across a zero",
+      "跨過零來交換"
+    ],
+    "graphic": "zero",
+    "action": "split"
+  },
+  {
+    "grade": 2,
+    "topic": "change",
+    "lesson": "p2-mixedsteps",
+    "title": [
+      "Work from left to right",
+      "由左至右運算"
+    ],
+    "graphic": "operations",
+    "action": "count"
+  },
+  {
+    "grade": 2,
+    "topic": "change",
+    "lesson": "p2-eventstories",
+    "title": [
+      "Explain two changes",
+      "解釋兩次變化"
+    ],
+    "graphic": "operations",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "change",
+    "lesson": "p2-moneychange",
+    "title": [
+      "Give change in dollars and cents",
+      "用元和分找贖"
+    ],
+    "graphic": "money",
+    "action": "split"
+  },
+  {
+    "grade": 2,
+    "topic": "change",
+    "lesson": "p2-estimatechanges",
+    "title": [
+      "Estimate, calculate and compare",
+      "估算、計算及比較"
+    ],
+    "graphic": "operations",
+    "action": "estimate"
+  },
+  {
+    "grade": 2,
+    "topic": "division",
+    "lesson": "p2-share",
+    "title": [
+      "Share equally: how many in each?",
+      "平均分配：每份多少？"
+    ],
+    "graphic": "share",
+    "action": "split"
+  },
+  {
+    "grade": 2,
+    "topic": "division",
+    "lesson": "p2-group",
+    "title": [
+      "Make groups: how many groups?",
+      "按每組數分組：有多少組？"
+    ],
+    "graphic": "groups",
+    "action": "count"
+  },
+  {
+    "grade": 2,
+    "topic": "division",
+    "lesson": "p2-remainders",
+    "title": [
+      "Name the quotient and remainder",
+      "認識商與餘數"
+    ],
+    "graphic": "leftovers",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "division",
+    "lesson": "p2-divcheck",
+    "title": [
+      "Use multiplication to check",
+      "用乘法驗算"
+    ],
+    "graphic": "array",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "division",
+    "lesson": "p2-divzeroone",
+    "title": [
+      "Divide with zero and one",
+      "除法中的零與一"
+    ],
+    "graphic": "zero",
+    "action": "split"
+  },
+  {
+    "grade": 2,
+    "topic": "division",
+    "lesson": "p2-divstories",
+    "title": [
+      "What do the leftovers mean?",
+      "餘下的怎樣處理？"
+    ],
+    "graphic": "leftovers",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "angles",
+    "lesson": "p2-opening",
+    "title": [
+      "An angle is an opening",
+      "角是兩邊的張口"
+    ],
+    "graphic": "angle",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "angles",
+    "lesson": "p2-compareangles",
+    "title": [
+      "Compare openings, not side lengths",
+      "比較張口，不比較邊長"
+    ],
+    "graphic": "angle",
+    "action": "compare"
+  },
+  {
+    "grade": 2,
+    "topic": "angles",
+    "lesson": "p2-rightangles",
+    "title": [
+      "Check a right angle",
+      "檢查直角"
+    ],
+    "graphic": "rightangle",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "angles",
+    "lesson": "p2-anglekinds",
+    "title": [
+      "Make acute, right and obtuse angles",
+      "製作銳角、直角及鈍角"
+    ],
+    "graphic": "angle",
+    "action": "draw"
+  },
+  {
+    "grade": 2,
+    "topic": "angles",
+    "lesson": "p2-perpendicular",
+    "title": [
+      "Make and draw perpendicular lines",
+      "製作及畫垂直線"
+    ],
+    "graphic": "perpendicular",
+    "action": "draw"
+  },
+  {
+    "grade": 2,
+    "topic": "angles",
+    "lesson": "p2-linedistance",
+    "title": [
+      "The shortest connection to a line",
+      "到直線的最短連線"
+    ],
+    "graphic": "perpendicular",
+    "action": "measure"
+  },
+  {
+    "grade": 2,
+    "topic": "quads",
+    "lesson": "p2-segments",
+    "title": [
+      "Line segments join two points",
+      "線段連接兩點"
+    ],
+    "graphic": "segments",
+    "action": "draw"
+  },
+  {
+    "grade": 2,
+    "topic": "quads",
+    "lesson": "p2-quadsides",
+    "title": [
+      "Four sides: adjacent and opposite",
+      "四條邊：鄰邊與對邊"
+    ],
+    "graphic": "rectangle",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "quads",
+    "lesson": "p2-square",
+    "title": [
+      "Check square properties",
+      "檢查正方形性質"
+    ],
+    "graphic": "square",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "quads",
+    "lesson": "p2-rectangle",
+    "title": [
+      "Check rectangle properties",
+      "檢查長方形性質"
+    ],
+    "graphic": "rectangle",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "quads",
+    "lesson": "p2-drawquads",
+    "title": [
+      "Draw with a ruler and set square",
+      "用間尺及三角尺作圖"
+    ],
+    "graphic": "rectangle",
+    "action": "draw"
+  },
+  {
+    "grade": 2,
+    "topic": "quads",
+    "lesson": "p2-makequads",
+    "title": [
+      "Make, test and repair shapes",
+      "製作、檢查及修正圖形"
+    ],
+    "graphic": "shapes",
+    "action": "build"
+  },
+  {
+    "grade": 2,
+    "topic": "minutes",
+    "lesson": "p2-oneminute",
+    "title": [
+      "Experience a minute",
+      "體驗1分鐘"
+    ],
+    "graphic": "stopwatch",
+    "action": "measure"
+  },
+  {
+    "grade": 2,
+    "topic": "minutes",
+    "lesson": "p2-readminutes",
+    "title": [
+      "Read every minute on a clock",
+      "讀鐘面每一分鐘"
+    ],
+    "graphic": "clock",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "minutes",
+    "lesson": "p2-digitaltime",
+    "title": [
+      "Digital clocks, earlier and later",
+      "電子鐘、較早與較遲"
+    ],
+    "graphic": "digital",
+    "action": "compare"
+  },
+  {
+    "grade": 2,
+    "topic": "minutes",
+    "lesson": "p2-measureminutes",
+    "title": [
+      "Measure and compare minutes",
+      "量度及比較分鐘"
+    ],
+    "graphic": "stopwatch",
+    "action": "measure"
+  },
+  {
+    "grade": 2,
+    "topic": "minutes",
+    "lesson": "p2-finishingtime",
+    "title": [
+      "Find the finishing time",
+      "找結束時刻"
+    ],
+    "graphic": "clock",
+    "action": "join"
+  },
+  {
+    "grade": 2,
+    "topic": "minutes",
+    "lesson": "p2-elapsedminutes",
+    "title": [
+      "Find how many minutes passed",
+      "找經過多少分鐘"
+    ],
+    "graphic": "clock",
+    "action": "count"
+  },
+  {
+    "grade": 2,
+    "topic": "calendar",
+    "lesson": "p2-dayparts",
+    "title": [
+      "A whole day, morning and afternoon",
+      "一天、上午與下午"
+    ],
+    "graphic": "daynight",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "calendar",
+    "lesson": "p2-dayboundary",
+    "title": [
+      "Noon, midnight and the next day",
+      "中午、午夜與下一天"
+    ],
+    "graphic": "daynight",
+    "action": "swap"
+  },
+  {
+    "grade": 2,
+    "topic": "calendar",
+    "lesson": "p2-monthlengths",
+    "title": [
+      "Read all twelve month lengths",
+      "讀十二個月的日數"
+    ],
+    "graphic": "calendar",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "calendar",
+    "lesson": "p2-commonleap",
+    "title": [
+      "Common years and leap years",
+      "平年與閏年"
+    ],
+    "graphic": "calendar",
+    "action": "compare"
+  },
+  {
+    "grade": 2,
+    "topic": "calendar",
+    "lesson": "p2-eventdays",
+    "title": [
+      "Count the days of an event",
+      "計算活動日數"
+    ],
+    "graphic": "calendar",
+    "action": "count"
+  },
+  {
+    "grade": 2,
+    "topic": "calendar",
+    "lesson": "p2-eventdates",
+    "title": [
+      "Find the first or last date",
+      "找開始或結束日期"
+    ],
+    "graphic": "calendar",
+    "action": "count"
+  },
+  {
+    "grade": 2,
+    "topic": "directions",
+    "lesson": "p2-cardinal",
+    "title": [
+      "Four directions and their short forms",
+      "四個方位與簡寫"
+    ],
+    "graphic": "compass",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "directions",
+    "lesson": "p2-northarrow",
+    "title": [
+      "Find north before reading a map",
+      "先找北，再看圖"
+    ],
+    "graphic": "compass",
+    "action": "inspect"
+  },
+  {
+    "grade": 2,
+    "topic": "directions",
+    "lesson": "p2-relativecompass",
+    "title": [
+      "Say where one object is from another",
+      "說出兩物件的相對方位"
+    ],
+    "graphic": "position",
+    "action": "compare"
+  },
+  {
+    "grade": 2,
+    "topic": "directions",
+    "lesson": "p2-realcompass",
+    "title": [
+      "Measure with a real compass",
+      "用真指南針量方位"
+    ],
+    "graphic": "compass",
+    "action": "measure"
+  },
+  {
+    "grade": 2,
+    "topic": "directions",
+    "lesson": "p2-turnwalk",
+    "title": [
+      "Turn, check and follow a direction",
+      "轉身、確認及沿方位走"
+    ],
+    "graphic": "route",
+    "action": "swap"
+  },
+  {
+    "grade": 3,
+    "topic": "numbers",
+    "lesson": "p3-tenthousand",
+    "title": [
+      "Build ten thousand",
+      "組成一萬"
+    ],
+    "graphic": "abacus",
+    "action": "build"
+  },
+  {
+    "grade": 3,
+    "topic": "numbers",
+    "lesson": "p3-readfive",
+    "title": [
+      "Read, write and keep zero places",
+      "讀寫五位數與零佔位"
+    ],
+    "graphic": "abacus",
+    "action": "record"
+  },
+  {
+    "grade": 3,
+    "topic": "numbers",
+    "lesson": "p3-crossfive",
+    "title": [
+      "Count across ten thousand",
+      "跨過一萬順數與倒數"
+    ],
+    "graphic": "countline",
+    "action": "count"
+  },
+  {
+    "grade": 3,
+    "topic": "numbers",
+    "lesson": "p3-oddevenfive",
+    "title": [
+      "Use ones to decide odd or even",
+      "用個位判斷單雙數"
+    ],
+    "graphic": "pairs",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "numbers",
+    "lesson": "p3-comparefive",
+    "title": [
+      "Compare from the highest place",
+      "從最高位比較"
+    ],
+    "graphic": "compare",
+    "action": "compare"
+  },
+  {
+    "grade": 3,
+    "topic": "multiply",
+    "lesson": "p3-splitproduct",
+    "title": [
+      "Split into tens and ones",
+      "分成十和個"
+    ],
+    "graphic": "bundles",
+    "action": "split"
+  },
+  {
+    "grade": 3,
+    "topic": "multiply",
+    "lesson": "p3-carryproduct",
+    "title": [
+      "Exchange while multiplying",
+      "乘法中的進位交換"
+    ],
+    "graphic": "exchange",
+    "action": "join"
+  },
+  {
+    "grade": 3,
+    "topic": "multiply",
+    "lesson": "p3-threeproduct",
+    "title": [
+      "Three digits, zeros and new places",
+      "三位數、零與新的數位"
+    ],
+    "graphic": "columns",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "multiply",
+    "lesson": "p3-groupfactors",
+    "title": [
+      "Choose a helpful grouping",
+      "選擇方便的分組"
+    ],
+    "graphic": "groups",
+    "action": "join"
+  },
+  {
+    "grade": 3,
+    "topic": "multiply",
+    "lesson": "p3-productstories",
+    "title": [
+      "Choose a calculation for the story",
+      "為情境選擇算式"
+    ],
+    "graphic": "operations",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "multiply",
+    "lesson": "p3-estimateproducts",
+    "title": [
+      "Estimate, calculate and explain",
+      "先估計，再計算和解釋"
+    ],
+    "graphic": "operations",
+    "action": "estimate"
+  },
+  {
+    "grade": 3,
+    "topic": "division",
+    "lesson": "p3-shareplaces",
+    "title": [
+      "Share tens and ones",
+      "平分十和個"
+    ],
+    "graphic": "share",
+    "action": "split"
+  },
+  {
+    "grade": 3,
+    "topic": "division",
+    "lesson": "p3-exchangequotient",
+    "title": [
+      "Exchange and keep zero places",
+      "交換並保留商的零位"
+    ],
+    "graphic": "exchange",
+    "action": "split"
+  },
+  {
+    "grade": 3,
+    "topic": "division",
+    "lesson": "p3-divisionremainders",
+    "title": [
+      "Remainders and a check",
+      "餘數與驗算"
+    ],
+    "graphic": "leftovers",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "division",
+    "lesson": "p3-divisionchain",
+    "title": [
+      "Divide from left to right",
+      "從左至右連除"
+    ],
+    "graphic": "operations",
+    "action": "count"
+  },
+  {
+    "grade": 3,
+    "topic": "division",
+    "lesson": "p3-divisionstories",
+    "title": [
+      "What happens to the leftovers?",
+      "剩餘物件怎樣處理？"
+    ],
+    "graphic": "leftovers",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "division",
+    "lesson": "p3-estimatedivision",
+    "title": [
+      "Estimate after exact division",
+      "準確除法後學估算"
+    ],
+    "graphic": "operations",
+    "action": "estimate"
+  },
+  {
+    "grade": 3,
+    "topic": "mixed",
+    "lesson": "p3-fouradd",
+    "title": [
+      "Add and subtract through four digits",
+      "四位數加減"
+    ],
+    "graphic": "columns",
+    "action": "join"
+  },
+  {
+    "grade": 3,
+    "topic": "mixed",
+    "lesson": "p3-brackets",
+    "title": [
+      "Use brackets to say what comes first",
+      "用括號表示先算甚麼"
+    ],
+    "graphic": "brackets",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "mixed",
+    "lesson": "p3-mixedpriority",
+    "title": [
+      "Multiply before adding or subtracting",
+      "先乘後加減"
+    ],
+    "graphic": "operations",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "mixed",
+    "lesson": "p3-concreterelations",
+    "title": [
+      "See equal totals in real groups",
+      "用實物看相等總數"
+    ],
+    "graphic": "balance",
+    "action": "compare"
+  },
+  {
+    "grade": 3,
+    "topic": "mixed",
+    "lesson": "p3-comparetotals",
+    "title": [
+      "Find the other amount, then altogether",
+      "先求另一量，再求總數"
+    ],
+    "graphic": "compare",
+    "action": "join"
+  },
+  {
+    "grade": 3,
+    "topic": "mixed",
+    "lesson": "p3-estimatemixed",
+    "title": [
+      "Estimate after learning exact methods",
+      "掌握準確方法後估算"
+    ],
+    "graphic": "operations",
+    "action": "estimate"
+  },
+  {
+    "grade": 3,
+    "topic": "fractions",
+    "lesson": "p3-equalparts",
+    "title": [
+      "Name the whole and equal parts",
+      "指出整體與相等部分"
+    ],
+    "graphic": "fraction",
+    "action": "split"
+  },
+  {
+    "grade": 3,
+    "topic": "fractions",
+    "lesson": "p3-objectfractions",
+    "title": [
+      "Read and write parts of one object",
+      "讀寫一個物件的分數"
+    ],
+    "graphic": "fraction",
+    "action": "record"
+  },
+  {
+    "grade": 3,
+    "topic": "fractions",
+    "lesson": "p3-setfractions",
+    "title": [
+      "One whole can be a set",
+      "一組物件也可作整體"
+    ],
+    "graphic": "groups",
+    "action": "split"
+  },
+  {
+    "grade": 3,
+    "topic": "fractions",
+    "lesson": "p3-fractionbounds",
+    "title": [
+      "None and all: zero and one",
+      "沒有與全部：零和一"
+    ],
+    "graphic": "fraction",
+    "action": "compare"
+  },
+  {
+    "grade": 3,
+    "topic": "fractions",
+    "lesson": "p3-modelequivalence",
+    "title": [
+      "Different partitions, same fraction",
+      "不同等分，相同分數"
+    ],
+    "graphic": "fraction",
+    "action": "swap"
+  },
+  {
+    "grade": 3,
+    "topic": "fractionops",
+    "lesson": "p3-samedenominator",
+    "title": [
+      "Compare equal-sized parts",
+      "比較相同大小的份"
+    ],
+    "graphic": "fractionbars",
+    "action": "compare"
+  },
+  {
+    "grade": 3,
+    "topic": "fractionops",
+    "lesson": "p3-samenumerator",
+    "title": [
+      "Compare the same number of parts",
+      "比較相同份數"
+    ],
+    "graphic": "fraction",
+    "action": "compare"
+  },
+  {
+    "grade": 3,
+    "topic": "fractionops",
+    "lesson": "p3-pictureadd",
+    "title": [
+      "Join pictured shares",
+      "合併圖中的份"
+    ],
+    "graphic": "fractionbars",
+    "action": "join"
+  },
+  {
+    "grade": 3,
+    "topic": "fractionops",
+    "lesson": "p3-picturesubtract",
+    "title": [
+      "Remove pictured shares",
+      "取走圖中的份"
+    ],
+    "graphic": "fractionbars",
+    "action": "split"
+  },
+  {
+    "grade": 3,
+    "topic": "fractionops",
+    "lesson": "p3-threefractions",
+    "title": [
+      "Explain three pictured shares",
+      "解釋三個圖示分數"
+    ],
+    "graphic": "fractionbars",
+    "action": "count"
+  },
+  {
+    "grade": 3,
+    "topic": "length",
+    "lesson": "p3-kilometre",
+    "title": [
+      "Kilometres: a longer unit",
+      "公里：較大的單位"
+    ],
+    "graphic": "distance",
+    "action": "measure"
+  },
+  {
+    "grade": 3,
+    "topic": "length",
+    "lesson": "p3-comparekm",
+    "title": [
+      "Compare lengths and distances",
+      "比較長度及距離"
+    ],
+    "graphic": "lengths",
+    "action": "compare"
+  },
+  {
+    "grade": 3,
+    "topic": "length",
+    "lesson": "p3-millimetre",
+    "title": [
+      "Meet the millimetre",
+      "認識毫米"
+    ],
+    "graphic": "ruler",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "length",
+    "lesson": "p3-measuremm",
+    "title": [
+      "Measure from the starting mark",
+      "從起點刻度量度"
+    ],
+    "graphic": "ruler",
+    "action": "measure"
+  },
+  {
+    "grade": 3,
+    "topic": "length",
+    "lesson": "p3-lengthrecords",
+    "title": [
+      "Choose units, estimate, then check",
+      "選單位、估計、再檢查"
+    ],
+    "graphic": "ruler",
+    "action": "record"
+  },
+  {
+    "grade": 3,
+    "topic": "time",
+    "lesson": "p3-secondsense",
+    "title": [
+      "Feel a second",
+      "感受一秒"
+    ],
+    "graphic": "stopwatch",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "time",
+    "lesson": "p3-realtiming",
+    "title": [
+      "Estimate and time real activities",
+      "估計及量度真實活動"
+    ],
+    "graphic": "stopwatch",
+    "action": "estimate"
+  },
+  {
+    "grade": 3,
+    "topic": "time",
+    "lesson": "p3-finishtime",
+    "title": [
+      "Find the finishing time",
+      "找結束時間"
+    ],
+    "graphic": "clock",
+    "action": "join"
+  },
+  {
+    "grade": 3,
+    "topic": "time",
+    "lesson": "p3-elapsedtime",
+    "title": [
+      "Find the elapsed minutes",
+      "找經過分鐘"
+    ],
+    "graphic": "clock",
+    "action": "count"
+  },
+  {
+    "grade": 3,
+    "topic": "time",
+    "lesson": "p3-starttime",
+    "title": [
+      "Work back to the starting time",
+      "倒數找開始時間"
+    ],
+    "graphic": "clock",
+    "action": "split"
+  },
+  {
+    "grade": 3,
+    "topic": "time",
+    "lesson": "p3-hourproblems",
+    "title": [
+      "Choose the unknown: whole hours",
+      "選擇未知量：整小時"
+    ],
+    "graphic": "clock",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "capacity",
+    "lesson": "p3-capacitymeaning",
+    "title": [
+      "Capacity: how much can it hold?",
+      "容量：最多可盛多少？"
+    ],
+    "graphic": "capacity",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "capacity",
+    "lesson": "p3-capacitypour",
+    "title": [
+      "Compare by pouring",
+      "倒水直接比較"
+    ],
+    "graphic": "pour",
+    "action": "compare"
+  },
+  {
+    "grade": 3,
+    "topic": "capacity",
+    "lesson": "p3-capacityunits",
+    "title": [
+      "Measure with equal cupfuls",
+      "用相同杯量度"
+    ],
+    "graphic": "cups",
+    "action": "measure"
+  },
+  {
+    "grade": 3,
+    "topic": "capacity",
+    "lesson": "p3-capacitylitres",
+    "title": [
+      "Litres and millilitres",
+      "升與毫升"
+    ],
+    "graphic": "capacity",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "capacity",
+    "lesson": "p3-capacityscales",
+    "title": [
+      "Read, measure and compare",
+      "讀刻度、量度及比較"
+    ],
+    "graphic": "capacity",
+    "action": "measure"
+  },
+  {
+    "grade": 3,
+    "topic": "capacity",
+    "lesson": "p3-capacityrecords",
+    "title": [
+      "Estimate, measure and record",
+      "估計、量度及記錄"
+    ],
+    "graphic": "capacity",
+    "action": "record"
+  },
+  {
+    "grade": 3,
+    "topic": "clock24",
+    "lesson": "p3-daycontext",
+    "title": [
+      "Why name the part of the day?",
+      "為何說明一天的時段？"
+    ],
+    "graphic": "daynight",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "clock24",
+    "lesson": "p3-hourminutepairs",
+    "title": [
+      "Read and write the digit pairs",
+      "讀寫時數與分鐘數"
+    ],
+    "graphic": "digital",
+    "action": "record"
+  },
+  {
+    "grade": 3,
+    "topic": "clock24",
+    "lesson": "p3-twelve24",
+    "title": [
+      "From day parts to 24-hour time",
+      "由時段寫24小時時刻"
+    ],
+    "graphic": "daynight",
+    "action": "swap"
+  },
+  {
+    "grade": 3,
+    "topic": "clock24",
+    "lesson": "p3-twentyfour12",
+    "title": [
+      "Read 24-hour times aloud",
+      "讀出24小時時刻"
+    ],
+    "graphic": "digital",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "clock24",
+    "lesson": "p3-dayends",
+    "title": [
+      "Noon and named-day boundaries",
+      "中午與指定一天的邊界"
+    ],
+    "graphic": "daynight",
+    "action": "compare"
+  },
+  {
+    "grade": 3,
+    "topic": "weight",
+    "lesson": "p3-weightmeaning",
+    "title": [
+      "Heavier and lighter",
+      "較重與較輕"
+    ],
+    "graphic": "weight",
+    "action": "compare"
+  },
+  {
+    "grade": 3,
+    "topic": "weight",
+    "lesson": "p3-weightbalance",
+    "title": [
+      "Compare on a beam balance",
+      "用天平直接比較"
+    ],
+    "graphic": "balance",
+    "action": "compare"
+  },
+  {
+    "grade": 3,
+    "topic": "weight",
+    "lesson": "p3-weightunits",
+    "title": [
+      "Compare with equal-weight units",
+      "用等重單位比較"
+    ],
+    "graphic": "units",
+    "action": "compare"
+  },
+  {
+    "grade": 3,
+    "topic": "weight",
+    "lesson": "p3-weightgrams",
+    "title": [
+      "Grams and kilograms",
+      "克與公斤"
+    ],
+    "graphic": "weight",
+    "action": "measure"
+  },
+  {
+    "grade": 3,
+    "topic": "weight",
+    "lesson": "p3-weightscales",
+    "title": [
+      "Choose and read weighing scales",
+      "選秤及讀刻度"
+    ],
+    "graphic": "weight",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "weight",
+    "lesson": "p3-weightrecords",
+    "title": [
+      "Estimate, weigh and record",
+      "估計、秤量及記錄"
+    ],
+    "graphic": "weight",
+    "action": "record"
+  },
+  {
+    "grade": 3,
+    "topic": "quads",
+    "lesson": "p3-parallellines",
+    "title": [
+      "Parallel lines keep the same distance",
+      "平行線的距離保持相同"
+    ],
+    "graphic": "parallel",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "quads",
+    "lesson": "p3-makeparallels",
+    "title": [
+      "Draw and make parallel lines",
+      "繪畫及製作平行線"
+    ],
+    "graphic": "parallel",
+    "action": "draw"
+  },
+  {
+    "grade": 3,
+    "topic": "quads",
+    "lesson": "p3-parallelogramproperties",
+    "title": [
+      "Two parallel pairs and equal opposite sides",
+      "兩組對邊平行且相等"
+    ],
+    "graphic": "parallelogram",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "quads",
+    "lesson": "p3-inclusivenames",
+    "title": [
+      "Squares and rectangles are parallelograms",
+      "正方形和長方形都是平行四邊形"
+    ],
+    "graphic": "shapes",
+    "action": "compare"
+  },
+  {
+    "grade": 3,
+    "topic": "quads",
+    "lesson": "p3-trapeziumbases",
+    "title": [
+      "Exactly one parallel pair: trapeziums",
+      "只有一組對邊平行：梯形"
+    ],
+    "graphic": "trapezium",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "quads",
+    "lesson": "p3-constructquads",
+    "title": [
+      "Draw, make and check quadrilaterals",
+      "繪畫、製作及檢查四邊形"
+    ],
+    "graphic": "shapes",
+    "action": "draw"
+  },
+  {
+    "grade": 3,
+    "topic": "triangles",
+    "lesson": "p3-trianglesides",
+    "title": [
+      "Equal sides and different sides",
+      "相等與不同的邊"
+    ],
+    "graphic": "triangle",
+    "action": "compare"
+  },
+  {
+    "grade": 3,
+    "topic": "triangles",
+    "lesson": "p3-triangleright",
+    "title": [
+      "Right angles and equal sides together",
+      "同時檢查直角及等邊"
+    ],
+    "graphic": "rightangle",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "triangles",
+    "lesson": "p3-trianglenames",
+    "title": [
+      "Keep every applicable name",
+      "保留所有合適名稱"
+    ],
+    "graphic": "triangle",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "triangles",
+    "lesson": "p3-trianglefeasibility",
+    "title": [
+      "Can three lengths close?",
+      "三個長度能否圍合？"
+    ],
+    "graphic": "segments",
+    "action": "build"
+  },
+  {
+    "grade": 3,
+    "topic": "triangles",
+    "lesson": "p3-maketriangles",
+    "title": [
+      "Draw, make and check triangles",
+      "繪畫、製作及檢查三角形"
+    ],
+    "graphic": "triangle",
+    "action": "draw"
+  },
+  {
+    "grade": 3,
+    "topic": "bars",
+    "lesson": "p3-barparts",
+    "title": [
+      "From pictures to bars",
+      "由象形圖到棒形圖"
+    ],
+    "graphic": "pictogram",
+    "action": "swap"
+  },
+  {
+    "grade": 3,
+    "topic": "bars",
+    "lesson": "p3-barone",
+    "title": [
+      "Read one unit per interval",
+      "每格一個單位"
+    ],
+    "graphic": "bars",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "bars",
+    "lesson": "p3-barscales",
+    "title": [
+      "Read scales of two and five",
+      "讀每格二或五的刻度"
+    ],
+    "graphic": "scale",
+    "action": "inspect"
+  },
+  {
+    "grade": 3,
+    "topic": "bars",
+    "lesson": "p3-barcompare",
+    "title": [
+      "Compare the data",
+      "比較資料"
+    ],
+    "graphic": "bars",
+    "action": "compare"
+  },
+  {
+    "grade": 3,
+    "topic": "bars",
+    "lesson": "p3-bartally",
+    "title": [
+      "Collect, tally and make a table",
+      "收集、畫記及製表"
+    ],
+    "graphic": "tally",
+    "action": "record"
+  },
+  {
+    "grade": 3,
+    "topic": "bars",
+    "lesson": "p3-barbuild",
+    "title": [
+      "Choose a scale and construct",
+      "選刻度並製圖"
+    ],
+    "graphic": "bars",
+    "action": "draw"
+  },
+  {
+    "grade": 4,
+    "topic": "multiply",
+    "lesson": "p4-tensproduct",
+    "title": [
+      "Multiply by tens",
+      "乘整十數"
+    ],
+    "graphic": "bundles",
+    "action": "join"
+  },
+  {
+    "grade": 4,
+    "topic": "multiply",
+    "lesson": "p4-splitproduct",
+    "title": [
+      "Split and multiply",
+      "拆開再乘"
+    ],
+    "graphic": "groups",
+    "action": "split"
+  },
+  {
+    "grade": 4,
+    "topic": "multiply",
+    "lesson": "p4-carryproduct",
+    "title": [
+      "Carry carefully",
+      "小心進位"
+    ],
+    "graphic": "exchange",
+    "action": "join"
+  },
+  {
+    "grade": 4,
+    "topic": "multiply",
+    "lesson": "p4-threeproduct",
+    "title": [
+      "Multiply a larger number",
+      "乘較大的數"
+    ],
+    "graphic": "columns",
+    "action": "join"
+  },
+  {
+    "grade": 4,
+    "topic": "multiply",
+    "lesson": "p4-groupfactors",
+    "title": [
+      "Choose a useful pair",
+      "選方便的一對"
+    ],
+    "graphic": "groups",
+    "action": "join"
+  },
+  {
+    "grade": 4,
+    "topic": "multiply",
+    "lesson": "p4-productstories",
+    "title": [
+      "Solve and check",
+      "解題與核對"
+    ],
+    "graphic": "operations",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "division",
+    "lesson": "p4-trialquotient",
+    "title": [
+      "Choose a trial digit",
+      "試商"
+    ],
+    "graphic": "groups",
+    "action": "estimate"
+  },
+  {
+    "grade": 4,
+    "topic": "division",
+    "lesson": "p4-dividecolumns",
+    "title": [
+      "Divide in columns",
+      "用直式除"
+    ],
+    "graphic": "columns",
+    "action": "split"
+  },
+  {
+    "grade": 4,
+    "topic": "division",
+    "lesson": "p4-quotientzero",
+    "title": [
+      "Keep zeros and leftovers",
+      "保留零及餘數"
+    ],
+    "graphic": "zero",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "division",
+    "lesson": "p4-tests2510",
+    "title": [
+      "Divide exactly by 2, 5 or 10",
+      "被2、5或10整除"
+    ],
+    "graphic": "groups",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "division",
+    "lesson": "p4-testthree",
+    "title": [
+      "Divide exactly by 3",
+      "被3整除"
+    ],
+    "graphic": "groups",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "division",
+    "lesson": "p4-fullpacks",
+    "title": [
+      "Full packs and leftovers",
+      "整包及餘下數量"
+    ],
+    "graphic": "leftovers",
+    "action": "split"
+  },
+  {
+    "grade": 4,
+    "topic": "division",
+    "lesson": "p4-capacitydivision",
+    "title": [
+      "Enough for everyone",
+      "足夠容納所有人"
+    ],
+    "graphic": "share",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "factors",
+    "lesson": "p4-positivemultiples",
+    "title": [
+      "Make multiples",
+      "找倍數"
+    ],
+    "graphic": "array",
+    "action": "build"
+  },
+  {
+    "grade": 4,
+    "topic": "factors",
+    "lesson": "p4-factorpairs",
+    "title": [
+      "Find factor pairs",
+      "找因數對"
+    ],
+    "graphic": "pairs",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "factors",
+    "lesson": "p4-allfactors",
+    "title": [
+      "Find every factor",
+      "找齊所有因數"
+    ],
+    "graphic": "array",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "factors",
+    "lesson": "p4-factorrelations",
+    "title": [
+      "Factors and multiples",
+      "因數與倍數"
+    ],
+    "graphic": "array",
+    "action": "compare"
+  },
+  {
+    "grade": 4,
+    "topic": "factors",
+    "lesson": "p4-primecomposite",
+    "title": [
+      "Prime, composite or neither",
+      "質數、合成數或兩者皆非"
+    ],
+    "graphic": "primes",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "factors",
+    "lesson": "p4-sievehundred",
+    "title": [
+      "Make a sieve to 100",
+      "製作100以內的篩法表"
+    ],
+    "graphic": "hundred",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "common",
+    "lesson": "p4-commonmultiples",
+    "title": [
+      "Find common multiples",
+      "找公倍數"
+    ],
+    "graphic": "common",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "common",
+    "lesson": "p4-commonfactors",
+    "title": [
+      "Find common factors",
+      "找公因數"
+    ],
+    "graphic": "pairs",
+    "action": "compare"
+  },
+  {
+    "grade": 4,
+    "topic": "common",
+    "lesson": "p4-listlcm",
+    "title": [
+      "List to find the L.C.M.",
+      "列舉求最小公倍數"
+    ],
+    "graphic": "common",
+    "action": "count"
+  },
+  {
+    "grade": 4,
+    "topic": "common",
+    "lesson": "p4-listhcf",
+    "title": [
+      "List to find the H.C.F.",
+      "列舉求最大公因數"
+    ],
+    "graphic": "pairs",
+    "action": "count"
+  },
+  {
+    "grade": 4,
+    "topic": "common",
+    "lesson": "p4-shortdivision",
+    "title": [
+      "Use short division",
+      "用短除法"
+    ],
+    "graphic": "columns",
+    "action": "split"
+  },
+  {
+    "grade": 4,
+    "topic": "common",
+    "lesson": "p4-comparecommon",
+    "title": [
+      "Choose and compare",
+      "選擇和比較"
+    ],
+    "graphic": "common",
+    "action": "compare"
+  },
+  {
+    "grade": 4,
+    "topic": "fractions",
+    "lesson": "p4-fractionforms",
+    "title": [
+      "Fractions and mixed numbers",
+      "分數與帶分數"
+    ],
+    "graphic": "mixed",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "fractions",
+    "lesson": "p4-fractionregroup",
+    "title": [
+      "Group parts into wholes",
+      "把小份合成整體"
+    ],
+    "graphic": "mixed",
+    "action": "join"
+  },
+  {
+    "grade": 4,
+    "topic": "fractions",
+    "lesson": "p4-fractionimproper",
+    "title": [
+      "Write an improper fraction",
+      "寫成假分數"
+    ],
+    "graphic": "mixed",
+    "action": "record"
+  },
+  {
+    "grade": 4,
+    "topic": "fractions",
+    "lesson": "p4-fractionexpand",
+    "title": [
+      "Split into smaller parts",
+      "再分成小份"
+    ],
+    "graphic": "fraction",
+    "action": "split"
+  },
+  {
+    "grade": 4,
+    "topic": "fractions",
+    "lesson": "p4-fractionreduce",
+    "title": [
+      "Reduce to lowest terms",
+      "約成最簡分數"
+    ],
+    "graphic": "fraction",
+    "action": "join"
+  },
+  {
+    "grade": 4,
+    "topic": "fractions",
+    "lesson": "p4-fractioncompare",
+    "title": [
+      "Compare equal-sized parts",
+      "比較同樣大小的份"
+    ],
+    "graphic": "fractionbars",
+    "action": "compare"
+  },
+  {
+    "grade": 4,
+    "topic": "fractionops",
+    "lesson": "p4-addlikeparts",
+    "title": [
+      "Add equal-sized parts",
+      "同分母分數加法"
+    ],
+    "graphic": "fractionbars",
+    "action": "join"
+  },
+  {
+    "grade": 4,
+    "topic": "fractionops",
+    "lesson": "p4-subtractlikeparts",
+    "title": [
+      "Subtract equal-sized parts",
+      "同分母分數減法"
+    ],
+    "graphic": "fractionbars",
+    "action": "split"
+  },
+  {
+    "grade": 4,
+    "topic": "fractionops",
+    "lesson": "p4-regroupwholeparts",
+    "title": [
+      "Regroup a whole",
+      "把整體重新分組"
+    ],
+    "graphic": "mixed",
+    "action": "split"
+  },
+  {
+    "grade": 4,
+    "topic": "fractionops",
+    "lesson": "p4-mixfractionsteps",
+    "title": [
+      "Add and subtract in order",
+      "依次加減"
+    ],
+    "graphic": "fractionbars",
+    "action": "count"
+  },
+  {
+    "grade": 4,
+    "topic": "fractionops",
+    "lesson": "p4-fractiononestory",
+    "title": [
+      "Solve one-step fraction stories",
+      "選擇故事算式"
+    ],
+    "graphic": "fraction",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "fractionops",
+    "lesson": "p4-fractiontwostory",
+    "title": [
+      "Solve two-step fraction stories",
+      "解兩步分數應用題"
+    ],
+    "graphic": "fractionbars",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "perimeter",
+    "lesson": "p4-traceboundary",
+    "title": [
+      "Trace the whole boundary",
+      "沿整條邊界走"
+    ],
+    "graphic": "boundary",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "perimeter",
+    "lesson": "p4-measureboundary",
+    "title": [
+      "Measure and compare",
+      "量度及比較"
+    ],
+    "graphic": "boundary",
+    "action": "measure"
+  },
+  {
+    "grade": 4,
+    "topic": "perimeter",
+    "lesson": "p4-squareboundary",
+    "title": [
+      "Find a square’s perimeter",
+      "求正方形周界"
+    ],
+    "graphic": "square",
+    "action": "measure"
+  },
+  {
+    "grade": 4,
+    "topic": "perimeter",
+    "lesson": "p4-rectangleboundary",
+    "title": [
+      "Find a rectangle’s perimeter",
+      "求長方形周界"
+    ],
+    "graphic": "rectangle",
+    "action": "measure"
+  },
+  {
+    "grade": 4,
+    "topic": "perimeter",
+    "lesson": "p4-joinedboundary",
+    "title": [
+      "Trace joined shapes",
+      "沿組合圖形的邊界走"
+    ],
+    "graphic": "boundary",
+    "action": "join"
+  },
+  {
+    "grade": 4,
+    "topic": "perimeter",
+    "lesson": "p4-boundaryproblems",
+    "title": [
+      "Solve perimeter stories",
+      "解周界應用題"
+    ],
+    "graphic": "boundary",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "area",
+    "lesson": "p4-coversurface",
+    "title": [
+      "See the covered surface",
+      "看覆蓋的表面"
+    ],
+    "graphic": "area",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "area",
+    "lesson": "p4-overlapareas",
+    "title": [
+      "Compare by overlapping",
+      "用重疊法比較"
+    ],
+    "graphic": "overlap",
+    "action": "compare"
+  },
+  {
+    "grade": 4,
+    "topic": "area",
+    "lesson": "p4-equaltilearea",
+    "title": [
+      "Cover with equal tiles",
+      "用相同大小的紙片覆蓋"
+    ],
+    "graphic": "tiles",
+    "action": "build"
+  },
+  {
+    "grade": 4,
+    "topic": "area",
+    "lesson": "p4-comparethroughthird",
+    "title": [
+      "Compare through another shape",
+      "透過另一圖形比較"
+    ],
+    "graphic": "overlap",
+    "action": "compare"
+  },
+  {
+    "grade": 4,
+    "topic": "area",
+    "lesson": "p4-squareunits",
+    "title": [
+      "Build square units",
+      "認識平方單位"
+    ],
+    "graphic": "tiles",
+    "action": "build"
+  },
+  {
+    "grade": 4,
+    "topic": "area",
+    "lesson": "p4-measurearea",
+    "title": [
+      "Measure and estimate area",
+      "量度及估計面積"
+    ],
+    "graphic": "area",
+    "action": "estimate"
+  },
+  {
+    "grade": 4,
+    "topic": "area",
+    "lesson": "p4-rectanglearea",
+    "title": [
+      "Find square and rectangle areas",
+      "求正方形及長方形面積"
+    ],
+    "graphic": "rectangle",
+    "action": "measure"
+  },
+  {
+    "grade": 4,
+    "topic": "area",
+    "lesson": "p4-joinedarea",
+    "title": [
+      "Split and compare areas",
+      "分割及比較面積"
+    ],
+    "graphic": "area",
+    "action": "split"
+  },
+  {
+    "grade": 4,
+    "topic": "shapes",
+    "lesson": "p4-spotrhombus",
+    "title": [
+      "Spot a rhombus",
+      "找出菱形"
+    ],
+    "graphic": "rhombus",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "shapes",
+    "lesson": "p4-rhombusproperties",
+    "title": [
+      "Check its properties",
+      "檢查圖形特性"
+    ],
+    "graphic": "rhombus",
+    "action": "measure"
+  },
+  {
+    "grade": 4,
+    "topic": "shapes",
+    "lesson": "p4-drawrhombus",
+    "title": [
+      "Draw different rhombuses",
+      "畫不同的菱形"
+    ],
+    "graphic": "rhombus",
+    "action": "draw"
+  },
+  {
+    "grade": 4,
+    "topic": "shapes",
+    "lesson": "p4-makerhombus",
+    "title": [
+      "Make a rhombus",
+      "製作菱形"
+    ],
+    "graphic": "rhombus",
+    "action": "build"
+  },
+  {
+    "grade": 4,
+    "topic": "shapes",
+    "lesson": "p4-allshapenames",
+    "title": [
+      "Choose every shape name",
+      "選出所有適用名稱"
+    ],
+    "graphic": "shapes",
+    "action": "compare"
+  },
+  {
+    "grade": 4,
+    "topic": "shapes",
+    "lesson": "p4-shapeclaims",
+    "title": [
+      "Test a shape claim",
+      "檢驗圖形說法"
+    ],
+    "graphic": "rhombus",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "cutbuild",
+    "lesson": "p4-tracepolygon",
+    "title": [
+      "Trace the outside",
+      "沿外邊走"
+    ],
+    "graphic": "boundary",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "cutbuild",
+    "lesson": "p4-cutcorners",
+    "title": [
+      "Cut corner to corner",
+      "由頂點剪到對角頂點"
+    ],
+    "graphic": "cuts",
+    "action": "split"
+  },
+  {
+    "grade": 4,
+    "topic": "cutbuild",
+    "lesson": "p4-choosecuts",
+    "title": [
+      "Plan different cuts",
+      "設計不同剪法"
+    ],
+    "graphic": "cuts",
+    "action": "draw"
+  },
+  {
+    "grade": 4,
+    "topic": "cutbuild",
+    "lesson": "p4-jointriangles",
+    "title": [
+      "Join triangle pieces",
+      "拼合三角形"
+    ],
+    "graphic": "triangle",
+    "action": "join"
+  },
+  {
+    "grade": 4,
+    "topic": "cutbuild",
+    "lesson": "p4-jointrapeziums",
+    "title": [
+      "Join trapezium pieces",
+      "拼合梯形"
+    ],
+    "graphic": "trapezium",
+    "action": "join"
+  },
+  {
+    "grade": 4,
+    "topic": "cutbuild",
+    "lesson": "p4-repairfitting",
+    "title": [
+      "Check the fit",
+      "檢查拼合"
+    ],
+    "graphic": "shapes",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "directions",
+    "lesson": "p4-eightpoints",
+    "title": [
+      "Find eight directions",
+      "找出八個方向"
+    ],
+    "graphic": "compass8",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "directions",
+    "lesson": "p4-fromaplace",
+    "title": [
+      "Start from a named place",
+      "由指定地點出發"
+    ],
+    "graphic": "position",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "directions",
+    "lesson": "p4-reversedirection",
+    "title": [
+      "Swap the reference place",
+      "交換參照地點"
+    ],
+    "graphic": "compass8",
+    "action": "swap"
+  },
+  {
+    "grade": 4,
+    "topic": "directions",
+    "lesson": "p4-turnthemap",
+    "title": [
+      "Turn the map",
+      "轉動地圖"
+    ],
+    "graphic": "compass8",
+    "action": "swap"
+  },
+  {
+    "grade": 4,
+    "topic": "directions",
+    "lesson": "p4-usecompass",
+    "title": [
+      "Use a compass",
+      "使用指南針"
+    ],
+    "graphic": "compass8",
+    "action": "measure"
+  },
+  {
+    "grade": 4,
+    "topic": "directions",
+    "lesson": "p4-followdirectionroute",
+    "title": [
+      "Turn and follow a route",
+      "轉向及沿路走"
+    ],
+    "graphic": "route",
+    "action": "count"
+  },
+  {
+    "grade": 4,
+    "topic": "decimals",
+    "lesson": "p4-tenths",
+    "title": [
+      "Meet tenths",
+      "認識十分之一"
+    ],
+    "graphic": "tenths",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "decimals",
+    "lesson": "p4-hundredths",
+    "title": [
+      "Meet hundredths",
+      "認識百分之一"
+    ],
+    "graphic": "hundred",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "decimals",
+    "lesson": "p4-fourdecimalplaces",
+    "title": [
+      "Read four decimal places",
+      "讀四個小數位"
+    ],
+    "graphic": "abacus",
+    "action": "record"
+  },
+  {
+    "grade": 4,
+    "topic": "decimals",
+    "lesson": "p4-decimalzeros",
+    "title": [
+      "Keep the zeros in place",
+      "看清零的位置"
+    ],
+    "graphic": "zero",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "decimals",
+    "lesson": "p4-comparedecimals",
+    "title": [
+      "Compare decimal amounts",
+      "比較小數大小"
+    ],
+    "graphic": "decimal",
+    "action": "compare"
+  },
+  {
+    "grade": 4,
+    "topic": "decimals",
+    "lesson": "p4-dailydecimals",
+    "title": [
+      "Use decimals every day",
+      "日常生活的小數"
+    ],
+    "graphic": "price",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "decimalops",
+    "lesson": "p4-aligndecimals",
+    "title": [
+      "Line up decimals",
+      "對齊小數點"
+    ],
+    "graphic": "abacus",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "decimalops",
+    "lesson": "p4-adddecimals",
+    "title": [
+      "Add and exchange",
+      "小數加法與進位"
+    ],
+    "graphic": "exchange",
+    "action": "join"
+  },
+  {
+    "grade": 4,
+    "topic": "decimalops",
+    "lesson": "p4-subtractdecimals",
+    "title": [
+      "Subtract and exchange",
+      "小數減法與退位"
+    ],
+    "graphic": "exchange",
+    "action": "split"
+  },
+  {
+    "grade": 4,
+    "topic": "decimalops",
+    "lesson": "p4-groupdecimaladd",
+    "title": [
+      "Add three amounts",
+      "三個小數相加"
+    ],
+    "graphic": "decimal",
+    "action": "join"
+  },
+  {
+    "grade": 4,
+    "topic": "decimalops",
+    "lesson": "p4-mixeddecimalsteps",
+    "title": [
+      "Follow the two steps",
+      "依次計算兩步"
+    ],
+    "graphic": "decimal",
+    "action": "count"
+  },
+  {
+    "grade": 4,
+    "topic": "decimalops",
+    "lesson": "p4-decimalstories",
+    "title": [
+      "Choose, estimate and solve",
+      "選方法、估計、解題"
+    ],
+    "graphic": "decimal",
+    "action": "estimate"
+  },
+  {
+    "grade": 4,
+    "topic": "bars",
+    "lesson": "p4-largerscales",
+    "title": [
+      "Use a larger scale",
+      "用較大的刻度"
+    ],
+    "graphic": "scale",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "bars",
+    "lesson": "p4-readlargebars",
+    "title": [
+      "Read the bars",
+      "讀棒形圖"
+    ],
+    "graphic": "bars",
+    "action": "count"
+  },
+  {
+    "grade": 4,
+    "topic": "bars",
+    "lesson": "p4-comparelargebars",
+    "title": [
+      "Compare the counts",
+      "比較數量"
+    ],
+    "graphic": "bars",
+    "action": "compare"
+  },
+  {
+    "grade": 4,
+    "topic": "bars",
+    "lesson": "p4-roundcounts",
+    "title": [
+      "Round the counts",
+      "取近似值"
+    ],
+    "graphic": "bars",
+    "action": "estimate"
+  },
+  {
+    "grade": 4,
+    "topic": "bars",
+    "lesson": "p4-classifycounts",
+    "title": [
+      "Sort and count",
+      "分類及點算"
+    ],
+    "graphic": "sort",
+    "action": "count"
+  },
+  {
+    "grade": 4,
+    "topic": "bars",
+    "lesson": "p4-buildlargecharts",
+    "title": [
+      "Build my charts",
+      "製作我的棒形圖"
+    ],
+    "graphic": "bars",
+    "action": "draw"
+  },
+  {
+    "grade": 4,
+    "topic": "mixed",
+    "lesson": "p4-splitjoinproducts",
+    "title": [
+      "Split or join a product",
+      "拆開或合併乘積"
+    ],
+    "graphic": "array",
+    "action": "split"
+  },
+  {
+    "grade": 4,
+    "topic": "mixed",
+    "lesson": "p4-divisionmix",
+    "title": [
+      "Combine with division",
+      "除法混合計算"
+    ],
+    "graphic": "operations",
+    "action": "split"
+  },
+  {
+    "grade": 4,
+    "topic": "mixed",
+    "lesson": "p4-equalpriority",
+    "title": [
+      "Follow equal-priority steps",
+      "同級運算依次算"
+    ],
+    "graphic": "operations",
+    "action": "count"
+  },
+  {
+    "grade": 4,
+    "topic": "mixed",
+    "lesson": "p4-fivenumbers",
+    "title": [
+      "Use brackets and five numbers",
+      "括號與五個數"
+    ],
+    "graphic": "brackets",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "mixed",
+    "lesson": "p4-findonefirst",
+    "title": [
+      "Find one first",
+      "先求一份"
+    ],
+    "graphic": "share",
+    "action": "inspect"
+  },
+  {
+    "grade": 4,
+    "topic": "mixed",
+    "lesson": "p4-linkedproblems",
+    "title": [
+      "Solve in parts",
+      "分步解題"
+    ],
+    "graphic": "operations",
+    "action": "join"
+  },
+  {
+    "grade": 5,
+    "topic": "numbers",
+    "lesson": "p5-nextplace",
+    "title": [
+      "Build the next place",
+      "建立下一數位"
+    ],
+    "graphic": "abacus",
+    "action": "build"
+  },
+  {
+    "grade": 5,
+    "topic": "numbers",
+    "lesson": "p5-readzeros",
+    "title": [
+      "Read and write zeros",
+      "讀寫含零的數"
+    ],
+    "graphic": "abacus",
+    "action": "record"
+  },
+  {
+    "grade": 5,
+    "topic": "numbers",
+    "lesson": "p5-countcompare",
+    "title": [
+      "Count and compare",
+      "數數與比較"
+    ],
+    "graphic": "compare",
+    "action": "count"
+  },
+  {
+    "grade": 5,
+    "topic": "numbers",
+    "lesson": "p5-roundlarge",
+    "title": [
+      "Round large numbers",
+      "大數四捨五入"
+    ],
+    "graphic": "countline",
+    "action": "estimate"
+  },
+  {
+    "grade": 5,
+    "topic": "numbers",
+    "lesson": "p5-estimatecollection",
+    "title": [
+      "Estimate a collection",
+      "估計一大批物件"
+    ],
+    "graphic": "dots",
+    "action": "estimate"
+  },
+  {
+    "grade": 5,
+    "topic": "numbers",
+    "lesson": "p5-compareestimates",
+    "title": [
+      "Compare estimation methods",
+      "比較估計方法"
+    ],
+    "graphic": "dots",
+    "action": "compare"
+  },
+  {
+    "grade": 5,
+    "topic": "unlike",
+    "lesson": "p5-equalparts",
+    "title": [
+      "Make equal-sized parts",
+      "化成同樣大小的部分"
+    ],
+    "graphic": "fractionbars",
+    "action": "split"
+  },
+  {
+    "grade": 5,
+    "topic": "unlike",
+    "lesson": "p5-unlikecompare",
+    "title": [
+      "Compare and order",
+      "比較和排序"
+    ],
+    "graphic": "unlikebars",
+    "action": "compare"
+  },
+  {
+    "grade": 5,
+    "topic": "unlike",
+    "lesson": "p5-unlikeadd",
+    "title": [
+      "Add unlike fractions",
+      "異分母分數加法"
+    ],
+    "graphic": "unlikebars",
+    "action": "join"
+  },
+  {
+    "grade": 5,
+    "topic": "unlike",
+    "lesson": "p5-unlikesubtract",
+    "title": [
+      "Regroup to subtract",
+      "退一來減"
+    ],
+    "graphic": "mixed",
+    "action": "split"
+  },
+  {
+    "grade": 5,
+    "topic": "unlike",
+    "lesson": "p5-threefractions",
+    "title": [
+      "Use three quantities",
+      "計算三個數"
+    ],
+    "graphic": "unlikebars",
+    "action": "count"
+  },
+  {
+    "grade": 5,
+    "topic": "unlike",
+    "lesson": "p5-fractionstories",
+    "title": [
+      "Solve and estimate",
+      "解題與估算"
+    ],
+    "graphic": "fraction",
+    "action": "estimate"
+  },
+  {
+    "grade": 5,
+    "topic": "product",
+    "lesson": "p5-fractiongroups",
+    "title": [
+      "Equal groups of fractions",
+      "分數的相等組"
+    ],
+    "graphic": "fractiongroups",
+    "action": "join"
+  },
+  {
+    "grade": 5,
+    "topic": "product",
+    "lesson": "p5-fractionof",
+    "title": [
+      "A fraction of a fraction",
+      "分數的一部分"
+    ],
+    "graphic": "fractionarea",
+    "action": "split"
+  },
+  {
+    "grade": 5,
+    "topic": "product",
+    "lesson": "p5-productsimplify",
+    "title": [
+      "Convert and simplify",
+      "化假分數與約簡"
+    ],
+    "graphic": "fraction",
+    "action": "swap"
+  },
+  {
+    "grade": 5,
+    "topic": "product",
+    "lesson": "p5-threeproducts",
+    "title": [
+      "Multiply three quantities",
+      "三個數相乘"
+    ],
+    "graphic": "fractiongroups",
+    "action": "count"
+  },
+  {
+    "grade": 5,
+    "topic": "product",
+    "lesson": "p5-productstories",
+    "title": [
+      "Solve and check size",
+      "解題與檢查大小"
+    ],
+    "graphic": "fraction",
+    "action": "compare"
+  },
+  {
+    "grade": 5,
+    "topic": "decimalproduct",
+    "lesson": "p5-decscaleup",
+    "title": [
+      "Multiply by 10, 100 and 1000",
+      "乘10、100及1000"
+    ],
+    "graphic": "abacus",
+    "action": "join"
+  },
+  {
+    "grade": 5,
+    "topic": "decimalproduct",
+    "lesson": "p5-decscaledown",
+    "title": [
+      "Multiply by 0.1, 0.01 and 0.001",
+      "乘0.1、0.01及0.001"
+    ],
+    "graphic": "abacus",
+    "action": "split"
+  },
+  {
+    "grade": 5,
+    "topic": "decimalproduct",
+    "lesson": "p5-decwhole",
+    "title": [
+      "Decimals and whole numbers",
+      "小數與整數相乘"
+    ],
+    "graphic": "decimal",
+    "action": "join"
+  },
+  {
+    "grade": 5,
+    "topic": "decimalproduct",
+    "lesson": "p5-decbydecimal",
+    "title": [
+      "Multiply two decimals",
+      "兩個小數相乘"
+    ],
+    "graphic": "decimalarea",
+    "action": "join"
+  },
+  {
+    "grade": 5,
+    "topic": "decimalproduct",
+    "lesson": "p5-decround",
+    "title": [
+      "Exact and rounded answers",
+      "準確值與近似值"
+    ],
+    "graphic": "countline",
+    "action": "estimate"
+  },
+  {
+    "grade": 5,
+    "topic": "decimalproduct",
+    "lesson": "p5-decstories",
+    "title": [
+      "Solve and estimate",
+      "解題與估算"
+    ],
+    "graphic": "decimal",
+    "action": "estimate"
+  },
+  {
+    "grade": 5,
+    "topic": "quotient",
+    "lesson": "p5-fractionquotient",
+    "title": [
+      "Fractions as division and comparison",
+      "分數、除法與比較"
+    ],
+    "graphic": "fraction",
+    "action": "split"
+  },
+  {
+    "grade": 5,
+    "topic": "quotient",
+    "lesson": "p5-sharefraction",
+    "title": [
+      "Share a fraction",
+      "把分數平均分"
+    ],
+    "graphic": "share",
+    "action": "split"
+  },
+  {
+    "grade": 5,
+    "topic": "quotient",
+    "lesson": "p5-fractiongroupsdiv",
+    "title": [
+      "Count fractional groups",
+      "數分數組"
+    ],
+    "graphic": "fractiongroups",
+    "action": "count"
+  },
+  {
+    "grade": 5,
+    "topic": "quotient",
+    "lesson": "p5-reciprocal",
+    "title": [
+      "Why the reciprocal works",
+      "為甚麼乘倒數"
+    ],
+    "graphic": "reciprocal",
+    "action": "swap"
+  },
+  {
+    "grade": 5,
+    "topic": "quotient",
+    "lesson": "p5-threedivisions",
+    "title": [
+      "Divide three quantities",
+      "三個數連除"
+    ],
+    "graphic": "fraction",
+    "action": "split"
+  },
+  {
+    "grade": 5,
+    "topic": "quotient",
+    "lesson": "p5-fractionmixed",
+    "title": [
+      "Mix three quantities",
+      "三個數混合運算"
+    ],
+    "graphic": "operations",
+    "action": "inspect"
+  },
+  {
+    "grade": 5,
+    "topic": "quotient",
+    "lesson": "p5-quotientstories",
+    "title": [
+      "Leftovers and unit prices",
+      "餘量與單價"
+    ],
+    "graphic": "price",
+    "action": "inspect"
+  },
+  {
+    "grade": 5,
+    "topic": "letters",
+    "lesson": "p5-letternumber",
+    "title": [
+      "A letter stands for a number",
+      "字母代表數"
+    ],
+    "graphic": "unknown",
+    "action": "inspect"
+  },
+  {
+    "grade": 5,
+    "topic": "letters",
+    "lesson": "p5-writequantity",
+    "title": [
+      "Write a quantity",
+      "表示一個量"
+    ],
+    "graphic": "unknown",
+    "action": "record"
+  },
+  {
+    "grade": 5,
+    "topic": "letters",
+    "lesson": "p5-readnotation",
+    "title": [
+      "Read multiplication and division notation",
+      "讀乘除的寫法"
+    ],
+    "graphic": "algebra",
+    "action": "inspect"
+  },
+  {
+    "grade": 5,
+    "topic": "letters",
+    "lesson": "p5-describerelation",
+    "title": [
+      "Describe a relationship",
+      "表示數量關係"
+    ],
+    "graphic": "algebra",
+    "action": "record"
+  },
+  {
+    "grade": 5,
+    "topic": "equations",
+    "lesson": "p5-equality",
+    "title": [
+      "Both sides are equal",
+      "兩邊相等"
+    ],
+    "graphic": "balance",
+    "action": "compare"
+  },
+  {
+    "grade": 5,
+    "topic": "equations",
+    "lesson": "p5-undoadd",
+    "title": [
+      "Undo addition or subtraction",
+      "撤銷加減"
+    ],
+    "graphic": "balance",
+    "action": "split"
+  },
+  {
+    "grade": 5,
+    "topic": "equations",
+    "lesson": "p5-undomultiply",
+    "title": [
+      "Undo multiplication or division",
+      "撤銷乘除"
+    ],
+    "graphic": "balance",
+    "action": "split"
+  },
+  {
+    "grade": 5,
+    "topic": "equations",
+    "lesson": "p5-twostep",
+    "title": [
+      "Solve two-step equations",
+      "解兩步方程"
+    ],
+    "graphic": "brackets",
+    "action": "split"
+  },
+  {
+    "grade": 5,
+    "topic": "equations",
+    "lesson": "p5-equationstories",
+    "title": [
+      "Write an equation from a story",
+      "按故事列方程"
+    ],
+    "graphic": "algebra",
+    "action": "record"
+  },
+  {
+    "grade": 5,
+    "topic": "equations",
+    "lesson": "p5-substitute",
+    "title": [
+      "Substitute and check",
+      "代入檢查"
+    ],
+    "graphic": "unknown",
+    "action": "inspect"
+  },
+  {
+    "grade": 5,
+    "topic": "area",
+    "lesson": "p5-baseheight",
+    "title": [
+      "Choose a base and its height",
+      "選底和對應的高"
+    ],
+    "graphic": "baseheight",
+    "action": "inspect"
+  },
+  {
+    "grade": 5,
+    "topic": "area",
+    "lesson": "p5-parallelogram",
+    "title": [
+      "Rearrange a parallelogram",
+      "剪拼平行四邊形"
+    ],
+    "graphic": "parallelogram",
+    "action": "swap"
+  },
+  {
+    "grade": 5,
+    "topic": "area",
+    "lesson": "p5-trianglearea",
+    "title": [
+      "Pair triangles",
+      "拼合兩個三角形"
+    ],
+    "graphic": "triangle",
+    "action": "join"
+  },
+  {
+    "grade": 5,
+    "topic": "area",
+    "lesson": "p5-trapeziumarea",
+    "title": [
+      "Pair trapeziums",
+      "拼合兩個梯形"
+    ],
+    "graphic": "trapezium",
+    "action": "join"
+  },
+  {
+    "grade": 5,
+    "topic": "area",
+    "lesson": "p5-polygonarea",
+    "title": [
+      "Split a polygon",
+      "分割多邊形"
+    ],
+    "graphic": "cuts",
+    "action": "split"
+  },
+  {
+    "grade": 5,
+    "topic": "area",
+    "lesson": "p5-areamethods",
+    "title": [
+      "Compare two area methods",
+      "比較兩種求面積方法"
+    ],
+    "graphic": "area",
+    "action": "compare"
+  },
+  {
+    "grade": 5,
+    "topic": "volume",
+    "lesson": "p5-occupied",
+    "title": [
+      "Space occupied",
+      "佔據的空間"
+    ],
+    "graphic": "solid",
+    "action": "inspect"
+  },
+  {
+    "grade": 5,
+    "topic": "volume",
+    "lesson": "p5-comparevolume",
+    "title": [
+      "Compare volumes",
+      "比較體積"
+    ],
+    "graphic": "solids",
+    "action": "compare"
+  },
+  {
+    "grade": 5,
+    "topic": "volume",
+    "lesson": "p5-unitcube",
+    "title": [
+      "Build cubic centimetres",
+      "砌出立方厘米"
+    ],
+    "graphic": "cube",
+    "action": "build"
+  },
+  {
+    "grade": 5,
+    "topic": "volume",
+    "lesson": "p5-hiddenlayers",
+    "title": [
+      "Count hidden cubes and layers",
+      "數隱藏方塊及分層"
+    ],
+    "graphic": "layers",
+    "action": "count"
+  },
+  {
+    "grade": 5,
+    "topic": "volume",
+    "lesson": "p5-cubicmetre",
+    "title": [
+      "Picture a cubic metre",
+      "認識一立方米"
+    ],
+    "graphic": "cube",
+    "action": "measure"
+  },
+  {
+    "grade": 5,
+    "topic": "volume",
+    "lesson": "p5-volumerule",
+    "title": [
+      "Cube and cuboid volume",
+      "正方體及長方體體積"
+    ],
+    "graphic": "cuboid",
+    "action": "measure"
+  },
+  {
+    "grade": 5,
+    "topic": "volume",
+    "lesson": "p5-compositevolume",
+    "title": [
+      "Combine simple solids",
+      "拼合簡單立體"
+    ],
+    "graphic": "solids",
+    "action": "join"
+  },
+  {
+    "grade": 5,
+    "topic": "circles",
+    "lesson": "p5-circlecentre",
+    "title": [
+      "Find the centre",
+      "找圓心"
+    ],
+    "graphic": "centre",
+    "action": "inspect"
+  },
+  {
+    "grade": 5,
+    "topic": "circles",
+    "lesson": "p5-circleparts",
+    "title": [
+      "Radius, diameter and boundary",
+      "半徑、直徑及圓周"
+    ],
+    "graphic": "diameter",
+    "action": "inspect"
+  },
+  {
+    "grade": 5,
+    "topic": "circles",
+    "lesson": "p5-circledistances",
+    "title": [
+      "Compare distances",
+      "比較距離"
+    ],
+    "graphic": "circle",
+    "action": "compare"
+  },
+  {
+    "grade": 5,
+    "topic": "circles",
+    "lesson": "p5-drawcircles",
+    "title": [
+      "Draw a circle",
+      "畫圓"
+    ],
+    "graphic": "circle",
+    "action": "draw"
+  },
+  {
+    "grade": 5,
+    "topic": "solids",
+    "lesson": "p5-prismcuts",
+    "title": [
+      "Slice prisms and cylinders",
+      "切開柱體及圓柱體"
+    ],
+    "graphic": "prism",
+    "action": "split"
+  },
+  {
+    "grade": 5,
+    "topic": "solids",
+    "lesson": "p5-pyramidcuts",
+    "title": [
+      "Slice pyramids and cones",
+      "切開錐體及圓錐體"
+    ],
+    "graphic": "pyramid",
+    "action": "split"
+  },
+  {
+    "grade": 5,
+    "topic": "solids",
+    "lesson": "p5-verticesedges",
+    "title": [
+      "Vertices and edges",
+      "頂點及棱"
+    ],
+    "graphic": "frame",
+    "action": "count"
+  },
+  {
+    "grade": 5,
+    "topic": "solids",
+    "lesson": "p5-buildframes",
+    "title": [
+      "Build cube and cuboid frames",
+      "砌正方體及長方體框架"
+    ],
+    "graphic": "frame",
+    "action": "build"
+  },
+  {
+    "grade": 5,
+    "topic": "solids",
+    "lesson": "p5-makenets",
+    "title": [
+      "Make cube and cuboid nets",
+      "製作正方體及長方體展開圖"
+    ],
+    "graphic": "net",
+    "action": "build"
+  },
+  {
+    "grade": 5,
+    "topic": "solids",
+    "lesson": "p5-wrapcylinder",
+    "title": [
+      "Wrap a cylinder",
+      "包圓柱體"
+    ],
+    "graphic": "cylinder",
+    "action": "build"
+  },
+  {
+    "grade": 5,
+    "topic": "solids",
+    "lesson": "p5-spheres",
+    "title": [
+      "Explore spheres",
+      "探索球體"
+    ],
+    "graphic": "sphere",
+    "action": "inspect"
+  },
+  {
+    "grade": 5,
+    "topic": "bars",
+    "lesson": "p5-twoseries",
+    "title": [
+      "Why two series?",
+      "為何分兩組？"
+    ],
+    "graphic": "pairedbar",
+    "action": "inspect"
+  },
+  {
+    "grade": 5,
+    "topic": "bars",
+    "lesson": "p5-readpaired",
+    "title": [
+      "Read paired bars",
+      "讀成對棒形"
+    ],
+    "graphic": "pairedbar",
+    "action": "count"
+  },
+  {
+    "grade": 5,
+    "topic": "bars",
+    "lesson": "p5-comparepaired",
+    "title": [
+      "Compare two groups",
+      "比較兩組資料"
+    ],
+    "graphic": "pairedbar",
+    "action": "compare"
+  },
+  {
+    "grade": 5,
+    "topic": "bars",
+    "lesson": "p5-chartscale",
+    "title": [
+      "Choose a large scale",
+      "選擇大數刻度"
+    ],
+    "graphic": "scale",
+    "action": "inspect"
+  },
+  {
+    "grade": 5,
+    "topic": "bars",
+    "lesson": "p5-buildpaired",
+    "title": [
+      "Make a compound chart",
+      "製作複合棒形圖"
+    ],
+    "graphic": "pairedbar",
+    "action": "draw"
+  },
+  {
+    "grade": 6,
+    "topic": "division",
+    "lesson": "p6-scaledown",
+    "title": [
+      "Divide by 10, 100 and 1000",
+      "除以10、100及1000"
+    ],
+    "graphic": "abacus",
+    "action": "split"
+  },
+  {
+    "grade": 6,
+    "topic": "division",
+    "lesson": "p6-smallunits",
+    "title": [
+      "Count tenths and smaller units",
+      "數十分之一及更小的單位"
+    ],
+    "graphic": "tenths",
+    "action": "count"
+  },
+  {
+    "grade": 6,
+    "topic": "division",
+    "lesson": "p6-wholedivisor",
+    "title": [
+      "Divide into whole-number groups",
+      "除以整數"
+    ],
+    "graphic": "share",
+    "action": "split"
+  },
+  {
+    "grade": 6,
+    "topic": "division",
+    "lesson": "p6-wholedivisorize",
+    "title": [
+      "Make the divisor whole",
+      "把除數變成整數"
+    ],
+    "graphic": "decimal",
+    "action": "swap"
+  },
+  {
+    "grade": 6,
+    "topic": "division",
+    "lesson": "p6-roundquotient",
+    "title": [
+      "Check and round the quotient",
+      "核對商及取近似值"
+    ],
+    "graphic": "countline",
+    "action": "estimate"
+  },
+  {
+    "grade": 6,
+    "topic": "division",
+    "lesson": "p6-mixeddivision",
+    "title": [
+      "Choose the calculation order",
+      "選擇運算次序"
+    ],
+    "graphic": "operations",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "division",
+    "lesson": "p6-leftovers",
+    "title": [
+      "Whole items and leftovers",
+      "完整物件與餘量"
+    ],
+    "graphic": "leftovers",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "conversion",
+    "lesson": "p6-decimalfraction",
+    "title": [
+      "Decimals as fractions",
+      "把小數化為分數"
+    ],
+    "graphic": "tenths",
+    "action": "swap"
+  },
+  {
+    "grade": 6,
+    "topic": "conversion",
+    "lesson": "p6-expandfraction",
+    "title": [
+      "Expand to 10, 100 or 1000",
+      "擴分至10、100或1000"
+    ],
+    "graphic": "fraction",
+    "action": "split"
+  },
+  {
+    "grade": 6,
+    "topic": "conversion",
+    "lesson": "p6-fractiondivision",
+    "title": [
+      "Divide the numerator by the denominator",
+      "用分子除以分母"
+    ],
+    "graphic": "fraction",
+    "action": "split"
+  },
+  {
+    "grade": 6,
+    "topic": "conversion",
+    "lesson": "p6-exactorrounded",
+    "title": [
+      "Exact or rounded?",
+      "準確值還是近似值？"
+    ],
+    "graphic": "countline",
+    "action": "estimate"
+  },
+  {
+    "grade": 6,
+    "topic": "conversion",
+    "lesson": "p6-comparedecimals",
+    "title": [
+      "Compare without false ties",
+      "比較時避免誤判相等"
+    ],
+    "graphic": "decimal",
+    "action": "compare"
+  },
+  {
+    "grade": 6,
+    "topic": "percent",
+    "lesson": "p6-percentwhole",
+    "title": [
+      "Name the whole",
+      "指出整體"
+    ],
+    "graphic": "fraction",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "percent",
+    "lesson": "p6-hundredgrid",
+    "title": [
+      "Build a hundred grid",
+      "製作百格圖"
+    ],
+    "graphic": "hundred",
+    "action": "build"
+  },
+  {
+    "grade": 6,
+    "topic": "percent",
+    "lesson": "p6-percentdecimal",
+    "title": [
+      "Percent and decimal",
+      "百分數與小數"
+    ],
+    "graphic": "percent",
+    "action": "swap"
+  },
+  {
+    "grade": 6,
+    "topic": "percent",
+    "lesson": "p6-percentfraction",
+    "title": [
+      "Percent and fraction",
+      "百分數與分數"
+    ],
+    "graphic": "fraction",
+    "action": "swap"
+  },
+  {
+    "grade": 6,
+    "topic": "percent",
+    "lesson": "p6-percentbeyond",
+    "title": [
+      "Beyond 100% and below 1%",
+      "超過100%及小於1%"
+    ],
+    "graphic": "percent",
+    "action": "compare"
+  },
+  {
+    "grade": 6,
+    "topic": "percentuse",
+    "lesson": "p6-partpercent",
+    "title": [
+      "Find the percentage",
+      "求百分比"
+    ],
+    "graphic": "percent",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "percentuse",
+    "lesson": "p6-percentamount",
+    "title": [
+      "Find a percentage amount",
+      "求指定百分數的量"
+    ],
+    "graphic": "percent",
+    "action": "count"
+  },
+  {
+    "grade": 6,
+    "topic": "percentuse",
+    "lesson": "p6-percentincrease",
+    "title": [
+      "Increase by a percentage",
+      "按百分數增加"
+    ],
+    "graphic": "growth",
+    "action": "join"
+  },
+  {
+    "grade": 6,
+    "topic": "percentuse",
+    "lesson": "p6-percentdecrease",
+    "title": [
+      "Decrease by a percentage",
+      "按百分數減少"
+    ],
+    "graphic": "growth",
+    "action": "split"
+  },
+  {
+    "grade": 6,
+    "topic": "percentuse",
+    "lesson": "p6-percentestimate",
+    "title": [
+      "Estimate and name the base",
+      "估算並指出基準"
+    ],
+    "graphic": "percent",
+    "action": "estimate"
+  },
+  {
+    "grade": 6,
+    "topic": "equations",
+    "lesson": "p6-keepequal",
+    "title": [
+      "Keep both sides equal",
+      "保持兩邊相等"
+    ],
+    "graphic": "balance",
+    "action": "compare"
+  },
+  {
+    "grade": 6,
+    "topic": "equations",
+    "lesson": "p6-coefficients",
+    "title": [
+      "Fraction and decimal coefficients",
+      "分數及小數係數"
+    ],
+    "graphic": "fractiongroups",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "equations",
+    "lesson": "p6-brackets",
+    "title": [
+      "Solve a bracketed group",
+      "解有括號的方程"
+    ],
+    "graphic": "brackets",
+    "action": "split"
+  },
+  {
+    "grade": 6,
+    "topic": "equations",
+    "lesson": "p6-liketerms",
+    "title": [
+      "Combine like terms",
+      "合併同類項"
+    ],
+    "graphic": "unknown",
+    "action": "join"
+  },
+  {
+    "grade": 6,
+    "topic": "equations",
+    "lesson": "p6-originalamount",
+    "title": [
+      "Find an original amount",
+      "求原數"
+    ],
+    "graphic": "unknown",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "equations",
+    "lesson": "p6-shapeequation",
+    "title": [
+      "Solve a shape problem",
+      "用方程解圖形題"
+    ],
+    "graphic": "shapes",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "equations",
+    "lesson": "p6-substitute",
+    "title": [
+      "Substitute and interpret",
+      "代入檢查及解釋"
+    ],
+    "graphic": "unknown",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "angles",
+    "lesson": "p6-degree",
+    "title": [
+      "A standard angle unit",
+      "角的標準單位"
+    ],
+    "graphic": "protractor",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "angles",
+    "lesson": "p6-protractor",
+    "title": [
+      "Read a protractor",
+      "讀量角器"
+    ],
+    "graphic": "protractor",
+    "action": "measure"
+  },
+  {
+    "grade": 6,
+    "topic": "angles",
+    "lesson": "p6-anglescale",
+    "title": [
+      "Choose the correct scale",
+      "選正確刻度"
+    ],
+    "graphic": "protractor",
+    "action": "compare"
+  },
+  {
+    "grade": 6,
+    "topic": "angles",
+    "lesson": "p6-reflex",
+    "title": [
+      "Measure reflex angles",
+      "量度優角"
+    ],
+    "graphic": "reflex",
+    "action": "measure"
+  },
+  {
+    "grade": 6,
+    "topic": "angles",
+    "lesson": "p6-anglename",
+    "title": [
+      "Name and compare angles",
+      "命名及比較角"
+    ],
+    "graphic": "angle",
+    "action": "compare"
+  },
+  {
+    "grade": 6,
+    "topic": "angles",
+    "lesson": "p6-drawangle",
+    "title": [
+      "Draw and check an angle",
+      "畫角及檢查"
+    ],
+    "graphic": "angle",
+    "action": "draw"
+  },
+  {
+    "grade": 6,
+    "topic": "volume",
+    "lesson": "p6-cubicmillilitre",
+    "title": [
+      "Cubic centimetres and millilitres",
+      "立方厘米與毫升"
+    ],
+    "graphic": "cube",
+    "action": "swap"
+  },
+  {
+    "grade": 6,
+    "topic": "volume",
+    "lesson": "p6-litrecube",
+    "title": [
+      "Litres and cubic units",
+      "升與立方單位"
+    ],
+    "graphic": "capacity",
+    "action": "swap"
+  },
+  {
+    "grade": 6,
+    "topic": "volume",
+    "lesson": "p6-waterlevels",
+    "title": [
+      "Read before and after",
+      "讀前後水位"
+    ],
+    "graphic": "tank",
+    "action": "compare"
+  },
+  {
+    "grade": 6,
+    "topic": "volume",
+    "lesson": "p6-tankrise",
+    "title": [
+      "Use the rise in a tank",
+      "用水箱的上升水位"
+    ],
+    "graphic": "tank",
+    "action": "measure"
+  },
+  {
+    "grade": 6,
+    "topic": "volume",
+    "lesson": "p6-overflow",
+    "title": [
+      "Collect overflow water",
+      "收集溢出的水"
+    ],
+    "graphic": "overflow",
+    "action": "measure"
+  },
+  {
+    "grade": 6,
+    "topic": "volume",
+    "lesson": "p6-suitablesolid",
+    "title": [
+      "Choose a suitable solid",
+      "選擇合適的固體"
+    ],
+    "graphic": "solids",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "circumference",
+    "lesson": "p6-circlemeasure",
+    "title": [
+      "Measure around a circle",
+      "量度圓周"
+    ],
+    "graphic": "circle",
+    "action": "measure"
+  },
+  {
+    "grade": 6,
+    "topic": "circumference",
+    "lesson": "p6-piratio",
+    "title": [
+      "Compare circumference and diameter",
+      "比較圓周與直徑"
+    ],
+    "graphic": "diameter",
+    "action": "compare"
+  },
+  {
+    "grade": 6,
+    "topic": "circumference",
+    "lesson": "p6-circumference",
+    "title": [
+      "Use pi to find circumference",
+      "用圓周率求圓周"
+    ],
+    "graphic": "circumference",
+    "action": "measure"
+  },
+  {
+    "grade": 6,
+    "topic": "circumference",
+    "lesson": "p6-inversecircle",
+    "title": [
+      "Find a radius or diameter",
+      "求半徑或直徑"
+    ],
+    "graphic": "diameter",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "circumference",
+    "lesson": "p6-partcircle",
+    "title": [
+      "Trace part-circle boundaries",
+      "描出部分圓的邊界"
+    ],
+    "graphic": "arc",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "circumference",
+    "lesson": "p6-circleboundary",
+    "title": [
+      "Combine curved and straight edges",
+      "合併曲邊與直邊"
+    ],
+    "graphic": "boundary",
+    "action": "join"
+  },
+  {
+    "grade": 6,
+    "topic": "circlearea",
+    "lesson": "p6-rearrangecircle",
+    "title": [
+      "Rearrange circle pieces",
+      "重排圓形小塊"
+    ],
+    "graphic": "sectors",
+    "action": "swap"
+  },
+  {
+    "grade": 6,
+    "topic": "circlearea",
+    "lesson": "p6-arearule",
+    "title": [
+      "Explain the area rule",
+      "解釋面積公式"
+    ],
+    "graphic": "sectors",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "circlearea",
+    "lesson": "p6-radiusarea",
+    "title": [
+      "Use radius to find area",
+      "用半徑求面積"
+    ],
+    "graphic": "radiusarea",
+    "action": "measure"
+  },
+  {
+    "grade": 6,
+    "topic": "circlearea",
+    "lesson": "p6-fractionarea",
+    "title": [
+      "Find part-circle areas",
+      "求部分圓的面積"
+    ],
+    "graphic": "sectorarea",
+    "action": "split"
+  },
+  {
+    "grade": 6,
+    "topic": "circlearea",
+    "lesson": "p6-compositearea",
+    "title": [
+      "Combine shaded areas",
+      "合併陰影面積"
+    ],
+    "graphic": "composite",
+    "action": "join"
+  },
+  {
+    "grade": 6,
+    "topic": "averages",
+    "lesson": "p6-equalgroups",
+    "title": [
+      "Level unequal groups",
+      "把各組調成一樣多"
+    ],
+    "graphic": "average",
+    "action": "swap"
+  },
+  {
+    "grade": 6,
+    "topic": "averages",
+    "lesson": "p6-averagebars",
+    "title": [
+      "Estimate from bars",
+      "從棒形圖估計"
+    ],
+    "graphic": "average",
+    "action": "estimate"
+  },
+  {
+    "grade": 6,
+    "topic": "averages",
+    "lesson": "p6-totalcount",
+    "title": [
+      "Total, then divide",
+      "求總數，再相除"
+    ],
+    "graphic": "groups",
+    "action": "split"
+  },
+  {
+    "grade": 6,
+    "topic": "averages",
+    "lesson": "p6-missingdatum",
+    "title": [
+      "Find a missing value",
+      "求缺少的數據"
+    ],
+    "graphic": "unknown",
+    "action": "count"
+  },
+  {
+    "grade": 6,
+    "topic": "averages",
+    "lesson": "p6-averagecontext",
+    "title": [
+      "Explain an average",
+      "解釋平均數"
+    ],
+    "graphic": "average",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "linegraphs",
+    "lesson": "p6-barslines",
+    "title": [
+      "From bars to lines",
+      "從棒形圖到折線圖"
+    ],
+    "graphic": "bars",
+    "action": "swap"
+  },
+  {
+    "grade": 6,
+    "topic": "linegraphs",
+    "lesson": "p6-readchange",
+    "title": [
+      "Read values and changes",
+      "讀數值及變化"
+    ],
+    "graphic": "line",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "linegraphs",
+    "lesson": "p6-twolines",
+    "title": [
+      "Compare two lines",
+      "比較兩條折線"
+    ],
+    "graphic": "twolines",
+    "action": "compare"
+  },
+  {
+    "grade": 6,
+    "topic": "linegraphs",
+    "lesson": "p6-plotpoints",
+    "title": [
+      "Choose scales and plot",
+      "選刻度及標點"
+    ],
+    "graphic": "points",
+    "action": "draw"
+  },
+  {
+    "grade": 6,
+    "topic": "linegraphs",
+    "lesson": "p6-checklines",
+    "title": [
+      "Join and check",
+      "連線及核對"
+    ],
+    "graphic": "line",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "time",
+    "lesson": "p6-hourminute",
+    "title": [
+      "Change hours and minutes",
+      "換算小時和分鐘"
+    ],
+    "graphic": "clock",
+    "action": "swap"
+  },
+  {
+    "grade": 6,
+    "topic": "time",
+    "lesson": "p6-minutesecond",
+    "title": [
+      "Change minutes and seconds",
+      "換算分鐘和秒"
+    ],
+    "graphic": "stopwatch",
+    "action": "swap"
+  },
+  {
+    "grade": 6,
+    "topic": "time",
+    "lesson": "p6-elapsedtime",
+    "title": [
+      "Find the time taken",
+      "求經過時間"
+    ],
+    "graphic": "clock",
+    "action": "count"
+  },
+  {
+    "grade": 6,
+    "topic": "time",
+    "lesson": "p6-finishtime",
+    "title": [
+      "Find the finish time",
+      "求結束時刻"
+    ],
+    "graphic": "clock",
+    "action": "join"
+  },
+  {
+    "grade": 6,
+    "topic": "time",
+    "lesson": "p6-starttime",
+    "title": [
+      "Find the start time",
+      "求開始時刻"
+    ],
+    "graphic": "clock",
+    "action": "split"
+  },
+  {
+    "grade": 6,
+    "topic": "speed",
+    "lesson": "p6-speedmeaning",
+    "title": [
+      "What speed means",
+      "速率的意思"
+    ],
+    "graphic": "speed",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "speed",
+    "lesson": "p6-watchspeed",
+    "title": [
+      "Compare by watching",
+      "觀察快慢"
+    ],
+    "graphic": "speed",
+    "action": "compare"
+  },
+  {
+    "grade": 6,
+    "topic": "speed",
+    "lesson": "p6-fairspeed",
+    "title": [
+      "Make a fair comparison",
+      "公平比較快慢"
+    ],
+    "graphic": "speed",
+    "action": "compare"
+  },
+  {
+    "grade": 6,
+    "topic": "speed",
+    "lesson": "p6-informalspeed",
+    "title": [
+      "Use equal tiles and beats",
+      "用相同方格和節拍"
+    ],
+    "graphic": "units",
+    "action": "count"
+  },
+  {
+    "grade": 6,
+    "topic": "speed",
+    "lesson": "p6-speedunits",
+    "title": [
+      "Read m/s and km/h",
+      "認識米每秒和公里每小時"
+    ],
+    "graphic": "speed",
+    "action": "measure"
+  },
+  {
+    "grade": 6,
+    "topic": "travel",
+    "lesson": "p6-travelread",
+    "title": [
+      "Read a travel story",
+      "讀行程故事"
+    ],
+    "graphic": "route",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "travel",
+    "lesson": "p6-travelreturn",
+    "title": [
+      "Stops and return journeys",
+      "停留與回程"
+    ],
+    "graphic": "route",
+    "action": "swap"
+  },
+  {
+    "grade": 6,
+    "topic": "travel",
+    "lesson": "p6-findspeed",
+    "title": [
+      "Find speed",
+      "求速率"
+    ],
+    "graphic": "speed",
+    "action": "measure"
+  },
+  {
+    "grade": 6,
+    "topic": "travel",
+    "lesson": "p6-finddistance",
+    "title": [
+      "Find distance",
+      "求距離"
+    ],
+    "graphic": "distance",
+    "action": "measure"
+  },
+  {
+    "grade": 6,
+    "topic": "travel",
+    "lesson": "p6-findtime",
+    "title": [
+      "Find time",
+      "求時間"
+    ],
+    "graphic": "clock",
+    "action": "measure"
+  },
+  {
+    "grade": 6,
+    "topic": "travel",
+    "lesson": "p6-journeyproblems",
+    "title": [
+      "Connect the journey",
+      "連起整段行程"
+    ],
+    "graphic": "route",
+    "action": "join"
+  },
+  {
+    "grade": 6,
+    "topic": "symmetry",
+    "lesson": "p6-foldmatch",
+    "title": [
+      "Fold to match",
+      "摺合重疊"
+    ],
+    "graphic": "symmetry",
+    "action": "swap"
+  },
+  {
+    "grade": 6,
+    "topic": "symmetry",
+    "lesson": "p6-countaxes",
+    "title": [
+      "Find every symmetry axis",
+      "找出所有對稱軸"
+    ],
+    "graphic": "axes",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "symmetry",
+    "lesson": "p6-testaxis",
+    "title": [
+      "Test a proposed axis",
+      "驗證對稱軸"
+    ],
+    "graphic": "symmetry",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "symmetry",
+    "lesson": "p6-completehalf",
+    "title": [
+      "Complete the other half",
+      "補畫另一半"
+    ],
+    "graphic": "halfshape",
+    "action": "draw"
+  },
+  {
+    "grade": 6,
+    "topic": "symmetry",
+    "lesson": "p6-makesymmetric",
+    "title": [
+      "Draw and make a symmetric shape",
+      "畫出及製作對稱圖形"
+    ],
+    "graphic": "symmetry",
+    "action": "build"
+  },
+  {
+    "grade": 6,
+    "topic": "piecharts",
+    "lesson": "p6-piewhole",
+    "title": [
+      "Identify the whole",
+      "認清整體"
+    ],
+    "graphic": "pie",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "piecharts",
+    "lesson": "p6-piepercent",
+    "title": [
+      "Read percentages",
+      "讀百分數"
+    ],
+    "graphic": "pie",
+    "action": "count"
+  },
+  {
+    "grade": 6,
+    "topic": "piecharts",
+    "lesson": "p6-pieangle",
+    "title": [
+      "Read labelled angles",
+      "讀標示角度"
+    ],
+    "graphic": "sectorarea",
+    "action": "measure"
+  },
+  {
+    "grade": 6,
+    "topic": "piecharts",
+    "lesson": "p6-piecompare",
+    "title": [
+      "Compare different totals",
+      "比較不同總數"
+    ],
+    "graphic": "pie",
+    "action": "compare"
+  },
+  {
+    "grade": 6,
+    "topic": "piecharts",
+    "lesson": "p6-pielimits",
+    "title": [
+      "Know what the chart cannot tell",
+      "知道圖表不能說明甚麼"
+    ],
+    "graphic": "pie",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "statistics",
+    "lesson": "p6-chartpurpose",
+    "title": [
+      "Choose for a purpose",
+      "按目的選圖"
+    ],
+    "graphic": "charts",
+    "action": "inspect"
+  },
+  {
+    "grade": 6,
+    "topic": "statistics",
+    "lesson": "p6-chartalternatives",
+    "title": [
+      "Explain another choice",
+      "解釋另一選擇"
+    ],
+    "graphic": "charts",
+    "action": "compare"
+  },
+  {
+    "grade": 6,
+    "topic": "statistics",
+    "lesson": "p6-chartscales",
+    "title": [
+      "Compare chart scales",
+      "比較圖表刻度"
+    ],
+    "graphic": "scale",
+    "action": "compare"
+  },
+  {
+    "grade": 6,
+    "topic": "statistics",
+    "lesson": "p6-chartrepair",
+    "title": [
+      "Repair a misleading chart",
+      "修正誤導的圖表"
+    ],
+    "graphic": "scale",
+    "action": "draw"
+  },
+  {
+    "grade": 6,
+    "topic": "statistics",
+    "lesson": "p6-chartclaims",
+    "title": [
+      "Make a supported conclusion",
+      "作有根據的結論"
+    ],
+    "graphic": "charts",
+    "action": "inspect"
+  }
+]
