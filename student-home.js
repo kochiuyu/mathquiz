@@ -24,7 +24,7 @@ function render(main){
   main.querySelector('#home-topic-title').textContent=T(Y(year)+' topics',Y(year)+'主題');
   if(G)header.querySelector('.mq-pupil-picture').innerHTML=G.avatar(pupil);
   grid.innerHTML=C[year].map((topic,i)=>`<a data-mq-family="${G?G.spec(year,topic.id).family:'number'}" href="${esc(href(year===1?'learn.html':`p${year}-learn.html`,{path:topic.id}))}" data-search="${esc(topic.title.join(' ').toLocaleLowerCase())}">${G?`<span class="mq-topic-picture" aria-hidden="true">${G.topic(year,topic.id)}</span>`:`<span class="mq-topic-number" aria-hidden="true">${String(i+1).padStart(2,'0')}</span>`}<span class="mq-topic-name">${esc(topic.title[zh?1:0])}<small>${T(topic.lessons.length+' lessons',topic.lessons.length+'課')}</small></span><span class="mq-topic-arrow" aria-hidden="true">→</span></a>`).join('');
-  main.querySelector('#home-review').href=href(`p${year}-review.html`);main.querySelector('#home-practice').href=href(year===1?'p1-levels.html':`p${year}-skill-levels.html`);main.querySelector('#home-badges').href=href('progress.html');main.querySelector('#home-teacher').href=href('index.html',{view:'teacher'});filter();
+  main.querySelector('#home-review').href=href(`p${year}-review.html`);main.querySelector('#home-practice').href=href(year===1?'p1-levels.html':`p${year}-skill-levels.html`);main.querySelector('#home-badges').href=href('progress.html',{year});main.querySelector('#home-teacher').href=href('index.html',{view:'teacher'});filter();
  }
  search.oninput=filter;clear.onclick=()=>{search.value='';filter();search.focus();};
  main.querySelectorAll('[data-year]').forEach(b=>b.onclick=()=>{year=+b.dataset.year;search.value='';refresh();});

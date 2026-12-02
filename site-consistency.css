@@ -1,0 +1,40 @@
+/* Common screen identity. Printing and mathematical models keep their native styles. */
+@media screen{
+body.mq-site{--site-ink:#203c42;--site-green:#17685a;--site-line:#c7d8d2;--site-wash:#f8faf8;background:var(--site-wash);color:var(--site-ink);font-family:system-ui,"Microsoft JhengHei",sans-serif;line-height:1.6}
+.mq-site [hidden]{display:none!important}
+.mq-site :where(header,main,nav,section,article,fieldset){box-sizing:border-box}
+.mq-site>header.mq-site-header{max-width:1040px;margin:0 auto;background:#fffdf8;border-bottom:3px solid #e2ece4;border-radius:0 0 24px 24px;box-sizing:border-box;padding:16px 24px}
+.mq-site .mq-site-brand{font:800 1.3rem/1.3 system-ui,sans-serif!important;letter-spacing:0!important;color:#17685a!important;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;white-space:nowrap}
+.mq-site-brand:not(.mq-home-brand){flex-direction:row!important;gap:0!important}.mq-site-brand small{display:none}
+.mq-site-brand strong{font:inherit}.mq-screen-duplicate{display:none!important}
+.mq-site:not(.mq-home):not(.mqui)>main{max-width:1040px;width:100%;padding:24px;margin:auto}
+.mq-site h1{line-height:1.25}.mq-site h1,.mq-site h2,.mq-site h3{font-family:inherit!important}.mq-site:not(.mq-home):not(.mq-topic) h1{font-size:clamp(1.65rem,4vw,2.2rem)}
+.mq-site-header-row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.mq-unified-more{position:relative;margin:0 0 0 auto;padding:0;border:0;background:transparent}
+.mq-unified-more>summary{list-style:none;min-height:44px;padding:9px 14px;border:1px solid #a8bfba;border-radius:12px;background:white;color:#203c42;font-weight:750;cursor:pointer;box-sizing:border-box}
+.mq-unified-more>summary:after{content:' ▾';font-size:.8em}.mq-unified-more>summary::-webkit-details-marker{display:none}
+.mq-unified-more[open]{z-index:30}.mq-unified-more[open]>summary{margin-bottom:8px}
+.mq-unified-more>nav,.mq-unified-more>.mqui-person{margin:0!important;padding:8px 12px!important;background:#fff;border:1px solid var(--site-line);border-radius:12px;max-width:min(620px,85vw);display:flex;gap:8px;flex-wrap:wrap}
+.mq-unified-more>nav a,.mq-unified-more>a,.mq-unified-more>div a{display:inline-flex;align-items:center;min-height:44px;padding:8px 10px;color:#155e55;text-decoration:underline;text-underline-offset:3px;border-radius:8px;font-size:.9rem}
+.mq-unified-more>.mq-site-links{border-bottom:0;border-radius:12px 12px 0 0}.mq-unified-more .mqui-person span{font-size:.85rem}
+.mq-unified-more .mqui-grades{display:flex;flex-wrap:wrap;gap:6px}.mq-unified-more>div{max-width:100%}
+.mq-site-return{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 16px}.mq-site-return>a{min-height:44px;display:inline-flex;align-items:center;font-size:.9rem;font-weight:650;color:#28596a}
+.mq-bank-note{font-size:.85rem;color:#4c6668;margin:-8px 0 16px}
+.mq-site .mq-pupil-picture{display:inline-block;width:32px;height:32px;flex:none}.mq-site .mq-pupil-picture svg{display:block;width:100%;height:100%}
+.mq-site :where(.session-views,.paper-view-switch,.choices,.levels-navigation){gap:8px}
+.mq-site :where(.session-views,.paper-view-switch,.choices)>a{border-radius:12px;min-height:44px;display:inline-flex;align-items:center}
+.mq-site :where(input:not([type=checkbox]):not([type=radio]):not([type=range]),textarea,select){font-family:inherit;font-size:1rem;border-radius:10px;max-width:100%;box-sizing:border-box}
+.mq-site :where(form>button[type=submit],form>button:not([type]),.session-views>a,.builder-actions>button,.print-tools>button,.activity-tools>button){border-radius:12px;min-height:44px}
+.mq-site :where(.session-settings,.library-filters,.skill-finder,.example-card,.intent-card,.level-card){border-radius:18px;border-color:var(--site-line)}
+.mq-site :where(#review-app>section,.question-set>fieldset,#questions>fieldset,.smart-question>fieldset){border-radius:18px;border-color:var(--site-line);background:white}
+.mq-site :where(.mqui-header,.mq-site-header) a:focus-visible,.mq-site :where(button,input,select,textarea,summary):focus-visible{outline:3px solid #a45c00;outline-offset:3px}
+.mq-site :where(#badge-reset,#reset){color:#8a3030;background:#fff7f5;border:1px solid #bd8178;border-radius:10px}
+.mq-site.activity-sheet>header{background:#fffdf8}.mq-site .activity-shell .brand span{color:inherit}.mq-site .activity-tools{padding:12px 0!important}
+.mq-site .activity-tools button{border-radius:12px}.mq-site .activity-back{font-weight:650}.mq-site .activity-context{color:#4c6668}
+.mq-site .mq-unified-more:not([open])>:not(summary){display:none!important}
+.mq-site .mq-unified-more .mqui-person-note{display:none}
+.mq-site.mq-focus .mq-year{display:none}
+@media(max-width:600px){.mq-site>header.mq-site-header{padding:12px 16px}.mq-site:not(.mq-home):not(.mqui)>main{padding:16px}.mq-site .mq-site-brand{font-size:1.2rem!important}.mq-unified-more[open]{max-width:100%}.mq-site-header-row:has(.mq-unified-more[open]){align-items:flex-start;flex-wrap:wrap}.mq-unified-more[open]{flex-basis:100%}.mq-unified-more[open]>summary{width:max-content;margin-left:auto}.mq-unified-more>nav,.mq-unified-more>.mqui-person{max-width:none;width:100%}.mq-site .activity-shell{padding:12px!important}.mq-site .activity-tools button{font-size:14px}}
+@media(max-width:600px){.mq-site.mq-focus .mq-header-row{gap:8px}.mq-site.mq-focus .mq-person .mq-pupil-picture{width:28px;height:28px}}
+}
+@media print{.mq-unified-more,.mq-site-return,.mq-bank-note{display:none!important}.mq-site-brand{color:inherit;text-decoration:none}}

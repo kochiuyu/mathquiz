@@ -2,7 +2,8 @@
  const bank=P2Skills,p=new URLSearchParams(location.search),lang=p.get('lang')==='zh'?'zh':'en',loc=x=>x[lang==='zh'?1:0],t=(en,zh)=>loc([en,zh]);
  const E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const requestedUnit=p.get('unit'),skill=p.get('skill')||(requestedUnit?Object.keys(bank.skills).find(k=>bank.skills[k].unit===requestedUnit):'place3a'),level=p.get('level')||'normal',set=p.get('set')||'0',view=p.get('view')||'quiz',app=document.getElementById('app');
- const url=(changes={})=>'p2-skill-levels.html?'+new URLSearchParams({lang,skill,level,set,view,...changes});
+const navContext={...(/^[012]$/.test(p.get('learner')||'')?{learner:p.get('learner')}:{}),...(p.get('learnTest')==='1'?{learnTest:'1'}:{}),...(p.get('badgeTest')==='1'?{badgeTest:'1'}:{})};
+ const url=(changes={})=>'p2-skill-levels.html?'+new URLSearchParams({lang,skill,level,set,view,...navContext,...changes});
  document.documentElement.lang=lang==='zh'?'zh-HK':'en';document.querySelector('.brand').href='./?lang='+lang;
  if(!bank.skills[skill]||!bank.levels[level]||!['0','1','2','3','all'].includes(set)||!['quiz','paper','key'].includes(view)||(requestedUnit&&requestedUnit!==bank.skills[skill].unit)){
   app.innerHTML='<h1>'+t('This skill set is unavailable','找不到此技能題組')+'</h1><p class="page-error">'+t('Check the skill, unit and level in the link. No other skill has been substituted.','請核對連結中的技能、單元和級別，系統沒有用其他技能代替。')+'</p><a href="p2-skill-levels.html?lang='+lang+'">'+t('Choose a P2 skill','選擇小二技能')+'</a>';return;
