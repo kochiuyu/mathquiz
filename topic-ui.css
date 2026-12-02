@@ -1,5 +1,14 @@
 /* P1–P6 topic interiors. Model geometry and answer fields keep their native layout. */
 @media screen{
+.mq-topic .mq-route{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0!important;font-size:.88rem}
+.mq-topic .mq-route a{min-height:44px;display:inline-flex;align-items:center;padding:4px 0;color:#285e6a;text-decoration:underline;text-underline-offset:4px;font-weight:650}
+.mq-topic .mq-route a:hover{color:#12483f}
+.mq-topic .mq-route-divider{color:#6a8491;font-size:1.2rem}
+.mq-topic .mq-lesson-context .mq-topic-meta{text-transform:none;letter-spacing:0;font-weight:500;margin:4px 0 8px;line-height:1.5}
+.mq-topic .mq-topic-continue{white-space:normal;overflow-wrap:anywhere;text-align:left}
+.mq-topic .mq-topic-continue:after{flex-shrink:0}
+}
+@media screen{
 body.mqui.mq-topic{background:#f3f6f8;color:#173b46}
 .mq-topic main{max-width:1000px!important}
 .mq-topic .mqui-header{max-width:1000px}
