@@ -51,6 +51,15 @@ function mount(){
   main.querySelectorAll(':scope > section').forEach(e=>{if(e.querySelector('form#observation'))e.classList.add('mq-practical-surface');});
   main.querySelectorAll(':scope > a.button,:scope > a.learn-primary,:scope > button[data-finish="learn"],:scope > #mark-tried').forEach(e=>e.classList.add('mq-topic-action'));
  }
+ const G=window.MathQuizGraphics;
+ if(G){
+  document.body.dataset.mqFamily=G.spec(ui.grade,topic.id).family;
+  const art=make('span','mq-title-art');art.setAttribute('aria-hidden','true');art.innerHTML=G.topic(ui.grade,topic.id);
+  const title=make('span','mq-title-text',heading.textContent);heading.replaceChildren(art,title);heading.classList.add('mq-illustrated-title');
+  main.querySelectorAll('.mqui-steps a').forEach((a,i)=>{const picture=make('span','mq-stage-picture');picture.setAttribute('aria-hidden','true');picture.innerHTML=G.svg(['learn','together','practise'][i]);a.prepend(picture);});
+  const select=document.querySelector('.mqui-header .mq-person select');
+  if(select&&!select.parentElement.querySelector('.mq-pupil-picture')){const picture=make('span','mq-pupil-picture');picture.setAttribute('aria-hidden','true');picture.innerHTML=G.avatar(ui.slot);select.before(picture);}
+ }
 }
 function start(){const main=document.querySelector('main');if(!main)return;new MutationObserver(mount).observe(main,{childList:true,subtree:true});mount();}
 window.MathQuizTopicUI={mount};
