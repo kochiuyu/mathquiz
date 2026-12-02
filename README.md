@@ -1,8 +1,18 @@
-# MathQuiz ? Hong Kong primary mathematics
+# MathQuiz · Hong Kong primary mathematics
 
-**2 December 2026: simpler topic and lesson navigation across P1?P6.** [Open MathQuiz](index.html) ? [Release](planning/simple-nav-release.md) ? [Evidence](planning/simple-nav-evidence.json).
+**2 December 2026: student illustrations across P1–P6.** [Open MathQuiz](index.html) · [Release](planning/student-graphics-release.md) · [Evidence](planning/student-graphics-evidence.json).
 
-Follow **year?s topics ? topic?s lessons ? lesson**. Direct Topics and All lessons links replace the overlapping selectors. Continue names its destination, and the year menu opens the selected year?s topic overview. Pupil and language follow the links; existing lesson content, saved-work rules and Learn ? Try together ? Practise remain.
+Topic pictures now connect the homepage, topic maps and lesson headings. Fox, Owl and Otter have matching profile illustrations; book, paired-learner and pencil pictures accompany Learn → Try together → Practise. Gentle subject colours and clearer cards keep the text readable. The simple Year → Topic → Lesson route remains.
+
+**480 selected local/live cases verified**, with original failures and exact reruns retained. All 89 topic maps were checked in both languages, along with homepages, sampled stages, native answer saving and the circle model’s separate paper record. Existing questions, mathematical models, marking and saved-work rules are preserved.
+
+**Next unfinished step: pupil trial of the illustrated interface.** Observe whether topic pictures help recognition and whether any decoration distracts from the question. Independent language/accessibility review and physical printing remain pending.
+
+## Previous simple-navigation handoff
+
+**2 December 2026: simpler topic and lesson navigation across P1–P6.** [Open MathQuiz](index.html) · [Release](planning/simple-nav-release.md) · [Evidence](planning/simple-nav-evidence.json).
+
+Follow **year’s topics → topic’s lessons → lesson**. Direct Topics and All lessons links replace the overlapping selectors. Continue names its destination, and the year menu opens the selected year’s topic overview. Pupil and language follow the links; existing lesson content, saved-work rules and Learn → Try together → Practise remain.
 
 **776 selected local/live navigation cases verified**, with original harness failures and exact reruns retained. Coverage includes all 89 topic maps and a middle lesson in both languages, complete journeys for each year and shared year menus. Six source gates passed; native curriculum, marking, models and stores are unchanged.
 
@@ -1284,7 +1294,7 @@ Test release: [beb30ebd](https://github.com/kochiuyu/mathquiz/commit/beb30ebdae2
 
 ## Correct-answer celebrations and optional sound ? 19 November 2026
 
-Correct answers now receive a green tick and a short animation in core practice/quizzes, P1 unit practice and P1?P6 skill practice. Smart practice celebrates readiness for the next level and completion of Difficult. Assisted answers remain encouraging without changing streak or progression rules.
+Correct answers now receive a green tick and a short animation in core practice/quizzes, P1 unit practice and P1–P6 skill practice. Smart practice celebrates readiness for the next level and completion of Difficult. Assisted answers remain encouraging without changing streak or progression rules.
 
 **Sound is off by default.** Use the Sound button to enable gentle chimes; the choice is remembered in this browser. Muting stops sound immediately. Reduced-motion preferences keep the tick and words without animation. Restoring progress or changing language does not replay celebrations. Papers and keys exclude the controls and effects.
 

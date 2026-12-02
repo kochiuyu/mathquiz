@@ -1,0 +1,297 @@
+{
+  "scope": "Illustrated homepage and 89 P1–P6 topic interiors",
+  "art": {
+    "topicKinds": 26,
+    "profilePictures": 3,
+    "stagePictures": 3,
+    "hero": 1,
+    "sharedBytes": 16828,
+    "format": "Local inline SVG plus CSS; no remote artwork/font request"
+  },
+  "distinctCasesPerOrigin": 240,
+  "local": {
+    "graphics": {
+      "initial": {
+        "cases": 227,
+        "failed": [
+          {
+            "name": "P1 measure zh illustrated map",
+            "error": "correct profile picture"
+          }
+        ]
+      },
+      "initialExactRerun": {
+        "name": "P1 measure zh illustrated map",
+        "pass": true
+      },
+      "isolatedHomeRun": {
+        "cases": 227,
+        "failed": [
+          {
+            "name": "P2 zh illustrated home",
+            "error": "Navigation timeout"
+          }
+        ]
+      },
+      "isolatedExactRerun": {
+        "name": "P2 zh illustrated home",
+        "pass": true
+      },
+      "finalDistinctVerified": 227
+    },
+    "native": [
+      {
+        "name": "P1 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P1 zh save and remount",
+        "pass": true
+      },
+      {
+        "name": "P2 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P2 zh save and remount",
+        "pass": true
+      },
+      {
+        "name": "P3 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P3 zh save and remount",
+        "pass": true
+      },
+      {
+        "name": "P4 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P4 zh save and remount",
+        "pass": true
+      },
+      {
+        "name": "P5 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P5 zh save and remount",
+        "pass": true
+      },
+      {
+        "name": "P6 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P6 zh save and remount",
+        "pass": true
+      },
+      {
+        "name": "Circle model and paper record",
+        "pass": true
+      }
+    ],
+    "normalCount": 0,
+    "normalUnchanged": true,
+    "testRecordsRestored": true,
+    "finalDistinctVerified": 240
+  },
+  "fixes": [
+    {
+      "type": "runtime",
+      "issue": "Initial pupil-picture selector targeted a header wrapper replaced by the existing focus layout.",
+      "change": "Insert the decorative picture beside the actual pupil select."
+    },
+    {
+      "type": "harness",
+      "issue": "A single profile-image assertion failed during concurrent home/topic checks, then passed in isolation. Shared-store interference was suspected, not independently proved.",
+      "change": "Run all homepage checks before parallel topic/stage checks; retain original failure."
+    },
+    {
+      "type": "documentation",
+      "issue": "Earlier simple-navigation notes contained damaged punctuation and two Chinese labels.",
+      "change": "Restore UTF-8 punctuation and labels in README and the two navigation documents."
+    }
+  ],
+  "static": {
+    "gates": 6,
+    "protectedInheritedFiles": 1506,
+    "changedInheritedFiles": [
+      "index.html",
+      "learn.html",
+      "p2-learn.html",
+      "p3-learn.html",
+      "p4-learn.html",
+      "p5-learn.html",
+      "p6-learn.html",
+      "student-home.js",
+      "topic-ui.js"
+    ],
+    "claims": [
+      "Entry points change only exact asset includes and versions.",
+      "All native lesson data, marking, models and stores are byte-identical.",
+      "All new and changed JavaScript parses.",
+      "Artwork helper has no storage, network, timer or event effects.",
+      "Artwork is decorative and non-interactive; print hides artwork.",
+      "No remote fonts, imports or animation introduced."
+    ]
+  },
+  "runtimeCommit": "3c6706f7f0b9f8c40fa8f6c5c6f8f5713da7b374",
+  "runtimeVerification": {
+    "repositoryHashes": 13,
+    "publicFiles": 13,
+    "versionedAssets": 5,
+    "allMatched": true,
+    "deployment": "success",
+    "deploymentURL": "https://github.com/kochiuyu/mathquiz/actions/runs/46915040280"
+  },
+  "limitations": [
+    "Pupil usability trials",
+    "Independent language/accessibility review",
+    "Screen-reader listening",
+    "Physical printing",
+    "Manual review of every question in all 468 lessons"
+  ],
+  "public": {
+    "graphics": {
+      "initial": {
+        "cases": 227,
+        "failed": [
+          {
+            "name": "P2 en illustrated home",
+            "error": "Navigation timeout"
+          },
+          {
+            "name": "P2 numbers en illustrated map",
+            "error": "Navigation timeout"
+          },
+          {
+            "name": "P3 numbers en illustrated map",
+            "error": "Navigation timeout"
+          }
+        ]
+      },
+      "exactReruns": [
+        {
+          "name": "P2 en illustrated home",
+          "pass": true
+        },
+        {
+          "name": "P2 numbers en illustrated map",
+          "pass": true
+        },
+        {
+          "name": "P3 numbers en illustrated map",
+          "pass": true
+        }
+      ],
+      "finalDistinctVerified": 227
+    },
+    "nativeOriginalFailures": [
+      {
+        "name": "P2 en save and remount",
+        "error": "Navigation timeout"
+      },
+      {
+        "name": "P2 zh save and remount",
+        "error": "Navigation timeout"
+      }
+    ],
+    "normalCount": 24,
+    "normalUnchanged": true,
+    "testRecordsRestored": true,
+    "native": [
+      {
+        "name": "P1 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P1 zh save and remount",
+        "pass": true
+      },
+      {
+        "name": "P2 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P2 zh save and remount",
+        "pass": true
+      },
+      {
+        "name": "P3 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P3 zh save and remount",
+        "pass": true
+      },
+      {
+        "name": "P4 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P4 zh save and remount",
+        "pass": true
+      },
+      {
+        "name": "P5 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P5 zh save and remount",
+        "pass": true
+      },
+      {
+        "name": "P6 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P6 zh save and remount",
+        "pass": true
+      },
+      {
+        "name": "Circle model and paper record",
+        "pass": true
+      }
+    ],
+    "finalDistinctVerified": 240
+  },
+  "toolWaits": [
+    "A waitFor timed out while the P2 English native test was still pending. Fresh readback found its completed Navigation timeout; the exact case passed a rerun. Earlier results from the interrupted batch were not returned, so P1 English and Chinese were rechecked and passed."
+  ],
+  "manualPublic": {
+    "desktop": {
+      "width": 1366,
+      "language": "en",
+      "checks": [
+        "Choose P5 from the year buttons",
+        "Change Fox to Owl; picture and topic links follow",
+        "Unlike-fraction picture matches the topic map",
+        "Continue enters the native lesson with the same pupil",
+        "Topics and All lessons navigation retained"
+      ]
+    },
+    "phone": {
+      "widths": [
+        360,
+        320
+      ],
+      "language": [
+        "en",
+        "zh"
+      ],
+      "checks": [
+        "P6 circle-area heading and stage pictures",
+        "Otter matches selected pupil",
+        "Stage click opens native easy practice",
+        "Question stays visible and no horizontal overflow",
+        "P1 homepage remains within the narrow viewport"
+      ]
+    },
+    "normalUnchanged": true,
+    "testRecordsRestored": true,
+    "temporarySnapshotRemoved": true
+  }
+}
