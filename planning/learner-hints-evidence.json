@@ -1,5 +1,5 @@
 {
-  "stage": "707 local cases verified; public verification pending",
+  "stage": "Published; 707 local and 707 public cases verified",
   "baseline": "6f7e25146ea147462dded18261fd9fc92469b352",
   "development": {
     "cases": 50,
@@ -182,6 +182,611 @@
     },
     "removedOwnedTestKeys": 2,
     "restored": true,
+    "limitations": "Selected browser inspection; no actual pupil trial."
+  },
+  "public": {
+    "wording": {
+      "done": true,
+      "count": 50,
+      "failed": [],
+      "normalCount": 21,
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "lower": {
+      "done": true,
+      "count": 249,
+      "failed": [
+        {
+          "error": "Navigation timeout learn.html {\"lang\":\"en\",\"path\":\"subtract\",\"lesson\":\"bonds\",\"stage\":\"practice\",\"level\":\"easy\"}",
+          "name": "Route en P1 subtract",
+          "pass": false
+        }
+      ],
+      "normalCount": 21,
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "upper": {
+      "done": true,
+      "count": 408,
+      "failed": [],
+      "normalCount": 21,
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "exactReruns": {
+      "wording": [],
+      "lower": [
+        {
+          "normalUnchanged": true,
+          "done": true,
+          "cases": [
+            {
+              "pass": true,
+              "name": "Route en P1 subtract"
+            }
+          ],
+          "restored": true,
+          "normalCount": 21
+        }
+      ],
+      "upper": []
+    },
+    "distinctCasesVerified": 707
+  },
+  "runtimeDeployment": {
+    "sha": "7e45a42ed6ae06a71fd077ef784434a224c23a61",
+    "status": "Success",
+    "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46773883263",
+    "method": "Exact commit link and Success status observed on public GitHub Actions page"
+  },
+  "runtimeRepository": {
+    "sha": "7e45a42ed6ae06a71fd077ef784434a224c23a61",
+    "files": [
+      {
+        "path": "README.md",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "index.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "learn-review.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "learn.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "learn.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p1-review.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p2-learn.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p2-learn.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p2-money-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p2-review.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p2-review.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p2-thousands-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p3-learn.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p3-learn.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p3-review.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p3-review.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p4-common-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p4-factors-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p4-learn.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p4-learn.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p4-review.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p4-review.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p5-equations-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p5-learn.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p5-learn.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p5-review.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p5-review.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p6-circumference-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p6-equations-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p6-learn.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p6-learn.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p6-review.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p6-review.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "progress.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "tests/learner-focus-preserved.json",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "planning/learner-hints-changes.json",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "planning/learner-hints-evidence.json",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "planning/learner-hints-release.md",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "tests/hint-wording-browser.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "tests/hint-wording-copy.json",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "tests/hint-wording.html",
+        "match": true,
+        "error": false
+      }
+    ]
+  },
+  "runtimePublicFiles": {
+    "sha": "7e45a42ed6ae06a71fd077ef784434a224c23a61",
+    "files": [
+      {
+        "path": "README.md",
+        "url": "README.md?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "index.html",
+        "url": "index.html?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "learn-review.js",
+        "url": "learn-review.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "learn.html",
+        "url": "learn.html?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "learn.js",
+        "url": "learn.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p1-review.html",
+        "url": "p1-review.html?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p2-learn.html",
+        "url": "p2-learn.html?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p2-learn.js",
+        "url": "p2-learn.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p2-money-data.js",
+        "url": "p2-money-data.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p2-review.html",
+        "url": "p2-review.html?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p2-review.js",
+        "url": "p2-review.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p2-thousands-data.js",
+        "url": "p2-thousands-data.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p3-learn.html",
+        "url": "p3-learn.html?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p3-learn.js",
+        "url": "p3-learn.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p3-review.html",
+        "url": "p3-review.html?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p3-review.js",
+        "url": "p3-review.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p4-common-data.js",
+        "url": "p4-common-data.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p4-factors-data.js",
+        "url": "p4-factors-data.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p4-learn.html",
+        "url": "p4-learn.html?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p4-learn.js",
+        "url": "p4-learn.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p4-review.html",
+        "url": "p4-review.html?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p4-review.js",
+        "url": "p4-review.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p5-equations-data.js",
+        "url": "p5-equations-data.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p5-learn.html",
+        "url": "p5-learn.html?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p5-learn.js",
+        "url": "p5-learn.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p5-review.html",
+        "url": "p5-review.html?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p5-review.js",
+        "url": "p5-review.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p6-circumference-data.js",
+        "url": "p6-circumference-data.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p6-equations-data.js",
+        "url": "p6-equations-data.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p6-learn.html",
+        "url": "p6-learn.html?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p6-learn.js",
+        "url": "p6-learn.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p6-review.html",
+        "url": "p6-review.html?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "p6-review.js",
+        "url": "p6-review.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "progress.html",
+        "url": "progress.html?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "tests/learner-focus-preserved.json",
+        "url": "tests/learner-focus-preserved.json?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "planning/learner-hints-changes.json",
+        "url": "planning/learner-hints-changes.json?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "planning/learner-hints-evidence.json",
+        "url": "planning/learner-hints-evidence.json?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "planning/learner-hints-release.md",
+        "url": "planning/learner-hints-release.md?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "tests/hint-wording-browser.js",
+        "url": "tests/hint-wording-browser.js?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "tests/hint-wording-copy.json",
+        "url": "tests/hint-wording-copy.json?release=7e45a42ed6",
+        "match": true
+      },
+      {
+        "path": "tests/hint-wording.html",
+        "url": "tests/hint-wording.html?release=7e45a42ed6",
+        "match": true
+      }
+    ],
+    "assets": [
+      {
+        "path": "learn-review.js",
+        "url": "learn-review.js?v=hints-r1",
+        "match": true
+      },
+      {
+        "path": "learn.js",
+        "url": "learn.js?v=hints-r1",
+        "match": true
+      },
+      {
+        "path": "p2-learn.js",
+        "url": "p2-learn.js?v=hints-r1",
+        "match": true
+      },
+      {
+        "path": "p2-money-data.js",
+        "url": "p2-money-data.js?v=hints-r1",
+        "match": true
+      },
+      {
+        "path": "p2-review.js",
+        "url": "p2-review.js?v=hints-r1",
+        "match": true
+      },
+      {
+        "path": "p2-thousands-data.js",
+        "url": "p2-thousands-data.js?v=hints-r1",
+        "match": true
+      },
+      {
+        "path": "p3-learn.js",
+        "url": "p3-learn.js?v=hints-r1",
+        "match": true
+      },
+      {
+        "path": "p3-review.js",
+        "url": "p3-review.js?v=hints-r1",
+        "match": true
+      },
+      {
+        "path": "p4-common-data.js",
+        "url": "p4-common-data.js?v=hints-r1",
+        "match": true
+      },
+      {
+        "path": "p4-factors-data.js",
+        "url": "p4-factors-data.js?v=hints-r1",
+        "match": true
+      },
+      {
+        "path": "p4-learn.js",
+        "url": "p4-learn.js?v=hints-r1",
+        "match": true
+      },
+      {
+        "path": "p4-review.js",
+        "url": "p4-review.js?v=hints-r1",
+        "match": true
+      },
+      {
+        "path": "p5-equations-data.js",
+        "url": "p5-equations-data.js?v=hints-r1",
+        "match": true
+      },
+      {
+        "path": "p5-learn.js",
+        "url": "p5-learn.js?v=hints-r1",
+        "match": true
+      },
+      {
+        "path": "p5-review.js",
+        "url": "p5-review.js?v=hints-r1",
+        "match": true
+      },
+      {
+        "path": "p6-circumference-data.js",
+        "url": "p6-circumference-data.js?v=hints-r1",
+        "match": true
+      },
+      {
+        "path": "p6-equations-data.js",
+        "url": "p6-equations-data.js?v=hints-r1",
+        "match": true
+      },
+      {
+        "path": "p6-learn.js",
+        "url": "p6-learn.js?v=hints-r1",
+        "match": true
+      },
+      {
+        "path": "p6-review.js",
+        "url": "p6-review.js?v=hints-r1",
+        "match": true
+      },
+      {
+        "path": "tests/hint-wording-browser.js",
+        "url": "tests/hint-wording-browser.js?v=hints-r1",
+        "match": true
+      }
+    ]
+  },
+  "manualPublic": {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "p2English": {
+      "correctFeedback": "Correct. How do you know?",
+      "hintLabel": "Hint",
+      "hintExpandedByClick": true,
+      "adultProvidedNotesConditionVisible": true,
+      "horizontalOverflow": false,
+      "screenshot": "screenshot-2026-12-02T00-04-32-790Z-6b63b6f1.png"
+    },
+    "p6Chinese": {
+      "bothAnswerPartsVisible": true,
+      "explanationVisibleAndRequired": true,
+      "reasonLabel": "說說或畫出原因。",
+      "horizontalOverflow": false,
+      "screenshot": "screenshot-2026-12-02T00-05-02-197Z-b49a66ec.png"
+    },
+    "removedOwnedTestKeys": 1,
+    "restored": true,
+    "normalCount": 21,
+    "normalUnchanged": true,
     "limitations": "Selected browser inspection; no actual pupil trial."
   }
 }

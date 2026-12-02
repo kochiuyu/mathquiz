@@ -1,12 +1,12 @@
 # MathQuiz · Hong Kong primary mathematics
 
-**2 December 2026: shorter P1–P6 hints and feedback implemented.** [P1](learn.html) · [P2](p2-learn.html) · [P3](p3-learn.html) · [P4](p4-learn.html) · [P5](p5-learn.html) · [P6](p6-learn.html) · [Release](planning/learner-hints-release.md) · [Evidence](planning/learner-hints-evidence.json).
+**2 December 2026: shorter P1–P6 hints and feedback published.** [P1](learn.html) · [P2](p2-learn.html) · [P3](p3-learn.html) · [P4](p4-learn.html) · [P5](p5-learn.html) · [P6](p6-learn.html) · [Release](planning/learner-hints-release.md) · [Evidence](planning/learner-hints-evidence.json).
 
 Shorter English and Traditional Chinese messages make the next action clearer. Eleven bilingual task-hint pairs and repeated feedback/record instructions were revised. Mathematical conditions, required reasons, original predictions and saved-work rules are preserved.
 
-**707 selected local cases verified**, with exact timeout reruns retained. Public verification is in progress. Pupil trials and independent language/accessibility reviews remain pending.
+**1,414 selected local/live cases verified**, with exact timeout reruns retained. Eleven source-check gates passed; all 1,452 protected inherited files remain identical. Pupil trials and independent language/accessibility reviews remain pending.
 
-**Next unfinished step after this release: P1–P6 first teaching-screen instructions**, keeping required practical and mathematical steps. Further pupil-driven revisions await classroom feedback.
+**Next unfinished step: P1–P6 first teaching-screen instructions**, keeping required practical and mathematical steps. Further pupil-driven revisions await classroom feedback.
 
 ## Previous P4–P6 focused-view handoff
 

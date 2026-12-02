@@ -36,7 +36,9 @@ Source checks prove the reversible text edits, JavaScript syntax, exact asset-re
 
 **Local checks:** 50 wording cases, 249 lower-grade focused-view cases and 408 upper-grade cases verified: 707 distinct cases. Navigation timeout failures and their exact named reruns are retained; reruns are not additional cases. Test records were restored and non-test records were unchanged.
 
-Five wording/source gates and six existing focused-view static gates passed. All 1,452 protected inherited files remain byte-identical; 422 relative documentation links resolve. A 360-pixel phone inspection checked feedback, hints and required fields in both languages. Public verification and deployment are pending in this staged report.
+Five wording/source gates and six existing focused-view static gates passed. All 1,452 protected inherited files remain byte-identical; 422 relative documentation links resolve. A 360-pixel phone inspection checked feedback, hints and required fields in both languages. **Published and verified:** the same 707 cases verified publicly, for **1,414 selected local/live cases** in total. Exact reruns and original timeout failures remain in the evidence. All suites restored test records; all 21 existing non-test public keys were unchanged.
+
+All 41 runtime repository files, 41 public files and 20 exact versioned assets matched. The [runtime deployment](https://github.com/kochiuyu/mathquiz/actions/runs/46773883263) succeeded for commit `7e45a42ed6ae06a71fd077ef784434a224c23a61`. Public phone inspection confirmed revised English feedback and Chinese multipart/reason fields. Final documentation deployment and readbacks are recorded separately in the completion report.
 
 ## Next work
 
