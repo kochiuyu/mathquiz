@@ -1,0 +1,134 @@
+{
+  "stage": "68 local cases verified; public verification pending",
+  "baseline": "9355061702470e65717ec111a4fac3435a61a0f5",
+  "local": {
+    "count": 68,
+    "done": true,
+    "failed": [
+      {
+        "error": "Navigation timeout index.html {\"lang\":\"en\",\"learner\":2}",
+        "name": "Home en pupil 2",
+        "pass": false
+      }
+    ],
+    "normalCount": 0,
+    "normalUnchanged": true,
+    "restored": true
+  },
+  "localExactReruns": [
+    {
+      "cases": [
+        {
+          "name": "Home en pupil 2",
+          "pass": true
+        }
+      ],
+      "done": true,
+      "normalCount": 0,
+      "normalUnchanged": true,
+      "restored": true
+    }
+  ],
+  "static": {
+    "baseline": "9355061702470e65717ec111a4fac3435a61a0f5",
+    "changed": [
+      "index.html",
+      "learn.html",
+      "learner-focus.css",
+      "learner-focus.js",
+      "learner-ui.js",
+      "p1-levels.html",
+      "p1-review.html",
+      "p2-investigate.html",
+      "p2-learn.html",
+      "p2-review.html",
+      "p2-skill-levels.html",
+      "p3-learn.html",
+      "p3-review.html",
+      "p3-skill-levels.html",
+      "p4-learn.html",
+      "p4-review.html",
+      "p5-learn.html",
+      "p5-review.html",
+      "p6-learn.html",
+      "p6-review.html",
+      "README.md",
+      "site-ui.js",
+      "ui.js"
+    ],
+    "added": [
+      "student-home.css",
+      "student-home.js",
+      "planning/student-ui-evidence.json",
+      "planning/student-ui-release.md",
+      "tests/student-ui-browser.js",
+      "tests/student-ui.html"
+    ],
+    "protectedInheritedFiles": 1476,
+    "gates": [
+      "Only expected presentation files changed",
+      "Reversing exact routing/header edits restores JavaScript baseline",
+      "Existing focus CSS is an unchanged prefix",
+      "HTML changes only exact asset versions and home loading order",
+      "All edited/new JavaScript parses",
+      "Home has no direct storage writes"
+    ],
+    "mathematicalContentAndStoresUnchanged": true
+  },
+  "manualLocal": {
+    "desktop": {
+      "width": 1425,
+      "yearSelection": true,
+      "search": "decimal",
+      "matchingP6Topics": 3,
+      "selectedYearVisuallyDistinct": true,
+      "clearRestoresTopics": true,
+      "screenshot": "screenshot-2026-12-02T13-22-59-199Z-94f825ec.png"
+    },
+    "phone": {
+      "width": 360,
+      "languageSwitch": "en to zh",
+      "year": 6,
+      "learner": 1,
+      "search": "小數",
+      "matchingTopics": 3,
+      "topicLinkOpensP6": true,
+      "yearButtonOpensChoices": true,
+      "currentYearReceivesFocus": true,
+      "EscapeCloses": true,
+      "brandReturnsToSameYearAndPupil": true,
+      "clearButtonHeight": 48,
+      "horizontalOverflow": false,
+      "screenshot": "screenshot-2026-12-02T13-24-24-467Z-96c17744.png"
+    },
+    "narrowPhone": {
+      "width": 320,
+      "horizontalOverflow": false,
+      "yearButtonHeight": 48,
+      "clearButtonHeight": 48
+    },
+    "visualFixes": [
+      "Distinct white unselected year buttons override legacy button styling",
+      "Chinese clear label kept on one line with a 48-pixel target"
+    ]
+  },
+  "development": {
+    "firstRun": {
+      "count": 68,
+      "done": true,
+      "failed": [
+        {
+          "error": "Navigation timeout index.html {\"lang\":\"zh\",\"learner\":0}",
+          "name": "Home zh pupil 0",
+          "pass": false
+        }
+      ],
+      "normalCount": 0,
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "visualFix": "Inherited button CSS made unselected year buttons green. Scoped specificity was increased; the final test asserts a distinct selected background.",
+    "assetFix": "A broad version rewrite was corrected to match exact src/href filenames before publication.",
+    "firstPreviewAttempt": "Connection refused before the owned preview had started; retried after process startup."
+  }
+}

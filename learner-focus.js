@@ -9,7 +9,7 @@ function mount(){
  const T=(a,b)=>ui.lang==='zh'?b:a,p=new URLSearchParams(location.search),header=document.querySelector('.mqui-header');
  const more=make('details','mq-more'),summary=make('summary','',T('More','更多'));more.append(summary);
  const brand=header.querySelector('.mqui-brand'),select=header.querySelector('select'),label=header.querySelector('label'),row=make('div','mq-header-row');
- const grade=make('span','mq-year',T('P'+ui.grade,'小'+['','一','二','三','四','五','六'][ui.grade]));row.append(brand,grade);
+ const grade=make('button','mq-year',T('P'+ui.grade,'小'+['','一','二','三','四','五','六'][ui.grade]));grade.type='button';grade.setAttribute('aria-label',T('Change school year: P'+ui.grade,'更改年級：小'+['','一','二','三','四','五','六'][ui.grade]));grade.setAttribute('aria-expanded','false');grade.onclick=()=>{more.open=!more.open;if(more.open)more.querySelector('.mqui-grades [aria-current]')?.focus();};more.addEventListener('toggle',()=>grade.setAttribute('aria-expanded',String(more.open)));row.append(brand,grade);
  const person=make('div','mq-person');if(label&&select)person.append(label,select);row.append(person,more);
  for(const n of [header.querySelector('.mqui-language'),header.querySelector('.mqui-grades'),workspace.querySelector('.mqui-modes'),header.querySelector('.mqui-badges')])if(n)more.append(n);
  const teacher=main.querySelector('.learn-top a[href*="view=teacher"]');if(teacher)more.append(teacher);

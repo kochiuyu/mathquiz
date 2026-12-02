@@ -3,3 +3,26 @@
 @media(max-width:600px){.mq-focus .mqui-header{padding:8px 12px}.mq-header-row{gap:6px}.mq-focus .mqui-brand{font-size:1rem}.mq-person select{max-width:100px}.mq-focus main,.mq-focus #review-app{padding:12px!important}.mq-focus .mqui-steps{gap:4px!important}.mq-focus .mqui-steps a{font-size:.78rem;min-height:44px;box-sizing:border-box;display:flex;align-items:center;justify-content:center}.mq-focus .mq-focus-card{margin:10px 0!important;padding:14px!important}.mq-focus .mq-pager{gap:6px}.mq-focus .mq-pager button{padding:8px}.mq-focus .mq-question-select{font-size:.9rem}.mq-focus .mq-sessions nav{display:flex;flex-wrap:wrap}.mq-focus .mq-more .mqui-grades a{padding:7px 12px}}
 .mq-focus .mq-pager .mq-question-select{width:auto;flex:1;min-width:0}
 @media print{.mq-focus .mq-focus-card[hidden]{display:block!important}.mq-focus .mq-pager,.mq-focus .mq-duplicate,.mq-focus .mq-difficulty{display:none!important}}
+/* Clearer page hierarchy shared by lessons and reviews. */
+@media screen{
+body.mqui.mq-focus{background:#f6f8f7;color:#183d42}
+.mq-focus .mqui-header{max-width:920px;background:white;border:1px solid #d0dfd7;border-top:0;border-radius:0 0 16px 16px}
+.mq-focus .mq-year{min-height:44px;padding:7px 9px;min-width:48px;border:1px solid #91aaa0;border-radius:9px;background:#edf5f0;color:#175f50;font-weight:750;font-size:.85rem;cursor:pointer}
+.mq-focus .mq-year:after{content:' ▾';font-size:.7rem}
+.mq-focus .mq-more>summary{background:white;border-color:#a8bcb4}
+.mq-focus .mq-more[open]{background:#f6faf7}
+.mq-focus h1{letter-spacing:-.025em;line-height:1.25;margin:16px 0 12px}
+.mq-focus .mqui-steps{border-radius:12px;padding:5px;background:#e9f0ec}
+.mq-focus .mqui-steps a{border-color:transparent;background:transparent;font-weight:650}
+.mq-focus .mqui-steps [aria-current]{background:#17685a;color:white;box-shadow:0 2px 0 #104e43}
+.mq-focus .learn-teaching,.mq-focus .learn-question,.mq-focus .mq-focus-card,.mq-focus .route li,.mq-focus .learn-path li{border-color:#ceddd4;border-radius:16px;box-shadow:0 3px 0 #e9efeb}
+.mq-focus .mq-pager{padding:6px;background:#edf3ef;border:1px solid #d2e0d8;border-radius:12px}
+.mq-focus .mq-pager-bottom{background:transparent;border:0;padding:4px 0}
+.mq-focus .mq-pager button:not(:disabled):hover,.mq-focus .mq-year:hover{background:#e3efe7;border-color:#17685a}
+.mq-focus .mq-question-select{background:white;border-color:#9db4a9}
+.mq-focus .mqui-topics{border-color:#bfcec6;background:white}
+.mq-focus .mqui-topic-grid a{background:#f7faf8;border-color:#d0ddd5}
+.mq-focus .mqui-topic-grid a:hover{border-color:#17685a}
+.mq-focus .mqui-topic-grid [aria-current]{background:#e6f1e9;border-color:#17685a}
+.mq-focus .adult-record{background:transparent;border-style:dashed}
+}

@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**2 December 2026: clearer P1–P6 learner interface.** [Open MathQuiz](index.html) · [Release](planning/student-ui-release.md) · [Evidence](planning/student-ui-evidence.json).
+
+Choose a year, then find a topic on the new learner homepage. Topic cards, search and review links cover P1–P6. Learner pages now expose the year switch and share clearer stage controls and question cards. Pupil, language and current-year context follow the navigation; saved work and lesson content are preserved.
+
+**68 selected local browser cases verified**, with one exact timeout rerun. Public verification is pending.
+
+**Next unfinished step: pupil trial of the new homepage and learner flow.** Observe where pupils hesitate or miss a control. Independent language/accessibility review and physical printing remain pending.
+
+## Previous teaching-screen handoff
+
 **2 December 2026: simpler first teaching-screen instructions published.** [P1](learn.html) · [P2](p2-learn.html) · [P3](p3-learn.html) · [P4](p4-learn.html) · [P5](p5-learn.html) · [P6](p6-learn.html) · [Release](planning/teaching-openings-release.md) · [Evidence](planning/teaching-openings-evidence.json).
 
 Reviewed 468 lesson openings. **36 bilingual P1–P3 openings are shorter**; already-brief P4–P6 teaching statements remain. P2–P6 next actions now say **Try together / 一起試**, matching P1. Mathematical examples, practical conditions, later steps and saved-work rules are preserved.

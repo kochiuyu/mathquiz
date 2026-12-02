@@ -22,6 +22,8 @@ window.MathQuizUI = (() => {
     for(const l of ['en','zh']){const a=header.querySelector('#'+l);if(a){const u=new URL(location.href);u.searchParams.set('lang',l);a.href=u.href;a.lang=l==='zh'?'zh-HK':'en';a.setAttribute('aria-current',l===language()?'true':'false');}}
   }
   function home(app) {
+    const entry=new URLSearchParams(location.search);
+    if(window.MathQuizHome && entry.get('view')!=='teacher' && !['path','lesson','map'].some(k=>entry.has(k)))return MathQuizHome.render(app);
     if(window.MathQuizStudent && new URLSearchParams(location.search).get('view')!=='teacher')return MathQuizStudent.home(app);
     document.body.classList.add('home-page');shell('home');
     const create='?v=3&lang='+language()+'&p=1&items=&view=build';
