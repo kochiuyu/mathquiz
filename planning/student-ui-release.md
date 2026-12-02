@@ -14,7 +14,9 @@ Explicit P1 topic links, teacher tools, quiz building and printing routes retain
 
 Desktop and 360-pixel phone screens were inspected, with trusted year, search, language, topic, Escape and return actions. A 320-pixel width check confirmed no horizontal overflow. Visual inspection caught inherited button styling and a wrapping Chinese Clear label; both were corrected and inspected again. Physical printing, screen-reader listening and pupil usability have not been observed.
 
-Public verification pending.
+**Published and verified:** the same 68 cases verified publicly, for 136 selected local/live cases. One local and one public navigation timeout passed exact named reruns; original failures remain in the evidence. All 21 existing non-test public storage keys were unchanged and isolated test records restored.
+
+All 29 committed runtime files, 29 public files and eight exact versioned assets matched. The [runtime deployment](https://github.com/kochiuyu/mathquiz/actions/runs/46891577105) succeeded. Public phone actions and the desktop starting page were inspected. Final documentation deployment and readbacks are recorded in the completion report.
 
 ## Next
 

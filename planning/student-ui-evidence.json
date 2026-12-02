@@ -1,5 +1,5 @@
 {
-  "stage": "68 local cases verified; public verification pending",
+  "stage": "Published; 136 selected local/live cases verified",
   "baseline": "9355061702470e65717ec111a4fac3435a61a0f5",
   "local": {
     "count": 68,
@@ -130,5 +130,382 @@
     "visualFix": "Inherited button CSS made unselected year buttons green. Scoped specificity was increased; the final test asserts a distinct selected background.",
     "assetFix": "A broad version rewrite was corrected to match exact src/href filenames before publication.",
     "firstPreviewAttempt": "Connection refused before the owned preview had started; retried after process startup."
-  }
+  },
+  "public": {
+    "count": 68,
+    "done": true,
+    "failed": [
+      {
+        "error": "Navigation timeout index.html {\"lang\":\"en\",\"learner\":2}",
+        "name": "Home en pupil 2",
+        "pass": false
+      }
+    ],
+    "normalCount": 21,
+    "normalUnchanged": true,
+    "restored": true
+  },
+  "publicExactReruns": [
+    {
+      "cases": [
+        {
+          "name": "Home en pupil 2",
+          "pass": true
+        }
+      ],
+      "done": true,
+      "normalCount": 21,
+      "normalUnchanged": true,
+      "restored": true
+    }
+  ],
+  "manualPublic": {
+    "phone": {
+      "width": 360,
+      "englishAndChineseSearch": true,
+      "matchingP6Topics": 3,
+      "languageAndPupilPreserved": true,
+      "topicLinkOpensP6": true,
+      "yearChoicesOpen": true,
+      "currentYearReceivesFocus": true,
+      "ariaExpanded": true,
+      "EscapeCloses": true,
+      "brandReturnsToSameYearAndPupil": true,
+      "clearButtonHeight": 48,
+      "horizontalOverflow": false
+    },
+    "desktop": {
+      "width": 1280,
+      "year": 4,
+      "horizontalOverflow": false,
+      "screenshot": "screenshot-2026-12-02T13-32-42-339Z-fd4327b2.png"
+    },
+    "normalCount": 21,
+    "normalUnchanged": true,
+    "restored": true,
+    "ownedLocalTestKeysRemoved": 1,
+    "knownEmptyLocalBaselineRestored": true
+  },
+  "runtimeDeployment": {
+    "sha": "b6aa4b36fe8c01cef80cd9e1bbb01352405e91de",
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46891577105"
+  },
+  "runtimeRepository": {
+    "sha": "b6aa4b36fe8c01cef80cd9e1bbb01352405e91de",
+    "files": [
+      {
+        "path": "README.md",
+        "match": true
+      },
+      {
+        "path": "index.html",
+        "match": true
+      },
+      {
+        "path": "learn.html",
+        "match": true
+      },
+      {
+        "path": "learner-focus.css",
+        "match": true
+      },
+      {
+        "path": "learner-focus.js",
+        "match": true
+      },
+      {
+        "path": "learner-ui.js",
+        "match": true
+      },
+      {
+        "path": "p1-levels.html",
+        "match": true
+      },
+      {
+        "path": "p1-review.html",
+        "match": true
+      },
+      {
+        "path": "p2-investigate.html",
+        "match": true
+      },
+      {
+        "path": "p2-learn.html",
+        "match": true
+      },
+      {
+        "path": "p2-review.html",
+        "match": true
+      },
+      {
+        "path": "p2-skill-levels.html",
+        "match": true
+      },
+      {
+        "path": "p3-learn.html",
+        "match": true
+      },
+      {
+        "path": "p3-review.html",
+        "match": true
+      },
+      {
+        "path": "p3-skill-levels.html",
+        "match": true
+      },
+      {
+        "path": "p4-learn.html",
+        "match": true
+      },
+      {
+        "path": "p4-review.html",
+        "match": true
+      },
+      {
+        "path": "p5-learn.html",
+        "match": true
+      },
+      {
+        "path": "p5-review.html",
+        "match": true
+      },
+      {
+        "path": "p6-learn.html",
+        "match": true
+      },
+      {
+        "path": "p6-review.html",
+        "match": true
+      },
+      {
+        "path": "planning/student-ui-evidence.json",
+        "match": true
+      },
+      {
+        "path": "planning/student-ui-release.md",
+        "match": true
+      },
+      {
+        "path": "site-ui.js",
+        "match": true
+      },
+      {
+        "path": "student-home.css",
+        "match": true
+      },
+      {
+        "path": "student-home.js",
+        "match": true
+      },
+      {
+        "path": "tests/student-ui-browser.js",
+        "match": true
+      },
+      {
+        "path": "tests/student-ui.html",
+        "match": true
+      },
+      {
+        "path": "ui.js",
+        "match": true
+      }
+    ],
+    "method": "Local Git blob hashes compared with committed recursive tree",
+    "truncated": false
+  },
+  "runtimePublicFiles": {
+    "sha": "b6aa4b36fe8c01cef80cd9e1bbb01352405e91de",
+    "files": [
+      {
+        "path": "README.md",
+        "url": "README.md?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "index.html",
+        "url": "index.html?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "learn.html",
+        "url": "learn.html?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "learner-focus.css",
+        "url": "learner-focus.css?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "learner-focus.js",
+        "url": "learner-focus.js?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "learner-ui.js",
+        "url": "learner-ui.js?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "p1-levels.html",
+        "url": "p1-levels.html?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "p1-review.html",
+        "url": "p1-review.html?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "p2-investigate.html",
+        "url": "p2-investigate.html?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "p2-learn.html",
+        "url": "p2-learn.html?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "p2-review.html",
+        "url": "p2-review.html?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "p2-skill-levels.html",
+        "url": "p2-skill-levels.html?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "p3-learn.html",
+        "url": "p3-learn.html?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "p3-review.html",
+        "url": "p3-review.html?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "p3-skill-levels.html",
+        "url": "p3-skill-levels.html?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "p4-learn.html",
+        "url": "p4-learn.html?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "p4-review.html",
+        "url": "p4-review.html?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "p5-learn.html",
+        "url": "p5-learn.html?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "p5-review.html",
+        "url": "p5-review.html?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "p6-learn.html",
+        "url": "p6-learn.html?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "p6-review.html",
+        "url": "p6-review.html?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "planning/student-ui-evidence.json",
+        "url": "planning/student-ui-evidence.json?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "planning/student-ui-release.md",
+        "url": "planning/student-ui-release.md?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "site-ui.js",
+        "url": "site-ui.js?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "student-home.css",
+        "url": "student-home.css?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "student-home.js",
+        "url": "student-home.js?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "tests/student-ui-browser.js",
+        "url": "tests/student-ui-browser.js?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "tests/student-ui.html",
+        "url": "tests/student-ui.html?release=b6aa4b36fe",
+        "match": true
+      },
+      {
+        "path": "ui.js",
+        "url": "ui.js?release=b6aa4b36fe",
+        "match": true
+      }
+    ],
+    "assets": [
+      {
+        "path": "learner-ui.js",
+        "url": "learner-ui.js?v=student-ui-r1",
+        "match": true
+      },
+      {
+        "path": "learner-focus.js",
+        "url": "learner-focus.js?v=student-ui-r1",
+        "match": true
+      },
+      {
+        "path": "learner-focus.css",
+        "url": "learner-focus.css?v=student-ui-r1",
+        "match": true
+      },
+      {
+        "path": "ui.js",
+        "url": "ui.js?v=student-ui-r1",
+        "match": true
+      },
+      {
+        "path": "site-ui.js",
+        "url": "site-ui.js?v=student-ui-r1",
+        "match": true
+      },
+      {
+        "path": "student-home.js",
+        "url": "student-home.js?v=student-ui-r1",
+        "match": true
+      },
+      {
+        "path": "student-home.css",
+        "url": "student-home.css?v=student-ui-r1",
+        "match": true
+      },
+      {
+        "path": "tests/student-ui-browser.js",
+        "url": "tests/student-ui-browser.js?v=student-ui-r1",
+        "match": true
+      }
+    ]
+  },
+  "verificationScope": "68 distinct cases per origin; repeated exact cases are not additional cases"
 }

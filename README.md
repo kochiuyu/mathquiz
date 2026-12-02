@@ -1,10 +1,10 @@
 # MathQuiz · Hong Kong primary mathematics
 
-**2 December 2026: clearer P1–P6 learner interface.** [Open MathQuiz](index.html) · [Release](planning/student-ui-release.md) · [Evidence](planning/student-ui-evidence.json).
+**2 December 2026: clearer P1–P6 learner interface published.** [Open MathQuiz](index.html) · [Release](planning/student-ui-release.md) · [Evidence](planning/student-ui-evidence.json).
 
 Choose a year, then find a topic on the new learner homepage. Topic cards, search and review links cover P1–P6. Learner pages now expose the year switch and share clearer stage controls and question cards. Pupil, language and current-year context follow the navigation; saved work and lesson content are preserved.
 
-**68 selected local browser cases verified**, with one exact timeout rerun. Public verification is pending.
+**136 selected local/live browser cases verified**, with exact timeout reruns retained. Six source gates passed; 1,476 protected inherited files remain identical.
 
 **Next unfinished step: pupil trial of the new homepage and learner flow.** Observe where pupils hesitate or miss a control. Independent language/accessibility review and physical printing remain pending.
 
