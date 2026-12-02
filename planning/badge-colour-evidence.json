@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-03",
+  "baseline": "1b351d04ea2edefc4ac97e13cc71d084411d040c",
+  "runtimeCommit": "bfb42bcfe3c465854becf928e8b4b94da4f5c0ac",
+  "preservation": {
+    "badgeDefinitionsAndRulesIdenticalOutsideSealRenderer": true,
+    "badgesStoreIdentical": true,
+    "badgesUIIdentical": true,
+    "learnerUIIdentical": true,
+    "nativeP5P6LessonCodeIdentical": true,
+    "nineEntryPointsChangeOnlyAssetVersions": true
+  },
+  "staticGates": 46,
+  "artwork": {
+    "local": {
+      "states": 90,
+      "failed": [],
+      "palettes": 6,
+      "shapes": 3,
+      "allBoundsFit": true
+    },
+    "public": {
+      "states": 90,
+      "failed": [],
+      "palettes": 6,
+      "shapes": 3,
+      "allBoundsFit": true
+    }
+  },
+  "localBrowser": {
+    "done": true,
+    "cases": [
+      {
+        "name": "P5 en badge page",
+        "pass": true
+      },
+      {
+        "name": "P6 zh badge page",
+        "pass": true
+      },
+      {
+        "name": "All 29 P5-P6 topic badges recognise existing saved work",
+        "pass": true
+      },
+      {
+        "name": "P5 answer save awards and preserves lesson graphics",
+        "pass": true
+      },
+      {
+        "name": "P6 answer save awards and preserves lesson graphics",
+        "pass": true
+      },
+      {
+        "name": "Desktop collection, blocked storage and reset confirmation",
+        "pass": true
+      }
+    ],
+    "originalFailures": [
+      {
+        "name": "All 29 P5-P6 topic badges recognise existing saved work",
+        "error": "Navigation timeout"
+      }
+    ],
+    "exactReruns": [
+      {
+        "name": "All 29 P5-P6 topic badges recognise existing saved work",
+        "pass": true
+      }
+    ],
+    "normalUnchanged": true,
+    "restored": true,
+    "note": "A later top-level navigation from the completed iframe suite timed out. Fresh observation showed that suite had passed and restored its snapshot. That owned tab was closed and final artwork review continued on the separate preview tab."
+  },
+  "manualPublic": {
+    "widths": [
+      1425,
+      360,
+      320
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "earnedExample": {
+      "badges": 6,
+      "ribbons": 6,
+      "datesUnchanged": true,
+      "screenshotLabel": "Example collection",
+      "data": "Dedicated badge test record only; not real pupil achievements."
+    },
+    "upcoming": {
+      "noRibbons": true,
+      "colourPicturesVisible": true,
+      "noHorizontalOverflow": true
+    },
+    "buttonsAtLeast44Pixels": true,
+    "notificationLayout": {
+      "method": "Long-title notification fixture using the live seal and notification classes",
+      "width": 320,
+      "fits": true,
+      "controlsAtLeast44Pixels": true
+    },
+    "normalUnchanged": true,
+    "testRecordsRestored": true,
+    "temporarySnapshotRemoved": true
+  },
+  "runtimeDeployment": {
+    "sha": "bfb42bcfe3c465854becf928e8b4b94da4f5c0ac",
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46934931880"
+  },
+  "runtimeReadback": {
+    "sha": "bfb42bcfe3c465854becf928e8b4b94da4f5c0ac",
+    "files": [
+      {
+        "path": "badges-data.js",
+        "url": "badges-data.js?release=bfb42bcfe3",
+        "match": true
+      },
+      {
+        "path": "badges.css",
+        "url": "badges.css?release=bfb42bcfe3",
+        "match": true
+      },
+      {
+        "path": "index.html",
+        "url": "index.html?release=bfb42bcfe3",
+        "match": true
+      },
+      {
+        "path": "learn.html",
+        "url": "learn.html?release=bfb42bcfe3",
+        "match": true
+      },
+      {
+        "path": "p2-investigate.html",
+        "url": "p2-investigate.html?release=bfb42bcfe3",
+        "match": true
+      },
+      {
+        "path": "p2-learn.html",
+        "url": "p2-learn.html?release=bfb42bcfe3",
+        "match": true
+      },
+      {
+        "path": "p3-learn.html",
+        "url": "p3-learn.html?release=bfb42bcfe3",
+        "match": true
+      },
+      {
+        "path": "p4-learn.html",
+        "url": "p4-learn.html?release=bfb42bcfe3",
+        "match": true
+      },
+      {
+        "path": "p5-learn.html",
+        "url": "p5-learn.html?release=bfb42bcfe3",
+        "match": true
+      },
+      {
+        "path": "p6-learn.html",
+        "url": "p6-learn.html?release=bfb42bcfe3",
+        "match": true
+      },
+      {
+        "path": "progress.html",
+        "url": "progress.html?release=bfb42bcfe3",
+        "match": true
+      },
+      {
+        "path": "tests/badges-static.cjs",
+        "url": "tests/badges-static.cjs?release=bfb42bcfe3",
+        "match": true
+      },
+      {
+        "path": "tests/badge-colour.html",
+        "url": "tests/badge-colour.html?release=bfb42bcfe3",
+        "match": true
+      }
+    ],
+    "assets": [
+      {
+        "path": "badges-data.js",
+        "url": "badges-data.js?v=badge-colour-r1",
+        "match": true
+      },
+      {
+        "path": "badges.css",
+        "url": "badges.css?v=badge-colour-r1",
+        "match": true
+      },
+      {
+        "path": "badges-store.js",
+        "url": "badges-store.js?v=badge-colour-r1",
+        "match": true
+      },
+      {
+        "path": "badges-ui.js",
+        "url": "badges-ui.js?v=badge-colour-r1",
+        "match": true
+      }
+    ]
+  },
+  "limits": [
+    "Pupil feedback, independent language/accessibility review, screen-reader listening and physical printing remain pending.",
+    "Notification layout fixture is separate from the local native award/notification integration cases."
+  ]
+}

@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**3 December 2026: brighter badge artwork across P1–P6.** [My badges](progress.html?year=6) · [Release](planning/badge-colour-release.md) · [Evidence](planning/badge-colour-evidence.json).
+
+All 45 badges have larger colourful pictures, six colour themes and three medal outlines. Earned badges have gold rims, ribbons and a sparkle; upcoming badges keep colourful pictures. Collection cards and badge notifications share the new artwork. Existing badge rules, saved dates, progress and separate pupil slots are preserved.
+
+Both static suites passed 46 gates. All 90 upcoming/earned artwork states were checked locally and live; six selected browser cases passed locally with an exact navigation rerun. Live phone review at 360 and 320 pixels checked earned/upcoming cards and notification fit. Example preview data was restored; normal pupil records were unchanged.
+
+**Next unfinished step: pupil feedback on the revised badges and learner interface.** Observe recognition, enjoyment and finding the next learning action. Independent language/accessibility review, screen-reader listening and physical printing remain pending.
+
+## Previous P1–P6 badge handoff
+
 **3 December 2026: My badges now covers P1–P6.** [Open My badges](progress.html?year=6) · [Release](planning/badges-six-release.md) · [Evidence](planning/badges-six-evidence.json).
 
 The collection now has **45 badges**, including 29 new P5–P6 topic badges. Year filters, pupil and topic pictures, shorter visible wording and practice progress help pupils find their next activity. Existing P5–P6 saved work is recognised. Lesson links retain the chosen year, pupil and language.
