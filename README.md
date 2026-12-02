@@ -1,12 +1,12 @@
 # MathQuiz · Hong Kong primary mathematics
 
-**2 December 2026: first teaching-screen wording revised.** [P1](learn.html) · [P2](p2-learn.html) · [P3](p3-learn.html) · [P4](p4-learn.html) · [P5](p5-learn.html) · [P6](p6-learn.html) · [Release](planning/teaching-openings-release.md) · [Evidence](planning/teaching-openings-evidence.json).
+**2 December 2026: simpler first teaching-screen instructions published.** [P1](learn.html) · [P2](p2-learn.html) · [P3](p3-learn.html) · [P4](p4-learn.html) · [P5](p5-learn.html) · [P6](p6-learn.html) · [Release](planning/teaching-openings-release.md) · [Evidence](planning/teaching-openings-evidence.json).
 
 Reviewed 468 lesson openings. **36 bilingual P1–P3 openings are shorter**; already-brief P4–P6 teaching statements remain. P2–P6 next actions now say **Try together / 一起試**, matching P1. Mathematical examples, practical conditions, later steps and saved-work rules are preserved.
 
-**739 selected local browser cases verified.** Public verification is in progress. Pupil comprehension and independent language/accessibility reviews remain unobserved.
+**1,478 selected local/live browser cases verified.** Eleven source-check gates passed; all 1,453 protected inherited files remain identical. Pupil comprehension and independent language/accessibility reviews remain unobserved.
 
-**Next unfinished step: pupil trial of the revised P1–P6 learner flow.** Record specific screens where pupils hesitate or miss instructions, then use those observations for further changes. The planned technical navigation and wording passes are complete after this release; do not repeat historical next-step entries below. Independent language review, screen-reader listening and physical printing remain pending.
+**Next unfinished step: pupil trial of the revised P1–P6 learner flow.** Record specific screens where pupils hesitate or miss instructions, then use those observations for further changes. The planned technical navigation and wording passes are complete; do not repeat historical next-step entries below. Independent language review, screen-reader listening and physical printing remain pending.
 
 ## Previous hints-and-feedback handoff
 

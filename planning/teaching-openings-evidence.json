@@ -1,5 +1,5 @@
 {
-  "stage": "739 local cases verified; public verification pending",
+  "stage": "Published; 739 local and 739 public cases verified",
   "baseline": "99e47ba0330a3a968d7012c0d7814d1cc366010c",
   "audit": {
     "lessons": 468,
@@ -172,5 +172,827 @@
     "status": "Final result unavailable after unexpectedly long wait and browser idle unload. The page automatically reloaded and began a fresh full run. This interrupted run is excluded from final counts.",
     "initialLocalOriginRecordCount": 0,
     "cleanup": "After the fresh run, confirm the dedicated local origin is restored to its known empty baseline."
+  },
+  "public": {
+    "wording": {
+      "done": true,
+      "count": 82,
+      "failed": [
+        {
+          "name": "Try together en P6",
+          "error": "Navigation timeout p6-learn.html {\"lang\":\"en\",\"path\":\"division\",\"lesson\":\"p6-scaledown\"}",
+          "pass": false
+        }
+      ],
+      "normalCount": 21,
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "lower": {
+      "count": 249,
+      "done": true,
+      "failed": [
+        {
+          "error": "Navigation timeout learn.html {\"lang\":\"en\",\"path\":\"subtract\"}",
+          "name": "Route en P1 subtract",
+          "pass": false
+        }
+      ],
+      "normalCount": 21,
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "upper": {
+      "count": 408,
+      "done": true,
+      "failed": [
+        {
+          "error": "Navigation timeout p4-learn.html {\"lang\":\"en\",\"path\":\"division\"}",
+          "name": "Route en P4 division",
+          "pass": false
+        }
+      ],
+      "normalCount": 21,
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "exactReruns": {
+      "wording": [
+        {
+          "normalUnchanged": true,
+          "done": true,
+          "cases": [
+            {
+              "error": "Try-together navigation timeout",
+              "pass": false,
+              "name": "Try together en P6"
+            }
+          ],
+          "restored": true,
+          "normalCount": 21
+        },
+        {
+          "normalUnchanged": true,
+          "done": true,
+          "cases": [
+            {
+              "error": "Try-together navigation timeout",
+              "pass": false,
+              "name": "Try together en P6"
+            }
+          ],
+          "restored": true,
+          "normalCount": 21
+        },
+        {
+          "done": true,
+          "cases": [
+            {
+              "error": "Try-together navigation timeout",
+              "pass": false,
+              "name": "Try together en P6"
+            }
+          ],
+          "restored": true,
+          "normalUnchanged": true,
+          "diagnostic": "The child frame remained on the complete learn page until timeout.",
+          "normalCount": 21
+        },
+        {
+          "done": true,
+          "cases": [
+            {
+              "pass": true,
+              "name": "Try together en P6"
+            }
+          ],
+          "restored": true,
+          "normalUnchanged": true,
+          "diagnostic": "Passive click trace recorded the connected native primary link, correct together URL and dirty=false. Original click method invoked; navigation completed.",
+          "normalCount": 21
+        }
+      ],
+      "lower": [
+        {
+          "normalUnchanged": true,
+          "done": true,
+          "cases": [
+            {
+              "pass": true,
+              "name": "Route en P1 subtract"
+            }
+          ],
+          "restored": true,
+          "normalCount": 21
+        }
+      ],
+      "upper": [
+        {
+          "normalUnchanged": true,
+          "done": true,
+          "cases": [
+            {
+              "pass": true,
+              "name": "Route en P4 division"
+            }
+          ],
+          "restored": true,
+          "normalCount": 21
+        }
+      ]
+    },
+    "distinctCasesVerified": 739
+  },
+  "runtimeDeployment": {
+    "sha": "e2c6f5669528425538d7ac581b65eb2dbb772b3e",
+    "status": "Success",
+    "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46818641530",
+    "method": "Exact commit link and Success status observed on public GitHub Actions page"
+  },
+  "runtimeRepository": {
+    "sha": "e2c6f5669528425538d7ac581b65eb2dbb772b3e",
+    "files": [
+      {
+        "path": "README.md",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "index.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "learn-flat.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "learn-groups.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "learn-hundred.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "learn-money.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "learn-relations.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "learn-ruler.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "learn-time.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "learn.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p1-review.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p2-arithmetic-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p2-change-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p2-directions-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p2-division-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p2-faces-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p2-learn.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p2-learn.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p2-metres-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p2-minutes-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p2-quads-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p3-bars-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p3-capacity-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p3-division-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p3-fractions-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p3-learn.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p3-learn.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p3-length-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p3-mixed-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p3-multiply-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p3-quads-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p3-time-data.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p4-learn.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p4-learn.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p5-learn.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p5-learn.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p6-learn.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "p6-learn.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "progress.html",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "tests/learner-focus-preserved.json",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "planning/teaching-openings-changes.json",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "planning/teaching-openings-evidence.json",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "planning/teaching-openings-release.md",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "tests/teaching-opening-browser.js",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "tests/teaching-opening-copy.json",
+        "match": true,
+        "error": false
+      },
+      {
+        "path": "tests/teaching-opening.html",
+        "match": true,
+        "error": false
+      }
+    ]
+  },
+  "runtimePublicFiles": {
+    "sha": "e2c6f5669528425538d7ac581b65eb2dbb772b3e",
+    "files": [
+      {
+        "path": "README.md",
+        "url": "README.md?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "index.html",
+        "url": "index.html?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "learn-flat.js",
+        "url": "learn-flat.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "learn-groups.js",
+        "url": "learn-groups.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "learn-hundred.js",
+        "url": "learn-hundred.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "learn-money.js",
+        "url": "learn-money.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "learn-relations.js",
+        "url": "learn-relations.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "learn-ruler.js",
+        "url": "learn-ruler.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "learn-time.js",
+        "url": "learn-time.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "learn.html",
+        "url": "learn.html?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p1-review.html",
+        "url": "p1-review.html?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p2-arithmetic-data.js",
+        "url": "p2-arithmetic-data.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p2-change-data.js",
+        "url": "p2-change-data.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p2-directions-data.js",
+        "url": "p2-directions-data.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p2-division-data.js",
+        "url": "p2-division-data.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p2-faces-data.js",
+        "url": "p2-faces-data.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p2-learn.html",
+        "url": "p2-learn.html?release=e2c6f56695",
+        "match": true,
+        "originalFailure": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>",
+        "verifiedByExactRetry": true
+      },
+      {
+        "path": "p2-learn.js",
+        "url": "p2-learn.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p2-metres-data.js",
+        "url": "p2-metres-data.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p2-minutes-data.js",
+        "url": "p2-minutes-data.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p2-quads-data.js",
+        "url": "p2-quads-data.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p3-bars-data.js",
+        "url": "p3-bars-data.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p3-capacity-data.js",
+        "url": "p3-capacity-data.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p3-division-data.js",
+        "url": "p3-division-data.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p3-fractions-data.js",
+        "url": "p3-fractions-data.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p3-learn.html",
+        "url": "p3-learn.html?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p3-learn.js",
+        "url": "p3-learn.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p3-length-data.js",
+        "url": "p3-length-data.js?release=e2c6f56695",
+        "match": true,
+        "originalFailure": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>",
+        "verifiedByExactRetry": true
+      },
+      {
+        "path": "p3-mixed-data.js",
+        "url": "p3-mixed-data.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p3-multiply-data.js",
+        "url": "p3-multiply-data.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p3-quads-data.js",
+        "url": "p3-quads-data.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p3-time-data.js",
+        "url": "p3-time-data.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p4-learn.html",
+        "url": "p4-learn.html?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p4-learn.js",
+        "url": "p4-learn.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p5-learn.html",
+        "url": "p5-learn.html?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p5-learn.js",
+        "url": "p5-learn.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p6-learn.html",
+        "url": "p6-learn.html?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "p6-learn.js",
+        "url": "p6-learn.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "progress.html",
+        "url": "progress.html?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "tests/learner-focus-preserved.json",
+        "url": "tests/learner-focus-preserved.json?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "planning/teaching-openings-changes.json",
+        "url": "planning/teaching-openings-changes.json?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "planning/teaching-openings-evidence.json",
+        "url": "planning/teaching-openings-evidence.json?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "planning/teaching-openings-release.md",
+        "url": "planning/teaching-openings-release.md?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "tests/teaching-opening-browser.js",
+        "url": "tests/teaching-opening-browser.js?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "tests/teaching-opening-copy.json",
+        "url": "tests/teaching-opening-copy.json?release=e2c6f56695",
+        "match": true
+      },
+      {
+        "path": "tests/teaching-opening.html",
+        "url": "tests/teaching-opening.html?release=e2c6f56695",
+        "match": true
+      }
+    ],
+    "assets": [
+      {
+        "path": "learn-flat.js",
+        "url": "learn-flat.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "learn-groups.js",
+        "url": "learn-groups.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "learn-hundred.js",
+        "url": "learn-hundred.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "learn-money.js",
+        "url": "learn-money.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "learn-relations.js",
+        "url": "learn-relations.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "learn-ruler.js",
+        "url": "learn-ruler.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "learn-time.js",
+        "url": "learn-time.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p2-arithmetic-data.js",
+        "url": "p2-arithmetic-data.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p2-change-data.js",
+        "url": "p2-change-data.js?v=teach-r1",
+        "match": true,
+        "originalFailure": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>",
+        "verifiedByExactRetry": true
+      },
+      {
+        "path": "p2-directions-data.js",
+        "url": "p2-directions-data.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p2-division-data.js",
+        "url": "p2-division-data.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p2-faces-data.js",
+        "url": "p2-faces-data.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p2-learn.js",
+        "url": "p2-learn.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p2-metres-data.js",
+        "url": "p2-metres-data.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p2-minutes-data.js",
+        "url": "p2-minutes-data.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p2-quads-data.js",
+        "url": "p2-quads-data.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p3-bars-data.js",
+        "url": "p3-bars-data.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p3-capacity-data.js",
+        "url": "p3-capacity-data.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p3-division-data.js",
+        "url": "p3-division-data.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p3-fractions-data.js",
+        "url": "p3-fractions-data.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p3-learn.js",
+        "url": "p3-learn.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p3-length-data.js",
+        "url": "p3-length-data.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p3-mixed-data.js",
+        "url": "p3-mixed-data.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p3-multiply-data.js",
+        "url": "p3-multiply-data.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p3-quads-data.js",
+        "url": "p3-quads-data.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p3-time-data.js",
+        "url": "p3-time-data.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p4-learn.js",
+        "url": "p4-learn.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p5-learn.js",
+        "url": "p5-learn.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "p6-learn.js",
+        "url": "p6-learn.js?v=teach-r1",
+        "match": true
+      },
+      {
+        "path": "tests/teaching-opening-browser.js",
+        "url": "tests/teaching-opening-browser.js?v=teach-r1",
+        "match": true
+      }
+    ],
+    "exactReadbackReruns": [
+      {
+        "original": {
+          "path": "p2-learn.html",
+          "url": "p2-learn.html?release=e2c6f56695",
+          "match": false,
+          "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+        },
+        "match": true
+      },
+      {
+        "original": {
+          "path": "p3-length-data.js",
+          "url": "p3-length-data.js?release=e2c6f56695",
+          "match": false,
+          "error": "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+        },
+        "match": true
+      },
+      {
+        "original": {
+          "path": "p2-change-data.js",
+          "url": "p2-change-data.js?v=teach-r1",
+          "match": false,
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>"
+        },
+        "match": true
+      }
+    ]
+  },
+  "manualPublic": {
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "p1English": {
+      "lesson": "parity",
+      "opening": "Pair real counters. Eight makes complete pairs: even. Nine leaves one alone: odd.",
+      "nextAndPreviousClicked": true,
+      "secondStep": "Zero is even",
+      "horizontalOverflow": false,
+      "screenshot": "screenshot-2026-12-02T06-09-18-911Z-6fc23f75.png",
+      "observationWaitCorrection": "A text wait accidentally used the CSS selector #previous-step and timed out; a fresh read confirmed the next action had completed. A function-based wait confirmed return to step 1."
+    },
+    "p3Chinese": {
+      "lesson": "p3-modelequivalence",
+      "equalSizedWholeAndEquivalencePreserved": true,
+      "modelUnpaged": true,
+      "tryTogetherClicked": true,
+      "nativeStageAfterClick": "together",
+      "sameLearner": true,
+      "horizontalOverflow": false,
+      "screenshot": "screenshot-2026-12-02T06-09-42-587Z-d26c6e5e.png"
+    },
+    "normalCount": 21,
+    "normalUnchanged": true,
+    "restored": true,
+    "testCount": 3
   }
 }
