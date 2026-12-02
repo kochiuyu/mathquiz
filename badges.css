@@ -13,7 +13,7 @@
 .badge-toast button,.badge-reset button{background:#fff;color:#14382f;border:2px solid #14685a;cursor:pointer}
 .badge-seal{width:64px;height:64px;flex:0 0 64px;color:#14685a}
 .badge-card.is-locked .badge-seal{color:#245246}
-.badges-page{background:#f6f8f3;color:#14382f}
+.badges-page{background:#f6f8f3;color:#14382f;--mq-ink:#28596a;--mq-fill:#d6eaf2;--mq-mid:#91bfd2;--mq-edge:#b7d4e0}
 .badges-page main{max-width:1040px}
 .badge-intro,.badge-notice,.badge-note{color:#14382f}
 .badge-notice,.badge-note{font-size:.95rem}
@@ -44,3 +44,16 @@
 @media(min-width:1100px){.badge-stats,.badge-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.badge-toast,.badge-toast-card{transition:none;animation:none}}
 @media print{.badge-toast{display:none!important}}
+/* The collection follows the illustrated learner interface. */
+.badges-page #progress-header{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:1000px;margin:auto;background:#fffdf8;border-bottom:3px solid #e2ece4;border-radius:0 0 24px 24px;padding:16px 20px}
+.badge-person{display:flex;align-items:center;gap:12px}.badge-person select,.badge-person a,.badge-year-nav a{min-height:44px;display:inline-flex;align-items:center;padding:8px 12px;border-radius:12px;box-sizing:border-box}
+.badge-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.badges-page main{max-width:1000px;padding:24px;box-sizing:border-box;margin:auto}.badge-back{display:inline-flex;min-height:44px;align-items:center;font-weight:650}
+.badge-hero{display:flex;align-items:center;justify-content:space-between;gap:20px;border:1px solid #c5d9d2;border-radius:26px;background:#eaf5ef;padding:26px;margin:12px 0 20px}.badge-hero h1{margin:4px 0;font-size:2.1rem}.badge-hero p{margin:6px 0}.badge-kicker{font-weight:750}.badge-total{font-size:1.15rem;font-weight:750}.badge-avatar{width:110px;height:110px;flex:none}
+.badge-year-nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 28px}.badge-year-nav a{justify-content:center;min-width:60px;background:#fff;border:1px solid #bdd3c9;color:#174d40;text-decoration:none;font-weight:750}.badge-year-nav a[aria-current]{background:#14685a;border-color:#14685a;color:white}
+.badges-page h2{font-size:1.25rem;margin:28px 0 16px}.badges-page h2 span{font-size:.9rem;margin-left:6px;background:#e5ede7;border-radius:20px;padding:3px 9px}
+.badge-stats{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.badge-stats article{border-radius:18px;padding:18px}.badge-stats article h3{margin-top:0}.badge-stats article a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.badge-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.badge-card{padding:20px;border:1px solid #c5d5cc;border-radius:20px;position:relative;gap:8px;box-shadow:0 4px 0 #e4ece5}.badge-card.is-locked{border-style:solid;background:#fff}.badge-card.is-earned{background:#f3faf6;border:2px solid #9dbeaa}.badge-card .badge-seal{width:76px;height:76px;flex-basis:76px}.badge-state{font-size:.75rem;letter-spacing:.02em;color:#446255}.badge-card h3{font-size:1.08rem;line-height:1.35;margin:0 0 3px}.badge-card p{font-size:.9rem;margin:0}.badge-card .badge-go{margin-top:auto}.badge-how{margin:0 0 6px}.badge-how summary{min-height:44px;display:flex;align-items:center;cursor:pointer;color:#285b4d;font-size:.9rem;text-decoration:underline}.badge-how p{padding:0 0 12px}.badge-card progress{width:100%;height:8px;accent-color:#14685a}.badge-progress-label,.badge-check-note{color:#466455}.badge-empty{padding:26px;border:2px dashed #c2d7cb;border-radius:20px;background:#fff}.badge-about{margin:24px 0;background:#fff;border:1px solid #c5d5cc;border-radius:16px;padding:10px 16px}.badge-about summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}
+@media(max-width:700px){.badge-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.badges-page main{padding:18px}.badge-hero{padding:20px}.badge-avatar{width:86px;height:86px}.badge-hero h1{font-size:1.8rem}.badge-card{padding:16px}}
+@media(max-width:420px){.badges-page #progress-header{padding:12px;gap:8px}.badge-person{gap:6px}.badge-person select,.badge-person a{padding:7px}.badge-person select{max-width:100px}.badges-page main{padding:14px}.badge-year-nav{gap:6px}.badge-year-nav a{min-width:54px;padding:8px}.badge-card{padding:13px}.badge-grid{gap:10px}.badge-card .badge-seal{width:60px;height:60px;flex-basis:60px}.badge-card h3{font-size:1rem}.badge-card .badge-go{padding:10px 6px;font-size:.86rem}.badge-avatar{width:70px;height:70px}.badge-hero{gap:8px;padding:16px}.badge-hero p{font-size:.9rem}.badge-stats{grid-template-columns:1fr}}
+@media print{.badge-year-nav,.badge-person,.badge-back,.badge-card .badge-go,.badge-reset,.badge-about{display:none!important}.badge-grid{grid-template-columns:repeat(3,1fr)}.badge-card{break-inside:avoid;box-shadow:none}}
