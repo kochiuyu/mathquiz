@@ -57,3 +57,21 @@
 @media(max-width:700px){.badge-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.badges-page main{padding:18px}.badge-hero{padding:20px}.badge-avatar{width:86px;height:86px}.badge-hero h1{font-size:1.8rem}.badge-card{padding:16px}}
 @media(max-width:420px){.badges-page #progress-header{padding:12px;gap:8px}.badge-person{gap:6px}.badge-person select,.badge-person a{padding:7px}.badge-person select{max-width:100px}.badges-page main{padding:14px}.badge-year-nav{gap:6px}.badge-year-nav a{min-width:54px;padding:8px}.badge-card{padding:13px}.badge-grid{gap:10px}.badge-card .badge-seal{width:60px;height:60px;flex-basis:60px}.badge-card h3{font-size:1rem}.badge-card .badge-go{padding:10px 6px;font-size:.86rem}.badge-avatar{width:70px;height:70px}.badge-hero{gap:8px;padding:16px}.badge-hero p{font-size:.9rem}.badge-stats{grid-template-columns:1fr}}
 @media print{.badge-year-nav,.badge-person,.badge-back,.badge-card .badge-go,.badge-reset,.badge-about{display:none!important}.badge-grid{grid-template-columns:repeat(3,1fr)}.badge-card{break-inside:avoid;box-shadow:none}}
+/* Colourful enamel-style keepsakes; the existing text still names each state. */
+.badge-colour{display:block;overflow:visible;filter:drop-shadow(0 2px 1px rgba(29,48,62,.08))}
+.badge-card{--badge-accent:#3476df;--badge-wash:#eaf3ff;border-top-width:4px;align-items:flex-start}
+.badge-card:has([data-badge-palette="rose"]){--badge-accent:#d8457f;--badge-wash:#fff0f6}
+.badge-card:has([data-badge-palette="amber"]){--badge-accent:#cb8918;--badge-wash:#fff7df}
+.badge-card:has([data-badge-palette="violet"]){--badge-accent:#8854c9;--badge-wash:#f4edff}
+.badge-card:has([data-badge-palette="teal"]){--badge-accent:#168674;--badge-wash:#e7f8f1}
+.badge-card:has([data-badge-palette="coral"]){--badge-accent:#db6335;--badge-wash:#fff0e7}
+.badge-card.is-locked{border-top-color:var(--badge-accent);background:linear-gradient(180deg,var(--badge-wash) 0,white 165px);box-shadow:0 4px 0 #e0e7eb}
+.badge-card.is-earned{border-color:#e4bf65;background:linear-gradient(155deg,#fff5cf,white 65%);box-shadow:0 4px 0 #e9dcb8}
+.badge-card .badge-colour{width:112px;height:126px;flex:0 0 126px;align-self:center;margin:-4px 0 2px}
+.badge-card .badge-state{background:#f0f4f2;border-radius:20px;padding:4px 9px;color:#38584b;line-height:1.3}
+.badge-card.is-earned .badge-state{background:#ffdf80;color:#634009}
+.badge-card .badge-go{align-self:stretch}
+.badge-toast .badge-colour{width:76px;height:86px;flex:0 0 76px}.badge-toast-card>div{min-width:0}.badge-toast-name{overflow-wrap:anywhere}
+@media(max-width:700px){.badge-card .badge-colour{width:100px;height:112px;flex-basis:112px}}
+@media(max-width:420px){.badge-card .badge-colour{width:88px;height:99px;flex-basis:99px}.badge-card .badge-state{font-size:.7rem}.badge-card.is-locked{background:linear-gradient(180deg,var(--badge-wash),white 140px)}}
+@media print{.badge-colour{filter:none}.badge-card.is-earned{border-style:double;border-width:3px}.badge-card.is-locked{border-style:dashed}}

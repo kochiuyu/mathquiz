@@ -87,9 +87,22 @@ function icon(kind){
   };
   const t=LATER.find(t=>kind===`p${t.year}-${t.topic}-explorer`);if(t&&root.MathQuizGraphics){const svg=root.MathQuizGraphics.topic(t.year,t.topic).replace(/^<svg[^>]*>/,'').replace(/<\/svg>$/,'');return `<g transform="translate(15 15) scale(.35)" ${pen}>${svg}</g>`;}return shapes[kind]||shapes['first-steps'];
 }
+const badgePalettes={
+ blue:['#3476df','#174578','#dcebff','#8cc3ff'],
+ rose:['#e65a91','#85284e','#ffe3ef','#f6a0c5'],
+ amber:['#efa829','#784909','#fff0c9','#ffd26c'],
+ violet:['#9360d9','#573382','#eee2ff','#c1a0ef'],
+ teal:['#21a58f','#185b51','#d5f5ec','#7ed7bd'],
+ coral:['#f07b45','#823c24','#ffe5d7','#ffb18a']
+};
+function badgeAppearance(id){let hash=0;for(const c of id)hash=(hash*31+c.charCodeAt(0))>>>0;const topic=GROUPS[id]?.[0],family=topic&&root.MathQuizGraphics?.spec(...topic).family,options={number:['blue','teal','coral'],fraction:['rose','violet','coral'],measure:['amber','teal','coral'],shape:['violet','blue','rose'],data:['teal','blue','amber']}[family],theme=options?options[hash%options.length]:['blue','rose','amber','violet','teal','coral'][Math.max(0,ids.indexOf(id))%6];return {theme,shape:(hash>>>3)%3};}
 function seal(id,earned){
-  return `<svg class="badge-seal${earned?' is-earned':''}" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="28" fill="${earned?'currentColor':'none'}" fill-opacity="${earned?'0.12':'0'}" stroke="currentColor" stroke-width="2.5"${earned?'':' stroke-dasharray="5 3.5"'}/>${icon(id)}</svg>`;
+ const {theme,shape}=badgeAppearance(id),[ring,ink,light,mid]=badgePalettes[theme],rim=earned?'#ce941e':ring;
+ const symbol=id==='numbers-to-100'?'<g fill="none"><path d="M19 24l6-5v26m-6 0h12"/><ellipse cx="35" cy="32" rx="4.5" ry="13"/><ellipse cx="47" cy="32" rx="4.5" ry="13"/></g>':icon(id);
+ const outline=shape===0?'<circle cx="50" cy="44" r="36"/>':shape===1?'<path d="M50 6L82 24Q86 26 86 32V58Q86 64 81 67L54 82Q50 84 46 82L19 67Q14 64 14 58V32Q14 26 18 24Z"/>':'<path d="M50 6l10 5 11 1 7 9 9 7-1 12 3 11-7 9-4 11-12 3-10 7-11-4-12 1-8-9-11-5-1-12-5-10 5-11 1-12 11-5 8-9 12 1Z"/>';
+ return `<svg class="badge-seal badge-colour${earned?' is-earned':''}" data-badge-palette="${theme}" data-badge-shape="${shape}" data-badge-state="${earned?'earned':'upcoming'}" viewBox="0 0 100 112" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" style="--mq-ink:${ink};--mq-fill:${light};--mq-mid:${mid};color:${ink}"><ellipse cx="50" cy="103" rx="27" ry="4" fill="${ink}" opacity=".1"/>${earned?`<g class="badge-ribbons" stroke="${ink}" stroke-width="1.6" stroke-linejoin="round"><path d="M27 66l-7 36 15-6 11 12 8-36" fill="${ring}"/><path d="M51 72l8 36 11-12 14 6-9-37" fill="${mid}"/><path d="M31 72l-4 23m42-23 5 23" stroke="white" opacity=".65"/></g>`:''}<g fill="${ink}" opacity=".14" transform="translate(0 3)">${outline}</g><g class="badge-medallion" fill="${earned?'#ffe4a0':light}" stroke="${rim}" stroke-width="2.5" stroke-linejoin="round">${outline}</g><circle cx="50" cy="44" r="29.5" fill="${ring}"/><circle cx="50" cy="44" r="25.8" fill="${earned?'#fffdf3':'#ffffff'}" stroke="${earned?'#ffe8ad':light}" stroke-width="2.5"/><path d="M25 24q9-12 23-12" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" opacity=".8"/><g class="badge-icon" transform="translate(10 4) scale(1.25)" stroke="${ink}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${symbol}</g>${earned?`<g class="badge-sparkles" fill="#f3ba38" stroke="${ink}" stroke-width=".7"><path d="M88 8l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/><circle cx="10" cy="72" r="2.5"/></g>`:`<path d="M39 84h22" stroke="${ring}" stroke-width="3" stroke-linecap="round"/>`}</svg>`;
 }
+
 const badges=[
   {id:'first-steps',name:pair('First steps','第一步'),earned:pair('You finished a practice set.','你完成了一組練習。'),hint:pair('Finish one Easy, Normal or Difficult practice set in a guided lesson.','在引導課堂完成容易、一般或困難練習的其中一組。'),go:pair('Practise','去練習')},
   {id:'try-together',name:pair('We tried it together','一起試過了'),earned:pair('You finished a together stage.','你完成了一起試的階段。'),hint:pair('Finish a together stage in a guided lesson.','完成引導課堂裡「一起試」的階段。'),go:pair('Try together','一起試')},
