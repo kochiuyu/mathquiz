@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**3 December 2026: My badges now covers P1–P6.** [Open My badges](progress.html?year=6) · [Release](planning/badges-six-release.md) · [Evidence](planning/badges-six-evidence.json).
+
+The collection now has **45 badges**, including 29 new P5–P6 topic badges. Year filters, pupil and topic pictures, shorter visible wording and practice progress help pupils find their next activity. Existing P5–P6 saved work is recognised. Lesson links retain the chosen year, pupil and language.
+
+Original badge IDs, earned dates, reset waivers and separate pupil records are preserved. Native question banks, lesson stores and mathematical models remain unchanged. Both static suites passed 46 gates; local and live browser checks cover all six years, new topic awards, saving and notifications, pupil isolation and narrow layouts. Detailed results and reruns are in the evidence.
+
+**Next unfinished step: pupil trial of the revised badge collection and illustrated lesson cards.** Observe whether pupils find their year, understand the next action and return to learning. Independent language/accessibility review, screen-reader listening and physical printing remain pending. This handoff supersedes historical next-step entries below.
+
+## Previous lesson-graphics handoff
+
 **3 December 2026: pictures for all 468 P1–P6 lessons.** [Open MathQuiz](index.html) · [Release](planning/lesson-graphics-release.md) · [Evidence](planning/lesson-graphics-evidence.json) · [Lesson-picture mapping](planning/lesson-graphics-map.json).
 
 Every lesson card now has a picture of its concept and action, repeated beside the lesson heading. Tapping the picture opens the lesson. Original lesson numbers, full bilingual labels, the simpler navigation and separate P1 progress controls remain.

@@ -1,0 +1,528 @@
+{
+  "date": "2026-12-03",
+  "baseline": "47dbd342ef723601879c612cf032ea38d527e4ec",
+  "runtimeCommit": "1c90ebfd9d6238ba5dbe90d4a1e7602823e7978e",
+  "local": {
+    "done": true,
+    "cases": [
+      {
+        "name": "P1 en badge page",
+        "pass": true
+      },
+      {
+        "name": "P1 zh badge page",
+        "pass": true
+      },
+      {
+        "name": "P2 en badge page",
+        "pass": true
+      },
+      {
+        "name": "P2 zh badge page",
+        "pass": true
+      },
+      {
+        "name": "P3 en badge page",
+        "pass": true
+      },
+      {
+        "name": "P3 zh badge page",
+        "pass": true
+      },
+      {
+        "name": "P4 en badge page",
+        "pass": true
+      },
+      {
+        "name": "P4 zh badge page",
+        "pass": true
+      },
+      {
+        "name": "P5 en badge page",
+        "pass": true
+      },
+      {
+        "name": "P5 zh badge page",
+        "pass": true
+      },
+      {
+        "name": "P6 en badge page",
+        "pass": true
+      },
+      {
+        "name": "P6 zh badge page",
+        "pass": true
+      },
+      {
+        "name": "All 29 P5-P6 topic badges recognise existing saved work",
+        "pass": true
+      },
+      {
+        "name": "P5 answer save awards and preserves lesson graphics",
+        "pass": true
+      },
+      {
+        "name": "P6 answer save awards and preserves lesson graphics",
+        "pass": true
+      },
+      {
+        "name": "Desktop collection, blocked storage and reset confirmation",
+        "pass": true
+      }
+    ],
+    "normalUnchanged": true,
+    "restored": true,
+    "initialFixtureFailures": [
+      {
+        "name": "All 29 P5-P6 topic badges recognise existing saved work",
+        "error": "all 159 later-year lessons",
+        "correction": "The actual catalogue total is 162."
+      },
+      {
+        "name": "P5 answer save awards and preserves lesson graphics",
+        "error": "lesson graphic retained",
+        "correction": "Explicit lesson identity was missing from fixture URL."
+      },
+      {
+        "name": "P6 answer save awards and preserves lesson graphics",
+        "error": "lesson graphic retained",
+        "correction": "Explicit lesson identity was missing from fixture URL."
+      },
+      {
+        "name": "All 29 P5-P6 topic badges recognise existing saved work",
+        "error": "pupil one preserved",
+        "correction": "Compare badge entries by ID rather than JSON object insertion order."
+      }
+    ],
+    "finalRunOriginalFailures": [
+      {
+        "name": "P2 en badge page",
+        "error": "Navigation timeout"
+      }
+    ],
+    "exactReruns": [
+      {
+        "name": "P2 en badge page",
+        "pass": true
+      }
+    ]
+  },
+  "nativeLocal": {
+    "cases": [
+      {
+        "name": "P1 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P2 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P3 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P4 en save and remount",
+        "pass": true
+      }
+    ],
+    "normalUnchanged": true,
+    "restored": true,
+    "originalFailures": [
+      {
+        "name": "P2 en save and remount",
+        "error": "Navigation timeout"
+      }
+    ],
+    "exactReruns": [
+      {
+        "name": "P2 en save and remount",
+        "pass": true
+      }
+    ]
+  },
+  "public": {
+    "done": true,
+    "cases": [
+      {
+        "name": "P1 en badge page",
+        "pass": true
+      },
+      {
+        "name": "P1 zh badge page",
+        "pass": true
+      },
+      {
+        "name": "P2 en badge page",
+        "pass": true
+      },
+      {
+        "name": "P2 zh badge page",
+        "pass": true
+      },
+      {
+        "name": "P3 en badge page",
+        "pass": true
+      },
+      {
+        "name": "P3 zh badge page",
+        "pass": true
+      },
+      {
+        "name": "P4 en badge page",
+        "pass": true
+      },
+      {
+        "name": "P4 zh badge page",
+        "pass": true
+      },
+      {
+        "name": "P5 en badge page",
+        "pass": true
+      },
+      {
+        "name": "P5 zh badge page",
+        "pass": true
+      },
+      {
+        "name": "P6 en badge page",
+        "pass": true
+      },
+      {
+        "name": "P6 zh badge page",
+        "pass": true
+      },
+      {
+        "name": "All 29 P5-P6 topic badges recognise existing saved work",
+        "pass": true
+      },
+      {
+        "name": "P5 answer save awards and preserves lesson graphics",
+        "pass": true
+      },
+      {
+        "name": "P6 answer save awards and preserves lesson graphics",
+        "pass": true
+      },
+      {
+        "name": "Desktop collection, blocked storage and reset confirmation",
+        "pass": true
+      }
+    ],
+    "normalUnchanged": true,
+    "restored": true,
+    "originalFailures": [
+      {
+        "name": "P2 en badge page",
+        "error": "Navigation timeout"
+      }
+    ],
+    "exactReruns": [
+      {
+        "name": "P2 en badge page",
+        "pass": true
+      }
+    ]
+  },
+  "publicationNotes": [
+    "The first runtime readback used an incorrectly renamed asset list and compared a locally refined static-test file with the earlier published version. Corrected asset names and the exact pushed source were used for the runtime readback; final documentation publication also includes the portable test refinement."
+  ],
+  "limits": [
+    "Pupil trials, screen-reader listening, physical printing and independent language/accessibility review remain pending.",
+    "Selected native answer flows are compatibility checks, not manual review of all lesson questions."
+  ],
+  "runtimeDeployment": {
+    "sha": "1c90ebfd9d6238ba5dbe90d4a1e7602823e7978e",
+    "conclusion": "success",
+    "status": "completed",
+    "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46930547482"
+  },
+  "runtimePublicReadback": {
+    "sha": "1c90ebfd9d6238ba5dbe90d4a1e7602823e7978e",
+    "files": [
+      {
+        "path": "badges-data.js",
+        "url": "badges-data.js?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "badges-store.js",
+        "url": "badges-store.js?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "badges-ui.js",
+        "url": "badges-ui.js?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "badges.css",
+        "url": "badges.css?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "index.html",
+        "url": "index.html?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "learn.html",
+        "url": "learn.html?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "learner-ui.js",
+        "url": "learner-ui.js?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "p1-levels.html",
+        "url": "p1-levels.html?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "p1-review.html",
+        "url": "p1-review.html?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "p2-investigate.html",
+        "url": "p2-investigate.html?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "p2-learn.html",
+        "url": "p2-learn.html?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "p2-review.html",
+        "url": "p2-review.html?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "p2-skill-levels.html",
+        "url": "p2-skill-levels.html?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "p3-learn.html",
+        "url": "p3-learn.html?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "p3-review.html",
+        "url": "p3-review.html?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "p3-skill-levels.html",
+        "url": "p3-skill-levels.html?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "p4-learn.html",
+        "url": "p4-learn.html?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "p4-review.html",
+        "url": "p4-review.html?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "p5-learn.html",
+        "url": "p5-learn.html?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "p5-learn.js",
+        "url": "p5-learn.js?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "p5-review.html",
+        "url": "p5-review.html?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "p6-learn.html",
+        "url": "p6-learn.html?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "p6-learn.js",
+        "url": "p6-learn.js?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "p6-review.html",
+        "url": "p6-review.html?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "progress.html",
+        "url": "progress.html?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "tests/badges-six-browser.js",
+        "url": "tests/badges-six-browser.js?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "tests/badges-six-static.cjs",
+        "url": "tests/badges-six-static.cjs?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "tests/badges-six.html",
+        "url": "tests/badges-six.html?release=1c90ebfd9d",
+        "match": true
+      },
+      {
+        "path": "tests/badges-static.cjs",
+        "url": "tests/badges-static.cjs?release=1c90ebfd9d",
+        "match": true
+      }
+    ],
+    "assets": [
+      {
+        "path": "badges-data.js",
+        "url": "badges-data.js?v=badges-six-r1",
+        "match": true
+      },
+      {
+        "path": "badges-store.js",
+        "url": "badges-store.js?v=badges-six-r1",
+        "match": true
+      },
+      {
+        "path": "badges-ui.js",
+        "url": "badges-ui.js?v=badges-six-r1",
+        "match": true
+      },
+      {
+        "path": "badges.css",
+        "url": "badges.css?v=badges-six-r1",
+        "match": true
+      },
+      {
+        "path": "learner-ui.js",
+        "url": "learner-ui.js?v=badges-six-r1",
+        "match": true
+      },
+      {
+        "path": "p5-learn.js",
+        "url": "p5-learn.js?v=badges-six-r1",
+        "match": true
+      },
+      {
+        "path": "p6-learn.js",
+        "url": "p6-learn.js?v=badges-six-r1",
+        "match": true
+      },
+      {
+        "path": "tests/badges-six-browser.js",
+        "url": "tests/badges-six-browser.js?v=badges-six-r1",
+        "match": true
+      }
+    ]
+  },
+  "nativePublic": {
+    "cases": [
+      {
+        "name": "P1 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P3 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P4 en save and remount",
+        "pass": true
+      }
+    ],
+    "normalUnchanged": true,
+    "restored": true,
+    "originalFailures": [
+      {
+        "name": "P2 en save and remount",
+        "error": "Navigation timeout",
+        "attempts": 3
+      }
+    ],
+    "replacementVerification": {
+      "name": "P2 direct public save and reload",
+      "pass": true,
+      "nativeAnswerMarkedCorrectBeforeAndAfterReload": true,
+      "lessonGraphic": "p2-hundred",
+      "badgeLinkYear": 2,
+      "method": "Two direct top-level visits to the same native lesson, saving first and then independently reading the saved answer after reload."
+    }
+  },
+  "manualPublic": {
+    "phoneWidths": [
+      360,
+      320
+    ],
+    "languages": [
+      "en",
+      "zh"
+    ],
+    "checks": [
+      "P5 and P6 filters visible",
+      "Selected year topics appear first",
+      "P6 Chinese header and Otter illustration visible",
+      "P5 English topic seals, practice progress and optional criteria visible",
+      "Switching year, language and pupil preserves the other context",
+      "Direct P2 answer save and reload preserves native answer, lesson artwork and year-aware badge link"
+    ],
+    "normalUnchanged": true,
+    "restored": true,
+    "snapshotRemoved": true,
+    "notes": [
+      "A fresh read after the pupil selector navigation confirmed success; the immediate read had a stale-document error.",
+      "Desktop collection and 320-pixel blocked-storage layout were additionally checked by the browser suite."
+    ]
+  },
+  "preservation": {
+    "unchangedInheritedFiles": 1503,
+    "runtimeChanges": [
+      "badges-data.js",
+      "badges-store.js",
+      "badges-ui.js",
+      "badges.css",
+      "index.html",
+      "learn.html",
+      "learner-ui.js",
+      "p1-levels.html",
+      "p1-review.html",
+      "p2-investigate.html",
+      "p2-learn.html",
+      "p2-review.html",
+      "p2-skill-levels.html",
+      "p3-learn.html",
+      "p3-review.html",
+      "p3-skill-levels.html",
+      "p4-learn.html",
+      "p4-review.html",
+      "p5-learn.html",
+      "p5-learn.js",
+      "p5-review.html",
+      "p6-learn.html",
+      "p6-learn.js",
+      "p6-review.html",
+      "progress.html",
+      "tests/badges-six-browser.js",
+      "tests/badges-six-static.cjs",
+      "tests/badges-six.html",
+      "tests/badges-static.cjs"
+    ],
+    "nativeLessonStoresUnchanged": true,
+    "newBadges": 29,
+    "originalBadgeIdsRetained": 16,
+    "staticGates": 46
+  }
+}
