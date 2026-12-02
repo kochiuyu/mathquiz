@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-02",
+  "scope": {
+    "years": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "topics": 89,
+    "existingLessons": 468,
+    "topicMaps": 89,
+    "browserCasesPerOrigin": 559,
+    "selectedBrowserCasesTotal": 1118
+  },
+  "changes": [
+    "Numbered lesson cards, native saved-progress labels and a clear Continue action.",
+    "Current lesson count and an accessible lesson chooser that retains year, topic, pupil and language.",
+    "Teaching surfaces, clearer question prompts and answer controls, quieter optional notes.",
+    "Shared phone/desktop layouts; original diagrams, required answers and records remain intact."
+  ],
+  "local": {
+    "distinctCases": 559,
+    "originalPassed": 558,
+    "originalFailures": [
+      {
+        "name": "Circle model and paper record",
+        "error": "model advances"
+      }
+    ],
+    "correction": "The test was reading a detached model node after the native renderer replaced it. It now reads the current model and checks that presentation remounts.",
+    "exactReruns": [
+      {
+        "name": "Circle model and paper record",
+        "pass": true
+      }
+    ],
+    "verifiedDistinctCases": 559,
+    "normalCount": 0,
+    "normalUnchanged": true,
+    "testRecordsRestored": true,
+    "perGrade": [
+      {
+        "grade": 1,
+        "passed": 94
+      },
+      {
+        "grade": 2,
+        "passed": 100
+      },
+      {
+        "grade": 3,
+        "passed": 88
+      },
+      {
+        "grade": 4,
+        "passed": 94
+      },
+      {
+        "grade": 5,
+        "passed": 76
+      },
+      {
+        "grade": 6,
+        "passed": 106
+      }
+    ],
+    "scope": "89 topics x two languages x map/first teaching screen/first-lesson practice = 534; 12 guided-stage cases; 12 native save/remount/reload cases; one circle-model and separate-paper-record case.",
+    "manual": {
+      "phoneWidth": 345,
+      "lessonPickerNavigation": true,
+      "retainedChineseAndPupil2": true,
+      "circleAnswer": "50.24",
+      "nativeFeedbackCorrect": true,
+      "singleRemountedContext": true,
+      "noHorizontalOverflow": true
+    },
+    "lastCssAdjustment": "Practice's generic instruction became a short plain line. The final layout was inspected on the phone after this change; the full public suite will use these final assets."
+  },
+  "public": {
+    "done": true,
+    "count": 559,
+    "originalPassed": 557,
+    "failed": [
+      {
+        "name": "P3 numbers en map",
+        "error": "Navigation timeout",
+        "pass": false
+      },
+      {
+        "name": "P6 division en map",
+        "error": "Navigation timeout",
+        "pass": false
+      }
+    ],
+    "exactReruns": [
+      {
+        "name": "P3 numbers en map",
+        "pass": true
+      },
+      {
+        "name": "P6 division en map",
+        "pass": true
+      }
+    ],
+    "verifiedDistinctCases": 559,
+    "normalCount": 21,
+    "normalUnchanged": true,
+    "restored": true,
+    "byGrade": [
+      {
+        "grade": 1,
+        "count": 94,
+        "passed": 94
+      },
+      {
+        "grade": 2,
+        "count": 100,
+        "passed": 100
+      },
+      {
+        "grade": 3,
+        "count": 88,
+        "passed": 87
+      },
+      {
+        "grade": 4,
+        "count": 94,
+        "passed": 94
+      },
+      {
+        "grade": 5,
+        "count": 76,
+        "passed": 76
+      },
+      {
+        "grade": 6,
+        "count": 106,
+        "passed": 105
+      }
+    ],
+    "startup": "Browser navigation reported a timeout. Readback found the suite running; it was not restarted.",
+    "manual": {
+      "phone": {
+        "contentWidth": 345,
+        "year": 6,
+        "topic": "circlearea",
+        "language": "zh",
+        "pupil": 2,
+        "overflow": false,
+        "styled": true
+      },
+      "desktop": {
+        "contentWidth": 1265,
+        "year": 4,
+        "topic": "multiply",
+        "language": "en",
+        "pupil": 1,
+        "cards": 6,
+        "columns": 2,
+        "overflow": false,
+        "styled": true
+      }
+    }
+  },
+  "static": {
+    "gates": 5,
+    "protectedInheritedFiles": 1498,
+    "changedInheritedFiles": [
+      "index.html",
+      "learn.html",
+      "p2-learn.html",
+      "p3-learn.html",
+      "p4-learn.html",
+      "p5-learn.html",
+      "p6-learn.html"
+    ],
+    "claims": [
+      "Only seven learner HTML entry points change, apart from handoff documentation.",
+      "Removing the two exact new asset includes restores each entry point.",
+      "All original store, model, data, marking and shared navigation files are byte-identical.",
+      "New topic presenter performs no storage writes, form submission, input cloning or HTML replacement.",
+      "Both new JavaScript files parse successfully."
+    ]
+  },
+  "runtimeCommit": "a255dea198c4484b9f995873ea707dfbdac212bc",
+  "runtimeDeployment": {
+    "id": 46899884960,
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/kochiuyu/mathquiz/actions/runs/46899884960"
+  },
+  "runtimeReadback": {
+    "repositoryBlobsMatched": 11,
+    "publicFilesMatched": 11,
+    "versionedAssetsMatched": 3
+  },
+  "limits": [
+    "The automated coverage visits every topic map and the first lesson teaching/practice screens in both languages, with guided/save cases for each grade. It does not claim that all 468 lesson screens or every model interaction was manually examined.",
+    "No pupil usability trial, independent language review, screen-reader listening, or physical printing observed."
+  ],
+  "next": "Observe pupil use inside the topics, then make specific changes based on where they hesitate."
+}

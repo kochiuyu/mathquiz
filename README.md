@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**2 December 2026: topic interiors improved across all 89 P1–P6 topics.** [P1](learn.html) · [P2](p2-learn.html) · [P3](p3-learn.html) · [P4](p4-learn.html) · [P5](p5-learn.html) · [P6](p6-learn.html) · [Release](planning/topic-ui-release.md) · [Evidence](planning/topic-ui-evidence.json).
+
+Numbered lesson cards, an in-topic lesson chooser, clearer teaching panels and answer areas now complement the new homepage. English and Traditional Chinese layouts retain the selected pupil and language. Existing questions, mathematical models, marking and saved-record rules are preserved.
+
+**1,118 selected local/live browser cases verified**, with the original test assertion failure, navigation timeouts and exact reruns retained. Five source gates passed. The review visits every topic's map and first lesson teaching/practice screens; it is not a manual inspection of all 468 lessons.
+
+**Next unfinished step: pupil trial inside the revised topic pages.** Observe lesson selection, stage changes and answer checking; use specific examples of hesitation to guide further work. Independent language/accessibility review and physical printing remain pending.
+
+## Previous homepage-and-navigation handoff
+
 **2 December 2026: clearer P1–P6 learner interface published.** [Open MathQuiz](index.html) · [Release](planning/student-ui-release.md) · [Evidence](planning/student-ui-evidence.json).
 
 Choose a year, then find a topic on the new learner homepage. Topic cards, search and review links cover P1–P6. Learner pages now expose the year switch and share clearer stage controls and question cards. Pupil, language and current-year context follow the navigation; saved work and lesson content are preserved.
