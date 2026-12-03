@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**3 December 2026: a simpler pupil journey across P1–P6.** [Open MathQuiz](index.html) · [Release and review](planning/pupil-simple-release.md) · [Evidence](planning/pupil-simple-evidence.json).
+
+One large **Start/Continue** button opens a lesson. Topic/lesson lists are optional, lessons have one back link, and activity/difficulty/question switching lives inside More. Year/language setup, review and extra practice are in Parents & teachers; pupil choice and My badges stay easy to find. A separate per-pupil/year bookmark remembers the last lesson opened after this release.
+
+143 local journey checks, 54 public journey checks and 14 review/inquiry compatibility checks passed. Native saving passed for all six years locally and publicly, with P2's timeout/rerun retained. 30 source/bookmark gates passed. Questions, mathematical models, marking, existing saved records and print CSS are preserved.
+
+**Next unfinished step: a pupil trial of the simpler route after adult setup.** Observe Start/Continue, finding Next and returning without navigation help. Independent accessibility/language review, screen-reader listening, physical-device testing and print/PDF certification remain pending. This handoff supersedes historical next-step entries below.
+
+## Previous whole-site consistency handoff
+
 **3 December 2026: whole-site UI consistency review.** [Open MathQuiz](index.html) · [Review and release](planning/site-consistency-release.md) · [Evidence](planning/site-consistency-evidence.json).
 
 All **27 main pages and 85 activity sheets** now share the learner screen identity: matching fonts, headers, form controls and compact menus. Legacy practice, resources, reviews and printing routes keep pupil/language/year context. Duplicate review navigation is reduced; homepage badges follow the selected year. Existing illustrations and specialist mathematical models remain.

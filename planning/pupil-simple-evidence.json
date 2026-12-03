@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-03",
+  "baseline": "c9e879a7fa76b4d440564c9a3022d45c80400cea",
+  "runtimeCommit": "87bee1d1e06cd0e16d01a3bf293ec16446969462",
+  "runtimeDeployment": {
+    "exactCommitObserved": true,
+    "status": "success",
+    "url": "https://github.com/kochiuyu/mathquiz/actions/runs/47001602708"
+  },
+  "source": {
+    "passed": true,
+    "gates": 19,
+    "claims": [
+      "Only declared screen assets changed in index.html",
+      "Only declared screen assets changed in learn.html",
+      "Only declared screen assets changed in p2-learn.html",
+      "Only declared screen assets changed in p3-learn.html",
+      "Only declared screen assets changed in p4-learn.html",
+      "Only declared screen assets changed in p5-learn.html",
+      "Only declared screen assets changed in p6-learn.html",
+      "Only declared screen assets changed in p1-review.html",
+      "Only declared screen assets changed in p2-review.html",
+      "Only declared screen assets changed in p3-review.html",
+      "Only declared screen assets changed in p4-review.html",
+      "Only declared screen assets changed in p5-review.html",
+      "Only declared screen assets changed in p6-review.html",
+      "Only declared screen assets changed in p2-investigate.html",
+      "Every other root script, including questions, marking, stores and badge logic, is byte-identical",
+      "Every existing CSS file and its print rules is byte-identical",
+      "All other public HTML, including all 85 activities, is byte-identical",
+      "New bookmarks never read or write native answer keys",
+      "All changed and new JavaScript parses"
+    ],
+    "protectedRootScripts": 320,
+    "allExistingCssIdentical": true,
+    "publicHtmlImportsChanged": 14
+  },
+  "bookmarkChecks": {
+    "passed": true,
+    "gates": 11,
+    "independentPupilYearCombinations": 18
+  },
+  "local": {
+    "cases": 143,
+    "passed": 143,
+    "failed": [],
+    "scope": {
+      "home": 12,
+      "topicMaps": 95,
+      "lessonStages": 36,
+      "distinctTopics": 89
+    },
+    "normalUnchanged": true,
+    "restored": true,
+    "repeat": "An initial full sweep and the final asset sweep both passed 143 cases; overlapping repeats are not added to the distinct count."
+  },
+  "localSaving": {
+    "cases": [
+      {
+        "name": "P1 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P2 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P3 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P4 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P5 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P6 en save and remount",
+        "pass": true
+      }
+    ],
+    "normalCount": 0,
+    "normalUnchanged": true,
+    "restored": true
+  },
+  "public": {
+    "cases": 54,
+    "passed": 54,
+    "failed": [],
+    "scope": {
+      "home": 12,
+      "firstTopicMapPerYear": 12,
+      "learn": 12,
+      "practice": 12,
+      "together": 6
+    },
+    "normalUnchanged": true,
+    "restored": true
+  },
+  "publicSaving": {
+    "verified": 6,
+    "cases": [
+      {
+        "name": "P1 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P2 en save and remount",
+        "pass": false,
+        "error": "Navigation timeout"
+      },
+      {
+        "name": "P3 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P4 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P5 en save and remount",
+        "pass": true
+      },
+      {
+        "name": "P6 en save and remount",
+        "pass": true
+      }
+    ],
+    "exactReruns": [
+      {
+        "name": "P2 en save and remount",
+        "pass": true
+      }
+    ],
+    "normalCount": 24,
+    "normalUnchanged": true,
+    "restored": true
+  },
+  "publicReviewInquiryCompatibility": {
+    "cases": 14,
+    "passed": 14,
+    "failed": [],
+    "scope": "P1–P6 reviews and P2 inquiry, English and Traditional Chinese",
+    "normalUnchanged": true,
+    "restored": true
+  },
+  "phoneRefinement": {
+    "reason": "The existing decorative hero artwork clipped beside the new larger Start button on narrow screens.",
+    "change": "Hide that decoration below 520 pixels; preserve pupil, topic and lesson artwork.",
+    "localWidth": 360,
+    "noHorizontalOverflow": true,
+    "subtitleColour": "white",
+    "assetVersion": "pupil-simple-r3"
+  },
+  "newStorage": {
+    "normalKey": "mathquiz-pupil-navigation-v1",
+    "testKey": "mathquiz-pupil-navigation-test-v1",
+    "purpose": "Return bookmark only: active pupil, year, lesson, stage, difficulty and a validated multiplication-table row.",
+    "nativeAnswerAndBadgeKeysTouched": false,
+    "limits": "A fresh bookmark starts at the first lesson of the selected year. Continue remembers a lesson opened after this release; it does not infer the next unmastered objective or migrate historical progress into a new mastery decision."
+  },
+  "verificationNotes": [
+    "Initial GitHub read calls failed; publication succeeded through the existing GitHub connection.",
+    "An initial exact-readback attempt ended on an unexpected TLS EOF while retrieving the public repository tree; that incomplete attempt is not counted as verification. TLS validation was not disabled. Final publication readback is recorded in the completion report.",
+    "P2 public native saving timed out once and passed its exact rerun. Original result retained; repeats are not added to the distinct case count."
+  ],
+  "limits": [
+    "Browser emulation rather than physical devices.",
+    "No full screen-reader listening, independent accessibility/language review or physical-print/PDF certification.",
+    "New-bookmark returning location is separate from mathematical progress or mastery.",
+    "Pupil trial still needed: observe using Start, finding Next and returning without adult navigation help."
+  ]
+}

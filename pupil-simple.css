@@ -16,6 +16,6 @@
 .mq-simple .mq-pager-bottom{padding:10px 0;background:transparent;border:0}.mq-simple .mq-pager-bottom button{min-height:48px;border-radius:12px}.mq-simple .mq-pager-bottom button:last-child:not(:disabled){background:#17685a;color:white}
 .mq-simple .mq-pager-bottom button:disabled{visibility:hidden}
 .mq-simple .mq-more .mq-simple-secondary{display:flex!important}.mq-simple .mq-home-skip:focus{z-index:100}
-@media(max-width:520px){.mq-simple .mq-home-hero{padding:22px 18px}.mq-simple .mq-start-action{padding:16px 18px;font-size:1.4rem}.mq-simple .mq-home-header{flex-wrap:nowrap!important}.mq-simple .mq-home-person{margin-left:auto}.mq-simple .mq-home-person select{max-width:110px}.mq-simple .mq-other-lessons{padding:0 12px}}
+@media(max-width:520px){.mq-simple .mq-home-hero{padding:22px 18px}.mq-simple.mq-home .mq-home-art{display:none!important}.mq-simple .mq-home-hero>div:first-child{width:100%}.mq-simple .mq-start-action{padding:16px 18px;font-size:1.4rem}.mq-simple .mq-home-header{flex-wrap:nowrap!important}.mq-simple .mq-home-person{margin-left:auto}.mq-simple .mq-home-person select{max-width:110px}.mq-simple .mq-other-lessons{padding:0 12px}}
 }
 @media print{.mq-start-action,.mq-stage-status{display:none!important}.mq-other-lessons{border:0;padding:0}.mq-other-lessons>summary{display:none}.mq-other-lessons>*:not(summary){display:block!important}}
