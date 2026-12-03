@@ -5,7 +5,7 @@ const make=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.classNa
 function mount(){
  const ui=window.MathQuizLearnerUI,main=document.querySelector('main'),workspace=main?.querySelector(':scope > .mqui-workspace');
  if(!ui||ui.grade>6||ui.bank||!workspace||workspace.dataset.focusReady)return;
- workspace.dataset.focusReady='1';document.body.classList.add('mq-focus');
+ workspace.dataset.focusReady='1';document.body.classList.add('mq-focus','mq-simple');
  const T=(a,b)=>ui.lang==='zh'?b:a,p=new URLSearchParams(location.search),header=document.querySelector('.mqui-header');
  const more=make('details','mq-more'),summary=make('summary','',T('More','更多'));more.append(summary);
  const brand=header.querySelector('.mqui-brand'),select=header.querySelector('select'),label=header.querySelector('label'),row=make('div','mq-header-row');
@@ -45,8 +45,11 @@ function mount(){
  if(kind==='step')prev.textContent=T('Previous step','上一步');for(const b of [all,prev,next])b.type='button';
  const status=make('span','mq-page-status');status.setAttribute('aria-live','polite');top.append(chooseLabel,choose,all);bottom.append(prev,status,next);
  cards[0].before(top);cards.at(-1).after(bottom);
+ // Question jumping and whole-set view are optional. The ordinary path uses Previous/Next.
+ if(more){const jump=make('details','mq-question-options');jump.append(make('summary','',T('Choose a question','選擇題目')),top);more.append(jump);}
  const batchButtons=setForm?[...setForm.querySelectorAll(':scope > button[type="submit"],:scope > button:not([type])')]:[...main.querySelectorAll(':scope > #submit-check')];
- const paint=(focus=false)=>{cards.forEach((c,i)=>{c.hidden=!state.all&&i!==state.index;});batchButtons.forEach(b=>b.hidden=!state.all&&state.index!==cards.length-1);choose.value=state.index;all.textContent=state.all?T('One at a time','每次一題'):T('Show all','顯示全部');all.setAttribute('aria-pressed',String(state.all));bottom.hidden=state.all;prev.disabled=state.index===0;next.disabled=state.index===cards.length-1;status.textContent=(state.index+1)+' / '+cards.length;views.set(key,state);if(focus){const h=cards[state.index].querySelector('h2,h3')||cards[state.index];h.tabIndex=-1;h.focus({preventScroll:true});top.scrollIntoView({block:'start'});}};
+ if(kind==='step')batchButtons.push(...main.querySelectorAll('[data-finish="learn"]'));
+ const paint=(focus=false)=>{cards.forEach((c,i)=>{c.hidden=!state.all&&i!==state.index;});batchButtons.forEach(b=>b.hidden=!state.all&&state.index!==cards.length-1);choose.value=state.index;all.textContent=state.all?T('One at a time','每次一題'):T('Show all','顯示全部');all.setAttribute('aria-pressed',String(state.all));bottom.hidden=state.all;prev.disabled=state.index===0;next.disabled=state.index===cards.length-1;status.textContent=(state.index+1)+' / '+cards.length;views.set(key,state);if(focus){const h=cards[state.index].querySelector('h2,h3')||cards[state.index];h.tabIndex=-1;h.focus({preventScroll:true});cards[state.index].scrollIntoView({block:'start'});}};
  const go=i=>{state.index=i;state.all=false;paint(true);};choose.addEventListener('input',e=>e.stopPropagation());choose.onchange=()=>go(+choose.value);prev.onclick=()=>go(Math.max(0,state.index-1));next.onclick=()=>go(Math.min(cards.length-1,state.index+1));all.onclick=()=>{state.all=!state.all;paint();};
  active={cards,state,paint,key};paint();
  if(setForm){const check=setForm.querySelector(':scope > button[type="submit"],:scope > button:not([type])');if(check)check.textContent=T('Check all answers','核對全部答案');}

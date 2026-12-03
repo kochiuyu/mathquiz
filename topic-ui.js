@@ -14,9 +14,10 @@ function mount(){
  // A single hierarchy: year's topics -> topic's lessons -> current lesson.
  // Keep navigation as real links so browser Back and native draft guards work.
  const trail=make('nav','mq-route');trail.setAttribute('aria-label',T('Learning path','學習路徑'));
- const topicsLink=make('a','mq-route-topics',T('P'+ui.grade+' topics','小'+['','一','二','三','四','五','六'][ui.grade]+'主題'));topicsLink.href=href('index.html',{year:ui.grade});trail.append(topicsLink);
- if(!route){const divider=make('span','mq-route-divider','›');divider.setAttribute('aria-hidden','true');const lessonsLink=make('a','mq-route-lessons',T('All lessons','全部課節'));lessonsLink.href=href(ui.grade===1?'learn.html':`p${ui.grade}-learn.html`,{path:topic.id});lessonsLink.setAttribute('aria-label',T('All lessons: ','全部課節：')+L(topic.title));trail.append(divider,lessonsLink);}
+ const topicsLink=make('a','mq-route-topics',T('Back to topics','返回主題'));topicsLink.href=href('index.html',{year:ui.grade});if(route)trail.append(topicsLink);
+ if(!route){const lessonsLink=make('a','mq-route-lessons',T('Back to lessons','返回課節'));lessonsLink.href=href(ui.grade===1?'learn.html':`p${ui.grade}-learn.html`,{path:topic.id});lessonsLink.setAttribute('aria-label',T('Back to lessons: ','返回課節：')+L(topic.title));trail.append(lessonsLink);}
  workspace.replaceChildren(trail);document.querySelector('.mqui-header .mq-year')?.remove();
+ main.querySelectorAll('.mq-site-return').forEach(n=>n.remove());
  if(route){
   document.body.classList.add('mq-topic-map');heading.textContent=L(topic.title);
   const eyebrow=make('p','mq-topic-meta',T('P'+ui.grade+' · '+topic.lessons.length+' lessons','小'+['','一','二','三','四','五','六'][ui.grade]+' · '+topic.lessons.length+'課'));heading.before(eyebrow);
@@ -52,6 +53,18 @@ function mount(){
   main.querySelectorAll(':scope > .model,:scope > .learn-teaching').forEach(e=>e.classList.add('mq-teach-surface'));
   main.querySelectorAll(':scope > section').forEach(e=>{if(e.querySelector('form#observation'))e.classList.add('mq-practical-surface');});
   main.querySelectorAll(':scope > a.button,:scope > a.learn-primary,:scope > button[data-finish="learn"],:scope > #mark-tried').forEach(e=>e.classList.add('mq-topic-action'));
+ }
+ // Keep one default route forward; retain alternate destinations behind one optional control.
+ document.body.classList.add('mq-simple');const more=document.querySelector('.mq-more');
+ if(more)for(const a of main.querySelectorAll('a[data-p2-inquiry],a.inquiry-open')){const parent=a.parentElement;more.append(a);if(parent.tagName==='P'&&!parent.textContent.trim())parent.remove();}
+ if(route){const choice=make('details','mq-other-lessons');choice.append(make('summary','',T('Choose a lesson','選擇課節')));route.before(choice);choice.append(route);const title=main.querySelector('#path-title,.learn-section-title');if(title)title.classList.add('mq-simple-secondary');}
+ else{
+  const flow=main.querySelector('.mqui-flow'),current=flow?.querySelector('.mqui-steps [aria-current]');
+  if(current){const label=make('p','mq-stage-status',current.textContent.replace(/^[123]\s*/,''));label.setAttribute('aria-label',T('Current activity','目前活動'));flow.before(label);}
+  if(flow&&more){more.append(flow);flow.classList.add('mq-activity-options');const difficulty=flow.querySelector('.mq-difficulty');if(difficulty)difficulty.open=true;}
+  window.MathQuizPupilNav?.capture(ui);
+  for(const a of main.querySelectorAll(':scope>a')){const q=new URL(a.href).searchParams;if(q.get('lesson')===p.get('lesson')&&q.get('stage')&&q.get('stage')!==p.get('stage')&&!a.classList.contains('mqui-replaced')){if(q.get('stage')==='learn'){a.classList.add('mq-simple-secondary');if(more)more.append(a);}else{a.classList.add('mq-simple-next');}}}
+  const tried=main.querySelector('#mark-tried');if(tried){let record=main.querySelector('details.adult-record');if(!record){record=make('details','adult-record');record.append(make('summary','',T('Learning record','學習紀錄')));tried.after(record);}record.append(tried);}
  }
  const G=window.MathQuizGraphics;
  if(G){

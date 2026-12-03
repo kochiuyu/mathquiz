@@ -1,0 +1,21 @@
+/* Pupil screens: one forward action, optional alternatives. Specialist models keep their controls. */
+@media screen{
+.mq-simple .mq-start-action{display:flex;flex-direction:column;gap:8px;padding:18px 24px;margin-top:22px;border:2px solid #125548;border-radius:18px;background:#17685a;color:white;text-decoration:none;min-height:80px;box-shadow:0 4px 0 #104b40;max-width:35rem;font-size:1.5rem;font-weight:800;line-height:1.3}
+.mq-simple .mq-start-action small{font-size:1rem;font-weight:500;line-height:1.4;color:white!important}
+.mq-simple .mq-home-hero{margin-bottom:16px}.mq-simple .mq-home-kicker{font-size:.95rem;letter-spacing:0}
+.mq-simple .mq-home-topic-choice,.mq-simple .mq-other-lessons{border:1px solid #c5d6d0;border-radius:14px;background:white;padding:0 16px;margin:16px 0}
+.mq-simple .mq-home-topic-choice>summary,.mq-simple .mq-other-lessons>summary{min-height:52px;padding:12px 0;font-size:1rem;font-weight:650;cursor:pointer}
+.mq-simple .mq-home-topic-choice #home-topics{margin:10px 0 20px}.mq-simple .mq-home-secondary{margin:16px 0}.mq-simple .mq-home-adults{margin-top:24px}
+.mq-simple .mq-home-adults .mq-year-choice{margin:12px 0}.mq-simple .mq-home-adults>a{display:flex;min-height:44px;font-size:.95rem}
+.mq-simple .mq-simple-secondary{display:none!important}.mq-simple .mq-stage-status{font-size:.9rem;font-weight:650;color:#46626b;margin:0 0 14px}
+.mq-simple .mq-simple-next{display:flex!important;width:max-content;max-width:100%;align-items:center;justify-content:center;min-height:52px;padding:12px 24px!important;margin:20px 0!important;background:#17685a!important;color:white!important;border:1px solid #125548!important;border-radius:14px;font-size:1.05rem;font-weight:750;text-decoration:none;box-sizing:border-box}
+.mq-simple .mq-more .mqui-flow{display:block}.mq-simple .mq-more .mqui-steps{display:grid!important;grid-template-columns:1fr!important}
+.mq-simple .mq-more .mqui-steps a{min-height:44px!important}.mq-simple .mq-more .mq-difficulty>summary{display:none}.mq-simple .mq-more .mq-difficulty>.mqui-levels{display:flex!important;flex-wrap:wrap}
+.mq-simple .mq-more .mq-question-options{padding:0;border:0}.mq-simple .mq-question-options>summary{min-height:44px;display:flex;align-items:center;font-weight:600;cursor:pointer}
+.mq-simple .mq-more .mq-pager{margin:0;padding:8px;display:flex;flex-wrap:wrap}.mq-simple .mq-more .mq-pager label{display:none}.mq-simple .mq-more .mq-pager select{max-width:100%}
+.mq-simple .mq-pager-bottom{padding:10px 0;background:transparent;border:0}.mq-simple .mq-pager-bottom button{min-height:48px;border-radius:12px}.mq-simple .mq-pager-bottom button:last-child:not(:disabled){background:#17685a;color:white}
+.mq-simple .mq-pager-bottom button:disabled{visibility:hidden}
+.mq-simple .mq-more .mq-simple-secondary{display:flex!important}.mq-simple .mq-home-skip:focus{z-index:100}
+@media(max-width:520px){.mq-simple .mq-home-hero{padding:22px 18px}.mq-simple .mq-start-action{padding:16px 18px;font-size:1.4rem}.mq-simple .mq-home-header{flex-wrap:nowrap!important}.mq-simple .mq-home-person{margin-left:auto}.mq-simple .mq-home-person select{max-width:110px}.mq-simple .mq-other-lessons{padding:0 12px}}
+}
+@media print{.mq-start-action,.mq-stage-status{display:none!important}.mq-other-lessons{border:0;padding:0}.mq-other-lessons>summary{display:none}.mq-other-lessons>*:not(summary){display:block!important}}
