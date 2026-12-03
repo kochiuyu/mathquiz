@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**4 December 2026: softer learning buddies.** [Open MathQuiz](index.html) · [Artwork update](planning/buddy-cute-release.md) · [Evidence](planning/buddy-cute-evidence.json).
+
+Fox, Owl and Otter now have **rounder faces, shiny eyes, rosy cheeks, gentle smiles and little paws**. All twelve wardrobe looks still fit. The same drawings appear in pupil controls, My buddy and badges. Stars, purchased looks, saved work and navigation are preserved.
+
+**44 selected local/live browser scenarios passed**, alongside 38 static/source gates. All 36 buddy/look combinations were visually reviewed, with large and 24-pixel profile previews. Runtime deployment and exact source readbacks passed.
+
+**Next unfinished step: pupil feedback on the new buddies and the simple earning/dress-up journey.** Independent accessibility review, screen-reader listening and physical-device/print checks remain pending. This handoff supersedes older next-step entries below.
+
+## Previous expanded-wardrobe handoff
+
 **4 December 2026: six more buddy outfits.** [Open MathQuiz](index.html) · [Outfits and release](planning/buddy-outfits-release.md) · [Evidence](planning/buddy-outfits-evidence.json).
 
 Fox, Owl and Otter can now wear a raincoat, chef outfit, detective outfit, treasure captain outfit, wizard outfit or superhero outfit, costing **3–5 stars** each. The wardrobe has **twelve looks**, including the free original. Existing stars, purchases and equipped looks are preserved; earning and learning navigation stay the same.
