@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**4 December 2026: clearer Fox and Otter identities.** [Open MathQuiz](index.html) · [Artwork review](planning/buddy-distinct-release.md) · [Evidence](planning/buddy-distinct-evidence.json).
+
+Fox has **pointed ears and fluffy white cheek tufts**. The brown buddy, Otter, has **smaller round ears, darker fur, a broad muzzle and clear whiskers**. Owl and all eighteen outfits are unchanged. Pupil slots, stars, purchases, saved work and navigation are preserved.
+
+**32 selected local/live wardrobe and surface scenarios verified**, with one exact public rerun retained; 39 static/source gates passed. All 54 buddy/look combinations were reviewed and parsed without XML errors. Runtime deployment and exact source readbacks passed.
+
+**Next unfinished step: pupil feedback on recognizing buddies and using the simple earning/dress-up journey.** Independent accessibility review, screen-reader listening and physical-device/print checks remain pending. This handoff supersedes older next-step entries below.
+
+## Previous eighteen-look wardrobe handoff
+
 **4 December 2026: six more outfits for the softer buddies.** [Open MathQuiz](index.html) · [New outfits](planning/buddy-outfits2-release.md) · [Evidence](planning/buddy-outfits2-evidence.json).
 
 Fox, Owl and Otter can dress as a gardener, bumblebee, dinosaur, party star, music buddy or sailor, costing **3–5 stars** each. There are now **eighteen looks**, including the free original. Existing stars, purchased outfits, equipped looks, soft faces and saved work are preserved. Learning and earning stay the same.

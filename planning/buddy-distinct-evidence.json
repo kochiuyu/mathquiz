@@ -1,0 +1,613 @@
+{
+  "date": "2026-12-04",
+  "baseline": "692af9db66c2443cb70e3f291105cdb4d804d80c",
+  "runtimeCommit": "330d022f3ed8cbb498bc60e1614e081f2178cc22",
+  "deployment": {
+    "head_sha": "330d022f3ed8cbb498bc60e1614e081f2178cc22",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/kochiuyu/mathquiz/actions/runs/47226780755"
+  },
+  "changes": [
+    "Fox: pointed ears, orange fur and fluffy white cheek tufts.",
+    "Otter: small round ears, darker fur, a broad muzzle, long whiskers and brown paws."
+  ],
+  "unchanged": [
+    "Owl artwork",
+    "All eighteen outfit IDs, names, artwork and prices",
+    "Profile IDs, stars, ownership and equipped looks",
+    "Questions, markers, saved records and badge rules",
+    "All other illustrations, graphic functions, styles and navigation"
+  ],
+  "static": {
+    "passed": true,
+    "walletArtworkNativeGates": 32,
+    "sourceGates": 7,
+    "total": 39
+  },
+  "source": {
+    "passed": true,
+    "gates": 7,
+    "protectedRootScripts": 326,
+    "entryPages": 27,
+    "claims": [
+      "Only the Fox and Otter drawings changed; all other illustrations and graphic functions are identical",
+      "All other root scripts, including every wallet, outfit, question, marker and store, are byte-identical",
+      "Every existing stylesheet and print rule is byte-identical",
+      "All twenty-seven public entry changes are illustration cache tags only",
+      "Every other public page and all eighty-five activity sheets are unchanged",
+      "Existing review pages only update the graphic cache tag; browser test logic is unchanged",
+      "The changed graphics and comparison-page JavaScript parse"
+    ]
+  },
+  "localBrowser": {
+    "done": true,
+    "cases": [
+      {
+        "name": "Wardrobe purchases en Fox",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe purchases en Owl",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe purchases en Otter",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe purchases zh Fox",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe purchases zh Owl",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe purchases zh Otter",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe width 320",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe width 360",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe width 1024",
+        "pass": true
+      },
+      {
+        "name": "Blocked buddy saving",
+        "pass": true
+      },
+      {
+        "name": "Test mode requires explicit reward opt-in",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface p1-review.html",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface p6-review.html",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface p2-investigate.html",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface p2-skill-levels.html",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface progress.html",
+        "pass": true
+      }
+    ],
+    "normalUnchanged": true,
+    "restored": true
+  },
+  "publicBrowser": {
+    "selectedCases": 16,
+    "verifiedWithExactRerun": true,
+    "finalSelectedCoverage": [
+      {
+        "name": "Wardrobe purchases en Fox",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe purchases en Owl",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe purchases en Otter",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe purchases zh Fox",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe purchases zh Owl",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe purchases zh Otter",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe width 320",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe width 360",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe width 1024",
+        "pass": true
+      },
+      {
+        "name": "Blocked buddy saving",
+        "pass": true
+      },
+      {
+        "name": "Test mode requires explicit reward opt-in",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface p1-review.html",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface p6-review.html",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface p2-investigate.html",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface p2-skill-levels.html",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface progress.html",
+        "pass": true
+      }
+    ],
+    "initialSweep": {
+      "done": true,
+      "caseCount": 16,
+      "passed": 15,
+      "failures": [
+        {
+          "name": "Wardrobe purchases en Fox",
+          "error": "Timeout: page index.html",
+          "observed": {
+            "url": "https://kochiuyu.github.io/mathquiz/index.html?lang=en&year=1&learner=0&learnTest=1&buddyTest=1",
+            "ready": "complete",
+            "buddy": false,
+            "bound": 0,
+            "links": 0,
+            "lastScripts": [
+              "learn-relations.js?v=teach-r1",
+              "learn-calculate.js?v=student-r19-final",
+              "learn-measure.js?v=student-r19-final"
+            ]
+          },
+          "note": "The observed home document ended before the shared buddy modules. Its underlying cause is not proven."
+        }
+      ],
+      "normalUnchanged": true,
+      "restored": true
+    },
+    "exactRerun": {
+      "done": true,
+      "cases": [
+        {
+          "name": "Wardrobe purchases en Fox",
+          "pass": true
+        }
+      ],
+      "normalUnchanged": true,
+      "restored": true,
+      "codeChangedBeforeRerun": false
+    }
+  },
+  "comparisonPreview": {
+    "initial": {
+      "cards": 0,
+      "error": "ReferenceError: $ is not defined"
+    },
+    "cause": "An unescaped slash made the comparison-only regex evaluate incorrectly. Production artwork and lesson UI were unaffected.",
+    "fix": "Use string slicing to replace SVG inner artwork, avoiding regex delimiters.",
+    "exactLocalRerun": {
+      "cards": 2,
+      "largeSvgs": 4,
+      "smallSvgs": 2,
+      "invalidSvgXml": 0
+    },
+    "publicReadback": {
+      "cards": 2,
+      "largeSvgs": 4,
+      "smallSvgs": 2,
+      "invalidSvgXml": 0
+    }
+  },
+  "visualReview": {
+    "allCombinationsReviewed": 54,
+    "changedFoxOtterCombinations": 36,
+    "unchangedOwlCombinations": 18,
+    "localInvalidSvgXml": 0,
+    "publicInvalidSvgXml": 0,
+    "largeAnd24pxReview": true,
+    "publicBeforeAfter": "screenshot-2026-12-03T23-25-32-828Z-f38cdaba.png",
+    "previewReadsPupilRecords": false
+  },
+  "publicReadbacks": {
+    "sha": "330d022f3ed8cbb498bc60e1614e081f2178cc22",
+    "files": [
+      {
+        "path": "learner-graphics.js",
+        "url": "learner-graphics.js?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "coverage.html",
+        "url": "coverage.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "examples.html",
+        "url": "examples.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "index.html",
+        "url": "index.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "learn.html",
+        "url": "learn.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "p1-levels.html",
+        "url": "p1-levels.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "p1-review.html",
+        "url": "p1-review.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "p1-skill-levels.html",
+        "url": "p1-skill-levels.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "p2-investigate.html",
+        "url": "p2-investigate.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "p2-learn.html",
+        "url": "p2-learn.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "p2-review.html",
+        "url": "p2-review.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "p2-skill-levels.html",
+        "url": "p2-skill-levels.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "p3-learn.html",
+        "url": "p3-learn.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "p3-review.html",
+        "url": "p3-review.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "p3-skill-levels.html",
+        "url": "p3-skill-levels.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "p4-learn.html",
+        "url": "p4-learn.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "p4-review.html",
+        "url": "p4-review.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "p4-skill-levels.html",
+        "url": "p4-skill-levels.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "p5-learn.html",
+        "url": "p5-learn.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "p5-review.html",
+        "url": "p5-review.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "p5-skill-levels.html",
+        "url": "p5-skill-levels.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "p6-learn.html",
+        "url": "p6-learn.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "p6-review.html",
+        "url": "p6-review.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "p6-skill-levels.html",
+        "url": "p6-skill-levels.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "progress.html",
+        "url": "progress.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "reasoning.html",
+        "url": "reasoning.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "skill-levels.html",
+        "url": "skill-levels.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "smart-practice.html",
+        "url": "smart-practice.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "tests/badge-colour.html",
+        "url": "tests/badge-colour.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "tests/buddy-cute-art.html",
+        "url": "tests/buddy-cute-art.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "tests/buddy-outfits-art.html",
+        "url": "tests/buddy-outfits-art.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "tests/lesson-graphics.html",
+        "url": "tests/lesson-graphics.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "tests/student-graphics.html",
+        "url": "tests/student-graphics.html?review=330d022f",
+        "match": true
+      },
+      {
+        "path": "tests/buddy-distinct-art.html",
+        "url": "tests/buddy-distinct-art.html?review=330d022f",
+        "match": true
+      }
+    ],
+    "assets": [
+      {
+        "path": "buddy-rewards-data.js",
+        "url": "buddy-rewards-data.js?v=buddy-outfits-r2",
+        "match": true
+      },
+      {
+        "path": "buddy-rewards-store.js",
+        "url": "buddy-rewards-store.js?v=buddy-rewards-r2",
+        "match": true
+      },
+      {
+        "path": "buddy-rewards-ui.js",
+        "url": "buddy-rewards-ui.js?v=buddy-rewards-r2",
+        "match": true
+      },
+      {
+        "path": "buddy-rewards.css",
+        "url": "buddy-rewards.css?v=buddy-rewards-r2",
+        "match": true
+      },
+      {
+        "path": "badges-ui.js",
+        "url": "badges-ui.js?v=buddy-rewards-r2",
+        "match": true
+      },
+      {
+        "path": "learner-graphics.js",
+        "url": "learner-graphics.js?v=buddy-distinct-r1",
+        "match": true
+      },
+      {
+        "path": "badges-data.js",
+        "url": "badges-data.js?v=buddy-rewards-r2",
+        "match": true
+      },
+      {
+        "path": "badges-store.js",
+        "url": "badges-store.js?v=buddy-rewards-r2",
+        "match": true
+      }
+    ],
+    "exactReruns": [],
+    "repository": [
+      {
+        "path": "learner-graphics.js",
+        "match": true
+      },
+      {
+        "path": "coverage.html",
+        "match": true
+      },
+      {
+        "path": "examples.html",
+        "match": true
+      },
+      {
+        "path": "index.html",
+        "match": true
+      },
+      {
+        "path": "learn.html",
+        "match": true
+      },
+      {
+        "path": "p1-levels.html",
+        "match": true
+      },
+      {
+        "path": "p1-review.html",
+        "match": true
+      },
+      {
+        "path": "p1-skill-levels.html",
+        "match": true
+      },
+      {
+        "path": "p2-investigate.html",
+        "match": true
+      },
+      {
+        "path": "p2-learn.html",
+        "match": true
+      },
+      {
+        "path": "p2-review.html",
+        "match": true
+      },
+      {
+        "path": "p2-skill-levels.html",
+        "match": true
+      },
+      {
+        "path": "p3-learn.html",
+        "match": true
+      },
+      {
+        "path": "p3-review.html",
+        "match": true
+      },
+      {
+        "path": "p3-skill-levels.html",
+        "match": true
+      },
+      {
+        "path": "p4-learn.html",
+        "match": true
+      },
+      {
+        "path": "p4-review.html",
+        "match": true
+      },
+      {
+        "path": "p4-skill-levels.html",
+        "match": true
+      },
+      {
+        "path": "p5-learn.html",
+        "match": true
+      },
+      {
+        "path": "p5-review.html",
+        "match": true
+      },
+      {
+        "path": "p5-skill-levels.html",
+        "match": true
+      },
+      {
+        "path": "p6-learn.html",
+        "match": true
+      },
+      {
+        "path": "p6-review.html",
+        "match": true
+      },
+      {
+        "path": "p6-skill-levels.html",
+        "match": true
+      },
+      {
+        "path": "progress.html",
+        "match": true
+      },
+      {
+        "path": "reasoning.html",
+        "match": true
+      },
+      {
+        "path": "skill-levels.html",
+        "match": true
+      },
+      {
+        "path": "smart-practice.html",
+        "match": true
+      },
+      {
+        "path": "tests/badge-colour.html",
+        "match": true
+      },
+      {
+        "path": "tests/buddy-cute-art.html",
+        "match": true
+      },
+      {
+        "path": "tests/buddy-outfits-art.html",
+        "match": true
+      },
+      {
+        "path": "tests/lesson-graphics.html",
+        "match": true
+      },
+      {
+        "path": "tests/student-graphics.html",
+        "match": true
+      },
+      {
+        "path": "tests/buddy-distinct-art.html",
+        "match": true
+      }
+    ]
+  },
+  "limitations": [
+    "Pupil recognition has not been tested.",
+    "Independent accessibility review, screen-reader listening and physical-device/print certification remain pending.",
+    "The underlying cause of the incomplete public homepage load is not proven; the exact rerun and full-file readback passed."
+  ]
+}
