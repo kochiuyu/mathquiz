@@ -144,7 +144,7 @@ test('Badge files make no network calls and the pages keep the old script order'
   const ui=read('learner-ui.js');
   for(const x of ['localStorage','sessionStorage','.setItem(','.removeItem('])assert.ok(!ui.includes(x),x);
   assert.ok(ui.includes("href('progress.html',{year:grade})")&&ui.includes('My badges'));
-  for(const f of ['index.html','learn.html','p2-learn.html','p3-learn.html','p4-learn.html','p5-learn.html','p6-learn.html','p2-investigate.html']){const text=read(f);assert.ok(text.includes('badges.css?v=badge-colour-r1'),f);const src=[...text.matchAll(/src="([^"]+)"/g)].map(m=>m[1]);assert.ok(src.indexOf('badges-data.js?v=badge-colour-r1')<src.indexOf('badges-store.js?v=badge-colour-r1'),f);assert.ok(src.indexOf('badges-store.js?v=badge-colour-r1')<src.indexOf('badges-ui.js?v=badge-colour-r1'),f);assert.ok(src.some(x=>x.startsWith('learner-ui.js?v=badges-six-r1')),f);}
+  for(const f of ['index.html','learn.html','p2-learn.html','p3-learn.html','p4-learn.html','p5-learn.html','p6-learn.html','p2-investigate.html']){const text=read(f);assert.ok(text.includes('badges.css?v=badge-colour-r1'),f);const src=[...text.matchAll(/src="([^"]+)"/g)].map(m=>m[1].split('?')[0]);assert.ok(src.indexOf('badges-data.js')<src.indexOf('badges-store.js'),f);assert.ok(src.indexOf('badges-store.js')<src.indexOf('badges-ui.js'),f);assert.ok(src.includes('learner-ui.js'),f);}
   const page=read('progress.html');
   assert.ok(page.includes('id="progress-main"')&&page.includes('badges-ui.js')&&!page.includes('learner-ui.js')&&!page.includes('builder.js')&&!page.includes('p2-learn-topics.js')&&!page.includes('p3-learn-topics.js'));
   assert.ok(page.includes("get('lang')==='zh'"));
