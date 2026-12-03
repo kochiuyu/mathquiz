@@ -1,5 +1,13 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**3 December 2026: Learning buddy / 學習伙伴.** [Open MathQuiz](index.html) · [Wording update](planning/learning-buddy-release.md).
+
+The pupil profile control now uses **Learning buddy**. Fox, Owl and Otter keep the same separate saved work, bookmarks and badges. Adult notes explain that pupils should keep the same buddy next time. Existing questions, profile IDs, storage keys and difficulty choices are unchanged.
+
+**Next unfinished step: pupil feedback on the simpler UI and learning-buddy wording.** Independent accessibility/language review and physical-device/print checks remain pending. This handoff supersedes older next-step entries below.
+
+## Previous simple-pupil handoff
+
 **3 December 2026: a simpler pupil journey across P1–P6.** [Open MathQuiz](index.html) · [Release and review](planning/pupil-simple-release.md) · [Evidence](planning/pupil-simple-evidence.json).
 
 One large **Start/Continue** button opens a lesson. Topic/lesson lists are optional, lessons have one back link, and activity/difficulty/question switching lives inside More. Year/language setup, review and extra practice are in Parents & teachers; pupil choice and My badges stay easy to find. A separate per-pupil/year bookmark remembers the last lesson opened after this release.
