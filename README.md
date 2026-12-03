@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**4 December 2026: six more buddy outfits.** [Open MathQuiz](index.html) · [Outfits and release](planning/buddy-outfits-release.md) · [Evidence](planning/buddy-outfits-evidence.json).
+
+Fox, Owl and Otter can now wear a raincoat, chef outfit, detective outfit, treasure captain outfit, wizard outfit or superhero outfit, costing **3–5 stars** each. The wardrobe has **twelve looks**, including the free original. Existing stars, purchases and equipped looks are preserved; earning and learning navigation stay the same.
+
+**44 selected local/live browser scenarios passed**, alongside 37 static/source gates. All 36 buddy/look combinations were visually reviewed. Runtime deployment and exact repository/public readbacks passed.
+
+**Next unfinished step: a pupil trial of earning stars, choosing outfits and returning to learning.** Independent accessibility/language review, screen-reader listening and physical-device/print checks remain pending. This handoff supersedes older next-step entries below.
+
+## Previous buddy-stars handoff
+
 **4 December 2026: buddy stars and new looks.** [Open MathQuiz](index.html) · [Release](planning/buddy-rewards-release.md) · [Evidence](planning/buddy-rewards-evidence.json).
 
 The learning buddy earns **one star per completed guided set**, once per set. Existing saved practice counts too. **My buddy** opens a small wardrobe with five colourful unlockable looks and a free original look. Stars and outfits stay with the same Fox, Owl or Otter across P1–P6; My badges remains available. Native questions, saved answers and badge rules are preserved.
