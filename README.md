@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**4 December 2026: buddy stars and new looks.** [Open MathQuiz](index.html) · [Release](planning/buddy-rewards-release.md) · [Evidence](planning/buddy-rewards-evidence.json).
+
+The learning buddy earns **one star per completed guided set**, once per set. Existing saved practice counts too. **My buddy** opens a small wardrobe with five colourful unlockable looks and a free original look. Stars and outfits stay with the same Fox, Owl or Otter across P1–P6; My badges remains available. Native questions, saved answers and badge rules are preserved.
+
+**36 selected local/live browser scenarios verified**, with exact local reruns retained; 80 static/source gates passed. Runtime deployment and exact public/repository readbacks passed.
+
+**Next unfinished step: a pupil trial of earning stars and dressing the buddy while following the simpler learning route.** Independent accessibility/language review, screen-reader listening and physical-device/print checks remain pending. This handoff supersedes older next-step entries below.
+
+## Previous learning-buddy wording handoff
+
 **3 December 2026: Learning buddy / 學習伙伴.** [Open MathQuiz](index.html) · [Wording update](planning/learning-buddy-release.md).
 
 The pupil profile control now uses **Learning buddy**. Fox, Owl and Otter keep the same separate saved work, bookmarks and badges. Adult notes explain that pupils should keep the same buddy next time. Existing questions, profile IDs, storage keys and difficulty choices are unchanged.

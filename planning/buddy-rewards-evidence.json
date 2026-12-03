@@ -1,0 +1,625 @@
+{
+  "date": "2026-12-04",
+  "runtimeCommit": "228d9fcd266d0e22e47df8dcc292330228693098",
+  "runtimeDeployment": {
+    "head_sha": "228d9fcd266d0e22e47df8dcc292330228693098",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/kochiuyu/mathquiz/actions/runs/47147522810"
+  },
+  "static": {
+    "passed": true,
+    "newRewardGates": 27,
+    "originalBadgeGates": 11,
+    "sixYearBadgeGates": 35,
+    "sourceGates": 7,
+    "totalGates": 80
+  },
+  "source": {
+    "passed": true,
+    "claims": [
+      "Only declared optional reward hook: badges-ui.js",
+      "Only declared optional reward hook: learner-graphics.js",
+      "All 18 public HTML changes are optional feature imports and versions only",
+      "All other root scripts, including native answers, marking, stores and badge criteria, are byte-identical",
+      "All existing CSS and print rules are byte-identical",
+      "Other public HTML and all 85 activity sheets are unchanged",
+      "All new and changed JavaScript parses"
+    ],
+    "protectedRootScripts": 322,
+    "entryPages": 18
+  },
+  "localBrowser": {
+    "selectedCases": 18,
+    "verifiedWithExactReruns": true,
+    "normalUnchanged": true,
+    "restored": true,
+    "finalSelectedCoverage": [
+      {
+        "name": "Native reward P1",
+        "pass": true
+      },
+      {
+        "name": "Native reward P2",
+        "pass": true
+      },
+      {
+        "name": "Native reward P3",
+        "pass": true
+      },
+      {
+        "name": "Native reward P4",
+        "pass": true
+      },
+      {
+        "name": "Native reward P5",
+        "pass": true
+      },
+      {
+        "name": "Native reward P6",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe purchases en",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe purchases zh",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe width 320",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe width 360",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe width 1024",
+        "pass": true
+      },
+      {
+        "name": "Blocked buddy saving",
+        "pass": true
+      },
+      {
+        "name": "Test mode requires explicit reward opt-in",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface p1-review.html",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface p6-review.html",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface p2-investigate.html",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface p2-skill-levels.html",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface progress.html",
+        "pass": true
+      }
+    ],
+    "originalAttempts": {
+      "initialBrowser": {
+        "cases": 18,
+        "passed": 16,
+        "failures": [
+          {
+            "name": "Wardrobe purchases en",
+            "error": "Escape returns focus"
+          },
+          {
+            "name": "Buddy surface progress.html",
+            "error": "Timeout: page progress.html"
+          }
+        ],
+        "normalUnchanged": true,
+        "restored": true
+      },
+      "firstRerun": {
+        "cases": 2,
+        "passed": 1,
+        "failures": [
+          {
+            "name": "Wardrobe purchases en",
+            "error": "Escape returns focus: open=false, active element remained the current-look paragraph"
+          }
+        ],
+        "normalUnchanged": true,
+        "restored": true
+      },
+      "focusExactRerun": {
+        "name": "Wardrobe purchases en",
+        "pass": true,
+        "normalUnchanged": true,
+        "restored": true
+      },
+      "fixes": [
+        "Added a Dress buddy entry on the badge collection, which previously had no wardrobe opener.",
+        "Closing the dialog now restores focus immediately, with a fallback when the original opener was replaced.",
+        "The new UI module returns safely in a headless data-test environment."
+      ],
+      "baselineFixtureCorrections": [
+        "The old badge wiring suite failed on the unchanged baseline because it pinned older asset version strings. It now checks script identities and order independently of cache tags.",
+        "The old six-year badge data suite also failed on the baseline because it executed the DOM-only site-consistency module in a VM without a document. The data harness now excludes UI boot modules."
+      ],
+      "correctedBadgeSuites": {
+        "basicGates": 11,
+        "sixYearGates": 35,
+        "passed": true
+      },
+      "r2FullBeforeIsolation": {
+        "cases": 18,
+        "passed": 14,
+        "failures": [
+          {
+            "name": "Native reward P2",
+            "error": "Timeout: page p2-learn.html"
+          },
+          {
+            "name": "Native reward P3",
+            "error": "Timeout: page p3-learn.html"
+          },
+          {
+            "name": "Native reward P4",
+            "error": "Timeout: page p4-learn.html"
+          },
+          {
+            "name": "Native reward P5",
+            "error": "Timeout: page p5-learn.html"
+          }
+        ],
+        "normalUnchanged": true,
+        "restored": true
+      },
+      "isolatedFullRun": {
+        "cases": 18,
+        "passed": 16,
+        "failures": [
+          {
+            "name": "Native reward P2",
+            "error": "Timeout: page p2-learn.html"
+          },
+          {
+            "name": "Native reward P3",
+            "error": "Timeout: page p3-learn.html"
+          }
+        ],
+        "normalUnchanged": true,
+        "restored": true
+      },
+      "isolatedExactReruns": {
+        "cases": [
+          {
+            "name": "Native reward P2",
+            "pass": true
+          },
+          {
+            "name": "Native reward P3",
+            "pass": true
+          }
+        ],
+        "normalUnchanged": true,
+        "restored": true
+      },
+      "notes": [
+        "The two final readiness timeouts passed exact reruns with the same test code and assets. Their cause is not proven.",
+        "Fresh iframe isolation prevents an old native lesson from receiving test-key changes between cases.",
+        "Only 18 distinct browser scenarios are counted, regardless of the number of attempts.",
+        "Twenty-star wardrobe fixtures are explicit test data, separate from genuine native earning checks in each of six years."
+      ]
+    }
+  },
+  "publicBrowser": {
+    "done": true,
+    "selectedCases": 18,
+    "cases": [
+      {
+        "name": "Native reward P1",
+        "pass": true
+      },
+      {
+        "name": "Native reward P2",
+        "pass": true
+      },
+      {
+        "name": "Native reward P3",
+        "pass": true
+      },
+      {
+        "name": "Native reward P4",
+        "pass": true
+      },
+      {
+        "name": "Native reward P5",
+        "pass": true
+      },
+      {
+        "name": "Native reward P6",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe purchases en",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe purchases zh",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe width 320",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe width 360",
+        "pass": true
+      },
+      {
+        "name": "Wardrobe width 1024",
+        "pass": true
+      },
+      {
+        "name": "Blocked buddy saving",
+        "pass": true
+      },
+      {
+        "name": "Test mode requires explicit reward opt-in",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface p1-review.html",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface p6-review.html",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface p2-investigate.html",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface p2-skill-levels.html",
+        "pass": true
+      },
+      {
+        "name": "Buddy surface progress.html",
+        "pass": true
+      }
+    ],
+    "normalUnchanged": true,
+    "restored": true
+  },
+  "exactRuntimeReadbacks": {
+    "sha": "228d9fcd266d0e22e47df8dcc292330228693098",
+    "files": [
+      {
+        "path": "index.html",
+        "url": "index.html?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "learn.html",
+        "url": "learn.html?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "p1-levels.html",
+        "url": "p1-levels.html?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "p1-review.html",
+        "url": "p1-review.html?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "p2-investigate.html",
+        "url": "p2-investigate.html?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "p2-learn.html",
+        "url": "p2-learn.html?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "p2-review.html",
+        "url": "p2-review.html?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "p2-skill-levels.html",
+        "url": "p2-skill-levels.html?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "p3-learn.html",
+        "url": "p3-learn.html?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "p3-review.html",
+        "url": "p3-review.html?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "p3-skill-levels.html",
+        "url": "p3-skill-levels.html?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "p4-learn.html",
+        "url": "p4-learn.html?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "p4-review.html",
+        "url": "p4-review.html?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "p5-learn.html",
+        "url": "p5-learn.html?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "p5-review.html",
+        "url": "p5-review.html?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "p6-learn.html",
+        "url": "p6-learn.html?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "p6-review.html",
+        "url": "p6-review.html?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "progress.html",
+        "url": "progress.html?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "buddy-rewards-data.js",
+        "url": "buddy-rewards-data.js?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "buddy-rewards-store.js",
+        "url": "buddy-rewards-store.js?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "buddy-rewards-ui.js",
+        "url": "buddy-rewards-ui.js?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "buddy-rewards.css",
+        "url": "buddy-rewards.css?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "badges-ui.js",
+        "url": "badges-ui.js?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "learner-graphics.js",
+        "url": "learner-graphics.js?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "tests/buddy-rewards-static.cjs",
+        "url": "tests/buddy-rewards-static.cjs?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "tests/buddy-rewards.html",
+        "url": "tests/buddy-rewards.html?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "tests/buddy-rewards-browser.js",
+        "url": "tests/buddy-rewards-browser.js?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "tests/badges-static.cjs",
+        "url": "tests/badges-static.cjs?review=228d9fcd",
+        "match": true
+      },
+      {
+        "path": "tests/badges-six-static.cjs",
+        "url": "tests/badges-six-static.cjs?review=228d9fcd",
+        "match": true
+      }
+    ],
+    "assets": [
+      {
+        "path": "buddy-rewards-data.js",
+        "url": "buddy-rewards-data.js?v=buddy-rewards-r2",
+        "match": true
+      },
+      {
+        "path": "buddy-rewards-store.js",
+        "url": "buddy-rewards-store.js?v=buddy-rewards-r2",
+        "match": true
+      },
+      {
+        "path": "buddy-rewards-ui.js",
+        "url": "buddy-rewards-ui.js?v=buddy-rewards-r2",
+        "match": true
+      },
+      {
+        "path": "buddy-rewards.css",
+        "url": "buddy-rewards.css?v=buddy-rewards-r2",
+        "match": true
+      },
+      {
+        "path": "badges-ui.js",
+        "url": "badges-ui.js?v=buddy-rewards-r2",
+        "match": true
+      },
+      {
+        "path": "learner-graphics.js",
+        "url": "learner-graphics.js?v=buddy-rewards-r2",
+        "match": true
+      },
+      {
+        "path": "badges-data.js",
+        "url": "badges-data.js?v=buddy-rewards-r2",
+        "match": true
+      },
+      {
+        "path": "badges-store.js",
+        "url": "badges-store.js?v=buddy-rewards-r2",
+        "match": true
+      }
+    ],
+    "exactReruns": [],
+    "repository": [
+      {
+        "path": "index.html",
+        "match": true
+      },
+      {
+        "path": "learn.html",
+        "match": true
+      },
+      {
+        "path": "p1-levels.html",
+        "match": true
+      },
+      {
+        "path": "p1-review.html",
+        "match": true
+      },
+      {
+        "path": "p2-investigate.html",
+        "match": true
+      },
+      {
+        "path": "p2-learn.html",
+        "match": true
+      },
+      {
+        "path": "p2-review.html",
+        "match": true
+      },
+      {
+        "path": "p2-skill-levels.html",
+        "match": true
+      },
+      {
+        "path": "p3-learn.html",
+        "match": true
+      },
+      {
+        "path": "p3-review.html",
+        "match": true
+      },
+      {
+        "path": "p3-skill-levels.html",
+        "match": true
+      },
+      {
+        "path": "p4-learn.html",
+        "match": true
+      },
+      {
+        "path": "p4-review.html",
+        "match": true
+      },
+      {
+        "path": "p5-learn.html",
+        "match": true
+      },
+      {
+        "path": "p5-review.html",
+        "match": true
+      },
+      {
+        "path": "p6-learn.html",
+        "match": true
+      },
+      {
+        "path": "p6-review.html",
+        "match": true
+      },
+      {
+        "path": "progress.html",
+        "match": true
+      },
+      {
+        "path": "buddy-rewards-data.js",
+        "match": true
+      },
+      {
+        "path": "buddy-rewards-store.js",
+        "match": true
+      },
+      {
+        "path": "buddy-rewards-ui.js",
+        "match": true
+      },
+      {
+        "path": "buddy-rewards.css",
+        "match": true
+      },
+      {
+        "path": "badges-ui.js",
+        "match": true
+      },
+      {
+        "path": "learner-graphics.js",
+        "match": true
+      },
+      {
+        "path": "tests/buddy-rewards-static.cjs",
+        "match": true
+      },
+      {
+        "path": "tests/buddy-rewards.html",
+        "match": true
+      },
+      {
+        "path": "tests/buddy-rewards-browser.js",
+        "match": true
+      },
+      {
+        "path": "tests/badges-static.cjs",
+        "match": true
+      },
+      {
+        "path": "tests/badges-six-static.cjs",
+        "match": true
+      }
+    ]
+  },
+  "visualReview": {
+    "localDesktop": "1440 × 767, English wardrobe",
+    "publicPhone": "360 × 800, Owl wearing scarf; no horizontal overflow",
+    "sampleBalance": "The screenshot uses a twenty-star test fixture, then spends two stars on the scarf. It is not pupil achievement data.",
+    "normalUnchanged": true,
+    "testDataRestored": true
+  },
+  "limitations": [
+    "Pupil trial of motivation and navigation is pending.",
+    "Independent language/accessibility review, screen-reader listening and physical-device/print certification are pending.",
+    "Later local page-readiness timeouts passed exact reruns; their cause was not proven."
+  ]
+}
