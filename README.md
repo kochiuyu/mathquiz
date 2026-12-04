@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**4 December 2026: six more outfits—thirty looks in all.** [Open MathQuiz](index.html) · [New outfits](planning/buddy-outfits4-release.md) · [Evidence](planning/buddy-outfits4-evidence.json).
+
+Fox, Owl and Otter can wear sports, scientist, cloud, ladybird, pilot and moon bunny outfits, costing **3–5 stars** each. The wardrobe now has **thirty looks**, including the free original. Existing prices, animal identities, stars, purchased outfits, equipped looks, saved work and the simple learning route are preserved.
+
+**18 focused local/live wardrobe and width cases passed**, alongside 40 static/source gates. All eighteen new buddy/outfit combinations were visually reviewed, and all 90 SVG combinations parsed without XML errors. Runtime deployment and exact source readbacks passed.
+
+**Next unfinished step: pupil feedback on recognizing buddies and using the earning/dress-up journey.** Independent accessibility review, screen-reader listening and physical-device/print checks remain pending. This handoff supersedes older next-step entries below.
+
+## Previous twenty-four-look wardrobe handoff
+
 **4 December 2026: six more outfits—twenty-four looks in all.** [Open MathQuiz](index.html) · [New outfits](planning/buddy-outfits3-release.md) · [Evidence](planning/buddy-outfits3-evidence.json).
 
 Fox, Owl and Otter can wear butterfly, pyjama, robot, strawberry, winter and painter outfits, costing **3–5 stars** each. The wardrobe now has **twenty-four looks**, including the free original. Clearer animal identities, stars, purchased outfits, equipped looks, saved work and the simple learning route are preserved.
