@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**4 December 2026: stars stay when outfits unlock.** [Open MathQuiz](index.html) · [Release](planning/buddy-stars-release.md) · [Evidence](planning/buddy-stars-evidence.json).
+
+Buddy stars now show the pupil’s full earned total. Unlocking or changing outfits never spends stars. Existing 2–5 star values are unlock requirements; five total stars makes all 48 current looks eligible. Existing credits, outfits and saved work are retained, including previously spent stars in the displayed total.
+
+**50 distinct local/live browser cases verified**, alongside 45 static/source gates. Checks cover P1–P6 earning, all buddies and both languages, legacy records, reloads, permanent unlocks, pupil isolation and phone layouts. Normal records stayed unchanged and test records were restored. Original failures and exact reruns are retained in the evidence where applicable.
+
+**Next unfinished step: pupil feedback on recognizing buddies and using the earning/dress-up journey.** Independent accessibility review, screen-reader listening and physical-device/print checks remain pending. This handoff supersedes older next-step entries below.
+
+## Previous 48-look wardrobe handoff
+
 **4 December 2026: six more outfits—forty-eight looks in all.** [Open MathQuiz](index.html) · [New outfits](planning/buddy-outfits7-release.md) · [Evidence](planning/buddy-outfits7-evidence.json).
 
 Fox, Owl and Otter can wear panda, peach, doctor, jellyfish, lantern and giraffe outfits, costing **3–5 stars** each. The wardrobe now has **forty-eight looks**, including the free original. Existing artwork, prices, stars, purchases, equipped looks, saved work and the simple learning route are preserved.
