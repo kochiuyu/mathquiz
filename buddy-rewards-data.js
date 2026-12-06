@@ -48,7 +48,82 @@ const looks=[
  {"id":"doctor","cost":4,"name":["Caring doctor","愛心小醫生"],"art":"<path d=\"M23 28l2-15q23-8 46 0l2 15z\" fill=\"#c2e2df\" stroke=\"#7faeb1\"/><path d=\"M24 24h48v9H24z\" fill=\"#edf5eb\" stroke=\"#91b7b8\"/><path d=\"M48 15q-7-7-9-1-1 5 9 10 10-5 9-10-2-6-9 1z\" fill=\"#e6acbc\" stroke=\"none\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#eef3e9\" stroke=\"#91b7b8\"/><path d=\"M29 79l8 15m30-15-8 15\" stroke=\"#b9d7d2\" stroke-width=\"2\"/><path d=\"M36 81v6q0 6 7 6h10q7 0 7-6v-6\" fill=\"none\" stroke=\"#7cacc0\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"87\" r=\"4\" fill=\"#b7d9df\" stroke=\"#7cacc0\" stroke-width=\"1.5\"/><circle cx=\"48\" cy=\"89\" r=\"1.5\" fill=\"#d8ad89\" stroke=\"none\"/>"},
  {"id":"jellyfish","cost":5,"name":["Jellyfish float","水母伙伴"],"art":"<path d=\"M18 28q1-24 30-24t30 24q-6 8-12 0-6 8-12 0-6 8-12 0-6 8-12 0-6 8-12 0z\" fill=\"#ccb9e5\" stroke=\"#9b85bc\"/><path d=\"M32 14q5-5 11-5\" fill=\"none\" stroke=\"#f5e7fa\" stroke-width=\"3\"/><circle cx=\"57\" cy=\"16\" r=\"2\" fill=\"#aa94c6\" stroke=\"none\"/><circle cx=\"65\" cy=\"21\" r=\"2\" fill=\"#aa94c6\" stroke=\"none\"/><path d=\"M17 31q-6 8 0 15t-1 16m64-31q6 8 0 15t1 16\" fill=\"none\" stroke=\"#a4ced6\" stroke-width=\"3\"/><path d=\"M10 34q-7 10 0 17m76-17q7 10 0 17\" fill=\"none\" stroke=\"#e2b9d8\" stroke-width=\"2\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#cdbce6\" stroke=\"#9b85bc\"/><path d=\"M28 87q6 8 12 0 8 9 16 0 6 8 12 0\" fill=\"none\" stroke=\"#a0cfd8\" stroke-width=\"3\"/>"},
  {"id":"lantern","cost":3,"name":["Lantern glow","小燈籠"],"art":"<path d=\"M25 26q0-17 23-17t23 17z\" fill=\"#efb0a4\" stroke=\"#b77e79\"/><path d=\"M35 14q-6 7 0 13m13-17v17m13-13q6 7 0 13\" fill=\"none\" stroke=\"#d8938c\" stroke-width=\"2\"/><path d=\"M27 26h42v6H27z\" fill=\"#f4d59b\" stroke=\"#b89d70\" stroke-width=\"1.5\"/><rect x=\"38\" y=\"6\" width=\"20\" height=\"5\" rx=\"2\" fill=\"#f4d59b\" stroke=\"#b89d70\" stroke-width=\"1.3\"/><path d=\"M44 6q4-6 8 0\" fill=\"none\" stroke=\"#b89d70\" stroke-width=\"1.5\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#eeb1a6\" stroke=\"#b77e79\"/><path d=\"M26 79l22 9 22-9\" fill=\"none\" stroke=\"#f5daaa\" stroke-width=\"3\"/><path d=\"M48 88v6m-3-3h6\" stroke=\"#f5daaa\" stroke-width=\"2\"/><path d=\"M82 78v7m-3-1 3 8 3-8\" fill=\"#f3d29b\" stroke=\"#b89d70\" stroke-width=\"1.3\"/><ellipse cx=\"82\" cy=\"71\" rx=\"8\" ry=\"10\" fill=\"#f2beab\" stroke=\"#b77e79\" stroke-width=\"1.5\"/><path d=\"M82 62q-4 9 0 18m0-18q4 9 0 18\" fill=\"none\" stroke=\"#d79986\" stroke-width=\"1.3\"/>"},
- {"id":"giraffe","cost":5,"name":["Giraffe giggle","長頸鹿伙伴"],"art":"<path d=\"M31 24l-5-13m39 13 5-13\" stroke=\"#cfac74\" stroke-width=\"5\"/><circle cx=\"25\" cy=\"9\" r=\"5\" fill=\"#ad8864\" stroke=\"#8f7055\" stroke-width=\"1.3\"/><circle cx=\"71\" cy=\"9\" r=\"5\" fill=\"#ad8864\" stroke=\"#8f7055\" stroke-width=\"1.3\"/><path d=\"M22 26q-16-15-13-4 0 12 13 9m52-5q16-15 13-4 0 12-13 9\" fill=\"#efd7a3\" stroke=\"#bd9b68\" stroke-width=\"1.5\"/><path d=\"M25 26q23-12 46 0v7H25z\" fill=\"#f2d39a\" stroke=\"#bd9b68\"/><path d=\"M32 25l6-2 3 5-7 3m20-6 5-2 5 6-7 2\" fill=\"#c39c70\" stroke=\"none\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#f0d39c\" stroke=\"#bd9b68\"/><path d=\"M27 83l7-2 5 6-8 5m24-7 8-3 5 7-9 4m-14-4 6 1-1 4h-7\" fill=\"#c39c70\" stroke=\"none\"/>"}
+ {"id":"giraffe","cost":5,"name":["Giraffe giggle","長頸鹿伙伴"],"art":"<path d=\"M31 24l-5-13m39 13 5-13\" stroke=\"#cfac74\" stroke-width=\"5\"/><circle cx=\"25\" cy=\"9\" r=\"5\" fill=\"#ad8864\" stroke=\"#8f7055\" stroke-width=\"1.3\"/><circle cx=\"71\" cy=\"9\" r=\"5\" fill=\"#ad8864\" stroke=\"#8f7055\" stroke-width=\"1.3\"/><path d=\"M22 26q-16-15-13-4 0 12 13 9m52-5q16-15 13-4 0 12-13 9\" fill=\"#efd7a3\" stroke=\"#bd9b68\" stroke-width=\"1.5\"/><path d=\"M25 26q23-12 46 0v7H25z\" fill=\"#f2d39a\" stroke=\"#bd9b68\"/><path d=\"M32 25l6-2 3 5-7 3m20-6 5-2 5 6-7 2\" fill=\"#c39c70\" stroke=\"none\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#f0d39c\" stroke=\"#bd9b68\"/><path d=\"M27 83l7-2 5 6-8 5m24-7 8-3 5 7-9 4m-14-4 6 1-1 4h-7\" fill=\"#c39c70\" stroke=\"none\"/>"},
+ {id:'frog',cost:3,name:['Pond frog','池塘小青蛙'],art:`
+  <path d="M22 30q0-10 5-14a9 9 0 1 1 17 1h8a9 9 0 1 1 17-1q5 4 5 14z" fill="#a3cf7b" stroke="#4e805f"/>
+  <g fill="#f6f7df" stroke="#4e805f"><circle cx="35" cy="14" r="5"/><circle cx="61" cy="14" r="5"/></g>
+  <path d="M35 14v1m26-1v1" stroke="#35584b" stroke-width="3"/>
+  <path d="M26 80q10 2 18 8l4-6 4 6q8-6 18-8-4 13-22 14T26 80z" fill="#71b78e" stroke="#4e805f"/>
+  <path d="M36 87l7 3m17-3-7 3" stroke="#d2e6a2"/>
+ `},
+ {id:'carrot',cost:3,name:['Carrot sprout','胡蘿蔔芽'],art:`
+  <path d="M46 20Q35 9 39 3q8 1 11 13 0-11 9-14 4 9-7 19z" fill="#75b48a" stroke="#487657"/>
+  <path d="M22 30q7-16 26-16t26 16z" fill="#f7a263" stroke="#a26042"/>
+  <path d="M32 23h8m14-3h6m-3 7h8" stroke="#cc774f"/>
+  <path d="M29 78q19 10 38 0l-7 16-12-6-12 6z" fill="#f7a263" stroke="#a26042"/>
+  <path d="M48 87q-7-9-11-4 3 7 11 4 7-9 11-4-3 7-11 4z" fill="#87bf83" stroke="#487657"/>
+ `},
+ {id:'paper-crane',cost:5,name:['Paper crane','摺紙鶴'],art:`
+  <path d="M16 26l10-19 23 15L70 5l11 20-27 7-9 3z" fill="#c9b9e8" stroke="#7964ae"/>
+  <path d="M26 7l19 28 4-13L70 5 54 32m-38-6 29 9 36-10" fill="none" stroke="#7964ae"/>
+  <path d="M24 17l9-3m36 0 7 5" stroke="#f1e8fa"/>
+  <path d="M26 80l22 5 22-5-6 13-16-3-16 3z" fill="#aebadf" stroke="#687fa9"/>
+  <path d="M39 83l10 10 11-10" fill="#e4ddf6" stroke="#7964ae"/>
+ `},
+ {id:'lifeguard',cost:4,name:['Beach lifeguard','海灘救生員'],art:`
+  <path d="M22 25q4-15 26-15t26 15l-9 8H31z" fill="#f18a81" stroke="#a84f53"/>
+  <path d="M22 25q26-5 52 0l-2 6H24z" fill="#fff2de" stroke="#a84f53"/>
+  <path d="M45 16h6" stroke="#fff2de"/>
+  <path d="M28 77l20 8 20-8" fill="none" stroke="#ad5659" stroke-width="3"/>
+  <ellipse cx="48" cy="87" rx="15" ry="8" fill="#f18a81" stroke="#a84f53"/>
+  <ellipse cx="48" cy="87" rx="7" ry="3" fill="#fff2de" stroke="#a84f53"/>
+  <path d="M37 83l3 2m16 4 3 2m-22 0 3-2m16-4 3-2" stroke="#fff2de"/>
+ `},
+ {id:'acrobat',cost:4,name:['Circus acrobat','馬戲團小雜技員'],art:`
+  <path d="M20 25q5-18 20-14 8 2 8 12 0-10 8-12 15-4 20 14l-15-4-13 12-13-12z" fill="#ae9bdc" stroke="#6c569b"/>
+  <circle cx="20" cy="25" r="4" fill="#f9d27b" stroke="#a67949"/>
+  <circle cx="76" cy="25" r="4" fill="#f9d27b" stroke="#a67949"/>
+  <path d="M27 78l11 4 10-1 10 1 11-4-4 11-9 4-8-4-8 4-9-4z" fill="#ae9bdc" stroke="#6c569b"/>
+  <path d="M35 84l5 5 8-5 8 5 5-5" fill="none" stroke="#fff0bd"/>
+ `},
+ {id:'cherry-blossom',cost:4,name:['Cherry blossom','櫻花伙伴'],art:`
+  <path d="M20 28q28-16 56 0" fill="none" stroke="#658c76" stroke-width="4"/>
+  <g fill="#f2a9c0" stroke="#ad607e" stroke-width="1.5">
+   <path d="M32 24c-10 4-12-6-7-8-4-7 4-11 8-5 5-6 13 0 8 6 7 4 2 12-5 7-1 5-4 5-4 0z"/>
+   <path d="M58 23c-8 4-11-4-6-7-4-5 3-9 6-4 4-5 11-1 7 4 5 3 2 11-4 7l-2 3z"/>
+  </g>
+  <g fill="#fff0bb" stroke="none"><circle cx="33" cy="18" r="2.4"/><circle cx="59" cy="17" r="2"/></g>
+  <path d="M26 80q22 9 44 0l-6 11q-16 6-32 0z" fill="#f2a9c0" stroke="#ad607e"/>
+  <path d="M45 86q3-5 6 0-3 7-6 0z" fill="#fff0bb" stroke="#ad607e"/>
+ `},
+ {id:'roller-skater',cost:4,name:['Roller skater','滾軸溜冰小將'],art:`
+  <path d="M22 28q0-18 26-18t26 18z" fill="#83c6ca" stroke="#487d90"/>
+  <path d="M33 25q0-9 8-12m22 12q0-9-8-12M23 28h50" fill="none" stroke="#487d90"/>
+  <path d="M25 29l8 8 7-7m31-1-8 8-7-7" fill="none" stroke="#e08194"/>
+  <path d="M26 80l22 5 22-5-5 13H31z" fill="#83c6ca" stroke="#487d90"/>
+  <path d="M35 91l5-6 5 5 6-5 5 5 5-5" fill="none" stroke="#f7e9af"/>
+ `},
+ {id:'dumpling',cost:3,name:['Dumpling buddy','餃子伙伴'],art:`
+  <path d="M19 29q3-12 8-11 2-8 8-6 5-8 13-4 8-4 13 4 6-2 8 6 5-1 8 11-29 9-58 0z" fill="#f7e6bd" stroke="#ae8765"/>
+  <path d="M25 26l5-6m7 3 2-7m9 6v-8m9 9-2-7m16 10-5-6" stroke="#c6a17a"/>
+  <path d="M29 79q19 13 38 0-2 14-19 15T29 79z" fill="#f7e6bd" stroke="#ae8765"/>
+  <path d="M44 88q-9-4-7-8 7 0 9 7 5-8 12-6-1 6-11 8z" fill="#8abf8b" stroke="#538263" stroke-width="1.3"/>
+ `},
+ {id:'crab',cost:5,name:['Rockpool crab','潮池小螃蟹'],art:`
+  <path d="M26 26l-7-9q-7 3-12-4-2-5 1-8l5 5 1-7q9 1 8 10l10 11m38 2 7-9q7 3 12-4 2-5-1-8l-5 5-1-7q-9 1-8 10L64 24" fill="#f39183" stroke="#ad5758"/>
+  <path d="M25 29q4-16 23-16t23 16z" fill="#f39183" stroke="#ad5758"/>
+  <path d="M39 17l-2-6m20 6 2-6" stroke="#ad5758"/>
+  <g fill="#fff2dc" stroke="#ad5758"><circle cx="37" cy="10" r="4"/><circle cx="59" cy="10" r="4"/></g>
+  <path d="M26 80q22 12 44 0l-5 10-17 4-17-4z" fill="#f3b09c" stroke="#ad5758"/>
+  <path d="M35 87h26m-19 4h12" stroke="#d78678" stroke-width="1.5"/>
+ `},
+ {id:'builder',cost:4,name:['Little builder','小小建築工'],art:`
+  <path d="M23 25q2-16 25-16t25 16z" fill="#f2cb69" stroke="#9a6b3d"/>
+  <path d="M41 24v-9q0-8 7-8t7 8v9" fill="#ffe197" stroke="#9a6b3d"/>
+  <path d="M20 24h56q4 0 4 4t-4 4H20q-4 0-4-4t4-4z" fill="#f2cb69" stroke="#9a6b3d"/>
+  <path d="M27 78l21 7 21-7-4 15H31z" fill="#ee9e65" stroke="#a76c48"/>
+  <path d="M33 83l11 6m19-6-11 6" stroke="#fae9b2" stroke-width="3"/>
+ `}
 ];
 const challenges = {
   addition: {
