@@ -5,6 +5,14 @@ const pick=(x,zh)=>Array.isArray(x)?x[zh?1:0]:String(x??'');
 const shown=new Map();
 const edits=[
  ['Write the numeral:','Write the number:'],['Write the numeral shown','Write the number shown'],
+ ['Write your own columns on paper.','Line up the place values as you calculate.'],
+ ['Write the column on paper, then record both parts.','Use column division. Enter the quotient and remainder.'],
+ ['Explain the places on paper.','Think about the value of each digit as you multiply.'],
+ ['After making your own estimate on paper,','After making your own estimate,'],
+ ['在紙上自行列直式。','計算時對齊數位。'],
+ ['先在紙上寫直式，再記兩項。','用直式除法，填寫商和餘數。'],
+ ['在紙上說明各數位。','相乘時想想各數字的數值。'],
+ ['先在紙上自作估計','先自行估計'],
  ['from least to greatest','from smallest to largest'],['from greatest to least','from largest to smallest'],
  ['least-to-greatest','smallest-to-largest'],['greatest-to-least','largest-to-smallest'],
  ['State the','Write the'],['State whether','Choose whether'],['Determine the','Find the'],

@@ -33,5 +33,30 @@ for(const lang of ['en','zh'])await test(`P2 parent tools ${lang}`,async()=>{
  [w,d]=await load('p2-learn.html',{...q,learner:'2'});
  A(!field().value,'observation is isolated to the original pupil');
 });
+for(const lang of ['en','zh'])await test(`P3 division independently ${lang}`,async()=>{
+ const route={lang,learner:lang==='en'?'1':'2',path:'division',lesson:'p3-shareplaces'};
+ const [w,d]=await load('p3-learn.html',{...route,stage:'learn'});
+ const task=d.querySelector('[data-offscreen-activity]');
+ A(task&&!visible(task),'practical activity is optional');
+ A(visible(d.querySelector('.mq-worked-example')),'worked example is available');
+ A(visible(d.querySelector('main > .mq-simple-next')),'the online next step is visible');
+ d.querySelector('.mq-more').open=true;
+ d.querySelector('.mq-parent-open').click();
+ d.querySelector('.mq-parent-practical').click();
+ A(visible(task),'adult can still reach the practical activity');
+ d.querySelector('.mq-parent-close').click();
+ A(!visible(task),'returning to the pupil view hides it');
+
+ const [work,practice]=await load('p3-learn.html',{...route,stage:'together'});
+ const q=work.MathQuizP3Learn.lesson.together[0];
+ const form=practice.querySelector(`form[data-question="${q.id}"]`);
+ const prompt=practice.querySelector(`#item-${q.id} .mq-question-text`);
+ A(!/on paper|在紙上/.test(prompt.textContent),'division prompt only asks for the online answers');
+ q.answer.split(',').forEach((part,index)=>{form.querySelectorAll('[name="part"]')[index].value=part;});
+ form.requestSubmit();
+ A(work.MathQuizP3Learn.store.state.attempts[q.id]?.first?.answer===q.answer,'answer is recorded with the help field blank');
+ await new Promise(resolve=>setTimeout(resolve,50));
+ A(visible(practice.querySelector('.mq-pager-bottom')),'next online question is reachable');
+});
 }finally{undirty();f.src='about:blank';for(const k of Object.keys(localStorage).filter(testKey))if(!(k in before))localStorage.removeItem(k);for(const[k,v]of Object.entries(before))if(testKey(k))localStorage.setItem(k,v);const after=snap();R.normalUnchanged=Object.keys({...before,...after}).filter(k=>!testKey(k)).every(k=>before[k]===after[k]);R.restored=Object.keys({...before,...after}).filter(testKey).every(k=>before[k]===after[k]);R.done=true;document.querySelector('#summary').textContent=R.cases.length+' cases; '+R.cases.filter(c=>!c.pass).length+' failed';}
 })();
