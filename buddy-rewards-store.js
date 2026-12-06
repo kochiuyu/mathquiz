@@ -1,10 +1,10 @@
-/* Lifetime stars unlock permanent looks. Wallets with challenge credits use v3 so older clients preserve the new credits. */
+/* Lifetime stars unlock permanent looks. New credit formats protect credits from older open tabs. */
 ((root)=>{'use strict';const Data=root.MathQuizBuddyRewardData||(typeof require==='function'?require('./buddy-rewards-data.js'):null),KEY='mathquiz-buddy-rewards-v1',MAX=1048576;
 const emptyProfile=()=>({credits:[],owned:['plain'],equipped:'plain'}),empty=()=>({version:2,profiles:[emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile()]}),slot=i=>Number.isInteger(i)&&i>=0&&i<9;
 const challengeCredit=id=>'challenge:'+id;
-function allowed(){return new Set([...Data.credits(),...Object.keys(Data.challenges).map(challengeCredit)]);}
+function allowed(){return new Set([...Data.credits(),...[...Object.keys(Data.challenges),...Data.lessonChallengeIds()].map(challengeCredit)]);}
 function clean(raw,valid,shared=false){
- if(!raw||![1,2,3].includes(raw.version)||!Array.isArray(raw.profiles))return null;
+ if(!raw||![1,2,3,4].includes(raw.version)||!Array.isArray(raw.profiles))return null;
  const unique=list=>[...new Set((Array.isArray(list)?list:[]).filter(k=>typeof k==='string'&&valid.has(k)))];
  const credits=shared?unique(raw.credits??raw.profiles.flatMap(p=>Array.isArray(p?.credits)?p.credits:[])):null;
  const profiles=[0,1,2,3,4,5,6,7,8].map(i=>{
@@ -16,7 +16,7 @@ function clean(raw,valid,shared=false){
   p.equipped=p.owned.includes(r.equipped)?r.equipped:'plain';
   return p;
  });
- return {version:raw.version===3?3:2,profiles,...(shared?{credits}:{})};
+ return {version:Math.max(raw.version,2),profiles,...(shared?{credits}:{})};
 }
 function keys(view){const valid=allowed(),out=new Set();for(const row of view?.lessons||[]){for(const stage of ['together','easy','normal','difficult'])if((stage==='together'?row.together:row.levels?.[stage])===true){const k=`${row.year}:${row.topic}:${row.id}:${stage}`;if(valid.has(k))out.add(k);}}return [...out];}
 function create(storage,test=false){const shared=root.MathQuizSharedProgress,legacyKey=test?'mathquiz-buddy-rewards-test-v1':KEY,key=shared?.key(legacyKey)||legacyKey;const initial=()=>({...empty(),...(shared?{credits:[]}:{})});let state=initial(),available=true,notice='',corrupt=false;
@@ -28,17 +28,18 @@ function create(storage,test=false){const shared=root.MathQuizSharedProgress,leg
   const newKeys=keys.filter(key=>!credits.includes(key));
   if(!newKeys.length)return{ok:true,added:0,...view(i)};
   const next=JSON.parse(JSON.stringify(state));
-  if(version)next.version=version;
+  if(version)next.version=Math.max(next.version,version);
   (next.credits||next.profiles[i].credits).push(...newKeys);
   const ok=commit(next);
   return{ok,added:ok?newKeys.length:0,...view(i)};
  }
  load();return{key,get available(){return available;},get notice(){return notice;},get corrupt(){return corrupt;},reload:load,view,
  sync(i,progress){if(!slot(i)||!load())return{ok:false,added:0,...view(i)};return addCredits(i,keys(progress));},
- hasChallenge(i,id){return view(i).credits.includes(challengeCredit(id));},
+ hasChallenge(i,id){return (state.credits||state.profiles[slot(i)?i:0].credits).includes(challengeCredit(id));},
  answerChallenge(i,id,answer){
-  if(!slot(i)||!Object.hasOwn(Data.challenges,id)||Data.challenges[id].answer!==answer||!load())return{ok:false,added:0,...view(i)};
-  return addCredits(i,[challengeCredit(id)],3);
+  const question=Data.challenge(id);
+  if(!slot(i)||!question||question.answer!==answer||!load())return{ok:false,added:0,...view(i)};
+  return addCredits(i,[challengeCredit(id)],Object.hasOwn(Data.challenges,id)?3:4);
  },
  unlock(i,id){if(!slot(i)||!load())return{ok:false,reason:'saving',...view(i)};const look=Data.looks.find(x=>x.id===id);if(!look)return{ok:false,reason:'look',...view(i)};const p=state.profiles[i];if(p.owned.includes(id))return this.wear(i,id);if((state.credits||p.credits).length<look.cost)return{ok:false,reason:'stars',...view(i)};const next=JSON.parse(JSON.stringify(state));next.profiles[i].owned.push(id);next.profiles[i].equipped=id;const ok=commit(next);return{ok,reason:ok?'':'saving',...view(i)};},
  purchase(i,id){return this.unlock(i,id);},

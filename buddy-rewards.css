@@ -171,6 +171,8 @@
     cursor: pointer;
   }
   .buddy-home-challenge > p { margin: 0 0 8px; }
+  .buddy-challenge-prompt { white-space: pre-line; }
+  .buddy-challenge-proposal { font-weight: 650; }
   .buddy-lesson-help:not([hidden]) {
     display: inline-flex;
     align-items: center;

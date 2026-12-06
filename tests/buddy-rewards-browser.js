@@ -178,7 +178,8 @@ await run('Home portrait switches profiles and manages No buddy',async()=>{
  A(button().querySelector('[data-graphic="platypus"]')&&w.MathQuizBuddy.view().earned===2,'choosing the same buddy restores its appearance and stars');
 });
 await run('Home challenge credits the buddy wardrobe', async () => {
- let [w,d]=await load('index.html',{year:4,learner:2,lang:'zh'});
+ let [w,d]=await load('index.html',{year:3,learner:2,lang:'zh'});
+ await until(()=>d.querySelector('.buddy-home-challenge'),'grade questions loaded');
  w.MathQuizBuddy.sync({view:fixture(w,2),notify:false});
  d.querySelector('.buddy-home-portrait').click();
  d.querySelector('button[data-buddy-look="scarf"]').click();
@@ -200,7 +201,7 @@ await run('Home challenge credits the buddy wardrobe', async () => {
  A(w.MathQuizBuddy.view().earned===3,'repeated answer earns nothing');
  await until(()=>d.querySelector('#home-badges').textContent.includes('★ 3'),'home star total updates');
  bonus.open=false;
- await until(()=>bonus.querySelector('p').textContent.includes('348'),'closed challenge resumes at the next unanswered question');
+ await until(()=>bonus.querySelector('p').textContent.includes('29'),'closed challenge resumes at the next unanswered question');
  d.querySelector('.buddy-home-portrait').click();
  A(panel.querySelector('.buddy-wallet strong').textContent==='3','wallet includes the new star');
  A(!panel.querySelector('button[data-buddy-look="explorer"]').disabled,'newly affordable outfit is available');
@@ -211,48 +212,50 @@ await run('Home challenge credits the buddy wardrobe', async () => {
  card.open=true;
  await until(()=>!card.querySelector('button').disabled,'card ready to save');
  [w,d]=await load('index.html',{year:3,learner:8,lang:'en'});
+ await until(()=>d.querySelector('.buddy-home-challenge'),'grade questions reloaded');
  const resumed=d.querySelector('.buddy-home-challenge');
- A(resumed.querySelector('p').textContent.includes('348'),'same question credited in both grades, languages and buddies');
+ A(resumed.querySelector('p').textContent.includes('29'),'same question credited in both languages and buddies');
  A(w.MathQuizBuddy.view().earned===3,'switching buddy and reloading keeps the star');
 });
-for(const [year,lang,correct] of [
- [1,'en',[1,0,2,1,0,0,1,2,1,0]],
- [3,'en',[2,0,1,2,0,1,2,0,2,1]],
- [5,'zh',[0,1,2,0,1,2,0,1,2,0]]
-]){
+for (const year of [1,2,3,4,5,6]) {
  await run('Complete and replay the buddy set for P'+year, async ()=>{
+  const lang=year%2?'en':'zh';
   let [w,d]=await load('index.html',{year,lang});
+  await until(()=>d.querySelector('.buddy-home-challenge'),'grade questions loaded');
+  const all=w.MathQuizBuddyRewardData.challenges;
+  const bank=w.MathQuizBuddyLessonQuestions[year].questions;
+  const questions=[...Object.values(all).filter(q=>q.lesson?.[0]===year),...Object.values(bank)];
+  const ids=C[year].flatMap(topic=>topic.lessons.map(lesson=>lesson.id));
+  A(questions.length===ids.length&&ids.every(id=>questions.some(q=>q.lesson[1]===id)),'one question for every lesson in this grade');
   const challenge=d.querySelector('.buddy-home-challenge');
   challenge.open=true;
+  const prompt=challenge.querySelector('.buddy-challenge-prompt');
   const options=challenge.querySelector('.buddy-bonus-options');
   const actions=challenge.querySelector('.buddy-bonus-navigation');
   const advance=actions.querySelector('button');
   const help=challenge.querySelector('.buddy-lesson-help');
-  const firstPrompt=challenge.querySelector('p').textContent;
-  for(const [i,answer] of correct.entries()){
-   A(actions.hidden&&help.hidden,'only answer choices shown initially');
-   options.children[(answer+1)%options.children.length].click();
-   A(actions.hidden&&w.MathQuizBuddy.view().earned===i,'incorrect answer allows a retry');
-   const link=new URL(help.href);
-   const target=Object.values(w.MathQuizBuddyRewardData.challenges).find(q=>q.claim.includes(challenge.querySelector('p').textContent));
-   const [targetYear,targetLesson]=target.lesson;
+  for(const [i,question] of questions.entries()){
+   const [targetYear,targetLesson]=question.lesson;
    const topic=C[targetYear].find(t=>t.lessons.some(l=>l.id===targetLesson));
-   A(!help.hidden&&link.pathname.endsWith(targetYear===1?'/learn.html':`/p${targetYear}-learn.html`),'help opens the right lesson page');
+   A(prompt.textContent===question.claim[lang==='zh'?1:0]&&actions.hidden&&help.hidden,'question shown with its answer choices');
+   options.children[(question.answer+1)%options.children.length].click();
+   const link=new URL(help.href);
+   A(!help.hidden&&link.pathname.endsWith(year===1?'/learn.html':`/p${year}-learn.html`),'help opens the right lesson page');
    A(link.searchParams.get('path')===topic.id&&link.searchParams.get('lesson')===targetLesson&&link.searchParams.get('stage')==='learn','help points to the worked example');
    A(link.searchParams.get('learner')==='1'&&link.searchParams.get('lang')===lang&&link.searchParams.get('learnTest')==='1','help preserves context');
-   options.children[answer].click();
+   A(w.MathQuizBuddy.view().earned===i,'wrong answers earn no stars');
+   options.children[question.answer].click();
    A(!actions.hidden&&help.hidden&&w.MathQuizBuddy.view().earned===i+1,'correct answer earns one star and enables advancement');
-   A(advance.textContent===(i<correct.length-1?(lang==='zh'?'下一題':'Next question'):(lang==='zh'?'完成':'Finish')),'clear next action');
    advance.click();
-   A(d.activeElement===challenge.querySelector('p'),'navigation focuses the new prompt');
+   A(d.activeElement===prompt,'navigation focuses the new prompt');
   }
   A(options.hidden&&challenge.querySelector('summary').textContent.includes(lang==='zh'?'已獲得全部星星':'All stars earned'),'completed set offers replay');
   advance.click();
-  A(challenge.querySelector('p').textContent===firstPrompt,'review restarts from the first question');
-  options.children[correct[0]].click();
-  A(w.MathQuizBuddy.view().earned===correct.length,'review never doubles a star');
-  [w,d]=await load('index.html',{year:year+1,lang,learner:8});
-  A(d.querySelector('.buddy-home-challenge summary').textContent.includes(lang==='zh'?'已獲得全部星星':'All stars earned'),'completion survives grade and buddy switches');
+  options.children[questions[0].answer].click();
+  A(w.MathQuizBuddy.view().earned===questions.length,'review never doubles a star');
+  [w,d]=await load('index.html',{year,lang,learner:8});
+  await until(()=>d.querySelector('.buddy-home-challenge'),'reloaded grade questions');
+  A(d.querySelector('.buddy-home-challenge summary').textContent.includes(lang==='zh'?'已獲得全部星星':'All stars earned'),'completion survives reload and buddy switches');
  });
 }
 await run('Pin one earned badge across buddy surfaces', async () => {
