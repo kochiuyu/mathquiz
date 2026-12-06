@@ -2,7 +2,7 @@
  const bank=P1Levels,p=new URLSearchParams(location.search),lang=p.get('lang')==='zh'?'zh':'en',loc=a=>a[lang==='zh'?1:0],t=(en,zh)=>loc([en,zh]);
  const E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const unit=p.get('unit')||'1N1',level=p.get('level')||'normal',set=p.get('set')||'0',view=p.get('view')||'quiz',app=document.getElementById('app');
-const navContext={...(/^[01234567]$/.test(p.get('learner')||'')?{learner:p.get('learner')}:{}),...(p.get('learnTest')==='1'?{learnTest:'1'}:{}),...(p.get('badgeTest')==='1'?{badgeTest:'1'}:{})};
+const navContext={...(/^[012345678]$/.test(p.get('learner')||'')?{learner:p.get('learner')}:{}),...(p.get('learnTest')==='1'?{learnTest:'1'}:{}),...(p.get('badgeTest')==='1'?{badgeTest:'1'}:{})};
  const url=(changes={})=>{const q=new URLSearchParams({lang,unit,level,set,view,...navContext,...changes});return 'p1-levels.html?'+q;};
  document.documentElement.lang=lang==='zh'?'zh-HK':'en';document.querySelector('.brand').href='./?lang='+lang;
  for(const l of ['en','zh'])document.getElementById(l).href=url({lang:l});

@@ -135,7 +135,7 @@
 
   function paintProfile(c, show) {
     const select = document.querySelector('#home-learner, #badge-learner, .mq-person select');
-    if (select && [...select.options].every(option => /^[01234567]$/.test(option.value))) {
+    if (select && [...select.options].every(option => /^[012345678]$/.test(option.value))) {
       for (const option of select.options) {
         if (!profileNames.has(option)) profileNames.set(option, option.textContent);
         const name = show ? profileNames.get(option) : profileLabel(c, Number(option.value));
