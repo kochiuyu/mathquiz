@@ -366,10 +366,11 @@
     }
   }
 
-  function pinArtwork(artwork, id) {
+  function pinArtwork(artwork, id, fullBody = false) {
     if (!id) return artwork;
+    const placement = fullBody ? 'translate(50 87) scale(.24)' : 'translate(65 61) scale(.29)';
     const pin = window.MathQuizBadgeData.seal(id, true)
-      .replace(/^<svg[^>]* style="([^"]*)"[^>]*>/, `<g data-buddy-pin="${id}" transform="translate(65 61) scale(.29)" style="$1">`)
+      .replace(/^<svg[^>]* style="([^"]*)"[^>]*>/, `<g data-buddy-pin="${id}" transform="${placement}" style="$1">`)
       .replace(/<\/svg>$/, '</g>');
     return artwork.replace('</svg>', pin + '</svg>');
   }
