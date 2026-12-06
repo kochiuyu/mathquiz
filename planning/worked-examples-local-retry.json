@@ -1,0 +1,76 @@
+{
+  "cases": [
+    {
+      "name": "P1 relations difference easy en",
+      "pass": true
+    },
+    {
+      "name": "P2 numbers p2-estimate easy en",
+      "pass": true
+    },
+    {
+      "name": "P2 arithmetic p2-roughcheck easy en",
+      "pass": false,
+      "error": "Page readiness timeout; exact final retry passed."
+    },
+    {
+      "name": "P2 change p2-estimatechanges easy en",
+      "pass": true
+    },
+    {
+      "name": "P5 unlike p5-fractionstories easy en",
+      "pass": true
+    },
+    {
+      "name": "P5 product p5-productstories easy en",
+      "pass": true
+    },
+    {
+      "name": "P5 decimalproduct p5-decstories easy en",
+      "pass": true
+    },
+    {
+      "name": "P5 quotient p5-quotientstories easy en",
+      "pass": true
+    },
+    {
+      "name": "P6 division p6-leftovers easy en",
+      "pass": true
+    },
+    {
+      "name": "P6 percentuse p6-percentestimate easy en",
+      "pass": true
+    },
+    {
+      "name": "P6 averages p6-averagebars easy en",
+      "pass": true
+    },
+    {
+      "name": "P1 separate check",
+      "pass": true
+    },
+    {
+      "name": "P2 separate check",
+      "pass": true
+    },
+    {
+      "name": "P3 separate check",
+      "pass": true
+    },
+    {
+      "name": "P4 separate check",
+      "pass": true
+    },
+    {
+      "name": "P5 separate check",
+      "pass": true
+    },
+    {
+      "name": "P6 separate check",
+      "pass": true
+    }
+  ],
+  "done": true,
+  "normalUnchanged": true,
+  "testRestored": true
+}

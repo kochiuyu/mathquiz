@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**6 December 2026: see an example before trying questions.** [Try a lesson](p2-learn.html?path=arithmetic&lesson=p2-carry&stage=easy) · [Review](planning/worked-examples-release.md).
+
+All 468 P1–P6 lessons now have a bilingual, initially open worked example: read the question, follow the explanation and see a labelled answer before “Your turn”. Existing lesson pictures accompany examples where available. Guided practice rehearses its first modelled question; independent practice uses the existing exercise sets. Estimation uses a separate modelled collection or calculation so pupils can keep their own first guess.
+
+Question screens use shorter wording, sentence breaks and answer-format guidance. Column examples show carries/exchanges; P6 equation examples show the solving steps. Separate topic checks retain their independent questions. Existing saved work and buddy rewards keep their original rules.
+
+**Next unfinished step: pupil trials of the example → question handoff and question wording.** Independent language/accessibility review and physical-device/print checks remain pending.
+
+## Previous cumulative-star handoff
+
 **4 December 2026: stars stay when outfits unlock.** [Open MathQuiz](index.html) · [Release](planning/buddy-stars-release.md) · [Evidence](planning/buddy-stars-evidence.json).
 
 Buddy stars now show the pupil’s full earned total. Unlocking or changing outfits never spends stars. Existing 2–5 star values are unlock requirements; five total stars makes all 48 current looks eligible. Existing credits, outfits and saved work are retained, including previously spent stars in the displayed total.

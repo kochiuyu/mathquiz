@@ -1,0 +1,11 @@
+{
+  "cases": [
+    {
+      "name": "P2 arithmetic p2-roughcheck easy en",
+      "pass": true
+    }
+  ],
+  "done": true,
+  "normalUnchanged": true,
+  "testRestored": true
+}
