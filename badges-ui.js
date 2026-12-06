@@ -23,9 +23,27 @@ function arm(){tickAt=Date.now();timer=setTimeout(advance,remain);}
 function advance(){timer=null;showing=null;if(toastEl){toastEl.classList.remove('is-on');toastEl.innerHTML='';}if(queue.length)show(queue.shift());}
 function show(id){const ctx=pageContext(),badge=Data.badges.find(b=>b.id===id);if(!badge){advance();return;}showing=id;remain=6000;const el=host(),zh=ctx.lang==='zh';el.innerHTML=`<div class="badge-toast-card">${Data.seal(id,true)}<div><p class="badge-toast-kicker">${zh?'新徽章':'New badge'}</p><p class="badge-toast-name">${E(L(badge.name,ctx.lang))}</p><p>${E(L(badge.earned,ctx.lang))}</p><p class="badge-toast-actions"><a href="${E(Data.href('progress.html',{},ctx))}">${zh?'查看我的徽章':'See my badges'}</a><button type="button" class="badge-toast-close">${zh?'關閉':'Close'}</button></p></div></div>`;el.classList.add('is-on');el.querySelector('button').onclick=()=>{clearTimeout(timer);timer=null;advance();};try{ensure(ctx).markSeen(toastSlot,[id]);}catch(e){}arm();}
 function enqueue(ids,ctx){toastSlot=[0,1,2,3,4,5].includes(ctx.slot)?ctx.slot:0;const seen=new Set([...queue,showing].filter(Boolean));const fresh=ids.filter(id=>Data.ids.includes(id)&&!seen.has(id));if(!fresh.length)return;try{const known=ensure(ctx).state.profiles[Store.profileIndex(toastSlot)].seenToast;const pending=fresh.filter(id=>!known.includes(id));queue.push(...pending);if(!showing&&queue.length)show(queue.shift());}catch(e){queue.push(...fresh);if(!showing)show(queue.shift());}}
-function sync(opt={}){const ctx=pageContext(),slot=[0,1,2,3,4,5].includes(opt.slot)?opt.slot:ctx.slot;if(!persistable(ctx)){root.MathQuizBuddy?.sync({slot,notify:opt.recordDay===true,handoff:opt.handoff===true});return {awarded:[],skipped:true};}const result=ensure(ctx).evaluate(slot,{recordDay:opt.recordDay===true});root.MathQuizBuddy?.sync({slot,view:result.view,notify:opt.recordDay===true,handoff:opt.handoff===true});const fresh=result.awarded.filter(id=>!result.profile.seenToast.includes(id));if(fresh.length){if(opt.handoff)queueSession(slot,fresh,ctx.test);else enqueue(fresh,Object.assign({},ctx,{slot}));}return result;}
+function sync(opt={}){
+ const ctx=pageContext(),slot=[0,1,2,3,4,5].includes(opt.slot)?opt.slot:ctx.slot;
+ const notify=opt.recordDay===true,handoff=opt.handoff===true;
+ if(!persistable(ctx)){
+  root.MathQuizBuddy?.sync({slot,notify,handoff});
+  return {awarded:[],skipped:true};
+ }
+ const api=ensure(ctx),result=api.evaluate(slot,{recordDay:notify});
+ const fresh=result.awarded.filter(id=>!result.profile.seenToast.includes(id));
+ const reward=root.MathQuizBuddy?.sync({slot,view:result.view,notify,handoff,badgeIds:fresh});
+ const inline=reward?.inlineBadges||[];
+ if(inline.length)api.markSeen(slot,inline);
+ const remaining=fresh.filter(id=>!inline.includes(id));
+ if(remaining.length){
+  if(handoff)queueSession(slot,remaining,ctx.test);
+  else enqueue(remaining,{...ctx,slot});
+ }
+ return result;
+}
 function resetSlot(slot,opt={}){const ctx=pageContext();if(!persistable(ctx))return false;const i=[0,1,2,3,4,5].includes(slot)?slot:[0,1,2,3,4,5].includes(opt.slot)?opt.slot:ctx.slot;const ok=ensure(ctx).reset(i,{waive:opt.waive===true});if(ok)root.MathQuizBuddy?.clearPin?.(root.MathQuizSharedProgress?undefined:i);return ok;}
-function noticeText(lang,api){const zh=lang==='zh';if(!api.available||api.notice==='unavailable'||api.notice==='write')return zh?'暫時未能儲存。你仍可學習，但離開後可能失去進度。':'Saving is unavailable. You can learn now, but this progress may be lost when you leave.';if(api.notice==='read')return zh?'未能讀取已存徽章。本次由頭開始，下一個徽章會儲存新紀錄。':'Saved badges could not be read. This visit starts fresh; your next badge will save a new record.';return zh?'所有學習伙伴共用此瀏覽器上的徽章。清除瀏覽資料會刪除徽章。':'Badges stay in this browser for this learning buddy. They are practice souvenirs, not grades or certificates. Clearing browser data removes them.';}
+function noticeText(lang,api){const zh=lang==='zh';if(!api.available||api.notice==='unavailable'||api.notice==='write')return zh?'暫時未能儲存。你仍可學習，但離開後可能失去進度。':'Saving is unavailable. You can learn now, but this progress may be lost when you leave.';if(api.notice==='read')return zh?'未能讀取已存徽章。本次由頭開始，下一個徽章會儲存新紀錄。':'Saved badges could not be read. This visit starts fresh; your next badge will save a new record.';return zh?'所有學習伙伴共用此瀏覽器上的徽章。清除瀏覽資料會刪除徽章。':'All buddies share the badges saved in this browser. Clearing browser data removes them.';}
 function pathOf(year,lesson){const topic=Data.topics(year).find(t=>t.lessons.some(l=>l.id===lesson));return topic?topic.id:null;}
 function continueHref(year,view,ctx){const bookmark=root.MathQuizPupilNav?.destination(ctx.slot,year,ctx.lang,{learnTest:ctx.test,badgeTest:ctx.badgeTest});if(bookmark?.saved)return bookmark.href;const c=view.cursors[year];if(year===1){const path=c&&pathOf(1,c.lesson);return Data.href('learn.html',path?{path,lesson:c.lesson,stage:c.stage||'learn',...(c.stage==='practice'?{level:c.level||'easy'}:{})}:{},ctx);}const page=`p${year}-learn.html`;if(c&&c.path)return Data.href(page,{path:c.path,lesson:c.lesson,stage:c.stage||'map'},ctx);const first=Data.topics(year)[0];return Data.href(page,first?{path:first.id,stage:'map'}:{},ctx);}
 function badgeYear(b){return b.year||Data.GROUPS[b.id]?.[0]?.[0]||0;}

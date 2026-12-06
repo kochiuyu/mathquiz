@@ -7,9 +7,47 @@ function storage(c){if(c.blocked)return{getItem(){throw Error('blocked')},setIte
 function ensure(c=context()){const mode=String(c.test)+String(c.blocked);if(!cache||cacheMode!==mode){cache=S.create(storage(c),c.test);cacheMode=mode;}return cache;}
 function persist(c){return !c.test||c.testEnabled;}
 function sessionKey(c){return c.test?'mathquiz-buddy-reward-handoff-test-v1':'mathquiz-buddy-reward-handoff-v1';}
-function announce(added,c,handoff){if(!added||Learning?.visible(c)===false)return;if(handoff){try{sessionStorage.setItem(sessionKey(c),JSON.stringify({slot:c.slot,added,at:Date.now()}));}catch(e){}}else{pending={slot:c.slot,added,route:location.pathname+location.search,celebrated:false};schedule();}}
-function takeHandoff(c){try{const key=sessionKey(c),raw=JSON.parse(sessionStorage.getItem(key)||'null');if(!raw)return;if(Date.now()-raw.at>300000||!Number.isInteger(raw.added)||raw.added<1||raw.added>D.credits().length){sessionStorage.removeItem(key);return;}if(raw.slot!==c.slot)return;sessionStorage.removeItem(key);announce(raw.added,c,false);}catch(e){}}
-function sync(opt={}){const c=context(opt.slot);if(!persist(c))return{ok:false,skipped:true,added:0};const result=ensure(c).sync(c.slot,opt.view||B.collect(storage(c),c.slot,c.test));if(result.added&&opt.notify)announce(result.added,c,opt.handoff);schedule();return result;}
+function announce(added,ids,c,handoff){
+ if((!added&&!ids.length)||!isVisible(c)||!document.querySelector('main h1'))return false;
+ if(handoff){
+  try{
+   sessionStorage.setItem(sessionKey(c),JSON.stringify({slot:c.slot,added,ids,at:Date.now()}));
+   return true;
+  }catch{return false;}
+ }
+ const route=location.pathname+location.search;
+ const previous=pending?.slot===c.slot&&pending.route===route?pending:null;
+ pending={slot:c.slot,route,added:(previous?.added||0)+added,ids:[...new Set([...(previous?.ids||[]),...ids])],celebrated:false};
+ schedule();
+ return true;
+}
+function takeHandoff(c){
+ try{
+  const key=sessionKey(c),raw=JSON.parse(sessionStorage.getItem(key)||'null');
+  if(!raw)return;
+  if(Date.now()-raw.at>300000||!Number.isInteger(raw.added)||raw.added<0||raw.added>D.credits().length){
+   sessionStorage.removeItem(key);
+   return;
+  }
+  if(raw.slot!==c.slot)return;
+  sessionStorage.removeItem(key);
+  announce(raw.added,earnedIds(c,raw.ids),c,false);
+ }catch{}
+}
+function sync(opt={}){
+ const c=context(opt.slot);
+ if(!persist(c))return{ok:false,skipped:true,added:0};
+ const result=ensure(c).sync(c.slot,opt.view||B.collect(storage(c),c.slot,c.test));
+ const ids=opt.notify?earnedIds(c,opt.badgeIds):[];
+ const accepted=opt.notify&&announce(result.added,ids,c,opt.handoff);
+ schedule();
+ return {...result,inlineBadges:accepted?ids:[]};
+}
+function earnedIds(c,ids){
+ if(!Array.isArray(ids)||!ids.length)return [];
+ const earned=earnedBadges(c);
+ return [...new Set(ids.filter(id=>Object.hasOwn(earned,id)))];
+}
 function earnedBadges(c){
  return c.badgesBlocked?{}:B.readProfile?.(storage(c),c.slot,c.test)?.earned||{};
 }
@@ -124,8 +162,12 @@ function paint(){
  }
  const main=document.querySelector('main');
  if(pending&&(!show||pending.slot!==c.slot||pending.route!==location.pathname+location.search))pending=null;
+ if(pending){
+  pending.ids=earnedIds(c,pending.ids);
+  if(!pending.added&&!pending.ids.length)pending=null;
+ }
  const rewardArt=pending?preview(c.slot,v.equipped,pin,pending.celebrated?'wave':'standing'):'';
- Learning?.paintReward(main,c,rewardArt,pending,paint);
+ Learning?.paintReward(main,c,rewardArt,pending,paint,pin,id=>changePin(c,id));
  if(c.test&&c.testEnabled)for(const anchor of document.querySelectorAll('a[href]')){const u=new URL(anchor.href,location.href);if(u.origin===location.origin&&u.searchParams.get('learnTest')==='1'&&!u.searchParams.has('buddyTest')){u.searchParams.set('buddyTest','1');anchor.href=u.href;}}
 }
 function schedule(){if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{scheduled=false;paint();});}
