@@ -171,13 +171,19 @@
     let portrait = actions.querySelector('.buddy-home-portrait');
     if (!portrait) {
       portrait = make('button', 'buddy-home-portrait');
-      portrait.setAttribute('aria-label', translate(c, 'My buddy', '我的伙伴'));
       portrait.setAttribute('aria-haspopup', 'dialog');
+      portrait.setAttribute('aria-controls', 'buddy-panel');
       portrait.onclick = () => MathQuizBuddy.open(portrait);
       actions.append(portrait);
     }
-    paintArtwork(portrait, artwork);
-    portrait.hidden = !show;
+    const label = show ? translate(c, 'My buddy', '我的伙伴') : translate(c, 'Choose a buddy', '選擇伙伴');
+    portrait.setAttribute('aria-label', label);
+    portrait.classList.toggle('is-quiet', !show);
+    if (show) paintArtwork(portrait, artwork);
+    else if (portrait.textContent !== label || portrait.firstElementChild) {
+      portrait.textContent = label;
+      lastArtwork.delete(portrait);
+    }
   }
 
   function paintArtwork(container, artwork) {
@@ -301,7 +307,7 @@
     const show = visible(c);
     document.body.toggleAttribute('data-buddy-quiet', !show);
     paintHome(c, show, artwork);
-    const setting = document.querySelector('.mq-home-hero > div:first-child, .badge-hero > div, .mq-more, .mq-unified-more');
+    const setting = document.querySelector('.badge-hero > div, .mq-more, .mq-unified-more');
     paintSetting(setting, c, show, refresh);
     paintProfile(c, show);
     paintGuide(document.querySelector('.mq-worked-example'), c, show, artwork, name);
@@ -532,5 +538,5 @@
     return section;
   }
 
-  window.MathQuizBuddyLearning = {key, visible, paint, paintArtwork, paintReward, pinKey, pinned, savePin, pinArtwork, badgePicker, paintBadgeCards, bonus, milestone};
+  window.MathQuizBuddyLearning = {key, visible, setVisible, paint, paintArtwork, paintReward, pinKey, pinned, savePin, pinArtwork, badgePicker, paintBadgeCards, bonus, milestone};
 })();

@@ -40,8 +40,43 @@ function restoreFocus(){
 }
 function closePanel(){if(dialog?.open)dialog.close();restoreFocus();}
 function getDialog(){if(dialog)return dialog;dialog=document.createElement('dialog');dialog.id='buddy-panel';dialog.className='buddy-panel';dialog.setAttribute('aria-labelledby','buddy-title');document.body.append(dialog);dialog.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();closePanel();}});dialog.addEventListener('close',restoreFocus);dialog.addEventListener('click',e=>{const close=e.target.closest('[data-buddy-close]');if(close){closePanel();return;}const button=e.target.closest('button[data-buddy-look]');if(!button)return;const c=context();if(!persist(c)){renderDialog('saving');return;}const api=ensure(c),id=button.dataset.buddyLook,result=api.view(c.slot).owned.includes(id)?api.wear(c.slot,id):api.unlock(c.slot,id);renderDialog(result.ok?'changed':result.reason||'saving');paint();dialog.querySelector('#buddy-current')?.focus();});return dialog;}
-function renderDialog(message=''){const c=context(),zh=c.lang==='zh',T=(a,b)=>zh?b:a,L=x=>x[zh?1:0],api=ensure(c),v=api.view(c.slot),el=getDialog();if(!persist(c))v.available=false;const pin=currentPin(c),artwork=preview(c.slot,v.equipped,pin,'standing');const current=D.looks.find(x=>x.id===v.equipped)||D.looks[0];
- el.innerHTML=`<header class="buddy-panel-head"><h2 id="buddy-title">${T('My buddy','我的伙伴')}</h2><button type="button" data-buddy-close aria-label="${T('Close buddy panel','關閉伙伴面板')}">${T('Close','關閉')}</button></header><section class="buddy-hero"><div class="buddy-portrait" aria-hidden="true">${artwork}</div><div><h3>${L(names[c.slot])}</h3><p>${T('Let’s try a set together!','一起試做一組吧！')}</p><p class="buddy-wallet" role="status" aria-live="polite"><span aria-hidden="true">★</span> <strong>${v.earned}</strong> ${T('stars','星星')}</p><p id="buddy-current" tabindex="-1">${T('Wearing: ','現在穿戴：')}${L(current.name)}</p></div></section><p class="buddy-rule">${T('Finish a set: +1 ★. Stars stay.','完成一組：+1 ★。星星不會扣除。')}</p><p class="buddy-message" role="status">${message==='pin-error'?T('Could not save the badge choice.','未能儲存徽章設定。'):message==='changed'?T('New look!','新造型！'):message?T('Could not save that look. Keep learning and try again.','未能儲存造型。繼續學習，稍後再試。'):!v.available?T('Buddy looks are unavailable. You can keep learning.','暫時未能儲存伙伴造型，你仍可繼續學習。'):''}</p><div class="buddy-looks">${D.looks.map(look=>{const owned=v.owned.includes(look.id),wearing=look.id===v.equipped,label=wearing?T('Wearing','穿戴中'):owned?T('Wear','穿戴'):T('Unlock','解鎖');return`<article class="buddy-look${wearing?' is-wearing':''}" data-look-card="${look.id}"><div class="buddy-look-art" aria-hidden="true">${preview(c.slot,look.id,'','standing')}</div><h3>${L(look.name)}</h3><p>${look.cost?(owned?T('Unlocked','已解鎖'):T('Unlock at ','累積 ')+look.cost+T(' ★',' ★ 解鎖')):T('Free','免費')}</p><button type="button" data-buddy-look="${look.id}" ${wearing||!v.available||(!owned&&v.earned<look.cost)?'disabled':''}>${label}</button></article>`;}).join('')}</div><footer class="buddy-panel-foot"><button type="button" class="buddy-return" data-buddy-close>${T('Back to learning','返回學習')}</button></footer><details class="buddy-about"><summary>${T('About stars','關於星星')}</summary><p>${T('Try together and lesson practice earn one star per finished set. Each set earns stars once; saved lesson practice counts too. Other practice banks and adult notes do not earn stars.','一起試和課節練習每完成一組可獲一粒星。每組只獲星一次，已存課節練習也計算。其他題庫和成人筆記不獲星。')}</p><p>${T('Reach the star total to unlock a look. Stars are never spent, and unlocked looks stay with this buddy on this browser. Dressing up does not change maths results.','累積所需星星即可解鎖造型，不會扣星。已解鎖造型按伙伴儲存在此瀏覽器，更換造型不會改變數學紀錄。')}</p></details>`;
+function homeChooser(c,el,show,temporary){
+ const T=(en,zh)=>c.lang==='zh'?zh:en;
+ const label=document.createElement('label');
+ label.className='buddy-setting buddy-panel-choice';
+ const text=document.createElement('span');
+ text.textContent=T('Change buddy','更換伙伴');
+ const select=document.createElement('select');
+ select.id='buddy-home-choice';
+ for(const [slot,name] of names.entries())select.add(new Option(name[c.lang==='zh'?1:0],String(slot)));
+ select.add(new Option(T('No buddy','不用學習伙伴'),'off'));
+ select.value=show?String(c.slot):'off';
+ label.append(text,select);
+ el.querySelector('.buddy-panel-head').after(label);
+ if(temporary){
+  const note=document.createElement('p');
+  note.className='buddy-choice-note';
+  note.setAttribute('role','status');
+  note.textContent=T('This choice applies to this page.','此設定僅適用於本頁。');
+  label.after(note);
+ }
+ select.onchange=()=>{
+  const off=select.value==='off';
+  if(!off)root.MathQuizHome.selectPupil(Number(select.value));
+  const current=context();
+  const saved=Learning.visible(current)===!off||Learning.setVisible(current,!off);
+  paint();
+  renderDialog('',!saved);
+  el.querySelector('#buddy-home-choice').focus();
+ };
+}
+function renderDialog(message='',temporary=false){const c=context(),zh=c.lang==='zh',T=(a,b)=>zh?b:a,L=x=>x[zh?1:0],api=ensure(c),v=api.view(c.slot),el=getDialog();if(!persist(c))v.available=false;const pin=currentPin(c),artwork=preview(c.slot,v.equipped,pin,'standing');const current=D.looks.find(x=>x.id===v.equipped)||D.looks[0];
+ el.innerHTML=`<header class="buddy-panel-head"><h2 id="buddy-title">${T('My buddy','我的伙伴')}</h2><button type="button" data-buddy-close aria-label="${T('Close buddy panel','關閉伙伴面板')}">${T('Close','關閉')}</button></header>`;
+ const home=Boolean(root.MathQuizHome?.selectPupil&&Learning);
+ const show=isVisible(c);
+ if(home)homeChooser(c,el,show,temporary);
+ if(!show)return;
+ el.insertAdjacentHTML('beforeend',`<section class="buddy-hero"><div class="buddy-portrait" aria-hidden="true">${artwork}</div><div><h3>${L(names[c.slot])}</h3><p>${T('Let’s try a set together!','一起試做一組吧！')}</p><p class="buddy-wallet" role="status" aria-live="polite"><span aria-hidden="true">★</span> <strong>${v.earned}</strong> ${T('stars','星星')}</p><p id="buddy-current" tabindex="-1">${T('Wearing: ','現在穿戴：')}${L(current.name)}</p></div></section><p class="buddy-rule">${T('Finish a set: +1 ★. Stars stay.','完成一組：+1 ★。星星不會扣除。')}</p><p class="buddy-message" role="status">${message==='pin-error'?T('Could not save the badge choice.','未能儲存徽章設定。'):message==='changed'?T('New look!','新造型！'):message?T('Could not save that look. Keep learning and try again.','未能儲存造型。繼續學習，稍後再試。'):!v.available?T('Buddy looks are unavailable. You can keep learning.','暫時未能儲存伙伴造型，你仍可繼續學習。'):''}</p><div class="buddy-looks">${D.looks.map(look=>{const owned=v.owned.includes(look.id),wearing=look.id===v.equipped,label=wearing?T('Wearing','穿戴中'):owned?T('Wear','穿戴'):T('Unlock','解鎖');return`<article class="buddy-look${wearing?' is-wearing':''}" data-look-card="${look.id}"><div class="buddy-look-art" aria-hidden="true">${preview(c.slot,look.id,'','standing')}</div><h3>${L(look.name)}</h3><p>${look.cost?(owned?T('Unlocked','已解鎖'):T('Unlock at ','累積 ')+look.cost+T(' ★',' ★ 解鎖')):T('Free','免費')}</p><button type="button" data-buddy-look="${look.id}" ${wearing||!v.available||(!owned&&v.earned<look.cost)?'disabled':''}>${label}</button></article>`;}).join('')}</div><footer class="buddy-panel-foot"><button type="button" class="buddy-return" data-buddy-close>${T('Back to learning','返回學習')}</button></footer><details class="buddy-about"><summary>${T('About stars','關於星星')}</summary><p>${T('Try together and lesson practice earn one star per finished set. Each set earns stars once; saved lesson practice counts too. Other practice banks and adult notes do not earn stars.','一起試和課節練習每完成一組可獲一粒星。每組只獲星一次，已存課節練習也計算。其他題庫和成人筆記不獲星。')}</p><p>${T('Reach the star total to unlock a look. Stars are never spent, and unlocked looks stay with this buddy on this browser. Dressing up does not change maths results.','累積所需星星即可解鎖造型，不會扣星。已解鎖造型按伙伴儲存在此瀏覽器，更換造型不會改變數學紀錄。')}</p></details>`);
  if(Learning){
   const extras=document.createElement('div');extras.className='buddy-extras';
   extras.append(Learning.badgePicker(c,earnedBadges(c),pin,go('progress.html',c,{year:c.year}),id=>{
@@ -54,14 +89,14 @@ function renderDialog(message=''){const c=context(),zh=c.lang==='zh',T=(a,b)=>zh
   el.querySelector('.buddy-rule').after(extras);
  }
 }
-function open(button){if(!isVisible(context()))return;opener=button||document.activeElement;sync();renderDialog();const el=getDialog();if(!el.open)el.showModal();el.querySelector('[data-buddy-close]')?.focus();}
+function open(button){if(!isVisible(context())&&!button?.matches('.buddy-home-portrait'))return;opener=button||document.activeElement;sync();renderDialog();const el=getDialog();if(!el.open)el.showModal();el.querySelector('[data-buddy-close]')?.focus();}
 function paint(){
  const c=context(),stamp=String(c.test)+String(c.blocked)+c.slot;
  if(stamp!==paintedContext){paintedContext=stamp;sync({slot:c.slot});}
  const v=ensure(c).view(c.slot),zh=c.lang==='zh',show=isVisible(c),pin=currentPin(c),artwork=preview(c.slot,v.equipped,pin);
  Learning?.paint(c,artwork,names[c.slot][zh?1:0],paint);
  Learning?.paintBadgeCards(c,show,pin,id=>changePin(c,id));
- if(!show&&dialog?.open)closePanel();
+ if(!show&&dialog?.open&&!root.MathQuizHome?.selectPupil)closePanel();
  const badgeHero=document.querySelector('.badge-hero>div');
  if(badgeHero&&!document.querySelector('#badge-buddy')){
   const button=document.createElement('button');button.type='button';button.id='badge-buddy';button.className='buddy-open';badgeHero.append(button);
@@ -93,6 +128,6 @@ function paint(){
  if(c.test&&c.testEnabled)for(const anchor of document.querySelectorAll('a[href]')){const u=new URL(anchor.href,location.href);if(u.origin===location.origin&&u.searchParams.get('learnTest')==='1'&&!u.searchParams.has('buddyTest')){u.searchParams.set('buddyTest','1');anchor.href=u.href;}}
 }
 function schedule(){if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{scheduled=false;paint();});}
-function boot(){sync();const c=context();paintedContext=String(c.test)+String(c.blocked)+c.slot;takeHandoff(c);paint();new MutationObserver(schedule).observe(document.body,{childList:true,subtree:true});addEventListener('storage',e=>{if(e.key===ensure().key){ensure().reload();paint();if(dialog?.open)renderDialog();}else if(e.key===Learning?.key(context()))paint();else if(e.key===Learning?.pinKey(context())||e.key===B.testKey(B.key,context().test)){paint();if(dialog?.open)renderDialog();}});}
+function boot(){sync();const c=context();paintedContext=String(c.test)+String(c.blocked)+c.slot;takeHandoff(c);paint();new MutationObserver(schedule).observe(document.body,{childList:true,subtree:true});addEventListener('storage',e=>{if(e.key===ensure().key){ensure().reload();paint();if(dialog?.open)renderDialog();}else if(e.key===Learning?.key(context())){paint();if(dialog?.open)renderDialog();}else if(e.key===Learning?.pinKey(context())||e.key===B.testKey(B.key,context().test)){paint();if(dialog?.open)renderDialog();}});}
 root.MathQuizBuddy={sync,decorate,open,context,clearPin,view:()=>ensure().view(context().slot)};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
 })(typeof window!=='undefined'?window:globalThis);
