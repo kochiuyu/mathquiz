@@ -1,4 +1,4 @@
-/* Pupil-facing buddy controls. Practice and its rewards use the native lesson records. */
+/* Pupil-facing buddy controls, examples and challenges. */
 (() => {
   'use strict';
   const settingsPrefix = 'mathquiz-buddy-visible-';
@@ -7,58 +7,7 @@
   const profileNames = new WeakMap();
   const guides = new WeakMap();
   let guideSession;
-  const bonusQuestions = [
-    {
-      claim: ['I think 8 + 5 = 12. Which number should I write?', '我覺得 8 + 5 = 12。我應該寫哪個數？'],
-      options: ['12', '13', '14'],
-      answer: 1,
-      reason: ['8 + 2 makes 10. Add the remaining 3 to get 13.', '8 加 2 等於 10，再加餘下的 3，得 13。']
-    },
-    {
-      claim: ['I think 24 × 3 = 612. Which answer should I write?', '我覺得 24 × 3 = 612。我應該寫哪個答案？'],
-      options: ['612', '62', '72'],
-      answer: 2,
-      reason: ['Multiply 20 and 4 by 3 separately, then add 60 and 12.', '把 20 和 4 分別乘 3，再把 60 和 12 相加。']
-    },
-    {
-      claim: ['I think half of 3/4 is 3/2. Which fraction should I write?', '我覺得 3/4 的一半是 3/2。我應該寫哪個分數？'],
-      options: ['3/8', '3/4', '3/2'],
-      answer: 0,
-      reason: ['Half of 3/4 is 3/4 × 1/2, which gives 3/8.', '3/4 的一半是 3/4 × 1/2，得 3/8。']
-    }
-  ];
-  const triangleQuestions = {
-    'p3-trianglesides': {
-      claim: ['I think a triangle with three equal sides can only be called equilateral. Which names fit?', '我覺得三邊相等的三角形只能叫等邊三角形。哪些名稱合適？'],
-      options: [['Equilateral only', '只有等邊'], ['Equilateral and isosceles', '等邊和等腰']],
-      answer: 1,
-      reason: ['Three equal sides include at least two equal sides, so both names fit.', '三邊相等也符合「最少兩邊相等」，所以兩個名稱都合適。']
-    },
-    'p3-triangleright': {
-      claim: ['I think turning a right-angled triangle makes it lose its right angle. Am I right?', '我覺得把直角三角形轉一轉，直角就會消失。我說得對嗎？'],
-      options: [['Yes', '對'], ['No', '不對']],
-      answer: 1,
-      reason: ['Turning a triangle changes which way it points. Its angles stay the same.', '轉動三角形只會改變它的方向，角的大小不變。']
-    },
-    'p3-trianglenames': {
-      claim: ['I see a right angle and two equal sides. I picked just “right-angled”. Which names fit?', '我看到一個直角和兩條等長邊，只選了「直角」。哪些名稱合適？'],
-      options: [['Right-angled only', '只有直角'], ['Isosceles and right-angled', '等腰和直角']],
-      answer: 1,
-      reason: ['The right angle gives one name. The equal sides give the other.', '直角給它一個名稱，兩條等長邊給它另一個名稱。']
-    },
-    'p3-trianglefeasibility': {
-      claim: ['I think sticks of 4, 6 and 10 units can make a triangle. Can they?', '我覺得長4、6和10單位的小棒可以圍成三角形。可以嗎？'],
-      options: [['Yes', '可以'], ['No', '不可以']],
-      answer: 1,
-      reason: ['4 + 6 equals 10. The two shorter sticks lie flat against the longest one. Their total needs to be greater than 10.', '4 + 6 等於10。兩根較短的小棒只能沿著最長的一根排成直線。它們的長度和要大於10才可以。']
-    },
-    'p3-maketriangles': {
-      claim: ['I drew a right-angled triangle. I think two sides must be equal. Is that always true?', '我畫了一個直角三角形。我覺得一定有兩邊相等。一定是這樣嗎？'],
-      options: [['Yes', '是'], ['No', '不是']],
-      answer: 1,
-      reason: ['A right angle tells us about a corner. A right-angled triangle can have three different side lengths.', '直角說明其中一個角的大小。直角三角形的三條邊可以各有不同的長度。']
-    }
-  };
+  const homeChallenges = ['addition', 'multiplication', 'fractions'];
 
   function key(c) {
     return settingsPrefix + (c.test ? 'test-' : '') + 'v1-' + c.slot;
@@ -213,8 +162,7 @@
       const all = make('button', '', translate(c, 'Show all steps', '顯示全部步驟'));
       const status = make('span', 'buddy-guide-status');
       status.setAttribute('role', 'status');
-      const challengeData = triangleQuestions[example.dataset.workedExample];
-      const challenge = challengeData ? bonus(c, challengeData) : null;
+      const challenge = bonus(c, example.dataset.workedExample);
       challenge?.classList.add('buddy-guide-challenge');
       const render = () => {
         const count = state.count;
@@ -474,10 +422,21 @@
     }
   }
 
-  function bonus(c, question = bonusQuestions[Math.floor((c.year - 1) / 2)]) {
+  function bonus(c, id) {
+    const challenges = window.MathQuizBuddyRewardData.challenges;
+    if (!Object.hasOwn(challenges, id)) return null;
+    const question = challenges[id];
     const tr = text => translate(c, ...text);
     const section = make('details', 'buddy-bonus');
     const heading = make('summary', '', translate(c, 'Help your buddy spot the mistake', '幫伙伴找出錯處'));
+    const reward = make('span');
+    heading.append(reward);
+    const showReward = () => {
+      reward.textContent = MathQuizBuddy.hasChallenge(id) ?
+        translate(c, ' · ★ Earned', ' · ★ 已獲得') : ' · +1 ★';
+    };
+    showReward();
+    section.addEventListener('toggle', showReward);
     const prompt = make('p', '', tr(question.claim));
     const options = make('div', 'buddy-bonus-options');
     const feedback = make('p', 'buddy-bonus-feedback');
@@ -485,13 +444,26 @@
     question.options.forEach((option, index) => {
       const button = make('button', '', Array.isArray(option) ? tr(option) : option);
       button.onclick = () => {
-        const correct = index === question.answer;
-        feedback.textContent = correct ? tr(question.reason) : translate(c, 'Try another answer.', '再試另一個答案。');
+        if (index !== question.answer) {
+          feedback.textContent = translate(c, 'Try another answer.', '再試另一個答案。');
+          return;
+        }
+        const result = MathQuizBuddy.answerChallenge(id, index);
+        const message = !result.ok ?
+          translate(c, 'Correct! Your star could not be saved. Try again later.', '答對了！暫時未能儲存星星，請稍後再試。') :
+          result.added ? translate(c, 'Nice teamwork! +1 ★', '合作得好！+1 ★') :
+            translate(c, 'Correct! You already earned this star.', '答對了！你已獲得這粒星星。');
+        feedback.textContent = message + ' ' + tr(question.reason);
+        showReward();
       };
       options.append(button);
     });
     section.append(heading, prompt, options, feedback);
     return section;
+  }
+
+  function homeBonus(c) {
+    return bonus(c, homeChallenges[Math.floor((c.year - 1) / 2)]);
   }
 
   async function cardFile(artwork, message) {
@@ -577,5 +549,5 @@
     return section;
   }
 
-  window.MathQuizBuddyLearning = {key, visible, setVisible, paint, paintArtwork, paintReward, pinKey, pinned, savePin, pinArtwork, badgePicker, paintBadgeCards, bonus, milestone};
+  window.MathQuizBuddyLearning = {key, visible, setVisible, paint, paintArtwork, paintReward, pinKey, pinned, savePin, pinArtwork, badgePicker, paintBadgeCards, homeBonus, milestone};
 })();

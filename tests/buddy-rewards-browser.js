@@ -38,7 +38,10 @@ for (const lang of ['en','zh']) await run('Buddy guide and triangle challenge '+
  A(feedback.textContent.includes(lang==='en'?'Try another':'再試'),'another attempt encouraged');
  right.click();
  A(feedback.textContent.includes(lang==='en'?'both names fit':'兩個名稱都合適'),'misconception explained');
- A(JSON.stringify(snap(localStorage))===JSON.stringify(beforeGuide)&&w.MathQuizBuddy.view().earned===0,'guide and challenge do not change saved work');
+ const afterChallenge=snap(localStorage);
+ delete afterChallenge[w.MathQuizBuddyRewardStore.create(localStorage,true).key];
+ delete beforeGuide[w.MathQuizBuddyRewardStore.create(localStorage,true).key];
+ A(JSON.stringify(afterChallenge)===JSON.stringify(beforeGuide)&&w.MathQuizBuddy.view().earned===1,'only the buddy wallet changes');
  advance.click();
  all.click();
  A(answer.getClientRects().length&&d.activeElement===advance,'all steps can be restored with keyboard focus');
@@ -175,7 +178,7 @@ await run('Home portrait switches profiles and manages No buddy',async()=>{
  A(button().querySelector('[data-graphic="platypus"]')&&w.MathQuizBuddy.view().earned===2,'choosing the same buddy restores its appearance and stars');
 });
 await run('Share card and bonus use the current buddy', async () => {
- const [w,d]=await load('index.html',{year:2,learner:2,lang:'zh'});
+ let [w,d]=await load('index.html',{year:4,learner:2,lang:'zh'});
  w.MathQuizBuddy.sync({view:fixture(w,2),notify:false});
  d.querySelector('.buddy-home-portrait').click();
  d.querySelector('button[data-buddy-look="scarf"]').click();
@@ -187,9 +190,26 @@ await run('Share card and bonus use the current buddy', async () => {
  A(portrait.dataset.graphic==='otter'&&portrait.dataset.buddyLook==='scarf','card has the equipped buddy');
  const bonus=panel.querySelector('.buddy-bonus');
  bonus.open=true;
- bonus.querySelectorAll('button')[1].click();
- A(bonus.querySelector('[role="status"]').textContent.includes('得 13'),'bonus gives an explanation');
- A(w.MathQuizBuddy.view().earned===2,'bonus and card leave the star total intact');
+ const [wrong,,right]=bonus.querySelectorAll('button');
+ A(bonus.querySelector('summary').textContent.includes('+1 ★'),'star offer visible');
+ wrong.click();
+ A(w.MathQuizBuddy.view().earned===2,'incorrect answer earns nothing');
+ right.focus();
+ right.click();
+ const feedback=bonus.querySelector('[role="status"]');
+ A(feedback.textContent.includes('+1 ★')&&feedback.textContent.includes('60 和 12'),'star and explanation announced');
+ A(bonus.open&&d.activeElement===right,'answer keeps the challenge open and focused');
+ A(w.MathQuizBuddy.view().earned===3&&panel.querySelector('.buddy-wallet strong').textContent==='3','wallet updates immediately');
+ A(!panel.querySelector('button[data-buddy-look="explorer"]').disabled,'newly affordable outfit is available');
+ A(panel.querySelector('.buddy-milestone-card').textContent.includes('我獲得了 3 粒星星'),'milestone updates');
+ right.click();
+ A(w.MathQuizBuddy.view().earned===3,'repeated answer earns nothing');
+ [w,d]=await load('index.html',{year:3,learner:8,lang:'en'});
+ d.querySelector('.buddy-home-portrait').click();
+ const replay=d.querySelector('.buddy-bonus');
+ A(replay.querySelector('summary').textContent.includes('Earned'),'same question credited in both grades, languages and buddies');
+ replay.querySelectorAll('button')[2].click();
+ A(w.MathQuizBuddy.view().earned===3,'switching buddy and reloading cannot duplicate the star');
 });
 await run('Pin one earned badge across buddy surfaces', async () => {
  let [w,d]=await load('index.html',{year:1,learner:1,badgeTest:1});
