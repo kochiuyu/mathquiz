@@ -54,7 +54,12 @@ for(const form of main.querySelectorAll('form[data-question],form[data-item]')){
 }
 for(const field of main.querySelectorAll('[data-explanation]'))fold(withLabel(field),T('Explain your answer','解釋答案'));
 if(!review){
- const observation=main.querySelector('form#observation');if(observation)fold([observation],T('For adults: record what you saw','成人參考：記錄觀察'),'adult-record');
+ const observation=main.querySelector('form#observation');
+ if(observation){
+  const details=observation.closest('details');
+  if(details)details.classList.add('adult-record');
+  else fold([observation],T('For adults: record what you saw','成人參考：記錄觀察'),'adult-record');
+ }
  const note=main.querySelector('#practical-note');if(note)fold([...withLabel(note),note.nextElementSibling],T('For adults: observation notes','成人參考：觀察筆記'),'adult-record');
 }
 if(!bank&&!review&&!investigation&&stage==='map'){
