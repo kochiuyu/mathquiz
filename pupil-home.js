@@ -36,8 +36,19 @@ function render(main){
  }
  search.oninput=filter;clear.onclick=()=>{search.value='';filter();search.focus();};
  main.querySelectorAll('[data-year]').forEach(b=>b.onclick=()=>{year=+b.dataset.year;search.value='';refresh();});
- header.querySelector('#home-learner').onchange=e=>{pupil=+e.target.value;year=N?.read().pupils[pupil].year||year;search.value='';refresh();};refresh();
+ const learner=header.querySelector('#home-learner');
+ function selectPupil(slot){
+  if(![0,1,2,3].includes(slot)||slot===pupil)return;
+  learner.value=slot;
+  pupil=slot;
+  year=N?.read().pupils[pupil].year||year;
+  search.value='';
+  refresh();
+ }
+ learner.onchange=()=>selectPupil(+learner.value);
+ refresh();
  window.MathQuizHome.current=()=>({year,pupil,lang});
+ window.MathQuizHome.selectPupil=selectPupil;
  if(location.hash==='#home-topics'){
   choice.open=true;
   requestAnimationFrame(()=>topics.focus());

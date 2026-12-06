@@ -95,7 +95,38 @@ await run('Quiet study saves per pupil and keeps native rewards', async () => {
  A(d.querySelector('.badge-kicker').textContent==='Fox','bringing the buddy back preserves the profile');
  A(w.MathQuizBuddy.view().earned===1,'turning the buddy back on preserves stars');
  [w,d]=await load('index.html',{year:1,learner:0,lang:'zh'});
- A(setting()?.value==='on'&&setting().options[1].textContent==='不用學習伙伴','home offers the choice in Traditional Chinese');
+ d.querySelector('.buddy-home-portrait').click();
+ const homeChoice=d.querySelector('#buddy-home-choice');
+ A(homeChoice?.value==='0'&&homeChoice.options[4].textContent==='不用學習伙伴','home offers the choice in Traditional Chinese');
+});
+await run('Home portrait switches profiles and manages No buddy',async()=>{
+ let [w,d]=await load('index.html',{year:3,learner:3});
+ const button=()=>d.querySelector('.buddy-home-portrait');
+ const panel=()=>d.querySelector('#buddy-panel');
+ const choose=value=>{
+  const select=panel().querySelector('#buddy-home-choice');
+  select.value=value;
+  select.dispatchEvent(new w.Event('change'));
+ };
+ A(!d.querySelector('.mq-home-hero .buddy-setting'),'the hero shows no duplicate settings');
+ w.MathQuizBuddy.sync({view:fixture(w,2)});
+ button().click();
+ A(panel().querySelector('#buddy-home-choice').value==='3','portrait opens the current buddy');
+ choose('1');
+ A(d.querySelector('#home-learner').value==='1'&&w.MathQuizBuddy.view().earned===0,'switching uses the selected pupil’s profile');
+ A(new URL(d.querySelector('#home-start').href).searchParams.get('learner')==='1','Start follows the chosen profile');
+ A(panel().querySelector('.buddy-portrait [data-graphic="owl"]')&&d.activeElement.id==='buddy-home-choice','wardrobe and focus follow the switch');
+ choose('3');
+ A(w.MathQuizBuddy.view().earned===2,'original stars are still in the original profile');
+ choose('off');
+ A(d.body.hasAttribute('data-buddy-quiet')&&!button().querySelector('svg')&&!panel().querySelector('.buddy-looks'),'quiet mode removes buddy artwork');
+ panel().querySelector('[data-buddy-close]').click();
+ A(d.activeElement===button()&&d.querySelector('#home-badges').textContent==='My badges','quiet mode keeps keyboard access and badges');
+ [w,d]=await load('index.html',{year:3,learner:3});
+ A(button().textContent==='Choose a buddy','quiet preference and return control survive reload');
+ button().click();
+ choose('3');
+ A(button().querySelector('[data-graphic="platypus"]')&&w.MathQuizBuddy.view().earned===2,'choosing the same buddy restores its appearance and stars');
 });
 await run('Share card and bonus use the current buddy', async () => {
  const [w,d]=await load('index.html',{year:2,learner:2,lang:'zh'});

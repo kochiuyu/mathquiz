@@ -34,6 +34,16 @@
     background: radial-gradient(circle, #fff5ce 0 60%, #dceee3 61% 100%);
     cursor: pointer;
   }
+  .mq-simple .buddy-home-actions .buddy-home-portrait.is-quiet {
+    flex: 0 1 8rem;
+    min-height: 44px;
+    aspect-ratio: auto;
+    padding: 8px;
+    border-radius: 12px;
+    background: #f8fbf9;
+    color: #174e43;
+    font: 650 .875rem/1.25 system-ui, sans-serif;
+  }
   @media (max-width: 520px) {
     .mq-simple.mq-home .mq-home-hero > div:first-child { max-width: 100%; }
   }
@@ -64,7 +74,9 @@
     border-radius: 9px;
     font: inherit;
   }
-  .mq-home-hero .buddy-setting, .badge-hero .buddy-setting { margin-top: 12px; }
+  .badge-hero .buddy-setting { margin-top: 12px; }
+  .buddy-panel .buddy-panel-choice { margin: 0 0 12px; font-weight: 650; }
+  .buddy-panel .buddy-choice-note { margin: 0 0 12px; color: #43625c; }
   .buddy-setting small { flex-basis: 100%; }
   .buddy-setting small:empty, .buddy-bonus-feedback:empty, .buddy-share-status:empty { display: none; }
   .buddy-turn {
