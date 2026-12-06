@@ -90,7 +90,7 @@ body.mqui.mq-topic{background:#f3f6f8;color:#173b46}
 @media screen and (max-width:600px){
 .mq-topic main{padding:14px!important}.mq-topic .mq-back{max-width:62%;font-size:.82rem}.mq-topic .mqui-topics{font-size:.82rem;padding:4px 9px}.mq-topic h1{font-size:1.65rem;margin-bottom:14px}.mq-topic .mq-topic-meta{font-size:.75rem}.mq-topic .mq-lesson-context{gap:6px;margin-top:2px}.mq-topic .mq-lesson-picker{font-size:.8rem}.mq-topic .mq-lesson-picker nav{grid-template-columns:1fr}.mq-topic .mqui-steps a{font-size:.8rem;padding:8px 4px;min-height:46px}.mq-topic .mq-topic-lead{padding:12px 14px;font-size:.97rem}.mq-topic .mq-teach-surface,.mq-topic .learn-teaching{padding:16px!important}.mq-topic .mq-answer-card{padding:18px!important}.mq-topic .mq-answer-card>h3,.mq-topic .mq-answer-card>h2{font-size:1.13rem}.mq-topic .mq-lesson-grid{grid-template-columns:1fr;gap:10px;margin:18px 0}.mq-topic .mq-lesson-grid>li{padding:16px;grid-template-columns:34px minmax(0,1fr);column-gap:12px}.mq-topic .mq-lesson-grid .path-number{width:34px;height:34px;border-radius:10px}.mq-topic .mq-lesson-link:after{top:17px}.mq-topic .mq-lesson-grid .mq-lesson-link{font-size:1rem!important}.mq-topic .mq-lesson-grid .p2-progress,.mq-topic .mq-lesson-grid small{margin-top:4px}.mq-topic .mq-lesson-grid p{font-size:.85rem}.mq-topic .mq-topic-continue{width:100%;justify-content:space-between}.mq-topic .mq-topic-map .learn-section-title{display:block}.mq-topic .mq-practical-surface{padding:16px}
 }
-@media print{.mq-lesson-context{display:none}.mq-topic-redundant{display:none}.mq-topic .mq-tile-progress:not([open])>*:not(summary){display:block}}
+@media print{.mq-lesson-context,.mq-practice-levels{display:none}.mq-topic-redundant{display:none}.mq-topic .mq-tile-progress:not([open])>*:not(summary){display:block}}
 
 @media screen {
   html:has(body.mq-topic) { scroll-padding-top: calc(var(--mq-path-height, 96px) + 10px); }
@@ -128,6 +128,7 @@ body.mqui.mq-topic{background:#f3f6f8;color:#173b46}
     line-height: 1.25;
   }
   .mq-route-topic [aria-current] { font-weight: 650; }
+  .mq-stage-controls { min-width: 0; max-width: 100%; }
   .mq-topic .mq-path-workspace .mq-stage-nav { min-width: 0; margin: 0; }
   .mq-topic .mq-path-workspace .mq-stage-status {
     display: flex;
@@ -139,7 +140,15 @@ body.mqui.mq-topic{background:#f3f6f8;color:#173b46}
     list-style: none;
     font-size: .8rem;
   }
-  .mq-topic .mq-path-workspace .mq-path-phase {
+  .mq-topic .mq-path-workspace .mq-practice-levels {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 6px;
+    margin: 0;
+    border-top: 1px solid #dce8e3;
+    font-size: .8rem;
+  }
+  .mq-topic .mq-path-workspace :is(.mq-path-phase, .mq-practice-levels a) {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
@@ -153,9 +162,9 @@ body.mqui.mq-topic{background:#f3f6f8;color:#173b46}
     text-decoration: underline;
     text-underline-offset: 3px;
   }
-  .mq-topic .mq-path-workspace .mq-path-phase:hover { background: #edf5f1; }
-  .mq-topic .mq-path-workspace .mq-path-phase:focus-visible { outline: 2px solid #185f51; outline-offset: 1px; }
-  .mq-topic .mq-path-workspace .mq-path-phase[aria-current="step"] {
+  .mq-topic .mq-path-workspace :is(.mq-path-phase, .mq-practice-levels a):hover { background: #edf5f1; }
+  .mq-topic .mq-path-workspace :is(.mq-path-phase, .mq-practice-levels a):focus-visible { outline: 2px solid #185f51; outline-offset: 1px; }
+  .mq-topic .mq-path-workspace :is(.mq-path-phase[aria-current="step"], .mq-practice-levels a[aria-current="page"]) {
     border-color: #a5c9ba;
     background: #e4f2e9;
     color: #154c41;
@@ -170,7 +179,6 @@ body.mqui.mq-topic{background:#f3f6f8;color:#173b46}
     color: #154c41;
     font-weight: 750;
   }
-  .mq-path-level { font-weight: 550; white-space: pre; }
   .mq-path-check { font-size: .8rem; }
   @media (max-width: 400px) {
     .mq-topic .mq-path-workspace .mq-stage-status { column-gap: 3px; }

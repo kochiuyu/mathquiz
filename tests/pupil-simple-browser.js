@@ -21,8 +21,18 @@ for(const g of [1,2,3,4,5,6])for(const lang of ['en','zh'])for(const stage of ['
  A(targets[0].get('stage')==='learn'&&targets[1].get('stage')==='together','stage links navigate to Learn and Try together');
  A(targets.every(q=>q.get('lesson')===t.lessons[0].id&&q.get('path')===t.id&&q.get('lang')===lang&&q.get('learner')==='1'),'stage links stay in the same lesson and context');
  A(targets[2].get('stage')===(g===1?'practice':'easy'),'practise links to the correct route for the grade');
- const phase=d.querySelector('.mq-stage-status [aria-current="step"]');
- if(stage==='easy'||stage==='practice')A(phase.querySelector('.mq-path-level')?.textContent.includes(lang==='en'?'Easy':'容易'),'practice level visible');A(d.querySelectorAll('.mq-site-return').length===0,'no duplicate return');const more=d.querySelector('.mq-more');A(more&&!more.open&&!more.querySelector('.mqui-steps'),'stage links are not duplicated in More');A(d.documentElement.scrollWidth<=w.innerWidth+1,'lesson width');for(const input of d.querySelectorAll('form[data-question] [required],form[data-answer] [required],#practice-form [required]'))if(visible(input.closest('.mq-focus-card'))||!input.closest('.mq-focus-card'))A(visible(input),'required field remains in question');more.open=true;if(stage==='easy'||stage==='practice')A(more.querySelectorAll('.mqui-levels a').length===3&&[...more.querySelectorAll('.mqui-levels a')].every(visible),'all difficulty choices available');more.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Escape',bubbles:true}));A(!more.open,'More Escape');if(g===2&&stage==='learn'){const finish=d.querySelector('[data-finish="learn"]'),nav=d.querySelector('.mq-pager-bottom');if(nav){A(!visible(finish),'only Next step on initial teaching card');const next=nav.querySelector('button:last-child');while(!next.disabled)next.click();A(visible(finish),'native Try together available on final card');}}});
+ const levels=[...d.querySelectorAll('.mq-practice-levels a')];
+ if(stage==='easy'||stage==='practice'){
+  A(levels.length===3&&levels.every(visible),'all three difficulties are visible in the lesson bar');
+  A(levels.filter(a=>a.hasAttribute('aria-current')).length===1&&levels[0].hasAttribute('aria-current'),'current difficulty highlighted');
+  A(levels.map(a=>new URL(a.href).searchParams.get(g===1?'level':'stage')).join(',')==='easy,normal,difficult','difficulty links navigate within the lesson');
+ }else A(levels.length===0,'difficulty choices only appear during practice');
+ A(d.querySelectorAll('.mq-site-return').length===0,'no duplicate return');
+ const more=d.querySelector('.mq-more');
+ A(more&&!more.open&&!more.querySelector('.mqui-steps,.mqui-levels'),'stage and difficulty links are not duplicated in More');
+ A(d.documentElement.scrollWidth<=w.innerWidth+1,'lesson width');
+ for(const input of d.querySelectorAll('form[data-question] [required],form[data-answer] [required],#practice-form [required]'))if(visible(input.closest('.mq-focus-card'))||!input.closest('.mq-focus-card'))A(visible(input),'required field remains in question');
+ more.open=true;more.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Escape',bubbles:true}));A(!more.open,'More Escape');if(g===2&&stage==='learn'){const finish=d.querySelector('[data-finish="learn"]'),nav=d.querySelector('.mq-pager-bottom');if(nav){A(!visible(finish),'only Next step on initial teaching card');const next=nav.querySelector('button:last-child');while(!next.disabled)next.click();A(visible(finish),'native Try together available on final card');}}});
 for(const lang of ['en','zh'])await test(`P2 parent tools ${lang}`,async()=>{
  const q={lang,path:'numbers',lesson:'p2-hundred',stage:'learn'};
  let [w,d]=await load('p2-learn.html',q);

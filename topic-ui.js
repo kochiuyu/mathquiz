@@ -32,25 +32,31 @@ function pathBar(workspace,topic,route,flow,stage,href,T,L,grade){
 
  const steps=flow?.querySelector('.mqui-steps');
  if(!route&&steps){
+  const controls=make('div','mq-stage-controls');
   const stageNav=make('nav','mq-stage-nav');
   stageNav.setAttribute('aria-label',T('Lesson stages','課堂階段'));
   const phases=make('ol','mq-stage-status');
   phases.setAttribute('role','list');
-  const level=flow.querySelector('.mqui-levels [aria-current]')?.textContent;
   for(const link of steps.querySelectorAll('a')){
    const phase=document.createElement('li');
    link.classList.add('mq-path-phase');
    link.textContent=link.textContent.replace(/^[123]\s*/,'');
-   if(link.hasAttribute('aria-current')){
-    link.setAttribute('aria-current','step');
-    if(level)link.append(make('span','mq-path-level',' · '+level));
-   }
+   if(link.hasAttribute('aria-current'))link.setAttribute('aria-current','step');
    phase.append(link);
    phases.append(phase);
   }
   stageNav.append(phases);
-  workspace.append(stageNav);
+  controls.append(stageNav);
+  workspace.append(controls);
   steps.remove();
+  const levels=flow.querySelector('.mqui-levels');
+  if(levels){
+   const wrapper=levels.closest('.mq-difficulty');
+   levels.classList.replace('mqui-levels','mq-practice-levels');
+   levels.querySelector(':scope > span')?.remove();
+   controls.append(levels);
+   wrapper?.remove();
+  }
  }else if(!route&&['check','quiz','result'].includes(stage)){
   workspace.append(make('span','mq-path-check',stage==='result'?T('Check results','小測結果'):T('Topic check','主題小測')));
  }
@@ -185,8 +191,6 @@ function mount(){
   extraActivities(main,more,choice,topic,ui,href,T);
  }
  else{
-  const difficulty=flow?.querySelector('.mq-difficulty');
-  if(difficulty&&more){more.append(difficulty);difficulty.open=true;}
   if(flow&&!flow.children.length)flow.remove();
   window.MathQuizPupilNav?.capture(ui);
   for(const a of main.querySelectorAll(':scope>a')){
