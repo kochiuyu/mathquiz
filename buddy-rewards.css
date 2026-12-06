@@ -107,3 +107,44 @@
 @media print {
   .buddy-home-portrait, .buddy-setting, .buddy-turn { display: none !important; }
 }
+
+@media screen {
+  .buddy-badge-picker {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    padding: 8px 0;
+  }
+  .buddy-badge-picker select {
+    max-width: 100%;
+    min-height: 44px;
+    padding: 6px;
+    font: inherit;
+  }
+  .buddy-badge-picker a {
+    display: inline-flex;
+    align-items: center;
+    color: #17685a;
+    font-weight: 700;
+  }
+  .badge-card .buddy-pin-button {
+    min-height: 44px;
+    padding: 8px 12px;
+    border: 1px solid #73a596;
+    border-radius: 10px;
+    background: white;
+    color: #155e55;
+    font: inherit;
+    font-weight: 650;
+    cursor: pointer;
+  }
+  .badge-card .buddy-pin-button[data-pinned="true"] {
+    background: #e5f3ec;
+    border-color: #17685a;
+  }
+  .buddy-pin-button[hidden], .buddy-pin-status:empty { display: none !important; }
+}
+@media print {
+  .buddy-pin-button, .buddy-pin-status { display: none !important; }
+}

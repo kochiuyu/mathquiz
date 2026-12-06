@@ -163,6 +163,93 @@
     paintTurn(c, show, artwork);
   }
 
+  function pinKey(c) {
+    return 'mathquiz-buddy-pin-' + (c.test ? 'test-' : '') + 'v1-' + c.slot;
+  }
+
+  function pinned(c, readEarned) {
+    if (c.blocked) return '';
+    try {
+      const id = localStorage.getItem(pinKey(c));
+      return id && Object.hasOwn(readEarned(), id) ? id : '';
+    } catch {
+      return '';
+    }
+  }
+
+  function savePin(c, id, earned) {
+    if (c.blocked || (c.test && !c.testEnabled) || (id && !Object.hasOwn(earned, id))) return false;
+    try {
+      if (id) localStorage.setItem(pinKey(c), id);
+      else localStorage.removeItem(pinKey(c));
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
+  function pinArtwork(artwork, id) {
+    if (!id) return artwork;
+    const pin = window.MathQuizBadgeData.seal(id, true)
+      .replace(/^<svg[^>]* style="([^"]*)"[^>]*>/, `<g data-buddy-pin="${id}" transform="translate(65 61) scale(.29)" style="$1">`)
+      .replace(/<\/svg>$/, '</g>');
+    return artwork.replace('</svg>', pin + '</svg>');
+  }
+
+  function badgePicker(c, earned, pin, href, onChange) {
+    const section = make('div', 'buddy-badge-picker');
+    const link = make('a', '', translate(c, 'My badges', '我的徽章'));
+    link.href = href;
+    const badges = window.MathQuizBadgeData.badges.filter(badge => Object.hasOwn(earned, badge.id));
+    if (badges.length) {
+      const label = make('label', '', translate(c, 'Badge to wear', '佩戴徽章'));
+      const select = make('select');
+      select.id = 'buddy-pin-select';
+      label.htmlFor = select.id;
+      select.append(new Option(translate(c, 'No badge', '不佩戴徽章'), ''));
+      for (const badge of badges) select.append(new Option(translate(c, ...badge.name), badge.id));
+      select.value = pin;
+      select.onchange = () => onChange(select.value);
+      section.append(label, select);
+    }
+    section.append(link);
+    return section;
+  }
+
+  function paintBadgeCards(c, show, pin, onChange) {
+    const collection = document.querySelector('#earned-title')?.parentElement;
+    if (!collection) return;
+    let status = collection.querySelector('.buddy-pin-status');
+    if (!status) {
+      status = make('p', 'buddy-pin-status');
+      status.setAttribute('role', 'status');
+      collection.querySelector('#earned-title').after(status);
+    }
+    status.hidden = !show;
+    for (const card of collection.querySelectorAll('.badge-card.is-earned')) {
+      const id = card.dataset.badge;
+      let button = card.querySelector('.buddy-pin-button');
+      if (!button) {
+        button = make('button', 'buddy-pin-button');
+        button.onclick = () => {
+          const next = button.dataset.pinned === 'true' ? '' : id;
+          const message = next
+            ? translate(c, 'Badge pinned to your buddy.', '已把徽章別在伙伴身上。')
+            : translate(c, 'Badge removed from your buddy.', '已從伙伴身上取下徽章。');
+          status.textContent = onChange(next) ? message : translate(c, 'Could not save the badge choice.', '未能儲存徽章設定。');
+        };
+        card.querySelector('.badge-go').after(button);
+      }
+      const wearing = pin === id;
+      button.hidden = !show;
+      button.dataset.pinned = String(wearing);
+      const name = card.querySelector('h3').textContent;
+      const caption = wearing ? translate(c, 'Remove pin', '取下徽章') : translate(c, 'Pin to buddy', '別在伙伴身上');
+      button.setAttribute('aria-label', caption + translate(c, ': ', '：') + name);
+      if (button.textContent !== caption) button.textContent = caption;
+    }
+  }
+
   function bonus(c) {
     const question = bonusQuestions[Math.floor((c.year - 1) / 2)];
     const tr = text => translate(c, ...text);
@@ -267,5 +354,5 @@
     return section;
   }
 
-  window.MathQuizBuddyLearning = {key, visible, paint, paintArtwork, bonus, milestone};
+  window.MathQuizBuddyLearning = {key, visible, paint, paintArtwork, pinKey, pinned, savePin, pinArtwork, badgePicker, paintBadgeCards, bonus, milestone};
 })();
