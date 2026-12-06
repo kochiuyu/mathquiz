@@ -23,6 +23,7 @@ const edits=[
  ['列方程及求x。','先用x列方程，再求x的值。'],['說出中間量。','說出第一步算得的數量。']
 ];
 function prompt(q,zh=false){let s=pick(q.prompt,zh);for(const [a,b] of edits)s=s.split(a).join(b);return zh?s.replace(/。\s*(?=\S)/g,'。\n'):s.replace(/([.?])\s+(?=[A-Z])/g,'$1\n');}
+function hint(q,zh=false){if(q.operation==='circle'&&q.areaFigure?.dimension==='radius')return zh?'題目已給半徑，用π × 半徑 × 半徑求面積。':'The radius is already given. Find the area with π × radius × radius.';return pick(q.hint,zh);}
 function instruction(q,zh=false){const T=(a,b)=>zh?b:a;
  if(q.type==='choice')return T('Choose one answer from the list.','從選單選一個答案。');
  if(q.type==='names')return T('Tick every name that fits. You can tick more than one.','勾選所有適用的名稱，可以選多個。');
@@ -63,7 +64,7 @@ function columns(q,zh){const names=zh?['個位','十位','百位','千位']:['On
 }
 function steps(lesson,q,zh=false){
  const T=(a,b)=>zh?b:a, out=[];
- if(q.hint)out.push(pick(q.hint,zh));
+ if(q.hint)out.push(hint(q,zh));
  if(extra[lesson.id])out.push(...extra[lesson.id].map(s=>pick(s,zh)));
  else if(lesson.id==='p3-readfive')out.push('60000 + 1000 + 0 + 40 + 2 = 61042.');
  else if(q.feedback||q.why)out.push(pick(q.feedback||q.why,zh));
@@ -100,5 +101,5 @@ function example(lesson,q,picture='',zh=false,guided=false){if(!q)return '';cons
  return `<details class="mq-worked-example" data-worked-example="${E(key)}" ${open?'open':''}><summary>${T('See how to do one','先看一道示範')}</summary><div class="mq-example-body"><p class="mq-example-note">${guided&&q.type!=='estimate'&&lesson.id!=='estimate'?T('Try this example yourself below. Then have a go at a new question.','先在下方試做這道示範題，再做一道新題目。'):T('We will solve this example together. You can use the same steps for your turn.','先一起看這題怎樣做。輪到你時，也可以用相同的步驟。')}</p><h2>${T('Read the question','看清題目')}</h2><p class="mq-example-question">${E(text)}</p><div class="mq-example-picture">${staticPicture(picture,key)}</div><h2>${T('Work it out','一步一步想')}</h2><ol>${work.map(s=>`<li>${E(s)}</li>`).join('')}</ol><p class="mq-example-answer"><strong>${T('Answer: ','答案：')}${E(result)}</strong></p></div></details><h2 class="mq-your-turn">${T('Your turn','輪到你了')}</h2>`;
 }
 document.addEventListener('toggle',e=>{const key=e.target.dataset?.workedExample;if(key)shown.set(key,e.target.open);},true);
-window.MathQuizQuestionSupport={prompt,instruction,answer,steps,example};
+window.MathQuizQuestionSupport={prompt,hint,instruction,answer,steps,example};
 })();
