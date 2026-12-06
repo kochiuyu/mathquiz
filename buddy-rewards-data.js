@@ -57,17 +57,89 @@ const challenges = {
     answer: 1,
     reason: ['8 + 2 makes 10. Add the remaining 3 to get 13.', '8 加 2 等於 10，再加餘下的 3，得 13。']
   },
+  'subtract-through-ten': {
+    claim: ['I think 14 − 6 = 9. Which answer should I write?', '我覺得 14 − 6 = 9。我應該寫哪個答案？'],
+    options: ['8', '9', '10'],
+    answer: 0,
+    reason: ['Take away 4 to get 10, then take away 2 more to get 8.', '先減 4 得 10，再減 2，得 8。']
+  },
+  'tens-and-ones': {
+    claim: ['I have 3 tens and 5 ones. I wrote 53. What number do I have?', '我有 3 個十和 5 個一。我寫了 53。這個數是多少？'],
+    options: ['8', '53', '35'],
+    answer: 2,
+    reason: ['3 tens make 30. Add 5 ones to get 35.', '3 個十是 30，加上 5 個一，得 35。']
+  },
+  'equal-groups': {
+    claim: ['There are 4 bags with 2 apples in each. I counted 6 apples. How many are there?', '有 4 袋蘋果，每袋有 2 個。我數到 6 個。一共有多少個？'],
+    options: ['6', '8', '4'],
+    answer: 1,
+    reason: ['Count 2 apples for every bag. 2 + 2 + 2 + 2 = 8.', '每袋數 2 個。2 + 2 + 2 + 2 = 8。']
+  },
+  'time-before-hour': {
+    claim: ['I think 15 minutes before 3:00 is 3:15. What time is it?', '我覺得 3 時前 15 分鐘是 3 時 15 分。正確時間是多少？'],
+    options: ['2:45', '3:15', '2:15'],
+    answer: 0,
+    reason: ['Go back 15 minutes from 3:00 to 2:45.', '從 3 時往前數 15 分鐘，就是 2 時 45 分。']
+  },
   multiplication: {
     claim: ['I think 24 × 3 = 612. Which answer should I write?', '我覺得 24 × 3 = 612。我應該寫哪個答案？'],
     options: ['612', '62', '72'],
     answer: 2,
     reason: ['Multiply 20 and 4 by 3 separately, then add 60 and 12.', '把 20 和 4 分別乘 3，再把 60 和 12 相加。']
   },
+  'round-to-hundred': {
+    claim: ['I think 348 rounds to 400. What is 348 to the nearest hundred?', '我覺得 348 四捨五入至最接近的百位是 400。正確答案是多少？'],
+    options: ['300', '400', '350'],
+    answer: 0,
+    reason: ['348 is 48 away from 300 and 52 away from 400. It is closer to 300.', '348 與 300 相差 48，與 400 相差 52，所以較接近 300。']
+  },
+  'remainder-sharing': {
+    claim: ['I shared 29 stickers equally among 4 children and had 3 left. How many are left?', '我把 29 張貼紙平均分給 4 個小朋友，剩下 3 張。其實剩下多少張？'],
+    options: ['3', '1', '2'],
+    answer: 1,
+    reason: ['Each child gets 7 stickers. That uses 28, so 1 is left.', '每人分到 7 張，一共用了 28 張，所以剩下 1 張。']
+  },
+  'rectangle-perimeter': {
+    claim: ['My rectangle is 6 cm long and 4 cm wide. I got a perimeter of 24 cm. What is its perimeter?', '我的長方形長 6 厘米、闊 4 厘米。我算出周界是 24 厘米。正確的周界是多少？'],
+    options: ['24 cm', '10 cm', '20 cm'],
+    answer: 2,
+    reason: ['Add all four sides. 6 + 4 + 6 + 4 = 20 cm.', '把四條邊的長度相加。6 + 4 + 6 + 4 = 20 厘米。']
+  },
+  'decimal-place-value': {
+    claim: ['I think 0.8 is smaller than 0.75 because 8 is smaller than 75. Which decimal is larger?', '我覺得 0.8 比 0.75 小，因為 8 比 75 小。哪個小數較大？'],
+    options: ['0.8', '0.75', ['They are equal', '兩者相等']],
+    answer: 0,
+    reason: ['0.8 is 0.80, or 80 hundredths. That is more than 75 hundredths.', '0.8 等於 0.80，也就是 80 個百分之一，比 75 個百分之一大。']
+  },
   fractions: {
     claim: ['I think half of 3/4 is 3/2. Which fraction should I write?', '我覺得 3/4 的一半是 3/2。我應該寫哪個分數？'],
     options: ['3/8', '3/4', '3/2'],
     answer: 0,
     reason: ['Half of 3/4 is 3/4 × 1/2, which gives 3/8.', '3/4 的一半是 3/4 × 1/2，得 3/8。']
+  },
+  'percent-of-amount': {
+    claim: ['I think 25% of 80 is 25. What is 25% of 80?', '我覺得 80 的 25% 是 25。80 的 25% 是多少？'],
+    options: ['25', '20', '40'],
+    answer: 1,
+    reason: ['25% is one quarter. Divide 80 by 4 to get 20.', '25% 是四分之一。80 除以 4，得 20。']
+  },
+  'average': {
+    claim: ['I added 6, 8 and 10 and got 24. I think 24 is their average. What is their average?', '我把 6、8 和 10 相加，得 24。我覺得平均數是 24。平均數是多少？'],
+    options: ['24', '12', '8'],
+    answer: 2,
+    reason: ['The total is 24. Divide it by 3 because there are three numbers.', '總和是 24。因為有 3 個數，所以要除以 3。']
+  },
+  'triangle-area': {
+    claim: ['My triangle has a base of 8 cm and a height of 5 cm. I think its area is 40 square centimetres. What is its area?', '我的三角形底是 8 厘米，高是 5 厘米。我覺得面積是 40 平方厘米。正確的面積是多少？'],
+    options: ['20 cm²', '40 cm²', '13 cm²'],
+    answer: 0,
+    reason: ['Multiply the base by the height, then divide by 2. 8 × 5 ÷ 2 = 20 cm².', '底乘高，再除以 2。8 × 5 ÷ 2 = 20 平方厘米。']
+  },
+  'equation-undo': {
+    claim: ['I got x = 7 for 3x + 4 = 19. What should x be?', '我解 3x + 4 = 19 時得到 x = 7。x 應該是多少？'],
+    options: ['7', '5', '15'],
+    answer: 1,
+    reason: ['Subtract 4 from both sides to get 3x = 15. Divide by 3 to get x = 5.', '等式兩邊各減 4，得 3x = 15。再除以 3，得 x = 5。']
   },
   'p3-trianglesides': {
     claim: ['I think a triangle with three equal sides can only be called equilateral. Which names fit?', '我覺得三邊相等的三角形只能叫等邊三角形。哪些名稱合適？'],

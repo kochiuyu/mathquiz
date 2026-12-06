@@ -7,7 +7,11 @@
   const profileNames = new WeakMap();
   const guides = new WeakMap();
   let guideSession;
-  const homeChallenges = ['addition', 'multiplication', 'fractions'];
+  const homeChallenges = [
+    ['addition', 'subtract-through-ten', 'tens-and-ones', 'equal-groups', 'time-before-hour'],
+    ['multiplication', 'round-to-hundred', 'remainder-sharing', 'rectangle-perimeter', 'decimal-place-value'],
+    ['fractions', 'percent-of-amount', 'average', 'triangle-area', 'equation-undo']
+  ];
 
   function key(c) {
     return settingsPrefix + (c.test ? 'test-' : '') + 'v1-' + c.slot;
@@ -423,47 +427,88 @@
   }
 
   function bonus(c, id) {
-    const challenges = window.MathQuizBuddyRewardData.challenges;
-    if (!Object.hasOwn(challenges, id)) return null;
-    const question = challenges[id];
+    if (!Object.hasOwn(window.MathQuizBuddyRewardData.challenges, id)) return null;
+    return challengePanel(c, [id]);
+  }
+
+  function challengePanel(c, ids) {
     const tr = text => translate(c, ...text);
+    const challenges = window.MathQuizBuddyRewardData.challenges;
+    const isSet = ids.length > 1;
+    const unearned = () => ids.filter(id => !MathQuizBuddy.hasChallenge(id));
+    let remaining = isSet ? unearned() : [...ids];
     const section = make('details', 'buddy-bonus');
     const heading = make('summary', '', translate(c, 'Help your buddy spot the mistake', '幫伙伴找出錯處'));
     const reward = make('span');
     heading.append(reward);
-    const showReward = () => {
-      reward.textContent = MathQuizBuddy.hasChallenge(id) ?
-        translate(c, ' · ★ Earned', ' · ★ 已獲得') : ' · +1 ★';
-    };
-    showReward();
-    section.addEventListener('toggle', showReward);
-    const prompt = make('p', '', tr(question.claim));
+    const prompt = make('p');
+    prompt.tabIndex = -1;
     const options = make('div', 'buddy-bonus-options');
     const feedback = make('p', 'buddy-bonus-feedback');
     feedback.setAttribute('role', 'status');
-    question.options.forEach((option, index) => {
-      const button = make('button', '', Array.isArray(option) ? tr(option) : option);
-      button.onclick = () => {
-        if (index !== question.answer) {
-          feedback.textContent = translate(c, 'Try another answer.', '再試另一個答案。');
-          return;
-        }
-        const result = MathQuizBuddy.answerChallenge(id, index);
-        const message = !result.ok ?
-          translate(c, 'Correct! Your star could not be saved. Try again later.', '答對了！暫時未能儲存星星，請稍後再試。') :
-          result.added ? translate(c, 'Nice teamwork! +1 ★', '合作得好！+1 ★') :
-            translate(c, 'Correct! You already earned this star.', '答對了！你已獲得這粒星星。');
-        feedback.textContent = message + ' ' + tr(question.reason);
-        showReward();
-      };
-      options.append(button);
-    });
+    const actions = make('div', 'buddy-bonus-options buddy-bonus-navigation');
+    const advance = make('button');
+    actions.append(advance);
+    actions.hidden = true;
+
+    function showReward() {
+      const [id] = remaining;
+      reward.textContent = id ? (MathQuizBuddy.hasChallenge(id) ?
+        translate(c, ' · ★ Earned', ' · ★ 已獲得') : ' · +1 ★') :
+        (unearned().length ? '' : translate(c, ' · All stars earned', ' · 已獲得全部星星'));
+    }
+
+    function showQuestion() {
+      const [id] = remaining;
+      const question = challenges[id];
+      showReward();
+      feedback.textContent = '';
+      options.replaceChildren();
+      options.hidden = !question;
+      actions.hidden = Boolean(question);
+      if (!question) {
+        prompt.textContent = translate(c, 'You finished this set!', '你完成了這組挑戰！');
+        advance.textContent = translate(c, 'Try the questions again', '再做挑戰');
+        return;
+      }
+      prompt.textContent = tr(question.claim);
+      advance.textContent = remaining.length > 1 ?
+        translate(c, 'Next question', '下一題') : translate(c, 'Finish', '完成');
+      question.options.forEach((option, index) => {
+        const button = make('button', '', Array.isArray(option) ? tr(option) : option);
+        button.onclick = () => {
+          if (index !== question.answer) {
+            feedback.textContent = translate(c, 'Try another answer.', '再試另一個答案。');
+            return;
+          }
+          const result = MathQuizBuddy.answerChallenge(id, index);
+          const message = !result.ok ?
+            translate(c, 'Correct! Your star could not be saved. Try again later.', '答對了！暫時未能儲存星星，請稍後再試。') :
+            result.added ? translate(c, 'Nice teamwork! +1 ★', '合作得好！+1 ★') :
+              translate(c, 'Correct! You already earned this star.', '答對了！你已獲得這粒星星。');
+          feedback.textContent = message + ' ' + tr(question.reason);
+          showReward();
+          actions.hidden = !isSet;
+        };
+        options.append(button);
+      });
+    }
+
+    advance.onclick = () => {
+      if (remaining.length) remaining.shift();
+      else remaining = [...ids];
+      showQuestion();
+      prompt.focus();
+    };
     section.append(heading, prompt, options, feedback);
+    if (isSet) section.append(actions);
+    section.addEventListener('toggle', showReward);
+    showQuestion();
     return section;
   }
 
   function homeBonus(c) {
-    return bonus(c, homeChallenges[Math.floor((c.year - 1) / 2)]);
+    return challengePanel(c, homeChallenges[Math.floor((c.year - 1) / 2)]);
   }
 
   async function cardFile(artwork, message) {

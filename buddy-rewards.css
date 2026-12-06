@@ -154,7 +154,7 @@
     font-weight: 750;
   }
   .buddy-milestone-art { width: 100px; border-radius: 50%; background: #fff0ba; }
-  .buddy-share-actions, .buddy-bonus-options { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 0; }
+  .buddy-share-actions, .buddy-bonus-options:not([hidden]) { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 0; }
   .buddy-extras .buddy-share-status, .buddy-extras .buddy-bonus-feedback { margin-bottom: 10px; }
 }
 @media screen and (prefers-reduced-motion: no-preference) {

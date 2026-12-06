@@ -206,11 +206,40 @@ await run('Share card and bonus use the current buddy', async () => {
  A(w.MathQuizBuddy.view().earned===3,'repeated answer earns nothing');
  [w,d]=await load('index.html',{year:3,learner:8,lang:'en'});
  d.querySelector('.buddy-home-portrait').click();
- const replay=d.querySelector('.buddy-bonus');
- A(replay.querySelector('summary').textContent.includes('Earned'),'same question credited in both grades, languages and buddies');
- replay.querySelectorAll('button')[2].click();
- A(w.MathQuizBuddy.view().earned===3,'switching buddy and reloading cannot duplicate the star');
+ const resumed=d.querySelector('.buddy-bonus');
+ A(resumed.querySelector('p').textContent.includes('348'),'same question credited in both grades, languages and buddies');
+ A(w.MathQuizBuddy.view().earned===3,'switching buddy and reloading keeps the star');
 });
+for(const [year,lang,correct] of [[1,'en',[1,0,2,1,0]],[3,'en',[2,0,1,2,0]],[5,'zh',[0,1,2,0,1]]]){
+ await run('Complete and replay the buddy set for P'+year, async ()=>{
+  let [w,d]=await load('index.html',{year,lang});
+  d.querySelector('.buddy-home-portrait').click();
+  const challenge=d.querySelector('.buddy-bonus');
+  challenge.open=true;
+  const options=challenge.querySelector('.buddy-bonus-options');
+  const actions=challenge.querySelector('.buddy-bonus-navigation');
+  const advance=actions.querySelector('button');
+  const firstPrompt=challenge.querySelector('p').textContent;
+  for(const [i,answer] of correct.entries()){
+   A(actions.hidden,'correct answer required to advance');
+   options.children[(answer+1)%3].click();
+   A(actions.hidden&&w.MathQuizBuddy.view().earned===i,'incorrect answer allows a retry');
+   options.children[answer].click();
+   A(!actions.hidden&&w.MathQuizBuddy.view().earned===i+1,'correct answer earns one star and enables advancement');
+   A(advance.textContent===(i<4?(lang==='zh'?'下一題':'Next question'):(lang==='zh'?'完成':'Finish')),'clear next action');
+   advance.click();
+   A(d.activeElement===challenge.querySelector('p'),'navigation focuses the new prompt');
+  }
+  A(options.hidden&&challenge.querySelector('summary').textContent.includes(lang==='zh'?'已獲得全部星星':'All stars earned'),'completed set offers replay');
+  advance.click();
+  A(challenge.querySelector('p').textContent===firstPrompt,'review restarts from the first question');
+  options.children[correct[0]].click();
+  A(w.MathQuizBuddy.view().earned===5,'review never doubles a star');
+  [w,d]=await load('index.html',{year:year+1,lang,learner:8});
+  d.querySelector('.buddy-home-portrait').click();
+  A(d.querySelector('.buddy-bonus summary').textContent.includes(lang==='zh'?'已獲得全部星星':'All stars earned'),'completion survives grade and buddy switches');
+ });
+}
 await run('Pin one earned badge across buddy surfaces', async () => {
  let [w,d]=await load('index.html',{year:1,learner:1,badgeTest:1});
  const badges=w.MathQuizBadgeStore;
