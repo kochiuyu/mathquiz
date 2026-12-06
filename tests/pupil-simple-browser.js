@@ -134,6 +134,32 @@ await test('Skill map reads practice without changing records',async()=>{
  A(d.querySelector('.map-lesson-progress').textContent==='1 of 3 practice levels','the map shows shared progress');
  A(JSON.stringify(snap())===JSON.stringify(before),'map has no storage writes');
 });
+await test('P3 level switches keep the same navigation layout',async()=>{
+ const originalWidth=f.style.width;
+ try{
+  f.style.width='590px';
+  let [w,d]=await load('p3-learn.html',{path:'numbers',lesson:'p3-tenthousand',lang:'zh',learner:4,stage:'normal',ui:'wording-r1'});
+  const height=()=>d.querySelector('.mq-path-workspace').offsetHeight;
+  const barHeight=height();
+  for(const stage of ['difficult','easy','normal']){
+   const target=d.querySelector('.mq-practice-levels a[href*="stage='+stage+'"]');
+   const url=new URL(target.href);
+   A(url.searchParams.get('ui')==='compact-nav-r2','level links use the current layout URL');
+   await new Promise((resolve,reject)=>{
+    const timer=setTimeout(()=>reject(Error('Practice navigation timeout')),15000);
+    f.addEventListener('load',()=>{clearTimeout(timer);resolve();},{once:true});
+    target.click();
+   });
+   [w,d]=[f.contentWindow,f.contentDocument];
+   await d.fonts.ready;
+   A(w.location.href===url.href&&height()===barHeight,'clicking a level preserves bar height');
+   const levels=[...d.querySelectorAll('.mq-practice-levels a')];
+   A(levels.length===3&&levels.every(visible),'all levels stay visible');
+   A(new URL(d.querySelector('.mq-practice-levels [aria-current="page"]').href).searchParams.get('stage')===stage,'selected difficulty stays highlighted');
+   A(new Set(levels.map(link=>w.getComputedStyle(link).fontWeight)).size===1,'highlighting does not change text width');
+  }
+ }finally{f.style.width=originalWidth;}
+});
 await test('P3 difficult practice leads to lessons without a topic check',async()=>{
  const path='triangles',topic=C[3].find(t=>t.id===path);
  let [w,d]=await load('p3-learn.html',{path,lesson:topic.lessons[0].id,stage:'difficult'});
