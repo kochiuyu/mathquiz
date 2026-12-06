@@ -4,7 +4,7 @@ const D=window.MathQuizLearnData,X=window.MathQuizTransfer,S=window.MathQuizLear
 let storage;try{storage=localStorage;}catch(e){storage={getItem(){throw e;},setItem(){throw e;},removeItem(){}};}
 const test=params.get('learnTest')==='1',store=S.create(storage,test?'mathquiz-learning-test-v1':S.key),app=document.getElementById('review-app');let external=false;
 if(/^[01234]$/.test(params.get('learner')||'')&&store.state.active!==Number(params.get('learner')))store.select(Number(params.get('learner')));
-const href=id=>'learn.html?'+new URLSearchParams({lang,...(test?{learnTest:'1'}:{}),...(id?{lesson:id,stage:'learn'}:{})});
+const href=id=>'learn.html?'+new URLSearchParams({lang,learner:store.state.active,...(test?{learnTest:'1'}:{}),...(id?{lesson:id,stage:'learn'}:{})});
 const revisit=id=>`<a href="${href(id)}">${E(id==='estimate'?T('Estimate quantities','估計數量'):id==='estimatecm'?T('Estimate centimetres','估計厘米長度'):L(D.allLessons.find(l=>l.id===id).title))}</a>`;
 const record=()=>store.profile.review||{answers:[],submitted:false,notes:[]};
 function status(){document.getElementById('review-save').textContent=external?T('Progress changed in another tab. Reload before editing.','另一分頁已更改進度。請先重新載入再編輯。'):!store.available?T('Saving is unavailable. Keep this page open or print your work before leaving.','無法儲存。離開前請保留此頁或列印紀錄。'):store.notice==='read'?T('Saved work could not be read. Your next edit will save a new record.','未能讀取已存紀錄，下次編輯會儲存新紀錄。'):T('Saved for this learner in this browser. No names or private information, please.','紀錄存於此瀏覽器的這個學習者位置。請勿填姓名或私人資料。');}

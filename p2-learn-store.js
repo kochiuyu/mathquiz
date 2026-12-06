@@ -10,7 +10,7 @@ function clean(raw){if(!raw||raw.version!==1||Array.isArray(raw))throw Error('fo
  for(const id of lessonIds){p.notes[id]=text(raw.notes?.[id]);p.done[id]={};for(const s of stages)if(raw.done?.[id]?.[s]===true)p.done[id][s]=true;}
  p.checkSubmitted=raw.checkSubmitted===true;return p;
 }
-function create(storage,slot=0,key=KEY){let state=empty(),notice='',invalid=false,unavailable=false;const record=key+'-'+slot;
+function create(storage,slot=0,key=KEY){let state=empty(),notice='',invalid=false,unavailable=false;const shared=globalThis.MathQuizSharedProgress,legacyKey=key+'-'+slot,record=shared?.key(legacyKey)||legacyKey;if(shared)storage=shared.storage(storage);
  function read(){let value;try{value=storage.getItem(record);}catch(e){unavailable=true;notice='read';return state;}try{if(value&&value.length>MAX)throw Error('size');state=value?clean(JSON.parse(value)):empty();invalid=false;unavailable=false;notice='';}catch(e){invalid=true;notice='read';}return state;}
  read();return {key:record,get profile(){return state;},get notice(){return notice;},read,update(fn){if(!unavailable)read();if(invalid)return false;fn(state);try{storage.setItem(record,JSON.stringify(state));notice='';unavailable=false;return true;}catch(e){unavailable=true;notice='write';return false;}},reset(){state=empty();invalid=false;try{storage.setItem(record,JSON.stringify(state));unavailable=false;notice='';return true;}catch(e){unavailable=true;notice='write';return false;}}};
 }

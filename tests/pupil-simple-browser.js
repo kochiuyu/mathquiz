@@ -40,9 +40,10 @@ for(const lang of ['en','zh'])await test(`P2 parent tools ${lang}`,async()=>{
  [w,d]=await load('p2-learn.html',q);
  A(!visible(field())&&field().value===message,'note persisted behind parent tools');
  [w,d]=await load('p2-learn.html',{...q,learner:'2'});
- A(!field().value,'observation is isolated to the original pupil');
+ A(field().value===message,'the note stays with the shared lesson');
 });
 for(const lang of ['en','zh'])await test(`P3 division independently ${lang}`,async()=>{
+ localStorage.removeItem('mathquiz-p3-guided-test-v1-division-shared');
  const route={lang,learner:lang==='en'?'1':'2',path:'division',lesson:'p3-shareplaces'};
  const [w,d]=await load('p3-learn.html',{...route,stage:'learn'});
  const task=d.querySelector('[data-offscreen-activity]');
@@ -114,7 +115,7 @@ await test('Skill map reads practice without changing records',async()=>{
  let [w,d]=await load('skill-map.html',{year:4,topic:topic.id});
  A(d.querySelector('.map-lesson-progress').textContent==='1 of 3 practice levels','large native record counts');
  [w,d]=await load('skill-map.html',{year:4,topic:topic.id,learner:'2'});
- A(d.querySelector('.map-lesson-progress').textContent==='0 of 3 practice levels','pupil records are separate');
+ A(d.querySelector('.map-lesson-progress').textContent==='1 of 3 practice levels','the map shows shared progress');
  A(JSON.stringify(snap())===JSON.stringify(before),'map has no storage writes');
 });
 await test('P3 difficult practice leads to lessons without a topic check',async()=>{
