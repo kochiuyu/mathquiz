@@ -36,10 +36,10 @@
   const bookmarks = navigation.read();
   const requestedPupil = params.get('learner');
   const pupil = /^[01234]$/.test(requestedPupil || '') ? Number(requestedPupil) : bookmarks.active;
-  const year = years.includes(Number(params.get('year'))) ? Number(params.get('year')) : bookmarks.pupils[pupil].year;
+  const year = years.includes(Number(params.get('year'))) ? Number(params.get('year')) : bookmarks.year;
   const yearName = n => T('P' + n, '小' + ['', '一', '二', '三', '四', '五', '六'][n]);
   const topics = catalog[year];
-  const bookmark = bookmarks.pupils[pupil].years[year];
+  const bookmark = bookmarks.years[year];
   const selected = topics.find(topic => topic.id === params.get('topic')) ||
     topics.find(topic => topic.id === bookmark?.topic) || topics[0];
   const lessonPage = year === 1 ? 'learn.html' : `p${year}-learn.html`;
