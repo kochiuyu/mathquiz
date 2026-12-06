@@ -103,7 +103,7 @@ body.mqui.mq-topic{background:#f3f6f8;color:#173b46}
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    gap: 0 16px;
+    gap: 0 12px;
     padding: 0 10px 4px !important;
     border: 1px solid #c7d9d4 !important;
     border-radius: 12px;
@@ -128,13 +128,20 @@ body.mqui.mq-topic{background:#f3f6f8;color:#173b46}
     line-height: 1.25;
   }
   .mq-route-topic [aria-current] { font-weight: 650; }
-  .mq-stage-controls { min-width: 0; max-width: 100%; }
+  .mq-stage-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0 8px;
+    min-width: 0;
+    max-width: 100%;
+  }
   .mq-topic .mq-path-workspace .mq-stage-nav { min-width: 0; margin: 0; }
   .mq-topic .mq-path-workspace .mq-stage-status {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 4px 6px;
+    gap: 4px 3px;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -143,9 +150,8 @@ body.mqui.mq-topic{background:#f3f6f8;color:#173b46}
   .mq-topic .mq-path-workspace .mq-practice-levels {
     display: flex;
     flex-wrap: wrap;
-    gap: 4px 6px;
+    gap: 4px 3px;
     margin: 0;
-    border-top: 1px solid #dce8e3;
     font-size: .8rem;
   }
   .mq-topic .mq-path-workspace :is(.mq-path-phase, .mq-practice-levels a) {
@@ -197,6 +203,7 @@ body.mqui.mq-topic{background:#f3f6f8;color:#173b46}
     gap: 8px;
     min-width: 0;
   }
+  .mq-topic .mq-path-workspace:has(.mq-stage-controls) .mq-path-links { flex-basis: min-content; }
   .mq-topic .mq-path-links .mq-route { flex: 1 1 auto; }
   .mq-path-links .mq-map-top {
     padding-inline: 0 8px;
