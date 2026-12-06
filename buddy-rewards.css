@@ -78,9 +78,8 @@
   }
   .buddy-turn p { margin: 0; font-size: .95rem; }
   .buddy-turn-portrait, .buddy-reward-portrait { flex: 0 0 36px; }
-  .buddy-turn .buddy-turn-hint {
+  .buddy-turn .buddy-turn-hint, .buddy-guide button, .buddy-earned button {
     flex: 0 0 auto;
-    max-width: 45%;
     white-space: normal;
     min-height: 44px;
     padding: 4px 10px;
@@ -91,10 +90,30 @@
     font-size: .875rem;
     line-height: 1.2;
   }
-  .buddy-earned { display: flex; align-items: center; gap: 8px; }
+  .buddy-turn .buddy-turn-hint { max-width: 45%; }
+  .buddy-guide, .buddy-earned {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 6px 10px;
+    width: fit-content;
+    max-width: 100%;
+    border-radius: 12px;
+    margin: 0 0 12px;
+    background: #edf8ee;
+    color: #203e45;
+  }
+  .buddy-guide button { max-width: 100%; }
+  .buddy-guide[hidden], .buddy-guide button[hidden], .buddy-guide-challenge[hidden],
+  .mq-example-body [data-buddy-unrevealed] {
+    display: none !important;
+  }
+  .buddy-guide-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .buddy-earned button[aria-disabled="true"] { background: #faedb2; }
   .buddy-extras { display: grid; gap: 8px; margin: 0 0 16px; }
-  .buddy-extras details { padding: 0 12px; border: 1px solid #c9dfd2; border-radius: 12px; }
-  .buddy-extras summary { min-height: 44px; padding: 10px 0; font-weight: 700; cursor: pointer; }
+  .buddy-extras details, .buddy-guide-challenge { padding: 0 12px; border: 1px solid #c9dfd2; border-radius: 12px; }
+  .buddy-extras summary, .buddy-guide-challenge summary { min-height: 44px; padding: 10px 0; font-weight: 700; cursor: pointer; }
   .buddy-milestone-card {
     display: grid;
     justify-items: center;
@@ -110,7 +129,8 @@
   .buddy-extras .buddy-share-status, .buddy-extras .buddy-bonus-feedback { margin-bottom: 10px; }
 }
 @media print {
-  .buddy-home-portrait, .buddy-setting, .buddy-turn { display: none !important; }
+  .buddy-home-portrait, .buddy-setting, .buddy-turn, .buddy-guide, .buddy-guide-challenge,
+  .buddy-earned { display: none !important; }
 }
 
 @media screen {

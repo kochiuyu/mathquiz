@@ -5,6 +5,8 @@
   const temporary = new Map();
   const lastArtwork = new WeakMap();
   const profileNames = new WeakMap();
+  const guides = new WeakMap();
+  let guideSession;
   const bonusQuestions = [
     {
       claim: ['I think 8 + 5 = 12. Which number should I write?', '我覺得 8 + 5 = 12。我應該寫哪個數？'],
@@ -25,6 +27,38 @@
       reason: ['Half of 3/4 is 3/4 × 1/2, which gives 3/8.', '3/4 的一半是 3/4 × 1/2，得 3/8。']
     }
   ];
+  const triangleQuestions = {
+    'p3-trianglesides': {
+      claim: ['I think a triangle with three equal sides can only be called equilateral. Which names fit?', '我覺得三邊相等的三角形只能叫等邊三角形。哪些名稱合適？'],
+      options: [['Equilateral only', '只有等邊'], ['Equilateral and isosceles', '等邊和等腰']],
+      answer: 1,
+      reason: ['Three equal sides include at least two equal sides, so both names fit.', '三邊相等也符合「最少兩邊相等」，所以兩個名稱都合適。']
+    },
+    'p3-triangleright': {
+      claim: ['I think turning a right-angled triangle makes it lose its right angle. Am I right?', '我覺得把直角三角形轉一轉，直角就會消失。我說得對嗎？'],
+      options: [['Yes', '對'], ['No', '不對']],
+      answer: 1,
+      reason: ['Turning a triangle changes which way it points. Its angles stay the same.', '轉動三角形只會改變它的方向，角的大小不變。']
+    },
+    'p3-trianglenames': {
+      claim: ['I see a right angle and two equal sides. I picked just “right-angled”. Which names fit?', '我看到一個直角和兩條等長邊，只選了「直角」。哪些名稱合適？'],
+      options: [['Right-angled only', '只有直角'], ['Isosceles and right-angled', '等腰和直角']],
+      answer: 1,
+      reason: ['The right angle gives one name. The equal sides give the other.', '直角給它一個名稱，兩條等長邊給它另一個名稱。']
+    },
+    'p3-trianglefeasibility': {
+      claim: ['I think sticks of 4, 6 and 10 units can make a triangle. Can they?', '我覺得長4、6和10單位的小棒可以圍成三角形。可以嗎？'],
+      options: [['Yes', '可以'], ['No', '不可以']],
+      answer: 1,
+      reason: ['4 + 6 equals 10. The two shorter sticks lie flat against the longest one. Their total needs to be greater than 10.', '4 + 6 等於10。兩根較短的小棒只能沿著最長的一根排成直線。它們的長度和要大於10才可以。']
+    },
+    'p3-maketriangles': {
+      claim: ['I drew a right-angled triangle. I think two sides must be equal. Is that always true?', '我畫了一個直角三角形。我覺得一定有兩邊相等。一定是這樣嗎？'],
+      options: [['Yes', '是'], ['No', '不是']],
+      answer: 1,
+      reason: ['A right angle tells us about a corner. A right-angled triangle can have three different side lengths.', '直角說明其中一個角的大小。直角三角形的三條邊可以各有不同的長度。']
+    }
+  };
 
   function key(c) {
     return settingsPrefix + (c.test ? 'test-' : '') + 'v1-' + c.slot;
@@ -152,15 +186,90 @@
     lastArtwork.set(container, artwork);
   }
 
+  function paintGuide(example, c, show, artwork, name) {
+    if (!example) return;
+    let guide = guides.get(example);
+    if (!guide && !show) return;
+    if (!guide) {
+      const body = example.querySelector('.mq-example-body');
+      const list = body.querySelector('ol');
+      const answer = body.querySelector('.mq-example-answer');
+      const steps = [...list.children, answer];
+      if (steps.length < 2) return;
+
+      const route = [location.href.split('#')[0], c.slot, example.dataset.workedExample].join('|');
+      if (guideSession?.route !== route) guideSession = {route, count: 0};
+      const state = guideSession;
+      const row = make('div', 'buddy-guide');
+      const portrait = make('span', 'buddy-turn-portrait');
+      portrait.setAttribute('aria-hidden', 'true');
+      const advance = make('button');
+      const all = make('button', '', translate(c, 'Show all steps', '顯示全部步驟'));
+      const status = make('span', 'buddy-guide-status');
+      status.setAttribute('role', 'status');
+      const challengeData = triangleQuestions[example.dataset.workedExample];
+      const challenge = challengeData ? bonus(c, challengeData) : null;
+      challenge?.classList.add('buddy-guide-challenge');
+      const render = () => {
+        const count = state.count;
+        row.hidden = !state.show;
+        for (const [i, step] of steps.entries()) {
+          step.toggleAttribute('data-buddy-unrevealed', state.show && count > 0 && i >= count);
+        }
+        all.hidden = count === 0;
+        if (challenge) challenge.hidden = !state.show || count !== steps.length;
+        let label = translate(c, `Learn with ${state.name}`, `和${state.name}一起學`);
+        if (count === steps.length) label = translate(c, 'Start again', '從頭再看');
+        else if (count === steps.length - 1) label = translate(c, 'Show answer', '顯示答案');
+        else if (count > 0) label = translate(c, 'Show next step', '顯示下一步');
+        if (advance.textContent !== label) advance.textContent = label;
+      };
+      const reveal = count => {
+        state.count = count;
+        render();
+        const step = steps[state.count - 1].textContent;
+        status.textContent = state.count === steps.length ? step :
+          translate(c, `Step ${state.count} of ${steps.length - 1}. ${step}`, `第${state.count}步，共${steps.length - 1}步。${step}`);
+      };
+      advance.onclick = () => reveal(state.count === steps.length ? 1 : state.count + 1);
+      all.onclick = () => {
+        state.count = 0;
+        render();
+        advance.focus();
+        status.textContent = translate(c, 'All steps shown.', '已顯示全部步驟。');
+      };
+      row.append(portrait, advance, all, status);
+      list.before(row);
+      if (challenge) answer.after(challenge);
+      guide = {state, portrait, render, start() {
+        if (!state.count) reveal(1);
+        advance.focus();
+      }};
+      guides.set(example, guide);
+    }
+    guide.state.show = show;
+    guide.state.name = name;
+    if (!show) guide.state.count = 0;
+    paintArtwork(guide.portrait, artwork);
+    guide.render();
+  }
+
   function showHint(example, c) {
-    const current = document.querySelector('.mq-focus-card:not([hidden])');
+    const focus = window.MathQuizLearnerFocus?.current;
+    const current = focus ? (focus.all ? null : document.querySelector(`.mq-focus-card[data-focus-index="${focus.index}"]`)) :
+      document.querySelector('main :is(.learn-question, article[id^="item-"])');
     const hint = [...(current?.querySelectorAll('details > summary') || [])].find(
       label => label.textContent.trim() === translate(c, 'Hint', '提示')
     );
-    const target = hint || example.querySelector('summary');
-    if (!target) return;
-    target.parentElement.open = true;
-    target.focus();
+    if (hint) {
+      hint.parentElement.open = true;
+      hint.focus();
+      return;
+    }
+    example.open = true;
+    const guide = guides.get(example);
+    if (guide) guide.start();
+    else example.querySelector('summary').focus();
   }
 
   function paintTurn(c, show, artwork) {
@@ -188,14 +297,48 @@
     row.hidden = !show;
   }
 
-  function paint(c, artwork, refresh) {
+  function paint(c, artwork, name, refresh) {
     const show = visible(c);
     document.body.toggleAttribute('data-buddy-quiet', !show);
     paintHome(c, show, artwork);
     const setting = document.querySelector('.mq-home-hero > div:first-child, .badge-hero > div, .mq-more, .mq-unified-more');
     paintSetting(setting, c, show, refresh);
     paintProfile(c, show);
+    paintGuide(document.querySelector('.mq-worked-example'), c, show, artwork, name);
     paintTurn(c, show, artwork);
+  }
+
+  function paintReward(main, c, artwork, reward, refresh) {
+    if (!main) return;
+    let row = main.querySelector('.buddy-earned');
+    if (!reward) {
+      row?.remove();
+      return;
+    }
+    if (!row) {
+      row = make('div', 'buddy-earned');
+      const art = make('span', 'buddy-reward-portrait');
+      art.setAttribute('aria-hidden', 'true');
+      const status = make('span');
+      status.setAttribute('role', 'status');
+      const button = make('button', '', translate(c, 'High five!', '擊掌！'));
+      row.append(art, status, button);
+      const next = main.querySelector('#next-action');
+      if (next?.textContent.trim()) next.before(row);
+      else main.querySelector('h1')?.after(row);
+    }
+    const [art, status, button] = row.children;
+    paintArtwork(art, artwork);
+    const message = reward.celebrated ? translate(c, 'Nice teamwork!', '合作得好！') :
+      translate(c, 'You finished a practice set!', '你完成了練習！');
+    const text = `${message} +${reward.added} ★`;
+    if (status.textContent !== text) status.textContent = text;
+    button.setAttribute('aria-disabled', String(reward.celebrated));
+    button.onclick = () => {
+      if (reward.celebrated) return;
+      reward.celebrated = true;
+      refresh();
+    };
   }
 
   function pinKey(c) {
@@ -285,8 +428,7 @@
     }
   }
 
-  function bonus(c) {
-    const question = bonusQuestions[Math.floor((c.year - 1) / 2)];
+  function bonus(c, question = bonusQuestions[Math.floor((c.year - 1) / 2)]) {
     const tr = text => translate(c, ...text);
     const section = make('details', 'buddy-bonus');
     const heading = make('summary', '', translate(c, 'Help your buddy spot the mistake', '幫伙伴找出錯處'));
@@ -295,7 +437,7 @@
     const feedback = make('p', 'buddy-bonus-feedback');
     feedback.setAttribute('role', 'status');
     question.options.forEach((option, index) => {
-      const button = make('button', '', option);
+      const button = make('button', '', Array.isArray(option) ? tr(option) : option);
       button.onclick = () => {
         const correct = index === question.answer;
         feedback.textContent = correct ? tr(question.reason) : translate(c, 'Try another answer.', '再試另一個答案。');
@@ -389,5 +531,5 @@
     return section;
   }
 
-  window.MathQuizBuddyLearning = {key, visible, paint, paintArtwork, pinKey, pinned, savePin, pinArtwork, badgePicker, paintBadgeCards, bonus, milestone};
+  window.MathQuizBuddyLearning = {key, visible, paint, paintArtwork, paintReward, pinKey, pinned, savePin, pinArtwork, badgePicker, paintBadgeCards, bonus, milestone};
 })();

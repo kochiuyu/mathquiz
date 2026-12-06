@@ -1,13 +1,13 @@
 /* Buddy wardrobe, reward announcements and entry points. */
 ((root)=>{'use strict';const D=root.MathQuizBuddyRewardData,S=root.MathQuizBuddyRewardStore,B=root.MathQuizBadgeStore,Learning=root.MathQuizBuddyLearning;if(!D||!S||!B||typeof document==='undefined')return;
-const E=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),names=[['Fox','狐狸'],['Owl','貓頭鷹'],['Otter','水獺']];let cache=null,cacheMode='',dialog=null,opener=null,pending=null,noticeTimer=null,scheduled=false,paintedContext='';
+const E=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),names=[['Fox','狐狸'],['Owl','貓頭鷹'],['Otter','水獺']];let cache=null,cacheMode='',dialog=null,opener=null,pending=null,scheduled=false,paintedContext='';
 const isVisible=c=>Learning?.visible(c)!==false;
 function context(override){const p=new URLSearchParams(location.search),home=root.MathQuizHome?.current?.(),ui=root.MathQuizLearnerUI;let slot=[0,1,2].includes(override)?override:home?.pupil??ui?.slot??Number(p.get('learner')||0);if(![0,1,2].includes(slot))slot=0;const year=home?.year||ui?.grade||Number(p.get('year')||p.get('p')||(location.pathname.match(/p([1-6])-/)||[])[1]||1);return{slot,year:[1,2,3,4,5,6].includes(year)?year:1,lang:p.get('lang')==='zh'?'zh':'en',test:p.get('learnTest')==='1',testEnabled:p.get('buddyTest')==='1',blocked:p.get('buddyStorage')==='off',badgesBlocked:p.get('badgeStorage')==='off'};}
 function storage(c){if(c.blocked)return{getItem(){throw Error('blocked')},setItem(){throw Error('blocked')}};try{return localStorage;}catch(e){return{getItem(){throw e},setItem(){throw e}};}}
 function ensure(c=context()){const mode=String(c.test)+String(c.blocked);if(!cache||cacheMode!==mode){cache=S.create(storage(c),c.test);cacheMode=mode;}return cache;}
 function persist(c){return !c.test||c.testEnabled;}
 function sessionKey(c){return c.test?'mathquiz-buddy-reward-handoff-test-v1':'mathquiz-buddy-reward-handoff-v1';}
-function announce(added,c,handoff){if(!added||Learning?.visible(c)===false)return;if(handoff){try{sessionStorage.setItem(sessionKey(c),JSON.stringify({slot:c.slot,added,at:Date.now()}));}catch(e){}}else{pending={slot:c.slot,added,until:Date.now()+6500};clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>{pending=null;paint();},6500);schedule();}}
+function announce(added,c,handoff){if(!added||Learning?.visible(c)===false)return;if(handoff){try{sessionStorage.setItem(sessionKey(c),JSON.stringify({slot:c.slot,added,at:Date.now()}));}catch(e){}}else{pending={slot:c.slot,added,route:location.pathname+location.search,celebrated:false};schedule();}}
 function takeHandoff(c){try{const key=sessionKey(c),raw=JSON.parse(sessionStorage.getItem(key)||'null');if(!raw)return;if(Date.now()-raw.at>300000||!Number.isInteger(raw.added)||raw.added<1||raw.added>D.credits().length){sessionStorage.removeItem(key);return;}if(raw.slot!==c.slot)return;sessionStorage.removeItem(key);announce(raw.added,c,false);}catch(e){}}
 function sync(opt={}){const c=context(opt.slot);if(!persist(c))return{ok:false,skipped:true,added:0};const result=ensure(c).sync(c.slot,opt.view||B.collect(storage(c),c.slot,c.test));if(result.added&&opt.notify)announce(result.added,c,opt.handoff);schedule();return result;}
 function earnedBadges(c){
@@ -59,7 +59,7 @@ function paint(){
  const c=context(),stamp=String(c.test)+String(c.blocked)+c.slot;
  if(stamp!==paintedContext){paintedContext=stamp;sync({slot:c.slot});}
  const v=ensure(c).view(c.slot),zh=c.lang==='zh',show=isVisible(c),pin=currentPin(c),artwork=preview(c.slot,v.equipped,pin);
- Learning?.paint(c,artwork,paint);
+ Learning?.paint(c,artwork,names[c.slot][zh?1:0],paint);
  Learning?.paintBadgeCards(c,show,pin,id=>changePin(c,id));
  if(!show&&dialog?.open)closePanel();
  const badgeHero=document.querySelector('.badge-hero>div');
@@ -86,20 +86,9 @@ function paint(){
   const appearance=c.slot+':'+v.equipped+':'+pin;
   if(picture.dataset.buddyAppearance!==appearance&&artwork){picture.innerHTML=artwork;picture.dataset.buddyAppearance=appearance;}
  }
- const main=document.querySelector('main');let reward=main?.querySelector('.buddy-earned');
- if(!show&&pending?.slot===c.slot){pending=null;clearTimeout(noticeTimer);}
- if(show&&pending?.slot===c.slot&&pending.until>Date.now()&&main){
-  if(!reward){
-   reward=document.createElement('p');reward.className='buddy-earned';reward.setAttribute('role','status');
-   const art=document.createElement('span');art.className='buddy-reward-portrait';art.setAttribute('aria-hidden','true');
-   reward.append(art,document.createElement('span'));
-   const next=main.querySelector('#next-action');
-   if(next?.textContent.trim())next.before(reward);else main.querySelector('h1')?.after(reward);
-  }
-  Learning?.paintArtwork(reward.firstElementChild,artwork);
-  const text=(zh?'你完成了練習！ +':'You finished a practice set! +')+pending.added+' ★';
-  if(reward.lastElementChild.textContent!==text)reward.lastElementChild.textContent=text;
- }else reward?.remove();
+ const main=document.querySelector('main');
+ if(pending&&(!show||pending.slot!==c.slot||pending.route!==location.pathname+location.search))pending=null;
+ Learning?.paintReward(main,c,artwork,pending,paint);
  if(c.test&&c.testEnabled)for(const anchor of document.querySelectorAll('a[href]')){const u=new URL(anchor.href,location.href);if(u.origin===location.origin&&u.searchParams.get('learnTest')==='1'&&!u.searchParams.has('buddyTest')){u.searchParams.set('buddyTest','1');anchor.href=u.href;}}
 }
 function schedule(){if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{scheduled=false;paint();});}
