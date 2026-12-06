@@ -30,20 +30,27 @@ function pathBar(workspace,topic,route,flow,stage,href,T,L,grade){
  workspace.classList.add('mq-path-workspace');
  workspace.replaceChildren(pathLinks);
 
- if(!route&&flow){
+ const steps=flow?.querySelector('.mqui-steps');
+ if(!route&&steps){
+  const stageNav=make('nav','mq-stage-nav');
+  stageNav.setAttribute('aria-label',T('Lesson stages','課堂階段'));
   const phases=make('ol','mq-stage-status');
   phases.setAttribute('role','list');
-  phases.setAttribute('aria-label',T('Lesson stages','課堂階段'));
   const level=flow.querySelector('.mqui-levels [aria-current]')?.textContent;
-  for(const item of flow.querySelectorAll('.mqui-steps a')){
-   const phase=make('li','mq-path-phase',item.textContent.replace(/^[123]\s*/,''));
-   if(item.hasAttribute('aria-current')){
-    phase.setAttribute('aria-current','step');
-    if(level)phase.append(make('span','mq-path-level',' · '+level));
+  for(const link of steps.querySelectorAll('a')){
+   const phase=document.createElement('li');
+   link.classList.add('mq-path-phase');
+   link.textContent=link.textContent.replace(/^[123]\s*/,'');
+   if(link.hasAttribute('aria-current')){
+    link.setAttribute('aria-current','step');
+    if(level)link.append(make('span','mq-path-level',' · '+level));
    }
+   phase.append(link);
    phases.append(phase);
   }
-  if(phases.children.length)workspace.append(phases);
+  stageNav.append(phases);
+  workspace.append(stageNav);
+  steps.remove();
  }else if(!route&&['check','quiz','result'].includes(stage)){
   workspace.append(make('span','mq-path-check',stage==='result'?T('Check results','小測結果'):T('Topic check','主題小測')));
  }
@@ -152,7 +159,6 @@ function mount(){
   if(index>=0&&!['check','quiz','result'].includes(stage)){
    const context=make('div','mq-lesson-context');context.append(make('span','mq-topic-meta',T('Lesson '+(index+1)+' of '+topic.lessons.length,'第'+(index+1)+'課，共'+topic.lessons.length+'課')));heading.before(context);
   }
-  main.querySelectorAll('.mqui-steps a').forEach((a,i)=>{a.dataset.stageNumber=i+1;});
   let lead=flow?.nextElementSibling;
   while(lead&&(lead.hidden||lead.classList.contains('mqui-replaced')))lead=lead.nextElementSibling;
   if(lead?.tagName==='P'&&!lead.matches('[data-adult-note]'))lead.classList.add('mq-topic-lead');
@@ -179,7 +185,9 @@ function mount(){
   extraActivities(main,more,choice,topic,ui,href,T);
  }
  else{
-  if(flow&&more){more.append(flow);flow.classList.add('mq-activity-options');const difficulty=flow.querySelector('.mq-difficulty');if(difficulty)difficulty.open=true;}
+  const difficulty=flow?.querySelector('.mq-difficulty');
+  if(difficulty&&more){more.append(difficulty);difficulty.open=true;}
+  if(flow&&!flow.children.length)flow.remove();
   window.MathQuizPupilNav?.capture(ui);
   for(const a of main.querySelectorAll(':scope>a')){
    const q=new URL(a.href).searchParams,destination=q.get('stage');
@@ -204,7 +212,6 @@ function mount(){
   document.body.dataset.mqFamily=G.spec(ui.grade,topic.id).family;
   const art=make('span','mq-title-art');art.setAttribute('aria-hidden','true');const lessonArt=index>=0&&['learn','together','practice','easy','normal','difficult'].includes(p.get('stage')||'learn')?window.MathQuizLessonGraphics?.render(topic.lessons[index].id):'';art.innerHTML=lessonArt||G.topic(ui.grade,topic.id);if(lessonArt)art.classList.add('mq-specific-lesson');
   const title=make('span','mq-title-text',heading.textContent);heading.replaceChildren(art,title);heading.classList.add('mq-illustrated-title');
-  main.querySelectorAll('.mqui-steps a').forEach((a,i)=>{const picture=make('span','mq-stage-picture');picture.setAttribute('aria-hidden','true');picture.innerHTML=G.svg(['learn','together','practise'][i]);a.prepend(picture);});
   const select=document.querySelector('.mqui-header .mq-person select');
   if(select&&!select.parentElement.querySelector('.mq-pupil-picture')){const picture=make('span','mq-pupil-picture');picture.setAttribute('aria-hidden','true');picture.innerHTML=G.avatar(ui.slot);select.before(picture);}
  }

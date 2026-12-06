@@ -10,8 +10,17 @@ const href=(page,extra={})=>page+'?'+new URLSearchParams({lang,learner:String(sl
 const topics=C[grade];let lessonId=p.get('lesson');const topic=topics.find(t=>t.id===p.get('path'))||topics.find(t=>t.lessons.some(l=>l.id===lessonId))||(grade===1&&api?.store?.profile?.cursor?topics.find(t=>t.lessons.some(l=>l.id===api.store.profile.cursor.lesson)):null)||topics[0];
 let stage=grade>=3?api?.stage:grade===2?(['learn','together','easy','normal','difficult','check'].includes(p.get('stage'))?p.get('stage'):'map'):lessonId?(['learn','together','practice','quiz','result'].includes(p.get('stage'))?p.get('stage'):'learn'):'map';
 if(!topic.lessons.some(l=>l.id===lessonId)){if(grade===1){lessonId=null;stage='map';}else lessonId=topic.lessons[0].id;}
-const isLesson=!bank&&!review&&!investigation&&stage!=='map'&&!!lessonId,practice=['practice','easy','normal','difficult'].includes(stage),level=['easy','normal','difficult'].includes(p.get('level'))?p.get('level'):(['easy','normal','difficult'].includes(stage)?stage:'easy');
-const route=(s,lv)=>href(base(grade),{path:topic.id,lesson:lessonId||topic.lessons[0].id,stage:grade===1?s:s==='practice'?(lv||'easy'):s,...(grade===1&&s==='practice'?{level:lv||'easy'}:{}),...(p.has('row')?{row:p.get('row')}:{})});
+const difficulties=['easy','normal','difficult'];
+const isLesson=!bank&&!review&&!investigation&&stage!=='map'&&!!lessonId,practice=stage==='practice'||difficulties.includes(stage);
+const requestedLevel=p.get('level');
+const p1Levels=grade===1&&practice?api?.store?.profile?.lessons[lessonId]?.levels:null;
+const defaultLevel=grade===1&&practice?difficulties.find(lv=>!p1Levels?.[lv]?.done)||'difficult':'easy';
+const level=difficulties.includes(stage)?stage:difficulties.includes(requestedLevel)?requestedLevel:defaultLevel;
+function route(next,lv){
+ const target=next==='practice'&&grade!==1?lv:next;
+ const keepLevel=target==='practice'||next!=='practice'&&lv!=='easy';
+ return href(base(grade),{path:topic.id,lesson:lessonId||topic.lessons[0].id,stage:target,...(keepLevel?{level:lv}:{}),...(p.has('row')?{row:p.get('row')}:{})});
+}
 document.body.classList.add('mqui');document.body.dataset.mqGrade=grade;
 const header=document.querySelector('body > header');if(!header)return;
 // Move native selects, preserving their handlers. Older grades retain their original profile controls.

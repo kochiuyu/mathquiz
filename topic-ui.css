@@ -128,18 +128,41 @@ body.mqui.mq-topic{background:#f3f6f8;color:#173b46}
     line-height: 1.25;
   }
   .mq-route-topic [aria-current] { font-weight: 650; }
+  .mq-topic .mq-path-workspace .mq-stage-nav { min-width: 0; margin: 0; }
   .mq-topic .mq-path-workspace .mq-stage-status {
     display: flex;
     flex-wrap: wrap;
-    align-items: baseline;
+    align-items: center;
     gap: 4px 6px;
     margin: 0;
     padding: 0;
     list-style: none;
     font-size: .8rem;
   }
-  .mq-path-phase { padding: 2px 5px; }
-  .mq-path-phase[aria-current="step"], .mq-path-check {
+  .mq-topic .mq-path-workspace .mq-path-phase {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 2px 6px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    color: #185f51;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .mq-topic .mq-path-workspace .mq-path-phase:hover { background: #edf5f1; }
+  .mq-topic .mq-path-workspace .mq-path-phase:focus-visible { outline: 2px solid #185f51; outline-offset: 1px; }
+  .mq-topic .mq-path-workspace .mq-path-phase[aria-current="step"] {
+    border-color: #a5c9ba;
+    background: #e4f2e9;
+    color: #154c41;
+    font-weight: 750;
+    text-decoration: none;
+  }
+  .mq-path-check {
     padding: 2px 6px;
     border: 1px solid #a5c9ba;
     border-radius: 7px;
@@ -147,8 +170,12 @@ body.mqui.mq-topic{background:#f3f6f8;color:#173b46}
     color: #154c41;
     font-weight: 750;
   }
-  .mq-path-level { font-weight: 550; }
+  .mq-path-level { font-weight: 550; white-space: pre; }
   .mq-path-check { font-size: .8rem; }
+  @media (max-width: 400px) {
+    .mq-topic .mq-path-workspace .mq-stage-status { column-gap: 3px; }
+    .mq-topic .mq-path-workspace .mq-path-phase { padding-inline: 4px; }
+  }
 }
 
 @media screen {
