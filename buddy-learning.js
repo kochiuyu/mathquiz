@@ -7,14 +7,34 @@
   const profileNames = new WeakMap();
   const guides = new WeakMap();
   let guideSession;
-  const homeChallenges = [
-    ['addition', 'subtract-through-ten', 'tens-and-ones', 'equal-groups', 'time-before-hour',
-      'compare-lengths', 'odd-number', 'addition-exchange', 'metres-to-centimetres', 'angle-opening'],
-    ['multiplication', 'round-to-hundred', 'remainder-sharing', 'rectangle-perimeter', 'decimal-place-value',
-      'brackets-first', 'fraction-of-objects', 'equivalent-fraction', 'rectangle-area', 'decimal-alignment'],
-    ['fractions', 'percent-of-amount', 'average', 'triangle-area', 'equation-undo',
-      'unlike-fraction-sum', 'divide-by-half', 'percent-discount', 'speed-per-hour', 'circle-radius-area']
-  ];
+  const rewardData = window.MathQuizBuddyRewardData;
+  const requestedGrades = new Set();
+  const unavailableGrades = new Set();
+
+  function loadGradeChallenges(year, refresh) {
+    if (window.MathQuizBuddyLessonQuestions?.[year] || unavailableGrades.has(year)) return true;
+    if (!requestedGrades.has(year)) {
+      requestedGrades.add(year);
+      const script = make('script');
+      script.src = `buddy-lesson-questions-p${year}.js?v=all-lessons-r1`;
+      script.onload = refresh;
+      script.onerror = () => {
+        unavailableGrades.add(year);
+        refresh();
+      };
+      document.head.append(script);
+    }
+    return false;
+  }
+
+  function homeChallenges(year) {
+    const curated = Object.entries(rewardData.challenges).filter(([, question]) => question.lesson?.[0] === year);
+    const covered = new Set(curated.map(([, question]) => question.lesson[1]));
+    const lessons = window.MathQuizLearnerCatalog?.[year]?.flatMap(topic => topic.lessons) || [];
+    const additional = lessons.filter(lesson => !covered.has(lesson.id))
+      .map(lesson => rewardData.lessonChallengeId(lesson.id)).filter(id => rewardData.challenge(id));
+    return [...curated.map(([id]) => id), ...additional];
+  }
 
   function key(c) {
     return settingsPrefix + (c.test ? 'test-' : '') + 'v1-' + c.slot;
@@ -114,7 +134,7 @@
     if (kicker.textContent !== name) kicker.textContent = name;
   }
 
-  function paintHome(c, show, artwork) {
+  function paintHome(c, show, artwork, refresh) {
     const start = document.querySelector('#home-start');
     if (!start) return;
     let actions = start.closest('.buddy-home-actions');
@@ -142,11 +162,16 @@
     }
 
     const hero = start.closest('.mq-home-hero');
-    const band = Math.floor((c.year - 1) / 2);
-    const context = `${band}:${c.slot}`;
+    const context = `${c.year}:${c.slot}`;
     let challenge = hero.nextElementSibling;
+    if (!show || !loadGradeChallenges(c.year, refresh)) {
+      if (challenge?.matches('.buddy-home-challenge')) challenge.hidden = true;
+      return;
+    }
     if (!challenge?.matches('.buddy-home-challenge') || challenge.dataset.context !== context) {
-      const replacement = challengePanel(c, homeChallenges[band]);
+      const ids = homeChallenges(c.year);
+      if (!ids.length) return;
+      const replacement = challengePanel(c, ids);
       replacement.classList.add('buddy-home-challenge');
       replacement.dataset.context = context;
       if (challenge?.matches('.buddy-home-challenge')) {
@@ -155,7 +180,7 @@
       } else hero.after(replacement);
       challenge = replacement;
     }
-    challenge.hidden = !show;
+    challenge.hidden = false;
   }
 
   function paintArtwork(container, artwork) {
@@ -277,7 +302,7 @@
   function paint(c, artwork, name, refresh) {
     const show = visible(c);
     document.body.toggleAttribute('data-buddy-quiet', !show);
-    paintHome(c, show, artwork);
+    paintHome(c, show, artwork, refresh);
     const setting = document.querySelector('.badge-hero > div, .mq-more, .mq-unified-more');
     paintSetting(setting, c, show, refresh);
     paintProfile(c, show);
@@ -446,7 +471,7 @@
   }
 
   function bonus(c, id) {
-    if (!Object.hasOwn(window.MathQuizBuddyRewardData.challenges, id)) return null;
+    if (!rewardData?.challenge(id)) return null;
     return challengePanel(c, [id]);
   }
 
@@ -463,9 +488,27 @@
     return (year === 1 ? 'learn.html' : `p${year}-learn.html`) + '?' + query;
   }
 
+  function showChallengePicture(host, picture, year) {
+    host.hidden = !picture;
+    if (!picture) return;
+    const shadow = host.shadowRoot || host.attachShadow({mode: 'open'});
+    if (host.dataset.year !== String(year)) {
+      const sheets = window.MathQuizBuddyLessonQuestions[year].styles.map(href => {
+        const sheet = make('link');
+        sheet.rel = 'stylesheet';
+        sheet.href = href;
+        return sheet;
+      });
+      const style = make('style', '', ':host{display:block;max-width:100%;min-width:0} .mq-example-picture{overflow-x:auto;margin:0} svg,img{max-width:100%;height:auto}');
+      const frame = make('div', 'mq-example-picture learn-page mq-site');
+      shadow.replaceChildren(...sheets, style, frame);
+      host.dataset.year = year;
+    }
+    shadow.lastElementChild.innerHTML = picture;
+  }
+
   function challengePanel(c, ids) {
     const tr = text => translate(c, ...text);
-    const challenges = window.MathQuizBuddyRewardData.challenges;
     const isSet = ids.length > 1;
     const unearned = () => ids.filter(id => !MathQuizBuddy.hasChallenge(id));
     let remaining = isSet ? unearned() : [...ids];
@@ -473,8 +516,10 @@
     const heading = make('summary', '', translate(c, 'Help your buddy spot the mistake', '幫伙伴找出錯處'));
     const reward = make('span');
     heading.append(reward);
-    const prompt = make('p');
+    const prompt = make('p', 'buddy-challenge-prompt');
     prompt.tabIndex = -1;
+    const picture = make('div', 'buddy-challenge-picture');
+    const proposal = make('p', 'buddy-challenge-proposal');
     const options = make('div', 'buddy-bonus-options');
     const feedback = make('p', 'buddy-bonus-feedback');
     feedback.setAttribute('role', 'status');
@@ -494,7 +539,7 @@
 
     function showQuestion() {
       const [id] = remaining;
-      const question = challenges[id];
+      const question = rewardData.challenge(id);
       const lessonHref = challengeLessonHref(c, question?.lesson);
       showReward();
       feedback.textContent = '';
@@ -503,6 +548,12 @@
       options.replaceChildren();
       options.hidden = !question;
       actions.hidden = Boolean(question);
+      showChallengePicture(picture, question?.picture && tr(question.picture), question?.lesson?.[0]);
+      proposal.hidden = !question?.proposal;
+      if (question?.proposal) {
+        proposal.textContent = translate(c, 'My answer is ' + tr(question.proposal) + '. Is that right?',
+          '我的答案是 ' + tr(question.proposal) + '。我答得對嗎？');
+      }
       if (!question) {
         prompt.textContent = translate(c, 'You finished this set!', '你完成了這組挑戰！');
         advance.textContent = translate(c, 'Try the questions again', '再做挑戰');
@@ -541,7 +592,7 @@
       showQuestion();
       prompt.focus();
     };
-    section.append(heading, prompt, options, feedback);
+    section.append(heading, prompt, picture, proposal, options, feedback);
     if (isSet) section.append(help, actions);
     section.addEventListener('toggle', () => {
       if (isSet && !section.open) {

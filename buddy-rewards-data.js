@@ -337,30 +337,35 @@ const challenges = {
     reason: ['Use the radius, 3 cm, twice in the formula. π × 3 × 3 = 9π cm².', '公式用的是半徑 3 厘米。π × 3 × 3 = 9π 平方厘米。']
   },
   'p3-trianglesides': {
+    lesson: [3, 'p3-trianglesides'],
     claim: ['I think a triangle with three equal sides can only be called equilateral. Which names fit?', '我覺得三邊相等的三角形只能叫等邊三角形。哪些名稱合適？'],
     options: [['Equilateral only', '只有等邊'], ['Equilateral and isosceles', '等邊和等腰']],
     answer: 1,
     reason: ['Three equal sides include at least two equal sides, so both names fit.', '三邊相等也符合「最少兩邊相等」，所以兩個名稱都合適。']
   },
   'p3-triangleright': {
+    lesson: [3, 'p3-triangleright'],
     claim: ['I think turning a right-angled triangle makes it lose its right angle. Am I right?', '我覺得把直角三角形轉一轉，直角就會消失。我說得對嗎？'],
     options: [['Yes', '對'], ['No', '不對']],
     answer: 1,
     reason: ['Turning a triangle changes which way it points. Its angles stay the same.', '轉動三角形只會改變它的方向，角的大小不變。']
   },
   'p3-trianglenames': {
+    lesson: [3, 'p3-trianglenames'],
     claim: ['I see a right angle and two equal sides. I picked just “right-angled”. Which names fit?', '我看到一個直角和兩條等長邊，只選了「直角」。哪些名稱合適？'],
     options: [['Right-angled only', '只有直角'], ['Isosceles and right-angled', '等腰和直角']],
     answer: 1,
     reason: ['The right angle gives one name. The equal sides give the other.', '直角給它一個名稱，兩條等長邊給它另一個名稱。']
   },
   'p3-trianglefeasibility': {
+    lesson: [3, 'p3-trianglefeasibility'],
     claim: ['I think sticks of 4, 6 and 10 units can make a triangle. Can they?', '我覺得長4、6和10單位的小棒可以圍成三角形。可以嗎？'],
     options: [['Yes', '可以'], ['No', '不可以']],
     answer: 1,
     reason: ['4 + 6 equals 10. The two shorter sticks lie flat against the longest one. Their total needs to be greater than 10.', '4 + 6 等於10。兩根較短的小棒只能沿著最長的一根排成直線。它們的長度和要大於10才可以。']
   },
   'p3-maketriangles': {
+    lesson: [3, 'p3-maketriangles'],
     claim: ['I drew a right-angled triangle. I think two sides must be equal. Is that always true?', '我畫了一個直角三角形。我覺得一定有兩邊相等。一定是這樣嗎？'],
     options: [['Yes', '是'], ['No', '不是']],
     answer: 1,
@@ -368,6 +373,18 @@ const challenges = {
   }
 };
 function credits(){const out=[];for(let year=1;year<=6;year++)for(const topic of root.MathQuizLearnerCatalog?.[year]||[])for(const lesson of topic.lessons)for(const stage of ['together','easy','normal','difficult'])out.push(`${year}:${topic.id}:${lesson.id}:${stage}`);return out;}
+function lessonChallengeId(lesson){return 'lesson-'+lesson;}
+function lessonChallengeIds(){
+ const curated=new Set(Object.values(challenges).map(question=>question.lesson?.[1]));
+ return Object.values(root.MathQuizLearnerCatalog||{}).flatMap(topics=>topics.flatMap(topic=>
+  topic.lessons.filter(lesson=>!curated.has(lesson.id)).map(lesson=>lessonChallengeId(lesson.id))));
+}
+function challenge(id){
+ if(Object.hasOwn(challenges,id))return challenges[id];
+ for(const {questions} of Object.values(root.MathQuizBuddyLessonQuestions||{})){
+  if(Object.hasOwn(questions,id))return questions[id];
+ }
+}
 function decorate(svg,id){const look=looks.find(x=>x.id===id)||looks[0];return svg.replace('<svg ','<svg data-buddy-look="'+look.id+'" ').replace('</svg>','<g data-buddy-accessory="'+look.id+'" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">'+look.art+'</g></svg>');}
-const api={looks,credits,challenges,decorate};root.MathQuizBuddyRewardData=api;if(typeof module!=='undefined')module.exports=api;
+const api={looks,credits,challenges,challenge,lessonChallengeId,lessonChallengeIds,decorate};root.MathQuizBuddyRewardData=api;if(typeof module!=='undefined')module.exports=api;
 })(typeof window!=='undefined'?window:globalThis);
