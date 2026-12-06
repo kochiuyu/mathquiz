@@ -1,7 +1,7 @@
 (async()=>{'use strict';const R=window.pupilSimpleResult={done:false,cases:[]},C=MathQuizLearnerCatalog,only=new URLSearchParams(location.search).getAll('case'),A=(v,m)=>{if(!v)throw Error(m)},testKey=k=>k.startsWith('mathquiz')&&k.includes('test'),snap=()=>Object.fromEntries(Object.keys(localStorage).map(k=>[k,localStorage.getItem(k)])),before=snap(),f=document.createElement('iframe');f.title='Isolated pupil journey';document.querySelector('#frames').append(f);
 const visible=e=>!!e?.getClientRects().length&&![...function*(n){while(n){if(n.tagName==='DETAILS')yield n;n=n.parentElement;}}(e)].some(d=>!d.open&&!d.querySelector(':scope>summary')?.contains(e));
 function undirty(){try{for(const e of f.contentDocument.querySelectorAll('input,textarea,select')){e.defaultValue=e.value;if(e.type==='checkbox')e.defaultChecked=e.checked;if(e.options)for(const o of e.options)o.defaultSelected=o.selected;}}catch(e){}}
-async function load(file,q={},hash=''){undirty();const u=new URL('../'+file,location.href);u.search=new URLSearchParams({lang:'en',learner:'1',learnTest:'1',...q});u.hash=hash;await new Promise((resolve,reject)=>{const timer=setTimeout(()=>{clearInterval(poll);reject(Error('Rendered page timeout '+u.pathname));},25000),poll=setInterval(()=>{try{const w=f.contentWindow,d=w.document;if(w.location.href===u.href&&d.body?.classList.contains(file==='index.html'?'mq-home':'mq-topic')&&d.querySelector(file==='index.html'?'#home-start':'[data-topic-ready]')){clearTimeout(timer);clearInterval(poll);resolve();}}catch(e){}},100);f.src=u.href;});await new Promise(r=>setTimeout(r,50));return[f.contentWindow,f.contentDocument];}
+async function load(file,q={},hash=''){undirty();const u=new URL('../'+file,location.href);u.search=new URLSearchParams({lang:'en',learner:'1',learnTest:'1',...q});u.hash=hash;await new Promise((resolve,reject)=>{const timer=setTimeout(()=>{clearInterval(poll);reject(Error('Rendered page timeout '+u.pathname));},25000),poll=setInterval(()=>{try{const w=f.contentWindow,d=w.document;if(w.location.href===u.href&&(file==='skill-map.html'?d.querySelector('.map-tree'):d.body?.classList.contains(file==='index.html'?'mq-home':'mq-topic')&&d.querySelector(file==='index.html'?'#home-start':'[data-topic-ready]'))){clearTimeout(timer);clearInterval(poll);resolve();}}catch(e){}},100);f.src=u.href;});await new Promise(r=>setTimeout(r,50));return[f.contentWindow,f.contentDocument];}
 async function test(name,fn){if(only.length&&!only.includes(name))return;try{await fn();R.cases.push({name,pass:true});}catch(e){R.cases.push({name,pass:false,error:e.message});}document.querySelector('#summary').textContent=R.cases.length+' cases; '+R.cases.filter(c=>!c.pass).length+' failed';}
 function base(g){return g===1?'learn.html':`p${g}-learn.html`;}
 try{
@@ -91,6 +91,27 @@ for(const lang of ['en','zh'])await test(`Path links open their lists ${lang}`,a
  const [,home]=await load('index.html',Object.fromEntries(linkToTopics.searchParams),linkToTopics.hash);
  A(home.querySelector('.mq-home-topic-choice').open&&visible(home.querySelector('#home-topics .mq-home-topics a')),'year link opens topics');
  A(home.querySelector('#home-learner').value==='1','pupil retained');
+});
+for(const g of [1,2,3,4,5,6])await test(`Skill map P${g} topics and lesson links`,async()=>{
+ const t=C[g][0],[w,d]=await load('skill-map.html',{year:g,lang:'zh',topic:t.id});
+ A(d.querySelectorAll('.map-topic').length===C[g].length,'all topics in the current year');
+ A(d.querySelectorAll('.map-lesson').length===t.lessons.length,'all lessons for the selected topic');
+ const url=new URL(d.querySelector('.map-lesson').href);
+ A(url.searchParams.get('learner')==='1'&&url.searchParams.get('lang')==='zh','lesson preserves pupil and language');
+ A(d.documentElement.scrollWidth<=w.innerWidth+1,'map fits the viewport');
+});
+await test('Skill map reads practice without changing records',async()=>{
+ const key='mathquiz-p4-guided-test-v1-multiply-1',topic=C[4].find(t=>t.id==='multiply'),lesson=topic.lessons[0];
+ const attempts={};
+ for(let i=1;i<=3;i++)attempts[lesson.id+'-easy-'+i]={first:{answer:'1'}};
+ // The native P4 store permits larger records than the generic progress reader.
+ localStorage.setItem(key,JSON.stringify({version:1,attempts,padding:'x'.repeat(70000)}));
+ const before=snap();
+ let [w,d]=await load('skill-map.html',{year:4,topic:topic.id});
+ A(d.querySelector('.map-lesson-progress').textContent==='1 of 3 practice levels','large native record counts');
+ [w,d]=await load('skill-map.html',{year:4,topic:topic.id,learner:'2'});
+ A(d.querySelector('.map-lesson-progress').textContent==='0 of 3 practice levels','pupil records are separate');
+ A(JSON.stringify(snap())===JSON.stringify(before),'map has no storage writes');
 });
 }finally{undirty();f.src='about:blank';for(const k of Object.keys(localStorage).filter(testKey))if(!(k in before))localStorage.removeItem(k);for(const[k,v]of Object.entries(before))if(testKey(k))localStorage.setItem(k,v);const after=snap();R.normalUnchanged=Object.keys({...before,...after}).filter(k=>!testKey(k)).every(k=>before[k]===after[k]);R.restored=Object.keys({...before,...after}).filter(testKey).every(k=>before[k]===after[k]);R.done=true;document.querySelector('#summary').textContent=R.cases.length+' cases; '+R.cases.filter(c=>!c.pass).length+' failed';}
 })();
