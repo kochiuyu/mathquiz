@@ -100,6 +100,11 @@ function mount(){
  }
  // Keep one default route forward; retain alternate destinations behind one optional control.
  document.body.classList.add('mq-simple');const more=document.querySelector('.mq-more');
+ if(more){
+  const map=make('a','mq-skill-map-link',T('Skill map','技能地圖'));
+  map.href=href('skill-map.html',{year:ui.grade,topic:topic.id});
+  more.append(map);
+ }
  if(more)for(const a of main.querySelectorAll('a[data-p2-inquiry],a.inquiry-open')){const parent=a.parentElement;more.append(a);if(parent.tagName==='P'&&!parent.textContent.trim())parent.remove();}
  if(route){
   const choice=make('details','mq-other-lessons'),summary=make('summary','',T('Choose a lesson','選擇課節'));
