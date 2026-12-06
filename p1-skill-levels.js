@@ -2,7 +2,7 @@
  const bank=P1Skills,p=new URLSearchParams(location.search),lang=p.get('lang')==='zh'?'zh':'en',loc=x=>x[lang==='zh'?1:0],t=(en,zh)=>loc([en,zh]);
  const E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const requestedUnit=p.get('unit'),skill=p.get('skill')||(requestedUnit?Object.keys(bank.skills).find(k=>bank.skills[k].unit===requestedUnit):'count20a'),level=p.get('level')||'normal',set=p.get('set')||'0',view=p.get('view')||'quiz',app=document.getElementById('app');
-const navContext={...(/^[0123456]$/.test(p.get('learner')||'')?{learner:p.get('learner')}:{}),...(p.get('learnTest')==='1'?{learnTest:'1'}:{}),...(p.get('badgeTest')==='1'?{badgeTest:'1'}:{})};
+const navContext={...(/^[01234567]$/.test(p.get('learner')||'')?{learner:p.get('learner')}:{}),...(p.get('learnTest')==='1'?{learnTest:'1'}:{}),...(p.get('badgeTest')==='1'?{badgeTest:'1'}:{})};
  const url=(changes={})=>'p1-skill-levels.html?'+new URLSearchParams({lang,skill,level,set,view,...navContext,...changes});
  document.documentElement.lang=lang==='zh'?'zh-HK':'en';document.querySelector('.brand').href='./?lang='+lang;
  if(!bank.skills[skill]||!bank.levels[level]||!['0','1','2','3','all'].includes(set)||!['quiz','paper','key'].includes(view)||(requestedUnit&&requestedUnit!==bank.skills[skill].unit)){
