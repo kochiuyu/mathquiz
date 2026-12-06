@@ -215,7 +215,11 @@ await run('Home challenge credits the buddy wardrobe', async () => {
  A(resumed.querySelector('p').textContent.includes('348'),'same question credited in both grades, languages and buddies');
  A(w.MathQuizBuddy.view().earned===3,'switching buddy and reloading keeps the star');
 });
-for(const [year,lang,correct] of [[1,'en',[1,0,2,1,0]],[3,'en',[2,0,1,2,0]],[5,'zh',[0,1,2,0,1]]]){
+for(const [year,lang,correct] of [
+ [1,'en',[1,0,2,1,0,0,1,2,1,0]],
+ [3,'en',[2,0,1,2,0,1,2,0,2,1]],
+ [5,'zh',[0,1,2,0,1,2,0,1,2,0]]
+]){
  await run('Complete and replay the buddy set for P'+year, async ()=>{
   let [w,d]=await load('index.html',{year,lang});
   const challenge=d.querySelector('.buddy-home-challenge');
@@ -223,14 +227,22 @@ for(const [year,lang,correct] of [[1,'en',[1,0,2,1,0]],[3,'en',[2,0,1,2,0]],[5,'
   const options=challenge.querySelector('.buddy-bonus-options');
   const actions=challenge.querySelector('.buddy-bonus-navigation');
   const advance=actions.querySelector('button');
+  const help=challenge.querySelector('.buddy-lesson-help');
   const firstPrompt=challenge.querySelector('p').textContent;
   for(const [i,answer] of correct.entries()){
-   A(actions.hidden,'correct answer required to advance');
-   options.children[(answer+1)%3].click();
+   A(actions.hidden&&help.hidden,'only answer choices shown initially');
+   options.children[(answer+1)%options.children.length].click();
    A(actions.hidden&&w.MathQuizBuddy.view().earned===i,'incorrect answer allows a retry');
+   const link=new URL(help.href);
+   const target=Object.values(w.MathQuizBuddyRewardData.challenges).find(q=>q.claim.includes(challenge.querySelector('p').textContent));
+   const [targetYear,targetLesson]=target.lesson;
+   const topic=C[targetYear].find(t=>t.lessons.some(l=>l.id===targetLesson));
+   A(!help.hidden&&link.pathname.endsWith(targetYear===1?'/learn.html':`/p${targetYear}-learn.html`),'help opens the right lesson page');
+   A(link.searchParams.get('path')===topic.id&&link.searchParams.get('lesson')===targetLesson&&link.searchParams.get('stage')==='learn','help points to the worked example');
+   A(link.searchParams.get('learner')==='1'&&link.searchParams.get('lang')===lang&&link.searchParams.get('learnTest')==='1','help preserves context');
    options.children[answer].click();
-   A(!actions.hidden&&w.MathQuizBuddy.view().earned===i+1,'correct answer earns one star and enables advancement');
-   A(advance.textContent===(i<4?(lang==='zh'?'下一題':'Next question'):(lang==='zh'?'完成':'Finish')),'clear next action');
+   A(!actions.hidden&&help.hidden&&w.MathQuizBuddy.view().earned===i+1,'correct answer earns one star and enables advancement');
+   A(advance.textContent===(i<correct.length-1?(lang==='zh'?'下一題':'Next question'):(lang==='zh'?'完成':'Finish')),'clear next action');
    advance.click();
    A(d.activeElement===challenge.querySelector('p'),'navigation focuses the new prompt');
   }
@@ -238,7 +250,7 @@ for(const [year,lang,correct] of [[1,'en',[1,0,2,1,0]],[3,'en',[2,0,1,2,0]],[5,'
   advance.click();
   A(challenge.querySelector('p').textContent===firstPrompt,'review restarts from the first question');
   options.children[correct[0]].click();
-  A(w.MathQuizBuddy.view().earned===5,'review never doubles a star');
+  A(w.MathQuizBuddy.view().earned===correct.length,'review never doubles a star');
   [w,d]=await load('index.html',{year:year+1,lang,learner:8});
   A(d.querySelector('.buddy-home-challenge summary').textContent.includes(lang==='zh'?'已獲得全部星星':'All stars earned'),'completion survives grade and buddy switches');
  });

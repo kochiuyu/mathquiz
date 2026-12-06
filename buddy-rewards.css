@@ -171,6 +171,16 @@
     cursor: pointer;
   }
   .buddy-home-challenge > p { margin: 0 0 8px; }
+  .buddy-lesson-help:not([hidden]) {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    margin-bottom: 8px;
+    color: #155e55;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
   .buddy-home-challenge button {
     min-height: 44px;
     max-width: 100%;

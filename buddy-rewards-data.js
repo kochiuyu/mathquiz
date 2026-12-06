@@ -127,94 +127,214 @@ const looks=[
 ];
 const challenges = {
   addition: {
+    lesson: [1, 'add'],
     claim: ['I think 8 + 5 = 12. Which number should I write?', '我覺得 8 + 5 = 12。我應該寫哪個數？'],
     options: ['12', '13', '14'],
     answer: 1,
     reason: ['8 + 2 makes 10. Add the remaining 3 to get 13.', '8 加 2 等於 10，再加餘下的 3，得 13。']
   },
   'subtract-through-ten': {
+    lesson: [2, 'p2-borrow'],
     claim: ['I think 14 − 6 = 9. Which answer should I write?', '我覺得 14 − 6 = 9。我應該寫哪個答案？'],
     options: ['8', '9', '10'],
     answer: 0,
     reason: ['Take away 4 to get 10, then take away 2 more to get 8.', '先減 4 得 10，再減 2，得 8。']
   },
   'tens-and-ones': {
+    lesson: [1, 'tens'],
     claim: ['I have 3 tens and 5 ones. I wrote 53. What number do I have?', '我有 3 個十和 5 個一。我寫了 53。這個數是多少？'],
     options: ['8', '53', '35'],
     answer: 2,
     reason: ['3 tens make 30. Add 5 ones to get 35.', '3 個十是 30，加上 5 個一，得 35。']
   },
   'equal-groups': {
+    lesson: [2, 'p2-repeated'],
     claim: ['There are 4 bags with 2 apples in each. I counted 6 apples. How many are there?', '有 4 袋蘋果，每袋有 2 個。我數到 6 個。一共有多少個？'],
     options: ['6', '8', '4'],
     answer: 1,
     reason: ['Count 2 apples for every bag. 2 + 2 + 2 + 2 = 8.', '每袋數 2 個。2 + 2 + 2 + 2 = 8。']
   },
   'time-before-hour': {
+    lesson: [2, 'p2-digitaltime'],
     claim: ['I think 15 minutes before 3:00 is 3:15. What time is it?', '我覺得 3 時前 15 分鐘是 3 時 15 分。正確時間是多少？'],
     options: ['2:45', '3:15', '2:15'],
     answer: 0,
     reason: ['Go back 15 minutes from 3:00 to 2:45.', '從 3 時往前數 15 分鐘，就是 2 時 45 分。']
   },
   multiplication: {
+    lesson: [3, 'p3-splitproduct'],
     claim: ['I think 24 × 3 = 612. Which answer should I write?', '我覺得 24 × 3 = 612。我應該寫哪個答案？'],
     options: ['612', '62', '72'],
     answer: 2,
     reason: ['Multiply 20 and 4 by 3 separately, then add 60 and 12.', '把 20 和 4 分別乘 3，再把 60 和 12 相加。']
   },
   'round-to-hundred': {
+    lesson: [4, 'p4-roundcounts'],
     claim: ['I think 348 rounds to 400. What is 348 to the nearest hundred?', '我覺得 348 四捨五入至最接近的百位是 400。正確答案是多少？'],
     options: ['300', '400', '350'],
     answer: 0,
     reason: ['348 is 48 away from 300 and 52 away from 400. It is closer to 300.', '348 與 300 相差 48，與 400 相差 52，所以較接近 300。']
   },
   'remainder-sharing': {
+    lesson: [3, 'p3-divisionremainders'],
     claim: ['I shared 29 stickers equally among 4 children and had 3 left. How many are left?', '我把 29 張貼紙平均分給 4 個小朋友，剩下 3 張。其實剩下多少張？'],
     options: ['3', '1', '2'],
     answer: 1,
     reason: ['Each child gets 7 stickers. That uses 28, so 1 is left.', '每人分到 7 張，一共用了 28 張，所以剩下 1 張。']
   },
   'rectangle-perimeter': {
+    lesson: [4, 'p4-rectangleboundary'],
     claim: ['My rectangle is 6 cm long and 4 cm wide. I got a perimeter of 24 cm. What is its perimeter?', '我的長方形長 6 厘米、闊 4 厘米。我算出周界是 24 厘米。正確的周界是多少？'],
     options: ['24 cm', '10 cm', '20 cm'],
     answer: 2,
     reason: ['Add all four sides. 6 + 4 + 6 + 4 = 20 cm.', '把四條邊的長度相加。6 + 4 + 6 + 4 = 20 厘米。']
   },
   'decimal-place-value': {
+    lesson: [4, 'p4-comparedecimals'],
     claim: ['I think 0.8 is smaller than 0.75 because 8 is smaller than 75. Which decimal is larger?', '我覺得 0.8 比 0.75 小，因為 8 比 75 小。哪個小數較大？'],
     options: ['0.8', '0.75', ['They are equal', '兩者相等']],
     answer: 0,
     reason: ['0.8 is 0.80, or 80 hundredths. That is more than 75 hundredths.', '0.8 等於 0.80，也就是 80 個百分之一，比 75 個百分之一大。']
   },
   fractions: {
+    lesson: [5, 'p5-fractionof'],
     claim: ['I think half of 3/4 is 3/2. Which fraction should I write?', '我覺得 3/4 的一半是 3/2。我應該寫哪個分數？'],
     options: ['3/8', '3/4', '3/2'],
     answer: 0,
     reason: ['Half of 3/4 is 3/4 × 1/2, which gives 3/8.', '3/4 的一半是 3/4 × 1/2，得 3/8。']
   },
   'percent-of-amount': {
+    lesson: [6, 'p6-percentamount'],
     claim: ['I think 25% of 80 is 25. What is 25% of 80?', '我覺得 80 的 25% 是 25。80 的 25% 是多少？'],
     options: ['25', '20', '40'],
     answer: 1,
     reason: ['25% is one quarter. Divide 80 by 4 to get 20.', '25% 是四分之一。80 除以 4，得 20。']
   },
   'average': {
+    lesson: [6, 'p6-equalgroups'],
     claim: ['I added 6, 8 and 10 and got 24. I think 24 is their average. What is their average?', '我把 6、8 和 10 相加，得 24。我覺得平均數是 24。平均數是多少？'],
     options: ['24', '12', '8'],
     answer: 2,
     reason: ['The total is 24. Divide it by 3 because there are three numbers.', '總和是 24。因為有 3 個數，所以要除以 3。']
   },
   'triangle-area': {
+    lesson: [5, 'p5-trianglearea'],
     claim: ['My triangle has a base of 8 cm and a height of 5 cm. I think its area is 40 square centimetres. What is its area?', '我的三角形底是 8 厘米，高是 5 厘米。我覺得面積是 40 平方厘米。正確的面積是多少？'],
     options: ['20 cm²', '40 cm²', '13 cm²'],
     answer: 0,
     reason: ['Multiply the base by the height, then divide by 2. 8 × 5 ÷ 2 = 20 cm².', '底乘高，再除以 2。8 × 5 ÷ 2 = 20 平方厘米。']
   },
   'equation-undo': {
+    lesson: [5, 'p5-twostep'],
     claim: ['I got x = 7 for 3x + 4 = 19. What should x be?', '我解 3x + 4 = 19 時得到 x = 7。x 應該是多少？'],
     options: ['7', '5', '15'],
     answer: 1,
     reason: ['Subtract 4 from both sides to get 3x = 15. Divide by 3 to get x = 5.', '等式兩邊各減 4，得 3x = 15。再除以 3，得 x = 5。']
+  },
+  'compare-lengths': {
+    lesson: [1, 'alignlength'],
+    claim: ['The end of my ribbon is farther to the right, so mine must be longer. What should we do first?', '我的絲帶右端伸得較遠，所以一定較長。比較前應該先做甚麼？'],
+    options: [['Line up one end', '對齊同一端'], ['Look at the colours', '看顏色'], ['Move one farther right', '把其中一條移得更右']],
+    answer: 0,
+    reason: ['Start both ribbons at the same point. Then compare where their other ends reach.', '把兩條絲帶的起點對齊，再比較另一端伸到哪裏。']
+  },
+  'odd-number': {
+    lesson: [1, 'parity'],
+    claim: ['I put 9 counters into pairs with none left over. Is 9 even or odd?', '我把 9 粒棋子兩粒一組，沒有剩餘。9 是雙數還是單數？'],
+    options: [['Even', '雙數'], ['Odd', '單數'], ['Both', '兩者都是']],
+    answer: 1,
+    reason: ['Four pairs use 8 counters. One is left over, so 9 is odd.', '四組用了 8 粒棋子，剩下 1 粒，所以 9 是單數。']
+  },
+  'addition-exchange': {
+    lesson: [2, 'p2-carry'],
+    claim: ['I added 27 and 16 and got 313. What is 27 + 16?', '我把 27 和 16 相加，得 313。27 + 16 等於多少？'],
+    options: ['313', '33', '43'],
+    answer: 2,
+    reason: ['7 + 6 gives 13 ones. Exchange 10 ones for one ten, making 4 tens and 3 ones.', '7 + 6 得 13 個一。把 10 個一換成 1 個十，便有 4 個十和 3 個一。']
+  },
+  'metres-to-centimetres': {
+    lesson: [2, 'p2-metrescm'],
+    claim: ['I wrote 1 metre and 20 centimetres as 30 centimetres. How many centimetres is it?', '我把 1 米 20 厘米寫成 30 厘米。正確是多少厘米？'],
+    options: ['30', '120', '102'],
+    answer: 1,
+    reason: ['1 metre is 100 centimetres. Add the extra 20 to get 120 centimetres.', '1 米等於 100 厘米，再加 20 厘米，得 120 厘米。']
+  },
+  'angle-opening': {
+    lesson: [2, 'p2-compareangles'],
+    claim: ['I drew two angles with the same opening. One has longer arms, so I think it is bigger. Are the angles equal?', '我畫了兩個張開程度相同的角。我覺得邊較長的角較大。這兩個角相等嗎？'],
+    options: [['Yes', '相等'], ['No', '不相等']],
+    answer: 0,
+    reason: ['The opening tells us the size of an angle. Making the arms longer leaves the opening the same.', '角的大小取決於張開的程度。把邊延長，張開的程度仍然一樣。']
+  },
+  'brackets-first': {
+    lesson: [3, 'p3-brackets'],
+    claim: ['I worked out (4 + 2) × 3 as 4 + 6. What is the correct answer?', '我把 (4 + 2) × 3 算成 4 + 6。正確答案是多少？'],
+    options: ['10', '18', '15'],
+    answer: 1,
+    reason: ['Do the brackets first. 4 + 2 = 6, then 6 × 3 = 18.', '先算括號內的 4 + 2，得 6，再算 6 × 3，得 18。']
+  },
+  'fraction-of-objects': {
+    lesson: [3, 'p3-setfractions'],
+    claim: ['There are 3 red and 5 blue counters. I think 3/5 of the counters are red. What fraction is red?', '有 3 粒紅棋子和 5 粒藍棋子。我覺得紅棋子佔全部的 3/5。正確是幾分之幾？'],
+    options: ['3/5', '5/8', '3/8'],
+    answer: 2,
+    reason: ['There are 8 counters in the whole set. Three of those eight are red.', '全部共有 8 粒棋子，其中 3 粒是紅色，所以紅棋子佔 3/8。']
+  },
+  'equivalent-fraction': {
+    lesson: [4, 'p4-fractionexpand'],
+    claim: ['I changed 2/3 to 2/6 and said it was the same amount. Which fraction equals 2/3?', '我把 2/3 改成 2/6，並說大小相同。哪個分數等於 2/3？'],
+    options: ['4/6', '2/6', '3/6'],
+    answer: 0,
+    reason: ['Split each third into two equal pieces. Two thirds become four sixths.', '把每個三分之一平均分成兩份，兩個三分之一就變成四個六分之一。']
+  },
+  'rectangle-area': {
+    lesson: [4, 'p4-rectanglearea'],
+    claim: ['My rectangle is 7 cm long and 3 cm wide. I added 7 and 3 to find its area. What is its area?', '我的長方形長 7 厘米、闊 3 厘米。我把 7 和 3 相加來算面積。正確的面積是多少？'],
+    options: ['10 cm²', '20 cm²', '21 cm²'],
+    answer: 2,
+    reason: ['There are 3 rows of 7 square centimetres, so the area is 7 × 3 = 21 cm².', '有 3 行，每行有 7 平方厘米，所以面積是 7 × 3 = 21 平方厘米。']
+  },
+  'decimal-alignment': {
+    lesson: [4, 'p4-aligndecimals'],
+    claim: ['I added 1.2 and 0.35 and wrote 0.47. What is the correct sum?', '我把 1.2 和 0.35 相加，寫成 0.47。正確的和是多少？'],
+    options: ['0.47', '1.55', '1.37'],
+    answer: 1,
+    reason: ['Write 1.2 as 1.20 and line up the decimal points. 1.20 + 0.35 = 1.55.', '把 1.2 寫成 1.20，對齊小數點。1.20 + 0.35 = 1.55。']
+  },
+  'unlike-fraction-sum': {
+    lesson: [5, 'p5-unlikeadd'],
+    claim: ['I added 1/2 and 1/4 and got 2/6. What is the sum?', '我把 1/2 和 1/4 相加，得 2/6。正確的和是多少？'],
+    options: ['2/6', '2/4', '3/4'],
+    answer: 2,
+    reason: ['Write 1/2 as 2/4. Now add the two quarters and one quarter to get 3/4.', '把 1/2 改寫成 2/4。兩個四分之一加一個四分之一，得 3/4。']
+  },
+  'divide-by-half': {
+    lesson: [5, 'p5-fractiongroupsdiv'],
+    claim: ['I think 3 ÷ 1/2 is 1.5. How many halves are in 3 wholes?', '我覺得 3 ÷ 1/2 = 1.5。3 個整體裏有多少個二分之一？'],
+    options: ['6', '1.5', '3'],
+    answer: 0,
+    reason: ['Each whole has two halves. Three wholes contain 3 × 2 = 6 halves.', '每個整體有兩個二分之一。3 個整體共有 3 × 2 = 6 個二分之一。']
+  },
+  'percent-discount': {
+    lesson: [6, 'p6-percentdecrease'],
+    claim: ['A bag costs $200 before a 10% discount. I think the sale price is $20. What is the sale price?', '一個袋原價 $200，減價 10%。我覺得折實價是 $20。正確的折實價是多少？'],
+    options: ['$20', '$180', '$190'],
+    answer: 1,
+    reason: ['10% of $200 is $20. Take the $20 discount away from $200 to get $180.', '$200 的 10% 是 $20。從原價 $200 減去 $20，折實價是 $180。']
+  },
+  'speed-per-hour': {
+    lesson: [6, 'p6-findspeed'],
+    claim: ['A cyclist rides 18 km in 2 hours. I wrote 36 km/h for the average speed. What is it?', '一名單車手用 2 小時騎了 18 公里。我把平均速率寫成每小時 36 公里。正確是多少？'],
+    options: ['36 km/h', '16 km/h', '9 km/h'],
+    answer: 2,
+    reason: ['Divide the distance by the time. 18 ÷ 2 = 9 kilometres per hour.', '距離除以時間。18 ÷ 2 = 9，所以是每小時 9 公里。']
+  },
+  'circle-radius-area': {
+    lesson: [6, 'p6-radiusarea'],
+    claim: ['The radius is 3 cm. I used π × 6 × 6 for the area. What is the area in terms of π?', '圓的半徑是 3 厘米。我用 π × 6 × 6 算面積。以 π 表示的面積是多少？'],
+    options: ['9π cm²', '36π cm²', '6π cm²'],
+    answer: 0,
+    reason: ['Use the radius, 3 cm, twice in the formula. π × 3 × 3 = 9π cm².', '公式用的是半徑 3 厘米。π × 3 × 3 = 9π 平方厘米。']
   },
   'p3-trianglesides': {
     claim: ['I think a triangle with three equal sides can only be called equilateral. Which names fit?', '我覺得三邊相等的三角形只能叫等邊三角形。哪些名稱合適？'],

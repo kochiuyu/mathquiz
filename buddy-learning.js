@@ -8,9 +8,12 @@
   const guides = new WeakMap();
   let guideSession;
   const homeChallenges = [
-    ['addition', 'subtract-through-ten', 'tens-and-ones', 'equal-groups', 'time-before-hour'],
-    ['multiplication', 'round-to-hundred', 'remainder-sharing', 'rectangle-perimeter', 'decimal-place-value'],
-    ['fractions', 'percent-of-amount', 'average', 'triangle-area', 'equation-undo']
+    ['addition', 'subtract-through-ten', 'tens-and-ones', 'equal-groups', 'time-before-hour',
+      'compare-lengths', 'odd-number', 'addition-exchange', 'metres-to-centimetres', 'angle-opening'],
+    ['multiplication', 'round-to-hundred', 'remainder-sharing', 'rectangle-perimeter', 'decimal-place-value',
+      'brackets-first', 'fraction-of-objects', 'equivalent-fraction', 'rectangle-area', 'decimal-alignment'],
+    ['fractions', 'percent-of-amount', 'average', 'triangle-area', 'equation-undo',
+      'unlike-fraction-sum', 'divide-by-half', 'percent-discount', 'speed-per-hour', 'circle-radius-area']
   ];
 
   function key(c) {
@@ -140,13 +143,17 @@
 
     const hero = start.closest('.mq-home-hero');
     const band = Math.floor((c.year - 1) / 2);
+    const context = `${band}:${c.slot}`;
     let challenge = hero.nextElementSibling;
-    if (!challenge?.matches('.buddy-home-challenge') || challenge.dataset.band !== String(band)) {
-      if (challenge?.matches('.buddy-home-challenge')) challenge.remove();
-      challenge = challengePanel(c, homeChallenges[band]);
-      challenge.classList.add('buddy-home-challenge');
-      challenge.dataset.band = band;
-      hero.after(challenge);
+    if (!challenge?.matches('.buddy-home-challenge') || challenge.dataset.context !== context) {
+      const replacement = challengePanel(c, homeChallenges[band]);
+      replacement.classList.add('buddy-home-challenge');
+      replacement.dataset.context = context;
+      if (challenge?.matches('.buddy-home-challenge')) {
+        replacement.open = challenge.open;
+        challenge.replaceWith(replacement);
+      } else hero.after(replacement);
+      challenge = replacement;
     }
     challenge.hidden = !show;
   }
@@ -443,6 +450,19 @@
     return challengePanel(c, [id]);
   }
 
+  function challengeLessonHref(c, target) {
+    if (!target) return '';
+    const [year, lesson] = target;
+    const topic = window.MathQuizLearnerCatalog?.[year]?.find(entry => entry.lessons.some(item => item.id === lesson));
+    if (!topic) return '';
+    const query = new URLSearchParams({lang: c.lang, learner: c.slot, path: topic.id, lesson, stage: 'learn'});
+    const current = new URLSearchParams(location.search);
+    for (const flag of ['learnTest', 'buddyTest', 'badgeTest', 'buddyStorage', 'badgeStorage']) {
+      if (current.has(flag)) query.set(flag, current.get(flag));
+    }
+    return (year === 1 ? 'learn.html' : `p${year}-learn.html`) + '?' + query;
+  }
+
   function challengePanel(c, ids) {
     const tr = text => translate(c, ...text);
     const challenges = window.MathQuizBuddyRewardData.challenges;
@@ -458,6 +478,8 @@
     const options = make('div', 'buddy-bonus-options');
     const feedback = make('p', 'buddy-bonus-feedback');
     feedback.setAttribute('role', 'status');
+    const help = make('a', 'buddy-lesson-help', translate(c, 'Learn this lesson', '學習這一課'));
+    help.hidden = true;
     const actions = make('div', 'buddy-bonus-options buddy-bonus-navigation');
     const advance = make('button');
     actions.append(advance);
@@ -473,8 +495,11 @@
     function showQuestion() {
       const [id] = remaining;
       const question = challenges[id];
+      const lessonHref = challengeLessonHref(c, question?.lesson);
       showReward();
       feedback.textContent = '';
+      help.hidden = true;
+      if (lessonHref) help.href = lessonHref;
       options.replaceChildren();
       options.hidden = !question;
       actions.hidden = Boolean(question);
@@ -490,9 +515,13 @@
         const button = make('button', '', Array.isArray(option) ? tr(option) : option);
         button.onclick = () => {
           if (index !== question.answer) {
-            feedback.textContent = translate(c, 'Try another answer.', '再試另一個答案。');
+            help.hidden = !lessonHref;
+            feedback.textContent = lessonHref ?
+              translate(c, 'Try another answer, or review the worked example.', '再試另一個答案，或重溫示範題。') :
+              translate(c, 'Try another answer.', '再試另一個答案。');
             return;
           }
+          help.hidden = true;
           const result = MathQuizBuddy.answerChallenge(id, index);
           const message = !result.ok ?
             translate(c, 'Correct! Your star could not be saved. Try again later.', '答對了！暫時未能儲存星星，請稍後再試。') :
@@ -513,7 +542,7 @@
       prompt.focus();
     };
     section.append(heading, prompt, options, feedback);
-    if (isSet) section.append(actions);
+    if (isSet) section.append(help, actions);
     section.addEventListener('toggle', () => {
       if (isSet && !section.open) {
         remaining = unearned();
