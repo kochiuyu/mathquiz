@@ -18,5 +18,43 @@ for(const width of [320,360,1024])await run('Wardrobe width '+width,async()=>{f.
 await run('Blocked buddy saving',async()=>{const[w,d]=await load('index.html',{buddyStorage:'off'});d.querySelector('#home-badges').click();A(!w.MathQuizBuddy.view().available,'honest unavailable');A([...d.querySelectorAll('button[data-buddy-look]')].every(b=>b.disabled),'no pretend purchases');A(d.querySelector('#home-start').getAttribute('href'),'learning still available');});
 await run('Test mode requires explicit reward opt-in',async()=>{const[w,d]=await load('index.html',{buddyTest:0});const before=localStorage.getItem('mathquiz-buddy-rewards-test-v1');const v=w.MathQuizBuddy.sync({view:fixture(w),notify:true});A(v.skipped,'skip');A(localStorage.getItem('mathquiz-buddy-rewards-test-v1')===before,'no test wallet write');});
 for(const file of ['p1-review.html','p6-review.html','p2-investigate.html','p2-skill-levels.html','progress.html'])await run('Buddy surface '+file,async()=>{const[w,d]=await load(file,{year:6,lang:'zh',badgeTest:1});const button=d.querySelector('[data-buddy-bound]');A(button,'one optional buddy entry');button.click();A(d.querySelector('#buddy-panel')?.open,'shared panel');A(d.querySelector('#buddy-title').textContent==='我的伙伴','translated');d.querySelector('[data-buddy-close]').click();});
+await run('Quiet study saves per pupil and keeps native rewards', async () => {
+ const params={year:2,learner:0,path:'arithmetic',lesson:'p2-carry',stage:'together'};
+ let [w,d]=await load('p2-learn.html',params);
+ const setting=()=>d.querySelector('.mq-more .buddy-setting input');
+ A(setting()?.checked,'buddy visible by default');
+ setting().click();
+ A(d.body.hasAttribute('data-buddy-quiet')&&d.querySelector('.buddy-turn').hidden,'buddy is hidden');
+ for(const q of w.MathQuizP2.data.lessons.find(l=>l.id==='p2-carry').together){
+  fill(w,d.querySelector(`form[data-answer="${q.id}"]`),q);
+  await tick();
+ }
+ const previous=d;
+ d.querySelector('[data-finish="together"]').click();
+ await until(()=>f.contentDocument!==previous&&f.contentWindow.MathQuizBuddy?.view().earned===1,'quiet native reward');
+ [w,d]=[f.contentWindow,f.contentDocument];
+ await until(()=>setting()&&!setting().checked,'quiet setting persists after navigation');
+ A(!d.querySelector('.buddy-earned'),'quiet completion shows no buddy celebration');
+ [w,d]=await load('p2-learn.html',{...params,learner:1});
+ A(setting()?.checked&&!d.body.hasAttribute('data-buddy-quiet'),'another pupil still has a visible buddy');
+ A(w.MathQuizBuddy.view().earned===0,'another pupil has a separate star total');
+});
+await run('Share card and bonus use the current buddy', async () => {
+ const [w,d]=await load('index.html',{year:2,learner:2,lang:'zh'});
+ w.MathQuizBuddy.sync({view:fixture(w,2),notify:false});
+ d.querySelector('.buddy-home-portrait').click();
+ d.querySelector('[data-buddy-look="scarf"]').click();
+ const panel=d.querySelector('#buddy-panel'),card=panel.querySelector('.buddy-share');
+ card.open=true;
+ await until(()=>!card.querySelector('button').disabled,'card ready to save');
+ A(card.querySelector('.buddy-milestone-card').textContent.includes('我獲得了 2 粒星星'),'card has the current total');
+ const portrait=card.querySelector('svg');
+ A(portrait.dataset.graphic==='otter'&&portrait.dataset.buddyLook==='scarf','card has the equipped buddy');
+ const bonus=panel.querySelector('.buddy-bonus');
+ bonus.open=true;
+ bonus.querySelectorAll('button')[1].click();
+ A(bonus.querySelector('[role="status"]').textContent.includes('得 13'),'bonus gives an explanation');
+ A(w.MathQuizBuddy.view().earned===2,'bonus and card leave the star total intact');
+});
 }finally{undirty();f.remove();for(const s of [localStorage,sessionStorage]){const previous=s===localStorage?before:sessionBefore;for(const k of Object.keys(s).filter(test))if(!(k in previous))s.removeItem(k);for(const[k,v]of Object.entries(previous))if(test(k))s.setItem(k,v);}const after=snap(localStorage),sessionAfter=snap(sessionStorage);R.normalUnchanged=Object.keys({...before,...after}).filter(k=>!test(k)).every(k=>before[k]===after[k]);R.restored=Object.keys({...before,...after}).filter(test).every(k=>before[k]===after[k])&&Object.keys({...sessionBefore,...sessionAfter}).filter(test).every(k=>sessionBefore[k]===sessionAfter[k]);R.done=true;document.querySelector('#summary').textContent=R.cases.length+' cases; '+R.cases.filter(x=>!x.pass).length+' failed; restored '+R.restored;}
 })();
