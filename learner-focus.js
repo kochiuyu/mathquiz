@@ -7,6 +7,9 @@ function parentTools(main,more,ui,T,resources){
  const title=T('Parents & teachers','家長與教師');
  const mark=node=>node?.classList.add('mq-adult-only');
  main.querySelectorAll('.learner-switch,.review-observe,#review-print').forEach(mark);
+ const practicalBlocks=main.querySelectorAll('[data-offscreen-activity],.learn-hands,#review-practical,.p2-measure-notebook,.time-notebook,.pe-measures,.ar-measures,.dr-notebook,.cf-measurements,.vo-experiment,.tr-work');
+ practicalBlocks.forEach(mark);
+ main.querySelectorAll('[data-open-practical],a[href="#review-practical"],.review-finish h2,.review-finish h2 + p').forEach(mark);
  for(const reset of main.querySelectorAll('#reset,#reset-p2,#review-reset,#inq-reset')){
   mark(reset.closest('details')||reset);
  }
@@ -28,17 +31,30 @@ function parentTools(main,more,ui,T,resources){
  const close=make('button','mq-parent-close',T('Back to pupil view','返回學生畫面'));
  close.type='button';
  actions.append(close);
+ function jump(target){
+  for(let box=target.closest('details');box;box=box.parentElement.closest('details'))box.open=true;
+  const heading=target.querySelector(':scope > summary,:scope > h2,:scope > h3')||target;
+  if(!heading.matches('summary,textarea'))heading.tabIndex=-1;
+  heading.focus();
+ }
+ function shortcut(target,cls,text){
+  const button=make('button',cls,text);
+  button.type='button';
+  button.onclick=()=>jump(target);
+  actions.append(button);
+ }
  const observation=main.querySelector('#practical-note,#observation,.review-observe');
- if(observation){
-  const target=observation.closest('details')||observation;
-  const notes=make('button','mq-parent-notes',T('Observation notes','觀察筆記'));
-  notes.type='button';
-  notes.onclick=()=>{
-   if(target.matches('details'))target.open=true;
-   const focus=target.querySelector(':scope > summary')||target;
-   focus.focus();
-  };
-  actions.append(notes);
+ if(observation)shortcut(observation.closest('details')||observation,'mq-parent-notes',T('Observation notes','觀察筆記'));
+ const practical=practicalBlocks[0],practicalLabel=T('Optional practical activities','選做實作活動');
+ const practicalLink=main.querySelector('.mq-practical-link');
+ if(practical){
+  shortcut(practical,'mq-parent-practical',practicalLabel);
+ }else if(practicalLink){
+  const target=new URL(practicalLink.href);
+  target.hash='practical-activities';
+  practicalLink.href=target.href;
+  practicalLink.textContent=practicalLabel;
+  actions.append(practicalLink);
  }
  const link=resources||make('a');
  const p=new URLSearchParams({view:'teacher',lang:ui.lang,learner:ui.slot,year:ui.grade});
@@ -54,7 +70,12 @@ function parentTools(main,more,ui,T,resources){
   toolbar.hidden=!adults;
   open.setAttribute('aria-expanded',String(adults));
  }
- show(adultView===key);
+ const fromPractical=practical&&location.hash==='#practical-activities';
+ show(adultView===key||fromPractical);
+ if(fromPractical&&adultView!==key){
+  adultView=key;
+  requestAnimationFrame(()=>jump(practical));
+ }
  open.onclick=()=>{
   adultView=key;
   more.open=false;
@@ -63,6 +84,7 @@ function parentTools(main,more,ui,T,resources){
  };
  close.onclick=()=>{
   adultView=null;
+  if(location.hash==='#practical-activities')history.replaceState(history.state,'',location.pathname+location.search);
   show(false);
   more.querySelector('summary').focus();
  };

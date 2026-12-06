@@ -40,7 +40,7 @@ body.mqui.mq-focus{background:#f6f8f7;color:#183d42}
   .mq-parent-tools h2 { margin: 0; font-size: 1.15rem; }
   .mq-parent-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
   .mq-parent-actions a { display: inline-flex; align-items: center; min-height: 44px; }
-  .mq-focus :is(.mq-parent-open, .mq-parent-close, .mq-parent-notes) {
+  .mq-focus :is(.mq-parent-open, .mq-parent-close, .mq-parent-notes, .mq-parent-practical) {
     min-height: 44px;
     padding: 6px 10px;
     border: 1px solid #91aaa0;
