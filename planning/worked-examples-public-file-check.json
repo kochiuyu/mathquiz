@@ -1,0 +1,235 @@
+{
+  "files": 24,
+  "versionedAssets": 8,
+  "results": [
+    {
+      "file": "learn.js",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "6e12b444691332df49c72fc4f6d0b89568363e0c9b02cce285b295f9a5b1e95a"
+    },
+    {
+      "file": "p2-learn.js",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "45d8708600d4bb85f5bb5825ac8a5ba6db26b934f93a40ce0ebc2177dfcdd826"
+    },
+    {
+      "file": "p3-learn.js",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "5a64fc6c30223245d2d6ccbce4666f862a34874f1c8649459b850e3f53f01eec"
+    },
+    {
+      "file": "p4-learn.js",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "a0658fad168d28bd8c2d7e46558c02ff44fb807def5b0fedbf34964392363a9e"
+    },
+    {
+      "file": "p5-learn.js",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "7af72e9c0594616bc30cc6ac82d065a713c98b5b035587c1f29ddf61258cdae5"
+    },
+    {
+      "file": "p6-learn.js",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "fe05de1d609fad852da3b5754d2ef4ca53c13e8a8c86d374a7c19bc1f7ebc1bd"
+    },
+    {
+      "file": "index.html",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "58beab1d05c0c1257683142861daf3f9edb2b010cf52c6d24e741eed1af80bf1"
+    },
+    {
+      "file": "learn.html",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "518ac41f338bc64556c6421e74792377f6fd46e0ef633e102e5725a85ebb682a"
+    },
+    {
+      "file": "p2-learn.html",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "67e77cc02e1b27134bfc41d15151a0dc3cb2f476c921fa908242de1e5977e7b2"
+    },
+    {
+      "file": "p3-learn.html",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "ef8f306da98c1d4b62e6b381ca1227bda6f6e57117fb2fa66c79cb45226338aa"
+    },
+    {
+      "file": "p4-learn.html",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "c4e108587682e3f85e2419c4e9f6b044656538037799d69263f4f2af06eea1c9"
+    },
+    {
+      "file": "p5-learn.html",
+      "match": true,
+      "attempts": 2,
+      "earlierErrors": [
+        "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+      ],
+      "sha256": "2d5eead1fe92f936a826c0eb1ae7ec7a4849965c95a15467e8d8b454b05afc18"
+    },
+    {
+      "file": "p6-learn.html",
+      "match": true,
+      "attempts": 2,
+      "earlierErrors": [
+        "<urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>"
+      ],
+      "sha256": "f0ce9aa18d9507ffb2704c7c2995dd0cbfc391e16946343839b19d7342b86be8"
+    },
+    {
+      "file": "question-support.js",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "a7623186bb0d1074c2ca65f2386ea4579d531a688b78157b6c2d64f488b153b9"
+    },
+    {
+      "file": "question-support.css",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "379aa092f0a2df7ca3cbc9e55801f19100ed4f17f75c887db9423bb39beae175"
+    },
+    {
+      "file": "README.md",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "c2a445c2ab321e8a0ea3c133edc6dc4b7d5fef1a3b09ef6e276ade5207dc8baa"
+    },
+    {
+      "file": "tools/audit-question-support.cjs",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "a75d2dc69d75a307c5e6f0959bc548f97083841f227ba6d0d24230aafd2605f7"
+    },
+    {
+      "file": "tests/question-support.html",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "c718d08e2c3f17516aab0bb3b7485041a50063709aaa32ddb4b903d79163ca9a"
+    },
+    {
+      "file": "tests/question-support-browser.js",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "ce8e31d0a7452d206ad09b7942c564cda3ef2cf2a1e041b12df121509a95e24d"
+    },
+    {
+      "file": "tests/question-support-static.cjs",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "16f0730bbdbb5513e491da1bfe33675731f7524fd389772716276fccbce83f8c"
+    },
+    {
+      "file": "planning/worked-examples-release.md",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "83a92fbd42dd0c2a66f563a7c583ed8510d2f557093a682fc6cd0058698efb06"
+    },
+    {
+      "file": "planning/worked-examples-local-original.json",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "09c622e74ad6f86efbc0be96d1b3821e8eff42b73277988867835082106b7c3c"
+    },
+    {
+      "file": "planning/worked-examples-local-retry.json",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "c033985f0325ee8b9e240e7b889289cb3cd2e1b01a57411e4f78526f720568ac"
+    },
+    {
+      "file": "planning/worked-examples-local-last-retry.json",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "1c93ff7de906bf4afc772fb94f7dd9962fceb42aa3e9ffb577da5ca3bc575dda"
+    },
+    {
+      "file": "question-support.css?v=worked-examples-r1",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "379aa092f0a2df7ca3cbc9e55801f19100ed4f17f75c887db9423bb39beae175"
+    },
+    {
+      "file": "question-support.js?v=worked-examples-r1",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "a7623186bb0d1074c2ca65f2386ea4579d531a688b78157b6c2d64f488b153b9"
+    },
+    {
+      "file": "learn.js?v=worked-examples-r1",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "6e12b444691332df49c72fc4f6d0b89568363e0c9b02cce285b295f9a5b1e95a"
+    },
+    {
+      "file": "p2-learn.js?v=worked-examples-r1",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "45d8708600d4bb85f5bb5825ac8a5ba6db26b934f93a40ce0ebc2177dfcdd826"
+    },
+    {
+      "file": "p3-learn.js?v=worked-examples-r1",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "5a64fc6c30223245d2d6ccbce4666f862a34874f1c8649459b850e3f53f01eec"
+    },
+    {
+      "file": "p4-learn.js?v=worked-examples-r1",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "a0658fad168d28bd8c2d7e46558c02ff44fb807def5b0fedbf34964392363a9e"
+    },
+    {
+      "file": "p5-learn.js?v=worked-examples-r1",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "7af72e9c0594616bc30cc6ac82d065a713c98b5b035587c1f29ddf61258cdae5"
+    },
+    {
+      "file": "p6-learn.js?v=worked-examples-r1",
+      "match": true,
+      "attempts": 1,
+      "earlierErrors": [],
+      "sha256": "fe05de1d609fad852da3b5754d2ef4ca53c13e8a8c86d374a7c19bc1f7ebc1bd"
+    }
+  ],
+  "allMatch": true
+}

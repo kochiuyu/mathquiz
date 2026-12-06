@@ -1,0 +1,188 @@
+{
+  "original": {
+    "cases": [
+      {
+        "name": "P1 first count easy en",
+        "pass": true
+      },
+      {
+        "name": "P1 partstart split18 easy en",
+        "pass": true
+      },
+      {
+        "name": "P2 numbers p2-hundred easy en",
+        "pass": true
+      },
+      {
+        "name": "P2 directions p2-cardinal easy en",
+        "pass": false,
+        "error": "Page timeout: https://kochiuyu.github.io/mathquiz/p2-learn.html?path=directions&lesson=p2-cardinal&stage=easy&level=easy&lang=en&learner=2&learnTest=1&badgeTest=1"
+      },
+      {
+        "name": "P3 numbers p3-tenthousand easy en",
+        "pass": true
+      },
+      {
+        "name": "P3 bars p3-barparts easy en",
+        "pass": true
+      },
+      {
+        "name": "P4 multiply p4-tensproduct easy en",
+        "pass": true
+      },
+      {
+        "name": "P4 mixed p4-splitjoinproducts easy en",
+        "pass": true
+      },
+      {
+        "name": "P5 numbers p5-nextplace easy en",
+        "pass": true
+      },
+      {
+        "name": "P5 bars p5-twoseries easy en",
+        "pass": true
+      },
+      {
+        "name": "P6 division p6-scaledown easy en",
+        "pass": true
+      },
+      {
+        "name": "P6 statistics p6-chartpurpose easy en",
+        "pass": true
+      },
+      {
+        "name": "P1 learn zh",
+        "pass": true
+      },
+      {
+        "name": "P1 together zh",
+        "pass": true
+      },
+      {
+        "name": "P1 easy zh",
+        "pass": true
+      },
+      {
+        "name": "P2 learn zh",
+        "pass": true
+      },
+      {
+        "name": "P2 together zh",
+        "pass": true
+      },
+      {
+        "name": "P2 easy zh",
+        "pass": true
+      },
+      {
+        "name": "P3 learn zh",
+        "pass": true
+      },
+      {
+        "name": "P3 together zh",
+        "pass": true
+      },
+      {
+        "name": "P3 easy zh",
+        "pass": true
+      },
+      {
+        "name": "P4 learn zh",
+        "pass": true
+      },
+      {
+        "name": "P4 together zh",
+        "pass": true
+      },
+      {
+        "name": "P4 easy zh",
+        "pass": true
+      },
+      {
+        "name": "P5 learn zh",
+        "pass": true
+      },
+      {
+        "name": "P5 together zh",
+        "pass": true
+      },
+      {
+        "name": "P5 easy zh",
+        "pass": true
+      },
+      {
+        "name": "P6 learn zh",
+        "pass": true
+      },
+      {
+        "name": "P6 together zh",
+        "pass": true
+      },
+      {
+        "name": "P6 easy zh",
+        "pass": true
+      },
+      {
+        "name": "P1 separate check",
+        "pass": true
+      },
+      {
+        "name": "P2 separate check",
+        "pass": true
+      },
+      {
+        "name": "P3 separate check",
+        "pass": true
+      },
+      {
+        "name": "P4 separate check",
+        "pass": true
+      },
+      {
+        "name": "P5 separate check",
+        "pass": true
+      },
+      {
+        "name": "P6 separate check",
+        "pass": true
+      },
+      {
+        "name": "P1 native saving",
+        "pass": true
+      },
+      {
+        "name": "P2 native saving",
+        "pass": true
+      },
+      {
+        "name": "P3 native saving",
+        "pass": true
+      },
+      {
+        "name": "P4 native saving",
+        "pass": true
+      },
+      {
+        "name": "P5 native saving",
+        "pass": true
+      },
+      {
+        "name": "P6 native saving",
+        "pass": true
+      }
+    ],
+    "done": true,
+    "normalUnchanged": true,
+    "testRestored": true
+  },
+  "exactRerun": {
+    "cases": [
+      {
+        "name": "P2 directions p2-cardinal easy en",
+        "pass": true
+      }
+    ],
+    "done": true
+  },
+  "distinctCasesVerified": 42
+}

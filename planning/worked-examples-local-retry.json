@@ -11,7 +11,7 @@
     {
       "name": "P2 arithmetic p2-roughcheck easy en",
       "pass": false,
-      "error": "Page readiness timeout; exact final retry passed."
+      "error": "Page timeout: http://127.0.0.1:8877/p2-learn.html?path=arithmetic&lesson=p2-roughcheck&stage=easy&level=easy&lang=en&learner=2&learnTest=1&badgeTest=1"
     },
     {
       "name": "P2 change p2-estimatechanges easy en",

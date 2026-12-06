@@ -21,3 +21,9 @@ Local browser review covers every lesson’s Easy entry at 375 pixels, Chinese l
 Question datasets, IDs, accepted answers, marking, stores, badge rules and star rules are unchanged. Worked examples do not record answers, mark lessons complete, award stars or write storage. The only extra state is whether an example is folded, held in memory for that page visit. Normal pupil records remained unchanged during tests; test records were restored.
 
 This release improves the main lessons, not a new teaching curriculum or a full editorial rewrite of every printable/legacy bank question. Automated checks establish coverage and functioning screens, not that a child understands the wording. Pupil trials, independent translation/accessibility review, screen-reader listening and real-device/physical-print checks remain pending.
+
+## Published verification
+
+498 distinct local browser cases and 42 selected public cases verified, with original failures and exact reruns retained. The first deployment succeeded; 24 repository/public files and eight versioned assets matched. A late wording refinement makes circle-area hints distinguish a supplied radius from a diameter; the question answers are unchanged. [Completion evidence](worked-examples-evidence.json) lists the checks and limits.
+
+The radius/diameter hint distinction also passed checks for all eleven items in that lesson locally and publicly, with the Chinese example inspected at 320 pixels.

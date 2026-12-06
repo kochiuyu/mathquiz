@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-06",
+  "scope": {
+    "topics": 89,
+    "lessons": 468,
+    "guidedAndPracticeItems": 5148,
+    "languages": [
+      "en",
+      "zh-HK"
+    ]
+  },
+  "static": {
+    "bilingualExampleContentChecks": 936,
+    "numericPromptTokensPreserved": true,
+    "bilingualPromptsRewordedOrReformatted": 4114,
+    "syntaxAndIntegrationPassed": true
+  },
+  "local": {
+    "distinctBrowserCasesVerified": 498,
+    "coverage": "All 468 Easy lesson entries at 375px; 18 Chinese stage entries; six separate checks; six native saving flows. Original failures retained with exact reruns.",
+    "original": "worked-examples-local-original.json",
+    "rerun": "worked-examples-local-retry.json",
+    "lastRerun": "worked-examples-local-last-retry.json",
+    "normalRecordsUnchanged": true,
+    "harnessTestRecordsRestored": true
+  },
+  "public": {
+    "distinctBrowserCasesVerified": 42,
+    "originalAndExactRerun": "worked-examples-public-browser.json",
+    "normalRecordsUnchanged": true,
+    "harnessTestRecordsRestored": true,
+    "initialFileReadbacks": "worked-examples-public-file-check.json"
+  },
+  "visual": {
+    "desktop": "English P2 column addition at 1280px",
+    "phone": "Chinese P1 addition at 390px; P1 addition and P6 circle area checked at 320px without horizontal page overflow"
+  },
+  "source": {
+    "runtimeCommit": "12085fb9bc605cb2ab6e22113853338982f52224",
+    "hintCommit": "447c3c62a20eaff481683a392183a9635ee202c9",
+    "initialDeployment": "https://github.com/kochiuyu/mathquiz/actions/runs/47615335126",
+    "initialDeploymentSucceeded": true,
+    "unplannedTreeChanges": [],
+    "questionDataStoreMarkingAndRewardFilesChanged": [],
+    "hintDeploymentSucceeded": true,
+    "hintDeployment": "https://github.com/kochiuyu/mathquiz/actions/runs/47616412061"
+  },
+  "lateHintRefinement": {
+    "reason": "The original generic circle-area hint instructed pupils to halve a diameter even when a radius was supplied.",
+    "behavior": "Use the given radius directly; halve only a supplied diameter.",
+    "localItemsChecked": 11,
+    "publicItemsChecked": 11,
+    "publicRadiusAndDiameterHintsCorrect": true,
+    "public320pxOverflow": false,
+    "readinessNote": "The first evaluation ran before the dataset was ready; the check passed after waiting for the rendered example."
+  },
+  "limits": [
+    "Pupil comprehension and usability trial pending",
+    "Independent language and accessibility review pending",
+    "Screen-reader listening, physical device and printing checks pending"
+  ],
+  "notes": [
+    "The example models the first guided item; guided practice deliberately rehearses it. Independent sets and separate checks retain their original items.",
+    "Estimation uses a different modelled question.",
+    "Test harnesses restored their test records. Screenshot visits used test mode and may retain test-only cursors; normal pupil records were not changed."
+  ]
+}
