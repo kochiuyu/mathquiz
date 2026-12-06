@@ -198,6 +198,15 @@
   .buddy-extras .buddy-share-status { margin-bottom: 10px; }
 }
 @media screen and (prefers-reduced-motion: no-preference) {
+  :is(.buddy-home-portrait, .buddy-portrait, .buddy-reward-portrait) .buddy-eyes {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: buddy-blink 4.6s ease-in-out;
+  }
+  @keyframes buddy-blink {
+    0%, 20%, 25%, 81%, 86%, 100% { transform: scaleY(1); }
+    22%, 83% { transform: scaleY(.12); }
+  }
   .buddy-earned .buddy-wave-arm {
     transform-box: fill-box;
     transform-origin: 12% 85%;
