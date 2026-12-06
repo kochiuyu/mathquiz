@@ -9,6 +9,14 @@ function testKey(key,test){return test?key.replace('-v1','-test-v1'):key;}
 function cleanProfile(raw){const p=emptyProfile();if(!raw||typeof raw!=='object'||Array.isArray(raw))return p;const earned=raw.earned&&typeof raw.earned==='object'?raw.earned:{};for(const id of Data.ids){const row=earned[id];if(!row||typeof row!=='object'||!DAY.test(row.at)||!SOURCE.test(row.source))continue;p.earned[id]={at:row.at,source:row.source};}
  if(Array.isArray(raw.days))p.days=raw.days.filter(d=>DAY.test(d)).slice(-60);if(Array.isArray(raw.seenToast))p.seenToast=raw.seenToast.filter(id=>Data.ids.includes(id));if(Array.isArray(raw.waived))p.waived=raw.waived.filter(id=>Data.ids.includes(id));return p;}
 function readJson(storage,key,max=MAX_DEFAULT){try{const raw=storage.getItem(key);if(!raw)return {ok:true,value:null,raw:null};if(raw.length>max)return {ok:false,reason:'size'};return {ok:true,value:JSON.parse(raw),raw};}catch(e){return {ok:false,reason:'throw'};}}
+function readProfile(storage,slot,test=false){
+ if(![0,1,2].includes(slot))return null;
+ const record=readJson(storage,testKey(KEY,test));
+ if(!record.ok)return null;
+ if(!record.value)return emptyProfile();
+ if(record.value.version!==1||!Array.isArray(record.value.profiles))return null;
+ return cleanProfile(record.value.profiles[slot]);
+}
 function p2Correct(topic,q,answer){const a=String(answer??''),answerMax=[1000,9999].includes(topic.maxAnswer)?topic.maxAnswer:999;const number=(v,max=answerMax)=>new RegExp('^\\d{1,'+String(max).length+'}$').test(v)&&Number(v)<=max;const valid=()=>{if(q.type==='choice')return (q.options||[]).some(o=>o[0]===a);if(q.type==='order'||q.type==='parts'){if(q.calendarDate&&!(root.MathQuizP2CalendarVisuals&&root.MathQuizP2CalendarVisuals.days))return false;const parts=a.split(',');return parts.length===(q.labels?.length||3)&&parts.every((v,i)=>number(v,q.limits?.[i]??answerMax))&&(!q.calendarDate||(Number(parts[0])>=1&&Number(parts[1])>=1&&Number(parts[1])<=root.MathQuizP2CalendarVisuals.days(q.year,Number(parts[0]))))&&(!q.clockTime||Number(parts[0])>=1)&&(!q.moneyAmount||Number(parts[0])*100+Number(parts[1])<=100000);}return number(a);};if(!valid())return false;if(q.type==='number')return Number(a)===Number(q.answer);if(q.type==='order'||q.type==='parts')return (q.accept||[q.answer]).includes(a.split(',').map(Number).join(','));return (q.accept||[q.answer]).includes(a);}
 function topicData(globalName,expect){const obj=root[globalName];if(!obj||typeof obj!=='object')return null;if((globalName==='MathQuizP2Data'||globalName==='MathQuizP3Data'||globalName==='MathQuizP4Data'||globalName==='MathQuizP5Data'||globalName==='MathQuizP6Data')&&obj.path&&obj.path!==expect)return null;return obj;}
 function hasFirst(attempts,id){const v=attempts&&attempts[id];return !!(v&&v.first&&typeof v.first.answer==='string'&&v.first.answer.trim());}
@@ -46,5 +54,5 @@ function create(storage,test=false,opt={}){const max=Number.isInteger(opt.max)&&
   reset(slot,opt={}){const i=[0,1,2].includes(slot)?slot:0;const waived=opt.waive?Data.satisfied(collect(storage,i,!!test)):[];state.profiles[i]=emptyProfile();state.profiles[i].waived=waived;state.active=i;return save();}
  };
 }
-root.MathQuizBadgeStore={create,collect,cleanProfile,emptyProfile,p2Correct,today,key:KEY,testKey,max:MAX_DEFAULT};if(typeof module!=='undefined')module.exports=root.MathQuizBadgeStore;
+root.MathQuizBadgeStore={create,collect,readProfile,cleanProfile,emptyProfile,p2Correct,today,key:KEY,testKey,max:MAX_DEFAULT};if(typeof module!=='undefined')module.exports=root.MathQuizBadgeStore;
 })(typeof window!=='undefined'?window:globalThis);

@@ -8,3 +8,148 @@
 @media(max-width:520px){.buddy-panel{padding:16px;border-radius:18px}.buddy-hero{gap:14px;padding:14px}.buddy-portrait{width:112px;min-width:96px}.buddy-hero h3{font-size:1.3rem}.buddy-hero p{font-size:.9rem}.buddy-looks{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.buddy-look{padding:12px 8px}.buddy-look-art{width:90px}.buddy-wallet>span{font-size:1.6rem}}
 }
 @media print{.buddy-panel,.buddy-earned{display:none!important}}
+
+@media screen {
+  .buddy-home-actions {
+    display: flex;
+    align-items: stretch;
+    gap: clamp(8px, 2vw, 16px);
+    margin: 22px 0 5px;
+    max-width: 35rem;
+  }
+  .mq-simple .buddy-home-actions .mq-start-action {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+  }
+  .mq-simple .buddy-home-actions .buddy-home-portrait {
+    display: grid;
+    place-items: center;
+    align-self: center;
+    flex: 0 0 clamp(68px, 13vw, 116px);
+    aspect-ratio: 1;
+    padding: 4px;
+    border: 1px solid #aacbbd;
+    border-radius: 50%;
+    background: radial-gradient(circle, #fff5ce 0 60%, #dceee3 61% 100%);
+    cursor: pointer;
+  }
+  @media (max-width: 520px) {
+    .mq-simple.mq-home .mq-home-hero > div:first-child { max-width: 100%; }
+  }
+  .buddy-home-portrait svg, .buddy-turn-portrait svg, .buddy-reward-portrait svg, .buddy-milestone-art svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .buddy-home-portrait[hidden], .buddy-turn[hidden], #badge-buddy[hidden], .buddy-share [hidden],
+  [data-buddy-quiet] .mq-pupil-picture, [data-buddy-quiet] .badge-avatar {
+    display: none !important;
+  }
+  .buddy-setting {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    cursor: pointer;
+  }
+  .buddy-setting select {
+    min-height: 44px;
+    max-width: 100%;
+    padding: 5px 9px;
+    background: white;
+    color: #174e43;
+    border: 1px solid #8ab5a7;
+    border-radius: 9px;
+    font: inherit;
+  }
+  .mq-home-hero .buddy-setting, .badge-hero .buddy-setting { margin-top: 12px; }
+  .buddy-setting small { flex-basis: 100%; }
+  .buddy-setting small:empty, .buddy-bonus-feedback:empty, .buddy-share-status:empty { display: none; }
+  .buddy-turn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 0 12px;
+    color: #203e45;
+  }
+  .buddy-turn p { margin: 0; font-size: .95rem; }
+  .buddy-turn-portrait, .buddy-reward-portrait { flex: 0 0 36px; }
+  .buddy-turn .buddy-turn-hint {
+    flex: 0 0 auto;
+    max-width: 45%;
+    white-space: normal;
+    min-height: 44px;
+    padding: 4px 10px;
+    background: white;
+    border: 1px solid #8ab5a7;
+    border-radius: 10px;
+    color: #155e55;
+    font-size: .875rem;
+    line-height: 1.2;
+  }
+  .buddy-earned { display: flex; align-items: center; gap: 8px; }
+  .buddy-extras { display: grid; gap: 8px; margin: 0 0 16px; }
+  .buddy-extras details { padding: 0 12px; border: 1px solid #c9dfd2; border-radius: 12px; }
+  .buddy-extras summary { min-height: 44px; padding: 10px 0; font-weight: 700; cursor: pointer; }
+  .buddy-milestone-card {
+    display: grid;
+    justify-items: center;
+    gap: 8px;
+    padding: 16px;
+    border-radius: 14px;
+    background: #edf8ee;
+    text-align: center;
+    font-weight: 750;
+  }
+  .buddy-milestone-art { width: 100px; border-radius: 50%; background: #fff0ba; }
+  .buddy-share-actions, .buddy-bonus-options { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 0; }
+  .buddy-extras .buddy-share-status, .buddy-extras .buddy-bonus-feedback { margin-bottom: 10px; }
+}
+@media print {
+  .buddy-home-portrait, .buddy-setting, .buddy-turn { display: none !important; }
+}
+
+@media screen {
+  .buddy-badge-picker {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px 12px;
+    padding: 8px 0;
+  }
+  .buddy-badge-picker select {
+    max-width: 100%;
+    min-height: 44px;
+    padding: 6px;
+    font: inherit;
+  }
+  .buddy-badge-picker a {
+    display: inline-flex;
+    align-items: center;
+    color: #17685a;
+    font-weight: 700;
+  }
+  .badge-card .buddy-pin-button {
+    min-height: 44px;
+    padding: 8px 12px;
+    border: 1px solid #73a596;
+    border-radius: 10px;
+    background: white;
+    color: #155e55;
+    font: inherit;
+    font-weight: 650;
+    cursor: pointer;
+  }
+  .badge-card .buddy-pin-button[data-pinned="true"] {
+    background: #e5f3ec;
+    border-color: #17685a;
+  }
+  .buddy-pin-button[hidden], .buddy-pin-status:empty { display: none !important; }
+}
+@media print {
+  .buddy-pin-button, .buddy-pin-status { display: none !important; }
+}
