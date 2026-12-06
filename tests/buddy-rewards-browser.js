@@ -43,7 +43,7 @@ await run('Share card and bonus use the current buddy', async () => {
  const [w,d]=await load('index.html',{year:2,learner:2,lang:'zh'});
  w.MathQuizBuddy.sync({view:fixture(w,2),notify:false});
  d.querySelector('.buddy-home-portrait').click();
- d.querySelector('[data-buddy-look="scarf"]').click();
+ d.querySelector('button[data-buddy-look="scarf"]').click();
  const panel=d.querySelector('#buddy-panel'),card=panel.querySelector('.buddy-share');
  card.open=true;
  await until(()=>!card.querySelector('button').disabled,'card ready to save');

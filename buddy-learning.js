@@ -158,7 +158,7 @@
   function paint(c, artwork, refresh) {
     const show = visible(c);
     document.body.toggleAttribute('data-buddy-quiet', !show);
-    paintSetting(document.querySelector('.mq-more, .mq-home-adults'), c, show, refresh);
+    paintSetting(document.querySelector('.mq-more, .mq-unified-more, .mq-home-adults'), c, show, refresh);
     paintHome(c, show, artwork);
     paintTurn(c, show, artwork);
   }
