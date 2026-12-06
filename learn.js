@@ -4,8 +4,8 @@
 let storage;try{storage=window.localStorage;}catch(e){storage={getItem(){throw e;},setItem(){throw e;},removeItem(){}};}
 const params=new URLSearchParams(location.search),testMode=params.get('learnTest')==='1',store=S.create(storage,testMode?'mathquiz-learning-test-v1':S.key),lang=params.get('lang')==='zh'?'zh':'en',zh=lang==='zh',T=(a,b)=>zh?b:a,L=p=>p[zh?1:0],E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // A year switch changes only the selected slot, never its saved work.
-if(/^[012]$/.test(params.get('learner')||'')&&store.state.active!==Number(params.get('learner')))store.select(Number(params.get('learner')));
-const names=[T('Fox','狐狸'),T('Owl','貓頭鷹'),T('Otter','水獺')],symbols=['🦊','🦉','🦦'];let app,mode='home',lesson,stage,level='easy',feedback=null,external=false,path=D.paths[0];
+if(/^[0123]$/.test(params.get('learner')||'')&&store.state.active!==Number(params.get('learner')))store.select(Number(params.get('learner')));
+const names=[T('Fox','狐狸'),T('Owl','貓頭鷹'),T('Otter','水獺'),T('Platypus','鴨嘴獸')],symbols=['🦊','🦉','🦦',''];let app,mode='home',lesson,stage,level='easy',feedback=null,external=false,path=D.paths[0];
 const url=(id,st,lv,pa=path.id)=>'learn.html?'+new URLSearchParams({lang,path:id?D.pathFor(id).id:pa,...(testMode?{learnTest:'1'}:{}),...(id?{lesson:id,stage:st||'learn',...(st==='practice'?{level:lv||pendingLevel(store.profile.lessons[id])}:{})}:{})});
 const link=(href,text,cls='')=>`<a class="${cls}" href="${E(href)}">${text}</a>`;
 const levelName=l=>({easy:T('Easy','容易'),normal:T('Normal','一般'),difficult:T('Difficult','困難')})[l];
