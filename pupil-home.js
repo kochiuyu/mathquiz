@@ -37,6 +37,10 @@ function render(main){
  main.querySelectorAll('[data-year]').forEach(b=>b.onclick=()=>{year=+b.dataset.year;search.value='';refresh();});
  header.querySelector('#home-learner').onchange=e=>{pupil=+e.target.value;year=N?.read().pupils[pupil].year||year;search.value='';refresh();};refresh();
  window.MathQuizHome.current=()=>({year,pupil,lang});
+ if(location.hash==='#home-topics'){
+  choice.open=true;
+  requestAnimationFrame(()=>topics.focus());
+ }
 }
 window.MathQuizHome={render};
 })();
