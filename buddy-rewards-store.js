@@ -1,12 +1,12 @@
 /* Lifetime stars unlock permanent looks; stars are never spent. Reads v1 records; writes v2 so older spend-based clients cannot discard new unlocks. */
 ((root)=>{'use strict';const Data=root.MathQuizBuddyRewardData||(typeof require==='function'?require('./buddy-rewards-data.js'):null),KEY='mathquiz-buddy-rewards-v1',MAX=1048576;
-const emptyProfile=()=>({credits:[],owned:['plain'],equipped:'plain'}),empty=()=>({version:2,profiles:[emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile()]}),slot=i=>Number.isInteger(i)&&i>=0&&i<6;
+const emptyProfile=()=>({credits:[],owned:['plain'],equipped:'plain'}),empty=()=>({version:2,profiles:[emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile()]}),slot=i=>Number.isInteger(i)&&i>=0&&i<7;
 function allowed(){return new Set(Data.credits());}
 function clean(raw,valid,shared=false){
  if(!raw||![1,2].includes(raw.version)||!Array.isArray(raw.profiles))return null;
  const unique=list=>[...new Set((Array.isArray(list)?list:[]).filter(k=>typeof k==='string'&&valid.has(k)))];
  const credits=shared?unique(raw.credits??raw.profiles.flatMap(p=>Array.isArray(p?.credits)?p.credits:[])):null;
- const profiles=[0,1,2,3,4,5].map(i=>{
+ const profiles=[0,1,2,3,4,5,6].map(i=>{
   const r=raw.profiles[i],p=emptyProfile();
   if(!r||typeof r!=='object')return p;
   if(!shared)p.credits=unique(r.credits);

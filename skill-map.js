@@ -35,7 +35,7 @@
   };
   const bookmarks = navigation.read();
   const requestedPupil = params.get('learner');
-  const pupil = /^[012345]$/.test(requestedPupil || '') ? Number(requestedPupil) : bookmarks.active;
+  const pupil = /^[0123456]$/.test(requestedPupil || '') ? Number(requestedPupil) : bookmarks.active;
   const year = years.includes(Number(params.get('year'))) ? Number(params.get('year')) : bookmarks.year;
   const yearName = n => T('P' + n, '小' + ['', '一', '二', '三', '四', '五', '六'][n]);
   const topics = catalog[year];
@@ -130,8 +130,8 @@
     const topicList = href('index.html', {year}, '#home-topics');
     const otherLanguage = href('skill-map.html', {year, topic: selected.id, lang: zh ? 'en' : 'zh'});
     const showBuddy = window.MathQuizBuddyLearning?.visible({slot: pupil, test}) !== false;
-    const pupils = showBuddy ? [T('Fox', '狐狸'), T('Owl', '貓頭鷹'), T('Otter', '水獺'), T('Platypus', '鴨嘴獸'), T('Panda', '熊貓'), T('Tortoise', '陸龜')]
-      : [1, 2, 3, 4, 5, 6].map(n => T('Pupil ' + n, '學生 ' + n));
+    const pupils = showBuddy ? [T('Fox', '狐狸'), T('Owl', '貓頭鷹'), T('Otter', '水獺'), T('Platypus', '鴨嘴獸'), T('Panda', '熊貓'), T('Tortoise', '陸龜'), T('Rabbit', '兔子')]
+      : [1, 2, 3, 4, 5, 6, 7].map(n => T('Pupil ' + n, '學生 ' + n));
 
     document.documentElement.lang = zh ? 'zh-HK' : 'en';
     document.title = title + ' · MathQuiz';
