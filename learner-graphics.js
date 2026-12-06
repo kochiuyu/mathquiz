@@ -57,13 +57,26 @@ const drawings={
   <path d="M26 65q5-8 22-7 17-1 22 7 2 8-8 13-14 5-28 0-10-5-8-13z" fill="#8ba3a8" stroke="#546b73"/>
   <path d="M32 68q16 7 32 0" stroke="#546b73" stroke-width="1.6"/>
   <path d="M41 62h.1m13.9 0h.1" stroke="#546b73" stroke-width="2"/>
+ </g>`,
+ panda:`<g stroke-width="2.5">
+  <circle cx="23" cy="30" r="12" fill="#344554"/><circle cx="73" cy="30" r="12" fill="#344554"/>
+  <path d="M18 36q-3-9 5-12m50 0q8 3 5 12" stroke="#617482" stroke-width="3"/>
+  <path d="M14 54q0-26 34-27t34 27q1 28-34 30T14 54z" fill="#fff8eb"/>
+  <ellipse cx="32" cy="49" rx="11" ry="13" transform="rotate(24 32 49)" fill="#344554" stroke="none"/>
+  <ellipse cx="64" cy="49" rx="11" ry="13" transform="rotate(-24 64 49)" fill="#344554" stroke="none"/>
+  <path d="M30 46h.1m32 0h.1" stroke="white" stroke-width="5"/>
+  <path d="M36 52h.1m24 0h.1" stroke="#a9c8ca" stroke-width="2.5"/>
+  <g fill="#e8a2a8" stroke="none"><ellipse cx="24" cy="63" rx="5" ry="2.5"/><ellipse cx="72" cy="63" rx="5" ry="2.5"/></g>
+  <path d="M43 61q5-3 10 0l-5 5z" fill="#344554" stroke="none"/>
+  <path d="M48 65v3m0 0q-4 6-9 0m9 0q4 6 9 0" stroke="#44515b" stroke-width="1.8"/>
  </g>`
 };
 const portraitPaws = {
  fox:'<ellipse cx="34" cy="83" rx="8" ry="5" fill="#fff4df"/><ellipse cx="62" cy="83" rx="8" ry="5" fill="#fff4df"/>',
  owl:'<ellipse cx="36" cy="85" rx="6" ry="3" fill="#f3c362"/><ellipse cx="60" cy="85" rx="6" ry="3" fill="#f3c362"/>',
  otter:'<ellipse cx="34" cy="82" rx="10" ry="4" fill="#b38b70"/><ellipse cx="62" cy="82" rx="10" ry="4" fill="#b38b70"/><path d="M30 81l1 3m5-3 1 3m21-3 1 3m5-3 1 3" stroke="#e6c7aa" stroke-width="1.5"/>',
- platypus:'<path d="M23 83q8-9 18-2l-2 6H22zm34-2q10-7 17 2l1 4H59z" fill="#8ba3a8" stroke="#546b73"/>'
+ platypus:'<path d="M23 83q8-9 18-2l-2 6H22zm34-2q10-7 17 2l1 4H59z" fill="#8ba3a8" stroke="#546b73"/>',
+ panda:'<g fill="#344554"><ellipse cx="32" cy="83" rx="8" ry="5"/><ellipse cx="64" cy="83" rx="8" ry="5"/></g>'
 };
 
 const bodies = {
@@ -98,13 +111,22 @@ const bodies = {
   feet: '<path d="M25 119q8-8 18-1l-2 8H22zm28-1q10-7 18 1l3 7H55z" fill="#8ba3a8" stroke="#546b73"/>',
   rest: '<path d="M28 86q-9 2-13 14-2 7 5 8 6 1 12-10m36-12q9 2 13 14 2 7-5 8-6 1-12-10" fill="#cd9f70"/>',
   wave: '<path d="M69 95q15-1 23-16l5-9 4 4 6-8 3 7 7-3 1 7q-1 7-12 14-13 11-30 13z" fill="#cd9f70"/><path d="M97 70l4 4 6-8 3 7 7-3 1 7q-4 7-13 8-9 0-8-15z" fill="#8ba3a8" stroke="#546b73" stroke-width="1.6"/>'
+ },
+ panda: {
+  color: '#eee9de',
+  belly: '#fff8eb',
+  armColor: '#344554',
+  back: '<ellipse cx="71" cy="117" rx="9" ry="6" fill="#344554"/>',
+  feet: '<g fill="#344554"><ellipse cx="34" cy="121" rx="12" ry="7"/><ellipse cx="62" cy="121" rx="12" ry="7"/></g><path d="M30 122h8m20 0h8" stroke="#788991" stroke-width="1.6"/>',
+  rest: '<path d="M28 86q-12 1-14 15-1 8 6 9 7 1 12-14m36-10q12 1 14 15 1 8-6 9-7 1-12-14" fill="#344554"/>',
+  wave: '<path d="M69 94q16-1 25-17 0-12 10-13 10-1 14 7 3 9-9 17-12 14-32 17z" fill="#344554"/><g fill="#e9a8af" stroke="none"><ellipse cx="105" cy="78" rx="5" ry="3.7"/><circle cx="100" cy="72" r="1.4"/><circle cx="105" cy="70" r="1.4"/><circle cx="110" cy="72" r="1.4"/></g>'
  }
 };
 
 function fullBody(kind, waving) {
  const body = bodies[kind];
  const arms = waving
-  ? `<path d="M29 85q-12 4-13 15-1 9 7 8l9-12" fill="${body.color}"/><g class="buddy-wave-arm">${body.wave}</g>`
+  ? `<path d="M29 85q-12 4-13 15-1 9 7 8l9-12" fill="${body.armColor || body.color}"/><g class="buddy-wave-arm">${body.wave}</g>`
   : body.rest;
  return `<g data-buddy-body="${kind}" stroke-width="2.5">
   <ellipse cx="49" cy="129" rx="37" ry="4" fill="#315d50" fill-opacity=".16" stroke="none"/>
@@ -128,7 +150,7 @@ function svg(kind, pose) {
 }
 function spec(grade,topic){const kind=topics[grade]?.[topic]||'count';return {kind,family:Object.keys(groups).find(g=>groups[g].includes(kind))||'number'};}
 function topic(grade,id){return svg(spec(grade,id).kind);}
-function avatar(slot){const base=svg(['fox','owl','otter','platypus'][slot]||'fox');return window.MathQuizBuddy?.decorate?window.MathQuizBuddy.decorate(base,slot):base;}
+function avatar(slot){const base=svg(['fox','owl','otter','platypus','panda'][slot]||'fox');return window.MathQuizBuddy?.decorate?window.MathQuizBuddy.decorate(base,slot):base;}
 const hero=()=>`<svg class="mq-maths-scene" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 190" aria-hidden="true" focusable="false"><ellipse cx="157" cy="168" rx="128" ry="11" fill="#cfddd4"/><path d="M37 138h219" stroke="#2c5360" stroke-width="4" stroke-linecap="round"/><g transform="translate(20 16) rotate(-9 55 65)"><rect x="8" y="8" width="92" height="116" rx="13" fill="#fffdf7" stroke="#28596a" stroke-width="3"/><path d="M25 27h40m-40 10h54" stroke="#bdd7de" stroke-width="5" stroke-linecap="round"/><circle cx="55" cy="80" r="26" fill="#ffe1a9" stroke="#8e6230" stroke-width="3"/><path d="M55 54v26h26" fill="#e3aa5b" stroke="#8e6230" stroke-width="3"/></g><g transform="translate(129 50) rotate(8 60 45)"><rect x="0" y="0" width="111" height="88" rx="14" fill="#c4e5db" stroke="#28596a" stroke-width="3"/><path d="M21 23h19m-10-9v18m30-9h19M22 54l17 17m0-17L22 71m39-14h18m-18 12h18" stroke="#28596a" stroke-width="5" stroke-linecap="round"/></g><path d="M239 21l18 29h-36z" fill="#d8c9ec" stroke="#6b558d" stroke-width="3"/><path d="M258 86l14-5 27 70-14 5z" fill="#ffd18e" stroke="#8e6230" stroke-width="3"/><path d="M274 103l8-3m-3 15 8-3m-4 15 8-3" stroke="#8e6230" stroke-width="3"/><path d="M120 12v12m-6-6h12M271 57v10m-5-5h10" stroke="#5b8d7a" stroke-width="3" stroke-linecap="round"/></svg>`;
 window.MathQuizGraphics={topics,spec,topic,avatar,svg,hero};
 })();
