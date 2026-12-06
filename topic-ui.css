@@ -150,3 +150,46 @@ body.mqui.mq-topic{background:#f3f6f8;color:#173b46}
   .mq-path-level { font-weight: 550; }
   .mq-path-check { font-size: .8rem; }
 }
+
+@media screen {
+  .mq-topic .mq-grouped-activity,
+  .mq-topic .mq-topic-check,
+  .mq-topic-map main > hr { display: none !important; }
+  .mq-topic .mq-path-links {
+    display: flex;
+    align-items: center;
+    flex: 1 1 21rem;
+    gap: 8px;
+    min-width: 0;
+  }
+  .mq-topic .mq-path-links .mq-route { flex: 1 1 auto; }
+  .mq-path-links .mq-map-top {
+    padding-inline: 0 8px;
+    border-inline-end: 1px solid #c7d9d4;
+  }
+  .mq-topic .mq-extra-activities {
+    margin: 12px 0;
+    padding: 0 14px;
+    border: 1px solid #c5d6d0;
+    border-radius: 12px;
+    background: #fff;
+  }
+  .mq-topic .mq-extra-activities > summary {
+    min-height: 44px;
+    padding-block: 9px;
+    font-weight: 650;
+    cursor: pointer;
+  }
+  .mq-topic .mq-extra-links {
+    margin: 0 0 10px;
+    padding: 0;
+    list-style: none;
+  }
+  .mq-topic .mq-extra-links a {
+    display: inline-flex;
+    min-height: 44px;
+    align-items: center;
+    color: #185f51;
+    text-underline-offset: 3px;
+  }
+}

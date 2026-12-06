@@ -18,6 +18,12 @@ if(header&&!body.classList.contains('mq-home')&&!body.classList.contains('badges
  if(bank){const workspace=main?.querySelector('.mqui-workspace'),modes=workspace?.querySelector('.mqui-modes');if(modes)more.append(modes);if(workspace)workspace.hidden=true;}
 }
 if(header){header.classList.add('mq-site-header');const brand=header.querySelector('.mq-home-brand,.mqui-brand,.brand,.learn-brand,.mq-site-brand');if(brand)brand.classList.add('mq-site-brand');
+ if(brand&&!activity&&(bank||/^p[1-6]-(?:review|investigate)\.html$/.test(file)||['progress.html','skill-levels.html'].includes(file))){
+  let link=header.querySelector('.mq-map-top');
+  if(!link){link=document.createElement('a');link.className='mq-map-top';link.textContent=T('Skill map','技能地圖');brand.after(link);}
+  const path=new URLSearchParams(location.search).get('path'),url=new URL(route('skill-map.html',{year:c.year,...(path?{topic:path}:{}),...(file==='progress.html'&&c.slot===null?{learner:0}:{})}),location.href);
+  if(link.href!==url.href)link.href=url.href;
+ }
  const select=header.querySelector('.mq-person select');if(select&&window.MathQuizGraphics&&!select.parentElement.querySelector('.mq-pupil-picture')){const picture=document.createElement('span');picture.className='mq-pupil-picture';picture.setAttribute('aria-hidden','true');picture.innerHTML=MathQuizGraphics.avatar(c.slot||0);select.before(picture);}}
 if(main&&/^p[1-6]-review\.html$/.test(file)){const workspace=main.querySelector('.mqui-workspace'),topics=workspace?.querySelector('.mqui-topics'),more=header?.querySelector('.mq-more');if(topics&&more)more.append(topics);if(workspace&&!workspace.querySelector('nav,details'))workspace.hidden=true;for(const a of main.querySelectorAll(':scope>a'))if(/(?:^|\/)p?[1-6]?-?learn\.html$/.test(new URL(a.href).pathname)&&!new URL(a.href).searchParams.has('lesson'))a.classList.add('mq-screen-duplicate');}
 if(main&&!body.classList.contains('mq-home')&&!body.classList.contains('badges-page')&&!main.querySelector('.mq-route,.mq-site-return')){const back=document.createElement('nav');back.className='mq-site-return';back.setAttribute('aria-label',T('Return to learning','返回學習'));back.innerHTML=`<a href="${E(route('index.html',{year:c.year}))}">‹ ${T('P'+c.year+' topics','小'+['','一','二','三','四','五','六'][c.year]+'主題')}</a>`;main.prepend(back);}

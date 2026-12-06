@@ -38,3 +38,27 @@ body.mq-site{--site-ink:#203c42;--site-green:#17685a;--site-line:#c7d8d2;--site-
 @media(max-width:600px){.mq-site.mq-focus .mq-header-row{gap:8px}.mq-site.mq-focus .mq-person .mq-pupil-picture{width:28px;height:28px}}
 }
 @media print{.mq-unified-more,.mq-site-return,.mq-bank-note{display:none!important}.mq-site-brand{color:inherit;text-decoration:none}}
+
+@media screen {
+  .mq-site .mq-map-top {
+    display: inline-flex;
+    align-items: center;
+    flex: none;
+    min-height: 44px;
+    padding: 3px 6px;
+    color: #176354;
+    white-space: nowrap;
+    font-size: .88rem;
+    font-weight: 760;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .mq-site .mq-site-header-row:has(.mq-map-top),
+  .mq-site .badge-person { flex-wrap: wrap; }
+  @media (max-width: 410px) {
+    .mq-simple.mq-home .mq-home-header:has(.mq-map-top) {
+      flex-wrap: wrap !important;
+      gap: 2px 6px;
+    }
+  }
+}

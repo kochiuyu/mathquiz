@@ -23,8 +23,12 @@ function pathBar(workspace,topic,route,flow,stage,href,T,L,grade){
  topicCrumb.append(marker,topicName);
  crumbs.append(year,topicCrumb);
  trail.append(crumbs);
+ const map=make('a','mq-skill-map-link mq-map-top',T('Skill map','技能地圖'));
+ map.href=href('skill-map.html',{year:grade,topic:topic.id});
+ const pathLinks=make('div','mq-path-links');
+ pathLinks.append(map,trail);
  workspace.classList.add('mq-path-workspace');
- workspace.replaceChildren(trail);
+ workspace.replaceChildren(pathLinks);
 
  if(!route&&flow){
   const phases=make('ol','mq-stage-status');
@@ -47,6 +51,63 @@ function pathBar(workspace,topic,route,flow,stage,href,T,L,grade){
  pathSize?.observe(workspace);
 }
 
+function extraActivities(main,more,choice,topic,ui,href,T){
+ const grade=ui.grade,base=grade===1?'learn.html':`p${grade}-learn.html`;
+ const review=`p${grade}-review.html`,bank=grade===1?'p1-levels.html':`p${grade}-skill-levels.html`;
+ const check=grade===1?'quiz':'check',first=topic.lessons[0].id,last=topic.lessons.at(-1).id;
+ const activity=(stage,lesson=first)=>href(base,{path:topic.id,lesson,stage});
+ const currentStage=choice?null:new URLSearchParams(location.search).get('stage');
+ const checkReady=!(currentStage===check||currentStage==='result')&&(grade!==1||topic.lessons.every(l=>window.MathQuizStudent?.store.profile?.lessons[l.id]?.practice));
+ const options=[
+  checkReady?[T('Topic check','主題小測'),activity(check,last)]:null,
+  grade!==1&&currentStage!=='investigate'?[T('Investigate','探究'),grade===2?href('p2-investigate.html',{path:topic.id}):activity('investigate')]:null,
+  [T('Application review','應用重溫'),href(review)],
+  [T('Practice bank','題庫練習'),href(bank)]
+ ];
+ const extras=make('details','mq-extra-activities');
+ extras.append(make('summary','',T('Extra activities','其他活動')));
+ const list=make('ul','mq-extra-links');
+ for(const option of options.filter(Boolean)){
+  const [label,target]=option,li=document.createElement('li'),a=make('a','',label);
+  a.href=target;
+  li.append(a);
+  list.append(li);
+ }
+ extras.append(list);
+
+ // Keep existing native routes for deep links and retain their handlers.
+ for(const a of main.querySelectorAll('a[href]')){
+  if(a.matches('.mq-topic-continue,.mq-simple-next,.mq-route a,.mq-map-top,#next-action a'))continue;
+  const target=new URL(a.href,location.href);
+  if(target.origin!==location.origin)continue;
+  const file=target.pathname.split('/').pop(),stage=target.searchParams.get('stage');
+  if(/^p[1-6]-review\.html$/.test(file)||/^(?:p[1-6]-(?:skill-)?levels|skill-levels|smart-practice)\.html$/.test(file)||file==='p2-investigate.html'||(file===base&&['quiz','check','investigate'].includes(stage)))a.classList.add('mq-grouped-activity');
+ }
+ more?.querySelector('.mqui-modes')?.classList.add('mq-grouped-activity');
+ const inquiry=main.querySelector('#inquiry');
+ if(inquiry){
+  main.querySelectorAll('[data-open-inquiry]').forEach(button=>button.classList.add('mq-grouped-activity'));
+  extras.append(inquiry);
+  if(inquiry.open)extras.open=true;
+ }
+ if(choice){
+  choice.after(extras);
+  const detailTitles=[T('Useful before this topic','開始前可重溫'),T('About this topic','關於這個主題')];
+  for(const node of main.querySelectorAll('.learn-readiness,:scope > details')){
+   if(node.matches('.learn-readiness')||detailTitles.includes(node.querySelector(':scope>summary')?.textContent))extras.append(node);
+  }
+  for(const node of main.querySelectorAll(':scope > p.note'))extras.append(node);
+  const related=[...main.querySelectorAll(':scope > p')].filter(p=>{
+   const links=[...p.querySelectorAll('a[href]')];
+   return links.length&&links.every(a=>!a.classList.contains('mq-topic-continue')&&(a.classList.contains('mq-grouped-activity')||
+    (grade===2&&new URL(a.href).pathname.endsWith('/learn.html'))));
+  });
+  for(const node of related)extras.append(node);
+  main.querySelector('.learn-adults')?.classList.add('mq-adult-only');
+  main.querySelector('.learn-explore')?.classList.add('mq-grouped-activity');
+ }else if(more)more.append(extras);
+}
+
 function mount(){
  const ui=window.MathQuizLearnerUI,main=document.querySelector('main'),workspace=main?.querySelector('.mqui-workspace[data-focus-ready]');
  if(!ui||ui.bank||ui.review||!workspace||workspace.dataset.topicReady)return;
@@ -55,7 +116,10 @@ function mount(){
  const route=main.querySelector('ol.route,ol.learn-path'),heading=main.querySelector('h1');if(!heading)return;
  workspace.dataset.topicReady='1';document.body.classList.add('mq-topic');
  document.body.dataset.topicView=route?'map':p.get('stage')||'learn';
- const T=(en,zh)=>ui.lang==='zh'?zh:en,L=v=>v[ui.lang==='zh'?1:0],index=topic.lessons.findIndex(l=>l.id===p.get('lesson'));
+ const T=(en,zh)=>ui.lang==='zh'?zh:en,L=v=>v[ui.lang==='zh'?1:0];
+ const requested=topic.lessons.find(l=>l.id===p.get('lesson'));
+ const lessonId=requested?.id||(!route?(window['MathQuizP'+ui.grade+'Learn']?.lesson?.id||topic.lessons[0].id):'');
+ const index=topic.lessons.findIndex(l=>l.id===lessonId);
  const href=(file,extra={})=>file+'?'+new URLSearchParams({lang:ui.lang,learner:String(ui.slot),...(p.get('learnTest')==='1'?{learnTest:'1'}:{}),...(p.get('badgeTest')==='1'?{badgeTest:'1'}:{}),...extra});
  // Real links retain the pupil, year and language on the way back up.
  const flow=main.querySelector('.mqui-flow'),stage=p.get('stage');
@@ -82,7 +146,7 @@ function mount(){
   const welcome=main.querySelector('.learn-welcome');
   if(welcome){welcome.classList.add('mq-topic-welcome');welcome.querySelectorAll(':scope > .learn-eyebrow,:scope > .learn-note').forEach(e=>e.classList.add('mq-topic-redundant'));const intro=heading.nextElementSibling;if(intro?.tagName==='P')intro.classList.add('mq-topic-redundant');const title=main.querySelector('#path-title');if(title)title.textContent=T('Lessons','課節');}
   const resume=welcome?.querySelector('a.learn-primary')||main.querySelector(':scope > .actions .primary,:scope > a.learn-primary');
-  if(resume){resume.classList.add('mq-topic-continue');const q=new URL(resume.href).searchParams,stage=q.get('stage'),target=Object.values(C).flatMap(ts=>ts.flatMap(t=>t.lessons)).find(l=>l.id===q.get('lesson'));if(['quiz','check','result'].includes(stage))resume.textContent=T('Continue topic check','繼續主題小測');else if(target)resume.textContent=T('Continue: ','繼續：')+L(target.title);}
+  if(resume){resume.classList.add('mq-topic-continue');const q=new URL(resume.href).searchParams,stage=q.get('stage'),target=Object.values(C).flatMap(ts=>ts.flatMap(t=>t.lessons)).find(l=>l.id===q.get('lesson'));if(['quiz','check','result','investigate'].includes(stage)){const lesson=target||topic.lessons[0];resume.href=href(ui.grade===1?'learn.html':`p${ui.grade}-learn.html`,{path:topic.id,lesson:lesson.id,stage:'learn'});resume.textContent=T('Revisit: ','重溫：')+L(lesson.title);}else if(target)resume.textContent=T('Continue: ','繼續：')+L(target.title);}
  }else{
   document.body.classList.remove('mq-topic-map');
   if(index>=0&&!['check','quiz','result'].includes(stage)){
@@ -100,12 +164,6 @@ function mount(){
  }
  // Keep one default route forward; retain alternate destinations behind one optional control.
  document.body.classList.add('mq-simple');const more=document.querySelector('.mq-more');
- if(more){
-  const map=make('a','mq-skill-map-link',T('Skill map','技能地圖'));
-  map.href=href('skill-map.html',{year:ui.grade,topic:topic.id});
-  more.append(map);
- }
- if(more)for(const a of main.querySelectorAll('a[data-p2-inquiry],a.inquiry-open')){const parent=a.parentElement;more.append(a);if(parent.tagName==='P'&&!parent.textContent.trim())parent.remove();}
  if(route){
   const choice=make('details','mq-other-lessons'),summary=make('summary','',T('Choose a lesson','選擇課節'));
   choice.id='topic-lessons';
@@ -118,11 +176,27 @@ function mount(){
    choice.open=true;
    requestAnimationFrame(()=>summary.focus());
   }
+  extraActivities(main,more,choice,topic,ui,href,T);
  }
  else{
   if(flow&&more){more.append(flow);flow.classList.add('mq-activity-options');const difficulty=flow.querySelector('.mq-difficulty');if(difficulty)difficulty.open=true;}
   window.MathQuizPupilNav?.capture(ui);
-  for(const a of main.querySelectorAll(':scope>a')){const q=new URL(a.href).searchParams;if(q.get('lesson')===p.get('lesson')&&q.get('stage')&&q.get('stage')!==p.get('stage')&&!a.classList.contains('mqui-replaced')){if(q.get('stage')==='learn'){a.classList.add('mq-simple-secondary');if(more)more.append(a);}else{a.classList.add('mq-simple-next');}}}
+  for(const a of main.querySelectorAll(':scope>a')){
+   const q=new URL(a.href).searchParams,destination=q.get('stage');
+   if(q.get('lesson')!==lessonId||!destination||destination===stage||a.classList.contains('mqui-replaced'))continue;
+   if(destination==='learn'){
+    a.classList.add('mq-simple-secondary');
+    if(more)more.append(a);
+   }else{
+    if(stage==='difficult'&&destination==='check'&&index>=0){
+     const next=topic.lessons[index+1],base=`p${ui.grade}-learn.html`;
+     a.href=next?href(base,{path:topic.id,stage:'learn',lesson:next.id}):href(base,{path:topic.id})+'#topic-lessons';
+     a.textContent=next?T('Next lesson','下一課'):T('Back to lessons','返回課節');
+    }
+    a.classList.add('mq-simple-next');
+   }
+  }
+  extraActivities(main,more,null,topic,ui,href,T);
   const tried=main.querySelector('#mark-tried');if(tried){let record=main.querySelector('details.adult-record');if(!record){record=make('details','adult-record');record.append(make('summary','',T('Learning record','學習紀錄')));tried.after(record);}record.append(tried);}
  }
  const G=window.MathQuizGraphics;
