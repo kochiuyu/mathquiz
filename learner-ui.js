@@ -48,11 +48,12 @@ function fold(nodes,label,cls='pupil-extra'){
  return box;
 }
 const withLabel=el=>el?[main.querySelector(`label[for="${el.id}"]`),el]:[];
-for(const form of main.querySelectorAll('form[data-question],form[data-item]')){
- const fields=[...form.querySelectorAll('textarea[id^="reason-"],textarea[id^="help-"]')].filter(el=>grade<4||!el.required);
- if(fields.length)form.append(fold(fields.flatMap(withLabel),T('Explain or add a note','解釋或加筆記')));
+const notesClass='pupil-extra mq-adult-only',notesLabel=T('Optional answer notes','選填作答筆記');
+for(const form of main.querySelectorAll('form[data-question],form[data-item],form[data-estimate]')){
+ const fields=[...form.querySelectorAll('textarea[id^="reason-"],textarea[id^="help-"],textarea[id^="estimatehelp-"]')].filter(el=>!el.required);
+ if(fields.length)form.append(fold(fields.flatMap(withLabel),notesLabel,notesClass));
 }
-for(const field of main.querySelectorAll('[data-explanation]'))fold(withLabel(field),T('Explain your answer','解釋答案'));
+for(const field of main.querySelectorAll('[data-explanation]:not([required])'))fold(withLabel(field),notesLabel,notesClass);
 if(!review){
  const observation=main.querySelector('form#observation');
  if(observation){

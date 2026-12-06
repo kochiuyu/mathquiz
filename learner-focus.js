@@ -70,7 +70,7 @@ function parentTools(main,more,ui,T,resources){
   toolbar.hidden=!adults;
   open.setAttribute('aria-expanded',String(adults));
  }
- const fromPractical=practical&&location.hash==='#practical-activities';
+ const fromPractical=Boolean(practical)&&location.hash==='#practical-activities';
  show(adultView===key||fromPractical);
  if(fromPractical&&adultView!==key){
   adultView=key;
