@@ -50,6 +50,14 @@ for(const lang of ['en','zh'])await test(`P3 division independently ${lang}`,asy
  const [work,practice]=await load('p3-learn.html',{...route,stage:'together'});
  const q=work.MathQuizP3Learn.lesson.together[0];
  const form=practice.querySelector(`form[data-question="${q.id}"]`);
+ const notes=form.querySelector('.pupil-extra');
+ A(notes&&!visible(notes.querySelector('summary')),'optional notes are absent from pupil view');
+ const more=practice.querySelector('.mq-more');
+ more.open=true;
+ more.querySelector('.mq-parent-open').click();
+ A(visible(notes.querySelector('summary')),'adults can open the original notes');
+ practice.querySelector('.mq-parent-close').click();
+ A(!visible(notes.querySelector('summary')),'notes are hidden again in pupil view');
  const prompt=practice.querySelector(`#item-${q.id} .mq-question-text`);
  A(!/on paper|在紙上/.test(prompt.textContent),'division prompt only asks for the online answers');
  q.answer.split(',').forEach((part,index)=>{form.querySelectorAll('[name="part"]')[index].value=part;});
@@ -57,6 +65,16 @@ for(const lang of ['en','zh'])await test(`P3 division independently ${lang}`,asy
  A(work.MathQuizP3Learn.store.state.attempts[q.id]?.first?.answer===q.answer,'answer is recorded with the help field blank');
  await new Promise(resolve=>setTimeout(resolve,50));
  A(visible(practice.querySelector('.mq-pager-bottom')),'next online question is reachable');
+});
+for(const lang of ['en','zh'])await test(`P5 required explanation ${lang}`,async()=>{
+ const [w,d]=await load('p5-learn.html',{lang,path:'numbers',lesson:'p5-compareestimates',stage:'together'});
+ const q=w.MathQuizP5Learn.lesson.together[0];
+ A(q.requiredReason,'fixture requires a reason');
+ const form=d.querySelector(`form[data-question="${q.id}"]`);
+ const reason=form.querySelector(`#reason-${q.id}`),help=form.querySelector(`#help-${q.id}`);
+ A(reason.required&&visible(reason),'required maths explanation stays visible');
+ A(!reason.closest('details'),'required maths explanation stays in the answer form');
+ A(!visible(help),'optional assistance note is hidden');
 });
 }finally{undirty();f.src='about:blank';for(const k of Object.keys(localStorage).filter(testKey))if(!(k in before))localStorage.removeItem(k);for(const[k,v]of Object.entries(before))if(testKey(k))localStorage.setItem(k,v);const after=snap();R.normalUnchanged=Object.keys({...before,...after}).filter(k=>!testKey(k)).every(k=>before[k]===after[k]);R.restored=Object.keys({...before,...after}).filter(testKey).every(k=>before[k]===after[k]);R.done=true;document.querySelector('#summary').textContent=R.cases.length+' cases; '+R.cases.filter(c=>!c.pass).length+' failed';}
 })();
