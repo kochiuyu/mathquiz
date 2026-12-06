@@ -64,6 +64,52 @@ await run('Practice help and high five', async () => {
  A(d.querySelector('.buddy-earned svg[data-buddy-pose="wave"] .buddy-wave-arm'),'high five raises a paw or wing');
  A(d.querySelector('.buddy-earned').textContent.includes('Nice teamwork! +1')&&w.MathQuizBuddy.view().earned===1,'high five celebrates the one earned star');
 });
+await run('New badge can be pinned from a Panda celebration',async()=>{
+ const [w,d]=await load('p3-learn.html',{year:3,path:'numbers',lesson:'p3-tenthousand',stage:'together',learner:4,lang:'zh',badgeTest:1});
+ for(const q of w.MathQuizP3Learn.lesson.together){
+  fill(w,d.querySelector('form[data-question="'+q.id+'"]'),q);
+  await tick();
+ }
+ await until(()=>d.querySelector('.buddy-new-badge[data-badge="try-together"]'),'badge in celebration');
+ A(!d.querySelector('.badge-toast.is-on'),'the celebration covers the badge once');
+ const button=d.querySelector('.buddy-new-badge[data-badge="try-together"] button');
+ button.focus();
+ button.click();
+ A(d.activeElement===button&&button.getAttribute('aria-disabled')==='true','pinning preserves focus and shows the worn state');
+ A(d.querySelector('.buddy-reward-portrait [data-buddy-pin="try-together"]'),'Panda wears the badge immediately');
+ d.querySelector('.buddy-earned > button').click();
+ A(d.querySelector('.buddy-reward-portrait [data-buddy-pose="wave"] [data-buddy-pin="try-together"]'),'the badge stays on during the high five');
+ A(localStorage.getItem('mathquiz-buddy-pin-test-v1-4')==='try-together','Panda keeps the badge after leaving');
+ A(!localStorage.getItem('mathquiz-buddy-pin-test-v1-5'),'other buddies keep their own pin choice');
+ A(w.MathQuizBuddy.view().earned===1,'pinning keeps stars unchanged');
+});
+await run('P2 badge action follows the finish link',async()=>{
+ let [w,d]=await load('p2-learn.html',{year:2,path:'arithmetic',lesson:'p2-carry',stage:'together',learner:5,badgeTest:1});
+ for(const q of w.MathQuizP2.data.lessons.find(l=>l.id==='p2-carry').together){
+  fill(w,d.querySelector('form[data-answer="'+q.id+'"]'),q);
+  await tick();
+ }
+ const previous=d;
+ d.querySelector('[data-finish="together"]').click();
+ await until(()=>f.contentDocument!==previous&&f.contentDocument.querySelector('.buddy-new-badge[data-badge="try-together"] button'),'badge action after P2 finish');
+ [w,d]=[f.contentWindow,f.contentDocument];
+ d.querySelector('.buddy-new-badge[data-badge="try-together"] button').click();
+ A(d.querySelector('.buddy-reward-portrait [data-graphic="tortoise"] [data-buddy-pin="try-together"]'),'handoff badge attaches to Tortoise');
+ A(!d.querySelector('.badge-toast.is-on')&&w.MathQuizBuddy.view().earned===1,'only the inline badge and one star are shown');
+});
+await run('Badge-only celebration and No buddy fallback',async()=>{
+ let [w,d]=await load('p3-learn.html',{year:3,path:'numbers',lesson:'p3-tenthousand',stage:'learn',badgeTest:1});
+ localStorage.setItem('mathquiz-learning-test-v1-shared',JSON.stringify({version:1,profiles:[{inquiries:{first:{tried:true}}}]}));
+ w.MathQuizBadges.sync({recordDay:true});
+ await until(()=>d.querySelector('.buddy-new-badge[data-badge="inquiry-starter"]'),'badge-only celebration');
+ A(!d.querySelector('.buddy-earned').textContent.includes('+0')&&w.MathQuizBuddy.view().earned===0,'no star is implied by a badge-only reward');
+ localStorage.removeItem('mathquiz-badges-test-v1-shared');
+ localStorage.setItem('mathquiz-buddy-visible-test-v1-1','off');
+ [w,d]=await load('p3-learn.html',{year:3,path:'numbers',lesson:'p3-tenthousand',stage:'learn',badgeTest:1});
+ w.MathQuizBadges.sync({recordDay:true});
+ await until(()=>d.querySelector('.badge-toast.is-on'),'quiet badge still uses the normal toast');
+ A(!d.querySelector('.buddy-earned'),'No buddy hides buddy pin offers');
+});
 await run('Quiet study saves per pupil and keeps native rewards', async () => {
  const params={year:2,learner:0,path:'arithmetic',lesson:'p2-carry',stage:'together'};
  let [w,d]=await load('p2-learn.html',params);

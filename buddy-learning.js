@@ -314,7 +314,40 @@
     paintTurn(c, show, artwork);
   }
 
-  function paintReward(main, c, artwork, reward, refresh) {
+  function paintRewardBadges(list, status, c, ids, pin, onPin) {
+    const existing = new Map([...list.children].map(item => [item.dataset.badge, item]));
+    for (const id of ids) {
+      const badge = window.MathQuizBadgeData.badges.find(entry => entry.id === id);
+      if (!badge) continue;
+      const name = translate(c, ...badge.name);
+      let item = existing.get(id);
+      if (!item) {
+        item = make('li', 'buddy-new-badge');
+        item.dataset.badge = id;
+        const seal = make('span', 'buddy-new-badge-seal');
+        seal.innerHTML = window.MathQuizBadgeData.seal(id, true);
+        item.append(seal, make('span', '', name), make('button'));
+        list.append(item);
+      }
+      existing.delete(id);
+      const button = item.lastElementChild;
+      const wearing = id === pin;
+      const label = wearing ? translate(c, 'On buddy', '已別在伙伴身上') : translate(c, 'Pin to buddy', '別在伙伴身上');
+      if (button.textContent !== label) button.textContent = label;
+      button.setAttribute('aria-label', `${label} · ${name}`);
+      button.setAttribute('aria-disabled', String(wearing));
+      button.onclick = () => {
+        if (wearing) return;
+        status.textContent = onPin(id) ? translate(c, 'Badge pinned to your buddy.', '已把徽章別在伙伴身上。') :
+          translate(c, 'Could not save the badge choice.', '未能儲存徽章設定。');
+      };
+    }
+    for (const item of existing.values()) item.remove();
+    list.hidden = !list.children.length;
+    if (list.hidden) status.textContent = '';
+  }
+
+  function paintReward(main, c, artwork, reward, refresh, pin, onPin) {
     if (!main) return;
     let row = main.querySelector('.buddy-earned');
     if (!reward) {
@@ -328,16 +361,21 @@
       const status = make('span');
       status.setAttribute('role', 'status');
       const button = make('button', '', translate(c, 'High five!', '擊掌！'));
-      row.append(art, status, button);
+      const badges = make('ul', 'buddy-new-badges');
+      badges.setAttribute('aria-label', translate(c, 'New badges', '新徽章'));
+      const saved = make('p', 'buddy-reward-pin-status');
+      saved.setAttribute('role', 'status');
+      row.append(art, status, button, badges, saved);
       const next = main.querySelector('#next-action');
       if (next?.textContent.trim()) next.before(row);
       else main.querySelector('h1')?.after(row);
     }
-    const [art, status, button] = row.children;
+    const [art, status, button, badges, saved] = row.children;
     paintArtwork(art, artwork);
     const message = reward.celebrated ? translate(c, 'Nice teamwork!', '合作得好！') :
-      translate(c, 'You finished a practice set!', '你完成了練習！');
-    const text = `${message} +${reward.added} ★`;
+      reward.added ? translate(c, 'You finished a practice set!', '你完成了練習！') :
+        translate(c, 'You earned a badge!', '你獲得了徽章！');
+    const text = reward.added ? `${message} +${reward.added} ★` : message;
     if (status.textContent !== text) status.textContent = text;
     button.setAttribute('aria-disabled', String(reward.celebrated));
     button.onclick = () => {
@@ -345,6 +383,7 @@
       reward.celebrated = true;
       refresh();
     };
+    paintRewardBadges(badges, saved, c, reward.ids, pin, onPin);
   }
 
   function pinKey(c) {
