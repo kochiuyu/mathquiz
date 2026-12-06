@@ -24,7 +24,7 @@ const lessons=[
  {id:'leftright',title:pair('Left and right','左和右'),goal:pair('Describe positions from your own view.','從自己的角度描述位置。'),steps:[
   step('Use your own view','從自己的角度看','Look at this picture. The ball is to the left of the book. Use your left and right as you look at the screen.','看圖，球在書的左方。用你面向畫面時的左和右判斷。',scene('row')),
   step('Say which object','說清楚比較的物件','The book is to the right of the ball. We describe the same picture, but start with a different object.','書在球的右方。同一幅圖，先說的物件不同，描述也不同。',scene('row')),
-  step('Move and describe again','移動後再說一次','The objects have swapped places. Now the ball is to the right of the book. Try with two objects and an adult.','物件交換了位置，現在球在書的右方。和成人用兩件物件試試。',scene('row',true))]},
+  step('Move and describe again','移動後再說一次','The ball and the book swapped places. Where is the ball now? It is to the right of the book.','球和書換了位置。球現在在哪裏？它在書的右方。',scene('row',true))]},
  {id:'overunder',title:pair('Over and under','上和下'),goal:pair('Name the object and its reference.','說清楚物件與比較對象。'),steps:[
   step('One above another','一上一下','The ball is over the book. Look at their positions, not their colours.','球在書的上方。看位置，不是看顏色。',scene('vertical')),
   step('Describe the other object','改說另一件物件','The book is under the ball. Both descriptions match this picture.','書在球的下方。兩個描述都符合這幅圖。',scene('vertical')),
@@ -32,7 +32,7 @@ const lessons=[
  {id:'frontbetween',title:pair('Front and between','前、後和中間'),goal:pair('Describe simple arrangements of two or three objects.','描述兩件或三件物件的簡單排列。'),steps:[
   step('Look along the floor','沿地面望過去','You are at the arrow, looking along the floor. The book is nearer, in front of the ball. The ball is behind the book.','這是地上兩件物件的平面圖。你在箭嘴位置，較近的書在球的前方，球在書的後方。',scene('depth')),
   step('Not higher or lower','不是高低','Both objects are on the floor. Now the ball is nearer you, in front of the book. This shows distance, not height.','兩件物件都在地上。交換位置後，球較近你，在書的前方。此圖表示距離你遠近，不是高度。',scene('depth',true)),
-  step('Between two objects','兩件物件之間','In this row the ball is between the book and the cup. Put three safe objects in a row and describe them to an adult.','這一行中，球在書和杯的中間。把三件安全物件排成一行，向成人描述位置。',scene('between'))]}
+  step('Between two objects','兩件物件之間','Look along the row. The book is on one side of the ball and the cup is on the other. The ball is between them.','沿着這一行看。球的一邊是書，另一邊是杯。球在書和杯的中間。',scene('between'))]}
 ];
 function question(lesson,index,seed=0){const k=(index+seed)%12,mode=lesson==='leftright'?'row':lesson==='overunder'?'vertical':k%4===0?'between':'depth';return task(lesson,lesson+'-'+k,scene(mode,k%3===1),k%3===2?'book':'ball',k%4>=2);}
 function practice(lesson,level){if(level==='easy')return [2,3,4].map(i=>question(lesson,i));const mode=lesson==='leftright'?'row':lesson==='overunder'?'vertical':'depth';

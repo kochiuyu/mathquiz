@@ -1201,8 +1201,8 @@ window.MathQuizP6ConversionData={
       ],
       "teach": [
         [
-          "Equal rounded displays may hide different values. Keep more digits.",
-          "近似值相同，原數可以不同。保留更多小數位。"
+          "Two numbers can look the same after rounding. Write 0.6 as 0.600, then compare it with 0.625.",
+          "兩個數四捨五入後可能一樣。把 0.6 寫成 0.600，再跟 0.625 比較。"
         ]
       ],
       "practical": [
@@ -1257,8 +1257,8 @@ window.MathQuizP6ConversionData={
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Equal rounded displays may hide different values. Keep more digits.",
-            "近似值相同，原數可以不同。保留更多小數位。"
+            "Rounded numbers can look the same. Write more decimal places before you compare.",
+            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
           ]
         },
         {
@@ -1307,8 +1307,8 @@ window.MathQuizP6ConversionData={
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Equal rounded displays may hide different values. Keep more digits.",
-            "近似值相同，原數可以不同。保留更多小數位。"
+            "Rounded numbers can look the same. Write more decimal places before you compare.",
+            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
           ]
         }
       ],
@@ -1359,8 +1359,8 @@ window.MathQuizP6ConversionData={
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Equal rounded displays may hide different values. Keep more digits.",
-            "近似值相同，原數可以不同。保留更多小數位。"
+            "Rounded numbers can look the same. Write more decimal places before you compare.",
+            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
           ]
         },
         {
@@ -1409,8 +1409,8 @@ window.MathQuizP6ConversionData={
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Equal rounded displays may hide different values. Keep more digits.",
-            "近似值相同，原數可以不同。保留更多小數位。"
+            "Rounded numbers can look the same. Write more decimal places before you compare.",
+            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
           ]
         },
         {
@@ -1459,8 +1459,8 @@ window.MathQuizP6ConversionData={
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Equal rounded displays may hide different values. Keep more digits.",
-            "近似值相同，原數可以不同。保留更多小數位。"
+            "Rounded numbers can look the same. Write more decimal places before you compare.",
+            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
           ]
         }
       ],
@@ -1511,8 +1511,8 @@ window.MathQuizP6ConversionData={
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Equal rounded displays may hide different values. Keep more digits.",
-            "近似值相同，原數可以不同。保留更多小數位。"
+            "Rounded numbers can look the same. Write more decimal places before you compare.",
+            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
           ]
         },
         {
@@ -1561,8 +1561,8 @@ window.MathQuizP6ConversionData={
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Equal rounded displays may hide different values. Keep more digits.",
-            "近似值相同，原數可以不同。保留更多小數位。"
+            "Rounded numbers can look the same. Write more decimal places before you compare.",
+            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
           ]
         },
         {
@@ -1611,8 +1611,8 @@ window.MathQuizP6ConversionData={
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Equal rounded displays may hide different values. Keep more digits.",
-            "近似值相同，原數可以不同。保留更多小數位。"
+            "Rounded numbers can look the same. Write more decimal places before you compare.",
+            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
           ]
         }
       ],
@@ -1663,8 +1663,8 @@ window.MathQuizP6ConversionData={
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Equal rounded displays may hide different values. Keep more digits.",
-            "近似值相同，原數可以不同。保留更多小數位。"
+            "Rounded numbers can look the same. Write more decimal places before you compare.",
+            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
           ]
         },
         {
@@ -1713,8 +1713,8 @@ window.MathQuizP6ConversionData={
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Equal rounded displays may hide different values. Keep more digits.",
-            "近似值相同，原數可以不同。保留更多小數位。"
+            "Rounded numbers can look the same. Write more decimal places before you compare.",
+            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
           ]
         },
         {
@@ -1763,8 +1763,8 @@ window.MathQuizP6ConversionData={
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Equal rounded displays may hide different values. Keep more digits.",
-            "近似值相同，原數可以不同。保留更多小數位。"
+            "Rounded numbers can look the same. Write more decimal places before you compare.",
+            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
           ]
         }
       ]
@@ -2017,8 +2017,8 @@ window.MathQuizP6ConversionData={
       "lesson": "p6-comparedecimals",
       "objective": "6N2.2",
       "hint": [
-        "Equal rounded displays may hide different values. Keep more digits.",
-        "近似值相同，原數可以不同。保留更多小數位。"
+        "Rounded numbers can look the same. Write more decimal places before you compare.",
+        "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
       ]
     },
     {
@@ -2067,8 +2067,8 @@ window.MathQuizP6ConversionData={
       "lesson": "p6-comparedecimals",
       "objective": "6N2.2",
       "hint": [
-        "Equal rounded displays may hide different values. Keep more digits.",
-        "近似值相同，原數可以不同。保留更多小數位。"
+        "Rounded numbers can look the same. Write more decimal places before you compare.",
+        "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
       ]
     }
   ]
