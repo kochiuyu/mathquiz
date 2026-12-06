@@ -3,6 +3,23 @@ test('Credits cover exactly four sets in each of 468 lessons',()=>{A.equal(D.cre
 test('Only strict completed native flags count',()=>{const x=rows(1);A.equal(S.keys(x).length,1);x.lessons[0].together='true';A.equal(S.keys(x).length,0);x.lessons[0].id='invented';x.lessons[0].together=true;A.equal(S.keys(x).length,0);});
 test('A new wallet is empty and everyday is free',()=>{const s=S.create(memory());for(let i=0;i<9;i++){A.equal(s.view(i).balance,0);A.deepEqual(s.view(i).owned,['plain']);}});
 test('Saved native sets are credited once across reloads and repeated saves',()=>{const m=memory(),s=S.create(m);A.equal(s.sync(1,rows(8)).added,8);A.equal(s.sync(1,rows(8)).added,0);A.equal(S.create(m).sync(1,rows(8)).added,0);A.equal(s.view(1).balance,8);});
+test('One credit per correctly answered challenge survives native saves and stale instances',()=>{
+ const m=memory(), wallet=S.create(m), stale=S.create(m);
+ wallet.sync(0,rows(1));
+ A.equal(JSON.parse(m.getItem(wallet.key)).version,2);
+ A.equal(wallet.answerChallenge(0,'invented',0).ok,false);
+ A.equal(wallet.answerChallenge(0,'multiplication',0).ok,false);
+ A.equal(wallet.hasChallenge(0,'multiplication'),false);
+ A.equal(wallet.answerChallenge(0,'multiplication',2).added,1);
+ A.equal(JSON.parse(m.getItem(wallet.key)).version,3);
+ A.equal(stale.answerChallenge(0,'multiplication',2).added,0);
+ A.equal(stale.sync(0,rows(2)).balance,3);
+ A.equal(stale.unlock(0,'explorer').ok,true);
+ const reloaded=S.create(m);
+ A.equal(reloaded.view(0).equipped,'explorer');
+ A.equal(reloaded.hasChallenge(0,'multiplication'),true);
+ A.equal(reloaded.answerChallenge(0,'addition',1).balance,4);
+});
 test('Changing a previously credited answer never removes earned stars',()=>{const s=S.create(memory());s.sync(0,rows(4));s.sync(0,{lessons:[]});A.equal(s.view(0).balance,4);});
 test('All nine pupils have independent credits and unlocks',()=>{const s=S.create(memory());s.sync(0,rows(4));s.sync(1,rows(2));s.sync(3,rows(5));s.sync(4,rows(3));s.sync(5,rows(4));s.sync(6,rows(2));s.sync(7,rows(3));s.sync(8,rows(4));A(s.purchase(3,'space').ok);A(s.purchase(4,'scarf').ok);A.equal(s.view(3).balance,5);A.equal(s.view(4).balance,3);A.equal(s.view(5).balance,4);A.equal(s.view(6).balance,2);A.equal(s.view(7).balance,3);A.equal(s.view(8).balance,4);A(s.purchase(0,'explorer').ok);A.equal(s.view(0).balance,4);A.equal(s.view(1).balance,2);A.equal(s.view(2).balance,0);A.equal(s.view(1).equipped,'plain');});
 test('Unlocking keeps the full star total and equips the look',()=>{const s=S.create(memory());s.sync(1,rows(4));const v=s.purchase(1,'scarf');A(v.ok);A.equal(v.balance,4);A.equal(v.equipped,'scarf');A(v.owned.includes('scarf'));});
@@ -12,7 +29,7 @@ test('Reload preserves owned looks, equipment and total stars',()=>{const m=memo
 test('A stale second instance reloads and keeps both permanent unlocks',()=>{const m=memory(),a=S.create(m),b=S.create(m);a.sync(0,rows(3));A(a.unlock(0,'explorer').ok);A(b.unlock(0,'scarf').ok);A.deepEqual([...b.view(0).owned].sort(),['explorer','plain','scarf']);A.equal(b.view(0).balance,3);A(a.reload());A(a.view(0).owned.includes('scarf'));});
 test('Failed credit writes do not fabricate a saved balance',()=>{const m=memory(),s=S.create(m);m.setItem=()=>{throw Error('quota')};A.equal(s.sync(0,rows(4)).ok,false);A.equal(s.view(0).balance,0);A.equal(s.view(0).available,false);});
 test('Failed unlocks retain stars, ownership and equipment',()=>{const m=memory(),s=S.create(m);s.sync(0,rows(4));m.setItem=()=>{throw Error('quota')};const v=s.purchase(0,'scarf');A.equal(v.ok,false);A.equal(v.balance,4);A.equal(v.equipped,'plain');A(!v.owned.includes('scarf'));});
-test('Corrupt and future-version records are preserved without overwriting',()=>{for(const raw of ['bad','{"version":3,"profiles":[]}',JSON.stringify({version:1,profiles:[]}).repeat(100000)]){const m=memory();m.setItem(S.key,raw);const s=S.create(m);A.equal(s.available,false);A.equal(s.sync(0,rows(8)).ok,false);A.equal(m.getItem(S.key),raw);}});
+test('Corrupt and future-version records are preserved without overwriting',()=>{for(const raw of ['bad','{"version":4,"profiles":[]}',JSON.stringify({version:1,profiles:[]}).repeat(100000)]){const m=memory();m.setItem(S.key,raw);const s=S.create(m);A.equal(s.available,false);A.equal(s.sync(0,rows(8)).ok,false);A.equal(m.getItem(S.key),raw);}});
 test('Blocked storage has an honest unavailable state',()=>{const s=S.create({getItem(){throw Error('blocked')},setItem(){throw Error('blocked')}});A.equal(s.available,false);A.equal(s.purchase(0,'scarf').ok,false);A.equal(s.view(0).balance,0);});
 test('Cleaning rejects invented credits, duplicate ownership and unmet requirements',()=>{const raw={version:1,profiles:[{credits:[D.credits()[0],D.credits()[0],'made-up'],owned:['plain','scarf','scarf','space'],equipped:'space'}]};const clean=S.clean(raw,new Set(D.credits()));A.equal(clean.profiles[0].credits.length,1);A.deepEqual(clean.profiles[0].owned,['plain']);A.equal(clean.profiles[0].equipped,'plain');});
 test('View copies cannot mutate the wallet',()=>{const s=S.create(memory());s.sync(0,rows(4));const v=s.view(0);v.owned.push('space');v.credits.length=0;A.equal(s.view(0).balance,4);A(!s.view(0).owned.includes('space'));});

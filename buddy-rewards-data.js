@@ -1,4 +1,4 @@
-/* Cosmetic rewards only. A credit identifies a native guided practice set, never a mark. */
+/* Buddy outfits and the activities that earn stars. */
 ((root)=>{'use strict';
 const looks=[
  {id:'plain',cost:0,name:['Everyday','平日模樣'],art:''},
@@ -50,7 +50,57 @@ const looks=[
  {"id":"lantern","cost":3,"name":["Lantern glow","小燈籠"],"art":"<path d=\"M25 26q0-17 23-17t23 17z\" fill=\"#efb0a4\" stroke=\"#b77e79\"/><path d=\"M35 14q-6 7 0 13m13-17v17m13-13q6 7 0 13\" fill=\"none\" stroke=\"#d8938c\" stroke-width=\"2\"/><path d=\"M27 26h42v6H27z\" fill=\"#f4d59b\" stroke=\"#b89d70\" stroke-width=\"1.5\"/><rect x=\"38\" y=\"6\" width=\"20\" height=\"5\" rx=\"2\" fill=\"#f4d59b\" stroke=\"#b89d70\" stroke-width=\"1.3\"/><path d=\"M44 6q4-6 8 0\" fill=\"none\" stroke=\"#b89d70\" stroke-width=\"1.5\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#eeb1a6\" stroke=\"#b77e79\"/><path d=\"M26 79l22 9 22-9\" fill=\"none\" stroke=\"#f5daaa\" stroke-width=\"3\"/><path d=\"M48 88v6m-3-3h6\" stroke=\"#f5daaa\" stroke-width=\"2\"/><path d=\"M82 78v7m-3-1 3 8 3-8\" fill=\"#f3d29b\" stroke=\"#b89d70\" stroke-width=\"1.3\"/><ellipse cx=\"82\" cy=\"71\" rx=\"8\" ry=\"10\" fill=\"#f2beab\" stroke=\"#b77e79\" stroke-width=\"1.5\"/><path d=\"M82 62q-4 9 0 18m0-18q4 9 0 18\" fill=\"none\" stroke=\"#d79986\" stroke-width=\"1.3\"/>"},
  {"id":"giraffe","cost":5,"name":["Giraffe giggle","長頸鹿伙伴"],"art":"<path d=\"M31 24l-5-13m39 13 5-13\" stroke=\"#cfac74\" stroke-width=\"5\"/><circle cx=\"25\" cy=\"9\" r=\"5\" fill=\"#ad8864\" stroke=\"#8f7055\" stroke-width=\"1.3\"/><circle cx=\"71\" cy=\"9\" r=\"5\" fill=\"#ad8864\" stroke=\"#8f7055\" stroke-width=\"1.3\"/><path d=\"M22 26q-16-15-13-4 0 12 13 9m52-5q16-15 13-4 0 12-13 9\" fill=\"#efd7a3\" stroke=\"#bd9b68\" stroke-width=\"1.5\"/><path d=\"M25 26q23-12 46 0v7H25z\" fill=\"#f2d39a\" stroke=\"#bd9b68\"/><path d=\"M32 25l6-2 3 5-7 3m20-6 5-2 5 6-7 2\" fill=\"#c39c70\" stroke=\"none\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#f0d39c\" stroke=\"#bd9b68\"/><path d=\"M27 83l7-2 5 6-8 5m24-7 8-3 5 7-9 4m-14-4 6 1-1 4h-7\" fill=\"#c39c70\" stroke=\"none\"/>"}
 ];
+const challenges = {
+  addition: {
+    claim: ['I think 8 + 5 = 12. Which number should I write?', '我覺得 8 + 5 = 12。我應該寫哪個數？'],
+    options: ['12', '13', '14'],
+    answer: 1,
+    reason: ['8 + 2 makes 10. Add the remaining 3 to get 13.', '8 加 2 等於 10，再加餘下的 3，得 13。']
+  },
+  multiplication: {
+    claim: ['I think 24 × 3 = 612. Which answer should I write?', '我覺得 24 × 3 = 612。我應該寫哪個答案？'],
+    options: ['612', '62', '72'],
+    answer: 2,
+    reason: ['Multiply 20 and 4 by 3 separately, then add 60 and 12.', '把 20 和 4 分別乘 3，再把 60 和 12 相加。']
+  },
+  fractions: {
+    claim: ['I think half of 3/4 is 3/2. Which fraction should I write?', '我覺得 3/4 的一半是 3/2。我應該寫哪個分數？'],
+    options: ['3/8', '3/4', '3/2'],
+    answer: 0,
+    reason: ['Half of 3/4 is 3/4 × 1/2, which gives 3/8.', '3/4 的一半是 3/4 × 1/2，得 3/8。']
+  },
+  'p3-trianglesides': {
+    claim: ['I think a triangle with three equal sides can only be called equilateral. Which names fit?', '我覺得三邊相等的三角形只能叫等邊三角形。哪些名稱合適？'],
+    options: [['Equilateral only', '只有等邊'], ['Equilateral and isosceles', '等邊和等腰']],
+    answer: 1,
+    reason: ['Three equal sides include at least two equal sides, so both names fit.', '三邊相等也符合「最少兩邊相等」，所以兩個名稱都合適。']
+  },
+  'p3-triangleright': {
+    claim: ['I think turning a right-angled triangle makes it lose its right angle. Am I right?', '我覺得把直角三角形轉一轉，直角就會消失。我說得對嗎？'],
+    options: [['Yes', '對'], ['No', '不對']],
+    answer: 1,
+    reason: ['Turning a triangle changes which way it points. Its angles stay the same.', '轉動三角形只會改變它的方向，角的大小不變。']
+  },
+  'p3-trianglenames': {
+    claim: ['I see a right angle and two equal sides. I picked just “right-angled”. Which names fit?', '我看到一個直角和兩條等長邊，只選了「直角」。哪些名稱合適？'],
+    options: [['Right-angled only', '只有直角'], ['Isosceles and right-angled', '等腰和直角']],
+    answer: 1,
+    reason: ['The right angle gives one name. The equal sides give the other.', '直角給它一個名稱，兩條等長邊給它另一個名稱。']
+  },
+  'p3-trianglefeasibility': {
+    claim: ['I think sticks of 4, 6 and 10 units can make a triangle. Can they?', '我覺得長4、6和10單位的小棒可以圍成三角形。可以嗎？'],
+    options: [['Yes', '可以'], ['No', '不可以']],
+    answer: 1,
+    reason: ['4 + 6 equals 10. The two shorter sticks lie flat against the longest one. Their total needs to be greater than 10.', '4 + 6 等於10。兩根較短的小棒只能沿著最長的一根排成直線。它們的長度和要大於10才可以。']
+  },
+  'p3-maketriangles': {
+    claim: ['I drew a right-angled triangle. I think two sides must be equal. Is that always true?', '我畫了一個直角三角形。我覺得一定有兩邊相等。一定是這樣嗎？'],
+    options: [['Yes', '是'], ['No', '不是']],
+    answer: 1,
+    reason: ['A right angle tells us about a corner. A right-angled triangle can have three different side lengths.', '直角說明其中一個角的大小。直角三角形的三條邊可以各有不同的長度。']
+  }
+};
 function credits(){const out=[];for(let year=1;year<=6;year++)for(const topic of root.MathQuizLearnerCatalog?.[year]||[])for(const lesson of topic.lessons)for(const stage of ['together','easy','normal','difficult'])out.push(`${year}:${topic.id}:${lesson.id}:${stage}`);return out;}
 function decorate(svg,id){const look=looks.find(x=>x.id===id)||looks[0];return svg.replace('<svg ','<svg data-buddy-look="'+look.id+'" ').replace('</svg>','<g data-buddy-accessory="'+look.id+'" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">'+look.art+'</g></svg>');}
-const api={looks,credits,decorate};root.MathQuizBuddyRewardData=api;if(typeof module!=='undefined')module.exports=api;
+const api={looks,credits,challenges,decorate};root.MathQuizBuddyRewardData=api;if(typeof module!=='undefined')module.exports=api;
 })(typeof window!=='undefined'?window:globalThis);
