@@ -19,7 +19,17 @@ function render(main){
  adult.prepend(main.querySelector('.mq-year-choice'));adult.append(header.querySelector('#home-language'),main.querySelector('#home-review'),main.querySelector('#home-practice'));
  main.querySelector('.mq-home-footer').remove();main.querySelector('.mq-home-hero h1+p').remove();
  const start=document.createElement('a');start.id='home-start';start.className='mq-start-action';start.innerHTML='<span id="home-start-verb"></span><small id="home-start-lesson"></small>';main.querySelector('.mq-home-hero>div').append(start);
- if(G){main.querySelector('.mq-home-art').innerHTML=G.hero();const picture=document.createElement('span');picture.className='mq-pupil-picture';picture.setAttribute('aria-hidden','true');header.querySelector('#home-learner').before(picture);}
+ if(G){
+  main.querySelector('.mq-home-art').innerHTML=G.hero();
+  const picture=document.createElement('button');
+  picture.type='button';
+  picture.className='mq-pupil-picture mq-header-buddy';
+  picture.setAttribute('aria-label',T('My buddy','我的伙伴'));
+  picture.setAttribute('aria-haspopup','dialog');
+  picture.setAttribute('aria-controls','buddy-panel');
+  picture.onclick=()=>window.MathQuizBuddy?.open(picture);
+  header.querySelector('#home-learner').before(picture);
+ }
  const search=main.querySelector('#home-search'),clear=main.querySelector('#home-clear'),grid=main.querySelector('.mq-home-topics');
  function filter(){const q=search.value.trim().toLocaleLowerCase();let count=0;for(const a of grid.children){a.hidden=!a.dataset.search.includes(q);if(!a.hidden)count++;}clear.hidden=!search.value;main.querySelector('#home-count').textContent=T(count+' topics',count+'個主題');main.querySelector('#home-empty').hidden=count>0;}
  function refresh(){

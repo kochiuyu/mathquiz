@@ -11,6 +11,17 @@
 @media print{.buddy-panel,.buddy-earned{display:none!important}}
 
 @media screen {
+  .mq-home .mq-home-person .mq-header-buddy {
+    box-sizing: border-box;
+    width: 44px;
+    height: 44px;
+    padding: 5px;
+    border: 1px solid #c7ddd2;
+    border-radius: 50%;
+    background: #edf6ee;
+    cursor: pointer;
+  }
+  .mq-home .mq-home-person .mq-header-buddy:hover { background: #deefe4; }
   .buddy-home-actions {
     display: flex;
     align-items: stretch;
