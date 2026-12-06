@@ -51,28 +51,8 @@ function answerChallenge(id,answer){
  const c=context();
  if(!persist(c)||!isVisible(c))return{ok:false,added:0};
  const result=ensure(c).answerChallenge(c.slot,id,answer);
- if(result.ok){
-  if(dialog?.open)refreshChallengeWallet(c,result);
-  schedule();
- }
+ if(result.ok)schedule();
  return result;
-}
-function refreshChallengeWallet(c,view){
- const total=dialog.querySelector('.buddy-wallet strong');
- if(!total||total.textContent===String(view.earned))return;
- total.textContent=view.earned;
- for(const look of D.looks){
-  if(look.cost<=view.earned&&look.id!==view.equipped){
-   dialog.querySelector(`button[data-buddy-look="${look.id}"]`).disabled=false;
-  }
- }
- const pin=currentPin(c);
- const card=Learning.milestone(c,preview(c.slot,view.equipped,pin),view.earned);
- const previous=dialog.querySelector('.buddy-share');
- if(previous){
-  card.open=previous.open;
-  previous.replaceWith(card);
- }else dialog.querySelector('.buddy-bonus').before(card);
 }
 function earnedIds(c,ids){
  if(!Array.isArray(ids)||!ids.length)return [];
@@ -155,7 +135,6 @@ function renderDialog(message='',temporary=false){const c=context(),zh=c.lang===
    el.querySelector('#buddy-pin-select')?.focus();
   }));
   if(v.earned>0)extras.append(Learning.milestone(c,preview(c.slot,v.equipped,pin),v.earned));
-  extras.append(Learning.homeBonus(c));
   el.querySelector('.buddy-rule').after(extras);
  }
 }

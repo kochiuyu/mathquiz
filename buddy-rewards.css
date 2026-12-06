@@ -155,6 +155,34 @@
   .buddy-extras { display: grid; gap: 8px; margin: 0 0 16px; }
   .buddy-extras details, .buddy-guide-challenge { padding: 0 12px; border: 1px solid #c9dfd2; border-radius: 12px; }
   .buddy-extras summary, .buddy-guide-challenge summary { min-height: 44px; padding: 10px 0; font-weight: 700; cursor: pointer; }
+  .buddy-home-challenge {
+    box-sizing: border-box;
+    margin: 16px 0;
+    padding: 0 16px;
+    border: 1px solid #bfd8c8;
+    border-radius: 14px;
+    background: #edf6ee;
+  }
+  .buddy-home-challenge > summary {
+    box-sizing: border-box;
+    min-height: 52px;
+    padding: 12px 0;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .buddy-home-challenge > p { margin: 0 0 8px; }
+  .buddy-home-challenge button {
+    min-height: 44px;
+    max-width: 100%;
+    padding: 8px 14px;
+    border: 1px solid #125548;
+    border-radius: 10px;
+    background: #17685a;
+    color: white;
+    font: inherit;
+    font-weight: 650;
+    cursor: pointer;
+  }
   .buddy-milestone-card {
     display: grid;
     justify-items: center;
@@ -167,7 +195,7 @@
   }
   .buddy-milestone-art { width: 100px; border-radius: 50%; background: #fff0ba; }
   .buddy-share-actions, .buddy-bonus-options:not([hidden]) { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 0; }
-  .buddy-extras .buddy-share-status, .buddy-extras .buddy-bonus-feedback { margin-bottom: 10px; }
+  .buddy-extras .buddy-share-status { margin-bottom: 10px; }
 }
 @media screen and (prefers-reduced-motion: no-preference) {
   .buddy-earned .buddy-wave-arm {
@@ -182,7 +210,7 @@
   }
 }
 @media print {
-  .buddy-home-portrait, .buddy-setting, .buddy-turn, .buddy-guide, .buddy-guide-challenge,
+  .buddy-home-portrait, .buddy-home-challenge, .buddy-setting, .buddy-turn, .buddy-guide, .buddy-guide-challenge,
   .buddy-earned { display: none !important; }
 }
 

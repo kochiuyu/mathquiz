@@ -137,6 +137,18 @@
       portrait.textContent = label;
       lastArtwork.delete(portrait);
     }
+
+    const hero = start.closest('.mq-home-hero');
+    const band = Math.floor((c.year - 1) / 2);
+    let challenge = hero.nextElementSibling;
+    if (!challenge?.matches('.buddy-home-challenge') || challenge.dataset.band !== String(band)) {
+      if (challenge?.matches('.buddy-home-challenge')) challenge.remove();
+      challenge = challengePanel(c, homeChallenges[band]);
+      challenge.classList.add('buddy-home-challenge');
+      challenge.dataset.band = band;
+      hero.after(challenge);
+    }
+    challenge.hidden = !show;
   }
 
   function paintArtwork(container, artwork) {
@@ -502,13 +514,14 @@
     };
     section.append(heading, prompt, options, feedback);
     if (isSet) section.append(actions);
-    section.addEventListener('toggle', showReward);
+    section.addEventListener('toggle', () => {
+      if (isSet && !section.open) {
+        remaining = unearned();
+        showQuestion();
+      } else showReward();
+    });
     showQuestion();
     return section;
-  }
-
-  function homeBonus(c) {
-    return challengePanel(c, homeChallenges[Math.floor((c.year - 1) / 2)]);
   }
 
   async function cardFile(artwork, message) {
@@ -594,5 +607,5 @@
     return section;
   }
 
-  window.MathQuizBuddyLearning = {key, visible, setVisible, paint, paintArtwork, paintReward, pinKey, pinned, savePin, pinArtwork, badgePicker, paintBadgeCards, homeBonus, milestone};
+  window.MathQuizBuddyLearning = {key, visible, setVisible, paint, paintArtwork, paintReward, pinKey, pinned, savePin, pinArtwork, badgePicker, paintBadgeCards, milestone};
 })();

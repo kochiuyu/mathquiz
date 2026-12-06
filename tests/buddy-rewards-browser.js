@@ -177,18 +177,15 @@ await run('Home portrait switches profiles and manages No buddy',async()=>{
  choose('3');
  A(button().querySelector('[data-graphic="platypus"]')&&w.MathQuizBuddy.view().earned===2,'choosing the same buddy restores its appearance and stars');
 });
-await run('Share card and bonus use the current buddy', async () => {
+await run('Home challenge credits the buddy wardrobe', async () => {
  let [w,d]=await load('index.html',{year:4,learner:2,lang:'zh'});
  w.MathQuizBuddy.sync({view:fixture(w,2),notify:false});
  d.querySelector('.buddy-home-portrait').click();
  d.querySelector('button[data-buddy-look="scarf"]').click();
- const panel=d.querySelector('#buddy-panel'),card=panel.querySelector('.buddy-share');
- card.open=true;
- await until(()=>!card.querySelector('button').disabled,'card ready to save');
- A(card.querySelector('.buddy-milestone-card').textContent.includes('我獲得了 2 粒星星'),'card has the current total');
- const portrait=card.querySelector('svg');
- A(portrait.dataset.graphic==='otter'&&portrait.dataset.buddyLook==='scarf','card has the equipped buddy');
- const bonus=panel.querySelector('.buddy-bonus');
+ const panel=d.querySelector('#buddy-panel'),bonus=d.querySelector('.buddy-home-challenge');
+ A(!panel.querySelector('.buddy-bonus'),'wardrobe has no challenge');
+ panel.querySelector('[data-buddy-close]').click();
+ A(!bonus.open&&bonus.previousElementSibling.matches('.mq-home-hero')&&bonus.nextElementSibling.matches('.mq-home-topic-choice'),'compact row between the hero and topics');
  bonus.open=true;
  const [wrong,,right]=bonus.querySelectorAll('button');
  A(bonus.querySelector('summary').textContent.includes('+1 ★'),'star offer visible');
@@ -199,22 +196,29 @@ await run('Share card and bonus use the current buddy', async () => {
  const feedback=bonus.querySelector('[role="status"]');
  A(feedback.textContent.includes('+1 ★')&&feedback.textContent.includes('60 和 12'),'star and explanation announced');
  A(bonus.open&&d.activeElement===right,'answer keeps the challenge open and focused');
- A(w.MathQuizBuddy.view().earned===3&&panel.querySelector('.buddy-wallet strong').textContent==='3','wallet updates immediately');
- A(!panel.querySelector('button[data-buddy-look="explorer"]').disabled,'newly affordable outfit is available');
- A(panel.querySelector('.buddy-milestone-card').textContent.includes('我獲得了 3 粒星星'),'milestone updates');
  right.click();
  A(w.MathQuizBuddy.view().earned===3,'repeated answer earns nothing');
- [w,d]=await load('index.html',{year:3,learner:8,lang:'en'});
+ await until(()=>d.querySelector('#home-badges').textContent.includes('★ 3'),'home star total updates');
+ bonus.open=false;
+ await until(()=>bonus.querySelector('p').textContent.includes('348'),'closed challenge resumes at the next unanswered question');
  d.querySelector('.buddy-home-portrait').click();
- const resumed=d.querySelector('.buddy-bonus');
+ A(panel.querySelector('.buddy-wallet strong').textContent==='3','wallet includes the new star');
+ A(!panel.querySelector('button[data-buddy-look="explorer"]').disabled,'newly affordable outfit is available');
+ const card=panel.querySelector('.buddy-share');
+ A(card.querySelector('.buddy-milestone-card').textContent.includes('我獲得了 3 粒星星'),'milestone has the new total');
+ const portrait=card.querySelector('svg');
+ A(portrait.dataset.graphic==='otter'&&portrait.dataset.buddyLook==='scarf','milestone has the equipped buddy');
+ card.open=true;
+ await until(()=>!card.querySelector('button').disabled,'card ready to save');
+ [w,d]=await load('index.html',{year:3,learner:8,lang:'en'});
+ const resumed=d.querySelector('.buddy-home-challenge');
  A(resumed.querySelector('p').textContent.includes('348'),'same question credited in both grades, languages and buddies');
  A(w.MathQuizBuddy.view().earned===3,'switching buddy and reloading keeps the star');
 });
 for(const [year,lang,correct] of [[1,'en',[1,0,2,1,0]],[3,'en',[2,0,1,2,0]],[5,'zh',[0,1,2,0,1]]]){
  await run('Complete and replay the buddy set for P'+year, async ()=>{
   let [w,d]=await load('index.html',{year,lang});
-  d.querySelector('.buddy-home-portrait').click();
-  const challenge=d.querySelector('.buddy-bonus');
+  const challenge=d.querySelector('.buddy-home-challenge');
   challenge.open=true;
   const options=challenge.querySelector('.buddy-bonus-options');
   const actions=challenge.querySelector('.buddy-bonus-navigation');
@@ -236,8 +240,7 @@ for(const [year,lang,correct] of [[1,'en',[1,0,2,1,0]],[3,'en',[2,0,1,2,0]],[5,'
   options.children[correct[0]].click();
   A(w.MathQuizBuddy.view().earned===5,'review never doubles a star');
   [w,d]=await load('index.html',{year:year+1,lang,learner:8});
-  d.querySelector('.buddy-home-portrait').click();
-  A(d.querySelector('.buddy-bonus summary').textContent.includes(lang==='zh'?'已獲得全部星星':'All stars earned'),'completion survives grade and buddy switches');
+  A(d.querySelector('.buddy-home-challenge summary').textContent.includes(lang==='zh'?'已獲得全部星星':'All stars earned'),'completion survives grade and buddy switches');
  });
 }
 await run('Pin one earned badge across buddy surfaces', async () => {
