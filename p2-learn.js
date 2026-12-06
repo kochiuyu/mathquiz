@@ -1,10 +1,10 @@
 (()=>{
 'use strict';const W=window.MathQuizQuestionSupport;const D=window.MathQuizP2Data,S=window.MathQuizP2Store,p=new URLSearchParams(location.search),lang=p.get('lang')==='zh'?'zh':'en',T=(a,b)=>lang==='zh'?b:a,L=x=>x[lang==='zh'?1:0],E=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),test=p.get('learnTest')==='1',key=test?S.key.replace('-v1','-test-v1'):S.key,p1key=test?'mathquiz-learning-test-v1':'mathquiz-learning-v1';
 let storage;try{storage=localStorage;}catch(e){storage={getItem(){throw e;},setItem(){throw e;}};}
-let slot=0;try{slot=JSON.parse(storage.getItem(p1key))?.active||0;}catch(e){}if(/^[01234]$/.test(p.get('learner')||''))slot=Number(p.get('learner'));if(![0,1,2,3,4].includes(slot))slot=0;
+let slot=0;try{slot=JSON.parse(storage.getItem(p1key))?.active||0;}catch(e){}if(/^[012345]$/.test(p.get('learner')||''))slot=Number(p.get('learner'));if(![0,1,2,3,4,5].includes(slot))slot=0;
 let store=S.create(storage,slot,key),lesson=D.lessons.find(l=>l.id===p.get('lesson'))||D.lessons[0],stage=['learn','together',...D.levels,'check'].includes(p.get('stage'))?p.get('stage'):'map',message='',feedback={};
 const notebook=D.path==='minutes'?window.MathQuizP2MinutesNotebook.controller(storage,slot,test,()=>render()):D.path==='metres'?window.MathQuizP2MetresNotebook.controller(storage,slot,test,()=>render()):null;
-const app=document.getElementById('p2-app'),names=[T('Fox','狐狸'),T('Owl','貓頭鷹'),T('Otter','水獺'),T('Platypus','鴨嘴獸'),T('Panda','熊貓')];
+const app=document.getElementById('p2-app'),names=[T('Fox','狐狸'),T('Owl','貓頭鷹'),T('Otter','水獺'),T('Platypus','鴨嘴獸'),T('Panda','熊貓'),T('Tortoise','陸龜')];
 const url=(id=lesson.id,s='learn',extra={})=>'p2-learn.html?'+new URLSearchParams({lang,path:D.path,learner:String(slot),lesson:id,stage:s,...(test?{learnTest:'1'}:{}),...(D.path==='facts'&&p.has('row')?{row:p.get('row')}:{}),...extra});
 const p1url=(extra={})=>'learn.html?'+new URLSearchParams({lang,learner:String(slot),...(test?{learnTest:'1'}:{}),...extra});
 const label=s=>({map:T('Map','學習地圖'),learn:T('Learn','學習'),together:T('Together','一起練習'),easy:T('Easy','容易'),normal:T('Normal','一般'),difficult:T('Difficult','困難'),check:T('Topic check','主題小測')})[s];

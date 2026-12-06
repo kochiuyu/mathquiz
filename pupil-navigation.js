@@ -1,6 +1,6 @@
 /* A return bookmark only. Native learning and badge records are never read or written. */
 (()=>{'use strict';
-const slot=x=>/^[01234]$/.test(String(x))?Number(x):null,year=x=>/^[1-6]$/.test(String(x))?Number(x):null;
+const slot=x=>/^[012345]$/.test(String(x))?Number(x):null,year=x=>/^[1-6]$/.test(String(x))?Number(x):null;
 const legacyKey=()=>new URLSearchParams(location.search).get('learnTest')==='1'?'mathquiz-pupil-navigation-test-v1':'mathquiz-pupil-navigation-v1';
 function valid(g,v){const topic=window.MathQuizLearnerCatalog?.[g]?.find(t=>t.id===v?.topic);if(!topic?.lessons.some(l=>l.id===v?.lesson))return null;const stages=g===1?['learn','together','practice']:['learn','together','easy','normal','difficult'];if(!stages.includes(v.stage))return null;return{topic:topic.id,lesson:v.lesson,stage:v.stage,level:['easy','normal','difficult'].includes(v.level)?v.level:'easy',...(g===2&&topic.id==='facts'&&/^(?:[0-9]|10)$/.test(String(v.row))?{row:String(v.row)}:{})};}
 const key=()=>legacyKey()+'-shared';
@@ -9,7 +9,7 @@ function read(){
  try{raw=JSON.parse(localStorage.getItem(key())||localStorage.getItem(legacyKey())||'null');}catch{}
  const active=slot(raw?.active)??0;
  const legacy=raw?.pupils;
- const order=[active,...[0,1,2,3,4].filter(i=>i!==active)];
+ const order=[active,...[0,1,2,3,4,5].filter(i=>i!==active)];
  const data={version:1,known:raw?.version===1&&slot(raw?.active)!==null,active,year:year(raw?.year??legacy?.[active]?.year)||1,years:{}};
  for(let g=1;g<=6;g++){
   const bookmark=valid(g,raw?.years?.[g])||order.map(i=>valid(g,legacy?.[i]?.years?.[g])).find(Boolean);
