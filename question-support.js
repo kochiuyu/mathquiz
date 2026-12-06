@@ -96,7 +96,7 @@ function staticPicture(html,key){if(!html)return '';const t=document.createEleme
  for(const n of t.content.querySelectorAll('*'))for(const a of [...n.attributes]){let v=a.value;if(a.name.startsWith('on'))n.removeAttribute(a.name);else if(['aria-labelledby','aria-describedby','for'].includes(a.name))n.setAttribute(a.name,v.split(' ').map(x=>ids.get(x)||x).join(' '));else if(v.includes('#'))n.setAttribute(a.name,v.replace(/#([\w:.-]+)/g,(match,id)=>ids.has(id)?'#'+ids.get(id):match));}
  return t.innerHTML;
 }
-function example(lesson,q,picture='',zh=false,guided=false){if(!q)return '';const T=(a,b)=>zh?b:a,key=lesson.id;let text=prompt(q,zh),work=steps(lesson,q,zh),result=answer(q,zh);
+function example(lesson,q,picture='',zh=false,guided=false,nextHeading){if(!q)return '';const T=(a,b)=>zh?b:a,key=lesson.id;let text=prompt(q,zh),work=steps(lesson,q,zh),result=answer(q,zh);
  // Estimation needs a different modelled collection/calculation, keeping the pupil's first guess meaningful.
  if(q.type==='estimate'||lesson.id==='estimate'){
   picture='';
@@ -106,7 +106,7 @@ function example(lesson,q,picture='',zh=false,guided=false){if(!q)return '';cons
  const previous=[...document.querySelectorAll('[data-worked-example]')].find(e=>e.dataset.workedExample===key);
  if(previous)shown.set(key,previous.open);
  const open=shown.get(key)!==false;
- return `<details class="mq-worked-example" data-worked-example="${E(key)}" ${open?'open':''}><summary>${T('See how to do one','先看一道示範')}</summary><div class="mq-example-body"><p class="mq-example-note">${guided&&q.type!=='estimate'&&lesson.id!=='estimate'?T('Try this example yourself below. Then have a go at a new question.','先在下方試做這道示範題，再做一道新題目。'):T('We will solve this example together. You can use the same steps for your turn.','先一起看這題怎樣做。輪到你時，也可以用相同的步驟。')}</p><h2>${T('Read the question','看清題目')}</h2><p class="mq-example-question">${E(text)}</p><div class="mq-example-picture">${staticPicture(picture,key)}</div><h2>${T('Work it out','一步一步想')}</h2><ol>${work.map(s=>`<li>${E(s)}</li>`).join('')}</ol><p class="mq-example-answer"><strong>${T('Answer: ','答案：')}${E(result)}</strong></p></div></details><h2 class="mq-your-turn">${T('Your turn','輪到你了')}</h2>`;
+ return `<details class="mq-worked-example" data-worked-example="${E(key)}" ${open?'open':''}><summary>${T('See how to do one','先看一道示範')}</summary><div class="mq-example-body"><p class="mq-example-note">${guided&&q.type!=='estimate'&&lesson.id!=='estimate'?T('Try this example yourself below. Then have a go at a new question.','先在下方試做這道示範題，再做一道新題目。'):T('We will solve this example together. You can use the same steps for your turn.','先一起看這題怎樣做。輪到你時，也可以用相同的步驟。')}</p><h2>${T('Read the question','看清題目')}</h2><p class="mq-example-question">${E(text)}</p><div class="mq-example-picture">${staticPicture(picture,key)}</div><h2>${T('Work it out','一步一步想')}</h2><ol>${work.map(s=>`<li>${E(s)}</li>`).join('')}</ol><p class="mq-example-answer"><strong>${T('Answer: ','答案：')}${E(result)}</strong></p></div></details><h2 class="mq-your-turn">${E(nextHeading?pick(nextHeading,zh):T('Your turn','輪到你了'))}</h2>`;
 }
 document.addEventListener('toggle',e=>{const key=e.target.dataset?.workedExample;if(key)shown.set(key,e.target.open);},true);
 window.MathQuizQuestionSupport={prompt,hint,instruction,answer,steps,example};
