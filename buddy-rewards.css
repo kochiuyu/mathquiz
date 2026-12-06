@@ -54,12 +54,17 @@
     min-height: 44px;
     cursor: pointer;
   }
-  .buddy-setting input[type="checkbox"] {
-    flex: none;
-    width: 20px;
-    height: 20px;
-    accent-color: #17685a;
+  .buddy-setting select {
+    min-height: 44px;
+    max-width: 100%;
+    padding: 5px 9px;
+    background: white;
+    color: #174e43;
+    border: 1px solid #8ab5a7;
+    border-radius: 9px;
+    font: inherit;
   }
+  .mq-home-hero .buddy-setting, .badge-hero .buddy-setting { margin-top: 12px; }
   .buddy-setting small { flex-basis: 100%; }
   .buddy-setting small:empty, .buddy-bonus-feedback:empty, .buddy-share-status:empty { display: none; }
   .buddy-turn {

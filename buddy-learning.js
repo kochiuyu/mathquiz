@@ -4,6 +4,7 @@
   const settingsPrefix = 'mathquiz-buddy-visible-';
   const temporary = new Map();
   const lastArtwork = new WeakMap();
+  const profileNames = new WeakMap();
   const bonusQuestions = [
     {
       claim: ['I think 8 + 5 = 12. Which number should I write?', '我覺得 8 + 5 = 12。我應該寫哪個數？'],
@@ -70,15 +71,18 @@
     if (!container) return;
     if (!label) {
       label = make('label', 'buddy-setting');
-      const input = make('input');
-      input.type = 'checkbox';
-      const text = make('span', '', translate(c, 'Show learning buddy', '顯示學習伙伴'));
+      const select = make('select');
+      select.append(
+        new Option(translate(c, 'With buddy', '有學習伙伴'), 'on'),
+        new Option(translate(c, 'No buddy', '不用學習伙伴'), 'off')
+      );
+      const text = make('span', '', translate(c, 'Study buddy', '學習伙伴設定'));
       const status = make('small');
       status.setAttribute('role', 'status');
-      label.append(input, text, status);
-      input.addEventListener('change', () => {
+      label.append(text, select, status);
+      select.addEventListener('change', () => {
         const current = MathQuizBuddy.context();
-        status.textContent = setVisible(current, input.checked) ? '' :
+        status.textContent = setVisible(current, select.value === 'on') ? '' :
           translate(current, 'This choice applies to this page.', '此設定僅適用於本頁。');
         refresh();
       });
@@ -88,7 +92,36 @@
       label.dataset.slot = c.slot;
       label.querySelector('small').textContent = '';
     }
-    label.querySelector('input').checked = show;
+    label.querySelector('select').value = show ? 'on' : 'off';
+  }
+
+  function profileLabel(c, slot) {
+    return translate(c, 'Pupil ' + (slot + 1), '學生 ' + (slot + 1));
+  }
+
+  function paintProfile(c, show) {
+    const select = document.querySelector('#home-learner, #badge-learner, .mq-person select');
+    if (select && [...select.options].every(option => /^[012]$/.test(option.value))) {
+      for (const option of select.options) {
+        if (!profileNames.has(option)) profileNames.set(option, option.textContent);
+        const name = show ? profileNames.get(option) : profileLabel(c, Number(option.value));
+        if (option.textContent !== name) option.textContent = name;
+      }
+      const label = translate(c, 'Pupil', '學生');
+      if (select.hasAttribute('aria-label')) {
+        select.setAttribute('aria-label', show ? translate(c, 'Learning buddy', '學習伙伴') : label);
+      }
+      for (const node of select.labels || []) {
+        if (!profileNames.has(node)) profileNames.set(node, node.textContent);
+        const text = show ? profileNames.get(node) : label;
+        if (node.textContent !== text) node.textContent = text;
+      }
+    }
+    const kicker = document.querySelector('.badge-kicker');
+    if (!kicker) return;
+    if (!profileNames.has(kicker)) profileNames.set(kicker, kicker.textContent);
+    const name = show ? profileNames.get(kicker) : profileLabel(c, c.slot);
+    if (kicker.textContent !== name) kicker.textContent = name;
   }
 
   function paintHome(c, show, artwork) {
@@ -158,8 +191,10 @@
   function paint(c, artwork, refresh) {
     const show = visible(c);
     document.body.toggleAttribute('data-buddy-quiet', !show);
-    paintSetting(document.querySelector('.mq-more, .mq-unified-more, .mq-home-adults'), c, show, refresh);
     paintHome(c, show, artwork);
+    const setting = document.querySelector('.mq-home-hero > div:first-child, .badge-hero > div, .mq-more, .mq-unified-more');
+    paintSetting(setting, c, show, refresh);
+    paintProfile(c, show);
     paintTurn(c, show, artwork);
   }
 

@@ -21,9 +21,14 @@ for(const file of ['p1-review.html','p6-review.html','p2-investigate.html','p2-s
 await run('Quiet study saves per pupil and keeps native rewards', async () => {
  const params={year:2,learner:0,path:'arithmetic',lesson:'p2-carry',stage:'together'};
  let [w,d]=await load('p2-learn.html',params);
- const setting=()=>d.querySelector('.mq-more .buddy-setting input');
- A(setting()?.checked,'buddy visible by default');
- setting().click();
+ const setting=()=>d.querySelector('.buddy-setting select');
+ const choose=value=>{
+  setting().value=value;
+  setting().dispatchEvent(new w.Event('change'));
+ };
+ A(setting()?.value==='on','buddy visible by default');
+ A(setting().options[1].textContent==='No buddy','explicit No buddy option');
+ choose('off');
  A(d.body.hasAttribute('data-buddy-quiet')&&d.querySelector('.buddy-turn').hidden,'buddy is hidden');
  for(const q of w.MathQuizP2.data.lessons.find(l=>l.id==='p2-carry').together){
   fill(w,d.querySelector(`form[data-answer="${q.id}"]`),q);
@@ -33,11 +38,18 @@ await run('Quiet study saves per pupil and keeps native rewards', async () => {
  d.querySelector('[data-finish="together"]').click();
  await until(()=>f.contentDocument!==previous&&f.contentWindow.MathQuizBuddy?.view().earned===1,'quiet native reward');
  [w,d]=[f.contentWindow,f.contentDocument];
- await until(()=>setting()&&!setting().checked,'quiet setting persists after navigation');
+ await until(()=>setting()?.value==='off','quiet setting persists after navigation');
  A(!d.querySelector('.buddy-earned'),'quiet completion shows no buddy celebration');
  [w,d]=await load('p2-learn.html',{...params,learner:1});
- A(setting()?.checked&&!d.body.hasAttribute('data-buddy-quiet'),'another pupil still has a visible buddy');
+ A(setting()?.value==='on'&&!d.body.hasAttribute('data-buddy-quiet'),'another pupil still has a visible buddy');
  A(w.MathQuizBuddy.view().earned===0,'another pupil has a separate star total');
+ [w,d]=await load('progress.html',{year:1,learner:0,badgeTest:1});
+ A(setting()?.value==='off'&&d.querySelector('.badge-kicker').textContent==='Pupil 1','badge collection keeps the profile in No buddy mode');
+ choose('on');
+ A(d.querySelector('.badge-kicker').textContent==='Fox','bringing the buddy back preserves the profile');
+ A(w.MathQuizBuddy.view().earned===1,'turning the buddy back on preserves stars');
+ [w,d]=await load('index.html',{year:1,learner:0,lang:'zh'});
+ A(setting()?.value==='on'&&setting().options[1].textContent==='不用學習伙伴','home offers the choice in Traditional Chinese');
 });
 await run('Share card and bonus use the current buddy', async () => {
  const [w,d]=await load('index.html',{year:2,learner:2,lang:'zh'});
