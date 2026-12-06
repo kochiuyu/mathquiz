@@ -1,4 +1,4 @@
-/* Versioned badge record for the three learner slots. Device only. */
+/* Versioned badge record for the learner slots. Device only. */
 ((root)=>{
 'use strict';
 const Data=root.MathQuizBadgeData||(typeof require==='function'?require('./badges-data.js'):null);
@@ -10,7 +10,7 @@ function cleanProfile(raw){const p=emptyProfile();if(!raw||typeof raw!=='object'
  if(Array.isArray(raw.days))p.days=raw.days.filter(d=>DAY.test(d)).slice(-60);if(Array.isArray(raw.seenToast))p.seenToast=raw.seenToast.filter(id=>Data.ids.includes(id));if(Array.isArray(raw.waived))p.waived=raw.waived.filter(id=>Data.ids.includes(id));return p;}
 function readJson(storage,key,max=MAX_DEFAULT){try{const raw=storage.getItem(key);if(!raw)return {ok:true,value:null,raw:null};if(raw.length>max)return {ok:false,reason:'size'};return {ok:true,value:JSON.parse(raw),raw};}catch(e){return {ok:false,reason:'throw'};}}
 function readProfile(storage,slot,test=false){
- if(![0,1,2].includes(slot))return null;
+ if(![0,1,2,3].includes(slot))return null;
  const record=readJson(storage,testKey(KEY,test));
  if(!record.ok)return null;
  if(!record.value)return emptyProfile();
@@ -41,17 +41,17 @@ function collect(storage,slot,test){const lessons=[],checks=[],cursors={};let in
   if(state&&state.cursor&&state.cursor.lesson){const weight=Object.keys(attempts).length+(state.inquiry&&state.inquiry.prediction?1:0);if(!cursors[year]||weight>=(cursors[year].weight||0))cursors[year]={path:topic,lesson:state.cursor.lesson,stage:state.cursor.stage||'learn',weight};}}}
  return {lessons,checks,inquiry,cursors,p1:profile};
 }
-function create(storage,test=false,opt={}){const max=Number.isInteger(opt.max)&&opt.max>32?opt.max:MAX_DEFAULT;const key=testKey(KEY,!!test);let state={version:1,active:0,profiles:[emptyProfile(),emptyProfile(),emptyProfile()]},notice='',available=true,corrupt=false;
- function load(){let raw;try{raw=storage.getItem(key);}catch(e){available=false;notice='unavailable';return;}if(!raw){notice='';corrupt=false;return;}if(raw.length>max){notice='read';corrupt=true;state={version:1,active:0,profiles:[emptyProfile(),emptyProfile(),emptyProfile()]};return;}try{const parsed=JSON.parse(raw);if(!parsed||parsed.version!==1||!Array.isArray(parsed.profiles))throw Error('version');state={version:1,active:[0,1,2].includes(parsed.active)?parsed.active:0,profiles:[0,1,2].map(i=>cleanProfile(parsed.profiles[i]))};notice='';corrupt=false;}catch(e){notice='read';corrupt=true;state={version:1,active:0,profiles:[emptyProfile(),emptyProfile(),emptyProfile()]};}}
+function create(storage,test=false,opt={}){const max=Number.isInteger(opt.max)&&opt.max>32?opt.max:MAX_DEFAULT;const key=testKey(KEY,!!test);let state={version:1,active:0,profiles:[emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile()]},notice='',available=true,corrupt=false;
+ function load(){let raw;try{raw=storage.getItem(key);}catch(e){available=false;notice='unavailable';return;}if(!raw){notice='';corrupt=false;return;}if(raw.length>max){notice='read';corrupt=true;state={version:1,active:0,profiles:[emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile()]};return;}try{const parsed=JSON.parse(raw);if(!parsed||parsed.version!==1||!Array.isArray(parsed.profiles))throw Error('version');state={version:1,active:[0,1,2,3].includes(parsed.active)?parsed.active:0,profiles:[0,1,2,3].map(i=>cleanProfile(parsed.profiles[i]))};notice='';corrupt=false;}catch(e){notice='read';corrupt=true;state={version:1,active:0,profiles:[emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile()]};}}
  load();
  try{storage.setItem(key+'-check','1');storage.removeItem(key+'-check');}catch(e){available=false;notice='unavailable';}
  function save(){if(!available){notice='unavailable';return false;}try{const raw=JSON.stringify(state);if(raw.length>max){notice='write';return false;}storage.setItem(key,raw);notice='';corrupt=false;return true;}catch(e){available=false;notice='unavailable';return false;}}
  function addDay(profile){const d=today();if(profile.days.includes(d))return false;profile.days.push(d);profile.days=profile.days.slice(-60);return true;}
  return {key,get state(){return state;},get notice(){return notice;},get available(){return available;},get corrupt(){return corrupt;},
-  collect(slot){return collect(storage,[0,1,2].includes(slot)?slot:0,!!test);},
-  evaluate(slot,opt={}){const i=[0,1,2].includes(slot)?slot:0;const view=collect(storage,i,!!test);const profile=state.profiles[i];const now=Data.satisfied(view);const kept=(profile.waived||[]).filter(id=>now.includes(id));const waivedChanged=kept.length!==(profile.waived||[]).length;profile.waived=kept;const before=new Set(Object.keys(profile.earned));const awarded=[];for(const id of now){if(before.has(id)||profile.waived.includes(id))continue;profile.earned[id]={at:today(),source:Data.origin(id,view)};awarded.push(id);}const dayAdded=opt.recordDay?addDay(profile):false;const activeChanged=state.active!==i;state.active=i;if(!corrupt&&(awarded.length||dayAdded||activeChanged||waivedChanged))save();else if(corrupt&&(awarded.length||dayAdded))save();return {awarded,view,profile,notice,available,slot:i};},
-  markSeen(slot,ids){const i=[0,1,2].includes(slot)?slot:0;const profile=state.profiles[i];let changed=false;for(const id of ids){if(Data.ids.includes(id)&&!profile.seenToast.includes(id)){profile.seenToast.push(id);changed=true;}}if(changed)save();return profile.seenToast;},
-  reset(slot,opt={}){const i=[0,1,2].includes(slot)?slot:0;const waived=opt.waive?Data.satisfied(collect(storage,i,!!test)):[];state.profiles[i]=emptyProfile();state.profiles[i].waived=waived;state.active=i;return save();}
+  collect(slot){return collect(storage,[0,1,2,3].includes(slot)?slot:0,!!test);},
+  evaluate(slot,opt={}){const i=[0,1,2,3].includes(slot)?slot:0;const view=collect(storage,i,!!test);const profile=state.profiles[i];const now=Data.satisfied(view);const kept=(profile.waived||[]).filter(id=>now.includes(id));const waivedChanged=kept.length!==(profile.waived||[]).length;profile.waived=kept;const before=new Set(Object.keys(profile.earned));const awarded=[];for(const id of now){if(before.has(id)||profile.waived.includes(id))continue;profile.earned[id]={at:today(),source:Data.origin(id,view)};awarded.push(id);}const dayAdded=opt.recordDay?addDay(profile):false;const activeChanged=state.active!==i;state.active=i;if(!corrupt&&(awarded.length||dayAdded||activeChanged||waivedChanged))save();else if(corrupt&&(awarded.length||dayAdded))save();return {awarded,view,profile,notice,available,slot:i};},
+  markSeen(slot,ids){const i=[0,1,2,3].includes(slot)?slot:0;const profile=state.profiles[i];let changed=false;for(const id of ids){if(Data.ids.includes(id)&&!profile.seenToast.includes(id)){profile.seenToast.push(id);changed=true;}}if(changed)save();return profile.seenToast;},
+  reset(slot,opt={}){const i=[0,1,2,3].includes(slot)?slot:0;const waived=opt.waive?Data.satisfied(collect(storage,i,!!test)):[];state.profiles[i]=emptyProfile();state.profiles[i].waived=waived;state.active=i;return save();}
  };
 }
 root.MathQuizBadgeStore={create,collect,readProfile,cleanProfile,emptyProfile,p2Correct,today,key:KEY,testKey,max:MAX_DEFAULT};if(typeof module!=='undefined')module.exports=root.MathQuizBadgeStore;

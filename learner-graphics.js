@@ -48,12 +48,22 @@ const drawings={
  practise:'<path d="M20 62l42-42 14 14-42 42-19 5z" fill="var(--mq-fill)"/><path d="M62 20l7-7q4-4 8 0l6 6q4 4 0 8l-7 7M20 62l14 14m21-49 14 14M15 81l5-19"/>',
  fox:'<g stroke-width="2.5"><path d="M23 38Q15 13 22 13L41 31m32 7q8-25 1-25L55 31" fill="#db8249"/><path d="M23 21l4 14 8-5m38-9-4 14-8-5" fill="#f4b7a7" stroke="none"/><path d="M18 46q-3-16 17-17 13-8 26 0 20 1 17 17l7 11-8 3 5 4Q69 80 48 84 27 80 14 64l5-4-8-3z" fill="#efa76a"/><path d="M15 57q14-10 33 5 19-15 33-5l-8 3 5 5Q66 78 48 82 30 78 18 65l5-5z" fill="#fff7e8" stroke="none"/><g fill="#263f50" stroke="none"><ellipse cx="33" cy="47" rx="7" ry="9"/><ellipse cx="63" cy="47" rx="7" ry="9"/></g><g fill="white" stroke="none"><circle cx="31" cy="44" r="2.5"/><circle cx="61" cy="44" r="2.5"/><circle cx="35" cy="50" r="1.2"/><circle cx="65" cy="50" r="1.2"/></g><g fill="#ef99a8" stroke="none" opacity=".8"><ellipse cx="24" cy="61" rx="5" ry="3"/><ellipse cx="72" cy="61" rx="5" ry="3"/></g><path d="M43 61q5-3 10 0l-5 5z" fill="#473d47" stroke="none"/><path d="M48 66v2m0 0q-4 5-8 0m8 0q4 5 8 0" fill="none" stroke="#65505a" stroke-width="2"/></g>',
  owl:'<g stroke-width="2.5"><path d="M19 40q-7-23 1-21l15 9q13-8 26 0l15-9q8-2 1 21v20q2 24-29 25-31-1-29-25z" fill="#b9b7e5"/><path d="M24 36q11-13 24 2 13-15 24-2 11 13-1 28-11 11-23-1-12 12-23 1-12-15-1-28z" fill="#fff8ea" stroke="none"/><g fill="#263f50" stroke="none"><ellipse cx="33" cy="47" rx="7" ry="9"/><ellipse cx="63" cy="47" rx="7" ry="9"/></g><g fill="white" stroke="none"><circle cx="31" cy="44" r="2.5"/><circle cx="61" cy="44" r="2.5"/><circle cx="35" cy="50" r="1.2"/><circle cx="65" cy="50" r="1.2"/></g><g fill="#ef99a8" stroke="none" opacity=".8"><ellipse cx="24" cy="61" rx="5" ry="3"/><ellipse cx="72" cy="61" rx="5" ry="3"/></g><path d="M43 58q5-3 10 0l-5 7z" fill="#f3c362" stroke="#a4793d" stroke-width="1.5"/><path d="M43 68q5 4 10 0" fill="none" stroke="#655b76" stroke-width="2"/><path d="M21 65q1 8 8 10m46-10q-1 8-8 10" fill="none" stroke="#8f91c3"/><path d="M38 75q2 3 4 0m12 0q2 3 4 0" fill="none" stroke="#8f91c3" stroke-width="2"/></g>',
- otter:'<g stroke-width="2.5"><circle cx="23" cy="31" r="7" fill="#a17860"/><circle cx="73" cy="31" r="7" fill="#a17860"/><circle cx="23" cy="31" r="3.5" fill="#d8ad94" stroke="none"/><circle cx="73" cy="31" r="3.5" fill="#d8ad94" stroke="none"/><path d="M16 48q0-18 15-20 17-6 34 0 15 2 15 20v9q1 21-19 25-13 5-26 0-20-4-19-25z" fill="#b38b70"/><ellipse cx="37" cy="64" rx="17" ry="11" fill="#faecd7" stroke="none"/><ellipse cx="59" cy="64" rx="17" ry="11" fill="#faecd7" stroke="none"/><ellipse cx="48" cy="74" rx="17" ry="7" fill="#faecd7" stroke="none"/><g fill="#263f50" stroke="none"><ellipse cx="33" cy="47" rx="7" ry="9"/><ellipse cx="63" cy="47" rx="7" ry="9"/></g><g fill="white" stroke="none"><circle cx="31" cy="44" r="2.5"/><circle cx="61" cy="44" r="2.5"/><circle cx="35" cy="50" r="1.2"/><circle cx="65" cy="50" r="1.2"/></g><g fill="#e6a39e" stroke="none" opacity=".65"><ellipse cx="24" cy="60" rx="4.5" ry="2.5"/><ellipse cx="72" cy="60" rx="4.5" ry="2.5"/></g><path d="M41 57q7-4 14 0l-3 6q-4 3-8 0z" fill="#4b3e3b" stroke="none"/><path d="M48 63v5m0 0q-5 5-10 0m10 0q5 5 10 0" fill="none" stroke="#715346" stroke-width="2"/><path d="M29 62l-12-3m11 8H15m15 4-10 3m47-12 12-3m-11 8h13m-15 4 10 3" fill="none" stroke="#775849" stroke-width="1.6"/></g>'
+ otter:'<g stroke-width="2.5"><circle cx="23" cy="31" r="7" fill="#a17860"/><circle cx="73" cy="31" r="7" fill="#a17860"/><circle cx="23" cy="31" r="3.5" fill="#d8ad94" stroke="none"/><circle cx="73" cy="31" r="3.5" fill="#d8ad94" stroke="none"/><path d="M16 48q0-18 15-20 17-6 34 0 15 2 15 20v9q1 21-19 25-13 5-26 0-20-4-19-25z" fill="#b38b70"/><ellipse cx="37" cy="64" rx="17" ry="11" fill="#faecd7" stroke="none"/><ellipse cx="59" cy="64" rx="17" ry="11" fill="#faecd7" stroke="none"/><ellipse cx="48" cy="74" rx="17" ry="7" fill="#faecd7" stroke="none"/><g fill="#263f50" stroke="none"><ellipse cx="33" cy="47" rx="7" ry="9"/><ellipse cx="63" cy="47" rx="7" ry="9"/></g><g fill="white" stroke="none"><circle cx="31" cy="44" r="2.5"/><circle cx="61" cy="44" r="2.5"/><circle cx="35" cy="50" r="1.2"/><circle cx="65" cy="50" r="1.2"/></g><g fill="#e6a39e" stroke="none" opacity=".65"><ellipse cx="24" cy="60" rx="4.5" ry="2.5"/><ellipse cx="72" cy="60" rx="4.5" ry="2.5"/></g><path d="M41 57q7-4 14 0l-3 6q-4 3-8 0z" fill="#4b3e3b" stroke="none"/><path d="M48 63v5m0 0q-5 5-10 0m10 0q5 5 10 0" fill="none" stroke="#715346" stroke-width="2"/><path d="M29 62l-12-3m11 8H15m15 4-10 3m47-12 12-3m-11 8h13m-15 4 10 3" fill="none" stroke="#775849" stroke-width="1.6"/></g>',
+ platypus:`<g stroke-width="2.5">
+  <path d="M16 49q-2-16 17-20 6-2 10-6 1 4-1 6 6-3 8-7 3 3 1 7 24-2 29 19 2 18-10 27-8 9-22 9t-22-9Q15 64 16 49z" fill="#cd9f70"/>
+  <path d="M22 58q9-5 14 2m24 0q7-7 14-2" fill="none" stroke="#e7b0a2" stroke-width="4"/>
+  <g fill="#263f50" stroke="none"><ellipse cx="33" cy="47" rx="7" ry="9"/><ellipse cx="63" cy="47" rx="7" ry="9"/></g>
+  <path d="M31 44h.1m29.9 0h.1" stroke="white" stroke-width="4"/>
+  <path d="M26 65q5-8 22-7 17-1 22 7 2 8-8 13-14 5-28 0-10-5-8-13z" fill="#8ba3a8" stroke="#546b73"/>
+  <path d="M32 68q16 7 32 0" stroke="#546b73" stroke-width="1.6"/>
+  <path d="M41 62h.1m13.9 0h.1" stroke="#546b73" stroke-width="2"/>
+ </g>`
 };
 const portraitPaws = {
  fox:'<ellipse cx="34" cy="83" rx="8" ry="5" fill="#fff4df"/><ellipse cx="62" cy="83" rx="8" ry="5" fill="#fff4df"/>',
  owl:'<ellipse cx="36" cy="85" rx="6" ry="3" fill="#f3c362"/><ellipse cx="60" cy="85" rx="6" ry="3" fill="#f3c362"/>',
- otter:'<ellipse cx="34" cy="82" rx="10" ry="4" fill="#b38b70"/><ellipse cx="62" cy="82" rx="10" ry="4" fill="#b38b70"/><path d="M30 81l1 3m5-3 1 3m21-3 1 3m5-3 1 3" stroke="#e6c7aa" stroke-width="1.5"/>'
+ otter:'<ellipse cx="34" cy="82" rx="10" ry="4" fill="#b38b70"/><ellipse cx="62" cy="82" rx="10" ry="4" fill="#b38b70"/><path d="M30 81l1 3m5-3 1 3m21-3 1 3m5-3 1 3" stroke="#e6c7aa" stroke-width="1.5"/>',
+ platypus:'<path d="M23 83q8-9 18-2l-2 6H22zm34-2q10-7 17 2l1 4H59z" fill="#8ba3a8" stroke="#546b73"/>'
 };
 
 const bodies = {
@@ -80,6 +90,14 @@ const bodies = {
   feet: '<ellipse cx="34" cy="120" rx="12" ry="7" fill="#a17860"/><ellipse cx="62" cy="120" rx="12" ry="7" fill="#a17860"/><path d="M28 120l-1 3m7-3-1 4m29-4 1 4m5-4 1 3" stroke="#e6c7aa" stroke-width="1.5"/>',
   rest: '<path d="M27 86q-10 3-12 14-1 10 8 9l9-12m37-11q10 3 12 14 1 10-8 9l-9-12" fill="#b38b70"/>',
   wave: '<path d="M68 95q15-1 23-15l5-11q2-4 6-2 2 2 0 6 6-8 10-5 2 3-3 9 7-5 10 0 1 5-9 12-12 13-33 15z" fill="#b38b70"/><path d="M101 80l2-3m2 7 4-3" stroke="#e6c7aa" stroke-width="1.6"/>'
+ },
+ platypus: {
+  color: '#cd9f70',
+  belly: '#f6e0bb',
+  back: '<path d="M66 113q9-6 15-14 12-16 24-12 11 4 9 12-2 13-22 22-12 6-25 2z" fill="#ae805d"/><path d="M91 109l13-12m-19 13 10-12" stroke="#c49470" stroke-width="1.6"/>',
+  feet: '<path d="M25 119q8-8 18-1l-2 8H22zm28-1q10-7 18 1l3 7H55z" fill="#8ba3a8" stroke="#546b73"/>',
+  rest: '<path d="M28 86q-9 2-13 14-2 7 5 8 6 1 12-10m36-12q9 2 13 14 2 7-5 8-6 1-12-10" fill="#cd9f70"/>',
+  wave: '<path d="M69 95q15-1 23-16l5-9 4 4 6-8 3 7 7-3 1 7q-1 7-12 14-13 11-30 13z" fill="#cd9f70"/><path d="M97 70l4 4 6-8 3 7 7-3 1 7q-4 7-13 8-9 0-8-15z" fill="#8ba3a8" stroke="#546b73" stroke-width="1.6"/>'
  }
 };
 
@@ -110,7 +128,7 @@ function svg(kind, pose) {
 }
 function spec(grade,topic){const kind=topics[grade]?.[topic]||'count';return {kind,family:Object.keys(groups).find(g=>groups[g].includes(kind))||'number'};}
 function topic(grade,id){return svg(spec(grade,id).kind);}
-function avatar(slot){const base=svg(['fox','owl','otter'][slot]||'fox');return window.MathQuizBuddy?.decorate?window.MathQuizBuddy.decorate(base,slot):base;}
+function avatar(slot){const base=svg(['fox','owl','otter','platypus'][slot]||'fox');return window.MathQuizBuddy?.decorate?window.MathQuizBuddy.decorate(base,slot):base;}
 const hero=()=>`<svg class="mq-maths-scene" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 190" aria-hidden="true" focusable="false"><ellipse cx="157" cy="168" rx="128" ry="11" fill="#cfddd4"/><path d="M37 138h219" stroke="#2c5360" stroke-width="4" stroke-linecap="round"/><g transform="translate(20 16) rotate(-9 55 65)"><rect x="8" y="8" width="92" height="116" rx="13" fill="#fffdf7" stroke="#28596a" stroke-width="3"/><path d="M25 27h40m-40 10h54" stroke="#bdd7de" stroke-width="5" stroke-linecap="round"/><circle cx="55" cy="80" r="26" fill="#ffe1a9" stroke="#8e6230" stroke-width="3"/><path d="M55 54v26h26" fill="#e3aa5b" stroke="#8e6230" stroke-width="3"/></g><g transform="translate(129 50) rotate(8 60 45)"><rect x="0" y="0" width="111" height="88" rx="14" fill="#c4e5db" stroke="#28596a" stroke-width="3"/><path d="M21 23h19m-10-9v18m30-9h19M22 54l17 17m0-17L22 71m39-14h18m-18 12h18" stroke="#28596a" stroke-width="5" stroke-linecap="round"/></g><path d="M239 21l18 29h-36z" fill="#d8c9ec" stroke="#6b558d" stroke-width="3"/><path d="M258 86l14-5 27 70-14 5z" fill="#ffd18e" stroke="#8e6230" stroke-width="3"/><path d="M274 103l8-3m-3 15 8-3m-4 15 8-3" stroke="#8e6230" stroke-width="3"/><path d="M120 12v12m-6-6h12M271 57v10m-5-5h10" stroke="#5b8d7a" stroke-width="3" stroke-linecap="round"/></svg>`;
 window.MathQuizGraphics={topics,spec,topic,avatar,svg,hero};
 })();

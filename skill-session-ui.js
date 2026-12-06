@@ -4,7 +4,7 @@
  const grade=+match[1],bank=window['P'+grade+'Skills'],form=document.getElementById('choose'),questions=document.getElementById('questions');if(!bank||!form||!questions)return;
  const p=new URLSearchParams(location.search),lang=p.get('lang')==='zh'?'zh':'en',t=(en,zh)=>lang==='zh'?zh:en,loc=a=>a[lang==='zh'?1:0],skill=form.elements.skill.value,level=form.elements.level.value,set=form.elements.set.value,view=p.get('view')||'quiz';
  const E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const navContext={...(/^[012]$/.test(p.get('learner')||'')?{learner:p.get('learner')}:{}),...(p.get('learnTest')==='1'?{learnTest:'1'}:{}),...(p.get('badgeTest')==='1'?{badgeTest:'1'}:{})};
+const navContext={...(/^[0123]$/.test(p.get('learner')||'')?{learner:p.get('learner')}:{}),...(p.get('learnTest')==='1'?{learnTest:'1'}:{}),...(p.get('badgeTest')==='1'?{badgeTest:'1'}:{})};
  const route=(changes={})=>'p'+grade+'-skill-levels.html?'+new URLSearchParams({lang,skill,level,set,view,...navContext,...changes});
  const hub='skill-levels.html?'+new URLSearchParams({lang,p:grade,unit:bank.skills[skill].unit,level}),app=document.getElementById('app');
  document.body.classList.add('skill-session');if(view!=='quiz')document.body.classList.add('level-paper');
