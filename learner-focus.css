@@ -26,3 +26,31 @@ body.mqui.mq-focus{background:#f6f8f7;color:#183d42}
 .mq-focus .mqui-topic-grid [aria-current]{background:#e6f1e9;border-color:#17685a}
 .mq-focus .adult-record{background:transparent;border-style:dashed}
 }
+
+@media screen {
+  .mq-focus main:not([data-adult-view]) :is(.adult-record, .mq-adult-only),
+  .mq-focus .mq-parent-tools[hidden] { display: none !important; }
+  .mq-focus .mq-parent-tools {
+    margin: 0 0 16px;
+    padding: 12px 16px;
+    border: 1px solid #b7d1c6;
+    border-radius: 12px;
+    background: #edf5f0;
+  }
+  .mq-parent-tools h2 { margin: 0; font-size: 1.15rem; }
+  .mq-parent-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+  .mq-parent-actions a { display: inline-flex; align-items: center; min-height: 44px; }
+  .mq-focus :is(.mq-parent-open, .mq-parent-close, .mq-parent-notes) {
+    min-height: 44px;
+    padding: 6px 10px;
+    border: 1px solid #91aaa0;
+    border-radius: 8px;
+    background: white;
+    color: #175f50;
+    font: inherit;
+    cursor: pointer;
+  }
+}
+@media print {
+  .mq-parent-tools, .mq-parent-open { display: none !important; }
+}

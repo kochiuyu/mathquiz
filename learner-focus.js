@@ -1,7 +1,72 @@
 /* P1–P6 presentation only. Native forms, models and stores retain their handlers. */
 (()=>{'use strict';
-const views=new Map();let active=null;
+const views=new Map();let active=null,adultView=null;
 const make=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n;};
+function parentTools(main,more,ui,T,resources){
+ const key=[location.pathname,location.search,ui.slot].join('|');
+ const title=T('Parents & teachers','家長與教師');
+ const mark=node=>node?.classList.add('mq-adult-only');
+ main.querySelectorAll('.learner-switch,.review-observe,#review-print').forEach(mark);
+ for(const reset of main.querySelectorAll('#reset,#reset-p2,#review-reset,#inq-reset')){
+  mark(reset.closest('details')||reset);
+ }
+ for(const note of main.querySelectorAll('#review-practical textarea[data-note]')){
+  mark(main.querySelector(`label[for="${note.id}"]`));
+  mark(note);
+ }
+
+ const open=make('button','mq-parent-open',title);
+ open.type='button';
+ open.setAttribute('aria-controls','mq-parent-tools');
+ const toolbar=make('section','mq-parent-tools');
+ toolbar.id='mq-parent-tools';
+ const label=make('h2','',title);
+ label.id='mq-parent-title';
+ label.tabIndex=-1;
+ toolbar.setAttribute('aria-labelledby',label.id);
+ const actions=make('div','mq-parent-actions');
+ const close=make('button','mq-parent-close',T('Back to pupil view','返回學生畫面'));
+ close.type='button';
+ actions.append(close);
+ const observation=main.querySelector('#practical-note,#observation,.review-observe');
+ if(observation){
+  const target=observation.closest('details')||observation;
+  const notes=make('button','mq-parent-notes',T('Observation notes','觀察筆記'));
+  notes.type='button';
+  notes.onclick=()=>{
+   if(target.matches('details'))target.open=true;
+   const focus=target.querySelector(':scope > summary')||target;
+   focus.focus();
+  };
+  actions.append(notes);
+ }
+ const link=resources||make('a');
+ const p=new URLSearchParams({view:'teacher',lang:ui.lang,learner:ui.slot,year:ui.grade});
+ link.href='index.html?'+p;
+ link.textContent=T('Teaching resources','教學資源');
+ actions.append(link);
+ toolbar.append(label,actions);
+ main.querySelector(':scope > .mqui-workspace').after(toolbar);
+ more.append(open);
+
+ function show(adults){
+  main.toggleAttribute('data-adult-view',adults);
+  toolbar.hidden=!adults;
+  open.setAttribute('aria-expanded',String(adults));
+ }
+ show(adultView===key);
+ open.onclick=()=>{
+  adultView=key;
+  more.open=false;
+  show(true);
+  label.focus();
+ };
+ close.onclick=()=>{
+  adultView=null;
+  show(false);
+  more.querySelector('summary').focus();
+ };
+}
 function mount(){
  const ui=window.MathQuizLearnerUI,main=document.querySelector('main'),workspace=main?.querySelector(':scope > .mqui-workspace');
  if(!ui||ui.grade>6||ui.bank||!workspace||workspace.dataset.focusReady)return;
@@ -12,8 +77,9 @@ function mount(){
  const grade=make('button','mq-year',T('P'+ui.grade,'小'+['','一','二','三','四','五','六'][ui.grade]));grade.type='button';grade.setAttribute('aria-label',T('Change school year: P'+ui.grade,'更改年級：小'+['','一','二','三','四','五','六'][ui.grade]));grade.setAttribute('aria-expanded','false');grade.onclick=()=>{more.open=!more.open;if(more.open)more.querySelector('.mqui-grades [aria-current]')?.focus();};more.addEventListener('toggle',()=>grade.setAttribute('aria-expanded',String(more.open)));row.append(brand,grade);
  const person=make('div','mq-person');if(label&&select)person.append(label,select);row.append(person,more);
  for(const n of [header.querySelector('.mqui-language'),header.querySelector('.mqui-grades'),workspace.querySelector('.mqui-modes'),header.querySelector('.mqui-badges')])if(n)more.append(n);
- const teacher=main.querySelector('.learn-top a[href*="view=teacher"]');if(teacher)more.append(teacher);
+ const teacher=main.querySelector('.learn-top a[href*="view=teacher"]');
  header.replaceChildren(row);
+ parentTools(main,more,ui,T,teacher);
  more.addEventListener('keydown',e=>{if(e.key==='Escape'){more.open=false;summary.focus();}});
  const context=workspace.querySelector('.mqui-context'),topics=workspace.querySelector('.mqui-topics'),flow=main.querySelector('.mqui-flow');
  if(context){const back=context.querySelector('a');if(flow&&back){back.textContent=T('All lessons','全部課節');back.className='mq-back';workspace.prepend(back);}context.remove();}
