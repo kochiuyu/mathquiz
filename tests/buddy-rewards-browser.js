@@ -55,10 +55,13 @@ await run('Practice help and high five', async () => {
  A(d.activeElement.closest('[data-focus-index="1"]')&&d.activeElement.parentElement.open,'buddy opens the current question hint');
  w.MathQuizBuddy.sync({view:fixture(w,1),notify:true});
  await until(()=>d.querySelector('.buddy-earned button'),'star celebration');
+ A(d.querySelector('.buddy-earned svg[data-buddy-pose="standing"]'),'the celebration shows a full-body buddy');
+ A(!d.querySelector('.buddy-turn [data-buddy-pose]'),'practice help uses a face portrait');
  const button=d.querySelector('.buddy-earned button');
  button.focus();
  button.click();
  A(d.activeElement===button&&button.getAttribute('aria-disabled')==='true','high five keeps focus');
+ A(d.querySelector('.buddy-earned svg[data-buddy-pose="wave"] .buddy-wave-arm'),'high five raises a paw or wing');
  A(d.querySelector('.buddy-earned').textContent.includes('Nice teamwork! +1')&&w.MathQuizBuddy.view().earned===1,'high five celebrates the one earned star');
 });
 await run('Quiet study saves per pupil and keeps native rewards', async () => {
@@ -131,7 +134,9 @@ await run('Pin one earned badge across buddy surfaces', async () => {
  d.querySelector('.buddy-home-portrait').click();
  const panel=d.querySelector('#buddy-panel');
  panel.querySelector('button[data-buddy-look="scarf"]').click();
- A(panel.querySelector('.buddy-portrait svg[data-buddy-look="scarf"] [data-buddy-pin="try-together"]'),'changing outfits retains the pin');
+ A(panel.querySelector('.buddy-portrait svg[data-buddy-look="scarf"][data-buddy-pose="standing"] [data-buddy-pin="try-together"]'),'full-body outfit retains the pin');
+ A(panel.querySelectorAll('.buddy-look-art [data-buddy-body="owl"]').length===48,'all outfits preview the full body');
+ A(!d.querySelector('.buddy-home-portrait [data-buddy-pose]'),'home uses a face portrait');
  A(panel.querySelector('.buddy-milestone-card [data-buddy-pin="try-together"]'),'share card includes worn badge');
  const select=panel.querySelector('#buddy-pin-select');
  select.value='first-steps';
