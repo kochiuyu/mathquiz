@@ -1,8 +1,8 @@
 /* Buddy wardrobe, reward announcements and entry points. */
 ((root)=>{'use strict';const D=root.MathQuizBuddyRewardData,S=root.MathQuizBuddyRewardStore,B=root.MathQuizBadgeStore,Learning=root.MathQuizBuddyLearning;if(!D||!S||!B||typeof document==='undefined')return;
-const E=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),names=[['Fox','狐狸'],['Owl','貓頭鷹'],['Otter','水獺'],['Platypus','鴨嘴獸'],['Panda','熊貓'],['Tortoise','陸龜']];let cache=null,cacheMode='',dialog=null,opener=null,pending=null,scheduled=false,paintedContext='';
+const E=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),names=[['Fox','狐狸'],['Owl','貓頭鷹'],['Otter','水獺'],['Platypus','鴨嘴獸'],['Panda','熊貓'],['Tortoise','陸龜'],['Rabbit','兔子']];let cache=null,cacheMode='',dialog=null,opener=null,pending=null,scheduled=false,paintedContext='';
 const isVisible=c=>Learning?.visible(c)!==false;
-function context(override){const p=new URLSearchParams(location.search),home=root.MathQuizHome?.current?.(),ui=root.MathQuizLearnerUI;let slot=[0,1,2,3,4,5].includes(override)?override:home?.pupil??ui?.slot??Number(p.get('learner')||0);if(![0,1,2,3,4,5].includes(slot))slot=0;const year=home?.year||ui?.grade||Number(p.get('year')||p.get('p')||(location.pathname.match(/p([1-6])-/)||[])[1]||1);return{slot,year:[1,2,3,4,5,6].includes(year)?year:1,lang:p.get('lang')==='zh'?'zh':'en',test:p.get('learnTest')==='1',testEnabled:p.get('buddyTest')==='1',blocked:p.get('buddyStorage')==='off',badgesBlocked:p.get('badgeStorage')==='off'};}
+function context(override){const p=new URLSearchParams(location.search),home=root.MathQuizHome?.current?.(),ui=root.MathQuizLearnerUI;let slot=[0,1,2,3,4,5,6].includes(override)?override:home?.pupil??ui?.slot??Number(p.get('learner')||0);if(![0,1,2,3,4,5,6].includes(slot))slot=0;const year=home?.year||ui?.grade||Number(p.get('year')||p.get('p')||(location.pathname.match(/p([1-6])-/)||[])[1]||1);return{slot,year:[1,2,3,4,5,6].includes(year)?year:1,lang:p.get('lang')==='zh'?'zh':'en',test:p.get('learnTest')==='1',testEnabled:p.get('buddyTest')==='1',blocked:p.get('buddyStorage')==='off',badgesBlocked:p.get('badgeStorage')==='off'};}
 function storage(c){if(c.blocked)return{getItem(){throw Error('blocked')},setItem(){throw Error('blocked')}};try{return localStorage;}catch(e){return{getItem(){throw e},setItem(){throw e}};}}
 function ensure(c=context()){const mode=String(c.test)+String(c.blocked);if(!cache||cacheMode!==mode){cache=S.create(storage(c),c.test);cacheMode=mode;}return cache;}
 function persist(c){return !c.test||c.testEnabled;}
@@ -70,7 +70,7 @@ function decorate(svg,slot){
 }
 function go(file,c,extra={}){return file+'?'+new URLSearchParams({lang:c.lang,learner:c.slot,...(c.test?{learnTest:'1'}:{}),...(c.testEnabled?{buddyTest:'1'}:{}),...(new URLSearchParams(location.search).get('badgeTest')==='1'?{badgeTest:'1'}:{}),...extra});}
 function preview(slot,look,pin='',pose){
- const base=root.MathQuizGraphics?.svg(['fox','owl','otter','platypus','panda','tortoise'][slot],pose)||'',artwork=D.decorate(base,look);
+ const base=root.MathQuizGraphics?.svg(['fox','owl','otter','platypus','panda','tortoise','rabbit'][slot],pose)||'',artwork=D.decorate(base,look);
  return Learning?.pinArtwork(artwork,pin,Boolean(pose))||artwork;
 }
 function restoreFocus(){
