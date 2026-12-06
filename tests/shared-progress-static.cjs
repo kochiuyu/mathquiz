@@ -25,8 +25,8 @@ const [first, second] = topic.lessons.map(l => l.id);
 const prefs = 'mathquiz-pupil-navigation-test-v1';
 save(prefs, {version:1,active:3,pupils:[{}, {}, {}, {year:3,years:{3:{topic:topic.id,lesson:second,stage:'easy'}}}, {year:4}]});
 const bookmark = slot => new URL(box.MathQuizPupilNav.destination(slot,3,'en',{learnTest:true}).href,'https://example.test');
-assert.equal(bookmark(7).searchParams.get('lesson'), second);
-box.MathQuizPupilNav.select(7,3);
+assert.equal(bookmark(8).searchParams.get('lesson'), second);
+box.MathQuizPupilNav.select(8,3);
 assert.equal(bookmark(0).searchParams.get('lesson'), second);
 assert.equal(read(prefs).active, 3);
 
@@ -36,18 +36,18 @@ save(p1,{version:1,active:3,profiles:[
   {lessons:{count:{levels:{normal:{done:true}}}}},{lessons:{tens:{together:true}}}
 ]});
 const p1Store = box.MathQuizLearnStore.create(storage,p1);
-p1Store.select(7);
+p1Store.select(8);
 assert(p1Store.profile.lessons.count.together && p1Store.profile.lessons.tens.together);
 assert(p1Store.profile.lessons.count.levels.easy.done && p1Store.profile.lessons.count.levels.normal.done);
 p1Store.update(profile => {profile.attempt=4;});
-assert.equal(p1Store.state.active,7);
+assert.equal(p1Store.state.active,8);
 assert.equal(box.MathQuizLearnStore.create(storage,p1).profile.attempt,4);
 assert.equal(read(p1).profiles[4].attempt,undefined);
 
 const p2 = 'mathquiz-p2-arithmetic-test-v1';
 save(p2+'-0',{version:1,done:{carry:{easy:true}},answers:{'ac-1':'10'},checkSubmitted:true});
 save(p2+'-3',{version:1,done:{carry:{normal:true}},answers:{'ac-1':'11'},checkSubmitted:false});
-const mergedP2 = JSON.parse(scoped.getItem(shared.key(p2+'-7')));
+const mergedP2 = JSON.parse(scoped.getItem(shared.key(p2+'-8')));
 assert.deepEqual(mergedP2.done.carry,{easy:true,normal:true});
 assert.equal(mergedP2.answers['ac-1'],'10');
 
@@ -55,11 +55,11 @@ const p3 = 'mathquiz-p3-guided-test-v1-triangles';
 const a = first+'-easy-1', b = first+'-easy-2';
 save(p3+'-0',{version:1,attempts:{[a]:{first:{answer:'no'}},[b]:{first:{answer:'yes'}}}});
 save(p3+'-3',{version:1,attempts:{[a]:{first:{answer:'yes'},retry:{answer:'no'}}}});
-const mergedP3 = JSON.parse(scoped.getItem(shared.key(p3+'-7')));
+const mergedP3 = JSON.parse(scoped.getItem(shared.key(p3+'-8')));
 assert.equal(mergedP3.attempts[a].first.answer,'yes');
 assert.equal(mergedP3.attempts[a].retry.answer,'no');
 assert.equal(mergedP3.attempts[b].first.answer,'yes');
-save(shared.key(p3+'-7'),{version:1,attempts:{}});
+save(shared.key(p3+'-8'),{version:1,attempts:{}});
 assert.deepEqual(JSON.parse(scoped.getItem(shared.key(p3+'-0'))).attempts,{});
 assert.equal(read(p3+'-0').attempts[a].first.answer,'no');
 
@@ -67,10 +67,10 @@ const [one,two,three]=box.MathQuizBuddyRewardData.credits();
 const oldStars='mathquiz-buddy-rewards-test-v1';
 save(oldStars,{version:2,profiles:[{credits:[one,two],owned:['plain','scarf'],equipped:'scarf'},{credits:[two,three]}]});
 const wallet=box.MathQuizBuddyRewardStore.create(storage,true);
-assert.equal(wallet.view(7).earned,3);
+assert.equal(wallet.view(8).earned,3);
 assert.equal(wallet.view(0).equipped,'scarf');
-assert(wallet.unlock(7,'explorer').ok);
-assert.equal(wallet.view(7).equipped,'explorer');
+assert(wallet.unlock(8,'explorer').ok);
+assert.equal(wallet.view(8).equipped,'explorer');
 assert.equal(wallet.view(0).owned.includes('explorer'),false);
 assert.equal(box.MathQuizBuddyRewardStore.create(storage,true).view(2).earned,3);
 assert.equal(box.MathQuizBuddyRewardStore.create(storage,false).view(4).earned,0);
@@ -80,7 +80,7 @@ save(oldBadges,{version:1,profiles:[
   {earned:{'first-steps':{at:'2026-12-01',source:'practice'}}},
   {earned:{'try-together':{at:'2026-12-02',source:'together'}}}
 ]});
-const badge=box.MathQuizBadgeStore.readProfile(storage,7,true);
+const badge=box.MathQuizBadgeStore.readProfile(storage,8,true);
 assert.equal(badge.earned['first-steps'].at,'2026-12-01');
 assert.equal(badge.earned['try-together'].at,'2026-12-02');
 console.log('Shared bookmarks, P1–P3 migration, non-destructive resets, badges and deduplicated stars passed.');
