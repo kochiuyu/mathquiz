@@ -1027,8 +1027,8 @@ window.MathQuizP5Data={
       ],
       "teach": [
         [
-          "Find the two neighbouring multiples. Halfway rounds up.",
-          "找出左右相鄰的倍數。在中間就進上去。"
+          "To round to the nearest ten thousand, find the multiples of 10,000 on either side. Pick the closer one. If it is exactly halfway, pick the larger one.",
+          "取最接近的萬位近似值時，先找前後兩個整萬數。選較接近的那個。剛好在中間，就選較大的。"
         ]
       ],
       "practical": [
@@ -1052,8 +1052,8 @@ window.MathQuizP5Data={
             "相鄰倍數：123,450,000、123,460,000。123,456,789 ≈ 123,460,000。"
           ],
           "hint": [
-            "Find the two neighbouring multiples. Halfway rounds up.",
-            "找出左右相鄰的倍數。在中間就進上去。"
+            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
+            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1077,8 +1077,8 @@ window.MathQuizP5Data={
             "相鄰倍數：900,000,000、1,000,000,000。950,000,000 ≈ 1,000,000,000。"
           ],
           "hint": [
-            "Find the two neighbouring multiples. Halfway rounds up.",
-            "找出左右相鄰的倍數。在中間就進上去。"
+            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
+            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1104,8 +1104,8 @@ window.MathQuizP5Data={
             "相鄰倍數：273,000、274,000。273,499 ≈ 273,000。"
           ],
           "hint": [
-            "Find the two neighbouring multiples. Halfway rounds up.",
-            "找出左右相鄰的倍數。在中間就進上去。"
+            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
+            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1129,8 +1129,8 @@ window.MathQuizP5Data={
             "相鄰倍數：273,000、274,000。273,500 ≈ 274,000。"
           ],
           "hint": [
-            "Find the two neighbouring multiples. Halfway rounds up.",
-            "找出左右相鄰的倍數。在中間就進上去。"
+            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
+            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1154,8 +1154,8 @@ window.MathQuizP5Data={
             "相鄰倍數：630,000、640,000。634,999 ≈ 630,000。"
           ],
           "hint": [
-            "Find the two neighbouring multiples. Halfway rounds up.",
-            "找出左右相鄰的倍數。在中間就進上去。"
+            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
+            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1181,8 +1181,8 @@ window.MathQuizP5Data={
             "相鄰倍數：4,700,000、4,800,000。4,750,000 ≈ 4,800,000。"
           ],
           "hint": [
-            "Find the two neighbouring multiples. Halfway rounds up.",
-            "找出左右相鄰的倍數。在中間就進上去。"
+            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
+            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1206,8 +1206,8 @@ window.MathQuizP5Data={
             "相鄰倍數：81,000,000、82,000,000。81,500,000 ≈ 82,000,000。"
           ],
           "hint": [
-            "Find the two neighbouring multiples. Halfway rounds up.",
-            "找出左右相鄰的倍數。在中間就進上去。"
+            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
+            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1231,8 +1231,8 @@ window.MathQuizP5Data={
             "相鄰倍數：230,000,000、240,000,000。234,999,999 ≈ 230,000,000。"
           ],
           "hint": [
-            "Find the two neighbouring multiples. Halfway rounds up.",
-            "找出左右相鄰的倍數。在中間就進上去。"
+            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
+            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1258,8 +1258,8 @@ window.MathQuizP5Data={
             "相鄰倍數：300,000,000、400,000,000。350,000,000 ≈ 400,000,000。"
           ],
           "hint": [
-            "Find the two neighbouring multiples. Halfway rounds up.",
-            "找出左右相鄰的倍數。在中間就進上去。"
+            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
+            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1283,8 +1283,8 @@ window.MathQuizP5Data={
             "相鄰倍數：400,000,000、500,000,000。400,000,000 ≈ 400,000,000。"
           ],
           "hint": [
-            "Find the two neighbouring multiples. Halfway rounds up.",
-            "找出左右相鄰的倍數。在中間就進上去。"
+            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
+            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1308,8 +1308,8 @@ window.MathQuizP5Data={
             "相鄰倍數：900,000,000、1,000,000,000。999,999,999 ≈ 1,000,000,000。"
           ],
           "hint": [
-            "Find the two neighbouring multiples. Halfway rounds up.",
-            "找出左右相鄰的倍數。在中間就進上去。"
+            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
+            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -2196,8 +2196,8 @@ window.MathQuizP5Data={
         "相鄰倍數：876,500,000、876,600,000。876,543,210 ≈ 876,500,000。"
       ],
       "hint": [
-        "Find the two neighbouring multiples. Halfway rounds up.",
-        "找出左右相鄰的倍數。在中間就進上去。"
+        "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
+        "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
       ],
       "maxAnswer": 1000000000,
       "calc": [
@@ -2221,8 +2221,8 @@ window.MathQuizP5Data={
         "相鄰倍數：64,000,000、65,000,000。64,500,000 ≈ 65,000,000。"
       ],
       "hint": [
-        "Find the two neighbouring multiples. Halfway rounds up.",
-        "找出左右相鄰的倍數。在中間就進上去。"
+        "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
+        "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
       ],
       "maxAnswer": 1000000000,
       "calc": [

@@ -28,7 +28,7 @@ L('p2-onemetre',P('Build and recognise one metre','製作及認識一米'),[1],[
 L('p2-measuretools',P('Choose tools and measure carefully','選量具及小心量度'),[2],[
  {text:P('Choose a metre ruler, suitable tape or metric trundle wheel for a longer measurement. Explain how it suits the object or ground route. Several choices may work.','量較長的長度，可選米尺、合適捲尺或公制測距輪。說明怎樣配合物件或地面路線，可有多種可行選擇。')},
  {text:P('For a straight ribbon, align one end with the zero mark and keep the tool straight beside it. If the tool is too short, mark the endpoint and place the next zero exactly there.','量直絲帶時，一端對準零刻度，量具沿旁邊拉直。量具不夠長，先標記終點，再把下一次零刻度正好放在那裏。'),visual:{kind:'metrejoins'}},
- {text:P('For a straight distance, agree both endpoints and follow the straight line between them. For a trundle wheel, an adult helps check metres on its scale and reset it to zero. Keep the ground route clear.','量直線距離，先定好兩端，沿兩端之間的直線量。用測距輪時，成人協助核對米的刻度及歸零，地面路線要暢通。'),visual:{kind:'metrescale',m:4,context:'distance'}}],
+ {text:P('Find the two ends. To measure the straight distance, follow a straight line from one end to the other.','先找出兩端。量直線距離時，由一端沿直線量到另一端。'),visual:{kind:'metrescale',m:4,context:'distance'}}],
  P('Measure two long ribbons and two straight floor-point distances with real tools. Choose a workable tool each time and explain. Show zero, straightness and any repeated placements; compare each pair. Record help given.','用真正量具量兩條長絲帶和兩對地面標記的直線距離，每次選可行量具並解釋，展示零刻度、直線和移尺方法，再分別比較兩對結果，記錄協助。'),
  [tool('tools-g1'),start('tools-g2')],
  [start('tools-e1'),join('tools-e2'),tool('tools-e3',true)],
@@ -53,9 +53,9 @@ L('p2-metrescm',P('Record metres and centimetres','記錄米與厘米'),[1,3],[
  [convert('mcm-n1',4,8),convert('mcm-n2',5,50),convert('mcm-n3',2,75)],
  [convert('mcm-d1',9,9),convert('mcm-d2',6,90),C('mcm-d3','Which record equals 3 m 5 cm?','哪個記錄等於3米5厘米？','305',[['305','305 cm','305厘米'],['35','35 cm','35厘米'],['350','350 cm','350厘米']],'Three whole metres make three hundreds of centimetres, then add five.','三整米是三個100厘米，再加5。')]),
 L('p2-bodyruler',P('Measure a personal reference','量度個人參考長度'),[4],[
- {text:P('Measure lengths and distances with real tools first. Then choose your arm span, arm length or normal pace as a reference. Measure it: bodies differ, so it may not be one metre.','先用真量具量長度及距離，再選臂展、手臂長或正常步幅作參考。要量一量，人人不同，未必是一米。')},
- {text:P('Keep posture or pace consistent and measure the reference twice. Record both readings in centimetres, discuss any difference and agree an approximate reference. Example readings of 58 cm and 60 cm belong to an example pupil, not to you.','保持姿勢或步幅一致，量參考兩次，以厘米記下兩次讀數，討論差異並選近似參考。例子58厘米與60厘米屬例子中的學生，不是你的量度。'),visual:{kind:'measurerecords',values:['Example only / 只是例子','58 cm','60 cm']}},
- {text:P('Use the notebook below for your own readings. If pacing is unsuitable, choose a comfortable arm reference and record any help. A saved note records what was reported; it does not prove independent measuring skill.','用下面筆記記自己的讀數。如果步行不合適，可選舒服的手臂參考並記錄協助。筆記記下所報告內容，不證明已能獨立量度。')}],
+ {text:P('A step or an arm length can help you estimate. People take different-sized steps, so a step might be shorter than one metre.','一步的距離或手臂的長度，都可以用來估計。每個人的步幅不同，一步可能短過一米。')},
+ {text:P('Look at the example. The two readings are 58 cm and 60 cm. Which number is halfway between them?','看看例子。兩次量度是 58 厘米和 60 厘米。哪個數在兩者中間？'),visual:{kind:'measurerecords',values:['Example only / 只是例子','58 cm','60 cm']}},
+ {text:P('You can use an arm length instead of a step. If you take two measurements, check how close they are.','也可以用手臂的長度作參考。如果量了兩次，看看兩次的結果相差多少。')}],
  P('Use a real tool to measure the chosen reference twice. An adult notes endpoints, consistent position, readings, chosen approximation and support. Record actual results below; do not copy the example values.','用真正量具量所選參考兩次，成人記下兩端、姿勢一致、讀數、選定近似值及協助，在下面記實際結果，不要抄例子數值。'),
  [body('body-g1'),calibrate('body-g2')],
  [body('body-e1'),calibrate('body-e2'),variation('body-e3',58,60)],

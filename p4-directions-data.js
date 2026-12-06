@@ -1073,8 +1073,8 @@ window.MathQuizP4DirectionsData={
       ],
       "teach": [
         [
-          "Start at the reference place. Look towards the other place.",
-          "由參照地點望向另一地點。"
+          "Find the starting place first. For example, find A, then look from A towards B.",
+          "先找出發點。例如先找 A，再由 A 望向 B。"
         ]
       ],
       "practical": [

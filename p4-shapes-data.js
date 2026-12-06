@@ -3795,8 +3795,8 @@ window.MathQuizP4ShapesData={
       ],
       "teach": [
         [
-          "One counterexample can show that a claim is false.",
-          "一個反例就可以推翻不正確的說法。"
+          "Someone says every rectangle has four equal sides. Can you find a rectangle with two long and two short sides? This is a counterexample.",
+          "有人說每個長方形的四條邊都一樣長。你找得到有兩條長邊、兩條短邊的長方形嗎？這樣的例子叫反例。"
         ]
       ],
       "practical": [

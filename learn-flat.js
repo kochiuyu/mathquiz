@@ -27,7 +27,7 @@ const step=(en,zh,text,ztext,visual)=>({title:pair(en,zh),text:pair(text,ztext),
 const lessons=[
  {id:'pointlines',title:pair('Points and lines','點和線'),goal:pair('Use marks for points; recognise straight lines and curves.','用記號表示點，辨認直線和曲線。'),steps:[
   step('A mark shows a place','記號表示位置','Dots and crosses show where points are. A mathematical point has no size; the ink mark helps us see its place.','圓點和交叉記號表示點的位置。數學中的點沒有大小；墨跡讓我們看見它的位置。',pic('marks')),
-  step('Straight or curved?','直還是彎？','A straight line does not bend. A curve bends. Trace a book edge and a cup rim with an adult to try both.','直線不彎曲，曲線會彎曲。和成人一起沿書邊和杯口描畫，試試兩種線。',pic('lines',{both:true})),
+  step('Straight or curved?','直還是彎？','A straight line does not bend. A curve bends. Think of a book edge and the rim of a cup.','直線不會彎。曲線會彎。想想書邊和杯口的形狀。',pic('lines',{both:true})),
   step('Between two points','兩點之間','Two fixed points lie on one straight line. Different curves can pass through them. Thick ink still represents a line with no breadth.','兩個固定點只有一條直線通過，也可畫出不同曲線通過它們。粗墨跡仍表示沒有寬度的線。',pic('routes'))
  ]},
  {id:'flatnames',title:pair('Name flat shapes','認識平面圖形'),goal:pair('Recognise five types, even when turned.','辨認五種圖形，包括轉動後的圖形。'),steps:[
@@ -38,7 +38,7 @@ const lessons=[
  {id:'joinshapes',title:pair('Put shapes together','拼合圖形'),goal:pair('Distinguish the pieces from the outside shape.','分辨小拼片和整個外形。'),steps:[
   step('Two pieces, one outline','兩塊拼片，一個外形','These two triangles meet without gaps or overlaps. Together their outside is a quadrilateral.','兩個三角形緊貼拼合，沒有空隙或重疊，外形是四邊形。',join(0)),
   step('Do not count the join','不數中間的接線','A triangle and a quadrilateral make this pentagon. Trace only the outside; the join is inside.','一個三角形和一個四邊形拼成這個五邊形。只沿外邊走，中間接線在裏面。',join(2)),
-  step('Try your own design','自己拼一拼','Use paper shapes with an adult. Turn and join pieces, then name the pieces and the whole outline. Drawing and making need a real try.','和成人用紙片轉動、拼合，再說出拼片及整個外形的名稱。畫圖和製作要親自試做。',join(3))
+  step('Try your own design','自己拼一拼','Look at the pieces. Name each piece. Now trace around the outside with your eyes and name the whole shape.','看看每塊拼片，說出它們的名稱。再用眼睛沿着外邊看一圈，說出整個圖形的名稱。',join(3))
  ]}
 ];
 function question(lesson,index,seed=0){const k=(index+seed*(lesson==='flatnames'?2:1))%12,reverse=k%4>=2;

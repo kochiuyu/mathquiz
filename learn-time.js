@@ -12,7 +12,7 @@ const lessons=[
   {title:pair('Look at both hands','兩支針都要看'),text:pair('At half past twelve, the short hand is between 12 and 1. The long hand points to 6. Do not read it as one o’clock.','十二時半的短針在12和1之間，長針指6，不是一時。'),visual:clock(12,30)}
  ]},
  {id:'elapsedhours',title:pair('Count the hours','數小時'),goal:pair('Count whole-hour steps to find an ending time or duration.','逐小時順數，找結束時間或所需時間。'),steps:[
-  {title:pair('One hour','一小時'),text:pair('h means hour. From 2 o’clock to the next 3 o’clock is one hour. With an adult, notice what you do during a real hour.','h表示小時。二時至接着的三時是一小時。和成人一起留意真正一小時內做了甚麼。'),visual:pic('interval',{start:2,end:3,minute:0,steps:1})},
+  {title:pair('One hour','一小時'),text:pair('h means hour. From 2 o’clock to 3 o’clock is one hour.','h 表示小時。由 2 時到 3 時，剛好是 1 小時。'),visual:pic('interval',{start:2,end:3,minute:0,steps:1})},
   {title:pair('Find the ending time','找結束時間'),text:pair('Start at 11 o’clock. Count two hour steps: 12, then 1. The activity ends at 1 o’clock. The clock continues after 12.','十一時開始，順數兩小時：十二時，然後一時。活動在一時結束；鐘面過12便接1。'),visual:pic('interval',{start:11,end:1,minute:0,steps:2})},
   {title:pair('Count the gaps','數間隔'),text:pair('Half past 4 to half past 7 takes three whole hours. Count the gaps: 5, 6, 7. Do not count the starting time as an hour.','四時半至七時半相隔三小時。數間隔：五時半、六時半、七時半，不把起點算作一小時。'),visual:pic('interval',{start:4,end:7,minute:30,steps:3})}
  ]},

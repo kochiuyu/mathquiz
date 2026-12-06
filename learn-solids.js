@@ -14,11 +14,11 @@ const lessons=[
  {id:'solidobjects',title:pair('Shapes around us','身邊的立體'),goal:pair('Match everyday objects to solid models.','把日常物件配對到立體模型。'),steps:[
   step('Look at the main shape','看主要形狀','A closed box is like a prism. A plain straight can is like a cylinder. Ignore small labels or decorations.','密封盒子像柱體，普通直身罐子像圓柱體。不看小標籤或裝飾。',pic(['prism','cylinder'],{captions:[pair('Closed box','密封盒子'),pair('Straight can','直身罐子')]})),
   step('Match the whole object','配對整個物件','A smooth ball is like a sphere. A solid cone model has a round bottom and one tip. A flat drawing represents a solid.','光滑皮球像球體。實心圓錐模型有圓形底部和一個尖端。平面圖畫可以表示立體。',pic(['sphere','cone'],{labels:true})),
-  step('Look from another side','換個方向看','This pyramid model keeps its kind when turned. Use safe real objects with an adult to check the drawings.','這個錐體模型轉動後，種類不變。和成人用安全的實物核對圖畫。',pic([{shape:'pyramid'},{shape:'pyramid',turn:25}],{labels:true}))
+  step('Look from another side','換個方向看','Look at the turned pyramid. Find its flat sides and its tip. It is still a pyramid.','看看轉了方向的錐體。找找它的平面和尖頂。轉了方向，它仍然是錐體。',pic([{shape:'pyramid'},{shape:'pyramid',turn:25}],{labels:true}))
  ]},
  {id:'solidexplore',title:pair('Roll, stack and look','滾動、堆疊和觀察'),goal:pair('Use observations to compare solid models.','用觀察比較立體模型。'),steps:[
   step('Try rolling','試着滾動','A smooth sphere can roll. A smooth cylinder can also roll on its curved side. Rolling alone does not tell us the name.','光滑球體可以滾動，光滑圓柱體也可沿彎曲側面滾動。只知道能滾動，還不能確定名稱。',pic(['sphere',{shape:'cylinder',turn:90}],{labels:true})),
-  step('How is it placed?','怎樣擺放？','A cylinder can stand on a flat end or roll on its side. Predict first, then try gently with an adult.','圓柱體可用平坦端面站立，也可躺下滾動。先預測，再和成人輕輕試一試。',pic(['cylinder',{shape:'cylinder',turn:90}],{labels:true})),
+  step('How is it placed?','怎樣擺放？','Look at the cylinder. It can stand on a flat end. On its side, it can roll.','看看圓柱體。它可以用平的那一面站立，也可以躺下滾動。',pic(['cylinder',{shape:'cylinder',turn:90}],{labels:true})),
   step('Observe real models','觀察實物模型','Try stacking flat parts of safe blocks. Record what actually happens. A screen answer cannot show that you handled a real model.','用安全積木的平坦部分試堆疊，記錄實際情況。網上答案不能顯示你曾操作實物。',pic(['prism','sphere'],{labels:true}))
  ]}
 ];

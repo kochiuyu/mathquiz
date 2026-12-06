@@ -16,7 +16,7 @@
     if (!requestedGrades.has(year)) {
       requestedGrades.add(year);
       const script = make('script');
-      script.src = `buddy-lesson-questions-p${year}.js?v=parallel-simple-r1`;
+      script.src = `buddy-lesson-questions-p${year}.js?v=pupil-language-r1`;
       script.onload = refresh;
       script.onerror = () => {
         unavailableGrades.add(year);
