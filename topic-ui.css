@@ -174,9 +174,10 @@ body.mqui.mq-topic{background:#f3f6f8;color:#173b46}
     border-color: #a5c9ba;
     background: #e4f2e9;
     color: #154c41;
-    font-weight: 750;
     text-decoration: none;
   }
+  .mq-topic .mq-path-workspace .mq-path-phase[aria-current="step"] { font-weight: 750; }
+  .mq-topic .mq-path-workspace .mq-practice-levels a { font-weight: 650; }
   .mq-path-check {
     padding: 2px 6px;
     border: 1px solid #a5c9ba;
@@ -203,7 +204,7 @@ body.mqui.mq-topic{background:#f3f6f8;color:#173b46}
     gap: 8px;
     min-width: 0;
   }
-  .mq-topic .mq-path-workspace:has(.mq-stage-controls) .mq-path-links { flex-basis: min-content; }
+  .mq-topic .mq-path-workspace:has(.mq-stage-controls) .mq-path-links { flex-basis: 13rem; }
   .mq-topic .mq-path-links .mq-route { flex: 1 1 auto; }
   .mq-path-links .mq-map-top {
     padding-inline: 0 8px;
