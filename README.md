@@ -6,7 +6,7 @@ All 468 P1–P6 lessons now have a bilingual, initially open worked example: rea
 
 Question screens use shorter wording, sentence breaks and answer-format guidance. Column examples show carries/exchanges; P6 equation examples show the solving steps. Separate topic checks retain their independent questions. Existing saved work and buddy rewards keep their original rules.
 
-**Next unfinished step: pupil trials of the example → question handoff and question wording.** Independent language/accessibility review and physical-device/print checks remain pending.
+**Next unfinished step: pupil trials of the example → question handoff and question wording.** The [pupil trial guide](planning/worked-examples-pupil-trial.md) includes bilingual lesson links, a facilitator script and an observation sheet. Pupil sessions, independent language/accessibility review and physical-device/print checks remain pending.
 
 ## Previous cumulative-star handoff
 
