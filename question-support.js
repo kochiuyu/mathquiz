@@ -16,7 +16,7 @@ const edits=[
  ['from least to greatest','from smallest to largest'],['from greatest to least','from largest to smallest'],
  ['least-to-greatest','smallest-to-largest'],['greatest-to-least','largest-to-smallest'],
  ['State the','Write the'],['State whether','Choose whether'],['Determine the','Find the'],
- ['Read the supplied diagram:','Look at the picture.'],['Read this supplied diagram:','Look at the picture.'],
+ ['Read the supplied diagram: the ribbon','Look at the picture. The ribbon'],['Read the supplied diagram:','Look at the picture.'],['Read this supplied diagram:','Look at the picture.'],
  ['Give the quotient and remainder.','Write the division answer (quotient) and the amount left over (remainder).'],
  ['Give the quotient, then the remainder.','Write the division answer (quotient), then the amount left over (remainder).'],
  ['Give that subtotal, then the whole total.','Write the total of that pair first. Then write the total of all three numbers.'],
@@ -32,7 +32,8 @@ const edits=[
 ];
 function prompt(q,zh=false){let s=pick(q.prompt,zh);for(const [a,b] of edits)s=s.split(a).join(b);return zh?s.replace(/。\s*(?=\S)/g,'。\n'):s.replace(/([.?])\s+(?=[A-Z])/g,'$1\n');}
 function hint(q,zh=false){if(q.operation==='circle'&&q.areaFigure?.dimension==='radius')return zh?'題目已給半徑，用π × 半徑 × 半徑求面積。':'The radius is already given. Find the area with π × radius × radius.';return pick(q.hint,zh);}
-function instruction(q,zh=false){const T=(a,b)=>zh?b:a;
+function instruction(q,zh=false,batch=false){const T=(a,b)=>zh?b:a;
+ if(batch)return T('Type your answer.','填好答案。');
  if(q.type==='choice')return T('Choose one answer from the list.','從選單選一個答案。');
  if(q.type==='names')return T('Tick every name that fits. You can tick more than one.','勾選所有適用的名稱，可以選多個。');
  if(q.type==='order')return T('Put one number in each box, in the order the question asks for.','按題目要求的次序，每格填一個數。');
@@ -71,6 +72,8 @@ function columns(q,zh){const names=zh?['個位','十位','百位','千位']:['On
  out.push(`${a} ${q.op==='-'?'−':'+'} ${b} = ${q.answer}`);return out;
 }
 function steps(lesson,q,zh=false){
+ const solution=window.MathQuizWorkedModels?.solution(lesson,q,zh);
+ if(solution)return solution.steps;
  const T=(a,b)=>zh?b:a, out=[];
  if(q.hint)out.push(hint(q,zh));
  if(extra[lesson.id])out.push(...extra[lesson.id].map(s=>pick(s,zh)));
@@ -97,6 +100,14 @@ function staticPicture(html,key){if(!html)return '';const t=document.createEleme
  return t.innerHTML;
 }
 function example(lesson,q,picture='',zh=false,guided=false,nextHeading){if(!q)return '';const T=(a,b)=>zh?b:a,key=lesson.id;let text=prompt(q,zh),work=steps(lesson,q,zh),result=answer(q,zh);
+ const models=window.MathQuizWorkedModels;
+ const fresh=!guided&&models?.model(lesson.id,zh);
+ if(fresh){
+  text=fresh.text; work=fresh.steps; result=fresh.answer; picture=fresh.picture;
+ }else if(models){
+  result=models.solution(lesson,q,zh)?.answer??result;
+  picture=models.board(lesson.id,zh)||picture;
+ }
  // Estimation needs a different modelled collection/calculation, keeping the pupil's first guess meaningful.
  if(q.type==='estimate'||lesson.id==='estimate'){
   picture='';
@@ -106,7 +117,7 @@ function example(lesson,q,picture='',zh=false,guided=false,nextHeading){if(!q)re
  const previous=[...document.querySelectorAll('[data-worked-example]')].find(e=>e.dataset.workedExample===key);
  if(previous)shown.set(key,previous.open);
  const open=shown.get(key)!==false;
- return `<details class="mq-worked-example" data-worked-example="${E(key)}" ${open?'open':''}><summary>${T('See how to do one','先看一道示範')}</summary><div class="mq-example-body"><p class="mq-example-note">${guided&&q.type!=='estimate'&&lesson.id!=='estimate'?T('Try this example yourself below. Then have a go at a new question.','先在下方試做這道示範題，再做一道新題目。'):T('Follow the steps to see how to solve it.','跟着步驟看看怎樣做。')}</p><h2>${T('Read the question','看清題目')}</h2><p class="mq-example-question">${E(text)}</p><div class="mq-example-picture">${staticPicture(picture,key)}</div><h2>${T('Work it out','一步一步想')}</h2><ol>${work.map(s=>`<li>${E(s)}</li>`).join('')}</ol><p class="mq-example-answer"><strong>${T('Answer: ','答案：')}${E(result)}</strong></p></div></details>${nextHeading===null?'':`<h2 class="mq-your-turn">${E(nextHeading?pick(nextHeading,zh):T('Your turn','輪到你了'))}</h2>`}`;
+ return `<details class="mq-worked-example" data-worked-example="${E(key)}" ${open?'open':''}><summary>${T('See how to do one','先看一道示範')}</summary><div class="mq-example-body"><p class="mq-example-note">${guided&&q.type!=='estimate'&&lesson.id!=='estimate'?T('Try this example yourself below. Then have a go at a new question.','先在下方試做這道示範題，再做一道新題目。'):T('Follow the steps to see how to solve it.','跟着步驟看看怎樣做。')}</p><h2>${T('Read the question','看清題目')}</h2><p class="mq-example-question">${E(text)}</p><div class="mq-example-picture">${staticPicture(picture,key)}</div><h2>${T('Work it out','一步一步想')}</h2><ol class="mq-example-steps">${work.map(s=>`<li>${E(s)}</li>`).join('')}</ol><p class="mq-example-answer"><strong>${T('Answer: ','答案：')}${E(result)}</strong></p></div></details>${nextHeading===null?'':`<h2 class="mq-your-turn">${E(nextHeading?pick(nextHeading,zh):T('Your turn','輪到你了'))}</h2>`}`;
 }
 document.addEventListener('toggle',e=>{const key=e.target.dataset?.workedExample;if(key)shown.set(key,e.target.open);},true);
 window.MathQuizQuestionSupport={prompt,hint,instruction,answer,steps,example};

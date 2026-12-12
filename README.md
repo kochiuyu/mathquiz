@@ -1,5 +1,15 @@
 # MathQuiz · Hong Kong primary mathematics
 
+**13 December 2026 · From worked examples to independent practice** · [Try P2 subtraction](p2-learn.html?path=change&lesson=p2-subzeros&stage=easy&lang=en) · [Release and checks](planning/pupil-flow-release.md)
+
+31 P2 examples now show the steps behind the answer. A place-value table shows exchanges in three-digit subtraction. In 33 P1, P2 and P4 lessons, separate examples replace 35 exact overlaps with independent practice. Try together still rehearses its first question.
+
+P1 instructions follow the visible buttons. Try it and See example connect the demonstration and the current question. Continue can now return to a saved question within a lesson and difficulty. Buddies share progress on this browser. Existing question IDs, grading, answers and star rules are preserved.
+
+**Next unfinished step** · Observe P1 pupils moving between questions and P2 pupils explaining the exchanges before trying a new problem. Independent language, accessibility, physical-device and print checks remain open.
+
+## Previous worked examples handoff
+
 **6 December 2026: see an example before trying questions.** [Try a lesson](p2-learn.html?path=arithmetic&lesson=p2-carry&stage=easy) · [Review](planning/worked-examples-release.md).
 
 All 468 P1–P6 lessons now have a bilingual, initially open worked example: read the question, follow the explanation and see a labelled answer before “Your turn”. Existing lesson pictures accompany examples where available. Guided practice rehearses its first modelled question; independent practice uses the existing exercise sets. Estimation uses a separate modelled collection or calculation so pupils can keep their own first guess.

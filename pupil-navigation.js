@@ -21,6 +21,28 @@ function write(data){try{localStorage.setItem(key(),JSON.stringify(data));return
 function select(i,g){if(slot(i)===null||year(g)===null)return false;const d=read();d.active=Number(i);d.year=Number(g);return write(d);}
 function capture(ui){if(!ui||ui.bank||ui.review)return false;const p=new URLSearchParams(location.search),g=year(ui.grade),i=slot(ui.slot),v=g&&valid(g,{topic:ui.topic,lesson:p.get('lesson'),stage:p.get('stage')||'learn',level:p.get('level')||p.get('stage'),row:p.get('row')});if(i===null||!v)return false;const d=read();d.active=i;d.year=g;d.years[g]=v;return write(d);}
 function destination(i,g,lang='en',extra={}){if(slot(i)===null||year(g)===null)return null;const topics=window.MathQuizLearnerCatalog?.[g],saved=read().years[g];if(!topics?.[0]?.lessons?.[0])return null;const v=saved||{topic:topics[0].id,lesson:topics[0].lessons[0].id,stage:'learn',level:'easy'},q={lang:lang==='zh'?'zh':'en',learner:String(i),path:v.topic,lesson:v.lesson,stage:v.stage,...(v.row!==undefined?{row:v.row}:{}),...(g===1&&v.stage==='practice'?{level:v.level}:{}),...(extra.learnTest?{learnTest:'1'}:{}),...(extra.badgeTest?{badgeTest:'1'}:{})};return{href:(g===1?'learn.html':`p${g}-learn.html`)+'?'+new URLSearchParams(q),saved:!!saved,title:topics.find(t=>t.id===v.topic).lessons.find(l=>l.id===v.lesson).title};}
+// Remember a question by its stable ID, shared by all buddies just like the lesson.
+// Keep positions separate from marks, attempts and the existing per-year bookmark.
+function positionKey(ui){
+ if(!ui||ui.bank||ui.review)return null;
+ const p=new URLSearchParams(location.search),g=year(ui.grade);
+ const route=g&&valid(g,{topic:ui.topic,lesson:p.get('lesson'),stage:p.get('stage'),level:p.get('level'),row:p.get('row')});
+ if(!route||route.stage==='learn')return null;
+ return [key(),'question',g,route.topic,route.lesson,route.stage,
+  route.stage==='practice'?route.level:'',route.row??''].join(':');
+}
+function position(ui,question){
+ const k=positionKey(ui);
+ if(!k)return null;
+ try{
+  if(question!==undefined){
+   if(!question)return null;
+   localStorage.setItem(k,question);
+   return question;
+  }
+  return localStorage.getItem(k);
+ }catch{return null;}
+}
 let printed=[];addEventListener('beforeprint',()=>{printed=[...document.querySelectorAll('.mq-home-topic-choice:not([open]),.mq-other-lessons:not([open])')];printed.forEach(d=>d.open=true);});addEventListener('afterprint',()=>{printed.forEach(d=>d.open=false);printed=[];});
-window.MathQuizPupilNav={read,select,capture,destination,key};
+window.MathQuizPupilNav={read,select,capture,destination,key,position};
 })();

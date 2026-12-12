@@ -195,13 +195,16 @@
     if (!guide && !show) return;
     if (!guide) {
       const body = example.querySelector('.mq-example-body');
-      const list = body.querySelector('ol');
+      const list = body.querySelector(':scope > ol');
+      const board = body.querySelector('.mq-exchange');
       const answer = body.querySelector('.mq-example-answer');
       const steps = [...list.children, answer];
+      const previous = board && make('button', '', translate(c, 'Back', '上一步'));
+      if (board) [...list.children].forEach((item,i) => { item.value = i + 1; });
       if (steps.length < 2) return;
 
       const route = [location.href.split('#')[0], c.slot, example.dataset.workedExample].join('|');
-      if (guideSession?.route !== route) guideSession = {route, count: 0};
+      if (guideSession?.route !== route) guideSession = {route, count: board ? 1 : 0};
       const state = guideSession;
       const row = make('div', 'buddy-guide');
       const portrait = make('span', 'buddy-turn-portrait');
@@ -215,8 +218,17 @@
       const render = () => {
         const count = state.count;
         row.hidden = !state.show;
+        if (board) {
+          window.MathQuizWorkedModels.paintBoard(board, state.show ? count : 0);
+          previous.hidden = count === 0;
+          previous.disabled = count === 1;
+          if (count) list.setAttribute('aria-label', translate(c, 'Step ' + Math.min(count,steps.length-1) + ' of ' + (steps.length-1), '第' + Math.min(count,steps.length-1) + '步，共' + (steps.length-1) + '步'));
+          else list.removeAttribute('aria-label');
+          // In step mode keep the active column and its explanation together.
+          list.classList.toggle('mq-step-mode', !!(state.show && count));
+        }
         for (const [i, step] of steps.entries()) {
-          step.toggleAttribute('data-buddy-unrevealed', state.show && count > 0 && i >= count);
+          step.toggleAttribute('data-buddy-unrevealed', state.show && count > 0 && (i >= count || (board && i < Math.min(count,steps.length - 1) - 1)));
         }
         all.hidden = count === 0;
         if (challenge) challenge.hidden = !state.show || count !== steps.length;
@@ -230,17 +242,27 @@
         state.count = count;
         render();
         const step = steps[state.count - 1].textContent;
-        status.textContent = state.count === steps.length ? step :
+        status.textContent = state.count === steps.length ? (board ? steps.at(-2).textContent + ' ' + step : step) :
           translate(c, `Step ${state.count} of ${steps.length - 1}. ${step}`, `第${state.count}步，共${steps.length - 1}步。${step}`);
       };
-      advance.onclick = () => reveal(state.count === steps.length ? 1 : state.count + 1);
+      advance.onclick = () => {
+        // The last exchange already completes the result row. Reveal the answer with it.
+        const next = state.count === steps.length ? 1 : state.count + 1;
+        reveal(board && next === steps.length - 1 ? steps.length : next);
+      };
       all.onclick = () => {
         state.count = 0;
         render();
         advance.focus();
         status.textContent = translate(c, 'All steps shown.', '已顯示全部步驟。');
       };
-      row.append(portrait, advance, all, status);
+      if (board) {
+        previous.onclick = () => {
+          reveal(Math.max(1,Math.min(state.count,steps.length - 1) - 1));
+          if(previous.disabled)advance.focus();
+        };
+        row.append(portrait, previous, advance, all, status);
+      } else row.append(portrait, advance, all, status);
       list.before(row);
       if (challenge) answer.after(challenge);
       guide = {state, portrait, render, start() {

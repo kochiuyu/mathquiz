@@ -122,7 +122,53 @@ function mount(){
  else if(ui.grade>=3)cards=[...main.querySelectorAll(':scope > article[id^="item-"]')];
  if(cards.length<2){active=null;return;}
  const key=[location.pathname,ui.slot,p.get('path'),p.get('lesson'),p.get('stage'),p.get('level'),p.get('session'),kind].join('|');
- const state=views.get(key)||{index:0,all:false};state.index=Math.min(state.index,cards.length-1);views.set(key,state);
+ // The active card is remembered across returns, including a change of buddy or language.
+ const example=kind==='question'&&!ui.review&&main.querySelector('.mq-worked-example');
+ const positions=example&&window.MathQuizPupilNav;
+ const questionID=card=>card.dataset.questionId||card.dataset.question||card.id;
+ const remembered=positions?.position?.(ui);
+ const savedIndex=remembered?cards.findIndex(c=>questionID(c)===remembered):-1;
+ const firstUnfinished=()=>cards.findIndex(c=>{
+  const fields=c.querySelectorAll('input:not([type=hidden]), select, textarea');
+  return [...fields].some(f=>!f.value && !f.matches('textarea:not([required]),[name=help]'));
+ });
+ const initial=savedIndex>=0?savedIndex:remembered?Math.max(0,firstUnfinished()):0;
+ const returning=!views.has(key)&&initial>0&&!location.hash;
+ const state=views.get(key)||{index:initial,all:false};
+ state.index=Math.min(state.index,cards.length-1);views.set(key,state);
+ const remember=()=>positions?.position?.(ui,questionID(cards[state.index]));
+ const focusQuestion=()=>{
+  const card=cards[state.index],heading=card.querySelector('h2,h3')||card;
+  heading.tabIndex=-1;heading.focus({preventScroll:true});card.scrollIntoView({block:'start'});
+ };
+ if(example){
+  const skip=make('button','mq-try-now',T('Try it ↓','試一試 ↓'));
+  skip.type='button';skip.onclick=focusQuestion;
+  const note=example.querySelector('.mq-example-note');
+  const invite=make('div','mq-invite');
+  note.before(invite);invite.append(note,skip);
+  for(const [i,card] of cards.entries()){
+   const back=make('button','mq-return-example',T('See example ↑','看示範 ↑'));
+   back.type='button';
+   back.onclick=()=>{
+    state.index=i;remember();
+    example.open=true;
+    example.querySelector('summary').focus({preventScroll:true});
+    example.scrollIntoView({block:'start'});
+   };
+   const title=card.querySelector('h2,h3');
+   if(title)title.after(back);else card.prepend(back);
+   // A recorded attempt may have only a retry link or a result, without an answer form.
+   if(ui.grade>=3&&!card.querySelector('form')){
+    const help=card.querySelector('.mq-answer-help');
+    if(help)help.hidden=true;
+   }
+   card.addEventListener('focusin',()=>{
+    if(state.all&&state.index!==i){state.index=i;remember();}
+   });
+  }
+ }
+
  const focused=cards.findIndex(c=>c.contains(document.activeElement));if(focused>=0)state.index=focused;
  const hash=location.hash.slice(1);if(hash){const h=document.getElementById(hash),i=cards.findIndex(c=>c===h||c.contains(h));if(i>=0)state.index=i;}
  cards.forEach((c,i)=>{c.classList.add('mq-focus-card');c.dataset.focusIndex=i;});
@@ -137,10 +183,29 @@ function mount(){
  if(more){const jump=make('details','mq-question-options');jump.append(make('summary','',T('Choose a question','選擇題目')),top);more.append(jump);}
  const batchButtons=setForm?[...setForm.querySelectorAll(':scope > button[type="submit"],:scope > button:not([type])')]:[...main.querySelectorAll(':scope > #submit-check')];
  if(kind==='step')batchButtons.push(...main.querySelectorAll('[data-finish="learn"]'));
- const paint=(focus=false)=>{cards.forEach((c,i)=>{c.hidden=!state.all&&i!==state.index;});batchButtons.forEach(b=>b.hidden=!state.all&&state.index!==cards.length-1);choose.value=state.index;all.textContent=state.all?T('One at a time','每次一題'):T('Show all','顯示全部');all.setAttribute('aria-pressed',String(state.all));bottom.hidden=state.all;prev.disabled=state.index===0;next.disabled=state.index===cards.length-1;status.textContent=(state.index+1)+' / '+cards.length;views.set(key,state);if(focus){const h=cards[state.index].querySelector('h2,h3')||cards[state.index];h.tabIndex=-1;h.focus({preventScroll:true});cards[state.index].scrollIntoView({block:'start'});}};
+ // P1 checks a whole set at the end. P2 topic checks also have a single submit button.
+ const submit=batchButtons[0];
+ if(setForm?.id==='practice-form'&&submit)submit.textContent=T('Check all answers','核對全部答案');
+ function instructions(){
+  if(!submit||kind!=='question'||ui.review)return;
+  cards.forEach((card,i)=>{
+   const help=card.querySelector('.mq-answer-help');
+   if(!help)return;
+   const isP1=setForm?.id==='practice-form'||setForm?.id==='quiz-form';
+   const basic=isP1?T('Type your answer.','填好答案。'):help.dataset.original||help.textContent;
+   if(!isP1&&!help.dataset.original)help.dataset.original=basic;
+   const last=i===cards.length-1;
+   const action=(last?submit:next).textContent.trim();
+   const prompt=basic.replace(' Then press Check answer.','').replace('，再按「核對答案」。','。');
+   help.textContent=prompt+(state.all&&!last?'':T(' Tap “'+action+'”.','再按「'+action+'」。'));
+  });
+ }
+ const paint=(focus=false)=>{cards.forEach((c,i)=>{c.hidden=!state.all&&i!==state.index;});batchButtons.forEach(b=>b.hidden=!state.all&&state.index!==cards.length-1);choose.value=state.index;all.textContent=state.all?T('One at a time','每次一題'):T('Show all','顯示全部');all.setAttribute('aria-pressed',String(state.all));bottom.hidden=state.all;prev.disabled=state.index===0;next.disabled=state.index===cards.length-1;status.textContent=(state.index+1)+' / '+cards.length;views.set(key,state);instructions();if(focus){remember();focusQuestion();}};
  const go=i=>{state.index=i;state.all=false;paint(true);};choose.addEventListener('input',e=>e.stopPropagation());choose.onchange=()=>go(+choose.value);prev.onclick=()=>go(Math.max(0,state.index-1));next.onclick=()=>go(Math.min(cards.length-1,state.index+1));all.onclick=()=>{state.all=!state.all;paint();};
  active={cards,state,paint,key};paint();
- if(setForm){const check=setForm.querySelector(':scope > button[type="submit"],:scope > button:not([type])');if(check)check.textContent=T('Check all answers','核對全部答案');}
+ if(returning)requestAnimationFrame(()=>requestAnimationFrame(()=>{
+  if(cards[state.index].isConnected&&!location.hash&&!state.all)focusQuestion();
+ }));
 }
 // Reveal a whole form before native batch validation, including Enter submission.
 // Navigation never submits, marks a task complete, or changes a saved record.
