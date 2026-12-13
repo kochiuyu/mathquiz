@@ -1,7 +1,47 @@
 /* Buddy outfits and the activities that earn stars. */
 ((root)=>{'use strict';
+
+// A plush cap, a face opening and a matching clasp. All poses share head coordinates.
+const hoods=[
+ ['fox','Fox','狐狸',3,'#fa873a','#b34d2a','#fff1d6','M11 28Q7 -2 14 3L36 16Z','M16 21L14 8 27 16Z'],
+ ['panda','Panda','熊貓',3,'#fff9ec','#374052','#485064'],
+ ['rabbit','Rabbit','兔子',4,'#fff1ee','#ab607c','#ef9cb3','M21 23Q7 1 19 1Q28 1 35 19Z','M25 18Q15 4 20 5L31 18Z'],
+ ['owl','Owl','貓頭鷹',4,'#aca0ef','#615797','#fff4d8','M12 29L9 6 36 17Z','M16 21L14 13 26 17Z'],
+ ['otter','Otter','水獺',4,'#bb835c','#704433','#ffddac'],
+ ['koala','Koala','樹熊',4,'#adc4d7','#4b6681','#f6a3af'],
+ ['kangaroo','Kangaroo','袋鼠',5,'#e2a366','#925333','#ffd5af','M18 24Q1 2 9 2Q22 1 33 20Z','M20 19L11 6Q19 8 27 19Z'],
+ ['platypus','Platypus','鴨嘴獸',5,'#66c4bf','#256977','#ffc258'],
+ ['tortoise','Tortoise','陸龜',5,'#9bd677','#386e53','#ffdf73']
+].map(([pet,en,zh,cost,fur,edge,accent,ear,inner])=>{
+ const pair=part=>part+'<g transform="translate(96 0) scale(-1 1)">'+part+'</g>';
+ const panda=pet==='panda', owl=pet==='owl', turtle=pet==='tortoise', bill=pet==='platypus';
+ const r=pet==='koala'?12:panda?10:7;
+ const ears=ear? `<path d="${ear}"/><path d="${inner}" fill="${accent}" stroke="none"/>`:
+  turtle||bill?'':`<circle cx="16" cy="19" r="${r}" fill="${panda?accent:fur}"/><circle cx="16" cy="19" r="${r-4}" fill="${panda?'#76798b':accent}" stroke="none"/>`;
+ const mask=panda?'<ellipse cx="34" cy="21" rx="6" ry="7" transform="rotate(26 34 21)" fill="#384155"/>':
+  owl?'<circle cx="34" cy="21" r="8" fill="#fff6e0"/>':
+  pet==='fox'?'<path d="M17 29Q27 12 48 26V28Q24 28 13 43Z" fill="#fff4da"/>':
+  pet==='otter'?'<ellipse cx="44" cy="26" rx="7" ry="4" fill="#ffe6bf"/><path d="M37 25l-11-2m11 4-10 2" stroke="#734834" stroke-width="1.4"/>':
+  turtle?'<path d="M38 12L42 6H48V16H42Z" fill="#5eaa67"/>':'';
+ const nose=bill?'<path d="M36 26Q38 21 48 21T60 26Q60 30 48 30T36 26Z" fill="#ffb54d" stroke="#995a22" stroke-width="1.3"/>':
+  owl?'<path d="M43 22L48 28 53 22 48 19Z" fill="#fcab37"/>':
+  pet==='koala'?'<rect x="44" y="16" width="8" height="12" rx="4" fill="#334458"/>':
+  turtle?'<path d="M43 24q5 5 10 0" fill="none" stroke="#244939"/>':
+  `<path d="M44 22Q48 20 52 22Q48 29 44 22" fill="${pet==='rabbit'?'#cf6385':'#353240'}"/><path d="M43 26q3 3 5 0 2 3 5 0" stroke="#493643" stroke-width="1.35" fill="none"/>`;
+ const art=`<g fill="${fur}" stroke="${edge}">
+  ${pair(ears)}
+  <path fill-rule="evenodd" d="M5 55Q5 10 48 9Q91 10 91 55Q91 90 48 90Q5 90 5 55Z M15 57a33 26 0 1 0 66 0a33 26 0 1 0-66 0Z"/>
+  <g stroke="none">${pair(mask+'<circle cx="34" cy="21" r="3.4" fill="#202d3e"/><circle cx="33" cy="20" r="1.15" fill="white"/>')}${nose}</g>
+  <ellipse cx="48" cy="57" rx="34" ry="27" fill="none" stroke="#fff5db" stroke-width="3"/>
+  <ellipse cx="48" cy="57" rx="36.5" ry="29.5" fill="none" stroke-dasharray="2 4" stroke-width="1.25"/>
+  ${pair('<path d="M47 86Q30 75 32 89Q32 98 47 90Z" fill="'+accent+'"/>')}
+  <circle cx="48" cy="88" r="6" fill="#ffca53" stroke="#90542c"/><path d="M46 86h1" stroke="white"/>
+ </g>`;
+ return {id:'hood-'+pet,cost,name:[en+' hood',zh+'頭套'],art,hood:fur};
+});
 const looks=[
  {id:'plain',cost:0,name:['Everyday','平日模樣'],art:''},
+ ...hoods,
  {id:'scarf',cost:2,name:['Rainbow scarf','彩虹圍巾'],art:'<path d="M21 73q27 12 54 0l-3 11q-24 11-48 0z" fill="#ef667a" stroke="#704256"/><path d="M56 82l14 3-5 11-13-3z" fill="#f6c94f" stroke="#704256"/><path d="M28 80l4 7m9-4 2 7m10-7 1 6" stroke="#ffe3a5" stroke-width="4"/>'},
  {id:'glasses',cost:2,name:['Bright glasses','繽紛眼鏡'],art:'<g stroke="#6755b3" stroke-width="4"><circle cx="32" cy="48" r="15" fill="#e5f6fc" fill-opacity=".3"/><circle cx="64" cy="48" r="15" fill="#e5f6fc" fill-opacity=".3"/><path d="M47 47q1-3 2 0M17 45l-6-4m68 4 6-4"/></g><path d="M22 42l5-5m28 5 5-5" stroke="white" stroke-width="3"/>'},
  {id:'explorer',cost:3,name:['Explorer hat','探險帽'],art:'<path d="M25 26l5-15q18-10 36 0l5 15z" fill="#efc47f" stroke="#785535"/><path d="M27 20h42v8H25z" fill="#59aa93" stroke="#426e58"/><ellipse cx="48" cy="28" rx="38" ry="7" fill="#edc47e" stroke="#785535"/><path d="M42 9l-3 8" stroke="#fff2c7" stroke-width="4"/>'},
@@ -385,6 +425,12 @@ function challenge(id){
   if(Object.hasOwn(questions,id))return questions[id];
  }
 }
-function decorate(svg,id){const look=looks.find(x=>x.id===id)||looks[0];return svg.replace('<svg ','<svg data-buddy-look="'+look.id+'" ').replace('</svg>','<g data-buddy-accessory="'+look.id+'" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">'+look.art+'</g></svg>');}
+function decorate(svg,id){const look=looks.find(x=>x.id===id)||looks[0];if(look.hood){
+ // Keep the original ears inside the hood, leaving the waving body untouched.
+ const clip='mq-hood-'+look.id+'-'+(svg.match(/data-graphic="([a-z]+)"/)?.[1]||'buddy')+'-'+(svg.match(/data-buddy-pose="([a-z]+)"/)?.[1]||'head');
+ const start=svg.indexOf('<g stroke-width="2.5">');
+ if(start>=0)svg=svg.slice(0,start)+'<ellipse cx="48" cy="57" rx="35" ry="28" fill="'+look.hood+'" stroke="none"/><defs><clipPath id="'+clip+'"><ellipse cx="48" cy="57" rx="35" ry="28"/></clipPath></defs><g clip-path="url(#'+clip+')">'+svg.slice(start).replace('</svg>','</g></svg>');
+}
+return svg.replace('<svg ','<svg data-buddy-look="'+look.id+'" ').replace('</svg>','<g data-buddy-accessory="'+look.id+'" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">'+look.art+'</g></svg>');}
 const api={looks,credits,challenges,challenge,lessonChallengeId,lessonChallengeIds,decorate};root.MathQuizBuddyRewardData=api;if(typeof module!=='undefined')module.exports=api;
 })(typeof window!=='undefined'?window:globalThis);
