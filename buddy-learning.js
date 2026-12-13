@@ -189,6 +189,38 @@
     lastArtwork.set(container, artwork);
   }
 
+  // Only respond to a new action. Repainting saved answers stays quiet.
+  let currentArt = '';
+  let pendingMotion;
+  function react(output, correct) {
+    if (!output || !currentArt || document.body.hasAttribute('data-buddy-quiet')) return;
+    document.querySelectorAll('.buddy-reaction').forEach(old => old.remove());
+    const face = make('span', 'buddy-reaction');
+    face.setAttribute('aria-hidden', 'true');
+    face.dataset.mood = correct ? 'cheer' : 'support';
+    paintArtwork(face, currentArt);
+    pendingMotion?.disconnect();
+    if (window.IntersectionObserver) {
+      face.classList.add('buddy-waiting');
+      pendingMotion = new IntersectionObserver(([entry], observer) => {
+        if (entry.intersectionRatio < .5) return;
+        face.classList.remove('buddy-waiting');
+        observer.disconnect();
+      }, {threshold: .5});
+      pendingMotion.observe(face);
+    }
+    output.prepend(face);
+  }
+
+  function guideMotion(portrait, finished) {
+    const svg = portrait.querySelector('svg');
+    if (!svg) return;
+    // A fresh animation for each press, including consecutive steps.
+    portrait.removeAttribute('data-mood');
+    void svg.getBoundingClientRect();
+    portrait.dataset.mood = finished ? 'cheer' : 'support';
+  }
+
   function paintGuide(example, c, show, artwork, name) {
     if (!example) return;
     let guide = guides.get(example);
@@ -241,6 +273,7 @@
       const reveal = count => {
         state.count = count;
         render();
+        guideMotion(portrait, count === steps.length);
         const step = steps[state.count - 1].textContent;
         status.textContent = state.count === steps.length ? (board ? steps.at(-2).textContent + ' ' + step : step) :
           translate(c, `Step ${state.count} of ${steps.length - 1}. ${step}`, `第${state.count}步，共${steps.length - 1}步。${step}`);
@@ -324,6 +357,11 @@
   function paint(c, artwork, name, refresh) {
     const show = visible(c);
     document.body.toggleAttribute('data-buddy-quiet', !show);
+    if (currentArt !== artwork || !show) {
+      pendingMotion?.disconnect();
+      document.querySelectorAll('.buddy-reaction').forEach(old => old.remove());
+    }
+    currentArt = show ? artwork : '';
     paintHome(c, show, artwork, refresh);
     const setting = document.querySelector('.badge-hero > div, .mq-more, .mq-unified-more');
     paintSetting(setting, c, show, refresh);
@@ -592,6 +630,7 @@
             feedback.textContent = lessonHref ?
               translate(c, 'Try another answer, or review the worked example.', '再試另一個答案，或重溫示範題。') :
               translate(c, 'Try another answer.', '再試另一個答案。');
+            react(feedback, false);
             return;
           }
           help.hidden = true;
@@ -601,6 +640,7 @@
             result.added ? translate(c, 'Nice teamwork! +1 ★', '合作得好！+1 ★') :
               translate(c, 'Correct! You already earned this star.', '答對了！你已獲得這粒星星。');
           feedback.textContent = message + ' ' + tr(question.reason);
+          react(feedback, true);
           showReward();
           actions.hidden = !isSet;
         };
@@ -709,5 +749,5 @@
     return section;
   }
 
-  window.MathQuizBuddyLearning = {key, visible, setVisible, paint, paintArtwork, paintReward, pinKey, pinned, savePin, pinArtwork, badgePicker, paintBadgeCards, milestone};
+  window.MathQuizBuddyLearning = {react, key, visible, setVisible, paint, paintArtwork, paintReward, pinKey, pinned, savePin, pinArtwork, badgePicker, paintBadgeCards, milestone};
 })();

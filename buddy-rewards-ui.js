@@ -143,7 +143,7 @@ function paint(){
  const c=context(),stamp=String(c.test)+String(c.blocked)+c.slot;
  if(stamp!==paintedContext){paintedContext=stamp;sync({slot:c.slot});}
  const v=ensure(c).view(c.slot),zh=c.lang==='zh',show=isVisible(c),pin=currentPin(c),artwork=preview(c.slot,v.equipped,pin);
- Learning?.paint(c,artwork,names[c.slot][zh?1:0],paint);
+ Learning?.paint(c,show&&document.querySelector('#home-start')?preview(c.slot,v.equipped,pin,'wave'):artwork,names[c.slot][zh?1:0],paint);
  Learning?.paintBadgeCards(c,show,pin,id=>changePin(c,id));
  if(!show&&dialog?.open&&!root.MathQuizHome?.selectPupil)closePanel();
  const badgeHero=document.querySelector('.badge-hero>div');
