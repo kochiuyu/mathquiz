@@ -155,7 +155,10 @@
     const label = show ? translate(c, 'My buddy', '我的伙伴') : translate(c, 'Choose a buddy', '選擇伙伴');
     portrait.setAttribute('aria-label', label);
     portrait.classList.toggle('is-quiet', !show);
-    if (show) paintArtwork(portrait, artwork);
+    if (show) {
+      if (lastArtwork.get(portrait) !== artwork) styleBuddy(portrait, true);
+      paintArtwork(portrait, artwork);
+    }
     else if (portrait.textContent !== label || portrait.firstElementChild) {
       portrait.textContent = label;
       lastArtwork.delete(portrait);
@@ -190,14 +193,85 @@
   }
 
   // Only respond to a new action. Repainting saved answers stays quiet.
+  // Rotate each collection independently. Only animation and phrase indices
+  // survive navigation in this tab, never answers or scores.
+  const rotations = new Map();
+  function choose(group, list) {
+    const key = 'mq-joy-v1-' + group;
+    let state = rotations.get(key);
+    if (!state) {
+      try { state = JSON.parse(sessionStorage.getItem(key)); } catch {}
+      if (!Array.isArray(state) || !state.length || !state.every(i => Number.isInteger(i) && i >= 0 && i < list.length)) state = [-1];
+    }
+    if (state.length === 1) {
+      const last = state[0];
+      const bag = list.map((_, i) => i);
+      for (let i = bag.length - 1; i > 0; --i) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [bag[i], bag[j]] = [bag[j], bag[i]];
+      }
+      if (bag[0] === last) [bag[0], bag[1]] = [bag[1], bag[0]];
+      state = [last, ...bag];
+    }
+    state.shift();
+    rotations.set(key, state);
+    try { sessionStorage.setItem(key, JSON.stringify(state)); } catch {}
+    return list[state[0]];
+  }
+
+  const phrases = {
+    cheer: [
+      ['You got it!', '答對了！'], ['High five!', '擊掌！'],
+      ['You solved it!', '你解開了！'], ['Nice work!', '做得好！'],
+      ['That’s it!', '就是這樣！'], ['We did it!', '我們做到啦！'],
+      ['Spot on!', '完全正確！'], ['Give yourself a clap!', '為自己拍拍手！']
+    ],
+    comeback: [
+      ['You tried again and got it!', '再試就答對了！'],
+      ['You found the fix!', '你找到要改的地方了！'],
+      ['You kept going. It worked!', '你沒有放棄，成功了！'],
+      ['You worked it out this time!', '這次你解開了！'],
+      ['That second look helped!', '再看一次就明白了！']
+    ],
+    support: [
+      ['Take your time.', '慢慢來。'], ['Let’s try one step.', '我們先試一步。'],
+      ['I’m here with you.', '我陪你一起想。'], ['What do we know?', '我們知道甚麼？'],
+      ['Let’s look again.', '一起再看一次。'], ['What are we finding?', '題目要我們找甚麼？'],
+      ['Try a different way.', '換個方法試試。'], ['A little pause is OK.', '休息一下也可以。']
+    ]
+  };
+  const celebrations = ['hop','skip','boogie','twirl','leap','bounce'];
+  const gentle = ['nod','lean','peek','sway'];
+  function styleBuddy(face, happy) {
+    face.dataset.mood = happy ? 'cheer' : 'support';
+    face.dataset.move = choose(happy ? 'dance' : 'gentle', happy ? celebrations : gentle);
+    if (happy) face.dataset.confetti = choose('confetti', ['sun','mint','berry','sky']);
+  }
+
+  let buddyContext;
+  const retries = new Set();
+  function reactionKey(output) {
+    const card = output.closest('.mq-focus-card,article');
+    return output.parentElement?.querySelector('form[data-answer]')?.dataset.answer ||
+      (output.closest('#practice-form') ? 'practice-set' : card?.id);
+  }
+
   let currentArt = '';
   let pendingMotion;
-  function react(output, correct) {
+  function react(output, correct, key = output && reactionKey(output)) {
     if (!output || !currentArt || document.body.hasAttribute('data-buddy-quiet')) return;
-    document.querySelectorAll('.buddy-reaction').forEach(old => old.remove());
+    document.querySelectorAll('.buddy-response').forEach(old => old.remove());
     const face = make('span', 'buddy-reaction');
     face.setAttribute('aria-hidden', 'true');
-    face.dataset.mood = correct ? 'cheer' : 'support';
+    const kind = correct ? (retries.has(key) ? 'comeback' : 'cheer') : 'support';
+    if (key) {
+      if (correct) retries.delete(key);
+      else retries.add(key);
+    }
+    styleBuddy(face, correct);
+    const response = make('span', 'buddy-response');
+    const words = translate(buddyContext, ...choose(kind, phrases[kind]));
+    response.append(face, make('span', 'buddy-words', words));
     paintArtwork(face, currentArt);
     pendingMotion?.disconnect();
     if (window.IntersectionObserver) {
@@ -209,7 +283,7 @@
       }, {threshold: .5});
       pendingMotion.observe(face);
     }
-    output.prepend(face);
+    output.prepend(response);
   }
 
   function guideMotion(portrait, finished) {
@@ -218,7 +292,7 @@
     // A fresh animation for each press, including consecutive steps.
     portrait.removeAttribute('data-mood');
     void svg.getBoundingClientRect();
-    portrait.dataset.mood = finished ? 'cheer' : 'support';
+    styleBuddy(portrait, finished);
   }
 
   function paintGuide(example, c, show, artwork, name) {
@@ -357,9 +431,10 @@
   function paint(c, artwork, name, refresh) {
     const show = visible(c);
     document.body.toggleAttribute('data-buddy-quiet', !show);
+    buddyContext = c;
     if (currentArt !== artwork || !show) {
       pendingMotion?.disconnect();
-      document.querySelectorAll('.buddy-reaction').forEach(old => old.remove());
+      document.querySelectorAll('.buddy-response').forEach(old => old.remove());
     }
     currentArt = show ? artwork : '';
     paintHome(c, show, artwork, refresh);
@@ -427,6 +502,7 @@
       else main.querySelector('h1')?.after(row);
     }
     const [art, status, button, badges, saved] = row.children;
+    if (lastArtwork.get(art) !== artwork) styleBuddy(art, true);
     paintArtwork(art, artwork);
     const message = reward.celebrated ? translate(c, 'Nice teamwork!', '合作得好！') :
       reward.added ? translate(c, 'You finished a practice set!', '你完成了練習！') :
@@ -630,7 +706,7 @@
             feedback.textContent = lessonHref ?
               translate(c, 'Try another answer, or review the worked example.', '再試另一個答案，或重溫示範題。') :
               translate(c, 'Try another answer.', '再試另一個答案。');
-            react(feedback, false);
+            react(feedback, false, "bonus-"+id);
             return;
           }
           help.hidden = true;
@@ -640,7 +716,7 @@
             result.added ? translate(c, 'Nice teamwork! +1 ★', '合作得好！+1 ★') :
               translate(c, 'Correct! You already earned this star.', '答對了！你已獲得這粒星星。');
           feedback.textContent = message + ' ' + tr(question.reason);
-          react(feedback, true);
+          react(feedback, true, "bonus-"+id);
           showReward();
           actions.hidden = !isSet;
         };
