@@ -134,10 +134,12 @@ function mount(){
  });
  const initial=savedIndex>=0?savedIndex:remembered?Math.max(0,firstUnfinished()):0;
  const returning=!views.has(key)&&initial>0&&!location.hash;
+ if(example&&returning)example.open=false;
  const state=views.get(key)||{index:initial,all:false};
  state.index=Math.min(state.index,cards.length-1);views.set(key,state);
  const remember=()=>positions?.position?.(ui,questionID(cards[state.index]));
  const focusQuestion=()=>{
+  if(example)example.open=false;
   const card=cards[state.index],heading=card.querySelector('h2,h3')||card;
   heading.tabIndex=-1;heading.focus({preventScroll:true});card.scrollIntoView({block:'start'});
  };
@@ -209,11 +211,40 @@ function mount(){
 }
 // Reveal a whole form before native batch validation, including Enter submission.
 // Navigation never submits, marks a task complete, or changes a saved record.
-document.addEventListener('submit',e=>{if(!active)return;const i=active.cards.findIndex(c=>c.contains(e.target));if(i>=0)active.state.index=i;else if(active.cards.some(c=>e.target.contains(c))){active.state.all=true;active.paint();}},true);
+// Keep the result and the next answer control together after a lesson redraw.
+function showResult(result){
+ if(!result)return;
+ const card=result.closest('article,.learn-question,section[id^="item-"]');
+ if(!result.matches('input,select,button,textarea,a[href]'))result.tabIndex=-1;
+ result.focus({preventScroll:true});
+ requestAnimationFrame(()=>{
+  if(!card?.isConnected||!result.getClientRects().length)return;
+  const anchor=card.querySelector('form[data-answer]')||result;
+  const control=card.querySelector('form[data-question],form[data-item]');
+  const top=card.getBoundingClientRect().top;
+  const end=(control||result).getBoundingClientRect().bottom;
+  const height=window.visualViewport?.height||innerHeight;
+  // Short cards keep their question visible. For long diagrams start at the feedback.
+  const y=end-top<height-56?top:anchor.getBoundingClientRect().top;
+  if(top<0||end>height-12||top>height*.25)window.scrollBy({top:y-16,behavior:'instant'});
+ });
+}
+function showError(form,message){
+ let out=form.querySelector('.mq-answer-error');
+ if(!out){out=make('p','mq-answer-error');out.setAttribute('role','alert');form.prepend(out);}
+ out.textContent=message;
+ showResult(out);
+}
+document.addEventListener('submit',e=>{
+ if(e.target.matches('#practice-form,form[data-question],form[data-answer],form[data-estimate]')){
+  const example=document.querySelector('.mq-worked-example');
+  if(example)example.open=false;
+ }
+ if(!active)return;const i=active.cards.findIndex(c=>c.contains(e.target));if(i>=0)active.state.index=i;else if(active.cards.some(c=>e.target.contains(c))){active.state.all=true;active.paint();}},true);
 document.addEventListener('click',e=>{if(active&&e.target.closest('#submit-check,[data-finish]:not([data-finish="learn"])')){active.state.all=true;active.paint();}},true);
 document.addEventListener('focusin',e=>{if(!active)return;const i=active.cards.findIndex(c=>c.contains(e.target));if(i>=0&&active.cards[i].hidden){active.state.index=i;active.paint();}});
 addEventListener('hashchange',()=>{if(!active)return;const el=document.getElementById(location.hash.slice(1)),i=active.cards.findIndex(c=>c===el||c.contains(el));if(i>=0){active.state.index=i;active.paint();}});
 function start(){const main=document.querySelector('main');if(!main)return;new MutationObserver(mount).observe(main,{childList:true,subtree:true});mount();}
-window.MathQuizLearnerFocus={mount,get current(){return active?{index:active.state.index,all:active.state.all,count:active.cards.length}:null;}};
+window.MathQuizLearnerFocus={mount,showResult,showError,get current(){return active?{index:active.state.index,all:active.state.all,count:active.cards.length}:null;}};
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();

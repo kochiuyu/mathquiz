@@ -54,3 +54,20 @@ body.mqui.mq-focus{background:#f6f8f7;color:#183d42}
 @media print {
   .mq-parent-tools, .mq-parent-open { display: none !important; }
 }
+
+.mq-focus .mq-previous { margin:8px 0; font-size:.94rem }
+.mq-focus .mq-previous > summary { padding:10px 0; cursor:pointer; color:#176456 }
+.mq-focus .mq-answer-error { color:#873e1d; font-weight:650 }
+.mq-focus .feedback, .mq-focus .p2-feedback { scroll-margin-block:16px }
+@media print { .mq-previous > :not(summary) {display:block} }
+
+@media screen {
+ /* Practice has its own pager. Keep the topic menu out of the child's way. */
+ body.mq-focus.mq-simple:has(.mq-focus-card) .mqui-workspace.mq-path-workspace { position:static !important }
+ .mq-focus .mq-focus-card:has(> .feedback, > .p2-feedback:not(:empty)) .mq-answer-help { display:none }
+ .mq-focus .mq-focus-card > .mq-previous { margin:0 }
+ .mq-focus .mq-focus-card > .feedback { margin:6px 0; padding:8px 12px }
+ .mq-focus .mq-focus-card .mq-solution { margin:0; padding:0; border:0; background:none }
+ .mq-focus .mq-focus-card .mq-solution summary { display:list-item; padding:8px 0; color:#155e55; cursor:pointer }
+ .mq-focus .mq-focus-card > .feedback + form.mq-answer-form { margin-top:6px; border:0 }
+}
