@@ -413,3 +413,22 @@
   @keyframes mq-peek { 25% {transform:translateY(4%) scale(.91)} 62% {transform:translateY(-5%) scale(1.05)} }
   @keyframes mq-sway { 28% {transform:rotate(-9deg)} 72% {transform:rotate(8deg)} }
 }
+
+@media screen {
+ .buddy-response .buddy-reaction {flex-basis:clamp(62px,19vw,86px);height:clamp(62px,19vw,86px);background-image:radial-gradient(circle at 38% 30%,#fff9,transparent 70%)}
+ .buddy-response .buddy-words {min-width:0}
+ [data-result="comeback"] + .buddy-words {background:#e4f7eb;color:#18533f}
+ .buddy-reaction[data-result="comeback"] {background-color:#d4f6e4;box-shadow:inset 0 0 0 2px #76ceac}
+}
+@media screen and (prefers-reduced-motion:no-preference) {
+ [data-move][data-result="comeback"]:not(.buddy-waiting) .buddy-eyes {animation:buddy-grin 1.6s both}
+ [data-move][data-result="comeback"]:not(.buddy-waiting) .buddy-smile {animation:buddy-crescents 1.6s both}
+ [data-result]:not(.buddy-waiting) .buddy-paws {animation:buddy-clap 1.1s ease-in-out;transform-box:fill-box;transform-origin:center}
+ [data-result="support"]:not(.buddy-waiting) .buddy-paws {animation:buddy-hug 1.5s ease-in-out}
+ [data-result]:not(.buddy-waiting) .buddy-glint {animation:buddy-shine 1.8s ease-out;transform-box:fill-box;transform-origin:center}
+ @keyframes buddy-grin {0%,22%,76%,100%{opacity:1} 29%,68%{opacity:0}}
+ @keyframes buddy-crescents {0%,24%,74%,100%{opacity:0} 30%,67%{opacity:1}}
+ @keyframes buddy-clap {25%,65%{transform:translateY(-5px) scaleX(.78)} 45%,85%{transform:translateY(-1px) scaleX(1.08)}}
+ @keyframes buddy-hug {40%,65%{transform:translateY(-3px) scaleX(.87)}}
+ @keyframes buddy-shine {20%,79%{transform:scale(.65)} 46%,91%{transform:scale(1.65) rotate(90deg)}}
+}

@@ -221,12 +221,14 @@
 
   const phrases = {
     cheer: [
+      ['You got it! How did you know?', '答對了！你是怎樣想的？'], ['You did it! Teach me your way?', '成功了！教我你的方法，好嗎？'],
       ['You got it!', '答對了！'], ['High five!', '擊掌！'],
       ['You solved it!', '你解開了！'], ['Nice work!', '做得好！'],
       ['That’s it!', '就是這樣！'], ['We did it!', '我們做到啦！'],
       ['Spot on!', '完全正確！'], ['Give yourself a clap!', '為自己拍拍手！']
     ],
     comeback: [
+      ['You kept trying. High five!', '你堅持再試，擊掌！'], ['You fixed it! What changed?', '你改對了！哪一步不同了？'], ['You tried again. I’m proud of you!', '你肯再試，真棒！'],
       ['You tried again and got it!', '再試就答對了！'],
       ['You found the fix!', '你找到要改的地方了！'],
       ['You kept going. It worked!', '你沒有放棄，成功了！'],
@@ -234,6 +236,7 @@
       ['That second look helped!', '再看一次就明白了！']
     ],
     support: [
+      ['Which number could we start with?', '可以先看哪個數？'], ['Let’s read it slowly.', '一起慢慢讀題目吧。'], ['Can we draw it?', '試試畫出來，好嗎？'],
       ['Take your time.', '慢慢來。'], ['Let’s try one step.', '我們先試一步。'],
       ['I’m here with you.', '我陪你一起想。'], ['What do we know?', '我們知道甚麼？'],
       ['Let’s look again.', '一起再看一次。'], ['What are we finding?', '題目要我們找甚麼？'],
@@ -268,6 +271,7 @@
       if (correct) retries.delete(key);
       else retries.add(key);
     }
+    face.dataset.result = kind;
     styleBuddy(face, correct);
     const response = make('span', 'buddy-response');
     const words = translate(buddyContext, ...choose(kind, phrases[kind]));
