@@ -18,7 +18,10 @@ function render(main){
  const adult=main.querySelector('.mq-home-adults'),topics=main.querySelector('#home-topics'),choice=document.createElement('details');choice.className='mq-home-topic-choice';choice.innerHTML='<summary>'+T('Choose a topic','選擇主題')+'</summary>';topics.before(choice);choice.append(topics);
  adult.prepend(main.querySelector('.mq-year-choice'));adult.append(header.querySelector('#home-language'),main.querySelector('#home-review'),main.querySelector('#home-practice'));
  main.querySelector('.mq-home-footer').remove();main.querySelector('.mq-home-hero h1+p').remove();
- const start=document.createElement('a');start.id='home-start';start.className='mq-start-action';start.innerHTML='<span id="home-start-verb"></span><small id="home-start-lesson"></small>';main.querySelector('.mq-home-hero>div').append(start);
+ const trail=document.createElement('a');
+ trail.id='home-adventure';
+ trail.style.cssText='display:inline-flex;align-items:center;justify-content:center;padding:9px 16px;border:2px solid #b6761d;border-radius:18px;background:#fff0bc;color:#54370f;font-size:1rem;font-weight:750;text-decoration:none;margin-top:10px;min-height:44px;box-sizing:border-box;max-width:100%';
+ const start=document.createElement('a');start.id='home-start';start.className='mq-start-action';start.innerHTML='<span id="home-start-verb"></span><small id="home-start-lesson"></small>';main.querySelector('.mq-home-hero>div').append(start,trail);
  if(G){
   main.querySelector('.mq-home-art').innerHTML=G.hero();
   const picture=document.createElement('button');
@@ -36,6 +39,8 @@ function render(main){
   const u=new URL(location.href);u.searchParams.set('year',year);u.searchParams.set('learner',pupil);history.replaceState(null,'',u);
   header.querySelector('.mq-home-brand').href=href('index.html',{year});main.querySelector('#home-language').href=href('index.html',{year,lang:zh?'en':'zh'});
   main.querySelector('.mq-home-kicker').textContent=Y(year);
+  trail.href=href('adventure.html',{year});
+  trail.textContent='🐻 '+T('Adventure','冒險模式')+' · '+Y(year);
   const destination=N?.destination(pupil,year,lang,{learnTest:p.get('learnTest')==='1',badgeTest:p.get('badgeTest')==='1'});start.href=destination?.href||href(year===1?'learn.html':`p${year}-learn.html`,{path:C[year][0].id});start.querySelector('#home-start-verb').textContent=destination?.saved?T('Continue','繼續'):T('Start','開始');start.querySelector('#home-start-lesson').textContent=destination?destination.title[zh?1:0]:C[year][0].title[zh?1:0];
   main.querySelectorAll('[data-year]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.year===year)));
   main.querySelector('#home-topic-title').textContent=T(Y(year)+' topics',Y(year)+'主題');

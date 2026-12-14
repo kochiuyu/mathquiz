@@ -1,0 +1,254 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Honey Trail · MathQuiz</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;color:#293929;font:700 16px system-ui,sans-serif;overflow:hidden;background:#9ac96c;user-select:none}canvas{display:block;width:100vw;height:100dvh;touch-action:none}header,footer,#target,#hint{position:fixed;left:max(14px,env(safe-area-inset-left));right:max(14px,env(safe-area-inset-right));display:flex;align-items:center;gap:9px;pointer-events:none}header{top:max(14px,env(safe-area-inset-top))}footer{bottom:max(19px,env(safe-area-inset-bottom));justify-content:space-between;align-items:end}button,.chip,dialog{color:inherit;background:#fffae9;border:2px solid #59462e;border-radius:18px;box-shadow:0 4px #533d29a6;font:inherit;padding:10px 14px}button{pointer-events:auto;cursor:pointer;min-height:46px;touch-action:manipulation}button:active{transform:translateY(3px);box-shadow:none}button:focus-visible{outline:4px solid white}button:disabled{opacity:.55}#brand{font-size:18px;margin-right:auto;display:flex;align-items:center;gap:8px}#brand span{font-size:24px}#score{color:#75431b}#target{top:83px}#goal{font-size:15px;padding:9px 15px}#goal:before{content:"➜ ";color:#ad511c}#action{max-width:48vw;background:#ffda65;border-radius:22px;font-size:18px;min-height:56px;margin-bottom:12px}#joy{position:relative;pointer-events:auto;touch-action:none;border-radius:50%;width:126px;height:126px;border:3px solid #fffee6;background:#2a503667;box-shadow:0 3px 10px #36471a36,inset 0 0 0 2px #315a426b}#joy:before{content:"";position:absolute;inset:6px;border-radius:50%;background:repeating-conic-gradient(from -3deg,#ffffe9 0 6deg,transparent 6deg 45deg);mask:radial-gradient(transparent 57%,black 58%)}#knob{position:absolute;inset:30%;border-radius:50%;background:radial-gradient(circle at 35% 25%,#fffdea,#ffcf56 70%);border:2px solid #754929;box-shadow:0 4px #74401a66}#hint{bottom:28px;justify-content:center}#hint span{background:#243c30dd;color:white;padding:9px 15px;border-radius:20px;font-size:14px}dialog{padding:22px;width:min(385px,93vw);max-height:94dvh;text-align:center;border-radius:27px;overflow:auto}dialog::backdrop{background:#142e2d77;backdrop-filter:blur(3px)}#close{float:right;padding:3px;width:44px;box-shadow:none}h2{margin:6px 0 20px;font-size:24px}#question{font-size:21px;line-height:1.45;clear:both}#choices{display:flex;gap:10px;justify-content:center;margin:15px 0}#choices button{flex:1;background:#ffdb68;font-size:21px}#msg{color:#236045;line-height:1.45;min-height:48px}#pic{font-size:29px;letter-spacing:4px}#done{background:#20654e;color:white} [hidden]{display:none!important}
+@media(max-width:700px),(max-height:500px){header{gap:5px}#brand{font-size:15px;gap:4px}button,.chip{padding:8px 10px;font-size:14px}#target{top:73px}#hint{bottom:163px}#hint span{font-size:12px}#joy{width:110px;height:110px}#action{font-size:16px}}@media(max-height:500px){#hint{display:none}#joy{width:90px;height:90px}#target{top:68px}dialog{padding:10px}h2,#question,#choices,#msg{margin:6px 0}}
+
+#home,#quick,#lesson{background:#22674d;color:white;border:2px solid #294c38;border-radius:16px;pointer-events:auto;text-decoration:none;padding:10px 12px;font-size:15px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+#lesson{display:flex;margin:12px auto 0;color:#235a43;background:#eef6d0;width:fit-content}
+#quick{background:#ffdd72;border-color:#66461d;color:#54360b}
+#year{font:inherit;background:transparent;border:0;color:inherit;cursor:pointer;padding:4px 0}
+#brand{gap:4px;padding:6px 9px}
+#pic{letter-spacing:1px;font-size:24px}
+#choices button{padding:8px 4px;font-size:clamp(16px,5vw,21px)}
+[hidden]{display:none!important}
+@media(max-width:570px){header,#target{left:8px;right:8px;gap:5px}#brand b{display:none}#brand span{font-size:18px}header button,#home,#brand,#score,#goal,#quick{padding:7px;font-size:13px}#help{min-width:34px}#target{flex-wrap:wrap}#year{max-width:48px}}
+</style>
+<canvas aria-label="Honey Trail"></canvas>
+<header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
+<div id=target><button id=goal></button><button id=quick></button></div><div id=hint><span></span></div>
+<footer><div id=joy><div id=knob></div></div><button id=action></button></footer>
+<dialog><button id=close aria-label="Close">×</button><h2></h2><div id=pic></div><canvas id=poses width=640 height=310 style="width:100%;height:auto;background:#e1efd5;border-radius:18px" hidden></canvas><p id=question></p><div id=choices></div><p id=msg aria-live=polite></p><button id=done></button><a id=lesson hidden></a></dialog>
+<script>
+const $=id=>document.querySelector(id),cv=$('canvas'),view=cv.getContext('2d'),map=document.createElement('canvas'),W=1600,H=1200,pi=Math.PI,TAU=pi*2,clamp=(v,a,b)=>Math.max(a,Math.min(v,b)),hyp=Math.hypot;
+map.width=W*2;map.height=H*2;let g=map.getContext('2d');g.scale(2,2);g.lineCap=g.lineJoin='round';
+let seed=702;const rnd=()=>((seed=seed*16807%2147483647)/2147483647);
+function fill(c,s,w=2){if(c){g.fillStyle=c;g.fill()}if(s){g.strokeStyle=s;g.lineWidth=w;g.stroke()}}
+function oval(x,y,a,b,c,s,w,tilt=0){g.beginPath();g.ellipse(x,y,a,b,tilt,0,TAU);fill(c,s,w)}
+function rect(x,y,a,b,r,c,s,w){g.beginPath();g.roundRect(x,y,a,b,r);fill(c,s,w)}
+function path(p,c,s,w){let h=new Path2D(p);if(c){g.fillStyle=c;g.fill(h)}if(s){g.strokeStyle=s;g.lineWidth=w;g.stroke(h)}}
+function line(x,y,u,v,c,w){g.beginPath();g.moveTo(x,y);g.lineTo(u,v);fill(null,c,w)}
+function grad(y,h,...colors){let z=g.createLinearGradient(0,y,0,y+h);colors.forEach((c,i)=>z.addColorStop(i/(colors.length-1),c));return z}
+function at(x,y,k,fn){g.save();g.translate(x,y);g.scale(k,k);fn();g.restore()}
+function star(x,y,r,c){g.beginPath();for(let i=0;i<10;i++){let a=i*pi/5-pi/2;g.lineTo(x+Math.cos(a)*r*(i%2?.51:1),y+Math.sin(a)*r*(i%2?.51:1))}g.closePath();fill(c)}
+const wood='#754528',cream='#fff1bc',pine='#236147';
+function flower(x,y,k=1){at(x,y,k,()=>{line(0,0,0,-6,pine,1.6);oval(-2,-2,3,1.4,'#529543',null,0,.5);let c=['#fff9da','#ff9580','#ffda58'][Math.floor(3*rnd())];for(let i=0;i<5;i++)oval(Math.cos(i*TAU/5)*3,-7+Math.sin(i*TAU/5)*3,2.3,2.3,c);oval(0,-7,1.8,1.8,'#e88831')})}
+const places=[{x:460,y:548,name:['Honey House','蜂蜜小屋'],icon:'🍯'},{x:886,y:375,name:['Forest School','森林學校'],icon:'📚'},{x:1300,y:726,name:['Apple Garden','蘋果園'],icon:'🍎'}];
+const P={x:800,y:674,d:0,phase:0,moving:false},ob=[],items=[],shadows=[];
+function block(x,y,w,h){ob.push([x-w/2,y-h/2,x+w/2,y+h/2])}
+function obj(x,y,k,draw,w,h,type){items.push({x,y,k,draw,type});if(w)block(x,y-h*k*.35,w*k,h*k);shadows.push([x,y,k*(w||28)*.8,k*12])}
+function tree(t){let pal=[['#286648','#469452','#86be49','#bbde61'],['#215b50','#278264','#4eab66','#9fd96b'],['#925828','#cc7635','#f6aa36','#ffda58']][t];rect(-10,-65,20,66,7,wood);line(-4,-50,-4,-9,'#b37945',4);for(let [x,y,r] of [[0,-55,48],[-24,-49,27],[25,-53,27],[0,-84,34]]){oval(x,y,r,r*.86,pal[0]);oval(x,y-6,r-1,r*.76,pal[1]);oval(x-4,y-12,r*.87,r*.61,pal[2]);oval(x-10,y-19,r*.54,r*.32,pal[3])}for(let j=0;j<12;j++){let a=j*2.4;oval(Math.cos(a)*33,-66+Math.sin(a)*27,4,2.2,pal[3],null,0,a)}if(t==0)for(let [x,y] of [[-31,-57],[18,-67],[8,-96]]){oval(x,y,5,5,'#f2663c','#a6462f',1);oval(x-2,y-2,1,1,cream)}}
+function fence(x,y,n){block(x+n*17,y,34*n,17);for(let h of [12,25])line(x,y-h,x+34*n,y-h,'#98613c',8);for(let j=0;j<=n;j++){let u=x+j*34;rect(u-6,y-36,12,37,3,'#df9e57',wood,1.5);line(u-3,y-33,u-3,y-4,'#ffda88',2);oval(u,y-24,1.8,1.8,wood)}}
+function house(school){
+rect(-99,-133,198,133,9,'#975339',wood,4);rect(-95,-129,190,119,6,grad(-115,110,'#d69355','#fff0ba','#ffd491'),wood,3);
+for(let x of [-87,87])rect(x-5,-99,10,88,1,'#a45938',wood);
+for(let x of [-59,59]){rect(x-19,-75,38,42,12,'#81462d',wood);rect(x-15,-71,30,33,9,'#6fadae',cream,3);line(x,-70,x,-39,cream,3);line(x-15,-54,x+15,-54,cream,3);rect(x-24,-34,48,8,2,wood);for(let j=-1;j<=1;j++)flower(x+j*11,-33,1.2)}
+rect(-26,-78,52,83,23,wood);rect(-21,-72,42,75,19,school?'#277b75':'#a15831');for(let x=-14;x<20;x+=9)line(x,-57,x,0,'#50322466',2);oval(12,-26,4,4,'#ffda61',wood);
+for(let j=0;j<3;j++)rect(-32-j*4,j*6,64+j*8,8,2,'#f8c688',wood);
+rect(54,-185,25,70,4,'#b66443',wood,3);rect(50,-188,33,11,3,'#ffe2a6',wood);
+path('M-124 -95L-88 -169H86L124 -95Z',school?'#216962':'#bb4531',wood,4);
+for(let j=0;j<4;j++){let n=8+j;for(let i=0;i<n;i++){let x=(i-n/2)*22;rect(x,-171+j*18,22,25,7,grad(-171+j*18,25,...(school?['#63b7a0','#27877e','#246467']:['#ff9857','#e95e39','#b63b29'])),school?'#225855':'#93342a',1.3)}}
+path('M-65 -98L0 -165 65 -98Z','#ffe8ab',wood,3);path('M-66 -99L0 -165 66 -99',null,wood,12);path('M-66 -102L0 -168 66 -102',null,school?'#52a999':'#ff794b',7);
+oval(0,-119,19,19,cream,wood,3);if(school){line(0,-119,0,-130,wood,3);line(0,-119,9,-115,wood,3);line(0,-170,0,-204,wood,4);path('M2 -204L37 -194 2 -183Z','#ef654e',wood,2)}else{oval(0,-119,12,8,'#ffb431',wood);for(let x of [-5,3])line(x,-125,x,-113,wood,3);oval(-5,-130,5,5,'white',wood,1)}
+}
+function stall(){for(let x of [-67,67])rect(x-5,-101,10,99,3,'#cc8242',wood);rect(-79,-44,158,45,4,'#cc8042',wood,3);for(let x=-68;x<75;x+=23)line(x,-40,x,-5,'#94542b',2);for(let i=-4;i<=4;i++)for(let j=0;j<2;j++){oval(i*15+j*4,-50-j*11,8,8,j?'#ed5736':'#ff8b32',wood,1);oval(i*15+j*4-2,-53-j*11,2,2,cream)}for(let i=0;i<9;i++)rect(-90+i*20,-108,20,39,8,i%2?cream:'#e95840',wood,1.5);rect(-86,-112,172,9,4,'#995733',wood);star(0,-22,13,cream)}
+
+g.fillStyle=grad(0,H,'#74bf79','#a7d66d','#85c267');g.fillRect(0,0,W,H)
+for(let j=0;j<4000;j++)oval(rnd()*W,rnd()*H,10+rnd()*56,6+rnd()*22,j%2?'#e4f77d16':'#49965910')
+for(let j=0;j<2600;j++){let x=rnd()*W,y=rnd()*H;line(x,y,x-2,y-4,'#5da64e77',2);line(x,y,x+3,y-3,'#5da64e77',2);if(j%6===0)flower(x,y,.65+rnd()*.5)}
+let road='M440 497Q478 692 789 668T1300 689 M892 322Q890 490 800 660Q698 870 910 1040';
+for(let [w,c] of [[112,'#90b456'],[103,'#eac174'],[95,'#f6da92']])path(road,null,c,w)
+oval(800,666,115,78,'#ebbc72');oval(800,662,112,75,'#f8db92')
+for(let j=0;j<340;j++){let x=417+rnd()*910,y=320+rnd()*667;g.lineWidth=78;if(g.isPointInStroke(new Path2D(road),x*2,y*2))oval(x,y,1+rnd()*5,2,j%3?'#e9bf75':'#ffefb6')}
+let river='M1120 -55C990 297 1235 380 1120 610S1070 955 1140 1255';
+for(let [w,c] of [[156,'#619948'],[144,'#b77c44'],[132,'#ffd488'],[122,'#85e4d9'],[108,'#4ec6cc'],[75,'#42b9c6']])path(river,null,c,w)
+for(let j=0;j<550;j++){let x=950+280*rnd(),y=H*rnd();g.lineWidth=90;if(g.isPointInStroke(new Path2D(river),x*2,y*2))line(x,y,x+12*rnd(),y,'#b9fff7aa',2)}
+function water(x,y){if(y>=619&&y<=705)return false;let a=0,b=1;for(let j=0;j<12;j++){let t=(a+b)/2,u=1-t;let Y=y<610?-55*u**3+891*u*u*t+1140*u*t*t+610*t**3:610*u**3+2520*u*u*t+2865*u*t*t+1255*t**3;if(Y<y)a=t;else b=t}let t=a,u=1-t;return Math.abs(x-(y<610?1120*u**3+2970*u*u*t+3705*u*t*t+1120*t**3:1120*u**3+3015*u*u*t+3210*u*t*t+1140*t**3))<79}
+for(let j=0;j<15;j++){let x=973+j*16;rect(x,606,16,112,3,j%3?'#ce8545':'#e49d52',wood);line(x+4,613,x+4,710,'#f6bc75',2)}
+for(let y of [611,717]){line(971,y-11,1212,y-11,wood,9);line(971,y-14,1212,y-14,'#ffc477',4);for(let x=974;x<1220;x+=59){rect(x-6,y-24,13,29,3,'#a56537',wood);oval(x,y-23,7,4,'#ffce8e',wood)}}
+obj(460,487,1,()=>house(false),198,117);obj(886,310,1,()=>house(true),198,116);obj(1300,651,1,stall,158,66)
+for(let [x,y,n] of [[293,512,2],[570,496,3],[664,352,3],[1312,849,4],[230,784,5],[681,960,2],[1250,497,5]])fence(x,y,n)
+for(let [x,y,k,t] of [[322,454,1.14,1],[606,421,.96,0],[727,282,1,2],[1005,389,.75,1],[624,810,1.12,2],[548,865,.91,0],[978,870,.86,1],[756,920,.9,0],[316,729,1,0],[940,531,.73,0],[660,567,.82,1],[1254,454,1,0],[1364,490,1.25,0],[1440,556,.9,0],[1419,813,1,0],[1214,866,.8,2],[471,966,1.3,0],[370,882,1,1]])obj(x,y,k,()=>tree(t),40,36,t)
+for(let y=22;y<H+100;y+=65)for(let x=0;x<W+110;x+=75){if(x>190&&x<1480&&y>145&&y<1060||water(x,y))continue;let t=Math.floor(rnd()*2.18);obj(x+25*rnd(),y+30*rnd(),.85+rnd()*.56,()=>tree(t),0,0,t)}
+for(let [x,y,w,h] of [[389,365,150,65],[563,526,88,29],[704,385,81,36],[898,812,110,50],[533,767,112,42],[1253,797,72,40],[722,609,38,23],[450,834,90,36],[974,582,42,25]])for(let j=0;j<w*.43;j++)flower(x+rnd()*w,y+rnd()*h,.65+rnd()*.7)
+for(let [x,y,k] of shadows)oval(x+3,y,k,10,'#355f3838')
+let trees=[];for(let it of items){if(trees[it.type]){it.tile=trees[it.type];continue}let tile=document.createElement('canvas');tile.width=560;tile.height=510;let bg=g;g=tile.getContext('2d');g.scale(2,2);at(140,230,1,it.draw);it.tile=tile;if(it.type!=null)trees[it.type]=tile;g=bg}
+items.sort((a,b)=>a.y-b.y)
+g=view
+// Project opposite shoulder and foot swings onto the eight compass headings.
+function bear(d,phase,pace,t,joy=false){
+let ang=d*pi/4,dx=Math.sin(ang),dy=Math.cos(ang),side=Math.abs(dx),sign=dx<0?-1:1,back=dy<-.1,swing=Math.sin(phase)*pace,bob=Math.abs(Math.sin(phase))*3*pace,breathe=Math.sin(t*2.7)*1.1,ink='#502f28',fur='#b86839',caramel='#ffd799';
+g.save();g.scale(sign,1);oval(0,0,30,8,'#38432147');g.translate(0,-bob-(joy?Math.abs(Math.sin(t*10))*10:0))
+let limbs=[]
+for(let s of [-1,1]){
+let stride=s*swing*12,footX=s*11*dy+stride*side,footY=-7+(stride*dy-s*11*side)*.34-Math.max(0,-s*Math.cos(phase))*7*pace
+limbs.push({z:-s*side*10+stride*dy,draw:()=>{line(s*9*dy,-24,footX,footY,ink,17);line(s*9*dy,-24,footX,footY,fur,12);oval(footX+side*2,footY,10,7,'#93502e',ink,2.5);oval(footX+side*3,footY-2,5,2,'#c8824f')}})
+}
+limbs.sort((a,b)=>a.z-b.z).forEach(l=>l.draw())
+function paw(s){let x=s*21*dy-side*s*12*swing,y=-23-s*side*5-s*swing*3;if(joy){x=s*32;y=-55}line(s*16*dy,-41,x,y,ink,17);line(s*16*dy,-41,x,y,fur,12);oval(x,y,8,8,'#b76938',ink,2);if(joy)oval(x,y,4,3,'#ffb696')}
+if(side) paw(1)
+oval(0,-32,22-side*3,25+breathe,grad(-54,45,'#d89152','#a85834'),ink,2.7)
+if(!back&&dy>0.1)oval(side*10,-29,15-side*3,16,caramel)
+if(back||side>.9){oval(-side*19,-20,7,7,'#d39055',ink,2)}
+if(!side)paw(1);paw(-1)
+if(back){rect(-16-side*6,-46,32,29,9,'#995328',ink,2);rect(-15-side*6,-46,30,17,6,'#ffbe43',ink,2);star(-side*6,-36,6,'#fff5b8')}
+g.translate(0,-65-breathe)
+for(let s of [-1,1]){let x=s*(24-9*side)-side*6;oval(x,-20+s*side*3,12,12,fur,ink,2.7);oval(x,-20+s*side*3,7,7,back?'#96502c':'#f6ad75')}
+oval(0,0,34-side*3,29,grad(-29,58,'#d68c4f','#be713d','#98512e'),ink,2.8)
+if(!back){let center=side*16
+oval(center+side*4,10,14-side*2,11,caramel)
+for(let s of [-1,1]){
+if(side>.9&&s===1)continue
+let x=center+s*(14-side*4),y=-3+s*side*2;
+if(joy||t%4.6<.13)path('M'+(x-5)+' '+y+'q5 -6 10 0',null,ink,3)
+else{oval(x,y,6,8,'#fff5df');oval(x+side,y,5.6,7.5,'#281f30');oval(x+side-1.8,y-3,2.1,2.1,'white');oval(x+side+2,y+2,1,1,'#ffd781')}
+oval(x+s*4,y+11,4.5,2.3,'#ff997a')}
+let nose=center+side*10;oval(nose,6,6,4,'#432323');oval(nose-1,4,2,.9,'#f5ceb2');path('M'+(nose-7)+' 13q4 4 7 -1'+(side>.9?'':'q3 5 7 1'),null,ink,1.9)}
+path('M-8 -23q5 -4 9 -1l5 -2',null,'#f0a864',2.4)
+g.restore()}
+
+const params=new URLSearchParams(location.search),base=location.protocol==='file:'?'https://kochiuyu.github.io/mathquiz/':'';
+let year=[1,2,3,4,5,6].includes(+params.get('year'))?+params.get('year'):1;
+let zh=params.get('lang')==='zh',active=-1,won=new Set,keys=new Set,stick=[0,0],finger=null,route=[],X=0,Y=0,scale=1,width,height,ratio,clock=0,celebrate=0,goal=0,paused=false;
+const T=(en,cn)=>zh?cn:en,dlg=$('dialog'),quiet=matchMedia('(prefers-reduced-motion:reduce)').matches
+function resize(){width=innerWidth;height=innerHeight;ratio=Math.min(devicePixelRatio||1,2);cv.width=width*ratio;cv.height=height*ratio;scale=Math.max(width/W,height/H,Math.min(1.35,Math.max(.68,width/1240,height/1120)))}
+onresize=resize;resize()
+function safe(x,y){return x>=214&&x<=1445&&y>=180&&y<=1040&&!water(x,y)&&!ob.some(([a,b,c,d])=>x>a-18&&x<c+18&&y>b-10&&y<d+10)}
+function go(x,y){
+const step=16,cols=100,start=Math.round(P.y/step)*cols+Math.round(P.x/step),q=[start],prev=new Map([[start,-1]])
+let best=start,dist=Infinity
+for(let ptr=0;ptr<q.length;ptr++){let n=q[ptr],u=n%cols*step,v=Math.floor(n/cols)*step,dd=hyp(x-u,y-v)
+if(dd<dist){best=n;dist=dd;if(dd<10)break}
+for(let [a,b] of [[0,1],[1,0],[-1,0],[0,-1],[1,1],[-1,1],[-1,-1],[1,-1]]){let k=n+a+cols*b;if(prev.has(k)||(a&&b&&(!safe(u+a*step,v)||!safe(u,v+b*step)))||!safe(u+a*step,v+b*step)||!safe(u+a*step/2,v+b*step/2))continue;prev.set(k,n);q.push(k)}}
+route=[];for(let k=best;k!==start;k=prev.get(k))route.unshift([k%cols*step,Math.floor(k/cols)*step])
+hideHint()
+}
+function hideHint(){$('#hint').hidden=true}
+function nearby(){return places.findIndex(p=>hyp(p.x-P.x,p.y-P.y)<87)}
+function link(file,extra={}){
+ const q=new URLSearchParams({year,lang:zh?'zh':'en',...extra});
+ for(const k of ['learner','learnTest','badgeTest'])if(params.has(k)&&/^[0-9]$/.test(params.get(k)))q.set(k,params.get(k))
+ return base+file+'?'+q
+}
+function ui(){
+$('#home').textContent=T('Home','主頁');$('#home').href=link('index.html')
+$('#year').ariaLabel=T('Year','年級')
+if($('#year').dataset.lang!==String(zh)){
+ $('#year').replaceChildren(...[1,2,3,4,5,6].map(n=>new Option(T('P'+n,'小'+'一二三四五六'[n-1]),n)))
+ $('#year').dataset.lang=String(zh)
+}
+$('#year').value=year
+
+document.documentElement.lang=zh?'zh-Hant':'en';$('#brand b').textContent=T('Honey Trail','蜂蜜小徑');$('#lang').textContent=T('中文','EN');$('#score').textContent='🍯 '+won.size+'/3';$('#hint span').textContent=T('Tap a path · Drag the stick · Arrow keys','輕觸小徑 · 拖動搖桿 · 方向鍵')
+goal=places.findIndex((p,i)=>!won.has(i));$('#quick').hidden=goal<0;$('#quick').textContent=T('Play now','立即挑戰');$('#goal').textContent=goal<0?T('All jars found!','集齊蜂蜜了！'):T('Walk to ','前往')+places[goal].name[+zh];$('#help').ariaLabel=T('How to play','玩法');$('#close').ariaLabel=T('Close','關閉')
+let i=nearby();$('#action').textContent=i<0?T('Run','跑步')+(fast?' ✓':''):won.has(i)?T('Visit','探訪'):T('Play','挑戰')+' '+places[i].icon
+}
+function round(){
+ const pick=(lo,hi)=>lo+Math.floor(Math.random()*(hi-lo+1)),list=[]
+ function add(topic,ask,work,ans,hint,unit=1,visual=places[list.length].icon){
+  let [path,lesson]=topic.split('/'),n=Number(ans.toFixed(2)),d=pick(0,2)
+  const options=[n,+(n+unit*(d===0?2:1)).toFixed(2),+(n-unit).toFixed(2)]
+  for(let i=2;i;i--){let j=pick(0,i);[options[i],options[j]]=[options[j],options[i]]}
+  list.push({path,lesson,ask,work,ans:n,hint,options,visual})
+ }
+ const groups=(n,m,topic)=>add(topic,[n+' baskets each hold '+m+' apples. How many apples in all?',n+' 個籃子，每個有 '+m+' 個蘋果。共有多少個蘋果？'],n+' × '+m,n*m,['Each basket holds the same number. Multiply the number of baskets by '+m+'.','每籃的數量相同。把籃子數目乘以 '+m+'。'])
+ const share=(n,m,topic)=>add(topic,['Share '+n*m+' books equally among '+m+' shelves. How many books go on each shelf?','把 '+n*m+' 本書平均分放在 '+m+' 層書架上。每層有多少本？'],n*m+' ÷ '+m,n,['What number times '+m+' makes '+n*m+'?','哪個數乘以 '+m+' 等於 '+n*m+'？'])
+ if(year<=2){
+ let a=year===1?pick(2,5):pick(14,38),b=year===1?pick(2,5):20+10-a%10+pick(0,3),c=year===1?pick(6,10):10*pick(5,8)+pick(0,3),d=year===1?pick(1,4):pick(15,19)
+ add(year===1?'first/add':'arithmetic/p2-carry',['Bear picks '+a+' flowers, then '+b+' more. How many in all?','棕熊先摘了 '+a+' 朵花，再摘 '+b+' 朵。共有多少朵？'],a+' + '+b,a+b,year===1?['Count the flowers in both groups.','把兩組花一起數。']:['Add the ones first. Every 10 ones make a ten.','先加個位，每 10 個一換成 1 個十。'],1,year===1?'🌼'.repeat(a)+' + '+'🌼'.repeat(b):'🌼')
+ add(year===1?'subtract/takeaway':'arithmetic/p2-borrow',['There are '+c+' books. Bear borrows '+d+'. How many are left?','共有 '+c+' 本書，棕熊借走了 '+d+' 本。還剩多少本？'],c+' − '+d,c-d,year===1?['Count back '+d+' steps from '+c+'.','從 '+c+' 開始倒數 '+d+' 步。']:['Exchange a ten for 10 ones before subtracting.','先把 1 個十換成 10 個一，再減。'])
+ if(year===1){let n=pick(2,5);add('groups/twos',[n+' pairs of apples. How many apples?','有 '+n+' 對蘋果。共有多少個蘋果？'],Array(n).fill(2).join(' + '),n*2,['Count in twos, once for each pair.','每對有兩個，試試兩個兩個地數。'],1,Array(n).fill('🍎🍎').join(' '))}
+ else groups(pick(3,8),pick(2,5),'multiply/p2-equalgroups')
+ }else if(year===3){
+ let a=pick(2,8),b=pick(3,8),c=pick(2,6)
+ add('mixed/p3-brackets',['Bear fills '+c+' boxes. Each has '+a+' red and '+b+' yellow flowers. How many flowers in all?','棕熊裝滿了 '+c+' 盒花。每盒有 '+a+' 朵紅花和 '+b+' 朵黃花。共有多少朵？'],'('+a+' + '+b+') × '+c,(a+b)*c,['Find the total in one box first.','先算出一盒有多少朵花。'])
+ share(pick(12,23),pick(2,4),'division/p3-shareplaces');groups(pick(12,29),pick(3,7),'multiply/p3-splitproduct')
+ }else if(year===4){
+ let a=pick(3,9),b=pick(3,8)
+ add('multiply/p4-tensproduct',['There are '+a+' rows of '+b*10+' flowers. How many flowers in all?','有 '+a+' 行花，每行有 '+b*10+' 朵。共有多少朵花？'],a+' × '+b*10,a*b*10,['Multiply '+a+' by '+b+', then multiply by 10.','先算 '+a+' × '+b+'，再乘以 10。'],10)
+ share(pick(11,24),pick(11,19),'division/p4-dividecolumns');groups(pick(12,26),pick(11,19),'multiply/p4-splitproduct')
+ }else if(year===5){
+ let a=pick(13,49)/10,b=pick(3,7),c=pick(2,5),d=pick(3,9),m=pick(2,4)
+ add('decimalproduct/p5-decwhole',['One jar holds '+a+' kg of honey. How many kilograms do '+b+' jars hold?','一罐有 '+a+' 公斤蜂蜜。'+b+' 罐共有多少公斤？'],a+' × '+b,a*b,['Multiply in tenths, then convert back to kilograms.','先用十分之一公斤作單位相乘，再換回公斤。'],.1)
+ add('product/p5-fractionof',['Bear reads 1/'+c+' of a '+c*d+' page book. How many pages is that?','一本書有 '+c*d+' 頁，棕熊讀了全書的 1/'+c+'。他讀了多少頁？'],c*d+' ÷ '+c,d,['Split the pages into '+c+' equal parts.','把總頁數平均分成 '+c+' 份。'])
+ add('product/p5-fractionof',['Bear picks '+m+'/'+(m+1)+' of '+(m+1)*d+' apples. How many does Bear pick?','共有 '+(m+1)*d+' 個蘋果，棕熊摘了其中的 '+m+'/'+(m+1)+'。他摘了多少個？'],(m+1)*d+' ÷ '+(m+1)+' × '+m,d*m,['Find one part first. Then take '+m+' parts.','先求一份，再求 '+m+' 份。'])
+ }else{
+ let a=pick(3,8),b=pick(2,7),c=pick(3,8),d=pick(2,8),m=pick(2,6)*20
+ add('percentuse/p6-percentamount',['Bear gives away '+a*10+'% of '+b*10+' jars. How many jars is that?','棕熊送出 '+b*10+' 罐蜂蜜的 '+a*10+'%。他送出了多少罐？'],b*10+' × '+a*10+'%',a*b,['Find 10% first, then multiply by '+a+'.','先求 10%，再乘以 '+a+'。'])
+ add('equations/p6-coefficients',['Each of '+c+' shelves has x books. There are '+c*d+' books in all. Find x.','每層有 x 本書，'+c+' 層共有 '+c*d+' 本。求 x。'],'x = '+c*d+' ÷ '+c,d,['Divide both sides of '+c+'x = '+c*d+' by '+c+'.','把 '+c+'x = '+c*d+' 的兩邊同除以 '+c+'。'])
+ add('percentuse/p6-percentincrease',['The harvest of '+m+' apples increases by 25%. What is the new total?','原本收成是 '+m+' 個蘋果，現在增加了 25%。新的總數是多少？'],m+' × 125%',m*1.25,['Add one quarter of the original harvest to the original amount.','把原數的四分之一加回原數。'],5)
+ }
+ return list
+}
+let cards=round()
+
+let fast=false,lastNear=-2;ui()
+$('#year').onchange=e=>{e.target.blur();stop();year=+e.target.value;won.clear();celebrate=0;cards=round();ui()}
+$('#quick').onclick=()=>{if(goal>=0){hideHint();Object.assign(P,{x:places[goal].x,y:places[goal].y,d:0});paint();openCard(goal)}}
+
+$('#lang').onclick=()=>{zh=!zh;ui()}
+$('#goal').onclick=()=>{if(goal<0)openCard(-2);else go(places[goal].x,places[goal].y)}
+$('#help').onclick=()=>openCard(-1)
+$('#action').onclick=()=>{let i=nearby();if(i>=0)openCard(i);else{fast=!fast;ui()}}
+function resetStick(){finger=null;stick=[0,0];$('#knob').style.transform='none'}
+function stop(){keys.clear();resetStick();route=[];P.moving=false}
+window.addEventListener('blur',stop)
+function openCard(i){
+stop();active=i;$('#lesson').hidden=true;$('#poses').hidden=i!==-1;let p=places[i],done=$('#done');$('#choices').replaceChildren();$('#msg').textContent='';done.hidden=false;done.textContent=T('Keep exploring','繼續探索');done.onclick=()=>dlg.close()
+if(i<0){
+$('h2').textContent=i===-1?T('How to play','玩法'):T('Honey picnic!','蜂蜜野餐！')
+$('#pic').textContent=i===-1?'':'🍯 🍯 🍯'
+$('#question').textContent=i===-1?T('Tap Play now to skip the walk, or follow the arrow and tap Play when you arrive. Solve three puzzles to collect honey.','按「立即挑戰」可跳過步行。也可按箭嘴步行到下一站，再按「挑戰」。解開三道題目，收集蜂蜜。'):T('You found all three jars. Bear is ready for a picnic!','你集齊三罐蜂蜜了！棕熊準備好去野餐了！')
+$('#msg').textContent=i===-1?T('Walk with the stick, tap the ground or use WASD. Shift runs. Space opens a stop. Changing year or reloading starts a fresh trail.','拖動搖桿、點地面或用方向鍵移動。Shift 跑步，空白鍵挑戰。轉換年級或重新載入後會重新開始。'):T('Explore freely or start a fresh trail.','繼續探索，或重新出發。')
+if(i===-2){let btn=document.createElement('button');btn.textContent=T('Play again','再玩一次');btn.onclick=()=>{won.clear();cards=round();Object.assign(P,{x:800,y:674,d:0});ui();dlg.close()};$('#choices').append(btn)}
+}else{
+$('h2').textContent=p.name[+zh];const card=cards[i]
+$('#pic').textContent=card.visual
+$('#question').textContent=card.ask[+zh]
+$('#lesson').href=link(year===1?'learn.html':'p'+year+'-learn.html',{path:card.path,lesson:card.lesson,stage:'learn'})
+$('#lesson').textContent=T('See a worked example ↗','看看例題 ↗')
+$('#lesson').target='_blank';$('#lesson').rel='noopener'
+let tries=0
+function finish(){done.hidden=false;$('#choices').replaceChildren();$('#pic').textContent='🐻 🍯';$('#question').textContent=card.work+' = '+card.ans;$('#msg').textContent=won.has(i)?T('You already found this jar.','你已收集了這罐蜂蜜。'):tries?T('You kept trying! Bear high five!','你堅持再試，和棕熊擊掌吧！'):[T('Sweet as honey!','甜得像蜜糖！'),T('Nice work!','做得好！'),T('You solved it!','你解開了！')][i];if(!won.has(i)){won.add(i);celebrate=1.8}ui();if(won.size===3){done.textContent=T('Picnic time!','去野餐！');done.onclick=()=>openCard(-2)}else{done.textContent=T('Next puzzle →','下一題 →');done.onclick=()=>{dlg.close();$('#quick').click()}}}
+if(won.has(i))finish();else{done.hidden=true;for(let v of card.options){let btn=document.createElement('button');btn.textContent=v;btn.onclick=()=>{if(v===card.ans)finish();else{tries++;$('#lesson').hidden=false;$('#msg').textContent=card.hint[+zh]}};$('#choices').append(btn)}}}
+if(!dlg.open)dlg.showModal()
+}
+$('#close').onclick=()=>dlg.close()
+const joy=$('#joy')
+function steer(e){let r=joy.getBoundingClientRect(),dx=e.clientX-r.left-r.width/2,dy=e.clientY-r.top-r.height/2,l=hyp(dx,dy),m=Math.min(l,r.width*.28);stick=l>7?[dx/l,dy/l]:[0,0];$('#knob').style.transform='translate('+stick[0]*m+'px,'+stick[1]*m+'px)'}
+joy.onpointerdown=e=>{if(finger!==null)return;finger=e.pointerId;joy.setPointerCapture(finger);route=[];hideHint();steer(e)}
+joy.onpointermove=e=>{if(e.pointerId===finger)steer(e)}
+joy.onlostpointercapture=joy.onpointerup=joy.onpointercancel=e=>{if(e.pointerId===finger)resetStick()}
+cv.onpointerdown=e=>{let x=X+e.clientX/scale,y=Y+e.clientY/scale;let i=places.findIndex(p=>Math.abs(x-p.x)<95&&y>p.y-290&&y<p.y+27);if(i===-1)go(x,y);else if(nearby()===i)openCard(i);else go(places[i].x,places[i].y)}
+window.onkeydown=e=>{if(e.target.tagName==='SELECT'||dlg.open||e.ctrlKey||e.metaKey||e.altKey)return;let k=e.key.toLowerCase();if(k===' '&&nearby()>=0&&document.activeElement.tagName!=='BUTTON'){e.preventDefault();openCard(nearby());return}if(['arrowdown','arrowleft','arrowright','arrowup','w','a','s','d','shift'].includes(k)){e.preventDefault();keys.add(k);route=[];hideHint();document.activeElement.blur()}}
+window.onkeyup=e=>keys.delete(e.key.toLowerCase())
+function move(dt){
+let has=(a,b)=>Number(keys.has(a)||keys.has(b)),dx=has('d','arrowright')-has('a','arrowleft')+stick[0],dy=has('s','arrowdown')-has('w','arrowup')+stick[1],speed=fast||keys.has('shift')?340:route.length?305:222
+if(route.length){dx=route[0][0]-P.x;dy=route[0][1]-P.y;if(hyp(dx,dy)<.01){route.shift();if(route.length)return move(dt);P.moving=false;return}}
+let dist=hyp(dx,dy);P.moving=false;if(dist>.1){P.d=(Math.round(Math.atan2(dx,dy)*4/pi)+8)%8;let step=route.length?Math.min(dist,dt*speed):dt*speed,x=P.x+dx/dist*step,y=P.y+dy/dist*step,ox=P.x,oy=P.y
+if(safe(x,y)){P.x=x;P.y=y}else if(safe(x,P.y))P.x=x;else if(safe(P.x,y))P.y=y
+let moved=hyp(ox-P.x,oy-P.y);P.moving=moved>.01;if(!P.moving)route=[];P.phase+=moved/10}
+if(lastNear!==nearby()){lastNear=nearby();ui()}
+}
+function paint(){
+X=clamp(P.x-width/scale/2,0,W-width/scale);Y=clamp(P.y-height/scale*(width>700?.70:.55),0,H-height/scale)
+g.setTransform(ratio*scale,0,0,ratio*scale,-X*ratio*scale,-Y*ratio*scale);g.lineCap=g.lineJoin='round'
+g.drawImage(map,X*2,Y*2,width*2/scale,height*2/scale,X,Y,width/scale,height/scale)
+for(let i=0;i<route.length;i+=2)oval(...route[i],4,3,'#fff5bc','#bc8748',1)
+if(route.length)oval(...route.at(-1),12,7,null,'white',3)
+for(let i=0;i<places.length;i++){let p=places[i];oval(p.x,p.y,35,16,'#fffbc749',won.has(i)?pine:'#fffadb',3)}
+let drawn=false
+function player(){at(P.x,P.y,1,()=>bear(P.d,P.phase,P.moving?1:0,quiet?0:clock,celebrate>0))}
+for(let o of items){if(o.x<X-145||o.x>X+width/scale+145||o.y<Y-40||o.y>Y+height/scale+230)continue
+if(!drawn&&o.y>P.y){player();drawn=true}
+g.globalAlpha=o.y>P.y&&o.y-P.y<135*o.k&&Math.abs(P.x-o.x)<70*o.k?.46:1;g.drawImage(o.tile,o.x-140*o.k,o.y-230*o.k,280*o.k,255*o.k);g.globalAlpha=1}
+if(!drawn)player()
+for(let [i,p] of places.entries()){
+let y=p.y-(i===2?205:i===1?285:265),label=(won.has(i)?'✓ ':'')+p.name[+zh];g.font='bold 17px system-ui';let w=g.measureText(label).width+26;rect(p.x-w/2,y-15,w,32,12,won.has(i)?'#d5ffb1':'#fff8d9',wood,2);g.textAlign='center';g.fillStyle=wood;g.fillText(label,p.x,y+6)
+if(!won.has(i)&&nearby()!==i){at(p.x,p.y-26+(quiet?0:Math.sin(clock*3)*4),1,()=>{rect(-13,-15,26,28,9,'#ffb321',wood,2);rect(-14,-19,28,7,3,'#d78143',wood,2);star(0,0,9,'#fff8b5')})}}
+if(celebrate>0&&!quiet)for(let j=0;j<12;j++)star(P.x+Math.cos(j*pi/6)*(95-30*celebrate),P.y-52+Math.sin(j*pi/6)*56-15*(1.8-celebrate),6,'#fff6a2')
+}
+let last=performance.now()
+function sheet(){g=$('#poses').getContext('2d');g.clearRect(0,0,640,310);for(let i=0;i<8;i++){let x=80+(i%4)*160,y=114+Math.floor(i/4)*154;at(x,y,1.04,()=>bear(i,clock*9,quiet?0:1,clock));g.fillStyle=pine;g.textAlign='center';g.font='bold 23px system-ui';g.fillText(['↓','↘','→','↗','↑','↖','←','↙'][i],x,y+30)}g=view}
+function frame(t){let dt=Math.min(.24,(t-last)/1000);last=t;if(!dlg.open){clock+=dt;celebrate=Math.max(0,celebrate-dt);for(let left=dt;left>0;left-=.025)move(Math.min(.025,left));paint()}else if(active===-1){clock+=dt;sheet()}requestAnimationFrame(frame)}
+paint();requestAnimationFrame(frame)
+</script></html>
