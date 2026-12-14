@@ -125,6 +125,33 @@ dialog:has(.handsField) h2{font-size:18px;margin:8px 0 16px}
 .other9{display:block}.ticket9{line-height:1.35}#world .built9 canvas{width:100%}
 @media(max-height:750px){#world .dial9{width:17dvh}.ticket9{font-size:13px;padding:4px 1px}}
 
+#world .rooms10{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;text-align:left;margin:7px 0}
+#world .house10{margin-top:7px;cursor:grab;touch-action:none}
+#world .house10:active{cursor:grabbing}
+#world .rooms10 label,#world .tools10 label{font-size:13px;color:#275b4e}
+#world .rooms10 select,#world .tools10 select{display:block;width:100%;min-width:0;font-size:16px;font-weight:600;height:43px;padding:4px;border-radius:11px;color:#1f5342;border:2px solid #b8d8c4;background:#fff}
+#world .tabs10{display:flex;gap:4px;margin:7px 0}
+#world .tabs10 button,#world .tools10 .grid button{min-height:44px;flex:1;border-radius:12px;box-shadow:none;font-size:14px;padding:4px 2px;color:#254433;border:1px solid #adcdb5}
+#world .tabs10 button[aria-pressed=true]{background:#226655;color:white}
+#world .tools10{padding:7px 9px;background:#e1f2e4;border-radius:14px;font-size:14px}
+#world .tools10 .tabs10 button{font-size:19px}
+#world .note10{font-size:14px;line-height:1.35;margin-top:7px;color:#205444;min-height:20px}
+dialog:has(.house10,.note10) h2{margin:6px 0 15px;font-size:19px}
+dialog canvas.petPop10{position:absolute!important;display:block!important;left:1px;width:68px;height:auto;pointer-events:none;z-index:3}
+@media(max-height:720px){#world .rooms10 select{height:39px}#world .house10{max-height:27dvh;width:auto;max-width:100%;margin:3px auto}}
+
+#world .guest10{display:flex;align-items:center;justify-content:space-between;gap:6px}
+#world .guest10 select{padding:4px 6px;height:42px;border-radius:10px;background:white;color:#255449;font:600 16px system-ui;max-width:160px;border:2px solid #a7cbb6}
+#world .roomPick button{font-size:21px}
+#world .roomPick{clear:both}
+#world .house10{margin-top:5px}
+#world .house10~.note10{min-height:36px}
+#world .tools10 .tabs10{margin-bottom:0}
+@media(max-height:770px){dialog:has(.house10){padding:10px;max-height:98dvh}#world .house10~.note10{font-size:13px}#world .tabs10{margin:4px 0}}
+
+dialog #world:not([hidden])~canvas.petPop10{display:block!important}
+dialog canvas.petPop10{width:54px;left:1px;background:#fff9e5;border-radius:22px}
+
 </style>
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -617,6 +644,7 @@ function drawFrom(kind,type,a){
  return lastPick[kind]=bags[k].pop()
 }
 function cheer(type,target){
+ if(type)petPop10()
  const words=T([['Take another look.','Try a smaller step.','Let’s check together.'],['You cracked it!','Nice thinking!','One more jar!'],['You tried again and solved it!','High five for sticking with it!','You found a new way through!']],
  [['再看一看吧！','試試分開幾步做。','一起來看看吧！'],['解開了！','想得好！','又收集了一罐！'],['你再試一次，成功了！','你堅持到底，擊掌！','你沒有放棄，做到了！']])
  if(target)words[1][2]=T('Great work!','做得好！')
@@ -932,51 +960,165 @@ function homeNote(){
  let n=oakLevel(),count=yearTotals.reduce((a,b)=>a+b,0)
  return n===5?T('Treehouse complete!','樹屋建好了！'):(T('Next: ','下一項：')+builds()[n+1]+' · '+count+'/'+milestones[n+1]+T(' lessons',' 課'))
 }
+const roomTitles=()=>T(['Bedroom','Kitchen','Library','Aquarium','Garden'],['睡房','廚房','圖書館','水族館','花園'])
+const roomIcons=['🛏️','🍳','📚','🐠','🌷']
+const pieceNames=()=>[...T(['Bed','Cooker','Bookcase','Fish tank','Planter'],['睡床','煮食爐','書架','魚缸','花槽']),...T(['Stool','Rug','Side table'],['凳子','地毯','小桌子'])]
+function piece10(type,colour){
+ oval(0,-3,type<5?62:type===6?65:type===7?41:20,9,'#55362433')
+ if(type===6){oval(0,-13,63,16,colour,cream,3);oval(0,-13,52,11,null,cream,2);return}
+ for(let d of [-1,1])rect(d*(type<5?48:type===7?28:12)-3,-21,7,21,3,wood)
+ if(type===0){
+ rect(-60,-58,120,48,9,wood);rect(-54,-51,108,30,9,'#fffcde');rect(-61,-34,122,27,9,colour,wood,3)
+ for(let j=-2;j<=2;j++)star(j*23,-21,7,cream)
+ }else if(type===1){
+ rect(-58,-47,116,42,5,colour,wood,3);rect(-28,-34,56,25,4,'#403d47',cream,2)
+ for(let d of [-1,1])oval(d*41,-28,5,5,cream,wood)
+ rect(-62,-50,124,8,3,cream,wood,2)
+ rect(-42,-72,44,22,8,'#e86a43',wood,2);line(-46,-71,6,-71,wood,4);oval(-20,-76,6,4,wood)
+ for(let j=0;j<3;j++)oval(20+j*12,-55,7,8,j===0?'#7fb747':'#fa9144',wood,1)
+ }else if(type===2){
+ rect(-58,-81,116,76,5,'#87523d',wood,3)
+ for(let row=0;row<2;row++){
+ for(let j=0;j<9;j++){let h=18+(j*5+row*7)%14,x=-51+j*11,y=-11-row*35;rect(x,y-h,10,h,2,[colour,'#ffc658','#7cdede','#f47355'][(j+row)%4]);line(x+2,y-6,x+7,y-6,cream,2)}
+ rect(-59,-12-row*35,118,6,2,'#f1b365',wood,1)}
+ }else if(type===3){
+ rect(-58,-75,116,69,8,grad(-75,70,'#b3fbff','#249ac7'),wood,3)
+ for(let j=0;j<9;j++)oval(-47+j*12,-13,7,5,j%2?cream:colour)
+ for(let j=-1;j<2;j++)at(j*33,-51+(j+1)%2*19,1,()=>{path('M-6 0L-15 -7V7Z',cream,wood,1);oval(0,0,11,7,j?'#ff9647':'#ffe479',wood,1);oval(5,-2,2,2,wood);oval(9,-12,2,2,'white')})
+ rect(-61,-80,122,8,3,colour,wood,2)
+ }else if(type===4){
+ for(let j=-2;j<3;j++){let x=j*23,y=-51-(j%2)*12;line(x,y,x,-20,pine,4);oval(x+5,y+13,8,4,pine,null,1,-.6);for(let k=0;k<5;k++)oval(x+7*Math.cos(k*TAU/5),y+7*Math.sin(k*TAU/5),6,6,j%2?'#ff8cad':'#fff0a4');oval(x,y,5,5,'#de7431')}
+ rect(-57,-30,114,24,5,colour,wood,3);rect(-60,-33,120,8,3,cream,wood,2)
+ }else{
+ rect(type===5?-19:-39,-29,type===5?38:78,15,6,colour,wood,3)
+ if(type===7){rect(-11,-45,22,16,4,cream,wood,2);oval(0,-44,10,3,'#955736');oval(14,-38,4,4,null,wood,2)}
+ }
+}
+function pick10(parent,label,options,value,onchange,lock=()=>false){
+ let wrap=el('label',parent,label),s=el('select',wrap)
+ options.forEach((name,i)=>{let op=new Option(name,i);op.disabled=lock(i);s.add(op)})
+ s.value=value;s.onchange=()=>onchange(+s.value);return s
+}
 function room(){
  syncVillage();visit(0);page(T('My treehouse','我的樹屋'))
  let n=oakLevel(),look=state.interiors?.[buddy],picks=[0,1,2].map(i=>Number.isInteger(look?.[i])&&look[i]>=0&&look[i]<=n?look[i]:0)
- const scene=el('div')
- const note=el('p',panel,'🌳 '+homeNote());note.className='stat'
- const status=el('small');status.setAttribute('role','status')
- function refresh(){
- scene.replaceChildren()
- status.textContent=!saved?T('Could not save. Keep this page open.','無法儲存，請保持此頁開啟。'):T('Room for ','房間屬於 ')+nameOf(buddy)+T(' · Saves here automatically',' · 自動儲存在此裝置')
- art(scene,320,166,()=>{
- let [a,b,c]=picks,wall=themes[a],rug=themes[b][4],bed=themes[c][5]
- rect(0,0,320,166,0,wall[2]);for(let i=0;i<320;i+=16)line(i,0,i,108,wall[3],3)
- if(a===5)for(let i=0;i<19;i++)star(9+i*17,10+(i*19)%86,3,cream)
- rect(0,104,320,70,0,'#d79963');for(let y=106;y<166;y+=19)line(0,y,320,y,'#b6754c',2)
- line(0,103,320,103,wood,5)
- rect(14,10,84,78,10,a===5?'#6272b0':'#91def4',wood,4);oval(31,28,10,10,'#ffeb84')
- oval(56,75,40,11,'#82bc62');at(57,81,.46,()=>{tree(1);oak(n)})
- rect(10,84,92,7,3,cream,wood,2)
- oval(150,142,94,21,rug,cream,3);oval(150,142,82,16,null,cream,1)
- for(let x of [196,287])rect(x,116,11,21,3,wood)
- rect(193,58,110,69,10,wood);rect(198,66,99,40,10,'#ffecd1');rect(185,85,125,41,12,bed,wood,3)
- for(let i=0;i<4;i++)star(201+i*30,105,9,cream)
- for(let j=2;j<6;j++)if(hasPrize(j)){
- let x=206+(j-2)*26
- oval(x,78,10,10,'#fff7d4',wood,1)
- g.save();g.textAlign='center';g.font='14px system-ui';g.fillText(trips6[j][0],x,83);g.restore()
+ const house=(state.homes10??={})[buddy]??={rooms:{},guest:-1,which:0}
+ let which=house.which,conf,selected=0,tab=0,drag=null
+ let header=el('div');header.className='tabs10 roomPick'
+ let guestRow=el('div');guestRow.className='guest10'
+ let title=el('strong',guestRow,roomTitles()[which])
+ roomIcons.forEach((icon,v)=>{let b=button(icon,()=>{which=house.which=v;selected=0;load();save();title.textContent=roomTitles()[which];Array.from(header.children).forEach((z,k)=>z.setAttribute('aria-pressed',k===which));tools10();redraw()},header,0,which===v);b.ariaLabel=roomTitles()[v];b.title=roomTitles()[v]})
+ let guests=[-1,...Array.from({length:10},(_,i)=>i).filter(i=>i!==buddy)]
+ pick10(guestRow,'',guests.map(j=>j<0?T('Invite a buddy','邀請伙伴'):T('Guest · ','訪客 · ')+nameOf(j)),Math.max(0,guests.indexOf(house.guest)),v=>{house.guest=guests[v];save();redraw()}).ariaLabel=T('Invite a buddy','邀請伙伴')
+ function load(){conf=house.rooms[which]??={floor:which===4?2:0,win:0,wall:picks[0],pos:[[5,0],[0,2],[2,3],[0,0]]}}
+ load()
+ const canvas=art(panel,360,234,()=>{});canvas.className='house10'
+ let status=el('div');status.className='note10';status.setAttribute('role','status')
+ let tabs=el('div');tabs.className='tabs10'
+ let tools=el('div');tools.className='tools10'
+ const types=()=>[which,5,6,7],widths=[3,1,3,2]
+ function bounds(j){let [x,y]=conf.pos[j];return [12+x*42+widths[j]*21,130+y*32]}
+ function feedback(text){status.textContent=saved?text:T('Could not save. Keep this page open.','無法儲存，請保持此頁開啟。')}
+ function redraw(){
+ let old=g;g=canvas.getContext('2d');g.save()
+ try{
+ let wall=themes[which===0?picks[0]:conf.wall]||themes[0],night=wall===themes[5]
+ rect(0,0,360,234,0,wall[2])
+ for(let x=0;x<360;x+=18)line(x,0,x,110,wall[3],4)
+ if(which===1){for(let y=15;y<=100;y+=18)line(0,y,360,y,'#ffffff66',2)}
+ if(which===2){for(let j=0;j<11;j++)rect(110+j*11,88-j%3*4,10,15+j%3*4,2,['#7ab1bf','#d68258','#ebbb49'][j%3],wood,1)}
+ if(which===3){rect(0,0,360,103,0,'#55d4f049');for(let j=0;j<19;j++)oval(10+(j*41)%340,5+(j*19)%90,3+j%5,3+j%5,'#efffff40','#ffffffaa',1.3)}
+ if(which===4){rect(0,0,360,103,0,'#8be3ff52');for(let j=0;j<19;j++){oval(j*21,95,23,13,j%2?'#69ad64':'#43885c');oval(j*21,91,4,4,j%2?'#ffe8a0':'#ff8eab')}}
+ if(night)for(let j=0;j<19;j++)star(j*21,10+j*19%80,3,cream)
+ rect(0,103,360,131,0,['#e4b27a','#bfe3de','#a5d776'][conf.floor])
+ for(let y=102;y<=234;y+=32)line(0,y,360,y,'#69352136',2)
+ for(let x=12;x<=348;x+=42)line(x,103,x,234,'#69352126',1.6)
+ line(0,103,360,103,wood,5)
+ g.save();g.beginPath();g.roundRect(16,10,86,78,[10,39,3][conf.win]);fill(night?'#46578e':'#98e4f4',wood,5);g.clip()
+ oval(36,32,11,11,cream);oval(58,87,64,24,'#79b961');at(62,81,.45,()=>{tree(1);oak(n)})
+ if(conf.win===2){line(59,8,59,88,wood,4);line(16,48,102,48,wood,4)}
+ g.restore()
+ rect(112,35,133,6,3,'#ba7c43',wood,2)
+ g.textAlign='center';g.font='21px system-ui'
+ let stamps=trips6.map((t,j)=>hasPrize(j)?t[0]:'').filter(Boolean)
+ stamps.forEach((x,j)=>g.fillText(x,123+j*22,32))
+ if(!stamps.length){
+ g.fillStyle=wood;g.font='21px system-ui';g.fillText(['⭐','🥖','📖','🐚','🌻'][which],178,30)
  }
- at(135,143,.84,()=>bear(0,0,0,1))
- for(let i of state.decor){g.font='31px system-ui';g.fillText(['🧸','🌙','🖼️','🪴'][i],[183,253,168,14][i],[157,44,43,135][i])}
- })
+ let medals=[...Object.values(state.hands||{}),...Object.values(state.fairs||{})].filter(v=>v.won||v.badge).length
+ if(medals){rect(260,10,82,33,9,cream,wood,2);g.font='bold 17px system-ui';g.fillStyle=wood;g.fillText('🏅 × '+medals,301,33)}
+ for(let j of state.decor){g.font='23px system-ui';g.fillText(['🧸','🌙','🖼️','🪴'][j],[124,204,178,151][j],77)}
+ const drawPiece=j=>{
+ let [x,y]=bounds(j)
+ if(drag?.j===j&&drag.moved){x=drag.x;y=drag.y}
+ at(x,y,1,()=>piece10(types()[j],themes[j===2?picks[1]:picks[2]][j===2?4:5]))
+ if((tab===0||tab===3)&&selected===j){g.setLineDash([5,4]);rect(x-widths[j]*21+1,y-29,widths[j]*42-2,29,5,null,'#104f65',2.5);g.setLineDash([])}
  }
- refresh()
- const controls=el('div');controls.className='design'
- for(let k=0;k<3;k++){
- let label=el('label',controls,[T('Walls','牆壁'),T('Rug','地毯'),T('Bed','睡床')][k]),s=el('select',label)
- themes.forEach((t,i)=>{let opt=new Option(t[+zh]+(i>n?' 🔒 '+milestones[i]+T(' lessons',' 課'):''),i);opt.disabled=i>n;s.add(opt)})
- s.value=picks[k];s.onchange=()=>{if(+s.value>n)return;picks[k]=+s.value;(state.interiors??={})[buddy]=picks.slice();save();refresh()}
+ drawPiece(2)
+ let things=[0,1,3].map(j=>[bounds(j)[1],()=>drawPiece(j)])
+ things.push([184,()=>at(154,184,.73,()=>bear(0,0,0,1))])
+ if(house.guest>=0)things.push([185,()=>at(225,185,.68,()=>bear(7,0,0,1,false,house.guest))])
+ let pet=companion();if(pet>=0)things.push([186,()=>at(96,151,.9,()=>petPic(pet,ranks(bond(pet))))])
+ things.sort((a,b)=>a[0]-b[0]).forEach(v=>v[1]())
+ }finally{g.restore();g=old}
  }
- let box=grid();stuff().forEach(([label,cost],i)=>{
- const b=button(label,()=>{state.decor=state.decor.includes(i)?state.decor.filter(j=>j!==i):[...state.decor,i];b.setAttribute('aria-pressed',state.decor.includes(i));save();refresh()},box,cost,state.decor.includes(i))
- if(b.disabled)b.querySelector('small').textContent='🍯 '+state.total+'/'+cost
- })
- el('p',panel,T('Finish one level per lesson to build. All years count. Honey unlocks shared decorations.','每課完成一個級別即可建樹屋，各年級都計算。蜂蜜可解鎖共用擺設。')).className='mini'
- button('✦ '+grade()+T(' missions','任務'),board).className='go';back()
+ function move10(x,y){
+ let j=selected,a=widths[j]
+ if(x<0||x+a>8||y<0||y>3){feedback(T('That piece needs '+a+' squares across. Stay on the floor.','這件家具橫佔 '+a+' 格，請放在地板內。'));redraw();return}
+ if(j!==2&&((y===2&&x<6&&x+a>2)||conf.pos.some(([u,v],k)=>j!==k&&k!==2&&v===y&&x<u+widths[k]&&u<x+a))){feedback(T('That spot is taken. Try another square.','這裏已有物件，試試另一格。'));redraw();return}
+ conf.pos[j]=[x,y];save();redraw();feedback(pieceNames()[types()[j]]+T(' · column ',' · 第 ')+(x+1)+T(', row ',' 欄，第 ')+(y+1)+T(' · Saved',' 行 · 已儲存'))
+ }
+ function local(e){let b=canvas.getBoundingClientRect();return [(e.clientX-b.left)*360/b.width,(e.clientY-b.top)*234/b.height]}
+ canvas.onpointerdown=e=>{
+ if(tab!==0||drag||e.button!==0)return
+ let [x,y]=local(e),j=[0,1,3,2].sort((a,b)=>a===2?1:b===2?-1:bounds(b)[1]-bounds(a)[1]).find(k=>{let [u,v]=bounds(k);return Math.abs(u-x)<=widths[k]*21&&y<=v+2&&y>=v-[which===0?58:76,30,30,45][k]})
+ if(j===undefined)return
+ selected=j;let [u,v]=bounds(j);drag={j,x:u,y:v,dx:u-x,dy:v-y,id:e.pointerId};canvas.setPointerCapture(e.pointerId);tools10();redraw()
+ }
+ canvas.onpointermove=e=>{if(e.pointerId!==drag?.id)return;let [x,y]=local(e);drag.x=x+drag.dx;drag.y=y+drag.dy;drag.moved=true;redraw()}
+ canvas.onpointerup=e=>{if(e.pointerId!==drag?.id)return;let a=drag;drag=null;if(a.moved)move10(Math.round((a.x-12-widths[selected]*21)/42),Math.round((a.y-130)/32));else redraw()}
+ canvas.onpointercancel=canvas.onlostpointercapture=e=>{if(e.pointerId===drag?.id){drag=null;redraw()}}
+ function tools10(){
+ tools.replaceChildren();canvas.style.touchAction=tab===0?'none':'auto'
+ Array.from(tabs.children).forEach((b,j)=>b.setAttribute('aria-pressed',tab===j))
+ if(tab===0){
+ feedback(T('Drag furniture or choose a piece and use the arrows.','拖動家具，或選擇家具後按箭嘴移動。'))
+ pick10(tools,T('Move','移動'),types().map((k,j)=>pieceNames()[k]+' · '+widths[j]+T(j===1?' square':' squares',' 格')),selected,v=>{selected=v;redraw()})
+ let row=el('div',tools);row.className='tabs10'
+ ;[[0,-1,'↑'],[-1,0,'←'],[1,0,'→'],[0,1,'↓']].forEach(([dx,dy,str])=>button(str,()=>{let [x,y]=conf.pos[selected];move10(x+dx,y+dy)},row))
+ }else if(tab===1){
+ feedback(homeNote())
+ let group=el('div',tools);group.className='rooms10'
+ for(let j=0;j<3;j++){
+ let label=[T('Wallpaper','牆紙'),T('Rug','地毯'),T('Furniture','家具')][j]
+ pick10(group,label,themes.map((t,k)=>t[+zh]+(k>n?' 🔒 '+milestones[k]+T(k===1?' lesson':' lessons',' 課'):'')),j===0&&which?conf.wall:picks[j],v=>{if(j===0&&which)conf.wall=v;else{picks[j]=v;(state.interiors??={})[buddy]=picks.slice()}save();redraw()},k=>k>n)
+ }
+ pick10(group,T('Floor','地板'),T(['Wood','Tiles','Grass'],['木板','地磚','草地']),conf.floor,v=>{conf.floor=v;save();redraw()})
+ pick10(group,T('Window','窗戶'),T(['Classic','Round','Panes'],['經典','圓窗','格子窗']),conf.win,v=>{conf.win=v;save();redraw()})
+ el('small',tools,T('Rug and furniture colours apply across your rooms.','地毯及家具顏色適用於你的所有房間。'))
+ }else if(tab===2){
+ feedback(T('Shared decorations · Honey is never spent.','共用擺設 · 不會扣減蜂蜜。'))
+ let box=el('div',tools);box.className='grid'
+ stuff().forEach(([label,cost],j)=>{let b=button(label,()=>{state.decor=state.decor.includes(j)?state.decor.filter(v=>v!==j):[...state.decor,j];save();redraw();tools10()},box,cost,state.decor.includes(j));if(b.disabled)b.querySelector('small').textContent='🍯 '+state.total+'/'+cost})
+ button(T('See passport','探險護照'),tripHub,tools).className='bonus'
+ }else{
+ feedback(T('Each floor square is 50 cm wide.','每格地板闊 50 厘米。'))
+ let q=el('div',tools),box=el('div',tools);box.className='tabs10'
+ let j=selected,tries=0
+ let multiplier=year<=2?1:year<=4?50:.5,goal=widths[j]*multiplier
+ q.textContent=pieceNames()[types()[j]]+' · '+(year<=2?T('How many squares across?','橫佔多少格？'):year>=5?T('How wide in metres?','闊多少米？'):T('How wide in cm?','闊多少厘米？'))
+ for(let v of [1,2,3]){let ans=v*multiplier;button(String(ans),()=>{if(ans!==goal){tries++;feedback(cheer(0,canvas)+' '+T('Count the squares under the piece.','數數家具下的格子。'));return}
+ feedback(cheer(tries?2:1,canvas)+' '+widths[j]+' × 50 = '+widths[j]*50+' cm'+(year>=5?' = '+goal+' m':''));box.replaceChildren();button(T('Next piece','下一件'),()=>{selected=(selected+1)%4;tools10();redraw()},box)},box)}
+ }
+ }
+ ;[T('Move','移動'),T('Style','設計'),T('Decor','擺設'),T('Measure','量度')].forEach((name,j)=>button(name,()=>{tab=j;tools10();redraw()},tabs))
+ tools10();redraw()
+ let links=grid()
+ button('🐾 '+T('Pets','寵物'),()=>companion()<0?pets():petDetails(companion()),links)
+ button(grade()+T(' missions','任務'),board,links)
+ back()
 }
+
 
 function forest(){
  page(T('Secret forest','秘密森林'))
@@ -1535,7 +1677,91 @@ function companion(){
  let i=state.pets?.[buddy]
  return Number.isInteger(i)&&i>=0&&i<10&&bond(i)?i:-1
 }
-function petPic(i,level,t=0,face=0){
+const stages10=[0,1,3,6,10]
+function stage10(i){return stages10.filter(n=>bond(i)>=n).length-1}
+function stageName10(n){return T(['Egg','Baby','Junior','Adult','Magical'],['蛋','寶寶','幼年','成年','魔法'])[n]}
+function petPic(i,level,t=0,face=0,mood=''){
+ const stage=stage10(i),colour=petBook[i][2]
+ g.save()
+ if(!stage){
+ oval(0,0,15,19,'#fffae2',wood,2);oval(-5,-9,4,5,colour);oval(7,-1,5,4,colour);oval(-4,9,6,4,colour)
+ path('M-13 -2L-8 2L-3 -2L3 2L7 -1L13 2',null,'#e1a253',2);g.restore();return
+ }
+ if(stage===1)g.scale(.82,.82)
+ if(stage===4){
+ oval(0,-3,34,28,'#fff4a96b')
+ for(let d of [-1,1])at(0,0,1,()=>{g.scale(d,1)
+ path('M9 4Q24 0 33 -21L31 -4L38 -9Q35 11 12 14Z',i%2?'#a4edff':'#ffccf6','#8261b8',1.3)
+ star(30,-20+Math.sin(t*5)*3,5,'#fff9b9');star(25,13,4,'#fff')})
+ }
+ if(stage>=3)oval(0,7,21,11,'#ffc961',wood,1.5)
+ basePet10(i,level,t,face,mood)
+ if(stage===4){oval(0,-18,4,4,'#55ebe7','#5265ad',1);star(0,-18,3,'white')}
+ g.restore()
+}
+function petPop10(){
+ let i=companion()
+ if(i<0||!dlg.open)return
+ dlg.querySelector('.petPop10')?.remove()
+ let badge=art(dlg,82,62,()=>{at(41,36,1,()=>petPic(i,ranks(bond(i)),0,0,'yay'));star(9,10,7,'#ffc642');star(72,16,6,'#ff9837')})
+ badge.className='petPop10';badge.style.top=(dlg.scrollTop+4)+'px'
+ if(lively())badge.animate([{transform:'translateY(7px) scale(.7)'},{transform:'translateY(-4px) scale(1.04)'},{transform:'translateY(0)'}],550)
+ setTimeout(()=>badge.remove(),1400)
+}
+function petCare10(i){
+ const stage=stage10(i),lv=ranks(bond(i)),next=stages10[stage+1]
+ const canvas=art(panel,320,140,()=>{})
+ let note=el('div');note.className='note10';note.setAttribute('role','status')
+ let intro=stageName10(stage)+' · '+(next?T('Help '+nameOf(i)+' '+(next-bond(i))+' more time'+(next-bond(i)===1?'':'s')+' for '+stageName10(stage+1)+'.','再幫'+nameOf(i)+' '+(next-bond(i))+' 次，成長至'+stageName10(stage+1)+'。'):T('All stages unlocked!','已解鎖所有階段！'))
+ note.textContent=intro
+ let action='',since=0,token=0
+ function draw(t){
+ if(!canvas.isConnected||!dlg.open)return
+ const old=g;g=canvas.getContext('2d');g.save()
+ try{
+ let nap=action==='nap',eat=action==='eat',play=action==='play',trick=action==='trick',p=Math.min(1,t/1.9)
+ land()
+ if(nap){rect(0,0,320,140,0,'#202962ab');oval(266,25,16,16,'#fffad6');oval(274,18,14,14,'#5f6994');for(let k=0;k<9;k++)star(18+k*28,10+(k*23)%42,4,cream)}
+ at(66,126,.92,()=>bear(1,0,0,quiet?1:t,play&&lively(),buddy))
+ oval(211,120,76,13,'#f89c87',cream,3)
+ let x=207+(play?Math.sin(p*4*pi)*34:0),y=nap?88:eat?72+12*Math.abs(Math.sin(p*3*pi)):66-(play||trick?18*Math.abs(Math.sin(p*3*pi)):0)
+ at(x,y,1.92,()=>{
+ if(trick)g.rotate(TAU*p*(i%2?1:-1))
+ if(nap)g.rotate(-.25)
+ petPic(i,lv,nap?0:t,-1,nap?'nap':play||trick?'yay':eat?'eat':'')
+ })
+ if(!stage)for(let k=0;k<4;k++)oval(207+(k-1.5)*17,111,15,6,'#efbc6a',wood,1.3)
+ if(play){let bx=143+125*p,by=109-39*Math.abs(Math.sin(p*3*pi));oval(bx,by,13,13,'#ff6752',wood,2);star(bx,by,8,cream)}
+ if(eat){oval(207,116,35,10,'#419eae',wood,2);for(let k=0;k<3-Math.floor(p*2);k++){oval(191+k*15,107,9,8,'#e96747',wood,1);oval(194+k*15,98,5,3,pine)}}
+ if(nap){g.font='bold 20px system-ui';g.fillStyle='white';g.fillText('Z z z',194,29)}
+ if(trick)for(let k=0;k<10;k++)star(206+86*Math.cos(k*TAU/10+p),70+59*Math.sin(k*TAU/10+p),7,k%2?cream:'#ffab38')
+ }finally{g.restore();g=old}
+ }
+ draw(0)
+ if(!stage)return
+ const row=el('div');row.className='tabs10'
+ const actions=['eat','play','nap','trick']
+ const texts=T([['Crunch, crunch!','What a tasty snack!'],['Catch it!','Another bounce!'],['Sweet dreams.','Time for a little snooze.'],['What a spin!','A starry twirl!']],[['咔嚓咔嚓！','點心真美味！'],['接球吧！','再彈一次！'],['做個好夢！','小睡一會。'],['轉個圈！','星光旋轉！']])
+ actions.forEach((act,j)=>{
+ let b=button(T(['Feed','Play','Nap','Trick'],['餵食','玩球','小睡','表演'])[j],()=>{
+ action=act;let id=++token;since=performance.now()
+ note.textContent=drawFrom('care10',j,texts[j])
+ const tick=now=>{
+ if(id!==token||!canvas.isConnected||!dlg.open)return
+ let t=(now-since)/1000
+ if(t>=2.4){action='';note.textContent=intro;draw(0);return}
+ draw(lively()?Math.min(t,1.9):1.9)
+ if(lively())requestAnimationFrame(tick)
+ else setTimeout(()=>tick(performance.now()),2450)
+ }
+ tick(since)
+ },row)
+ if(j===3&&stage<2){b.disabled=true;b.textContent='🔒 '+T('Junior','幼年')}
+ })
+}
+
+
+function basePet10(i,level,t=0,face=0,mood=''){
  const [, ,fur,trim]=petBook[i],ink='#55392f',wing=Math.sin(t*11),bird=[0,3,7].includes(i)
  for(let d of [-1,1]){
  g.save();g.scale(d,1)
@@ -1565,10 +1791,10 @@ function petPic(i,level,t=0,face=0){
  g.save();g.translate(face*2,0)
  for(let d of [-1,1]){
  oval(10*d,3,3,1.7,'#fa9076')
- if(t&&t%4<.12)line(6*d-2,-2,6*d+2,-2,ink,2)
+ if(mood==='yay')path('M'+(6*d-3)+' -1q3 -6 6 0',null,ink,2);else if(mood==='nap'||t&&t%4<.12)line(6*d-2,-2,6*d+2,-2,ink,2)
  else{oval(d*6,-2,2.6,3.5,'#352537');oval(d*6-.7,-3.4,1,1,'white')}
  }
- if(bird)path('M-4 1L0 -1L4 1L0 5Z','#ff9635',ink,1.2)
+ if(mood==='eat')oval(0,3,2.5,2.5,ink);else if(bird)path('M-4 1L0 -1L4 1L0 5Z','#ff9635',ink,1.2)
  else path('M-3 2Q0 6 3 2',null,ink,1.6)
  g.restore()
  if(level>=3){path('M-9 -14L-11 -24L-4 -20L0 -28L5 -20L11 -24L9 -14Z','#ffd34c',ink,1.7);oval(0,-18,2.5,2.5,'#ed6251')}
@@ -1600,9 +1826,9 @@ function friendLine(i){
 }
 function petButton(i,fresh=false){
  const n=bond(i)
- let text=fresh&&n===1?T('New pet! ','新寵物！')+petName(i):fresh&&n===3?petName(i)+T(' got a scarf!','得到頸巾！'):fresh&&n===6?petName(i)+T(' got a crown!','得到皇冠！'):nameOf(i)+' · '+friendLine(i)
+ let text=fresh&&n===10?petName(i)+T(' turned magical!','變成魔法寵物了！'):fresh&&n===1?T('New pet! ','新寵物！')+petName(i):fresh&&n===3?petName(i)+T(' got a scarf!','得到頸巾！'):fresh&&n===6?petName(i)+T(' got a crown!','得到皇冠！'):nameOf(i)+' · '+friendLine(i)
  const b=button('🐾 '+text+' →',()=>petDetails(i));b.className='bonus'
- if(fresh&&[1,3,6].includes(n)){
+ if(fresh&&[1,3,6,10].includes(n)){
  b.style.background='#cdf3c3'
  if(!quiet)b.animate([{transform:'scale(.94)'},{transform:'scale(1.025)'},{transform:'scale(1)'}],420)
  }
@@ -1612,13 +1838,13 @@ function pets(){
  let n=petBook.filter((_,i)=>bond(i)).length,current=companion()
  el('p',panel,n+'/10 · '+nameOf(buddy)+(current<0?T(' is exploring solo','正在獨自探索'):T(' with ','和')+petName(current))).className='stat'
  if(current>=0)button(T('Let my pet rest','讓寵物休息'),()=>choosePet(-1)).className='bonus'
- el('p',panel,T('Pick a friend. Help once for a pet, 3 times for a scarf and 6 for a crown.','選一位朋友。幫忙 1 次得寵物，3 次得頸巾，6 次得皇冠。')).className='mini'
+ el('p',panel,T('Help a friend 1, 3, 6 and 10 times to grow their pet. No daily care needed.','幫朋友 1、3、6、10 次，寵物就會成長。不用每天照顧。')).className='mini'
  let list=grid();list.classList.add('petList')
  petBook.forEach((p,i)=>{
  let l=ranks(bond(i)),b=button('',()=>petDetails(i),list,0,current===i)
  art(b,135,58,()=>{rect(0,0,135,58,12,l?'#d6f2d9':'#ede7d8');at(34,56,.5,()=>bear(0,0,0,1,false,i));at(95,34,1,()=>petPic(i,l))})
  el('span',b,nameOf(i)+' '+(l?'♥'.repeat(l):'♡'))
- el('small',b,(l?'':'🔒 ')+petName(i))
+ el('small',b,stageName10(stage10(i))+' · '+petName(i))
  })
  back()
 }
@@ -1632,12 +1858,13 @@ function choosePet(i){
 function petDetails(i){
  syncVillage();page(petName(i))
  let l=ranks(bond(i))
- art(panel,320,122,()=>{land();at(99,112,.94,()=>bear(1,0,0,1,false,i));at(219,74,2.25,()=>petPic(i,l))})
+ petCare10(i)
  el('p',panel,nameOf(i)+' · '+friendLine(i)).className='stat'
  if(l)button(companion()===i?T('Let my pet rest','讓寵物休息'):T('Follow ','跟隨')+nameOf(buddy),()=>choosePet(companion()===i?-1:i)).className='go'
  el('p',panel,T('Each new lesson, quick puzzle, workshop badge or game badge for '+nameOf(i)+' counts once. All years count.','為'+nameOf(i)+'完成新課堂、小挑戰或取得體驗坊或遊戲徽章，每項計一次，各年級都計算。')).className='mini'
  if(!state.helped?.[year+'-'+i])button('🍯 '+grade()+T(' quick puzzle','小挑戰'),()=>{jumpTo(i);quickHelp(i,nextJob(i))}).className='bonus'
  button(grade()+' · '+placeName(i)+' →',()=>{jumpTo(i);meet(i)}).className='bonus'
+ button('🏡 '+T('Treehouse','樹屋'),room).className='bonus'
  button('← '+T('Friends & pets','朋友與寵物'),pets).className='go'
 }
 
@@ -1878,7 +2105,7 @@ function returnMap(){
  el('p',panel,grown?T('Look what you added at the ','你在這裏加了新裝飾：')+placeName(i)+' · '+prize(i)+'!':was?T('Another level finished!','又完成一個級別了！'):T('Thanks for helping, says ','謝謝你幫忙！來自')+nameOf(i)+'!')
  if(!was&&milestones.includes(yearTotals.reduce((a,b)=>a+b,0)))button('🌳 '+T('Built ','建成了 ')+builds()[oakLevel()]+' →',room).className='go'
  petButton(i,!was)
- yearTrack();celebrate=1.8
+ petPop10();yearTrack();celebrate=1.8
  button(T('See the village','看看村莊'),()=>dlg.close()).className='go'
  button(T('Choose another mission','選另一個任務'),board)
 }
@@ -1910,7 +2137,7 @@ $('#missions').onclick=board
 
 
 syncVillage()
-function discard(){draft=null;tryId=-1}
+function discard(){draft=null;tryId=-1;dlg.querySelector('.petPop10')?.remove()}
 dlg.addEventListener('close',discard)
 let fast=false,lastNear=-2;ui()
 $('#year').onchange=e=>{e.target.blur();stop();year=+e.target.value;celebrate=0;loadRound();ui()}
@@ -1984,7 +2211,7 @@ let last=performance.now()
 function sheet(){g=$('#poses').getContext('2d');g.lineCap=g.lineJoin="round";g.clearRect(0,0,640,310);for(let i=0;i<8;i++){let x=80+(i%4)*160,y=125+Math.floor(i/4)*154;at(x,y,0.94,()=>bear(i,clock*9,quiet?0:1,clock));g.fillStyle=pine;g.textAlign='center';g.font='bold 23px system-ui';g.fillText(['↓','↘','→','↗','↑','↖','←','↙'][i],x,y+30)}g=view}
 function frame(t){let dt=Math.min(.24,(t-last)/1000);last=t;if(activeJob){requestAnimationFrame(frame);return}if(!dlg.open){clock+=dt;stroll(dt);celebrate=Math.max(0,celebrate-dt);for(let left=dt;left>0;left-=.025)move(Math.min(.025,left));followPet(dt);paint()}else if(active===-4){studioDraw(t/1000)}else if(active===-1){clock+=dt;sheet()}requestAnimationFrame(frame)}
 paint();requestAnimationFrame(frame)
-if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
+if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
 if(params.has('compare')){
  if(!params.has('learner'))buddy=0;ui();compare()
  let btn=el('button',document.body,'512');btn.style.cssText='position:fixed;right:12px;top:133px';btn.onclick=compare
