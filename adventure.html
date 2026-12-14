@@ -32,13 +32,14 @@
 @media(prefers-reduced-motion:no-preference){#pic.bop{animation:bop .5s}#pic.swing{animation:swing .6s}#pic.hop{animation:hop .6s}#pic.nod{animation:nod .55s}@keyframes bop{50%{transform:scale(1.23)}}@keyframes swing{30%{transform:rotate(-8deg)}70%{transform:rotate(8deg)}}@keyframes hop{45%{transform:translateY(-13px)}}@keyframes nod{50%{transform:translateY(5px)}}}
 @media(max-width:440px){#target{right:8px;flex-wrap:nowrap;gap:4px}#goal{max-width:calc(100vw - 204px);line-height:1.15;font-size:12px;padding:5px}#town,#quick{font-size:12px;padding:5px}#town{max-width:99px}#year{max-width:44px}}
 @media(max-width:340px){#goal{max-width:calc(100vw - 194px)}#home,#score,#brand,#lang{padding:4px}}
-dialog:has(#pair):has(#world:not([hidden])){width:min(760px,94vw)}#pair{max-height:48dvh;object-fit:contain}</style>
+dialog:has(#pair):has(#world:not([hidden])){width:min(760px,94vw)}#pair{max-height:48dvh;object-fit:contain}.dressRows{display:grid;gap:6px;margin:8px 0}.dressRows label{display:grid;grid-template-columns:27% 73%;text-align:left;align-items:center;font-size:14px}.dressRows select{width:100%;min-height:43px;font:inherit;background:white;border:1px solid #787046;border-radius:12px;color:#234932;padding:6px}#world summary{padding:12px;cursor:pointer}#world:has(.dressRows) canvas{max-height:23dvh;object-fit:contain}#world:has(.dressRows) p{margin:6px 0}
+</style>
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
 <div id=target><button id=goal></button><button id=quick></button></div><div id=hint><span></span></div>
 <button id=town></button><footer><div id=joy><div id=knob></div></div><button id=action></button></footer>
 <dialog><button id=close aria-label="Close">×</button><h2></h2><section hidden id=world></section><div id=pic></div><canvas id=poses width=640 height=310 style="width:100%;height:auto;background:#e1efd5;border-radius:18px" hidden></canvas><p id=question></p><div id=choices></div><p id=msg aria-live=polite></p><button id=done></button><a id=lesson hidden></a></dialog>
-<script>
+<script src="shared-progress.js?v=bear512-r1"></script><script src="learner-catalog.js?v=p6-statistics-r1"></script><script src="buddy-rewards-data.js?v=bear512-r1"></script><script src="buddy-rewards-store.js?v=bear512-r1"></script><script>
 const $=id=>document.querySelector(id),cv=$('canvas'),view=cv.getContext('2d'),map=document.createElement('canvas'),W=1600,H=1200,pi=Math.PI,TAU=pi*2,clamp=(v,a,b)=>Math.max(a,Math.min(v,b)),hyp=Math.hypot;
 map.width=W*2;map.height=H*2;let g=map.getContext('2d');g.scale(2,2);g.lineCap=g.lineJoin='round';
 let seed=702;const rnd=()=>((seed=seed*16807%2147483647)/2147483647);
@@ -100,7 +101,7 @@ const brush=tile.getContext('2d')
 const paints=['ffb25b e77534 994123 582a23 fff1d9','c8b7ee 9181c6 564589 382e59 fff1d9','dba476 a77959 754534 482c28 ffe5b9','efc48a ca9564 966448 50342a ffe3ae','ffffff fff9ed c9c3b9 293446 fffffb','d6ee9d a7ca7d 64966a 31563d e9edab','ffffff fff6ed e6c3bd 784b48 fffdf5','ffd29a d8945d a55c32 663522 ffe4b9','dbe8f4 a5b7cb 748798 374758 f5f8ff','db9252 bb6a38 8e472c 542c22 ffe2a4'].map(row=>row.split(' ').map(c=>'#'+c))
 const idleFrames=new Map()
 let classic=false
-function bear(d,phase,pace,t,joy=false,id=buddy,hat=id===buddy?state.hat:0){
+function bear(d,phase,pace,t,joy=false,id=buddy,hat=trailHat(id)){
  if(classic)return original(d,phase,pace,t,joy,id)
  if(!pace&&!joy&&g===view&&id!==buddy){
  const key=id*24+(d%8)*3+(quiet?0:t%4.4<.14?2:Math.sin(t*2.6)>0?1:0)
@@ -119,10 +120,13 @@ function renderBear(d,phase,pace,t,joy,hat,id=buddy){
  g.lineCap=g.lineJoin='round'
  const a=d*pi/4,f=Math.cos(a),s=Math.abs(Math.sin(a)),rear=f<-.1,profile=s>.95,run=pace>1
  const [hi,mid,lo,ink,sun]=paints[id],cocoa='#30202a',mask='#344554',limb=id===4?mask:id===1?'#f7b947':id===3?'#819ba2':mid
+ let [head,body,extra]=layerSet(id)
+ if(hat)head='plain'
+ const hood=styles?.looks.find(l=>l.id===head)?.hood
  const long=id===6||id===7
  const u=Math.sin(phase),v=Math.cos(phase),reach=pace?u*(run?61:45):0
  const bounce=pace?Math.abs(v)*(run?14:7):Math.sin(t*2.6)*3,jump=joy?Math.abs(Math.sin(t*7))*19:0
- g.translate(256,440);const fit=id===0||id===6?.86:.9;g.scale(fit,fit);g.scale(Math.sin(a)<0?-1:1,1)
+ g.translate(256,440);const fit=hood?.83:head!=="plain"?.85:id===0||id===6?.86:.9;g.scale(fit,fit);g.scale(Math.sin(a)<0?-1:1,1)
  oval(0,1,119-jump,24,'#26302c35');oval(0,0,78,13,'#47271826')
  g.translate(0,-jump)
  const gold=(y,h)=>grad(y,h,'#ffe87e','#f8a626','#dd6422')
@@ -162,29 +166,34 @@ function renderBear(d,phase,pace,t,joy,hat,id=buddy){
  if(!rear&&!profile)oval(s*42,-99,55-12*s,57,grad(-150,103,id===9?'#eab06d':hi,sun))
  if(id===7&&!rear&&!profile)path('M-45 -84Q0 -62 45 -84Q40 -35 0 -38T-45 -84Z',sun,lo,6)
  if((profile||rear)&&[4,6,8,9].includes(id))oval(-s*76,-66,24,22,fur(-88,45),ink,7)
- if(!rear){
+ if(!rear&&body==='plain'){
  g.save();g.translate(0,29)
  path('M-58 -168 Q-77 -109 -88 -104 L-60 -90 L-38 -156Z','#14746b',ink,6)
  oval(0,-157,82,28,grad(-185,58,'#75e4c2','#17857a'),ink,7)
  oval(s*41,-136,18,18,gold(-154,36),ink,5);star(s*41,-136,11,'#fff6c5');g.restore()
  }
+ clothesArt(body,s,rear)
  if(id===5&&(rear||profile))at(-s*67,-106,1,()=>{
  g.scale(1-.55*s,1);oval(0,0,95,85,'#efcf6b',ink,8);oval(0,0,82,72,'#4d9368',ink,6)
  for(let j=0;j<6;j++){g.rotate(pi/3);line(39,0,74,0,ink,6)}
  path('M45 0L22 37H-22L-45 0L-22 -37H22Z','#8ac161',ink,6);star(0,0,21,'#ffe687')
  })
- else if(rear||profile)at(-s*64,-104,1,()=>{
+ else if((rear||profile)&&body==="plain")at(-s*64,-104,1,()=>{
  g.scale(1-.65*s,1)
  rect(-68,-61,136,122,32,'#a04d28',ink,8);rect(-62,-58,124,108,28,gold(-58,108))
  rect(-68,-61,136,68,26,'#ffbd3e',ink,7);line(-42,-45,39,-45,'#ffe588',5)
  oval(0,4,23,23,'#14786a',ink,5);star(0,3,16,'#fff4ae')
  })
+ if(extra==='scarf')placePiece(spritePart('extra',extra),0,-119,3.55,3,48,82)
  g.translate(0,bounce);if(s<.1)arm(1);arm(-1)
+ if(extra!=='plain'&&!['glasses','scientist','hero','scarf'].includes(extra)&&!rear){
+ placePiece(spritePart('extra',extra),144,-94-bounce,3,3.1,79,77)
+ }
  g.translate(s*(run?12:3),-260-bounce+(pace?2*u:0))
  g.rotate(joy?.08*Math.sin(t*8):pace?.034*u:0)
  for(let k of [-1,1]){
  if(profile&&k===1)continue
- if(id===3||id===5)continue
+ if(hood||id===3||id===5)continue
  if(id!==9){
  at(k*((long?74:id===8?132:104)-s*43)-s*18,-84+k*s*9,1,()=>{
  g.scale(k,1)
@@ -209,6 +218,12 @@ function renderBear(d,phase,pace,t,joy,hat,id=buddy){
  path('M-28 -29Q-9 -45 12 -37',null,'#efae73',6)
  })}
  g.scale(1-.095*s,1)
+ if(hood){
+ oval(0,0,172,133,hood,ink,9)
+ g.save()
+ g.beginPath();g.ellipse(0,0,139,97,0,0,TAU);g.clip()
+ g.scale(.88,.79)
+ }
  path('M-146 6Q-146 -124 0 -124T146 6Q155 123 0 123T-146 6Z',id===9?grad(-124,247,'#e49d5b','#be713d','#91472c'):fur(-124,247),ink,10)
  oval(-3,-10,136,112,id===9?grad(-122,224,'#cf8750','#b96736'):grad(-122,224,hi,mid))
  oval(-8,-36,115,77,id===9?'#ffb96b36':'#ffffff21')
@@ -254,6 +269,24 @@ function renderBear(d,phase,pace,t,joy,hat,id=buddy){
  if(joy){path('M-26 11Q0 19 26 11Q19 39 0 39T-26 11',cocoa);oval(0,30,13,7,'#ff8f82')}
  else path('M0 0V10Q-16 32 -33 14M0 10Q16 32 33 14',null,ink,7)
  })
+ }
+ if(hood){
+ g.restore()
+ if(!rear){
+ placePiece(spritePart('head',head),0,0,4.16,3.52,48,57)
+ }else{
+ g.save();g.beginPath();g.rect(-220,-230,440,125);g.clip()
+ placePiece(spritePart('head',head),0,0,4.16,3.52,48,57)
+ g.restore();oval(0,-20,161,125,hood);path('M0 -139 Q-14 -50 0 93',null,'#00000024',4)
+ }
+ }else if(head!=='plain'){
+ let whole=['space','music','raincoat','robot','dinosaur','penguin','jellyfish','mermaid'].includes(head)
+ placePiece(spritePart('head',head),0,whole?-8:-87,whole?3.98:3.85,whole?3.5:3.65,48,whole?48:31)
+ }
+ if(!rear){
+ if(hood){g.save();g.scale(.88,.79)}
+ dressFace(extra,s,profile)
+ if(hood)g.restore()
  }
  if(hat===1){path('M-63 -96L-77 -155L-29 -131L0 -175L32 -131L74 -155L60 -96Z',gold(-175,79),ink,7);rect(-65,-105,130,18,8,'#ffc146',ink,5);oval(0,-126,11,14,'#ef5356',ink,4)}
  if(hat===2)at(78,-81,1,()=>{oval(0,0,58,20,pine,ink,5,-.4);for(let j=0;j<5;j++)oval(28*Math.cos(j*TAU/5),28*Math.sin(j*TAU/5),21,21,'#ff9abe','#aa4657',4);oval(0,0,17,17,'#ffdf5e',ink,4)})
@@ -416,7 +449,7 @@ function cheer(type){
  let pic=$('#pic');pic.className='';void pic.offsetWidth;pic.className=drawFrom('pose',type,[['nod','swing'],['hop','bop'],['swing','hop','bop']][type])
  return drawFrom('text',type,words[type])
 }
-const spots=()=>[['🐾 '+T('Playground','遊樂場'),0,playground],['🛏️ '+T('Bedroom','睡房'),1,room],['🌱 '+T('Garden','花園'),2,garden],['👑 '+T('Wardrobe','衣櫃'),3,wardrobe],['🌲 '+T('Secret forest','秘密森林'),5,forest],['📚 '+T('School','學校'),0,play]]
+const spots=()=>[['🐾 '+T('Playground','遊樂場'),0,playground],['🛏️ '+T('Bedroom','睡房'),1,room],['🌱 '+T('Garden','花園'),2,garden],['👑 '+T('Wardrobe','衣櫃'),0,wardrobe],['🌲 '+T('Secret forest','秘密森林'),5,forest],['📚 '+T('School','學校'),0,play]]
 const stuff=()=>[['🧸 '+T('Teddy','小熊'),1],['🌙 '+T('Moon lamp','月亮燈'),4],['🖼️ '+T('Picture','掛畫'),6],['🪴 '+T('Fern','盆栽'),9]]
 const hats=()=>[[T('No hat','不戴帽'),0],['👑 '+T('Crown','皇冠'),3],['🌸 '+T('Blossom','花朵'),7],['🪄 '+T('Wizard','魔法帽'),12]]
 function milestone(){
@@ -427,7 +460,7 @@ function milestone(){
 const panel=$('#world')
 function el(tag,parent=panel,txt=''){let e=document.createElement(tag);e.textContent=txt;parent.append(e);return e}
 function page(title){
- stop();active=-3;panel.replaceChildren();panel.hidden=false;$('h2').textContent=title
+ discard();stop();active=-3;panel.replaceChildren();panel.hidden=false;$('h2').textContent=title
  if(!dlg.open)dlg.showModal();dlg.scrollTop=0
 }
 function grid(){let box=el('div');box.className='grid';return box}
@@ -454,11 +487,11 @@ function compare(){
  page(nameOf(buddy))
  const pick=el('select');pick.ariaLabel=T('Buddy','伙伴');pick.style.cssText='font:inherit;padding:6px;border-radius:12px;margin-bottom:6px'
  for(let i=0;i<10;i++)pick.add(new Option(nameOf(i),i))
- pick.value=buddy;pick.onchange=()=>{buddy=+pick.value;params.set('learner',buddy);ui();$('h2').textContent=nameOf(buddy);show()}
+ pick.value=buddy;pick.onchange=()=>{buddy=+pick.value;hat=trailHat(buddy);params.set('learner',buddy);ui();$('h2').textContent=nameOf(buddy);show()}
  const sheet=el('canvas');sheet.id='pair';sheet.width=1024;sheet.height=512
  let text=el('p');text.style.margin='4px 0'
  let box=grid()
- let dir=0,mode=1,hat=state.hat
+ let dir=0,mode=1,hat=trailHat(buddy)
  function show(){text.textContent=['↓','↘','→','↗','↑','↖','←','↙'][dir]+' · '+T(['Rest','Walk','Run','Celebrate'][mode],['休息','步行','跑步','慶祝'][mode]);studioDraw=now=>{
   let a=g;g=sheet.getContext('2d');g.lineJoin=g.lineCap='round'
   g.fillStyle=grad(0,512,'#afebe6','#fff2c2');g.fillRect(0,0,1024,512)
@@ -505,12 +538,6 @@ function playground(){
  art(b,60,80,()=>at(30,72,.56,()=>bear(0,0,0,1,false,i)));el('span',b,nameOf(i))}
  el('p',panel,T('Choose a friend to explore with.','選一位伙伴一起探索。'))
  button(T('Explore with ','和')+nameOf(buddy)+T('','出發'),()=>dlg.close()).className='go';back()
-}
-function wardrobe(){
- page(T('Trail hats','冒險帽子'))
- art(panel,320,166,()=>{land();for(let i=0;i<3;i++)at(60+i*100,145,.97,()=>bear(i*2,0,0,1))})
- let box=grid();hats().forEach(([label,cost],i)=>button(label,()=>{state.hat=i;save();paint();wardrobe()},box,cost,state.hat===i))
- el('p',panel,T('These hats are for adventures. Your lesson outfits stay as they are.','冒險時戴上新帽子，上課服裝保持不變。'));back()
 }
 function room(){
  visit(0);page(T('My bedroom','我的睡房'))
@@ -563,6 +590,125 @@ function interact(x,y){
 
 
 
+const styles=window.MathQuizBuddyRewardData,offline=location.protocol==='file:',images=new Map()
+let closet,sets=[],draft=null,tryId=-1
+const neutral=['plain','plain','plain']
+function readCloset(){
+ try{
+ if(!styles||!window.MathQuizSharedProgress||window.MathQuizLearnerCatalog?.[6]?.length<1||!window.MathQuizLearnerCatalog?.[6]||!window.MathQuizBuddyRewardStore||params.get('buddyStorage')==='off')throw Error()
+ closet=MathQuizBuddyRewardStore.create(offline?{getItem(){return null}}:localStorage,params.get('learnTest')==='1'||params.get('badgeTest')==='1')
+ if(!offline)sets=Array.from({length:10},(_,i)=>closet.view(i).layers)
+ }catch{closet=null}
+ idleFrames.clear()
+}
+function layerSet(i){return i===tryId&&draft?draft:sets[i]||neutral}
+function spritePart(k,id){
+ if(!styles||!id||id==='plain')return
+ let key=k+id
+ if(images.has(key))return images.get(key)
+ let data=styles.pieces.get(id)?.[k];if(!data)return
+ if(k==='extra'&&id==='glasses')data=styles.decorate('<svg ></svg>',['plain','plain',id]).split('data-piece="extra-glasses">')[1].split('</g></g></svg>')[0]
+ let svg=document.createElementNS('http://www.w3.org/2000/svg','svg')
+ svg.innerHTML='<g stroke-width="2" fill="none">'+data+'</g>'
+ function build(e,base={}){
+ let opts={...base},a=n=>e.getAttribute(n),num=n=>+a(n)
+ for(let k of ['fill','stroke','fill-opacity','stroke-opacity','stroke-width','fill-rule','stroke-dasharray'])if(e.hasAttribute(k))opts[k]=a(k)
+ let tr=e.transform?.baseVal.consolidate()?.matrix
+ const children=[...e.children].map(x=>build(x,opts)),p=new Path2D(a('d')||'')
+ if(e.tagName==='ellipse')p.ellipse(num('cx'),num('cy'),num('rx'),num('ry'),0,0,TAU)
+ if(e.tagName==='circle')p.arc(num('cx'),num('cy'),num('r'),0,TAU)
+ if(e.tagName==='rect')p.roundRect(num('x'),num('y'),num('width'),num('height'),num('rx'))
+ return ()=>{
+ g.save()
+ if(tr)g.transform(tr.a,tr.b,tr.c,tr.d,tr.e,tr.f)
+ let alpha=g.globalAlpha
+ if(opts.fill&&opts.fill!=='none'){g.globalAlpha=alpha*Number(opts['fill-opacity']||1);g.fillStyle=opts.fill;g.fill(p,opts['fill-rule']||'nonzero')}
+ if(opts.stroke&&opts.stroke!=='none'){g.globalAlpha=alpha*Number(opts['stroke-opacity']||1);g.strokeStyle=opts.stroke;g.lineWidth=+opts['stroke-width'];if(opts['stroke-dasharray'])g.setLineDash(opts['stroke-dasharray'].split(/[ ,]+/).map(Number));g.stroke(p)}
+ g.globalAlpha=alpha;for(let fn of children)fn();g.restore()
+ }
+ }
+ const fn=build(svg.firstChild);images.set(key,fn);return fn
+}
+function placePiece(fn,x,y,sx,sy,ox=48,oy=48){
+ if(!fn)return
+ g.save();g.translate(x,y);g.scale(sx,sy);g.translate(-ox,-oy);fn();g.restore()
+}
+function clothesArt(body,s,rear){
+ if(body==='plain')return
+ if(body==='hero')path('M-65 -151Q-95 -91 -123 -31L-72 -42L-44 -20L0 -38L44 -20L72 -42L123 -31Q95 -91 65 -151Z','#e94960','#98334e',7)
+ if(body==='hero'&&rear){star(-s*18,-78,29,'#ffeb85');return}
+ placePiece(spritePart('body',body),rear?-s*24:s*25,-85,3.05-.65*s,4.7,48,85)
+}
+function dressFace(extra,s,profile){
+ if(!['glasses','scientist','hero'].includes(extra))return
+ const k=extra==='hero'?4.2:3.94
+ g.save()
+ if(profile){g.beginPath();g.rect(-155,-105,249,195);g.clip()}
+ placePiece(spritePart('extra',extra),s*69,-8,(1-s*.29)*k,3.8,48,extra==='hero'?46:48)
+ g.restore()
+}
+function updateClothes(){
+ if(offline)return
+ readCloset()
+ if(dlg.open&&tryId>=0)wardrobe()
+}
+window.addEventListener('storage',e=>{if(!e.key||e.key.includes('buddy-rewards'))updateClothes()})
+window.addEventListener('pageshow',updateClothes)
+function wardrobe(){
+ page(T('My wardrobe','我的衣櫃'))
+ if(!closet||!closet.view(buddy).available){el('p',panel,T('Cannot open your saved outfits here.','暫時無法讀取已儲存的服裝。'));trailHats();back();return}
+ let info=closet.view(buddy)
+ tryId=buddy;draft=[...layerSet(buddy)];
+ let portrait=art(panel,320,146,()=>{}),fields=[]
+ const rows=el('div');rows.className='dressRows'
+ const available=styles.looks.filter(l=>offline||info.owned.includes(l.id)||info.earned>=l.cost)
+ function preview(){
+ let prior=g;g=portrait.getContext('2d');g.lineCap=g.lineJoin='round';land()
+ for(let i=0;i<3;i++)at(55+105*i,128,.96,()=>bear(i===2?4:i,0,0,1,false,buddy,0))
+ g=prior;fields.forEach((f,i)=>f.value=draft[i])
+ }
+ for(let i=0;i<3;i++){
+ let row=el('label',rows,T(['Head','Clothes','Extras'][i],['頭飾','衣服','配飾'][i])),field=el('select',row)
+ fields.push(field)
+ for(let item of available)if(item.id==='plain'||styles.pieces.get(item.id)?.[styles.layers[i]])field.add(new Option(item.id==='plain'?T('None','沒有'):item.name[+zh],item.id))
+ field.onchange=()=>{draft[i]=field.value;preview()}
+ }
+ if(available.length>1)button(T('Surprise me!','給我驚喜！'),()=>{draft=styles.surprise(draft,available.map(i=>i.id));preview()})
+ const note=el('p',panel,offline?T('Preview only · Try every piece','試穿模式 · 可試穿所有服裝'):T('★ '+info.earned+' · Earn stars in lessons to unlock pieces.','★ '+info.earned+' · 上課賺星星，解鎖更多服裝。'))
+ note.style.fontSize='13px'
+ button(offline?T('Try in village','在村莊試穿'):T('Wear in both modes','兩個模式一起穿'),()=>{
+ let set=[...draft]
+ if(!offline){
+ try{
+ const store=closet
+ if(!store.reload()||store.view(buddy).layers.join()!==sets[buddy].join()){readCloset();wardrobe();return}
+ const before=store.view(buddy),raw=localStorage.getItem(store.key),tmp=new Map([[store.key,raw??localStorage.getItem(store.key.replace(/-shared$/,''))]])
+ const test=MathQuizBuddyRewardStore.create({getItem:k=>tmp.get(k),setItem:(k,v)=>tmp.set(k,v)},params.get('learnTest')==='1'||params.get('badgeTest')==='1')
+ for(let i=0;i<3;i++)if(!test.dress(buddy,set[i],styles.layers[i]).ok)throw Error()
+ if(test.view(buddy).earned!==before.earned||raw!==localStorage.getItem(store.key))throw Error()
+ localStorage.setItem(store.key,tmp.get(store.key));readCloset()
+ }catch{note.textContent=T('Could not save. Try again.','未能儲存，請再試。');return}
+ }else sets[buddy]=set
+ state.trailOnly??={};state.trailOnly[buddy]=false;save();idleFrames.clear();dlg.close();paint()
+ },panel).className='go'
+ trailHats();back();preview()
+}
+function trailHats(){
+ let section=el('details');el('summary',section,T('Adventure hats only','只在冒險時戴的帽子'))
+ let box=el('div',section);box.className='grid'
+ hats().forEach(([label,cost],i)=>button(i===0?T('Use regular outfit','使用平日服裝'):label,()=>{
+ state.trailOnly??={};state.trailOnly[buddy]=i>0;state.trailHat??={};state.trailHat[buddy]=i;save();idleFrames.clear();dlg.close();paint()
+ },box,cost,trailHat(buddy)===i))
+}
+function trailHat(id){
+ if(id!==buddy)return 0
+ return (state.trailOnly?.[id]??(layerSet(id)[0]==='plain'&&!state.trailHat))?(state.trailHat?.[id]??state.hat):0
+}
+
+
+readCloset()
+function discard(){draft=null;tryId=-1}
+dlg.addEventListener('close',discard)
 let fast=false,lastNear=-2;ui()
 $('#year').onchange=e=>{e.target.blur();stop();year=+e.target.value;celebrate=0;loadRound();ui()}
 $('#quick').onclick=()=>{if(goal<0)return play();if(goal>=0){hideHint();Object.assign(P,{x:places[goal].x,y:places[goal].y,d:0});paint();openCard(goal)}}
