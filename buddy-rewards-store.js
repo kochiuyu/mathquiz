@@ -1,6 +1,6 @@
 /* Lifetime stars unlock permanent looks. New credit formats protect credits from older open tabs. */
 ((root)=>{'use strict';const Data=root.MathQuizBuddyRewardData||(typeof require==='function'?require('./buddy-rewards-data.js'):null),KEY='mathquiz-buddy-rewards-v1',MAX=1048576;
-const emptyProfile=()=>({credits:[],owned:['plain'],equipped:'plain'}),empty=()=>({version:2,profiles:[emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile()]}),slot=i=>Number.isInteger(i)&&i>=0&&i<9;
+const emptyProfile=()=>({credits:[],owned:['plain'],equipped:'plain',layers:Data.outfit('plain')}),empty=()=>({version:2,profiles:[emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile(),emptyProfile()]}),slot=i=>Number.isInteger(i)&&i>=0&&i<9;
 const challengeCredit=id=>'challenge:'+id;
 function allowed(){return new Set([...Data.credits(),...[...Object.keys(Data.challenges),...Data.lessonChallengeIds()].map(challengeCredit)]);}
 function clean(raw,valid,shared=false){
@@ -14,6 +14,10 @@ function clean(raw,valid,shared=false){
   const earned=(credits||p.credits).length;
   for(const look of Data.looks.slice(1))if(Array.isArray(r.owned)&&r.owned.includes(look.id)&&look.cost<=earned)p.owned.push(look.id);
   p.equipped=p.owned.includes(r.equipped)?r.equipped:'plain';
+  p.layers=Array.isArray(r.layers)?Data.layers.map((k,i)=>{
+   const id=r.layers[i];
+   return p.owned.includes(id)&&Data.pieces.get(id)?.[k]?id:'plain';
+  }):Data.outfit(p.equipped);
   return p;
  });
  return {version:Math.max(raw.version,2),profiles,...(shared?{credits}:{})};
@@ -22,7 +26,7 @@ function keys(view){const valid=allowed(),out=new Set();for(const row of view?.l
 function create(storage,test=false){const shared=root.MathQuizSharedProgress,legacyKey=test?'mathquiz-buddy-rewards-test-v1':KEY,key=shared?.key(legacyKey)||legacyKey;const initial=()=>({...empty(),...(shared?{credits:[]}:{})});let state=initial(),available=true,notice='',corrupt=false;
  function load(){let raw;try{raw=storage.getItem(key)??(shared?storage.getItem(legacyKey):null);}catch(e){available=false;notice='read';return false;}if(!raw){state=initial();available=true;notice='';corrupt=false;return true;}try{if(raw.length>MAX)throw Error('size');const next=clean(JSON.parse(raw),allowed(),Boolean(shared));if(!next)throw Error('version');state=next;available=true;notice='';corrupt=false;return true;}catch(e){available=false;notice='corrupt';corrupt=true;return false;}}
  function commit(next){if(!available||corrupt)return false;try{const raw=JSON.stringify(next);if(raw.length>MAX)throw Error('size');storage.setItem(key,raw);state=next;notice='';return true;}catch(e){available=false;notice='write';return false;}}
- function view(i){const p=state.profiles[slot(i)?i:0];const credits=state.credits||p.credits;return{credits:[...credits],owned:[...p.owned],equipped:p.equipped,earned:credits.length,spent:0,balance:credits.length,available,notice};}
+ function view(i){const p=state.profiles[slot(i)?i:0];const credits=state.credits||p.credits;return{credits:[...credits],owned:[...p.owned],equipped:p.equipped,layers:[...p.layers],earned:credits.length,spent:0,balance:credits.length,available,notice};}
  function addCredits(i,keys,version){
   const credits=state.credits||state.profiles[i].credits;
   const newKeys=keys.filter(key=>!credits.includes(key));
@@ -41,9 +45,25 @@ function create(storage,test=false){const shared=root.MathQuizSharedProgress,leg
   if(!slot(i)||!question||question.answer!==answer||!load())return{ok:false,added:0,...view(i)};
   return addCredits(i,[challengeCredit(id)],Object.hasOwn(Data.challenges,id)?3:4);
  },
- unlock(i,id){if(!slot(i)||!load())return{ok:false,reason:'saving',...view(i)};const look=Data.looks.find(x=>x.id===id);if(!look)return{ok:false,reason:'look',...view(i)};const p=state.profiles[i];if(p.owned.includes(id))return this.wear(i,id);if((state.credits||p.credits).length<look.cost)return{ok:false,reason:'stars',...view(i)};const next=JSON.parse(JSON.stringify(state));next.profiles[i].owned.push(id);next.profiles[i].equipped=id;const ok=commit(next);return{ok,reason:ok?'':'saving',...view(i)};},
+ dress(i,id,layer='set',ownedOnly=false){
+  if(!slot(i)||!load())return{ok:false,reason:'saving'};
+  const p=state.profiles[i],item=Data.looks.find(x=>x.id===id);
+  const index=Data.layers.indexOf(layer);
+  if(!item||(layer!=='random'&&layer!=='set'&&(index<0||(id!=='plain'&&!Data.pieces.get(id)?.[layer]))))return{ok:false,reason:'look'};
+  const next=JSON.parse(JSON.stringify(state)),target=next.profiles[i];
+  if(!p.owned.includes(id)){
+   if(ownedOnly||layer==='random'||view(i).earned<item.cost)return{ok:false,reason:'stars',...view(i)};
+   target.owned.push(id);
+  }
+  if(layer==='random')target.layers=Data.surprise(p.layers,p.owned);
+  else if(layer==='set')target.layers=Data.outfit(id);
+  else target.layers[index]=id;
+  target.equipped=Data.looks.find(x=>Data.outfit(x.id).join()===target.layers.join())?.id||'plain';
+  const ok=commit(next);return{ok,reason:ok?'':'saving',...view(i)};
+ },
+ unlock(i,id){return this.dress(i,id);},
  purchase(i,id){return this.unlock(i,id);},
- wear(i,id){if(!slot(i)||!load())return{ok:false,reason:'saving',...view(i)};if(!state.profiles[i].owned.includes(id))return{ok:false,reason:'owned',...view(i)};if(state.profiles[i].equipped===id)return{ok:true,...view(i)};const next=JSON.parse(JSON.stringify(state));next.profiles[i].equipped=id;const ok=commit(next);return{ok,...view(i)};}
+ wear(i,id){return this.dress(i,id,'set',true);}
  };
 }
 const api={create,keys,clean,emptyProfile,key:KEY,max:MAX};root.MathQuizBuddyRewardStore=api;if(typeof module!=='undefined')module.exports=api;

@@ -43,7 +43,7 @@ const looks=[
  {id:'plain',cost:0,name:['Everyday','平日模樣'],art:''},
  ...hoods,
  {id:'scarf',cost:2,name:['Rainbow scarf','彩虹圍巾'],art:'<path d="M21 73q27 12 54 0l-3 11q-24 11-48 0z" fill="#ef667a" stroke="#704256"/><path d="M56 82l14 3-5 11-13-3z" fill="#f6c94f" stroke="#704256"/><path d="M28 80l4 7m9-4 2 7m10-7 1 6" stroke="#ffe3a5" stroke-width="4"/>'},
- {id:'glasses',cost:2,name:['Bright glasses','繽紛眼鏡'],art:'<g stroke="#6755b3" stroke-width="4"><circle cx="32" cy="48" r="15" fill="#e5f6fc" fill-opacity=".3"/><circle cx="64" cy="48" r="15" fill="#e5f6fc" fill-opacity=".3"/><path d="M47 47q1-3 2 0M17 45l-6-4m68 4 6-4"/></g><path d="M22 42l5-5m28 5 5-5" stroke="white" stroke-width="3"/>'},
+ {id:'glasses',cost:2,name:['Rainbow glasses','彩虹眼鏡'],art:'<g stroke="#6755b3" stroke-width="4"><circle cx="32" cy="48" r="15" fill="#e5f6fc" fill-opacity=".3"/><circle cx="64" cy="48" r="15" fill="#e5f6fc" fill-opacity=".3"/><path d="M47 47q1-3 2 0M17 45l-6-4m68 4 6-4"/></g><path d="M22 42l5-5m28 5 5-5" stroke="white" stroke-width="3"/>'},
  {id:'explorer',cost:3,name:['Explorer hat','探險帽'],art:'<path d="M25 26l5-15q18-10 36 0l5 15z" fill="#efc47f" stroke="#785535"/><path d="M27 20h42v8H25z" fill="#59aa93" stroke="#426e58"/><ellipse cx="48" cy="28" rx="38" ry="7" fill="#edc47e" stroke="#785535"/><path d="M42 9l-3 8" stroke="#fff2c7" stroke-width="4"/>'},
  {id:'crown',cost:3,name:['Star crown','星星皇冠'],art:'<path d="M23 29l-5-17 18 7L48 5l12 14 18-7-5 17z" fill="#ffd15d" stroke="#9f692d"/><path d="M23 29h50v7H23z" fill="#f4ad61" stroke="#9f692d"/><path d="M48 14l2 4 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1z" fill="#fff7d4" stroke="#c08a31" stroke-width="1"/>'},
  {id:'space',cost:5,name:['Space explorer','太空探險家'],art:'<circle cx="48" cy="45" r="42" fill="#a9e5f1" fill-opacity=".14" stroke="#4c78b3" stroke-width="4"/><path d="M20 81h56l5 12H15z" fill="#e0e6fc" stroke="#4c78b3"/><rect x="4" y="40" width="10" height="20" rx="4" fill="#b4c5ed" stroke="#4c78b3"/><rect x="82" y="40" width="10" height="20" rx="4" fill="#b4c5ed" stroke="#4c78b3"/><path d="M25 18q8-7 18-7" stroke="white" stroke-width="5"/><circle cx="67" cy="88" r="3" fill="#ef6d7e" stroke="none"/>'},
@@ -425,12 +425,81 @@ function challenge(id){
   if(Object.hasOwn(questions,id))return questions[id];
  }
 }
-function decorate(svg,id){const look=looks.find(x=>x.id===id)||looks[0];if(look.hood){
+
+// Each character assigns one top-level SVG element to headwear, clothes or extras.
+// Existing look IDs still own all the pieces of a matching set.
+const layers=['head','body','extra'];
+const patterns={
+ scarf:'eee', glasses:'ee', space:'hbhhhb',raincoat:'hbbbh',chef:'hhbbh',
+ detective:'hhhbeee',wizard:'hhhbbe'+'e',hero:'bbeeeeeb',
+ bee:'hhhbbbb',party:'hhhhbbh',butterfly:'bbbhhhbb',painter:'hhhbbbbeee',
+ sports:'hhhbbbeee',scientist:'eebbbeee',mermaid:'hhhhbbbhh',
+ knight:'hhhhbbe'+'e',lantern:'hhhhhbbbbe'+'e'
+};
+const headCounts={pirate:3,gardener:5,dinosaur:2,music:5,sailor:3,pyjamas:4,robot:6,
+ strawberry:4,winter:4,cloud:2,ladybird:5,pilot:4,bunny:4,unicorn:5,firefighter:4,
+ watermelon:4,postie:4,penguin:3,sunflower:3,dragon:3,icecream:4,acorn:5,train:5,
+ panda:5,peach:4,doctor:3,jellyfish:6,giraffe:6,frog:3,carrot:3,'paper-crane':3,
+ lifeguard:3,acrobat:3,'cherry-blossom':3,'roller-skater':3,dumpling:2,crab:4,builder:3};
+const pieces=new Map();
+for(const item of looks.slice(1)){
+ const part={head:'',body:'',extra:''};
+ const tags=item.art.match(/<g\b[^>]*>[\s\S]*?<\/g>|<[^>]+\/>/g)||[];
+ if(item.hood||!(item.id in patterns||item.id in headCounts))part.head=item.art;
+ else {
+  const pattern=patterns[item.id];
+  tags.forEach((tag,i)=>{
+   const letter=pattern?pattern[i]:i<headCounts[item.id]?'h':'b';
+   part[{h:'head',b:'body',e:'extra'}[letter]]+=tag;
+  });
+ }
+ pieces.set(item.id,part);
+}
+function outfit(id){
+ return layers.map(k=>pieces.get(id)?.[k]?id:'plain');
+}
+function surprise(current,owned){
+ const pool=layers.map(k=>owned.filter(id=>pieces.get(id)?.[k]));
+ const next=pool.map(ids=>ids.length?ids[Math.floor(Math.random()*ids.length)]:'plain');
+ if(next.join()===current.join()){
+  const choices=pool.map((ids,i)=>ids.filter(id=>id!==current[i]));
+  const available=choices.map((ids,i)=>ids.length?i:-1).filter(i=>i>=0);
+  if(available.length){
+   const i=available[Math.floor(Math.random()*available.length)];
+   next[i]=choices[i][Math.floor(Math.random()*choices[i].length)];
+  }else if(next.some(id=>id!=='plain')){
+   const filled=next.map((id,i)=>id==='plain'?-1:i).filter(i=>i>=0);
+   next[filled[Math.floor(Math.random()*filled.length)]]='plain';
+  }
+ }
+ return next;
+}
+function compose(svg,ids,scope){
+ const [head,body,extra]=ids;
+ const hood=looks.find(x=>x.id===head)?.hood;
+ const standing=svg.includes('data-buddy-pose');
+ let art='';
+ for(const [i,id] of ids.entries()){
+  let part=pieces.get(id)?.[layers[i]];
+  if(!part)continue;
+  if(i===2&&id==='glasses')part+='<path d="M17 48a15 15 0 0 1 15-15" fill="none" stroke="#f56182" stroke-width="4"/><path d="M32 33a15 15 0 0 1 15 15" fill="none" stroke="#ffb62c" stroke-width="4"/><path d="M49 48a15 15 0 0 1 15-15" fill="none" stroke="#30c29c" stroke-width="4"/><path d="M64 33a15 15 0 0 1 15 15" fill="none" stroke="#599cfa" stroke-width="4"/>';
+  if(i===1&&standing&&id==='hero'){
+   svg=svg.replace('<g data-buddy-body','<path d="M24 75Q11 107 0 118Q14 116 22 124L48 112 74 124Q83 116 96 118Q85 106 72 75Z" fill="#e94960" stroke="#98334e" stroke-width="2"/><g data-buddy-body');
+  }
+  if(i===1&&standing&&id==='hero')part='<g transform="translate(0 10)">'+part+'</g>';
+  if(i===2&&id==='scarf'&&body!=='plain')part='<g transform="translate(0 -4)">'+part+'</g>';
+  art+='<g data-piece="'+layers[i]+'-'+id+'">'+part+'</g>';
+ }
+ return decorate(svg,'plain',scope,{id:ids.join('_'),hood,art});
+}
+function decorate(svg,id,scope='avatar',custom){
+ if(Array.isArray(id))return compose(svg,id,scope);
+ const look=custom||looks.find(x=>x.id===id)||looks[0];if(look.hood){
  // Keep the original ears inside the hood, leaving the waving body untouched.
- const clip='mq-hood-'+look.id+'-'+(svg.match(/data-graphic="([a-z]+)"/)?.[1]||'buddy')+'-'+(svg.match(/data-buddy-pose="([a-z]+)"/)?.[1]||'head');
+ const clip='mq-hood-'+scope+'-'+look.id+'-'+(svg.match(/data-graphic="([a-z]+)"/)?.[1]||'buddy')+'-'+(svg.match(/data-buddy-pose="([a-z]+)"/)?.[1]||'head');
  const start=svg.indexOf('<g stroke-width="2.5">');
  if(start>=0)svg=svg.slice(0,start)+'<ellipse cx="48" cy="57" rx="35" ry="28" fill="'+look.hood+'" stroke="none"/><defs><clipPath id="'+clip+'"><ellipse cx="48" cy="57" rx="35" ry="28"/></clipPath></defs><g clip-path="url(#'+clip+')">'+svg.slice(start).replace('</svg>','</g></svg>');
 }
 return svg.replace('<svg ','<svg data-buddy-look="'+look.id+'" ').replace('</svg>','<g data-buddy-accessory="'+look.id+'" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">'+look.art+'</g></svg>');}
-const api={looks,credits,challenges,challenge,lessonChallengeId,lessonChallengeIds,decorate};root.MathQuizBuddyRewardData=api;if(typeof module!=='undefined')module.exports=api;
+const api={looks,layers,pieces,outfit,surprise,credits,challenges,challenge,lessonChallengeId,lessonChallengeIds,decorate};root.MathQuizBuddyRewardData=api;if(typeof module!=='undefined')module.exports=api;
 })(typeof window!=='undefined'?window:globalThis);
