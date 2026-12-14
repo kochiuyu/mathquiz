@@ -111,7 +111,7 @@
 
   function paintProfile(c, show) {
     const select = document.querySelector('#home-learner, #badge-learner, .mq-person select');
-    if (select && [...select.options].every(option => /^[012345678]$/.test(option.value))) {
+    if (select && [...select.options].every(option => /^[0123456789]$/.test(option.value))) {
       for (const option of select.options) {
         if (!profileNames.has(option)) profileNames.set(option, option.textContent);
         const name = show ? profileNames.get(option) : profileLabel(c, Number(option.value));
@@ -210,6 +210,10 @@
         const j = Math.floor(Math.random() * (i + 1));
         [bag[i], bag[j]] = [bag[j], bag[i]];
       }
+      if(last===-1 && (group.startsWith('pal-')||group.startsWith('encore-words-'))){
+        const first=bag.indexOf(0);
+        [bag[first],bag[0]]=[bag[0],bag[first]];
+      }
       if (bag[0] === last) [bag[0], bag[1]] = [bag[1], bag[0]];
       state = [last, ...bag];
     }
@@ -219,6 +223,19 @@
     return list[state[0]];
   }
 
+  const pals = [["You looked again and cracked it!", "再細看一次，你就找到了答案！"], ["You tried again. What clicked?", "你再試成功了！哪一步想通了？"], ["Splash! You tried again and got it!", "水花飛起來了！你再試成功了！"], ["A second look did the trick!", "再想一想，你就做到了！"], ["A panda hug for sticking with it!", "你堅持到底了！送你一個熊貓抱抱！"], ["Step by step, you got there!", "一步一步來，你終於做到了！"], ["You hopped back in and solved it!", "再試一次，答對了！一起跳一跳！"], ["You gave it another go. Big leap!", "你又試了一次，向前跳了一大步！"], ["You kept going. Let’s enjoy that!", "你沒有放棄，一起為自己鼓掌吧！"],["You kept trying! Bear high five!", "你堅持再試，和棕熊擊掌吧！"]];
+  const signatures = [
+    [['Mystery solved!', '謎題解開了！'],['Look for one more clue.', '再找一個提示吧。']],
+    [['A wise move!', '好方法！'],['Which number do we need?', '我們需要哪個數？']],
+    [['Splash! You did it!', '撲通！你做到了！'],['Let’s dive back in together.', '一起再試吧。']],
+    [['Your idea worked!', '你的方法成功了！'],['Can we draw it?', '試試畫出來，好嗎？']],
+    [['A big panda high five!', '熊貓跟你擊掌！'],['Take your time. I’m here.', '慢慢來，我陪你。']],
+    [['Every step counted!', '每一步都有用！'],['Let’s check one step at a time.', '我們一步一步檢查吧。']],
+    [['A happy hop for you!', '為你開心跳一跳！'],['One little hop at a time.', '一次跳一小步吧。']],
+    [['What a leap!', '向前跳了一大步！'],['Let’s try a smaller step.', '試試先做一小步。']],
+    [['Time for a happy stretch!', '開心地伸個懶腰吧！'],['Take a breath. Try again.', '深呼吸，再試一次。']]
+    ,[['Sweet as honey!','答對了，甜得像蜜糖！'],['Let’s work it out together.','一起慢慢算吧。']]
+  ];
   const phrases = {
     cheer: [
       ['You got it! How did you know?', '答對了！你是怎樣想的？'], ['You did it! Teach me your way?', '成功了！教我你的方法，好嗎？'],
@@ -274,7 +291,13 @@
     face.dataset.result = kind;
     styleBuddy(face, correct);
     const response = make('span', 'buddy-response');
-    const words = translate(buddyContext, ...choose(kind, phrases[kind]));
+    let pool=[(signatures[buddyContext.slot]||signatures[0])[correct?0:1],...phrases[kind]], group='pal-'+kind+'-'+buddyContext.slot;
+    if(kind==='comeback'){
+      face.dataset.encore=choose('encore',['star','heart','sun']);
+      pool=[pals[buddyContext.slot]||pals[0],...pool];
+      group='encore-words-'+buddyContext.slot;
+    }
+    const words = translate(buddyContext, ...choose(group, pool));
     response.append(face, make('span', 'buddy-words', words));
     paintArtwork(face, currentArt);
     pendingMotion?.disconnect();
@@ -435,6 +458,7 @@
   function paint(c, artwork, name, refresh) {
     const show = visible(c);
     document.body.toggleAttribute('data-buddy-quiet', !show);
+    if(buddyContext && (buddyContext.slot!==c.slot || buddyContext.test!==c.test)) retries.clear();
     buddyContext = c;
     if (currentArt !== artwork || !show) {
       pendingMotion?.disconnect();

@@ -476,3 +476,66 @@
   #buddy-panel .buddy-panel-head button,#buddy-panel [data-surprise]{padding:6px 10px}
  }
 }
+
+/* The scalable 512px master fits the existing lesson and wardrobe slots. */
+svg[data-studio]{max-width:100%;height:auto}
+[data-encore] .mq-gaze{opacity:1}
+.buddy-reaction[data-encore]::after{content:"★";color:#ad6200;text-shadow:0 1px white}
+.buddy-reaction[data-encore=heart]::after{content:"♥";color:#c34267}
+.buddy-reaction[data-encore=sun]::after{content:"☀";color:#a76204}
+@media screen and (prefers-reduced-motion:no-preference){
+:is(.buddy-home-portrait,.buddy-portrait,.buddy-turn-portrait,.buddy-reward-portrait,.studio) svg[data-studio] .mq-lids{
+ transform-box:fill-box;transform-origin:center;animation:pal-blink var(--blink,5s) ease-in-out infinite}
+:is(.buddy-home-portrait,.buddy-portrait,.buddy-turn-portrait,.buddy-reward-portrait,.studio) .mq-gaze{animation:pal-look 9s ease-in-out infinite}
+:is(.buddy-home-portrait,.buddy-portrait,.buddy-turn-portrait,.buddy-reward-portrait,.studio) svg[data-studio]{
+ transform-origin:50% 85%}
+:is(.buddy-home-portrait,.buddy-portrait,.buddy-turn-portrait,.buddy-reward-portrait) svg[data-studio] .buddy-eyes{animation:none}
+@keyframes pal-blink{0%,71%,76%,100%{transform:scaleY(1)}73.5%{transform:scaleY(.08)}}
+@keyframes pal-look{0%,22%,39%,68%,85%,100%{transform:none}26%,34%{transform:translate(.85px,.55px)}73%,80%{transform:translate(-.9px,0)}}
+@keyframes pal-breathe{50%{scale:1.009 1.024}}
+@keyframes pal-sign{0%,100%{rotate:0deg;translate:0 0}36%{rotate:var(--tilt);translate:var(--dx) var(--dy)}73%{rotate:calc(var(--tilt)*-.45);translate:0 0}}
+@keyframes pal-prize{0%{opacity:0;transform:translateY(9px) scale(.4)}32%,72%{opacity:1;transform:translateY(-3px) scale(1.22) rotate(12deg)}100%{opacity:0;transform:translateY(-7px)}}
+.buddy-response .buddy-reaction[data-encore]:not(.buddy-waiting)::after{animation:pal-prize 1.9s ease-out both}
+}
+svg[data-studio][data-graphic="fox"]{--tilt:-8deg;--dx:2%;--dy:-4%;--blink:4.00s;--pace:1.1s}
+svg[data-studio][data-graphic="owl"]{--tilt:7deg;--dx:0%;--dy:1%;--blink:4.23s;--pace:1.55s}
+svg[data-studio][data-graphic="otter"]{--tilt:-6deg;--dx:5%;--dy:-3%;--blink:4.46s;--pace:1.18s}
+svg[data-studio][data-graphic="platypus"]{--tilt:5deg;--dx:-4%;--dy:2%;--blink:4.69s;--pace:1.35s}
+svg[data-studio][data-graphic="panda"]{--tilt:-4deg;--dx:0%;--dy:2%;--blink:4.92s;--pace:1.6s}
+svg[data-studio][data-graphic="tortoise"]{--tilt:2deg;--dx:2%;--dy:1%;--blink:5.15s;--pace:1.85s}
+svg[data-studio][data-graphic="rabbit"]{--tilt:3deg;--dx:0%;--dy:-6%;--blink:5.38s;--pace:0.96s}
+svg[data-studio][data-graphic="kangaroo"]{--tilt:-5deg;--dx:4%;--dy:-7%;--blink:5.61s;--pace:1s}
+svg[data-studio][data-graphic="koala"]{--tilt:6deg;--dx:-1%;--dy:1%;--blink:5.84s;--pace:1.72s}
+
+@media screen and (prefers-reduced-motion:no-preference){
+:is(.buddy-home-portrait,.buddy-portrait,.buddy-turn-portrait,.buddy-reward-portrait,.studio) .pal-pose{transform-origin:50% 85%;animation:pal-breathe calc(2.8 * var(--pace)) ease-in-out infinite}
+:is(.buddy-home-portrait,.buddy-reward-portrait,.studio,[data-result="cheer"],[data-result="comeback"]):not(.buddy-waiting) .pal-pose{transform-origin:50% 80%;animation:var(--signature,pal-sign) var(--pace) cubic-bezier(.32,0,.29,1),pal-breathe calc(2.8 * var(--pace)) ease-in-out var(--pace) infinite}
+[data-graphic=owl]{--signature:pal-study}
+[data-graphic=otter]{--signature:pal-float}
+[data-graphic=rabbit]{--signature:pal-double}
+[data-graphic=kangaroo]{--signature:pal-bound}
+[data-graphic=panda]{--signature:pal-cuddle}
+[data-graphic=tortoise]{--signature:pal-stretch}
+[data-graphic=platypus]{--signature:pal-waddle}
+[data-graphic=koala]{--signature:pal-rock}
+@keyframes pal-study{25%,40%{rotate:8deg}70%{rotate:-6deg}}
+@keyframes pal-float{25%{translate:-3% -4%;rotate:-6deg}65%{translate:3% -4%;rotate:6deg}}
+@keyframes pal-double{18%,65%{translate:0 -6%}40%,85%{scale:1.04 .94}}
+@keyframes pal-bound{18%{scale:1.06 .9}48%{translate:4% -8%;rotate:5deg}84%{scale:1.04 .96}}
+@keyframes pal-cuddle{28%,65%{scale:1.04 .95;rotate:-4deg}48%{scale:1.02 .98;rotate:3deg}}
+@keyframes pal-stretch{38%{scale:.98 1.04}75%{scale:1.03 .96}}
+@keyframes pal-waddle{22%,69%{rotate:5deg;translate:2% 0}45%,85%{rotate:-4deg;translate:-2% 0}}
+@keyframes pal-rock{38%{rotate:6deg}74%{rotate:-5deg}}
+}
+
+svg[data-studio][data-graphic=bear]{--pace:1.45s;--blink:5.2s;--signature:bear-salute;--tilt:4deg;--dx:0%;--dy:-2%}
+@media screen and (prefers-reduced-motion:no-preference){
+[data-graphic=bear] .buddy-wave-arm{animation:bear-paw 1.5s ease-in-out!important;transform-origin:73px 97px;transform-box:view-box}
+@keyframes bear-paw{20%,63%{transform:rotate(-14deg)}40%,80%{transform:rotate(5deg)}}
+@keyframes bear-salute{23%{rotate:-4deg;translate:0 -3%}50%{rotate:4deg}71%{rotate:-3deg;translate:0 -2%}}
+}
+
+.buddy-panel .pal-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin:8px auto 16px;max-width:460px}
+.buddy-panel .pal-grid button{display:grid;place-items:center;border-radius:14px;padding:1px;background:#fff;border:2px solid #d8e5df;min-width:0;min-height:44px}
+.buddy-panel .pal-grid button[aria-pressed=true]{background:#d6f6e5;border-color:#136957}
+.buddy-panel .pal-grid svg{display:block;width:100%;max-width:60px;height:auto}
