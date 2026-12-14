@@ -106,6 +106,25 @@ dialog:has(.petList) h2{font-size:20px}
 .tripTrack{background:#dff3d7;color:#225444;padding:6px;border-radius:12px;margin:9px 0}
 dialog:has(.tripScene,.destinations) h2{font-size:18px;margin:8px 0 16px}
 @media(prefers-reduced-motion:no-preference){.tripScene.hop{animation:hop .6s}.tripScene.swing{animation:swing .5s}.tripScene.nod{animation:nod .5s}.tripScene.bop{animation:hop .4s}}
+#world .handsField{padding:6px;background:#dcefe8;border-radius:18px}
+#world .handsField canvas{margin:0 auto 4px}
+#world .pizza9{width:min(100%,226px,29dvh);cursor:pointer}
+#world .dial9{width:min(100%,164px,22dvh)}
+.ticket9{font-size:14px;padding:7px 1px;background:#215a61;color:white;border-radius:11px;margin-bottom:5px}
+.adjust9,.hour9{display:flex;justify-content:space-between;align-items:center;gap:7px;margin-top:4px}
+#world .handsField button{padding:3px;box-shadow:none;min-width:44px;min-height:44px;font-size:20px;background:#fffcec;color:#21453e}
+#world .hour9 button{flex:1;font-size:14px}
+.build9{width:min(252px,100%,36dvh);margin:auto;display:grid;grid-template-columns:repeat(6,1fr);overflow:hidden;border:2px solid #24636b;border-radius:8px}
+#world .build9 button{aspect-ratio:1;min-width:0;min-height:0;border:1px solid #6ca6b0;border-radius:0;background:#f2fffc}
+#world .build9 [aria-pressed=true]{background:linear-gradient(135deg,#ffa94f,#ffd988);border:2px solid #b86e38;box-shadow:inset 0 2px #fff2b3}
+#world .handsField~.grid button{min-height:44px;margin:0}
+.handsField[inert]~.gameBack{display:none}
+dialog:has(.handsField) h2{font-size:18px;margin:8px 0 16px}
+#world:has(.handsField) .fairTop{margin-bottom:6px}
+@media(max-height:730px){#world .handsField~.fairInfo,#world .handsField~.fairAdvice{font-size:13px;margin-top:3px}.handsField~.grid{margin:5px 0}}
+.other9{display:block}.ticket9{line-height:1.35}#world .built9 canvas{width:100%}
+@media(max-height:750px){#world .dial9{width:17dvh}.ticket9{font-size:13px;padding:4px 1px}}
+
 </style>
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -206,22 +225,25 @@ function displayHosts(){
  const icons=['🍊','🏮','🐟','⛵','🥐','🏠','🥕','✉️','📘','🌻']
  g.save();g.textAlign='center'
  for(let i=0;i<residents.length;i++){
- let [x,y]=residents[i]
+ let {x,y}=residents9[i]
  if(x<X-140||x>X+width/scale+140||y<Y-15||y>Y+height/scale+157)continue
  if(state.fairs?.[fairKey(i)]?.badge){g.font='28px system-ui';g.fillText('🏅',x+46,y-54)}
  const rank=ranks(projectTotals[i])
  for(let j=0;j<rank;j++){
- g.font='29px system-ui';let xx=x+(j-1)*35,yy=y+32
+ g.font='29px system-ui';let xx=residents[i][0]+(j-1)*35,yy=residents[i][1]+32
  if(i===0){rect(xx-15,yy-7,30,14,5,'#a06134',wood,2);line(xx-13,yy-2,xx+13,yy-2,'#ffd586',3);yy-=4}
  if(i===3)yy+=67
- if(i===2){xx=1107;yy=y-47+j*42}
+ if(i===2){xx=1107;yy=residents[i][1]-47+j*42}
  if(i===6){xx=1252+j*34;yy=970}
  g.fillText(icons[i],xx,yy)
  }
  if(hyp(x-P.x,y-P.y)<55)g.globalAlpha=.5
- at(x,y,.86,()=>bear(x>P.x?7:1,0,0,quiet?1:clock+i,false,i))
+ const walker=residents9[i]
+ const face=walker.pace?walker.dir:((i===0||i===4)&&walker.t%18>=4&&walker.t%18<10&&hyp(x-P.x,y-P.y)>115?(i===0?1:7):x>P.x?7:1)
+ at(x,y,.86,()=>bear(face,walker.t*7,walker.pace,quiet?1:clock+i,false,i))
  g.globalAlpha=1
- let label=nameOf(i);g.font='bold 16px system-ui'
+ say9(i,x,y)
+ let label=(hosts9.includes(i)?emblems[hosts9.indexOf(i)]+' ':'')+nameOf(i);g.font='bold 16px system-ui'
  const w=g.measureText(label).width+41
  rect(x-w/2,y-116,w,28,12,rank===3?'#d9ffbf':'#fff8d9',wood,2)
  g.fillStyle=pine;g.fillText(label,x-9,y-96)
@@ -800,12 +822,13 @@ function goTrip(i){
 
 
 
-function gamesButton(){button('🗺️ '+T('Expeditions','探險')+' · '+trips6.filter((_,i)=>trailRecord(i)?.won).length+'/6',tripHub).className='bonus';button('🐾 '+T('Friends & pets','朋友與寵物')+' · '+petBook.filter((_,i)=>bond(i)).length+'/10',pets).className='bonus';button('🥕 🐟 🍊  '+T('Village games','村莊小遊戲'),fairMenu).className='bonus'}
+function gamesButton(){button('🍕 🚂 🏗️ '+T('Workshops','體驗坊'),handsHub).className='go';button('🗺️ '+T('Expeditions','探險')+' · '+trips6.filter((_,i)=>trailRecord(i)?.won).length+'/6',tripHub).className='bonus';button('🐾 '+T('Friends & pets','朋友與寵物')+' · '+petBook.filter((_,i)=>bond(i)).length+'/10',pets).className='bonus';button('🥕 🐟 🍊  '+T('Village games','村莊小遊戲'),fairMenu).className='bonus'}
 function village(){syncVillage();
  page(T('My village','我的村莊'))
  art(panel,320,116,()=>{land();at(68,111,.74,()=>{tree(1);oak(oakLevel())});at(146,109,.85,()=>bear(0,0,0,1));for(let i=0;i<5;i++)plant(191+i*27,103,i)})
  el('p',panel,nameOf(buddy)+' · 🍯 '+state.total+' '+T('solved','題已完成')+'\n🌳 '+homeNote()+'\n'+milestone()).style.whiteSpace='pre-line'
  button('✦ '+grade()+T(' missions','任務')+' · ★ '+starCount,board).className='go';gamesButton();let box=grid();for(let [title,cost,fn] of spots())button(title,fn,box,cost)
+ button('☀ '+T('Village scenery','村莊景色'),nature9).className='bonus'
  button(goal<0?T('New trail','新一輪挑戰'):T('Next puzzle →','下一題 →'),play).className='go'
  el('small',panel,T('Solve a puzzle to earn a jar. Your village is shared by all buddies on this browser.','每答對一題可得一罐蜂蜜。此瀏覽器的伙伴共用村莊。'))
 }
@@ -1122,6 +1145,272 @@ const residents=[
  [447,287,'📚','Library','圖書館','Help me fill the outdoor reading shelf.','幫我把書放到戶外閱讀角的書架上。','Books','圖書'],
  [582,620,'🐝','Bee meadow','蜜蜂草地','Grow flowers to bring the bees home.','種些花，吸引蜜蜂回家吧。','Sunflowers','向日葵']
 ]
+const hosts9=[4,6,5]
+const activityName=i=>[T('Pizza restaurant','薄餅店'),T('Railway station','火車站'),T('Construction site','建築工地')][i]
+const emblems=['🍕','🚂','🏗️']
+const lively=()=>!quiet&&!state.calm
+let dayClock=0
+const residents9=residents.map(([x,y],i)=>{
+ let [dx,dy]=[[83,27],[-40,31],[48,26],[50,-12],[-83,27],[28,-20],[-56,-27],[55,17],[46,17],[26,38]][i]
+ let span=0
+ for(let k=1;k<=20;k++){if(!safe(x+dx*k/20,y+dy*k/20))break;span=k/20}
+ return {x,y,dx:span*dx,dy:span*dy,pace:0,dir:1,t:i===4?0:i*2.7}
+})
+function stroll(dt){
+ if(!lively())return
+ dayClock+=dt
+ residents9.forEach((r,i)=>{
+ if(hyp(P.x-r.x,P.y-r.y)<115||((i===0||i===4)&&hyp(P.x-residents9[4-i].x,P.y-residents9[4-i].y)<115)){r.pace=0;return}
+ r.t+=dt
+ const p=r.t%18,go=p<4||p>=10&&p<14,f=p<4?p/4:p<10?1:p<14?(14-p)/4:0
+ r.x=residents[i][0]+r.dx*f;r.y=residents[i][1]+r.dy*f
+ r.pace=go&&(r.dx||r.dy)?1:0
+ r.dir=(Math.round(Math.atan2(r.dx,r.dy)*4/pi)+(p<10?8:12))%8
+ })
+}
+function greet9(i){
+ const met=state.met9?.[i]||0
+ if(bond(i)&&met%3===1)return T("Thanks for helping me!","謝謝你上次幫忙！")
+ let lines=met?T(['Welcome back!','Good to see you again!','Back for another adventure?'],['歡迎回來！','又見面了！','再來一次冒險嗎？']):T(['Hello, explorer!','Nice to meet you!','Let’s explore!'],['你好，小探險家！','很高興認識你！','一起探索吧！'])
+ return lines[met%3]
+}
+function say9(i,x,y){
+ let near=hyp(x-P.x,y-P.y)<125,t=residents9[i].t%18
+ let speech=''
+ if(near&&friendNear()===i)speech=greet9(i)
+ else if(lively()&&Math.abs(residents9[0].t-residents9[4].t)<.5&&(i===0||i===4)&&t>4&&t<10){
+ if(i===0&&t<7)speech=T('Tomatoes, Panda?','熊貓，要番茄嗎？')
+ if(i===4&&t>=7)speech=T('Yes, for pizza!','好呀，做薄餅！')
+ }else if(lively()&&i===1&&t>5&&t<8)speech=T('Class is starting!','上課了！')
+ if(!speech)return
+ g.save();g.font='bold 17px system-ui';g.textAlign='center'
+ const w=g.measureText(speech).width+24,c=clamp(x,X+w/2+4,X+width/scale-w/2-4)
+ rect(c-w/2,y-160,w,34,15,'#fffef4',wood,2);path('M'+(x-6)+' '+(y-127)+'l6 7 6 -7','#fffef4',wood,1)
+ g.fillStyle=pine;g.fillText(speech,c,y-137);g.restore()
+}
+function wildlife9(){
+ const t=dayClock
+ g.save()
+ for(let j=0;j<7;j++){
+ let x=[1117,1128,1138,1146,1151,1152,1149][j]+Math.sin(t*.63+j)*29,y=331+j*32+18*Math.sin(t+j)
+ if(!water(x,y))continue
+ at(x,y,1,()=>{if(Math.cos(t*.63+j)<0)g.scale(-1,1);path('M-6 0L-15 -6V6Z','#ffc26a');oval(0,0,10,5,j%2?'#ff9160':'#ffec9b');oval(5,-1,1,1,wood)})
+ }
+ for(let j=0;j<16;j++){
+ let x=340+j*107+42*Math.sin(t*.9+j),y=280+j*167%680+22*Math.cos(t*1.7+j)
+ for(let d of [-1,1])oval(x+5*d,y,3+2*Math.cos(9*t+j),7,j%2?'#fff09d':'#ff8bc2','#743e65',1,.54*d)
+ line(x,y-3,x,y+5,wood,2)
+ }
+ for(let j=0;j<6;j++){
+ let x=(t*56+j*379)%(W+90)-45,y=320+j*97+50*Math.sin(t*.3+j)
+ for(let d of [-1,1])line(x,y,x+11*d,y-7*Math.sin(t*6+j),'#354d55',3)
+ }
+ for(let j=0;j<22;j++){
+ let x=260+j*271%1710+19*Math.sin(t+j),y=195+j*98%685+(t*27+j*59)%120
+ oval(x,y,6,3,j%2?'#f39b45':'#ffcf50',null,1,t+j)
+ }
+ g.restore()
+}
+function sky9(){
+ g.save()
+ g.setTransform(ratio,0,0,ratio,0,0)
+ const t=dayClock,weather=state.sky9||0,phase=weather?weather-1:Math.floor(t/35)%4
+ const colors=['#ffd481','#ffedaa','#e26443','#192458']
+ g.globalAlpha=[.10,.025,.21,.43][phase];g.fillStyle=colors[phase];g.fillRect(0,0,width,height);g.globalAlpha=1
+ const rain=t%70
+ if(phase===3){
+ for(let j=0;j<25;j++){let x=j*157%width,y=j*81%height
+ oval(x,y,3+Math.sin(t*2+j),3,'#fff299aa')}
+ }
+ if(rain>19&&rain<28){
+ for(let j=0;j<55;j++){let x=((j*149-t*62)%width+width)%width,y=(j*317+t*385)%height;line(x,y,x-3,y+15,'#dcfaffaa',1.8)}
+ }else if(rain>=28&&rain<39){
+ let r=Math.min(width*.35,height*.26)
+ g.globalAlpha=Math.min(.65,(rain-28)*.6,(39-rain)*.6)
+ ;['#ff6256','#ffab41','#fff966','#72e992','#7cc5ff','#c895ff'].forEach((color,j)=>{g.beginPath();g.arc(width*.5,height*.38,r-j*5,Math.PI,2*Math.PI);g.strokeStyle=color;g.lineWidth=5.5;g.stroke()})
+ }
+ g.restore()
+}
+function nature9(){
+ page(T('Village scenery','村莊景色'))
+ let box=grid()
+ ;[T('Day cycle','晝夜交替'),T('Morning','早上'),T('Afternoon','下午'),T('Sunset','黃昏'),T('Night','晚上')].forEach((name,k)=>button(name,()=>{state.sky9=k;save();paint();dlg.close()},box,0,(state.sky9||0)===k))
+ if(!quiet)button(state.calm?T('Resume movement','恢復動態'):T('Pause scenery','暫停動態'),()=>{state.calm=!state.calm;residents9.forEach(r=>r.pace=0);save();dlg.close()},box)
+ el('p',panel,T('The cycle follows village play time. Showers bring rainbows.','晝夜隨村莊遊玩時間交替，雨後會有彩虹。')).className='mini'
+ back()
+}
+
+function time9(n){return Math.floor(n/60)+':'+String(n%60).padStart(2,'0')}
+function task9(i,y,s){
+ let a=s%3,b=Math.floor(s/3)%3
+ if(i===0){
+ let count=[0,6,8,8,12,12,10][y],goal=[0,2+a,3+a,2*(a+1),3*(a+1),4+2*a,3+2*a][y]
+ let [q,h,work]=[
+ [T('Serve '+goal+' slices.','請送上 '+goal+' 塊薄餅。'),T('Tap one slice at a time and count.','逐塊輕按，數一數。'),goal+' / '+count],
+ [T('Keep '+(count-goal)+' slices for later. Serve all the others.','留起 '+(count-goal)+' 塊薄餅，送上其餘的。'),T('Subtract the slices to keep from 8.','用 8 減去要留起的塊數。'),'8 − '+(count-goal)+' = '+goal],
+ [T('Serve '+(a+1)+'/4 of the pizza.','送上整個薄餅的 '+(a+1)+'/4。'),T('Make 4 equal groups of 2 slices.','把薄餅平均分成 4 組，每組 2 塊。'),(a+1)+'/4 = '+goal+'/8'],
+ [T('Serve '+(a+1)+'/4 of a 12-slice pizza.','薄餅切成 12 等份，送上全個的 '+(a+1)+'/4。'),T('How many slices are in one quarter?','四分之一有多少塊？'),'12 ÷ 4 × '+(a+1)+' = '+goal],
+ [T('Serve 1/6 for Panda and '+(a+1)+'/6 for Fox. Select their total.','熊貓要 1/6，狐狸要 '+(a+1)+'/6。選出合共所需的份量。'),T('Each sixth is 2 slices. Add both orders.','每六分之一有 2 塊。把兩份訂單加起來。'),'1/6 + '+(a+1)+'/6 = '+goal+'/12'],
+ [T('Keep '+(100-10*goal)+'% for the picnic. Serve the rest.','留起 '+(100-10*goal)+'% 去野餐，送上其餘的。'),T('One slice is 10%. Find the percentage left to serve.','每塊佔 10%。先求要送上的百分比。'),'100% − '+(100-goal*10)+'% = '+goal*10+'%']
+ ][y-1]
+ return {q,h,work,count,goal}
+ }
+ if(i===1){
+ const start=60*(7+b)+[0,0,30,40,45,35,50][y],step=[0,60,30,10,5,5,5][y]
+ const trip=[0,60,30,30,35,50,65][y]+a*step,delay=y>=5?(b+1)*5:0,wait=y===6?15:0
+ let goal=start+trip+delay+wait
+ let stop=[T('Pier','碼頭'),T('School','學校'),T('Garden','花園')][a]
+ let q=y===1?T('Set the clock for arrival, '+(1+a)+' hour'+(a?'s':'')+' after departure.','開車後 '+(1+a)+' 小時到達。把鐘調至到達時間。'):T('Set the arrival time.'+(delay?' Add a '+delay+' min delay.':'')+(wait?' Include 15 min for a transfer.':''),'把鐘調至到達時間。'+(delay?'另加 '+delay+' 分鐘延誤。':'')+(wait?'再加 15 分鐘轉車時間。':''))
+ return {q:stop+' · '+q,stop,h:T('Start at '+time9(start)+'. '+(y===1?'Move the hour hand forward.':'Every 60 minutes makes one hour.'),'從 '+time9(start)+' 開始。'+(y===1?'把時針向前撥。':'每 60 分鐘是 1 小時。')),work:time9(start)+' + '+(goal-start)+T(' min',' 分鐘')+' = '+time9(goal),start,step,goal,trip}
+ }
+ let w=3+a,d=2+b,area=w*d,p=2*(w+d)
+ let [q,h]=[
+ [T('Build a floor '+w+' tiles across and 2 tiles down.','鋪地磚，每行 '+w+' 塊，共 2 行。'),T('Count across first, then count down.','先橫數，再向下數。')],
+ [T('Build '+d+' rows of '+w+' tiles each.','每行鋪 '+w+' 塊地磚，共 '+d+' 行。'),T('Choose '+w+' columns and '+d+' rows.','橫向 '+w+' 格，向下 '+d+' 格。')],
+ [T('Make a rectangle '+w+' m wide with perimeter '+p+' m.','建一個橫向 '+w+' 米、周界 '+p+' 米的長方形。'),T('Half the perimeter is width plus depth.','周界的一半是兩條相鄰邊的長度之和。')],
+ [T('Build a floor '+w+' m wide with area '+area+' m².','地面橫向 '+w+' 米，面積 '+area+' 平方米。'),T('Divide the area by the width.','用面積除以橫向長度。')],
+ [T('Build any rectangle of area '+area+' m² and perimeter '+p+' m.','建一個面積 '+area+' 平方米、周界 '+p+' 米的長方形。'),T('Find factor pairs and check the four sides.','找出面積的因數配對，再核對周界。')],
+ [T('Flooring costs $'+(b+2)+' per m². Use exactly $'+area*(b+2)+' with a perimeter of '+p+' m.','每平方米地板費用 $'+(b+2)+'，共花 $'+area*(b+2)+'，周界是 '+p+' 米。'),T('Divide the cost by the price per m² to get the area.','用總費用除以每平方米的單價，先求面積。')]
+ ][y-1]
+ return {q,h,w,d:y===1?2:d,price:b+2}
+}
+function handsHub(){
+ page(grade()+T(' workshops','體驗坊'))
+ el('p',panel,T('Finish three jobs to earn a badge and one jar of honey.','完成三項工作，獲得一枚徽章和一罐蜂蜜。')).className='mini'
+ hosts9.forEach((host,i)=>{
+ let r=state.hands?.[year+'-'+host]
+ let b=button('',()=>handsPlay(i));b.className='fairCard'
+ art(b,68,74,()=>at(34,71,.64,()=>bear(0,0,0,1,false,host)))
+ let txt=el('span',b,emblems[i]+' '+activityName(i))
+ el('small',txt,nameOf(host)+' · '+[T('Share slices','分薄餅'),T('Set the clock','調校時鐘'),T('Build a floor','鋪地板')][i])
+ el('span',b,(r?.won?'🏅':'')+(r?.step||0)+'/3')
+ })
+ button(T('Village scenery','村莊景色'),nature9).className='bonus'
+ back()
+}
+function handsPlay(i){
+ const host=hosts9[i],id=year+'-'+host
+ jumpTo(host);page(grade()+' · '+activityName(i))
+ let r=(state.hands??={})[id]??={seed:Math.floor(Math.random()*9),step:0}
+ let t=task9(i,year,(r.seed+r.step*4)%9),won9=false,tries=0
+ save()
+ let top=el('div');top.className='fairTop'
+ const pal=art(top,75,78,()=>at(37,75,.69,()=>bear(0,0,0,1,false,host)))
+ let copy=el('div',top);el('small',copy,nameOf(host)+' · '+(r.step+1)+' / 3');el('div',copy,t.q)
+ const field=el('div');field.className='handsField'
+ const info=el('div');info.className='fairInfo';info.ariaLive='polite'
+ const advice=el('div');advice.className='fairAdvice';advice.setAttribute('role','status')
+ let slices=new Set(),mins=t.start,w=1,d=1,refresh
+ const controls=el('div',field)
+ function adjust(label,minus,plus){
+ let row=el('div',controls);row.className='adjust9'
+ let dec=button('−',()=>{minus();refresh()},row);dec.ariaLabel=T('Less ','減少')+label
+ let val=el('span',row,label)
+ let inc=button('+',()=>{plus();refresh()},row);inc.ariaLabel=T('More ','增加')+label
+ return (v,low,high)=>{val.textContent=label+' '+v;dec.disabled=low;inc.disabled=high}
+ }
+ if(i===0){
+ let canvas=art(field,230,220,()=>{});canvas.className='pizza9';field.prepend(canvas)
+ let toggle=k=>{if(won9)return;if(slices.has(k))slices.delete(k);else slices.add(k);refresh()}
+ canvas.onclick=e=>{let box=canvas.getBoundingClientRect(),x=(e.clientX-box.left)*230/box.width-115,y=(e.clientY-box.top)*220/box.height-110
+ if(hyp(x,y)<=105&&hyp(x,y)>4)toggle(Math.floor(((Math.atan2(y,x)+pi/2+TAU)%TAU)/TAU*t.count))}
+ let display=adjust(T('Slices','塊數'),()=>slices.delete([...slices].pop()),()=>{for(let k=0;k<t.count;k++)if(!slices.has(k)){slices.add(k);break}})
+ refresh=()=>{
+ let old=g;g=canvas.getContext('2d');g.clearRect(0,0,230,220)
+ try{
+ oval(115,110,109,109,'#daece7','#468d8e',2)
+ for(let j=0;j<t.count;j++){
+ let a=TAU/t.count,m=(j+.5)*a-pi/2,on=slices.has(j)
+ g.save();g.translate(115,110);g.rotate(m)
+ let gap=on?7:0;g.translate(gap,0);g.beginPath();g.moveTo(0,0);g.arc(0,0,95,-a/2,a/2);g.closePath();fill(on?'#9fdfb3':'#ffe194',on?'#17644f':'#995031',2)
+ g.beginPath();g.arc(0,0,89,-a/2+.028,a/2-.028);g.strokeStyle=on?'#388660':'#e3963f';g.lineWidth=10;g.stroke()
+ oval(64,0,12,12,on?pine:'#d85338',on?pine:'#b54131',1.4)
+ if(on){g.save();g.translate(64,0);g.rotate(-m);path('M-7 0L-2 5L7 -5',null,'white',3);g.restore()}
+ else{oval(61,-4,4,2,'#ff9762');oval(39,-4,7,3,pine,null,1,.7);oval(36,4,6,3,'#67a443',null,1,-.3)}
+ g.restore()
+ }
+ }finally{g=old}
+ display(slices.size+'/'+t.count,!slices.size,slices.size===t.count)
+ info.textContent=T('Tap a slice to add or remove it.','輕按薄餅選取或取消。')
+ }
+ }else if(i===1){
+ let ticket=el('div',field,'🚂 '+T('Departs ','開車 ')+time9(t.start)+' · '+T('Ride ','車程 ')+(year===1?t.trip/60+T(' h',' 小時'):t.trip+T(' min',' 分鐘')));ticket.className='ticket9'
+ field.prepend(ticket)
+ if(year>=3){let alt=el('div',ticket,(t.stop===T('Pier','碼頭')?T('Garden','花園'):T('Pier','碼頭'))+'  ·  '+time9(t.start+15)+'  ·  '+(t.trip-10)+T(' min',' 分鐘'));alt.className='other9';ticket.firstChild.textContent=t.stop+' · '+time9(t.start)+' · '+t.trip+T(' min',' 分鐘');ticket.prepend(document.createTextNode('🚂 '+T('Stop · Departs · Ride','車站 · 開車 · 車程')));ticket.insertBefore(document.createElement('br'),ticket.childNodes[1]);if(t.trip%2)ticket.insertBefore(alt,ticket.childNodes[2])}
+ let canvas=art(field,164,164,()=>{});canvas.className='dial9';field.insertBefore(canvas,controls)
+ if(year>1){let fast=el('div',controls);fast.className='hour9';for(let v of [-60,60])button((v<0?'−':'+')+T('1 hour','1 小時'),()=>{mins=clamp(mins+v,t.start,t.start+240);refresh()},fast)}
+ let display=adjust(T('Step','每次'),()=>mins=Math.max(t.start,mins-t.step),()=>mins=Math.min(t.start+240,mins+t.step))
+ refresh=()=>{
+ let old=g;g=canvas.getContext('2d')
+ try{
+ oval(82,82,78,78,'#fff9df','#245965',6)
+ g.fillStyle='#243543';g.font='bold 14px system-ui';g.textAlign='center'
+ for(let j=1;j<=60;j++){let a=j*pi/30,x=Math.sin(a),y=-Math.cos(a);line(82+x*69,82+y*69,82+x*73,82+y*73,j%5?'#8ebbb0':pine,j%5?1:3);if(!(j%5))g.fillText(j/5,82+x*57,87+y*57)}
+ for(let [a,len,color,size] of [[mins*pi/360,35,'#214c5b',7],[mins*pi/30,50,'#d64a28',4]])line(82,82,82+Math.sin(a)*len,82-Math.cos(a)*len,color,size)
+ oval(82,82,5,5,wood)
+ }finally{g=old}
+ display(year===1?T('1 h','1 小時'):t.step+T(' min',' 分鐘'),mins===t.start,mins>=t.start+240)
+ info.textContent=T('Clock ','時鐘 ')+time9(mins)
+ }
+ }else{
+ let floor=el('div',field);floor.className='build9';field.prepend(floor)
+ for(let j=0;j<30;j++){
+ let x=j%6+1,y=Math.floor(j/6)+1,b=button('',()=>{w=x;d=y;refresh()},floor)
+ b.tabIndex=-1;b.ariaLabel=x+' × '+y
+ }
+ let across=adjust(T('Across','橫向'),()=>w--,()=>w++)
+ let down=adjust(T('Down','向下'),()=>d--,()=>d++)
+ refresh=()=>{
+ across(w,w<=1,w>=6);down(d,d<=1,d>=5)
+ Array.from(floor.children).forEach((b,j)=>{b.setAttribute('aria-pressed',j%6<w&&Math.floor(j/6)<d)})
+ info.textContent=T('Tap the bottom right tile.','按右下角的地磚。')+(year>2?T(' Each tile is 1 m × 1 m.',' 每格是 1 米 × 1 米。'):'')
+ }
+ }
+ refresh()
+ let row=grid()
+ button(T('Hint','提示'),()=>advice.textContent=t.h,row)
+ button([T('Serve','送上'),T('Arrive','到站'),T('Build','建造')][i],()=>{
+ if(won9)return
+ let value=i===0?slices.size:mins
+ let ok=i===2?w===t.w&&d===t.d||year>=5&&w===t.d&&d===t.w:value===t.goal
+ if(!ok){
+ tries++
+ let hint=i===0?(value<t.goal?T('Add more.','多加一點。'):T('Remove some.','減少一些。')):i===1?(mins<t.goal?T('Too early.','太早了。'):T('Too late.','太遲了。')):year<=2?w+' × '+d:year===3?T('Perimeter ','周界 ')+2*(w+d)+' m':T('Area ','面積 ')+w*d+' m²'
+ advice.textContent=cheer(0,pal)+' '+hint+' '+t.h
+ return
+ }
+ won9=true
+ let end=++r.step===3,fresh=end&&!r.won
+ if(end){r.step=0;r.won=true;r.seed=(r.seed+1)%9}
+ if(fresh)reward();else save()
+ ui();paint()
+ info.textContent='✓ '+(i===2?(year===3?'2 × ('+w+' + '+d+') = '+2*(w+d)+' m':w+' × '+d+' = '+w*d+(year<=2?T(' tiles',' 塊'): ' m²')+(year>=5?' · '+2*(w+d)+' m':'')+(year===6?' · $'+w*d*t.price:'')):t.work)
+ advice.textContent=cheer(tries?2:1,pal)+(fresh?' 🏅 +1 🍯':'')+(saved?'':T(' Could not save.',' 無法儲存。'))
+ field.inert=true
+ if(i===2){
+ let roof=el('div',field);roof.className='built9'
+ art(roof,280,128,()=>{
+ land()
+ let x=140-10*w,y=113-11*d
+ rect(x,y,w*20,11*d,3,'#ffe8b6',wood,3)
+ for(let j=1;j<d;j++)line(x,y+j*11,x+w*20,y+j*11,'#dea364',1)
+ path('M'+(x-9)+' '+y+'L140 '+(y-29)+'L'+(289-x)+' '+y+'Z','#eb774d',wood,3)
+ rect(132,93,16,21,3,pine,wood,2)
+ for(let dir of [-1,1])rect(134+dir*w*6,96,12,12,2,'#8fdde9',wood,2)
+ at(44,119,.7,()=>bear(1,0,0,1,!quiet,5));at(236,119,.7,()=>bear(7,0,0,1,!quiet,buddy))
+ })
+ field.replaceChildren(roof)
+ }
+ row.replaceChildren()
+ button(end?T('Play again','再玩一次'):T('Next →','下一題 →'),()=>handsPlay(i),row).className='go'
+ button(T('Workshops','體驗坊'),handsHub,row)
+ if(end)petButton(host,fresh)
+ row.firstChild.focus({preventScroll:true})
+ },row).className='go'
+ button('← '+T('Workshops','體驗坊'),handsHub).className='gameBack'
+}
+
+
 const routes=[
  'money first subtract positions partstart solids flat ruler measure groups numberstart calculate time hundred relations',
  'money numbers division directions multiply faces metres minutes pictograms arithmetic thousands change angles quads calendar facts',
@@ -1151,10 +1440,10 @@ function syncVillage(){
  for(const j of roster)if(finished(j)){projectTotals[j.who]++;yearTotals[j.year-1]++}
 }
 function friendNear(){
- return residents.findIndex(([x,y])=>hyp(x-P.x,y-P.y)<92)
+ return residents9.findIndex(({x,y})=>hyp(x-P.x,y-P.y)<92)
 }
 function pickFriend(x,y){
- return residents.findIndex(([a,b])=>Math.abs(x-a)<56&&y>b-121&&y<b+13)
+ return residents9.findIndex(({x:a,y:b})=>Math.abs(x-a)<56&&y>b-(hyp(a-P.x,b-P.y)<125?161:121)&&y<b+13)
 }
 function nextJob(i){
  let list=jobs[year-1].filter(j=>j.who===i)
@@ -1162,7 +1451,7 @@ function nextJob(i){
  return list.find(j=>j.key===pin&&!finished(j))||list.find(j=>!finished(j))||list[0]
 }
 function jumpTo(i){
- let [x,y]=residents[i]
+ let {x,y}=residents9[i]
  stop();hideHint()
  Object.assign(P,{x:x+68,y:y+34,d:7})
  if(!safe(P.x,P.y)){
@@ -1238,6 +1527,7 @@ function bond(i){
  let k=y+'-'+i
  if(state.helped?.[k])count++
  if(state.fairs?.[k]?.badge)count++
+ if(state.hands?.[k]?.won)count++
  }
  return count
 }
@@ -1345,7 +1635,7 @@ function petDetails(i){
  art(panel,320,122,()=>{land();at(99,112,.94,()=>bear(1,0,0,1,false,i));at(219,74,2.25,()=>petPic(i,l))})
  el('p',panel,nameOf(i)+' · '+friendLine(i)).className='stat'
  if(l)button(companion()===i?T('Let my pet rest','讓寵物休息'):T('Follow ','跟隨')+nameOf(buddy),()=>choosePet(companion()===i?-1:i)).className='go'
- el('p',panel,T('Each new lesson, quick puzzle or game badge for '+nameOf(i)+' counts once. All years count.','為'+nameOf(i)+'完成新課堂、小挑戰或取得遊戲徽章，每項計一次，各年級都計算。')).className='mini'
+ el('p',panel,T('Each new lesson, quick puzzle, workshop badge or game badge for '+nameOf(i)+' counts once. All years count.','為'+nameOf(i)+'完成新課堂、小挑戰或取得體驗坊或遊戲徽章，每項計一次，各年級都計算。')).className='mini'
  if(!state.helped?.[year+'-'+i])button('🍯 '+grade()+T(' quick puzzle','小挑戰'),()=>{jumpTo(i);quickHelp(i,nextJob(i))}).className='bonus'
  button(grade()+' · '+placeName(i)+' →',()=>{jumpTo(i);meet(i)}).className='bonus'
  button('← '+T('Friends & pets','朋友與寵物'),pets).className='go'
@@ -1531,16 +1821,19 @@ function quickHelp(i,j){
 
 function meet(i,chosen){
  syncVillage();page(residents[i][2]+' '+placeName(i))
+ const welcome=greet9(i)
+ if(!chosen){state.met9??={};state.met9[i]=(state.met9[i]||0)+1;save()}
  const j=chosen||nextJob(i)
  if(!j||!closet?.available){board();return}
  const n=projectTotals[i],level=ranks(n)
  let banner=el('div');banner.className='request'
  art(banner,92,104,()=>{rect(0,0,92,104,13,'#def0c2');at(46,97,.88,()=>bear(0,0,0,1,false,i))})
- let text=el('div',banner);el('strong',text,nameOf(i)+' · '+grade())
+ let text=el('div',banner);el('strong',text,nameOf(i)+' · '+grade()+' · '+welcome)
  el('div',text,level===3?T('Thanks for finishing our project! Let’s practise together.','多謝你完成工程！一起練習吧。'):residents[i][5+Number(zh)])
  let need=[1,3,6][level]
  el('p',panel,prize(i)+'  '+['○ ○ ○','● ○ ○','● ● ○','● ● ●'][level]+(need?'  ·  '+T((need-n)+' more to grow','再完成 '+(need-n)+' 課'):' ✓')).className='stat'
  petButton(i)
+ if(hosts9.includes(i)){let a=hosts9.indexOf(i);button(emblems[a]+' '+activityName(a),()=>handsPlay(a)).className='go'}
  if(fairs.includes(i))button(fairIcon(i)+' '+fairName(i)+' · '+T('Play','開始遊戲'),()=>fairPlay(i)).className='go'
  button((state.helped?.[year+'-'+i]?'✓ ':'🍯 ')+T('Quick puzzle','小挑戰'),()=>quickHelp(i,j)).className='bonus'
  const list=jobs[year-1].filter(k=>k.who===i)
@@ -1681,7 +1974,7 @@ for(let o of items){if(o.x<X-145||o.x>X+width/scale+145||o.y<Y-40||o.y>Y+height/
 if(!drawn&&o.y>P.y){player();drawn=true}
 g.globalAlpha=o.y>P.y&&o.y-P.y<135*o.k&&Math.abs(P.x-o.x)<70*o.k?.46:1;g.drawImage(o.tile,o.x-140*o.k,o.y-230*o.k,280*o.k,255*o.k);g.globalAlpha=1}
 at(322,454,1.14,()=>{if(hyp(P.x-322,P.y-412)<65)g.globalAlpha=.5;oak(oakLevel())})
-tripPins();displayHosts();if(!drawn)player();showPet()
+wildlife9();sky9();tripPins();displayHosts();if(!drawn)player();showPet()
 for(let [i,p] of places.entries()){
 let y=p.y-(i===2?205:i===1?285:265),label=(won.has(i)?'✓ ':'')+p.name[+zh];g.font='bold 17px system-ui';let w=g.measureText(label).width+26;rect(p.x-w/2,y-15,w,32,12,won.has(i)?'#d5ffb1':'#fff8d9',wood,2);g.textAlign='center';g.fillStyle=wood;g.fillText(label,p.x,y+6)
 if(!won.has(i)&&nearby()!==i){at(p.x,p.y-26+(quiet?0:Math.sin(clock*3)*4),1,()=>{rect(-13,-15,26,28,9,'#ffb321',wood,2);rect(-14,-19,28,7,3,'#d78143',wood,2);star(0,0,9,'#fff8b5')})}}
@@ -1689,9 +1982,9 @@ if(celebrate>0&&!quiet)for(let j=0;j<12;j++)star(P.x+Math.cos(j*pi/6)*(95-30*cel
 }
 let last=performance.now()
 function sheet(){g=$('#poses').getContext('2d');g.lineCap=g.lineJoin="round";g.clearRect(0,0,640,310);for(let i=0;i<8;i++){let x=80+(i%4)*160,y=125+Math.floor(i/4)*154;at(x,y,0.94,()=>bear(i,clock*9,quiet?0:1,clock));g.fillStyle=pine;g.textAlign='center';g.font='bold 23px system-ui';g.fillText(['↓','↘','→','↗','↑','↖','←','↙'][i],x,y+30)}g=view}
-function frame(t){let dt=Math.min(.24,(t-last)/1000);last=t;if(activeJob){requestAnimationFrame(frame);return}if(!dlg.open){clock+=dt;celebrate=Math.max(0,celebrate-dt);for(let left=dt;left>0;left-=.025)move(Math.min(.025,left));followPet(dt);paint()}else if(active===-4){studioDraw(t/1000)}else if(active===-1){clock+=dt;sheet()}requestAnimationFrame(frame)}
+function frame(t){let dt=Math.min(.24,(t-last)/1000);last=t;if(activeJob){requestAnimationFrame(frame);return}if(!dlg.open){clock+=dt;stroll(dt);celebrate=Math.max(0,celebrate-dt);for(let left=dt;left>0;left-=.025)move(Math.min(.025,left));followPet(dt);paint()}else if(active===-4){studioDraw(t/1000)}else if(active===-1){clock+=dt;sheet()}requestAnimationFrame(frame)}
 paint();requestAnimationFrame(frame)
-if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
+if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
 if(params.has('compare')){
  if(!params.has('learner'))buddy=0;ui();compare()
  let btn=el('button',document.body,'512');btn.style.cssText='position:fixed;right:12px;top:133px';btn.onclick=compare
