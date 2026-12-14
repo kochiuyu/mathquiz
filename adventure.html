@@ -29,7 +29,7 @@
 @media(max-width:700px),(max-height:500px){#town{top:73px;right:8px;font-size:13px;padding:7px}dialog{padding:14px}#goal{max-width:calc(100vw - 195px)}#target{right:107px}#quick{font-size:13px}#score{white-space:nowrap}header{gap:3px}}
 @media(max-width:370px){#target{right:8px;top:68px}#town{top:68px}#goal{max-width:calc(100vw - 185px);font-size:12px}#quick,#town{font-size:12px;padding:5px}#brand span{display:none}}
 @media(max-height:500px){#town,#target{top:64px}}
-@media(prefers-reduced-motion:no-preference){#pic.bop{animation:bop .5s}#pic.swing{animation:swing .6s}#pic.hop{animation:hop .6s}#pic.nod{animation:nod .55s}@keyframes bop{50%{transform:scale(1.23)}}@keyframes swing{30%{transform:rotate(-8deg)}70%{transform:rotate(8deg)}}@keyframes hop{45%{transform:translateY(-13px)}}@keyframes nod{50%{transform:translateY(5px)}}}
+@media(prefers-reduced-motion:no-preference){#pic.bop,.fairTop canvas.bop{animation:bop .5s}#pic.swing,.fairTop canvas.swing{animation:swing .6s}#pic.hop,.fairTop canvas.hop{animation:hop .6s}#pic.nod,.fairTop canvas.nod{animation:nod .55s}@keyframes bop{50%{transform:scale(1.23)}}@keyframes swing{30%{transform:rotate(-8deg)}70%{transform:rotate(8deg)}}@keyframes hop{45%{transform:translateY(-13px)}}@keyframes nod{50%{transform:translateY(5px)}}}
 @media(max-width:440px){#target{right:8px;flex-wrap:nowrap;gap:4px}#goal{max-width:calc(100vw - 204px);line-height:1.15;font-size:12px;padding:5px}#town,#quick{font-size:12px;padding:5px}#town{max-width:99px}#year{max-width:44px}}
 @media(max-width:340px){#goal{max-width:calc(100vw - 194px)}#home,#score,#brand,#lang{padding:4px}}
 dialog:has(#pair):has(#world:not([hidden])){width:min(760px,94vw)}#pair{max-height:48dvh;object-fit:contain}.dressRows{display:grid;gap:6px;margin:8px 0}.dressRows label{display:grid;grid-template-columns:27% 73%;text-align:left;align-items:center;font-size:14px}.dressRows select{width:100%;min-height:43px;font:inherit;background:white;border:1px solid #787046;border-radius:12px;color:#234932;padding:6px}#world summary{padding:12px;cursor:pointer}#world:has(.dressRows) canvas{max-height:23dvh;object-fit:contain}#world:has(.dressRows) p{margin:6px 0}
@@ -54,6 +54,38 @@ dialog:has(#pair):has(#world:not([hidden])){width:min(760px,94vw)}#pair{max-heig
 .design{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-top:8px;font-size:13px}
 .design select{display:block;width:100%;min-width:0;padding:4px;height:44px;font-size:16px;margin-top:4px;color:#21563b;background:white;border:2px solid #aac8a2;border-radius:10px}
 .design+.grid button{min-height:44px}
+#world .fairCard,.fairTop{display:flex;align-items:center;text-align:left;gap:9px;width:100%;font-size:16px;line-height:1.35;padding:6px;background:#fff5d6;border-radius:17px;margin:8px 0 12px}
+#world .fairCard canvas,#world .fairTop canvas{width:23%;flex:none}
+.fairCard span:last-child{margin-left:auto;margin-right:5px;color:#24654a}
+.fairCard small,.fairTop small{display:block;font-size:13px;color:#256041}
+.playfield{border-radius:17px;padding:8px}
+.field6{background:#88bb5c}
+.crop{display:flex;align-items:center;gap:3px;color:white;background:#865235;border-radius:24px}
+.crop+.crop{margin-top:5px}
+.crop span{flex:1;text-align:center;white-space:nowrap;letter-spacing:-2px}
+.crop strong{width:22px}
+#world .playfield button,#world .fairAdvice+.grid button,#world .gameBack{min-height:44px;min-width:44px;box-shadow:none;padding:3px;font-size:16px}
+#world .crop button{font-size:22px;background:#fff4bf}
+.field2{background:linear-gradient(#aff0e8,#48aec8);display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+#world .field2 button{background:#eaffff;border:2px solid #438e96;border-radius:14px;font-size:14px}
+#world .field2 button[aria-pressed=true]{background:#ffdf78;border-color:#8c4b0b}
+.field2 button[aria-pressed=true] span:before{content:'✓ '}
+#world .field2 canvas{max-width:80px;margin:auto}
+.field0{background:repeating-linear-gradient(#b77147 0 23px,#985836 23px 25px);display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap;padding:14px 6px}
+#world .field0 button:not(.tray){width:57px;height:57px;border:3px double #865226;background:#ffde7b;border-radius:50%;box-shadow:inset 0 0 0 3px #fff1a5,0 3px #663710}
+#world .field0 .tray{font-size:14px;padding:4px 10px}
+.fairInfo,.fairAdvice{margin-top:8px;color:#215d48;line-height:1.35;font-size:15px}
+.fairAdvice{font-size:14px;color:#854217}
+#world .gameBack{width:100%;font-size:14px;background:#fff9e8}
+#world .fairAdvice+.grid button{margin:0}
+dialog:has(.fairTop) h2,dialog:has(.fairCard) h2{font-size:19px;margin:8px 0 15px}
+#world .copyRow{width:100%;margin-top:6px;font-size:14px!important}
+@media(max-height:700px){#world .fairTop canvas{width:17%}.fairTop{margin:3px 0;font-size:14px}.fairInfo,.fairAdvice{font-size:13px;margin-top:4px}}
+.crop span{white-space:pre;line-height:1.12;min-width:0}
+@media(max-width:355px){.crop span{font-size:14px!important}}
+#world .playfield button:not(:disabled){color:#493019}
+#world .crop button:disabled{color:#60594a}
+#world .fairWin~.gameBack{display:none}
 </style>
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -156,6 +188,7 @@ function displayHosts(){
  for(let i=0;i<residents.length;i++){
  let [x,y]=residents[i]
  if(x<X-140||x>X+width/scale+140||y<Y-15||y>Y+height/scale+157)continue
+ if(state.fairs?.[fairKey(i)]?.badge){g.font='28px system-ui';g.fillText('🏅',x+46,y-54)}
  const rank=ranks(projectTotals[i])
  for(let j=0;j<rank;j++){
  g.font='29px system-ui';let xx=x+(j-1)*35,yy=y+32
@@ -534,10 +567,11 @@ function drawFrom(kind,type,a){
  if(b.at(-1)===lastPick[kind])b.unshift(b.pop())}
  return lastPick[kind]=bags[k].pop()
 }
-function cheer(type){
+function cheer(type,target){
  const words=T([['Take another look.','Try a smaller step.','Let’s check together.'],['You cracked it!','Nice thinking!','One more jar!'],['You tried again and solved it!','High five for sticking with it!','You found a new way through!']],
  [['再看一看吧！','試試分開幾步做。','一起來看看吧！'],['解開了！','想得好！','又收集了一罐！'],['你再試一次，成功了！','你堅持到底，擊掌！','你沒有放棄，做到了！']])
- let pic=$('#pic');pic.className='';void pic.offsetWidth;pic.className=drawFrom('pose',type,[['nod','swing'],['hop','bop'],['swing','hop','bop']][type])
+ if(target)words[1][2]=T('Great work!','做得好！')
+ let pic=target||$('#pic');pic.className='';void pic.offsetWidth;if(!quiet)pic.className=drawFrom('pose',type,[['nod','swing'],['hop','bop'],['swing','hop','bop']][type])
  return drawFrom('text',type,words[type])
 }
 const spots=()=>[['🐾 '+T('Playground','遊樂場'),0,playground],['🌳 '+T('Treehouse','樹屋'),0,room],['🌱 '+T('Garden','花園'),2,garden],['👑 '+T('Wardrobe','衣櫃'),0,wardrobe],['🌲 '+T('Secret forest','秘密森林'),5,forest],['📚 '+T('School','學校'),0,board]]
@@ -565,11 +599,12 @@ function back(){button('← '+T('Village','村莊'),village).className='go'}
 function art(parent,w,h,fn){let c=el('canvas',parent);c.width=w*2;c.height=h*2;c.ariaHidden=true;g=c.getContext('2d');g.scale(2,2);g.lineCap=g.lineJoin='round';try{fn()}finally{g=view}return c}
 function visit(i){Object.assign(P,{x:places[i].x,y:places[i].y,d:0});hideHint();ui();paint()}
 function play(){dlg.close();if(goal<0){won.clear();cards=round();save();ui()}$('#quick').onclick()}
+function gamesButton(){button('🥕 🐟 🍊  '+T('Village games','村莊小遊戲'),fairMenu).className='bonus'}
 function village(){syncVillage();
  page(T('My village','我的村莊'))
  art(panel,320,116,()=>{land();at(68,111,.74,()=>{tree(1);oak(oakLevel())});at(146,109,.85,()=>bear(0,0,0,1));for(let i=0;i<5;i++)plant(191+i*27,103,i)})
  el('p',panel,nameOf(buddy)+' · 🍯 '+state.total+' '+T('solved','題已完成')+'\n🌳 '+homeNote()+'\n'+milestone()).style.whiteSpace='pre-line'
- button('✦ '+grade()+T(' missions','任務')+' · ★ '+starCount,board).className='go';let box=grid();for(let [title,cost,fn] of spots())button(title,fn,box,cost)
+ button('✦ '+grade()+T(' missions','任務')+' · ★ '+starCount,board).className='go';gamesButton();let box=grid();for(let [title,cost,fn] of spots())button(title,fn,box,cost)
  button(goal<0?T('New trail','新一輪挑戰'):T('Next puzzle →','下一題 →'),play).className='go'
  el('small',panel,T('Solve a puzzle to earn a jar. Your village is shared by all buddies on this browser.','每答對一題可得一罐蜂蜜。此瀏覽器的伙伴共用村莊。'))
 }
@@ -934,7 +969,7 @@ function yearTrack(){
  let bar=el('progress');bar.value=done;bar.max=total||1;bar.setAttribute('aria-label',label.textContent)
 }
 function board(){
- syncVillage();page(T('Village missions','村莊任務'));yearTrack()
+ syncVillage();page(T('Village missions','村莊任務'));yearTrack();gamesButton()
  if(!jobs[year-1].length||!closet?.available){el('p',panel,T('Mission records are unavailable. You can still play the trail.','暫時未能讀取任務紀錄，仍可玩蜂蜜小徑。'));back();return}
  const hint=el('p',panel,T('Pick a friend. Travel is instant. Switch years on the map.','選一位伙伴，立即到達。可在地圖轉換年級。'));hint.className='mini'
  let box=grid();box.classList.add('hosts')
@@ -982,6 +1017,159 @@ function story(i,y,seed){
  for(let j=2;j>0;j--){let k=Math.floor(Math.random()*(j+1));[options[j],options[k]]=[options[k],options[j]]}
  return {q,rule,ans,work,options}
 }
+const fairs=[6,2,0]
+const fairName=i=>i===6?T('Carrot farm','紅蘿蔔田'):i===2?T('Fishing','釣魚'):T('Fruit market','水果市集')
+const fairIcon=i=>i===6?'🥕':i===2?'🐟':'🍊'
+const fairKey=i=>year+'-'+i
+function fairMenu(){
+ page(grade()+T(' games','小遊戲'))
+ el('p',panel,T('Finish three tasks to earn a village badge and a jar of honey.','完成三項任務，獲得一枚村莊徽章和一罐蜂蜜。'))
+ for(let i of fairs){
+ let record=state.fairs?.[fairKey(i)]
+ let b=button('',()=>fairPlay(i));b.className='fairCard'
+ art(b,68,74,()=>at(34,71,.65,()=>bear(0,0,0,1,false,i)))
+ let t=el('span',b,fairIcon(i)+' '+fairName(i))
+ el('small',t,[T('Plant equal rows','平均分行種植'),T('Catch a pair','配對小魚'),T('Pay or give change','付款或找贖')][fairs.indexOf(i)])
+ el('span',b,record?.badge?'🏅':(record?.step||0)+'/3')
+ }
+ el('p',panel,T('Change year on the map. Replay any time. Each game rewards you once per year level.','可在地圖轉換年級，隨時再玩。每個遊戲在每個年級可獲一次獎勵。')).className='mini'
+ back()
+}
+function fairTask(i,y,s){
+ let a=s%4+2,b=Math.floor(s/4)%3+2,c=s%3+2
+ if(i===6){
+ let rows=y===1?2:y===2?3:c,each=y===1?2+s%3:a,total=each*rows
+ let part=[25,50,75][s%3],spaces=4*(2+s%2)
+ let [q,h,eq]=[
+ [T('Plant '+each+' carrots in each of 2 rows.','種兩行紅蘿蔔，每行種 '+each+' 棵。'),T('Count the carrots in each row.','逐行數一數。'),each+' + '+each+' = '+total],
+ [T('Plant '+total+' carrots equally in 3 rows.','把 '+total+' 棵紅蘿蔔平均種成 3 行。'),T('Take turns adding one to each row.','輪流在每行種一棵。'),total+' ÷ 3 = '+each],
+ [T('You have '+(total+b)+' seeds. Save '+b+'. Share the rest equally in '+rows+' rows.','有 '+(total+b)+' 粒種子，留起 '+b+' 粒，餘下平均種成 '+rows+' 行。'),T('Subtract first, then divide by '+rows+'.','先減去留起的種子，再除以 '+rows+'。'),'('+ (total+b)+' − '+b+') ÷ '+rows+' = '+each],
+ [T('Each of '+rows+' rows is '+each*30+' cm long. Plant one carrot per 30 cm section.','有 '+rows+' 行，每行長 '+each*30+' 厘米。每 30 厘米一段，每段種一棵。'),T('How many groups of 30 cm fit in one row?','每行有多少個 30 厘米？'),each*30+' ÷ 30 = '+each],
+ [T('Each row has '+each*3+' spaces. Fill 2/3 of each row.','每行有 '+each*3+' 個位置，種滿每行的 2/3。'),T('Find one third, then double it.','先求三分之一，再乘以 2。'),each*3+' ÷ 3 × 2 = '+each*2],
+ [T('Each row has '+spaces+' spaces. Fill '+part+'% of each row.','每行有 '+spaces+' 個位置，種滿每行的 '+part+'%。'),T('25% is one quarter. Find one quarter first.','25% 是四分之一。先求四分之一。'),spaces+' × '+part+'% = '+spaces*part/100]
+ ][y-1]
+ return {q,h,eq,rows,ans:y===6?spaces*part/100:y===5?each*2:each}
+ }
+ if(i===2){
+ let x=[a,a+7,a+10,a+12,a+8,a+6][y-1],z=x+b+1,n=x+z
+ let [q,h,eq]=[
+ [T('Catch two fish that make '+n+' cm together.','捉兩條魚，合共長 '+n+' 厘米。'),T('Count on from the first length.','由第一條魚的長度開始往上數。'),x+' + '+z],
+ [T('Catch two fish measuring '+n+' cm in all.','捉兩條魚，合共長 '+n+' 厘米。'),T('Subtract one length from '+n+'.','用 '+n+' 減去其中一條魚的長度。'),x+' + '+z],
+ [T('Three pairs have the same total length per pair. All six fish measure '+n*3+' cm. Catch one pair.','三對魚每對的總長相同，六條魚共長 '+n*3+' 厘米。捉出其中一對。'),T('Divide by 3 to find one pair’s length.','除以 3，求一對魚的總長。'),n*3+' ÷ 3'],
+ [T('Catch a pair measuring '+(n/100).toFixed(2)+' m in total.','捉兩條魚，合共長 '+(n/100).toFixed(2)+' 米。'),T('1 m is 100 cm. Convert to cm first.','1 米等於 100 厘米。先換算成厘米。'),(n/100).toFixed(2)+' m × 100 cm/m'],
+ [T('Catch two fish with a combined length of 1/4 of '+4*n+' cm.','捉兩條魚，總長是 '+4*n+' 厘米的 1/4。'),T('Divide the full length by 4.','把全長除以 4。'),4*n+' ÷ 4'],
+ [T('Catch two fish with an average length of '+n/2+' cm.','捉兩條魚，平均長度是 '+n/2+' 厘米。'),T('Double the average for their total length.','把平均長度乘以 2，求出總長。'),n/2+' × 2']
+ ][y-1]
+ let fish=[x,z,x-1,z+2,x+1,z+3]
+ for(let k=5;k>0;k--){let j=((s+7)*37+k*13+Math.floor(s/(k+1)))%(k+1);[fish[j],fish[k]]=[fish[k],fish[j]]}
+ return {q,h,eq:eq+' = '+n+' cm',ans:n,fish}
+ }
+ let price=a+2,count=b,amount=price*count,base=10*(a-1),cut=b*10
+ let [q,h,eq,ans]=[
+ [T('Buy an orange for $'+a+' and a pear for $'+b+'. Pay exactly.','買一個 $'+a+' 的橙和一個 $'+b+' 的梨。付剛好的金額。'),T('Add the two prices.','把兩個價錢加起來。'),a+' + '+b,a+b],
+ [T('Fruit costs $'+(a+b)+'. Fox pays $20. Give the change.','水果售價 $'+(a+b)+'。狐狸付 $20。請找贖。'),T('Count up from the price to $20.','從售價往上數到 $20。'),'20 − '+(a+b),20-a-b],
+ [T('Buy '+count+' baskets at $'+price+' each. Pay exactly.','買 '+count+' 籃水果，每籃 $'+price+'。付剛好的金額。'),T('Multiply the number of baskets by the price.','用籃數乘以每籃的價錢。'),count+' × '+price,amount],
+ [T('Fox buys '+count+' bags at $'+price+' each and pays $50. Give the change.','狐狸買 '+count+' 袋水果，每袋 $'+price+'，付 $50。請找贖。'),T('Find the cost of all bags, then subtract it from $50.','先算總價，再用 $50 減去總價。'),'50 − '+count+' × '+price,50-amount],
+ [T('Pay for '+count+' melons at $'+price+'.50 each.','買 '+count+' 個瓜，每個 $'+price+'.50。付剛好的金額。'),T('Each 50 cents is half a dollar.','每五角是半元。'),count+' × '+price+'.50',count*(price+.5)],
+ [T('A fruit box costs $'+base+'. Take '+cut+'% off and pay the sale price.','果盒原價 $'+base+'，減價 '+cut+'%。付折後價。'),T('Pay '+(100-cut)+'% of the price.','付原價的 '+(100-cut)+'%。'),base+' × '+(100-cut)+'%',base*(100-cut)/100]
+ ][y-1]
+ return {q,h,eq:eq+' = $'+ans.toFixed(y===5?2:0),ans,coins:y===1?[1,2,5]:y===5?[.5,1,2,5,10]:[1,2,5,10]}
+}
+function fairPlay(i){
+ jumpTo(i)
+ const id=fairKey(i),store=state.fairs??={},r=store[id]??={step:0,seed:Math.floor(Math.random()*60)}
+ save()
+ const t=fairTask(i,year,(r.seed+r.step*(r.seed%2?59:1))%60),money=v=>'$'+v.toFixed(year===5?2:0)
+ page(grade()+' · '+fairName(i))
+ let done=false,tries=0,rows=Array(t.rows||0).fill(0),net=[],paid=[],sum=()=>paid.reduce((a,b)=>a+b,0)
+ let top=el('div');top.className='fairTop'
+ const pal=art(top,75,78,()=>at(37,75,.68,()=>bear(0,0,0,1,false,i)))
+ let copy=el('div',top);el('small',copy,nameOf(i)+'   ·   '+(r.step+1)+' / 3');el('div',copy,t.q)
+ const playfield=el('div');playfield.className='playfield field'+i
+ const info=el('div');info.className='fairInfo';info.ariaLive='polite'
+ const advice=el('div');advice.className='fairAdvice';advice.setAttribute('role','status')
+ const bar=grid()
+ function update(){
+ if(done)return
+ if(i===6){
+ rows.forEach((v,k)=>{
+ const row=playfield.children[k],strip=row.children[1]
+ strip.style.fontSize=v>5?16:20+'px'
+ strip.textContent=v>5?'🥕'.repeat(Math.ceil(v/2))+'\n'+'🥕'.repeat(Math.floor(v/2)):v?'🥕'.repeat(v):'·  ·  ·'
+ row.firstChild.disabled=!v;row.lastChild.disabled=v===12
+ row.children[2].textContent=v
+ })
+ info.textContent=T('Tap + to plant and − to remove.','按 + 種植，按 − 移除。')
+ }else if(i===2){
+ Array.from(playfield.children).forEach((b,k)=>b.setAttribute('aria-pressed',net.includes(k)))
+ info.textContent=net.length?net.map(k=>t.fish[k]+' cm').join(' + '):T('Tap two fish. Tap again to release.','選兩條魚，再按一次放回水中。')
+ }else{
+ info.textContent=paid.length?paid.map(money).join(' + ')+' = '+money(sum()):T('Tap coins to add to the tray.','輕按硬幣，放進錢盤。')
+ undo.disabled=!paid.length
+ }
+ }
+ const undo=button(i===0?T('Undo','復原'):T('Clear','清除'),()=>{if(done)return;rows.fill(0);net=[];paid.pop();advice.textContent='';update()},bar)
+ if(i===6)rows.forEach((v,k)=>{
+ let line=el('div',playfield);line.className='crop'
+ for(let d of [-1,1]){
+ const b=button(d<0?'−':'+',()=>{rows[k]+=d;update()},line)
+ b.ariaLabel=T((d<0?'Remove from row ':'Plant in row ')+(k+1),'第 '+(k+1)+' 行'+(d<0?'移除一棵':'種一棵'))
+ if(d<0){el('span',line).ariaHidden=true;el('strong',line)}
+ }
+ })
+ if(i===6&&year>1)button(T('Copy row 1 to all rows','把第 1 行複製到每一行'),()=>{rows.fill(rows[0]);update()},playfield).className='copyRow'
+ if(i===2)t.fish.forEach((v,k)=>{
+ let b=button('',()=>{if(net.includes(k))net=net.filter(j=>j!==k);else{if(net.length===2)net.shift();net.push(k)}update()},playfield)
+ art(b,80,38,()=>{
+ const c=['#ff9e46','#56bcad','#ff8290'][k%3]
+ path('M31 19L9 6L12 19L9 32Z',c,wood,2)
+ oval(45,19,23,14,c,wood,2);oval(42,14,10,4,'#ffffff66');oval(55,16,4,5,'white');oval(56,16,2,3,wood)
+ line(56,24,60,23,wood,2);oval(71,7,3,3,'white')
+ })
+ el('span',b,v+' cm')
+ })
+ if(i===0)t.coins.forEach(v=>button(money(v),()=>{
+ if(paid.length>=12){advice.textContent=T('Tray full. Undo a coin or clear the tray.','錢盤滿了，請復原或清空。');return}
+ paid.push(v);update()
+ },playfield))
+ if(i===0)button(T('Clear tray','清空錢盤'),()=>{paid=[];advice.textContent='';update()},playfield).className='tray'
+ update()
+ let check=button(i===6?T('Harvest','收成'):i===2?T('Check pair','檢查'):T('Check tray','核對'),()=>{
+ if(done)return
+ let value=i===0?sum():i===2?net.reduce((a,k)=>a+t.fish[k],0):rows[0]
+ const ok=i===6?rows.every(v=>v===t.ans):i===2?net.length===2&&value===t.ans:value===t.ans
+ const outcome=ok?(tries?2:1):0
+ const msg=cheer(outcome,pal)
+
+ if(!ok){
+ tries++
+ let hint=i===6&&rows.every(v=>v===rows[0])?(value>t.ans?T('Remove some from each row.','每行減少一些。'):T('Add more to each row.','每行多種一些。')):i===6&&rows.some(v=>v!==rows[0])?T('Make the rows equal.','每行的數量要相同。'):i===2&&net.length!==2?T('Choose two fish.','請選兩條魚。'):i===0?(value>t.ans?T('Too much. Undo a coin.','太多了，取回一枚硬幣。'):T('Add more.','再加一點。')):i===2?T('Your pair measures '+value+' cm.','這兩條魚共長 '+value+' 厘米。'):''
+ advice.textContent=msg+' '+hint+' '+t.h;return
+ }
+ done=true
+ let last=++r.step===3,fresh=last&&!r.badge
+ if(last){r.badge=true;r.step=0;let next=(r.seed+17)%60;while(fairTask(i,year,next).q===t.q)next=(next+1)%60;r.seed=next}
+ if(fresh)reward();else save()
+ ui();paint()
+ playfield.replaceChildren();playfield.className='fairWin'
+ art(playfield,320,110,()=>{
+ land();if(i===2)rect(0,77,320,36,0,'#52c7d0')
+ at(87,104,.9,()=>bear(1,0,0,1,!quiet,i));at(232,104,.9,()=>bear(7,0,0,1,!quiet,buddy))
+ g.textAlign='center';g.font='40px system-ui';g.fillText(last?'🏅':fairIcon(i),160,62)
+ for(let x of [125,195])star(x,23,10,'#ffba21')
+ })
+ info.textContent='✓ '+t.eq
+ advice.textContent=msg+(last?(fresh?T(' Badge earned! +1 🍯',' 得到徽章！+1 🍯'):T(' All three solved!',' 三題都完成了！')):'')+(!saved?T(' Could not save.',' 無法儲存。'):'')
+ bar.replaceChildren()
+ button(last?T('All games','全部遊戲'):T('Next →','下一題 →'),last?fairMenu:()=>fairPlay(i),bar).className='go'
+ button(last?T('Play again','再玩一次'):T('Games','小遊戲'),last?()=>fairPlay(i):fairMenu,bar)
+ bar.firstChild.focus({preventScroll:true})
+ },bar);check.className='go'
+ button('← '+T('Village games','村莊小遊戲'),fairMenu).className='gameBack'
+}
+
+
+
 function quickHelp(i,j){
  page(grade()+' · '+placeName(i))
  const k=year+'-'+i,question=story(i,year,Math.floor(Math.random()*16))
@@ -1016,6 +1204,7 @@ function meet(i,chosen){
  el('div',text,level===3?T('Thanks for finishing our project! Let’s practise together.','多謝你完成工程！一起練習吧。'):residents[i][5+Number(zh)])
  let need=[1,3,6][level]
  el('p',panel,prize(i)+'  '+['○ ○ ○','● ○ ○','● ● ○','● ● ●'][level]+(need?'  ·  '+T((need-n)+' more to grow','再完成 '+(need-n)+' 課'):' ✓')).className='stat'
+ if(fairs.includes(i))button(fairIcon(i)+' '+fairName(i)+' · '+T('Play','開始遊戲'),()=>fairPlay(i)).className='go'
  button((state.helped?.[year+'-'+i]?'✓ ':'🍯 ')+T('Quick puzzle','小挑戰'),()=>quickHelp(i,j)).className='bonus'
  const list=jobs[year-1].filter(k=>k.who===i)
  let field=el('select');field.className='missionChoice';field.ariaLabel=T('Choose a lesson','選擇課堂')
@@ -1163,7 +1352,7 @@ let last=performance.now()
 function sheet(){g=$('#poses').getContext('2d');g.lineCap=g.lineJoin="round";g.clearRect(0,0,640,310);for(let i=0;i<8;i++){let x=80+(i%4)*160,y=125+Math.floor(i/4)*154;at(x,y,0.94,()=>bear(i,clock*9,quiet?0:1,clock));g.fillStyle=pine;g.textAlign='center';g.font='bold 23px system-ui';g.fillText(['↓','↘','→','↗','↑','↖','←','↙'][i],x,y+30)}g=view}
 function frame(t){let dt=Math.min(.24,(t-last)/1000);last=t;if(activeJob){requestAnimationFrame(frame);return}if(!dlg.open){clock+=dt;celebrate=Math.max(0,celebrate-dt);for(let left=dt;left>0;left-=.025)move(Math.min(.025,left));paint()}else if(active===-4){studioDraw(t/1000)}else if(active===-1){clock+=dt;sheet()}requestAnimationFrame(frame)}
 paint();requestAnimationFrame(frame)
-if(params.has('missions'))board()
+if(params.has('games'))fairMenu();else if(params.has('missions'))board()
 if(params.has('compare')){
  if(!params.has('learner'))buddy=0;ui();compare()
  let btn=el('button',document.body,'512');btn.style.cssText='position:fixed;right:12px;top:133px';btn.onclick=compare
