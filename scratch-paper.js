@@ -9,12 +9,12 @@ const paper=T('Scratch paper','草稿紙');
 const panel=document.createElement('dialog');
 panel.id='mq-paper';panel.setAttribute('aria-labelledby','paper-title');
 panel.innerHTML=`<div class="paper-top"><strong id="paper-title">${pencil}${paper}</strong>
-<button type="button" data-tool="done" autofocus>${T('Done','完成')} ✓</button></div>
+<button type="button" data-tool="close" autofocus aria-label="${T('Close scratch paper','關閉草稿紙')}">${icon('M6 6l12 12M18 6 6 18')}</button></div>
 <div class="paper-question" tabindex="0" role="region" aria-label="${T('Question','題目')}"></div>
 <div class="paper-tools" role="group" aria-label="${T('Drawing tools','繪畫工具')}"></div>
 <div class="paper-pad"><canvas aria-label="${T('Draw here with a finger, pen or mouse','用手指、觸控筆或滑鼠在這裏書寫')}"></canvas>
 <span>${T('Write here','在這裏書寫')}</span></div>
-<small>${T('One sheet per question. Leaving or refreshing clears it.','每題一張。離開或重新載入頁面後會清除。')}</small>`;
+<div class="paper-bottom"><small>${T('One sheet per question. Leaving or refreshing clears it.','每題一張。離開或重新載入頁面後會清除。')}</small><button type="button" data-tool="done">${T('Done','完成')} ✓</button></div>`;
 document.body.append(panel);
 const canvas=panel.querySelector('canvas'),ctx=canvas.getContext('2d'),question=panel.querySelector('.paper-question');
 const bar=panel.querySelector('.paper-tools'),hint=panel.querySelector('.paper-pad span'),tools={};
@@ -80,7 +80,19 @@ canvas.onpointerup=e=>{move(e);if(e.pointerId===pointer)pointer=null;};
 canvas.onlostpointercapture=canvas.onpointercancel=e=>{if(e.pointerId===pointer)pointer=null;};
 function act(key){
  if(pointer!==null)return;
- if(key==='done'){panel.close();return;}
+ if(key==='done'||key==='close'){
+  const card=opener?.parentElement;
+  panel.close();
+  if(key==='done'&&card){
+   // Reveal the answer without opening the phone keyboard or submitting the form.
+   const field=[...card.querySelectorAll('input:not([type=hidden]),textarea,select')].find(x=>!x.disabled&&x.getClientRects().length);
+   if(field){
+    const rect=field.getBoundingClientRect();
+    if(rect.bottom>innerHeight-64||rect.top<16)field.scrollIntoView({block:'center',behavior:'instant'});
+   }
+  }
+  return;
+ }
  if(tools[key]?.disabled)return;
  if(key==='undo')sheet.future.push(sheet.lines.pop());
  else if(key==='redo')sheet.lines.push(sheet.future.pop());

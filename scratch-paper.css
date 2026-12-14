@@ -6,7 +6,10 @@
  #mq-paper::backdrop{background:#0a292eb8}
  #mq-paper .paper-top,#mq-paper strong#paper-title,#mq-paper .paper-tools{display:flex;align-items:center;gap:6px}
  #mq-paper .paper-top{justify-content:space-between}
- #mq-paper button[data-tool=done]{background:#126354;color:white;padding-inline:16px}
+ #mq-paper .paper-bottom{display:flex;flex:none;gap:8px;align-items:center;justify-content:space-between}
+ #mq-paper .paper-bottom small{flex:1;text-align:start;line-height:1.25}
+ #mq-paper button[data-tool=close]{width:44px;background:transparent;border:0}
+ #mq-paper button[data-tool=done]{flex:none;min-width:108px;min-height:48px;font-size:1.05rem;margin:0;background:#126354;color:white;padding-inline:16px}
  #mq-paper .paper-question{overflow:auto;max-height:30%;flex:none;overscroll-behavior:contain;background:white;padding:8px 12px;border:1px solid #cee2dc;border-radius:12px;overflow-wrap:anywhere}
  #mq-paper .paper-question :is(h2,h3,p,legend){display:block;font-size:1rem;line-height:1.4;margin:2px 0;text-transform:none;letter-spacing:normal}
  #mq-paper .paper-question :is(img,svg){max-width:100%}
@@ -19,14 +22,14 @@
  #mq-paper .paper-pad span{position:absolute;inset:40% 0 auto;text-align:center;pointer-events:none;color:#547385;font-size:1.2rem}
  #mq-paper small{text-align:center;font-size:.78rem}
  @media(max-width:640px),(max-height:520px){
- #mq-paper{height:100dvh;width:100vw;border-radius:0;padding:6px;padding-bottom:max(6px,env(safe-area-inset-bottom))}
+ #mq-paper{height:100dvh;width:100vw;border-radius:0;padding:6px;padding-bottom:max(8px,env(safe-area-inset-bottom));padding-right:max(8px,env(safe-area-inset-right));padding-left:max(8px,env(safe-area-inset-left))}
  }
  @media(orientation:landscape) and (max-height:520px){
  #mq-paper[open]{display:grid;grid-template-columns:37% 1fr;grid-template-rows:auto 1fr auto}
  #mq-paper .paper-question{max-height:none;grid-column:1;grid-row:2;min-height:0}
- #mq-paper .paper-pad{grid-column:2;grid-row:2/4}
+ #mq-paper .paper-pad{grid-column:2;grid-row:2}
  #mq-paper .paper-tools{grid-column:2;grid-row:1}
- #mq-paper small{grid-column:1;grid-row:3}
+ #mq-paper .paper-bottom{grid-column:1/3;grid-row:3}
  }
 }
 @media print{.mq-paper-open,#mq-paper{display:none!important}}
