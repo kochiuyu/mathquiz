@@ -12,12 +12,32 @@
 #choices button{padding:8px 4px;font-size:clamp(16px,5vw,21px)}
 [hidden]{display:none!important}
 @media(max-width:570px){header,#target{left:8px;right:8px;gap:5px}#brand b{display:none}#brand span{font-size:18px}header button,#home,#brand,#score,#goal,#quick{padding:7px;font-size:13px}#help{min-width:34px}#target{flex-wrap:wrap}#year{max-width:48px}}
+#town{position:fixed;right:14px;top:83px;color:#fff;background:#28604e;font-size:15px}
+#brand{pointer-events:auto}#world{clear:both}#world:not([hidden])~*{display:none!important}
+#world canvas{width:100%;height:auto;touch-action:auto;border-radius:15px}
+#world p{margin:12px 0;line-height:1.45;color:#295940}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:10px 0}
+.grid button{font-size:14px;padding:7px 3px;box-shadow:0 2px #553a24;background:#fffef4;border-width:1.5px;border-radius:14px}
+.grid button[aria-pressed=true]{background:#ffdf75;border:2px solid #986219}
+#world button:disabled{opacity:.76;background:#ede9d9}
+.grid small{display:block;margin:4px 0;color:#5e512f}
+#world .go{width:100%;background:#216349;color:white;margin:5px 0}
+#world .friends{grid-template-columns:repeat(5,1fr);gap:5px}
+.friends button{font-size:clamp(10px,2.9vw,12px);padding:1px;overflow-wrap:anywhere}
+#world .friends canvas{border-radius:0}
+#world button:focus-visible{outline:3px solid #147d90}
+@media(max-width:700px),(max-height:500px){#town{top:73px;right:8px;font-size:13px;padding:7px}dialog{padding:14px}#goal{max-width:calc(100vw - 195px)}#target{right:107px}#quick{font-size:13px}#score{white-space:nowrap}header{gap:3px}}
+@media(max-width:370px){#target{right:8px;top:68px}#town{top:68px}#goal{max-width:calc(100vw - 185px);font-size:12px}#quick,#town{font-size:12px;padding:5px}#brand span{display:none}}
+@media(max-height:500px){#town,#target{top:64px}}
+@media(prefers-reduced-motion:no-preference){#pic.bop{animation:bop .5s}#pic.swing{animation:swing .6s}#pic.hop{animation:hop .6s}#pic.nod{animation:nod .55s}@keyframes bop{50%{transform:scale(1.23)}}@keyframes swing{30%{transform:rotate(-8deg)}70%{transform:rotate(8deg)}}@keyframes hop{45%{transform:translateY(-13px)}}@keyframes nod{50%{transform:translateY(5px)}}}
+@media(max-width:440px){#target{right:8px;flex-wrap:nowrap;gap:4px}#goal{max-width:calc(100vw - 204px);line-height:1.15;font-size:12px;padding:5px}#town,#quick{font-size:12px;padding:5px}#town{max-width:99px}#year{max-width:44px}}
+@media(max-width:340px){#goal{max-width:calc(100vw - 194px)}#home,#score,#brand,#lang{padding:4px}}
 </style>
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
 <div id=target><button id=goal></button><button id=quick></button></div><div id=hint><span></span></div>
-<footer><div id=joy><div id=knob></div></div><button id=action></button></footer>
-<dialog><button id=close aria-label="Close">×</button><h2></h2><div id=pic></div><canvas id=poses width=640 height=310 style="width:100%;height:auto;background:#e1efd5;border-radius:18px" hidden></canvas><p id=question></p><div id=choices></div><p id=msg aria-live=polite></p><button id=done></button><a id=lesson hidden></a></dialog>
+<button id=town></button><footer><div id=joy><div id=knob></div></div><button id=action></button></footer>
+<dialog><button id=close aria-label="Close">×</button><h2></h2><section hidden id=world></section><div id=pic></div><canvas id=poses width=640 height=310 style="width:100%;height:auto;background:#e1efd5;border-radius:18px" hidden></canvas><p id=question></p><div id=choices></div><p id=msg aria-live=polite></p><button id=done></button><a id=lesson hidden></a></dialog>
 <script>
 const $=id=>document.querySelector(id),cv=$('canvas'),view=cv.getContext('2d'),map=document.createElement('canvas'),W=1600,H=1200,pi=Math.PI,TAU=pi*2,clamp=(v,a,b)=>Math.max(a,Math.min(v,b)),hyp=Math.hypot;
 map.width=W*2;map.height=H*2;let g=map.getContext('2d');g.scale(2,2);g.lineCap=g.lineJoin='round';
@@ -75,35 +95,58 @@ let trees=[];for(let it of items){if(trees[it.type]){it.tile=trees[it.type];cont
 items.sort((a,b)=>a.y-b.y)
 g=view
 // Project opposite shoulder and foot swings onto the eight compass headings.
-function bear(d,phase,pace,t,joy=false){
-let ang=d*pi/4,dx=Math.sin(ang),dy=Math.cos(ang),side=Math.abs(dx),sign=dx<0?-1:1,back=dy<-.1,swing=Math.sin(phase)*pace,bob=Math.abs(Math.sin(phase))*3*pace,breathe=Math.sin(t*2.7)*1.1,ink='#502f28',fur='#b86839',caramel='#ffd799';
+function bear(d,phase,pace,t,joy=false,id=buddy){
+let [light,coat,dark]=pal[id],mask='#383042';
+let ang=d*pi/4,dx=Math.sin(ang),dy=Math.cos(ang),side=Math.abs(dx),sign=dx<0?-1:1,back=dy<-.1,swing=Math.sin(phase)*pace,bob=Math.abs(Math.sin(phase))*3*pace,breathe=Math.sin(t*2.7)*1.1,ink='#502f28',fur=coat,caramel=id===9?'#ffd799':'#fff2cd';
 g.save();g.scale(sign,1);oval(0,0,30,8,'#38432147');g.translate(0,-bob-(joy?Math.abs(Math.sin(t*10))*10:0))
 let limbs=[]
 for(let s of [-1,1]){
 let stride=s*swing*12,footX=s*11*dy+stride*side,footY=-7+(stride*dy-s*11*side)*.34-Math.max(0,-s*Math.cos(phase))*7*pace
-limbs.push({z:-s*side*10+stride*dy,draw:()=>{line(s*9*dy,-24,footX,footY,ink,17);line(s*9*dy,-24,footX,footY,fur,12);oval(footX+side*2,footY,10,7,'#93502e',ink,2.5);oval(footX+side*3,footY-2,5,2,'#c8824f')}})
+limbs.push({z:-s*side*10+stride*dy,draw:()=>{line(s*9*dy,-24,footX,footY,ink,17);line(s*9*dy,-24,footX,footY,fur,12);oval(footX+side*2,footY,10,7,dark,ink,2.5);oval(footX+side*3,footY-2,5,2,light)}})
 }
 limbs.sort((a,b)=>a.z-b.z).forEach(l=>l.draw())
-function paw(s){let x=s*21*dy-side*s*12*swing,y=-23-s*side*5-s*swing*3;if(joy){x=s*32;y=-55}line(s*16*dy,-41,x,y,ink,17);line(s*16*dy,-41,x,y,fur,12);oval(x,y,8,8,'#b76938',ink,2);if(joy)oval(x,y,4,3,'#ffb696')}
+function paw(s){let x=s*21*dy-side*s*12*swing,y=-23-s*side*5-s*swing*3;if(joy){x=s*32;y=-55}line(s*16*dy,-41,x,y,ink,17);line(s*16*dy,-41,x,y,fur,12);oval(x,y,8,8,coat,ink,2);if(joy)oval(x,y,4,3,'#ffb696')}
 if(side) paw(1)
-oval(0,-32,22-side*3,25+breathe,grad(-54,45,'#d89152','#a85834'),ink,2.7)
+oval(0,-32,22-side*3,25+breathe,grad(-54,45,light,dark),ink,2.7)
 if(!back&&dy>0.1)oval(side*10,-29,15-side*3,16,caramel)
-if(back||side>.9){oval(-side*19,-20,7,7,'#d39055',ink,2)}
+if(back||side>.9){
+ if([0,2,3,7].includes(id)){oval(-side*24,-19,21,8,dark,ink,2,.35);if(!id)oval(-side*39,-24,7,7,cream)}
+ else oval(-side*19,-20,7,7,light,ink,2)}
+if(id===5&&back){oval(-side*6,-31,22,22,'#417447',ink,2);oval(-side*6,-32,14,14,'#8fa54e',cream,2)}
 if(!side)paw(1);paw(-1)
-if(back){rect(-16-side*6,-46,32,29,9,'#995328',ink,2);rect(-15-side*6,-46,30,17,6,'#ffbe43',ink,2);star(-side*6,-36,6,'#fff5b8')}
+if(back&&id!==5){rect(-16-side*6,-46,32,29,9,'#995328',ink,2);rect(-15-side*6,-46,30,17,6,'#ffbe43',ink,2);star(-side*6,-36,6,'#fff5b8')}
 g.translate(0,-65-breathe)
-for(let s of [-1,1]){let x=s*(24-9*side)-side*6;oval(x,-20+s*side*3,12,12,fur,ink,2.7);oval(x,-20+s*side*3,7,7,back?'#96502c':'#f6ad75')}
-oval(0,0,34-side*3,29,grad(-29,58,'#d68c4f','#be713d','#98512e'),ink,2.8)
+for(let s of [-1,1]){
+ let x=s*(24-9*side)-side*6, y=-20+s*side*3
+ at(x,y,1,()=>{
+ g.scale(s,1)
+ if([0,1].includes(id)){path('M-16 4 L7 -17 Q11 -20 11 8Z',dark,ink,2.7);if(!back)path('M-6 0L6 -10L7 4Z','#ffad90')}
+ else if([6,7].includes(id)){g.rotate(.25);oval(-3,-9,9,id===6?27:19,coat,ink,2.6);if(!back)oval(-3,-9,4,id===6?21:13,'#ffaf9f')}
+ else if(![3,5].includes(id)){let k=id===8?16:id===2?9:12;oval(0,0,k,k,id===4?mask:coat,ink,2.7);oval(0,0,k*.6,k*.6,back?dark:'#f6ad75')}
+ })}
+oval(0,0,34-side*3,29,grad(-29,58,light,coat,dark),ink,2.8)
 if(!back){let center=side*16
-oval(center+side*4,10,14-side*2,11,caramel)
+if(id===5){for(let x of [-8,0,8])oval(center+x,-19+Math.abs(x)*.4,3.5,3,'#70934c')}
+if(id===0)for(let s of [-1,1])path('M'+center+' 7l'+s*27+' -9 q0 20 '+(-s*27)+' 22Z',caramel)
+if(id===3)oval(center+side*10,10,18,9,'#ffb542',ink,2)
+else oval(center+side*4,10,14-side*2,11,caramel)
 for(let s of [-1,1]){
 if(side>.9&&s===1)continue
 let x=center+s*(14-side*4),y=-3+s*side*2;
-if(joy||t%4.6<.13)path('M'+(x-5)+' '+y+'q5 -6 10 0',null,ink,3)
+if([1,4].includes(id))oval(x,y,12,14,id===4?mask:cream,null,0,.38*s)
+if(id===5)oval(x+s*5,5,3,2,'#78a554');if(id===2)for(let j=0;j<2;j++)line(x+s*5,10+j*3,x+s*18,9+j*6,ink,1)
+if(joy||(!quiet&&t%4.6<.13))path('M'+(x-5)+' '+y+'q5 -6 10 0',null,ink,3)
 else{oval(x,y,6,8,'#fff5df');oval(x+side,y,5.6,7.5,'#281f30');oval(x+side-1.8,y-3,2.1,2.1,'white');oval(x+side+2,y+2,1,1,'#ffd781')}
 oval(x+s*4,y+11,4.5,2.3,'#ff997a')}
-let nose=center+side*10;oval(nose,6,6,4,'#432323');oval(nose-1,4,2,.9,'#f5ceb2');path('M'+(nose-7)+' 13q4 4 7 -1'+(side>.9?'':'q3 5 7 1'),null,ink,1.9)}
-path('M-8 -23q5 -4 9 -1l5 -2',null,'#f0a864',2.4)
+let nose=center+side*10;if(id===1)path('M'+(nose-6)+' 4l6 10 6 -10Z','#f0a527',ink,1.5)
+else if(id===3||id===5){oval(nose-3,6,1,1,ink);oval(nose+3,6,1,1,ink)}
+else{oval(nose,6,id===8?7:6,id===8?9:4,'#432323');oval(nose-1,4,2,.9,'#f5ceb2')}if(id!==1)path('M'+(nose-7)+' 13q4 4 7 -1'+(side>.9?'':'q3 5 7 1'),null,ink,1.9)}
+path('M-8 -23q5 -4 9 -1l5 -2',null,light,2.4)
+if(id===buddy){
+if(state.hat===1){path('M-14 -22L-18 -39L-6 -32L0 -44L7 -32L17 -39L14 -22Z','#ffcc45',ink,2);oval(0,-29,3,4,'#fc7051')}
+if(state.hat===2){oval(17,-22,11,6,pine);for(let j=0;j<5;j++)oval(17+7*Math.cos(j*TAU/5),-22+7*Math.sin(j*TAU/5),5,5,'#ff90ad');oval(17,-22,4,4,cream)}
+if(state.hat===3){path('M-15 -24L0 -51L15 -24Z','#705bb5',ink,2);star(0,-51,7,'#ffe584');oval(0,-24,22,4,'#907bea',ink,2)}
+}
 g.restore()}
 
 const params=new URLSearchParams(location.search),base=location.protocol==='file:'?'https://kochiuyu.github.io/mathquiz/':'';
@@ -129,7 +172,10 @@ function link(file,extra={}){
  for(const k of ['learner','learnTest','badgeTest'])if(params.has(k)&&/^[0-9]$/.test(params.get(k)))q.set(k,params.get(k))
  return base+file+'?'+q
 }
-function ui(){
+function syncURL(){if(location.protocol==='file:')return;params.set('year',year);params.set('lang',zh?'zh':'en');try{history.replaceState(null,'','?'+params)}catch{}}
+function ui(){syncURL();
+ $('#town').textContent='🏡 '+T('Village','村莊')+' · '+state.total
+ $('#brand span').textContent=icons[buddy];$('#brand').title=nameOf(buddy);
 $('#home').textContent=T('Home','主頁');$('#home').href=link('index.html')
 $('#year').ariaLabel=T('Year','年級')
 if($('#year').dataset.lang!==String(zh)){
@@ -139,7 +185,7 @@ if($('#year').dataset.lang!==String(zh)){
 $('#year').value=year
 
 document.documentElement.lang=zh?'zh-Hant':'en';$('#brand b').textContent=T('Honey Trail','蜂蜜小徑');$('#lang').textContent=T('中文','EN');$('#score').textContent='🍯 '+won.size+'/3';$('#hint span').textContent=T('Tap a path · Drag the stick · Arrow keys','輕觸小徑 · 拖動搖桿 · 方向鍵')
-goal=places.findIndex((p,i)=>!won.has(i));$('#quick').hidden=goal<0;$('#quick').textContent=T('Play now','立即挑戰');$('#goal').textContent=goal<0?T('All jars found!','集齊蜂蜜了！'):T('Walk to ','前往')+places[goal].name[+zh];$('#help').ariaLabel=T('How to play','玩法');$('#close').ariaLabel=T('Close','關閉')
+goal=places.findIndex((p,i)=>!won.has(i));$('#quick').hidden=false;$('#quick').textContent=goal<0?T('New trail','新一輪'):T('Play now','立即挑戰');$('#goal').textContent=goal<0?T('All jars found!','集齊蜂蜜了！'):T('Walk to ','前往')+places[goal].name[+zh];$('#help').ariaLabel=T('How to play','玩法');$('#close').ariaLabel=T('Close','關閉')
 let i=nearby();$('#action').textContent=i<0?T('Run','跑步')+(fast?' ✓':''):won.has(i)?T('Visit','探訪'):T('Play','挑戰')+' '+places[i].icon
 }
 function round(){
@@ -179,11 +225,154 @@ function round(){
  }
  return list
 }
-let cards=round()
+const pal=['ffb75f e97832 b54c22','d49b72 a87051 764535','ca955e 99623f 673e31','ae8173 81615d 49373e','ffffff fff6e9 393342','cce78a 91ba64 58794c','ffffff fff2e8 e3bbb4','fcd18a d8975c a96539','dce1eb a2b0c0 728192','d68c4f be713d 98512e'].map(s=>s.split(' ').map(c=>'#'+c))
+const icons=['🦊','🦉','🦦','🦆','🐼','🐢','🐰','🦘','🐨','🐻']
+const nameOf=i=>T(['Fox','Owl','Otter','Platypus','Panda','Tortoise','Rabbit','Kangaroo','Koala','Bear'][i],['狐狸','貓頭鷹','水獺','鴨嘴獸','熊貓','陸龜','兔子','袋鼠','樹熊','棕熊'][i])
+const key='mq.honey.v1'+(params.has('learnTest')||params.has('badgeTest')?'.test':'')
+let state={total:0,hat:0,decor:[],rounds:{},found:0},saved=true
+try{const data=JSON.parse(localStorage.getItem(key));if(data&&Number.isSafeInteger(data.total)&&data.total>=0&&data.rounds&&Array.isArray(data.decor))state=data}catch{saved=false}
+let buddy=/^[0-9]$/.test(params.get('learner'))?+params.get('learner'):state.buddy??9,cards
+function save(){state.rounds[year]={cards,won:[...won]};state.buddy=buddy
+try{localStorage.setItem(key,JSON.stringify(state));saved=true}catch{saved=false}}
+function loadRound(){let old=state.rounds[year];cards=old?.cards||round();won=new Set(old?.won);save()}
+loadRound()
+function reward(){state.total++;save()}
+const bags={},lastPick={}
+function drawFrom(kind,type,a){
+ let k=kind+type+zh
+ if(!bags[k]?.length){let b=bags[k]=[...a];for(let i=b.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}
+ if(b.at(-1)===lastPick[kind])b.unshift(b.pop())}
+ return lastPick[kind]=bags[k].pop()
+}
+function cheer(type){
+ const words=T([['Take another look.','Try a smaller step.','Let’s check together.'],['You cracked it!','Nice thinking!','One more jar!'],['You tried again and solved it!','High five for sticking with it!','You found a new way through!']],
+ [['再看一看吧！','試試分開幾步做。','一起來看看吧！'],['解開了！','想得好！','又收集了一罐！'],['你再試一次，成功了！','你堅持到底，擊掌！','你沒有放棄，做到了！']])
+ let pic=$('#pic');pic.className='';void pic.offsetWidth;pic.className=drawFrom('pose',type,[['nod','swing'],['hop','bop'],['swing','hop','bop']][type])
+ return drawFrom('text',type,words[type])
+}
+const spots=()=>[['🐾 '+T('Playground','遊樂場'),0,playground],['🛏️ '+T('Bedroom','睡房'),1,room],['🌱 '+T('Garden','花園'),2,garden],['👑 '+T('Wardrobe','衣櫃'),3,wardrobe],['🌲 '+T('Secret forest','秘密森林'),5,forest],['📚 '+T('School','學校'),0,play]]
+const stuff=()=>[['🧸 '+T('Teddy','小熊'),1],['🌙 '+T('Moon lamp','月亮燈'),4],['🖼️ '+T('Picture','掛畫'),6],['🪴 '+T('Fern','盆栽'),9]]
+const hats=()=>[[T('No hat','不戴帽'),0],['👑 '+T('Crown','皇冠'),3],['🌸 '+T('Blossom','花朵'),7],['🪄 '+T('Wizard','魔法帽'),12]]
+function milestone(){
+ if(!saved)return T('Saving unavailable. Keep this page open.','無法儲存，請保持此頁開啟。')
+ let n=state.total,items=[...spots(),...stuff(),...hats()].filter(x=>x[1]>0).sort((a,b)=>a[1]-b[1]),hit=items.find(x=>x[1]===n),next=items.find(x=>x[1]>n)
+ return hit?T('Unlocked ','已解鎖 ')+hit[0]:next?T('Next up ','下一項 ')+next[0]+' · '+n+'/'+next[1]:T('Flowers grown ','已種花朵 ')+Math.floor(n/3)
+}
+const panel=$('#world')
+function el(tag,parent=panel,txt=''){let e=document.createElement(tag);e.textContent=txt;parent.append(e);return e}
+function page(title){
+ stop();active=-3;panel.replaceChildren();panel.hidden=false;$('h2').textContent=title
+ if(!dlg.open)dlg.showModal();dlg.scrollTop=0
+}
+function grid(){let box=el('div');box.className='grid';return box}
+function button(label,fn,parent=panel,cost=0,on){
+ let b=el('button',parent,label);b.onclick=fn
+ if(state.total<cost){b.disabled=true;el('small',b,'🔒 '+T((cost-state.total)+' more',(cost-state.total)+' 題後解鎖'))}
+ if(on!==undefined)b.setAttribute('aria-pressed',on)
+ return b
+}
+function back(){button('← '+T('Village','村莊'),village).className='go'}
+function art(parent,w,h,fn){let c=el('canvas',parent);c.width=w*2;c.height=h*2;c.ariaHidden=true;g=c.getContext('2d');g.scale(2,2);g.lineCap=g.lineJoin='round';try{fn()}finally{g=view}return c}
+function visit(i){Object.assign(P,{x:places[i].x,y:places[i].y,d:0});hideHint();ui();paint()}
+function play(){dlg.close();if(goal<0){won.clear();cards=round();save();ui()}$('#quick').onclick()}
+function village(){
+ page(T('My village','我的村莊'))
+ art(panel,320,116,()=>{land();at(70,105,.82,()=>bear(0,0,0,1));for(let i=0;i<5;i++)plant(137+i*37,95,i)})
+ el('p',panel,nameOf(buddy)+' · 🍯 '+state.total+' '+T('solved','題已完成')+'\n'+milestone()).style.whiteSpace='pre-line'
+ let box=grid();for(let [title,cost,fn] of spots())button(title,fn,box,cost)
+ button(goal<0?T('New trail','新一輪挑戰'):T('Next puzzle →','下一題 →'),play).className='go'
+ el('small',panel,T('Solve a puzzle to earn a jar. Your village is shared by all buddies on this browser.','每答對一題可得一罐蜂蜜。此瀏覽器的伙伴共用村莊。'))
+}
+$('#town').onclick=village
+function land(){
+ rect(0,0,320,180,0,grad(0,115,'#8adadf','#ffedba'))
+ oval(268,30,17,17,'#fff5ae')
+ for(let i=0;i<6;i++)oval(i*65,91,64,38+i%3*8,i%2?'#77bd7a':'#9cd282')
+ oval(145,155,280,90,'#c4df79')
+}
+function plant(x,y,i){
+ let stage=clamp(state.total-i*3,0,3)
+ oval(x,y,13,4,'#99603f')
+ if(stage){line(x,y,x,y-stage*11,pine,3);oval(x-6,y-8,8,4,'#429651',pine,1,.5)}
+ if(stage>=2)oval(x+6,y-14,8,4,'#66b84f',pine,1,-.5)
+ if(stage===3){for(let j=0;j<6;j++)oval(x+7*Math.cos(j*pi/3),y-33+7*Math.sin(j*pi/3),5,5,['#ff9887','#fff4dd','#ffcc54','#cbabff','#ff9fcd'][i%5]);oval(x,y-33,5,5,'#eb8c27')}
+}
+function garden(){
+ visit(2);page(T('Apple Garden','蘋果園'))
+ art(panel,320,160,()=>{land();at(58,128,.78,()=>bear(1,0,0,1));for(let i=0;i<10;i++)plant(117+i%5*43,94+Math.floor(i/5)*46,i+Math.floor((state.total-1)/30)*10)})
+ let n=3-state.total%3
+ el('p',panel,T('🌼 '+Math.floor(state.total/3)+' in bloom. Solve '+n+' more for the next flower.','🌼 已開花 '+Math.floor(state.total/3)+' 朵。再答對 '+n+' 題就有新花了！'))
+ button(T('Grow with maths','答題種花'),play);back()
+}
+function playground(){
+ page(T('Playground','遊樂場'))
+ let box=grid();box.classList.add('friends')
+ for(let i=0;i<10;i++){
+ let b=button('',()=>{buddy=i;params.set('learner',i);syncURL();save();ui();paint();playground()},box,0,i===buddy)
+ art(b,60,80,()=>at(30,72,.56,()=>bear(0,0,0,1,false,i)));el('span',b,nameOf(i))}
+ el('p',panel,T('Choose a friend to explore with.','選一位伙伴一起探索。'))
+ button(T('Explore with ','和')+nameOf(buddy)+T('','出發'),()=>dlg.close()).className='go';back()
+}
+function wardrobe(){
+ page(T('Trail hats','冒險帽子'))
+ art(panel,320,166,()=>{land();for(let i=0;i<3;i++)at(60+i*100,145,.97,()=>bear(i*2,0,0,1))})
+ let box=grid();hats().forEach(([label,cost],i)=>button(label,()=>{state.hat=i;save();paint();wardrobe()},box,cost,state.hat===i))
+ el('p',panel,T('These hats are for adventures. Your lesson outfits stay as they are.','冒險時戴上新帽子，上課服裝保持不變。'));back()
+}
+function room(){
+ visit(0);page(T('My bedroom','我的睡房'))
+ art(panel,320,190,()=>{
+ rect(0,0,320,190,0,'#ffe7b8');for(let i=0;i<320;i+=16)line(i,0,i,117,'#ffda9a',3)
+ rect(0,114,320,80,0,'#d79963');for(let y=116;y<190;y+=19)line(0,y,320,y,'#b6754c',2)
+ rect(22,16,72,70,12,'#8ddae7',wood,4);oval(45,40,12,12,'#ffeb84');line(58,17,58,85,wood,4);line(23,53,93,53,wood,4)
+ oval(150,157,94,24,'#ed8564',cream,4)
+ rect(196,65,108,82,10,wood);rect(200,72,100,44,10,'#ffecd1');rect(186,93,124,44,12,'#50aca5',wood,3)
+ for(let i=0;i<4;i++)star(201+i*30,115,9,cream)
+ at(131,157,.85,()=>bear(0,0,0,1))
+ for(let i of state.decor){g.font='33px system-ui';g.fillText(['🧸','🌙','🖼️','🪴'][i],[179,249,132,30][i],[164,50,52,136][i])}
+ })
+ let box=grid();stuff().forEach(([label,cost],i)=>button(label,()=>{state.decor=state.decor.includes(i)?state.decor.filter(j=>j!==i):[...state.decor,i];save();room()},box,cost,state.decor.includes(i)))
+ el('p',panel,T('Tap to place or put away.','輕觸擺放或收起。'));back()
+}
+function forest(){
+ page(T('Secret forest','秘密森林'))
+ let box=grid(),spot=(state.found*5+2)%6
+ for(let i=0;i<6;i++){
+ let b=button('',()=>{if(i!==spot){b.disabled=true;b.textContent='🍃';note.textContent=T('Look for the golden star!','找找金星吧！');return}
+ if(!state.bonus||state.bonus.year!==year){state.bonus={year,card:round()[state.found%3]};save()}
+ let card=state.bonus.card
+ page(T('Forest puzzle','森林謎題'));el('p',panel,card.ask[+zh].replaceAll('Bear',nameOf(buddy)).replaceAll('棕熊',nameOf(buddy)))
+ let opts=grid(),msg=el('p');msg.ariaLive='polite'
+ for(let v of card.options)button(v,()=>{
+ if(v!==card.ans){card.tries=true;save();msg.textContent=card.hint[+zh];return}
+ opts.replaceChildren();state.found++;state.bonus=null;reward();ui();celebrate=1.8
+ msg.textContent=(card.tries?T('You kept trying! ','你堅持再試，成功了！'):T('Well spotted! ','找到了！'))+card.work+' = '+v+' 🍯 '+milestone()
+ button(T('Search again','再找一次'),forest,opts)
+ },opts)
+ back()},box)
+ b.ariaLabel=T('Tree ','樹 ')+(i+1)+(spot===i?T(' with a star','有星星'):'')
+ art(b,120,77,()=>{rect(0,0,120,77,0,'#d9edb6');rect(52,40,15,32,3,wood);for(let k=0;k<3;k++)oval(60,48-k*13,33-6*k,16,['#287054','#3b9563','#75b555'][k]);if(spot===i)star(48,35,10,'#ffe254')})
+ }
+ let note=el('p',panel,T('Find the tree with a golden star.','找出有金星的樹。'));back()
+}
+function scenery(){
+ for(let i=0;i<5;i++)plant(1160+i*39,819,i)
+ if(state.total>=5)star(655,440,17+(!quiet?2*Math.sin(clock*3):0),'#ffe562')
+ for(let i=0;i<3;i++){let id=(buddy+1+i+state.found)%10;if(id===buddy)id=(id+4)%10;at(710+i*93,879,.75,()=>bear(7+i,0,0,quiet?1:clock+i,false,id))}
+}
+function interact(x,y){
+ if(state.total>=5&&hyp(x-655,y-440)<37){forest();return true}
+ if(Math.abs(x-803)<138&&y>784&&y<887){playground();return true}
+ if(state.total>=2&&Math.abs(x-1238)<110&&Math.abs(y-801)<37){garden();return true}
+ return false
+}
+
+
+
 
 let fast=false,lastNear=-2;ui()
-$('#year').onchange=e=>{e.target.blur();stop();year=+e.target.value;won.clear();celebrate=0;cards=round();ui()}
-$('#quick').onclick=()=>{if(goal>=0){hideHint();Object.assign(P,{x:places[goal].x,y:places[goal].y,d:0});paint();openCard(goal)}}
+$('#year').onchange=e=>{e.target.blur();stop();year=+e.target.value;celebrate=0;loadRound();ui()}
+$('#quick').onclick=()=>{if(goal<0)return play();if(goal>=0){hideHint();Object.assign(P,{x:places[goal].x,y:places[goal].y,d:0});paint();openCard(goal)}}
 
 $('#lang').onclick=()=>{zh=!zh;ui()}
 $('#goal').onclick=()=>{if(goal<0)openCard(-2);else go(places[goal].x,places[goal].y)}
@@ -193,23 +382,23 @@ function resetStick(){finger=null;stick=[0,0];$('#knob').style.transform='none'}
 function stop(){keys.clear();resetStick();route=[];P.moving=false}
 window.addEventListener('blur',stop)
 function openCard(i){
-stop();active=i;$('#lesson').hidden=true;$('#poses').hidden=i!==-1;let p=places[i],done=$('#done');$('#choices').replaceChildren();$('#msg').textContent='';done.hidden=false;done.textContent=T('Keep exploring','繼續探索');done.onclick=()=>dlg.close()
+$('#world').hidden=true;$('#pic').className='';stop();active=i;$('#lesson').hidden=true;$('#poses').hidden=i!==-1;let p=places[i],done=$('#done');$('#choices').replaceChildren();$('#msg').textContent='';done.hidden=false;done.textContent=T('Keep exploring','繼續探索');done.onclick=()=>dlg.close()
 if(i<0){
 $('h2').textContent=i===-1?T('How to play','玩法'):T('Honey picnic!','蜂蜜野餐！')
 $('#pic').textContent=i===-1?'':'🍯 🍯 🍯'
-$('#question').textContent=i===-1?T('Tap Play now to skip the walk, or follow the arrow and tap Play when you arrive. Solve three puzzles to collect honey.','按「立即挑戰」可跳過步行。也可按箭嘴步行到下一站，再按「挑戰」。解開三道題目，收集蜂蜜。'):T('You found all three jars. Bear is ready for a picnic!','你集齊三罐蜂蜜了！棕熊準備好去野餐了！')
-$('#msg').textContent=i===-1?T('Walk with the stick, tap the ground or use WASD. Shift runs. Space opens a stop. Changing year or reloading starts a fresh trail.','拖動搖桿、點地面或用方向鍵移動。Shift 跑步，空白鍵挑戰。轉換年級或重新載入後會重新開始。'):T('Explore freely or start a fresh trail.','繼續探索，或重新出發。')
-if(i===-2){let btn=document.createElement('button');btn.textContent=T('Play again','再玩一次');btn.onclick=()=>{won.clear();cards=round();Object.assign(P,{x:800,y:674,d:0});ui();dlg.close()};$('#choices').append(btn)}
+$('#question').textContent=i===-1?T('Tap Play now to skip the walk, or follow the arrow and tap Play when you arrive. Solve three puzzles to collect honey.','按「立即挑戰」可跳過步行。也可按箭嘴步行到下一站，再按「挑戰」。解開三道題目，收集蜂蜜。'):T('You found all three jars. Your buddy is ready for a picnic!','你集齊三罐蜂蜜了！伙伴準備好去野餐了！')
+$('#msg').textContent=i===-1?T('Walk with the stick, tap the ground or use WASD. Shift runs. Space opens a stop. Open Village to change buddies. Each year has its own trail.','拖動搖桿、點地面或用方向鍵移動。Shift 跑步，空白鍵挑戰。在村莊轉換伙伴。每個年級都有自己的小徑。'):T('Explore freely or start a fresh trail.','繼續探索，或重新出發。')
+if(i===-2){let btn=document.createElement('button');btn.textContent=T('Play again','再玩一次');btn.onclick=()=>{won.clear();cards=round();save();Object.assign(P,{x:800,y:674,d:0});ui();dlg.close()};$('#choices').append(btn)}
 }else{
 $('h2').textContent=p.name[+zh];const card=cards[i]
 $('#pic').textContent=card.visual
-$('#question').textContent=card.ask[+zh]
+$('#question').textContent=card.ask[+zh].replaceAll('Bear',nameOf(buddy)).replaceAll('棕熊',nameOf(buddy))
 $('#lesson').href=link(year===1?'learn.html':'p'+year+'-learn.html',{path:card.path,lesson:card.lesson,stage:'learn'})
 $('#lesson').textContent=T('See a worked example ↗','看看例題 ↗')
 $('#lesson').target='_blank';$('#lesson').rel='noopener'
-let tries=0
-function finish(){done.hidden=false;$('#choices').replaceChildren();$('#pic').textContent='🐻 🍯';$('#question').textContent=card.work+' = '+card.ans;$('#msg').textContent=won.has(i)?T('You already found this jar.','你已收集了這罐蜂蜜。'):tries?T('You kept trying! Bear high five!','你堅持再試，和棕熊擊掌吧！'):[T('Sweet as honey!','甜得像蜜糖！'),T('Nice work!','做得好！'),T('You solved it!','你解開了！')][i];if(!won.has(i)){won.add(i);celebrate=1.8}ui();if(won.size===3){done.textContent=T('Picnic time!','去野餐！');done.onclick=()=>openCard(-2)}else{done.textContent=T('Next puzzle →','下一題 →');done.onclick=()=>{dlg.close();$('#quick').click()}}}
-if(won.has(i))finish();else{done.hidden=true;for(let v of card.options){let btn=document.createElement('button');btn.textContent=v;btn.onclick=()=>{if(v===card.ans)finish();else{tries++;$('#lesson').hidden=false;$('#msg').textContent=card.hint[+zh]}};$('#choices').append(btn)}}}
+let tries=card.tries||0
+function finish(){done.hidden=false;$('#choices').replaceChildren();$('#pic').textContent=icons[buddy]+' 🍯';$('#question').textContent=card.work+' = '+card.ans;$('#msg').textContent=won.has(i)?T('You already found this jar.','你已收集了這罐蜂蜜。'):cheer(tries?2:1);if(!won.has(i)){won.add(i);celebrate=1.8;reward();$('#msg').textContent+=' '+milestone();$('#lesson').hidden=true}ui();if(won.size===3){done.textContent=T('Picnic time!','去野餐！');done.onclick=()=>openCard(-2)}else{done.textContent=T('Next puzzle →','下一題 →');done.onclick=()=>{dlg.close();$('#quick').click()}}}
+if(won.has(i))finish();else{done.hidden=true;for(let v of card.options){let btn=document.createElement('button');btn.textContent=v;btn.onclick=()=>{if(v===card.ans)finish();else{card.tries=++tries;save();$('#lesson').hidden=false;$('#msg').textContent=cheer(0)+' '+card.hint[+zh]}};$('#choices').append(btn)}}}
 if(!dlg.open)dlg.showModal()
 }
 $('#close').onclick=()=>dlg.close()
@@ -218,7 +407,7 @@ function steer(e){let r=joy.getBoundingClientRect(),dx=e.clientX-r.left-r.width/
 joy.onpointerdown=e=>{if(finger!==null)return;finger=e.pointerId;joy.setPointerCapture(finger);route=[];hideHint();steer(e)}
 joy.onpointermove=e=>{if(e.pointerId===finger)steer(e)}
 joy.onlostpointercapture=joy.onpointerup=joy.onpointercancel=e=>{if(e.pointerId===finger)resetStick()}
-cv.onpointerdown=e=>{let x=X+e.clientX/scale,y=Y+e.clientY/scale;let i=places.findIndex(p=>Math.abs(x-p.x)<95&&y>p.y-290&&y<p.y+27);if(i===-1)go(x,y);else if(nearby()===i)openCard(i);else go(places[i].x,places[i].y)}
+cv.onpointerdown=e=>{let x=X+e.clientX/scale,y=Y+e.clientY/scale;if(interact(x,y))return;let i=places.findIndex(p=>Math.abs(x-p.x)<95&&y>p.y-290&&y<p.y+27);if(i===-1)go(x,y);else if(nearby()===i)openCard(i);else go(places[i].x,places[i].y)}
 window.onkeydown=e=>{if(e.target.tagName==='SELECT'||dlg.open||e.ctrlKey||e.metaKey||e.altKey)return;let k=e.key.toLowerCase();if(k===' '&&nearby()>=0&&document.activeElement.tagName!=='BUTTON'){e.preventDefault();openCard(nearby());return}if(['arrowdown','arrowleft','arrowright','arrowup','w','a','s','d','shift'].includes(k)){e.preventDefault();keys.add(k);route=[];hideHint();document.activeElement.blur()}}
 window.onkeyup=e=>keys.delete(e.key.toLowerCase())
 function move(dt){
@@ -236,8 +425,8 @@ g.drawImage(map,X*2,Y*2,width*2/scale,height*2/scale,X,Y,width/scale,height/scal
 for(let i=0;i<route.length;i+=2)oval(...route[i],4,3,'#fff5bc','#bc8748',1)
 if(route.length)oval(...route.at(-1),12,7,null,'white',3)
 for(let i=0;i<places.length;i++){let p=places[i];oval(p.x,p.y,35,16,'#fffbc749',won.has(i)?pine:'#fffadb',3)}
-let drawn=false
-function player(){at(P.x,P.y,1,()=>bear(P.d,P.phase,P.moving?1:0,quiet?0:clock,celebrate>0))}
+scenery();let drawn=false
+function player(){at(P.x,P.y,1,()=>bear(P.d,P.phase,P.moving?1:0,quiet?1:clock,!quiet&&celebrate>0))}
 for(let o of items){if(o.x<X-145||o.x>X+width/scale+145||o.y<Y-40||o.y>Y+height/scale+230)continue
 if(!drawn&&o.y>P.y){player();drawn=true}
 g.globalAlpha=o.y>P.y&&o.y-P.y<135*o.k&&Math.abs(P.x-o.x)<70*o.k?.46:1;g.drawImage(o.tile,o.x-140*o.k,o.y-230*o.k,280*o.k,255*o.k);g.globalAlpha=1}
@@ -248,7 +437,7 @@ if(!won.has(i)&&nearby()!==i){at(p.x,p.y-26+(quiet?0:Math.sin(clock*3)*4),1,()=>
 if(celebrate>0&&!quiet)for(let j=0;j<12;j++)star(P.x+Math.cos(j*pi/6)*(95-30*celebrate),P.y-52+Math.sin(j*pi/6)*56-15*(1.8-celebrate),6,'#fff6a2')
 }
 let last=performance.now()
-function sheet(){g=$('#poses').getContext('2d');g.clearRect(0,0,640,310);for(let i=0;i<8;i++){let x=80+(i%4)*160,y=114+Math.floor(i/4)*154;at(x,y,1.04,()=>bear(i,clock*9,quiet?0:1,clock));g.fillStyle=pine;g.textAlign='center';g.font='bold 23px system-ui';g.fillText(['↓','↘','→','↗','↑','↖','←','↙'][i],x,y+30)}g=view}
+function sheet(){g=$('#poses').getContext('2d');g.lineCap=g.lineJoin="round";g.clearRect(0,0,640,310);for(let i=0;i<8;i++){let x=80+(i%4)*160,y=125+Math.floor(i/4)*154;at(x,y,0.94,()=>bear(i,clock*9,quiet?0:1,clock));g.fillStyle=pine;g.textAlign='center';g.font='bold 23px system-ui';g.fillText(['↓','↘','→','↗','↑','↖','←','↙'][i],x,y+30)}g=view}
 function frame(t){let dt=Math.min(.24,(t-last)/1000);last=t;if(!dlg.open){clock+=dt;celebrate=Math.max(0,celebrate-dt);for(let left=dt;left>0;left-=.025)move(Math.min(.025,left));paint()}else if(active===-1){clock+=dt;sheet()}requestAnimationFrame(frame)}
 paint();requestAnimationFrame(frame)
 </script></html>
