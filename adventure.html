@@ -95,6 +95,17 @@ dialog:has(.petList) h2{font-size:20px}
 #world .petList small{margin-top:0}
 #world .petList canvas{max-height:56px;object-fit:contain}
 @media(min-height:800px){dialog:has(.petList){max-height:97dvh}}
+#world .destinations button{padding:5px;color:#174838}
+#world .destinations canvas{margin-bottom:5px;border-radius:10px}
+#world .tripChoices{grid-template-columns:repeat(3,minmax(0,1fr))}
+#world .tripChoices:has(:only-child){grid-template-columns:1fr}
+#world .tripChoices:has(>:nth-child(2):last-child){grid-template-columns:1fr 1fr}
+#world .tripChoices button{color:#234237;font-size:17px;min-height:48px;margin:0}
+#world .tripChoices button.go{color:white}
+.tripHint{font-size:15px;color:#73401a;line-height:1.35}
+.tripTrack{background:#dff3d7;color:#225444;padding:6px;border-radius:12px;margin:9px 0}
+dialog:has(.tripScene,.destinations) h2{font-size:18px;margin:8px 0 16px}
+@media(prefers-reduced-motion:no-preference){.tripScene.hop{animation:hop .6s}.tripScene.swing{animation:swing .5s}.tripScene.nod{animation:nod .5s}.tripScene.bop{animation:hop .4s}}
 </style>
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -419,6 +430,13 @@ function renderBear(d,phase,pace,t,joy,hat,id=buddy){
  dressFace(extra,s,profile)
  if(hood)g.restore()
  }
+ if(hat===4){
+ path('M-82 -104Q-131 -166 -49 -169Q0 -192 49 -169Q131 -166 82 -104Z','#fffcdb',ink,7)
+ rect(-83,-119,166,27,7,'#194677',ink,6)
+ path('M-81 -97Q0 -64 81 -97L80 -107H-80Z','#193150',ink,5)
+ line(-76,-104,76,-104,'#ffce49',6)
+ oval(0,-139,25,25,'#195273',ink,4);star(0,-139,21,'#ffda5f')
+ }
  if(hat===1){path('M-63 -96L-77 -155L-29 -131L0 -175L32 -131L74 -155L60 -96Z',gold(-175,79),ink,7);rect(-65,-105,130,18,8,'#ffc146',ink,5);oval(0,-126,11,14,'#ef5356',ink,4)}
  if(hat===2)at(78,-81,1,()=>{oval(0,0,58,20,pine,ink,5,-.4);for(let j=0;j<5;j++)oval(28*Math.cos(j*TAU/5),28*Math.sin(j*TAU/5),21,21,'#ff9abe','#aa4657',4);oval(0,0,17,17,'#ffdf5e',ink,4)})
  if(hat===3){path('M-85 -106Q-46 -199 45 -179L21 -159L75 -101Z','#6959ae',ink,8);oval(0,-99,99,17,'#a598ed',ink,7);star(-10,-141,22,'#ffe27a');star(47,-178,15,'#ffdf6e')}
@@ -608,7 +626,181 @@ function back(){button('← '+T('Village','村莊'),village).className='go'}
 function art(parent,w,h,fn){let c=el('canvas',parent);c.width=w*2;c.height=h*2;c.ariaHidden=true;g=c.getContext('2d');g.scale(2,2);g.lineCap=g.lineJoin='round';try{fn()}finally{g=view}return c}
 function visit(i){Object.assign(P,{x:places[i].x,y:places[i].y,d:0});hideHint();ui();paint()}
 function play(){dlg.close();if(goal<0){won.clear();cards=round();save();ui()}$('#quick').onclick()}
-function gamesButton(){button('🐾 '+T('Friends & pets','朋友與寵物')+' · '+petBook.filter((_,i)=>bond(i)).length+'/10',pets).className='bonus';button('🥕 🐟 🍊  '+T('Village games','村莊小遊戲'),fairMenu).className='bonus'}
+const trips6=[
+ ['🏝️','Treasure Island','寶藏島','Captain’s hat','船長帽'],
+ ['🏔️','Crystal Mountain','水晶山','Crystal medal','水晶獎章'],
+ ['🌸','Spring picnic','春日野餐','Blossom','櫻花','rice balls','個飯糰'],
+ ['🐚','Summer beach','夏日海灘','Seashell','貝殼','shells','枚貝殼'],
+ ['🏮','Autumn lights','秋夜燈會','Lantern','燈籠','lanterns','盞燈籠'],
+ ['❄️','Winter festival','冬日慶典','Snowflake','雪花','paper stars','顆紙星星']
+]
+const tripTitle=i=>trips6[i][1+Number(zh)],stampName=i=>trips6[i][3+Number(zh)]
+const season6=(m=new Date().getMonth())=>2+Math.floor(((m+10)%12)/3)
+const trailRecord=i=>state.journeys?.[year+'-'+i]
+const hasPrize=i=>[1,2,3,4,5,6].some(y=>state.journeys?.[y+'-'+i]?.won)
+function clues6(i,y,s){
+ const list=[],a=2+s%4,b=2+Math.floor(s/4)%3,c=3+(s*7)%6
+ function add(en,cn,ans,work,h,hz){list.push({q:T(en,cn),ans,work,hint:T(h,hz)})}
+ if(i===0){
+ let bags=[0,2,3,b,b,4,5][y],size=[0,a,c,c+4,c+12,c*3,c*4][y],all=bags*size
+ let take=[0,a-1,b,bags,bags*2,all/3,all/5][y]
+ add(bags+' bags hold '+size+' coins each. How many coins did you find?',bags+' 袋金幣，每袋有 '+size+' 枚。共找到多少枚？',all,y===1?size+' + '+size:bags+' × '+size,y===1?'Add the two bags together.':'Multiply bags by coins in one bag.',y===1?'把兩袋金幣的數量加起來。':'把袋數乘以每袋的金幣數目。')
+ let fee=y===5?'1/3':y===6?'20%':String(take)
+ add('You have '+all+' coins. The boat costs '+fee+(y>=5?' of them.':' coins.')+' How many are left?','你有 '+all+' 枚金幣。船費是'+(y>=5?'總數的 '+fee:fee+' 枚金幣')+'。還剩多少枚？',all-take,(y>=5?all+' ÷ '+(y===5?3:5)+' = '+take+' · ':'')+all+' − '+take,y>=5?'Find the fee first. Divide by '+(y===5?3:5)+', then subtract.':'Take the fare away from your total.',y>=5?'先除以 '+(y===5?3:5)+' 求出船費，再從總數減去船費。':'從金幣總數減去船費。')
+ let left=all-take,div=y===5?4:y===6?4:bags
+ if(y<3)add('You have '+left+' coins. A chest holds '+b+' more. How many now?','你有 '+left+' 枚金幣。寶箱裏還有 '+b+' 枚。現在共有多少枚？',left+b,left+' + '+b,'Count on from '+left+'.','由 '+left+' 開始往上數。')
+ else add('Share the remaining '+left+' coins equally among '+div+' explorers. How many each?','把餘下的 '+left+' 枚金幣平均分給 '+div+' 位探險家。每人有多少枚？',left/div,left+' ÷ '+div,'Divide by the number of explorers.','把餘下的數目除以人數。')
+ }else if(i===1){
+ let step=[0,2,5,12,25,0.5,1.25][y],base=step*a,seq=[base,base+step,base+2*step]
+ add('The steps rise by equal amounts. '+seq.join(', ')+', ?','每次增加相同的數。'+seq.join('、')+'、？',base+step*3,seq[2]+' + '+step,'Subtract neighbouring numbers to find the step.','把相鄰兩數相減，找出每次增加多少。')
+ let m=a+b,n=c+b
+ if(y===1)add('There are '+(a+c)+' crystals. '+a+' are red. The rest are blue. How many are blue?','共有 '+(a+c)+' 顆水晶，其中 '+a+' 顆是紅色，其餘是藍色。藍色有多少顆？',c,(a+c)+' − '+a,'Take away the red crystals.','減去紅色水晶的數量。')
+ if(y===2)add('A rope is '+(m*10)+' cm long. Cut off '+(n+5)+' cm. How many cm remain?','繩長 '+m*10+' 厘米，剪去 '+(n+5)+' 厘米。還剩多少厘米？',m*10-n-5,m*10+' − '+(n+5),'Subtract the part you cut off.','減去剪去的長度。')
+ if(y===3||y===4)add('A rectangular camp is '+m+' m by '+n+' m. Find its '+(y===3?'perimeter in m.':'area in m².'),'長方形營地長 '+m+' 米，闊 '+n+' 米。'+(y===3?'周界是多少米？':'面積是多少平方米？'),y===3?2*(m+n):m*n,y===3?'('+m+' + '+n+') × 2':m+' × '+n,y===3?'Add the lengths of all four sides.':'Multiply length by width.',y===3?'把四條邊的長度加起來。':'長乘闊。')
+ if(y===5)add('A climb is '+m*4+' km. You finish 3/4. How many km remain?','山路全長 '+m*4+' 公里。已走了全程的 3/4，還剩多少公里？',m,m*4+' ÷ 4','One quarter is left.','還剩四分之一。')
+ if(y===6)add('After climbing 75% of the trail, '+n+' km remain. How long is the whole trail in km?','走了全程的 75% 後，還剩 '+n+' 公里。全程是多少公里？',4*n,n+' × 4','The last 25% is one quarter.','餘下的 25% 是全程的四分之一。')
+ let f=y===1?1:y===2?2:b+y,answer=y<3?c:c*y
+ add('Find the missing number. '+(f===1?'':f+' × ')+'□ + '+a+' = '+(f*answer+a),'找出方格內的數。'+(f===1?'':f+' × ')+'□ + '+a+' = '+(f*answer+a),answer,f===1?(answer+a)+' − '+a:'('+(f*answer+a)+' − '+a+') ÷ '+f,f===1?'Subtract '+a+'.':'Subtract '+a+', then divide by '+f+'.',f===1?'減去 '+a+'。':'先減去 '+a+'，再除以 '+f+'。')
+ }else{
+ const en=trips6[i][5],cn=trips6[i][6],v=[0,a,c,c+6,c*4,c*5,c*10][y],k=y===1?2:b+1,total=v*k
+ add('Prepare '+k+' boxes of '+v+' '+en+' each. How many in all?','準備 '+k+' 盒'+cn.slice(1)+'，每盒 '+v+' '+cn+'。共有多少'+cn+'？',total,y===1?v+' + '+v:k+' × '+v,'Add '+v+' once for each box.','每盒加 '+v+'。')
+ let part=y===6?total*3/10:y===5?total*2/5:y===4?total/4:y===3?v:a
+ let fraction=y===6?'30%':y===5?'2/5':'1/4'
+ add('Set aside '+(y>=4?fraction+' of the '+total+' '+en:part+' of the '+total+' '+en)+'. How many remain?','從 '+total+' '+cn+' 中留起'+(y>=4?'總數的 '+fraction:part+' '+cn)+'，還剩多少'+cn+'？',total-part,total+' − '+part,y>=4?'First find '+fraction+' of '+total+', then subtract.':'Subtract the amount set aside.',y>=4?'先求 '+total+' 的 '+fraction+'，再減去這個數。':'減去留起的數量。')
+ let price=y<=2?a:y===3?c:y===4?c+10:y===5?a+.5:10*a
+ let cost=price*k,paid=y<=2?30:y===3?50:y===4?100:y===5?50:250
+ if(y===1)add('You have '+a+' '+en+'. Find '+b+' more. How many now?','有 '+a+' '+cn+'，再找到 '+b+' '+cn+'。現在共有多少'+cn+'？',a+b,a+' + '+b,'Count on from '+a+'.','從 '+a+' 往上數。')
+ else if(i===3)add('A wave brings '+total+' shells. Share them equally among '+k+' friends. How many each?','海浪帶來 '+total+' 枚貝殼，平均分給 '+k+' 位朋友。每人有多少枚？',v,total+' ÷ '+k,'Each friend gets one equal share.','每人分到相同數量的貝殼。')
+ else if(i===4)add('Hang '+k+' strings of '+v+' lanterns. Add '+a+' at the gate. How many now?','掛上 '+k+' 串燈籠，每串 '+v+' 盞，門前再掛 '+a+' 盞。共有多少盞？',total+a,total+' + '+a,'Multiply first, then add the gate lanterns.','先乘，再加上門前的燈籠。')
+ else if(i===5){
+ let step=y===2?2:y===3?5:y===4?12:y===5?1.5:2.5
+ let first=y<5?v:a*5
+ add('A star lights up every '+step+' seconds. Three flash times are '+first+', '+(first+step)+', '+(first+2*step)+' seconds. When is the next flash in seconds?','每隔 '+step+' 秒有一顆星亮起。剛才在第 '+first+'、'+(first+step)+'、'+(first+2*step)+' 秒亮起。下一次是第幾秒？',first+3*step,(first+2*step)+' + '+step,'Add the same interval to the last time.','在最後的時間加上相同的間隔。')
+ }
+ else add('Buy '+k+' gift bags at $'+price+' each. Pay $'+paid+'. How many dollars in change?','買 '+k+' 個禮物袋，每個 $'+price+'。付 $'+paid+'，應找回多少元？',paid-cost,paid+' − '+cost,'Find the total price first. Then subtract from $'+paid+'.','先算出總價，再用 $'+paid+' 減去總價。')
+ }
+ return list
+}
+function tripScene(i,step,win=false){
+ let ice=i===1||i===5,sea=i===0||i===3,night=i===4||i===5
+ rect(0,0,320,150,0,grad(0,145,...(night?['#242354','#975891','#ffb26e']:ice?['#587ac3','#98e5ff','#fff']:['#51cbdc','#ffe6ab','#fff6be'])))
+ oval(264,28,17,17,'#fff5b0')
+ if(night||ice)for(let j=0;j<27;j++)star((j*73)%320,6+j*29%81,j%4+1,'#fffbea')
+ if(sea){
+ rect(0,61,320,100,0,grad(61,90,'#38b7c9','#2d98b9','#8de6e0'))
+ for(let j=0;j<28;j++)line(j*71%320,67+j*21%80,j*71%320+12,67+j*21%80,'#baf8ed',2)
+ oval(155,113,182,35,'#fff7ce');oval(155,110,178,34,'#f5c362');oval(155,105,164,28,'#ffe39a')
+ for(let [x,y] of [[25,89],[206,69]])at(x,y,.86,()=>{path('M0 0Q18 -32 6 -60',null,wood,9);for(let j=-2;j<3;j++)oval(6+j*10,-58+Math.abs(j)*3,23,7,j%2?'#29865c':'#5fba61',pine,1.5,j*.44)})
+ }else{
+ for(let j=0;j<4;j++)at(j*104-3,111,1,()=>{path('M-90 0L0 -100L93 0Z',ice?'#7190bf':'#639c84');path('M0 -100L93 0H16Z',ice?'#536aa1':'#3b7f74');if(ice)path('M-40 -56L0 -100L41 -56L17 -65L5 -55L-13 -70Z','#f4fbff')})
+ oval(160,145,265,75,ice?'#d9f5ff':'#98cf64')
+ for(let j=0;j<8;j++)at(12+j*44,82+j%2*10,.55,()=>{path('M-30 0L0 -76L30 0Z',ice?'#428198':pine);if(ice)path('M-22 -28L0 -77L22 -28L0 -38Z','white')})
+ if(i===2)for(let j=0;j<20;j++)oval(j*53%320,93+j*7%56,4,3,j%2?'#ff91ad':'#fff2ea')
+ if(i===4)for(let j=0;j<7;j++){let x=j*48+14,y=13+Math.sin(j*.5)*12;line(x,0,x,y+20,wood,2);rect(x-9,y-7,18,20,8,'#ff8355','#ffda86',2);oval(x,y+3,4,8,'#ffcc65')}
+ }
+ let points=[[48,121],[158,98],[269,win?110:98]]
+ path('M48 121 Q120 145 158 98 T269 98',null,'#bd8957',13)
+ g.setLineDash([5,7]);path('M48 121 Q120 145 158 98 T269 98',null,cream,3);g.setLineDash([])
+ points.forEach(([x,y],j)=>{
+ oval(x,y,28,10,j<step||win?'#75d38a':'#fff3ba',wood,2)
+ if(j===step&&!win||win&&j===1)return
+ if(j<step&&!win){star(x,y-8,12,'#ffaf16');return}
+ if(j===2&&i===0){at(x,y-7,1,()=>{rect(-23,win?-39:-25,46,20,6,'#be5832',wood,3);if(win)for(let k=-2;k<3;k++)oval(k*8,-12-Math.abs(k%2)*3,6,6,'#ffdc4d','#bd792c',1);rect(-23,-11,46,18,3,'#d88138',wood,3);rect(-6,-14,12,13,3,'#ffdf6d',wood,2)})}
+ else if(i===1)at(x,y,1,()=>{path('M-18 -26L0 -48L18 -26L10 -4L-8 -4Z','#5b55cb','#424281',2);path('M-18 -26L0 -48L6 -27L-8 -4Z','#87ecff');star(6,-29,7,'white')})
+ else{g.textAlign='center';g.font='29px system-ui';g.fillText(trips6[i][0],x,y-3)}
+ })
+ let [x,y]=points[win?1:step]
+ at(x,y,.79,()=>bear(win?0:1,0,0,1,win&&!quiet,buddy))
+ let pet=companion();if(pet>=0)at(x+(x>230?-1:1)*41,y-24,.61,()=>petPic(pet,ranks(bond(pet))))
+ if(win)for(let j=0;j<8;j++)star(70+j*26,10+j*19%42,6,'#ffdf64')
+}
+function tripPins(hitX,hitY){
+ for(let [i,x,y] of [[0,2050,1000],[1,304,286],[season6(),1784,665]]){
+ if(hitX!==undefined){if(hyp(hitX-x,hitY-y)<38){goTrip(i);return true}continue}
+ g.save();oval(x,y+6,30,30,'#77564380');oval(x,y,30,30,'#ffefb5',wood,3)
+ g.font='31px system-ui';g.textAlign='center';g.fillText(trips6[i][0],x,y+11)
+ if(trailRecord(i)?.won)star(x+20,y-22,12,'#ffb917');g.restore()
+ }
+ return false
+}
+function tripHub(){
+ page(grade()+T(' expeditions','探險'))
+ let season=season6()
+ let count=trips6.filter((_,i)=>trailRecord(i)?.won).length
+ el('p',panel,T('Passport','探險護照')+' · '+count+'/6  '+trips6.map((r,i)=>trailRecord(i)?.won?r[0]:'○').join(' ')).className='stat'
+ let cards=grid();cards.classList.add('destinations')
+ for(let i of [0,1,season,...[2,3,4,5].filter(j=>j!==season)]){
+ let r=trailRecord(i),b=button('',()=>goTrip(i),cards)
+ art(b,320,150,()=>tripScene(i,r?.step||0))
+ el('span',b,tripTitle(i))
+ el('small',b,(i===season?T('Now · ','當季 · '):'')+(r?.won?'✓ ':'')+(r?.step?r.step+'/3':r?.won?T('Replay','再玩'):stampName(i)))
+ }
+ el('p',panel,T('Three stops per trip. All seasons stay open. Change year on the map.','每次探險有三站，四季活動隨時開放。可在地圖轉換年級。')).className='mini'
+ if(hasPrize(0))captainButton(panel)
+ if(hasPrize(1))button('💎 '+T('View mountain award','查看登頂獎狀'),()=>summitAward()).className='bonus'
+ back()
+}
+function summitAward(){
+ page(T('Summit award','登頂獎狀'))
+ art(panel,320,150,()=>tripScene(1,2,true))
+ el('p',panel,'🏅 '+nameOf(buddy)+' · '+T('Crystal Mountain team','水晶山探險隊'))
+ el('p',panel,T('Our village reached the summit!','我們的村莊探險隊登頂了！'))
+ el('strong',panel,[1,2,3,4,5,6].filter(y=>state.journeys?.[y+'-1']?.won).map(y=>'P'+y+' ✓').join('  '))
+ button(T('Expeditions','探險'),tripHub).className='go'
+}
+function captainButton(parent){
+ let on=trailHat(buddy)===4
+ button(on?T('Use regular outfit','使用平日服裝'):T('Wear captain’s hat','戴上船長帽'),()=>{
+ ;(state.trailOnly??={})[buddy]=!on
+ ;(state.trailHat??={})[buddy]=on?0:4
+ save();idleFrames.clear();paint();dlg.close()
+ },parent,0,on).className='bonus'
+}
+function goTrip(i){
+ page(grade()+' · '+tripTitle(i))
+ let id=year+'-'+i
+ let r=(state.journeys??={})[id]??={step:0,seed:Math.floor(Math.random()*60)}
+ save()
+ let step=r.step,task=clues6(i,year,r.seed)[step],tries=0,done=false
+ let scene=el('div');scene.className='tripScene'
+ function draw(win){scene.replaceChildren();art(scene,320,150,()=>tripScene(i,step,win))}
+ draw(false)
+ let progress=el('div',panel,[0,1,2].map(j=>j<step?'✓':j===step?'●':'○').join('   ')+'   '+(step+1)+'/3');progress.className='tripTrack'
+ let question=el('p',panel,task.q)
+ let choices=grid();choices.className='grid tripChoices'
+ let feedback=el('div');feedback.setAttribute('role','status');feedback.className='tripHint'
+ let tip=button(T('Show hint','看看提示'),()=>{feedback.textContent=task.hint});tip.className='bonus'
+ let values=[task.ans],unit=task.ans%1 ? .25 : 1
+ for(let d of [[-1,1,2],[1,2,3],[-2,-1,1,2]][Math.floor(Math.random()*3)])if(task.ans+d*unit>=0&&values.length<3)values.push(task.ans+d*unit)
+ for(let k=2;k>0;k--){let j=Math.floor(Math.random()*(k+1));[values[k],values[j]]=[values[j],values[k]]}
+ for(let v of values)button(String(v),()=>{
+ if(done)return
+ if(v!==task.ans){tries++;feedback.textContent=cheer(0,scene)+' '+task.hint;return}
+ done=true
+ let end=step===2,fresh=end&&!r.won
+ if(end){r.won=true;r.step=0;r.seed=(r.seed+13)%60}else r.step++
+ if(fresh)reward();else save()
+ ui()
+ choices.replaceChildren();tip.remove()
+ let praise=cheer(tries?2:1,scene)
+ progress.textContent='✓ '+task.work+' = '+task.ans
+ feedback.textContent=praise+(saved?'':T(' Cannot save. Keep this page open.',' 無法儲存，請保持此頁開啟。'))
+ if(end){
+ draw(true)
+ question.textContent=trips6[i][0]+' '+stampName(i)+(fresh?T(' earned! +1 🍯',' 已獲得！+1 🍯'):' ✓')
+ if(i>=2)button(T('See my room','看看房間'),room,choices).className='bonus'
+ if(i===0)captainButton(choices)
+ if(i===1)button(T('View award','查看獎狀'),summitAward,choices).className='bonus'
+ button(T('Play again','再玩一次'),()=>goTrip(i),choices).className='bonus'
+ }else button(T('Next stop →','下一站 →'),()=>goTrip(i),choices).className='go'
+ choices.firstChild.focus({preventScroll:true})
+ },choices)
+ button('← '+T('Expeditions','探險'),tripHub).className='gameBack'
+}
+
+
+
+function gamesButton(){button('🗺️ '+T('Expeditions','探險')+' · '+trips6.filter((_,i)=>trailRecord(i)?.won).length+'/6',tripHub).className='bonus';button('🐾 '+T('Friends & pets','朋友與寵物')+' · '+petBook.filter((_,i)=>bond(i)).length+'/10',pets).className='bonus';button('🥕 🐟 🍊  '+T('Village games','村莊小遊戲'),fairMenu).className='bonus'}
 function village(){syncVillage();
  page(T('My village','我的村莊'))
  art(panel,320,116,()=>{land();at(68,111,.74,()=>{tree(1);oak(oakLevel())});at(146,109,.85,()=>bear(0,0,0,1));for(let i=0;i<5;i++)plant(191+i*27,103,i)})
@@ -739,6 +931,11 @@ function room(){
  for(let x of [196,287])rect(x,116,11,21,3,wood)
  rect(193,58,110,69,10,wood);rect(198,66,99,40,10,'#ffecd1');rect(185,85,125,41,12,bed,wood,3)
  for(let i=0;i<4;i++)star(201+i*30,105,9,cream)
+ for(let j=2;j<6;j++)if(hasPrize(j)){
+ let x=206+(j-2)*26
+ oval(x,78,10,10,'#fff7d4',wood,1)
+ g.save();g.textAlign='center';g.font='14px system-ui';g.fillText(trips6[j][0],x,83);g.restore()
+ }
  at(135,143,.84,()=>bear(0,0,0,1))
  for(let i of state.decor){g.font='31px system-ui';g.fillText(['🧸','🌙','🖼️','🪴'][i],[183,253,168,14][i],[157,44,43,135][i])}
  })
@@ -784,7 +981,7 @@ function scenery(){
  if(state.total>=5)star(655,440,17+(!quiet?2*Math.sin(clock*3):0),'#ffe562')
  for(let i=0;i<3;i++){let id=(buddy+1+i+state.found)%10;if(id===buddy)id=(id+4)%10;at(710+i*93,879,.75,()=>bear(7+i,0,0,quiet?1:clock+i,false,id))}
 }
-function interact(x,y){let i=pickFriend(x,y);if(i>=0){meet(i);return true}
+function interact(x,y){if(tripPins(x,y))return true;let i=pickFriend(x,y);if(i>=0){meet(i);return true}
  if(state.total>=5&&hyp(x-655,y-440)<37){forest();return true}
  if(Math.abs(x-803)<138&&y>784&&y<887){playground();return true}
  if(state.total>=2&&Math.abs(x-1238)<110&&Math.abs(y-801)<37){garden();return true}
@@ -899,6 +1096,7 @@ function wardrobe(){
 }
 function trailHats(){
  let section=el('details');el('summary',section,T('Adventure hats only','只在冒險時戴的帽子'))
+ if(hasPrize(0))captainButton(section)
  let box=el('div',section);box.className='grid'
  hats().forEach(([label,cost],i)=>button(i===0?T('Use regular outfit','使用平日服裝'):label,()=>{
  state.trailOnly??={};state.trailOnly[buddy]=i>0;state.trailHat??={};state.trailHat[buddy]=i;save();idleFrames.clear();dlg.close();paint()
@@ -1483,7 +1681,7 @@ for(let o of items){if(o.x<X-145||o.x>X+width/scale+145||o.y<Y-40||o.y>Y+height/
 if(!drawn&&o.y>P.y){player();drawn=true}
 g.globalAlpha=o.y>P.y&&o.y-P.y<135*o.k&&Math.abs(P.x-o.x)<70*o.k?.46:1;g.drawImage(o.tile,o.x-140*o.k,o.y-230*o.k,280*o.k,255*o.k);g.globalAlpha=1}
 at(322,454,1.14,()=>{if(hyp(P.x-322,P.y-412)<65)g.globalAlpha=.5;oak(oakLevel())})
-displayHosts();if(!drawn)player();showPet()
+tripPins();displayHosts();if(!drawn)player();showPet()
 for(let [i,p] of places.entries()){
 let y=p.y-(i===2?205:i===1?285:265),label=(won.has(i)?'✓ ':'')+p.name[+zh];g.font='bold 17px system-ui';let w=g.measureText(label).width+26;rect(p.x-w/2,y-15,w,32,12,won.has(i)?'#d5ffb1':'#fff8d9',wood,2);g.textAlign='center';g.fillStyle=wood;g.fillText(label,p.x,y+6)
 if(!won.has(i)&&nearby()!==i){at(p.x,p.y-26+(quiet?0:Math.sin(clock*3)*4),1,()=>{rect(-13,-15,26,28,9,'#ffb321',wood,2);rect(-14,-19,28,7,3,'#d78143',wood,2);star(0,0,9,'#fff8b5')})}}
@@ -1493,7 +1691,7 @@ let last=performance.now()
 function sheet(){g=$('#poses').getContext('2d');g.lineCap=g.lineJoin="round";g.clearRect(0,0,640,310);for(let i=0;i<8;i++){let x=80+(i%4)*160,y=125+Math.floor(i/4)*154;at(x,y,0.94,()=>bear(i,clock*9,quiet?0:1,clock));g.fillStyle=pine;g.textAlign='center';g.font='bold 23px system-ui';g.fillText(['↓','↘','→','↗','↑','↖','←','↙'][i],x,y+30)}g=view}
 function frame(t){let dt=Math.min(.24,(t-last)/1000);last=t;if(activeJob){requestAnimationFrame(frame);return}if(!dlg.open){clock+=dt;celebrate=Math.max(0,celebrate-dt);for(let left=dt;left>0;left-=.025)move(Math.min(.025,left));followPet(dt);paint()}else if(active===-4){studioDraw(t/1000)}else if(active===-1){clock+=dt;sheet()}requestAnimationFrame(frame)}
 paint();requestAnimationFrame(frame)
-if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
+if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
 if(params.has('compare')){
  if(!params.has('learner'))buddy=0;ui();compare()
  let btn=el('button',document.body,'512');btn.style.cssText='position:fixed;right:12px;top:133px';btn.onclick=compare
