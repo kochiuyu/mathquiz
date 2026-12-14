@@ -1,7 +1,7 @@
 /* Shared progress uses new keys. Legacy buddy records stay available for read-only migration. */
 ((root)=>{
 'use strict';
-const slots=[0,1,2,3,4,5,6,7,8],suffix='-shared';
+const slots=[0,1,2,3,4,5,6,7,8,9],suffix='-shared';
 const legacyNav=test=>'mathquiz-pupil-navigation-'+(test?'test-':'')+'v1';
 const key=legacy=>legacy.replace(/-[0-8]$/,'')+suffix;
 const record=v=>v&&typeof v==='object'&&!Array.isArray(v);

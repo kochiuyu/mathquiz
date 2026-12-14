@@ -8,6 +8,7 @@ const hoods=[
  ['rabbit','Rabbit','兔子',4,'#fff1ee','#ab607c','#ef9cb3','M21 23Q7 1 19 1Q28 1 35 19Z','M25 18Q15 4 20 5L31 18Z'],
  ['owl','Owl','貓頭鷹',4,'#aca0ef','#615797','#fff4d8','M12 29L9 6 36 17Z','M16 21L14 13 26 17Z'],
  ['otter','Otter','水獺',4,'#bb835c','#704433','#ffddac'],
+ ['bear','Brown bear','棕熊',4,'#b97143','#643720','#f4ba78'],
  ['koala','Koala','樹熊',4,'#adc4d7','#4b6681','#f6a3af'],
  ['kangaroo','Kangaroo','袋鼠',5,'#e2a366','#925333','#ffd5af','M18 24Q1 2 9 2Q22 1 33 20Z','M20 19L11 6Q19 8 27 19Z'],
  ['platypus','Platypus','鴨嘴獸',5,'#66c4bf','#256977','#ffc258'],
@@ -15,10 +16,10 @@ const hoods=[
 ].map(([pet,en,zh,cost,fur,edge,accent,ear,inner])=>{
  const pair=part=>part+'<g transform="translate(96 0) scale(-1 1)">'+part+'</g>';
  const panda=pet==='panda', owl=pet==='owl', turtle=pet==='tortoise', bill=pet==='platypus';
- const r=pet==='koala'?12:panda?10:7;
+ const r=pet==='koala'?12:panda||pet==='bear'?10:7;
  const ears=ear? `<path d="${ear}"/><path d="${inner}" fill="${accent}" stroke="none"/>`:
   turtle||bill?'':`<circle cx="16" cy="19" r="${r}" fill="${panda?accent:fur}"/><circle cx="16" cy="19" r="${r-4}" fill="${panda?'#76798b':accent}" stroke="none"/>`;
- const mask=panda?'<ellipse cx="34" cy="21" rx="6" ry="7" transform="rotate(26 34 21)" fill="#384155"/>':
+ const mask=pet==='bear'?'<ellipse cx="43" cy="24" rx="5" ry="4.5" fill="#ffda99"/>':panda?'<ellipse cx="34" cy="21" rx="6" ry="7" transform="rotate(26 34 21)" fill="#384155"/>':
   owl?'<circle cx="34" cy="21" r="8" fill="#fff6e0"/>':
   pet==='fox'?'<path d="M17 29Q27 12 48 26V28Q24 28 13 43Z" fill="#fff4da"/>':
   pet==='otter'?'<ellipse cx="44" cy="26" rx="7" ry="4" fill="#ffe6bf"/><path d="M37 25l-11-2m11 4-10 2" stroke="#734834" stroke-width="1.4"/>':
@@ -35,7 +36,9 @@ const hoods=[
   <ellipse cx="48" cy="57" rx="34" ry="27" fill="none" stroke="#fff5db" stroke-width="3"/>
   <ellipse cx="48" cy="57" rx="36.5" ry="29.5" fill="none" stroke-dasharray="2 4" stroke-width="1.25"/>
   ${pair('<path d="M47 86Q30 75 32 89Q32 98 47 90Z" fill="'+accent+'"/>')}
-  <circle cx="48" cy="88" r="6" fill="#ffca53" stroke="#90542c"/><path d="M46 86h1" stroke="white"/>
+  <circle cx="48" cy="88" r="6" fill="#ffca53" stroke="#90542c"/><path d="M48 83.7l1.3 2.7 3 .4-2.2 2.1.5 3-2.6-1.4-2.6 1.4.5-3-2.2-2.1 3-.4z" fill="#fffce6" stroke="none"/>
+ <path d="M11 47Q14 33 20 30M76 30Q83 36 85 47M39 13Q48 11 56 13" stroke="#fff" stroke-opacity=".55" stroke-width="1.4" fill="none"/>
+ <path d="M35 87l7 1m19-1-7 1" stroke="#fff" stroke-opacity=".6" fill="none" stroke-width="1"/>
  </g>`;
  return {id:'hood-'+pet,cost,name:[en+' hood',zh+'頭套'],art,hood:fur};
 });
@@ -486,6 +489,8 @@ function compose(svg,ids,scope){
   if(i===1&&standing&&id==='hero'){
    svg=svg.replace('<g data-buddy-body','<path d="M24 75Q11 107 0 118Q14 116 22 124L48 112 74 124Q83 116 96 118Q85 106 72 75Z" fill="#e94960" stroke="#98334e" stroke-width="2"/><g data-buddy-body');
   }
+  if(i===1&&standing&&id==='hero')part+='<path d="M17 88L28 80M79 88L68 80M23 92H73" fill="none" stroke="#fff3ac" stroke-dasharray="2 2" stroke-width="1"/>';
+  if(i===2&&id==='glasses')part+='<path d="M26 43l5-4m-3 7 7-6m23 3 5-4m-3 7 7-6" stroke="#fff" opacity=".7" stroke-width="1.4"/>';
   if(i===1&&standing&&id==='hero')part='<g transform="translate(0 10)">'+part+'</g>';
   if(i===2&&id==='scarf'&&body!=='plain')part='<g transform="translate(0 -4)">'+part+'</g>';
   art+='<g data-piece="'+layers[i]+'-'+id+'">'+part+'</g>';
@@ -500,6 +505,7 @@ function decorate(svg,id,scope='avatar',custom){
  const start=svg.indexOf('<g stroke-width="2.5">');
  if(start>=0)svg=svg.slice(0,start)+'<ellipse cx="48" cy="57" rx="35" ry="28" fill="'+look.hood+'" stroke="none"/><defs><clipPath id="'+clip+'"><ellipse cx="48" cy="57" rx="35" ry="28"/></clipPath></defs><g clip-path="url(#'+clip+')">'+svg.slice(start).replace('</svg>','</g></svg>');
 }
-return svg.replace('<svg ','<svg data-buddy-look="'+look.id+'" ').replace('</svg>','<g data-buddy-accessory="'+look.id+'" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">'+look.art+'</g></svg>');}
+if(svg.includes('data-studio='))svg=svg.replace(/^(<svg[^>]*>)/,'$1<g class="pal-pose">');
+return svg.replace('<svg ','<svg data-buddy-look="'+look.id+'" ').replace('</svg>','<g data-buddy-accessory="'+look.id+'" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">'+look.art+'</g>'+(svg.includes('data-studio=')?'</g>':'')+'</svg>');}
 const api={looks,layers,pieces,outfit,surprise,credits,challenges,challenge,lessonChallengeId,lessonChallengeIds,decorate};root.MathQuizBuddyRewardData=api;if(typeof module!=='undefined')module.exports=api;
 })(typeof window!=='undefined'?window:globalThis);
