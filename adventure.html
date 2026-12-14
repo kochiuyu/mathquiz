@@ -51,6 +51,9 @@ dialog:has(#pair):has(#world:not([hidden])){width:min(760px,94vw)}#pair{max-heig
 #world .missionChoice{font-size:16px}
 #world .hosts button:focus-visible,#world .bonus:focus-visible{outline:3px solid #126957}
 @media(max-width:370px){#world .request{font-size:14px}#world .hosts button{font-size:11px}#world .hosts small{font-size:10px}}
+.design{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-top:8px;font-size:13px}
+.design select{display:block;width:100%;min-width:0;padding:4px;height:44px;font-size:16px;margin-top:4px;color:#21563b;background:white;border:2px solid #aac8a2;border-radius:10px}
+.design+.grid button{min-height:44px}
 </style>
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -537,7 +540,7 @@ function cheer(type){
  let pic=$('#pic');pic.className='';void pic.offsetWidth;pic.className=drawFrom('pose',type,[['nod','swing'],['hop','bop'],['swing','hop','bop']][type])
  return drawFrom('text',type,words[type])
 }
-const spots=()=>[['🐾 '+T('Playground','遊樂場'),0,playground],['🛏️ '+T('Bedroom','睡房'),1,room],['🌱 '+T('Garden','花園'),2,garden],['👑 '+T('Wardrobe','衣櫃'),0,wardrobe],['🌲 '+T('Secret forest','秘密森林'),5,forest],['📚 '+T('School','學校'),0,board]]
+const spots=()=>[['🐾 '+T('Playground','遊樂場'),0,playground],['🌳 '+T('Treehouse','樹屋'),0,room],['🌱 '+T('Garden','花園'),2,garden],['👑 '+T('Wardrobe','衣櫃'),0,wardrobe],['🌲 '+T('Secret forest','秘密森林'),5,forest],['📚 '+T('School','學校'),0,board]]
 const stuff=()=>[['🧸 '+T('Teddy','小熊'),1],['🌙 '+T('Moon lamp','月亮燈'),4],['🖼️ '+T('Picture','掛畫'),6],['🪴 '+T('Fern','盆栽'),9]]
 const hats=()=>[[T('No hat','不戴帽'),0],['👑 '+T('Crown','皇冠'),3],['🌸 '+T('Blossom','花朵'),7],['🪄 '+T('Wizard','魔法帽'),12]]
 function milestone(){
@@ -564,8 +567,8 @@ function visit(i){Object.assign(P,{x:places[i].x,y:places[i].y,d:0});hideHint();
 function play(){dlg.close();if(goal<0){won.clear();cards=round();save();ui()}$('#quick').onclick()}
 function village(){syncVillage();
  page(T('My village','我的村莊'))
- art(panel,320,116,()=>{land();at(70,105,.82,()=>bear(0,0,0,1));for(let i=0;i<5;i++)plant(137+i*37,95,i)})
- el('p',panel,nameOf(buddy)+' · 🍯 '+state.total+' '+T('solved','題已完成')+'\n'+milestone()).style.whiteSpace='pre-line'
+ art(panel,320,116,()=>{land();at(68,111,.74,()=>{tree(1);oak(oakLevel())});at(146,109,.85,()=>bear(0,0,0,1));for(let i=0;i<5;i++)plant(191+i*27,103,i)})
+ el('p',panel,nameOf(buddy)+' · 🍯 '+state.total+' '+T('solved','題已完成')+'\n🌳 '+homeNote()+'\n'+milestone()).style.whiteSpace='pre-line'
  button('✦ '+grade()+T(' missions','任務')+' · ★ '+starCount,board).className='go';let box=grid();for(let [title,cost,fn] of spots())button(title,fn,box,cost)
  button(goal<0?T('New trail','新一輪挑戰'):T('Next puzzle →','下一題 →'),play).className='go'
  el('small',panel,T('Solve a puzzle to earn a jar. Your village is shared by all buddies on this browser.','每答對一題可得一罐蜂蜜。此瀏覽器的伙伴共用村莊。'))
@@ -627,21 +630,90 @@ function playground(){
  el('p',panel,T('Choose a friend to explore with.','選一位伙伴一起探索。'))
  button(T('Explore with ','和')+nameOf(buddy)+T('','出發'),()=>dlg.close()).className='go';back()
 }
-function room(){
- visit(0);page(T('My bedroom','我的睡房'))
- art(panel,320,190,()=>{
- rect(0,0,320,190,0,'#ffe7b8');for(let i=0;i<320;i+=16)line(i,0,i,117,'#ffda9a',3)
- rect(0,114,320,80,0,'#d79963');for(let y=116;y<190;y+=19)line(0,y,320,y,'#b6754c',2)
- rect(22,16,72,70,12,'#8ddae7',wood,4);oval(45,40,12,12,'#ffeb84');line(58,17,58,85,wood,4);line(23,53,93,53,wood,4)
- oval(150,157,94,24,'#ed8564',cream,4)
- rect(196,65,108,82,10,wood);rect(200,72,100,44,10,'#ffecd1');rect(186,93,124,44,12,'#50aca5',wood,3)
- for(let i=0;i<4;i++)star(201+i*30,115,9,cream)
- at(131,157,.85,()=>bear(0,0,0,1))
- for(let i of state.decor){g.font='33px system-ui';g.fillText(['🧸','🌙','🖼️','🪴'][i],[179,249,132,30][i],[164,50,52,136][i])}
- })
- let box=grid();stuff().forEach(([label,cost],i)=>button(label,()=>{state.decor=state.decor.includes(i)?state.decor.filter(j=>j!==i):[...state.decor,i];save();room()},box,cost,state.decor.includes(i)))
- el('p',panel,T('Tap to place or put away.','輕觸擺放或收起。'));back()
+const milestones=[0,1,3,6,10,15]
+const builds=()=>[T('Old oak','大橡樹'),T('Lookout deck','觀景台'),T('Cosy cabin','溫暖木屋'),T('Berry roof','莓果屋頂'),T('Lanterns','燈籠'),T('Star flag','星星旗')]
+function oakLevel(){return milestones.filter(k=>k<=yearTotals.reduce((a,b)=>a+b,0)).length-1}
+function oak(n){
+ if(!n)return
+ for(let x of [-9,9])line(x,-39,x,1,wood,5)
+ for(let y=-32;y<1;y+=8)line(-10,y,10,y,'#ffcc77',4)
+ if(n>=2){
+ rect(-34,-88,68,53,5,'#ffcd7c',wood,3)
+ for(let j=0;j<5;j++)line(-32,-80+j*9,32,-80+j*9,'#da8c4c',2)
+ rect(-27,-68,22,31,9,'#238d85',wood,3);oval(-11,-51,2,2,cream)
+ oval(15,-63,12,12,'#fff5af',wood,3)
+ line(15,-74,15,-52,wood,2);line(4,-63,26,-63,wood,2)
+ }
+ if(n>=3){
+ path('M-43 -81L-7 -110Q0 -116 7 -110L43 -81Z','#d94848',wood,3)
+ path('M-40 -83L0 -112L40 -83',null,'#ff9964',5)
+ rect(-44,-85,88,7,3,'#ff7958',wood,2)
+ }
+ rect(-47,-39,94,10,4,'#efad5e',wood,3)
+ for(let d of [-1,1]){
+ for(let x of [17,30,43])rect(x*d-2,-56,5,17,2,cream,wood,1.6)
+ line(16*d,-55,44*d,-55,wood,5)
+ if(n>=4){
+ let x=40*d;line(x,-79,x,-71,wood,2)
+ oval(x,-67,10,11,'#ffe75e66');rect(x-6,-74,12,15,5,'#ff9048',wood,2);oval(x,-67,3,5,'#fff594')
+ }}
+ if(n>=5){
+ line(0,-112,0,-144,wood,4);path('M1 -143Q14 -148 33 -138L24 -132L32 -123Q14 -131 1 -125Z','#198e91',wood,2);star(13,-135,8,'#ffe963')
+ }
 }
+const themes=[
+ ['Honey','蜂蜜','#ffe7b8','#ffda9a','#ed8564','#50aca5'],
+ ['Grass','草原','#def3c3','#c5e8ae','#82c886','#e49748'],
+ ['Sea','海灣','#c9f2ff','#ade6f6','#359bab','#4873b5'],
+ ['Rose','玫瑰','#ffe0ed','#ffc9dc','#f283a0','#b177ac'],
+ ['Lilac','丁香紫','#ece2ff','#dfceff','#9166bd','#6374c3'],
+ ['Night','星夜','#394778','#32406c','#6263aa','#264e81']
+]
+function homeNote(){
+ let n=oakLevel(),count=yearTotals.reduce((a,b)=>a+b,0)
+ return n===5?T('Treehouse complete!','樹屋建好了！'):(T('Next: ','下一項：')+builds()[n+1]+' · '+count+'/'+milestones[n+1]+T(' lessons',' 課'))
+}
+function room(){
+ syncVillage();visit(0);page(T('My treehouse','我的樹屋'))
+ let n=oakLevel(),look=state.interiors?.[buddy],picks=[0,1,2].map(i=>Number.isInteger(look?.[i])&&look[i]>=0&&look[i]<=n?look[i]:0)
+ const scene=el('div')
+ const note=el('p',panel,'🌳 '+homeNote());note.className='stat'
+ const status=el('small');status.setAttribute('role','status')
+ function refresh(){
+ scene.replaceChildren()
+ status.textContent=!saved?T('Could not save. Keep this page open.','無法儲存，請保持此頁開啟。'):T('Room for ','房間屬於 ')+nameOf(buddy)+T(' · Saves here automatically',' · 自動儲存在此裝置')
+ art(scene,320,166,()=>{
+ let [a,b,c]=picks,wall=themes[a],rug=themes[b][4],bed=themes[c][5]
+ rect(0,0,320,166,0,wall[2]);for(let i=0;i<320;i+=16)line(i,0,i,108,wall[3],3)
+ if(a===5)for(let i=0;i<19;i++)star(9+i*17,10+(i*19)%86,3,cream)
+ rect(0,104,320,70,0,'#d79963');for(let y=106;y<166;y+=19)line(0,y,320,y,'#b6754c',2)
+ line(0,103,320,103,wood,5)
+ rect(14,10,84,78,10,a===5?'#6272b0':'#91def4',wood,4);oval(31,28,10,10,'#ffeb84')
+ oval(56,75,40,11,'#82bc62');at(57,81,.46,()=>{tree(1);oak(n)})
+ rect(10,84,92,7,3,cream,wood,2)
+ oval(150,142,94,21,rug,cream,3);oval(150,142,82,16,null,cream,1)
+ for(let x of [196,287])rect(x,116,11,21,3,wood)
+ rect(193,58,110,69,10,wood);rect(198,66,99,40,10,'#ffecd1');rect(185,85,125,41,12,bed,wood,3)
+ for(let i=0;i<4;i++)star(201+i*30,105,9,cream)
+ at(135,143,.84,()=>bear(0,0,0,1))
+ for(let i of state.decor){g.font='31px system-ui';g.fillText(['🧸','🌙','🖼️','🪴'][i],[183,253,168,14][i],[157,44,43,135][i])}
+ })
+ }
+ refresh()
+ const controls=el('div');controls.className='design'
+ for(let k=0;k<3;k++){
+ let label=el('label',controls,[T('Walls','牆壁'),T('Rug','地毯'),T('Bed','睡床')][k]),s=el('select',label)
+ themes.forEach((t,i)=>{let opt=new Option(t[+zh]+(i>n?' 🔒 '+milestones[i]+T(' lessons',' 課'):''),i);opt.disabled=i>n;s.add(opt)})
+ s.value=picks[k];s.onchange=()=>{if(+s.value>n)return;picks[k]=+s.value;(state.interiors??={})[buddy]=picks.slice();save();refresh()}
+ }
+ let box=grid();stuff().forEach(([label,cost],i)=>{
+ const b=button(label,()=>{state.decor=state.decor.includes(i)?state.decor.filter(j=>j!==i):[...state.decor,i];b.setAttribute('aria-pressed',state.decor.includes(i));save();refresh()},box,cost,state.decor.includes(i))
+ if(b.disabled)b.querySelector('small').textContent='🍯 '+state.total+'/'+cost
+ })
+ el('p',panel,T('Finish one level per lesson to build. All years count. Honey unlocks shared decorations.','每課完成一個級別即可建樹屋，各年級都計算。蜂蜜可解鎖共用擺設。')).className='mini'
+ button('✦ '+grade()+T(' missions','任務'),board).className='go';back()
+}
+
 function forest(){
  page(T('Secret forest','秘密森林'))
  let box=grid(),spot=(state.found*5+2)%6
@@ -985,6 +1057,7 @@ function returnMap(){
  page(T('Mission complete!','任務完成！'))
  art(panel,320,145,()=>{land();at(110,129,1,()=>bear(1,0,0,1,!quiet,i));at(210,129,1,()=>bear(7,0,0,1,!quiet,buddy))})
  el('p',panel,grown?T('Look what you added at the ','你在這裏加了新裝飾：')+placeName(i)+' · '+prize(i)+'!':was?T('Another level finished!','又完成一個級別了！'):T('Thanks for helping, says ','謝謝你幫忙！來自')+nameOf(i)+'!')
+ if(!was&&milestones.includes(yearTotals.reduce((a,b)=>a+b,0)))button('🌳 '+T('Built ','建成了 ')+builds()[oakLevel()]+' →',room).className='go'
  yearTrack();celebrate=1.8
  button(T('See the village','看看村莊'),()=>dlg.close()).className='go'
  button(T('Choose another mission','選另一個任務'),board)
@@ -1056,7 +1129,7 @@ function steer(e){let r=joy.getBoundingClientRect(),dx=e.clientX-r.left-r.width/
 joy.onpointerdown=e=>{if(finger!==null)return;finger=e.pointerId;joy.setPointerCapture(finger);route=[];hideHint();steer(e)}
 joy.onpointermove=e=>{if(e.pointerId===finger)steer(e)}
 joy.onlostpointercapture=joy.onpointerup=joy.onpointercancel=e=>{if(e.pointerId===finger)resetStick()}
-cv.onpointerdown=e=>{let x=X+e.clientX/scale,y=Y+e.clientY/scale;if(interact(x,y))return;let i=places.findIndex(p=>Math.abs(x-p.x)<95&&y>p.y-290&&y<p.y+27);if(i===-1)go(x,y);else if(nearby()===i)openCard(i);else go(places[i].x,places[i].y)}
+cv.onpointerdown=e=>{let x=X+e.clientX/scale,y=Y+e.clientY/scale;if(Math.abs(x-322)<53&&y>=285&&y<=458){room();return}if(interact(x,y))return;let i=places.findIndex(p=>Math.abs(x-p.x)<95&&y>p.y-290&&y<p.y+27);if(i===-1)go(x,y);else if(nearby()===i)openCard(i);else go(places[i].x,places[i].y)}
 window.onkeydown=e=>{if(activeJob||e.target.tagName==='SELECT'||dlg.open||e.ctrlKey||e.metaKey||e.altKey)return;let k=e.key.toLowerCase();if(k===' '&&friendNear()>=0&&document.activeElement.tagName!=='BUTTON'){e.preventDefault();meet(friendNear());return}if(k===' '&&nearby()>=0&&document.activeElement.tagName!=='BUTTON'){e.preventDefault();openCard(nearby());return}if(['arrowdown','arrowleft','arrowright','arrowup','w','a','s','d','shift'].includes(k)){e.preventDefault();keys.add(k);route=[];hideHint();document.activeElement.blur()}}
 window.onkeyup=e=>keys.delete(e.key.toLowerCase())
 function move(dt){
@@ -1079,6 +1152,7 @@ function player(){at(P.x,P.y,!classic?(height<490?1.18:width<700?1.48:1.32):1,()
 for(let o of items){if(o.x<X-145||o.x>X+width/scale+145||o.y<Y-40||o.y>Y+height/scale+230)continue
 if(!drawn&&o.y>P.y){player();drawn=true}
 g.globalAlpha=o.y>P.y&&o.y-P.y<135*o.k&&Math.abs(P.x-o.x)<70*o.k?.46:1;g.drawImage(o.tile,o.x-140*o.k,o.y-230*o.k,280*o.k,255*o.k);g.globalAlpha=1}
+at(322,454,1.14,()=>{if(hyp(P.x-322,P.y-412)<65)g.globalAlpha=.5;oak(oakLevel())})
 displayHosts();if(!drawn)player()
 for(let [i,p] of places.entries()){
 let y=p.y-(i===2?205:i===1?285:265),label=(won.has(i)?'✓ ':'')+p.name[+zh];g.font='bold 17px system-ui';let w=g.measureText(label).width+26;rect(p.x-w/2,y-15,w,32,12,won.has(i)?'#d5ffb1':'#fff8d9',wood,2);g.textAlign='center';g.fillStyle=wood;g.fillText(label,p.x,y+6)
