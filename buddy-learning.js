@@ -284,6 +284,67 @@ function rainbowLog(root){
  const key='mq.rainbow.'+(params.has('learnTest')||params.has('badgeTest')?'test.':'')+y
  const read=()=>{try{return JSON.parse(localStorage.getItem(key))||{}}catch{return {}}}
  const update=fn=>{try{let d=read();fn(d);localStorage.setItem(key,JSON.stringify(d))}catch{}}
+// No answer values or help notes are copied into the parent report.
+const opened21=new Set()
+const lesson21=()=>{const p=new URLSearchParams(location.search);return p.get('lesson')+':'+(p.get('level')||p.get('stage'))+':'}
+const card21=node=>node?.closest?.('article,.mq-focus-card,.learn-question,#practice-form')
+function item21(node){
+ const c=card21(node)
+ return y===1?'practice-set':c?.querySelector('form[data-answer]')?.dataset.answer||c?.id||''
+}
+function mark21(node){
+ let id=item21(node)
+ if(!id){
+ const f=window.MathQuizLearnerFocus?.current
+ if(!f?.all)id=item21(document.querySelector('.mq-focus-card[data-focus-index="'+(f?.index||0)+'"]'))
+ }
+ opened21.add(lesson21()+(id||'*'))
+}
+document.addEventListener('click',e=>{
+ const a=e.target.closest?.('summary,.mq-return-example,.buddy-turn-hint')
+ if(!a)return
+ if(a.matches('.mq-return-example,.buddy-turn-hint')||(!a.parentElement.open&&(/^(Hint|提示)$/.test(a.textContent.trim())||a.parentElement.matches('.mq-worked-example'))))mark21(a)
+},true)
+let submitted21=null
+document.addEventListener('submit',e=>{
+ submitted21=null
+ const form=e.target
+ if(!form.matches('form[data-answer],form[data-question],#practice-form'))return
+ const p=new URLSearchParams(location.search),stage=p.get('level')||p.get('stage'),id=form.dataset.question||form.dataset.answer
+ let support=opened21.has(lesson21()+item21(form))||opened21.has(lesson21()+'*')||!!card21(form)?.querySelector('details[data-hint][open]')?'hint':'none'
+ const note=document.getElementById('help-'+id)?.value?.trim().toLowerCase()
+ if(note){
+ if(/^(yes|with help|helped|有|有幫忙|是|有人幫忙)[.!。！]?$/.test(note))support='reported'
+ else if(support==='none')support=/^(no|none|myself|no help|independent|沒有|冇|無|自己|沒有幫忙)[.!。！]?$/.test(note)?'independent':'unknown'
+ }
+ let issue='other'
+ try{
+ const data=window['MathQuizP'+y+'Data']
+ const q=(y===2?data.all:data.lessons.find(l=>l.id===p.get('lesson'))[stage]).find(v=>v.id===id)
+ const raw=form.elements.answer?.value?.normalize('NFKC').trim(),a=Number(raw),b=Number(q.answer)
+ if(!['choice','order','fields','parts','clock24'].includes(q.type)&&raw&&Number.isFinite(a)&&Number.isFinite(b)&&a!==b){
+ if(q.ops==='-'&&q.a?.length===2&&q.a[0]%10<q.a[1]%10&&a===b+10)issue='exchange'
+ else if(a&&b&&(a===b*10||a*10===b||a===b*100||a*100===b))issue='place'
+ else if(Math.abs(a-b)===1)issue='one'
+ }
+ }catch{}
+ submitted21={support,issue}
+},true)
+function log21(d,rec,ok,ref){
+ const date=new Date(Date.now()+28800000).toISOString().slice(0,10)
+ const days=d.days21??={},row=days[date]??={checks:0,right:0,first:0,won:0}
+ row.checks++;if(ok)row.right++
+ if(rec.tries===1){row.first++;if(ok)row.won++}
+ if(Object.keys(days).length>90)delete days[Object.keys(days).sort()[0]]
+ rec.support21=submitted21?.support||'unknown'
+ if(rec.tries===1)rec.start21=rec.support21
+ if(!ok){
+ let errors=rec.errors21??={},k=submitted21?.issue||'other'
+ errors[k]=(errors[k]||0)+1
+ }
+ opened21.delete(ref);opened21.delete(lesson21()+'*');submitted21=null
+}
+
  let away=Date.now(),last=away,seconds=0
  for(let ev of ['pointerdown','keydown','scroll','input'])window.addEventListener(ev,()=>away=Date.now(),true)
  function tick(){
@@ -304,6 +365,7 @@ function rainbowLog(root){
  update(d=>{
  const rec=(d.items??={})[ref]??={lesson,stage,first:ok,tries:0}
  rec.tries++;rec.done=ok;rec.when=Date.now();if(!ok)rec.missed=true
+ try{log21(d,rec,ok,ref)}catch{}
  })
  }
 }

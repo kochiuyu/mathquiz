@@ -1037,7 +1037,7 @@ function goTrip(i){
 
 function gamesButton(){quick13();button('🌈 '+T('Missing Rainbow','消失的彩虹')+' · '+book11().step+'/7',hub11).className='start11';button('🍕 🚂 🏗️ '+T('Workshops','體驗坊'),handsHub).className='go';button('🗺️ '+T('Expeditions','探險')+' · '+trips6.filter((_,i)=>trailRecord(i)?.won).length+'/6',tripHub).className='bonus';button('🐾 '+T('Friends & pets','朋友與寵物')+' · '+petBook.filter((_,i)=>bond(i)).length+'/10',pets).className='bonus';button('🥕 🐟 🍊  '+T('Village games','村莊小遊戲'),fairMenu).className='bonus'}
 function village(){syncVillage();
- page(T('My village','我的村莊'))
+ page(T('My village','我的村莊'));family21()
  button('👥 '+T('Profiles','學生檔案')+' · '+MQPupil.name,()=>location.assign(MQPupil.url+'&from=village')).className='quick13'
  art(panel,320,116,()=>{land();at(68,111,.74,()=>{tree(1);oak(oakLevel())});at(146,109,.85,()=>bear(0,0,0,1));for(let i=0;i<5;i++)plant(191+i*27,103,i)})
  el('p',panel,nameOf(buddy)+' · 🍯 '+state.total+' '+T('solved','題已完成')+'\n🌳 '+homeNote()+'\n'+milestone()).style.whiteSpace='pre-line'
@@ -2805,9 +2805,10 @@ function play11(i,mode='lab',area=-1,task=null){
  clear()
 }
 
+function family21(){button('📊 '+T('Family dashboard','家長專區'),()=>location.assign(link('parents.html'))).className='quick13'}
 function report11(){
  syncVillage()
- head11('📊 '+grade()+' · '+T('Learning journal','學習紀錄'))
+ head11('📊 '+grade()+' · '+T('Learning journal','學習紀錄'));family21()
  const b=book11(),l=lessons11(),items=Object.values(l.items||{}),rows=Object.values(b.records)
  const total=(list,fn)=>list.reduce((n,a)=>n+Number(fn(a)||0),0)
  el('p',panel,MQPupil.name+' · '+T('This profile shares progress across buddies.','此學生檔案的伙伴共用進度。'))

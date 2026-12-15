@@ -1,0 +1,265 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MathQuiz · Family</title>
+<script>(()=>{
+'use strict';
+const q=new URLSearchParams(location.search),test=q.has('learnTest')||q.has('badgeTest'),reg='mq.people.1'+(test?'.test':''),zh=q.get('lang')==='zh',T=(a,b)=>zh?b:a;
+let db,ss,data;
+try{db=window.localStorage;ss=window.sessionStorage;data=JSON.parse(db.getItem(reg)||'{}')}catch{data=null}
+const valid=id=>/^[a-f0-9]{24}$/.test(id),id=data?.active||'',person=data?.list?.find?.(p=>p.id===id),prefix=id?'mq.user.'+id+'.':'',name=id?person?.name:T('Original','原有紀錄');
+const url='profiles.html?lang='+(zh?'zh':'en')+(test?'&learnTest=1&buddyTest=1':'');
+const owns=k=>/^(?:mathquiz-|mq\.honey\.v1|mq\.rainbow\.)/.test(k);
+function scoped(source){
+ const k=n=>prefix+String(n);
+ const keys=()=>Object.keys(source).filter(n=>n.startsWith(prefix)).map(n=>n.slice(prefix.length));
+ return {getItem:n=>source.getItem(k(n)),setItem:(n,v)=>source.setItem(k(n),String(v)),removeItem:n=>source.removeItem(k(n)),key:i=>keys()[i]??null,get length(){return keys().length}};
+}
+function block(){
+ if(top!==self||!document.body||document.getElementById('changed16'))return;
+ const d=document.createElement('dialog');d.id='changed16';d.style.cssText='max-width:85vw;padding:24px;background:white;color:#124842;border-radius:20px';
+ d.textContent=T('The pupil changed in another tab. Return home to use the new profile. ','另一個分頁已切換學生。請返回主頁使用新檔案。');
+ const a=document.createElement('a');a.href='index.html?lang='+(zh?'zh':'en')+(test?'&learnTest=1&buddyTest=1':'');a.textContent=T('Home','主頁');d.append(a);
+ d.oncancel=e=>e.preventDefault();document.body.append(d);d.showModal()
+}
+function check(){
+ try{if(db&&(JSON.parse(db.getItem(reg)||'{}').active||'')!==id)block()}catch{}
+}
+if(id&&(!valid(id)||!person)||!data&&db){
+ const off={getItem(){throw Error('Unavailable')},setItem(){throw Error('Unavailable')},removeItem(){throw Error('Unavailable')}};
+ Object.defineProperty(window,'localStorage',{value:off});Object.defineProperty(window,'sessionStorage',{value:off});location.replace(url);return
+}
+if(id){
+ Object.defineProperty(window,'localStorage',{value:scoped(db)});
+ Object.defineProperty(window,'sessionStorage',{value:scoped(ss)});
+}
+window.addEventListener('storage',e=>{
+ if(!e.isTrusted)return;
+ if(e.key===reg||e.key===null){check();return}
+ if(e.key.startsWith('mq.user.')||id&&owns(e.key)){
+ e.stopImmediatePropagation();
+ if(id&&e.key.startsWith(prefix))dispatchEvent(new StorageEvent('storage',{key:e.key.slice(prefix.length),oldValue:e.oldValue,newValue:e.newValue,url:e.url}))
+ }
+},true);
+addEventListener('pageshow',check);document.addEventListener('visibilitychange',check);
+let year=person?.year||1;
+try{
+ const last=JSON.parse(localStorage.getItem('mathquiz-pupil-navigation-'+(test?'test-':'')+'v1-shared'))?.year;
+ if(last>=1&&last<=6&&Number.isInteger(last))year=last
+ if(id&&!q.has('year')&&/\/(?:index\.html)?$/.test(location.pathname)){
+ const home=new URL(location.href);home.searchParams.set('year',year);history.replaceState(history.state,'',home)
+ }
+}catch{}
+window.MQPupil={name,url,id,year};
+if(/\/(?:index\.html|p[2-6]-learn\.html)?$/.test(location.pathname))addEventListener('DOMContentLoaded',()=>{
+ function fix(node){
+ if(node.nodeType===3){const t=node.data.replace('all buddies on this browser.','all buddies in this profile.').replace('所有學習伙伴共用此瀏覽器上的進度和星星。','這個學生檔案內的伙伴共用進度和星星。');if(t!==node.data)node.data=t}
+ else if(node.nodeType===1&&!/^(SCRIPT|STYLE|TEXTAREA|INPUT)$/.test(node.tagName))node.childNodes.forEach(fix)
+ }
+ const m=document.querySelector('main');if(!m)return;fix(m);
+ new MutationObserver(changes=>{for(const c of changes)c.addedNodes.forEach(fix)}).observe(m,{childList:true,subtree:true})
+});
+if(top===self&&/\/(?:index\.html|progress\.html)?$/.test(location.pathname))addEventListener('DOMContentLoaded',()=>{
+ const a=document.createElement('a');a.id='pupil16';a.href=url;a.textContent='👥 '+T('Profiles','學生檔案')+' · '+(name||'')+' ›';
+ a.style.cssText='box-sizing:border-box;display:block;width:fit-content;max-width:96%;margin:6px auto;padding:9px 18px;border-radius:24px;background:#e1f4eb;border:1px solid #88bcaf;color:#125249;text-decoration:none;font:700 15px/1.4 system-ui;overflow-wrap:anywhere';
+ const main=document.querySelector('main');if(main)main.before(a);else document.body.prepend(a)
+})
+})();
+</script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6ef;color:#193e39;font:16px/1.5 system-ui,sans-serif}main,#paper{max-width:980px;margin:auto;padding:18px}header,.row,summary{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:16px}h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(24px,5vw,36px);letter-spacing:-.03em}h2{font-size:20px}.metrics strong{font-variant-numeric:tabular-nums}.hero>small{margin-top:12px}h3{font-size:17px}a,button,select{color:#13584c;background:white;padding:10px 14px;border:1px solid #b4cfc2;border-radius:13px;cursor:pointer;text-decoration:none;display:inline-block;font:600 15px/1.45 system-ui;max-width:100%;white-space:normal;min-height:44px}a:hover,button:hover{background:#e2f4e8}button:disabled{opacity:.6}.go{background:#11675a;color:white;border-color:#11675a}.go:hover{background:#174943}section{background:white;border:1px solid #dae6da;border-radius:21px;padding:19px;margin-bottom:14px;break-inside:avoid}small,.note{display:block;color:#4b6864;font-size:14px}.hero{background:#104e48;color:#fff;border:0;padding:24px}.hero small{color:#ccede2}.hero strong{color:#ffdb8d}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px}.metrics div{padding:10px;border-radius:12px;background:#ffffff12}.metrics strong{display:block;font-size:23px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}.line{padding:10px 0;border-top:1px solid #dfebe2}summary{cursor:pointer;min-height:48px}summary:before{content:'＋'}details[open] summary:before{content:'−'}summary b,.row b{flex:1;min-width:110px}progress{width:105px;accent-color:#138568;max-width:100%}summary span{font-size:14px;background:#e9f5ed;border-radius:12px;padding:4px 9px}.focus{border-left:6px solid #e6ab46}.chip{color:#ffdd91;font-size:13px;letter-spacing:.08em;font-weight:700}#paper{background:white}article{padding:16px 0;border-bottom:1px dashed #7e9588;break-inside:avoid}article p{white-space:pre-line}.work{padding:10px 0 22px;border-bottom:1px solid #a0b8a6;margin-bottom:8px}.visual{max-width:100%;overflow:auto}.bar{height:10px;background:#e0efe9;border-radius:9px;margin:6px 0 13px}.bar i{display:block;background:#24836d;border-radius:9px;height:100%}.answers{margin-top:26px}body{overflow-wrap:anywhere}
+@media(max-width:660px){.cols{display:block}main,#paper{padding:10px}section,.hero{padding:14px}summary b{min-width:65%}.row a{padding:9px}.metrics{grid-template-columns:1fr 1fr}}
+@page{margin:15mm}@media print{[hidden]{display:none!important}body,#paper,main,.hero,.hero small,.hero strong{background:white!important;color:#111!important;padding:0;font-size:11pt}.noPrint,button,select,a,body.sheet main,body:not(.sheet) #paper{display:none!important}.cols{display:block}section{border:0;padding:6pt 0}.topics{break-inside:auto}details{break-inside:avoid}summary:before{display:none}.answers{break-before:page}article{break-inside:avoid}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}.visual{overflow:visible}}
+</style></head><body><main></main><div id="paper" hidden></div>
+<script src="learner-catalog.js?v=p6-statistics-r1"></script><script src="buddy-rewards-data.js?v=bear512-r1"></script>
+<script>
+const params=new URLSearchParams(location.search),zh=params.get('lang')==='zh',test=params.has('learnTest')||params.has('badgeTest'),T=(en,cn)=>zh?cn:en,L=a=>Array.isArray(a)?a[+zh]:a
+const y=+params.get('year')>=1&&+params.get('year')<=6&&Number.isInteger(+params.get('year'))?+params.get('year'):MQPupil.year
+const grade=n=>T('P'+n,'小'+'一二三四五六'[n-1]),main=document.querySelector('main'),paper=document.getElementById('paper')
+document.documentElement.lang=zh?'zh-HK':'en';document.title=grade(y)+' · '+T('Family dashboard','家長專區')+' · MathQuiz'
+function url(file,extra={}){
+ let q=new URLSearchParams({lang:zh?'zh':'en',year:y,...extra})
+ if(test){q.set('learnTest',1);q.set('buddyTest',1)}
+ if(/^[0-9]$/.test(params.get('learner')))q.set('learner',params.get('learner'))
+ return file+'?'+q
+}
+function add(parent,tag,text='',cls=''){let e=document.createElement(tag);e.textContent=text;e.className=cls;parent.append(e);return e}
+function btn(parent,label,fn,cls=''){let e=add(parent,'button',label,cls);e.onclick=fn;return e}
+function link(parent,label,href,cls=''){let e=add(parent,'a',label,cls);e.href=href;return e}
+function section(parent,name,cls=''){let s=add(parent,'section','',cls);add(s,'h2',name);return s}
+let unavailable=false
+function read(k){try{return JSON.parse(localStorage.getItem(k))||{}}catch{unavailable=true;return {}}}
+const data=read('mq.rainbow.'+(test?'test.':'')+y),village=read('mq.honey.v1'+(test?'.test':'')).rainbow?.[y]||{}
+const records=Object.values(data.items||{}).filter(r=>r&&typeof r.first==='boolean'&&typeof r.done==='boolean')
+const num=n=>Number.isSafeInteger(n)&&n>0?n:0, sum=(rows,fn)=>rows.reduce((a,r)=>a+Number(fn(r)||0),0)
+function stats(rows){
+ let n=rows.length,first=sum(rows,r=>r.first),done=sum(rows,r=>r.done),miss=n-done,retry=sum(rows,r=>!r.first&&r.done)
+ return {n,first,done,miss,retry}
+}
+const topics=MathQuizLearnerCatalog[y].map(t=>{
+ let lessons=t.lessons.map(l=>{
+ let rows=records.filter(r=>r.lesson===l.id),s=stats(rows)
+ let recent=Math.max(0,...rows.map(r=>num(r.when)))
+ return {...l,...s,rows,path:t.id,recent,priority:s.miss?4:s.retry?3:s.n&&s.first<s.n?2:s.n?1:0}
+ })
+ return {...t,lessons,...stats(lessons.flatMap(l=>l.rows))}
+})
+const lessons=topics.flatMap(t=>t.lessons),all=stats(lessons.flatMap(l=>l.rows)),ordered=[...lessons].sort((a,b)=>b.priority-a.priority||b.miss-a.miss||b.retry-a.retry||b.recent-a.recent)
+function lessonLink(l){
+ let stage=l.rows.find(r=>!r.done)?.stage||l.rows.find(r=>!r.first)?.stage||'easy'
+ if(!['easy','normal','difficult','together'].includes(stage))stage='easy'
+ return url(y===1?'learn.html':'p'+y+'-learn.html',{path:l.path,lesson:l.id,...(y===1&&stage!=='together'?{stage:'practice',level:stage}:{stage})})
+}
+const rate=(a,n)=>n?a+'/'+n+' · '+Math.round(100*a/n)+'%':'—'
+const day=i=>new Date(Date.now()+28800000-86400000*i).toISOString().slice(0,10)
+function week(start){
+ let w={checks:0,right:0,won:0,first:0,days:0,games:0}
+ for(let i=start;i<start+7;i++){
+ let d=day(i),r=data.days21?.[d]||{},g=num(village.days?.[d]?.[0])
+ for(let k of ['checks','right','won','first'])w[k]+=num(r[k])
+ w.days+=Number(!!(num(r.checks)||g));w.games+=g
+ }
+ return w
+}
+function render(){
+ let nav=add(main,'header')
+ link(nav,'← '+T('Home','主頁'),url('index.html'))
+ let row=add(nav,'div','','row')
+ let sel=add(row,'select');sel.ariaLabel=T('Year','年級')
+ for(let i=1;i<=6;i++)sel.add(new Option(grade(i),i,false,y===i))
+ sel.onchange=()=>location.assign(url('parents.html',{year:sel.value}))
+ link(row,T('中文','English'),url('parents.html',{lang:zh?'en':'zh'}))
+ link(row,T('Profiles','學生檔案'),MQPupil.url)
+ let hero=add(main,'section','','hero')
+ add(hero,'div','MATHQUIZ   /   '+grade(y)+'   ·   '+MQPupil.name,'chip')
+ add(hero,'h1',T('Learning at a glance','學習概覽'))
+ let numbers=add(hero,'div','','metrics')
+ for(let [a,b] of [[lessons.filter(l=>l.n).length+'/'+lessons.length,T('Lessons checked','已核對課堂')],[rate(all.first,all.n),T('First try correct','首次答對')],[all.retry,T('Corrected after retry','重試後答對')],[all.miss,T('Still to revisit','尚待重溫')]]){
+ let tile=add(numbers,'div');add(tile,'strong',a);add(tile,'small',b)
+ }
+ add(hero,'small',T('Lesson checks on this device across all buddies. P1 counts sets. Each item counts once.','本裝置內所有伙伴的課堂核對紀錄。小一以題組計，每題或每組只計一次。'))
+ if(unavailable)add(hero,'p',T('Some saved records could not be read.','未能讀取部分紀錄。'))
+ let focus=section(main,all.n?T('What to practise next','下一步練習'):T('Start a learning record','開始記錄學習進度'),'focus')
+ if(!all.n)add(focus,'p',T('No recorded checks for this year yet. Check answers in a lesson, then reopen this page.','這個年級暫無核對紀錄。在課堂核對答案後，重新開啟本頁。'))
+ let picks=ordered.filter(l=>l.miss||l.retry).slice(0,3)
+ if(!picks.length)picks=[lessons.find(l=>!l.n)||ordered.at(-1)]
+ for(let [index,l] of picks.entries()){
+ let a=add(focus,'div','','line')
+ add(a,'b',L(l.title))
+ let prompts=T(['Ask your child to explain the first step.','Try a drawing before calculating.','Ask how they could check their result.'],['請孩子解釋第一步。','試試先畫圖，再計算。','請孩子說明可以怎樣驗算。'])
+ let advice=l.miss?T('Revisit the worked example. ','一起重看示範。'):l.retry?T('Solved after retrying. ','重試後已答對。'):''
+ if(l.rows.some(r=>r.errors21?.exchange))advice+=T('Trade a ten for ten ones. How many tens are left?','把一個十換成十個一。還剩多少個十？')
+ else if(l.rows.some(r=>r.errors21?.place))advice+=T('Use a place-value chart to explain what changes when you multiply by ten.','用數位表說明乘以十後各位數字怎樣移動。')
+ else advice+=prompts[index]
+ add(a,'p',advice)
+ link(a,T('Open lesson →','進入課堂 →'),lessonLink(l),'go')
+ }
+ let actions=add(focus,'div','','row noPrint')
+ btn(actions,T('Create worksheet','製作練習紙'),()=>worksheet(),'go')
+ btn(actions,T('Print summary','列印摘要'),()=>window.print())
+ let columns=add(main,'div','','cols'),weekly=section(columns,T('Weekly summary','每週摘要')),support=section(columns,T('Help on first tries','首次作答時的協助'))
+ for(let i of [0,7]){
+ let w=week(i)
+ add(weekly,'b',day(i+6).slice(5)+' → '+day(i).slice(5))
+ add(weekly,'div',T('First tries correct','新題首次答對')+'  '+rate(w.won,w.first))
+ let bar=add(weekly,'div','','bar');add(bar,'i').style.width=(w.first?100*w.won/w.first:0)+'%'
+ add(weekly,'small',T('Active days','活躍日數')+' '+w.days+' · '+T('Lesson checks','課堂核對')+' '+w.checks+' · '+T('Rainbow puzzles','彩虹謎題')+' '+w.games)
+ }
+ let a=week(0),b=week(7)
+ if(a.first&&b.first){let delta=Math.round(100*(a.won/a.first-b.won/b.first));add(weekly,'p',T('Change in first-try accuracy · ','首次答對率變化 · ')+(delta>0?'+':'')+delta+T(' percentage points.',' 個百分點。'))}
+ add(weekly,'small',T('Rolling seven-day periods in Hong Kong time. Weekly lesson counts start with this update. A dash means no recorded checks.','按香港時間比較最近兩個七天。每週課堂統計由本次更新起計。橫線表示暫無紀錄。'))
+ for(let [k,label] of [['independent',T('Independent by self-report','自報獨立完成')],['none',T('No help recorded','未記錄協助')],['hint',T('Hint or example reopened','使用提示或重看示範')],['reported',T('Help reported','自報有人協助')],['unknown',T('Older or unclear','舊紀錄或未能判斷')]]){
+ let rows=records.filter(r=>(r.start21||'unknown')===k)
+ let d=add(support,'div','','line');add(d,'b',label);add(d,'div',T('Correct','答對')+'  '+rate(sum(rows,r=>r.first),rows.length))
+ }
+ add(support,'small',T('Self-reports use clear yes or no replies where available. No help recorded does not prove independent work.','自報資料只計設有協助欄且回覆明確的題目。未記錄協助不等於獨立完成。'))
+ patterns();breakdown()
+ let foot=add(main,'footer','','row noPrint')
+ link(foot,T('Village journal','村莊紀錄'),url('adventure.html',{journal:1}))
+ link(foot,T('My badges','我的徽章'),url('progress.html'))
+}
+
+function patterns(){
+ let area=section(main,T('Patterns worth checking','值得留意的錯誤'))
+ let total=0
+ for(let l of ordered){
+ let specific=false
+ for(let [k,advice] of [['exchange',T('After exchanging a ten, the answer was 10 too high. Cross out the ten you used.','退位後答案多了 10。試劃去已借用的一個十。')],['place',T('Answers differed by a factor of 10 or 100. Ask what each digit is worth and check units.','答案相差 10 倍或 100 倍。請孩子說出各位數字的數值，再核對單位。')],['one',T('Answers were one away. Check the starting point and count the jumps.','答案相差一。試核對起點，數一數移動了多少步。')]]){
+ let n=sum(l.rows,r=>num(r.errors21?.[k]))
+ if(n<2)continue
+ specific=true;total++
+ add(area,'b',L(l.title)+' · '+n+T(' checks',' 次核對'));add(area,'p',advice)
+ }
+ if(!specific){
+ let n=l.rows.filter(r=>r.missed).length
+ if(n<2)continue
+ total++;add(area,'b',L(l.title)+' · '+n+T(' items with mistakes',' 題曾答錯'))
+ add(area,'p',T('Compare two attempts together. Ask which step was hardest before giving a hint.','一起比較兩次作答，先問孩子哪一步最難，再給提示。'))
+ }
+ if(total>=4)break
+ }
+ if(!total)add(area,'p',T('No repeated pattern recorded yet.','暫未記錄到重複的錯誤。'))
+ add(area,'small',T('These clues use new checks on supported numeric questions. Repeat checks may refer to the same question. Ask your child to explain their thinking.','以上只供參考。數值線索來自新核對的適用單一數值題目，同一題可包括多次核對。請孩子說說思路。'))
+}
+function breakdown(){
+ let area=section(main,T('Mastery by topic','各課題掌握情況'),'topics')
+ add(area,'p',T('Bars show first-try accuracy. “Secure so far” needs at least three checks, every lesson attempted, 80% first-try accuracy and no unresolved errors.','進度條顯示首次答對率。「目前穩固」要求至少三題或題組、每課均有作答、首次答對率達八成，且沒有未改正的錯誤。'),'note')
+ for(let t of topics){
+ let block=add(area,'details','','line'),head=add(block,'summary'),tried=t.lessons.filter(l=>l.n).length
+ add(head,'b',L(t.title))
+ let level=!t.n?T('No checks yet','未核對'):t.miss?T('Revisit','需重溫'):tried===t.lessons.length&&t.n>=3&&t.first/t.n>=.8?T('Secure so far','目前穩固'):T('Building','練習中')
+ add(head,'span',level+' · '+tried+'/'+t.lessons.length+T(' lessons',' 課'));add(head,'small',rate(t.first,t.n))
+ let bar=add(head,'progress');bar.max=t.n||1;bar.value=t.first;bar.ariaLabel=L(t.title)
+ for(let l of t.lessons){
+ let row=add(block,'div','','row line');add(row,'b',L(l.title));add(row,'small',T('First','首次')+' '+rate(l.first,l.n)+' · '+T('Latest','最近')+' '+rate(l.done,l.n))
+ link(row,T('Practise','練習'),lessonLink(l))
+ }
+ btn(block,T('Worksheet for this topic','製作本課題練習紙'),()=>worksheet(t))
+ }
+}
+const loaded=new Promise((resolve,reject)=>{
+ const script=add(document.head,'script');script.src='buddy-lesson-questions-p'+y+'.js?v=pupil-language-r1';script.onload=()=>resolve(true);script.onerror=()=>resolve(false)
+})
+function challenge(l){
+ let db=MathQuizBuddyRewardData
+ return Object.values(db.challenges).find(q=>q.lesson?.[1]===l.id)||db.challenge('lesson-'+l.id)
+}
+async function worksheet(t){
+ if(!await loaded){alert(T('Reconnect and reload to get the worksheet.','請連接網絡並重新載入練習紙。'));return}
+ main.hidden=true;paper.hidden=false;document.body.classList.add('sheet');paper.replaceChildren();scrollTo(0,0)
+ let controls=add(paper,'div','','row noPrint')
+ btn(controls,T('← Summary','← 摘要'),()=>{main.hidden=false;paper.hidden=true;document.body.classList.remove('sheet');scrollTo(0,0)})
+ let print=btn(controls,T('Print / Save PDF','列印 / 儲存 PDF'),()=>window.print(),'go')
+ let answers=btn(controls,T('Include answer key ✓','附答案 ✓'),()=>{key.hidden=!key.hidden;answers.textContent=key.hidden?T('Add answer key','附上答案'):T('Include answer key ✓','附答案 ✓')})
+ let priority=ordered.filter(l=>l.priority>1),paths=new Set(priority.map(l=>l.path))
+ let bank=t?t.lessons:[...new Set([...priority,...lessons.filter(l=>paths.has(l.path)),...lessons.filter(l=>!l.n),...ordered])]
+ let chosen=bank.slice(0,6)
+ if(bank.length>6)btn(controls,T('Change questions','更換題目'),()=>{bank.push(...bank.splice(0,6));chosen=bank.slice(0,6);draw()})
+ add(paper,'h1',grade(y)+' · '+(t?L(t.title):T('My revision sheet','我的溫習紙')))
+ add(paper,'p',T('Name __________________   Date __________','姓名 __________________   日期 __________'))
+ add(paper,'p',T('Check the buddy’s ideas. Circle a choice and show how you know.','核對伙伴的想法，圈出答案，寫出或畫出解題方法。'))
+ let tasks=add(paper,'div'),key=add(paper,'div','','answers')
+ function draw(){
+ tasks.replaceChildren();key.replaceChildren();add(key,'h2',grade(y)+' · '+T('Answer key','參考答案'))
+ let pending=[]
+ chosen.forEach((l,i)=>{
+ let q=challenge(l),card=add(tasks,'article'),num=i+1+'. '
+ add(card,'h3',num+L(l.title));add(card,'p',L(q.claim))
+ if(q.picture&&L(q.picture)){
+ let host=add(card,'div','','visual'),shadow=host.attachShadow({mode:'open'})
+ for(let href of MathQuizBuddyLessonQuestions[y].styles){
+ let css=add(shadow,'link');css.rel='stylesheet';pending.push(new Promise(resolve=>{css.onload=()=>resolve(true);css.onerror=()=>resolve(false)}));css.href=href
+ }
+ add(shadow,'style',':host{display:block;max-width:100%} svg,img{max-width:100%;height:auto;max-height:230px}.mq-example-picture{margin:0;max-width:100%} @media print{.mq-example-picture{zoom:.78}}')
+ let frame=add(shadow,'div','','mq-example-picture learn-page mq-site');frame.innerHTML=L(q.picture)
+ }
+ if(q.proposal)add(card,'p',T('Buddy says “','伙伴說：「')+L(q.proposal)+T('”. Is that right?','。」對嗎？'))
+ add(card,'b',q.options.map((x,k)=>String.fromCharCode(65+k)+') '+L(x)).join('　 '))
+ add(card,'div',T('Working','算式'),'work')
+ let a=add(key,'article');add(a,'h3',num+L(l.title)+' · '+String.fromCharCode(65+q.answer)+') '+L(q.options[q.answer]));add(a,'p',L(q.reason))
+ })
+ print.disabled=true;let version=tasks.firstChild
+ Promise.all(pending).then(states=>{if(tasks.firstChild===version){print.disabled=states.includes(false);if(print.disabled)add(controls,'small',T('A diagram did not load. Please reload.','圖示未能載入，請重新載入。'))}})
+ }
+ draw()
+}
+render()
+addEventListener('pageshow',e=>{if(e.persisted)location.reload()})
+</script></body></html>
