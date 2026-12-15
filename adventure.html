@@ -355,6 +355,9 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world .land25 button:focus-visible{outline:4px solid #175bb6;outline-offset:-4px}
 @media(max-height:690px){#world .land25{max-width:235px}#world.rain11 .tools25 button{font-size:13px}}
 #world.rain11 .nest26 canvas{flex:none;width:26%;height:auto}#world.rain11 .nest26 small{margin-top:4px}#world.rain11 .nest26 strong{font-size:17px}
+#world .times28{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+#world.rain11 .times28 button{background:#14576a;color:white;min-height:46px;font-size:17px}
+#world.rain11 button[data-line] small,#world.rain11 button[data-town] small{display:block;font-weight:500}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -4493,11 +4496,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-27a'))throw Error()
+ if(!await caches.has('mq-world-28a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-27a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-28a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -5103,6 +5106,7 @@ function routes23(){
  ['lab',0,'🧮',T('Maths lab','數學實驗室'),()=>open18(false),'tools fractions 工具 分數'],
  ['games',0,'🥕',T('Village games','村莊小遊戲'),fairMenu,'play 玩'],
  ['work',0,'🍕',T('Workshops','體驗坊'),handsHub,'pizza train 火車 薄餅'],
+ ['rail',1,'🚂',title28(),()=>rail28(),'train railway station timetable tickets 火車 鐵路 車票 時間表'],
  ['detective',1,'🔎',title27(),desk27,'mystery detective cases clues 偵探 破案 線索'],
  ['stories',1,'📚',T('Stories','故事館'),home13,'books 書'],
  ['rainbow',1,'🌈',T('Missing Rainbow','消失的彩虹'),hub11,'colours 七色'],
@@ -5158,7 +5162,7 @@ function guide23(group=-1){
   tabs.forEach((t,j)=>t.setAttribute('aria-pressed',String(!q&&j===group+1)))
   list.replaceChildren()
   const fav=pins.map(id=>routes.find(r=>r[0]===id)).filter(Boolean)
-  const defaults=['detective','eggs','design','school','stories','worlds','coop','farm']
+  const defaults=['rail','detective','eggs','design','school','stories','worlds','coop','farm']
   const rows=q?routes.filter(r=>[r[0],r[2],r[3],r[5],cats[r[1]]].join(' ').toLowerCase().includes(q)):group===-1?(fav.length?fav:defaults.map(id=>routes.find(r=>r[0]===id))):routes.filter(r=>r[1]===group)
   status.textContent=q?(rows.length?T('Places found','找到的地點')+' · '+rows.length:T('No matches. Try “pets”.','找不到。試試「寵物」。')):group===-1?(fav.length?T('Your favourites','我的最愛'):T('Try these or tap ☆ to save a place.','試試這些活動，或按 ☆ 收藏地點。')):T('Tap a place to go there.','按地點立即前往。')
   for(const r of rows){
@@ -5874,6 +5878,228 @@ function deduce27(k){
  button(T('← Notebook','← 筆記簿'),()=>board27(k))
 }
 
+const lines28=[[0,1],[0,2],[1,3],[2,4],[1,2],[3,4]]
+const xy28=[[172,104],[61,48],[283,48],[61,155],[283,155]]
+function railway28(){return book11().railway28??={lines:lines28.map(()=>({runs:0,sold:false,miss:[false,false]})),here:0}}
+function title28(){return T('Railway Network','鐵路網')}
+function towns28(){return T(['Central','Apple Farm','Book Bay','Hill School','Lantern Pier'],['中央站','蘋果農場','故事灣','山上學校','燈籠碼頭'])}
+function line28(i){return lines28[i].map(x=>towns28()[x]).join(' → ')}
+function route28(from,to){
+ let queue=[[from]],seen=new Set([from]),net=railway28()
+ while(queue.length){
+ let path=queue.shift(),at=path[path.length-1]
+ if(at===to)return path
+ lines28.forEach(([a,b],i)=>{
+ if(!net.lines[i].runs||a!==at&&b!==at)return
+ let next=a===at?b:a
+ if(!seen.has(next)){queue.push([...path,next]);seen.add(next)}
+ })
+ }
+ return null
+}
+function fare28(i,r,y=year){
+ const s=i+7*r,a=2+s%5,b=2+(s+1)%4,c=2+s%7,price=10*(a+1),rate=[10,20,25,50][s%4],base=price*2
+ let q,ans,h,method,ex
+ function set(value,en,cn,hint,tip,calc,sample){ans=value;q=T(en,cn);h=T(hint,tip);method=calc;ex=sample}
+ if(y===1)set(a+c,'Two tickets cost $'+a+' and $'+c+'. How much altogether?','兩張車票分別售 $'+a+' 和 $'+c+'。合共多少元？','Start with the larger price and count on.','從較大的價錢開始向上數。','$'+a+' + $'+c+' = $'+(a+c),'$3 + $4 = $7')
+ if(y===2)set(50-(a*3+c),'One ticket costs $'+(a*3+c)+'. I pay $50. How much change?','一張車票售 $'+(a*3+c)+'。付 $50，應找回多少元？','Count up from the fare to $50.','從票價向上數至 $50。','$50 − $'+(a*3+c)+' = $'+(50-a*3-c),'$20 − $8 = $12')
+ if(y===3)set((a+4)*b,b+' friends each need a $'+(a+4)+' ticket. What is the total cost?',b+' 位朋友各買一張 $'+(a+4)+' 的車票。合共多少元？','Multiply the fare by the number of friends.','把票價乘以人數。','$'+(a+4)+' × '+b+' = $'+(a+4)*b,'$5 × 2 = $10')
+ if(y===4)set(c*(2+b),'An adult pays $'+c*2+'. A child pays half. What do one adult and '+b+' children pay together?','成人票售 $'+c*2+'，小童票半價。一位成人和 '+b+' 名小童共付多少元？','Halve the adult fare, multiply by the children, then add the adult fare.','先算半價，再乘以小童人數，最後加上成人票價。',c*2+' + ('+c*2+' ÷ 2) × '+b+' = $'+c*(2+b),'18 + (18 ÷ 2) × 2 = $36')
+ if(y===5)set(base*(100-rate)/100,'Save '+rate+'% on a $'+base+' pass. How much do you pay?','原價 $'+base+' 的乘車證減價 '+rate+'%。現付多少元？','Subtract the discount percentage from 100%.','用 100% 減去折扣百分率。','$'+base+' × '+(100-rate)+'% = $'+base*(100-rate)/100,'$50 × (100% − 10%) = $45')
+ if(y===6)set((b+1)*c,'Two fares are in the ratio '+b+' : '+(b+1)+'. Together they cost $'+(2*b+1)*c+'. What is the higher fare?','兩種票價的比是 '+b+' : '+(b+1)+'，合共 $'+(2*b+1)*c+'。較高的票價是多少元？','Divide the total by the sum of the parts. Multiply by the larger number of parts.','先把總數除以總份數，再乘以較多的份數。',(2*b+1)*c+' ÷ '+(2*b+1)+' × '+(b+1)+' = $'+(b+1)*c,'2 : 3 → 25 ÷ 5 × 3 = $15')
+ return {q,ans,h,method,ex}
+}
+function timetable28(i,r,y=year){
+ const s=i+7*r,slot=(s+y)%3,interval=[60,30,15,10,10,5][y-1],first=(7+s%3)*60+[0,0,30,40,45,50][y-1]
+ const speed=[30,60,90][s%3],distance=(s%4+1)*speed/2,stop=5*(1+s%3),ride=[60,30,15*(1+s%3),25+5*(s%4),40+10*(s%3),60*distance/speed][y-1]
+ const transfer=y>=5?stop:0,duration=ride+transfer
+ const times=[first,first+interval,first+2*interval],deadline=times[slot]+duration+[0,0,0,5,5,2][y-1]
+ let q=y===1?T('The ride takes 1 hour.','車程一小時。'):y===6?T('Travel '+distance+' km at '+speed+' km/h, then walk '+stop+' min.','以每小時 '+speed+' 公里行駛 '+distance+' 公里，再步行 '+stop+' 分鐘。'):T('Ride for '+ride+' min.','車程 '+ride+' 分鐘。')+(y===5?T(' Then walk '+stop+' min.','再步行 '+stop+' 分鐘。'):'')
+ q+=' '+T('Arrive by '+time9(deadline)+'. Pick the latest train you can take.','最遲要在 '+time9(deadline)+' 到達。可乘搭最遲哪一班車？')
+ const hint=y===6?T('Distance ÷ speed gives hours. Convert to minutes and add the walk.','距離除以速度得出小時，化成分鐘後加上步行時間。'):T('Add the whole journey to each departure. Find the last one that arrives on time.','把全程時間加到各班車的開出時間，找最後一班能準時到達的車。')
+ const method=(y===6?distance+' ÷ '+speed+' × 60 = '+ride+T(' min. ',' 分鐘。 '):'')+time9(times[slot])+' + '+(y===1?T('1 hour','1 小時'):ride+T(' min',' 分鐘')+(transfer?' + '+transfer+T(' min',' 分鐘'):''))+' = '+time9(times[slot]+duration)
+ return {q,hint,times,duration,deadline,slot,method,ride,transfer}
+}
+
+function map28(active=-1,ride=null){
+ const net=railway28(),token=sceneToken15,start=performance.now()
+ const c=art(panel,344,202,()=>{})
+ c.style='display:block;width:100%;height:auto;border-radius:16px'
+ c.setAttribute('role','img');c.removeAttribute('aria-hidden')
+ c.ariaLabel=towns28()[net.here]+' · '+lines28.map((_,i)=>net.lines[i].runs?line28(i):'').filter(Boolean).join(', ')
+ function frame28(now){
+ if(token!==sceneToken15||!c.isConnected)return
+ const t=ride&&lively()?Math.max(0,Math.min(1,(now-start)/1250)):1,old=g
+ g=c.getContext('2d')
+ try{
+ rect(0,0,344,202,0,grad(0,202,'#bcebcf','#ffeda9'))
+ path('M187 -5Q219 22 200 58T216 130Q256 178 231 212',null,'#77cadd',21)
+ path('M184 -5Q216 22 197 58T213 130Q253 178 228 212',null,'#c9f6ed',3)
+ for(let [x,y] of [[17,67],[29,77],[12,118],[324,86],[332,134],[139,168],[98,95],[143,62],[258,111],[245,32],[101,18]]){
+ rect(x-2,y,4,9,1,'#92623b');oval(x,y-4,7,10,'#458d71');oval(x-1,y-7,5,6,'#79bf70')
+ }
+ lines28.forEach(([a,b],i)=>{
+ let [x,y]=xy28[a],[u,v]=xy28[b],built=net.lines[i].runs>0
+ g.save()
+ if(active===i)line(x,y,u,v,'#ffae23',15)
+ if(built||active===i){
+ line(x,y,u,v,built?'#1b5b56':'#90612c',8)
+ g.setLineDash([3,5]);line(x,y,u,v,'#fff1c7',5)
+ }else{g.setLineDash([5,6]);line(x,y,u,v,'#688987',3)}
+ g.restore()
+ })
+ xy28.forEach(([x,y],i)=>{
+ let open=!!route28(0,i)
+ oval(x,y+4,21,20,'#28533833')
+ oval(x,y,20,20,open?'#fff6cb':'#e8eeea',net.here===i?'#d3542c':open?'#1a6959':'#758684',3)
+ emoji11(x,y+9,23,['🏡','🍎','📚','🏫','🏮'][i])
+ let name=towns28()[i]
+ g.font='bold 13px system-ui';g.textAlign='center'
+ let w=g.measureText(name).width+14
+ rect(x-w/2,y+20,w,20,8,open?'#155957':'#475963')
+ g.fillStyle='#fff';g.fillText(name,x,y+35)
+ })
+ let [x,y]=xy28[net.here],direction=1
+ if(ride&&ride.length>1&&t<1){
+ let f=t*(ride.length-1),j=Math.floor(f),[a,b]=xy28[ride[j]],[u,v]=xy28[ride[j+1]]
+ x=a+(u-a)*(f-j);y=b+(v-b)*(f-j);direction=u<a?-1:1
+ }
+ at(x,y-(t===1?27:8),1,()=>{
+ g.scale(direction,1)
+ rect(-16,-5,31,11,3,'#c34536','#462f45',1.5)
+ rect(-15,-13,15,12,2,'#ffbf43','#462f45',1.5)
+ rect(-12,-11,8,6,1,'#c3f5f8')
+ rect(-18,-15,21,4,2,'#375060')
+ rect(7,-12,5,9,1,'#375060');rect(5,-13,9,3,1,'#375060')
+ for(let a of [-10,1,10])oval(a,6,4,4,'#3f3548','#fff',1)
+ if(t<1)for(let j=1;j<=3;j++)oval(10-j*7,-14-j*4+Math.sin(t*30+j),j+1,j+1,'#fffd')
+ })
+ }finally{g=old}
+ if(t<1)requestAnimationFrame(frame28)
+ }
+ frame28(start);return c
+}
+function rail28(view=0){
+ const b=railway28(),done=b.lines.filter(x=>x.runs).length
+ head11('🚂 '+title28()+' · '+grade())
+ map28()
+ el('div',panel,'📍 '+towns28()[b.here]+' · '+(done===6?T('🏅 Station master','🏅 站長'):T('Lines open','已通車'))+' '+done+'/6').className='line22'
+ let tabs=grid()
+ ;[T('Open lines','開通路線'),T('Ride','乘車')].forEach((s,j)=>button(s,()=>rail28(j),tabs,0,j===view))
+ if(done)button('🕐 '+T('Departures','列車班次'),board28).className='quick13'
+ if(view===0){
+ el('small',panel,T('Solve a fare and pick a train. Open tracks stay open.','計算車費，再選班次。已開通的路線會一直保留。'))
+ let order=lines28.map(([a],i)=>[i,!route28(0,a)?2:b.lines[i].runs&&!b.lines[i].sold?1:0]).sort((a,b)=>a[1]-b[1])
+ order.forEach(([i,rank])=>{
+ let item=b.lines[i],label=rank===2?'🔒 ':item.sold?'🕐 ':item.runs?'✓ ':'🎟️ '
+ let a=button(label+line28(i),()=>work28(i))
+ a.dataset.line=i;a.disabled=rank===2;a.className=rank?'quick13':'go'
+ if(item.sold||rank||item.runs)el('small',a,rank===2?T('Connect ','先連接')+towns28()[lines28[i][0]]:item.sold?T('Continue timetable','繼續編排時間表'):T('New service','加開班次')+' · '+item.runs)
+ })
+ }else{
+ el('small',panel,T('Choose a connected town for a free ride.','選擇已連接的城鎮，免費乘車。'))
+ towns28().forEach((name,j)=>{
+ let path=route28(b.here,j),a=button((path?j===b.here?'📍 ':'🚂 ':'🔒 ')+name,()=>travel28(j))
+ a.className='quick13';a.disabled=!path;a.dataset.town=j
+ if(path&&path.length>2)el('small',a,T('Via ','途經')+path.slice(1,-1).map(x=>towns28()[x]).join(' · '))
+ })
+ }
+ button('🧭 '+T('Guide','指南'),()=>guide23(1))
+}
+function travel28(j){
+ const b=railway28(),path=route28(b.here,j)
+ if(!path)return rail28(1)
+ b.here=j
+ head11('🚂 '+towns28()[j])
+ map28(-1,path)
+ el('div',panel,path.map(i=>towns28()[i]).join(' → ')).className='line22'
+ let labels=T(['Village','Farm & market','Story library','Adventure School','Maths Detective'],['村莊','農場與市集','故事館','冒險學校','數學小偵探'])
+ button(labels[j]+' ›',()=>[village,show14,home13,campus24,desk27][j]()).className='go'
+ button(T('Another ride','再乘車'),()=>rail28(1))
+ button(T('Open lines','開通路線'),()=>rail28())
+ save20()
+}
+
+
+function service28(i,r){
+ const t=timetable28(i,r)
+ return '🚂 '+time9(t.times[t.slot])+' → '+time9(t.times[t.slot]+t.ride)+(t.transfer?' · 🚶 '+time9(t.times[t.slot]+t.duration):'')
+}
+function work28(i){
+ const net=railway28(),b=net.lines[i],r=b.runs,s=b.sold?1:0,[from,to]=lines28[i]
+ if(!route28(0,from))return rail28()
+ const fare=fare28(i,r),t=timetable28(i,r)
+ head11((s?'🕐 '+T('Timetable','時間表'):'🎟️ '+T('Ticket desk','售票處'))+' · '+grade())
+ const pic=map28(i)
+ el('strong',panel,line28(i)+' · '+(s+1)+'/2').className='line22'
+ panel.classList.add('learn-question');panel.dataset.questionId=['rail',year,i,r,s].join('-')
+ let prompt=el('p',panel,s?t.q:fare.q);prompt.className='prompt'
+ let controls=el('div'),msg=el('div');msg.setAttribute('role','status')
+ const help=el('details');el('summary',help,T('💡 See an example','💡 看看例子'))
+ el('div',help,s?t.hint:fare.h)
+ el('strong',help,s?(year===6?T('30 km ÷ 60 km/h = 30 min. Walk 5 min more → 35 min.','30 公里 ÷ 每小時 60 公里 = 30 分鐘。再步行 5 分鐘，共 35 分鐘。'):year===1?T('8:00 + 1 hour = 9:00','8:00 加 1 小時是 9:00'):T('8:50 + 20 min = 9:10','8:50 加 20 分鐘是 9:10')):fare.ex)
+ const leave=button('← '+title28(),()=>rail28())
+ let locked=false
+ function answer(value){
+ if(locked||!controls.isConnected||b.runs!==r||Number(b.sold)!==s)return
+ if(value!==(s?t.slot:fare.ans)){
+ b.miss[s]=true
+ let why=fare.h
+ if(s){
+ let arrival=t.times[value]+t.duration
+ why=T('Arrival ','到達時間 ')+time9(arrival)+(arrival>t.deadline?T(' is too late. Try an earlier train.','，太遲了。試選較早的班次。'):T(' is on time. Can you leave later?','，可以準時到達。能否再遲一點出發？'))
+ }
+ msg.textContent=cheer(0,pic)+' '+why
+ save20();return
+ }
+ locked=true
+ const praise=cheer(b.miss[s]?2:1,pic)
+ help.remove();controls.replaceChildren()
+ msg.textContent=praise+' '+(s?t.method:fare.method);msg.className='line22'
+ let next
+ if(!s){
+ b.sold=true
+ next=button(T('Choose a departure →','選擇開車時間 →'),()=>work28(i),controls)
+ }else{
+ b.runs++;b.sold=false;b.miss=[false,false]
+ pic.remove()
+ let result=map28(i,[from,to]);panel.prepend(result)
+ let label=net.lines.every(a=>a.runs)&&r===0?T('🏅 Station master!','🏅 你成為站長了！'):r?T('New service added','已加開班次'):T('Line open!','正式通車！')
+ el('div',controls,label+' · '+service28(i,r)).className='clue22'
+ let dest=net.here===to?from:to
+ next=button('🚂 '+T('Ride to ','前往')+towns28()[dest],()=>travel28(dest),controls)
+ }
+ next.className='go';save20();next.focus({preventScroll:true});msg.scrollIntoView({block:'nearest'})
+ }
+ if(!s){
+ let form=el('form',controls);form.className='answer24'
+ el('strong',form,'$')
+ let input=el('input',form);input.inputMode='numeric';input.maxLength=4;input.autocomplete='off';input.ariaLabel=fare.q
+ let check=button(T('Check','核對'),null,form);check.type='submit';check.className='go'
+ form.onsubmit=e=>{
+ e.preventDefault()
+ let n=input.value.normalize('NFKC').trim()
+ if(!/^\d+$/.test(n)){msg.textContent=T('Enter a whole number.','請輸入整數。');input.focus();return}
+ answer(+n)
+ if(!locked){input.focus();input.select()}
+ }
+ }else{
+ controls.className='times28'
+ t.times.forEach((n,j)=>button(time9(n),()=>answer(j),controls))
+ }
+}
+function board28(){
+ head11('🕐 '+T('Departures','列車班次')+' · '+grade())
+ el('p',panel,T('Latest service on each line. 🚂 Departure → arrival. 🚶 Arrival after walking.','各路線最近編排的班次。🚂 開車 → 到站。🚶 步行後到達目的地。'))
+ railway28().lines.forEach((b,i)=>{
+ if(!b.runs)return
+ let row=button(line28(i),()=>work28(i));row.className='quick13'
+ el('div',row,service28(i,b.runs-1))
+ el('small',row,b.sold?T('Continue timetable','繼續編排時間表'):T('Add another service','加開班次'))
+ })
+ button('← '+title28(),()=>rail28())
+}
+
 let fast=false,lastNear=-2;ui()
 $('#year').onchange=e=>{e.target.blur();stop();year=+e.target.value;celebrate=0;loadRound();ui()}
 $('#quick').onclick=()=>{if(goal<0)return play();if(goal>=0){hideHint();Object.assign(P,{x:places[goal].x,y:places[goal].y,d:0});paint();openCard(goal)}}
@@ -5951,7 +6177,7 @@ let last=performance.now()
 function sheet(){g=$('#poses').getContext('2d');g.lineCap=g.lineJoin="round";g.clearRect(0,0,640,310);for(let i=0;i<8;i++){let x=80+(i%4)*160,y=125+Math.floor(i/4)*154;at(x,y,0.94,()=>bear(i,clock*9,quiet?0:1,clock));g.fillStyle=pine;g.textAlign='center';g.font='bold 23px system-ui';g.fillText(['↓','↘','→','↗','↑','↖','←','↙'][i],x,y+30)}g=view}
 function frame(t){let dt=Math.min(.24,(t-last)/1000);last=t;if(activeJob){requestAnimationFrame(frame);return}if(!dlg.open){clock+=dt;if(!trail12)stroll(dt);celebrate=Math.max(0,celebrate-dt);for(let left=dt;left>0;left-=.025)move(Math.min(.025,left));followPet(dt);paint()}else if(active===-4){studioDraw(t/1000)}else if(active===-1){clock+=dt;sheet()}requestAnimationFrame(frame)}
 paint();requestAnimationFrame(frame)
-if(params.has('detective')&&!params.has('island'))desk27();else if(params.has('eggs')&&!params.has('island'))eggs26();else if(params.has('design')&&!params.has('island'))overview25();else if(params.has('school')&&!params.has('island'))campus24();else if(params.has('shop')&&!params.has('island'))shops24();else if(params.has('guide')&&!params.has('island'))guide23();else if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
+if(params.has('rail')&&!params.has('island'))rail28();else if(params.has('detective')&&!params.has('island'))desk27();else if(params.has('eggs')&&!params.has('island'))eggs26();else if(params.has('design')&&!params.has('island'))overview25();else if(params.has('school')&&!params.has('island'))campus24();else if(params.has('shop')&&!params.has('island'))shops24();else if(params.has('guide')&&!params.has('island'))guide23();else if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
 if(params.has('compare')){
  if(!params.has('learner'))buddy=0;ui();compare()
  let btn=el('button',document.body,'512');btn.style.cssText='position:fixed;right:12px;top:133px';btn.onclick=compare
