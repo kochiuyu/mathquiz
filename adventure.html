@@ -311,6 +311,15 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world .talk15{padding:10px;background:#e3f3df;border-radius:14px;margin:6px 0;font-size:16px}
 @media(max-width:400px){#world .acts15 button{font-size:12px}}
 @media(prefers-reduced-motion:no-preference){#world.enter15{animation:open15 .19s ease-out}@keyframes open15{from{opacity:.45;transform:translateY(5px)}}}
+#world.rain11 .project17{background:#f1f9de;color:#205444;padding:5px;border:2px solid #86b795;box-shadow:0 3px #bed3a6}
+#world .project17 small{display:block;font-size:14px}
+#world.rain11 .sum17{font-size:19px;white-space:pre-line;line-height:1.5}
+#world .guide17{border-radius:14px;background:#e2f4ee;line-height:1.5;padding:8px;color:#174e44;margin:5px 0;overflow-wrap:anywhere}
+#world .projectName17~small{display:block;margin:4px 0}
+#world .guide17 summary{padding:8px 4px;background:#ffebbd;border-radius:10px;cursor:pointer}
+#world .guide17 small{display:block;font-size:13px}
+#world .guide17>div{font-variant-numeric:tabular-nums;white-space:pre-wrap}
+#world .guide17>div:last-of-type{color:#174575}
 </style><link rel="stylesheet" href="scratch-paper.css?v=walk12">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -1326,6 +1335,8 @@ function scenery(){
  for(let i=0;i<3;i++){let id=(buddy+1+i+state.found)%10;if(id===buddy)id=(id+4)%10;at(710+i*93,879,.75,()=>bear(7+i,0,0,quiet?1:clock+i,false,id))}
 }
 function interact(x,y){
+ let j=sites17.findIndex(([a,b],i)=>Math.abs(x-a)<56&&y<b&&y>b-76&&state.rainbow?.[year]?.build17?.[i]?.stage)
+ if(j>=0){start17(j);return true}
  const data=state.rainbow?.[year]
  if(data?.step===7&&Math.abs(x-1560)<123&&y>700&&y<826&&Math.abs(Math.hypot(x-1560,y-825)-96)<35){atlas11();return true}
  const building=data?.built.find(i=>Math.abs(x-435-i*133)<46&&y>=126&&y<=208)
@@ -2787,7 +2798,8 @@ function report11(){
  head11('📊 '+grade()+' · '+T('Learning journal','學習紀錄'))
  const b=book11(),l=lessons11(),items=Object.values(l.items||{}),rows=Object.values(b.records)
  const total=(list,fn)=>list.reduce((n,a)=>n+Number(fn(a)||0),0)
- el('p',panel,T('Shared on this browser across all buddies. New activity only, except for lesson completion.','此瀏覽器的伙伴共用紀錄。除已完成課堂外，只計新活動。'))
+ el('p',panel,MQPupil.name+' · '+T('This profile shares progress across buddies.','此學生檔案的伙伴共用進度。'))
+ summary17()
  el('strong',panel,T('Lessons finished','已完成課堂')+' · '+yearTotals[year-1]+'/'+jobs[year-1].length)
  function lineStat(label,a,n){
  let div=el('div',panel,label+'  '+a+'/'+n+(n?' · '+Math.round(100*a/n)+'%':''))
@@ -3435,6 +3447,8 @@ function today13(){
  let greet=el('div',welcome)
  el('strong',greet,complete?T('All three solved!','三項都完成了！'):T('Choose any task','任選一項'))
  el('div',greet,d.date+'  ·  '+d.done.length+'/3')
+ let project=next17(),rec=progress17(project)
+ if(due17(rec)||rec.level||rec.guided||needs17().length)button('💡 '+T('Buddy coach','伙伴教練')+' · '+title17(project,6),()=>start17(project)).className='quick13'
  const reasons=T(['Practise again','From your lessons','From your story','Explore a skill'],['再練習','配合課堂','故事練習','探索技能'])
  d.ids.forEach((i,j)=>{
  let done=d.done.includes(i)
@@ -3455,6 +3469,7 @@ function today13(){
  if(!saved)el('p',panel,milestone())
 }
 function quick13(){
+ button('🔨 '+T('Build together','一起建村')+' · '+sites17.filter((s,i)=>progress17(i).stage===3).length+'/6',overview17).className='go'
  let duo=grid()
  button('💛 '+T('Buddy time','伙伴時光'),()=>activity15(),duo).className='quick13'
  button('♫ '+T('Scenery','村莊景色'),nature9,duo).className='quick13'
@@ -3874,6 +3889,281 @@ function seasonArt15(){
  }
 }
 
+const sites17=[[370,970,4,'🥐','Bakery','麵包店','Addition','加法'],[1110,620,5,'🌉','Bridge','橋樑','Subtraction','減法'],[1480,960,6,'🌾','Windmill','風車','Multiplication','乘法'],[1840,605,0,'🍕','Pizzeria','薄餅店','Fractions','分數'],[1160,950,3,'⛵','Harbour','海港','Measurement','度量'],[605,970,1,'🏰','Castle','城堡','Geometry','幾何']]
+function title17(i,k=4){return sites17[i][k+Number(zh)]}
+function progress17(i){
+ return ((book11().build17??={})[i]??={stage:0,n:0,level:0,tries:0,due:0,seen:0})
+}
+function skill17(j){
+ const t=j.topic,id=j.id
+ if(['fractions','fractionops','unlike','product','conversion'].includes(t))return 3
+ if(/subtract|takeaway|partsback|borrow|substeps|subhundreds|subzeros|moneychange|difference/.test(id)||['change','subtract'].includes(t))return 1
+ if(/add|carry$|swapjoin/.test(id)||t==='arithmetic')return 0
+ if(['multiply','facts','groups','decimalproduct','factors','common'].includes(t))return 2
+ if(['measure','ruler','length','weight','capacity','metres','volume','area','perimeter','circumference','circlearea','speed','travel'].includes(t))return 4
+ if(['solids','flat','angles','quads','triangles','circles','shapes','symmetry','cutbuild','faces'].includes(t))return 5
+ return -1
+}
+function needs17(){
+ const rows=Object.values(lessons11().items||{}),a={}
+ for(let r of rows){
+ let j=jobs[year-1].find(j=>j.id===r.lesson)
+ if(!j||!r.missed)continue
+ let i=skill17(j);if(i<0)continue
+ let t=a[j.id]??={i,j,count:0,when:0,open:false}
+ t.count+=r.done?Math.max(1,r.tries-1):r.tries;t.open||=!r.done;t.when=Math.max(t.when,r.when||0)
+ }
+ return Object.values(a).filter(t=>t.when>progress17(t.i).seen).sort((a,b)=>Number(b.open)-Number(a.open)||b.count-a.count||b.when-a.when)
+}
+function day17(){return Math.floor(Date.parse(date13()+'T00:00:00Z')/86400000)}
+function next17(){
+ let due=[],help=[],open=[]
+ for(let i=0;i<6;i++){
+ let r=progress17(i)
+ if(r.level||r.guided)help.push(i)
+ if(r.due&&r.due<=day17())due.push(i)
+ if(r.stage<3)open.push(i)
+ }
+ return help[0]??due[0]??needs17()[0]?.i??open[0]??0
+}
+function puzzle17(i,n,easy=false,y=year){
+ const u=(n*7+3*i)%11,v=(n*3+i)%7,k=2+u%4,m=2+v%4
+ const out=(a,text,hint,visual,unit='')=>({a,text,hint,visual,unit})
+ const num=x=>Math.round(x*100)/100
+ if(i<2){
+ let x,y2,minus=i===1
+ if(easy||y===1){x=minus?9+u%6:3+u%6;y2=2+v%5}
+ else if(y===2){x=minus?(4+u%6)*100:118+u*10;y2=minus?100+10*(2+v)+k:27+v*10}
+ else if(y===3){x=minus?(3+u%6)*1000:1378+u*100;y2=1289+v*11}
+ else{x=num(32+u*7+(minus?0:.75));y2=num(8+v+(y===4?.5:.68))}
+ let ans=num(minus?x-y2:x+y2)
+ let hint=minus?T('Break the number you take away into smaller parts.','把要減去的數分拆成小部分。'):T('Make a ten first. Then add what is left.','先湊十，再加餘下的數。')
+ let visual=[x+(minus?' − ':' + ')+y2+' = ?']
+ if(easy||y===1){hint=minus?T('The white dots are the planks we have. Count the green ones.','白色是已有的木板，數數綠色的圓點。'):T('Count both colours together.','把兩種顏色一起數。');visual=[minus?'🟢'.repeat(x-y2)+'⚪'.repeat(y2):'🟢'.repeat(x)+' + '+'🟠'.repeat(y2)]}
+ else if(minus&&y===2){
+ let h=x/100
+ visual=[T('Hundreds · Tens · Ones','百位 · 十位 · 個位'),h+'   |   0   |   0','→ '+(h-1)+'   |   10   |   0','→ '+(h-1)+'   |   9   |   10',T('Take away','減去')+' 1   |   '+(2+v)+'   |   '+k]
+ hint=T('Exchange 1 hundred for 10 tens. Exchange 1 ten for 10 ones. Start on the right.','把 1 百換成 10 個十，再把 1 個十換成 10 個一。由個位開始減。')
+ }else{
+ let part=y>=4?Math.floor(y2):Math.floor(y2/10)*10,step=num(x+(minus?-part:part))
+ visual=[x+(minus?' − ':' + ')+part+' = '+step,step+(minus?' − ':' + ')+num(y2-part)+' = ?']
+ hint=T('Work with the whole parts first. Keep the place values lined up.','先計算較大的部分，注意對齊數位。')
+ }
+ let unit=y>=4&&!easy?(minus?'m':'kg'):''
+ const text=minus?(unit?T('Bridge length: ','橋長 ')+x+' m. '+y2+T(' m is finished. How many metres remain?',' 米已完成。還差多少米？'):T('We need ','需要 ')+x+T(' planks. We have ',' 塊木板，已有 ')+y2+T('. How many more?',' 塊。還差多少塊？')):(unit?T('Add the two bags of flour.','兩袋麵粉合共多重？'):T('Count the buns in two batches.','兩批麵包共有多少個？'))+' '+x+unit+' + '+y2+unit+' = ?'
+ return out(ans,text,hint,visual,unit)
+ }
+ if(i===2){
+ let a=easy||y===1?2:y===2?k:y===3?12+u:y===4?24+u:num(2.5+u/10),b=easy||y<=2?m:y===4?12+v:3+v
+ return out(num(a*b),a+T(' kg of grain per cart. There are ',' 公斤穀物一車，共有 ')+b+T(' carts. How many kilograms?',' 車。共有多少公斤？'),T('Use one equal group for each cart.','每車的數量相同，逐組計算。'),a<=5&&Number.isInteger(a)&&b<6?Array(b).fill('● '.repeat(a)): [a+' × '+Math.floor(b/2)+' = '+num(a*Math.floor(b/2)),a+' × '+Math.ceil(b/2)+' = '+num(a*Math.ceil(b/2)),T('Add both loads.','把兩部分相加。')])
+ }
+ if(i===3){
+ if(!easy&&y>=5){
+ let d=y===5?6:12,count=d*(3+u),left=1+v%2,more=y===5?1:2
+ return out((count/d)*(left+more),T('A pizza has ','薄餅切成 ')+count+T(' slices. Share ',' 塊，分出 ')+left+'/'+d+T(' and another ',' 及另外 1/')+(zh?d/more:'1/'+(d/more))+T('. How many slices altogether?','。合共多少塊？'),T('Use the same denominator for both parts.','先把兩個分數通分。'),[left+'/'+d+' + '+more+'/'+d+' = '+(left+more)+'/'+d,count+' ÷ '+d+' × '+(left+more)+' = ?'])
+ }
+ const d=easy||y<3?2:y===3?3+u%3:y===4?6:8,p=easy||y<3?1:1+v%(d-1),each=easy?1:y<3?2+u%4:k+v
+ return out(each*p,T('A pizza has ','薄餅有 ')+d*each+T(' equal slices. Serve ',' 塊一樣大的薄餅。取出 ')+(d===2?T('half','一半'):p+'/'+d)+T('. How many slices?','，共有多少塊？'),T('Share equally. Count the coloured groups.','先平分，再數有顏色的組別。'),[Array.from({length:d},(_,j)=>(j<p?'🟧':'⬜')).join(' '),d*each+' ÷ '+d+' = '+each,each+' × '+p+' = ?'])
+ }
+ if(i===4){
+ if(easy||y===1)return out(4+v,T('Each block is 1 cm. How long is the boat?','每格長 1 厘米。小船長多少厘米？')+'\n'+'▣ '.repeat(4+v),T('Count every block once.','每格數一次。'),['▣ ▣ ▣ = 3 cm'],'cm')
+ if(y===2)return out(3+k+v,T('Rope lengths','繩長')+'  '+(3+v)+' m + '+k+' m = ?',[T('Join both lengths.','把兩段長度加起來。')][0],['▬ '.repeat(3+v)+' + '+'▬ '.repeat(k)],'m')
+ if(y<5)return out(k*100+v*5,T('Convert to centimetres.','換算成厘米。')+' '+k+' m '+v*5+' cm',T('1 metre is 100 centimetres.','1 米等於 100 厘米。'),[k+' × 100 + '+v*5+' = ?'],'cm')
+ return out(k*m*(v+2),T('Find the volume of a cargo box.','求貨箱的體積。')+' '+k+' m × '+m+' m × '+(v+2)+' m',T('Multiply the base area by the height.','底面積乘以高。'),[k+' × '+m+' = '+k*m+' m²',k*m+' × '+(v+2)+' = ?'],'m³')
+ }
+ if(easy||y<4){
+ let sides=3+(n%2),count=easy?1:2+(n%3)
+ return out(sides*count,(sides===3?'△ ':'□ ').repeat(count)+T('How many corners in all?','一共有多少個角？'),T('Count the corners on one shape first.','先數一個圖形的角。'),[Array(count).fill(sides).join(' + ')+' = ?'])
+ }
+ let sum=y===4?180:360,a=15+5*u,b=y>=5?80+v*5:0
+ return out(sum-a-b,(y===3?T('A right angle','直角'):y===4?T('A straight angle','平角'):T('One full turn','一整圈'))+' = '+a+'° + '+(b?b+'° + ':'')+'?',T('Subtract the known angles from the total.','從總角度減去已知的角度。'),[sum+'° − '+a+'°'+(b?' − '+b+'°':'')+' = ?'],'°')
+}
+
+function due17(r){return !!r.due&&r.due<=day17()}
+function scene17(i,stage){
+ const c=art(panel,340,145,()=>{})
+ c.style.cssText='width:100%;border-radius:16px;display:block'
+ let last=-100
+ function draw(t){
+ if(!c.isConnected||!dlg.open)return
+ if(t-last>75){
+ last=t;let old=g;g=c.getContext('2d');g.save()
+ try{
+ rect(0,0,340,145,0,grad(0,145,'#99dcfa','#fff6cc'))
+ oval(282,34,20,20,'#fff1a3')
+ for(let j=0;j<6;j++)oval(j*76,128,71,46+j%3*12,j%2?'#80bd82':'#68ad80')
+ rect(0,111,340,34,0,i===1||i===4?'#54b7d4':'#c3e486')
+ for(let j=0;j<12;j++)line(j*31,120+j%3*7,j*31+13,120+j%3*7,'#ffffff7f',3)
+ at(190,119,1.19,()=>house17(i,stage,lively()?t/1000:0))
+ at(59,134,1,()=>bear(1,0,0,lively()?t/1000:1,stage===3&&lively(),host17(i)))
+ }finally{g.restore();g=old}
+ }
+ if(i===2&&stage===3&&lively())requestAnimationFrame(draw)
+ }
+ draw(performance.now())
+}
+function host17(i){let h=sites17[i][2];return buddy===h?(h+1)%10:h}
+function overview17(){
+ head11('🔨 '+T('Build together','一起建村')+' · '+grade())
+ let best=next17(),need=needs17()
+ el('p',panel,T('Build one stage for each question you solve on the first try without hints. Three stages finish a project.','首次作答不用提示答對三題，便能完成建築。可隨時練習，建築不會消失。'))
+ const box=grid()
+ for(let i of [best,...sites17.map((_,j)=>j).filter(j=>j!==best)]){
+ let r=progress17(i),b=button('',()=>start17(i),box)
+ b.className='project17'
+ let c=art(b,130,103,()=>at(65,92,.93,()=>house17(i,r.stage,0)));c.style.cssText='display:block;width:100%;max-width:130px;margin:auto'
+ el('strong',b,title17(i))
+ el('small',b,title17(i,6)+' · '+r.stage+'/3')
+ if(due17(r)||need.some(x=>x.i===i)||r.level||r.guided)el('small',b,T('💡 Practise','💡 溫習'))
+ else if(i===best&&r.stage<3)el('small',b,T('⭐ Try this','⭐ 推薦'))
+ }
+ back()
+}
+function start17(i){
+ const r=progress17(i),need=needs17().find(t=>t.i===i)
+ head11(sites17[i][3]+' '+title17(i)+' · '+grade())
+ scene17(i,r.stage)
+ let title=el('p',panel,nameOf(host17(i))+' · '+title17(i,6)+' · '+r.stage+'/3')
+ title.className='talk15 projectName17'
+ if(r.stage===3)el('strong',panel,T('You built this!','你完成了這座建築！'))
+ if(r.supported&&r.solo&&r.lastSolo)el('small',panel,T('You used help before. Last time, you solved one on your own!','你之前用過提示，上次更能獨立答對！'))
+ if(r.returns)el('small',panel,T('Solved again after a break · ','隔幾天後再答對 · ')+r.returns)
+ if(need)el('p',panel,T('Let’s revisit ','一起重溫「')+need.j.title[+zh]+T('. You needed another try here.','」。上次這裏要再試一次。'))
+ else if(due17(r))el('p',panel,T('It’s been a few days. Can you still do it?','過了幾天，還記得怎樣做嗎？'))
+ else if(r.due)el('small',panel,T('Optional revisit · ','可再溫習 · ')+new Date(r.due*86400000).toISOString().slice(0,10))
+ else el('p',panel,T('Each first try without help adds one building stage.','首次作答不用提示答對一題，便能建造一個階段。'))
+ const help=r.level||r.guided||need?.count>=2
+ button(help?T('💡 Let’s practise','💡 一起練習'):T('Try a challenge','開始挑戰'),()=>ask17(i,help&&!r.level&&!r.guided)).className='go'
+ if(!help)button(T('Show me how','示範給我看'),()=>ask17(i,true))
+ if(need)button(T('Reopen lesson','重溫課堂'),()=>openMission(need.j,'easy'))
+ if(r.stage&&!trail12)button(T('📍 See it in the village','📍 到村莊看看'),()=>{
+ const [x,y]=sites17[i];let dx=safe(x+108,y+10)?108:-108;stop();Object.assign(P,{x:x+dx,y:y+10,d:dx>0?7:1});hideHint();dlg.close();ui();paint()
+ })
+ if(r.stage===3)button(T('Play here','在這裏玩')+' →',()=>[()=>show14(1),()=>play11(3),()=>show14(),()=>handsPlay(0),tripHub,()=>handsPlay(2)][i]())
+ button('← '+T('All projects','所有工程'),overview17)
+}
+function ask17(i,guide=false){
+ let r=progress17(i),b=book11(),n=r.n
+ if(guide){r.level=2;r.guided=true;save()}
+ let simple=r.level===1,q=puzzle17(i,n,simple),host=host17(i),done=false
+ head11(title17(i,6)+' · '+grade()+' · '+r.stage+'/3')
+ let row=el('div');row.className='welcome13'
+ let pic=art(row,84,94,()=>at(42,89,.84,()=>bear(0,0,0,1,false,host)))
+ el('strong',row,nameOf(host)+' · '+(simple?T('Smaller step','小步練習'):r.guided?T('Let’s try together','一起試試'):T('Your turn','輪到你了')))
+ let prompt=el('p',panel,q.text);prompt.className='sum17'
+ let hint=el('div');hint.className='guide17';hint.hidden=true
+ let help=button(T('💡 Hint','💡 提示'),()=>{r.guided=true;save();reveal()})
+ let msg=el('div');msg.setAttribute('role','status')
+ let choices=grid()
+ function reveal(){
+ hint.hidden=false;help.hidden=true;hint.replaceChildren()
+ el('strong',hint,q.hint)
+ for(let l of q.visual)el('div',hint,l)
+ if(i===1&&year===2&&!simple){
+ let steps=[[4,0,0],[3,10,0],[3,9,10]],step=0
+ const example=el('details',hint);el('summary',example,T('🧮 Try the blocks · 400 − 123','🧮 試用積木 · 400 − 123'))
+ const blocks=el('div',example),next=button('',()=>{step++;draw()},example)
+ function draw(){
+ blocks.replaceChildren()
+ steps[step].forEach((count,j)=>el('div',blocks,[T('Hundreds','百'),T('Tens','十'),T('Ones','個')][j]+' '+(['▦','▮','●'][j].repeat(count)||'0')))
+ next.textContent=[T('Exchange 1 hundred','換走 1 百'),T('Exchange 1 ten','換走 1 十'),T('Subtract','相減')][step]
+ if(step===2){next.hidden=true;el('strong',example,'(3 − 1) | (9 − 2) | (10 − 3) = 277')}
+ }
+ draw()
+ }
+ el('small',hint,T('Practise here. Build on your next independent try.','這題是練習，下一道獨立挑戰可以建造。'))
+ }
+ if(r.guided||simple)reveal()
+ let answers=[q.a],d=Number.isInteger(q.a)?1:.1
+ for(let v of [-d,d,10*d,2*d,3*d]){
+ let x=+(q.a+v).toFixed(2);if(x>=0&&!answers.includes(x)&&answers.length<4)answers.push(x)
+ }
+ for(let j=3;j>0;j--){let k=Math.floor(Math.random()*(j+1));[answers[j],answers[k]]=[answers[k],answers[j]]}
+ for(let a of answers)button(a+(q.unit?' '+q.unit:''),()=>{
+ if(done||!choices.isConnected||r.n!==n)return
+ r.attempts=(r.attempts||0)+1
+ if(a!==q.a){
+ r.guided=true;r.tries++;r.due=day17()+3;save();if(hint.hidden)reveal()
+ msg.textContent=cheer(0,pic)+' '+(r.tries>=2&&!simple?T('Try smaller numbers below.','可先試下方的小數目練習。'):T('Have another go.','再試一次。'))
+ if(r.tries>=2&&!simple&&!panel.querySelector('.small17'))button(T('Smaller numbers','小數目練習'),()=>{r.level=1;r.tries=0;save();ask17(i)},msg).className='small17'
+ return
+ }
+ done=true
+ let solo=!r.guided&&!simple&&!r.tries,prior=r.stage,retry=r.tries>0,wasDue=due17(r)
+ r.lastSolo=solo;r.n++;r.tries=0;r.guided=false;r.seen=Date.now()
+ if(solo){
+ r.stage=Math.min(3,r.stage+1);r.solo=(r.solo||0)+1;r.level=0
+ if(wasDue){r.returns=(r.returns||0)+1;r.due=0}
+ else if(r.stage===3&&prior<3&&!r.due)r.due=day17()+3
+ }else{
+ r.level=simple?0:1;r.due=day17()+3;r.supported=(r.supported||0)+1
+ }
+ save();paint()
+ hint.hidden=true;help.hidden=true;choices.replaceChildren();panel.querySelector('.small17')?.remove();backBtn.remove()
+ msg.textContent=cheer(retry?2:1,pic)+' '+q.a+' '+q.unit+' ✓'
+ scene17(i,r.stage)
+ el('strong',panel,r.stage>prior?title17(i)+' · '+r.stage+'/3 '+(r.stage===3?T('Complete!','完成！'):T('Built!','建好了！')):solo?T('You solved it independently again!','你再次獨立解開了！'):simple?T('Now try one on your own.','現在自己試一題。'):T('Next, practise with smaller numbers.','接着試試小數目練習。'))
+ if(!saved)el('p',panel,T('Your browser could not save.','瀏覽器未能儲存。'))
+ button(r.stage===3&&solo?T('Visit project','參觀工程'):T('Next question','下一題'),()=>r.stage===3&&solo?start17(i):ask17(i)).className='go'
+ button(T('All projects','所有工程'),overview17)
+ },choices)
+ let backBtn=button('← '+T('Back','返回'),()=>start17(i))
+}
+
+function house17(i,s,t){
+ const c=['#d4594b','#ae6e45','#378895','#459654','#2976a2','#9761ae'][i],ink='#593d3c',sand='#ffdd98',ivory='#fff4ce'
+ oval(0,0,61,10,'#254c3b46')
+ rect(-54,-9,108,10,4,s?'#c28551':'#b19878',ink,2)
+ if(!s){
+ for(let x of [-43,43])line(x,-8,x,-31,ink,4)
+ for(let j=0;j<6;j++)rect(j*14-42,-24,14,7,0,j%2?ivory:'#f59f34')
+ emoji11(0,-29,26,sites17[i][3]);return
+ }
+ if(i===1||i===4){
+ for(let x of [-46,-23,23,46])rect(x-3,-29,7,28,2,sand,ink,2)
+ rect(-56,-21,112,7,2,'#b66d43',ink,2)
+ if(s>=2){line(-47,-29,47,-29,ink,3);for(let x=-36;x<44;x+=12)line(x,-30,x+8,-22,ink,2)}
+ if(s===3&&i===4){
+ path('M-37 -33H32L18 -21H-24Z','#3182a9',ink,2)
+ line(-3,-33,-3,-76,ink,3);path('M-6 -74L-35 -38H-6Z',ivory,ink,2);path('M0 -69L27 -38H0Z','#f57c58',ink,2)
+ }else if(s===3){for(let x of [-44,44]){line(x,-29,x,-56,ink,3);oval(x,-56,6,8,'#ffdd65',ink,2)}path('M-44 -53Q0 -22 44 -53',null,ink,3)}
+ return
+ }
+ rect(-38,-37,76,32,3,sand,ink,2)
+ for(let x of [-30,20])rect(x,-28,11,14,2,'#86d9e5',ink,2)
+ if(s===1){for(let x of [-32,32])line(x,-36,x,-56,ink,4);line(-32,-54,32,-54,ink,4);return}
+ rect(-10,-29,20,24,3,'#9f6444',ink,2);oval(5,-16,2,2,ivory)
+ rect(-39,-56,78,20,3,ivory,ink,2)
+ path('M-47 -54L-27 -74H27L47 -54Z',c,ink,2)
+ if(s===2)return
+ if(i===2){
+ at(0,-48,1,()=>{g.rotate(t*.82)
+ for(let j=0;j<4;j++){g.rotate(pi/2);path('M0 0L-4 -38L8 -38L5 -12Z',ivory,ink,2);line(0,-24,6,-24,c,2)}
+ oval(0,0,7,7,'#eea345',ink,2)})
+ }else if(i===5){
+ for(let x of [-38,38])at(x,0,1,()=>{rect(-9,-55,18,50,2,'#baafd4',ink,2);path('M-13 -55L0 -79L13 -55Z',c,ink,2);rect(-3,-44,6,11,2,ink)})
+ line(0,-74,0,-90,ink,2);path('M0 -90L21 -85L0 -80Z','#ee705b',ink,1)
+ }else{
+ for(let j=0;j<8;j++)rect(-44+j*11,-43,11,12,3,j%2?ivory:c,ink,1)
+ oval(0,-56,16,16,ivory,ink,2);emoji11(0,-48,21,sites17[i][3])
+ }
+}
+function district17(){
+ let list=state.rainbow?.[year]?.build17
+ if(!list)return
+ sites17.forEach(([x,y],i)=>{
+ let stage=list[i]?.stage
+ if(!stage||x<X-90||x>X+width/scale+90||y<Y-20||y>Y+height/scale+100)return
+ at(x,y,1,()=>{if(hyp(x-P.x,y-P.y)<75)g.globalAlpha=.54;house17(i,stage,dayClock)})
+ })
+}
+function summary17(){
+ let text=sites17.map((s,i)=>{let r=progress17(i);return s[3]+' '+title17(i,6)+' '+r.stage+'/3 · '+(r.solo||0)+' / '+(r.supported||0)+' / '+(r.returns||0)})
+ let d=el('details');el('summary',d,T('Village projects','村莊工程'))
+ el('p',d,T('Building stage · first try without hints / with support / successful later reviews (included in first tries).','工程階段 · 無提示一次答對 / 有協助 / 日後獨立溫習成功（已計入一次答對）。'))
+ for(let t of text)el('div',d,t)
+}
+
 let fast=false,lastNear=-2;ui()
 $('#year').onchange=e=>{e.target.blur();stop();year=+e.target.value;celebrate=0;loadRound();ui()}
 $('#quick').onclick=()=>{if(goal<0)return play();if(goal>=0){hideHint();Object.assign(P,{x:places[goal].x,y:places[goal].y,d:0});paint();openCard(goal)}}
@@ -3936,7 +4226,7 @@ for(let o of items){if(o.x<X-145||o.x>X+width/scale+145||o.y<Y-40||o.y>Y+height/
 if(!drawn&&o.y>P.y){player();drawn=true}
 g.globalAlpha=o.y>P.y&&o.y-P.y<135*o.k&&Math.abs(P.x-o.x)<70*o.k?.46:1;g.drawImage(o.tile,o.x-140*o.k,o.y-230*o.k,280*o.k,255*o.k);g.globalAlpha=1}
 at(322,454,1.14,()=>{if(hyp(P.x-322,P.y-412)<65)g.globalAlpha=.5;oak(oakLevel())})
-map11();wildlife9();sky9();tripPins();displayHosts();if(!drawn)player();showPet()
+map11();district17();wildlife9();sky9();tripPins();displayHosts();if(!drawn)player();showPet()
 for(let [i,p] of places.entries()){
 let y=p.y-(i===2?205:i===1?285:265),label=(won.has(i)?'✓ ':'')+p.name[+zh];g.font='bold 17px system-ui';let w=g.measureText(label).width+26;rect(p.x-w/2,y-15,w,32,12,won.has(i)?'#d5ffb1':'#fff8d9',wood,2);g.textAlign='center';g.fillStyle=wood;g.fillText(label,p.x,y+6)
 if(!won.has(i)&&nearby()!==i){at(p.x,p.y-26+(quiet?0:Math.sin(clock*3)*4),1,()=>{rect(-13,-15,26,28,9,'#ffb321',wood,2);rect(-14,-19,28,7,3,'#d78143',wood,2);star(0,0,9,'#fff8b5')})}}
@@ -3946,7 +4236,7 @@ let last=performance.now()
 function sheet(){g=$('#poses').getContext('2d');g.lineCap=g.lineJoin="round";g.clearRect(0,0,640,310);for(let i=0;i<8;i++){let x=80+(i%4)*160,y=125+Math.floor(i/4)*154;at(x,y,0.94,()=>bear(i,clock*9,quiet?0:1,clock));g.fillStyle=pine;g.textAlign='center';g.font='bold 23px system-ui';g.fillText(['↓','↘','→','↗','↑','↖','←','↙'][i],x,y+30)}g=view}
 function frame(t){let dt=Math.min(.24,(t-last)/1000);last=t;if(activeJob){requestAnimationFrame(frame);return}if(!dlg.open){clock+=dt;if(!trail12)stroll(dt);celebrate=Math.max(0,celebrate-dt);for(let left=dt;left>0;left-=.025)move(Math.min(.025,left));followPet(dt);paint()}else if(active===-4){studioDraw(t/1000)}else if(active===-1){clock+=dt;sheet()}requestAnimationFrame(frame)}
 paint();requestAnimationFrame(frame)
-if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
+if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
 if(params.has('compare')){
  if(!params.has('learner'))buddy=0;ui();compare()
  let btn=el('button',document.body,'512');btn.style.cssText='position:fixed;right:12px;top:133px';btn.onclick=compare
