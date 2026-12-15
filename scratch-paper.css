@@ -43,3 +43,7 @@
  #mq-paper .paper-question{padding:6px 9px}
  #mq-paper .paper-tools button:focus-visible,button.mq-paper-open:focus-visible{outline:3px solid #b06d13;outline-offset:1px}
 }
+
+#mq-paper #paper-lab{background:#ffedba;color:#175e55;margin-left:auto;flex:none}
+@media(max-width:350px),(max-height:520px){#mq-paper #paper-title svg{display:none}#mq-paper strong#paper-title{font-size:14px}#mq-paper #paper-lab{padding:4px}}
+@media(orientation:landscape) and (max-height:520px){#mq-paper[open]{grid-template-columns:minmax(225px,37%) minmax(0,1fr)}#mq-paper .paper-tools button{min-width:32px}#mq-paper .paper-tools{gap:2px}}

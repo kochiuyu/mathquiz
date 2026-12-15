@@ -320,7 +320,7 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world .guide17 small{display:block;font-size:13px}
 #world .guide17>div{font-variant-numeric:tabular-nums;white-space:pre-wrap}
 #world .guide17>div:last-of-type{color:#174575}
-</style><link rel="stylesheet" href="scratch-paper.css?v=walk12">
+</style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
 <div id=target><button id=goal></button><button id=quick></button></div><div id=hint><span></span></div>
@@ -3468,7 +3468,14 @@ function today13(){
  el('small',panel,T('Optional. New choices each day in Hong Kong. Nothing earned expires.','自由參加。按香港時間每日更新。已獲得的獎勵永久保留。'))
  if(!saved)el('p',panel,milestone())
 }
+function open18(build){
+ const b=book11()
+ MathQuizLab.open({zh,year,build,model:b.studio18??={},save:()=>{save();return saved}})
+}
 function quick13(){
+ let lab18=grid()
+ button('🧮 '+T('Maths lab','數學實驗室'),()=>open18(false),lab18).className='quick13'
+ button('🏗️ '+T('Engineering','工程設計室'),()=>open18(true),lab18).className='quick13'
  button('🔨 '+T('Build together','一起建村')+' · '+sites17.filter((s,i)=>progress17(i).stage===3).length+'/6',overview17).className='go'
  let duo=grid()
  button('💛 '+T('Buddy time','伙伴時光'),()=>activity15(),duo).className='quick13'
@@ -4236,10 +4243,10 @@ let last=performance.now()
 function sheet(){g=$('#poses').getContext('2d');g.lineCap=g.lineJoin="round";g.clearRect(0,0,640,310);for(let i=0;i<8;i++){let x=80+(i%4)*160,y=125+Math.floor(i/4)*154;at(x,y,0.94,()=>bear(i,clock*9,quiet?0:1,clock));g.fillStyle=pine;g.textAlign='center';g.font='bold 23px system-ui';g.fillText(['↓','↘','→','↗','↑','↖','←','↙'][i],x,y+30)}g=view}
 function frame(t){let dt=Math.min(.24,(t-last)/1000);last=t;if(activeJob){requestAnimationFrame(frame);return}if(!dlg.open){clock+=dt;if(!trail12)stroll(dt);celebrate=Math.max(0,celebrate-dt);for(let left=dt;left>0;left-=.025)move(Math.min(.025,left));followPet(dt);paint()}else if(active===-4){studioDraw(t/1000)}else if(active===-1){clock+=dt;sheet()}requestAnimationFrame(frame)}
 paint();requestAnimationFrame(frame)
-if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
+if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
 if(params.has('compare')){
  if(!params.has('learner'))buddy=0;ui();compare()
  let btn=el('button',document.body,'512');btn.style.cssText='position:fixed;right:12px;top:133px';btn.onclick=compare
 }
 if(params.has('island')&&!params.has('compare'))enter12(0)
-</script><script src="scratch-paper.js?v=walk12"></script></html>
+</script><script src="scratch-paper.js?v=lab18"></script></html>

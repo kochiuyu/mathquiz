@@ -30,6 +30,9 @@ for(const [key,label,path] of [
  b.innerHTML=path?icon(path):pencil;if(ink[key])b.style.color=ink[key];
  bar.append(b);tools[key]=b;
 }
+const lab=document.createElement('button');lab.type='button';lab.id='paper-lab';lab.textContent=T('🧮 Lab','🧮 工具');
+panel.querySelector('.paper-top').insertBefore(lab,panel.querySelector('[data-tool=close]'));
+lab.onclick=()=>window.MathQuizLab.open({zh:new URLSearchParams(location.search).get('lang')==='zh',model:sheet.lab??={},question:question.innerText.trim().slice(0,520)});
 let sheet,opener,mode='blue',pointer=null,stroke,scale=1,ratio=1;
 function controls(){
  for(const k of ['blue','red','erase'])tools[k].setAttribute('aria-pressed',String(mode===k));
@@ -83,7 +86,7 @@ function act(key){
  if(key==='done'||key==='close'){
   const card=opener?.parentElement;
   panel.close();
-  if(key==='done'&&card){
+  if(card){
    // Reveal the answer without opening the phone keyboard or submitting the form.
    const field=[...card.querySelectorAll('input:not([type=hidden]),textarea,select')].find(x=>!x.disabled&&x.getClientRects().length);
    if(field){
@@ -151,4 +154,296 @@ function mount(){
 }
 new MutationObserver(mount).observe(document.querySelector('main')||document.body,{childList:true,subtree:true});
 mount();
+})();
+
+/* Shared lesson manipulatives and village design studio. */
+;(()=>{
+const root=document.createElement('div');document.body.append(root)
+const shadow=root.attachShadow({mode:'open'})
+function node(tag,parent,txt='',cls=''){const e=document.createElement(tag);e.textContent=txt;e.className=cls;parent.append(e);return e}
+node('style',shadow,":host{color-scheme:light}*{box-sizing:border-box}dialog{position:fixed;inset:0;width:min(96vw,510px);max-width:100vw;height:min(92dvh,760px);max-height:100dvh;margin:auto;padding:0;border:0;border-radius:24px;background:#fffdf6;box-shadow:0 18px 80px #1634384d;color:#163e45;font:16px/1.4 system-ui,sans-serif;overflow:hidden}dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#112e37aa;backdrop-filter:blur(3px)}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:5px}header,footer{padding:9px 14px;background:#e4f3eb;flex:none}header{font-size:20px}footer{padding-bottom:max(9px,env(safe-area-inset-bottom));padding-right:max(14px,env(safe-area-inset-right))}footer button:last-child{min-width:87px}section{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;text-align:center;padding:10px 14px 24px}button,select{font:700 15px/1.2 system-ui;color:#174b51;border:1.5px solid #8eb8ad;background:white;min-height:44px;min-width:42px;padding:6px 10px;border-radius:13px;cursor:pointer;touch-action:manipulation}button:hover{background:#fff0bc}button:disabled{opacity:.42}button.active{background:#146557;color:white;border-color:#125c50}button:focus-visible{outline:3px solid #ea8c25}canvas{display:block;margin:6px auto;background:#f0f6f6;border-radius:16px;width:100%;max-width:380px}p{margin:8px 0}.row{margin:7px 0;flex-wrap:wrap}.row button{flex:1;padding:6px}.row strong{flex:3}output,.question{display:block;padding:8px;border-radius:12px;background:#ffedba;font-size:20px;font-weight:750;margin:7px 0}.question{max-height:17dvh;overflow:auto;text-align:left;font-size:15px;white-space:pre-line;overflow-wrap:anywhere}.menu,.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:9px 0}.menu span{display:block;font-size:32px;margin-bottom:4px}.menu button{padding:10px 4px}.money{grid-template-columns:repeat(3,1fr)}.tiles{gap:4px;max-width:300px;margin:8px auto}.tiles button{padding:0;min-width:0}.feedback{font-weight:bold;color:#165a54;padding:6px}.feedback:empty{display:none}.test{width:100%;margin-top:9px}.row select{max-width:38%;padding:4px}input{width:100%;height:38px;margin:0;accent-color:#146557;display:block}small{display:block;font-size:14px}label{display:block;text-align:left;font-weight:bold}\n@media(max-width:560px),(max-height:530px){dialog{width:100vw;height:100dvh;border-radius:0}section{padding:6px 10px 18px}}\n@media(max-height:495px){header,footer{padding-block:3px}header{font-size:16px}canvas{max-width:274px}.menu{grid-template-columns:repeat(4,1fr)}.menu span{font-size:24px}}\n")
+const dlg=node('dialog',shadow),bar=node('header',dlg),caption=node('strong',bar),area=node('section',dlg),foot=node('footer',dlg)
+caption.id='lab-title';dlg.setAttribute('aria-labelledby',caption.id)
+let zh,y,model,save,source,index=-1,here,notice='',msg,tab=0,reset=false
+const T=(a,b)=>zh?b:a
+const names=()=>T(['Place value','Fraction strips','Money','Clock','Ruler & tape','Scales','3D solids','Protractor','Build a bridge','Design a house','Plan a railway','Theme park','Cube builder'],['數位與算盤','分數條','貨幣','時鐘','直尺與捲尺','天平','立體圖形','量角器','建造橋樑','設計房屋','規劃鐵路','主題樂園','積木建築'])
+const icons=['🧮','🍕','🪙','🕒','📏','⚖️','🧊','📐','🌉','🏡','🚂','🎡','🏗️']
+const line=(p=area,cl='row')=>node('div',p,'',cl)
+function btn(p,t,fn,cl='',label=''){let b=node('button',p,t,cl);b.type='button';b.onclick=fn;if(label)b.ariaLabel=label;return b}
+function close(){dlg.close();source?.focus({preventScroll:true})}
+const x=btn(bar,'×',close)
+dlg.addEventListener('keydown',e=>e.stopPropagation())
+function open(c){
+ zh=c.zh;y=c.year||1;model=c.model;save=c.save;source=document.activeElement;tab=c.build?1:0;here=c.question;index=-1;notice='';reset=false
+ draw();dlg.showModal()
+}
+window.MathQuizLab={open}
+function change(fn){fn();notice='';reset=false;if(save&&!save())notice=T('Not saved. Check browser storage.','未能儲存，請檢查瀏覽器空間。');draw(true)}
+function draw(keep=false){
+ let top=area.scrollTop,prior=Array.from(area.querySelectorAll('button')).indexOf(shadow.activeElement)
+ area.replaceChildren();foot.replaceChildren()
+ const labs=T('Maths lab','數學實驗室'),design=T('Engineering','工程設計室')
+ caption.textContent=index<0?(tab?design:labs):icons[index]+' '+names()[index]
+ x.ariaLabel=T('Close','關閉')
+ if(here)node('div',area,here,'question')
+ if(index<0){
+ if(save){let row=line();[labs,design].forEach((n,i)=>btn(row,n,()=>{tab=i;draw()},i===tab?'active':''))}
+ node('p',area,tab?T('P'+y+' · Design, test and improve. Your designs save in this profile.','小'+y+' · 設計、測試、改良。作品儲存在本學生檔案。'):T('Choose a tool. Try things out without changing your answer.','選擇工具，自由試驗，不會改動答案。'))
+ let box=line(area,'menu')
+ names().forEach((n,i)=>{if(tab?i<8:i>=8)return
+ let b=btn(box,'',()=>{index=i;reset=false;notice='';draw()})
+ node('span',b,icons[i]);node('strong',b,n+(model[i]?.won?' ✓':''))})
+ node('small',foot,T('Explore at your pace','按自己的步伐探索'))
+ }else{
+ btn(foot,'‹ '+T('All','全部'),()=>{index=-1;draw()})
+ btn(foot,reset?T('Confirm','確定'):T('Reset','重設'),()=>{
+ if(!reset&&index>=8){reset=true;draw(true);return}
+ let won=model[index]?.won;change(()=>{model[index]=won?{won}:{} })
+ })
+ const o=model[index]??={}
+ if(index<8)tool(index,o);else project(index,o)
+ }
+ msg=node('div',area,notice,'feedback');msg.setAttribute('role','status')
+ btn(foot,here?T('Paper','草稿紙'):T('Done','完成'),close,'active')
+ if(keep&&prior>=0)area.querySelectorAll('button')[prior]?.focus({preventScroll:true})
+ area.scrollTop=keep?top:0
+}
+function text(t){return node('p',area,t)}
+function result(t){let a=node('output',area,t);a.setAttribute('aria-live','polite');return a}
+function adjust(label,v,lo,hi,fn,step=1){
+ let row=line(),b=btn(row,'−',()=>change(()=>fn(v-step)),'',label+' −');b.disabled=v-step<lo
+ node('strong',row,label+' '+v)
+ btn(row,'+',()=>change(()=>fn(v+step)),'',label+' +').disabled=v+step>hi
+}
+function slider(label,value,min,max,fn,step=1){
+ let l=node('label',area,label),r=node('input',l);r.type='range';r.min=min;r.max=max;r.step=step;r.value=value;r.ariaLabel=label;r.oninput=()=>fn(+r.value);r.onchange=()=>{if(save&&!save())msg.textContent=T('Could not save.','未能儲存。')};return r
+}
+function art(h=168){
+ let c=node('canvas',area);c.width=680;c.height=h*2;c.setAttribute('aria-hidden','true')
+ let g=c.getContext('2d');g.scale(2,2);g.lineJoin='round';g.lineCap='round';return g
+}
+const ink='#204455',green='#168273',gold='#ffbf56',blue='#3d86bf',rose='#dd695b',tau=Math.PI*2
+function rect(g,x,y,w,h,c,r=3){g.fillStyle=c;g.beginPath();g.roundRect(x,y,w,h,r);g.fill()}
+function stroke(g,x,y,u,v,c=ink,w=2){g.strokeStyle=c;g.lineWidth=w;g.beginPath();g.moveTo(x,y);g.lineTo(u,v);g.stroke()}
+function dot(g,x,y,r,c){g.beginPath();g.arc(x,y,r,0,tau);g.fillStyle=c;g.fill()}
+function label(g,x,y,s,size=15,c=ink){g.font='bold '+size+'px system-ui';g.textAlign='center';g.fillStyle=c;g.fillText(s,x,y)}
+function poly(g,pts,c){g.fillStyle=c;g.beginPath();pts.forEach(([x,y])=>g.lineTo(x,y));g.closePath();g.fill();g.strokeStyle=ink;g.lineWidth=1.25;g.stroke()}
+function clock(n){return String(Math.floor(n/60)%24).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}
+function tool(i,o){
+ if(i===0){
+ let n=o.n??124,row=line(),parts=o.parts??[Math.floor(n/100),Math.floor(n/10)%10,n%10]
+ function shift(j){parts[j]--;parts[j+1]+=10;o.parts=parts}
+ function tidy(){delete o.parts}
+ ;[T('Abacus','算盤'),T('Blocks','積木')].forEach((t,j)=>btn(row,t,()=>change(()=>{o.mode=j;if(!j)tidy()}),j===(o.mode||0)?'active':''))
+ const g=art(178)
+ ;[100,10,1].forEach((v,j)=>{
+ let x=60+j*110,d=parts[j]
+ if(!o.mode){stroke(g,x,8,x,145,ink,4);for(let k=0;k<9;k++)rect(g,x-25,132-k*14-(k>=d?12:0),50,12,k<d?[green,blue,rose][j]:'#d2dddb',6)}
+ else for(let k=0;k<d;k++){
+ let xx=x-42+(k%3)*30,yy=118-32*Math.floor(k/3);if(d>9){xx=x-46+(k%4)*24;yy=115-26*Math.floor(k/4)}
+ if(!j){rect(g,xx,yy,27,27,green);for(let a=1;a<10;a++){stroke(g,xx+a*2.7,yy,xx+a*2.7,yy+27,'#bde9dc',.6);stroke(g,xx,yy+a*2.7,xx+27,yy+a*2.7,'#bde9dc',.6)}}
+ if(j===1)for(let a=0;a<10;a++)rect(g,xx+10,yy+2.8*a,8,2.3,blue,0)
+ if(j===2)rect(g,xx+9,yy+15,11,11,rose)
+ }
+ label(g,x,167,d+' × '+v)
+ })
+ result(n+' = '+parts[0]*100+' + '+parts[1]*10+' + '+parts[2])
+ for(let sign of [1,-1]){let r=line();for(let [j,a] of [100,10,1].entries())btn(r,(sign>0?'+':'−')+a,()=>change(()=>{
+ o.n=n+sign*a
+ if(o.mode&&parts[j]+sign>=0&&parts[j]+sign<=19){parts[j]+=sign;o.parts=parts}else tidy()
+ })).disabled=n+sign*a<0||n+sign*a>999||!!o.mode&&sign<0&&!parts[j]||!!o.mode&&j===0&&parts[j]+sign>9}
+ let tools=line()
+ btn(tools,T('Zero','歸零'),()=>change(()=>{o.n=0;tidy()}))
+ if(o.mode){
+ for(let j of [0,1])btn(tools,j?T('Trade 1 ten','換 1 個十'):T('Trade 1 hundred','換 1 個百'),()=>change(()=>shift(j))).disabled=!parts[j]||parts[j+1]>9
+ text(T('One hundred makes 10 tens. One ten makes 10 ones.','1 個百可換 10 個十，1 個十可換 10 個一。'))
+ }else text(T('Try adding 1 to 129. Which column changes?','試把 129 加 1。哪些數位改變了？'))
+ }else if(i===1){
+ let values=o.v??=[[1,2],[2,4]],g=art(115)
+ values.forEach(([a,d],j)=>{for(let k=0;k<d;k++)rect(g,10+320*k/d,12+j*53,320/d-2,39,k<a?[green,blue][j]:'#d9e3e3')})
+ let [[a,b],[c,d]]=values
+ result(a+'/'+b+' '+(a*d===b*c?'=':a*d>b*c?'>':'<')+' '+c+'/'+d)
+ values.forEach(([a,d],j)=>{
+ let row=line()
+ btn(row,'−',()=>change(()=>{values[j][0]--;o.v=values}),'',T('Remove part ','減少一份 ')+(j+1)).disabled=!a
+ node('strong',row,a+' / '+d)
+ btn(row,'+',()=>change(()=>{values[j][0]++;o.v=values}),'',T('Add part ','增加一份 ')+(j+1)).disabled=a===d
+ let select=node('select',row);select.ariaLabel=T('Equal parts ','平分份數 ')+(j+1)
+ for(let k=1;k<=12;k++)select.add(new Option(k+T(' parts',' 份'),k,false,k===d))
+ select.onchange=()=>change(()=>{values[j]=[Math.min(a,+select.value),+select.value];o.v=values})
+ })
+ text(T('Change the number of equal parts. Can you make both strips the same length?','改變平分的份數。能把兩條色帶調成一樣長嗎？'))
+ }else if(i===2||i===5){
+ let cash=i===2,items=o.items??[],side=o.side||0,amount=j=>items.reduce((a,[n,s])=>a+(j===s?n:0),0),g=art(145)
+ if(cash){
+ for(let [j,[v]] of items.slice(-20).entries()){
+ let x=38+j%5*66,y=20+Math.floor(j/5)*35
+ if(v>=1000)rect(g,x-30,y-15,60,30,v===1000?'#e2c5ee':'#b7e7c9')
+ else dot(g,x,y,17,v<100?'#edc578':'#b5cdd4')
+ label(g,x,y+5,'$'+v/100,13)}
+ result('HK$ '+(amount(0)/100).toFixed(2))
+ }else{
+ let d=Math.sign(amount(0)-amount(1))*23
+ stroke(g,170,45,170,126,ink,8);stroke(g,120,126,220,126,ink,8);stroke(g,66,48+d,274,48-d,green,7);dot(g,170,48,9,gold)
+ for(let j=0;j<2;j++){let x=66+j*208,y=48+(j?-d:d);for(let k of [-1,1])stroke(g,x,y,x+k*52,y+42);rect(g,x-54,y+42,108,9,gold);label(g,x,y-8,amount(j)+' g')}
+ result(amount(0)+' g '+(d===0?'=':d>0?'>':'<')+' '+amount(1)+' g')
+ const row=line();[T('Left','左盤'),T('Right','右盤')].forEach((t,j)=>btn(row,t,()=>change(()=>o.side=j),side===j?'active':''))
+ }
+ let row=line(area,'menu money')
+ for(let v of cash?[10,20,50,100,200,500,1000,2000,5000,10000]:[1,5,10,20,50,100,200,500])btn(row,cash?'$'+v/100:v+' g',()=>change(()=>o.items=[...items,[v,side]])).disabled=items.length>=20
+ btn(area,T('Undo','復原'),()=>change(()=>o.items=items.slice(0,-1))).disabled=!items.length
+ }else if(i===3){
+ let n=o.n??550,g=art(188);dot(g,170,94,91,green);dot(g,170,94,85,'white')
+ for(let a=0;a<60;a++){let t=a*tau/60,s=Math.sin(t),c=-Math.cos(t);if(a%5===0)label(g,170+66*s,100+66*c,a/5||12,16);dot(g,170+s*79,94+c*79,a%5?1:2,ink)}
+ for(let [a,r,c] of [[n/720,42,ink],[n/60,59,rose]])stroke(g,170,94,170+r*Math.sin(tau*a),94-r*Math.cos(tau*a),c,5)
+ dot(g,170,94,5,gold);result(clock(n))
+ for(let a of [60,5,1]){let r=line();for(let d of [-a,a])btn(r,(d>0?'+':'−')+a+T(' min',' 分鐘'),()=>change(()=>o.n=(1440+n+d)%1440))}
+ }else geometry(i,o)
+}
+
+function geometry(i,o){
+ if(i===4){
+ let long=o.long||false,r=line()
+ ;[T('Ruler','直尺'),T('Tape','捲尺')].forEach((t,j)=>btn(r,t,()=>change(()=>{o.long=!!j;o.a=0;o.b=6}),!!j===long?'active':''))
+ const g=art(125),out=result(''),max=long?100:10
+ function plot(){
+ g.clearRect(0,0,340,125);rect(g,9,55,322,57,'#ffdd81')
+ for(let j=0;j<=100;j++){let x=20+3*j;stroke(g,x,55,x,j%10===0?83:j%5?65:73,ink,1);if(j%10===0)label(g,x,102,j*max/100,13)}
+ const a=o.a??1,b=o.b??7,x=20+a*300/max,z=20+b*300/max
+ stroke(g,x,32,z,32,blue,7);for(let p of [x,z])stroke(g,p,19,p,55,rose,3)
+ out.textContent=Math.abs(Math.round((b-a)*10))/10+' cm = '+Math.abs(Math.round((b-a)*10))+' mm'
+ }
+ plot();slider(T('Red marker A','紅色標記 A'),o.a??1,0,max,a=>{o.a=a;plot()},max/100);slider(T('Red marker B','紅色標記 B'),o.b??7,0,max,b=>{o.b=b;plot()},max/100)
+ text(T('Model scale only. Move the markers and subtract the readings.','這是模擬刻度。移動標記，把兩個讀數相減。'))
+ }else if(i===7){
+ const g=art(193),out=result('')
+ function plot(a){
+ g.clearRect(0,0,340,193)
+ for(let j=0;j<=180;j++){
+ let c=Math.cos(j*tau/360),s=-Math.sin(j*tau/360),r=j%10?j%5?147:139:130
+ stroke(g,170+c*r,170+s*r,170+c*155,170+s*155,ink,1)
+ if(!(j%15))label(g,170+c*112,175+s*112,j,13)
+ }
+ g.beginPath();g.moveTo(170,170);g.arc(170,170,73,0,-a*tau/360,true);g.fillStyle='#6accc880';g.fill()
+ stroke(g,170,170,325,170,ink,3);stroke(g,170,170,170+155*Math.cos(a*tau/360),170-155*Math.sin(a*tau/360),rose,3)
+ dot(g,170,170,5,green)
+ out.textContent=a+'° · '+(a===0?T('Zero','零角'):a===90?T('Right angle','直角'):a===180?T('Straight angle','平角'):a<90?T('Acute','銳角'):T('Obtuse','鈍角'))
+ }
+ plot(o.a??65);slider(T('Turn the red arm','轉動紅色指針'),o.a??65,0,180,a=>{o.a=a;plot(a)})
+ }else{
+ let row=line()
+ T(['Cube','Cuboid','Pyramid','Prism'],['正方體','長方體','四角錐','三角柱']).forEach((s,j)=>btn(row,s,()=>change(()=>o.shape=j),(o.shape||0)===j?'active':''))
+ let g=art(230),j=o.shape||0
+ function plot(){
+ let ring=[[-1,-1],[1,-1],[1,1],[-1,1]]
+ if(j===3)ring=[[-1,1],[0,-1],[1,1]]
+ let v=ring.map(([x,z])=>[x,-1,z]).concat(j===2?[[0,1,0]]:ring.map(([x,z])=>[x,1,z]))
+ let n=ring.length,faces=[Array.from({length:n},(_,k)=>k)]
+ if(j!==2)faces.push(faces[0].map(k=>k+n))
+ for(let k=0;k<n;k++)faces.push(j===2?[k,(k+1)%n,n]:[k,(k+1)%n,(k+1)%n+n,k+n])
+ let a=(o.turn??32)*tau/360,b=(o.tilt??25)*tau/360
+ let pts=v.map(([x,y,z])=>{
+ x*=j===1?1.5:1
+ let X=x*Math.cos(a)+z*Math.sin(a),Z=z*Math.cos(a)-x*Math.sin(a),Y=y*Math.cos(b)-Z*Math.sin(b)
+ return [170+X*53,115-Y*53,y*Math.sin(b)+Z*Math.cos(b)]
+ })
+ g.clearRect(0,0,340,230)
+ faces.map((ids,k)=>({p:ids.map(i=>pts[i]),k,z:ids.reduce((s,i)=>s+pts[i][2],0)/ids.length})).sort((a,b)=>a.z-b.z).forEach(f=>poly(g,f.p,['#7ebecc','#ffd170','#86cabb','#56aa97','#5591cc','#ff9e80'][f.k]))
+ }
+ plot();result([6,6,5,5][j]+T(' faces · ',' 個面 · ')+[12,12,8,9][j]+T(' edges · ',' 條棱 · ')+[8,8,5,6][j]+T(' vertices',' 個頂點'))
+ slider(T('Rotate','旋轉'),o.turn??32,0,360,v=>{o.turn=v;plot()});slider(T('Tilt','傾斜'),o.tilt??25,-70,70,v=>{o.tilt=v;plot()})
+ }
+}
+
+function project(i,o){
+ let pass,tip
+ const sum=a=>a.reduce((x,z)=>x+z,0)
+ if(i===8){
+ const parts=o.parts||[],limit=y+2,gap=2*limit+1,dist=sum(parts),g=art(138)
+ rect(g,0,0,340,138,'#ccedfe');rect(g,0,104,340,34,'#53b9d6')
+ for(let k=0;k<12;k++)stroke(g,k*31,112+k%3*8,k*31+12,112+k%3*8,'#cefaff',3)
+ for(let x of [0,296]){rect(g,x,72,44,68,'#b67954');rect(g,x,66,44,12,'#85bc53')}
+ let step=252/gap,x=44
+ for(let j=0;j<gap;j++)dot(g,44+(j+.5)*step,92,2,ink)
+ parts.forEach((v,k)=>{rect(g,x,57,v*step-1,22,k%2?gold:'#ee9965');label(g,x+v*step/2,73,v,13);x+=v*step})
+ label(g,24,56,'🚚',26);label(g,318,58,'🏁',27);label(g,170,31,gap+' m',21)
+ text(T('Span exactly ','跨越 ')+gap+T(' m using exactly ',' 米，剛好用 ')+limit+T(' beams.',' 條橫樑。'))
+ result(dist+' / '+gap+' m · '+parts.length+' / '+limit+T(' beams',' 條'))
+ let row=line();for(let k of [1,2,3,4])btn(row,'+'+k+' m',()=>change(()=>o.parts=parts.concat(k))).disabled=parts.length>=limit||dist>=gap
+ btn(area,T('Undo beam','撤回橫樑'),()=>change(()=>o.parts=parts.slice(0,-1))).disabled=!parts.length
+ pass=dist===gap&&parts.length===limit
+ tip=dist>gap?T('Too long. Replace a long beam with a shorter one.','太長了。把長橫樑換成短的。'):dist===gap?T('Split a beam into shorter ones.','把一條橫樑分成幾條短的。'):parts.length===limit?T('Replace a short beam with a longer one.','把短橫樑換成長的。'):T('Still needed · ','還差 ')+(gap-dist)+' m'
+ }else if(i===9||i===12){
+ const cube=i===12,N=cube?3:5,c=o.cells||Array(N*N).fill(0),a=sum(c),target=cube?3+2*y:[0,4,6,8,10,12,15][y],edge=[0,8,10,12,14,14,16][y]
+ let edges=0,seen=new Set()
+ function neighbours(j){return [j-N,j+N,j%N?j-1:-1,j%N<N-1?j+1:-1].filter(k=>c[k])}
+ function visit(j){if(j<0||seen.has(j))return;seen.add(j);neighbours(j).forEach(visit)}
+ visit(c.findIndex(Boolean))
+ if(cube){
+ let g=art(186),turn=o.turn||0
+ for(let j=0;j<9;j++){
+ let X=j%3,Z=Math.floor(j/3),x=170+(X-Z)*38,h=110+(X+Z)*15,u=X,v=Z
+ for(let a=0;a<turn;a++)[u,v]=[v,2-u]
+ let z=c[v*3+u]
+ for(let k=0;k<=z;k++){
+ let p=h-k*24
+ if(k){poly(g,[[x-37,p],[x,p+15],[x,p+39],[x-37,p+24]],'#409f98');poly(g,[[x+37,p],[x,p+15],[x,p+39],[x+37,p+24]],'#327b9e')}
+ poly(g,[[x-37,p],[x,p-15],[x+37,p],[x,p+15]],k?'#9be1ca':'#f5eac9')
+ }
+ }
+ text(T('Stack ','堆疊 ')+target+T(' cubes. Tallest tower: ',' 塊積木，最高的一疊有 ')+(y<3?2:3)+T(' cubes. Tap 3 again to clear.',' 塊。再按 3 可清空該疊。'))
+ }else{
+ text(T('Draw one connected floor of ','設計一個相連的地板，共 ')+target+T(' squares',' 格')+(y>=3?T(' with perimeter ','，周界為 ')+edge+' m':'')+T('. Each square is 1 m × 1 m.','。每格 1 米 × 1 米。'))
+ }
+ let box=line(area,'tiles');box.style.gridTemplateColumns='repeat('+N+',1fr)'
+ c.forEach((v,j)=>{
+ if(v)edges+=4-neighbours(j).length
+ let t=cube?String(v):v?'●':'＋'
+ btn(box,t,()=>change(()=>{c[j]=(v+1)%(cube?4:2);o.cells=c}),v?'active':'',T('Row ','行 ')+(1+Math.floor(j/N))+T(' column ',' 列 ')+(1+j%N)+' · '+t)
+ })
+ if(cube){
+ btn(area,T('↻ Rotate view','↻ 旋轉視角'),()=>change(()=>o.turn=(turnSafe(o)+1)%4))
+ result(a+' / '+target+T(' cubes',' 塊'))
+ pass=a===target&&Math.max(...c)===(y<3?2:3)
+ tip=a===target?T('Move a cube to change the tallest stack.','移動一塊，改變最高一疊的高度。'):T('Change the total by ','調整積木數量，相差 ')+Math.abs(target-a)
+ }else{
+ result(a+' m² · '+edges+' m')
+ pass=a===target&&a===seen.size&&(y<3||edges===edge)
+ tip=a!==target?T('Change the floor area by ','調整地板面積，相差 ')+Math.abs(target-a)+' m²':a!==seen.size?T('Join the rooms along an edge.','沿着格邊把房間連起來。'):T('Shared edges are inside. Try moving a corner square.','共用的邊在裏面。試移動角落的一格。')
+ }
+ }else if(i===10){
+ let route=o.route||[],dep=o.dep??480,times=y<3?[5,10,15,20]:[7,12,18,23],count=y<3?2:y<5?3:4,start=480+5*y,goal=start+sum(times.slice(0,count)),end=dep+sum(route.map(k=>times[k])),icons=['🌳','🏫','🌅','🏰']
+ let g=art(110),prev=[24,56]
+ label(g,24,35,'🚂',25)
+ for(let j=0;j<4;j++){let x=95+j*70,h=j%2?75:39
+ if(j<route.length){stroke(g,...prev,x,h,ink,5);stroke(g,...prev,x,h,gold,2);dot(g,x,h,6,green);label(g,x,h-12,icons[route[j]],25);label(g,x,h+22,'+'+times[route[j]],14);prev=[x,h]}
+ else dot(g,x,h,6,'#b4d2db')}
+ text(T('Choose ','選擇 ')+count+T(' different stops. Adjust departure to arrive at ',' 個不同車站。調整開車時間，準時到達 ')+clock(goal)+T('. Each stop adds the time shown.','。每站增加所示時間。'))
+ result(clock(dep)+' → '+clock(end))
+ let row=line()
+ for(let n of [-5,-1,1,5])btn(row,(n>0?'+':'')+n,()=>change(()=>o.dep=dep+n)).disabled=dep+n<420||dep+n>600
+ node('small',area,T('Departure adjustment in minutes','開車時間調整（分鐘）'))
+ row=line(area,'menu');icons.forEach((s,j)=>btn(row,s+' +'+times[j]+T(' min',' 分鐘'),()=>change(()=>o.route=route.concat(j))).disabled=route.includes(j)||route.length>=count)
+ btn(area,T('Undo stop','撤回車站'),()=>change(()=>o.route=route.slice(0,-1))).disabled=!route.length
+ pass=route.length===count&&end===goal
+ tip=route.length<count?T('Add another stop.','再選一站。'):T('Depart '+Math.abs(end-goal)+' minutes '+(end<goal?'later':'earlier'),'開車時間要'+(end<goal?'延後':'提前')+Math.abs(end-goal)+' 分鐘')
+ }else{
+ let rides=o.rides||[0,0,0],cost=[3,5,8],seats=[2,4,7],budget=8+5*y,goal=5+4*y,spent=sum(rides.map((n,j)=>n*cost[j])),capacity=sum(rides.map((n,j)=>n*seats[j])),icons=['🎠','🎡','🎢']
+ text(T('Build at least two types of rides. Budget ','建造至少兩種遊樂設施。預算 ')+budget+T(' coins. Make room for at least ',' 金幣，最少容納 ')+goal+T(' riders.',' 人。'))
+ let g=art(110),k=0
+ rect(g,0,0,340,110,'#ddf3ff');rect(g,0,80,340,30,'#b4d883')
+ rides.forEach((n,j)=>{for(let z=0;z<n;z++,k++)label(g,28+(k%8)*41,44+Math.floor(k/8)*48,icons[j],34)})
+ result('🪙 '+spent+'/'+budget+' · 👤 '+capacity+'/'+goal)
+ for(let j=0;j<3;j++)adjust(icons[j]+' 🪙'+cost[j]+' 👤'+seats[j]+' ×',rides[j],0,Math.min(12,15-sum(rides)+rides[j]),v=>{rides[j]=v;o.rides=rides})
+ pass=spent<=budget&&capacity>=goal&&rides.filter(Boolean).length>=2
+ tip=spent>budget?T('Over budget by ','超出預算 ')+(spent-budget):capacity<goal?T('Seats still needed · ','還欠座位 ')+(goal-capacity):T('Add another kind of ride.','多加一種遊樂設施。')
+ }
+ if(o.won)node('small',area,T('🏅 Challenge completed · keep experimenting','🏅 已完成挑戰，可自由嘗試'))
+ btn(area,T('Test design','測試設計'),()=>{
+ if(pass){o.won=true;notice=save()?T('✓ It works! Your design is saved.','✓ 成功！已儲存設計。'):T('✓ It works! Could not save.','✓ 成功！未能儲存。')}
+ else notice=tip
+ msg.textContent=notice;msg.scrollIntoView({block:'nearest'})
+ },'active test')
+}
+function turnSafe(o){return o.turn||0}
 })();
