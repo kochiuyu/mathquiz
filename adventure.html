@@ -4493,11 +4493,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-26a'))throw Error()
+ if(!await caches.has('mq-world-27a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-26a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-27a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -5103,6 +5103,7 @@ function routes23(){
  ['lab',0,'🧮',T('Maths lab','數學實驗室'),()=>open18(false),'tools fractions 工具 分數'],
  ['games',0,'🥕',T('Village games','村莊小遊戲'),fairMenu,'play 玩'],
  ['work',0,'🍕',T('Workshops','體驗坊'),handsHub,'pizza train 火車 薄餅'],
+ ['detective',1,'🔎',title27(),desk27,'mystery detective cases clues 偵探 破案 線索'],
  ['stories',1,'📚',T('Stories','故事館'),home13,'books 書'],
  ['rainbow',1,'🌈',T('Missing Rainbow','消失的彩虹'),hub11,'colours 七色'],
  ['worlds',1,'🌍',T('Six worlds','六個世界'),hub19,'offline explore 離線 探索'],
@@ -5157,7 +5158,7 @@ function guide23(group=-1){
   tabs.forEach((t,j)=>t.setAttribute('aria-pressed',String(!q&&j===group+1)))
   list.replaceChildren()
   const fav=pins.map(id=>routes.find(r=>r[0]===id)).filter(Boolean)
-  const defaults=['eggs','design','school','stories','worlds','coop','farm']
+  const defaults=['detective','eggs','design','school','stories','worlds','coop','farm']
   const rows=q?routes.filter(r=>[r[0],r[2],r[3],r[5],cats[r[1]]].join(' ').toLowerCase().includes(q)):group===-1?(fav.length?fav:defaults.map(id=>routes.find(r=>r[0]===id))):routes.filter(r=>r[1]===group)
   status.textContent=q?(rows.length?T('Places found','找到的地點')+' · '+rows.length:T('No matches. Try “pets”.','找不到。試試「寵物」。')):group===-1?(fav.length?T('Your favourites','我的最愛'):T('Try these or tap ☆ to save a place.','試試這些活動，或按 ☆ 收藏地點。')):T('Tap a place to go there.','按地點立即前往。')
   for(const r of rows){
@@ -5699,6 +5700,180 @@ function learn26(i){
  })
 }
 
+function title27(){return T('Maths Detective','數學小偵探')}
+function case27(k){
+ const titles=T(['The runaway kite','Midnight lanterns','The buried capsule'],['飛走的風箏','午夜燈籠','埋藏的時光囊'])
+ const story=T(['The wind carried our kite to a market stall. Which stall caught it?','One boat carries the lanterns for tonight’s parade. Which boat should we meet?','A class hid a time capsule in a garden. Which garden should we dig in?'],['大風吹走風箏，風箏落在市集。它掛在哪個攤檔？','有一艘船載着今晚巡遊用的燈籠。我們要迎接哪艘船？','同學在花園埋下時光囊。我們該在哪個花園挖掘？'])
+ const end=T(['The kite was caught on the awning. The stallholder helped us untangle it!','The captain lit the lanterns. Their reflections filled the harbour!','Inside was an old class photo. We added a drawing for the next class!'],['風箏掛在帳篷上。攤主幫我們解開了風箏線！','船長點亮了燈籠，海面映滿燈光！','裏面有一張舊班相。我們也放了一幅畫給下一班同學！'])
+ let icons=[['🍎','🍋','🍐'],['🚩','⭐','🔔'],['🌳','🌷','🍄']][k]
+ const nouns=T([['apples','lemons','pears'],['flags','stars','bells'],['trees','tulips','mushrooms']],[['蘋果','檸檬','梨'],['旗','星星','鈴鐺'],['樹','鬱金香','蘑菇']])[k]
+ return {title:['🪁','🏮','🗝️'][k]+' '+titles[k],intro:story[k],end:end[k],icons,nouns,place:T(['Stall','Boat','Garden'],['攤檔','小船','花園'])[k]}
+}
+function file27(k){return (book11().cases27??={})[k]??={round:0,found:[false,false,false],miss:{},closed:false}}
+function witness27(k,j){let p=k*3+j;return p===buddy?9:p}
+function clue27(k,j,r,example=false){
+ const c=case27(k),s=k*7+j*3+r*5+year,op=(k+j)%3
+ const n=example?2:3+s%7,b=example?2:3+s%4,m=example?2:[2,4,5][s%3]
+ let item=zh?c.nouns[j]+'貼紙':c.nouns[j].slice(0,-1)+' stickers',phrase,h,method,ans=n
+ function set(en,cn,hint,tip,calc){phrase=T(en,cn);h=T(hint,tip);method=calc}
+ switch((year-1)*3+op){
+ case 0:set('I saw '+(n-1)+' '+(n===2?item.slice(0,-1):item)+', then one more.','我看見 '+(n-1)+' 張'+item+'，再看見一張。','Count on one.','向上數一個。',(n-1)+' + 1 = '+n);break
+ case 1:set('There were '+(n+2)+' '+item+'. Two fell off.','原有 '+(n+2)+' 張'+item+'，掉了兩張。','Count back two.','倒數兩個。',(n+2)+' − 2 = '+n);break
+ case 2:set('I counted '+(n-1)+' '+(n===2?item.slice(0,-1):item)+' on the left and 1 on the right.','我數到左邊有 '+(n-1)+' 張'+item+'，右邊有一張。','Add the two sides.','把兩邊相加。',(n-1)+' + 1 = '+n);break
+ case 3:set('There were '+(20+n)+' '+item+'. I took 20 away.','原有 '+(20+n)+' 張'+item+'，我取走了 20 張。','Take away two tens.','減去兩個十。',(20+n)+' − 20 = '+n);break
+ case 4:ans=n*b;set('I saw '+b+' rows of '+item+', '+n+' in each row.','我看見 '+b+' 行'+item+'，每行 '+n+' 張。','Add equal groups.','把相同數量的各組相加。',Array(b).fill(n).join(' + ')+' = '+ans);break
+ case 5:set('I counted '+(n+15)+' decorations. 15 were ribbons. The rest were '+item+'.','我數到 '+(n+15)+' 件裝飾，其中 15 件是絲帶，其餘是'+item+'。','Subtract the ribbons.','減去絲帶數目。',(n+15)+' − 15 = '+n);break
+ case 6:set('I shared '+(n*b)+' '+item+' equally among '+b+' signs. This is one of them.','我把 '+(n*b)+' 張'+item+' 平均貼在 '+b+' 個招牌上，這是其中一個。','Divide by the number of sites.','除以地點數目。',n*b+' ÷ '+b+' = '+n);break
+ case 7:ans=n*b-m;set('I put out '+b+' groups of '+n+' '+item+', then removed '+m+'.','我放好 '+b+' 組'+item+'，每組 '+n+' 張，再取走 '+m+' 張。','Multiply first, then subtract.','先乘，後減。',b+' × '+n+' − '+m+' = '+ans);break
+ case 8:set('I brought '+(n+b*m)+' '+item+' and gave '+m+' to each of '+b+' friends. I stuck the rest here.','我帶來 '+(n+b*m)+' 張'+item+'，分給 '+b+' 位朋友，每人 '+m+' 張，餘下的貼在這裏。','Subtract everything given away.','先求共送出多少，再減去。',(n+b*m)+' − '+b+' × '+m+' = '+n);break
+ case 9:set('I used 1/'+b+' of my '+n*b+' '+item+' here.','我把 '+n*b+' 張'+item+' 的 1/'+b+' 放在這裏。','Divide by the denominator.','除以分母。',n*b+' ÷ '+b+' = '+n);break
+ case 10:ans=n*2;set('I placed 2/'+(b+1)+' of my '+n*(b+1)+' '+item+' here.','我把 '+n*(b+1)+' 張'+item+' 的 2/'+(b+1)+' 放在這裏。','Find one part, then double it.','先求一份，再乘以二。',n*(b+1)+' ÷ '+(b+1)+' × 2 = '+ans);break
+ case 11:ans=n*(b-1);set('I started with '+n*b+' '+item+' here. I removed 1/'+b+' of them.','這裏原有 '+n*b+' 張'+item+'，我取走了其中的 1/'+b+'。','Find the number removed, then subtract.','先求取走的數目，再相減。',n*b+' − '+n*b+' ÷ '+b+' = '+ans);break
+ case 12:set('I kept 25% of '+n*4+' '+item+' here.','我在這裏留下 '+n*4+' 張'+item+' 的 25%。','25% is one quarter.','25% 就是四分之一。',n*4+' ÷ 4 = '+n);break
+ case 13:ans=3*n;set('There were '+n*5+' '+item+'. I took away 40%.','原有 '+n*5+' 張'+item+'，我拿走了 40%。','Find the percentage left.','先求餘下的百分率。',n*5+' × 60% = '+ans);break
+ case 14:set('I made '+m+' equal groups of '+item+'. Each group had '+n+'. I kept only '+100/m+'% here.','我把'+item+'分成 '+m+' 組，每組 '+n+' 張。這裏只留下 '+100/m+'%。','Find the total, then the part kept.','先求總數，再求留下的部分。',m+' × '+n+' ÷ '+m+' = '+n);break
+ case 15:ans=b*n;set('The ratio of '+item+' to ribbons was '+b+' : 2. I counted '+2*n+' ribbons.','這裏的'+item+'與絲帶的數量比為 '+b+' : 2，絲帶有 '+2*n+' 條。','Find the size of one part.','先求一份。',2*n+' ÷ 2 × '+b+' = '+ans);break
+ case 16:ans=5*n;set('I counted '+6*n+' '+item+' after a 20% increase. I then restored the original number.','增加 20% 後有 '+6*n+' 張'+item+'，後來我把數量還原。','The larger number represents 120%.','較大的數量代表 120%。',6*n+' ÷ 1.2 = '+ans);break
+ case 17:ans=n*3;set('The ratio of '+item+' to ribbons was 3 : '+b+'. Together there were '+n*(b+3)+'.','這裏的'+item+'與絲帶的數量比是 3 : '+b+'，合共 '+n*(b+3)+' 件。','Divide by the sum of the ratio parts.','先除以總份數。',n*(b+3)+' ÷ '+(b+3)+' × 3 = '+ans)
+ }
+ return {ans,phrase,h,method,question:T('How many '+item+' are here now?','現在這裏有多少張'+item+'？')}
+}
+
+function scene27(k,person,win=false){
+ const canvas=art(panel,344,124,()=>{
+ rect(0,0,344,124,16,grad(0,124,['#8fdbf4','#33285d','#78d1d6'][k],['#fff5ca','#db92ca','#fff2a1'][k]))
+ oval(280,26,17,17,'#ffeb95')
+ if(k===1)for(let x=21;x<330;x+=37)star(x,9+x%26,3,'#fffdd5')
+ oval(65,114,120,58,'#619c83');oval(274,110,107,59,'#77b47e')
+ rect(0,85,344,39,[0,0,16,16],k===1?'#508bbc':'#b4dc86')
+ if(!k){
+ rect(106,38,132,62,4,'#faca84','#553849',2)
+ rect(118,49,108,32,2,'#754756')
+ for(let i=0;i<10;i++)rect(102+i*14,28,14,23,[3,3,7,7],i%2?'#fff6d5':'#eb684d')
+ rect(99,77,146,10,4,'#be6444')
+ }else if(k===1){
+ path('M81 71H262L238 100H105Z','#bb654a','#4e364c',3)
+ rect(112,39,120,31,4,'#724a4b');rect(102,34,140,7,2,'#f9c86d')
+ for(let j=0;j<5;j++)line(112+j*24,106+j%2*5,133+j*24,106+j%2*5,'#ffe9b7',2)
+ }else{
+ for(let x of [105,235]){rect(x,45,10,54,4,'#815536');oval(x+4,42,26,28,'#268364');oval(x,34,20,19,'#64bf6c')}
+ rect(124,44,95,44,4,'#915d44','#553345',2)
+ for(let x of [95,117,220,248])emoji11(x,106,19,'🌼')
+ }
+ rect(115,48,114,28,6,'#fff2ce')
+ case27(k).icons.forEach((ic,i)=>emoji11(137+i*35,70,19,ic))
+ at(49,114,.94,()=>bear(1,0,0,1,win,person))
+ if(win)at(294,114,.91,()=>bear(7,0,0,1,true,buddy))
+ else{line(293,75,317,100,'#574663',9);oval(280,63,21,21,'#efffffaa','#254b64',5);emoji11(280,71,21,'❔')}
+ if(win)emoji11(170,39,34,['🪁','🏮','📜'][k])
+ })
+ canvas.style='display:block;width:100%;height:auto;border-radius:15px'
+ return canvas
+}
+function options27(k,r){
+ let real=[0,1,2].map(j=>clue27(k,j,r).ans),winner=(year+3*k+r)%4
+ return Array.from({length:4},(_,i)=>real.map((x,j)=>i===winner||j!==(i-winner+3)%4?x:x+((i+j+r)%2?1:-1)))
+}
+function desk27(){
+ head11('🔎 '+title27()+' · '+grade())
+ let total=0
+ for(let k=0;k<3;k++){
+ let f=file27(k),c=case27(k),wins=f.round+Number(f.closed)
+ if(wins)total++
+ let a=button('',()=>board27(k));a.className='pick13'
+ el('span',a,c.title.split(' ')[0])
+ let copy=el('div',a);el('strong',copy,c.title.slice(c.title.indexOf(' ')+1))
+ let note=f.closed?T('Solved!','破案了！'):T('Clues','線索')+' '+f.found.filter(Boolean).length+'/3'
+ el('small',copy,note+(wins?' · 🏅 × '+wins:''));el('b',a,'›')
+ }
+ el('div',panel,(total===3?T('🏆 Master detective','🏆 神探'):T('Cases solved','已破案件'))+' · '+total+'/3').className='line22'
+ button('🧭 '+T('Guide','指南'),()=>guide23(1))
+}
+function board27(k,praise=''){
+ const f=file27(k),c=case27(k),count=f.found.filter(Boolean).length
+ head11(c.title+' · '+grade())
+ scene27(k,witness27(k,0),f.closed)
+ if(f.closed){
+ el('strong',panel,(praise?praise+' ':'')+'🏅 '+c.place+' '+f.place).className='clue22'
+ el('p',panel,c.end)
+ }else{
+ el('p',panel,c.intro)
+ el('div',panel,T('Ask about the stickers on its sign.','向村民打聽招牌上的貼紙。')+' · '+count+'/3').className='line22'
+ }
+ if(count===3&&!f.closed)button('🔍 '+T('Compare signs','比對招牌'),()=>deduce27(k)).className='go'
+ for(let j=0;j<3;j++){
+ let a=button('',()=>ask27(k,j));a.className='pick13'
+ let who=witness27(k,j)
+ art(a,56,55,()=>at(28,52,.55,()=>bear(0,0,0,1,false,who))).style='width:16%;height:auto'
+ el('strong',a,nameOf(who)+' · '+c.icons[j]+' '+(f.found[j]?clue27(k,j,f.round).ans+' ✓':T('Ask','訪問')))
+ el('b',a,'›')
+ }
+ if(f.closed)el('div',panel,T('Only sign ','只有招牌 ')+f.place+T(' matches all three counts.',' 的三個數量全部吻合。')).className='line22'
+ if(f.closed)button(T('Play again with new clues','換新線索再玩'),()=>{
+ if(!f.closed)return
+ f.round++;f.closed=false;f.found.fill(false);f.miss={};delete f.place
+ board27(k);save20()
+ }).className='go'
+ button('← '+title27(),desk27)
+}
+function ask27(k,j){
+ const f=file27(k),c=case27(k),who=witness27(k,j),p=clue27(k,j,f.round)
+ head11('💬 '+nameOf(who)+' · '+grade())
+ const pic=scene27(k,who)
+ el('strong',panel,c.icons[j]+' '+T('Stickers on the sign','招牌上的貼紙')).className='line22'
+ let memory=T([['I saw the kite land.','I helped paint that stall.','I saw its tail on the sign.'],['I helped load the lanterns.','I decorated the boat.','I waved to the captain.'],['I drew the garden map.','I planted flowers by the capsule.','I helped bury the box.']],[['我看見風箏落下來。','我幫忙粉飾過那個攤檔。','我見到風箏尾掛在招牌上。'],['我幫忙把燈籠搬上船。','我裝飾過那艘船。','我向船長揮過手。'],['我畫了花園地圖。','我在時光囊旁邊種了花。','我有份把盒子埋起來。']])[k][j]
+ let prompt=el('p',panel,memory+' '+p.phrase+' '+p.question);prompt.className='prompt'
+ if(f.found[j]){
+ el('div',panel,'✓ '+p.method).className='clue22'
+ button(T('← Notebook','← 筆記簿'),()=>board27(k)).className='go';return
+ }
+ panel.classList.add('learn-question');panel.dataset.questionId=['case',year,k,j,f.round].join('-')
+ let form=el('form');form.className='answer24'
+ let input=el('input',form);input.inputMode='numeric';input.autocomplete='off';input.maxLength=4;input.ariaLabel=p.question
+ let check=button(T('Check','核對'),null,form);check.type='submit';check.className='go'
+ let status=el('div');status.setAttribute('role','status')
+ let help=el('details');el('summary',help,T('💡 Similar example','💡 同類例子'))
+ const ex=clue27(k,j,f.round,true)
+ el('p',help,ex.phrase);el('div',help,ex.h);el('strong',help,ex.method)
+ let back=button(T('← Notebook','← 筆記簿'),()=>board27(k))
+ form.onsubmit=e=>{
+ e.preventDefault()
+ if(f.found[j]||!form.isConnected)return
+ let value=input.value.normalize('NFKC').trim()
+ if(!/^\d+$/.test(value)){status.textContent=T('Enter a whole number.','請輸入整數。');input.focus();return}
+ if(+value!==p.ans){status.textContent=cheer(0,pic)+' '+p.h;f.miss[j]=true;input.focus();input.select();save20();return}
+ f.found[j]=true;form.remove();help.remove()
+ status.textContent=cheer(f.miss[j]?2:1,pic)+' '+p.method
+ el('div',status,'📓 '+c.icons[j]+' '+p.ans+' · '+T('Clue recorded','已記下線索')).className='clue22'
+ back.className='go';back.focus({preventScroll:true});save20()
+ }
+}
+function deduce27(k){
+ const f=file27(k),c=case27(k)
+ if(f.closed||!f.found.every(Boolean))return board27(k)
+ head11('🔍 '+c.title)
+ let values=f.found.map((_,j)=>clue27(k,j,f.round).ans)
+ function sign(arr){return arr.map((v,j)=>c.icons[j]+' '+v).join('　')}
+ el('p',panel,T('Which sign matches all three clues?','哪個招牌符合全部三條線索？'))
+ let note=el('strong',panel,'📓 '+sign(values));note.className='clue22'
+ let msg=el('div');msg.setAttribute('role','status')
+ options27(k,f.round).forEach((arr,i)=>{
+ let letter='ABCD'[i],a=button(c.place+' '+letter+'  ·  '+sign(arr),()=>{
+ if(f.closed||!a.isConnected)return
+ let bad=arr.findIndex((v,j)=>v!==values[j])
+ if(bad>=0){
+ f.miss.end=true
+ msg.textContent=cheer(0,note)+' '+c.icons[bad]+' '+T('This sign shows '+arr[bad]+'. Your note says '+values[bad]+'.','招牌上有 '+arr[bad]+' 個，筆記寫着 '+values[bad]+' 個。')
+ save20();return
+ }
+ f.closed=true;f.place=letter
+ board27(k,cheer(f.miss.end?2:1,note));save20()
+ })
+ a.className='quick13';a.dataset.place=letter
+ })
+ button(T('← Notebook','← 筆記簿'),()=>board27(k))
+}
+
 let fast=false,lastNear=-2;ui()
 $('#year').onchange=e=>{e.target.blur();stop();year=+e.target.value;celebrate=0;loadRound();ui()}
 $('#quick').onclick=()=>{if(goal<0)return play();if(goal>=0){hideHint();Object.assign(P,{x:places[goal].x,y:places[goal].y,d:0});paint();openCard(goal)}}
@@ -5776,7 +5951,7 @@ let last=performance.now()
 function sheet(){g=$('#poses').getContext('2d');g.lineCap=g.lineJoin="round";g.clearRect(0,0,640,310);for(let i=0;i<8;i++){let x=80+(i%4)*160,y=125+Math.floor(i/4)*154;at(x,y,0.94,()=>bear(i,clock*9,quiet?0:1,clock));g.fillStyle=pine;g.textAlign='center';g.font='bold 23px system-ui';g.fillText(['↓','↘','→','↗','↑','↖','←','↙'][i],x,y+30)}g=view}
 function frame(t){let dt=Math.min(.24,(t-last)/1000);last=t;if(activeJob){requestAnimationFrame(frame);return}if(!dlg.open){clock+=dt;if(!trail12)stroll(dt);celebrate=Math.max(0,celebrate-dt);for(let left=dt;left>0;left-=.025)move(Math.min(.025,left));followPet(dt);paint()}else if(active===-4){studioDraw(t/1000)}else if(active===-1){clock+=dt;sheet()}requestAnimationFrame(frame)}
 paint();requestAnimationFrame(frame)
-if(params.has('eggs')&&!params.has('island'))eggs26();else if(params.has('design')&&!params.has('island'))overview25();else if(params.has('school')&&!params.has('island'))campus24();else if(params.has('shop')&&!params.has('island'))shops24();else if(params.has('guide')&&!params.has('island'))guide23();else if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
+if(params.has('detective')&&!params.has('island'))desk27();else if(params.has('eggs')&&!params.has('island'))eggs26();else if(params.has('design')&&!params.has('island'))overview25();else if(params.has('school')&&!params.has('island'))campus24();else if(params.has('shop')&&!params.has('island'))shops24();else if(params.has('guide')&&!params.has('island'))guide23();else if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
 if(params.has('compare')){
  if(!params.has('learner'))buddy=0;ui();compare()
  let btn=el('button',document.body,'512');btn.style.cssText='position:fixed;right:12px;top:133px';btn.onclick=compare
