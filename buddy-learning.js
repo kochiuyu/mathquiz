@@ -278,7 +278,39 @@
 
   let currentArt = '';
   let pendingMotion;
+// Only anonymous practice counts, never answer text. Shared across buddies.
+function rainbowLog(root){
+ const params=new URLSearchParams(location.search),y=Number(location.pathname.match(/p([2-6])-learn\.html$/)?.[1]||1)
+ const key='mq.rainbow.'+(params.has('learnTest')||params.has('badgeTest')?'test.':'')+y
+ const read=()=>{try{return JSON.parse(localStorage.getItem(key))||{}}catch{return {}}}
+ const update=fn=>{try{let d=read();fn(d);localStorage.setItem(key,JSON.stringify(d))}catch{}}
+ let away=Date.now(),last=away,seconds=0
+ for(let ev of ['pointerdown','keydown','scroll','input'])window.addEventListener(ev,()=>away=Date.now(),true)
+ function tick(){
+ const now=Date.now(),elapsed=Math.min(5,(now-last)/1000);last=now
+ if(document.hidden||now-away>60000||!new URLSearchParams(location.search).get('lesson'))return
+ seconds+=elapsed
+ if(seconds>=5)flush()
+ }
+ function flush(){if(seconds>0){update(d=>d.seconds=(d.seconds||0)+seconds);seconds=0}}
+ if(/\/(p[2-6]-)?learn\.html$/.test(location.pathname)){
+ setInterval(tick,2000);window.addEventListener('pagehide',flush);document.addEventListener('visibilitychange',flush)
+ }
+ return (out,ok,id)=>{
+ if(!out||typeof ok!=='boolean'||String(id).startsWith('bonus-'))return
+ const p=new URLSearchParams(location.search),lesson=p.get('lesson'),stage=p.get('level')||p.get('stage')
+ if(!lesson||!stage||!/^[\w-]{1,80}$/.test(lesson)||!['easy','normal','difficult','together','practice'].includes(stage))return
+ const ref=lesson+':'+stage+':'+String(id||out.id||'set').slice(0,100)
+ update(d=>{
+ const rec=(d.items??={})[ref]??={lesson,stage,first:ok,tries:0}
+ rec.tries++;rec.done=ok;rec.when=Date.now();if(!ok)rec.missed=true
+ })
+ }
+}
+const recordRainbow=rainbowLog(window)
+
   function react(output, correct, key = output && reactionKey(output)) {
+    try{recordRainbow(output,correct,key)}catch{}
     if (!output || !currentArt || document.body.hasAttribute('data-buddy-quiet')) return;
     document.querySelectorAll('.buddy-response').forEach(old => old.remove());
     const face = make('span', 'buddy-reaction');
