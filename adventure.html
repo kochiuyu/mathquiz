@@ -323,6 +323,18 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world.rain11 .grid button canvas{height:auto;pointer-events:none}
 @media(orientation:landscape) and (max-height:500px){#world.rain11.learn-question>canvas{max-height:22vh}#world.rain11.learn-question p{margin:4px 0}footer{bottom:max(6px,env(safe-area-inset-bottom))}}
 #world .line22,#world .clue22{display:block;padding:7px;border-radius:12px;background:#d5efe3;color:#184b48;margin:5px 0}#world .clue22{background:#ffe79f}
+#world.rain11 .hero23{border:2px solid #71ac9c;color:#18483f;box-shadow:0 3px #80bca8;width:100%}
+#world .hero23 small{display:block;color:#21565b;font-size:14px}
+#world.rain11 .filter23{grid-template-columns:repeat(3,minmax(0,1fr));gap:2px 6px;margin:6px 0}
+#world.rain11 .filter23 button{font-size:14px;padding:5px 1px;line-height:1.2;min-height:46px}
+#world.rain11 input.find23{width:100%;box-sizing:border-box;font:16px system-ui;text-align:left;margin:5px 0;padding:10px 14px}
+#world .place23{display:grid;grid-template-columns:minmax(0,1fr) 48px;gap:7px}
+#world.rain11 .place23 button{min-height:46px}
+#world.rain11 .place23 button:first-child{text-align:left;padding-left:12px;font-size:16px}
+#world.rain11 .place23 button[data-pin]{font-size:23px;color:#704006;background:#fff5de;border-color:#d2b574}
+#world.rain11 .place23 button[aria-pressed=true]{background:#ffdf7e}
+#world .return23{width:auto;min-height:44px;display:block}
+#world .find23+[role=status]{font-size:14px;padding:4px 0}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -756,7 +768,7 @@ function link(file,extra={}){
  return base+file+'?'+q
 }
 function syncURL(){if(location.protocol==='file:')return;params.set('year',year);params.set('lang',zh?'zh':'en');if(location.search==="?"+params)return;try{history.replaceState(null,'','?'+params)}catch{}}
-function ui(){syncURL();if(trail12)return refresh12();$('#rain11').textContent='📚 '+T('Stories','故事')
+function ui(){syncURL();if(trail12)return refresh12();$('#rain11').textContent='🧭 '+T('Guide','指南')
  $('#missions').textContent='✦ '+grade()+T(' missions','任務')+' · '+yearTotals[year-1]+'/'+jobs[year-1].length
  
  $('#town').textContent='🏡 '+T('Village','村莊')+' · '+state.total
@@ -1036,13 +1048,12 @@ function goTrip(i){
 
 
 
-function gamesButton(){quick13();button('🌈 '+T('Missing Rainbow','消失的彩虹')+' · '+book11().step+'/7',hub11).className='start11';button('🍕 🚂 🏗️ '+T('Workshops','體驗坊'),handsHub).className='go';button('🗺️ '+T('Expeditions','探險')+' · '+trips6.filter((_,i)=>trailRecord(i)?.won).length+'/6',tripHub).className='bonus';button('🐾 '+T('Friends & pets','朋友與寵物')+' · '+petBook.filter((_,i)=>bond(i)).length+'/10',pets).className='bonus';button('🥕 🐟 🍊  '+T('Village games','村莊小遊戲'),fairMenu).className='bonus'}
 function village(){syncVillage();
  page(T('My village','我的村莊'));family21()
  button('👥 '+T('Profiles','學生檔案')+' · '+MQPupil.name,()=>location.assign(MQPupil.url+'&from=village')).className='quick13'
  art(panel,320,116,()=>{land();at(68,111,.74,()=>{tree(1);oak(oakLevel())});at(146,109,.85,()=>bear(0,0,0,1));for(let i=0;i<5;i++)plant(191+i*27,103,i)})
  el('p',panel,nameOf(buddy)+' · 🍯 '+state.total+' '+T('solved','題已完成')+'\n🌳 '+homeNote()+'\n'+milestone()).style.whiteSpace='pre-line'
- button('✦ '+grade()+T(' missions','任務')+' · ★ '+starCount,board).className='go';gamesButton();let box=grid();for(let [title,cost,fn] of spots())button(title,fn,box,cost)
+ button('✦ '+grade()+T(' missions','任務')+' · ★ '+starCount,board).className='go';short23();let box=grid();for(let [title,cost,fn] of spots())button(title,fn,box,cost)
  
  button(goal<0?T('New trail','新一輪挑戰'):T('Next puzzle →','下一題 →'),play).className='go'
  el('small',panel,T('Solve a puzzle to earn a jar. All buddies in this profile share one village.','每答對一題可得一罐蜂蜜。此學生檔案的伙伴共用村莊。'))
@@ -1809,7 +1820,7 @@ function yearTrack(){
  let bar=el('progress');bar.value=done;bar.max=total||1;bar.setAttribute('aria-label',label.textContent)
 }
 function board(){
- syncVillage();page(T('Village missions','村莊任務'));yearTrack();gamesButton()
+ syncVillage();page(T('Village missions','村莊任務'));yearTrack();short23()
  if(!jobs[year-1].length||!closet?.available){el('p',panel,T('Mission records are unavailable. You can still play the trail.','暫時未能讀取任務紀錄，仍可玩蜂蜜小徑。'));back();return}
  const hint=el('p',panel,T('Pick a friend. Travel is instant. Switch years on the map.','選一位伙伴，立即到達。可在地圖轉換年級。'));hint.className='mini'
  let box=grid();box.classList.add('hosts')
@@ -2344,7 +2355,7 @@ window.addEventListener('storage',e=>{
  if(e.key===closet?.key){syncVillage();if(activeJob)watchMission();else ui()}
 })
 window.addEventListener('pageshow',()=>{syncVillage();ui()})
-$('#missions').onclick=board;$('#rain11').onclick=home13
+$('#missions').onclick=board;$('#rain11').onclick=()=>guide23()
 
 
 syncVillage()
@@ -2410,7 +2421,7 @@ function head11(title){
 function hub11(){
  syncVillage();let b=book11(),s=b.step
  head11('🌈 '+T('The Missing Rainbow','消失的彩虹')+' · '+grade())
- quick13();scene11(Math.min(s,6),s)
+ short23();scene11(Math.min(s,6),s)
  el('p',panel,s===7?T('All seven lights are back! Cross the bridge to six lands.','七道彩光都回來了！過橋探索六個新地方。'):sites11[s][4+Number(zh)].replace(nameOf(sites11[s][3]),nameOf(host11(s))))
  button(s===7?T('Cross Rainbow Bridge →','走過彩虹橋 →'):(s+1)+'/7 · '+title11(s)+' →',()=>s===7?atlas11():play11(s,'story')).className='go'
  button('🏝️ '+T('Explore Treasure Island','探索寶藏島'),()=>enter12(0)).className='sea12'
@@ -3486,22 +3497,6 @@ function open18(build){
  const b=book11()
  MathQuizLab.open({zh,year,build,model:b.studio18??={},save:()=>{save();return saved}})
 }
-function quick13(){worldButton19()
- button('🤝 '+T('Play together','合作挑戰'),team22).className='go'
- button('💌 '+T('Friends & festivals','好友與節日'),()=>social20()).className='go'
- let lab18=grid()
- button('🧮 '+T('Maths lab','數學實驗室'),()=>open18(false),lab18).className='quick13'
- button('🏗️ '+T('Engineering','工程設計室'),()=>open18(true),lab18).className='quick13'
- button('🔨 '+T('Build together','一起建村')+' · '+sites17.filter((s,i)=>progress17(i).stage===3).length+'/6',overview17).className='go'
- let duo=grid()
- button('💛 '+T('Buddy time','伙伴時光'),()=>activity15(),duo).className='quick13'
- button('♫ '+T('Scenery','村莊景色'),nature9,duo).className='quick13'
- button('🌱 '+T('Farm & market','農場與市集'),()=>show14()).className='quick13'
- const box=grid()
- button('🌤️ '+T('Today','今天的冒險'),today13,box).className='quick13'
- button('📚 '+T('Stories','故事館'),home13,box).className='quick13'
-}
-
 function picture13(s,a,c=Math.min(a.chapter,pages13[s].length-1)){
  let row=pages13[s][c],pal=saga13[s],p=c<a.chapter?3:a.part,id=a.choices[c],friend=row[0]===buddy?(buddy+1)%10:row[0]
  const canvas=art(panel,340,138,()=>{
@@ -4471,11 +4466,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-22b'))throw Error()
+ if(!await caches.has('mq-world-23a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-22b').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-23a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -5071,6 +5066,89 @@ function draw22(k,r,parent=panel){
  return canvas
 }
 
+function routes23(){
+ return [
+ ['today',0,'🌤️',T('Today','今天的冒險'),today13,'daily 每日'],
+ ['missions',0,'🎒',T('Missions','任務'),board,'school lessons 學校 課堂'],
+ ['lab',0,'🧮',T('Maths lab','數學實驗室'),()=>open18(false),'tools fractions 工具 分數'],
+ ['games',0,'🥕',T('Village games','村莊小遊戲'),fairMenu,'play 玩'],
+ ['work',0,'🍕',T('Workshops','體驗坊'),handsHub,'pizza train 火車 薄餅'],
+ ['stories',1,'📚',T('Stories','故事館'),home13,'books 書'],
+ ['rainbow',1,'🌈',T('Missing Rainbow','消失的彩虹'),hub11,'colours 七色'],
+ ['worlds',1,'🌍',T('Six worlds','六個世界'),hub19,'offline explore 離線 探索'],
+ ['trips',1,'🗺️',T('Expeditions','探險'),tripHub,'travel 旅行'],
+ ['build',2,'🔨',T('Build together','一起建村'),overview17,'village 建設'],
+ ['engine',2,'🏗️',T('Engineering','工程設計室'),()=>open18(true),'design 建造'],
+ ['farm',2,'🌱',T('Farm & market','農場與市集'),()=>show14(),'bakery garden 麵包 種植'],
+ ['coop',3,'🤝',T('Play together','合作挑戰'),team22,'two players team 雙人 隊伍'],
+ ['fest',3,'💌',T('Friends & festivals','好友與節日'),()=>social20(),'party 派對'],
+ ['buddy',3,'💛',T('Buddy time','伙伴時光'),()=>activity15(),'play 玩'],
+ ['pets',3,'🐾',T('Friends & pets','朋友與寵物'),pets,'adopt 領養'],
+ ['nature',4,'♫',T('Scenery','村莊景色'),nature9,'sound music 音樂 聲音'],
+ ...spots().slice(0,5).map(([title,cost,go],i)=>[['play','home','garden','wear','forest'][i],i===0?3:i===4?1:4,title.split(' ')[0],title.slice(title.indexOf(' ')+1),go,['friends 朋友','room 家','flowers 花','outfits clothes costumes 服裝 衣服','secret 秘密'][i],cost])
+ ]
+}
+function short23(){
+ let box=grid()
+ button('🧭 '+T('Guide','指南'),()=>guide23(),box).className='quick13 short23'
+ button('🌤️ '+T('Today','今天的冒險'),today13,box).className='quick13'
+}
+function guide23(group=-1){
+ syncVillage()
+ head11('🧭 '+T('Village guide','村莊指南')+' · '+grade())
+ const book=book11(),routes=routes23(),pins=book.pins23??=[]
+ const cats=T(['Learn','Explore','Make','Friends','Home'],['學習','探索','創作','朋友','家園'])
+ const day=picks13(),i=day.ids.find(n=>!day.done.includes(n))
+ const intro=el('div')
+ const hero=button('',()=>i===undefined?today13():play11(i,'daily',-1,{title:games11()[i],back:()=>guide23(),daily:day,next:()=>guide23()}),intro)
+ hero.className='welcome13 hero23'
+ art(hero,82,90,()=>at(41,84,.85,()=>bear(0,0,0,1,i===undefined)))
+ const words=el('div',hero)
+ el('small',words,T('Today','今天')+'  '+day.done.length+'/3  '+(i===undefined?'✓':T(' · One puzzle',' · 挑戰一題')))
+ el('strong',words,(i===undefined?T('All done! Visit today','完成了！回顧今天'):games11()[i])+' ›')
+
+ const filters=grid();filters.classList.add('filter23')
+ const search=el('input');search.type='search';search.className='find23';search.placeholder=T('Find a place','搜尋地點');search.ariaLabel=search.placeholder
+ const status=el('div');status.setAttribute('role','status')
+ const list=el('div')
+ const tabs=[T('My picks','我的最愛'),...cats].map((t,j)=>button(['⭐','🎒','🌍','🔨','🐾','🏡'][j]+' '+t,()=>{group=j-1;search.value='';render()},filters))
+ function jump(r){
+  if((r[6]||0)>state.total)return
+  r[4]()
+  if(panel.hidden||!dlg.open||panel.contains(search)||panel.classList.contains('learn-question'))return
+  if(['missions','rainbow'].includes(r[0])){panel.querySelector('.short23').onclick=()=>guide23(group);return}
+  let b=button('‹ '+T('Guide','指南'),()=>guide23(group))
+  b.className='return23 quick13';panel.prepend(b)
+ }
+ function render(focus){
+  const q=search.value.trim().toLowerCase()
+  intro.hidden=!!q||group!==-1
+  tabs.forEach((t,j)=>t.setAttribute('aria-pressed',String(!q&&j===group+1)))
+  list.replaceChildren()
+  const fav=pins.map(id=>routes.find(r=>r[0]===id)).filter(Boolean)
+  const defaults=['stories','worlds','coop','farm']
+  const rows=q?routes.filter(r=>[r[0],r[2],r[3],r[5],cats[r[1]]].join(' ').toLowerCase().includes(q)):group===-1?(fav.length?fav:defaults.map(id=>routes.find(r=>r[0]===id))):routes.filter(r=>r[1]===group)
+  status.textContent=q?(rows.length?T('Places found','找到的地點')+' · '+rows.length:T('No matches. Try “pets”.','找不到。試試「寵物」。')):group===-1?(fav.length?T('Your favourites','我的最愛'):T('Try these or tap ☆ to save a place.','試試這些活動，或按 ☆ 收藏地點。')):T('Tap a place to go there.','按地點立即前往。')
+  for(const r of rows){
+   const [id,,icon,name,,,cost]=r,on=pins.includes(id)
+   const row=el('div',list);row.className='place23'
+   const a=button(icon+' '+name+' ›',()=>jump(r),row,cost||0)
+   a.className='quick13'
+   const star=button(on?'★':'☆',()=>{
+    if(on)pins.splice(pins.indexOf(id),1);else pins.push(id)
+    save();render(id)
+    status.textContent=!saved?T('Could not save. Keep this page open.','未能儲存。請保持此頁開啟。'):name+' · '+(on?T('Removed from favourites','已取消收藏'):T('Saved to favourites','已收藏'))
+   },row,0,on)
+   star.dataset.pin=id;star.ariaLabel=T('Favourite','收藏')+' '+name
+  }
+  if(focus)(list.querySelector('[data-pin="'+focus+'"]')||tabs[group+1]).focus({preventScroll:true})
+ }
+ search.oninput=()=>render()
+ render()
+ back()
+}
+
+
 let fast=false,lastNear=-2;ui()
 $('#year').onchange=e=>{e.target.blur();stop();year=+e.target.value;celebrate=0;loadRound();ui()}
 $('#quick').onclick=()=>{if(goal<0)return play();if(goal>=0){hideHint();Object.assign(P,{x:places[goal].x,y:places[goal].y,d:0});paint();openCard(goal)}}
@@ -5148,7 +5226,7 @@ let last=performance.now()
 function sheet(){g=$('#poses').getContext('2d');g.lineCap=g.lineJoin="round";g.clearRect(0,0,640,310);for(let i=0;i<8;i++){let x=80+(i%4)*160,y=125+Math.floor(i/4)*154;at(x,y,0.94,()=>bear(i,clock*9,quiet?0:1,clock));g.fillStyle=pine;g.textAlign='center';g.font='bold 23px system-ui';g.fillText(['↓','↘','→','↗','↑','↖','←','↙'][i],x,y+30)}g=view}
 function frame(t){let dt=Math.min(.24,(t-last)/1000);last=t;if(activeJob){requestAnimationFrame(frame);return}if(!dlg.open){clock+=dt;if(!trail12)stroll(dt);celebrate=Math.max(0,celebrate-dt);for(let left=dt;left>0;left-=.025)move(Math.min(.025,left));followPet(dt);paint()}else if(active===-4){studioDraw(t/1000)}else if(active===-1){clock+=dt;sheet()}requestAnimationFrame(frame)}
 paint();requestAnimationFrame(frame)
-if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
+if(params.has('guide')&&!params.has('island'))guide23();else if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
 if(params.has('compare')){
  if(!params.has('learner'))buddy=0;ui();compare()
  let btn=el('button',document.body,'512');btn.style.cssText='position:fixed;right:12px;top:133px';btn.onclick=compare
