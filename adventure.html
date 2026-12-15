@@ -335,6 +335,11 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world.rain11 .place23 button[aria-pressed=true]{background:#ffdf7e}
 #world .return23{width:auto;min-height:44px;display:block}
 #world .find23+[role=status]{font-size:14px;padding:4px 0}
+#world.rain11 .tray24{padding:9px;background:#fff3cf;border:3px solid #c89456;border-radius:15px;line-height:1.6}#world .answer24{display:flex;justify-content:center;align-items:center;gap:7px;margin:6px 0}
+#world.rain11 .answer24 input{min-width:0;flex:1;max-width:140px}
+#world.rain11 .answer24 button{width:auto;min-width:32%}
+#world .diploma24{padding:14px;margin:8px auto;border:5px double #be8c32;color:#184746;background:#fff5d1;line-height:1.65;border-radius:12px}
+#world .diploma24 strong{font-size:22px}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -4466,11 +4471,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-23a'))throw Error()
+ if(!await caches.has('mq-world-24a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-23a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-24a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -5068,6 +5073,8 @@ function draw22(k,r,parent=panel){
 
 function routes23(){
  return [
+ ['school',0,'🎒',T('Adventure School','冒險學校'),campus24,'class graduate school 畢業 上課'],
+ ['shop',2,'🏪',T('My businesses','我的店舖'),()=>shops24(),'bakery café restaurant hotel shop business 麵包店 咖啡店 餐廳 酒店 經營'],
  ['today',0,'🌤️',T('Today','今天的冒險'),today13,'daily 每日'],
  ['missions',0,'🎒',T('Missions','任務'),board,'school lessons 學校 課堂'],
  ['lab',0,'🧮',T('Maths lab','數學實驗室'),()=>open18(false),'tools fractions 工具 分數'],
@@ -5126,7 +5133,7 @@ function guide23(group=-1){
   tabs.forEach((t,j)=>t.setAttribute('aria-pressed',String(!q&&j===group+1)))
   list.replaceChildren()
   const fav=pins.map(id=>routes.find(r=>r[0]===id)).filter(Boolean)
-  const defaults=['stories','worlds','coop','farm']
+  const defaults=['school','stories','worlds','coop','farm']
   const rows=q?routes.filter(r=>[r[0],r[2],r[3],r[5],cats[r[1]]].join(' ').toLowerCase().includes(q)):group===-1?(fav.length?fav:defaults.map(id=>routes.find(r=>r[0]===id))):routes.filter(r=>r[1]===group)
   status.textContent=q?(rows.length?T('Places found','找到的地點')+' · '+rows.length:T('No matches. Try “pets”.','找不到。試試「寵物」。')):group===-1?(fav.length?T('Your favourites','我的最愛'):T('Try these or tap ☆ to save a place.','試試這些活動，或按 ☆ 收藏地點。')):T('Tap a place to go there.','按地點立即前往。')
   for(const r of rows){
@@ -5148,6 +5155,211 @@ function guide23(group=-1){
  back()
 }
 
+
+function topics24(){
+ return T([['Counting','Join two groups','How many left?'],['Total price','Change','Equal prices'],['Pack equally','Share fairly','Find the rest'],['One part','Several parts','What remains?'],['Discount','Sale price','Profit'],['Budget','Ratio','Percentage profit']],[['數一數','合起來','還有多少？'],['總價','找續','相同單價'],['每盒一樣多','平均分配','餘下多少？'],['一份','幾份','餘下部分'],['折扣金額','折後價','盈利'],['預算','比','盈利百分率']])[year-1]
+}
+function task24(j,n,item){
+ const a=2+n%5,b=2+(n*3+1)%4,c=2+n%7,u=10*(n%8+2),p=[10,20,25,50][n%4],d=2+n%4,f=1+n%(d-1)
+ let q,h,ans,method
+ function set(en,cn,value,hint,tip,steps){q=T(en,cn);ans=value;h=T(hint,tip);method=steps}
+ const row=x=>Array(x).fill(item).join(' ')
+ const money=x=>'$'+x
+ const scale=u*2,discount=scale*p/100
+ const part=d*c
+ switch((year-1)*3+j){
+ case 0:set('How many '+item+' are on this tray?','盤上有多少個 '+item+'？',a+2,'Touch each one as you count.','一邊數，一邊指着每個圖案。',a+' + 2 = '+(a+2));q+='\n'+row(a)+'\n'+row(2);break
+ case 1:set('There are '+a+' '+item+'. Add '+b+' more. How many now?','有 '+a+' 個 '+item+'，再加 '+b+' 個。現在共有多少個？',a+b,'Start at '+a+' and count on.','由 '+a+' 開始向上數。',a+' + '+b+' = '+(a+b));break
+ case 2:set('There are '+(a+b)+' '+item+'. Sell '+b+'. How many are left?','有 '+(a+b)+' 個 '+item+'，賣出 '+b+' 個。還剩多少個？',a,'Count back from the starting number.','由原來的數目倒數。',(a+b)+' − '+b+' = '+a);break
+ case 3:set('One '+item+' costs $'+(a+8)+'. A drink costs $'+c+'. How much altogether?','一個 '+item+' 售 $'+(a+8)+'，一杯飲品售 $'+c+'。共多少元？',a+8+c,'Add the two prices.','把兩個價錢相加。','$'+(a+8)+' + $'+c+' = $'+(a+8+c));break
+ case 4:set('A '+item+' costs $'+(a+c)+'. I pay $20. How much change?','一個 '+item+' 售 $'+(a+c)+'。我付 $20，應找回多少元？',20-a-c,'Count up from the price to $20.','由售價向上數到 $20。','$20 − $'+(a+c)+' = $'+(20-a-c));break
+ case 5:set('Each '+item+' costs $'+a+'. How much for '+b+'?','每個 '+item+' 售 $'+a+'。買 '+b+' 個要多少元？',a*b,'Add the same price '+b+' times.','把相同的價錢加 '+b+' 次。',Array(b).fill('$'+a).join(' + ')+' = $'+a*b);break
+ case 6:set('Pack '+a+' boxes with '+c+' '+item+' in each. How many altogether?','每盒有 '+c+' 個 '+item+'，共 '+a+' 盒。共有多少個？',a*c,'Multiply the number of boxes by the number in each.','盒數乘以每盒的數量。',a+' × '+c+' = '+a*c);break
+ case 7:set('Share '+a*c+' '+item+' equally among '+a+' customers. How many each?','把 '+a*c+' 個 '+item+' 平均分給 '+a+' 位客人。每人有多少個？',c,'Divide the total by the number of people.','總數除以人數。',a*c+' ÷ '+a+' = '+c);break
+ case 8:set('We have '+(a*c+b)+' '+item+'. Fill '+a+' boxes with '+c+' each. How many are left?','有 '+(a*c+b)+' 個 '+item+'。裝滿 '+a+' 盒，每盒 '+c+' 個。還剩多少個？',b,'Find the number packed first.','先算出裝盒的總數。',a+' × '+c+' = '+a*c+' → '+(a*c+b)+' − '+a*c+' = '+b);break
+ case 9:case 10:case 11:{
+ let k=j===0?1:j===1?2: f,den=j===1?d+1:d,total=den*c,left=j===2
+ set('To make '+item+', use '+k+'/'+den+' of '+total+' cups of flour. How many cups are '+(left?'left':'used')+'?','製作 '+item+' 用去 '+total+' 杯麵粉的 '+k+'/'+den+'。'+(left?'餘下':'用去')+'多少杯麵粉？',left?total-k*c:k*c,'Divide by '+den+' to get one part.'+(left?' Subtract the amount used.':''),'先除以 '+den+' 求一份。'+(left?'再從總量減去用量。':''),total+' ÷ '+den+' = '+c+' → '+c+' × '+k+' = '+c*k+(left?' → '+total+' − '+c*k+' = '+(total-c*k):''));break}
+ case 12:case 13:set('A box of '+item+' costs $'+scale+' before a '+p+'% discount. '+(j?'What do I pay?':'How much do I save?'),'一盒 '+item+' 原價 $'+scale+'，減價 '+p+'%。'+(j?'現付多少元？':'節省多少元？'),j?scale-discount:discount,'Find '+p+' out of every 100.'+(j?' Take that off the price.':''),'先求原價的 '+p+'%。'+(j?'再從原價減去折扣金額。':''),'$'+scale+' × '+p+'% = $'+discount+(j?' → $'+scale+' − $'+discount+' = $'+(scale-discount):''));break
+ case 14:set('A tray of '+item+' costs $'+u+' to make. Sell it for $'+(u+a*c)+'. How much profit?','一盤 '+item+' 的成本是 $'+u+'，售價是 $'+(u+a*c)+'。賺多少元？',a*c,'Subtract cost from selling price.','售價減成本。','$'+(u+a*c)+' − $'+u+' = $'+a*c);break
+ case 15:set('Budget $'+(scale+100)+'. Buy '+b+' packs of '+item+' at $'+(a+9)+' each and pay $'+c+' delivery. How much is left?','預算 $'+(scale+100)+'。買 '+b+' 包 '+item+'，每包 $'+(a+9)+'，另付運費 $'+c+'。餘下多少元？',scale+100-b*(a+9)-c,'Include delivery once.','運費只計一次。',(scale+100)+' − '+b+' × '+(a+9)+' − '+c+' = '+(scale+100-b*(a+9)-c));break
+ case 16:set('The ratio of '+item+' to drinks is '+a+' : '+(a+1)+'. There are '+(2*a+1)*c+' items in total. How many '+item+'?','一批 '+item+' 和飲品的數量比是 '+a+' : '+(a+1)+'，共 '+(2*a+1)*c+' 件。'+item+' 有多少件？',a*c,'Find one part by dividing by the sum of both ratio numbers.','把總數除以比的兩項之和，求出一份。',(2*a+1)*c+' ÷ '+(2*a+1)+' = '+c+' → '+c+' × '+a+' = '+a*c);break
+ case 17:set('Cost of a tray of '+item+' is $'+scale+'. Selling price is $'+(scale+discount)+'. Profit as a percentage of cost?','一盤 '+item+' 成本 $'+scale+'，售價 $'+(scale+discount)+'。盈利佔成本百分之幾？',p,'Divide profit by cost, then multiply by 100%.','盈利除以成本，再乘以 100%。','('+ (scale+discount)+' − '+scale+') ÷ '+scale+' × 100% = '+p+'%')
+ }
+ return {q,h,ans,method,unit:year===6&&j===2?'%':year===2||year===5||year===6&&!j?'$':''}
+}
+
+function career24(){return book11().career24??={lessons:[],shops:[[],[],[],[]],miss:{},round:[0,0,0,0]}}
+function names24(){return T(['Bakery','Café','Restaurant','Hotel breakfast'],['麵包店','咖啡店','餐廳','酒店早餐部'])}
+const stock24=[['🥖','🧁','🥐'],['🍪','🥞','🧇'],['🍕','🥟','🥧'],['🥯','🍞','🥨']]
+function scene24(k,j=-1,win=false){
+ const school=k<0,shop=career24().decor?.[k]||[],theme=shop.includes(1)?'#207874':['#218176','#db6048','#428eb0','#ab466c','#7157ad'][k+1],ink='#493c49'
+ let pic=art(panel,344,128,()=>{
+ rect(0,0,344,128,16,grad(0,128,'#a0e1f0','#ffefb6'))
+ oval(294,27,16,16,'#ffe375')
+ for(let x of [25,285]){oval(x,41,37,8,'#fff9');oval(x+9,35,14,9,'#fff9')}
+ rect(0,95,344,33,[0,0,16,16],'#91cca1')
+ for(let x of [25,315]){rect(x,63,7,41,3,'#ae7652');oval(x+4,63,23,25,'#4fa77c');oval(x,51,16,18,'#87c76b')}
+ if(school){
+ rect(82,13,180,92,7,'#ffce84',ink,3);rect(89,20,166,77,5,'#165b50')
+ g.save();g.fillStyle='#fffbe2';g.font='bold 24px system-ui';g.textAlign='center'
+ g.fillText(['1  2  3','+   −   ×','×   ÷','½   ⅓   ¼','10%   25%','2 : 3   %'][year-1],172,56);g.restore()
+ rect(211,90,23,4,2,'white')
+ }else{
+ if(k===3){rect(111,2,122,77,7,'#fff1d1',ink,2);for(let x=121;x<227;x+=23)rect(x,8,13,16,2,'#77c7dc',ink,1)}
+ let top=k===3?28:11
+ rect(90,top+8,164,93,4,'#fff2cf',ink,2)
+ rect(101,top+24,142,58,3,'#74494c')
+ for(let x=0;x<10;x++)rect(82+x*18,top,18,29,[4,4,9,9],x%2?'#fff9dc':theme,ink,1)
+ rect(81,86,182,30,5,theme,ink,2);rect(75,80,194,9,4,'#efb665',ink,2)
+ if(shop.includes(0)){emoji11(29,43,24,"🎈");emoji11(314,43,24,"🎈")}
+ if(shop.includes(2))for(let x=94;x<=250;x+=26)star(x,top+12,7,"#ffdf53")
+ if(year!==1||j!==0)for(let i=0;i<3;i++)emoji11(126+i*46,78,i===j?32:22,stock24[k][i])
+ }
+ oval(54,115,37,6,'#34604340');oval(290,115,37,6,'#34604340')
+ at(54,116,.92,()=>bear(1,0,0,1,win,buddy))
+ at(290,116,.88,()=>bear(7,0,0,1,win,(buddy+1+(k+1)*2+Math.max(j,0))%10===buddy?(buddy+1)%10:(buddy+1+(k+1)*2+Math.max(j,0))%10))
+ const done=school?career24().lessons:career24().shops[k]
+ for(let i=0;i<3;i++)if(done.includes(i))star(146+i*26,school?79:102,9,'#ffdc56')
+ })
+ pic.style='width:100%;height:auto;border-radius:14px;display:block'
+ return pic
+}
+function open24(k){let b=career24();return k===0||b.round[k-1]>0||b.shops[k-1].length===3}
+function campus24(){
+ let b=career24(),grad=b.lessons.length===3
+ head11('🎒 '+T('Adventure School','冒險學校')+' · '+grade())
+ scene24(-1,-1,grad)
+ el('div',panel,grad?T('🎓 Graduate · All three classes passed!','🎓 畢業了！三課全部通過！'):T('Pass a class to open a bakery order. Finish all three to graduate.','每完成一課，就能接一張麵包店訂單。完成三課便可畢業。')).className='line22'
+ topics24().forEach((name,j)=>{
+ let done=b.lessons.includes(j)
+ button((done?'✓ ':j+1+' · ')+name+(done?T(' · Review',' · 溫習'):'')+' ›',()=>study24(j)).className=done?'quick13':'go'
+ })
+ button('🏪 '+T('My businesses','我的店舖')+' · '+b.shops.filter((s,k)=>s.length===3||b.round[k]).length+'/4',()=>shops24()).className='bonus'
+ if(grad)button('🎓 '+T('My certificate','我的畢業證書'),certificate24)
+ button('🧭 '+T('Guide','指南'),()=>guide23(0))
+}
+function certificate24(){
+ head11('🎓 '+T('School certificate','畢業證書'))
+ scene24(-1,-1,true)
+ let card=el('div');card.className='diploma24'
+ el('strong',card,grade()+' · '+nameOf(buddy))
+ el('p',card,T('Completed Adventure School','已完成冒險學校課程'))
+ for(let t of topics24())el('div',card,'✓ '+t)
+ button('🏪 '+T('Run a shop','經營店舖'),()=>shops24()).className='go'
+ button('← '+T('School','學校'),campus24)
+}
+function study24(j){
+ const b=career24(),t=task24(j,j,'🍰')
+ head11('📖 '+topics24()[j]+' · '+grade())
+ scene24(-1,j)
+ el('strong',panel,T('Watch how it works','先看看例子'))
+ el('p',panel,t.q).style.whiteSpace='pre-line'
+ el('div',panel,t.h).className='line22'
+ el('div',panel,t.method).className='clue22'
+ button(T('Your turn →','輪到你了 →'),()=>solve24(-1,j)).className='go'
+ button('← '+T('School','學校'),campus24)
+}
+function shops24(){
+ let b=career24()
+ head11('🏪 '+T('My businesses','我的店舖')+' · '+grade())
+ let latest=[3,2,1,0].find(open24)
+ scene24(latest)
+ let total=b.shops.reduce((sum,s,k)=>sum+s.length+3*b.round[k],0)
+ el('div',panel,T('Orders served','已完成訂單')+' · '+total+'   '+(b.shops[3].length===3||b.round[3]?T('🏆 All four open!','🏆 四店全開！'):T('Serve three orders to expand.','完成三張訂單即可擴充。'))).className='line22'
+ names24().forEach((name,k)=>{
+ let unlocked=open24(k),a=button((unlocked?stock24[k][0]:'🔒')+' '+name+' · '+(unlocked?b.shops[k].length+'/3':T('Finish ','完成')+names24()[k-1]),()=>counter24(k))
+ a.disabled=!unlocked;a.className='quick13'
+ })
+ button('🎒 '+T('Go to school','前往學校'),campus24).className='go'
+ button('🧭 '+T('Guide','指南'),()=>guide23(2))
+}
+function counter24(k){
+ if(!open24(k))return shops24()
+ let b=career24(),s=b.shops[k]
+ head11(stock24[k][0]+' '+names24()[k]+' · '+grade())
+ scene24(k,-1,s.length===3)
+ el('div',panel,T('Shift ','班次 ')+(1+b.round[k])+' · '+s.length+'/3 · '+T('Choose an order','選擇訂單')).className='line22'
+ topics24().forEach((name,j)=>{
+ let learned=b.lessons.includes(j),done=s.includes(j)
+ let a=button(stock24[k][j]+' '+name+(done?T(' · Served ✓',' · 已送出 ✓'):learned?' ›':T(' · Learn first',' · 先上課')),()=>learned?solve24(k,j):study24(j))
+ a.disabled=done;a.className=learned?'go':'quick13'
+ })
+ if(s.length===3){
+ if(k<3)button(T('Open ','前往')+names24()[k+1]+' →',()=>counter24(k+1)).className='go'
+ else el('p',panel,T('🏆 You run all four businesses!','🏆 你已成功經營四間店舖！'))
+ button(T('New shift · fresh orders','新班次 · 新訂單'),()=>{if(s.length!==3||s!==b.shops[k])return;b.round[k]++;b.shops[k]=[];counter24(k);save20()})
+ }
+ button('🎨 '+T('Decorate','布置店舖')+' · 🪙 '+fund24(),()=>decor24(k)).className='quick13'
+ button('← '+T('My businesses','我的店舖'),()=>shops24())
+}
+function solve24(k,j){
+ const b=career24(),school=k<0,round=school?0:b.round[k],key=k+':'+j
+ if(!school&&(!open24(k)||!b.lessons.includes(j)||b.shops[k].includes(j)))return counter24(k)
+ const n=school?j+1:2+j+k+round*3,item=school?'🍩':stock24[k][j],t=task24(j,n,item)
+ head11((school?'✏️ '+topics24()[j]:item+' '+names24()[k])+' · '+grade())
+ const pic=scene24(k,j)
+ panel.classList.add('learn-question');panel.dataset.questionId=['shop',year,k,j,round].join('-')
+ let prompt=el('p',panel,t.q);prompt.className='prompt'+(year===1&&j===0?' tray24':'');prompt.style.whiteSpace='pre-line'
+ let line=el('form');line.className='answer24'
+ if(t.unit==='$')el('strong',line,'$')
+ let input=el('input',line);input.type='text';input.inputMode='numeric';input.autocomplete='off';input.maxLength=5;input.ariaLabel=T('Your answer','你的答案')+' '+t.unit
+ if(t.unit==='%')el('strong',line,'%')
+ let check=button(T('Check','核對'),null,line);check.className='go';check.type='submit'
+ let msg=el('div');msg.setAttribute('role','status')
+ let help=el('details');el('summary',help,'💡 '+T('Show a similar example','看看相似例子'))
+ let model=task24(j,j,'🍰')
+ el('p',help,model.q).style.whiteSpace='pre-line';el('div',help,model.h);el('strong',help,model.method)
+ let exit=button('← '+(school?T('School','學校'):names24()[k]),()=>school?campus24():counter24(k))
+ let done=false
+ line.onsubmit=e=>{
+ e.preventDefault()
+ if(done||!line.isConnected)return
+ let value=input.value.normalize('NFKC').trim()
+ if(!/^\d+$/.test(value)){msg.textContent=T('Enter a whole number.','請輸入整數。');input.focus();return}
+ if(+value!==t.ans){
+ b.miss[key]=true;msg.textContent=cheer(0,pic)+' '+t.h;input.focus();input.select();save20();return
+ }
+ done=true
+ let praise=cheer(b.miss[key]?2:1,pic);delete b.miss[key]
+ let record=school?b.lessons:b.shops[k],fresh=!record.includes(j)
+ if(fresh)record.push(j)
+ line.remove();help.remove();exit.remove()
+ msg.textContent=praise+' '+t.method
+ const graduate=school&&fresh&&record.length===3
+ let note=school?(graduate?T('🎓 You graduated!','🎓 你畢業了！'):T('Class complete!','完成課堂！')):record.length<3?T('Order served!','訂單完成！'):k===3?T('🏆 All four businesses complete!','🏆 四間店舖全部完成！'):T('Now open · ','已開業 · ')+names24()[k+1]
+ el('strong',panel,note+(school?'':' · +2 🪙')).className='clue22'
+ const goShop=school&&!b.shops[0].includes(j)
+ let next=button(goShop?T('Serve this bakery order →','接麵包店訂單 →'):school?T('School','學校'):T('Back to the counter','返回櫃檯'),()=>goShop?solve24(0,j):school?campus24():counter24(k))
+ next.className='go'
+ if(graduate)button('🎓 '+T('My certificate','我的畢業證書'),certificate24)
+ if(!school)button('🎨 '+T('Spend shop coins','使用店舖金幣')+' · 🪙 '+fund24(),()=>decor24(k))
+ if(!school&&b.lessons.length<3)button(T('Next class →','下一課 →'),()=>study24([0,1,2].find(i=>!b.lessons.includes(i))))
+ save20();next.focus({preventScroll:true});next.scrollIntoView({block:'nearest'})
+ }
+}
+function fund24(){
+ let b=career24()
+ return b.shops.reduce((total,s,k)=>total+2*(s.length+3*b.round[k])-(b.decor?.[k]||[]).reduce((sum,i)=>sum+i+1,0),0)
+}
+function decor24(k,note=''){
+ if(!open24(k))return shops24()
+ let b=career24(),items=(b.decor??={})[k]??=[]
+ head11('🎨 '+names24()[k]+' · 🪙 '+fund24())
+ scene24(k)
+ el('div',panel,note||T('Each order earns 2 shop coins. Spend them in any shop. Your stars stay safe.','每張訂單可賺 2 枚店舖金幣，所有店舖通用。星星不會扣減。')).className='line22'
+ const labels=T(['🎈 Balloons','🟢 Jade awning','⭐ Star lights'],['🎈 氣球','🟢 翠綠帳篷','⭐ 星星燈'])
+ labels.forEach((label,i)=>{
+ let cost=i+1,have=items.includes(i),cash=fund24()
+ let a=button(label+(have?' ✓':' · '+cost+' 🪙'),()=>{
+ if(items.includes(i)||fund24()<cost)return
+ items.push(i)
+ decor24(k,'🪙 '+cash+' − '+cost+' = '+fund24()+' · '+label+' ✓');save20()
+ })
+ a.disabled=have||cash<cost;a.className='quick13'
+ })
+ button('← '+names24()[k],()=>counter24(k)).className='go'
+}
 
 let fast=false,lastNear=-2;ui()
 $('#year').onchange=e=>{e.target.blur();stop();year=+e.target.value;celebrate=0;loadRound();ui()}
@@ -5226,7 +5438,7 @@ let last=performance.now()
 function sheet(){g=$('#poses').getContext('2d');g.lineCap=g.lineJoin="round";g.clearRect(0,0,640,310);for(let i=0;i<8;i++){let x=80+(i%4)*160,y=125+Math.floor(i/4)*154;at(x,y,0.94,()=>bear(i,clock*9,quiet?0:1,clock));g.fillStyle=pine;g.textAlign='center';g.font='bold 23px system-ui';g.fillText(['↓','↘','→','↗','↑','↖','←','↙'][i],x,y+30)}g=view}
 function frame(t){let dt=Math.min(.24,(t-last)/1000);last=t;if(activeJob){requestAnimationFrame(frame);return}if(!dlg.open){clock+=dt;if(!trail12)stroll(dt);celebrate=Math.max(0,celebrate-dt);for(let left=dt;left>0;left-=.025)move(Math.min(.025,left));followPet(dt);paint()}else if(active===-4){studioDraw(t/1000)}else if(active===-1){clock+=dt;sheet()}requestAnimationFrame(frame)}
 paint();requestAnimationFrame(frame)
-if(params.has('guide')&&!params.has('island'))guide23();else if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
+if(params.has('school')&&!params.has('island'))campus24();else if(params.has('shop')&&!params.has('island'))shops24();else if(params.has('guide')&&!params.has('island'))guide23();else if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
 if(params.has('compare')){
  if(!params.has('learner'))buddy=0;ui();compare()
  let btn=el('button',document.body,'512');btn.style.cssText='position:fixed;right:12px;top:133px';btn.onclick=compare
