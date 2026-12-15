@@ -340,6 +340,20 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world.rain11 .answer24 button{width:auto;min-width:32%}
 #world .diploma24{padding:14px;margin:8px auto;border:5px double #be8c32;color:#184746;background:#fff5d1;line-height:1.65;border-radius:12px}
 #world .diploma24 strong{font-size:22px}
+#world .hint25{background:#e1f2ea;color:#16484a;font-weight:700;font-size:15px;line-height:1.28;padding:7px;border-radius:10px}
+#world .tools25{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin:3px 0 7px}
+#world.rain11 .tools25 button{white-space:pre-line;line-height:1.25;font-size:14px;padding:4px 0;background:#fff9eb;color:#174743;border:2px solid #b8d7c7;box-shadow:0 2px #b8d7c7}
+#world.rain11 .tools25 button[aria-pressed=true]{background:#ffdd81;border-color:#ad621c;color:#492309}
+#world .land25{display:grid;grid-template-columns:repeat(5,1fr);width:100%;max-width:315px;margin:0 auto 6px;overflow:hidden;border-radius:12px;outline:2px solid #579782}
+#world.rain11 .land25 button{display:grid;place-items:center;position:relative;width:100%;aspect-ratio:1;min-width:0;min-height:0;box-shadow:none;padding:0;margin:0;background:#e2efc9;border-radius:0;border:1px solid #fff9;font-size:clamp(20px,6vw,29px);touch-action:manipulation}
+#world.rain11 .land25 button:nth-child(even){background:#d0eab6}
+#world.rain11 .land25 button[data-kind="1"]{background:#ffda9e}
+#world.rain11 .land25 button[data-kind="3"]{background:#86d3a2}
+#world .land25 button[data-kind="2"]:before{content:"";position:absolute;inset:27%;background:#536775;border-radius:40%}
+#world .land25 button[data-kind="2"]:after{content:"";position:absolute;inset:46%;background:#fff1ab;border-radius:100%}
+#world .seg25{position:absolute;top:30%;height:40%;left:50%;width:54%;background:#536775;transform-origin:left center;pointer-events:none}
+#world .land25 button:focus-visible{outline:4px solid #175bb6;outline-offset:-4px}
+@media(max-height:690px){#world .land25{max-width:235px}#world.rain11 .tools25 button{font-size:13px}}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -4471,11 +4485,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-24a'))throw Error()
+ if(!await caches.has('mq-world-25a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-24a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-25a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -5074,6 +5088,7 @@ function draw22(k,r,parent=panel){
 function routes23(){
  return [
  ['school',0,'🎒',T('Adventure School','冒險學校'),campus24,'class graduate school 畢業 上課'],
+ ['design',2,'🏗️',label25(),()=>overview25(),'town park house road creative design 公園 房屋 道路 設計'],
  ['shop',2,'🏪',T('My businesses','我的店舖'),()=>shops24(),'bakery café restaurant hotel shop business 麵包店 咖啡店 餐廳 酒店 經營'],
  ['today',0,'🌤️',T('Today','今天的冒險'),today13,'daily 每日'],
  ['missions',0,'🎒',T('Missions','任務'),board,'school lessons 學校 課堂'],
@@ -5133,7 +5148,7 @@ function guide23(group=-1){
   tabs.forEach((t,j)=>t.setAttribute('aria-pressed',String(!q&&j===group+1)))
   list.replaceChildren()
   const fav=pins.map(id=>routes.find(r=>r[0]===id)).filter(Boolean)
-  const defaults=['school','stories','worlds','coop','farm']
+  const defaults=['design','school','stories','worlds','coop','farm']
   const rows=q?routes.filter(r=>[r[0],r[2],r[3],r[5],cats[r[1]]].join(' ').toLowerCase().includes(q)):group===-1?(fav.length?fav:defaults.map(id=>routes.find(r=>r[0]===id))):routes.filter(r=>r[1]===group)
   status.textContent=q?(rows.length?T('Places found','找到的地點')+' · '+rows.length:T('No matches. Try “pets”.','找不到。試試「寵物」。')):group===-1?(fav.length?T('Your favourites','我的最愛'):T('Try these or tap ☆ to save a place.','試試這些活動，或按 ☆ 收藏地點。')):T('Tap a place to go there.','按地點立即前往。')
   for(const r of rows){
@@ -5361,6 +5376,166 @@ function decor24(k,note=''){
  button('← '+names24()[k],()=>counter24(k)).className='go'
 }
 
+function design25(){return book11().design25??={maps:['0'.repeat(25),'0'.repeat(25)],roof:[0,1],award:false}}
+function near25(i){return [i-5,i+5,i%5?i-1:-1,i%5<4?i+1:-1].filter(n=>n>=0&&n<25)}
+function goals25(map){
+ const counts=[0,0,0,0],cells=[[],[],[],[]]
+ Array.from(map,(v,i)=>{counts[v]++;cells[v].push(i)})
+ const groups=(v)=>{let seen=new Set(),todo=cells[v].slice(0,1)
+ while(todo.length){let i=todo.pop();if(seen.has(i))continue;seen.add(i);todo.push(...near25(i).filter(n=>+map[n]===v))}
+ return seen.size===counts[v]}
+ let xs=cells[1].map(n=>n%5),ys=cells[1].map(n=>Math.floor(n/5))
+ let w=counts[1]?Math.max(...xs)-Math.min(...xs)+1:0,h=counts[1]?Math.max(...ys)-Math.min(...ys)+1:0
+ let road=cells[2],touch=v=>road.some(i=>near25(i).some(n=>+map[n]===v))
+ let simple=road.every(i=>near25(i).filter(n=>map[n]==='2').length<=2)&&road.some(i=>near25(i).filter(n=>map[n]==='2').length===1)
+ let a=[2,3,4,6,6,8][year-1],b=[3,4,5,5,5,5][year-1],c=[3,4,5,6,8,10][year-1]
+ let goals=T([
+ ['Put 2 houses next to each other.','Put 3 houses in a straight line.','Make a square block of houses with 8 outer edges.','Make a rectangular block of 6 houses.','Make a rectangle of houses with perimeter 10 m. Each tile is 1 m wide.','Cover 32% of the 25 tiles with a rectangle of houses.'][year-1],
+ ['Use 3 road tiles.','Build 4 metres of road. Each tile adds 1 m.','Make a 10 m road. Each tile adds 2 m.','Make a 10 m road. Each tile adds 2 m.','Make a 5 m road. Each tile adds 100 cm.','Spend exactly $60 on a road at $12 per tile.'][year-1],
+ ['Join 3 park tiles.','Join 4 park tiles.','Make a park of 5 squares.','Make a park of 24 m². Each tile covers 4 m².','Make a park twice the size of a 4-tile yard.','Cover 40% of the 25 tiles with a park.'][year-1]],
+ [['把兩間屋沿邊相連。','把三間屋排成一直線。','用房屋拼成正方形，外圍共 8 條方格邊。','用 6 間屋拼成長方形。','房屋排成周界 10 米的長方形。每格邊長 1 米。','把房屋排成長方形，佔 25 格的 32%。'][year-1],
+ ['鋪 3 格道路。','鋪 4 米道路，每格長 1 米。','鋪 10 米道路，每格長 2 米。','鋪 10 米道路，每格長 2 米。','鋪 5 米道路，每格長 100 厘米。','道路每格 $12，剛好用完 $60。'][year-1],
+ ['把 3 格公園連起來。','把 4 格公園連起來。','建一個佔 5 格的公園。','公園面積 24 平方米，每格佔 4 平方米。','公園佔地是 4 格的兩倍。','公園佔 25 格的 40%。'][year-1]])
+ let house=(year!==3||w===h)&&w*h===counts[1]&&(year===5?2*(w+h)===10:counts[1]===a)
+ let roadOK=counts[2]===b&&groups(2)&&simple,parkOK=counts[3]===c&&groups(3)
+ const ok=[house,roadOK,parkOK,touch(1)&&touch(3)&&roadOK]
+ const tips=T([
+ ['Two houses must share a side.','Make one row or one column.','8 ÷ 4 gives the length of each side. Fill the square.','Try two equal rows. Fill every gap.','Length + width = 5. Count the edges outside, then fill the rectangle.','25 × 32 ÷ 100 gives the number of houses. Try two rows.'][year-1],
+ ['Count three tiles in a line.','Count one metre for each tile.','Divide 10 by 2.','Divide 10 by 2.','100 cm is one metre.','Divide the budget by 12.'][year-1],
+ ['Count three trees.','Try a square with two rows.','Count five trees.','Divide 24 by 4.','Double 4.','Find 10% of 25, then multiply by 4.'][year-1]],
+ [['兩間屋要共用一條邊。','排成一行或一列。','用 8 除以 4 求邊長，再填滿正方形。','試試排成兩行，每行一樣多，不留空格。','長加闊等於 5。數外圍的邊，再填滿長方形。','用 25 × 32 ÷ 100 求房屋數目，試試排成兩行。'][year-1],
+ ['在同一行數三格。','每鋪一格就多一米。','用 10 除以 2。','用 10 除以 2。','100 厘米等於 1 米。','把預算除以 12。'][year-1],
+ ['數三棵樹。','試試兩行的正方形。','數五棵樹。','用 24 除以 4。','把 4 加倍。','先求 25 的 10%，再乘以 4。'][year-1]])
+ goals[1]+=T(' One path, no forks or loops.','鋪成一條路，不可分岔或繞圈。')
+ goals[2]+=T(' Join along edges.','沿邊相連。')
+ if(counts[2]===b&&!roadOK)tips[1]=T('Join road tiles side to side in one path. No forks or loops.','道路要沿邊連成一條路，不可分岔或繞圈。')
+ if(year>=3&&year!==5&&counts[1]===a&&!house)tips[0]=T('Fill a solid rectangle with no gaps.'+(year===3?' Make its sides equal.':''),'把房屋排成完整的長方形，不要留空格。'+(year===3?'各邊要等長。':''))
+ if(counts[3]===c&&!parkOK)tips[2]=T('Join all the trees along edges. Corners alone do not count.','把所有樹木沿邊相連，只碰角並不算。')
+ goals.push(T('The road must touch both the houses and the park.','道路須連接房屋和公園。'))
+ tips.push(T('Try a road across the middle, houses above and trees below.','試試中間鋪路，上方建屋，下方種樹。'))
+ return {ok,counts,goals,tips,w,h}
+}
+function town25(map,roof){
+ const canvas=art(panel,350,240,()=>{
+ rect(0,0,350,240,18,grad(0,240,'#91d9ed','#effafd'))
+ oval(297,36,21,21,'#ffdf82')
+ for(let x of [45,242,310]){oval(x,54,27,6,'#fff9');oval(x+4,48,13,10,'#fff9')}
+ oval(175,151,158,81,'#67aeb9')
+ function poly(points,colour,edge){path('M'+points.join(' L')+'Z',colour,edge,1)}
+ for(let layer=0;layer<2;layer++)for(let t=0;t<=8;t++)for(let r=0;r<5;r++){
+ let c=t-r;if(c<0||c>=5)continue
+ let i=5*r+c,v=+map[i]
+ g.save();g.translate(175+32*(c-r),51+16*t)
+ if(!layer){
+ poly([[0,16],[32,0],[32,12],[0,28],[-32,12],[-32,0]],'#b68251','#835538')
+ poly([[0,-16],[32,0],[0,16],[-32,0]],v===3?'#65b77a':v===1?'#efd39a':t%2?'#abe28c':'#bde994','#89c374')
+ if(v===2){
+ oval(0,0,13,7,'#526777')
+ for(let n of near25(i))if(map[n]==='2'){
+ let x=(n%5-c)*16-(Math.floor(n/5)-r)*16,y=(n%5-c)*8+(Math.floor(n/5)-r)*8
+ poly([[0,-12],[x,y-12],[x,y+12],[0,12]],'#526777')
+ line(x*.24,y*.24,x*.69,y*.69,'#fff1b3',2)
+ }
+ }
+ }else if(v===1){
+ let red=['#dd6242','#478acf','#9b5db5'][roof],dark='#663c47'
+ poly([[-17,-16],[0,-8],[0,11],[-17,3]],'#ffebba',dark)
+ poly([[0,-8],[17,-16],[17,3],[0,11]],'#e7b677',dark)
+ poly([[-20,-15],[-7,-34],[8,-27],[0,-6]],red,dark)
+ poly([[0,-6],[8,-27],[20,-15]],'#ffd8a1',dark)
+ poly([[-7,-34],[8,-27],[20,-15],[5,-22]],red,dark)
+ poly([[-12,-6],[-6,-3],[-6,8],[-12,5]],'#82504c')
+ rect(6,-8,6,7,1,'#b7f1ff',dark,1)
+ }else if(v===3){
+ oval(1,4,15,6,'#386d5666');rect(-3,-22,6,28,2,'#815b41')
+ oval(0,-20,14,16,'#246c52');oval(-4,-24,11,13,'#34a966');oval(-6,-29,6,5,'#91db75')
+ for(let x of [12,-13])oval(x,2,2,2,i%2?'#ffda50':'#fff')
+ }else if(!v)for(let x of [-6,5])line(x,1,x+1,-2,'#7cbd64',2)
+ g.restore()
+ }
+ })
+ canvas.style='display:block;width:100%;height:auto'
+ canvas.removeAttribute('aria-hidden');canvas.setAttribute('role','img');canvas.ariaLabel=T('Neighbourhood from above','社區鳥瞰圖')
+ return canvas
+}
+function label25(){return T('Creative Building','創意建城')}
+function overview25(free=0){
+ const b=design25(),map=b.maps[free],stats=goals25(map)
+ head11('🏗️ '+label25()+' · '+grade())
+ let modes=grid()
+ ;[T('Challenge','建城任務'),T('Free build','自由創作')].forEach((t,i)=>button(t,()=>overview25(i),modes,0,i===free))
+ town25(map,b.roof[free])
+ el('div',panel,'🏠 '+stats.counts[1]+'   🛣️ '+stats.counts[2]+'   🌳 '+stats.counts[3]).className='line22'
+ button(T(map==='0'.repeat(25)?'Start building →':'Edit design →',map==='0'.repeat(25)?'開始建造 →':'修改設計 →'),()=>edit25(free)).className='go'
+ if(!free){
+ if(b.award)el('strong',panel,T('🏅 Village designer','🏅 社區設計師')).className='clue22'
+ if(stats.ok.every(Boolean))proof25(stats)
+ stats.goals.forEach((t,i)=>el('div',panel,(stats.ok[i]?'✅ ':'○ ')+t).style.textAlign='left')
+ }else el('p',panel,T('Make your own town here. Your challenge stays on a separate map.','在這裏自由建城。任務地圖會分開保存。'))
+ button('🎨 '+T('Change roof colour','轉換屋頂顏色'),()=>{b.roof[free]=(b.roof[free]+1)%3;overview25(free);save20()})
+ button('🧭 '+T('Guide','指南'),()=>guide23(2))
+}
+function edit25(free=0){
+ const b=design25(),history=((b.undo??=[[],[]])[free]),tools=T(['Erase','Houses','Road','Park'],['擦除','房屋','道路','公園']),icons=['✕','🏠','🛣️','🌳']
+ let tool=free?1:Math.min(3,Math.max(1,goals25(b.maps[free]).ok.indexOf(false)+1)),miss=false
+ head11((free?'🌱 '+T('Free build','自由創作'):'🏗️ '+label25())+' · '+grade())
+ const instruction=el('div');instruction.className='hint25'
+ const bar=el('div');bar.className='tools25'
+ let tabs=[1,2,3,0].map(v=>button('',()=>{tool=v;msg.textContent='';render()},bar))
+ const land=el('div');land.className='land25'
+ let squares=Array.from({length:25},(_,i)=>button('',()=>{
+ let m=b.maps[free]
+ if(+m[i]===tool)return
+ history.push(m);if(history.length>60)history.shift()
+ b.maps[free]=m.slice(0,i)+tool+m.slice(i+1)
+ msg.textContent='';render();persist()
+ },land))
+ let controls=grid(),undo=button('↶ '+T('Undo','復原'),()=>{if(history.length){b.maps[free]=history.pop();msg.textContent='';render();persist()}},controls)
+ let msg=el('div');msg.setAttribute('role','status')
+ function persist(){save();if(!saved)msg.textContent=T('Could not save. Keep this page open.','未能儲存，請保持此頁開啟。')}
+ function render(){
+ let map=b.maps[free],s=goals25(map)
+ undo.disabled=!history.length
+ let target=tool-1
+ instruction.textContent=tool===0?T('Tap a tile to clear it.','按一下要擦除的方格。'):free?T('Select a tool, then tap a square.','選擇工具，再按方格。'):s.ok.slice(0,3).every(Boolean)?(s.ok[3]?T('Ready! Tap Check.','完成了！按「核對」。'):s.goals[3]):(s.ok[target]?'✓ ':'')+s.goals[target]
+ for(let [j,a] of tabs.entries()){
+ let v=(j+1)%4
+ a.textContent=(v&&!free&&s.ok[v-1]?'✓':icons[v])+(v?' '+s.counts[v]:'')+'\n'+tools[v]
+ a.setAttribute('aria-pressed',v===tool)
+ }
+ squares.forEach((a,i)=>{
+ let v=+map[i]
+ a.textContent=v===2?'':v?icons[v]:''
+ a.dataset.kind=v
+ a.ariaLabel=String.fromCharCode(65+Math.floor(i/5))+(1+i%5)+' · '+(v?tools[v]:T('Empty','空地'))
+ if(v===2){
+ const edges=near25(i).filter(n=>map[n]==='2')
+ for(let n of edges){let part=el('span',a);part.className='seg25';part.style.transform='rotate('+({'-1':180,'1':0,'5':90,'-5':270}[n-i])+'deg)'}
+ }
+ })
+ }
+ if(!free)button(T('Check','核對'),()=>{
+ let s=goals25(b.maps[free]),i=s.ok.indexOf(false)
+ if(i<0){b.award=true;let praise=cheer(miss?2:1,land);overview25(0);let flag=el('strong',panel,praise+' 🏅 '+T('All four goals met!','四個目標全部完成！'));flag.className='clue22';panel.prepend(flag);save20();return}
+ miss=true;tool=i<3?i+1:2;render()
+ msg.textContent=cheer(0,tabs[i===3?1:i])+' '+s.tips[i];msg.scrollIntoView({block:'nearest'})
+ },controls).className='go'
+ button('🏘️ '+T('View my town','看看我的社區'),()=>overview25(free),free?controls:panel).className='quick13'
+ el('small',panel,T('Pick a tool, then tap squares. Join tiles along edges.','先選工具，再按方格。方格要沿邊相連。'))
+ render()
+}
+
+function proof25(s){
+ const [empty,h,r,p]=s.counts
+ const a=['1 + 1 = 2','1 + 1 + 1 = 3','4 × 2 = 8',s.w+' × '+s.h+' = 6','2 × ('+s.w+' + '+s.h+') = 10 m','8 ÷ 25 × 100% = 32%'][year-1]
+ const b=['1 + 1 + 1 = 3','4 × 1 m = 4 m','5 × 2 m = 10 m','5 × 2 m = 10 m','5 × 100 cm = 500 cm = 5 m','5 × $12 = $60'][year-1]
+ const c=['1 + 1 + 1 = 3','2 + 2 = 4','4 + 1 = 5','6 × 4 m² = 24 m²','2 × 4 = 8','10 ÷ 25 × 100% = 40%'][year-1]
+ const card=el('div');card.className='line22';card.style.textAlign='left'
+ el('strong',card,T('Maths in your design','設計中的數學'))
+ for(let text of ['🏠 '+a,'🛣️ '+b,'🌳 '+c])el('div',card,text)
+ el('small',card,T('Try another layout that meets the same goals.','試試用另一種布局達到相同目標。'))
+}
+
 let fast=false,lastNear=-2;ui()
 $('#year').onchange=e=>{e.target.blur();stop();year=+e.target.value;celebrate=0;loadRound();ui()}
 $('#quick').onclick=()=>{if(goal<0)return play();if(goal>=0){hideHint();Object.assign(P,{x:places[goal].x,y:places[goal].y,d:0});paint();openCard(goal)}}
@@ -5438,7 +5613,7 @@ let last=performance.now()
 function sheet(){g=$('#poses').getContext('2d');g.lineCap=g.lineJoin="round";g.clearRect(0,0,640,310);for(let i=0;i<8;i++){let x=80+(i%4)*160,y=125+Math.floor(i/4)*154;at(x,y,0.94,()=>bear(i,clock*9,quiet?0:1,clock));g.fillStyle=pine;g.textAlign='center';g.font='bold 23px system-ui';g.fillText(['↓','↘','→','↗','↑','↖','←','↙'][i],x,y+30)}g=view}
 function frame(t){let dt=Math.min(.24,(t-last)/1000);last=t;if(activeJob){requestAnimationFrame(frame);return}if(!dlg.open){clock+=dt;if(!trail12)stroll(dt);celebrate=Math.max(0,celebrate-dt);for(let left=dt;left>0;left-=.025)move(Math.min(.025,left));followPet(dt);paint()}else if(active===-4){studioDraw(t/1000)}else if(active===-1){clock+=dt;sheet()}requestAnimationFrame(frame)}
 paint();requestAnimationFrame(frame)
-if(params.has('school')&&!params.has('island'))campus24();else if(params.has('shop')&&!params.has('island'))shops24();else if(params.has('guide')&&!params.has('island'))guide23();else if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
+if(params.has('design')&&!params.has('island'))overview25();else if(params.has('school')&&!params.has('island'))campus24();else if(params.has('shop')&&!params.has('island'))shops24();else if(params.has('guide')&&!params.has('island'))guide23();else if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
 if(params.has('compare')){
  if(!params.has('learner'))buddy=0;ui();compare()
  let btn=el('button',document.body,'512');btn.style.cssText='position:fixed;right:12px;top:133px';btn.onclick=compare
