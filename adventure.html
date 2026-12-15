@@ -1,4 +1,67 @@
-<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Honey Trail · MathQuiz</title>
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Honey Trail · MathQuiz</title><script>(()=>{
+'use strict';
+const q=new URLSearchParams(location.search),test=q.has('learnTest')||q.has('badgeTest'),reg='mq.people.1'+(test?'.test':''),zh=q.get('lang')==='zh',T=(a,b)=>zh?b:a;
+let db,ss,data;
+try{db=window.localStorage;ss=window.sessionStorage;data=JSON.parse(db.getItem(reg)||'{}')}catch{data=null}
+const valid=id=>/^[a-f0-9]{24}$/.test(id),id=data?.active||'',person=data?.list?.find?.(p=>p.id===id),prefix=id?'mq.user.'+id+'.':'',name=id?person?.name:T('Original','原有紀錄');
+const url='profiles.html?lang='+(zh?'zh':'en')+(test?'&learnTest=1&buddyTest=1':'');
+const owns=k=>/^(?:mathquiz-|mq\.honey\.v1|mq\.rainbow\.)/.test(k);
+function scoped(source){
+ const k=n=>prefix+String(n);
+ const keys=()=>Object.keys(source).filter(n=>n.startsWith(prefix)).map(n=>n.slice(prefix.length));
+ return {getItem:n=>source.getItem(k(n)),setItem:(n,v)=>source.setItem(k(n),String(v)),removeItem:n=>source.removeItem(k(n)),key:i=>keys()[i]??null,get length(){return keys().length}};
+}
+function block(){
+ if(top!==self||!document.body||document.getElementById('changed16'))return;
+ const d=document.createElement('dialog');d.id='changed16';d.style.cssText='max-width:85vw;padding:24px;background:white;color:#124842;border-radius:20px';
+ d.textContent=T('The pupil changed in another tab. Return home to use the new profile. ','另一個分頁已切換學生。請返回主頁使用新檔案。');
+ const a=document.createElement('a');a.href='index.html?lang='+(zh?'zh':'en')+(test?'&learnTest=1&buddyTest=1':'');a.textContent=T('Home','主頁');d.append(a);
+ d.oncancel=e=>e.preventDefault();document.body.append(d);d.showModal()
+}
+function check(){
+ try{if(db&&(JSON.parse(db.getItem(reg)||'{}').active||'')!==id)block()}catch{}
+}
+if(id&&(!valid(id)||!person)||!data&&db){
+ const off={getItem(){throw Error('Unavailable')},setItem(){throw Error('Unavailable')},removeItem(){throw Error('Unavailable')}};
+ Object.defineProperty(window,'localStorage',{value:off});Object.defineProperty(window,'sessionStorage',{value:off});location.replace(url);return
+}
+if(id){
+ Object.defineProperty(window,'localStorage',{value:scoped(db)});
+ Object.defineProperty(window,'sessionStorage',{value:scoped(ss)});
+}
+window.addEventListener('storage',e=>{
+ if(!e.isTrusted)return;
+ if(e.key===reg||e.key===null){check();return}
+ if(e.key.startsWith('mq.user.')||id&&owns(e.key)){
+ e.stopImmediatePropagation();
+ if(id&&e.key.startsWith(prefix))dispatchEvent(new StorageEvent('storage',{key:e.key.slice(prefix.length),oldValue:e.oldValue,newValue:e.newValue,url:e.url}))
+ }
+},true);
+addEventListener('pageshow',check);document.addEventListener('visibilitychange',check);
+let year=person?.year||1;
+try{
+ const last=JSON.parse(localStorage.getItem('mathquiz-pupil-navigation-'+(test?'test-':'')+'v1-shared'))?.year;
+ if(last>=1&&last<=6&&Number.isInteger(last))year=last
+ if(id&&!q.has('year')&&/\/(?:index\.html)?$/.test(location.pathname)){
+ const home=new URL(location.href);home.searchParams.set('year',year);history.replaceState(history.state,'',home)
+ }
+}catch{}
+window.MQPupil={name,url,id,year};
+if(/\/(?:index\.html|p[2-6]-learn\.html)?$/.test(location.pathname))addEventListener('DOMContentLoaded',()=>{
+ function fix(node){
+ if(node.nodeType===3){const t=node.data.replace('all buddies on this browser.','all buddies in this profile.').replace('所有學習伙伴共用此瀏覽器上的進度和星星。','這個學生檔案內的伙伴共用進度和星星。');if(t!==node.data)node.data=t}
+ else if(node.nodeType===1&&!/^(SCRIPT|STYLE|TEXTAREA|INPUT)$/.test(node.tagName))node.childNodes.forEach(fix)
+ }
+ const m=document.querySelector('main');if(!m)return;fix(m);
+ new MutationObserver(changes=>{for(const c of changes)c.addedNodes.forEach(fix)}).observe(m,{childList:true,subtree:true})
+});
+if(top===self&&/\/(?:index\.html|progress\.html)?$/.test(location.pathname))addEventListener('DOMContentLoaded',()=>{
+ const a=document.createElement('a');a.id='pupil16';a.href=url;a.textContent='👥 '+T('Profiles','學生檔案')+' · '+(name||'')+' ›';
+ a.style.cssText='box-sizing:border-box;display:block;width:fit-content;max-width:96%;margin:6px auto;padding:9px 18px;border-radius:24px;background:#e1f4eb;border:1px solid #88bcaf;color:#125249;text-decoration:none;font:700 15px/1.4 system-ui;overflow-wrap:anywhere';
+ const main=document.querySelector('main');if(main)main.before(a);else document.body.prepend(a)
+})
+})();
+</script>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;color:#293929;font:700 16px system-ui,sans-serif;overflow:hidden;background:#9ac96c;user-select:none}canvas{display:block;width:100vw;height:100dvh;touch-action:none}header,footer,#target,#hint{position:fixed;left:max(14px,env(safe-area-inset-left));right:max(14px,env(safe-area-inset-right));display:flex;align-items:center;gap:9px;pointer-events:none}header{top:max(14px,env(safe-area-inset-top))}footer{bottom:max(19px,env(safe-area-inset-bottom));justify-content:space-between;align-items:end}button,.chip,dialog{color:inherit;background:#fffae9;border:2px solid #59462e;border-radius:18px;box-shadow:0 4px #533d29a6;font:inherit;padding:10px 14px}button{pointer-events:auto;cursor:pointer;min-height:46px;touch-action:manipulation}button:active{transform:translateY(3px);box-shadow:none}button:focus-visible{outline:4px solid white}button:disabled{opacity:.55}#brand{font-size:18px;margin-right:auto;display:flex;align-items:center;gap:8px}#brand span{font-size:24px}#score{color:#75431b}#target{top:83px}#goal{font-size:15px;padding:9px 15px}#goal:before{content:"➜ ";color:#ad511c}#action{max-width:48vw;background:#ffda65;border-radius:22px;font-size:18px;min-height:56px;margin-bottom:12px}#joy{position:relative;pointer-events:auto;touch-action:none;border-radius:50%;width:126px;height:126px;border:3px solid #fffee6;background:#2a503667;box-shadow:0 3px 10px #36471a36,inset 0 0 0 2px #315a426b}#joy:before{content:"";position:absolute;inset:6px;border-radius:50%;background:repeating-conic-gradient(from -3deg,#ffffe9 0 6deg,transparent 6deg 45deg);mask:radial-gradient(transparent 57%,black 58%)}#knob{position:absolute;inset:30%;border-radius:50%;background:radial-gradient(circle at 35% 25%,#fffdea,#ffcf56 70%);border:2px solid #754929;box-shadow:0 4px #74401a66}#hint{bottom:28px;justify-content:center}#hint span{background:#243c30dd;color:white;padding:9px 15px;border-radius:20px;font-size:14px}dialog{padding:22px;width:min(385px,93vw);max-height:94dvh;text-align:center;border-radius:27px;overflow:auto}dialog::backdrop{background:#142e2d77;backdrop-filter:blur(3px)}#close{float:right;padding:3px;width:44px;box-shadow:none}h2{margin:6px 0 20px;font-size:24px}#question{font-size:21px;line-height:1.45;clear:both}#choices{display:flex;gap:10px;justify-content:center;margin:15px 0}#choices button{flex:1;background:#ffdb68;font-size:21px}#msg{color:#236045;line-height:1.45;min-height:48px}#pic{font-size:29px;letter-spacing:4px}#done{background:#20654e;color:white} [hidden]{display:none!important}
 @media(max-width:700px),(max-height:500px){header{gap:5px}#brand{font-size:15px;gap:4px}button,.chip{padding:8px 10px;font-size:14px}#target{top:73px}#hint{bottom:163px}#hint span{font-size:12px}#joy{width:110px;height:110px}#action{font-size:16px}}@media(max-height:500px){#hint{display:none}#joy{width:90px;height:90px}#target{top:68px}dialog{padding:10px}h2,#question,#choices,#msg{margin:6px 0}}
@@ -655,7 +718,7 @@ if(state.hat===3){path('M-15 -24L0 -51L15 -24Z','#705bb5',ink,2);star(0,-51,7,'#
 g.restore()}
 
 const params=new URLSearchParams(location.search),base=location.protocol==='file:'?'https://kochiuyu.github.io/mathquiz/':'';
-let year=[1,2,3,4,5,6].includes(+params.get('year'))?+params.get('year'):1;
+let year=[1,2,3,4,5,6].includes(+params.get('year'))?+params.get('year'):MQPupil.year;
 let zh=params.get('lang')==='zh',active=-1,won=new Set,keys=new Set,stick=[0,0],finger=null,route=[],X=0,Y=0,scale=1,width,height,ratio,clock=0,celebrate=0,goal=0,paused=false;
 const T=(en,cn)=>zh?cn:en,dlg=$('dialog'),quiet=matchMedia('(prefers-reduced-motion:reduce)').matches
 function resize(){width=innerWidth;height=innerHeight;cv.style.width=width+'px';cv.style.height=height+'px';ratio=Math.min(devicePixelRatio||1,2);cv.width=width*ratio;cv.height=height*ratio;scale=Math.max(width/W,height/H,Math.min(1.35,Math.max(.68,width/1240,height/1120)))}
@@ -961,12 +1024,13 @@ function goTrip(i){
 function gamesButton(){quick13();button('🌈 '+T('Missing Rainbow','消失的彩虹')+' · '+book11().step+'/7',hub11).className='start11';button('🍕 🚂 🏗️ '+T('Workshops','體驗坊'),handsHub).className='go';button('🗺️ '+T('Expeditions','探險')+' · '+trips6.filter((_,i)=>trailRecord(i)?.won).length+'/6',tripHub).className='bonus';button('🐾 '+T('Friends & pets','朋友與寵物')+' · '+petBook.filter((_,i)=>bond(i)).length+'/10',pets).className='bonus';button('🥕 🐟 🍊  '+T('Village games','村莊小遊戲'),fairMenu).className='bonus'}
 function village(){syncVillage();
  page(T('My village','我的村莊'))
+ button('👥 '+T('Profiles','學生檔案')+' · '+MQPupil.name,()=>location.assign(MQPupil.url+'&from=village')).className='quick13'
  art(panel,320,116,()=>{land();at(68,111,.74,()=>{tree(1);oak(oakLevel())});at(146,109,.85,()=>bear(0,0,0,1));for(let i=0;i<5;i++)plant(191+i*27,103,i)})
  el('p',panel,nameOf(buddy)+' · 🍯 '+state.total+' '+T('solved','題已完成')+'\n🌳 '+homeNote()+'\n'+milestone()).style.whiteSpace='pre-line'
  button('✦ '+grade()+T(' missions','任務')+' · ★ '+starCount,board).className='go';gamesButton();let box=grid();for(let [title,cost,fn] of spots())button(title,fn,box,cost)
  
  button(goal<0?T('New trail','新一輪挑戰'):T('Next puzzle →','下一題 →'),play).className='go'
- el('small',panel,T('Solve a puzzle to earn a jar. Your village is shared by all buddies on this browser.','每答對一題可得一罐蜂蜜。此瀏覽器的伙伴共用村莊。'))
+ el('small',panel,T('Solve a puzzle to earn a jar. All buddies in this profile share one village.','每答對一題可得一罐蜂蜜。此學生檔案的伙伴共用村莊。'))
 }
 $('#town').onclick=village
 function compare(){

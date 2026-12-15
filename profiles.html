@@ -1,0 +1,137 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Profiles · MathQuiz</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6ec;color:#143f40;font:16px/1.48 system-ui,sans-serif}main{max-width:620px;margin:auto;padding:16px}nav,.row{display:flex;align-items:center;gap:10px;justify-content:space-between}nav{padding:8px 0}a{color:#12655a;font-weight:750}h1{font-size:clamp(26px,6vw,36px);margin:12px 0 4px;letter-spacing:-1px}p{margin:5px 0 12px}section,details{background:white;border:1px solid #d7e1d7;box-shadow:0 3px #d7e1d7;margin:14px 0;padding:16px;border-radius:20px}summary{font-weight:750;cursor:pointer}button,input,select,.download{font:inherit;color:inherit;max-width:100%;border-radius:14px;border:2px solid #b2c6bd;background:white;min-height:46px;padding:9px 12px}button,.download{font-weight:700;cursor:pointer}.go,.download{background:#126b59;color:white;border-color:#126b59}.download{display:block;text-decoration:none;text-align:center;margin-top:10px}button:disabled{opacity:.55}.who{display:flex;gap:13px;width:100%;align-items:center;text-align:left;margin:9px 0;border-radius:18px}.who span:first-child{font-size:31px}.who b{flex:1;overflow-wrap:anywhere}.who[aria-current=true]{border-color:#188067;background:#e2f5e8}.who small{display:block;color:#536568;font-weight:500}.info{background:#fff1c2;border-radius:14px;padding:12px;margin:12px 0;font-size:14px}label{display:block;margin:10px 0 4px;font-weight:650}input{width:100%}select{flex:1}form button{margin-top:15px;width:100%}#status:empty{display:none}#status{color:#872e21;background:#ffecd7;padding:14px;border-radius:14px;overflow-wrap:anywhere}small{color:#425e5a}#preview{overflow-wrap:anywhere}.row{flex-wrap:wrap}details p{margin-top:12px}button:hover{border-color:#147760}:focus-visible{outline:3px solid #db7700;outline-offset:2px}
+</style><main></main><script>
+'use strict'
+const q=new URLSearchParams(location.search),test=q.has('learnTest')||q.has('badgeTest'),reg='mq.people.1'+(test?'.test':''),zh=q.get('lang')==='zh',T=(a,b)=>zh?b:a,main=document.querySelector('main')
+document.documentElement.lang=zh?'zh-HK':'en'
+const avatars=['🏡','🐻','🐼','🦊','🐰','🐢','🦉','🐨','🦘','🦦','🐣','🐬','🦋','🐝','🐳','🦖']
+const grade16=y=>zh?'小'+' 一二三四五六'[y]:'P'+y
+const original={id:'',name:T('Original','原有紀錄'),avatar:0,year:1}
+const url=(page,year)=>page+'.html?lang='+(zh?'zh':'en')+(test?'&learnTest=1&buddyTest=1':'')+(year?'&year='+year:'')
+const db=()=>window.localStorage
+function read(){
+ const d=JSON.parse(db().getItem(reg)||'{"active":"","list":[]}')
+ if(!Array.isArray(d.list)||d.list.some(p=>!p||!/^[a-f0-9]{24}$/.test(p.id)||!validName(p.name)||!avatars[p.avatar])||d.active&&!d.list.some(p=>p.id===d.active))throw Error()
+ return d
+}
+let data,active,stamp,status
+function el(tag,text='',parent=main,cls=''){let a=document.createElement(tag);a.textContent=text;a.className=cls;parent.append(a);return a}
+function link(label,href,parent,cls){let a=el('a',label,parent,cls);a.href=href;return a}
+function error(msg){status.textContent=msg;status.scrollIntoView({block:'nearest'})}
+const failure=T('Could not save. Check browser storage or space, then reload. Your original profile is unchanged.','未能儲存。請檢查瀏覽器的儲存設定或空間，再重新載入。原有紀錄沒有變更。')
+function prefix(id){return id?'mq.user.'+id+'.':''}
+function validName(n){return typeof n==='string'&&n.trim().length>0&&n.length<=22&&!/[<>\u0000-\u001f\u202a-\u202e]/.test(n)}
+function safeKey(k){
+ return /^(?:mq\.honey\.v1(?:\.test)?|mq\.rainbow\.(?:test\.)?[1-6]|mathquiz-(?:p[1-6]-|learning-|badges-|buddy-(?:rewards|pin|visible)-|pupil-navigation-|answer-sound-)[a-zA-Z0-9_.:-]{1,190})$/.test(k)&&test===/(?:[.-])test(?:[.-]|$)/.test(k)
+}
+function recent(p){
+ try{
+ const nav=JSON.parse(db().getItem(prefix(p.id)+'mathquiz-pupil-navigation-'+(test?'test-':'')+'v1-shared'))
+ if([1,2,3,4,5,6].includes(nav?.year))return nav.year
+ }catch{}
+ return p.year
+}
+function getRows(id){
+ const p=prefix(id),out=[]
+ for(let k of Object.keys(db()).sort())if(k.startsWith(p)&&safeKey(k.slice(p.length)))out.push([k.slice(p.length),db().getItem(k)])
+ return out
+}
+async function digest(s){let h=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return Array.from(new Uint8Array(h),x=>x.toString(16).padStart(2,'0')).join('')}
+async function backup(){
+ let payload={format:'MathQuiz-pupil-1',name:active.name,year:active.year,avatar:active.avatar,rows:getRows(active.id)}
+ return JSON.stringify({payload,checksum:await digest(JSON.stringify(payload))})
+}
+async function decode(text){
+ const {payload:p,checksum}=JSON.parse(text)
+ if(!p||p.format!=='MathQuiz-pupil-1'||!validName(p.name)||!Number.isInteger(p.avatar)||!avatars[p.avatar]||![1,2,3,4,5,6].includes(p.year)||!Array.isArray(p.rows)||p.rows.length>5000||checksum!==await digest(JSON.stringify(p)))throw Error()
+ const seen=new Set()
+ for(let row of p.rows){
+ if(!Array.isArray(row)||row.length!==2||typeof row[0]!=='string'||typeof row[1]!=='string'||!safeKey(row[0])||seen.has(row[0]))throw Error()
+ const [k,v]=row;seen.add(k)
+ if(k.startsWith('mathquiz-buddy-pin-')||k.startsWith('mathquiz-buddy-visible-')||k.startsWith('mathquiz-answer-sound-')){if(!/^[\w.:/-]{1,180}$/.test(v))throw Error();continue}
+ const obj=JSON.parse(v,(key,x)=>{if(['__proto__','constructor','prototype'].includes(key)||/[<>]/.test(key)||typeof x==='string'&&/<\s*[a-z!\/]|javascript\s*:/i.test(x))throw Error();return x})
+ if(!obj||typeof obj!=='object'||Array.isArray(obj))throw Error()
+ if(k.startsWith('mq.honey.')&&(!Number.isSafeInteger(obj.total)||obj.total<0||!obj.rounds||!Array.isArray(obj.decor)))throw Error()
+ }
+ return p
+}
+function commit(p,rows=null){
+ let created=[]
+ try{
+ if(db().getItem(reg)!==stamp){location.reload();return}
+ let next={...data,active:p.id}
+ if(rows){
+ if(data.list.some(x=>x.name.toLowerCase()===p.name.toLowerCase())||p.name===original.name)return error(T('Choose a different nickname.','請選另一個暱稱。'))
+ next.list=[...data.list,p]
+ for(let [key,v] of rows){
+ let k=prefix(p.id)+key
+ if(db().getItem(k)!==null)throw Error()
+ db().setItem(k,v);created.push(k)
+ }
+ }
+ db().setItem(reg,JSON.stringify(next))
+ }catch{for(let k of created)try{db().removeItem(k)}catch{};error(failure);return}
+ location.replace(url(q.get('from')==='village'?'adventure':'index',recent(p)))
+}
+function form(parent,restore){
+ let f=el('form','',parent)
+ const lab=el('label',T('Nickname','暱稱'),f);lab.htmlFor='nickname'+(restore?1:0)
+ const n=el('input','',f);n.id=lab.htmlFor;n.required=true;n.maxLength=22;n.autocomplete='off';n.placeholder=T('Use a nickname, not a full name','請用暱稱，不要填寫全名')
+ const row=el('div','',f,'row')
+ const icon=el('select','',row),year=el('select','',row)
+ icon.ariaLabel=T('Picture','圖案');year.ariaLabel=T('Starting year','起始年級')
+ for(let i=1;i<avatars.length;i++)el('option',avatars[i],icon).value=i
+ for(let i=1;i<=6;i++)el('option',grade16(i),year).value=i
+ if(restore){n.value=restore.name;year.value=restore.year;icon.value=restore.avatar||1}
+ let btn=el('button',restore?T('Restore as a new pupil','還原為新學生'):T('Create & start','建立並開始'),f,'go')
+ f.onsubmit=e=>{e.preventDefault()
+ if(!validName(n.value.trim()))return error(T('Enter a short nickname.','請輸入簡短暱稱。'))
+ const id=Array.from(crypto.getRandomValues(new Uint8Array(12)),x=>x.toString(16).padStart(2,'0')).join('')
+ commit({id,name:n.value.trim(),avatar:+icon.value,year:+year.value},restore?.rows||[])
+ }
+}
+function recentHome(){try{let d=read();return recent(d.list.find(p=>p.id===d.active)||original)}catch{return 1}}
+const nav=el('nav')
+link(T('← Home','← 主頁'),url('index',recentHome()),nav)
+link(zh?'English':'繁體中文',url('profiles').replace(zh?'lang=zh':'lang=en',zh?'lang=en':'lang=zh')+(q.get('from')==='village'?'&from=village':''),nav)
+el('h1',T('Who’s learning?','今天是哪位同學？'))
+el('p',T('Each pupil gets their own lessons, stars, wardrobe and village.','每位學生都有自己的學習紀錄、星星、衣櫃和村莊。'))
+status=el('div');status.id='status';status.setAttribute('role','alert')
+function init(){
+ data=read();stamp=db().getItem(reg);active=data.list.find(p=>p.id===data.active)||original
+ const list=el('div')
+ for(let p of [original,...data.list]){
+ const b=el('button','',list,'who');b.setAttribute('aria-current',p===active)
+ el('span',avatars[p.avatar],b);let name=el('b',p.name,b)
+ el('small',p.id?grade16(recent(p)):T('All earlier work stays here','所有過往紀錄保留在這裏'),name)
+ el('span',p===active?T('✓ Active','✓ 使用中'):'›',b);b.onclick=()=>commit(p)
+ }
+ const act=el('div','',main,'row')
+ link(T('🌳 Village','🌳 村莊'),url('adventure',recent(active)),act)
+ link(T('📖 Parent journal','📖 家長手冊'),url('adventure',recent(active))+'&journal=1',act)
+ link(T('⭐ Badges','⭐ 徽章'),url('progress',recent(active)),act)
+ const add=el('details');el('summary',T('＋ Add a pupil','＋ 新增學生'),add);form(add)
+ const tools=el('details');el('summary',T('Backup & restore','備份與還原'),tools)
+ el('p',T('Save a private copy of this pupil’s records. Only open backups you trust. Restoring creates a new pupil.','儲存這位學生的私人紀錄副本。只開啟可信的備份。還原時會建立新學生。'),tools)
+ let down=el('button',T('Save backup · ','儲存備份 · ')+active.name,tools,'go')
+ down.onclick=async()=>{try{
+ if(db().getItem(reg)!==stamp)return location.reload()
+ let href=URL.createObjectURL(new Blob([await backup()],{type:'application/json'}))
+ let a=link('Backup',href,tools);a.download='MathQuiz-'+new Date().toISOString().slice(0,10)+'.json';a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(href),60000)
+ }catch{error(T('Could not create this backup.','未能建立備份。'))}}
+ const label=el('label',T('Restore a backup','還原備份'),tools);label.htmlFor='file'
+ const input=el('input','',tools);input.type='file';input.id='file';input.accept='.json,application/json'
+ const preview=el('div','',tools);preview.id='preview'
+ input.onchange=async()=>{preview.replaceChildren();status.textContent=''
+ const f=input.files[0];if(!f)return
+ try{if(f.size>16000000)throw Error()
+ const p=await decode(await f.text());if(f!==input.files[0])return
+ el('p',T('Choose a new nickname to keep both copies.','選擇新暱稱，保留兩份紀錄。'),preview);form(preview,p)
+ }catch{error(T('This backup is incomplete or invalid. No records changed.','備份不完整或無效，沒有變更任何紀錄。'))}}
+ el('p',T('Saved in this browser only. Anyone using it can switch pupils. Switch after finishing a lesson. Back up before clearing browser data.','只儲存在此瀏覽器，使用者均可切換學生。請完成課堂後才切換，清除瀏覽資料前先備份。'),main,'info')
+}
+try{init()}catch{error(failure)}
+addEventListener('pageshow',()=>{try{if(stamp!==undefined&&stamp!==db().getItem(reg))location.reload()}catch{}})
+addEventListener('storage',e=>{if(e.key===reg||e.key===null)location.reload()})
+</script></html>
