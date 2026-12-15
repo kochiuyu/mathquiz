@@ -358,6 +358,10 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world .times28{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
 #world.rain11 .times28 button{background:#14576a;color:white;min-height:46px;font-size:17px}
 #world.rain11 button[data-line] small,#world.rain11 button[data-town] small{display:block;font-weight:500}
+#world .bar29{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;align-items:center;gap:10px}
+#world .bar29 input{width:100%;margin:0;min-width:0;height:46px;accent-color:#1261bd}
+#world.rain11 .bar29 button{margin:0;min-height:46px;background:#185295;color:white;font-size:24px;padding:0}
+#world .meter29{text-align:center;font-weight:800;font-size:17px;padding:6px;background:#ebf5ff;border-radius:12px;color:#14385c}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -3048,6 +3052,7 @@ function trailMenu12(){if(trail12.far)return menu19();
  const {k,log:r}=trail12
  head11(title11(k+7)+' · '+grade());scene11(7+k,book11().step)
  el('p',panel,T('Walk, tap a marker or jump straight to a task. Look for a hidden souvenir.','步行、點選地標或直接跳到任務。找找隱藏的紀念品。'))
+ if(k===4)button('⚗️ '+T('Potion studio','魔法藥水室'),()=>magic29())
  names12()[k].forEach((v,j)=>{
  let done=j===3?r.secret:r.step>j
  let a=button((done?'✓ ':'')+icons12[k][j]+' '+v,()=>visit12(j))
@@ -4496,11 +4501,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-28a'))throw Error()
+ if(!await caches.has('mq-world-29a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-28a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-29a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -5106,6 +5111,7 @@ function routes23(){
  ['lab',0,'🧮',T('Maths lab','數學實驗室'),()=>open18(false),'tools fractions 工具 分數'],
  ['games',0,'🥕',T('Village games','村莊小遊戲'),fairMenu,'play 玩'],
  ['work',0,'🍕',T('Workshops','體驗坊'),handsHub,'pizza train 火車 薄餅'],
+ ['magic',0,'🧙',title29(),()=>magic29(),'potion magic academy percentages ratios fractions 魔法 藥水 分數 百分率 比'],
  ['rail',1,'🚂',title28(),()=>rail28(),'train railway station timetable tickets 火車 鐵路 車票 時間表'],
  ['detective',1,'🔎',title27(),desk27,'mystery detective cases clues 偵探 破案 線索'],
  ['stories',1,'📚',T('Stories','故事館'),home13,'books 書'],
@@ -5162,7 +5168,7 @@ function guide23(group=-1){
   tabs.forEach((t,j)=>t.setAttribute('aria-pressed',String(!q&&j===group+1)))
   list.replaceChildren()
   const fav=pins.map(id=>routes.find(r=>r[0]===id)).filter(Boolean)
-  const defaults=['rail','detective','eggs','design','school','stories','worlds','coop','farm']
+  const defaults=['magic','rail','detective','eggs','design','school','stories','worlds','coop','farm']
   const rows=q?routes.filter(r=>[r[0],r[2],r[3],r[5],cats[r[1]]].join(' ').toLowerCase().includes(q)):group===-1?(fav.length?fav:defaults.map(id=>routes.find(r=>r[0]===id))):routes.filter(r=>r[1]===group)
   status.textContent=q?(rows.length?T('Places found','找到的地點')+' · '+rows.length:T('No matches. Try “pets”.','找不到。試試「寵物」。')):group===-1?(fav.length?T('Your favourites','我的最愛'):T('Try these or tap ☆ to save a place.','試試這些活動，或按 ☆ 收藏地點。')):T('Tap a place to go there.','按地點立即前往。')
   for(const r of rows){
@@ -6100,6 +6106,120 @@ function board28(){
  button('← '+title28(),()=>rail28())
 }
 
+function title29(){return T('Magic Academy','魔法學院')}
+function shelf29(){return book11().potions29??=[0,0,0]}
+function spells29(){return T(['🌸 Blossom','❄️ Snowfall','🌈 Rainbow'],['🌸 花開','❄️ 飛雪','🌈 彩虹'])}
+function recipe29(i,r,y=year){
+ const n=i*3+r%3+10*Math.floor(r/3),d=[2,3,4,5,3,4,5,6,8][n%9],a=1+(n+Math.floor(n/3)+Math.floor(r/3))%(d-1),b=d-a,k=2+n%3
+ let total,blue,rule,hint,example,calc
+ if(y===1){
+ total=5+n%6;blue=1+(n*3+1)%(total-1)
+ rule=T('Use '+blue+' blue drops.','用 '+blue+' 滴藍色藥水。')
+ hint=T('Count the blue drops. The rest are gold.','數一數藍色的滴數，餘下的是金色。')
+ example='4 − 1 = 3';calc=total+' − '+blue+' = '+(total-blue)+' 🟡'
+ }else if(y===2){
+ total=12+n%9;blue=total-3-n%7
+ rule=T('Keep '+(total-blue)+' drops gold.','保留 '+(total-blue)+' 滴金色藥水。')
+ hint=T('Subtract the gold drops from the total to find blue.','總滴數減去金色的滴數，就得到藍色的滴數。')
+ example='10 − 4 = 6';calc=total+' − '+(total-blue)+' = '+blue
+ }else if(y<=4){
+ const m=y===3?1:a
+ total=d*k;blue=m*k
+ rule=T(m+'/'+d+' of the drops must be blue.', '藍色藥水佔總滴數的 '+m+'/'+d+'。')
+ hint=T('Divide into '+d+' equal groups. Use '+m+' for blue.','平均分成 '+d+' 份，藍色佔 '+m+' 份。')
+ example=y===3?'1/3 → 15 ÷ 3 = 5':'2/3 → 15 ÷ 3 × 2 = 10'
+ calc=total+' ÷ '+d+(m>1?' × '+m:'')+' = '+blue
+ }else if(y===5){
+ const pct=[25,50,75,20,40,60,80,10,90][n%9]
+ total=20*(1+Math.floor(n/3)%3);blue=total*pct/100
+ rule=T(pct+'% of the drops must be blue.','藍色藥水佔總滴數的 '+pct+'%。')
+ hint=T('For '+pct+'%, take '+pct+' out of every 100. Multiply by '+pct+' and divide by 100.','把百分率寫成分母為 100 的分數，再乘以總滴數。')
+ example='25% → 12 × 25 ÷ 100 = 3';calc=total+' × '+pct+' ÷ 100 = '+blue
+ }else{
+ total=d*k;blue=a*k
+ rule=T('Blue to gold must be ','藍色和金色的滴數比是 ')+a+' : '+b+T('.','。')
+ hint=T('Add the ratio parts. Divide the total by that sum, then multiply by the blue parts.','把比的兩項相加得出總份數。總滴數除以總份數，再乘以藍色的份數。')
+ example='2 : 5 → 14 ÷ 7 × 2 = 4';calc=total+' ÷ ('+a+' + '+b+') × '+a+' = '+blue
+ }
+ return {total,blue,rule,hint,example,calc}
+}
+function scene29(box,i,portion=0,won=false){
+ box.replaceChildren()
+ const pic=art(box,336,116,()=>{
+ const bg=g.createLinearGradient(0,0,0,116);bg.addColorStop(0,'#191846');bg.addColorStop(1,'#6050a0')
+ rect(0,0,336,116,14,bg)
+ for(let j=0;j<35;j++)oval(8+j*79%322,6+j*47%85,j%3?1:2,1.4,'#fff2ad')
+ oval(274,39,26,26,'#fff1b3');oval(284,32,24,24,'#292359')
+ rect(0,94,336,12,4,'#ae6951');rect(0,94,336,4,2,'#ffcb88')
+ at(65,98,.9,()=>bear(0,0,0,1,won,buddy))
+ function bottle(x,s,f,col){
+ g.save();g.translate(x,94);g.scale(s,s)
+ rect(-13,-76,26,33,5,'#dcf6ff');rect(-17,-80,34,9,3,'#ffd496')
+ oval(0,-31,35,32,'#dcf6ff')
+ g.save();g.beginPath();g.ellipse(0,-31,31,28,0,0,Math.PI*2);g.clip()
+ g.fillStyle='#ffcb48';g.fillRect(-31,-59,62,56)
+ // Choose the chord whose enclosed area matches the share.
+ let lo=-1,hi=1
+ for(let j=0;j<16;j++){let m=(lo+hi)/2;if((Math.acos(m)-m*Math.sqrt(1-m*m))/Math.PI>f)lo=m;else hi=m}
+ g.fillStyle=col;g.fillRect(-31,-31+28*lo,62,56);g.restore()
+ oval(-19,-43,4,7,'#ffffffaa');g.restore()
+ }
+ if(i<0){shelf29().forEach((r,j)=>{bottle(140+59*j,.74,1,r?['#fd86bb','#5eddf6','#a094ff'][j]:'#807eb0');emoji11(140+59*j,70,19,spells29()[j].split(' ')[0])})}
+ else{bottle(168,1,portion,'#1985f5');emoji11(267,69,won?48:30,spells29()[i].split(' ')[0])
+ if(won)for(let j=0;j<8;j++)emoji11(99+24*j,30-20*Math.sin(j*Math.PI/7),15,j%2?'✨':spells29()[i].split(' ')[0])}
+ })
+ if(won&&lively()&&pic.animate)pic.animate([{opacity:.65,transform:'scale(.96)'},{opacity:1,transform:'scale(1)'}],{duration:420})
+ return pic
+}
+function magic29(){
+ head11('🧙 '+title29()+' · '+grade())
+ const s=shelf29(),count=s.filter(x=>x>=3).length
+ scene29(el('div'),-1)
+ el('p',panel,count===3?T('🏅 Potion master! Brew again for more practice.','🏅 藥水大師！再調配一次，繼續練習。'):T('Mix three potions to learn each spell.','每種魔法調配三瓶藥水就能學會。'))
+ spells29().forEach((name,i)=>{
+ let a=button(name+'  '+(s[i]>=3?'✓ '+T('Play again','再玩一次'):s[i]+'/3')+' ›',()=>brew29(i))
+ a.className='quick13';a.dataset.spell=i
+ })
+ button('🧭 '+T('Village guide','村莊指南'),()=>guide23(0))
+ if(trail12?.k===4)button(T('Back to the map','返回地圖'),()=>trailMenu12())
+}
+function brew29(i){
+ const s=shelf29(),r=s[i],q=recipe29(i,r),t=q.total
+ head11(spells29()[i]+' · '+grade()+' · '+(r%3+1)+'/3')
+ panel.classList.add('learn-question');panel.dataset.questionId=['magic',year,i,r].join('-')
+ const box=el('div'),prompt=el('p',panel,T(t+' drops in all. ', '共 '+t+' 滴。')+q.rule)
+ prompt.className='prompt'
+ let controls=el('div'),meter=el('div',controls),bar=el('div',controls),minus=button('−',()=>change(+slider.value-1),bar),slider=el('input',bar),plus=button('+',()=>change(+slider.value+1),bar)
+ meter.className='meter29';bar.className='bar29'
+ slider.type='range';slider.min=0;slider.max=t;slider.step=1;slider.ariaLabel=T('Blue drops','藍色滴數')
+ minus.ariaLabel=T('Less blue','減少藍色');plus.ariaLabel=T('More blue','增加藍色')
+ let msg=el('div',controls),miss=false,pic
+ msg.setAttribute('role','status')
+ function change(v){
+ slider.value=v;v=+slider.value
+ meter.textContent=T('🔵 Blue ','🔵 藍色 ')+v+T('  ·  🟡 Gold ','  ·  🟡 金色 ')+(t-v)
+ slider.setAttribute('aria-valuetext',meter.textContent);minus.disabled=!v;plus.disabled=v===t
+ pic=scene29(box,i,v/t);msg.textContent=''
+ }
+ slider.oninput=()=>change(+slider.value);change(0)
+ let mix=button(T('⚗️ Mix','⚗️ 調配'),()=>{
+ if(!mix.isConnected||s[i]!==r)return
+ let v=+slider.value
+ if(v!==q.blue){
+ miss=true;msg.textContent=cheer(0,pic)+' '+(v<q.blue?T('Add more blue (+).','多加一點藍色（+）。'):T('Use less blue (−).','減少藍色（−）。'))+' '+q.hint
+ return
+ }
+ s[i]++;controls.replaceChildren(meter);pic=scene29(box,i,v/t,true)
+ el('div',controls,cheer(miss?2:1,pic)+' '+q.calc).className='clue22'
+ if(s[i]===3)el('strong',controls,spells29()[i]+T(' spell learned!','魔法學會了！'))
+ const next=button(s[i]%3?T('Next potion →','下一瓶 →'):T('View spells →','查看魔法 →'),()=>s[i]%3?brew29(i):magic29(),controls)
+ next.className='go';save20();next.focus({preventScroll:true})
+ },controls);mix.className='go'
+ const help=el('details');el('summary',help,T('💡 See an example','💡 看看例子'))
+ el('div',help,q.hint);el('strong',help,q.example)
+ button('← '+title29(),()=>magic29())
+}
+
 let fast=false,lastNear=-2;ui()
 $('#year').onchange=e=>{e.target.blur();stop();year=+e.target.value;celebrate=0;loadRound();ui()}
 $('#quick').onclick=()=>{if(goal<0)return play();if(goal>=0){hideHint();Object.assign(P,{x:places[goal].x,y:places[goal].y,d:0});paint();openCard(goal)}}
@@ -6177,7 +6297,7 @@ let last=performance.now()
 function sheet(){g=$('#poses').getContext('2d');g.lineCap=g.lineJoin="round";g.clearRect(0,0,640,310);for(let i=0;i<8;i++){let x=80+(i%4)*160,y=125+Math.floor(i/4)*154;at(x,y,0.94,()=>bear(i,clock*9,quiet?0:1,clock));g.fillStyle=pine;g.textAlign='center';g.font='bold 23px system-ui';g.fillText(['↓','↘','→','↗','↑','↖','←','↙'][i],x,y+30)}g=view}
 function frame(t){let dt=Math.min(.24,(t-last)/1000);last=t;if(activeJob){requestAnimationFrame(frame);return}if(!dlg.open){clock+=dt;if(!trail12)stroll(dt);celebrate=Math.max(0,celebrate-dt);for(let left=dt;left>0;left-=.025)move(Math.min(.025,left));followPet(dt);paint()}else if(active===-4){studioDraw(t/1000)}else if(active===-1){clock+=dt;sheet()}requestAnimationFrame(frame)}
 paint();requestAnimationFrame(frame)
-if(params.has('rail')&&!params.has('island'))rail28();else if(params.has('detective')&&!params.has('island'))desk27();else if(params.has('eggs')&&!params.has('island'))eggs26();else if(params.has('design')&&!params.has('island'))overview25();else if(params.has('school')&&!params.has('island'))campus24();else if(params.has('shop')&&!params.has('island'))shops24();else if(params.has('guide')&&!params.has('island'))guide23();else if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
+if(params.has('magic')&&!params.has('island'))magic29();else if(params.has('rail')&&!params.has('island'))rail28();else if(params.has('detective')&&!params.has('island'))desk27();else if(params.has('eggs')&&!params.has('island'))eggs26();else if(params.has('design')&&!params.has('island'))overview25();else if(params.has('school')&&!params.has('island'))campus24();else if(params.has('shop')&&!params.has('island'))shops24();else if(params.has('guide')&&!params.has('island'))guide23();else if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
 if(params.has('compare')){
  if(!params.has('learner'))buddy=0;ui();compare()
  let btn=el('button',document.body,'512');btn.style.cssText='position:fixed;right:12px;top:133px';btn.onclick=compare
