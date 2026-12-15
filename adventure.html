@@ -398,6 +398,17 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world .house10{height:auto;max-width:100%}
 #world .tools10 .rooms10 select{height:44px}
 #world .tools10 button.go{font-size:16px;min-height:44px}
+.bag36{display:flex;align-items:center;gap:10px;background:linear-gradient(120deg,#d8f4ec,#fff4c6);padding:6px 10px;border-radius:18px;color:#184950;font-size:14px}
+.bag36 canvas{width:70px;flex:none}.bag36 strong{font-size:18px}.bag36 progress{display:block;width:100%;accent-color:#167864;margin:3px 0}
+.tabs36,.places36{display:grid;gap:6px;margin:10px 0;grid-template-columns:repeat(2,minmax(0,1fr))}
+.tabs36{grid-template-columns:repeat(5,minmax(0,1fr))}
+.rain11 .tabs36 button{font-size:13px;padding:3px;min-height:44px;overflow-wrap:anywhere}
+.rain11 .tabs36 button[aria-pressed=true]{background:#185967;color:white}
+.rain11 button.place36{background:#fffaf0;color:#194959;border:2px solid #e4c999;display:grid;gap:5px;align-content:center;justify-items:center;font-size:15px;padding:8px 3px;min-height:94px;line-height:1.25}
+.rain11 button.place36:hover,.rain11 button.fresh36{background:#d5f6e7;border-color:#34987c}
+.place36 span span{font-size:20px}.dim36{filter:grayscale(1);opacity:.4}.rain11 .place36 small{font-size:13px;color:#235e58}
+@media(max-width:490px){.tabs36{grid-template-columns:repeat(6,minmax(0,1fr))}.tabs36 button{grid-column:span 2}.tabs36 button:nth-child(n+4){grid-column:span 3}}
+.rain11 .bag36 canvas{width:68px!important;max-width:26%!important;height:auto!important;margin:0!important}.bag36>div{min-width:0;flex:1}.rain11 .bag36 progress{max-width:100%}.rain11 .place36 span{line-height:1.25}.rain11 .place36 span span{font-size:18px}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -2912,7 +2923,7 @@ function play11(i,mode='lab',area=-1,task=null){
  if(mode==='story'&&b.step===i){b.step++;note='💎 '+b.step+'/7 '+T('Light restored!','彩光回來了！');celebrate=1.8}
  if(mode==='walk')note=won12(i);else if(area>=0&&(b.stamps[area]||0)<2&&trips11[area][b.stamps[area]||0]===i){b.stamps[area]=(b.stamps[area]||0)+1;note=b.stamps[area]===2?T('Passport stamped!','已蓋章！'):'✓ 1/2'}
  if(task?.win)note=task.win()
- const dayNote=credit13(i,task)
+ note+=collect36(i);const dayNote=credit13(i,task)
  if(dayNote)note+=' '+dayNote
  save();paint()
  status.textContent=praise+' '+note
@@ -4643,11 +4654,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-35a'))throw Error()
+ if(!await caches.has('mq-world-36a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-35a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-36a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -5254,6 +5265,7 @@ function routes23(){
  ['lab',0,'🧮',T('Maths lab','數學實驗室'),()=>open18(false),'tools fractions 工具 分數'],
  ['games',0,'🥕',T('Village games','村莊小遊戲'),fairMenu,'play 玩'],
  ['work',0,'🍕',T('Workshops','體驗坊'),handsHub,'pizza train 火車 薄餅'],
+ ['pack',1,'🎒',title36(),()=>pack36(),'backpack material tools treasure souvenir 背包 材料 工具 寶物 紀念品'],
  ['dream',4,'🏠',title35(),()=>room(true),'dream home treehouse furniture wallpaper trophies 夢想家園 樹屋 家具 牆紙 獎盃'],
  ['chat',3,'💬',title34(),()=>chat34(),'buddy personalities talk requests friends 伙伴 對話 聊天 幫忙'],
  ['living',1,'🗺️',title33(),()=>living33(),'living map weather village seasons 天氣 地圖 村莊 季節'],
@@ -5318,7 +5330,7 @@ function guide23(group=-1){
   tabs.forEach((t,j)=>t.setAttribute('aria-pressed',String(!q&&j===group+1)))
   list.replaceChildren()
   const fav=pins.map(id=>routes.find(r=>r[0]===id)).filter(Boolean)
-  const defaults=['dream','chat','grand','park','isle','magic','rail','detective','eggs','design','school','stories','worlds','coop','farm']
+  const defaults=['pack','dream','chat','grand','park','isle','magic','rail','detective','eggs','design','school','stories','worlds','coop','farm']
   const rows=q?routes.filter(r=>[r[0],r[2],r[3],r[5],cats[r[1]]].join(' ').toLowerCase().includes(q)):group===-1?(fav.length?fav:defaults.map(id=>routes.find(r=>r[0]===id))):routes.filter(r=>r[1]===group)
   status.textContent=q?(rows.length?T('Places found','找到的地點')+' · '+rows.length:T('No matches. Try “pets”.','找不到。試試「寵物」。')):group===-1?(fav.length?T('Your favourites','我的最愛'):T('Try these or tap ☆ to save a place.','試試這些活動，或按 ☆ 收藏地點。')):T('Tap a place to go there.','按地點立即前往。')
   for(const r of rows){
@@ -6868,7 +6880,7 @@ function living33(){
  if(!panel.hidden&&dlg.open&&!box.isConnected){let a=button('‹ '+title33(),()=>living33());a.className='quick13';panel.prepend(a)}
  }
  labels.forEach((n,i)=>{const a=button('',()=>go(i),hits);a.dataset.zone=i;a.ariaLabel=n;el('span',a,n)})
- const row=el('div');row.className='row33'
+ button('🎒 '+title36(),()=>pack36()).className='quick13';const row=el('div');row.className='row33'
  const cycle=T(['Auto light','Dawn','Day','Sunset','Night'],['自動晝夜','清晨','日間','黃昏','夜晚'])
  const weather=T(['Auto sky','Clear','Rain','Rainbow','Snow'],['自動天氣','晴天','下雨','彩虹','下雪'])
  const seasons=T(['Calendar','Spring','Summer','Autumn','Winter'],['跟隨月份','春天','夏天','秋天','冬天'])
@@ -7058,6 +7070,62 @@ function request34(i,k){
  }
 }
 
+function title36(){return T('Adventure Backpack','冒險背包')}
+function finds36(){
+ return [
+ [0,'🌳','🪵🪓💎🍎',T(['Wood','Axe','Dew gem','Apple pin'],['木材','斧頭','露珠寶石','蘋果襟章'])],
+ [3,'🌉','🧱🔨🪙🎏',T(['Brick','Hammer','Old coin','Carp flag'],['磚塊','鎚子','古錢幣','鯉魚旗'])],
+ [4,'🐠','🐚🎣🦪🐳',T(['Shell','Fishing rod','Pearl','Whale toy'],['貝殼','魚竿','珍珠','小鯨魚玩偶'])],
+ [5,'🚂','🔩🔧💠🎟',T(['Bolt','Spanner','Blue jewel','Rail ticket'],['螺栓','扳手','藍寶石','火車票'])],
+ [8,'🧪','🌿🔬🔮🪄',T(['Herb','Microscope','Crystal ball','Magic wand'],['香草','顯微鏡','水晶球','魔法棒'])],
+ [6,'🏰','🪨📏👑🛡',T(['Stone','Ruler','Crown','Toy shield'],['石頭','直尺','皇冠','玩具盾牌'])]
+ ]
+}
+function bag36(){return book11().bag36??={visits:{},stock:{}}}
+function collect36(i){
+ const place=finds36().find(p=>p[0]===i)
+ if(!place)return ''
+ const bag=bag36(),n=bag.visits[i]||0,k=n<4?n:0
+ bag.visits[i]=n+1
+ if(!k)bag.stock[i]=(bag.stock[i]||0)+1
+ return ' 🎒 +1 '+[...place[2]][k]+' '+place[3][k]
+}
+function pack36(tab=0,last=-1){
+ head11('🎒 '+title36()+' · '+grade())
+ const bag=bag36(),places=finds36(),names=games11(),count=i=>Math.min(4,bag.visits[i]||0)
+ const total=places.reduce((s,[i])=>s+count(i),0)
+ const top=el('div');top.className='bag36'
+ art(top,80,90,()=>at(40,84,.84,()=>bear(0,0,0,1,total===24)))
+ const info=el('div',top)
+ el('strong',info,(total===24?'🏅 ': '')+total+'/24 '+T('unique finds','種收藏'))
+ const bar=el('progress',info);bar.max=24;bar.value=total;bar.ariaLabel=title36()
+ el('div',info,T('Pick a place. Solve a puzzle to collect the next item.','選一個地方，解題收集下一件物品。'))
+ const tabs=el('div');tabs.className='tabs36'
+ const types=T(['Places','Materials','Tools','Treasure','Souvenirs'],['地點','材料','工具','寶物','紀念品'])
+ types.forEach((t,k)=>button(t,()=>pack36(k),tabs,0,k===tab))
+ const box=el('div');box.className='places36'
+ for(const [i,icon,icons,items] of places){
+ const n=count(i),k=tab?tab-1:n%4,owned=k<n,em=[...icons]
+ const start=()=>play11(i,'pack',-1,{title:icon+' '+names[i],back:()=>pack36(tab),next:()=>pack36(tab,i)})
+ const card=button('',start,box);card.className='place36'
+ if(i===last)card.classList.add('fresh36')
+ el('strong',card,tab?em[k]+' '+items[k]:icon+' '+names[i])
+ if(!tab){
+ const line=el('span',card)
+ em.forEach((x,j)=>{const a=el('span',line,x);if(j>=n)a.className='dim36'})
+ line.ariaHidden='true'
+ el('small',card,(n===4?'✓ ': '')+n+'/4 · '+T('Next','下一件')+' '+items[k])
+ }else{
+ el('span',card,icon+' '+names[i])
+ el('small',card,owned?(k?'✓ '+T('Collected','已收集'):'× '+bag.stock[i]):T('Solve '+(k+1-n)+' more','再解 '+(k+1-n)+' 題'))
+ }
+ card.title=T('Play at ','前往')+names[i]
+ }
+ el('small',panel,T('After four finds at a place, each extra solve earns another material.','在同一地點集齊四件後，每多解一題便多得一份材料。'))
+ button('🗺️ '+title33(),()=>living33()).className='quick13'
+ if(!saved)el('p',panel,T('Keep this page open. Saving is unavailable.','未能儲存，請保持此頁開啟。'))
+}
+
 let fast=false,lastNear=-2;ui()
 $('#year').onchange=e=>{e.target.blur();stop();year=+e.target.value;celebrate=0;loadRound();ui()}
 $('#quick').onclick=()=>{if(goal<0)return play();if(goal>=0){hideHint();Object.assign(P,{x:places[goal].x,y:places[goal].y,d:0});paint();openCard(goal)}}
@@ -7135,7 +7203,7 @@ let last=performance.now()
 function sheet(){g=$('#poses').getContext('2d');g.lineCap=g.lineJoin="round";g.clearRect(0,0,640,310);for(let i=0;i<8;i++){let x=80+(i%4)*160,y=125+Math.floor(i/4)*154;at(x,y,0.94,()=>bear(i,clock*9,quiet?0:1,clock));g.fillStyle=pine;g.textAlign='center';g.font='bold 23px system-ui';g.fillText(['↓','↘','→','↗','↑','↖','←','↙'][i],x,y+30)}g=view}
 function frame(t){let dt=Math.min(.24,(t-last)/1000);last=t;if(activeJob){requestAnimationFrame(frame);return}if(!dlg.open){clock+=dt;if(!trail12)stroll(dt);celebrate=Math.max(0,celebrate-dt);for(let left=dt;left>0;left-=.025)move(Math.min(.025,left));followPet(dt);paint()}else if(active===-4){studioDraw(t/1000)}else if(active===-1){clock+=dt;sheet()}requestAnimationFrame(frame)}
 paint();requestAnimationFrame(frame)
-if(params.has('dream')&&!params.has('island'))room(true);else if(params.has('chat')&&!params.has('island'))chat34();else if(params.has('living')&&!params.has('island'))living33();else if(params.has('grand')&&!params.has('island'))grand32();else if(params.has('park')&&!params.has('island'))park31();else if(params.has('isle')&&!params.has('island'))isle30();else if(params.has('magic')&&!params.has('island'))magic29();else if(params.has('rail')&&!params.has('island'))rail28();else if(params.has('detective')&&!params.has('island'))desk27();else if(params.has('eggs')&&!params.has('island'))eggs26();else if(params.has('design')&&!params.has('island'))overview25();else if(params.has('school')&&!params.has('island'))campus24();else if(params.has('shop')&&!params.has('island'))shops24();else if(params.has('guide')&&!params.has('island'))guide23();else if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
+if(params.has('pack')&&!params.has('island'))pack36();else if(params.has('dream')&&!params.has('island'))room(true);else if(params.has('chat')&&!params.has('island'))chat34();else if(params.has('living')&&!params.has('island'))living33();else if(params.has('grand')&&!params.has('island'))grand32();else if(params.has('park')&&!params.has('island'))park31();else if(params.has('isle')&&!params.has('island'))isle30();else if(params.has('magic')&&!params.has('island'))magic29();else if(params.has('rail')&&!params.has('island'))rail28();else if(params.has('detective')&&!params.has('island'))desk27();else if(params.has('eggs')&&!params.has('island'))eggs26();else if(params.has('design')&&!params.has('island'))overview25();else if(params.has('school')&&!params.has('island'))campus24();else if(params.has('shop')&&!params.has('island'))shops24();else if(params.has('guide')&&!params.has('island'))guide23();else if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board()
 if(params.has('compare')){
  if(!params.has('learner'))buddy=0;ui();compare()
  let btn=el('button',document.body,'512');btn.style.cssText='position:fixed;right:12px;top:133px';btn.onclick=compare
