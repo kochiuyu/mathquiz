@@ -497,6 +497,20 @@ dialog:has(.station48) h2{font-size:clamp(16px,4.6vw,20px);margin:8px 34px 16px 
 dialog:has(.locals49) h2{font-size:clamp(16px,4.5vw,20px);margin:6px 34px 15px 5px}
 .trip50{display:grid;gap:9px;text-align:left;line-height:1.4;margin:6px auto;max-width:460px}.trip50 canvas{display:block;width:100%;height:auto;border-radius:13px}.trip50 .ticket50{display:grid;grid-template-columns:54% 1fr;align-items:center;gap:10px;text-align:left;padding:6px;background:#fff9e9;color:#24465a}.ticket50 small{display:block}.trip50 summary{cursor:pointer;font-weight:bold;color:#14655c;padding:5px}.rain11 .seal50{border:3px double #137565;color:#146755;padding:6px 11px;border-radius:30px;text-align:center;font-weight:900;background:#dcfeef}.trip50 [role=status]:empty{display:none}.trip50 input{min-width:0}
 
+#world .bar51,#world .tabs51,#world .board51{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;align-items:center;margin:5px auto}
+#world .bar51 small{grid-column:1/-1}
+#world .board51{grid-template-columns:repeat(4,1fr);max-width:226px;padding:6px;background:#527b60;border-radius:17px}
+#world .tabs51{grid-template-columns:repeat(6,1fr)}
+#world.rain11 :is(.bar51,.tabs51,.board51) button{margin:0;min-width:0;min-height:44px;padding:3px;font-size:15px;line-height:1.2}
+#world.rain11 .board51 button{background:#ffe5b9;font-size:24px;border-radius:10px;border:1px solid #856135;box-shadow:none;opacity:1}
+#world.rain11 :is(.bar51,.tabs51) button[aria-pressed=true]{color:white;background:#25675c}
+#world.rain11 .board51 button[aria-pressed=true]{background:#caf298}
+#world .work51{font-size:15px;line-height:1.3;max-width:420px;margin:auto}
+#world .work51 summary{cursor:pointer;padding:6px;color:#155955;font-weight:bold}
+#world .goal51{font-size:17px;font-weight:bold}
+#world .card51{margin:auto;max-width:336px;background:white;padding:9px;border:3px dashed #288888;border-radius:16px;color:#185052;font-size:16px}
+#world .card51 strong{font-size:22px}
+#world .card51 canvas{width:100%;height:auto;display:block;margin:6px 0}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -4880,11 +4894,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-50a'))throw Error()
+ if(!await caches.has('mq-world-51a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-50a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-51a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -5509,7 +5523,7 @@ function routes23(){
  ['living',1,'🗺️',title33(),()=>living33(),'living map weather village seasons 天氣 地圖 村莊 季節'],
  ['grand',1,'🏆',title32(),()=>grand32(),'lantern festival campaign grand adventure 燈籠 大冒險'],
  ['park',2,'🎡',title31(),()=>park31(),'theme park rides tickets visitors budget 遊樂場 樂園 門票 預算'],
- ['isle',2,'🏝️',title30(),()=>isle30(),'personal island beach decorate 小島 海灘 裝飾'],
+ ['isle',2,'🏝️',title30(),()=>isle30(),'personal island beach decorate tile workshop postcard 小島 海灘 裝飾 拼圖 明信片'],
  ['magic',0,'🧙',title29(),()=>magic29(),'potion magic academy percentages ratios fractions 魔法 藥水 分數 百分率 比'],
  ['rail',1,'🚂',title28(),()=>rail28(),'train railway station timetable tickets 火車 鐵路 車票 時間表'],
  ['detective',1,'🔎',title27(),desk27,'mystery detective cases clues 偵探 破案 線索'],
@@ -5570,7 +5584,7 @@ function guide23(group=-1){
   tabs.forEach((t,j)=>t.setAttribute('aria-pressed',String(!q&&j===group+1)))
   list.replaceChildren()
   const fav=pins.map(id=>routes.find(r=>r[0]===id)).filter(Boolean)
-  const defaults=['abroad','locals','memory','teach']
+  const defaults=['isle','abroad','locals','memory']
   const rows=q?routes.filter(r=>[r[0],r[2],r[3],r[5],cats[r[1]]].join(' ').toLowerCase().includes(q)):group===-1?(fav.length?fav:defaults.map(id=>routes.find(r=>r[0]===id))):routes.filter(r=>r[1]===group)
   status.textContent=q?(rows.length?T('Places found','找到的地點')+' · '+rows.length:T('No matches. Try “pets”.','找不到。試試「寵物」。')):group===-1?(fav.length?T('Your favourites','我的最愛'):T('Try these or tap ☆ to save a place.','試試這些活動，或按 ☆ 收藏地點。')):T('Tap a place to go there.','按地點立即前往。')
   for(const r of rows){
@@ -6623,13 +6637,124 @@ function brew29(i){
  button('← '+title29(),()=>magic29())
 }
 
+function studio51(){return coast30().studio51??={won:[],drafts:{},name:0}}
+function available51(b,j){return j<12?j<6+b.earned:b.studio51?.won.includes(j-12)}
+function plan51(i,cells){
+ const count=cells.filter(Boolean).length,red=cells.filter(x=>x===1).length,blue=count-red
+ const rows=cells.map((v,j)=>v?Math.floor(j/4):-1).filter(x=>x>=0),cols=cells.map((v,j)=>v?j%4:-1).filter(x=>x>=0)
+ const span=a=>a.length?Math.max(...a)-Math.min(...a)+1:0
+ const h=span(rows),w=span(cols),full=h*w===count&&count>0
+ let a=[2,2,3,2,3,4][i],b=[2,3,3,4,4,4][i],n=[3,4,5,7,8,10][i]
+ let task,hint,ex,ok,why,read=T('Tiles','方格')+' · '+count
+ if(year===1){
+ task=T('Plant '+n+' flowers. Choose any squares.','在任意方格種下'+n+'朵花。')
+ hint=T('Count each flower once. Tap a flower to remove it.','每朵花只數一次。再點一下就能移走。')
+ ex=T('One more than 2 is 3.','2 再多 1 是 3。');ok=count===n;why='🌷 × '+n
+ }else if(year===2){
+ task=T('Plant '+a+' flowers and '+n+' more. Show the total.','先種'+a+'朵花，再種'+n+'朵。種出總數。')
+ hint=T('Start at '+a+' and count on '+n+' steps.','從'+a+'開始，再往上數'+n+'次。')
+ ex='2 + 1 = 3';ok=count===a+n;why=a+' + '+n+' = '+count
+ }else if(year===3){
+ task=T('Make a flower bed with '+a+' rows of '+b+' flowers. Leave no gaps.','種一個長方形或正方形花圃，共'+a+'行，每行'+b+'朵花，中間不要留空。')
+ hint=T('Fill one row from left to right. Copy it directly below.','從左至右種一行，再在正下方種同樣的一行。')
+ ex=T('1 row of 3 → 1 × 3 = 3','1 行，每行 3 朵 → 1 × 3 = 3');ok=full&&h===a&&w===b;why=a+' × '+b+' = '+count
+ }else if(year===4){
+ const p=2*(a+b)
+ task=T('Fill a rectangle '+b+' cm wide with perimeter '+p+' cm. Each square is 1 cm wide.','砌一個橫向長度為'+b+'厘米、周界為'+p+'厘米的長方形（可為正方形）。每格邊長1厘米。')
+ hint=T('Halve the perimeter, then subtract the width to find the height. Fill the inside too.','周界除以 2，再減去橫向長度，便是高度。內部也要填滿。')
+ ex='(3 + 1) × 2 = 8 cm';ok=full&&w===b&&2*(w+h)===p;why='('+w+' + '+h+') × 2 = '+p+' cm'
+ }else if(year===5){
+ const [num,den]=[[1,4],[3,8],[1,2],[5,8],[3,4],[7,8]][i]
+ task=T('Cover '+num+'/'+den+' of the 16 squares with flowers.','在16格中種花，佔全部方格的 '+num+'/'+den+'。')
+ hint=T('Divide 16 by the bottom number. Multiply by the top number.','把16除以分母，再乘以分子。')
+ ex='1/8 → 16 ÷ 8 = 2';ok=count*den===16*num;why='16 ÷ '+den+' × '+num+' = '+count
+ }else{
+ const [r,t,m]=[[1,2,3],[2,3,2],[3,1,3],[1,3,4],[3,4,2],[5,3,2]][i],z=(r+t)*m
+ task=T('Plant '+z+' flowers. The ratio of tulips to sunflowers is '+r+' ∶ '+t+'.','種'+z+'朵花。鬱金香與向日葵的數量之比是 '+r+' ∶ '+t+'。')
+ read='🌷 × '+red+'    🌻 × '+blue
+ hint=T('Add the two ratio numbers. Divide '+z+' by that sum to find one part.','把比的兩個數相加，再用'+z+'除以這個和，求出一份的數量。')
+ ex=T('1 ∶ 1 with 6 flowers → 3 each','6 朵按 1 ∶ 1 分配 → 各 3 朵');ok=red===r*m&&blue===t*m;why=red+' ∶ '+blue+' = '+r+' ∶ '+t
+ }
+ return {task,hint,ex,ok,why,read}
+}
+function work51(i){
+ const b=studio51(),labels=labels30()
+ if(i==null)i=[0,1,2,3,4,5].find(x=>!b.won.includes(x))??0
+ const id=i+12,icon=icons30[id],draft=b.drafts[i]??={tiles:Array(16).fill(0),miss:false}
+ const cells=draft.tiles
+ head11(icon+' '+labels[id]+' · '+grade())
+ const box=el('div');box.className='work51'
+ const tabs=el('div',box);tabs.className='tabs51'
+ for(let j=0;j<6;j++){
+ const btn=button(icons30[j+12]+(b.won.includes(j)?'✓':''),()=>work51(j),tabs,0,j===i)
+ btn.ariaLabel=labels[j+12]+(b.won.includes(j)?T(' unlocked',' 已解鎖'):'')
+ }
+ const q=plan51(i,cells)
+ el('div',box,q.task).className='goal51'
+ const hint=el('details',box);el('summary',hint,T('Show a hint','看看提示'));el('div',hint,q.hint+' '+q.ex)
+ const board=el('div',box);board.className='board51'
+ const tools=el('div',box);tools.className='bar51'
+ let brush=1,done=false
+ const note=el('div',box);note.setAttribute('role','status')
+ const actions=el('div',box);actions.className='bar51'
+ function draw(){
+ board.querySelectorAll('button').forEach((btn,j)=>{
+ btn.textContent=['','🌷','🌻'][cells[j]]
+ btn.ariaLabel=String.fromCharCode(65+j%4)+(1+Math.floor(j/4))+' '+(cells[j]?labels30()[5].replace('Tulips','Tulip'):T('Empty','空格'))
+ if(cells[j]===2)btn.ariaLabel=btn.ariaLabel.slice(0,3)+T('Sunflower','向日葵')
+ btn.setAttribute('aria-pressed',String(!!cells[j]))
+ })
+ note.textContent=plan51(i,cells).read
+ }
+ cells.forEach((v,j)=>button('',()=>{if(done)return;cells[j]=cells[j]===brush?0:brush;draw();save20()},board))
+ if(year===6)['🌷 '+T('Tulip','鬱金香'),'🌻 '+T('Sunflower','向日葵')].forEach((x,j)=>button(x,()=>{brush=j+1;Array.from(tools.children).forEach((t,k)=>t.setAttribute('aria-pressed',String(k===j)))},tools,0,j===0))
+ else el('small',tools,T('Tap to plant. Tap again to remove.','點一下種花，再點一下移走。'))
+ draw()
+ button('← '+title30(),()=>isle30(),actions)
+ button(T('Check','核對'),()=>{
+ if(done||!board.isConnected)return
+ const result=plan51(i,cells)
+ if(!result.ok){
+ draft.miss=true
+ note.textContent=result.read+' · '+(year===3||year===4?T('Check the shape and gaps.','看看形狀和空隙。'):year===6?T('Check both flower counts.','再看看兩種花的數量。'):T('Try a different number.','試試另一個數量。'))
+ hint.open=true;save20();return
+ }
+ done=true
+ const first=!b.won.includes(i)
+ if(first)b.won.push(i)
+ delete b.drafts[i]
+ board.querySelectorAll('button').forEach(t=>t.disabled=true)
+ hint.hidden=tools.hidden=true
+ note.textContent=cheer(draft.miss?2:1,board)+' '+result.why
+ board.classList.add('board51')
+ actions.replaceChildren()
+ el('strong',actions,first?'🔓 '+labels[id]:T('Solved!','完成！'))
+ button(T('Place ','放置')+icon,()=>isle30(id),actions).className='go'
+ save20()
+ },actions).className='go'
+ save20()
+}
+function card51(pos){
+ const b=studio51(),land=coast30()
+ const names=T(['Honey Bay','Coral Cove','Moonlight Isle','Sunflower Shore','Starfish Island','Rainbow Reef'],['蜂蜜灣','珊瑚灣','月光島','向日葵海岸','海星島','彩虹礁'])
+ head11('💌 '+T('Island postcard','小島明信片'))
+ const frame=el('div');frame.className='card51'
+ const title=el('strong',frame,names[b.name])
+ const image=el('div',frame);shore30(image,land,true,pos)
+ el('div',frame,nameOf(buddy)+' · '+grade()+' · 🧩 '+b.won.length+'/6')
+ const row=el('div');row.className='bar51'
+ button(T('Change name','更改島名'),()=>{b.name=(b.name+1)%names.length;title.textContent=names[b.name];save20()},row)
+ button(T('Visit','遊覽'),()=>isle30(3,true,pos),row)
+ button('← '+title30(),()=>isle30())
+}
+
 function title30(){return T('My island','我的小島')}
 function coast30(){
  return book11().coast30??={cells:[0,0,0,0,0,0,0,0,2,3,2,0,0,2,4,1,2,0,0,3,1,5,0,0,0,2,2,2,0,0,0,0,0,0,0,0],earned:0,sky:0,undo:[]}
 }
-const icons30=['🌊','🌱','🏖️','🌴','🏡','🌷','⛵','⛲','🏰','🌸','🐳','🎡']
-function labels30(){return T(['Sea','Grass','Sand','Palm','Cottage','Tulips','Sailboat','Fountain','Castle','Cherry tree','Whale','Big wheel'],['海洋','草地','沙灘','椰樹','小屋','鬱金香','帆船','噴泉','城堡','櫻花樹','鯨魚','摩天輪'])}
-function sea30(n){return [0,6,10].includes(n)}
+const icons30=['🌊','🌱','🏖️','🌴','🏡','🌷','⛵','⛲','🏰','🌸','🐳','🎡','🏕️','🪷','🛝','🪸','🎪','🗼']
+function labels30(){return T(['Sea','Grass','Sand','Palm','Cottage','Tulips','Sailboat','Fountain','Castle','Cherry tree','Whale','Big wheel','Tent','Lotus pond','Slide','Coral reef','Circus','Lookout tower'],['海洋','草地','沙灘','椰樹','小屋','鬱金香','帆船','噴泉','城堡','櫻花樹','鯨魚','摩天輪','帳篷','蓮花池','滑梯','珊瑚礁','馬戲團','瞭望塔'])}
+function sea30(n){return [0,6,10,13,15].includes(n)}
 function prize30(k){
  const b=coast30()
  if(k!==b.earned||k>=6)return
@@ -6681,7 +6806,12 @@ function shore30(box,b,visit,pos){
 function isle30(tool=3,visit=false,pos=15){
  const b=coast30(),names=labels30()
  head11('🏝️ '+title30()+' · '+grade())
+ const shortcuts=el('div');shortcuts.className='bar51'
+ const stamp=studio51()
+ button('🧩 '+T('Build','拼圖')+' '+stamp.won.length+'/6',()=>work51(),shortcuts)
+ button('💌 '+T('Postcard','明信片'),()=>card51(pos),shortcuts)
  const top=el('div');top.className='strip30'
+
  const themes=T(['☀️ Day','🌅 Dusk','🌙 Night'],['☀️ 日間','🌅 黃昏','🌙 夜晚'])
  const sky=button(themes[b.sky],()=>{b.sky=(b.sky+1)%3;sky.textContent=themes[b.sky];refresh();persist()},top)
  const undo=button(T('↶ Undo','↶ 復原'),()=>{if(!visit&&b.undo.length){let [j,v]=b.undo.pop();b.cells[j]=v;refresh();persist()}},top)
@@ -6695,15 +6825,16 @@ function isle30(tool=3,visit=false,pos=15){
  function persist(){save();if(!saved)note.textContent=T('Could not save. Keep this page open.','未能儲存，請保持此頁開啟。')}
  function place(j){
  if(visit){pos=j;refresh();return}
- if(tool>=6+b.earned||b.cells[j]===tool)return
+ if(!available51(b,tool)||b.cells[j]===tool)return
  b.undo.push([j,b.cells[j]]);if(b.undo.length>36)b.undo.shift()
  b.cells[j]=tool;refresh();persist()
  }
  b.cells.forEach((v,j)=>{let btn=button('',()=>place(j),cells);btn.dataset.tile=j;tiles.push(btn)})
  if(!visit){
- icons30.slice(0,6+b.earned).forEach((icon,j)=>{
+ icons30.forEach((icon,j)=>{
+ if(!available51(b,j))return
  let btn=button(icon,()=>{tool=j;refresh()},palette)
- btn.ariaLabel=btn.title=names[j];btn.dataset.brush=j;tools.push(btn)
+ btn.ariaLabel=btn.title=names[j];btn.dataset.brush=j;tools[j]=btn
  })
  if(b.earned<6){
  let k=b.earned,n=k+6
