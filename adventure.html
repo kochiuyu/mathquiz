@@ -431,6 +431,17 @@ dialog #practice44{background:#e6f4ff;border-color:#9bc9df;color:#18496b}
 dialog .journey44 nav>*{font-size:14px;margin:0;padding:6px 9px;min-height:44px;width:auto}
 @media(max-height:670px){.journey44{gap:6px}.journey44>div canvas{max-width:60px;height:auto!important}dialog .journey44>button{padding:8px}}
 
+#world .tutor45{padding:7px 10px;background:#edf9f4;border:2px solid #a4d8c4;border-radius:16px;color:#134d40;font-size:15px;margin:6px 0}
+.tutor45>div:first-child,.tutor45>div:last-child,.tutor45 [aria-live]>div:last-child{display:flex;align-items:center;justify-content:space-between;gap:4px}
+.tutor45 [aria-live]>div:last-child{justify-content:center;flex-wrap:wrap;margin:7px 0;font-size:17px;font-variant-numeric:tabular-nums}
+.tutor45 span{background:white;padding:3px 5px;border-radius:6px;overflow-wrap:anywhere}
+.tutor45 span.blank45{background:#ffe49a;color:#674309}
+.tutor45 span.line45{background:#ffcf54;padding:3px 0}
+#world.rain11 .tutor45 button{margin:0;min-height:44px;box-shadow:none;font-size:14px;padding:5px 10px}
+#world .tutor45>div:last-child button:last-child{margin-left:auto;background:#16634e;color:#fff;border-color:#115743}
+#world.rain11 .tutor45 button[hidden],#world.rain11 .show45[hidden]{display:none}
+@media(max-width:380px){.tutor45 span{padding:3px}.tutor45 [aria-live]>div:last-child{font-size:15px;gap:2px}}
+.bar45{display:flex;gap:2px;margin:6px 0 0}.bar45 b{display:block;flex-basis:0;min-width:max-content;padding:1px 3px;min-height:14px;background:#ace6d1;color:#123e3b;border-radius:4px;font-size:14px;text-align:center}.bar45 b:nth-child(even){background:#ffdd95;color:#5d3800}.bar45 b:nth-child(3):last-child{background:#ffc0ac;color:#612908}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -2926,20 +2937,12 @@ function play11(i,mode='lab',area=-1,task=null){
  const praise=cheer(!ok?0:wrong?2:1,portrait)
  if(!ok){
  wrong=r.review=r.pending=true;r.streak=0
- status.textContent=praise+' '+(typeof v==='number'&&typeof q.ans==='number'&&!['map','clock'].includes(q.kind)?(v<q.ans?T('Try a larger amount. ','試試較大的數。'):T('Try a smaller amount. ','試試較小的數。')):'')+q.hint
- field.querySelector('.step11')?.remove()
- {
- const step=el('div',field);step.className='step11'
- let scaffold=turn.old||turn.format===2&&!([0,3,9,11].includes(i))?'':steps11(i,year,turn.n,turn.boost)
- let easy=puzzle11(i,1,0)
- if(scaffold){step.textContent=scaffold}else if(['mix','fish','mirror'].includes(q.kind)){
- let j=v.findIndex((n,k)=>n!==q.ans[k]);step.textContent=q.kind==='mirror'?T('Check row ','檢查第 ')+(1+Math.floor(j/q.data[0]))+T('',' 行'):T('Check bar ','檢查第 ')+(j+1)+T('',' 條')
- }
- }
- if(entry)entry.select();if(!stepHint12(field))field.querySelector('.step11').remove()
+ status.textContent=praise
+ if(entry)entry.select()
+ tutor45(i,q,turn,v,host,check,entry||row.querySelector('button'))
  save();return
  }
- field.querySelector('.step11')?.remove();locked=true;r.wins++;d[2]++
+ panel.querySelectorAll('.tutor45,.show45').forEach(e=>e.remove());locked=true;r.wins++;d[2]++
  if(!wrong){r.first++;r.streak=(r.streak||0)+1}
  finish12(b,r,turn,wrong,i);if(wrong)(b.retry15??={})[i]=r.wins;delete b.resume44[i];r.pending=false;demo.hidden=true;panel.querySelector(".mq-paper-open")?.setAttribute("hidden","")
  let note=''
@@ -4677,11 +4680,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-44a'))throw Error()
+ if(!await caches.has('mq-world-45a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-44a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-45a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -7885,6 +7888,131 @@ function journey44(){
  dlg.scrollTop=0
 }
 
+
+function steps45(i,q,turn,v,y=year){
+ const {n,boost,old,format}=turn,alt=format===2
+ const {a,b,k,m,z,u}=values12(y,n,boost)
+ const pair=(t,p,h,d)=>[[t,p],[h,d]]
+
+ const group=(count,size,icon)=>pair(T('Look at one group.','先看一組。'),[icon,'→',size],T('Count by '+size+', '+count+' times.','每次加 '+size+'，共加 '+count+' 次。'),count<=4?[...Array(count).fill(size).flatMap((x,j)=>j?['+',x]:[x]),'=','?']:[count,'×',size,'=','?'])
+ if(old)return pair(T('Read the question again.','再讀一次題目。'),['💡',games11()[i]],q.hint,['✏️','?'])
+ const base=puzzle11(i,y,n,boost)
+ switch(i){
+ case 0:{
+ const first=b<10?Math.min(a%10||1,b):b-b%10,left=b-first
+ return left?pair(v===a-first?T('Good first step! You took away '+first+'.','第一步答對了！你已減去 '+first+'。'):T('Take away '+first+' first.','先減去 '+first+'。'),[a,'−',first,'=',a-first],T('You still need to take away '+left+'.','還要減去 '+left+'。'),[a-first,'−',left,'=','?']):pair(T('Start at '+a+'. Count back '+b+'.','從 '+a+' 開始倒數 '+b+'。'),['?','← −'+b,a],T('Check by adding back.','加回去核對。'),['?','+',b,'=',a])
+ }
+ case 1:{
+ const [count,total]=base.data
+ return y<3?group(count,k,'🥐'):pair(T('Split the buns into equal groups.','把麵包平均分。'),[total,'÷',count,'=','?'],T('Check your guess with multiplication.','用乘法核對你的答案。'),[count,'×',v,'=',count*v,'≠',total])
+ }
+ case 2:{
+ const price=y<3?m+k:5*m+k
+ if(y<3)return alt?pair(T('Start with this much.','由這個金額開始。'),['$'+(price-2)],T('Add two more dollars.','再加兩元。'),['$'+(price-2),'+','$1','+','$1']):pair(T('Compare your coins with the price.','比較你放的錢和售價。'),['$'+v,v<price?'<':'>','$'+price],v<price?T('Add coins to fill the gap.','加硬幣補足差額。'):T('Reset and try smaller coins.','按重設，再用面額較小的硬幣。'),['$5',T('or','或'),'$1'])
+ const paid=price+q.ans
+ return pair(T('Count up from the price to the payment.','從售價數到付款額。'),['$'+price,'+','?','→','$'+paid],T('Or subtract the price.','也可以用付款額減售價。'),['$'+paid,'−','$'+price,'=','?'])
+ }
+ case 3:{
+ const unit=base.data[0],len=unit*base.ans
+ return pair(T('Two pieces cover this much.','兩段合起來這麼長。'),[unit,'+',unit,'=',2*unit],T('Keep counting by '+unit+' until '+len+'.','每次加 '+unit+'，數到 '+len+'。'),[unit,'→',2*unit,'→','…','→',len])
+ }
+ case 4:{
+ const unit=base.data[0]
+ if(alt)return group(base.ans[0],unit,'🐟')
+ const j=v[0]!==q.ans[0]?0:1,icon=j?'🐟':'🐠'
+ return pair(T('Check this colour first.','先核對這種顏色。'),[icon.repeat(unit),'→',T('1 block','1 格')],T('Make one block for each group of '+unit+'.','每 '+unit+' 條魚一組，每組填一格。'),[icon,q.ans[j]*unit,'÷',unit,'=','?'])
+ }
+ case 5:{
+ const t=base.data[0],dt=base.ans-t,d=Math.min(dt,60-t%60),mid=t+d
+ if(alt&&y<4)return pair(T('Count back from arrival.','從到達時間倒數。'),[time9(base.ans),'−',dt+T(' min',' 分鐘')],T('Write only the hour you land on.','只填出發時間的小時部分。'),['? ',':',String(t%60).padStart(2,'0')])
+ if(alt)return pair(T('Count to the next hour.','先數到下一個整點。'),[time9(t),'+'+d,time9(mid)],T('From '+time9(mid)+' to '+time9(base.ans)+', add '+(base.ans-mid)+' min.','由 '+time9(mid)+' 至 '+time9(base.ans)+'，再加 '+(base.ans-mid)+' 分鐘。'),[d,'+',base.ans-mid,'=','?'])
+ return dt===d?pair(T('Start at departure.','從出發時間開始。'),['🕐',time9(t)],T('Move forward by the travel time.','把時鐘向前撥，加入車程。'),[time9(t),'+'+dt+T(' min',' 分鐘'),'→','?']):pair(T('Reach the next hour first.','先到下一個整點。'),[time9(t),'+'+d,time9(mid)],T('Now add the remaining minutes.','再加上餘下的分鐘。'),[time9(mid),'+'+(dt-d)+T(' min',' 分鐘'),'→','?'])
+ }
+ case 6:{
+ if(y<3)return pair(T('Count both colours.','先合計兩種顏色。'),[k,'+',m,'=',k+m],T('Take away the ones used.','減去用掉的數量。'),[k+m,'−',y,'=','?'])
+ const count=m+y+z,price=y===3?5:y===4?12:25,cost=count*price
+ return pair(T('Find the full cost.','先算原價總額。'),[count,'×','$'+price,'=','$'+cost],y===6?T('Pay 80% of the cost. Subtract it from the payment.','八折即付原價的 80%。用付款額減去折後價。'):T('Subtract the cost from the payment.','用付款額減總價。'),['$'+(cost+u),'−',y===6?'($'+cost+' × 80%)':'$'+cost,'=','?'])
+ }
+ case 7:return group(k,base.data[0],alt?'👜':'🍎')
+ case 8:{
+ const ratio=y<3?1:y
+ if(!alt&&v[0]!==k)return pair(T('Set the blue drops first.','先調整藍色水滴。'),['🔵',v[0],'→',k],T('Now match each blue drop.','再為每滴藍色配上粉紅色。'),['🔵','→','🩷'.repeat(ratio)])
+ return group(k,ratio,'🔵 → 🩷')
+ }
+ case 9:return group(k,base.data[0],alt?'📦':y<5?'🏎️':'🚀')
+ case 10:{
+ const seq=Array.from({length:4},(_,j)=>y>=5?k*2**j:k+j*y),op=y>=5?'× 2':'+ '+y
+ return pair(T('See what changes each time.','看看每次怎樣變。'),[seq[0],op,'=',seq[1]],T('Use the same rule on the last number.','最後一個數也用相同規律。'),[seq[3],op,'=','?'])
+ }
+ case 11:return pair(T('Add the savings first.','先加上存款。'),[a,'+',b,'=',a+b],T('Subtract what you spent.','再減去支出。'),[a+b,'−',Math.min(k,a+b-1),'=','?'])
+ case 12:{
+ const w=q.data[0],j=v.findIndex((x,l)=>x!==q.ans[l]),row=1+Math.floor(j/w),dist=1+j%w
+ const cells=Array.from({length:w},(_,l)=>l===dist-1?(q.ans[j]?'◆':'□'):'·')
+ return pair(T('Check row '+row+' from the top.','從上面數，核對第 '+row+' 行。'),[...cells.slice().reverse(),'│',...cells],T('Count '+dist+' from the gold line. Match the other side.','由金線數第 '+dist+' 格，跟另一邊配對。'),[q.reverse?'←':'→',dist,T('from line','格')])
+ }
+ case 13:{
+ const x=base.ans%5,h=4-Math.floor(base.ans/5)
+ return pair(T('Move right from the star.','由星星向右行。'),['★','→'.repeat(x),x],q.kind==='map'?T('Then go up. Tap where you stop.','再向上行，點選終點。'):T('Add the steps in both directions.','把兩段步數加起來。'),q.kind==='map'?['↑'.repeat(h),h]:[x,'+',h,'=','?'])
+ }
+ case 14:{
+ const eggs=base.data[0],lo=eggs-eggs%10
+ return pair(T('Find the two tens around the number.','找出兩旁的整十數。'),[lo,'…',eggs,'…',lo+10],T('Look at the ones. Round up at 5 or more.','看看個位，滿五進一。'),[eggs%10,eggs%10>=5?'≥':'<',5,eggs%10>=5?'↗':'↙'])
+ }
+ }
+}
+function tutor45(i,q,turn,v,host,check,target){
+ const steps=steps45(i,q,turn,v)
+ panel.querySelector('.show45')?.remove()
+ const previous=panel.querySelector('.tutor45')
+ const box=el('section');box.className='tutor45'
+ check.after(box)
+ previous?.remove()
+ const bar=el('div',box)
+ const title=el('strong',bar)
+ button(T('Hide','收起'),()=>{box.hidden=true;show.hidden=false},bar)
+ const show=button(T('💡 Show steps','💡 看步驟'),()=>{box.hidden=false;show.hidden=true;render(0)},panel)
+ show.className='show45';box.after(show);show.hidden=true
+ const live=el('div',box);live.setAttribute('aria-live','polite')
+ const note=el('div',live),picture=el('div',live),diagram=el('div',live)
+ const buttons=el('div',box)
+ const back=button(T('‹ Back','‹ 上一步'),()=>render(0),buttons)
+ const next=button('',()=>{if(box.dataset.step==='0')render(1);else{box.hidden=true;show.hidden=false;target?.focus({preventScroll:true});target?.scrollIntoView({block:'nearest'})}},buttons)
+ function render(j){
+ box.dataset.step=j
+ title.textContent='💡 '+nameOf(host)+' · '+(j+1)+'/2'
+ note.textContent=steps[j][0]
+ picture.replaceChildren()
+ if(!turn.old){
+ const {a,b,k,m}=values12(year,turn.n,turn.boost)
+ const bar=(weights,labels)=>{
+ picture.className='bar45'
+ weights.forEach((w,l)=>{let cell=el('b',picture,labels[l]);cell.style.flexGrow=w})
+ }
+ if(i===0){
+ const first=b<10?Math.min(a%10||1,b):b-b%10
+ if(first<b)bar([a-b,b-first,first],['?',b-first,first])
+ else bar([a-b,b],['?',b])
+ }else if(i===1){
+ const count=year===1?2:m
+ bar(Array(count).fill(1),Array(count).fill(year<3?k:'?'))
+ }else if(i===11)bar([a,b],[a,b])
+ else if(i===3){
+ const base=puzzle11(i,year,turn.n,turn.boost)
+ bar(Array(base.ans).fill(1),Array(base.ans).fill(''))
+ }
+ }
+ diagram.replaceChildren()
+ for(const part of steps[j][1]){
+ const cell=el('span',diagram,String(part))
+ if(part==='?')cell.className='blank45'
+ if(part==='│')cell.className='line45'
+ }
+ back.hidden=!j
+ next.textContent=j?T('Try again','再試一次'):T('Next step ›','下一步 ›')
+ }
+ render(previous?1:0)
+ box.scrollIntoView({block:'nearest'})
+}
 
 let fast=false,lastNear=-2;ui()
 $('#year').onchange=e=>{e.target.blur();stop();year=+e.target.value;celebrate=0;loadRound();ui()}
