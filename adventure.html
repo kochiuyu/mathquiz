@@ -4467,6 +4467,68 @@ function shelf13(){
 function date13(now=new Date()){
  return new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Hong_Kong',year:'numeric',month:'2-digit',day:'2-digit'}).format(now)
 }
+function reasons67(){
+ return T(['Try again','From your lesson','From your story','Explore a skill','Time to remember','Build confidence','Practise a tricky skill'],['再試一次','配合課堂','故事練習','探索技能','溫故知新','建立信心','鞏固難點'])
+}
+function plan67(bag,rec,review,id,add,ids,last){
+ const prior=i=>last?.ids?.includes(i)
+ const ready=order47().filter(x=>x.ready&&bag.includes(x.i))
+ const rate=i=>((rec[i]?.first||0)+1)/((rec[i]?.tries||0)+2)
+ const tricky=bag.filter(i=>rec[i]?.tries>=2&&rate(i)<.6&&!prior(i)&&!(rec[i]?.streak>=2)).sort((a,b)=>rate(a)-rate(b))
+ const pending=bag.filter(i=>rec[i]?.pending).sort((a,b)=>rec[b].when-rec[a].when)
+ if(pending.length)add(pending[0],0)
+ else if(bag.includes(+review))add(+review,0)
+ else if(tricky.length)add(tricky[0],6)
+ else if(ready.length)add(ready[0].i,4)
+ if(bag.includes(id))add(id,1)
+ if(ids.length<2){
+ const due=ready.find(x=>!ids.includes(x.i)&&!prior(x.i))
+ if(due)add(due.i,4)
+ }
+ if(ids.length===1&&(pending.length||review!==undefined||tricky.length)){
+ const familiar=bag.filter(i=>!prior(i)&&!ids.includes(i)&&rec[i]?.first>0&&!rec[i].review).sort((a,b)=>rate(b)-rate(a))
+ if(familiar.length)add(familiar[0],5)
+ }
+}
+function parent67(){
+ const box=el('details')
+ el('summary',box,T('Today’s three puzzles','今天的三道題目'))
+ const d=picks13()
+ d.ids.forEach((id,k)=>el('p',box,(d.done.includes(id)?'✓ ':'')+games11()[id]+' · '+reasons67()[d.reasons[k]]))
+ el('small',box,T('The set stays the same today. New puzzles use this pupil’s practice and lessons.','今天的題目組合不變。明天會按學生的練習和課堂紀錄選題。'))
+ button('💾 '+T('Backup & restore','備份與還原')+' · '+MQPupil.name,()=>{
+ save()
+ if(!saved){el('p',panel,T('Save failed. Keep this page open.','未能儲存，請保持此頁開啟。'));return}
+ location.assign('profiles.html?from=village&backup=1&lang='+(zh?'zh':'en')+(key.endsWith('.test')?'&learnTest=1&buddyTest=1':''))
+ })
+}
+function clue67(i,q,turn,v){
+ if(turn.old)return ''
+ const ans=q.ans,{a,b,k,m}=values12(year,turn.n,turn.boost)
+ if(Array.isArray(ans)){
+ const j=ans.findIndex((x,n)=>x!==v[n])
+ if(j<0)return ''
+ if(q.kind==='mirror')return T('Check row '+(1+Math.floor(j/q.data[0]))+' from the top.','看看從上面數第 '+(1+Math.floor(j/q.data[0]))+' 行。')
+ const icon=(q.kind==='fish'?['🐠','🐟']:['🔵','🩷'])[j]
+ return icon+' '+(v[j]<ans[j]?T('This group needs more.','這一組還要加一些。'):T('This group has too many.','這一組太多了。'))
+ }
+ if(!Number.isFinite(v)||v===ans)return ''
+ if(q.kind==='map')return v%5===ans%5?T('Right column! Check how far up.','直行正確！再看看向上走多少格。'):T('Check the steps to the right first.','先核對向右走的格數。')
+ if(q.kind==='clock')return v%60===ans%60?T('Minutes match. Check the hour.','分鐘正確，再看小時。'):T('Check the minute hand.','再看看分針。')
+ if(i===0&&v===a+b)return T('That is the sum. Find the difference.','這是兩數的和。試求兩數的差。')
+ if(i===1&&year<3&&v===k)return T('That counts one tray. Count every tray.','這只是一盤的數量。要把所有盤子都算進去。')
+ if(i===1&&year>=3&&v===m*k)return T('That is the total. Find one share.','這是總數。要找每份的數量。')
+ if(i===2&&year>=3&&v===5*m+k)return T('That is the price. Find what comes back.','這是售價。想想要找回多少錢。')
+ if(i===3&&year>=3&&v===ans*(year<5?5:25))return T('You have the length. Count the pieces.','這是總長度。要算有多少段。')
+ if(i===6&&year<3&&v===k+m)return T('You counted everything before any were used.','這是使用之前的總數。')
+ if(i===7&&year>=3&&v===k)return T('That counts items. Find their mass in grams.','這是物件數量。要算共重多少克。')
+ if(i===9&&v===k)return T('Include the distance for each group.','每組的距離也要算進去。')
+ if(i===11&&v===a+b)return T('You added the savings. Now take away the spending.','存款已加上了，現在扣除支出。')
+ if(i===14&&v%10!==0)return T('A rounded ten ends in 0.','取近似值至十位後，個位是 0。')
+ if(Math.abs(v-ans)===1)return v<ans?T('Just one short.','只差一個。'):T('One too many.','多了一個。')
+ return v<ans?T('Your number is too small.','你的數太小了。'):T('Your number is too big.','你的數太大了。')
+}
+
 function picks13(date=date13()){
  const l=ledger13()
  if(l.today?.date===date)return l.today
@@ -4477,8 +4539,7 @@ function picks13(date=date13()){
  const id=/money|market|cash/.test(topic)?2:/time|clock/.test(topic)?5:/area|length|measure|perimeter/.test(topic)?3:/data|stat|chart/.test(topic)?4:/group|product|div|mult/.test(topic)?1:/add|mixed|subtract|change/.test(topic)?0:-1
  let ids=[],reasons=[]
  const add=(i,why)=>{if(Number.isInteger(i)&&i>=0&&!ids.includes(i)&&ids.length<3){ids.push(i);reasons.push(why)}}
- if(review!==undefined)add(+review,0)
- if(bag.includes(id))add(id,1)
+ plan67(bag,rec,review,id,add,ids,l.today)
  let s=l.last,a=volume13(s),row=pages13[s][a.chapter]
  if(row&&l.started){let j=row[a.part?a.part+2:1];if(bag.includes(j))add(j,2)}
  let order=[...bag].sort((a,b)=>(rec[a]?.wins||0)-(rec[b]?.wins||0))
@@ -4505,7 +4566,7 @@ function today13(){
  el('div',greet,d.date+'  ·  '+d.done.length+'/3')
  let project=next17(),rec=progress17(project)
  if(due17(rec)||rec.level||rec.guided||needs17().length)button('💡 '+T('Buddy coach','伙伴教練')+' · '+title17(project,6),()=>start17(project)).className='quick13'
- const reasons=T(['Practise again','From your lessons','From your story','Explore a skill'],['再練習','配合課堂','故事練習','探索技能'])
+ const reasons=reasons67()
  d.ids.forEach((i,j)=>{
  let done=d.done.includes(i)
  let a=button('',()=>play11(i,'daily',-1,{title:games11()[i],back:today13,daily:d,next:today13}))
@@ -5497,11 +5558,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-66a'))throw Error()
+ if(!await caches.has('mq-world-67a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-66a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-67a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -9258,6 +9319,7 @@ function steps45(i,q,turn,v,y=year){
 }
 function tutor45(i,q,turn,v,host,check,target){
  const steps=steps45(i,q,turn,v)
+ const clue=clue67(i,q,turn,v)
  panel.querySelector('.show45')?.remove()
  const previous=panel.querySelector('.tutor45')
  const box=el('section');box.className='tutor45'
@@ -9276,7 +9338,7 @@ function tutor45(i,q,turn,v,host,check,target){
  function render(j){
  box.dataset.step=j
  title.textContent='💡 '+nameOf(host)+' · '+(j+1)+'/2'
- note.textContent=steps[j][0]
+ note.textContent=(clue?clue+' ':'')+steps[j][0]
  picture.replaceChildren()
  if(!turn.old){
  const {a,b,k,m}=values12(year,turn.n,turn.boost)
@@ -10674,6 +10736,7 @@ function gates63(){return [
 function settings63(){
  head11('🌱 '+T('For parents','家長設定')+' · '+grade())
  if(young64())year66()
+ parent67()
  el('p',panel,T('Choose the start screen for this year on this browser. All lessons stay open.','為此瀏覽器的這個年級選擇開始畫面。所有課程都可隨時使用。'))
  for(const on of [true,false])button(on?T('Growing village','成長村莊'):T('Full exploration','自由探索'),()=>{state.growing63[year]=on;save();journey44()},panel,0,on===guided63())
  el('p',panel,T('Discoveries count lifetime lesson stars plus one for every village puzzle solved in the practice games. Outfit stars stay separate. Nothing is spent.','探索進度包括累積的課堂星星，村莊練習遊戲每答對一題也加一分。服裝仍按課堂星星解鎖，不會扣星。'))

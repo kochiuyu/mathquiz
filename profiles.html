@@ -38,6 +38,16 @@ function getRows(id){
  return out
 }
 async function digest(s){let h=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return Array.from(new Uint8Array(h),x=>x.toString(16).padStart(2,'0')).join('')}
+function summary67(parent,rows){
+ const h=rows.find(([k])=>k.startsWith('mq.honey.'))
+ let a={}
+ try{if(h)a=JSON.parse(h[1])}catch{}
+ const wins=Object.values(a?.rainbow||{}).flatMap(b=>Object.values(b?.records||{})).reduce((sum,r)=>sum+(Number.isSafeInteger(r?.wins)?r.wins:0),0)
+ const rewards=rows.some(([k])=>k.startsWith('mathquiz-buddy-rewards-'))
+ el('p',T('Village puzzles solved','村莊解題數目')+' · '+wins+'  |  '+T('Discovery progress','探索進度')+' · '+(Math.max(wins,Number(a?.growing63?.best)||0)),parent,'info')
+ el('p',rewards?T('Includes buddy reward records.','包括伙伴獎勵紀錄。'):T('No buddy reward record in this copy.','此副本沒有伙伴獎勵紀錄。'),parent)
+}
+
 async function backup(){
  let payload={format:'MathQuiz-pupil-1',name:active.name,year:active.year,avatar:active.avatar,rows:getRows(active.id)}
  return JSON.stringify({payload,checksum:await digest(JSON.stringify(payload))})
@@ -112,13 +122,14 @@ function init(){
  link(T('📖 Parent journal','📖 家長手冊'),url('adventure',recent(active))+'&journal=1',act)
  link(T('⭐ Badges','⭐ 徽章'),url('progress',recent(active)),act)
  const add=el('details');el('summary',T('＋ Add a pupil','＋ 新增學生'),add);form(add)
- const tools=el('details');el('summary',T('Backup & restore','備份與還原'),tools)
+ const tools=el('details');tools.open=q.has('backup');el('summary',T('Backup & restore','備份與還原'),tools)
  el('p',T('Save a private copy of this pupil’s records. Only open backups you trust. Restoring creates a new pupil.','儲存這位學生的私人紀錄副本。只開啟可信的備份。還原時會建立新學生。'),tools)
+ summary67(tools,getRows(active.id))
  let down=el('button',T('Save backup · ','儲存備份 · ')+active.name,tools,'go')
  down.onclick=async()=>{try{
  if(db().getItem(reg)!==stamp)return location.reload()
- let href=URL.createObjectURL(new Blob([await backup()],{type:'application/json'}))
- let a=link('Backup',href,tools);a.download='MathQuiz-'+new Date().toISOString().slice(0,10)+'.json';a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(href),60000)
+ const raw=await backup();await decode(raw);const blob=new Blob([raw],{type:'application/json'});if(blob.size>16000000)throw Error();let href=URL.createObjectURL(blob)
+ let a=link('Backup',href,tools);a.download='MathQuiz-'+new Date().toISOString().slice(0,10)+'.json';a.click();a.remove();status.textContent=T('Download requested. Keep the file somewhere private.','已要求下載。請把檔案存放在安全的地方。');setTimeout(()=>URL.revokeObjectURL(href),60000)
  }catch{error(T('Could not create this backup.','未能建立備份。'))}}
  const label=el('label',T('Restore a backup','還原備份'),tools);label.htmlFor='file'
  const input=el('input','',tools);input.type='file';input.id='file';input.accept='.json,application/json'
@@ -127,11 +138,11 @@ function init(){
  const f=input.files[0];if(!f)return
  try{if(f.size>16000000)throw Error()
  const p=await decode(await f.text());if(f!==input.files[0])return
- el('p',T('Choose a new nickname to keep both copies.','選擇新暱稱，保留兩份紀錄。'),preview);form(preview,p)
+ el('p',T('Choose a new nickname to keep both copies.','選擇新暱稱，保留兩份紀錄。'),preview);summary67(preview,p.rows);form(preview,p)
  }catch{error(T('This backup is incomplete or invalid. No records changed.','備份不完整或無效，沒有變更任何紀錄。'))}}
  el('p',T('Saved in this browser only. Anyone using it can switch pupils. Switch after finishing a lesson. Back up before clearing browser data.','只儲存在此瀏覽器，使用者均可切換學生。請完成課堂後才切換，清除瀏覽資料前先備份。'),main,'info')
 }
-try{init()}catch{error(failure)}
+try{init();if(q.has('backup'))document.querySelector('details[open]')?.scrollIntoView()}catch{error(failure)}
 addEventListener('pageshow',()=>{try{if(stamp!==undefined&&stamp!==db().getItem(reg))location.reload()}catch{}})
 addEventListener('storage',e=>{if(e.key===reg||e.key===null)location.reload()})
 </script></html>
