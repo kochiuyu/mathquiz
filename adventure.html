@@ -526,6 +526,13 @@ dialog:has(.locals49) h2{font-size:clamp(16px,4.5vw,20px);margin:6px 34px 15px 5
 #world .team53 canvas,#world .stadium53 canvas{display:block;width:100%;margin:0;height:auto}
 #world .stadium53{max-width:340px;margin:4px auto 7px;font-weight:bold;font-size:15px;color:#24555b}
 #world .sum53{display:block;background:#cef5df;padding:7px;border-radius:12px;font-size:18px;color:#145547;margin:6px auto}
+#world .shelf54,#world .page54{display:grid;max-width:410px;gap:8px;margin:6px auto;font-size:16px;line-height:1.35}
+#world .shelf54 button{padding:7px;margin:0;font-size:17px}
+#world .shelf54 canvas,#world .page54 canvas{display:block;width:100%;height:auto;border-radius:12px;margin:0 auto 4px}
+#world .shelf54 small{display:block;font-size:14px}
+#world .choice54{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#world .choice54 button{margin:0;padding:6px;min-height:46px;background:#c9f2e5;font-size:16px}
+#world .eq54{background:#d6f6dc;color:#165744;font-weight:bold;border-radius:10px;padding:6px}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -4006,8 +4013,160 @@ const badges13=['🍎','🥐','🍊','🪵','🐠','🕒','🔑','⚖️','⚗�
 const seasonName13=s=>saga13[s][0]+' '+saga13[s][1+Number(zh)]
 function ledger13(){return book11().library13??={books:{},last:0,prizes:[]}}
 function volume13(s){return ledger13().books[s]??={chapter:0,part:0,choices:[]}}
+function title54(){return T('Choose your ending','選出你的結局')}
+function name54(i){return i?T('The last cloud seed','最後一顆雲種子'):T('The whale without a song','失去歌聲的鯨魚')}
+function saga54(){return book11().saga54??={books:[0,1].map(()=>({path:[],ends:[],when:0,round:0}))}}
+function trail54(i,p){
+ const k=p.length,a=p[0],b=p[1]
+ const story=i?[
+ T('The village wells are dry. One cloud seed remains. Pack water drops for its journey.','村裏的水井乾了，只剩一顆雲種子。為它的旅程準備水珠吧。'),
+ a?T('Your kite lifts the seed into the wind. Collect drops from the mist on its tail.','風箏帶着種子升空。從風箏尾巴的薄霧中收集水珠吧。'):T('The seed rides a leaf down the stream. Collect drops from the reeds.','種子坐在葉子上順流而下。從蘆葦上收集水珠吧。'),
+ T((a?'The kite lands':'The leaf stops')+(b?' by a sleeping volcano. Water the seed in the warm soil.':' beside a tiny garden. Water the seed under the roses.'),(a?'風箏降落':'葉子停下來了')+(b?'。在沉睡的火山旁，給暖土裏的種子澆水吧。':'。在小花園裏，給玫瑰花下的種子澆水吧。'))
+ ]:[
+ T('A young whale has lost her song. Gather glowing shells to hear her first note.','小鯨魚失去了歌聲。收集發光的貝殼，聽聽她的第一個音吧。'),
+ a?T('The lighthouse flashes in time with the note. Collect shells on the spiral stairs.','燈塔隨着音符閃爍。從螺旋樓梯上收集貝殼吧。'):T('The reef hums back! Gather the shells tucked between the corals.','珊瑚礁傳來回音！收集藏在珊瑚間的貝殼吧。'),
+ T((a?'At the top of the tower, ':'Deep in the reef, ')+(b?'make a shell drum. The whale needs a beat.':'make a shell flute. The whale needs a tune.'),(a?'在燈塔頂，':'在珊瑚礁深處，')+(b?'用貝殼做一面鼓，給小鯨魚打拍子吧。':'用貝殼做一支笛，給小鯨魚吹奏旋律吧。'))
+ ]
+ const choices=i?[[T('🍃 Ride a leaf','🍃 乘葉子'),T('🪁 Fly a kite','🪁 放風箏')],[T('🌹 Find a garden','🌹 找花園'),T('🌋 Visit a volcano','🌋 去火山')]]:[[T('🪸 Dive to the reef','🪸 潛往珊瑚礁'),T('🗼 Climb the tower','🗼 爬上燈塔')],[T('🪈 Play a flute','🪈 吹笛子'),T('🥁 Beat a drum','🥁 打鼓')]]
+ return {text:story[k],choices:choices[k],route:p.map((x,j)=>choices[j][x]).join(' › ')}
+}
+function end54(i,id){
+ return (i?[
+ ['🪷','The floating garden','水上花園','The leaf grows into a floating garden. Its roots carry rainwater back to the wells.','葉子長成水上花園，根把雨水引回村裏的水井。'],
+ ['♨️','The cloud spring','雲朵溫泉','Steam curls around the leaf. A warm spring bubbles up and fills the wells.','蒸氣繞着葉子升起，溫泉湧出來，流進村裏的水井。'],
+ ['🌈','The rose rainbow','玫瑰彩虹','The kite trails rose petals across the sky. Rain follows them all the way home.','風箏把玫瑰花瓣撒滿天空，雨點跟着花瓣一路回到村莊。'],
+ ['⛲','The sky fountain','天空噴泉','The volcano sends a fountain of mist up the kite string. A new rain cloud floats home.','火山噴出水霧，沿風箏線升上天空。一朵新雨雲飄回村莊。']
+ ]:[
+ ['🐚','The singing reef','會唱歌的珊瑚礁','Every coral echoes the flute. The whale sings a lullaby and the reef falls asleep.','珊瑚回應笛聲。小鯨魚唱起搖籃曲，珊瑚礁睡着了。'],
+ ['🦀','The crab parade','螃蟹巡遊','Crabs tap their claws to the drum. The whale sings as they march across the reef.','螃蟹跟着鼓聲敲着鉗子。小鯨魚一邊唱歌，一邊看着牠們走過珊瑚礁。'],
+ ['🌠','The midnight duet','午夜二重奏','The lighthouse sends your flute tune out to sea. The whale sings back under shooting stars.','燈塔把笛聲傳到海上。流星劃過夜空，小鯨魚唱歌回應。'],
+ ['⛵','The harbour band','海港樂隊','The tower flashes to the drumbeat. Boats sound their horns and the whale leads the band.','燈塔隨鼓聲閃爍。小船響起汽笛，小鯨魚帶領樂隊合奏。']
+ ])[id]
+}
+function sum54(i,p,r,y=year){
+ const j=p.length,d=(i*3+r*2+(p[0]||0)*2+(p[1]||0))%5
+ const item=T(i?'drops':'shells',i?'滴水':'個貝殼'),a=[0,6,28,127,365,845,1275][y]+d,b=[0,3,15,64,187,276,479][y]+r%2
+ let prompt,eq,ans,hint
+ if(!j||y<=2&&j===1){
+ const plus=!j
+ prompt=T('You have '+a+' '+item+(plus?' and find ':' and use ')+b+(plus?' more. How many now?':'. How many are left?'),'你有'+a+item+(plus?'，再找到':'，用去')+b+item+(plus?'。現在共有多少？':'。還剩多少？'))
+ ans=plus?a+b:a-b;eq=a+(plus?' + ':' − ')+b
+ hint=plus?T('Put both amounts together.','把兩個數量加起來。'):T('Take away what you used.','減去已用的數量。')
+ }else if(j===1||y<=2){
+ const m=[0,2,3,6,12,18,25][y],n=3+d
+ prompt=T('Fill '+m+' jars with '+n+' '+item+' each. How many '+item+' in all?','每瓶放'+n+item+'，裝滿'+m+'瓶，共有多少？')
+ ans=m*n;eq=y<3?Array(m).fill(n).join(' + '):m+' × '+n
+ hint=y<3?T('Add the same amount for each jar.','每瓶的數量相同，逐瓶加起來。'):T('Multiply the number of jars by the amount in each jar.','把瓶數乘以每瓶的數量。')
+ }else if(y<5){
+ const n=4+d,x=n*(y===3?7+d:23+d)
+ prompt=T('Share '+x+' '+item+' equally among '+n+' jars. How many per jar?','把'+x+item+'平均分到'+n+'個瓶裏，每瓶有多少？')
+ ans=x/n;eq=x+' ÷ '+n;hint=T('Divide the total by the number of jars.','把總數除以瓶數。')
+ }else{
+ const x=40+8*d,part=y===5?'¼':'25%'
+ prompt=T('Use '+part+' of '+x+' '+item+'. How many are left?','用去'+x+item+'的'+part+'，還剩多少？')
+ ans=x*3/4;eq=x+' − '+x+' ÷ 4';hint=T('Find one quarter and take it away.','先求四分之一，再從總數減去。')
+ }
+ return {prompt,ans,eq:eq+' = '+ans,hint}
+}
+function scene54(parent,i,p,ending=false){
+ const night=!i,icon=p.length===2?end54(i,p[0]*2+p[1])[0]:i?'🌱':'🐋'
+ return art(parent,340,106,()=>{
+ rect(0,0,340,106,12,night?grad(0,106,'#282556','#af8bc7'):grad(0,106,'#67c6ed','#fff2b3'))
+ oval(275,28,18,18,'#ffedab')
+ if(night)for(let n=0;n<15;n++)star(15+n*21,8+n*31%42,2+n%3,'#fff7bb')
+ if(i){
+ oval(90,109,150,62,'#59aa80');oval(260,113,134,48,'#9bd565')
+ if(p[1])path('M215 88L264 24H287L338 88Z','#785364','#55384d',2)
+ if(p[0]){line(98,65,169,23,'#795769',1.5);emoji11(166,35,34,'🪁')}
+ else path('M161 54Q227 68 170 80T262 106H150Q97 82 151 74T161 54','#71d9eb')
+ if(p[1]===0)for(let x of [214,249,302])emoji11(x,86,24,'🌹')
+ }else{
+ rect(0,58,340,48,0,'#3279a8')
+ for(let j=0;j<18;j++)rect(7+j*37%309,62+j*13%40,17,2,1,'#8fdbef')
+ if(p[0]){
+ path('M225 29L10 57L225 42Z','#ffe99888')
+ path('M212 83L223 30H243L253 83Z','#fff4da');rect(218,49,29,11,1,'#d85551')
+ rect(218,22,29,13,2,'#ffcd53');path('M214 23L233 9L252 23Z','#cc4858')
+ }else for(let x of [138,245,296])emoji11(x,102,30,'🪸')
+ emoji11(183,75,53,'🐋')
+ }
+ oval(72,94,55,9,'#dba35c')
+ at(73,92,.84,()=>bear(0,0,0,1,true,buddy))
+ if(p.length===2)emoji11(122,76,30,i?'💧':p[1]?'🥁':'🎵')
+ if(ending){oval(282,53,32,32,'#fff9e1','#f3bd4b',4);emoji11(282,65,37,icon)}
+ })
+}
+function shelf54(){
+ head11('📖 '+title54()+' · '+grade())
+ const box=el('div');box.className='shelf54'
+ el('div',box,T('Three chapters. Two choices. Which ending will you find?','三章故事，兩次選擇。你會找到哪個結局？'))
+ saga54().books.forEach((b,i)=>{
+ const btn=button('',()=>read54(i),box)
+ scene54(btn,i,b.path,b.done)
+ el('strong',btn,name54(i))
+ el('small',btn,(b.done?T('Read ending','重溫結局'):b.when?T('Continue','繼續'):T('Start','開始'))+' · '+T('Endings ','結局 ')+b.ends.length+'/4 ›')
+ })
+ button(T('Story library','故事館'),home13,box)
+}
+function read54(i){
+ const b=saga54().books[i],p=b.path,k=p.length,t=trail54(i,p),id=p[0]*2+p[1]
+ head11(name54(i))
+ const artbox=el('div');artbox.className='page54'
+ const face=scene54(artbox,i,p,b.done)
+ if(b.done){
+ const e=end54(i,id)
+ el('strong',artbox,e[0]+' '+e[1+Number(zh)])
+ el('div',artbox,e[3+Number(zh)])
+ el('small',artbox,t.route)
+ el('strong',artbox,T('Endings ','結局 ')+b.ends.length+'/4 · '+[0,1,2,3].map(j=>b.ends.includes(j)?end54(i,j)[0]:'○').join(' '))
+ button(T('Try another path','試試另一條路線'),()=>{if(!face.isConnected)return;Object.assign(b,{path:[],done:false,solved:false,miss:false,round:b.round+1});read54(i)}).className='go'
+ }else{
+ b.when=Date.now()
+ el('strong',artbox,T('Chapter ','第 ')+(k+1)+'/3'+T('',' 章')+' · '+grade())
+ el('div',artbox,t.text)
+ const q=sum54(i,p,b.round)
+ if(b.solved){
+ el('div',artbox,'✓ '+q.eq).className='eq54'
+ el('div',artbox,b.miss?T('You kept going and solved it!','你再試一次，成功了！'):T('You solved it!','你解開了！')).setAttribute('role','status')
+ if(k===2)button(T('Discover your ending','揭開結局'),()=>{
+ if(!face.isConnected)return
+ b.done=true;b.when=0;if(!b.ends.includes(id))b.ends.push(id)
+ read54(i);if(lively())chime15(2)
+ }).className='go'
+ else{
+ const row=el('div');row.className='choice54'
+ t.choices.forEach((x,j)=>button(x+(k&&b.ends.includes(p[0]*2+j)?' ✓':''),()=>{
+ if(!face.isConnected)return
+ p.push(j);b.solved=b.miss=false;read54(i)
+ },row))
+ }
+ }else{
+ labels12();panel.classList.add('learn-question');panel.dataset.questionId=['saga',year,i,b.round,...p].join('-')
+ el('div',panel,q.prompt).className='prompt'
+ const row=el('div');row.className='controls work37'
+ const input=el('input',row);input.inputMode='numeric';input.ariaLabel=q.prompt;input.placeholder=T('Answer','答案')
+ const status=el('div');status.setAttribute('role','status')
+ if(b.miss)status.textContent=q.hint
+ function check(){
+ if(!input.isConnected||b.solved)return
+ if(!/^\d+$/.test(input.value.trim())){status.textContent=T('Enter a whole number.','請輸入整數。');return}
+ if(+input.value!==q.ans){
+ b.miss=true;status.textContent=cheer(0,face)+' '+q.hint;input.select();b.when=Date.now();save20();return
+ }
+ b.solved=true;read54(i)
+ panel.querySelector('[role=status]').textContent=cheer(b.miss?2:1,panel.querySelector('.page54 canvas'))
+ }
+ button(T('Check','核對'),check,row)
+ input.onkeydown=e=>{if(e.key==='Enter')check()}
+ }
+ }
+ button('← '+title54(),shelf54)
+ save20()
+}
+
 function home13(){
  head11('📚 '+T('Story library','故事館')+' · '+grade());worldButton19()
+ button('📖 '+title54(),()=>shelf54()).className='go'
  let last=ledger13().last
  picture13(last,volume13(last))
  el('p',panel,T('Pick any story. Choose a path and solve three puzzles per chapter.','選一本故事。每章選一條路線，解開三個謎題。'))
@@ -5167,11 +5326,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-53a'))throw Error()
+ if(!await caches.has('mq-world-54a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-53a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-54a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -5812,6 +5971,7 @@ function routes23(){
  ['fest',3,'💌',T('Friends & festivals','好友與節日'),()=>social20(),'party 派對'],
  ['buddy',3,'💛',T('Buddy time','伙伴時光'),()=>activity15(),'play 玩'],
  ['eggs',3,'🥚',title26(),eggs26,'hatch eggs pets sun moon 寵物 孵蛋 陽光 月光'],
+ ['campaign',1,'📖',title54(),()=>shelf54(),'story campaigns adventures endings storybook 故事 選擇 結局'],
  ['cup',1,'🏆',title53(),()=>cup53(),'maths tournament games competition computer challenge 比賽 競賽 挑戰'],
  ['pets',3,'🐾',T('Friends & pets','朋友與寵物'),pets,'adopt personality abilities tricks train talent 領養 性格 技能 絕招'],
  ['nature',4,'♫',T('Scenery','村莊景色'),nature9,'sound music 音樂 聲音'],
@@ -5859,7 +6019,7 @@ function guide23(group=-1){
   tabs.forEach((t,j)=>t.setAttribute('aria-pressed',String(!q&&j===group+1)))
   list.replaceChildren()
   const fav=pins.map(id=>routes.find(r=>r[0]===id)).filter(Boolean)
-  const defaults=['cup','pets','isle','abroad']
+  const defaults=['campaign','cup','pets','isle']
   const rows=q?routes.filter(r=>[r[0],r[2],r[3],r[5],cats[r[1]]].join(' ').toLowerCase().includes(q)):group===-1?(fav.length?fav:defaults.map(id=>routes.find(r=>r[0]===id))):routes.filter(r=>r[1]===group)
   status.textContent=q?(rows.length?T('Places found','找到的地點')+' · '+rows.length:T('No matches. Try “pets”.','找不到。試試「寵物」。')):group===-1?(fav.length?T('Your favourites','我的最愛'):T('Try these or tap ☆ to save a place.','試試這些活動，或按 ☆ 收藏地點。')):T('Tap a place to go there.','按地點立即前往。')
   for(const r of rows){
@@ -8489,12 +8649,13 @@ function journey44(){
  const btn=button('',go,box);btn.id=id
  el('span',btn,icon);const w=el('span',btn);el('strong',w,label);el('small',w,desc);el('span',btn,'›')
  }
+ const tale=b.saga54?.books.findIndex(x=>x.when>Math.max(a?.when||0,recent?.when||0,b.teach46?.when||0,b.travel50?.when||0,b.cup53?.run?.when||0,...b.saga54.books.filter(o=>o!==x).map(o=>o.when)))??-1
  const match=b.cup53?.run?.when>Math.max(a?.when||0,recent?.when||0,b.teach46?.when||0,b.travel50?.when||0)
  const trip=b.travel50,away=trip?.when>Math.max(a?.when||0,recent?.when||0,b.teach46?.when||0)
- const teach=b.teach46?.when>Math.max(a?.when||0,recent?.when||0),more=match||away||teach||school||a
- card('continue44',match?'🏆':away?'🚢':teach?'🔍':school?'📖':focus==null?'🎉':sc[focus][1],more?T('Continue adventure','繼續冒險'):focus==null?T('All three done!','三題都完成了！'):T('Start adventure','開始冒險'),
- match?title53():away?city50(trip.city):teach?title46():school?lesson[0].title[+zh]:focus==null?T('See today’s progress','看看今天的成果'):names[focus]+(a?'':T(' · One puzzle',' · 一題')),
- ()=>match?play53():away?trip50(trip.city):teach?teach46():school?openMission(...lesson):a?resume44(a):focus==null?today13():resume44({i:focus,mode:'daily'}))
+ const teach=b.teach46?.when>Math.max(a?.when||0,recent?.when||0),more=tale>=0||match||away||teach||school||a
+ card('continue44',tale>=0?'📖':match?'🏆':away?'🚢':teach?'🔍':school?'📖':focus==null?'🎉':sc[focus][1],more?T('Continue adventure','繼續冒險'):focus==null?T('All three done!','三題都完成了！'):T('Start adventure','開始冒險'),
+ tale>=0?name54(tale):match?title53():away?city50(trip.city):teach?title46():school?lesson[0].title[+zh]:focus==null?T('See today’s progress','看看今天的成果'):names[focus]+(a?'':T(' · One puzzle',' · 一題')),
+ ()=>tale>=0?read54(tale):match?play53():away?trip50(trip.city):teach?teach46():school?openMission(...lesson):a?resume44(a):focus==null?today13():resume44({i:focus,mode:'daily'}))
  const due47=order47().find(t=>t.ready&&t.i!==focus&&!b.resume44?.[t.i]&&!r[t.i]?.wait12)
  if(due47&&review==null)card('practice44','🌷',title47(),names[due47.i],()=>memory47(due47.i))
  else card('practice44','🎯',review!=null?T('Try a tricky one','再試難題'):T('Quick practice','輕鬆練習'),names[p],()=>resume44(b.resume44?.[p]||{i:p}))
@@ -9173,7 +9334,7 @@ let last=performance.now()
 function sheet(){g=$('#poses').getContext('2d');g.lineCap=g.lineJoin="round";g.clearRect(0,0,640,310);for(let i=0;i<8;i++){let x=80+(i%4)*160,y=125+Math.floor(i/4)*154;at(x,y,0.94,()=>bear(i,clock*9,quiet?0:1,clock));g.fillStyle=pine;g.textAlign='center';g.font='bold 23px system-ui';g.fillText(['↓','↘','→','↗','↑','↖','←','↙'][i],x,y+30)}g=view}
 function frame(t){let dt=Math.min(.24,(t-last)/1000);last=t;if(activeJob){requestAnimationFrame(frame);return}if(!dlg.open){clock+=dt;if(!trail12)stroll(dt);celebrate=Math.max(0,celebrate-dt);for(let left=dt;left>0;left-=.025)move(Math.min(.025,left));followPet(dt);paint()}else if(active===-4){studioDraw(t/1000)}else if(active===-1){clock+=dt;sheet()}requestAnimationFrame(frame)}
 paint();requestAnimationFrame(frame)
-if(params.has('cup')&&!params.has('island'))cup53();else if(params.has('talents')&&!params.has('island'))den52();else if(params.has('abroad')&&!params.has('island'))abroad50();else if(params.has('locals')&&!params.has('island'))locals49();else if(params.has('weather')&&!params.has('island'))station48();else if(params.has('memory')&&!params.has('island'))memory47();else if(params.has('teach')&&!params.has('island'))teach46();else if(params.has('party')&&!params.has('island'))party43();else if(params.has('museum')&&!params.has('island'))museum42();else if(params.has('peak')&&!params.has('island'))peak41();else if(params.has('adapt')&&!params.has('island'))adapt40();else if(params.has('mail')&&!params.has('island'))mail39();else if(params.has('grow')&&!params.has('island'))grow38();else if(params.has('craft')&&!params.has('island'))craft37();else if(params.has('pack')&&!params.has('island'))pack36();else if(params.has('dream')&&!params.has('island'))room(true);else if(params.has('chat')&&!params.has('island'))chat34();else if(params.has('living')&&!params.has('island'))living33();else if(params.has('grand')&&!params.has('island'))grand32();else if(params.has('park')&&!params.has('island'))park31();else if(params.has('isle')&&!params.has('island'))isle30();else if(params.has('magic')&&!params.has('island'))magic29();else if(params.has('rail')&&!params.has('island'))rail28();else if(params.has('detective')&&!params.has('island'))desk27();else if(params.has('eggs')&&!params.has('island'))eggs26();else if(params.has('design')&&!params.has('island'))overview25();else if(params.has('school')&&!params.has('island'))campus24();else if(params.has('shop')&&!params.has('island'))shops24();else if(params.has('guide')&&!params.has('island'))guide23();else if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board();else if(!params.has('compare')&&!params.has('island')&&!params.has('roam')&&!dlg.open)journey44()
+if(params.has('campaign')&&!params.has('island'))shelf54();else if(params.has('cup')&&!params.has('island'))cup53();else if(params.has('talents')&&!params.has('island'))den52();else if(params.has('abroad')&&!params.has('island'))abroad50();else if(params.has('locals')&&!params.has('island'))locals49();else if(params.has('weather')&&!params.has('island'))station48();else if(params.has('memory')&&!params.has('island'))memory47();else if(params.has('teach')&&!params.has('island'))teach46();else if(params.has('party')&&!params.has('island'))party43();else if(params.has('museum')&&!params.has('island'))museum42();else if(params.has('peak')&&!params.has('island'))peak41();else if(params.has('adapt')&&!params.has('island'))adapt40();else if(params.has('mail')&&!params.has('island'))mail39();else if(params.has('grow')&&!params.has('island'))grow38();else if(params.has('craft')&&!params.has('island'))craft37();else if(params.has('pack')&&!params.has('island'))pack36();else if(params.has('dream')&&!params.has('island'))room(true);else if(params.has('chat')&&!params.has('island'))chat34();else if(params.has('living')&&!params.has('island'))living33();else if(params.has('grand')&&!params.has('island'))grand32();else if(params.has('park')&&!params.has('island'))park31();else if(params.has('isle')&&!params.has('island'))isle30();else if(params.has('magic')&&!params.has('island'))magic29();else if(params.has('rail')&&!params.has('island'))rail28();else if(params.has('detective')&&!params.has('island'))desk27();else if(params.has('eggs')&&!params.has('island'))eggs26();else if(params.has('design')&&!params.has('island'))overview25();else if(params.has('school')&&!params.has('island'))campus24();else if(params.has('shop')&&!params.has('island'))shops24();else if(params.has('guide')&&!params.has('island'))guide23();else if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board();else if(!params.has('compare')&&!params.has('island')&&!params.has('roam')&&!dlg.open)journey44()
 if(params.has('compare')){
  if(!params.has('learner'))buddy=0;ui();compare()
  let btn=el('button',document.body,'512');btn.style.cssText='position:fixed;right:12px;top:133px';btn.onclick=compare
