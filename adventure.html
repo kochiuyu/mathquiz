@@ -495,6 +495,8 @@ dialog:has(.station48) h2{font-size:clamp(16px,4.6vw,20px);margin:8px 34px 16px 
 #world .join49 button{margin:0;background:#fcf5dc;color:#504320;border:2px solid #dfbd6f;box-shadow:0 3px #caa14b}
 .join49 small{display:block;font-size:14px}
 dialog:has(.locals49) h2{font-size:clamp(16px,4.5vw,20px);margin:6px 34px 15px 5px}
+.trip50{display:grid;gap:9px;text-align:left;line-height:1.4;margin:6px auto;max-width:460px}.trip50 canvas{display:block;width:100%;height:auto;border-radius:13px}.trip50 .ticket50{display:grid;grid-template-columns:54% 1fr;align-items:center;gap:10px;text-align:left;padding:6px;background:#fff9e9;color:#24465a}.ticket50 small{display:block}.trip50 summary{cursor:pointer;font-weight:bold;color:#14655c;padding:5px}.rain11 .seal50{border:3px double #137565;color:#146755;padding:6px 11px;border-radius:30px;text-align:center;font-weight:900;background:#dcfeef}.trip50 [role=status]:empty{display:none}.trip50 input{min-width:0}
+
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -1127,6 +1129,7 @@ function tripPins(hitX,hitY){
 }
 function tripHub(){
  page(grade()+T(' expeditions','探險'))
+ button('🚢 '+title50(),()=>abroad50()).className='go'
  let season=season6()
  let count=trips6.filter((_,i)=>trailRecord(i)?.won).length
  el('p',panel,T('Passport','探險護照')+' · '+count+'/6  '+trips6.map((r,i)=>trailRecord(i)?.won?r[0]:'○').join(' ')).className='stat'
@@ -4877,11 +4880,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-49a'))throw Error()
+ if(!await caches.has('mq-world-50a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-49a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-50a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -5480,6 +5483,7 @@ function draw22(k,r,parent=panel){
 
 function routes23(){
  return [
+ ['abroad',1,'🚢',title50(),()=>abroad50(),'overseas travel cities passport Tokyo Paris Sydney 海外 旅行 護照 東京 巴黎 悉尼'],
  ['locals',3,'👋',title49(),()=>locals49(),'living villagers visit buddy meet friends jobs play 村民 工作 朋友 伙伴'],
  ['weather',1,'🌤️',title48(),()=>station48(),'weather sunshine breeze rain snow rainbow season 天氣 晴 雨 風 雪 彩虹'],
  ['memory',0,'🌷',title47(),()=>memory47(),'garden grow water plant flower review recall spaced practise 記憶花園 種花 溫習 複習'],
@@ -5566,7 +5570,7 @@ function guide23(group=-1){
   tabs.forEach((t,j)=>t.setAttribute('aria-pressed',String(!q&&j===group+1)))
   list.replaceChildren()
   const fav=pins.map(id=>routes.find(r=>r[0]===id)).filter(Boolean)
-  const defaults=['locals','memory','teach','adapt']
+  const defaults=['abroad','locals','memory','teach']
   const rows=q?routes.filter(r=>[r[0],r[2],r[3],r[5],cats[r[1]]].join(' ').toLowerCase().includes(q)):group===-1?(fav.length?fav:defaults.map(id=>routes.find(r=>r[0]===id))):routes.filter(r=>r[1]===group)
   status.textContent=q?(rows.length?T('Places found','找到的地點')+' · '+rows.length:T('No matches. Try “pets”.','找不到。試試「寵物」。')):group===-1?(fav.length?T('Your favourites','我的最愛'):T('Try these or tap ☆ to save a place.','試試這些活動，或按 ☆ 收藏地點。')):T('Tap a place to go there.','按地點立即前往。')
   for(const r of rows){
@@ -8078,10 +8082,11 @@ function journey44(){
  const btn=button('',go,box);btn.id=id
  el('span',btn,icon);const w=el('span',btn);el('strong',w,label);el('small',w,desc);el('span',btn,'›')
  }
- const teach=b.teach46?.when>Math.max(a?.when||0,recent?.when||0),more=teach||school||a
- card('continue44',teach?'🔍':school?'📖':focus==null?'🎉':sc[focus][1],more?T('Continue adventure','繼續冒險'):focus==null?T('All three done!','三題都完成了！'):T('Start adventure','開始冒險'),
- teach?title46():school?lesson[0].title[+zh]:focus==null?T('See today’s progress','看看今天的成果'):names[focus]+(a?'':T(' · One puzzle',' · 一題')),
- ()=>teach?teach46():school?openMission(...lesson):a?resume44(a):focus==null?today13():resume44({i:focus,mode:'daily'}))
+ const trip=b.travel50,away=trip?.when>Math.max(a?.when||0,recent?.when||0,b.teach46?.when||0)
+ const teach=b.teach46?.when>Math.max(a?.when||0,recent?.when||0),more=away||teach||school||a
+ card('continue44',away?'🚢':teach?'🔍':school?'📖':focus==null?'🎉':sc[focus][1],more?T('Continue adventure','繼續冒險'):focus==null?T('All three done!','三題都完成了！'):T('Start adventure','開始冒險'),
+ away?city50(trip.city):teach?title46():school?lesson[0].title[+zh]:focus==null?T('See today’s progress','看看今天的成果'):names[focus]+(a?'':T(' · One puzzle',' · 一題')),
+ ()=>away?trip50(trip.city):teach?teach46():school?openMission(...lesson):a?resume44(a):focus==null?today13():resume44({i:focus,mode:'daily'}))
  const due47=order47().find(t=>t.ready&&t.i!==focus&&!b.resume44?.[t.i]&&!r[t.i]?.wait12)
  if(due47&&review==null)card('practice44','🌷',title47(),names[due47.i],()=>memory47(due47.i))
  else card('practice44','🎯',review!=null?T('Try a tricky one','再試難題'):T('Quick practice','輕鬆練習'),names[p],()=>resume44(b.resume44?.[p]||{i:p}))
@@ -8547,6 +8552,142 @@ function station48(){
  render()
 }
 
+function title50(){return T('Overseas adventures','海外大冒險')}
+function city50(i){return T(['Tokyo','Paris','Sydney'],['東京','巴黎','悉尼'])[i]}
+function log50(){return book11().travel50??={city:0,when:0,visits:[0,0,0],steps:[0,0,0],miss:[false,false,false]}}
+function puzzle50(i,k,n){
+ const d=(n+i)%4,unit=T(['tickets','croissants','ferry passes'],['張車票','個牛角包','張船票'])[i]
+ const site=T(['At the train station','At the bakery','At the harbour'],['在火車站','在麵包店','在碼頭'])[i]
+ const item=T(['tickets','croissants','passes'],['車票','牛角包','船票'])[i]
+ const count=unit[0]+'？'
+ let a=[0,5+d,25+d,4+d,12+d,16+4*d,6+2*d][year],b=[0,4,18,6,8,5,4][year]
+ let total=a*b,question,hint,calc,ex
+ if(year<=2){
+ total=a+b
+ question=T(site+', we have '+a+' '+unit+' and get '+b+' more. How many now?',site+'，我們有'+a+unit+'，再拿到'+b+unit+'。現在共有多少'+count)
+ hint=T('Join the two amounts. Count on from '+a+'.','把兩個數量合起來，從'+a+'開始往上數。')
+ calc=a+' + '+b;ex=year===1?'3 + 2 = 5':'26 + 17 = 43'
+ }else if(year===6){
+ question=T(site+', we have '+a+' '+unit+' in a red box. The ratio of red-box to blue-box contents is 1 ∶ 3. How many '+item+' altogether?',site+'，紅盒裏有'+a+unit+'。紅盒和藍盒內的'+item+'數量之比是 1 ∶ 3。兩盒共有多少'+count)
+ hint=T('Red is one part. Count the parts in both boxes.','紅盒佔一份。兩盒合共有多少份？')
+ calc=a+' × (1 + 3)';ex='1 ∶ 2 → 5 × (1 + 2) = 15'
+ }else{
+ question=[
+ T('A Tokyo train has '+b+' rows of '+a+' seats in one carriage. How many seats are in that carriage?','東京一列火車的其中一卡車廂有'+b+'排座位，每排有'+a+'個座位。這卡車廂共有多少個座位？'),
+ T('A Paris baker fills '+b+' trays with '+a+' croissants each. How many croissants in all?','巴黎的麵包師傅烤了'+b+'盤牛角包，每盤有'+a+'個。共有多少個牛角包？'),
+ T('At Sydney Harbour, '+b+' ferries each carry '+a+' passengers. How many passengers are there altogether?','悉尼港有'+b+'艘渡輪，每艘載有'+a+'名乘客。共有多少名乘客？')][i]
+ hint=T('There are '+b+' equal groups. Multiply by '+b+'.','共有'+b+'組，每組數量相同。試試乘以'+b+'。');calc=a+' × '+b;ex='3 × 5 = 15'
+ }
+ let ans=total
+ if(k){
+ const obj=year>=3&&year<=5?T(['seats','croissants','passengers'],['個座位','個牛角包','名乘客'])[i]:unit
+ const left=T(['seats are free','croissants are left','passengers are still on board'],['個空位','個牛角包','名乘客'])[i]
+
+ const give=[0,3,16,8,12,4,25][year]
+ if(year<=3){
+ question=T('We give '+give+' of our '+total+' '+unit+' to friends. How many are left?','我們把'+total+unit+'中的'+give+unit+'送給朋友。還剩多少'+count)
+ if(year===3&&i!==1)question=i===0?T('Of the '+total+' seats, 8 are taken. How many seats are free?','共有'+total+'個座位，已有8人入座。還有多少個空位？'):T('Of the '+total+' passengers, 8 get off. How many are still on board?','共有'+total+'名乘客，8人下船。船上還有多少名乘客？')
+ hint=T('Take away the part we no longer count.','從總數減去已用去或離開的數量。');calc=total+' − '+give;ans=total-give;ex=year===1?'8 − 2 = 6':'32 − 15 = 17'
+ }else if(year===4){
+ question=T('Divide '+total+' '+obj+' into 4 equal groups. How many in each group?','把'+total+obj+'平均分成4組，每組有多少'+obj[0]+'？')
+ hint=T('Divide the total by the number of groups.','把總數除以組數。');calc=total+' ÷ 4';ans=total/4;ex='36 ÷ 6 = 6'
+ }else{
+ const part=year===5?'¼':'25%'
+ question=T('We give '+part+' of our '+total+' '+unit+' to friends. How many are left?','我們把'+total+unit+'的'+part+'送給朋友。還剩多少'+count)
+ if(year===5&&i!==1)question=T('Of the '+total+' '+obj+', ¼ '+(i?'get off':'are taken')+'. How many '+left+'?','共有'+total+obj+'，其中四分之一'+(i?'下船':'已有人坐')+'。還有多少'+left+'？')
+ hint=T('Remove one quarter. Keep the other three quarters.','減去四分之一，還留下四分之三。');calc=total+' − '+total+' ÷ 4';ans=total*3/4;ex='20 − 20 ÷ 4 = 15'
+ }
+ }
+ return {question,hint,calc:calc+' = '+ans,ex,ans}
+}
+function vista50(parent,i,won){
+ art(parent,360,116,()=>{
+ rect(0,0,360,116,0,grad(0,116,...[['#87d6ff','#ffe2df'],['#ffb388','#fff1ca'],['#69c9f8','#ffface']][i]))
+ oval(275,32,21,21,'#fff6cb')
+ for(let j=0;j<14;j++)rect(j*28,45+j*19%25,25,63,2,'#52759444')
+ if(!i){
+ path('M50 86L154 12L264 86Z','#728abc')
+ path('M115 40L154 12L195 40L173 34L159 43L145 35L134 41Z','#fff')
+ rect(0,82,360,34,0,'#547090')
+ rect(58,57,217,32,9,'#fcfff5');rect(58,79,217,5,0,'#ec585c')
+ for(let j=0;j<9;j++)rect(67+j*23,63,17,11,3,'#315479')
+ for(let x of [12,317,354]){
+ line(x,96,x,36,'#803f47',8)
+ for(let j=0;j<12;j++)oval(x+Math.sin(j*5)*26,28+Math.cos(j*5)*17,18,13,['#ec82a2','#ffb6c8','#ffd9df'][j%3])
+ }
+ }else if(i===1){
+ path('M211 3L215 3Q220 66 255 100H231Q213 66 195 100H171Q206 66 211 3','#654458')
+ for(let j=0;j<2;j++)rect(197-j*10,43+j*26,32+j*20,5,1,'#512f49')
+ rect(0,94,360,22,0,'#ae7562');rect(15,30,134,73,3,'#ffda94')
+ rect(25,50,114,43,2,'#553f50')
+ for(let j=0;j<10;j++)rect(7+j*15,24,15,34,6,j%2?'#fff1cc':'#de5246')
+ for(let j=0;j<4;j++)emoji11(40+j*28,76,24,'🥐')
+ }else{
+ rect(0,78,360,38,0,'#1682ac')
+ for(let j=0;j<25;j++)rect(j*51%360,81+j*11%34,19,2,1,'#96e8ec')
+ for(let x of [148,107,66]){
+ path('M'+x+' 74 q0 -28 -24 -56 q50 13 60 56Z','#fffcdf','#b6ccdd',2)
+ path('M'+x+' 74 q24 -30 53 -36 l-17 36Z','#e7edf5')
+ }
+ rect(49,71,164,8,3,'#a76b49')
+ path('M165 93H252L239 104H179Z','#163764')
+ rect(179,80,60,13,2,'#ffb332')
+ for(let j=0;j<5;j++)rect(183+j*11,83,7,6,1,'#285177')
+ }
+ at(288,113,.94,()=>bear(0,0,0,1,won,buddy))
+ if(won)star(334,26,15,'#ffcb26')
+ })
+}
+function abroad50(){
+ const s=log50()
+ head11('🚢 '+title50()+' · '+grade())
+ const box=el('div');box.className='trip50'
+ el('strong',box,T('My passport','我的護照')+' · '+s.visits.filter(Boolean).length+'/3')
+ el('div',box,T('Solve two puzzles in each city to stamp your passport.','每個城市答對兩題，就能在護照上蓋章。'))
+ for(let i=0;i<3;i++){
+ const b=button('',()=>trip50(i),box);b.className='ticket50'
+ vista50(b,i,s.visits[i]>0)
+ const t=el('span',b)
+ el('strong',t,city50(i))
+ el('small',t,(s.visits[i]?'✓ ':'')+(s.steps[i]?T('Continue','繼續'):s.visits[i]?T('Replay','再玩'):T(['Train station','Bakery','Harbour'],['火車站','麵包店','碼頭'])[i])+' ›')
+ }
+ button('← '+T('My journey','我的旅程'),journey44,box)
+}
+function trip50(i){
+ const s=log50(),k=s.steps[i],n=s.visits[i],q=puzzle50(i,k,n)
+ head11(city50(i)+' · '+grade()+' · '+(k+1)+'/2')
+ labels12();panel.classList.add('learn-question');panel.dataset.questionId=['abroad',year,i,n,k].join('-')
+ const box=el('div');box.className='trip50'
+ const face=el('div',box);vista50(face,i,false)
+ const demo=el('details',box);el('summary',demo,T('Example','例子'));el('div',demo,q.ex)
+ el('div',panel,q.question).className='prompt'
+ const row=el('div',panel);row.className='controls work37'
+ const input=el('input',row);input.inputMode='numeric';input.ariaLabel=q.question;input.placeholder=T('Answer','答案')
+ const status=el('div',panel);status.setAttribute('role','status')
+ function submit(){
+ if(!input.isConnected||input.disabled)return
+ if(!/^\d+$/.test(input.value.trim())){status.textContent=T('Enter a whole number.','請輸入整數。');return}
+ if(+input.value!==q.ans){s.miss[i]=true;status.textContent=cheer(0,face)+' '+q.hint;input.select();save20();return}
+ input.disabled=true;row.hidden=true;row.style.display='none'
+ status.textContent=cheer(s.miss[i]?2:1,face)+' '+q.calc
+ s.miss[i]=false;s.steps[i]=1-k;s.when=k?0:Date.now()
+ if(k){
+ s.visits[i]++
+ const all=s.visits.every(Boolean)
+ el('div',panel,'✓ '+city50(i)+' · '+T('Passport stamped!','護照已蓋章！')).className='seal50'
+ if(all)el('strong',panel,T('🏆 World explorer · 3/3','🏆 世界探險家 · 3/3'))
+ }
+ const next=[(i+1)%3,(i+2)%3].find(j=>!s.visits[j])
+ const go=button(!k?T('Next puzzle ›','下一題 ›'):next==null?T('My journey ›','我的旅程 ›'):city50(next)+' ›',()=>!k?trip50(i):next==null?journey44():trip50(next),panel)
+ go.className='go';go.focus({preventScroll:true});save20()
+ }
+ button(T('Check','核對'),submit,row)
+ input.onkeydown=e=>{if(e.key==='Enter')submit()}
+ button('← '+T('Passport','護照'),abroad50)
+ s.city=i;s.when=Date.now();save20()
+}
+
+
 let fast=false,lastNear=-2;ui()
 $('#year').onchange=e=>{e.target.blur();stop();year=+e.target.value;celebrate=0;loadRound();ui()}
 $('#quick').onclick=()=>{if(goal<0)return play();if(goal>=0){hideHint();Object.assign(P,{x:places[goal].x,y:places[goal].y,d:0});paint();openCard(goal)}}
@@ -8624,7 +8765,7 @@ let last=performance.now()
 function sheet(){g=$('#poses').getContext('2d');g.lineCap=g.lineJoin="round";g.clearRect(0,0,640,310);for(let i=0;i<8;i++){let x=80+(i%4)*160,y=125+Math.floor(i/4)*154;at(x,y,0.94,()=>bear(i,clock*9,quiet?0:1,clock));g.fillStyle=pine;g.textAlign='center';g.font='bold 23px system-ui';g.fillText(['↓','↘','→','↗','↑','↖','←','↙'][i],x,y+30)}g=view}
 function frame(t){let dt=Math.min(.24,(t-last)/1000);last=t;if(activeJob){requestAnimationFrame(frame);return}if(!dlg.open){clock+=dt;if(!trail12)stroll(dt);celebrate=Math.max(0,celebrate-dt);for(let left=dt;left>0;left-=.025)move(Math.min(.025,left));followPet(dt);paint()}else if(active===-4){studioDraw(t/1000)}else if(active===-1){clock+=dt;sheet()}requestAnimationFrame(frame)}
 paint();requestAnimationFrame(frame)
-if(params.has('locals')&&!params.has('island'))locals49();else if(params.has('weather')&&!params.has('island'))station48();else if(params.has('memory')&&!params.has('island'))memory47();else if(params.has('teach')&&!params.has('island'))teach46();else if(params.has('party')&&!params.has('island'))party43();else if(params.has('museum')&&!params.has('island'))museum42();else if(params.has('peak')&&!params.has('island'))peak41();else if(params.has('adapt')&&!params.has('island'))adapt40();else if(params.has('mail')&&!params.has('island'))mail39();else if(params.has('grow')&&!params.has('island'))grow38();else if(params.has('craft')&&!params.has('island'))craft37();else if(params.has('pack')&&!params.has('island'))pack36();else if(params.has('dream')&&!params.has('island'))room(true);else if(params.has('chat')&&!params.has('island'))chat34();else if(params.has('living')&&!params.has('island'))living33();else if(params.has('grand')&&!params.has('island'))grand32();else if(params.has('park')&&!params.has('island'))park31();else if(params.has('isle')&&!params.has('island'))isle30();else if(params.has('magic')&&!params.has('island'))magic29();else if(params.has('rail')&&!params.has('island'))rail28();else if(params.has('detective')&&!params.has('island'))desk27();else if(params.has('eggs')&&!params.has('island'))eggs26();else if(params.has('design')&&!params.has('island'))overview25();else if(params.has('school')&&!params.has('island'))campus24();else if(params.has('shop')&&!params.has('island'))shops24();else if(params.has('guide')&&!params.has('island'))guide23();else if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board();else if(!params.has('compare')&&!params.has('island')&&!params.has('roam')&&!dlg.open)journey44()
+if(params.has('abroad')&&!params.has('island'))abroad50();else if(params.has('locals')&&!params.has('island'))locals49();else if(params.has('weather')&&!params.has('island'))station48();else if(params.has('memory')&&!params.has('island'))memory47();else if(params.has('teach')&&!params.has('island'))teach46();else if(params.has('party')&&!params.has('island'))party43();else if(params.has('museum')&&!params.has('island'))museum42();else if(params.has('peak')&&!params.has('island'))peak41();else if(params.has('adapt')&&!params.has('island'))adapt40();else if(params.has('mail')&&!params.has('island'))mail39();else if(params.has('grow')&&!params.has('island'))grow38();else if(params.has('craft')&&!params.has('island'))craft37();else if(params.has('pack')&&!params.has('island'))pack36();else if(params.has('dream')&&!params.has('island'))room(true);else if(params.has('chat')&&!params.has('island'))chat34();else if(params.has('living')&&!params.has('island'))living33();else if(params.has('grand')&&!params.has('island'))grand32();else if(params.has('park')&&!params.has('island'))park31();else if(params.has('isle')&&!params.has('island'))isle30();else if(params.has('magic')&&!params.has('island'))magic29();else if(params.has('rail')&&!params.has('island'))rail28();else if(params.has('detective')&&!params.has('island'))desk27();else if(params.has('eggs')&&!params.has('island'))eggs26();else if(params.has('design')&&!params.has('island'))overview25();else if(params.has('school')&&!params.has('island'))campus24();else if(params.has('shop')&&!params.has('island'))shops24();else if(params.has('guide')&&!params.has('island'))guide23();else if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board();else if(!params.has('compare')&&!params.has('island')&&!params.has('roam')&&!dlg.open)journey44()
 if(params.has('compare')){
  if(!params.has('learner'))buddy=0;ui();compare()
  let btn=el('button',document.body,'512');btn.style.cssText='position:fixed;right:12px;top:133px';btn.onclick=compare
