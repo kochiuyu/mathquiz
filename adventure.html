@@ -463,6 +463,20 @@ dialog .journey44 nav>*{font-size:14px;margin:0;padding:6px 9px;min-height:44px;
 #world .nav46 button{font-size:14px;box-shadow:none;background:#fffef6;border:1px solid #b4caba}
 
 dialog:has(.teach46) h2{font-size:clamp(16px,4.6vw,20px);margin:7px 34px 15px 5px}
+.garden47{display:grid;gap:6px;text-align:left}
+.sky47{display:flex;align-items:center;gap:8px;font-size:14px;background:radial-gradient(circle at 96% 0%,#ffe48b 0 8%,transparent 8.5%),linear-gradient(#bdebf7,#fff9d8);border-radius:16px;padding:3px 10px;color:#164549}
+.sky47 canvas{width:22%;max-width:78px;height:auto}
+.sky47 strong{display:block;font-size:16px;margin-bottom:2px}
+.pots47{display:grid;grid-template-columns:repeat(5,1fr);gap:5px 3px;border-radius:14px;padding:6px;background:linear-gradient(#b9e096,#659d63)}
+#world.rain11 .pots47 button{position:relative;margin:0;padding:1px;min-height:44px;border:2px solid transparent;box-shadow:0 3px #447b50;border-radius:10px;background:#effbdabf;min-width:0}
+#world.rain11 .pots47 button[aria-pressed=true]{border-color:#0c584b;background:#fff2a2;box-shadow:0 3px #0c584b}
+.pots47 canvas{display:block;width:100%;max-width:72px;height:auto;margin:auto}
+.pots47 span{position:absolute;right:-1px;bottom:0;font-size:13px;background:#fffdf1;border-radius:50%;line-height:19px;min-width:19px}
+.info47{text-align:center;color:#22554c;font-size:14px}
+.info47 strong{font-size:17px}
+#world.rain11 .garden47 .go{margin:0;font-size:17px}
+@media(max-height:680px){.sky47 canvas{max-width:53px}.pots47 canvas{max-width:52px}.garden47{gap:4px}}
+dialog:has(.garden47) h2{font-size:clamp(16px,4.6vw,20px);margin:8px 34px 16px 6px}.pots47 b{position:absolute;top:0;left:0;font-size:14px;background:#fff;border-radius:50%}.sprout47{transform-origin:50% 95%;animation:sprout47 .65s ease-out}@keyframes sprout47{0%{transform:scale(.65)}60%{transform:scale(1.1)}100%{transform:scale(1)}}@media(prefers-reduced-motion:reduce){.sprout47{animation:none}}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -1230,6 +1244,7 @@ function plant(x,y,i){
 }
 function garden(){
  visit(2);page(T('Apple Garden','蘋果園'))
+ button('🌷 '+title47(),()=>memory47())
  art(panel,320,160,()=>{land();at(58,128,.78,()=>bear(1,0,0,1));for(let i=0;i<10;i++)plant(117+i%5*43,94+Math.floor(i/5)*46,i+Math.floor((state.total-1)/30)*10)})
  let n=3-state.total%3
  el('p',panel,T('🌼 '+Math.floor(state.total/3)+' in bloom. Solve '+n+' more for the next flower.','🌼 已開花 '+Math.floor(state.total/3)+' 朵。再答對 '+n+' 題就有新花了！'))
@@ -2954,6 +2969,7 @@ function play11(i,mode='lab',area=-1,task=null){
  const ok=JSON.stringify(q.ans)===JSON.stringify(v),day=new Date().toLocaleDateString('sv-SE')
  const d=b.days[day]??=[0,0,0]
  if(!wrong){d[0]++;if(ok)d[1]++}
+ plot47(i)
  r.tries++;r.when=Date.now()
  const praise=cheer(!ok?0:wrong?2:1,portrait)
  if(!ok){
@@ -2970,7 +2986,7 @@ function play11(i,mode='lab',area=-1,task=null){
  if(mode==='story'&&b.step===i){b.step++;note='💎 '+b.step+'/7 '+T('Light restored!','彩光回來了！');celebrate=1.8}
  if(mode==='walk')note=won12(i);else if(area>=0&&(b.stamps[area]||0)<2&&trips11[area][b.stamps[area]||0]===i){b.stamps[area]=(b.stamps[area]||0)+1;note=b.stamps[area]===2?T('Passport stamped!','已蓋章！'):'✓ 1/2'}
  if(task?.win)note=task.win()
- note+=collect36(i);const dayNote=credit13(i,task)
+ note+=collect36(i);note+=grow47(i,wrong,mode);const dayNote=credit13(i,task)
  if(dayNote)note+=' '+dayNote
  save();paint()
  status.textContent=praise+' '+note
@@ -4701,11 +4717,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-46a'))throw Error()
+ if(!await caches.has('mq-world-47a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-46a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-47a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -5304,6 +5320,7 @@ function draw22(k,r,parent=panel){
 
 function routes23(){
  return [
+ ['memory',0,'🌷',title47(),()=>memory47(),'garden grow water plant flower review recall spaced practise 記憶花園 種花 溫習 複習'],
  ['teach',0,'🔍',title46(),()=>teach46(),'maths detective teach buddy mistake spot fix 數學偵探 小老師 找錯 改錯'],
  ['school',0,'🎒',T('Adventure School','冒險學校'),campus24,'class graduate school 畢業 上課'],
  ['design',2,'🏗️',label25(),()=>overview25(),'town park house road creative design 公園 房屋 道路 設計'],
@@ -5387,7 +5404,7 @@ function guide23(group=-1){
   tabs.forEach((t,j)=>t.setAttribute('aria-pressed',String(!q&&j===group+1)))
   list.replaceChildren()
   const fav=pins.map(id=>routes.find(r=>r[0]===id)).filter(Boolean)
-  const defaults=['teach','adapt','stories','grow']
+  const defaults=['memory','teach','adapt','stories']
   const rows=q?routes.filter(r=>[r[0],r[2],r[3],r[5],cats[r[1]]].join(' ').toLowerCase().includes(q)):group===-1?(fav.length?fav:defaults.map(id=>routes.find(r=>r[0]===id))):routes.filter(r=>r[1]===group)
   status.textContent=q?(rows.length?T('Places found','找到的地點')+' · '+rows.length:T('No matches. Try “pets”.','找不到。試試「寵物」。')):group===-1?(fav.length?T('Your favourites','我的最愛'):T('Try these or tap ☆ to save a place.','試試這些活動，或按 ☆ 收藏地點。')):T('Tap a place to go there.','按地點立即前往。')
   for(const r of rows){
@@ -7858,6 +7875,7 @@ function party43(){
 
 function resume44(a){
  const {i,mode,area,s,c,egg,isle,path,craft}=a
+ if(mode==='memory')return water47(i)
  if(mode==='chapter'&&volume13(s).chapter===c)return challenge13(s,i)
  if(mode==='story'||mode==='region')return play11(i,mode,area)
  if(mode==='walk'){enter12(area);if(trail12)return play11(i,mode,area);return}
@@ -7900,7 +7918,9 @@ function journey44(){
  card('continue44',teach?'🔍':school?'📖':focus==null?'🎉':sc[focus][1],more?T('Continue adventure','繼續冒險'):focus==null?T('All three done!','三題都完成了！'):T('Start adventure','開始冒險'),
  teach?title46():school?lesson[0].title[+zh]:focus==null?T('See today’s progress','看看今天的成果'):names[focus]+(a?'':T(' · One puzzle',' · 一題')),
  ()=>teach?teach46():school?openMission(...lesson):a?resume44(a):focus==null?today13():resume44({i:focus,mode:'daily'}))
- card('practice44','🎯',review!=null?T('Try a tricky one','再試難題'):T('Quick practice','輕鬆練習'),names[p],()=>resume44(b.resume44?.[p]||{i:p}))
+ const due47=order47().find(t=>t.ready&&t.i!==focus&&!b.resume44?.[t.i]&&!r[t.i]?.wait12)
+ if(due47&&review==null)card('practice44','🌷',title47(),names[due47.i],()=>memory47(due47.i))
+ else card('practice44','🎯',review!=null?T('Try a tricky one','再試難題'):T('Quick practice','輕鬆練習'),names[p],()=>resume44(b.resume44?.[p]||{i:p}))
  card('explore44','🗺️',T('Explore freely','自由探索'),T('Walk around the village','在村莊走走'),()=>dlg.close())
  const foot=el('nav',box)
  button(T('All places','所有地點'),()=>guide23(),foot)
@@ -8145,6 +8165,103 @@ function teach46(){
  save20()
 }
 
+function title47(){return T('Memory Garden','記憶花園')}
+function day47(now=new Date()){return Math.floor(Date.parse(date13(now)+'T00:00:00Z')/86400000)}
+function plot47(i,today=day47()){
+ const b=book11(),beds=b.memory47??={},r=b.records[i]
+ if(!beds[i]&&r?.wins){
+ const last=Number.isFinite(r.when)&&r.when>0?Math.min(today,day47(new Date(r.when))):today-1
+ beds[i]={level:1,due:last+1}
+ }
+ return beds[i]
+}
+function order47(today=day47()){
+ return games11().map((name,i)=>{
+ const p=plot47(i,today),level=p?.level||0,left=(p?.due??today)-today
+ return {i,name,level,left,ready:level>0&&left<=0}
+ }).sort((a,b)=>Number(b.ready)-Number(a.ready)||a.left-b.left||a.i-b.i)
+}
+function stage47(level){return T(['Soil','Sprout','Leaves','Bud','Bloom','Butterfly'],['泥土','幼苗','綠葉','花苞','開花','蝴蝶'])[Math.min(5,level)]}
+function grow47(i,wrong,mode,today=day47()){
+ const beds=book11().memory47??={},p=beds[i]??={level:0,due:today}
+ if(today<p.due)return mode==='memory'?T(' 🌱 Extra practice!',' 🌱 額外練習！'):''
+ p.level++
+ p.due=today+(wrong?1:[1,3,7,14][Math.min(3,p.level-1)])
+ return p.level===1?T(' 🌱 Planted!',' 🌱 種好了！'):p.level>5?T(' 🦋 Another visit!',' 🦋 蝴蝶又來了！'):' 🌷 '+stage47(p.level)+'!'
+}
+function water47(i){
+ const a=book11().resume44?.[i]
+ if(a&&a.mode!=='memory')return resume44(a)
+ play11(i,'memory',-1,{title:'🌷 '+games11()[i],back:()=>memory47(i),next:()=>memory47(i,true)})
+}
+function pot47(i,n){
+ const c=['#ff7876','#fbbc34','#8b87ef','#ee74aa','#51bceb'][i%5],rim='#784432'
+ oval(32,60,22,3,'#60483440')
+ path('M16 42 L48 42 L44 57 Q44 60 40 60 H24 Q20 60 20 57Z',grad(42,18,'#ba553c','#f39155'),rim,1.6)
+ rect(13,39,38,8,3,'#ffb470',rim,1.5)
+ oval(32,40,17,3,'#6f442e')
+ if(!n){oval(32,39,4,2.5,'#ffde98','#9c632b',1,-.5);return}
+ const y=n===1?31:n===2?23:16
+ line(32,40,32,y,'#296747',3.4)
+ for(let j=0;j<(n===1?1:2);j++){
+ const h=35-8*j
+ for(const d of [-1,1]){
+ oval(32+7*d,h-3,8,4,j?'#93d653':'#4eb966','#286446',1.3,-.46*d)
+ line(32,h,32+10*d,h-5,'#307849',1)
+ }}
+ if(n===3)oval(32,15,6,8,c,'#703e56',1.4)
+ if(n>=4){
+ const count=5+Math.floor(i/5)
+ for(let j=0;j<count;j++){
+ const a=j*TAU/count-pi/2
+ oval(32+8*Math.cos(a),15+8*Math.sin(a),6,4.8,c,'#774359',1,a)
+ }
+ oval(32,15,5.5,5.5,'#ffed80','#88512d',1.2)
+ oval(30,13,1.5,1.5,'#fff')
+ }
+ if(n>=5){
+ for(let d of [-1,1]){oval(53+4*d,10,3,5,'#5fdde2','#294b68',1,d*.5);oval(53+3*d,16,2.7,3,'#bc90eb','#294b68',1)}
+ line(53,10,53,16,'#273758',2)
+ }
+}
+function memory47(selected,returned=false){
+ head11('🌷 '+title47()+' · '+grade())
+ const box=el('div');box.className='garden47'
+ const sky=el('div',box);sky.className='sky47'
+ art(sky,86,92,()=>at(43,86,.86,()=>bear(0,0,0,1,true,buddy)))
+ const words=el('div',sky),count=el('strong',words),tip=el('div',words)
+ const grid=el('div',box);grid.className='pots47'
+ const info=el('div',box);info.className='info47';info.setAttribute('aria-live','polite')
+ const title=el('strong',info),details=el('div',info)
+ const go=button('',()=>water47(selected),box);go.className='go'
+ const nav=el('div',box);nav.className='nav46'
+ button(T('‹ My journey','‹ 我的旅程'),journey44,nav)
+ button(T('Village guide','村莊指南'),()=>guide23(),nav)
+ const list=order47(),ready=list.filter(x=>x.ready).length,planted=list.filter(x=>x.level).length
+ const bloom=list.filter(x=>x.level>=4).length
+ selected??=list[0].i
+ count.textContent=T('Planted ','已種 ')+planted+'/15 · '+T('In bloom ','已開花 ')+bloom
+ tip.textContent=ready?T('💧 '+ready+' ready! Solve a puzzle to water one.','💧 有 '+ready+' 盆可以澆水！答對一題就能澆一盆。'):planted===15?T('All watered. Plants never wilt!','都澆好水了。植物永不枯萎！'):T('Pick a pot. Solve a puzzle to plant a seed.','選一個花盆，答對一題就能播種。')
+ const wait=x=>x.ready?T('Ready to water','可以澆水'):!x.level?T('New seed','新種子'):x.left===1?T('Water tomorrow','明天澆水'):T('Water in '+x.left+' days',x.left+' 天後澆水')
+ for(const x of [...list].sort((a,b)=>a.i-b.i)){
+ const btn=button('',()=>choose(x.i),grid)
+ btn.ariaLabel=x.name+' · '+stage47(x.level)+' · '+wait(x)
+ art(btn,64,64,()=>pot47(x.i,x.level))
+ el('span',btn,scenes40()[x.i][1]);if(x.ready)el('b',btn,'💧')
+ }
+ function choose(i){
+ selected=i
+ const x=list.find(t=>t.i===i)
+ Array.from(grid.children).forEach((b,j)=>b.setAttribute('aria-pressed',j===i))
+ title.textContent=scenes40()[i][1]+' '+x.name+' · '+stage47(x.level)
+ details.textContent=wait(x)+(x.level>5?' · 🦋 × '+(x.level-4):'')
+ go.textContent=(book11().resume44?.[i]?T('Continue puzzle','繼續解題'):x.ready?T('Water this plant','澆水'):!x.level?T('Plant a seed','播種'):T('Extra practice','額外練習'))+' ›'
+ }
+ if(returned&&lively())grid.children[selected].querySelector('canvas').classList.add('sprout47')
+ choose(selected)
+ save20()
+}
+
 let fast=false,lastNear=-2;ui()
 $('#year').onchange=e=>{e.target.blur();stop();year=+e.target.value;celebrate=0;loadRound();ui()}
 $('#quick').onclick=()=>{if(goal<0)return play();if(goal>=0){hideHint();Object.assign(P,{x:places[goal].x,y:places[goal].y,d:0});paint();openCard(goal)}}
@@ -8222,7 +8339,7 @@ let last=performance.now()
 function sheet(){g=$('#poses').getContext('2d');g.lineCap=g.lineJoin="round";g.clearRect(0,0,640,310);for(let i=0;i<8;i++){let x=80+(i%4)*160,y=125+Math.floor(i/4)*154;at(x,y,0.94,()=>bear(i,clock*9,quiet?0:1,clock));g.fillStyle=pine;g.textAlign='center';g.font='bold 23px system-ui';g.fillText(['↓','↘','→','↗','↑','↖','←','↙'][i],x,y+30)}g=view}
 function frame(t){let dt=Math.min(.24,(t-last)/1000);last=t;if(activeJob){requestAnimationFrame(frame);return}if(!dlg.open){clock+=dt;if(!trail12)stroll(dt);celebrate=Math.max(0,celebrate-dt);for(let left=dt;left>0;left-=.025)move(Math.min(.025,left));followPet(dt);paint()}else if(active===-4){studioDraw(t/1000)}else if(active===-1){clock+=dt;sheet()}requestAnimationFrame(frame)}
 paint();requestAnimationFrame(frame)
-if(params.has('teach')&&!params.has('island'))teach46();else if(params.has('party')&&!params.has('island'))party43();else if(params.has('museum')&&!params.has('island'))museum42();else if(params.has('peak')&&!params.has('island'))peak41();else if(params.has('adapt')&&!params.has('island'))adapt40();else if(params.has('mail')&&!params.has('island'))mail39();else if(params.has('grow')&&!params.has('island'))grow38();else if(params.has('craft')&&!params.has('island'))craft37();else if(params.has('pack')&&!params.has('island'))pack36();else if(params.has('dream')&&!params.has('island'))room(true);else if(params.has('chat')&&!params.has('island'))chat34();else if(params.has('living')&&!params.has('island'))living33();else if(params.has('grand')&&!params.has('island'))grand32();else if(params.has('park')&&!params.has('island'))park31();else if(params.has('isle')&&!params.has('island'))isle30();else if(params.has('magic')&&!params.has('island'))magic29();else if(params.has('rail')&&!params.has('island'))rail28();else if(params.has('detective')&&!params.has('island'))desk27();else if(params.has('eggs')&&!params.has('island'))eggs26();else if(params.has('design')&&!params.has('island'))overview25();else if(params.has('school')&&!params.has('island'))campus24();else if(params.has('shop')&&!params.has('island'))shops24();else if(params.has('guide')&&!params.has('island'))guide23();else if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board();else if(!params.has('compare')&&!params.has('island')&&!params.has('roam')&&!dlg.open)journey44()
+if(params.has('memory')&&!params.has('island'))memory47();else if(params.has('teach')&&!params.has('island'))teach46();else if(params.has('party')&&!params.has('island'))party43();else if(params.has('museum')&&!params.has('island'))museum42();else if(params.has('peak')&&!params.has('island'))peak41();else if(params.has('adapt')&&!params.has('island'))adapt40();else if(params.has('mail')&&!params.has('island'))mail39();else if(params.has('grow')&&!params.has('island'))grow38();else if(params.has('craft')&&!params.has('island'))craft37();else if(params.has('pack')&&!params.has('island'))pack36();else if(params.has('dream')&&!params.has('island'))room(true);else if(params.has('chat')&&!params.has('island'))chat34();else if(params.has('living')&&!params.has('island'))living33();else if(params.has('grand')&&!params.has('island'))grand32();else if(params.has('park')&&!params.has('island'))park31();else if(params.has('isle')&&!params.has('island'))isle30();else if(params.has('magic')&&!params.has('island'))magic29();else if(params.has('rail')&&!params.has('island'))rail28();else if(params.has('detective')&&!params.has('island'))desk27();else if(params.has('eggs')&&!params.has('island'))eggs26();else if(params.has('design')&&!params.has('island'))overview25();else if(params.has('school')&&!params.has('island'))campus24();else if(params.has('shop')&&!params.has('island'))shops24();else if(params.has('guide')&&!params.has('island'))guide23();else if(params.has('coop')&&!params.has('island'))team22();else if(params.has('festivals')&&!params.has('island'))calendar20();else if(params.has('social')&&!params.has('island'))social20();else if(params.has('worlds')&&!params.has('island'))hub19();else if(params.has('lab')&&!params.has('island'))addEventListener('DOMContentLoaded',()=>open18(params.get('lab')==='build'));else if(params.has('build')&&!params.has('island'))overview17();else if(params.has('friends')&&!params.has('island'))activity15(buddy===9?4:9);else if(params.has('scenery')&&!params.has('island'))nature9();else if(params.has('farm')&&!params.has('island'))show14();else if(params.has('today')&&!params.has('island'))today13();else if(params.has('stories')&&!params.has('island'))home13();else if(params.has('rainbow')&&!params.has('island'))hub11();else if(params.has('journal'))report11();else if(params.has('house'))room();else if(params.has('workshops'))handsHub();else if(params.has('trips'))tripHub();else if(params.has('pets'))pets();else if(params.has('games'))fairMenu();else if(params.has('missions'))board();else if(!params.has('compare')&&!params.has('island')&&!params.has('roam')&&!dlg.open)journey44()
 if(params.has('compare')){
  if(!params.has('learner'))buddy=0;ui();compare()
  let btn=el('button',document.body,'512');btn.style.cssText='position:fixed;right:12px;top:133px';btn.onclick=compare
