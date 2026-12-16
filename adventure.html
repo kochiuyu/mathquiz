@@ -578,6 +578,7 @@ dialog:has(.locals49) h2{font-size:clamp(16px,4.5vw,20px);margin:6px 34px 15px 5
 @keyframes drift65{0%,16%{opacity:1}100%{opacity:0;transform:translate(49px,-19px)}}
 @keyframes shine65{0%{opacity:0;transform:translateY(10px)}38%{opacity:1}100%{opacity:0;transform:translateY(-8px)}}
 @keyframes hop65{0%,100%{transform:none}42%{transform:translateY(-7px) rotate(-5deg)}75%{transform:rotate(3deg)}}}
+.seed63.young64 .nav66 button{display:flex;justify-content:center;align-items:center;gap:6px;font-size:21px;min-height:50px}.young64 .nav66 button small{margin:0}.seed63.young64 .go{padding:15px 4px;font-size:22px}.seed63.young64 .go small{font-size:16px;font-weight:600}.young64 .found66{min-height:46px;font-size:16px}.seed63.young64 nav button{font-size:14px;min-height:44px}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -5496,11 +5497,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-65a'))throw Error()
+ if(!await caches.has('mq-world-66a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-65a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-66a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -10672,6 +10673,7 @@ function gates63(){return [
 ]}
 function settings63(){
  head11('🌱 '+T('For parents','家長設定')+' · '+grade())
+ if(young64())year66()
  el('p',panel,T('Choose the start screen for this year on this browser. All lessons stay open.','為此瀏覽器的這個年級選擇開始畫面。所有課程都可隨時使用。'))
  for(const on of [true,false])button(on?T('Growing village','成長村莊'):T('Full exploration','自由探索'),()=>{state.growing63[year]=on;save();journey44()},panel,0,on===guided63())
  el('p',panel,T('Discoveries count lifetime lesson stars plus one for every village puzzle solved in the practice games. Outfit stars stay separate. Nothing is spent.','探索進度包括累積的課堂星星，村莊練習遊戲每答對一題也加一分。服裝仍按課堂星星解鎖，不會扣星。'))
@@ -10715,6 +10717,47 @@ function explain65(b,i,play){
  if(play)b.setAttribute('aria-live','polite')
 }
 
+function year66(){
+ const label=el('label',panel,T('School year ','年級 '))
+ const select=el('select',label)
+ select.replaceChildren(...Array.from($('#year').options,o=>new Option(o.text,o.value)))
+ select.value=year
+ select.onchange=()=>{year=+select.value;loadRound();ui();journey44()}
+}
+function focus66(box,main,row,foot,day,pending,i,fresh){
+ const done=day.done.length===day.ids.length
+ main.textContent='▶ '+(pending?T('Continue','繼續'):done?T('Extra puzzle','加練一題'):T('Try one puzzle','試做一題'))
+ el('small',main,games11()[i])
+ if(done&&!pending){
+ const message=el('strong',box,T('All done for today!','今天的任務完成了！'))
+ main.before(message)
+ }
+ const school=row.children[2]
+ const extra=box.querySelector('.new63'),later=box.querySelector('.later63')
+ const world=box.querySelector(':scope > button:not(.go):not(.new63):not(.later63)')
+ const nav=el('div',box);nav.className='links63 nav66'
+ nav.append(school)
+ const more=button('🗺️',()=>{
+ head11('🗺️ '+T('Explore','探索')+' · '+grade())
+ const sub=el('div');sub.className='seed63 young64'
+ if(extra)sub.append(extra)
+ sub.append(row)
+ if(world)sub.append(world)
+ if(later){later.textContent='← '+T('My village','我的村莊');sub.append(later)}
+ else button('← '+T('My village','我的村莊'),start63,sub)
+ },nav)
+ el('small',more,T('Explore','探索'))
+ row.remove();later?.remove();world?.remove()
+ if(extra){
+ const line=el('button',box,'🎉 '+fresh[1]+' '+fresh[2]+' ›')
+ line.className='target63 found66';line.onclick=()=>extra.onclick()
+ line.ariaLabel=extra.textContent;el('small',line,extra.querySelector('small').textContent);nav.before(line);state.growing63.seen=fresh[0]
+ extra.remove()
+ }
+ foot.querySelector('select').remove()
+ box.append(foot)
+}
+
 function start63(){
  active63=true;syncVillage()
  const a=state.growing63,day=picks13(),n=points63(),all=gates63(),open=all.filter(g=>g[0]<=n),next=all[open.length]
@@ -10748,6 +10791,7 @@ function start63(){
  select.replaceChildren(...Array.from($('#year').options,o=>new Option(o.text,o.value)))
  select.value=year;select.onchange=()=>{year=+select.value;loadRound();ui();journey44()}
  button('⚙ '+T('Parents','家長'),settings63,foot)
+ if(young64())focus66(box,main,row,foot,day,pending,i,fresh)
  save20();dlg.scrollTop=0
 }
 
@@ -10782,7 +10826,7 @@ function finish(){done.hidden=false;$('#choices').replaceChildren();$('#pic').te
 if(won.has(i))finish();else{done.hidden=true;for(let v of card.options){let btn=document.createElement('button');btn.textContent=v;btn.onclick=()=>{if(v===card.ans)finish();else{card.tries=++tries;save();$('#lesson').hidden=false;$('#msg').textContent=cheer(0)+' '+card.hint[+zh]}};$('#choices').append(btn)}}}
 if(!dlg.open)dlg.showModal()
 }
-$('#close').onclick=()=>active63&&panel.querySelector('.seed63')?location.assign($('#home').href):dlg.close()
+$('#close').onclick=()=>active63&&panel.querySelector('.sky63')?location.assign($('#home').href):dlg.close()
 const joy=$('#joy')
 function steer(e){let r=joy.getBoundingClientRect(),dx=e.clientX-r.left-r.width/2,dy=e.clientY-r.top-r.height/2,l=hyp(dx,dy),m=Math.min(l,r.width*.28);stick=l>7?[dx/l,dy/l]:[0,0];$('#knob').style.transform='translate('+stick[0]*m+'px,'+stick[1]*m+'px)'}
 joy.onpointerdown=e=>{if(finger!==null)return;finger=e.pointerId;joy.setPointerCapture(finger);route=[];hideHint();steer(e)}
