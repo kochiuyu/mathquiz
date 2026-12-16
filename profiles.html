@@ -59,7 +59,7 @@ async function decode(text){
  for(let row of p.rows){
  if(!Array.isArray(row)||row.length!==2||typeof row[0]!=='string'||typeof row[1]!=='string'||!safeKey(row[0])||seen.has(row[0]))throw Error()
  const [k,v]=row;seen.add(k)
- if(k.startsWith('mathquiz-buddy-pin-')||k.startsWith('mathquiz-buddy-visible-')||k.startsWith('mathquiz-answer-sound-')){if(!/^[\w.:/-]{1,180}$/.test(v))throw Error();continue}
+ if((k.startsWith('mathquiz-pupil-navigation-')&&k.includes(':question:'))||k.startsWith('mathquiz-buddy-pin-')||k.startsWith('mathquiz-buddy-visible-')||k.startsWith('mathquiz-answer-sound-')){if(!/^[\w.:/-]{1,180}$/.test(v))throw Error();continue}
  const obj=JSON.parse(v,(key,x)=>{if(['__proto__','constructor','prototype'].includes(key)||/[<>]/.test(key)||typeof x==='string'&&/<\s*[a-z!\/]|javascript\s*:/i.test(x))throw Error();return x})
  if(!obj||typeof obj!=='object'||Array.isArray(obj))throw Error()
  if(k.startsWith('mq.honey.')&&(!Number.isSafeInteger(obj.total)||obj.total<0||!obj.rounds||!Array.isArray(obj.decor)))throw Error()
