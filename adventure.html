@@ -5468,11 +5468,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-57a'))throw Error()
+ if(!await caches.has('mq-world-57b'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-57a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-57b').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -9831,13 +9831,13 @@ residents9.forEach((r,i)=>{
 function game57(r){return r.mode==='play'?5+r.team:r.spot}
 function token57(r){return r.mode==='play'?gifts49[r.team]:icons57[r.spot]}
 function inviteLabel57(i){
- return T(['Share the buns','Draw a map','Crack the pattern','Build a castle','Count the change','Pack the fruit','Find the pattern','Read the fish chart','Map the delivery','Race together'],['分麵包','畫地圖','找規律','建城堡','算找續','裝水果','找規律','看小魚統計圖','找送信路線','一起賽跑'])[game57(residents9[i])]
+ return T(['Share the buns','Follow the map','Crack the pattern','Solve the castle puzzle','Help at the till','Pack the fruit','Find the pattern','Fish chart challenge','Find the route','Race together'],['分麵包','看地圖找路','找規律','解開城堡謎題','幫忙收銀','裝水果','找規律','小魚統計圖挑戰','找出路線','一起賽跑'])[game57(residents9[i])]
 }
 function invite57(i){
  const r=residents9[i],j=game57(r)
  if(guest57===i)release57()
  play11([1,13,10,6,2,0,10,4,13,9][j],'lab',-1,{title:token57(r)+' '+nameOf(i)+' · '+inviteLabel57(i),back:()=>visits57(i),
- win:()=>nameOf(i)+T([' loved sharing the buns!',' found the way!',' solved the pattern with you!',' loves the castle!',' can give the right change!',' packed the picnic!',' spotted the pattern!',' read the chart with you!',' delivered the letter!',' cheers you on!'],['和大家分享了麵包！','找到路了！','和你一起找到了規律！','很喜歡這座城堡！','懂得找續了！','準備好野餐了！','找到規律了！','和你一起看懂了統計圖！','把信送到了！','為你打氣！'])[j],
+ win:()=>nameOf(i)+T([' loved sharing the buns!',' found the way!',' solved the pattern with you!',' unlocked the castle!',' finished the sale!',' packed the picnic!',' spotted the pattern!',' checked the fish chart!',' found the route!',' cheers you on!'],['和大家分享了麵包！','找到路了！','和你一起找到了規律！','打開了城堡大門！','完成了交易！','準備好野餐了！','找到規律了！','核對了小魚統計圖！','找到了路線！','為你打氣！'])[j],
  next:()=>visits57(i)})
 }
 function visits57(i=guest57>=0?guest57:(buddy+1)%10){
