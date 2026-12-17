@@ -587,6 +587,9 @@ dialog:has(.locals49) h2{font-size:clamp(16px,4.5vw,20px);margin:6px 34px 15px 5
 #world .teach68 .say68{margin:9px 0;min-height:66px}
 #world .teach68 .row11 button:last-child{flex-basis:100%;background:#fffaf0;color:#174850}
 #world .scene69{border-radius:14px;background:#493961;color:#fff;display:flex;align-items:center;gap:8px;text-align:left;padding:8px 10px;font-size:14px;line-height:1.28;margin:4px 0}#world .scene69 strong{font-size:14px;color:#fff0b8}#world .theme69_1{background:#195e50}#world .theme69_2{background:#1d4974}#world .scene69 svg{display:block}#world .goal69{display:block;font-size:14px;font-weight:600;margin:5px 0 0;line-height:1.2;color:#fff7db}
+.portrait70{position:relative;flex:0 0 86px}.portrait70 canvas:first-child{width:86px!important;height:94px!important;display:block}
+.sky63 .view65 canvas.beds70,.portrait70 canvas.beds70{position:absolute;inset:0;width:100%!important;height:100%!important;object-fit:contain;pointer-events:none}
+.portrait70 canvas.beds70{object-position:bottom}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -1828,6 +1831,7 @@ function forest(){
  let note=el('p',panel,T('Find the tree with a golden star.','找出有金星的樹。'));back()
 }
 function scenery(){
+ if(state.growing63.best)at(800,700,1.34,()=>beds70(state.growing63.best))
  for(let i=0;i<5;i++)plant(1160+i*39,819,i)
  if(state.total>=5)star(655,440,17+(!quiet?2*Math.sin(clock*3):0),'#ffe562')
  for(let i=0;i<3;i++){let id=(buddy+1+i+state.found)%10;if(id===buddy)id=(id+4)%10;at(710+i*93,879,.75,()=>bear(7+i,0,0,quiet?1:clock+i,false,id))}
@@ -2408,6 +2412,7 @@ function syncVillage(){
  if(!closet.reload())return
  const view=closet.view(buddy)
  passed=new Set(view.credits);starCount=view.earned
+ const old70=state.growing63.best||0;if(points63()>old70)save()
  projectTotals.fill(0);yearTotals.fill(0)
  for(const j of roster)if(finished(j)){projectTotals[j.who]++;yearTotals[j.year-1]++}
 }
@@ -3619,7 +3624,8 @@ function play11(i,mode='lab',area=-1,task=null){
  tutor45(i,q,turn,v,host,check,entry||row.querySelector('button'))
  save();return
  }
- panel.querySelectorAll('.tutor45,.show45').forEach(e=>e.remove());locked=true;r.wins++;d[2]++
+ panel.querySelectorAll('.tutor45,.show45').forEach(e=>e.remove());locked=true;const prior70=points63();r.wins++;d[2]++
+ const bloom70=points63()>prior70?gift70(state.growing63.best):null
  if(!wrong){r.first++;r.streak=(r.streak||0)+1}
  finish12(b,r,turn,wrong,i);if(wrong)(b.retry15??={})[i]=r.wins;delete b.resume44[i];r.pending=false;demo.hidden=true;panel.querySelector(".mq-paper-open")?.setAttribute("hidden","")
  let note=''
@@ -3630,6 +3636,7 @@ function play11(i,mode='lab',area=-1,task=null){
  if(dayNote)note+=' '+dayNote
  save();paint()
  status.textContent=praise+' '+(mode==='seed63'?'⭐ +1':note)
+ if(bloom70)el('strong',status,bloom70).style.display='block'
  if(story&&dayNote){const after=story69(storyDay);ribbon.remove();scene69(after,after.lines[after.count],status)}
  field.querySelectorAll('button,input').forEach(e=>e.disabled=true)
  check.textContent=mode==='lab'&&!task?T('New puzzle','新題目'):T('Continue →','繼續 →')
@@ -5740,11 +5747,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-69a'))throw Error()
+ if(!await caches.has('mq-world-70a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-69a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-70a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -9397,6 +9404,7 @@ function journey44(){
  const box=el('div');box.className='journey44'
  const top=el('div',box)
  art(top,86,94,()=>at(43,88,.86,()=>bear(0,0,0,1,true,buddy)))
+ if(points63())trim70(top,state.growing63.best,true)
  const words=el('div',top)
  el('strong',words,school?T('Back to your lesson?','一起繼續上課吧！'):a?T('Let’s finish this!','一起完成這題吧！'):nameOf(buddy)+T(' is ready!','準備好了！'))
  el('div',words,T('Today’s puzzles','今天的挑戰')+' · '+day.done.length+'/3')
@@ -11003,6 +11011,49 @@ function focus66(box,main,row,foot,day,pending,i,fresh){
  box.append(foot)
 }
 
+function gift70(n){
+ const i=[1,2,4,8,16,32,64].indexOf(n)
+ return T(['Your first flower grew!','A second flower bloomed!','Two flower beds!','The daisies opened!','You lit the lanterns!','Festival flags are up!','Star lights for the village!'],['第一朵花開了！','第二朵花開了！','有兩個花圃了！','雛菊開了！','你點亮了燈籠！','彩旗掛好了！','星星燈照亮了村莊！'])[i]
+}
+function beds70(n){
+ for(const side of [-1,1])at(side*66,0,1,()=>{
+  if(side>0&&n<2)return
+  oval(0,-3,26,5,'#25614455')
+  if(n>=16){
+   line(10*side,-4,10*side,-54,'#714636',3)
+   line(10*side,-53,-4*side,-53,'#714636',3)
+   oval(-4*side,-41,13,15,'#ffed8588')
+   rect(-4*side-8,-50,16,19,6,'#ff7449','#923938',1.6)
+   oval(-4*side,-41,4,8,'#ffdc65')
+   line(-4*side,-31,-4*side,-26,'#b63b34',3)
+   if(n>=64)star(10*side,-55,9,'#ffeb67')
+  }
+  if(n>=4)rect(-22,-12,44,10,4,'#d37648','#884539',1.4)
+  for(let j=0;j<(n>=8?5:n>=4?3:1);j++){
+   const x=[0,-14,14,-7,7][j],y=[-21,-16,-17,-11,-10][j]
+   line(x,-6,x,y,'#23694a',2)
+   oval(x-3,y+6,5,2.6,'#268347',null,0,.45)
+   oval(x+3,y+6,5,2.6,'#55ad43',null,0,-.45)
+   for(let k=0;k<5;k++)oval(x+4*Math.cos(k*TAU/5),y+4*Math.sin(k*TAU/5),3.5,3.5,j>2?'#fffdf3':j===0&&side<0?'#ff597c':j===1?'#b383fa':'#ffd14e')
+   oval(x,y,3,'#fff8b7','#ae5826',1)
+  }
+ })
+ if(n>=32){
+  for(let i=-4;i<=4;i++){
+   const x=16*i,y=-45-i*i*.5
+   line(x-8,y+i*.5,x+8,y-i*.5,'#774635',1.6)
+   at(x,y,1,()=>path('M-6 0H6L0 10Z',['#f75668','#ffe05c','#2fbebf'][(i+4)%3],'#87543d',.7))
+  }
+ }
+}
+function trim70(scene,n,compact=false){
+ const host=compact?el('div',scene):scene.querySelector('.view65')
+ if(compact){host.className='portrait70';scene.prepend(host);host.append(scene.querySelector('canvas'))}
+ const c=art(host,190,88,()=>at(95,85,1,()=>beds70(n)))
+ c.className='beds70';c.ariaHidden='false';host.removeAttribute('aria-hidden')
+ c.setAttribute('role','img');c.ariaLabel=gift70([64,32,16,8,4,2,1].find(k=>n>=k))
+}
+
 function start63(){
  active63=true;syncVillage()
  const a=state.growing63,day=picks13(),n=points63(),all=gates63(),open=all.filter(g=>g[0]<=n),next=all[open.length]
@@ -11013,6 +11064,7 @@ function start63(){
  $('#close').ariaLabel=T('Back to MathQuiz','返回數學練習');const box=el('div');box.className='seed63'+(young64()?' young64':'')
  const scene=el('div',box);scene.className='sky63'
  const reveal=reveal65(scene,open,fresh,a)
+ if(n)trim70(scene,n)
  art(scene,100,108,()=>at(50,101,.95,()=>bear(0,0,0,1,true,buddy)))
  el('strong',scene,nameOf(buddy)+' · ⭐ '+n)
  const go=()=>play11(i,'seed63',-1,{title:games11()[i],daily:day,back:start63,win:()=>T('⭐ +1','⭐ +1'),next:start63})
