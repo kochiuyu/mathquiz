@@ -67,6 +67,12 @@ if(top===self&&/\/(?:index\.html|progress\.html)?$/.test(location.pathname))addE
 *{box-sizing:border-box}body{margin:0;background:#f4f6ef;color:#193e39;font:16px/1.5 system-ui,sans-serif}main,#paper{max-width:980px;margin:auto;padding:18px}header,.row,summary{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:16px}h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(24px,5vw,36px);letter-spacing:-.03em}h2{font-size:20px}.metrics strong{font-variant-numeric:tabular-nums}.hero>small{margin-top:12px}h3{font-size:17px}a,button,select{color:#13584c;background:white;padding:10px 14px;border:1px solid #b4cfc2;border-radius:13px;cursor:pointer;text-decoration:none;display:inline-block;font:600 15px/1.45 system-ui;max-width:100%;white-space:normal;min-height:44px}a:hover,button:hover{background:#e2f4e8}button:disabled{opacity:.6}.go{background:#11675a;color:white;border-color:#11675a}.go:hover{background:#174943}section{background:white;border:1px solid #dae6da;border-radius:21px;padding:19px;margin-bottom:14px;break-inside:avoid}small,.note{display:block;color:#4b6864;font-size:14px}.hero{background:#104e48;color:#fff;border:0;padding:24px}.hero small{color:#ccede2}.hero strong{color:#ffdb8d}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px}.metrics div{padding:10px;border-radius:12px;background:#ffffff12}.metrics strong{display:block;font-size:23px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}.line{padding:10px 0;border-top:1px solid #dfebe2}summary{cursor:pointer;min-height:48px}summary:before{content:'＋'}details[open] summary:before{content:'−'}summary b,.row b{flex:1;min-width:110px}progress{width:105px;accent-color:#138568;max-width:100%}summary span{font-size:14px;background:#e9f5ed;border-radius:12px;padding:4px 9px}.focus{border-left:6px solid #e6ab46}.chip{color:#ffdd91;font-size:13px;letter-spacing:.08em;font-weight:700}#paper{background:white}article{padding:16px 0;border-bottom:1px dashed #7e9588;break-inside:avoid}article p{white-space:pre-line}.work{padding:10px 0 22px;border-bottom:1px solid #a0b8a6;margin-bottom:8px}.visual{max-width:100%;overflow:auto}.bar{height:10px;background:#e0efe9;border-radius:9px;margin:6px 0 13px}.bar i{display:block;background:#24836d;border-radius:9px;height:100%}.answers{margin-top:26px}body{overflow-wrap:anywhere}
 @media(max-width:660px){.cols{display:block}main,#paper{padding:10px}section,.hero{padding:14px}summary b{min-width:65%}.row a{padding:9px}.metrics{grid-template-columns:1fr 1fr}}
 @page{margin:15mm}@media print{[hidden]{display:none!important}body,#paper,main,.hero,.hero small,.hero strong{background:white!important;color:#111!important;padding:0;font-size:11pt}.noPrint,button,select,a,body.sheet main,body:not(.sheet) #paper{display:none!important}.cols{display:block}section{border:0;padding:6pt 0}.topics{break-inside:auto}details{break-inside:avoid}summary:before{display:none}.answers{break-before:page}article{break-inside:avoid}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}.visual{overflow:visible}}
+.family72{background:#f3fbf8;color:#174e46;text-align:left;border:1px solid #95ceba;border-radius:18px;padding:14px;margin:10px 0;line-height:1.4;overflow-wrap:anywhere}
+.family72 h2{font-size:19px;color:#154c41;margin:0 0 10px}
+.family72 b{display:block;font-size:16px;color:#11644d}
+#world .family72 p,.family72 p{font-size:15px;margin:2px 0 11px;line-height:1.4;color:#274b48}
+#world .family72 button,.family72 button{display:block;background:#106754;color:white;border:0;border-radius:13px;padding:10px;font-size:16px;min-height:44px;width:100%;margin:0;font-weight:bold;cursor:pointer}
+@media print{.family72 button{display:none}}
 </style></head><body><main></main><div id="paper" hidden></div>
 <script src="learner-catalog.js?v=p6-statistics-r1"></script><script src="buddy-rewards-data.js?v=bear512-r1"></script>
 <script>
@@ -118,6 +124,56 @@ function week(start){
  }
  return w
 }
+function insight72(parent,y,records,names,start){
+ const skills=T(['Subtraction',y<3?'Equal groups':'Equal sharing',y<3?'Counting money':'Giving change','Measuring in equal lengths','Reading charts','Time and duration',y<3?'Adding and subtracting':'Shopping problems','Weight','Matching quantities','Distance','Number patterns','Saving and spending','Symmetry','Directions','Rounding to tens'],
+ ['減法',y<3?'相同數量的組別':'平均分',y<3?'數錢':'找續','量度長度','讀統計圖','時間和時距',y<3?'加減法':'購物應用題','重量','數量配對','距離','數列規律','儲蓄和支出','對稱','方向','取近似值至十位'])
+ const tips=T([
+ 'Put out five objects. Take two away. Ask how many are left.',
+ 'Make two equal groups with six buttons. Ask how many are in each.',
+ y<3?'Use coins to make $6 in two ways.':'A snack costs $6. Pay $10. Count up from $6 to find the change.',
+ 'Line up equal strips. Ask how many strips cover a pencil.',
+ 'Ask what one symbol stands for before counting the fish.',
+ 'Start at 2 o’clock. Move the clock forward one hour together.',
+ y<3?'Draw two red keys and three blue ones. Cross out one and count what is left.':'Find the cost of two $3 items before working out change from $10.',
+ 'Draw two equal weights. Add them to find the total.',
+ 'Draw one colour pair or group. Copy it twice and count each colour.',
+ 'Draw a track. Add the length of one lap twice.',
+ 'Ask what changes from one number to the next. Test the rule twice.',
+ 'Start with $5, add $2 and spend $1. Ask how much is left.',
+ 'Fold paper in half. Mark a dot and copy it the same distance from the fold.',
+ 'Draw a grid. Move right first, then up. Say each step aloud.',
+ 'Mark 12 between 10 and 20. Ask which ten is nearer.'
+ ],['放出五件物品，拿走兩件，問孩子還剩多少件。','把六粒鈕扣平均分成兩組，問孩子每組有多少粒。',y<3?'試用兩種不同的硬幣組合湊成六元。':'小食售六元，付十元。一起由六數到十，算算找回多少元。','用一樣長的紙條排成一行，看看一枝鉛筆有幾張紙條長。','數魚之前，先問每個圖案代表多少條魚。','由兩時開始，一起把時鐘撥快一小時。',y<3?'畫兩把紅鑰匙和三把藍鑰匙，劃去一把，再數還剩多少把。':'每件三元，先算兩件的總價，再算付十元要找回多少。','畫兩個相同的砝碼，把重量相加。','先畫一組兩種顏色的圓點，再照樣畫兩組，分別數出每種顏色的數量。','畫一條跑道，把一圈的長度加兩次。','問孩子相鄰兩項有甚麼變化，再用同一規律試兩次。','原有五元，存入兩元，再用去一元，問孩子還有多少元。','把紙對摺，畫一點，在摺痕另一邊相同距離再畫一點。','畫方格，先向右再向上，請孩子說出每一步。','在 10 和 20 之間標出 12，問孩子較接近哪個整十數。'])
+ // Count completed puzzles once. Repeated submissions belong to the same puzzle.
+ const rows=skills.map((skill,i)=>{
+  const r=records?.[i],n=r?.wins??0,f=r?.first??(n?null:0)
+  if(!Number.isSafeInteger(n)||!Number.isSafeInteger(f)||f<0||n<f)return null
+  return {i,skill,n,f,retry:n-f,open:r?.pending===true,when:Number(r?.when)||0,streak:r?.streak||0}
+ }).filter(x=>x&&(x.n||x.open))
+ const recent=(a,b)=>b.when-a.when
+ const focus=rows.filter(x=>x.open).sort(recent)[0]||rows.filter(x=>x.retry&&x.streak<2&&(x.n<3||x.f/x.n<.8)).sort((a,b)=>b.retry/b.n-a.retry/a.n||recent(a,b))[0]
+ const good=rows.filter(x=>x!==focus&&x.n>=3&&x.f/x.n>=.8&&!x.open).sort((a,b)=>b.f-a.f||recent(a,b))[0]
+ const i=focus?.i??(rows.length?skills.findIndex((_,j)=>!rows.some(r=>r.i===j)):0)
+ const pick=i<0?[...rows].sort((a,b)=>a.n-b.n||a.when-b.when)[0].i:i
+ const card=document.createElement('section');card.className='family72';parent.append(card)
+ function put(tag,txt){const node=document.createElement(tag);node.textContent=txt;card.append(node);return node}
+ put('h2',T('Village practice','村莊練習')+' · '+T('P'+y,'小'+'一二三四五六'[y-1]))
+ if(good){
+  put('b',T('Going well · ','表現穩定 · ')+good.skill)
+  put('p',T('Correct on the first try in '+good.f+' of '+good.n+' completed puzzles.','完成了 '+good.n+' 題，其中 '+good.f+' 題首次答對。'))
+ }else if(!rows.length)put('p',T('No puzzles checked yet. Start with one together.','暫無答題紀錄。先一起試一題吧！'))
+ else if(!focus)put('p',T('Completed puzzles so far: ','已完成題數 · ')+rows.reduce((s,x)=>s+x.n,0))
+ if(focus){
+  put('b',T('Practise together · ','一起練習 · ')+focus.skill)
+  put('p',(focus.open?T('One puzzle is unfinished. ','有一題尚未答對。'):'')+(focus.retry?focus.n===1?T('Solved one puzzle after trying again.','重試後答對了一題。'):T('Solved '+focus.retry+' of '+focus.n+' completed puzzles after trying again.','完成了 '+focus.n+' 題，其中 '+focus.retry+' 題經重試後答對。'):''))
+ }
+ put('b',T('Try at home · ','在家試試 · ')+skills[pick])
+ put('p',tips[pick])
+ const go=put('button',(focus?.open?T('Resume','繼續'):T('Practise','練習'))+' · '+names[pick]+' →')
+ go.type='button';go.onclick=()=>start(pick)
+}
+
+
 function render(){
  let nav=add(main,'header')
  link(nav,'← '+T('Home','主頁'),url('index.html'))
@@ -136,6 +192,10 @@ function render(){
  }
  add(hero,'small',T('Lesson checks on this device across all buddies. P1 counts sets. Each item counts once.','本裝置內所有伙伴的課堂核對紀錄。小一以題組計，每題或每組只計一次。'))
  if(unavailable)add(hero,'p',T('Some saved records could not be read.','未能讀取部分紀錄。'))
+ const strong72=lessons.filter(l=>l.n>=3&&l.first/l.n>=.8&&!l.miss).sort((a,b)=>b.first-a.first||b.recent-a.recent)[0]
+ if(strong72)add(hero,'p',T('A lesson to celebrate · ','值得鼓勵的課堂 · ')+L(strong72.title)+' · '+strong72.first+'/'+strong72.n+T(' correct on the first try.',' 首次答對。'))
+ insight72(main,y,village.records,(()=>T(['Orchard','Bun trays','Fruit stall','Bridge builder','Fish chart','Train clock','Castle lock','Balance scales','Potion lab','Race day','Pattern factory','Village bank','Mirror studio','Treasure map','Dinosaur estimate'],['蘋果園','麵包盤','水果攤','建橋師','小魚統計圖','火車時鐘','城堡密碼','天平','魔法藥水','賽車場','規律工場','村莊銀行','對稱畫室','藏寶圖','估算恐龍蛋']))(),i=>location.assign(url('adventure.html',{familyPractice:i})))
+
  let focus=section(main,all.n?T('What to practise next','下一步練習'):T('Start a learning record','開始記錄學習進度'),'focus')
  if(!all.n)add(focus,'p',T('No recorded checks for this year yet. Check answers in a lesson, then reopen this page.','這個年級暫無核對紀錄。在課堂核對答案後，重新開啟本頁。'))
  let picks=ordered.filter(l=>l.miss||l.retry).slice(0,3)
