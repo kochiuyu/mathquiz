@@ -178,6 +178,30 @@ function wireLesson(){const p=store.profile,c=check(p);
  const step=delta=>{store.update(x=>{const l=x.lessons[lesson.id]??={};l.step=Math.max(0,Math.min(2,(l.step||0)+delta));});lessonPage();app.querySelector('.learn-teaching h2')?.setAttribute('tabindex','-1');app.querySelector('.learn-teaching h2')?.focus();};
  const prev=app.querySelector('#previous-step');if(prev)prev.onclick=()=>step(-1);const nextButton=app.querySelector('#next-step');if(nextButton)nextButton.onclick=()=>{if((p.lessons[lesson.id]?.step||0)<2)step(1);else{store.update(x=>(x.lessons[lesson.id]??={}).learn=true);go('together');}};
  const form=app.querySelector('#practice-form');if(form){const qs=practiceQs();const answers=()=>qs.map((_,i)=>form.elements['a'+i].value);
+
+ // The first miss belongs to the set. Per-question praise carries no credit.
+ let missed98=false
+ form.checkOne98=i=>{
+  if(external)return false
+  const input=form.elements['a'+i],out=document.getElementById('feedback-'+i)
+  if(!D.valid(input.value)){
+   out.textContent=T('Enter a whole number from 0 to 100.','請填寫 0 至 100 的整數。')
+   input.setAttribute('aria-invalid','true');input.focus()
+   return false
+  }
+  const ok=D.correct(qs[i],input.value)
+  input.setAttribute('aria-invalid',String(!ok))
+  out.textContent=ok?T('✓ Correct','✓ 答對'):T('Try again.','再試一次。')
+  if(!ok&&stage==='practice'){
+   const help=document.createElement('details'),title=document.createElement('summary')
+   title.textContent=T('Show explanation','看解說')
+   help.append(title,L(qs[i].why));out.append(help)
+  }
+  const key=!ok&&!missed98?'practice-set':'bonus-p1-'+qs[i].id
+  if(!ok){missed98=true;input.select()}
+  window.MathQuizBuddyLearning?.react?.(out,ok,key)
+  return ok
+ }
  form.oninput=()=>{store.update(x=>{const l=x.lessons[lesson.id]??={};if(stage==='practice'){l.levels??={};(l.levels[level]??={done:false}).answers=answers();}else l.togetherAnswers=answers();});saveStatus();};
  form.onsubmit=e=>{e.preventDefault();if(external)return;const a=answers(),ok=qs.map((q,i)=>D.correct(q,a[i]));ok.forEach((yes,i)=>{const field=form.elements['a'+i];field.setAttribute('aria-invalid',String(!yes));document.getElementById('feedback-'+i).textContent=yes?T('✓ Correct','✓ 答對'):T('Try again. ','再試一次。')+L(qs[i].why);});window.MathQuizBuddyLearning?.react?.(document.getElementById("feedback-"+(ok.includes(false)?ok.indexOf(false):ok.length-1)),!ok.includes(false));store.update(x=>{const l=x.lessons[lesson.id]??={};if(stage==='practice'){l.levels??={};const v=l.levels[level]??={done:false};v.answers=a;if(ok.every(Boolean))v.done=true;l.practice=D.levels.every(v=>l.levels[v]?.done);}else{l.togetherAnswers=a;if(ok.every(Boolean))l.together=true;}});saveStatus();const box=document.getElementById('next-action');if(ok.every(Boolean)){window.MathQuizBadges&&MathQuizBadges.sync({source:'p1:'+lesson.id+':'+(stage==='practice'?level:'together'),slot:store.state.active,test:testMode,recordDay:true});document.getElementById('form-message').textContent=T('Practice finished.','完成練習了。');if(stage==='together')box.innerHTML=link(url(lesson.id,'practice'),T('Now try on my own →','現在自己試 →'),'learn-primary');else if(!store.profile.lessons[lesson.id]?.practice){const v=pendingLevel(store.profile.lessons[lesson.id]);box.innerHTML=link(url(lesson.id,'practice',v),T('Next: ','下一級：')+levelName(v)+' →','learn-primary');}else{let remaining=path.lessons.find(l=>!store.profile.lessons[l.id]?.practice);if(path.id==='first'&&remaining?.id==='add'&&!store.profile.lessons.add&&!foundationsDone(store.profile))remaining=foundationNext(store.profile);if(!remaining){setCursor(last(),'quiz');box.innerHTML=link(url()+'#topic-lessons',T('Back to lessons','返回課節'),'learn-primary');box.querySelector('a').focus();return;}box.innerHTML=link(url(remaining.id,'learn'),T('Next lesson: ','下一課：')+E(L(remaining.title)),'learn-primary');}const a=box.querySelector('a'),u=new URL(a.href);setCursor(u.searchParams.get('lesson'),u.searchParams.get('stage'),u.searchParams.get('level')||'easy');a.focus();}else{box.innerHTML='';document.getElementById('form-message').textContent=T('Read the explanation. Retry the marked answers.','看解說，再試標記的答案。');form.elements['a'+ok.indexOf(false)].focus();}};
  }

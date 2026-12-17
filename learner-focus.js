@@ -188,6 +188,37 @@ function mount(){
  // P1 checks a whole set at the end. P2 topic checks also have a single submit button.
  const submit=batchButtons[0];
  if(setForm?.id==='practice-form'&&submit)submit.textContent=T('Check all answers','核對全部答案');
+
+ const instant=typeof setForm?.checkOne98==='function'
+ const checked=new Map()
+ const field=i=>setForm.elements['a'+i]
+ const ready=i=>checked.has(i)&&checked.get(i)===field(i).value
+ const lastIndex=cards.length-1
+ function action98(){
+  if(!instant||state.all)return
+  next.disabled=false
+  next.textContent=!ready(state.index)?T('Check','核對'):state.index===lastIndex&&cards.every((_,j)=>ready(j))?T('Finish','完成'):T('Next question','下一題')
+  submit.hidden=true
+ }
+ function check98(){
+  const i=state.index
+  if(ready(i)){
+   if(i!==lastIndex)return go(i+1)
+   const pending=cards.findIndex((_,j)=>!ready(j))
+   if(pending>=0)return go(pending)
+   setForm.requestSubmit(submit)
+   return
+  }
+  if(setForm.checkOne98(i))checked.set(i,field(i).value)
+  action98();instructions()
+  requestAnimationFrame(()=>{
+   if(!bottom.isConnected||state.all||state.index!==i)return
+   const end=bottom.getBoundingClientRect().bottom
+   const start=field(i).getBoundingClientRect().top
+   const height=window.visualViewport?.height||innerHeight
+   if(end>height-8&&start>8)window.scrollBy(0,Math.min(start-8,end-height+8))
+  })
+ }
  function instructions(){
   if(!submit||kind!=='question'||ui.review)return;
   cards.forEach((card,i)=>{
@@ -197,13 +228,33 @@ function mount(){
    const basic=isP1?T('Type your answer.','填好答案。'):help.dataset.original||help.textContent;
    if(!isP1&&!help.dataset.original)help.dataset.original=basic;
    const last=i===cards.length-1;
+   if(instant&&!state.all){
+    help.textContent=ready(i)?T('Well done!','做得好！'):T('Type your answer and tap Check.','填好答案，再按「核對」。')
+    return
+   }
    const action=(last?submit:next).textContent.trim();
    const prompt=basic.replace(' Then press Check answer.','').replace('，再按「核對答案」。','。');
    help.textContent=prompt+(state.all&&!last?'':T(' Tap “'+action+'”.','再按「'+action+'」。'));
   });
  }
- const paint=(focus=false)=>{cards.forEach((c,i)=>{c.hidden=!state.all&&i!==state.index;});batchButtons.forEach(b=>b.hidden=!state.all&&state.index!==cards.length-1);choose.value=state.index;all.textContent=state.all?T('One at a time','每次一題'):T('Show all','顯示全部');all.setAttribute('aria-pressed',String(state.all));bottom.hidden=state.all;prev.disabled=state.index===0;next.disabled=state.index===cards.length-1;status.textContent=(state.index+1)+' / '+cards.length;views.set(key,state);instructions();if(focus){remember();focusQuestion();}};
+ const paint=(focus=false)=>{cards.forEach((c,i)=>{c.hidden=!state.all&&i!==state.index;});batchButtons.forEach(b=>b.hidden=!state.all&&state.index!==cards.length-1);choose.value=state.index;all.textContent=state.all?T('One at a time','每次一題'):T('Show all','顯示全部');all.setAttribute('aria-pressed',String(state.all));bottom.hidden=state.all;prev.disabled=state.index===0;next.disabled=state.index===cards.length-1;status.textContent=(state.index+1)+' / '+cards.length;views.set(key,state);action98();instructions();if(focus){remember();focusQuestion();}};
  const go=i=>{state.index=i;state.all=false;paint(true);};choose.addEventListener('input',e=>e.stopPropagation());choose.onchange=()=>go(+choose.value);prev.onclick=()=>go(Math.max(0,state.index-1));next.onclick=()=>go(Math.min(cards.length-1,state.index+1));all.onclick=()=>{state.all=!state.all;paint();};
+
+ if(instant){
+  next.onclick=check98
+  setForm.addEventListener('input',e=>{
+   const i=cards.findIndex(c=>c.contains(e.target))
+   if(i<0)return
+   checked.delete(i);field(i).removeAttribute('aria-invalid')
+   cards[i].querySelector('.learn-feedback').replaceChildren()
+   action98();instructions()
+  })
+  setForm.addEventListener('keydown',e=>{
+   if(e.key==='Enter'&&!e.isComposing&&!state.all&&e.target===field(state.index)){
+    e.preventDefault();if(!e.repeat)check98()
+   }
+  })
+ }
  active={cards,state,paint,key};paint();
  if(returning)requestAnimationFrame(()=>requestAnimationFrame(()=>{
   if(cards[state.index].isConnected&&!location.hash&&!state.all)focusQuestion();
