@@ -71,3 +71,18 @@ body.mqui.mq-focus{background:#f6f8f7;color:#183d42}
  .mq-focus .mq-focus-card .mq-solution summary { display:list-item; padding:8px 0; color:#155e55; cursor:pointer }
  .mq-focus .mq-focus-card > .feedback + form.mq-answer-form { margin-top:6px; border:0 }
 }
+
+@media screen and (max-width:700px), screen and (max-height:500px){
+ body.mq-focus .mq-focus-card.mq-answer-card{scroll-margin-top:8px!important;padding:9px!important}
+ body.mq-focus .mq-answer-card>.mq-question-text{margin:0 0 6px!important;line-height:1.3!important}
+ body.mq-focus .mq-answer-card:is(.mq-focus-card) > :is(.mq-return-example,.mq-paper-open){display:inline-flex!important;align-items:center;justify-content:center;width:49%!important;min-width:0!important;padding:4px!important;margin:0!important;font-size:14px!important;min-height:44px;vertical-align:middle}
+ body.mq-focus .mq-answer-card>.mq-answer-help{margin:5px 0!important;font-size:14px;line-height:1.3}
+ body.mq-focus .mq-answer-card>form.mq-answer-form:has(>input:only-of-type):has(>button:only-of-type){
+ display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px!important;margin:6px 0!important;padding:4px 0!important;align-items:center;scroll-margin-block:12px}
+ body.mq-focus .mq-answer-form>:is(label,p,div){grid-column:1/-1}
+ body.mq-focus .mq-answer-card>form.mq-answer-form>:is(input,button){min-width:0!important;width:100%!important;min-height:48px;margin:0!important;padding:5px!important;white-space:normal}
+ body.mq-focus .mq-answer-form input{scroll-margin-block:20vh}
+}
+@media screen and (max-width:700px), screen and (max-height:500px){
+ html:has(body.mq-focus.mq-simple .mq-focus-card.mq-answer-card){scroll-padding-top:4px!important}
+}

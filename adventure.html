@@ -5819,11 +5819,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-72a'))throw Error()
+ if(!await caches.has('mq-world-73a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-72a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-73a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -9600,7 +9600,26 @@ function small71(i,y){
  case 14:return [T('Round 12 to the nearest ten.','12 取近似值至十位是多少？'),10,20,T('Is 12 closer to 10 or 20?','12 較接近 10 還是 20？'),'10 ← 12 ······· 20']
  }
 }
-function help71(i,box,live,buttons,target,host){
+
+function step73(i,y,turn){
+ const {k,a}=values12(y,turn.n,turn.boost)
+ // Isolate a single operation when the full puzzle is already small.
+ if(i===0){
+  if(a<=2)return [T('???? Cover one apple. Which sign means take away?','???? ????????????????'),'?','+',T('The number gets smaller.','??????'),'? '+T('take away','??')]
+  const n=Math.min(4,a-1)
+  return ['🍎'.repeat(n)+'   '+n+' − 1 = ?',n-1,n,T('Cover one apple. Count the rest.','遮住一個蘋果，再數餘下的。'),n+' − 1 = '+(n-1)]
+ }
+ if(i===1&&y<3)return ['🥐 + 🥐 = ?',2,1,T('One bun on each tray. Count both.','每盤一個麵包，數一數兩盤共有多少個。'),'1 + 1 = 2']
+ if(i===5&&y===1)return [T('🕐 → 🕑  One hour after 1:00?','🕐 → 🕑  1 時過了 1 小時是幾時？'),'2:00','1:01',T('Follow the short hand.','看看時針移到哪裏。'),'1:00 → 2:00']
+ if(i===7&&k===2)return [T('🍎 '+(y<3?1:100)+' g. What does one apple weigh?', '🍎 '+(y<3?1:100)+' 克。一個蘋果有多重？'),y<3?'1 g':'100 g',y<3?'2 g':'200 g',T('Read the weight for one.','只看一個的重量。'),y<3?'🍎 = 1 g':'🍎 = 100 g']
+ if(i===8&&y<3)return [T('🔵🟣  How many purple dots for one blue?','🔵🟣  一個藍點配多少個紫點？'),1,2,T('Look at just one pair.','只看一對。'),'🔵 → 🟣']
+ if(i===9&&y<3)return [T('One lap is 2 m. Complete the first lap. 1 m + ? = 2 m','一圈長 2 米。跑完第一圈：1 米 + ? = 2 米'),'1 m','2 m',T('Count from 1 to 2.','從 1 數到 2。'),'1 m + 1 m = 2 m']
+ if(i===11)return ['$1 + $1 = ?', '$2','$1',T('Add the savings before spending.','先加上存款，稍後才扣支出。'),'$1 + $1 = $2']
+ if(i===14&&6+(turn.n*11+y*3)%34===8)return small71(i,y)
+ if(i===14)return [T('Is 8 closer to 0 or 10?','8 比較接近 0 還是 10？'),10,0,'0 · · · · · · · 8 · 10','8 + 2 = 10']
+ return small71(i,y)
+}
+function help71(i,box,live,buttons,target,host,turn){
  const area=el('section',box);area.className='warm71';live.before(area)
  const title=box.querySelector('strong')
  const intro=()=>{
@@ -9612,7 +9631,7 @@ function help71(i,box,live,buttons,target,host){
  el('div',say,drawFrom('care71',0,T(['Take your time. I’m here.','We can do this together.','It’s OK to try again.'],['慢慢來，我陪你。','我們一起試試吧！','不要緊，可以再試。'])))
  const offer=button(T('Try a smaller puzzle','先試簡單一題'),()=>{
   area.replaceChildren();box.classList.add('trying71')
-  const [question,right,other,hint,why]=small71(i,year)
+  const [question,right,other,hint,why]=step73(i,year,turn)
   title.textContent='💛 '+nameOf(host)+T(' · Practice',' · 小練習')
   const label=el('strong',intro(),question);label.tabIndex=-1
   const choices=el('div',area),msg=el('div',area);msg.setAttribute('role','status')
@@ -9685,7 +9704,7 @@ function tutor45(i,q,turn,v,host,check,target,offer){
  next.textContent=j?T('Try again','再試一次'):T('Next step ›','下一步 ›')
  }
  render(previous?1:0)
- if(offer)help71(i,box,live,buttons,target,host)
+ if(offer)help71(i,box,live,buttons,target,host,turn)
  box.scrollIntoView({block:'nearest'})
 }
 
@@ -11032,7 +11051,7 @@ function assist64(q,field,row,entry,control,value,set,check,nav,hint){
 }
 
 let active63=false
-function guided63(){const a=state.growing63;return a[year]??(!a.legacy&&year<=4)}
+function guided63(){const a=state.growing63;return a[year]??(year<=2||(!a.legacy&&year<=4))}
 function points63(){
  const a=state.growing63
  const wins=Object.values(state.rainbow||{}).reduce((n,b)=>n+Object.values(b?.records||{}).reduce((m,r)=>m+(Number.isSafeInteger(r?.wins)?r.wins:0),0),0)
