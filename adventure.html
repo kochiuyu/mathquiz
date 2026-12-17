@@ -586,6 +586,7 @@ dialog:has(.locals49) h2{font-size:clamp(16px,4.5vw,20px);margin:6px 34px 15px 5
 #world .teach68[open] summary{padding:10px;font-size:18px}
 #world .teach68 .say68{margin:9px 0;min-height:66px}
 #world .teach68 .row11 button:last-child{flex-basis:100%;background:#fffaf0;color:#174850}
+#world .scene69{border-radius:14px;background:#493961;color:#fff;display:flex;align-items:center;gap:8px;text-align:left;padding:8px 10px;font-size:14px;line-height:1.28;margin:4px 0}#world .scene69 strong{font-size:14px;color:#fff0b8}#world .theme69_1{background:#195e50}#world .theme69_2{background:#1d4974}#world .scene69 svg{display:block}#world .goal69{display:block;font-size:14px;font-weight:600;margin:5px 0 0;line-height:1.2;color:#fff7db}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -3572,6 +3573,9 @@ function play11(i,mode='lab',area=-1,task=null){
  save()
  const leave=()=>task?task.back():mode==='walk'?dlg.close():mode==='story'?hub11():area>=0?region11(area):lab11()
  head11((task?task.title:mode==='walk'?icons12[area][jobs12[area].indexOf(i)]+' '+names12()[area][jobs12[area].indexOf(i)]:mode==='story'?title11(i):games11()[i])+' · '+grade())
+ const storyDay=mode==='daily'||mode==='seed63'?(task?.daily||picks13()):null
+ const story=storyDay&&storyDay.ids.includes(i)&&!storyDay.done.includes(i)?story69(storyDay):null
+ const ribbon=story?scene69(story,story.tasks[i]):null
  const chapterTask=Number.isInteger(task?.s)
  const guide=chapterTask?pages13[task.s][task.c][0]:null
  if(chapterTask)el('small',panel,prompt13(task.s,task.c,i,q)).className='reason13'
@@ -3626,6 +3630,7 @@ function play11(i,mode='lab',area=-1,task=null){
  if(dayNote)note+=' '+dayNote
  save();paint()
  status.textContent=praise+' '+(mode==='seed63'?'⭐ +1':note)
+ if(story&&dayNote){const after=story69(storyDay);ribbon.remove();scene69(after,after.lines[after.count],status)}
  field.querySelectorAll('button,input').forEach(e=>e.disabled=true)
  check.textContent=mode==='lab'&&!task?T('New puzzle','新題目'):T('Continue →','繼續 →')
  check.onclick=()=>task?task.next():mode==='walk'?continue12():mode==='lab'?play11(i):leave()
@@ -4681,6 +4686,57 @@ function credit13(i,task){
  if(d.done.length===3&&d.gift!==null){collect13(d.gift);return gifts13[d.gift]+' '+T('New decoration!','新裝飾！')}
  return '☀ '+d.done.length+'/3'
 }
+// The Hong Kong day and the three existing completions are the whole story state.
+function story69(d){
+ const count=d.done.length
+ const k=Math.floor(Date.parse(d.date+'T00:00:00Z')/86400000)%3
+ const titles=T(['Lantern Night','The Picnic Train','Rescue at Sea'],['花燈之夜','野餐列車','海上救援'])
+ const lines=T([
+ ['Light three lanterns for the parade.','One lantern shines. The band is ready!','Two lit! One more to start the parade.','All three glow! The parade begins.'],
+ ['Fill three carriages for the picnic.','The first carriage is ready!','Two packed! One more before we go.','All aboard! Picnic time by the lake.'],
+ ['Light three beacons to guide a boat home.','One light! The captain sees the coast.','Two lights! The boat is near the pier.','Three lights! The boat is home safely.']
+ ],[
+ ['點亮三盞花燈，讓巡遊開始吧！','第一盞亮了！樂隊準備好了。','兩盞亮了！再點亮一盞就可以出發。','三盞都亮了！花燈巡遊開始了。'],
+ ['為野餐列車裝好三節車廂吧！','第一節車廂準備好了！','裝好兩節了！還差一節就出發。','上車吧！一起到湖邊野餐。'],
+ ['點亮三盞航標燈，帶小船回家吧！','第一盞亮了！船長看見海岸了。','兩盞亮了！小船快到碼頭了。','三盞亮了！小船安全回家了。']
+ ])[k]
+ const tasks=T([
+ ['Count apples for the parade.','Prepare buns for the dancers.','Help at the parade stall.','Build a crossing for the band.','Plan the fish lantern display.','Time the band’s train.','Help at the festival gate.','Weigh supplies for the stall.','Mix lantern paint.','Measure the parade route.','Finish the lantern pattern.','Check the parade budget.','Complete the lantern design.','Find the parade meeting spot.','Plan egg snacks for the crowd.'],
+ ['Pack apples for the picnic.','Share buns for the trip.','Help at the station shop.','Prepare a path to the lake.','Make a lake fish chart.','Check our train timetable.','Get the station gate ready.','Weigh our picnic bags.','Mix colours for the train flag.','Work out the trip distance.','Finish the train seat pattern.','Check our picnic money.','Finish the train badge.','Find our picnic spot.','Estimate eggs for lunch.'],
+ ['Count apples for the crew.','Pack buns for the sailors.','Buy supplies at the port.','Help repair the pier.','Make a chart for the harbour.','Check the rescue team’s train.','Help at the harbour gate.','Weigh the rescue supplies.','Mix signal paint.','Work out the rescue distance.','Complete the light signal.','Check the crew’s funds.','Finish the signal flag.','Locate the boat.','Estimate eggs for the crew.']
+ ],[
+ ['數一數巡遊用的蘋果。','為舞蹈員準備麵包。','幫忙打理巡遊的小攤檔。','幫樂隊準備過河的路。','安排魚形花燈展覽。','查查樂隊乘車的時間。','幫忙打理會場入口。','量一量攤檔物資的重量。','調配花燈顏料。','算出巡遊路程。','完成花燈排列規律。','核對巡遊經費。','完成花燈圖案。','找出巡遊集合地點。','估算小食攤要用的蛋。'],
+ ['為野餐準備蘋果。','為旅程準備麵包。','在車站小店幫忙。','準備通往湖邊的路。','製作湖中魚類統計圖。','查查列車時間。','幫忙打理車站閘口。','量一量野餐袋的重量。','調配車旗的顏色。','算出旅程距離。','完成座位排列規律。','核對野餐費用。','完成列車徽章。','找出野餐地點。','估算午餐要用的蛋。'],
+ ['為船員數蘋果。','為水手準備麵包。','到碼頭買物資。','幫忙修理碼頭。','為海港製作統計圖。','查查救援隊乘車的時間。','幫忙打理碼頭閘口。','量一量救援物資的重量。','調配信號漆。','算出救援路程。','完成燈號規律。','核對船員經費。','完成信號旗。','找出小船的位置。','估算船員要用的蛋。']
+ ])[k]
+ return {count,k,title:['🏮','🚂','⛵'][k]+' '+titles[k],lines,tasks}
+}
+function scene69(s,lineText,parent=panel){
+ const node=el('div',parent);node.className='scene69 theme69_'+s.k
+ const icon=el('span',node);icon.ariaHidden='true'
+ const shapes=[0,1,2].map(j=>{
+ const on=j<s.count,fill=on?'#ffcf51':'#446080',edge=on?'#fff3bc':'#aabfd5'
+ const shape=s.k===0?'<path d="M0 2v28" stroke="'+edge+'" stroke-width="3"/><rect x="-8" y="7" width="16" height="17" rx="7" fill="'+fill+'" stroke="'+edge+'"/><path d="M-5 6H5M-5 25H5" stroke="#ef8061" stroke-width="3"/>':s.k===1?'<rect x="-9" y="9" width="18" height="14" rx="3" fill="'+fill+'" stroke="'+edge+'"/><path d="M-6 15H6" stroke="'+edge+'" stroke-width="5"/><circle cx="-5" cy="25" r="3" fill="white"/><circle cx="5" cy="25" r="3" fill="white"/>':'<path d="M-6 27L-3 14H3L6 27Z" fill="'+edge+'"/><circle cy="10" r="6" fill="'+fill+'" stroke="'+edge+'"/>'
+ return '<g transform="translate('+(12+22*j)+' 1)">'+shape+'</g>'
+ }).join('')
+ icon.innerHTML='<svg width="68" height="34" viewBox="0 0 68 34">'+shapes+'</svg>'
+ const words=el('div',node)
+ el('strong',words,s.title+' · '+s.count+'/3')
+ el('div',words,lineText)
+ return node
+}
+function intro69(main,d,i,pending){
+ const s=story69(d)
+ if(s.count===3){
+ if(pending)return
+ if(young64())main.previousElementSibling.textContent=s.lines[3]
+ else main.querySelector('small').textContent=s.lines[3]
+ }else if(d.ids.includes(i)&&!d.done.includes(i)){
+ main.querySelector('small').textContent=s.title+' · '+s.count+'/3'
+ const text=el('span',main,s.lines[s.count]);text.className='goal69'
+ }
+}
+
 function today13(){
  const d=picks13(),complete=d.done.length===3
  head11('🌤️ '+T('Today’s adventures','今天的冒險')+' · '+grade())
@@ -4689,6 +4745,7 @@ function today13(){
  let greet=el('div',welcome)
  el('strong',greet,complete?T('All three solved!','三項都完成了！'):T('Choose any task','任選一項'))
  el('div',greet,d.date+'  ·  '+d.done.length+'/3')
+ const page69=story69(d);scene69(page69,page69.lines[page69.count])
  let project=next17(),rec=progress17(project)
  if(due17(rec)||rec.level||rec.guided||needs17().length)button('💡 '+T('Buddy coach','伙伴教練')+' · '+title17(project,6),()=>start17(project)).className='quick13'
  const reasons=reasons67()
@@ -5683,11 +5740,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-68a'))throw Error()
+ if(!await caches.has('mq-world-69a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-68a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-69a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -9354,7 +9411,7 @@ function journey44(){
  const trip=b.travel50,away=trip?.when>Math.max(a?.when||0,recent?.when||0,b.teach46?.when||0)
  const teach=b.teach46?.when>Math.max(a?.when||0,recent?.when||0),more=tale>=0||match||away||teach||school||a
  card('continue44',tale>=0?'📖':match?'🏆':away?'🚢':teach?'🔍':school?'📖':focus==null?'🎉':sc[focus][1],more?T('Continue adventure','繼續冒險'):focus==null?T('All three done!','三題都完成了！'):T('Start adventure','開始冒險'),
- tale>=0?name54(tale):match?title53():away?city50(trip.city):teach?title46():school?lesson[0].title[+zh]:focus==null?T('See today’s progress','看看今天的成果'):names[focus]+(a?'':T(' · One puzzle',' · 一題')),
+ tale>=0?name54(tale):match?title53():away?city50(trip.city):teach?title46():school?lesson[0].title[+zh]:focus==null?story69(day).lines[3]:a?names[focus]:story69(day).title+' · '+names[focus],
  ()=>tale>=0?read54(tale):match?play53():away?trip50(trip.city):teach?teach46():school?openMission(...lesson):a?resume44(a):focus==null?today13():resume44({i:focus,mode:'daily'}))
  const due47=order47().find(t=>t.ready&&t.i!==focus&&!b.resume44?.[t.i]&&!r[t.i]?.wait12)
  if(due47&&review==null)card('practice44','🌷',title47(),names[due47.i],()=>memory47(due47.i))
@@ -10980,6 +11037,7 @@ function start63(){
  select.value=year;select.onchange=()=>{year=+select.value;loadRound();ui();journey44()}
  button('⚙ '+T('Parents','家長'),settings63,foot)
  if(young64())focus66(box,main,row,foot,day,pending,i,fresh)
+ intro69(main,day,i,pending)
  save20();dlg.scrollTop=0
 }
 
