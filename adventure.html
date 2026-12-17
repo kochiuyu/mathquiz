@@ -602,6 +602,11 @@ dialog:has(.locals49) h2{font-size:clamp(16px,4.5vw,20px);margin:6px 34px 15px 5
 #world .family72 p,.family72 p{font-size:15px;margin:2px 0 11px;line-height:1.4;color:#274b48}
 #world .family72 button,.family72 button{display:block;background:#106754;color:white;border:0;border-radius:13px;padding:10px;font-size:16px;min-height:44px;width:100%;margin:0;font-weight:bold;cursor:pointer}
 @media print{.family72 button{display:none}}
+
+.sky63 strong.count74{top:5px;right:5px;font-size:15px;line-height:1.2;max-width:64%;text-align:right;padding:4px 8px;z-index:1}
+.count74 span{display:block}.count74 span+span{color:#116249}
+.rewards74{margin:8px auto;padding:10px 14px;background:#fffaf0;border:1px solid #e7d8ba;border-radius:16px;text-align:left;font-size:15px;line-height:1.38;color:#394840}
+.rewards74 strong{display:block;color:#854b08;font-size:17px}.rewards74 strong+div+strong{color:#126147;margin-top:8px}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -1933,6 +1938,7 @@ function wardrobe(){
  page(T('My wardrobe','我的衣櫃'))
  if(!closet||!closet.view(buddy).available){el('p',panel,T('Cannot open your saved outfits here.','暫時無法讀取已儲存的服裝。'));trailHats();back();return}
  let info=closet.view(buddy)
+ if(!offline)rewards74(panel,info.earned)
  tryId=buddy;draft=[...layerSet(buddy)];
  let portrait=art(panel,320,146,()=>{}),fields=[]
  const rows=el('div');rows.className='dressRows'
@@ -1949,7 +1955,7 @@ function wardrobe(){
  field.onchange=()=>{draft[i]=field.value;preview()}
  }
  if(available.length>1)button(T('Surprise me!','給我驚喜！'),()=>{draft=styles.surprise(draft,available.map(i=>i.id));preview()})
- const note=el('p',panel,offline?T('Preview only · Try every piece','試穿模式 · 可試穿所有服裝'):T('★ '+info.earned+' · Earn stars in lessons to unlock pieces.','★ '+info.earned+' · 上課賺星星，解鎖更多服裝。'))
+ const note=el('p',panel,offline?T('Preview only · Try every piece','試穿模式 · 可試穿所有服裝'):T('Choose an outfit to try on.','選擇服裝試穿。'))
  note.style.fontSize='13px'
  button(offline?T('Try in village','在村莊試穿'):T('Wear in both modes','兩個模式一起穿'),()=>{
  let set=[...draft]
@@ -3648,7 +3654,8 @@ function play11(i,mode='lab',area=-1,task=null){
  note+=gain52(companion());note+=collect36(i);note+=grow47(i,wrong,mode);const dayNote=credit13(i,task)
  if(dayNote)note+=' '+dayNote
  save();paint()
- status.textContent=praise+' '+(mode==='seed63'?'⭐ +1':note)
+ const gain74=state.growing63.best>prior70?T('🌱 +1 village point','🌱 村莊積分 +1'):''
+ status.textContent=[praise,gain74,mode==='seed63'?'':note].filter(Boolean).join(' ')
  if(bloom70)el('strong',status,bloom70).style.display='block'
  if(story&&dayNote){const after=story69(storyDay);ribbon.remove();scene69(after,after.lines[after.count],status)}
  field.querySelectorAll('button,input').forEach(e=>e.disabled=true)
@@ -5819,11 +5826,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-73a'))throw Error()
+ if(!await caches.has('mq-world-74a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-73a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-74a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -9480,8 +9487,8 @@ function journey44(){
  const words=el('div',top)
  el('strong',words,school?T('Back to your lesson?','一起繼續上課吧！'):a?T('Let’s finish this!','一起完成這題吧！'):nameOf(buddy)+T(' is ready!','準備好了！'))
  el('div',words,T('Today’s puzzles','今天的挑戰')+' · '+day.done.length+'/3')
- const dots=el('div',words);dots.className='dots44'
- day.ids.forEach(i=>el('span',dots,day.done.includes(i)?'★':'☆'))
+ const dots=el('div',words);dots.className='dots44';dots.ariaHidden='true';el('small',words,village74(state.growing63.best))
+ day.ids.forEach(i=>el('span',dots,day.done.includes(i)?'✓':'○'))
  function card(id,icon,label,desc,go){
  const btn=button('',go,box);btn.id=id
  el('span',btn,icon);const w=el('span',btn);el('strong',w,label);el('small',w,desc);el('span',btn,'›')
@@ -11052,9 +11059,11 @@ function assist64(q,field,row,entry,control,value,set,check,nav,hint){
 
 let active63=false
 function guided63(){const a=state.growing63;return a[year]??(year<=2||(!a.legacy&&year<=4))}
+function wins74(){
+ return Object.values(state.rainbow||{}).reduce((n,b)=>n+Object.values(b?.records||{}).reduce((m,r)=>m+(Number.isSafeInteger(r?.wins)?r.wins:0),0),0)
+}
 function points63(){
- const a=state.growing63
- const wins=Object.values(state.rainbow||{}).reduce((n,b)=>n+Object.values(b?.records||{}).reduce((m,r)=>m+(Number.isSafeInteger(r?.wins)?r.wins:0),0),0)
+ const a=state.growing63,wins=wins74()
  return a.best=Math.max(a.best||0,wins+(starCount||0))
 }
 function gates63(){return [
@@ -11069,13 +11078,27 @@ function gates63(){return [
  [100,'🚢',title50(),()=>abroad50()],
  [150,'🏆',T('Village Cup','村莊盃'),()=>cup53()]
 ]}
+function village74(n){
+ return '🌱 '+T('Village points','村莊積分')+' '+n
+}
+function rewards74(parent,stars){
+ const block=el('section',parent);block.className='rewards74'
+ const total=points63(),wins=wins74()
+ el('strong',block,'★ '+T('Lesson stars','課堂星星')+' '+stars)
+ el('div',block,T('Earn stars in lessons to unlock outfits.','上課賺星星，解鎖新服裝。'))
+ el('strong',block,village74(total))
+ el('div',block,T('Lesson stars + village puzzles solved','課堂星星 + 答對的村莊題數')+' · '+stars+' + '+wins+' = '+(stars+wins))
+ if(total>stars+wins)el('div',block,T('Your village keeps its highest score.','村莊會保留最高積分。'))
+ el('div',block,T('Points open new places. You keep every star and point.','積分解鎖新地點。星星和積分都不會扣減。'))
+}
 function settings63(){
  head11('🌱 '+T('For parents','家長設定')+' · '+grade())
  if(young64())year66()
+ if(!offline&&closet?.view(buddy).available)rewards74(panel,starCount)
  parent67()
  el('p',panel,T('Choose the start screen for this year on this browser. All lessons stay open.','為此瀏覽器的這個年級選擇開始畫面。所有課程都可隨時使用。'))
  for(const on of [true,false])button(on?T('Growing village','成長村莊'):T('Full exploration','自由探索'),()=>{state.growing63[year]=on;save();journey44()},panel,0,on===guided63())
- el('p',panel,T('Discoveries count lifetime lesson stars plus one for every village puzzle solved in the practice games. Outfit stars stay separate. Nothing is spent.','探索進度包括累積的課堂星星，村莊練習遊戲每答對一題也加一分。服裝仍按課堂星星解鎖，不會扣星。'))
+
  button(T('Back','返回'),journey44)
 }
 function buddy63(){
@@ -11212,11 +11235,12 @@ function start63(){
  const reveal=reveal65(scene,open,fresh,a)
  if(n)trim70(scene,n)
  art(scene,100,108,()=>at(50,101,.95,()=>bear(0,0,0,1,true,buddy)))
- el('strong',scene,nameOf(buddy)+' · ⭐ '+n)
- const go=()=>play11(i,'seed63',-1,{title:games11()[i],daily:day,back:start63,win:()=>T('⭐ +1','⭐ +1'),next:start63})
+ const badge=el('strong',scene);badge.className='count74'
+ el('span',badge,nameOf(buddy));el('span',badge,village74(n))
+ const go=()=>play11(i,'seed63',-1,{title:games11()[i],daily:day,back:start63,next:start63})
  const main=button((pending?'▶ '+T('Continue','繼續'):'▶ '+T('Let’s learn!','一起學習！')),go,box)
  main.className='go';main.id='continue44'
- el('small',main,(young64()?T('One puzzle · ','一題 · '):'')+games11()[i]+' · '+day.ids.map(j=>day.done.includes(j)?'★':'☆').join(''))
+ el('small',main,(young64()?T('One puzzle · ','一題 · '):'')+games11()[i]+' · '+day.ids.map(j=>day.done.includes(j)?'✓':'○').join(''))
  const row=el('div',box);row.className='links63'
  for(const [icon,t,fn] of [['🏠',T('Home','家'),()=>room()],['🐾',T('Buddy','伙伴'),buddy63],['🏫',T('School','學校'),board],...(open.length?[['🗺️',T('Places','地點'),places63]]:[])]){
  const b=button(icon,fn,row);el('small',b,t)}
@@ -11225,7 +11249,7 @@ function start63(){
  explain65(b,open.length-1,reveal)
  const later=button(T('Maybe later','稍後再去'),()=>{a.seen=fresh[0];save();start63()},box);later.className='later63'
  }else if(next){
- const line=el('div',box,'⭐ '+(next[0]-n)+T(' more for ',' 顆後發現 ')+next[1]+' '+next[2]);line.className='target63'
+ const line=el('div',box,'🌱 '+(next[0]-n)+T(next[0]-n===1?' more point for ':' more points for ',' 分後發現 ')+next[1]+' '+next[2]);line.className='target63'
  const bar=el('progress',line);bar.max=next[0];bar.value=n;bar.ariaLabel=next[2]
  }else button('🌏 '+T('Explore everything','探索所有地點'),()=>{active63=false;dlg.close()},box)
  const foot=el('nav',box)
