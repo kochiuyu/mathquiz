@@ -35,3 +35,59 @@
 .cal-model{margin:1rem 0;padding:.5rem;border:1px solid #aac1b4;border-radius:12px;background:#fff;min-width:0}.cal-grid{border-collapse:collapse;table-layout:fixed;width:100%;max-width:440px;margin:1rem auto}.cal-grid caption{font-weight:700;padding:.5rem}.cal-grid th,.cal-grid td{border:1px solid #a4b9ad;text-align:center;padding:.4rem 0;font-size:1rem;height:2rem}.cal-grid abbr{text-decoration:none}.cal-grid td.cal-marked{background:#cee6cc;outline:2px solid #28614d;outline-offset:-2px}.cal-grid button{font:inherit;border:0;border-radius:0;background:transparent;color:inherit;padding:.35rem 0;width:100%;min-height:36px;cursor:pointer}.cal-grid button:focus-visible{outline:3px solid #9b5c1e;outline-offset:-3px}.cal-model select{font:inherit;max-width:100%;min-height:44px;padding:.4rem;margin:.4rem}.cal-model label{display:inline-block;margin-right:.5rem}.cal-year{border-collapse:collapse;width:100%;max-width:440px;margin:auto}.cal-year td,.cal-year th{border:1px solid #a4b9ad;padding:.4rem}.cal-dayline{padding-left:1.5rem}.cal-dayline li{margin:.6rem 0}.cal-digital{white-space:nowrap;text-align:center;font-size:2rem;font-weight:bold}
 
 .dir-model{margin:1rem 0;padding:.6rem;border:1px solid #a0b6a9;border-radius:12px;background:#fff;min-width:0}.dir-svg{display:block;width:100%;max-width:420px;margin:auto;color:#205b48}.dir-svg text{font-size:20px;font-weight:bold;text-anchor:middle;fill:#173c31}.dir-facing{color:#9d401b}.dir-description{font-size:.95rem}.dir-controls{display:flex;gap:.5rem;flex-wrap:wrap}.dir-controls button{font:inherit;padding:.7rem;min-height:44px;flex:1;cursor:pointer}.dir-controls button:focus-visible{outline:3px solid #9d401b;outline-offset:2px}
+
+/* Preserve ten cells per rod and ten rows per hundred on small screens. */
+@media screen and (max-width: 700px), screen and (max-height: 500px) {
+  .mq-focus .mq-focus-card [role="img"]:has(> .p2-place) {
+    --unit: 4px;
+    margin: 6px 0;
+    border: 1px solid #b7cec2;
+    border-radius: 10px;
+    background: #f8fbf8;
+  }
+  .mq-focus .mq-focus-card [role="img"]:has(.p2-grid:nth-child(4)) { --unit: 3px }
+  .mq-focus .mq-focus-card .p2-place {
+    display: grid;
+    grid-template-columns: minmax(0, 30%) minmax(0, 1fr);
+    align-items: center;
+    gap: 5px;
+    margin: 0;
+    padding: 5px;
+    border: 0;
+    font-size: 14px;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+  .mq-focus .mq-focus-card .p2-place + .p2-place { border-top: 1px solid #cdded5 }
+  .mq-focus .mq-focus-card .p2-place .p2-blocks {
+    margin: 0;
+    gap: 5px;
+    align-items: center;
+  }
+  .mq-focus .mq-focus-card .p2-place .p2-grid {
+    padding: 2px;
+    grid-template-columns: repeat(10,var(--unit));
+    gap: 1px;
+  }
+  .mq-focus .mq-focus-card .p2-place .p2-grid:is(.ten,.one) { grid-template-columns: var(--unit) }
+  .mq-focus .mq-focus-card .p2-place .p2-grid i { width: var(--unit); height: var(--unit) }
+  .mq-focus .mq-focus-card .p2-place:first-child .p2-blocks { max-width: 175px }
+  .mq-focus .mq-focus-card .p2-column { margin: 6px 0 }
+  .mq-focus .mq-focus-card .p2-column :is(th,td) { padding: 4px; line-height: 1.25 }
+  .mq-focus .mq-focus-card :is(.p2-trays,.p2-mult-groups) { margin: 6px 0; gap: 6px }
+  .mq-focus .mq-focus-card .p2-mult-tray { padding: 4px }
+  .mq-focus .mq-focus-card .p2-mult-dots { gap: 3px; min-height: 14px }
+  .mq-focus .mq-focus-card:has(.p2-mult-groups) .p2-order {
+    gap: 5px;
+    align-items: end;
+    margin-bottom: 8px;
+  }
+  .mq-focus .mq-focus-card:has(.p2-mult-groups) .p2-order label {
+    flex: 1 1 70px;
+    min-width: 0;
+    line-height: 1.25;
+    font-size: 14px;
+  }
+  .mq-focus .mq-focus-card .p2-mult-tray figcaption { margin-top: 3px }
+  .mq-focus .mq-focus-card:has(.p2-mult-groups) .p2-order input { margin-top: 4px !important }
+}
