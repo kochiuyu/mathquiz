@@ -2470,7 +2470,7 @@ function yearTrack(){
 }
 function board(){
  if(young64())return school64()
- syncVillage();page(T('Village missions','村莊任務'));yearTrack();short23()
+ syncVillage();page(T('Village missions','村莊任務'));yearTrack();short23();notes78(panel)
  if(!jobs[year-1].length||!closet?.available){el('p',panel,T('Mission records are unavailable. You can still play the trail.','暫時未能讀取任務紀錄，仍可玩蜂蜜小徑。'));back();return}
  const hint=el('p',panel,T('Pick a friend. Travel is instant. Switch years on the map.','選一位伙伴，立即到達。可在地圖轉換年級。'));hint.className='mini'
  let box=grid();box.classList.add('hosts')
@@ -3169,6 +3169,55 @@ function host11(i){let a=sites11[i][3];return a===buddy?(a+1)%10:a}
 const title11=i=>sites11[i][0]+' '+sites11[i][1+Number(zh)]
 const games11=()=>T(['Orchard','Bun trays','Fruit stall','Bridge builder','Fish chart','Train clock','Castle lock','Balance scales','Potion lab','Race day','Pattern factory','Village bank','Mirror studio','Treasure map','Dinosaur estimate'],['蘋果園','麵包盤','水果攤','建橋師','小魚統計圖','火車時鐘','城堡密碼','天平','魔法藥水','賽車場','規律工場','村莊銀行','對稱畫室','藏寶圖','估算恐龍蛋'])
 const trips11=[[13,2],[3,7],[4,12],[9,11],[8,10],[14,0]]
+function miss78(r,q,value,label){
+ let answer=String(value)
+ if(q.kind==='map')answer='('+value%5+', '+(4-Math.floor(value/5))+')'
+ if(q.kind==='clock')answer=time9(value<60?value+720:value)
+ if(q.kind==='mirror')answer=value.map((x,i)=>(i&&i%q.data[0]===0?'\n':'')+(x?'◆':'◇')).join('')
+ if(q.kind==='fish'||q.kind==='mix'){
+ const icons=q.kind==='fish'?['🐠','🐟']:['🔵','🩷']
+ answer=value.map((n,j)=>icons[j]+' '+n).join('  ')
+ if(q.kind==='fish')label+=' · 🐠 × '+q.ans[0]*q.data[0]+'   🐟 × '+q.ans[1]*q.data[0]
+ }
+ if(q.kind==='eggs')label+=' · 🥚 × '+q.data[0]
+ r.history78=[{label,answer,date:date13()},...(r.history78||[])].slice(0,10)
+}
+function notes78(parent){
+ const records=book11().records
+ const rows=order47().filter(x=>records[x.i]?.history78?.length)
+ rows.sort((a,b)=>Number(!!records[b.i].pending)-Number(!!records[a.i].pending))
+ const lessons=Object.values(lessons11().items||{}).filter(x=>x.missed||x.tries>1).sort((a,b)=>b.when-a.when)
+ const box=el('details',parent);box.className='notes78'
+ box.style.cssText='text-align:left;background:#effaf6;color:#134c49;border:2px solid #83cabc;border-radius:16px;padding:10px;overflow-wrap:anywhere;min-width:0'
+ const count=rows.filter(x=>x.ready||records[x.i].pending).length
+ const summary=el('summary',box,'📓 '+T('Mistake notebook','錯題簿')+(count?T(' · '+count+' ready',' · 可練習 '+count+' 項'):''))
+ summary.style.cssText='cursor:pointer;padding:5px;font-weight:bold;font-size:17px'
+ el('p',box,rows.length?T('Your first answers stay here, up to 10 puzzles per skill.','每項技能保留最近十道錯題的首次答案。'):T('When you retry a village puzzle, your first answer will appear here.','村莊謎題答錯時，這裏會記下你的首次答案。'))
+ for(const x of rows){
+ const r=records[x.i],card=el('article',box)
+ card.style.cssText='background:white;border-radius:12px;padding:12px;margin-top:10px'
+ el('strong',card,x.name)
+ el('div',card,r.pending?T('Continue when ready','隨時繼續'):x.ready?T('Ready for review','可以溫習了'):T('Next review · ','下次溫習 · ')+new Date(plot47(x.i).due*86400000).toISOString().slice(0,10))
+ const show=(n,p)=>{
+ el('p',p,n.label)
+ el('div',p,T('First answer · ','首次答案 · ')+n.answer).style.whiteSpace='pre-line'
+ el('small',p,n.date+(n.solo?T(' · ✓ Solved independently later',' · ✓ 後來能獨自解答'):''))}
+ show(r.history78[0],card)
+ if(r.history78.length>1){
+ const older=el('details',card);el('summary',older,T('Earlier puzzles','之前的題目'))
+ r.history78.slice(1).forEach(n=>show(n,older))}
+ button(r.pending?T('Continue puzzle','繼續解題'):T('Try a similar puzzle','試試同類題目'),()=>water47(x.i),card)
+ }
+ const seen=new Set()
+ for(const item of lessons){
+ const j=jobs[year-1].find(j=>j.id===item.lesson)
+ if(!j||seen.has(j.id))continue
+ if(!seen.size)el('h3',box,T('Lessons to revisit','重溫課堂'))
+ seen.add(j.id)
+ button(j.title[+zh],()=>openMission(j,stageIds.includes(item.stage)?item.stage:'easy'),box)
+ }
+}
+
 function book11(){return ((state.rainbow??={})[year]??={step:0,records:{},stamps:{},built:[],time:[0,0],days:{}})}
 function lessons11(){
  try{return JSON.parse(localStorage.getItem('mq.rainbow.'+(key.endsWith('.test')?'test.':'')+year))||{}}catch{return {}}
@@ -3614,8 +3663,13 @@ function play11(i,mode='lab',area=-1,task=null){
  const portrait=art(banner,75,88,()=>at(38,83,.78,()=>bear(0,0,0,1,false,host)))
  el('strong',banner,q.label.replace(nameOf(sites11[i%7][3]),nameOf(host)))
  const hint=el('details');el('summary',hint,(stretch?'⭐ ':r.review?'🌱 ':'💡 ')+nameOf(host)+T('’s tip','的提示'))
- el('div',hint,q.hint);hint.open=!!r.review
+ el('div',hint,q.hint);hint.open=!!r.review&&(!!r.pending||!r.history78)
  const demo=model12(i,q,mode==='seed63'&&!r.tries&&!r.wins&&!r.pending)
+ const markHelp=()=>{if(!locked&&!r.help78){r.help78=true;save()}}
+ for(const part of [demo,hint]){
+ part.addEventListener('toggle',()=>{if(part.open)markHelp()})
+ part.addEventListener('click',()=>{if(part.open)markHelp()})
+ }
  const field=el('div');field.className='field11'
  const paper=!['fish','map','mirror','eggs'].includes(q.kind)
  if(paper){labels12();
@@ -3635,6 +3689,7 @@ function play11(i,mode='lab',area=-1,task=null){
  const clear=()=>{if(entry)entry.value='';set(initial())}
  function submit(){
  if(locked)return
+ if(demo.open||hint.open)markHelp()
  demo.open=false
  if(v===null||entry&&!/^\d+$/.test(entry.value.trim())){status.textContent=T('Choose or enter a whole number first.','請先選擇或輸入整數。');return}
  const ok=JSON.stringify(q.ans)===JSON.stringify(v),day=new Date().toLocaleDateString('sv-SE')
@@ -3645,6 +3700,8 @@ function play11(i,mode='lab',area=-1,task=null){
  remember59(mode==='fair58'?'event':'game',i,host,!ok?0:wrong?2:1,r.wins,turn.n)
  const praise=cheer(!ok?0:wrong?2:1,portrait)
  if(!ok){
+ if(!wrong||!r.history78?.length)miss78(r,q,v,banner.querySelector('strong').textContent)
+ r.solo78=0
  wrong=r.review=r.pending=true;r.streak=0
  status.textContent=praise
  if(entry)entry.select()
@@ -3654,12 +3711,18 @@ function play11(i,mode='lab',area=-1,task=null){
  panel.querySelectorAll('.tutor45,.show45').forEach(e=>e.remove());locked=true;const prior70=points63();r.wins++;d[2]++
  const bloom70=points63()>prior70?gift70(state.growing63.best):null
  if(!wrong){r.first++;r.streak=(r.streak||0)+1}
+ const independent78=!wrong&&!r.help78;delete r.help78
+ r.solo78=independent78?Math.min(2,(r.solo78||0)+1):0
  finish12(b,r,turn,wrong,i);if(wrong)(b.retry15??={})[i]=r.wins;delete b.resume44[i];r.pending=false;demo.hidden=true;panel.querySelector(".mq-paper-open")?.setAttribute("hidden","")
  let note=''
  if(mode==='story'&&b.step===i){b.step++;note='💎 '+b.step+'/7 '+T('Light restored!','彩光回來了！');celebrate=1.8}
  if(mode==='walk')note=won12(i);else if(area>=0&&(b.stamps[area]||0)<2&&trips11[area][b.stamps[area]||0]===i){b.stamps[area]=(b.stamps[area]||0)+1;note=b.stamps[area]===2?T('Passport stamped!','已蓋章！'):'✓ 1/2'}
  if(task?.win)note=task.win()
- note+=gain52(companion());note+=collect36(i);note+=grow47(i,wrong,mode);const dayNote=credit13(i,task)
+ note+=gain52(companion());note+=collect36(i);note+=grow47(i,wrong,mode,day47(),independent78)
+ if(independent78&&r.history78?.length&&!r.history78[0].solo){
+ r.history78[0].solo=true;note+=T(' You solved this skill on your own!',' 你能獨自解答這類題目了！')
+ }
+ const dayNote=credit13(i,task)
  if(dayNote)note+=' '+dayNote
  save();paint()
  const gain74=state.growing63.best>prior70?T('🌱 +1 village point','🌱 村莊積分 +1'):''
@@ -4212,7 +4275,7 @@ function values12(y,n,boost){
 function mastered12(r){return !!r&&(r.legacy12||r.first>=3&&(!r.formats12||r.formats12===3))}
 function variant12(i,r){
  if(r.legacy12===undefined)r.legacy12=r.first>=3
- let harder=r.pending?r.harder:r.streak>=2&&!r.review,boost=harder?2:0
+ let harder=r.pending?r.harder:r.solo78>=2&&!r.review,boost=harder?2:0
  if(r.pending&&r.turn12===undefined){
  const n=r.wins+r.seed
  return {n,q:legacyPuzzle(i,year,n,boost),old:true,format:1,boost}
@@ -4257,6 +4320,7 @@ function finish12(b,r,turn,wrong,i){
  r.turn12=turn.n+1
  if(!wrong)r.formats12=(r.formats12||0)|turn.format
  if(wrong){r.wait12=2;r.review=true}
+ else if(r.solo78>=2){r.wait12=0;r.review=false}
  else if(!r.wait12)r.review=false
  for(let [j,rec] of Object.entries(b.records))if(+j!==i&&rec.wait12)rec.wait12--
 }
@@ -4641,10 +4705,12 @@ function plan67(bag,rec,review,id,add,ids,last){
  const rate=i=>((rec[i]?.first||0)+1)/((rec[i]?.tries||0)+2)
  const tricky=bag.filter(i=>rec[i]?.tries>=2&&rate(i)<.6&&!prior(i)&&!(rec[i]?.streak>=2)).sort((a,b)=>rate(a)-rate(b))
  const pending=bag.filter(i=>rec[i]?.pending).sort((a,b)=>rec[b].when-rec[a].when)
+ const due78=ready.find(x=>rec[x.i]?.history78?.length)
  if(pending.length)add(pending[0],0)
- else if(bag.includes(+review))add(+review,0)
- else if(tricky.length)add(tricky[0],6)
- else if(ready.length)add(ready[0].i,4)
+ if(due78)add(due78.i,4)
+ if(!ids.length&&bag.includes(+review))add(+review,0)
+ else if(!ids.length&&tricky.length)add(tricky[0],6)
+ else if(!ids.length&&ready.length)add(ready[0].i,4)
  if(bag.includes(id))add(id,1)
  if(ids.length<2){
  const due=ready.find(x=>!ids.includes(x.i)&&!prior(x.i))
@@ -4713,6 +4779,7 @@ function practice72(i){
 }
 
 function parent67(){
+ notes78(panel)
  insight72(panel,year,book11().records,games11(),practice72)
  family21()
  const box=el('details')
@@ -4757,7 +4824,7 @@ function picks13(date=date13()){
  const l=ledger13()
  if(l.today?.date===date)return l.today
  const seed=Number(date.replaceAll('-',''))+year*37,rec=book11().records
- const bag=Array.from({length:15},(_,j)=>(seed+7*j)%15).filter(i=>!rec[i]?.wait12)
+ const bag=Array.from({length:15},(_,j)=>(seed+7*j)%15).filter(i=>!rec[i]?.wait12||rec[i].pending||rec[i].history78?.length&&plot47(i)?.due<=day47())
  const review=next11(),lesson=review11()?.[0]
  const topic=lesson?.topic||''
  const id=/money|market|cash/.test(topic)?2:/time|clock/.test(topic)?5:/area|length|measure|perimeter/.test(topic)?3:/data|stat|chart/.test(topic)?4:/group|product|div|mult/.test(topic)?1:/add|mixed|subtract|change/.test(topic)?0:-1
@@ -5834,11 +5901,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-77a'))throw Error()
+ if(!await caches.has('mq-world-78a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-77a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-78a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -9873,8 +9940,19 @@ function order47(today=day47()){
  }).sort((a,b)=>Number(b.ready)-Number(a.ready)||a.left-b.left||a.i-b.i)
 }
 function stage47(level){return T(['Soil','Sprout','Leaves','Bud','Bloom','Butterfly'],['泥土','幼苗','綠葉','花苞','開花','蝴蝶'])[Math.min(5,level)]}
-function grow47(i,wrong,mode,today=day47()){
+function grow47(i,wrong,mode,today=day47(),solo=!wrong){
  const beds=book11().memory47??={},p=beds[i]??={level:0,due:today}
+ const r=book11().records[i]
+ if(r?.history78?.length){
+ const advance78=today>=p.due
+ if(wrong){r.gap78=0;p.due=today+1}
+ else if(today>=p.due){
+ if(solo)r.gap78=Math.min(4,(r.gap78||0)+1)
+ p.due=today+(solo?[1,3,7,14,14][r.gap78]:1)
+ }else return mode==='memory'?T(' 🌱 Extra practice!',' 🌱 額外練習！'):''
+ if(p.level===0||advance78)p.level++
+ return wrong?T(' 🌱 Try a similar puzzle tomorrow.',' 🌱 明天再試同類題目。'):T(' 🌱 '+stage47(p.level)+'!',' 🌱 '+stage47(p.level)+'！')
+ }
  if(today<p.due)return mode==='memory'?T(' 🌱 Extra practice!',' 🌱 額外練習！'):''
  p.level++
  p.due=today+(wrong?1:[1,3,7,14][Math.min(3,p.level-1)])
@@ -11049,6 +11127,7 @@ function school64(){
  stageIds.forEach((k,i)=>level.add(new Option(T(['Easy','Normal','Difficult'],['初階','中階','高階'])[i],k)))
  level.value=resume?.[1]||'easy'
  button(T('Start this lesson','開始這一課'),()=>openMission(list[+pick.value],level.value),more)
+ notes78(box)
  button('← '+T('My village','我的村莊'),start63,box)
 }
 function page64(friends,p=0){
