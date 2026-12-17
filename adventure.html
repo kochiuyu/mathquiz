@@ -590,6 +590,12 @@ dialog:has(.locals49) h2{font-size:clamp(16px,4.5vw,20px);margin:6px 34px 15px 5
 .portrait70{position:relative;flex:0 0 86px}.portrait70 canvas:first-child{width:86px!important;height:94px!important;display:block}
 .sky63 .view65 canvas.beds70,.portrait70 canvas.beds70{position:absolute;inset:0;width:100%!important;height:100%!important;object-fit:contain;pointer-events:none}
 .portrait70 canvas.beds70{object-position:bottom}
+.warm71{background:#fff6ce;color:#65441b;border-radius:12px;padding:8px;text-align:center;margin:5px 0;font-weight:700;line-height:1.4}
+#world .trying71>div:not(:first-child){display:none}
+#world.rain11 .warm71 button{background:#166954;color:white;margin:4px 2px 0;min-width:64px}
+#world.rain11 .warm71>div button{background:white;color:#165a49;border:2px solid #238a74;font-size:18px}
+.warm71 strong{display:block;font-size:17px}
+.care71{display:flex;align-items:center;justify-content:center;gap:5px}.care71 canvas{flex:none;width:50px!important;height:54px!important}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -3601,6 +3607,7 @@ function play11(i,mode='lab',area=-1,task=null){
  const status=el('div');status.setAttribute('role','status')
  const check=button(T('Check','核對'),submit);check.className='go'
  const nav=button(T('← Back','← 返回'),leave)
+ let misses71=r.pending?1:0
  let v,locked=false,wrong=!!r.pending,refresh=()=>{},entry
  const set=x=>{if(locked)return;v=x;refresh()}
  const control=(txt,fn,box=row)=>button(txt,()=>{if(!locked)fn()},box)
@@ -3621,7 +3628,7 @@ function play11(i,mode='lab',area=-1,task=null){
  wrong=r.review=r.pending=true;r.streak=0
  status.textContent=praise
  if(entry)entry.select()
- tutor45(i,q,turn,v,host,check,entry||row.querySelector('button'))
+ tutor45(i,q,turn,v,host,check,entry||row.querySelector('button'),++misses71>=2)
  save();return
  }
  panel.querySelectorAll('.tutor45,.show45').forEach(e=>e.remove());locked=true;const prior70=points63();r.wins++;d[2]++
@@ -5747,11 +5754,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-70a'))throw Error()
+ if(!await caches.has('mq-world-71a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-70a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-71a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -9507,7 +9514,61 @@ function steps45(i,q,turn,v,y=year){
  }
  }
 }
-function tutor45(i,q,turn,v,host,check,target){
+// An optional unscored rehearsal. No writes to the puzzle or its record.
+function small71(i,y){
+ const pair=y<3,unit=y<4?1:2
+ switch(i){
+ case 0:return ['🍎🍎🍎🍎   4 − 1 = ?',3,5,T('Take one away. Count the rest.','拿走一個，再數餘下的。'),'4 − 1 = 3']
+ case 1:return pair?['🥐🥐  +  🥐🥐 = ?',4,2,T('Count both groups.','把兩組合起來數。'),'2 + 2 = 4']:[T('Share 6 buns equally on 2 trays. How many each?','6 個麵包平均分放在 2 個盤子。每盤多少個？'),3,4,'🥐🥐🥐  |  🥐🥐🥐','6 ÷ 2 = 3']
+ case 2:return pair?['$2 + $1 = ?', '$3','$1',T('Count one more dollar.','再加一元。'),'$2 + $1 = $3']:[T('Pay $5 for a $3 snack. Change?','小食售 $3，付 $5。找回多少？'),'$2','$8',T('Count up from $3 to $5.','從 $3 數到 $5。'),'$5 − $3 = $2']
+ case 3:return [pair?'3 m = ? × 1 m':'6 m = ? × 2 m',3,6,pair?'1 + 1 + 1':'2 + 2 + 2',pair?'3 × 1 m = 3 m':'3 × 2 m = 6 m']
+ case 4:return ['🐟 🐟 🐟 · '+T('Each picture means '+unit+' fish. How many fish?','每個圖案代表 '+unit+' 條魚。共有多少條魚？'),3*unit,2*unit,[unit,unit,unit].join(' + '),[unit,unit,unit].join(' + ')+' = '+3*unit]
+ case 5:return [T('🕑 One hour after 2:00?','🕑 2 時過了 1 小時是幾時？'),'3:00','2:01',T('Move the short hand one number forward.','把時針向前移一大格。'),'🕑 → 🕒 3:00']
+ case 6:return pair?['🔑🔑 + 🔑 = ?',3,2,T('Count all the keys first.','先數一數所有鑰匙。'),'2 + 1 = 3']:[T('2 keys at $3 each. Total?','每把鑰匙 $3。兩把共多少元？'),'$6','$5',T('Add $3 twice.','把兩個 $3 相加。'),'$3 + $3 = $6']
+ case 7:return [T('🍎🍎 Each weighs '+(pair?1:100)+' g. Total?','🍎🍎 每個重 '+(pair?1:100)+' 克。共重多少？'),pair?'2 g':'200 g',pair?'1 g':'100 g',T('Add both weights.','把兩個重量相加。'),pair?'1 g + 1 g = 2 g':'100 g + 100 g = 200 g']
+ case 8:return [T('One 🔵 goes with '+(pair?'🟣':'🟣🟣')+'. How many purple for 🔵🔵?','每個 🔵 配 '+(pair?'🟣':'🟣🟣')+'。🔵🔵 配多少個紫色圓點？'),pair?2:4,pair?1:2,T('Make two groups.','排出兩組。'),pair?'🔵🟣   🔵🟣':'🔵🟣🟣   🔵🟣🟣']
+ case 9:return [T('Two laps of 2 m. How far?','每圈 2 米。兩圈共多少米？'),'4 m','2 m',T('Add one more lap.','再加一圈的距離。'),'2 m + 2 m = 4 m']
+ case 10:return y<5?['1 → 2 → 3 → ?',4,5,T('Add one each time.','每次加一。'),'3 + 1 = 4']:['1 → 2 → 4 → ?',8,6,T('Double each time.','每次乘二。'),'4 × 2 = 8']
+ case 11:return ['$3 + $2 − $1 = ?','$4','$6',T('Start with $5. Spend $1.','先有 $5，再用去 $1。'),'$5 − $1 = $4']
+ case 12:return [T('Mirror ●○ │ ?','照鏡子 ●○ │ ?'),'○●','●○',T('The white dot stays beside the line.','白點仍然靠近中線。'),'●○ │ ○●']
+ case 13:return [T('★ → → ↑  How many steps right?','★ → → ↑  向右走了多少格？'),2,3,T('Count only → arrows.','只數向右的箭頭。'),'→ → = 2']
+ case 14:return [T('Round 12 to the nearest ten.','12 取近似值至十位是多少？'),10,20,T('Is 12 closer to 10 or 20?','12 較接近 10 還是 20？'),'10 ← 12 ······· 20']
+ }
+}
+function help71(i,box,live,buttons,target,host){
+ const area=el('section',box);area.className='warm71';live.before(area)
+ const title=box.querySelector('strong')
+ const intro=()=>{
+  const row=el('div',area);row.className='care71'
+  art(row,50,54,()=>at(25,51,.48,()=>bear(0,0,0,1,false,host)))
+  return row
+ }
+ const say=intro()
+ el('div',say,drawFrom('care71',0,T(['Take your time. I’m here.','We can do this together.','It’s OK to try again.'],['慢慢來，我陪你。','我們一起試試吧！','不要緊，可以再試。'])))
+ const offer=button(T('Try a smaller puzzle','先試簡單一題'),()=>{
+  area.replaceChildren();box.classList.add('trying71')
+  const [question,right,other,hint,why]=small71(i,year)
+  title.textContent='💛 '+nameOf(host)+T(' · Practice',' · 小練習')
+  const label=el('strong',intro(),question);label.tabIndex=-1
+  const choices=el('div',area),msg=el('div',area);msg.setAttribute('role','status')
+  const back=button(T('Back to my puzzle','返回原題'),()=>{
+   title.textContent='💡 '+nameOf(host)+' · '+(+box.dataset.step+1)+'/2'
+   box.classList.remove('trying71');area.replaceChildren(say,offer)
+   target?.focus({preventScroll:true});target?.scrollIntoView({block:'nearest'})
+  },area)
+  let tried=false
+  for(const value of (Math.random()<.5?[right,other]:[other,right]))button(String(value),()=>{
+   if(value!==right){tried=true;msg.textContent='💡 '+hint;return}
+   choices.replaceChildren()
+   msg.textContent='💛 '+why+' · '+(tried?T('You kept trying!','你堅持試下去，做到了！'):T('You got it!','答對了！'))
+   back.focus({preventScroll:true})
+  },choices)
+  label.focus({preventScroll:true});area.scrollIntoView({block:'nearest'})
+ },area)
+}
+
+
+function tutor45(i,q,turn,v,host,check,target,offer){
  const steps=steps45(i,q,turn,v)
  const clue=clue67(i,q,turn,v)
  panel.querySelector('.show45')?.remove()
@@ -9559,6 +9620,7 @@ function tutor45(i,q,turn,v,host,check,target){
  next.textContent=j?T('Try again','再試一次'):T('Next step ›','下一步 ›')
  }
  render(previous?1:0)
+ if(offer)help71(i,box,live,buttons,target,host)
  box.scrollIntoView({block:'nearest'})
 }
 
