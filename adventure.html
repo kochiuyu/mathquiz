@@ -63,7 +63,13 @@ if(top===self&&/\/(?:index\.html|progress\.html)?$/.test(location.pathname))addE
 })();
 </script>
 <style>
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;color:#293929;font:700 16px system-ui,sans-serif;overflow:hidden;background:#9ac96c;user-select:none}canvas{display:block;width:100vw;height:100dvh;touch-action:none}header,footer,#target,#hint{position:fixed;left:max(14px,env(safe-area-inset-left));right:max(14px,env(safe-area-inset-right));display:flex;align-items:center;gap:9px;pointer-events:none}header{top:max(14px,env(safe-area-inset-top))}footer{bottom:max(19px,env(safe-area-inset-bottom));justify-content:space-between;align-items:end}button,.chip,dialog{color:inherit;background:#fffae9;border:2px solid #59462e;border-radius:18px;box-shadow:0 4px #533d29a6;font:inherit;padding:10px 14px}button{pointer-events:auto;cursor:pointer;min-height:46px;touch-action:manipulation}button:active{transform:translateY(3px);box-shadow:none}button:focus-visible{outline:4px solid white}button:disabled{opacity:.55}#brand{font-size:18px;margin-right:auto;display:flex;align-items:center;gap:8px}#brand span{font-size:24px}#score{color:#75431b}#target{top:83px}#goal{font-size:15px;padding:9px 15px}#goal:before{content:"➜ ";color:#ad511c}#action{max-width:48vw;background:#ffda65;border-radius:22px;font-size:18px;min-height:56px;margin-bottom:12px}#joy{position:relative;pointer-events:auto;touch-action:none;border-radius:50%;width:126px;height:126px;border:3px solid #fffee6;background:#2a503667;box-shadow:0 3px 10px #36471a36,inset 0 0 0 2px #315a426b}#joy:before{content:"";position:absolute;inset:6px;border-radius:50%;background:repeating-conic-gradient(from -3deg,#ffffe9 0 6deg,transparent 6deg 45deg);mask:radial-gradient(transparent 57%,black 58%)}#knob{position:absolute;inset:30%;border-radius:50%;background:radial-gradient(circle at 35% 25%,#fffdea,#ffcf56 70%);border:2px solid #754929;box-shadow:0 4px #74401a66}#hint{bottom:28px;justify-content:center}#hint span{background:#243c30dd;color:white;padding:9px 15px;border-radius:20px;font-size:14px}dialog{padding:22px;width:min(385px,93vw);max-height:94dvh;text-align:center;border-radius:27px;overflow:auto}dialog::backdrop{background:#142e2d77;backdrop-filter:blur(3px)}#close{float:right;padding:3px;width:44px;box-shadow:none}h2{margin:6px 0 20px;font-size:24px}#question{font-size:21px;line-height:1.45;clear:both}#choices{display:flex;gap:10px;justify-content:center;margin:15px 0}#choices button{flex:1;background:#ffdb68;font-size:21px}#msg{color:#236045;line-height:1.45;min-height:48px}#pic{font-size:29px;letter-spacing:4px}#done{background:#20654e;color:white} [hidden]{display:none!important}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;color:#293929;font:700 16px system-ui,sans-serif;overflow:hidden;background:#9ac96c;user-select:none}canvas{display:block;width:100vw;height:100dvh;touch-action:none}header,footer,#target,#hint{position:fixed;left:max(14px,env(safe-area-inset-left));right:max(14px,env(safe-area-inset-right));display:flex;align-items:center;gap:9px;pointer-events:none}header{top:max(14px,env(safe-area-inset-top))}footer{bottom:max(19px,env(safe-area-inset-bottom));justify-content:space-between;align-items:end}button,.chip,dialog{color:inherit;background:#fffae9;border:2px solid #59462e;border-radius:18px;box-shadow:0 4px #533d29a6;font:inherit;padding:10px 14px}button{pointer-events:auto;cursor:pointer;min-height:46px;touch-action:manipulation}button:active{transform:translateY(3px);box-shadow:none}button:focus-visible{outline:4px solid white}button:disabled{opacity:.55}#brand{font-size:18px;margin-right:auto;display:flex;align-items:center;gap:8px}#brand span{font-size:24px}#score{color:#75431b}#target{top:83px}#goal{font-size:15px;padding:9px 15px}#goal:before{content:"➜ ";color:#ad511c}#action{max-width:48vw;background:#ffda65;border-radius:22px;font-size:18px;min-height:56px;margin-bottom:12px}#joy{position:relative;pointer-events:auto;touch-action:none;border-radius:50%;width:126px;height:126px;border:3px solid #fffee6;background:#2a503667;box-shadow:0 3px 10px #36471a36,inset 0 0 0 2px #315a426b}#joy:before{content:"";position:absolute;inset:6px;border-radius:50%;background:repeating-conic-gradient(from -3deg,#ffffe9 0 6deg,transparent 6deg 45deg);mask:radial-gradient(transparent 57%,black 58%)}#knob{position:absolute;inset:30%;border-radius:50%;background:radial-gradient(circle at 35% 25%,#fffdea,#ffcf56 70%);border:2px solid #754929;box-shadow:0 4px #74401a66}#hint{bottom:28px;justify-content:center}#hint span{background:#243c30dd;color:white;padding:9px 15px;border-radius:20px;font-size:14px}dialog{padding:22px;width:min(385px,93vw);max-height:94dvh;text-align:center;border-radius:27px;overflow:auto}dialog::backdrop{background:#142e2d77;backdrop-filter:blur(3px)}dialog #close{float:right;margin:0 0 4px 6px;padding:6px 9px;width:auto;min-height:44px;box-shadow:none;font-size:15px;line-height:1.15;border:1px solid #98bbba;border-radius:14px;color:#164957;background:#f2faf9}
+dialog #close:focus-visible{outline:3px solid #1e67ad;outline-offset:1px}
+dialog #close+h2{display:flex;align-items:center;min-height:44px;margin:0 0 8px;overflow-wrap:anywhere;font-size:clamp(16px,4.7vw,21px)}
+dialog #world button:is(.action79,#continue44),dialog #world .school64>button.go{background:#106456;color:white;border-color:#084b42;min-height:48px}
+dialog #world #continue44 small{color:#fff}
+dialog #world .journey44 #practice44,dialog #world .journey44 #explore44,dialog #world .seed63>.new63{background:#f4fafc;color:#174b5a;border-color:#abccd1;box-shadow:none}
+dialog #world .journey44 :is(#practice44,#explore44) small{color:#305b69}h2{margin:6px 0 20px;font-size:24px}#question{font-size:21px;line-height:1.45;clear:both}#choices{display:flex;gap:10px;justify-content:center;margin:15px 0}#choices button{flex:1;background:#ffdb68;font-size:21px}#msg{color:#236045;line-height:1.45;min-height:48px}#pic{font-size:29px;letter-spacing:4px}#done{background:#20654e;color:white} [hidden]{display:none!important}
 @media(max-width:700px),(max-height:500px){header{gap:5px}#brand{font-size:15px;gap:4px}button,.chip{padding:8px 10px;font-size:14px}#target{top:73px}#hint{bottom:163px}#hint span{font-size:12px}#joy{width:110px;height:110px}#action{font-size:16px}}@media(max-height:500px){#hint{display:none}#joy{width:90px;height:90px}#target{top:68px}dialog{padding:10px}h2,#question,#choices,#msg{margin:6px 0}}
 
 #home,#quick,#lesson{background:#22674d;color:white;border:2px solid #294c38;border-radius:16px;pointer-events:auto;text-decoration:none;padding:10px 12px;font-size:15px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
@@ -1183,7 +1189,7 @@ if($('#year').dataset.lang!==String(zh)){
 $('#year').value=year
 
 document.documentElement.lang=zh?'zh-Hant':'en';$('#brand b').textContent=T('Honey Trail','蜂蜜小徑');$('#lang').textContent=T('中文','EN');$('#score').textContent='🍯 '+won.size+'/3';$('#hint span').textContent=T('Tap a path · Drag the stick · Arrow keys','輕觸小徑 · 拖動搖桿 · 方向鍵')
-goal=places.findIndex((p,i)=>!won.has(i));$('#quick').hidden=false;$('#quick').textContent=goal<0?T('New trail','新一輪'):T('Play now','立即挑戰');$('#goal').textContent=goal<0?T('All jars found!','集齊蜂蜜了！'):T('Walk to ','前往')+places[goal].name[+zh];$('#help').ariaLabel=T('How to play','玩法');$('#close').ariaLabel=T('Close','關閉')
+goal=places.findIndex((p,i)=>!won.has(i));$('#quick').hidden=false;$('#quick').textContent=goal<0?T('New trail','新一輪'):T('Play now','立即挑戰');$('#goal').textContent=goal<0?T('All jars found!','集齊蜂蜜了！'):T('Walk to ','前往')+places[goal].name[+zh];$('#help').ariaLabel=T('How to play','玩法')
 let i=nearby(),friend=friendNear();$('#action').textContent=friend>=0?T('Talk to ','找')+nameOf(friend):i<0?T('Run','跑步')+(fast?' ✓':''):won.has(i)?T('Visit','探訪'):T('Play','挑戰')+' '+places[i].icon
 }
 function round(){
@@ -1261,7 +1267,13 @@ function milestone(){
 }
 const panel=$('#world')
 function el(tag,parent=panel,txt=''){let e=document.createElement(tag);e.textContent=txt;parent.append(e);return e}
-function page(title){if(typeof document!=='undefined')$('#close').ariaLabel=T('Close','關閉');
+function exit79(home=false){
+ const b=$('#close')
+ b.dataset.dest=home?'home':active63?'village':'map'
+ b.textContent=home?'🏠 '+T('Home','主頁'):active63?'← '+T('Village','村莊'):'← '+T('Map','地圖')
+ b.setAttribute('aria-label',home?T('Home · MathQuiz','主頁 · MathQuiz'):active63?T('Back to village','返回村莊'):T('Back to map','返回地圖'))
+}
+function page(title){if(typeof document!=='undefined')exit79();
  discard();stop();active=-3;panel.replaceChildren();panel.hidden=false;if(lively()){panel.classList.remove('enter15');void panel.offsetWidth;panel.classList.add('enter15')};$('h2').textContent=title
  if(!dlg.open)dlg.showModal();dlg.scrollTop=0
 }
@@ -2468,8 +2480,8 @@ function yearTrack(){
  const label=el('p',panel,grade()+' · '+done+' / '+total+T(' lessons',' 課')+'   ·   ★ '+starCount);label.className='stat'
  let bar=el('progress');bar.value=done;bar.max=total||1;bar.setAttribute('aria-label',label.textContent)
 }
-function board(){
- if(young64())return school64()
+function board(all=false){
+ if(all!==true&&(active63||simple77()))return school64()
  syncVillage();page(T('Village missions','村莊任務'));yearTrack();short23();notes78(panel)
  if(!jobs[year-1].length||!closet?.available){el('p',panel,T('Mission records are unavailable. You can still play the trail.','暫時未能讀取任務紀錄，仍可玩蜂蜜小徑。'));back();return}
  const hint=el('p',panel,T('Pick a friend. Travel is instant. Switch years on the map.','選一位伙伴，立即到達。可在地圖轉換年級。'));hint.className='mini'
@@ -3681,6 +3693,8 @@ function play11(i,mode='lab',area=-1,task=null){
  const status=el('div');status.setAttribute('role','status')
  const check=button(T('Check','核對'),submit);check.className='go'
  const nav=button(T('← Back','← 返回'),leave)
+ if(active63&&mode==='seed63'&&task?.back===start63)nav.remove()
+ check.classList.add('action79')
  let misses71=r.pending?1:0
  let v,locked=false,wrong=!!r.pending,refresh=()=>{},entry
  const set=x=>{if(locked)return;v=x;refresh()}
@@ -3730,7 +3744,7 @@ function play11(i,mode='lab',area=-1,task=null){
  if(bloom70)el('strong',status,bloom70).style.display='block'
  if(story&&dayNote){const after=story69(storyDay);ribbon.remove();scene69(after,after.lines[after.count],status)}
  field.querySelectorAll('button,input').forEach(e=>e.disabled=true)
- check.textContent=mode==='lab'&&!task?T('New puzzle','新題目'):T('Continue →','繼續 →')
+ check.textContent=mode==='seed63'&&task?.next===start63?T('Back to village →','返回村莊 →'):mode==='lab'&&!task?T('New puzzle','新題目'):T('Continue →','繼續 →')
  check.onclick=()=>task?task.next():mode==='walk'?continue12():mode==='lab'?play11(i):leave()
  check.focus({preventScroll:true})
  if(mode==='story'){field.replaceChildren();scene11(i,b.step,field);hint.hidden=true;banner.hidden=true;dlg.scrollTop=0}
@@ -5901,11 +5915,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-78a'))throw Error()
+ if(!await caches.has('mq-world-79a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-78a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-79a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -9587,6 +9601,7 @@ function journey44(){
  select.replaceChildren(...Array.from($('#year').options,o=>new Option(o.text,o.value)))
  select.value=year;select.onchange=()=>{if(+select.value!==year){year=+select.value;loadRound();ui();journey44()}}
  if(simple77()){
+  exit79(true)
   box.classList.add('simple77')
   const practice=box.querySelector('#practice44'),walk=box.querySelector('#explore44')
   const settings=foot.firstElementChild,places=mail.nextElementSibling
@@ -11110,10 +11125,11 @@ function district62(who=buddy){
 
 function young64(){return active63&&year<=2}
 function school64(){
+ const home79=active63?start63:journey44
  syncVillage()
  const list=jobs[year-1],resume=review11(),j=resume?.[0]||list.find(j=>!finished(j))||list[0]
  head11('🏫 '+T('School','學校')+' · '+grade())
- if(!j){button(T('Back','返回'),start63);return}
+ if(!j){button(T('Back','返回'),home79);return}
  const box=el('div');box.className='school64'
  art(box,106,106,()=>at(53,99,.96,()=>bear(0,0,0,1,true,buddy)))
  el('strong',box,resume?T('Let’s finish this lesson!','一起完成這一課吧！'):T('Let’s try this lesson!','一起試試這一課吧！'))
@@ -11127,8 +11143,9 @@ function school64(){
  stageIds.forEach((k,i)=>level.add(new Option(T(['Easy','Normal','Difficult'],['初階','中階','高階'])[i],k)))
  level.value=resume?.[1]||'easy'
  button(T('Start this lesson','開始這一課'),()=>openMission(list[+pick.value],level.value),more)
+ if(!young64())button(T('All village missions','所有村莊任務'),()=>board(true),more)
  notes78(box)
- button('← '+T('My village','我的村莊'),start63,box)
+ button('← '+(active63?T('My village','我的村莊'):T('My journey','我的旅程')),home79,box)
 }
 function page64(friends,p=0){
  const items=friends?Array.from({length:10},(_,i)=>i):gates63().filter(g=>g[0]<=points63()).reverse()
@@ -11344,7 +11361,7 @@ function start63(){
  const pending=Object.values(book11().resume44||{}).filter(v=>v.mode==='seed63').sort((x,y)=>y.when-x.when)[0]
  const i=pending?.i??day.ids.find(j=>!day.done.includes(j))??(n+year)%15
  head11('🌱 '+T('My village','我的村莊')+' · '+grade())
- $('#close').ariaLabel=T('Back to MathQuiz','返回數學練習');const box=el('div');box.className='seed63'+(young64()?' young64':'')
+ exit79(true);const box=el('div');box.className='seed63'+(young64()?' young64':'')
  const scene=el('div',box);scene.className='sky63'
  const reveal=reveal65(scene,open,fresh,a)
  if(n)trim70(scene,n)
@@ -11356,7 +11373,7 @@ function start63(){
  main.className='go';main.id='continue44'
  el('small',main,(young64()?T('One puzzle · ','一題 · '):'')+games11()[i]+' · '+day.ids.map(j=>day.done.includes(j)?'✓':'○').join(''))
  const row=el('div',box);row.className='links63'
- for(const [icon,t,fn] of [['🏠',T('Home','家'),()=>room()],['🐾',T('Buddy','伙伴'),buddy63],['🏫',T('School','學校'),board],...(open.length?[['🗺️',T('Places','地點'),places63]]:[])]){
+ for(const [icon,t,fn] of [['🛏️',T('My room','我的房間'),()=>room()],['🐾',T('Buddy','伙伴'),buddy63],['🏫',T('School','學校'),board],...(open.length?[['🗺️',T('Places','地點'),places63]]:[])]){
  const b=button(icon,fn,row);el('small',b,t)}
  if(fresh){
  const b=button('🎉 '+T('You found ','你發現了')+fresh[1]+' '+fresh[2]+' ›',()=>{a.seen=fresh[0];save();fresh[3]()},box);b.className='new63'
@@ -11373,6 +11390,9 @@ function start63(){
  select.value=year;select.onchange=()=>{year=+select.value;loadRound();ui();journey44()}
  button('⚙ '+T('Parents','家長'),settings63,foot)
  if(young64())focus66(box,main,row,foot,day,pending,i,fresh)
+ if(!young64()&&!pending){
+ main.firstChild.textContent='▶ '+(day.done.length===3?T('Extra puzzle','加練一題'):T('Try one puzzle','試做一題'))
+ }
  intro69(main,day,i,pending)
  save20();dlg.scrollTop=0
 }
@@ -11389,6 +11409,7 @@ function resetStick(){finger=null;stick=[0,0];$('#knob').style.transform='none'}
 function stop(){keys.clear();resetStick();route=[];P.moving=false}
 window.addEventListener('blur',stop)
 function openCard(i){
+ exit79()
 $('#world').hidden=true;$('#pic').className='';stop();active=i;$('#lesson').hidden=true;$('#poses').hidden=i!==-1;let p=places[i],done=$('#done');$('#choices').replaceChildren();$('#msg').textContent='';done.hidden=false;done.textContent=T('Keep exploring','繼續探索');done.onclick=()=>dlg.close()
 if(i<0){
 $('h2').textContent=i===-1?T('How to play','玩法'):T('Honey picnic!','蜂蜜野餐！')
@@ -11408,7 +11429,7 @@ function finish(){done.hidden=false;$('#choices').replaceChildren();$('#pic').te
 if(won.has(i))finish();else{done.hidden=true;for(let v of card.options){let btn=document.createElement('button');btn.textContent=v;btn.onclick=()=>{if(v===card.ans)finish();else{card.tries=++tries;save();$('#lesson').hidden=false;$('#msg').textContent=cheer(0)+' '+card.hint[+zh]}};$('#choices').append(btn)}}}
 if(!dlg.open)dlg.showModal()
 }
-$('#close').onclick=()=>active63&&panel.querySelector('.sky63')?location.assign($('#home').href):dlg.close()
+$('#close').onclick=()=>$('#close').dataset.dest==='home'?location.assign($('#home').href):dlg.close()
 const joy=$('#joy')
 function steer(e){let r=joy.getBoundingClientRect(),dx=e.clientX-r.left-r.width/2,dy=e.clientY-r.top-r.height/2,l=hyp(dx,dy),m=Math.min(l,r.width*.28);stick=l>7?[dx/l,dy/l]:[0,0];$('#knob').style.transform='translate('+stick[0]*m+'px,'+stick[1]*m+'px)'}
 joy.onpointerdown=e=>{if(finger!==null)return;finger=e.pointerId;joy.setPointerCapture(finger);route=[];hideHint();steer(e)}
