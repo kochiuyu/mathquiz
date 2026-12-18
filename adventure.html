@@ -593,6 +593,10 @@ dialog:has(.locals49) h2{font-size:clamp(16px,4.5vw,20px);margin:6px 34px 15px 5
 @keyframes shine65{0%{opacity:0;transform:translateY(10px)}38%{opacity:1}100%{opacity:0;transform:translateY(-8px)}}
 @keyframes hop65{0%,100%{transform:none}42%{transform:translateY(-7px) rotate(-5deg)}75%{transform:rotate(3deg)}}}
 .seed63.young64 .nav66 button{display:flex;justify-content:center;align-items:center;gap:6px;font-size:21px;min-height:50px}.young64 .nav66 button small{margin:0}.seed63.young64 .go{padding:15px 4px;font-size:22px}.seed63.young64 .go small{font-size:16px;font-weight:600}.young64 .found66{min-height:46px;font-size:16px}.seed63.young64 nav button{font-size:14px;min-height:44px}
+#world .teach68 .hands80:not([hidden]){display:flex;gap:6px;margin:5px 0}
+#world .hands80 button{flex:1;min-width:0;padding:6px 2px;min-height:44px;margin:0;font-size:16px;background:#126555;color:white;border-color:#094537}
+#world .hands80 button[hidden]{display:none}
+#world .teach68:has(.hands80:not([hidden])) .row11 button:nth-child(3){background:#fffaf0;color:#174850}
 #world .teach68 canvas{width:100%;max-width:280px;display:block;margin:auto;height:auto}#world .teach68 .say68{display:flex;align-items:center;gap:6px;font-size:15px;text-align:left;line-height:1.25;color:#143e52}#world .teach68 .say68 canvas{flex:0 0 48px;width:48px;height:56px;margin:0}#world .teach68 .row11{display:flex;gap:4px;flex-wrap:wrap}#world .teach68 .row11 button{font-size:14px;flex:1 0 auto;min-width:40px;min-height:44px;padding:5px;margin:0;width:auto}#world .teach68 .row11 button[hidden]{display:none}#world .teach68 .row11 button:nth-child(3){background:#176553;color:white}#world .teach68>div:first-of-type{padding:0;background:#fffdf5;border-radius:12px}
 
 #world:has(>.teach68[open]) > :not(.teach68):not(.mq-paper-dialog){display:none!important}
@@ -3961,11 +3965,70 @@ function teach68(i,m,first,q){
  if(i===0&&apples===8)m=T(['Start with 8 apples.','Give away 3.','8 − 3 = 5 left.'],['原有 8 個蘋果。','送出 3 個。','8 − 3 = 5，餘下 5 個。'])
  if(i===11)m=T(['Start with $8. Save $5 more.','Move $2 to make $10. Add the other $3.','Spend $3. $13 − $3 = $10.'],['原有 8 元，再存 5 元。','移動 2 元湊成 10 元，再加餘下的 3 元。','用去 3 元，13 − 3 = 10 元。'])
  if(i===2&&!share)m=T(['An orange costs $7.','Put down $5. Add two $1 coins.','$5 + $1 + $1 = $7.'],['橙售 7 元。','先放 5 元，再放兩枚 1 元。','5 + 1 + 1 = 7 元。'])
+ const hands=el('div',wrap);hands.className='hands80';row.before(hands)
+ let moved=0,retries=0,reply=''
+ const dbl80=year>=5
+ const [moves,action,ask,answer,options,clue]=[
+ [3,T('Give 1 apple','送出一個蘋果'),T('How many are left?','還剩多少個？'),apples-3,[apples-4,apples-3,apples-2],T('Count only the left side.','只數左邊的蘋果。')],
+ [share?4:3,T('Add 1 per tray','每盤加一個'),share?T('How many per tray?','每盤有多少個？'):T('How many in all?','共有多少個？'),share?4:6,share?[3,4,6]:[3,5,6],share?T('Count just one tray.','只數一盤。'):T('Count both trays.','兩盤一起數。')],
+ share?[3,T('Count up $1','向上數一元'),T('How much change?','找回多少元？'),3,[2,3,4],T('Count from $7 up to $10.','從 7 元數到 10 元。')]:[3,T('Add a coin','放一枚硬幣'),T('How much in all?','共有多少元？'),7,[3,6,7],T('Start at $5. Add two ones.','從 5 元起加兩個 1 元。')],
+ [3,T('Lay 2 m','鋪 2 米'),T('How many metres?','共多少米？'),6,[3,6,8],T('Count in twos.','兩米一數。')],
+ [3,T('Group the fish','把魚分組'),T('How many blocks?','需要多少格？'),3,[2,3,4],T('One block per group.','每組畫一格。')],
+ [small?2:1,small?T('+30 min','加 30 分鐘'):T('+15 min','加 15 分鐘'),small?T('What time is it?','現在是幾點？'):T('Another 15 min. What time?','再過 15 分鐘是幾點？'),small?'3:00':'3:15',['2:45','3:00','3:15'],small?T('An hour after 2.','兩點後一小時。'):T('Start at 3:00.','從三點開始。')],
+ share?[2,T('Count up $1','向上數一元'),T('Change from $10?','付 10 元，找回多少元？'),2,[1,2,8],T('Two keys cost $8.','兩把鑰匙共 8 元。')]:[2,T('Use 1 key','用一把鑰匙'),T('How many are left?','還剩多少把？'),5,[5,6,7],T('Take two away from seven.','從七把中取走兩把。')],
+ [1,T('Add a bag','加一袋'),T('Total grams?','共多少克？'),6,[3,6,9],T('Add 3 g twice.','把兩個 3 克相加。')],
+ [3,T('Mix a group','調一組'),T('How many pink drops?','共有幾滴粉紅色？'),3*unit,[2*unit,3*unit,4*unit],T('Count pink in all three groups.','數三組的粉紅色。')],
+ [2,T('Run 3 m','跑 3 米'),T('Total metres?','共多少米？'),6,[3,5,6],T('Each lap is 3 m.','每圈 3 米。')],
+ [2,dbl80?T('Double','乘二'):T('Add 3','加 3'),T('Which number comes next?','下一個數是甚麼？'),dbl80?24:11,dbl80?[14,18,24]:[10,11,12],dbl80?T('Double 12.','把 12 乘二。'):T('Add 3 to 8.','8 加 3。')],
+ [2,T('Move $1','移動一元'),T('How much before spending?','花錢前共有多少元？'),13,[10,12,13],T('Count $10 and the rest.','先數 10 元，再加餘下的。')],
+ [1,T('Place a tile','放一塊磚'),T('How far to the right of the line?','右邊第幾格？'),2,[1,2],T('Match the distance on the left.','和左邊相距一樣遠。')],
+ [2,T('Move right','向右走'),T('Go up one. Where will you land?','向上走一格，會到哪裏？'),'(2,1)',['(1,2)','(2,0)','(2,1)'],T('Right 2, then up 1.','向右兩格，再向上一格。')],
+ [1,T('Compare distances','比較距離'),T('Which ten is nearer?','較接近哪個整十數？'),30,[20,30],T('Which jump is shorter?','哪一跳較短？')]
+ ][i]
+ const instruction=[
+ m[1],m[1],share?T('Start at $7. Count up to $10.','從 7 元數到 10 元。'):T('Pay with $5 and two $1 coins.','付一枚 5 元和兩枚 1 元。'),
+ T('Bridge the 6 m gap.','把 6 米的橋鋪好。'),T('Make 3 groups of '+unit+'.','分成三組，每組 '+unit+' 條。'),
+ small?T('Move forward one hour.','向前撥一小時。'):T('Move forward 15 minutes.','向前撥 15 分鐘。'),
+ share?T('Count from $8 to $10.','從 8 元數到 10 元。'):T('Use two keys.','用兩把鑰匙。'),
+ m[1],m[1],T('Run two laps.','跑兩圈。'),m[1],T('Move two coins to make $10.','移動兩枚硬幣湊成 10 元。'),
+ T('Look on the left.','看看左邊。'),m[1],T('Compare the jumps from 26.','比較從 26 出發的兩段距離。')
+ ][i]
+ function work80(){
+ const pal=caption.querySelector('canvas'),words=caption.querySelector('span')
+ const move=button('',()=>{
+ if(moved>=moves)return
+ moved++;paint(1,1);update()
+ if(moved===moves)hands.querySelector('button:not([hidden])').focus({preventScroll:true})
+ },hands)
+ function update(){
+ move.textContent=action+' · '+moved+'/'+moves
+ words.textContent='2/3 · '+(moved<moves?instruction:ask)
+ if(moved<moves)return
+ move.hidden=true
+ for(const v of options)button(String(v),()=>{
+ if(index!==1)return
+ if(v!==answer){
+ retries++
+ words.textContent=cheer(0,pal)+' '+clue+' '+ask
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)pal.className=''
+ return
+ }
+ reply=cheer(retries?2:1,pal)
+ show(2);next.focus({preventScroll:true})
+ },hands)
+ }
+ update()
+ }
+
  const c=cv.getContext('2d')
  function show(n){
+ hands.replaceChildren();hands.hidden=n!==1
+ if(n!==2){moved=0;retries=0;reply=''}
+ 
  const id=++token;index=n;prev.disabled=!n;skip.hidden=n===2
- next.textContent=n===2?T('Your turn','輪到你了'):T('Next →','下一步 →')
- caption.replaceChildren();const pal=art(caption,48,56,()=>at(24,52,.46,()=>bear(0,0,0,1,n===2,buddy)));el('span',caption,(n+1)+'/3 · '+m[n])
+ next.textContent=n===1?T('Show me','看解答'):n===2?T('Your turn','輪到你了'):T('Next →','下一步 →')
+ caption.replaceChildren();const pal=art(caption,48,56,()=>at(24,52,.46,()=>bear(0,0,0,1,n===2,buddy)));el('span',caption,(n+1)+'/3 · '+(reply?reply+' ':'')+m[n])
+ if(n===1){work80();paint(1,1);return}
  const motion=lively()&&!matchMedia('(prefers-reduced-motion: reduce)').matches
  if(motion)pal.animate([{transform:'none'},{transform:n===2?'translateY(-5px)':'rotate(8deg)'},{transform:'none'}],{duration:520});const start=performance.now()
  function loop(now){
@@ -3986,6 +4049,67 @@ function teach68(i,m,first,q){
  function line(x,y,u,v,col=ink,w=2){c.beginPath();c.moveTo(x,y);c.lineTo(u,v);c.strokeStyle=col;c.lineWidth=w;c.stroke()}
  function dot(x,y,r,col){c.fillStyle=col;c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fill()}
  const end=s=>text(s,140,87,17,green)
+ if(n===1){
+ const k=moved
+ if(i===0){
+ for(let j=0;j<apples;j++){
+ const x=34+j%5*33,y=21+32*Math.floor(j/5)
+ if(j>=apples-k){dot(x,y,10,'#dae6e8');text('🍎',228,15+22*(apples-j-1),20)}
+ else text('🍎',x,y,20)
+ }
+ line(198,5,198,69,gold);end(apples+' − '+k);return
+ }
+ if(i===1){
+ const trays=share?3:2
+ for(let j=0;j<trays;j++){
+ const x=140+(j-(trays-1)/2)*86
+ box(x-38,19,76,51,'#f9dec1')
+ for(let a=0;a<k;a++)text('🥐',x+(a%2?14:-14),33+23*Math.floor(a/2),19)
+ }
+ if(share)for(let j=0;j<12-3*k;j++)text('🥐',19+22*j,9,16)
+ end(share?'12 ÷ 3':k+' + '+k);return
+ }
+ if(i===2||i===6&&share){
+ const price=i===2?7:8
+ text(i===2?'🍊 $7':'🗝️ $4    🗝️ $4',140,16)
+ if(share){
+ for(let j=0;j<price+k;j++)coin(27+j*25,j<price?45:58)
+ line(15+25*price,31,15+25*price,69,gold)
+ end('$'+price+' → $'+(price+k))
+ }else{
+ for(let j=0;j<k;j++)coin(108+j*32,50,j?1:5)
+ end([5,1,1].slice(0,k).join(' + '))
+ }return
+ }
+ if(i===3){
+ box(20,17,240,45,'#84d6f3');for(let x of [20,230])box(x,14,30,51,'#6eb776')
+ for(let j=0;j<k;j++){box(51+60*j,22,58,35,'#f3c389');text('2 m',80+60*j,40,15)}
+ end(Array(k).fill(2).join(' + '));return
+ }
+ if(i===4||i===8){
+ for(let j=0;j<3;j++){
+ const x=58+j*82
+ box(x-36,5,72,65,j<k?'#c6ead9':'#eeeae1')
+ if(j<k)text(fish?'▰':'🔵',x,18,16)
+ if(fish||j<k)for(let a=0;a<unit;a++)text(fish?'🐟':'🩷',x+(a%3-(Math.min(unit,3)-1)/2)*19,40+Math.floor(a/3)*19,16)
+ }
+ end(Array(k).fill(unit).join(' + '));return
+ }
+ if(i===6){for(let j=0;j<7;j++)dot(42+j*32,38,12,j>=7-k?'#ddd':j<3?'#e25758':'#307eba');end('7 − '+k);return}
+ if(i===7){for(let j=0;j<=k;j++){text('🎒',105+70*j,31,32);text('3 g',105+70*j,60,15)}return}
+ if(i===10){
+ const seq=dbl80?[3,6,12]:[2,5,8]
+ for(let j=0;j<4;j++){let x=35+j*70;box(x-23,35,46,32);text(j<=k?seq[j]:'?',x,51);if(j&&j<=k)text(dbl80?'×2':'+3',x-35,19,16,green)}
+ return
+ }
+ if(i===11){
+ for(let j=0;j<10;j++)if(j<8+k)coin(25+25*(j%5),j<5?22:51);else dot(25+25*(j%5),51,10,'#dae6e8')
+ for(let j=k;j<5;j++)coin(185+28*(j%3),j<3?22:51)
+ end((8+k)+' + '+(5-k));return
+ }
+ if(!k){paint(0,1);return}
+ }
+ 
  function coin(x,y,a=1){dot(x,y,10,'#e6a12e');dot(x,y,8,'#ffdc73');text(a,x,y,12,'#754424')}
  if(i===0){
  for(let j=0;j<apples;j++){
@@ -4028,12 +4152,12 @@ function teach68(i,m,first,q){
  }
  end(n===0?(fish?'1 ▰ = '+unit+' 🐟':'1 → '+unit):n===1?[unit,unit,unit].join(' + '):fish?3*unit+' ÷ '+unit+' = 3':'3 × '+unit+' = '+unit*3)
  }else if(i===5){
- const minutes=small?120+(n===0?0:n===1?60*p:60):165+15*(n?n-1+p:0)
+ const minutes=small?120+(n===0?0:n===1?30*moved:60):165+15*(n?n-1+p:0)
  dot(76,50,46,'#ade1ce');dot(76,50,42,'white')
  for(let j=1;j<=12;j++){let a=j*Math.PI/6;text(j,76+34*Math.sin(a),50-34*Math.cos(a),11)}
  for(const [v,r,color] of [[720,20,ink],[60,28,gold]])line(76,50,76+r*Math.sin(minutes*2*Math.PI/v),50-r*Math.cos(minutes*2*Math.PI/v),color,3)
  text(Math.floor(minutes/60)+':'+String(Math.floor(minutes%60)).padStart(2,'0'),191,45,26)
- if(n)text(small?'+60 min':'+15 min',191,74,15,green)
+ if(n)text(small?(n===1?'+30 min':'+60 min'):'+15 min',191,74,15,green)
  }else if(i===6||i===11){
  const bank=i===11
  for(let j=0;j<(bank?13:7);j++){
@@ -4050,7 +4174,7 @@ function teach68(i,m,first,q){
  end(['3 g','3 g + 3 g','6 g'][n])
  }else if(i===9){
  line(30,51,250,51);for(let j=0;j<3;j++)text(j*3+' m',30+j*110,65,14)
- text('🏃',250-220*(!n?1:n===1?1-p:0),30,26);end(['3 m','3 + 3','3 + 3 = 6 m'][n])
+ text('🏃',250-220*(!n?1:n===1?1-moved/2:0),30,26);end(['3 m',moved===1?'3 m':'3 + 3','3 + 3 = 6 m'][n])
  }else if(i===10){
  const dbl=year>=5,seq=dbl?[3,6,12,24]:[2,5,8,11]
  seq.forEach((a,j)=>{let x=35+j*70;box(x-23,35,46,32);text(j===3&&! (n===2)||dbl&&!n&&j?'?':a,x,51);if(j&&n&&j<=n+1)text(dbl?'×2':'+3',x-35,19,16,green)})
@@ -4060,8 +4184,8 @@ function teach68(i,m,first,q){
  if(n)text('◆',68,52,30);if(n===2)text('◆',mix(68,212),52,30,green)
  }else if(i===13){
  for(let j=0;j<3;j++)for(let k=0;k<2;k++)box(69+j*48,9+k*34,44,30)
- text('★',91,58,18);text('🐾',91+96*(n===1?p:n===2?1:0),58-(n===2?34*p:0),20)
- end(['(0, 0)','→ 2','(2, 1)'][n])
+ text('★',91,58,18);text('🐾',91+96*(n===1?moved/2:n===2?1:0),58-(n===2?34*p:0),20)
+ end(['(0, 0)','→ '+moved,'(2, 1)'][n])
  }else{
  line(30,48,250,48)
  for(let j=0;j<=10;j++)line(30+j*22,43,30+j*22,53)
@@ -5915,11 +6039,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-79a'))throw Error()
+ if(!await caches.has('mq-world-80a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-79a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-80a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
