@@ -404,7 +404,7 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world .budget107 button.project107 canvas{width:48px;height:auto;flex:none;margin:0}
 #world .budget107 .project107 strong{margin-left:auto;white-space:nowrap}
 #world .budget107 [hidden]{display:none!important}
-#world .pie109 canvas{display:block;width:100%;height:auto;border-radius:12px}#world .pie109{text-align:center}#world .trade106{text-align:center;line-height:1.4}
+#world .voice110,#world .bond110{display:block;color:#205451;font-size:16px;line-height:1.3;padding:4px}#world .pie109 canvas{display:block;width:100%;height:auto;border-radius:12px}#world .pie109{text-align:center}#world .trade106{text-align:center;line-height:1.4}
 #world .trade106 canvas{width:100%;height:auto;display:block;max-height:none;margin:4px auto 10px}
 #world .trade106 strong{display:block;margin-bottom:10px}
 #world.rain11 button.link106{display:block;width:100%;min-height:44px;font-size:16px;margin:5px 0}
@@ -5944,12 +5944,44 @@ function port99(box,k,p,home=false){
  draw(1)
  return [c,sail]
 }
-function pie109(back){
+function story110(i){
+ return [
+ ['🔎','Pies for my clue hunt?','尋寶遊戲要用水果批，可以幫忙嗎？','The last clue led us to your pies!','最後一條線索帶我們找到你的水果批！'],
+ ['🕰️','Pies for our clock club?','時鐘小組想吃水果批！','Just in time for the last chime!','鐘聲剛響完，送得真準時！'],
+ ['🐟','Pies for the fish counters?','幫數魚的朋友送點水果批吧！','We ate by the river. A fish waved!','我們在河邊吃批，有條魚向我們揮手！'],
+ ['⚙️','My inventors need a pie break!','發明家想休息一下，吃個水果批！','My pie cooler worked this time!','我的水果批降溫機今次成功了！'],
+ ['🍞','Can our bakers try your pies?','麵包師想試試你的水果批！','We loved that crisp crust!','我們都喜歡這個香脆批皮！'],
+ ['🌉','Pies for our bridge builders?','給造橋的朋友送些水果批吧！','We ate on the new bridge!','我們坐在新橋上吃批！'],
+ ['🍎','Pies for our orchard picnic?','果園野餐想吃水果批！','We hopped home with empty plates!','碟子都空了！我們蹦蹦跳跳回家了！'],
+ ['⛰️','Pies for the hill race team?','山坡賽跑隊想吃水果批！','We shared them at the finish line!','我們在終點一起吃批！'],
+ ['🎨','Pies for the painting club?','畫畫班想吃水果批！','We painted the pies before eating!','我們先畫下水果批，才開動！'],
+ ['🗺️','Pies for my hiking group?','行山隊想吃水果批！','We marked this picnic on our map!','我們在地圖上標出野餐的地方！']
+ ][i]
+}
+function bond110(i){
+ const m=book11().farm14?.friends110?.[i],n=m?.count||0
+ return n?'♥ '+T(n===1?'New friend':n===2?'Good friends':'Close friends',n===1?'新朋友':n===2?'好朋友':'知心好友')+' · '+T('Deliveries ','已送貨 ')+n:''
+}
+function invite110(i,a,home){
+ const f=book11().farm14,r=f?.pie109,m=f?.friends110?.[i]
+ const pending=r&&r.k!==4,who=pending?r.host110??(buddy+1+r.round%9)%10:i
+ if(m)el('div',panel,bond110(i)+' · '+T('I remember your last '+m.last+' pies!','我還記得上次的 '+m.last+' 個水果批！')).className='hint104'
+ const label=pending?T('Continue delivery to ','繼續送貨給')+nameOf(who):m?T('Bake for me again?','再給我焗水果批好嗎？'):T('My pie request','我的水果批委託')
+ const b=button('🥧 '+label+' ›',()=>{
+ if(!b.isConnected||book11().farm14?.pie109!==r)return
+ if(!pending){farm14().pie109={round:r?r.round+1:0,k:0,host110:i};save()}
+ pie109(()=>activity15(i,a,home),true)
+ },panel)
+ b.className='quick13 invite110'
+}
+
+function pie109(back,returnToFriend=false){
  const f=farm14(),r=f.pie109??={round:0,k:0},n=r.round,k=r.k,y=year
  const guests=y===1?2:(y<3?2:y<5?3:4)+(y<5?n%2:0),each=y===1?2+n%2:(y<3?2:y<5?3:5)+n%3,pies=guests*each,berries=pies*2
- const again=()=>pie109(back)
+ const again=()=>pie109(back,returnToFriend)
+ if(r.host110==null){r.host110=(buddy+1+n%9)%10;save()}
  if(k===2)return ferry99(back,0,r.trip,()=>{r.k=3;save();again()})
- const host=(buddy+1+n%9)%10
+ const host=r.host110,story=story110(host),m=f.friends110?.[host]
  const task=[
  y===1?T('Pick '+pies+' berries from each of two rows. How many in all?', '兩行各採 '+pies+' 粒士多啤梨，共採多少粒？'):y<=4?T(guests+' rows of '+each*2+' berries. How many can we pick?',guests+' 行，每行 '+each*2+' 粒士多啤梨，共採多少粒？'):T('80% of '+berries*5/4+' berries are ripe. How many can we pick?',berries*5/4+' 粒士多啤梨中有 80% 成熟了。可採多少粒？'),
  T('We picked '+berries+' berries. Use 2 per pie. How many pies can we bake?', '採了 '+berries+' 粒士多啤梨。每個水果批用 2 粒，可焗多少個水果批？'),null,
@@ -5981,14 +6013,19 @@ function pie109(back){
  at(268,109,.98,()=>bear(0,0,0,1,true,host))
  emoji11(166,76,54,'🥧')
  }
- at(53,111,1,()=>bear(0,0,0,1,true,buddy))
+ at(53,111,1,()=>bear(0,0,0,1,true,k===0?host:host===buddy?(buddy+1)%10:buddy))
  })
+ if(k===0||k===4){
+ const line=k===0?T(story[1],story[2]):T(story[3],story[4])
+ el('div',box,story[0]+' '+nameOf(host)+' · '+(k===0&&m?T('Welcome back! ','又見面了！'):'')+line).className='voice110'
+ }else el('div',box,story[0]+' '+T('For ','送給')+nameOf(host)).className='voice110'
  el('div',box,task).className='page91'
  const live=()=>box.isConnected&&year===y&&r.k===k&&r.round===n
  if(k===4){
  el('p',box,'🍓 '+berries+' → 🥧 '+pies+' → ⛴️ → 🎁 '+guests+' × '+each)
- button(T('Back to farm','返回農場'),back,box).className='go'
- button(T('New delivery','再送一次'),()=>{if(live()){f.pie109={round:n+1,k:0};save();again()}},box)
+ if(m&&r.done110)el('strong',box,bond110(host)).className='bond110'
+ button(returnToFriend?T('Buddy time','伙伴時光'):T('Back to farm','返回農場'),back,box).className='go'
+ button(returnToFriend?T('Bake for '+nameOf(host)+' again','再為'+nameOf(host)+'焗批'):T('New delivery','再送一次'),()=>{if(live()){f.pie109={round:n+1,k:0,host110:returnToFriend?host:undefined};save();again()}},box)
  return
  }
  const row=el('div',box);row.className='choices91'
@@ -6001,10 +6038,15 @@ function pie109(back){
  if(v!==ans){msg.textContent='💡 '+hint;return}
  r.k++
  if(k===1)r.trip={round:n,step:0,pies}
+ if(k===3&&!r.done110){
+ const friends=f.friends110??={}
+ friends[host]={count:(friends[host]?.count||0)+1,last:pies}
+ r.done110=true
+ }
  save();again()
  },row)
  }
- button('← '+T('Farm','農場'),back,box)
+ button('← '+(returnToFriend?T('Buddy time','伙伴時光'):T('Farm','農場')),back,box)
 }
 
 
@@ -6710,6 +6752,7 @@ function activity15(i=(buddy+1)%10,a=pals15[i][1],home=false){
  invite34(i)
  const speech=el('p',panel,talk15(i,a,pet));speech.className='talk15'
  if(memory15(i))el('small',panel,memory15(i))
+ invite110(i,a,home)
  button('🎁 '+T('Visit & celebrate','探訪與慶祝'),()=>social20(i))
  const box=el('div');box.className='acts15'
  actions15().forEach((n,j)=>button(n,()=>{chime15(j);activity15(i,j,home)},box,0,j===a))
