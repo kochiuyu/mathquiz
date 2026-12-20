@@ -643,6 +643,14 @@ dialog:has(.locals49) h2{font-size:clamp(16px,4.5vw,20px);margin:6px 34px 15px 5
 #world .sky63 canvas.strip92{position:absolute;inset:auto 1% 0 auto;width:62%!important;height:auto!important;max-height:none!important;margin:0;pointer-events:none;z-index:3}
 
 
+#world .picnic93{max-width:440px;margin:auto;text-align:center}
+#world .picnic93 canvas{display:block;width:100%;max-width:none;height:auto;border-radius:14px;margin:4px auto}
+#world .picnic93 .page91 strong{display:block;color:#186053;margin-bottom:4px}
+#world .picnic93 [role=status]{color:#175749;font-weight:bold}
+#world .jobs93 button{min-height:46px;margin:4px 0;background:#e0f3dc;color:#204933}
+#world .jobs93 button:disabled{opacity:1;background:#eee5d4;color:#53504a}
+#world .invite93{min-height:44px;white-space:normal}
+
 #world .stage56 canvas:focus-visible{outline:3px solid #146057;outline-offset:-4px}
 .pals57{display:grid;gap:10px;text-align:center;color:#174f44;max-width:380px;margin:auto}.pals57 canvas{width:100%;height:auto;border-radius:16px}.pals57 select{padding:9px;min-width:0;width:100%;border:2px solid #85bea9;border-radius:14px;color:#154c42;background:#f6fff9;font:bold 16px system-ui}.pals57>div{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pals57 button{margin:0;min-height:44px;line-height:1.15;font-size:15px}.pals57>.go{font-size:17px}
 .fair58{display:grid;gap:8px;text-align:center;color:#154b44;margin:auto;max-width:380px;grid-template-columns:minmax(0,1fr)}.fair58 canvas{width:100%;border-radius:14px}.fair58 button,.fair58 select{min-width:0;min-height:44px;line-height:1.15;margin:0;font:bold 16px system-ui;padding:6px;border-radius:13px}.fair58 select{width:100%;color:#214d46;background:#fff9e9;border:2px solid #d2aa64}.fair58 .hours58,.foot58{display:grid;gap:4px;grid-template-columns:repeat(4,minmax(0,1fr))}.fair58 .hours58 button{padding:1px;font-size:clamp(11px,3.35vw,14px)}.fair58 .hours58 button[aria-pressed=true]{color:white;background:#155e60}.fair58 .foot58{grid-template-columns:1fr 1fr}.flags58{display:flex;align-items:center;justify-content:space-around;flex-wrap:wrap;font-size:14px;font-weight:700}.flags58 span+span{color:#b65a04;font-size:19px;letter-spacing:1px}.fair58 small{font-size:13px;line-height:1.3}@media(max-height:680px){.fair58{gap:5px}.fair58 canvas{max-width:246px;justify-self:center}}
@@ -2269,6 +2277,7 @@ function pass49(){
 }
 function locals49(team=4){
  head11('👋 '+title49()+' · '+grade())
+ invite93(()=>locals49(team))
  const box=el('div');box.className='locals49'
  const stories=stories49(),[a,b]=teams49[team]
  const pick=el('select',box);pick.ariaLabel=T('Visit a pair','選擇伙伴組合')
@@ -3237,6 +3246,7 @@ function meet(i,chosen){
  let text=el('div',banner);el('strong',text,nameOf(i)+' · '+grade()+' · '+welcome)
  el('div',text,level===3?T('Thanks for finishing our project! Let’s practise together.','多謝你完成工程！一起練習吧。'):residents[i][5+Number(zh)])
  invite34(i)
+ if(!chosen&&[4,1,5].includes(i))invite93(()=>locals49(),panel,[4,1,5].indexOf(i))
  if(past)button('💞 '+title59(),()=>album59(i)).className='quick13'
  let need=[1,3,6][level]
  el('p',panel,prize(i)+'  '+['○ ○ ○','● ○ ○','● ● ○','● ● ●'][level]+(need?'  ·  '+T((need-n)+' more to grow','再完成 '+(need-n)+' 課'):' ✓')).className='stat'
@@ -5454,6 +5464,121 @@ function fixture92(kind){
  rect(-25,-15,50,6,2,'#ffda8d',ink,2)
  }
 }
+function title93(){return T('Reading picnic','閱讀野餐會')}
+function invite93(back,parent=panel,j=-1){
+ const r=book11().picnic93
+ const count=r?.done.filter(Boolean).length||0
+ const who=j<0?'':nameOf([4,1,5][j])+' · '
+ const btn=button('🧺 '+who+title93()+' '+count+'/3',()=>picnic93(back,j),parent)
+ btn.className='quick13 invite93'
+}
+function scene93(box,r,j){
+ const art93=art(box,360,152,()=>{
+ rect(0,0,360,152,0,grad(0,152,'#81dafa','#fff6c9'))
+ oval(314,28,17,17,'#fff4b2')
+ oval(76,124,182,81,'#92c578');oval(301,115,149,64,'#67aa65')
+ rect(0,91,360,61,0,grad(91,61,'#d6ed80','#7cbb58'))
+ for(const x of [18,341]){
+ rect(x-6,44,12,56,4,'#976039','#643925',2)
+ for(const d of [-1,1,0])oval(x+17*d,22+18*Math.abs(d),25,26,grad(0,60,'#dcf476','#54b150','#257647'),'#35663e',2)
+ }
+ for(let x=31;x<350;x+=34)line(x,12+Math.sin((x-30)/300*Math.PI)*16,x+34,12+Math.sin((x+4)/300*Math.PI)*16,'#765036',2)
+ for(let k=0;k<8;k++)at(58+k*34,12+Math.sin((28+k*34)/300*Math.PI)*16,1,()=>path('M-9 0H9L0 15Z',['#e56560','#ffe39c','#5dbbbe'][k%3],'#815037',1))
+ oval(180,135,141,11,'#30503440')
+ path('M75 93H285L320 141H40Z','#fff3ce','#9c4932',2)
+ for(let x=80;x<293;x+=24)rect(x,95,11,44,1,'#ee8170aa')
+ for(let y=100;y<139;y+=15)rect(74,y,212,7,1,'#ef796c99')
+ if(r.done[2]){
+ for(let x of [87,264])rect(x,111,12,28,2,'#874832','#562b21',2)
+ rect(68,100,224,15,4,grad(100,15,'#ffd696','#bc6a38'),'#68351e',2)
+ }
+ const top=r.done[2]?97:128
+ if(r.done[0]){
+ oval(118,top,36,6,'#f8f8ef','#577379',2)
+ at(117,top-9,.6,loaf88);at(113,top-22,.48,loaf88)
+ }
+ if(r.done[1])for(let k=0;k<3;k++){
+ rect(215+k*4,top-10*(k+1),52,10,2,['#267572','#df6845','#526ea5'][k],'#54302a',1.6)
+ rect(225+k*4,top-8-10*k,40,5,1,'#fff2cb')
+ }
+ for(const [k,id] of [4,1,5].entries())at([66,292,179][k],k===2?94:88,k===j?.71:.54,()=>bear(0,0,0,1,true,id))
+ })
+ return art93
+}
+// Each picnic has independent request bookmarks. Existing rewards and supplies stay separate.
+function picnic93(back,j=-1){
+ const book=book11(),r=book.picnic93??={round:0,done:[0,0,0],retry:[false,false,false]}
+ const count=r.done.filter(Boolean).length
+ const people=[4,1,5],roles=T(['Baker','Teacher','Builder'],['麵包師','老師','建築師'])
+ const goods=T(['wheat stalks','books','planks'],['枝小麥','本書','塊木板'])
+ const icons=['🌾','📚','🪵']
+ const name=k=>nameOf(people[k])+' · '+roles[k]
+ const again=k=>{save();picnic93(back,k)}
+ head11('🧺 '+title93()+' · '+grade())
+ const box=el('div');box.className='picnic93'
+ const pic=scene93(box,r,j)
+ const note=el('div',box);note.className='page91'
+ const row=el('div',box)
+ const feedback=el('div',box);feedback.setAttribute('role','status')
+ const choose=(label,fn)=>button(label,()=>{if(box.isConnected)fn()},row)
+ if(j<0){
+ note.textContent=count===3?T('Bread, books and a table! Let’s read together.','麵包、圖書和桌子都齊了！一起閱讀吧。'):T('Help three friends set up a picnic.','幫三位朋友準備野餐會。')+' '+count+'/3'
+ row.className='jobs93'
+ if(count<3){
+ for(let k=0;k<3;k++){
+ const b=choose((r.done[k]?'✓ ':icons[k]+' ')+name(k),()=>picnic93(back,k))
+ b.disabled=!!r.done[k]
+ }
+ }else{
+ el('div',row,r.done.map((v,k)=>icons[k]+' '+v).join('  ·  '))
+ choose(T('Plan another picnic','再辦一次野餐會'),()=>{book.picnic93={round:r.round+1,done:[0,0,0],retry:[false,false,false]};again(-1)})
+ }
+ button('← '+T('Back','返回'),back,box)
+ return
+ }
+ const who=el('strong',note,name(j))
+ const line=el('div',note)
+ if(r.done[j]){
+ const v=r.done[j]
+ line.textContent=T(['Thanks! I baked our bread with '+v+' wheat stalks.','Thanks! I brought all '+v+' books to the picnic.','Thanks! I used '+v+' planks to build our table.'],['謝謝！我用 '+v+' 枝小麥做了麵包。','謝謝！我把 '+v+' 本書帶到野餐會了。','謝謝！我用 '+v+' 塊木板做好了桌子。'])[j]
+ choose(count===3?T('Join the picnic','參加野餐會'):T('Help another friend','幫其他朋友'),()=>picnic93(back)).className='go'
+ }else{
+ const y=year,n=r.round,small=y<3
+ const a=[0,4,12,16,24,36,48][y]+(n*3+j)%5,b=Math.min(a-1,2+(n+j)%3),groups=y+1+n%2
+ const need=small?a+b:a*groups
+ const answer=[need-b,small?a+b:a*groups,small?a-b:need/groups][j]
+ const asks=T([
+ 'I need '+need+' wheat stalks for bread. I have '+b+'. How many more can you bring?',
+ small?'I packed '+a+' books and found '+b+' more. How many books shall I bring?':'I need '+groups+' boxes of '+a+' books each. How many books in all?',
+ small?'I need '+a+' planks for a table. I have '+b+'. How many more do I need?':'Share '+need+' planks equally among '+groups+' tables. How many for our table?'
+ ],[
+ '做麵包要 '+need+' 枝小麥。我有 '+b+' 枝，還要帶多少枝？',
+ small?'我收拾了 '+a+' 本書，又找到 '+b+' 本。一共要帶多少本書？':'每箱有 '+a+' 本書，要帶 '+groups+' 箱。共有多少本書？',
+ small?'做桌子要 '+a+' 塊木板。我有 '+b+' 塊，還欠多少塊？':'把 '+need+' 塊木板平均分給 '+groups+' 張桌子。做我們的桌子要多少塊？'
+ ])
+ line.textContent=asks[j]
+ const hint=[need+' − '+b,small?a+' + '+b:groups+' × '+a,small?a+' − '+b:need+' ÷ '+groups][j]+' = ?'
+ if(r.retry[j])feedback.textContent=hint
+ row.className='choices91'
+ const gap=1+(n+j+y)%3
+ const answers=[answer,answer+gap,answer>2&&gap!==3?answer-2:answer+gap+2]
+ for(let k=0;k<3;k++){
+ const value=answers[(k+n+y+j)%3]
+ const btn=choose(String(value),()=>{
+ if(value!==answer){r.retry[j]=true;save();feedback.textContent=cheer(0,pic)+' '+hint;return}
+ const retry=r.retry[j]
+ r.done[j]=j===0?need:j===2&&small?a:value
+ r.retry[j]=false;again(j)
+ const next=panel.querySelector('.picnic93')
+ next.querySelector('[role=status]').textContent=cheer(retry?2:1,next.querySelector('canvas'))
+ })
+ btn.ariaLabel=value+' '+goods[j]
+ }
+ button('← '+T('All requests','所有請求'),()=>picnic93(back),box)
+ }
+}
+
+
 function link92(back,parent=panel){
  const step=book11().bread92?.step||0
  const b=button('🌾 '+(step===4?T('Bread orders','麵包訂單'):step?T('Continue bread run','繼續麵包任務'):T('Bread for the village','村莊麵包任務')),()=>bread92(back),parent)
@@ -5558,6 +5683,7 @@ function show14(tab=0,msg='',pick=-1){
  T(['Farm','Make','Shop','Garden'],['農場','製作','商店','花園']).forEach((t,i)=>button(t,()=>show14(i),nav,0,i===tab))
  if(msg){let a=el('p',panel,msg);a.className='note14';a.setAttribute('role','status')}
  if(tab===0)scene14(f)
+ if(tab===0)invite93(()=>show14(0),panel,0)
  if(tab===0||tab===2)link92(()=>show14(tab))
  if(tab!==3)el('div',panel,s.slice(0,7).map((n,i)=>icons14[i]+n).join('  ')).className='stock14'
  const act=(label,q,fn,ok=true,parent=panel)=>{
@@ -6446,11 +6572,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-92a'))throw Error()
+ if(!await caches.has('mq-world-93a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-92a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-93a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -9283,6 +9409,7 @@ function inside56(i,h=host56(i)){
  button('📚 '+T('All stories','所有故事'),home13,more)
  button('🔎 '+T('Spot my mistake','找出錯處'),()=>teach46(),more)
  }
+ if(i<3)invite93(()=>inside56(i,h),shell,i===0?0:1)
  if(i===0)link92(()=>inside56(0,h))
  if(i===3)button('💛 '+T('Buddy time','伙伴時光'),()=>activity15(h),shell)
  const nav=el('div',shell);nav.className='nav56'
@@ -9303,6 +9430,7 @@ function inside56(i,h=host56(i)){
 function living33(){
  head11('🗺️ '+T('Village map','村莊地圖')+' · '+grade())
  button('🚪 '+title56(),()=>doors56()).className='go'
+ invite93(living33)
  link92(living33)
  button('🏡 '+title62(),()=>district62()).className='quick13'
  button('🎪 '+title58(),()=>fair58()).className='quick13'
@@ -9594,6 +9722,7 @@ function needs37(j){return plans37()[j].slice(1,3).map(k=>finds36()[k])}
 function have37(i){return (bag36().stock[i]||0)>0}
 function craft37(){
  head11('🔨 '+title37()+' · '+grade())
+ invite93(craft37,panel,2)
  const steps=steps37(),done=steps.filter(x=>x===3).length
  const top=el('div');top.className='bench37'
  el('strong',top,'🛠️ '+done+'/6 '+T('on the map','件已放在地圖上'))
@@ -11958,6 +12087,7 @@ function buddy63(){
 function places63(){
  if(young64())return page64(false)
  head11('🌱 '+T('My places','我的地點'))
+ invite93(places63)
  link92(places63)
  const n=points63(),box=grid()
  for(const [k,icon,label,go,id] of gates63())if(k<=n)cue87(button(icon+' '+label,()=>go(),box),id)
@@ -12075,6 +12205,7 @@ function focus66(box,main,row,foot,day,pending,i,fresh){
  const sub=el('div');sub.className='seed63 young64'
  if(extra)sub.append(extra)
  sub.append(row)
+ invite93(start63,sub)
  link92(start63,sub)
  if(world)sub.append(world)
  if(later){later.textContent='← '+T('My village','我的村莊');sub.append(later)}
