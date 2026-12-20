@@ -425,6 +425,11 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world .wings115 button{background:#61328e;border:1px solid #ead5f7}
 #world .wings115 button:focus-visible{outline:3px solid white;outline-offset:-4px}
 #world .wings115 button:disabled{opacity:1}
+#world .fold119{margin:8px auto;width:100%;box-sizing:border-box;background:#fffdf3;border:2px solid #aacaba;border-radius:16px;color:#174e49;text-align:left}
+#world .fold119 summary{cursor:pointer;padding:11px 10px;font:bold 16px/22px system-ui}
+#world .fold119[open]{padding:0 7px 7px}
+#world .fold119 strong{display:block;text-align:center;font-size:15px;margin-top:7px}
+#world .fold119 button{display:block;width:100%;box-sizing:border-box;margin:5px auto}
 #world .card114{text-align:center}#world .card114 canvas{width:100%;height:auto;display:block}
 #world .bank112 .options114:not([open]){display:inline-block;vertical-align:middle;margin:2px}#world .bank112>strong{display:block}#world .options114 button{display:block;width:100%;min-height:44px;margin:3px 0}
 #world .bank112 .options114 summary{padding:8px 3px;font-size:15px;color:#155774}
@@ -7132,7 +7137,7 @@ function watch96(frame,box,k,r,move){
 
 function orderLink95(back,parent=panel){
  const k=book11().order95?.step||0
- button('🥖 '+(k===3?T('School deliveries','送麵包到學校'):k?T('Continue school order','繼續學校訂單'):T('Bread for school','送麵包到學校')),()=>order95(back),parent).className='quick13 link94 orderLink95'
+ button('🥖 '+(k===3?T('School deliveries','送麵包到學校'):k?T('Continue school order','繼續學校訂單'):T('Deliver bread to school','送麵包到學校')),()=>order95(back),parent).className='quick13 link94 orderLink95'
 }
 function order95(back,move=false){
  const r=book11().order95??={step:0,round:0},k=r.step,y=year,n=r.round
@@ -7141,7 +7146,7 @@ function order95(back,move=false){
  const flour=r.flour||bags,buns=r.buns||total,each=buns/groups
  const [farmer,baker,teacher]=[6,4,1].map(i=>nameOf(i))
  const from=[6,6,4,1][k],to=[4,4,1,6][k]
- head11('🥖 '+T('Bread for school','送麵包到學校')+' · '+grade())
+ head11('🥖 '+T('Deliver bread to school','送麵包到學校')+' · '+grade())
  const box=el('div');box.className='daily94 order95'
  const route=el('div',box,['🌾 '+T('Farm','農場'),'🥖 '+T('Bakery','麵包店'),'🎒 '+T('School','學校'),'✓ '+T('Delivered','已送達')][k]+' · '+[farmer,baker,teacher,teacher][k])
  route.className='shift94'
@@ -7185,7 +7190,7 @@ function order95(back,move=false){
 
 function link92(back,parent=panel){
  const step=book11().bread92?.step||0
- const b=button('🌾 '+(step===4?T('Bread orders','麵包訂單'):step?T('Continue bread run','繼續麵包任務'):T('Bread for the village','村莊麵包任務')),()=>bread92(back),parent)
+ const b=button('🌾 '+(step===4?T('Bread orders','麵包訂單'):step?T('Continue bread run','繼續麵包任務'):T('Sell bread at the market','到市集賣麵包')),()=>bread92(back),parent)
  b.className='quick13 breadLink92'
 }
 function bread92(back){
@@ -11354,40 +11359,51 @@ function draw33(c,b,t,levels=book11().grow38){
  path('M0 238H148Q208 243 184 310L152 360H0Z','#ffdf9e')
  path('M0 230H139Q193 234 175 300L144 355H0Z',grass)
  line(180,61,180,240,'#ffe1ad',16);line(0,148,360,148,'#ffe1ad',14)
+ function shadow(x,y,w){oval(x+2,y+2,w,4,'#193e4438')}
  function tree(x,y){
- rect(x-2,y-11,4,14,1,'#895634');oval(x,y-13,8,10,leaf);oval(x-2,y-17,5,5,s===3||rain===-1?'#fff':'#ffffff55')
+ shadow(x,y,10);rect(x-2,y-11,4,13,1,'#895634')
+ oval(x,y-12,9,10,grad(y-22,20,leaf,'#256457'))
+ oval(x-2,y-16,7,7,leaf);oval(x-4,y-19,4,2,rain===-1?'white':'#ffffff80')
  }
  for(let x of [9,26,147,163,198,337,352])tree(x,74)
  function house(x,y,col,shop=false){
- rect(x-9,y-14,18,15,2,'#ffedc9','#935139',1)
- path('M'+(x-12)+' '+(y-13)+'l12 -10l12 10Z',col,'#904733',1)
- rect(x-6,y-8,5,9,1,'#875a54');rect(x+2,y-10,5,6,1,late?'#fff766':'#79d0db')
- if(shop)for(let k=0;k<5;k++)rect(x-10+k*4,y-15,4,5,1,k%2?'#fff7d2':col)
+ shadow(x,y,13)
+ rect(x-10,y-15,20,16,2,grad(y-15,16,'#fff9cc','#edac68'),'#80422e',1)
+ rect(x+6,y-14,4,14,1,'#a24c3544')
+ path('M'+(x-13)+' '+(y-13)+'l6 -9h14l6 9Z',col,'#80422e',1)
+ line(x-6,y-20,x+5,y-20,'#ffffff77',2)
+ rect(x-7,y-9,7,10,2,'#753d34');rect(x+2,y-9,5,6,1,late?'#fff766':'#51baca','#fff6cc',1)
+ if(shop)for(let k=0;k<6;k++)rect(x-12+k*4,y-15,4,6,2,k%2?'#fff7d2':col,'#854129',.5)
  }
- for(let a=0;a<2;a++)for(let i=0;i<25;i++){
+  for(let a=0;a<2;a++)for(let i=0;i<25;i++){
  let x=88+(i%5-Math.floor(i/5))*15,y=66+(i%5+Math.floor(i/5))*6.5,v=+b.town[i]
  if(!a)path('M'+x+' '+(y-7)+'l15 7l-15 7l-15 -7Z',v===2?'#737989':i%2?'#93c87f':'#a1d889','#f4ffda',.45)
  else if(v===1)house(x,y+2,['#db5453','#477cb3','#855bab'][b.roof])
  else if(v===3)tree(x,y+3)
  }
- if(!/[123]/.test(b.town))emoji11(88,99,38,'🏗️')
+ if(!/[123]/.test(b.town))at(88,100,1.75,()=>{g.save();shadow(0,0,16);rect(-15,-21,30,21,3,grad(-21,21,'#49afcd','#24518b'),'#ffe9bd',2);path('M-9 -10L0 -18L9 -10M-6 -12V-4H6V-12M-2 -4V-9H2V-4',null,'white',1.6);g.restore();line(9,-2,16,-15,'#ffd050',4);line(15,-13,16,-15,'#ee7156',4)})
  b.park.forEach((v,i)=>{
  const x=212+39*i
  if(v<0){tree(x,107);return}
  if(v!==0){emoji11(x,106+2*Math.sin(t*2+i),33,icons31[v]);return}
- for(let d of [-1,1])line(x,85,x+d*12,111,'#435875',4)
+ shadow(x,110,20);oval(x,85,21,21,null,'#87374d',4);for(let d of [-1,1])line(x,85,x+d*12,111,'#435875',4)
  oval(x,85,20,20,null,'#cc4561',3)
  for(let k=0;k<8;k++){let a=k*TAU/8+t*.45,u=x+20*Math.cos(a),v=85+20*Math.sin(a)
- line(x,85,u,v,'#fff5ca',1.5);rect(u-4,v-3,8,7,2,k%2?'#fa7949':'#2187bf')}
+ line(x,85,u,v,'#fff5ca',1.5);rect(u-5,v-4,10,9,3,k%2?'#fa7949':'#2187bf','#704036',1);rect(u-3,v-3,6,3,1,'#ffefb3')}
  })
  for(let i=0;i<4;i++){
  let x=32+36*i
- if(i<b.open){at(x,193,1.33,()=>house(0,0,['#ed5c5b','#459ccc','#af5891','#ec963d'][i],true));emoji11(x,164,16,stock24[i][0])}
+ if(i<b.open){at(x,193,1.33,()=>house(0,0,['#ed5c5b','#459ccc','#af5891','#ec963d'][i],true));oval(x,162,10,9,'#fff1b4','#94522b',2);emoji11(x,168,17,stock24[i][0])}
  else tree(x,192)
  }
  at(76+49*Math.sin(t*.6),213,.33,()=>bear(0,0,0,1,false,(buddy+1)%10))
  for(let i=0;i<Math.min(12,b.flowers);i++)emoji11(209+24*(i%6),181+23*Math.floor(i/6),16,['🌸','🌻','🍁','❄️'][s])
  tree(218,200);tree(330,193)
+ if(!b.flowers)at(227,211,1,()=>{
+ shadow(0,0,17);path('M-14 -20H14L10 0H-10Z',grad(-20,20,'#ffac55','#b8482c'),'#874428',2)
+ rect(-17,-24,34,8,3,'#ffba69','#874428',2);oval(0,-23,14,3,'#774735')
+ line(0,-23,0,-39,'#207350',3);oval(-7,-36,9,5,'#37995a');oval(7,-41,9,6,'#6ac446');oval(6,-44,5,2,'#c9ed73')
+ })
  at(265,208,.52,()=>bear(0,0,0,1,false,buddy))
  if(b.pet>=0)at(293+13*Math.sin(t),195,.47,()=>petPic(b.pet,ranks(bond(b.pet)),t,0))
  const points=[[83,293],[30,269],[137,267],[28,316],[139,314]]
@@ -11398,12 +11414,19 @@ function draw33(c,b,t,levels=book11().grow38){
  })
  for(let [x,y] of points)oval(x,y,5,5,'#fffad2','#815043',2)
  b.tracks.forEach((on,i)=>{if(!on)return;let [a,z]=lines28[i],[x,y]=points[a],[u,v]=points[z],f=.5+.5*Math.sin(t*.8+i);emoji11(x+(u-x)*f,y+(v-y)*f+6,17,'🚂')})
- if(!b.tracks.some(Boolean))emoji11(84,301,28,'🚉')
+ if(!b.tracks.some(Boolean))at(83,307,1,()=>{
+ shadow(0,0,24);rect(-18,-33,36,32,7,grad(-33,32,'#62d9dc','#166381'),'#164060',2)
+ rect(-14,-27,28,14,3,'#ffefc1');line(0,-27,0,-13,'#17607d',3)
+ rect(-19,-9,38,8,3,'#e34d38');for(let x of [-10,10])oval(x,-8,4,4,'#ffe578','#914e37',1)
+ })
+ for(let i=0;i<b.coast.length;i++)if(!sea30(b.coast[i]))rect(205+i%6*20,250+Math.floor(i/6)*11,28,21,8,'#fff3bf99')
  b.coast.forEach((v,i)=>{
  let x=219+i%6*20,y=259+Math.floor(i/6)*11
  if(!sea30(v))rect(x-11,y-7,22,15,5,[2,3].includes(v)?'#ffe197':grass)
  })
  b.coast.forEach((v,i)=>{if(v>=3)emoji11(219+i%6*20,263+Math.floor(i/6)*11,16,icons30[v])})
+ at(327,303,.85,()=>{shadow(0,0,18);path('M-3 0Q3 -19 -5 -35L1 -35Q9 -17 4 0Z','#b16934')
+ for(let d of [-1,1]){g.save();g.scale(d,1);path('M-2 -34Q13 -51 24 -30Q10 -36 -2 -31Z','#19684e');path('M-2 -35Q10 -44 20 -35Q9 -38 -2 -32Z','#7bc747');g.restore()}})
  if(late){
  rect(0,53,360,307,0,night?'#14204a66':'#ff844029')
  for(let i=0;i<4;i++){if(b.park[i]>=0)glow33(212+i*39,106,13);if(i<b.open)glow33(37+i*36,183,13)}
@@ -11713,23 +11736,23 @@ function inside56(i,h=host56(i)){
 }
 
 
+function fold119(parent,label){
+ const group=el('details',parent);group.className='fold119'
+ el('summary',group,label)
+ return group
+}
+function tasks119(back,parent){
+ link94(back,parent)
+ const list=fold119(parent,T('All activities','全部活動'))
+ const again=()=>{back();const f=panel.querySelector('.fold119');if(f){f.open=true;f.firstChild.focus()}}
+ for(const [title,links] of [[T('Food & deliveries','食物與送貨'),[invite93,orderLink95,link92]],[T('Travel','交通'),[entry98,ferryLink99]]]){
+ el('strong',list,title)
+ for(const add of links)add(again,list)
+ }
+}
 function living33(){
  head11('🗺️ '+T('Village map','村莊地圖')+' · '+grade())
- button('🚪 '+title56(),()=>doors56()).className='go'
- bank112(panel)
- link94(living33)
- invite93(living33)
- orderLink95(living33)
- entry98(living33)
- ferryLink99(living33)
- link92(living33)
- button('🏡 '+title62(),()=>district62()).className='quick13'
- button('🎪 '+title58(),()=>fair58()).className='quick13'
- button('💌 '+title60()+badge60(),()=>inbox60()).className='quick13'
- button('💞 '+title59(),()=>album59()).className='quick13'
- button('🐾 '+title57(),()=>visits57()).className='quick13'
- button('👋 '+title49(),()=>locals49()).className='quick13'
- button('🐉 '+title41(),()=>peak41()).className='quick13';button('🏛️ '+title42(),()=>museum42()).className='quick13';button('🎆 '+title43(),()=>party43()).className='quick13';const b=data33(),box=el('div');box.className='live33'
+ const b=data33(),box=el('div');box.className='live33'
  const pic=art(box,360,360,()=>{}),hits=el('div',box);hits.className='hits33'
  const labels=[T('Houses','房屋')+' '+(b.town.split('1').length-1),T('Rides','設施')+' '+b.park.filter(n=>n>=0).length+'/4',T('Shops','店舖')+' '+b.open+'/4',T('Garden','花園')+' '+b.flowers,T('Rail','鐵路')+' '+b.tracks.filter(Boolean).length+'/6',T('Island','小島')+' '+b.treasures+'/6']
  const actions=[()=>overview25(b.free),()=>park31(),()=>shops24(),()=>state.total>=2?garden():show14(3),()=>rail28(),()=>isle30(),()=>grand32(),()=>magic29(),()=>pets()]
@@ -11738,7 +11761,17 @@ function living33(){
  if(!panel.hidden&&dlg.open&&!box.isConnected){let a=button('‹ '+title33(),()=>living33());a.className='quick13';panel.prepend(a)}
  }
  labels.forEach((n,i)=>{const a=button('',()=>go(i),hits);a.dataset.zone=i;a.ariaLabel=n;el('span',a,n)})
- button('🎒 '+title36(),()=>pack36()).className='quick13';button('🔨 '+title37(),()=>craft37()).className='quick13';button('🌱 '+title38(),()=>grow38()).className='quick13';button('📬 '+title39(),()=>mail39()).className='quick13';button('🧭 '+title40(),()=>adapt40()).className='quick13';const row=el('div');row.className='row33'
+ button('🚪 '+title56(),()=>doors56()).className='go'
+ bank112(panel)
+ tasks119(living33,panel)
+ const people=fold119(panel,T('Friends & events','朋友與活動'))
+ const projects=fold119(panel,T('Places & projects','地點與建設'))
+ for(const [parent,label,fn] of [
+ [people,'💌 '+title60()+badge60(),()=>inbox60()],[people,'📬 '+title39(),()=>mail39()],[people,'💞 '+title59(),()=>album59()],[people,'🐾 '+title57(),()=>visits57()],[people,'👋 '+title49(),()=>locals49()],[people,'🎪 '+title58(),()=>fair58()],[people,'🎆 '+title43(),()=>party43()],
+ [projects,'🏡 '+title62(),()=>district62()],[projects,'🐉 '+title41(),()=>peak41()],[projects,'🏛️ '+title42(),()=>museum42()],[projects,'🎒 '+title36(),()=>pack36()],[projects,'🔨 '+title37(),()=>craft37()],[projects,'🌱 '+title38(),()=>grow38()],[projects,'🧭 '+title40(),()=>adapt40()]
+ ])button(label,fn,parent).className='quick13'
+ const sky119=fold119(panel,T('Light, weather & seasons','光線、天氣與季節'))
+ const row=el('div',sky119);row.className='row33'
  const cycle=T(['Auto light','Dawn','Day','Sunset','Night'],['自動晝夜','清晨','日間','黃昏','夜晚'])
  const weather=names48()
  const seasons=T(['Calendar','Spring','Summer','Autumn','Winter'],['跟隨月份','春天','夏天','秋天','冬天'])
@@ -14391,12 +14424,7 @@ function buddy63(){
 function places63(){
  if(young64())return page64(false)
  head11('🌱 '+T('My places','我的地點'))
- link94(places63)
- invite93(places63)
- orderLink95(places63)
- entry98(places63)
- ferryLink99(places63)
- link92(places63)
+ tasks119(places63,panel)
  const n=points63(),box=grid()
  for(const [k,icon,label,go,id] of gates63())if(k<=n)cue87(button(icon+' '+label,()=>go(),box),id)
  button(T('Back','返回'),start63)
@@ -14513,12 +14541,7 @@ function focus66(box,main,row,foot,day,pending,i,fresh){
  const sub=el('div');sub.className='seed63 young64'
  if(extra)sub.append(extra)
  sub.append(row)
- link94(start63,sub)
- invite93(start63,sub)
- orderLink95(start63,sub)
- entry98(start63,sub)
- ferryLink99(start63,sub)
- link92(start63,sub)
+ tasks119(()=>more.onclick(),sub)
  if(world)sub.append(world)
  if(later){later.textContent='← '+T('My village','我的村莊');sub.append(later)}
  else button('← '+T('My village','我的村莊'),start63,sub)
