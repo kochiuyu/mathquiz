@@ -232,6 +232,16 @@ dialog canvas.petPop10{width:54px;left:1px;background:#fff9e5;border-radius:22px
 #world.rain11 p{margin:8px 0;font-size:16px}
 #world.rain11 details{padding:6px;background:#fff4d3;border-radius:10px;cursor:pointer;font-size:15px}
 #world.rain11 summary{font-weight:bold;padding:4px}
+#world.rain11 .practice82 .row11 button[hidden]{display:none}
+@media(max-width:480px),(max-height:620px){
+ #world.rain11 .field11.practice82{margin:4px 0;padding:5px}
+ #world.rain11 .practice82 .row11{gap:5px}
+ #world.rain11 .practice82 .row11 button{min-width:44px;min-height:44px;margin:0;padding:5px 7px;font-size:16px}
+ #world.rain11 .practice82 .tip64{margin:3px 0;font-size:15px}
+ #world.rain11:has(.practice82) .task11 canvas{width:15%}
+ #world.rain11:has(.practice82) [role=status]:empty{display:none}
+ #world.rain11:has(.practice82) .action79{margin:4px 0;min-height:46px}
+}
 #world.rain11 .task11{display:flex;align-items:center;gap:7px;text-align:left;font-size:17px}
 #world.rain11 .task11 canvas{width:20%;flex-shrink:0}
 #world.rain11 .field11{border-radius:15px;background:#e1f3ee;margin:7px 0;padding:8px;font-size:20px;text-align:center;font-weight:bold}
@@ -3686,7 +3696,7 @@ function play11(i,mode='lab',area=-1,task=null){
  part.addEventListener('toggle',()=>{if(part.open)markHelp()})
  part.addEventListener('click',()=>{if(part.open)markHelp()})
  }
- const field=el('div');field.className='field11'
+ const field=el('div');field.className='field11';if(mode==='seed63')field.classList.add('practice82')
  const paper=!['fish','map','mirror','eggs'].includes(q.kind)
  if(paper){labels12();
  panel.classList.add('learn-question');panel.dataset.questionId=[year,i,r.wins,turn.n].join('-')
@@ -3750,7 +3760,20 @@ function play11(i,mode='lab',area=-1,task=null){
  field.querySelectorAll('button,input').forEach(e=>e.disabled=true)
  check.textContent=mode==='seed63'&&task?.next===start63?T('Back to village →','返回村莊 →'):mode==='lab'&&!task?T('New puzzle','新題目'):T('Continue →','繼續 →')
  check.onclick=()=>task?task.next():mode==='walk'?continue12():mode==='lab'?play11(i):leave()
+ if(mode==='seed63'&&task?.next===start63){
+ // Keep the village exit in the header. Never skip another saved puzzle.
+ const day=task.daily
+ const next=dayNote&&day?.date===date13()?day.ids.find(j=>!day.done.includes(j)):undefined
+ if(next!==undefined&&!Object.values(b.resume44||{}).some(x=>x.mode==='seed63')){
+ check.textContent=T('Next puzzle →','下一題 →')
+ check.onclick=()=>day.date===date13()&&!day.done.includes(next)?play11(next,'seed63',-1,{title:games11()[next],daily:day,back:start63,next:start63}):start63()
+ }
+ hint.hidden=demo.hidden=true
+ row.querySelectorAll('button').forEach(x=>x.hidden=x.getAttribute('aria-pressed')!=='true')
+ field.querySelector('.tip64')?.remove()
+ }
  check.focus({preventScroll:true})
+ if(mode==='seed63')check.scrollIntoView({block:'nearest'})
  if(mode==='story'){field.replaceChildren();scene11(i,b.step,field);hint.hidden=true;banner.hidden=true;dlg.scrollTop=0}
  if(!saved)status.textContent+=' '+milestone()
  }
@@ -3775,7 +3798,7 @@ function play11(i,mode='lab',area=-1,task=null){
  if(fish){let tank=el('div',field);field.prepend(tank);tank.className='tank11'
  for(let j=0;j<Math.max(...q.ans)*q.data[0];j++)q.ans.forEach((a,id)=>{if(j<a*q.data[0])el('span',tank,id?'🐟':'🐠')})}
  const labels=fish?['🐠','🐟']:['🔵','🩷']
- labels.forEach((l,j)=>{for(let a of [-1,1])control(l+(a<0?' −':' +'),()=>set(v.map((n,k)=>j===k?clamp(n+a,0,60):n)))})
+ labels.forEach((l,j)=>{for(let a of (!fish&&j===1&&year>=3?[-1,1,5]:[-1,1]))control(l+(a<0?' −':a===5?' +5':' +'),()=>set(v.map((n,k)=>j===k?clamp(n+a,0,60):n)))})
  refresh=()=>{vis.replaceChildren();v.forEach((a,j)=>meter(labels[j]+' '+a,fish?16:Math.max(8,...v),a))}
  break}
  case 'eggs':case 'pattern':{
@@ -6064,11 +6087,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-81a'))throw Error()
+ if(!await caches.has('mq-world-82a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-81a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-82a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
