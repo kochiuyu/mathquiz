@@ -651,6 +651,15 @@ dialog:has(.locals49) h2{font-size:clamp(16px,4.5vw,20px);margin:6px 34px 15px 5
 #world .jobs93 button:disabled{opacity:1;background:#eee5d4;color:#53504a}
 #world .invite93{min-height:44px;white-space:normal}
 
+#world .daily94{max-width:430px;margin:auto;color:#294842;text-align:center}
+#world .daily94 canvas{display:block;width:100%;height:auto;max-width:none;border-radius:14px;margin:5px auto}
+#world .daily94 .shift94{color:#135b4c;font-weight:bold;font-size:16px}
+#world .daily94 [role=status]{font-weight:bold;color:#175749}
+#world .daily94 details{text-align:left;background:#fff7df;border:2px solid #e1c99f;border-radius:12px;padding:0 8px;margin:6px auto}
+#world .daily94 summary{cursor:pointer;line-height:1.4;padding:11px 0;font-weight:bold}
+#world .daily94 details div{padding:6px 0;border-top:1px solid #ebdabe;font-size:15px}
+#world button.link94{min-height:44px;white-space:normal}
+
 #world .stage56 canvas:focus-visible{outline:3px solid #146057;outline-offset:-4px}
 .pals57{display:grid;gap:10px;text-align:center;color:#174f44;max-width:380px;margin:auto}.pals57 canvas{width:100%;height:auto;border-radius:16px}.pals57 select{padding:9px;min-width:0;width:100%;border:2px solid #85bea9;border-radius:14px;color:#154c42;background:#f6fff9;font:bold 16px system-ui}.pals57>div{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pals57 button{margin:0;min-height:44px;line-height:1.15;font-size:15px}.pals57>.go{font-size:17px}
 .fair58{display:grid;gap:8px;text-align:center;color:#154b44;margin:auto;max-width:380px;grid-template-columns:minmax(0,1fr)}.fair58 canvas{width:100%;border-radius:14px}.fair58 button,.fair58 select{min-width:0;min-height:44px;line-height:1.15;margin:0;font:bold 16px system-ui;padding:6px;border-radius:13px}.fair58 select{width:100%;color:#214d46;background:#fff9e9;border:2px solid #d2aa64}.fair58 .hours58,.foot58{display:grid;gap:4px;grid-template-columns:repeat(4,minmax(0,1fr))}.fair58 .hours58 button{padding:1px;font-size:clamp(11px,3.35vw,14px)}.fair58 .hours58 button[aria-pressed=true]{color:white;background:#155e60}.fair58 .foot58{grid-template-columns:1fr 1fr}.flags58{display:flex;align-items:center;justify-content:space-around;flex-wrap:wrap;font-size:14px;font-weight:700}.flags58 span+span{color:#b65a04;font-size:19px;letter-spacing:1px}.fair58 small{font-size:13px;line-height:1.3}@media(max-height:680px){.fair58{gap:5px}.fair58 canvas{max-width:246px;justify-self:center}}
@@ -2250,7 +2259,7 @@ function actor49(i,x,y,k,preview=false,t=0){
  bear(dir,(preview?r.t:walk57)*7,lively()?r.pace:0,lively()?(preview?r.t:walk57)+i:1,together&&p>19&&!near,i)
  if(work){
  const beat=Math.sin(r.t*4+i)
- emoji11(0,-9+beat*4,25,!preview&&r.mode==="shop"?icons57[r.spot]:tasks49[i])
+ emoji11(0,-9+beat*4,25,!preview&&r.mode==="shop"?icons57[r.spot]:routine94[i][period94()][0])
  if(beat>.55)star(23,-33,4,'#fff298')
  }
  })
@@ -2277,6 +2286,7 @@ function pass49(){
 }
 function locals49(team=4){
  head11('👋 '+title49()+' · '+grade())
+ link94(()=>locals49(team))
  invite93(()=>locals49(team))
  const box=el('div');box.className='locals49'
  const stories=stories49(),[a,b]=teams49[team]
@@ -3246,6 +3256,11 @@ function meet(i,chosen){
  let text=el('div',banner);el('strong',text,nameOf(i)+' · '+grade()+' · '+welcome)
  el('div',text,level===3?T('Thanks for finishing our project! Let’s practise together.','多謝你完成工程！一起練習吧。'):residents[i][5+Number(zh)])
  invite34(i)
+ if(!chosen){
+ const work=routine94[i][period94()]
+ el('small',text,work[0]+' '+work[zh?2:1])
+ if(index94(current94(day47()))===i)link94(()=>locals49())
+ }
  if(!chosen&&[4,1,5].includes(i))invite93(()=>locals49(),panel,[4,1,5].indexOf(i))
  if(past)button('💞 '+title59(),()=>album59(i)).className='quick13'
  let need=[1,3,6][level]
@@ -5464,6 +5479,141 @@ function fixture92(kind){
  rect(-25,-15,50,6,2,'#ffda8d',ink,2)
  }
 }
+// One request per Hong Kong date. The accelerated sky never changes a pupil's work.
+const routine94=[
+ [['🍊','Sorting oranges','整理橙子'],['🧺','Filling baskets','裝水果籃'],['🪙','Counting takings','點算收入']],
+ [['✏️','Preparing pencils','準備鉛筆'],['📖','Teaching a class','上課教學'],['📓','Checking homework','批改功課']],
+ [['🪣','Setting out buckets','擺放水桶'],['🐟','Counting fish','點算小魚'],['🛟','Checking life rings','檢查救生圈']],
+ [['⛵','Checking boats','檢查小船'],['🎟️','Handing out tickets','派發船票'],['⚓','Mooring boats','停泊小船']],
+ [['🌾','Measuring flour','量麵粉'],['🥐','Baking buns','烘焙麵包'],['📦','Packing orders','包裝訂單']],
+ [['📏','Measuring wood','量度木材'],['🔨','Making birdhouses','製作小鳥屋'],['🧰','Putting tools away','收拾工具']],
+ [['🌱','Sowing seeds','播種'],['💧','Watering rows','澆水'],['🥕','Gathering carrots','收割紅蘿蔔']],
+ [['✉️','Sorting letters','分信'],['📮','Delivering letters','派信'],['📦','Weighing parcels','稱包裹重量']],
+ [['📚','Shelving books','整理書架'],['📖','Reading stories','講故事'],['🔖','Making bookmarks','製作書籤']],
+ [['🌻','Checking flowers','查看向日葵'],['🐝','Watching bees','觀察蜜蜂'],['🍯','Filling honey jars','裝蜂蜜']]
+]
+function period94(ms=Date.now()){
+ const h=(Math.floor(ms/3600000)+8)%24
+ return h<6||h>=18?2:h<12?0:1
+}
+function current94(today){
+ const r=book11().daily94
+ return r&&!r.done?r.day:today
+}
+function index94(d){return (d%10+10)%10}
+function job94(d,y){
+ const i=index94(d),cycle=Math.floor(d/10)
+ const [icon,unit,zhUnit,reason,zhReason]=[
+ ['🍊','oranges','個橙','for the fruit stall','水果攤要用橙'],
+ ['✏️','pencils','枝鉛筆','for class','上課要用鉛筆'],
+ ['🐟','fish','條小魚','for the pond','魚池要放小魚'],
+ ['🎟️','tickets','張船票','for the ferry','渡輪要用船票'],
+ ['🥐','buns','個麵包','for breakfast','早餐要有麵包'],
+ ['🪵','planks','塊木板','for birdhouses','做小鳥屋要用木板'],
+ ['🥕','carrots','條紅蘿蔔','for soup','煮湯要用紅蘿蔔'],
+ ['✉️','letters','封信','for delivery','要派送信件'],
+ ['📚','books','本書','for story time','故事時間要用書'],
+ ['🍯','jars','個瓶子','for honey','裝蜂蜜要用瓶子']
+ ][i]
+ const a=[0,3,12,6,9,13,19][y]+(cycle*3+i)%5,b=2+(cycle+i)%3,k=y+cycle%3
+ const mode=(cycle+i)%(y<=2?2:4)
+ const ans=[a+b,a,a*k,a][mode]
+ const question=T([
+ 'I have '+a+' '+unit+' '+reason+'. I get '+b+' more. How many now?',
+ 'I need '+(a+b)+' '+unit+' '+reason+'. I have '+b+'. How many more?',
+ 'I need '+k+' groups of '+a+' '+unit+' '+reason+'. How many in all?',
+ 'Share '+(a*k)+' '+unit+' '+reason+' equally among '+k+' teams. How many per team?'
+ ][mode],[
+ zhReason+'。我有 '+a+' '+zhUnit+'，又收到 '+b+' '+zhUnit+'。現在共有多少？',
+ zhReason+'。共需 '+(a+b)+' '+zhUnit+'，已有 '+b+' '+zhUnit+'。還欠多少？',
+ zhReason+'。要準備 '+k+' 組，每組 '+a+' '+zhUnit+'。共要多少？',
+ zhReason+'。把 '+(a*k)+' '+zhUnit+' 平均分給 '+k+' 組。每組有多少？'
+ ][mode])
+ const hint=[a+' + '+b,(a+b)+' − '+b,k+' × '+a,(a*k)+' ÷ '+k][mode]
+ return {i,icon,question,ans,hint,unit:T(unit,zhUnit)}
+}
+function link94(back,parent=panel){
+ const d=current94(day47()),r=book11().daily94
+ const label=r?.day===d?(r.done?'✓ '+T('Helped','已幫忙'):T('Continue','繼續')):T('Today’s request','今天的請求')
+ button('💌 '+label+' · '+nameOf(index94(d)),()=>daily94(back),parent).className='quick13 link94'
+}
+function daily94(back){
+ const book=book11(),today=day47(),day=current94(today)
+ if(book.daily94?.day!==day){book.daily94={day,done:false,retry:false};save()}
+ const r=book.daily94,{i,icon,question,ans,hint,unit}=job94(day,year)
+ head11('💌 '+nameOf(i)+' · '+grade())
+ const box=el('div');box.className='daily94'
+ const now=el('div',box);now.className='shift94'
+ const scene=art(box,360,108,()=>{})
+ function draw(){
+ const p=period94(),work=routine94[i][p]
+ now.textContent=work[0]+' '+placeName(i)+' · '+work[zh?2:1]
+ const prev=g;g=scene.getContext('2d')
+ try{
+ rect(0,0,360,108,0,grad(0,108,['#96dfff','#69c7f2','#54437f'][p],['#fff7b1','#ffedbe','#ffb88e'][p]))
+ oval(309,23,14,14,p===2?'#fffce0':'#ffdd55')
+ oval(40,113,170,59,'#80be6d');oval(299,113,166,66,'#4b9e78')
+ rect(0,90,360,18,0,'#ffdc91')
+ at(86,99,.48,()=>i===0?stall():i===1||i===4||i===8?front56(i===4?0:i===1?1:2):house(false))
+ if([2,3].includes(i)){
+ rect(0,78,151,30,0,grad(78,30,'#89e4e4','#27799e'))
+ for(let x=10;x<135;x+=30)line(x,95,x+13,95,'#e1fbff',2)
+ emoji11(72,98,40,i===2?'🐟':'⛵')
+ }else if([5,6,7,9].includes(i)){
+ if(i===7){
+ rect(112,70,25,29,4,'#be3342','#642538',2)
+ rect(109,66,31,9,4,'#f46253','#642538',2)
+ rect(116,76,17,4,1,'#59293a')
+ emoji11(124,94,15,'✉️')
+ }else for(let x=0;x<3;x++)emoji11(34+x*26,102,27,i===5?'🪵':i===6?'🥕':'🌻')
+ oval(86,56,17,14,'#fff2c7','#85432e',2)
+ emoji11(86,64,21,i===5?'🔨':i===6?'🌱':i===7?'✉️':'🐝')
+ }
+ at(198,102,.93,()=>bear(0,0,0,1,true,i))
+ rect(254,44,86,49,12,'#fff4cb','#673926',3)
+ emoji11(297,80,33,r.done?'✅':icon)
+ }finally{g=prev}
+ }
+ draw()
+ const note=el('div',box);note.className='page91'
+ const choices=el('div',box);choices.className='choices91'
+ const msg=el('div',box);msg.setAttribute('role','status')
+ const finish=()=>{
+ choices.replaceChildren()
+ const result=T(['The fruit stall is stocked!','Everyone has a pencil!','The fish are in the pond!','The ferry can leave!','Breakfast is ready!','The birds have new homes!','The soup is ready!','The letters are on their way!','Story time can begin!','The honey is packed!'],['水果攤備好貨了！','每人都有鉛筆了！','小魚游進池裏了！','渡輪可以開了！','早餐準備好了！','小鳥有新家了！','湯煮好了！','信件寄出了！','可以開始講故事了！','蜂蜜裝好了！'])
+ note.textContent=result[i]+' '+hint+' = '+ans+' '+unit
+ const next=day47()
+ if(next!==day)button(T('Today’s request','今天的請求'),()=>daily94(back),choices)
+ else el('small',choices,T('Tomorrow: ','明天：')+nameOf(index94(day+1))+' · '+placeName(index94(day+1)))
+ draw()
+ }
+ if(r.done)finish()
+ else{
+ note.textContent=(day!==today?T('Saved request · ','上次的請求 · '):'')+question
+ if(r.retry)msg.textContent=hint+' = ?'
+ const opts=[ans,ans+(day%3)+1,ans>4?ans-2:ans-1]
+ for(let j=0;j<3;j++){
+ const val=opts[(j+day+year)%3]
+ const b=button(String(val),()=>{
+ if(!box.isConnected||r.done||book.daily94!==r)return
+ if(val!==ans){r.retry=true;save();msg.textContent=cheer(0,scene)+' '+hint+' = ?';return}
+ r.done=true;save();finish();msg.textContent=cheer(r.retry?2:1,scene)
+ },choices)
+ b.ariaLabel=val+' '+unit
+ }
+ }
+ button('← '+T('Back','返回'),back,box)
+ const list=el('details',box)
+ el('summary',list,T('A day in the village','村莊的一天'))
+ const names=T(['Morning','Afternoon','Evening'],['早上','下午','晚上'])
+ for(const p of [0,1,2]){
+ const part=el('div',list)
+ el('strong',part,names[p]+' · '+['06:00','12:00','18:00'][p])
+ routine94.forEach((a,k)=>el('div',part,a[p][0]+' '+nameOf(k)+' · '+a[p][zh?2:1]))
+ }
+}
+
+
 function title93(){return T('Reading picnic','閱讀野餐會')}
 function invite93(back,parent=panel,j=-1){
  const r=book11().picnic93
@@ -6572,11 +6722,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-93a'))throw Error()
+ if(!await caches.has('mq-world-94a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-93a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-94a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -9430,6 +9580,7 @@ function inside56(i,h=host56(i)){
 function living33(){
  head11('🗺️ '+T('Village map','村莊地圖')+' · '+grade())
  button('🚪 '+title56(),()=>doors56()).className='go'
+ link94(living33)
  invite93(living33)
  link92(living33)
  button('🏡 '+title62(),()=>district62()).className='quick13'
@@ -12087,6 +12238,7 @@ function buddy63(){
 function places63(){
  if(young64())return page64(false)
  head11('🌱 '+T('My places','我的地點'))
+ link94(places63)
  invite93(places63)
  link92(places63)
  const n=points63(),box=grid()
@@ -12205,6 +12357,7 @@ function focus66(box,main,row,foot,day,pending,i,fresh){
  const sub=el('div');sub.className='seed63 young64'
  if(extra)sub.append(extra)
  sub.append(row)
+ link94(start63,sub)
  invite93(start63,sub)
  link92(start63,sub)
  if(world)sub.append(world)
