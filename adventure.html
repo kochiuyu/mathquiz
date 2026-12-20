@@ -3262,6 +3262,7 @@ function meet(i,chosen){
  el('small',text,work[0]+' '+work[zh?2:1])
  if(index94(current94(day47()))===i)link94(()=>locals49())
  }
+ if(!chosen&&i===5)entry98(()=>locals49())
  if(!chosen&&[6,4,1].includes(i))orderLink95(()=>locals49())
  if(!chosen&&[4,1,5].includes(i))invite93(()=>locals49(),panel,[4,1,5].indexOf(i))
  if(past)button('💞 '+title59(),()=>album59(i)).className='quick13'
@@ -5731,6 +5732,146 @@ function picnic93(back,j=-1){
 }
 
 
+function entry98(back,parent=panel){
+ const k=book11().rail98?.step||0
+ button('🌉 '+(k===3?T('Cross the bridge','一起過橋'):k?T('Continue repairs','繼續修橋'):T('Repair the bridge','修理小橋')),()=>repair98(back),parent).className='quick13 link94'
+}
+function railArt98(n,tri){
+ const ink='#58352a'
+ for(let j=0;j<n;j++){
+ const x=j*240/n,w=240/n
+ if(tri){
+ path('M'+x+' 0l'+w/2+' -29l'+w/2+' 29Z','#ffdb7133',ink,7)
+ path('M'+x+' 0l'+w/2+' -29l'+w/2+' 29',null,'#ffd477',4)
+ }else rect(x,-30,w,30,1,'#ffdb7133','#ffcc68',5)
+ }
+ rect(-5,-36,250,11,5,grad(-36,11,'#94f3d1','#248e84'),ink,3)
+ for(let j=0;j<=n;j++){
+ const x=j*240/n
+ rect(x-5,-41,10,47,3,'#be643d',ink,2)
+ oval(x,-40,8,6,'#ffca61',ink,2)
+ oval(x-2,-42,3,2,'#fff4c9')
+ }
+}
+function crossing98(box,r,autoplay){
+ const k=r.step,c=art(box,360,156,()=>{}),ctx=c.getContext('2d')
+ c.removeAttribute('aria-hidden');c.setAttribute('role','img')
+ c.setAttribute('aria-label',T(['Rail marked in equal lengths','Timber ready beside the brace plan','Braces fitted to the railing','Friends crossing the repaired bridge'],['欄杆分成相等長度','木板和支架圖','支架已裝好','朋友走過修好的橋'])[k])
+ let raf=0
+ function draw(t){
+ const prev=g;g=ctx;g.save()
+ try{
+ rect(0,0,360,156,0,grad(0,156,'#84d8f6','#fff4ae','#6ac882'))
+ oval(65,87,153,49,'#63b877');oval(321,95,142,67,'#409e72')
+ path('M145 50 L215 50 Q350 99 310 156 H48 Q52 98 145 50',grad(50,106,'#b4f7ed','#3ebdd0','#177ea3'))
+ for(let i=0;i<10;i++)line(80+i*21,141+i%2*9,94+i*21,141+i%2*9,'#aff5ef',3)
+ rect(40,96,280,37,6,'#77412c')
+ for(let i=0;i<14;i++)rect(40+20*i,96,20,31,3,grad(96,31,'#ffe1a0','#d78241'),'#854628',1.6)
+ if(k===3){
+ at(324,100,.77,()=>bear(0,0,0,1,true,5))
+ for(let j=0;j<2;j++){
+ const u=clamp((t-.18*j)/.82,0,1)
+ at(28+u*(231-90*j),112,.97,()=>bear(u===1?0:2,35*u,u===1||u===0?0:1,u*4,u===1,j?6:7))
+ }
+ at(60,132,1,()=>railArt98(4,job98(year,r.round).tri))
+ }else{
+ at(51,112,.89,()=>bear(0,0,0,1,true,5))
+ if(k===0){
+ const n=job98(year,r.round).count
+ for(let j=0;j<n;j++){
+ const x=101+j*238/n
+ rect(x,78,238/n,19,3,grad(78,19,'#fff3c7','#e19a48'),'#71391e',2)
+ oval(x+6,87,2,2,'#71391e')
+ }
+ line(101,63,339,63,'#473430',3)
+ for(let j=0;j<=n;j++)line(101+j*238/n,57,101+j*238/n,69,'#473430',3)
+ }else if(k===1){
+ for(let j=0;j<r.timber;j++)rect(86,112-j*8,74,8,2,grad(112-j*8,8,'#ffdf81','#cb7436'),'#754327',1.3)
+ rect(169,9,182,105,12,'#fff7d6','#8c532e',4)
+ const job=job98(year,r.round)
+ if(job.tri)path('M206 91L259 27L312 91Z','#a1e5cb','#216f68',6)
+ else rect(207,30,104,60,3,'#a1e5cb','#216f68',6)
+ if(year>2){
+ g.fillStyle='#293e45';g.font='bold 17px system-ui';g.textAlign='center'
+ g.fillText(job.a+' cm',259,108)
+ if(job.tri){g.fillText(job.b,206,53);g.fillText(job.b,313,53)}
+ else g.fillText(job.b,187,67)
+ }
+ }else{
+ at(103,121,.93,()=>railArt98(4,job98(year,r.round).tri))
+ for(let j=0;j<3;j++){oval(169+j*30,46,18,18,'#ffbd39','#9a5422',3);oval(169+j*30,45,12,12,'#ffdf73','#e99526',2)}
+ }
+ }
+ }finally{g.restore();g=prev}
+ }
+ function run(){
+ cancelAnimationFrame(raf)
+ if(!lively()||matchMedia('(prefers-reduced-motion: reduce)').matches){draw(1);return}
+ const start=performance.now()
+ function frame(now){
+ if(!box.isConnected||!dlg.open||r.step!==3)return
+ const t=clamp((now-start)/4100,0,1)
+ draw(t)
+ if(t<1)raf=requestAnimationFrame(frame)
+ }
+ frame(start)
+ }
+ draw(1)
+ if(autoplay&&k===3)run()
+ return [c,run]
+}
+function job98(y,n){
+ const count=[0,3,4,5,6,8,9][y]+n%3,size=[0,1,2,3,4,6,8][y]
+ const tri=(y+n)%2===1,a=y*4+n%3,b=y*3+1
+ const cost=[0,1,2,3,4,6,8][y],cash=[0,10,20,30,50,80,100][y]
+ return {count,size,tri,a,b,cost,cash}
+}
+function repair98(back,success=0){
+ const r=book11().rail98??={step:0,round:0},k=r.step,y=year,n=r.round
+ const {count,size,tri,a,b,cost,cash}=job98(y,n)
+ const sides=tri?3:4,perimeter=tri?a+2*b:2*(a+b)
+ const due=(r.timber||count)*cost
+ const shape=tri?T('triangle','三角形'):T('rectangle','長方形')
+ const ans=[count,y<=2?sides:perimeter,cash-due][k]
+ const q=[
+ T('The rail is '+count*size+' m long. Each board is '+size+' m. How many boards must I collect?','欄杆長 '+count*size+' 米。每塊木板長 '+size+' 米。我要收集多少塊？'),
+ y<=2?T('I have '+r.timber+' boards. How many sides does this '+shape+' have?','已收集 '+r.timber+' 塊木板。這個'+shape+'有多少條邊？'):
+ tri?T('The brace has sides of '+b+', '+b+' and '+a+' cm. How many cm around it?','支架三邊長 '+b+'、'+b+' 和 '+a+' 厘米。周界是多少厘米？'):T('The frame is '+a+' cm by '+b+' cm. What is its perimeter in cm?','框架長 '+a+' 厘米，闊 '+b+' 厘米。周界是多少厘米？'),
+ T('I have '+cash+' coins. Pay for '+r.timber+' boards at '+cost+(cost===1?' coin':' coins')+' each. How many coins are left?','我有 '+cash+' 枚金幣。買 '+r.timber+' 塊木板，每塊 '+cost+' 枚。還剩多少枚？'),
+ T('The new rail is ready! '+nameOf(7)+' and '+nameOf(6)+' can cross. We spent '+due+' coins and saved '+r.left+'.','新欄杆裝好了！'+nameOf(7)+'和'+nameOf(6)+'可以過橋了。用了 '+due+' 枚金幣，還剩 '+r.left+' 枚。')
+ ][k]
+ const hint=[T('Count the marked sections.','數一數標記的格數。'),y<=2?T('Trace each edge once.','沿圖形逐邊數一次。'):tri?b+' + '+b+' + '+a:a+' + '+b+' + '+a+' + '+b,cash+' − '+due+' = ?'][k]
+ head11('🌉 '+nameOf(5)+' · '+grade())
+ const box=el('div');box.className='daily94 bridge98'
+ el('div',box,(k===3?'✓ ':k+1+'/3 · ')+T(['Collect timber','Fit the brace','Pay for timber','Bridge repaired'],['收集木材','安裝支架','支付木材費','小橋修好了'])[k]).className='shift94'
+ const [pic,replay]=crossing98(box,r,success)
+ el('div',box,q).className='page91'
+ const choices=el('div',box);choices.className='choices91'
+ const status=el('div',box);status.setAttribute('role','status')
+ if(success)status.textContent=cheer(success,pic)
+ if(r.retry)status.textContent=hint
+ const live=()=>box.isConnected&&r.step===k&&year===y
+ if(k===3){
+ if(lively()&&!matchMedia('(prefers-reduced-motion: reduce)').matches)button(T('▶ Replay','▶ 重播'),replay,choices)
+ button(T('Practise again','再練習'),()=>{if(live()){book11().rail98={round:n+1,step:0,built:true,tri:r.tri};save();repair98(back)}},box)
+ }else{
+ const vals=[ans,ans+1+n%2,ans-1]
+ for(let j=0;j<3;j++){
+ const v=vals[(j+n+k+y)%3]
+ button(String(v),()=>{
+ if(!live())return
+ if(v!==ans){r.retry=true;save();status.textContent=cheer(0,pic)+' '+hint;return}
+ if(k===0)r.timber=v
+ if(k===2){r.left=v;r.built=true;r.tri=tri}
+ const mood=r.retry?2:1;r.retry=false;r.step++;save();repair98(back,mood)
+ },choices)
+ }
+ }
+ button('← '+T('Back','返回'),back,box)
+}
+
+
+
 function field97(cut){
  const ink='#86431e'
  for(let j=0;j<3;j++){
@@ -5774,6 +5915,7 @@ function lunch97(){
  }
 }
 function town97(k,x,y,w=310,h=132){
+ if(state.rainbow?.[year]?.rail98?.built&&Math.abs(x-1090)<w+140&&Math.abs(y-606)<h+60)at(973,610,1,()=>railArt98(4,state.rainbow[year].rail98.tri))
  if(Math.abs(x-1450)<w+100&&Math.abs(y-958)<h+130)at(1450,958,.78,()=>field97(k>0))
  if(Math.abs(x-1828)<w+100&&Math.abs(y-445)<h+130)at(1828,445,.68,()=>rack97(k>=2))
  if(k===3&&Math.abs(x-754)<w+100&&Math.abs(y-314)<h+130)at(754,314,.65,lunch97)
@@ -6943,11 +7085,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-97a'))throw Error()
+ if(!await caches.has('mq-world-98a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-97a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-98a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -9805,6 +9947,7 @@ function living33(){
  link94(living33)
  invite93(living33)
  orderLink95(living33)
+ entry98(living33)
  link92(living33)
  button('🏡 '+title62(),()=>district62()).className='quick13'
  button('🎪 '+title58(),()=>fair58()).className='quick13'
@@ -10097,6 +10240,7 @@ function have37(i){return (bag36().stock[i]||0)>0}
 function craft37(){
  head11('🔨 '+title37()+' · '+grade())
  invite93(craft37,panel,2)
+ entry98(craft37)
  const steps=steps37(),done=steps.filter(x=>x===3).length
  const top=el('div');top.className='bench37'
  el('strong',top,'🛠️ '+done+'/6 '+T('on the map','件已放在地圖上'))
@@ -12476,6 +12620,7 @@ function places63(){
  link94(places63)
  invite93(places63)
  orderLink95(places63)
+ entry98(places63)
  link92(places63)
  const n=points63(),box=grid()
  for(const [k,icon,label,go,id] of gates63())if(k<=n)cue87(button(icon+' '+label,()=>go(),box),id)
@@ -12596,6 +12741,7 @@ function focus66(box,main,row,foot,day,pending,i,fresh){
  link94(start63,sub)
  invite93(start63,sub)
  orderLink95(start63,sub)
+ entry98(start63,sub)
  link92(start63,sub)
  if(world)sub.append(world)
  if(later){later.textContent='← '+T('My village','我的村莊');sub.append(later)}
@@ -12775,7 +12921,7 @@ g.drawImage(map,X*density19,Y*density19,width*density19/scale,height*density19/s
 for(let i=0;i<route.length;i+=2)oval(...route[i],4,3,'#fff5bc','#bc8748',1)
 if(route.length)oval(...route.at(-1),12,7,null,'white',3)
 for(let i=0;i<places.length;i++){let p=places[i];oval(p.x,p.y,35,16,'#fffbc749',won.has(i)?pine:'#fffadb',3)}
-ground48();river15();stream56();seasonArt15();scenery();let drawn=false;const near97=hyp(P.x-1450,P.y-958)<160||hyp(P.x-1828,P.y-445)<132||hyp(P.x-754,P.y-314)<130
+ground48();river15();stream56();seasonArt15();scenery();let drawn=false;const near97=(state.rainbow?.[year]?.rail98?.built&&P.y>=610&&P.y<760&&Math.abs(P.x-1093)<190)||hyp(P.x-1450,P.y-958)<160||hyp(P.x-1828,P.y-445)<132||hyp(P.x-754,P.y-314)<130
 function player(){shade15(P.x,P.y,1.15);at(P.x,P.y,!classic?(height<490?1.18:width<700?1.48:1.32):1,()=>bear(P.d,P.phase,P.moving?(P.running?2:1):0,quiet?1:clock,!quiet&&celebrate>0))}
 for(let o of items){if(o.x<X-145||o.x>X+width/scale+145||o.y<Y-40||o.y>Y+height/scale+230)continue
 if(!drawn&&o.y>P.y&&!near97){player();drawn=true}
