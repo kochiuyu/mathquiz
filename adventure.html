@@ -6027,6 +6027,128 @@ function piece112(i){
  line(-10,-25,9,-25,ink,3);line(5,-29,10,-25,ink,2);line(5,-21,10,-25,ink,2)
  }
 }
+function hands116(card,i,n,r,next,backFn){
+ card.classList.add('hands115')
+ const a=2*year+n%4,b=year+1+n%3,d=a+b,u=year<3?1:year<5?10:25
+ const coin=i===0,fish=i===2,bake=i===4,bridge=i===5,hill=i===7,map=i===9
+ const trays=year<3?2:b,east=1+(year+n)%4,north=1+(year*2+n)%3
+ const stop=coin?b+2:fish?d:bake?trays+1:bridge?2*a:d+2
+ const target=coin||fish?b:bake?trays:bridge?2*a:d
+ const task=coin?T('Start with '+a+' gold coins. Add '+b+' silver coins. How many in all?','有 '+a+' 枚金幣，加 '+b+' 枚銀幣。共有多少枚？'):
+ fish?T('Net '+b+' red fish out of '+d+'. How many blue fish stay?',d+' 條魚中，撈起 '+b+' 條紅魚。還有多少條藍魚？'):
+ bake?T('Bake '+trays+' trays of '+a+' rolls. How many rolls in all?','焗 '+trays+' 盤麵包，每盤 '+a+' 個。共有多少個？'):
+ bridge?T('Build two spans of '+a*u+' m each. How long is the whole bridge?','建兩段橋，每段長 '+a*u+' 米。全橋長多少米？'):
+ map?T('From the hut, go '+east+(east===1?' square':' squares')+' east, then '+north+' north to the lake.','從小屋向東走 '+east+' 格，再向北走 '+north+' 格到湖邊。'):T('Climb '+a*u+' m, then '+b*u+' m more. How high is the flag?', '先爬 '+a*u+' 米，再爬 '+b*u+' 米到旗杆。旗杆離起點有多高？')
+ const hint=map?T('East → first, then north ↑.','先向東 →，再向北 ↑。'):r.hint
+ el('div',card,task).className='page91'
+ const scene=el('div',card),read=el('div',card)
+ read.className='read115';read.setAttribute('aria-live','polite')
+ const controls=el('div',card);controls.className='tools115'
+ const msg=el('div',card);msg.setAttribute('role','status')
+ const row=el('div',card);row.className='act115'
+ let k=0,x=0,y=0,done=false
+ const undo=[]
+ function move(dx,dy=0){
+ if(done)return
+ if(dx<0){if(undo.length)[k,x,y]=undo.pop()}
+ else{undo.push([k,x,y]);if(map){x+=dx;y+=dy}else k+=dx}
+ render()
+ }
+ const previous=button(T('Undo','還原'),()=>move(-1),controls)
+ const plus=button(coin?T('+1 silver','加銀幣'):fish?T('Net 1','撈 1 條'):bake?T('Bake 1 tray','焗一盤'):map?T('East →','東 →'):'+'+u+' m',()=>move(1),controls)
+ const jump=map?button(T('North ↑','北 ↑'),()=>move(0,1),controls):!bake&&target>=5?button(coin?T('+3 silver','加 3 枚'):fish?T('Net 3','撈 3 條'):'+'+3*u+' m',()=>move(3),controls):null
+ previous.className='undo116';plus.className='plus116';if(jump)jump.className='jump116'
+ function render(){
+ msg.textContent=''
+ previous.disabled=!undo.length;plus.disabled=map?x>=5:k>=stop
+ if(jump)jump.disabled=map?y>=4:k+3>stop
+ read.textContent=coin?T(k+' silver · '+(a+k)+' total','銀幣 '+k+' 枚 · 共 '+(a+k)+' 枚'):
+ fish?T(k+' caught · '+(d-k)+' left','撈起 '+k+' 條 · 剩 '+(d-k)+' 條'):
+ bake?T('Trays '+k+' · Rolls '+k*a,'已焗 '+k+' 盤 · 共 '+k*a+' 個'):
+ map?T('East '+x+' · North '+y,'向東 '+x+' 格 · 向北 '+y+' 格'):
+ bridge?T('Built ','已建 ')+k*u+' m':T('Climbed ','已爬 ')+k*u+' m'
+ scene.replaceChildren()
+ art(scene,336,144,()=>{
+ rect(0,0,336,144,12,grad(0,144,'#8eddf8','#fff0c0'))
+ oval(164,149,267,56,'#98d267')
+ const pal=(xx,yy,size)=>at(xx,yy,size,()=>bear(0,0,0,1,true,i))
+ if(coin||fish||bake||map)pal(52,119,.87)
+ if(coin){
+ rect(99,12,230,121,11,'#85462d','#64331e',3)
+ rect(105,18,218,109,8,'#ffe6ac')
+ for(let j=0;j<a+k;j++){
+ const cx=121+j%9*23,cy=39+Math.floor(j/9)*33,gold=j<a
+ oval(cx,cy+2,10,10,gold?'#b26b18':'#586a7c')
+ oval(cx,cy,10,10,gold?'#ffca38':'#d2e2eb',gold?'#b97417':'#556a89',1.4)
+ oval(cx,cy,6,6,null,gold?'#e59b12':'#97aabc',1.5)
+ oval(cx-4,cy-5,3,1.8,'#fff9d9')
+ }
+ }else if(fish){
+ rect(98,5,231,85,10,grad(5,85,'#a2f5ff','#389acc'),'#2f7992',2)
+ rect(98,96,231,44,10,'#f2d194','#885331',2)
+ for(let j=0;j<d;j++){
+ const caught=j<k,p=caught?j:j-k,cx=115+p%8*28,cy=caught?104+Math.floor(p/8)*14:21+Math.floor(p/8)*26
+ const color=j<b?'#d73b34':'#174596'
+ at(cx,cy,caught ? .75:1,()=>{
+ path('M-6 0L-13 -6V6Z',color);oval(0,0,10,7,color);oval(5,-1,2,2,'white')
+ if(j<b)line(-3,-4,-3,4,'#ffce79',2)
+ })
+ }
+ }else if(bake){
+ rect(99,4,232,136,10,'#9e5436','#60382b',2)
+ rect(105,9,220,126,6,'#502c2b')
+ const cols=stop<5?2:3,rows=Math.ceil(stop/cols),w=216/cols,h=122/rows
+ for(let j=0;j<stop;j++){
+ const xx=108+j%cols*w,yy=11+Math.floor(j/cols)*h
+ if(j<k){
+ rect(xx,yy,w-4,h-4,4,'#ffd38b')
+ const across=Math.min(a,5),size=Math.min((w-8)/across,(h-7)/Math.ceil(a/across))
+ for(let z=0;z<a;z++){
+ const cx=xx+3+(z%across+.5)*size,cy=yy+2+(Math.floor(z/across)+.5)*size
+ oval(cx,cy,size*.46,size*.43,'#c56926','#824025',.7);oval(cx-1,cy-1,size*.23,size*.13,'#ffe7a6')
+ }
+ }else line(xx+4,yy+h-5,xx+w-7,yy+h-5,'#b2896e',3)
+ }
+ }else if(bridge){
+ rect(0,89,336,55,0,grad(89,55,'#5ecfe4','#258ab7'))
+ for(const xx of [0,168,336])rect(xx-25,77,50,67,8,'#a17b60')
+ const w=144/a
+ for(let j=0;j<k;j++)rect(24+j*w,74,w-1,14,2,'#efb45e','#72391e',1)
+ pal(24+k*w,75,.47)
+ for(let xx of [96,240]){g.fillStyle='#fff';g.textAlign='center';g.font='bold 17px system-ui';g.fillText(a*u+' m',xx,119)}
+ }else if(hill){
+ path('M0 137L277 37L336 137Z','#5da477');line(26,127,306,40,'#ffe6a2',9)
+ const px=j=>26+280*j/stop,py=j=>127-87*j/stop
+ for(let j=0;j<=stop;j++)oval(px(j),py(j),j===a?5:2.5,j===a?5:2.5,j<=k?'#145262':'#96643b')
+ line(px(d),py(d),px(d),py(d)-26,'#7e4425',3)
+ path('M'+px(d)+' '+(py(d)-26)+'l20 7l-20 7Z','#ec4747')
+ pal(px(k),py(k),.35)
+ }else{
+ rect(116,6,212,132,8,'#fdf3c7','#92643b',2)
+ for(let j=0;j<6;j++)for(let z=0;z<5;z++)rect(122+j*34,11+z*24,32,22,4,'#a9d77a')
+ const px=j=>138+34*j,py=j=>118-24*j
+ oval(px(east),py(north),16,10,'#2188be');oval(px(east),py(north)-2,10,5,'#71e5f6')
+ emoji11(138,118,23,'🏠')
+ let last=[0,0]
+ for(const [,xx,yy] of [...undo,[0,x,y]]){line(px(last[0]),py(last[1]),px(xx),py(yy),'#aa5a2b',3);last=[xx,yy]}
+ oval(px(x),py(y),7,7,'#fa4d3f','white',2)
+ }
+ })
+ }
+ button(T('Check','檢查'),()=>{
+ if(done||!card.isConnected)return
+ const ok=map?x===east&&y===north&&undo.every(([,xx,yy])=>!yy||xx===east):k===target
+ if(!ok){msg.textContent='💡 '+hint;return}
+ done=true;controls.replaceChildren();row.replaceChildren()
+ msg.textContent='✓ '+(map?T('Lake reached!','到達湖邊！'):r.hint+' = '+r.v+((hill||bridge)?' m':''))
+ button(T('Try another','再試一題'),next,row).className='go next115'
+ },row).className='go check115'
+ button('← '+T('Riverside','返回河畔'),backFn,card).className='back114'
+ render()
+}
+
+
+
 function hands115(card,i,n,r,next,backFn){
  card.classList.add('hands115')
  const young=year<=2,clock=i===1,tank=i===3,mirror=i===8,bags=i===6&&!young
@@ -6182,48 +6304,7 @@ function tap114(c,box,ids,focus,restore,actors,wasPaused){
  const card=el('div');card.className='daily94 card114'
  el('strong',card,nameOf(i)+' · '+T('Riverside maths','河畔數學'))
  if([1,3,6,8].includes(i))return hands115(card,i,n,r,()=>open(i,n+1),goBack)
- art(card,336,108,()=>{
- rect(0,0,336,108,10,grad(0,108,'#7adaff','#fff5b8'))
- oval(173,112,250,51,'#9ed76e')
- if(i===5||i===2)rect(135,81,201,27,6,'#47bada')
- at(72,99,.91,()=>bear(0,0,0,1,true,i))
- const a=2*year+n%4,b=year+1+n%3
- if(i===1){
- const m=(7+n%3)*60+(year<3?0:45)
- oval(222,53,44,44,'#fffbe6','#28676b',4)
- for(let j=0;j<12;j++)oval(222+37*Math.sin(j*Math.PI/6),53-37*Math.cos(j*Math.PI/6),2,2,'#356260')
- for(let [period,len,col] of [[720,21,'#214756'],[60,32,'#df543a']])line(222,53,222+len*Math.sin(m*2*Math.PI/period),53-len*Math.cos(m*2*Math.PI/period),col,4)
- }else if(i===8){
- for(let d of [-1,1]){
- rect(222+(d<0?-93:5),10,88,88,15,'#925cca')
- for(let j=0;j<a+(d<0?b:0);j++)oval(222+d*(16+j%5*16),22+Math.floor(j/5)*16,5,5,'#ffed94')
- }
- oval(222,54,6,37,'#563768')
- }else if(i===0||i===2||i===6&&year<3){
- const len=a+b
- for(let j=0;j<len;j++){
- const x=133+j%8*24,y=24+Math.floor(j/8)*29
- if(i===0)oval(x,y,10,10,j<a?'#ffd147':'#e5ecf2',j<a?'#a76018':'#657890',2)
- if(i===2){const col=j<b?'#d6313b':'#1872be';oval(x,y,8,6,col);path('M'+(x-5)+' '+y+'l-6 -5v10Z',col);oval(x+4,y-1,1.5,1.5,'white')}
- if(i===6)emoji11(x,y,21,'🍎')
- }
- }else at(224,91,i===5?1.8:1.95,()=>piece112(i))
- })
- el('div',card,r.text).className='page91'
- const row=el('div',card);row.className='choices91'
- const status=el('div',card);status.setAttribute('role','status')
- let done=false
- for(let j=0;j<3;j++){
- const v=r.v+((i+n+year+j)%3-1)*(i===1?(year<3?60:5):1)
- button(r.fmt(v),()=>{
- if(!card.isConnected||done)return
- if(v!==r.v){status.textContent='💡 '+r.hint;return}
- done=true;row.replaceChildren()
- status.textContent='✓ '+r.fmt(v)+T(' · Well done!',' · 做得好！')
- button(T('Try another','再試一題'),()=>open(i,n+1),row).className='go'
- },row)
- }
- button('← '+T('Riverside','返回河畔'),goBack,card).className='back114'
+ return hands116(card,i,n,r,()=>open(i,n+1),goBack)
  }
  for(const i of ids){
  const b=button(story110(i)[0]+' '+nameOf(i)+' · '+work112(i),()=>open(i),choices)
