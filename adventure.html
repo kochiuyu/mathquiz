@@ -396,6 +396,10 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world.rain11 .cells30 button:focus-visible{outline:3px solid #122857;outline-offset:-4px}
 #world .note30{font-size:15px;font-weight:700;margin:6px 0}
 #world .palette30{margin-bottom:9px}
+#world.rain11 .palette30 button{position:relative;min-width:0;display:grid;place-items:center;border-radius:12px;overflow:hidden}
+#world.rain11 button canvas.sample102{display:inline-block;width:34px;height:auto;aspect-ratio:1;max-width:100%;border-radius:8px;vertical-align:middle;margin:0;pointer-events:none}
+#world.rain11 button[data-prize] canvas.sample102{width:28px;height:28px;margin-right:6px}
+#world.rain11 .palette30 button[aria-pressed=true]::after{content:'✓';position:absolute;right:0;bottom:0;border-radius:50%;width:16px;height:16px;background:#124c52;color:white;font:bold 13px/16px Arial;text-align:center}
 #world.rain11 button[data-plot]{min-height:52px;font-size:16px;padding:7px 4px}
 #world.rain11 button[data-ride] small{font-weight:500}
 #world .route32{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;margin:8px 0}
@@ -9586,6 +9590,21 @@ function shore30(box,b,visit,pos){
  })
 }
 
+function preview102(btn,v,sky){
+ btn.querySelector('canvas')?.remove()
+ const night=sky===2
+ const c=art(btn,56,56,()=>{
+ const colors=sea30(v)?[['#217ad1','#14c2c9','#0886b6'],['#8159ad','#f79e89','#2476ad'],['#102750','#165a86','#172963']][sky]:v===2?['#fff3be','#ffcf7e']:night?['#70b893','#378766']:['#c1eb71','#7bcc62','#9cd964']
+ rect(0,0,56,56,0,grad(0,56,...colors))
+ if(sea30(v)){
+ for(let i=0;i<7;i++)oval(8+i*17%42,6+i*13%46,7,1.4,'#dcffff99')
+ line(12,9,12,17,'white',2);line(8,13,16,13,'white',2)
+ }
+ if(v)at(28,28,1,()=>detail101(v,night,0))
+ if(sky)rect(0,0,56,56,0,night?'#19155c38':'#f65b4420')
+ })
+ c.className='sample102';btn.prepend(c)
+}
 function isle30(tool=3,visit=false,pos=15){
  const b=coast30(),names=labels30()
  head11('🏝️ '+title30()+' · '+grade())
@@ -9605,7 +9624,7 @@ function isle30(tool=3,visit=false,pos=15){
  const artbox=el('div',map),cells=el('div',map);cells.className='cells30'
  const note=el('div');note.className='note30';note.setAttribute('role','status')
  const palette=el('div');palette.className='palette30'
- const tools=[],tiles=[]
+ let reward,shownSky=-1;const tools=[],tiles=[]
  function persist(){save();if(!saved)note.textContent=T('Could not save. Keep this page open.','未能儲存，請保持此頁開啟。')}
  function place(j){
  if(visit){pos=j;refresh();return}
@@ -9617,21 +9636,26 @@ function isle30(tool=3,visit=false,pos=15){
  if(!visit){
  icons30.forEach((icon,j)=>{
  if(!available51(b,j))return
- let btn=button(icon,()=>{tool=j;refresh()},palette)
+ let btn=button("",()=>{tool=j;refresh()},palette)
  btn.ariaLabel=btn.title=names[j];btn.dataset.brush=j;tools[j]=btn
  })
  if(b.earned<6){
  let k=b.earned,n=k+6
- let earn=button('🔓 '+T('Solve to unlock ','解題解鎖 ')+icons30[n]+' '+names[n]+' ›',()=>prize30(k));earn.className='go';earn.dataset.prize=k
+ let earn=button('🔓 '+T('Solve to unlock ','解題解鎖 ')+names[n]+' ›',()=>prize30(k));earn.className='go';earn.dataset.prize=k;reward=earn
  }else el('strong',panel,T('🏅 All six treasures unlocked!','🏅 六件寶物全部解鎖了！'))
  }
  button('🧭 '+T('Village guide','村莊指南'),()=>guide23(2))
  function refresh(){
  shore30(artbox,b,visit,pos)
+ if(!visit&&shownSky!==b.sky){
+ shownSky=b.sky
+ tools.forEach((btn,i)=>preview102(btn,i,b.sky))
+ if(reward)preview102(reward,b.earned+6,b.sky)
+ }
  undo.disabled=!b.undo.length
  tools.forEach((a,i)=>a.setAttribute('aria-pressed',String(i===tool)))
  tiles.forEach((a,j)=>{a.ariaLabel=String.fromCharCode(65+j%6)+(1+Math.floor(j/6))+' '+names[b.cells[j]]+(visit&&j===pos?' 🐾':'')})
- note.textContent=visit?T('Tap anywhere to move your buddy.','點選任何一格，讓伙伴去遊覽。'):icons30[tool]+' '+names[tool]+T(' · Tap a square to replace it.',' · 點選一格來更換。')
+ note.textContent=visit?T('Tap anywhere to move your buddy.','點選任何一格，讓伙伴去遊覽。'):names[tool]+T(' · Tap a square.',' · 點選一格來更換。')
  }
  refresh()
 }
