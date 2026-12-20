@@ -396,6 +396,12 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world.rain11 .cells30 button:focus-visible{outline:3px solid #122857;outline-offset:-4px}
 #world .note30{font-size:15px;font-weight:700;margin:6px 0}
 #world .palette30{margin-bottom:9px}
+#world .budget107{text-align:center}
+#world .budget107 .hint104{margin:5px auto}
+#world.rain11 .budget107 button.project107{display:flex;width:100%;align-items:center;gap:5px;padding:3px 6px;margin:5px auto;font-size:15px}
+#world .budget107 button.project107 canvas{width:48px;height:auto;flex:none;margin:0}
+#world .budget107 .project107 strong{margin-left:auto;white-space:nowrap}
+#world .budget107 [hidden]{display:none!important}
 #world .trade106{text-align:center;line-height:1.4}
 #world .trade106 canvas{width:100%;height:auto;display:block;max-height:none;margin:4px auto 10px}
 #world .trade106 strong{display:block;margin-bottom:10px}
@@ -6451,6 +6457,7 @@ function show14(tab=0,msg='',pick=-1){
  if(tab===0)scene14(f)
  if(tab===0)invite93(()=>show14(0),panel,0)
  if(tab===0)orderLink95(()=>show14(0))
+ if(tab===2)wallet107(()=>show14(2))
  if(tab===0||tab===2)link92(()=>show14(tab))
  if(tab!==3)el('div',panel,s.slice(0,7).map((n,i)=>icons14[i]+n).join('  ')).className='stock14'
  const act=(label,q,fn,ok=true,parent=panel)=>{
@@ -6486,7 +6493,7 @@ function show14(tab=0,msg='',pick=-1){
  act(T('Sell ','賣 ')+n,q,()=>{s[i]-=n;f.coins+=total;f.sold+=total;return icons14[i]+' × '+n+'   +'+total+' 🪙'},true,row)}
  }
  if(!any)button(T('Grow something to sell →','先種植農作物 →'),()=>show14(0))
- el('small',panel,T('Sales','收入')+' '+f.sold+' · '+T('Spent','支出')+' '+f.spent)
+ el('small',panel,T('Sales','收入')+' '+f.sold+' · '+T('Jobs','任務')+' '+(f.jobs107||0)+' · '+T('Spent','支出')+' '+f.spent)
  el('p',panel,T('Garden shop · tap 🎯 to save for an item.','花園商店 · 按 🎯 設定儲蓄目標。'))
  for(let i of [9,10,11]){
  let p=price14(i),row=el('div');row.className='bed14'
@@ -9629,6 +9636,103 @@ function preview102(btn,v,sky){
  })
  c.className='sample102';btn.prepend(c)
 }
+const costs107=[4,6,10]
+function names107(){return T(['Picnic shade','Garden windmill','Harbour lighthouse'],['野餐帳篷','花園風車','海港燈塔'])}
+function pay107(n){
+ const f=farm14()
+ f.coins+=n;f.jobs107=(f.jobs107||0)+n
+}
+function build107(i){
+ const ink='#643c38'
+ if(i===0){
+ for(const x of [-34,34])line(x,-42,x,-1,ink,4)
+ path('M-40 -42L0 -62L40 -42Z','#ed5b44',ink,2)
+ path('M-19 -42L0 -62L19 -42Z','#ffecbc')
+ for(let j=0;j<7;j++)rect(-40+j*11.5,-43,12,9,[0,0,6,6],j%2?'#fff4ce':'#de4632',ink,1)
+ }else if(i===1){
+ path('M-13 0L-9 -36H9L13 0Z','#ffebbd',ink,2)
+ path('M-16 -35L0 -50L16 -35Z','#db5a44',ink,2)
+ at(0,-32,1,()=>{g.rotate(.57);for(let k=0;k<4;k++){g.rotate(Math.PI/2);rect(-3,-27,8,25,2,'#fbf9db',ink,2)}})
+ oval(0,-32,5,5,'#e88537',ink,2)
+ }else{
+ oval(0,-45,25,23,'#ffef9177')
+ path('M-12 0L-7 -37H7L12 0Z','#fff3d8',ink,2)
+ path('M-9 -28H9L10 -17H-10Z','#df463a')
+ rect(-10,-51,20,15,2,'#ffda55',ink,2)
+ path('M-14 -51L0 -63L14 -51Z','#e34939',ink,2)
+ rect(-18,-3,36,6,3,'#695c66')
+ }
+}
+function wallet107(back,parent=panel){
+ const f=farm14()
+ button('🪙 '+f.coins+' · '+T('Village budget','村莊預算')+' ›',()=>budget107(back),parent).className='quick13 wallet107'
+}
+function budget107(back,i=-1,notice=''){
+ const f=farm14(),owned=f.projects107??=[],balance=f.coins,names=names107(),p=costs107[i]
+ const title=T('Budget','預算')
+ head11('🪙 '+title+' · '+balance)
+ const box=el('div');box.className='budget107'
+ const valid=()=>box.isConnected&&farm14()===f&&balance===f.coins
+ const say=t=>{const a=el('div',box,t);a.className='hint104';a.setAttribute('role','status');return a}
+ if(notice)say(notice)
+ if(!saved)say(T('Changes could not be saved.','未能儲存更改。'))
+ const goal=f.goal>=9?price14(f.goal):0
+ if(i<0){
+ scene105(box,-1,true)
+ say(T('Island projects · Farm coins','小島建設 · 農場金幣'))
+ say(T('Delivery +4 · Picnic +2','送貨 +4 · 野餐 +2'))
+ names.forEach((name,j)=>{
+ const price=costs107[j],have=owned.includes(j)
+ const a=button('',()=>{if(valid()&&!have)budget107(back,j)},box)
+ a.className='project107';a.disabled=have
+ art(a,90,70,()=>at(45,66,1,()=>build107(j)))
+ el('span',a,name)
+ el('strong',a,have?'✓':price+' 🪙')
+ })
+ if(costs107[f.target107]&&!owned.includes(f.target107))say('🎯 '+names[f.target107]+' · '+(balance>=costs107[f.target107]?T('Ready!','可以買了！'):T('Need ','還差 ')+(costs107[f.target107]-balance)+' 🪙'))
+ if(goal)say(name14(f.goal)+' · '+goal+' 🪙')
+ button(T('Earn coins · Bakery request','賺金幣 · 麵包店委託'),()=>trade106(()=>budget107(back)),box).className='earn107'
+ button('← '+T('Back','返回'),back,box).className='exit107'
+ return
+ }
+ scene105(box,-1,true,i)
+ const left=balance-p
+ el('strong',box,names[i]+' · '+p+' 🪙')
+ const cancel=()=>budget107(back)
+ if(left<0&&f.target107!==i)button(T('Save for this','設為儲蓄目標'),()=>{if(valid()){f.target107=i;save();cancel()}},box).className='target107'
+ if(left<0){
+ say(T('Save '+(-left)+' more coins.','再儲 '+(-left)+' 枚金幣。'))
+ button(T('Earn coins','賺金幣'),()=>trade106(cancel),box).className='earn107'
+ }else{
+ el('div',box,T('You have '+balance+' coins. How many will be left?', '你有 '+balance+' 枚金幣。買了後還剩多少？')).className='note30'
+ const answers=el('div',box);answers.className='strip30'
+ const feedback=say('')
+ const confirm=button(T('Spend '+p+' farm coins','花 '+p+' 枚農場金幣'),()=>{
+ if(!valid()||!ready||owned.includes(i)||f.coins<p)return
+ try{if(localStorage.getItem(key)!==lastSaved11){feedback.textContent=T('Progress changed. Reload first.','進度已更改，請重新載入。');return}}catch{feedback.textContent=T('Cannot save this purchase.','無法儲存購買記錄。');return}
+ const before=lastSaved11;f.coins-=p;f.spent+=p;owned.push(i);save()
+ if(!saved){lastSaved11=before;owned.pop();f.coins+=p;f.spent-=p;feedback.textContent=T('Could not save. No coins spent.','未能儲存，沒有扣除金幣。');return}
+ budget107(back,-1,'✓ '+names[i]+' · '+balance+' − '+p+' = '+left)
+ },box)
+ let ready=false
+ confirm.className='go spend107';confirm.hidden=true
+ const start=Math.max(0,left-Math.floor(Math.random()*3))
+ for(let j=0;j<3;j++){
+ const n=start+(j+1)%3
+ const choice=button(String(n),()=>{
+ if(!valid()||ready)return
+ if(n!==left){choice.disabled=true;feedback.textContent=balance+' − '+p+' = ?';return}
+ ready=true;answers.remove()
+ feedback.textContent='✓ '+balance+' − '+p+' = '+left+(costs107[f.target107]&&f.target107!==i&&!owned.includes(f.target107)&&left<costs107[f.target107]?' · 🎯 '+names[f.target107]+T(' needs ',' 還差 ')+(costs107[f.target107]-left)+' 🪙':'')+(goal?' · '+name14(f.goal)+(left<goal?T(' needs '+(goal-left)+' more coins.',' 還差 '+(goal-left)+' 枚金幣。'):T(' still affordable.',' 仍可購買。')):'')
+ confirm.hidden=false
+ },answers)
+ }
+ }
+ button(T('Keep my coins','保留金幣'),cancel,box).className='cancel107'
+}
+
+
+
 function route106(){
  return coast30().trade106??={step:0,round:0,sent:0,visits:0}
 }
@@ -9705,9 +9809,10 @@ function trade106(back){
  if(!valid())return
  play103(tile,resume,n,{r,step,n,fruit,bread,back:resume})
  }
- const next=[()=>mission(fruit),()=>commit(()=>{r.step=2;r.sent+=r.qty}),()=>commit(()=>{r.step=3;r.guest=guest}),()=>mission(4),()=>commit(()=>{r.round++;r.step=0})]
- button(T(['Pick fruit','Deliver to bakery','Welcome '+who,'Share buns','Next request'],['採水果','送到麵包店','歡迎'+who,'分麵包','下一個委託'])[step],next[step],box).className='go next106'
+ const next=[()=>mission(fruit),()=>commit(()=>{r.step=2;r.sent+=r.qty;pay107(4)}),()=>commit(()=>{r.step=3;r.guest=guest}),()=>mission(4),()=>commit(()=>{r.round++;r.step=0})]
+ button(T(['Pick fruit','Deliver to bakery +4 🪙','Welcome '+who,'Share buns +2 🪙','Next request'],['採水果','送到麵包店 +4 🪙','歡迎'+who,'分麵包 +2 🪙','下一個委託'])[step],next[step],box).className='go next106'
  const stats=el('div',box,T('Fruit delivered ','已送水果 ')+r.sent+' · '+T('Picnics ','野餐 ')+r.visits);stats.className='hint104'
+ wallet107(resume,box)
  if(!saved)el('div',box,T('Could not save. Keep this page open.','未能儲存，請保持此頁開啟。'))
  button('← '+T('Back','返回'),back,box).className='return106'
 }
@@ -9719,9 +9824,10 @@ function jobs105(){
  return T(['Welcome fish','Grow flowers','Line the shore with shells','Share coconuts','Serve cookies','Help bees pollinate','Equip a crew','Fund a garden','Raise fair flags','Share cherries','Welcome whales','Give a ride','Light the fair','Grow a pond garden','Open the slide','Restore the reef','Start the show','Light the fair'],
  ['迎接小魚','種花','用貝殼布置海岸','分享椰子','送曲奇','幫蜜蜂授粉','準備救生衣','資助花園','掛上彩旗','分享櫻桃','迎接鯨魚','接載乘客','點亮燈籠','種植睡蓮','開放滑梯','修復珊瑚礁','開始表演','點亮遊樂場'])
 }
-function scene105(parent,focus=-1){
+function scene105(parent,focus=-1,budget=false,preview=-1){
  const b=coast30(),levels=b.life105||[0,0,0,0]
- if(!levels.some(Boolean))return
+ const projects=book11().farm14?.projects107||[]
+ if(!budget&&!levels.some(Boolean)&&!projects.length)return
  const box=el('div',parent);box.className='life105'
  const labels=T(['Picnic','Garden','Harbour','Fair'],['野餐','花園','海港','遊樂場'])
  const pic=art(box,336,94,()=>{
@@ -9733,7 +9839,8 @@ function scene105(parent,focus=-1){
  oval(209,95,51,56,'#ffdb93');oval(209,99,46,55,'#23b5cc')
  for(let i=0;i<4;i++){
  const x=42+i*84,n=Math.min(3,levels[i])
- if(i===focus)rect(x-40,2,80,90,11,'#fff6a645','#fff8bc',3)
+ if(projects.includes(i)||preview===i)at([42,147,239][i],[66,48,52][i],[.96,.74,.76][i],()=>build107(i))
+ if(i===focus||preview===i)rect(x-40,2,80,90,11,'#fff6a645','#fff8bc',3)
  if(i===0){
  rect(6,60,73,24,8,'#e87a64')
  for(let j=0;j<6;j++)line(12+j*12,61,12+j*12,82,'#fff9ea88',4)
@@ -9762,6 +9869,7 @@ function scene105(parent,focus=-1){
  }
  }
  })
+ if(budget)return
  const row=el('div',box);row.className='row105'
  labels.forEach((word,i)=>{
  const cell=el('span',row,word+'\n'+Math.min(levels[i],3)+'/3')
@@ -9914,7 +10022,7 @@ function play103(v,back,round=0,order=null){
  if(order){
  const r=order.r
  if(order.step===0){r.qty=total;r.fruit=order.fruit;r.step=1}
- else{r.buns=total;r.visits++;r.step=4}
+ else{r.buns=total;r.visits++;r.step=4;pay107(2)}
  }
  const life=island.life105??=[0,0,0,0]
  life[project]++
