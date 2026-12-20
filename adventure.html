@@ -633,6 +633,16 @@ dialog:has(.locals49) h2{font-size:clamp(16px,4.5vw,20px);margin:6px 34px 15px 5
 #world .choices91 button{flex:1;min-width:0;background:#146456;color:white;font-size:18px;padding:6px;min-height:46px}
 #world .quest91 [role=status]{font:bold 16px/1.3 system-ui;color:#15534b}
 
+#world .bread92{max-width:440px;margin:auto;text-align:center}
+#world .bread92 canvas{display:block;width:100%;max-width:none;height:auto;border-radius:14px;margin:4px auto}
+#world .route92{display:grid;grid-template-columns:repeat(4,1fr);align-items:stretch;font:bold 13px/1.2 system-ui;color:#3f4c3c}
+#world .route92 span{display:grid;place-items:center;border-radius:9px;padding:4px 0}
+#world .route92 [aria-current]{background:#156259;color:white}
+#world .bag92{font:bold 17px system-ui;white-space:pre-wrap;color:#603d20;background:#ffeab1;border-radius:8px;padding:4px}
+#world .bread92 [role=status]{font-weight:bold;color:#13534a}
+#world .sky63 canvas.strip92{position:absolute;inset:auto 1% 0 auto;width:62%!important;height:auto!important;max-height:none!important;margin:0;pointer-events:none;z-index:3}
+
+
 #world .stage56 canvas:focus-visible{outline:3px solid #146057;outline-offset:-4px}
 .pals57{display:grid;gap:10px;text-align:center;color:#174f44;max-width:380px;margin:auto}.pals57 canvas{width:100%;height:auto;border-radius:16px}.pals57 select{padding:9px;min-width:0;width:100%;border:2px solid #85bea9;border-radius:14px;color:#154c42;background:#f6fff9;font:bold 16px system-ui}.pals57>div{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pals57 button{margin:0;min-height:44px;line-height:1.15;font-size:15px}.pals57>.go{font-size:17px}
 .fair58{display:grid;gap:8px;text-align:center;color:#154b44;margin:auto;max-width:380px;grid-template-columns:minmax(0,1fr)}.fair58 canvas{width:100%;border-radius:14px}.fair58 button,.fair58 select{min-width:0;min-height:44px;line-height:1.15;margin:0;font:bold 16px system-ui;padding:6px;border-radius:13px}.fair58 select{width:100%;color:#214d46;background:#fff9e9;border:2px solid #d2aa64}.fair58 .hours58,.foot58{display:grid;gap:4px;grid-template-columns:repeat(4,minmax(0,1fr))}.fair58 .hours58 button{padding:1px;font-size:clamp(11px,3.35vw,14px)}.fair58 .hours58 button[aria-pressed=true]{color:white;background:#155e60}.fair58 .foot58{grid-template-columns:1fr 1fr}.flags58{display:flex;align-items:center;justify-content:space-around;flex-wrap:wrap;font-size:14px;font-weight:700}.flags58 span+span{color:#b65a04;font-size:19px;letter-spacing:1px}.fair58 small{font-size:13px;line-height:1.3}@media(max-height:680px){.fair58{gap:5px}.fair58 canvas{max-width:246px;justify-self:center}}
@@ -883,6 +893,8 @@ function stream56(){
 }
 function sites56(){return [[1928,425],[886,310],[1442,323],[460,487]]}
 function signs56(){
+ const additions=state.rainbow?.[year]?.bread92?.built
+ if(additions)for(let j=0;j<additions.length;j++)at(1080+j*74,806,1,()=>fixture92(additions[j]))
  oval(1103,504,24,20,'#fff5c9','#704129',2);emoji11(1103,513,26,'🐟')
  sites56().forEach(([x,y],i)=>{
  if(x<X-170||x>X+width/scale+170||y<Y-50||y>Y+height/scale+290)return
@@ -5422,6 +5434,122 @@ function wallet14(f){
  button(goal<0?T('Pick a goal','選目標'):icons14[goal]+' '+(f.coins>=price14(goal)?T('Ready!','可以買了！'):T('Need ','還差 ')+(price14(goal)-f.coins)+' 🪙'),()=>show14(2),row)
  if(!saved)el('small',panel,T('This browser could not save.','瀏覽器未能儲存。'))
 }
+function fixture92(kind){
+ const ink='#613625'
+ oval(1,0,24,5,'#3b2b3350')
+ if(kind===1){
+ rect(-4,-42,8,43,3,'#885137',ink,2)
+ rect(-10,-6,20,7,3,'#ba7b45',ink,2)
+ oval(0,-39,27,25,'#ffde6855')
+ rect(-12,-50,24,26,6,grad(-50,26,'#fffde0','#ffbd32'),ink,3)
+ path('M-17 -49L0 -62L17 -49Z','#bf4350',ink,3)
+ line(0,-47,0,-27,ink,2)
+ }else{
+ for(let j=-1;j<=1;j++)at(j*14,-24-Math.abs(j)*-7,1,()=>{
+ line(0,0,0,16,'#18654d',4)
+ for(let k=0;k<5;k++)oval(6*Math.cos(k*TAU/5),6*Math.sin(k*TAU/5),5,5,j?'#fb6476':'#fff9d2','#ad4936',1)
+ oval(0,0,4,4,'#ffcb22',ink,1)
+ })
+ rect(-22,-13,44,15,4,grad(-13,15,'#ffbd6c','#a54c30'),ink,2)
+ rect(-25,-15,50,6,2,'#ffda8d',ink,2)
+ }
+}
+function link92(back,parent=panel){
+ const step=book11().bread92?.step||0
+ const b=button('🌾 '+(step===4?T('Bread orders','麵包訂單'):step?T('Continue bread run','繼續麵包任務'):T('Bread for the village','村莊麵包任務')),()=>bread92(back),parent)
+ b.className='quick13 breadLink92'
+}
+function bread92(back){
+ const s=book11().bread92??={round:0,step:0,built:[],wheat:0,bread:0,coins:0}
+ const step=s.step,n=s.round,y=year
+ const stops=T(['Farm','Bakery','Market','Village square','Village square'],['農場','麵包店','市集','村莊廣場','村莊廣場'])
+ const bags=[0,2,3,4,5,6,8][y]+n%3
+ const per=y===1?2:y+1,rate=y===1?1:Math.min(5,y)
+ const harvest=bags*per
+ const answer=[harvest,s.wheat/per,s.bread*rate][step]
+ const slot=n%6
+ const again=()=>{save();bread92(back)}
+ head11('🌾 '+stops[step]+' · '+grade())
+ const box=el('div');box.className='bread92'
+ const route=el('div',box);route.className='route92'
+ ;['🌾','🥖','🪙','🏡'].forEach((icon,j)=>{
+ const a=el('span',route,(j<step?'✓ ':icon+' ')+stops[j])
+ if(j===step)a.setAttribute('aria-current','step')
+ })
+ const pic=art(box,360,145,()=>{
+ rect(0,0,360,145,0,grad(0,145,'#7fd5f9','#fff6cb','#7dbb59'))
+ oval(70,125,174,66,'#85c774');oval(310,134,165,77,'#60ae75')
+ oval(170,145,216,34,'#ffda92')
+ if(step===0){
+ at(273,117,.57,()=>house(false))
+ for(let j=0;j<bags;j++)at(73+(j%5)*32,77+Math.floor(j/5)*54,1,()=>{
+ oval(0,3,16,4,'#57361850')
+ for(let d=0;d<per;d++){
+ const row=d>=4?1:0,cols=row?per-4:Math.min(per,4)
+ const dx=(d%4-(cols-1)/2)*8,dy=row?-24:-40
+ line(0,-4,dx,dy,'#98621d',2)
+ oval(dx,dy,3.8,8,'#ffcf48','#9d571f',1,dx*.018)
+ }rect(-11,-17,22,8,3,'#b44632','#6c3625',2)
+ })
+ }else if(step===1){
+ at(0,-6,.86,()=>interior56(0,4))
+ rect(57,94,288,47,8,'#9e593a','#552d25',3)
+ for(let j=0;j<bags;j++)at(88+j%5*56,106+Math.floor(j/5)*22,.44,loaf88)
+ }else if(step===2){
+ at(205,128,1,stall)
+ rect(126,64,158,43,6,'#ffe0a2','#6a3a2a',3)
+ at(168,85,.68,loaf88)
+ g.font='bold 23px system-ui';g.fillStyle='#643022';g.textAlign='center';g.fillText('× '+s.bread,244,93)
+ }else{
+ at(177,94,.45,()=>front56(0))
+ for(let j=0;j<6;j++)at(84+j*47,135,.84,()=>{
+ if(s.built[j])fixture92(s.built[j]);else oval(0,0,16,5,'#ba7a43')
+ if(step===3&&j===slot)star(0,-57,10,'#ffdb31')
+ })
+ }
+ at(33,139,.63,()=>bear(0,0,0,1,true,buddy))
+ })
+ const bag=el('div',box,'🌾 '+s.wheat+'   ›   🥖 '+s.bread+'   ›   🪙 '+s.coins)
+ bag.className='bag92';bag.ariaLabel=T('Quest supplies: wheat, loaves, coins','任務物資：小麥、麵包、金幣')
+ const prompt=el('div',box);prompt.className='page91'
+ const choices=el('div',box);choices.className='choices91'
+ const msg=el('div',box);msg.setAttribute('role','status')
+ const pick=(label,fn)=>button(label,()=>{if(box.isConnected&&step===s.step)fn()},choices)
+ if(step<3){
+ prompt.textContent=[
+ T('Pick '+bags+' bundles of '+per+' wheat stalks. How many stalks in all?','收割 '+bags+' 捆小麥，每捆 '+per+' 枝。共有多少枝？'),
+ T('Use '+per+' stalks per loaf. How many loaves can you bake with '+s.wheat+' stalks?',per+' 枝小麥做一個麵包。'+s.wheat+' 枝可做多少個麵包？'),
+ T('Sell '+s.bread+' loaves for '+rate+(rate===1?' coin':' coins')+' each. How much will you earn?','售出 '+s.bread+' 個麵包，每個 '+rate+' 枚金幣。共賺多少枚金幣？')
+ ][step]
+ const clue=[Array(bags).fill(per).join(' + '),y<3?Array(bags).fill(per).join(' + ')+' = '+s.wheat+' · '+T('Count the groups','數一數有幾組'):s.wheat+' ÷ '+per,Array(s.bread).fill(rate).join(' + ')][step]
+ if(s.retry)msg.textContent=clue+' = ?'
+ const opts=[answer,answer+1,answer-1]
+ for(let j=0;j<3;j++){
+ const val=opts[(j+y+n+step)%3]
+ pick(String(val),()=>{
+ if(val!==answer){s.retry=true;save();msg.textContent=cheer(0,pic)+' '+clue+' = ?';return}
+ if(step===0)s.wheat=val
+ if(step===1){s.wheat-=val*per;s.bread=val}
+ if(step===2){s.bread=0;s.coins=val}
+ const retry=s.retry;s.retry=false;s.step++;again()
+ const next=panel.querySelector('.bread92')
+ next.querySelector('[role=status]').textContent=cheer(retry?2:1,next.querySelector('canvas'))
+ })
+ }
+ }else if(step===3){
+ prompt.textContent=T('Spend all '+s.coins+' bread coins to '+(n>=6?'renew':'decorate')+' the marked spot. Choose one.','用賣麵包賺來的全部 '+s.coins+' 枚金幣，在星星位置'+(n>=6?'翻新':'添置')+'一項設施。')
+ ;[T('🏮 Lamp','🏮 街燈'),T('🌷 Flowers','🌷 花箱')].forEach((label,j)=>pick(label,()=>{
+ s.built[slot]=j+1;s.spent=s.coins;s.coins=0;s.step=4;again()
+ }))
+ }else{
+ prompt.textContent=T('Your bread paid for '+(s.built[slot]===1?'a lamp':'flowers')+'! '+s.spent+' coins spent.','麵包收入換來了'+(s.built[slot]===1?'街燈':'花箱')+'！用了 '+s.spent+' 枚金幣。')
+ pick(T('My village','我的村莊'),start63)
+ pick(T('New order','新訂單'),()=>{s.round++;s.step=0;again()})
+ }
+ button('← '+T('Back','返回'),back,box)
+}
+
+
 function show14(tab=0,msg='',pick=-1){
  const f=farm14(),s=f.stock
  title14('🌱 '+T('Farm & market','農場與市集'))
@@ -5430,6 +5558,7 @@ function show14(tab=0,msg='',pick=-1){
  T(['Farm','Make','Shop','Garden'],['農場','製作','商店','花園']).forEach((t,i)=>button(t,()=>show14(i),nav,0,i===tab))
  if(msg){let a=el('p',panel,msg);a.className='note14';a.setAttribute('role','status')}
  if(tab===0)scene14(f)
+ if(tab===0||tab===2)link92(()=>show14(tab))
  if(tab!==3)el('div',panel,s.slice(0,7).map((n,i)=>icons14[i]+n).join('  ')).className='stock14'
  const act=(label,q,fn,ok=true,parent=panel)=>{
  let b=button(label,()=>ask14(label,q,tab,fn),parent);b.disabled=!ok;return b}
@@ -6317,11 +6446,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-91a'))throw Error()
+ if(!await caches.has('mq-world-92a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-91a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-92a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -9154,6 +9283,7 @@ function inside56(i,h=host56(i)){
  button('📚 '+T('All stories','所有故事'),home13,more)
  button('🔎 '+T('Spot my mistake','找出錯處'),()=>teach46(),more)
  }
+ if(i===0)link92(()=>inside56(0,h))
  if(i===3)button('💛 '+T('Buddy time','伙伴時光'),()=>activity15(h),shell)
  const nav=el('div',shell);nav.className='nav56'
  button('← '+title56(),doors56,nav)
@@ -9173,6 +9303,7 @@ function inside56(i,h=host56(i)){
 function living33(){
  head11('🗺️ '+T('Village map','村莊地圖')+' · '+grade())
  button('🚪 '+title56(),()=>doors56()).className='go'
+ link92(living33)
  button('🏡 '+title62(),()=>district62()).className='quick13'
  button('🎪 '+title58(),()=>fair58()).className='quick13'
  button('💌 '+title60()+badge60(),()=>inbox60()).className='quick13'
@@ -11827,6 +11958,7 @@ function buddy63(){
 function places63(){
  if(young64())return page64(false)
  head11('🌱 '+T('My places','我的地點'))
+ link92(places63)
  const n=points63(),box=grid()
  for(const [k,icon,label,go,id] of gates63())if(k<=n)cue87(button(icon+' '+label,()=>go(),box),id)
  button(T('Back','返回'),start63)
@@ -11943,6 +12075,7 @@ function focus66(box,main,row,foot,day,pending,i,fresh){
  const sub=el('div');sub.className='seed63 young64'
  if(extra)sub.append(extra)
  sub.append(row)
+ link92(start63,sub)
  if(world)sub.append(world)
  if(later){later.textContent='← '+T('My village','我的村莊');sub.append(later)}
  else button('← '+T('My village','我的村莊'),start63,sub)
@@ -12023,6 +12156,8 @@ function start63(){
  const scene=el('div',box);scene.className='sky63'
  const reveal=reveal65(scene,fresh?open.slice(0,open.indexOf(fresh)+1):open,fresh,a)
  if(n)trim70(scene,n)
+ const built92=book11().bread92?.built
+ if(built92?.length){const strip=art(scene,270,50,()=>built92.forEach((k,j)=>at(25+j*44,46,.74,()=>fixture92(k))));strip.className='strip92'}
  art(scene,100,108,()=>at(50,101,.95,()=>bear(0,0,0,1,true,buddy)))
  const badge=el('strong',scene);badge.className='count74'
  el('span',badge,nameOf(buddy));el('span',badge,village74(n))
@@ -12031,7 +12166,7 @@ function start63(){
  main.className='go';main.id='continue44'
  el('small',main,(young64()?T('One puzzle · ','一題 · '):'')+games11()[i]+' · '+day.ids.map(j=>day.done.includes(j)?'✓':'○').join(''))
  const row=el('div',box);row.className='links63'
- for(const [icon,t,fn] of [['🛏️',T('My room','我的房間'),()=>room()],['🐾',T('Buddy','伙伴'),buddy63],['🏫',T('Lessons','課堂'),board],...(open.length?[['🗺️',T('Places','地點'),places63]]:[])]){
+ for(const [icon,t,fn] of [['🛏️',T('My room','我的房間'),()=>room()],['🐾',T('Buddy','伙伴'),buddy63],['🏫',T('Lessons','課堂'),board],...(open.length||!young64()?[['🗺️',T('Places','地點'),places63]]:[])]){
  const b=button(icon,fn,row);el('small',b,t)}
  if(fresh){
  const b=button('🎉 '+T('You found ','你發現了')+fresh[1]+' '+fresh[2]+' ›',()=>{delete a.invite83;save();fresh[3]()},box);b.className='new63'
