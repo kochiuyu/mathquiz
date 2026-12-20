@@ -396,6 +396,14 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world.rain11 .cells30 button:focus-visible{outline:3px solid #122857;outline-offset:-4px}
 #world .note30{font-size:15px;font-weight:700;margin:6px 0}
 #world .palette30{margin-bottom:9px}
+#world .stage104{position:relative;margin:3px auto}
+#world .play103 .stage104 canvas{margin:0}
+#world.rain11 .stage104 button{position:absolute;display:block;min-height:0;min-width:0;border:0;margin:0;padding:0;background:transparent;box-shadow:none;touch-action:manipulation;transform:none}
+#world.rain11 .stage104 button:focus-visible{outline:3px solid #064982;outline-offset:-3px}
+#world .tools104{display:flex;align-items:center;gap:4px;font-size:15px}
+#world .tools104 strong{flex:1;color:#165552}
+#world.rain11 .tools104 button{width:auto;min-height:44px;padding:4px 10px;font-size:15px;margin:0}
+#world .hint104{font-size:15px;text-align:center;line-height:1.25;color:#17454c}
 #world .play103 canvas{width:100%;height:auto;display:block;max-height:none;margin:4px auto}
 #world .play103 [hidden]{display:none!important}
 #world .play103 .note30:empty{display:none}
@@ -9623,8 +9631,35 @@ function play103(v,back,round=0){
  const total=groups*size,share=year>=5&&round%2===1
  head11(labels30()[v]+' · '+grade())
  const box=el('div');box.className='play103'
- const c=art(box,336,204,()=>{})
+ const tip=el('div',box,wheel?T('Tap to board. Tap a full cabin to empty it.','點車廂讓乘客上車，坐滿再點可清空。'):share?T('Tap empty spaces to share equally.','點空格，平均分配物件。'):T('Tap to count. Tap again to put back.','點一下數一數，再點放回。'))
+ tip.className='hint104'
+ const stage=el('div',box);stage.className='stage104'
+ const c=art(stage,336,204,()=>{})
+ const marks=Array(wheel?groups:total).fill(0),hits=[]
+ let angle104=0,busy=false
+ const controls=el('div',box);controls.className='tools104'
+ const tally=el('strong',controls);tally.setAttribute('role','status')
+ const reset=button(T('Reset','重設'),()=>{marks.fill(0);sync104()},controls)
+ const count=()=>marks.reduce((a,b)=>a+b,0)
+ function sync104(){
+ const n=count()
+ tally.textContent=(wheel?T('Aboard ','已上車 '):share?T('Left ','剩餘 '):icon+' × ')+(share&&!wheel?total-n:n)
+ reset.disabled=!n
+ hits.forEach((h,i)=>{
+ if(wheel)h.ariaLabel=T('Cabin '+(i+1)+', '+marks[i]+' of '+size+'. '+(marks[i]===size?'Empty cabin':'Add passenger'),'車廂 '+(i+1)+'，'+marks[i]+'/'+size+(marks[i]===size?'，清空車廂':'，乘客上車'))
+ else{h.ariaLabel=item+' '+(1+Math.floor(i/size))+' · '+(1+i%size);h.setAttribute('aria-pressed',String(!!marks[i]))}
+ })
+ draw(angle104)
+ }
+ marks.forEach((_,i)=>{
+ const h=button('',()=>{if(!busy){marks[i]=(marks[i]+1)%(wheel?size+1:2);sync104()}},stage)
+ hits.push(h)
+ })
+ function locate(i,x,y,w,h){
+ Object.assign(hits[i].style,{left:(x-w/2)/336*100+'%',top:(y-h/2)/204*100+'%',width:w/336*100+'%',height:h/204*100+'%'})
+ }
  function draw(angle){
+ angle104=angle
  const old=g;g=c.getContext('2d');g.save()
  try{
  rect(0,0,336,204,0,grad(0,204,'#86dafa','#fff6c7'))
@@ -9641,7 +9676,13 @@ function play103(v,back,round=0){
  line(168,98,x,y,'#a0454f',4)
  if(!i)at(x,y+6,.49,()=>bear(0,0,0,1,true,buddy))
  rect(x-21,y-1,42,24,9,grad(y,22,'#fffbd8',i?'#fa9955':'#3fc2b4'),'#733542',2)
- for(let j=0;j<size;j++)oval(x+(j-(size-1)/2)*9,y+10,3.5,4.5,'#224366')
+ locate(i,x,y+5,57,53)
+ for(let j=0;j<size;j++){
+ const u=x+(j-(size-1)/2)*10
+ oval(u,y+10,4,5,j<marks[i]?'#ffdf62':'#224366','#74372b',.8)
+ if(j<marks[i]){oval(u-1.6,y+9,.8,1,'#38222c');oval(u+1.6,y+9,.8,1,'#38222c');line(u-1,y+12,u+1,y+12,'#764732',1)}
+ }
+ if(marks[i]===size)star(x+20,y,8,'#ffe240')
  }
  oval(168,98,13,13,'#ffcb43','#b53742',4)
  }else{
@@ -9657,29 +9698,44 @@ function play103(v,back,round=0){
  else at(60,79,1.9,()=>detail101(6,false,0))
  at(60,178,1.05,()=>bear(0,0,0,1,true,buddy))
  g.textAlign='center';g.textBaseline='middle';g.font='26px "Segoe UI Emoji",sans-serif'
+ if(!share&&count()){
+ const n=count(),cols=Math.min(5,n),rows=Math.ceil(n/5)
+ rect(4,5,111,rows*21+8,10,'#fff6dc','#905437',2)
+ g.save();g.font='18px "Segoe UI Emoji",sans-serif'
+ for(let k=0;k<n;k++)g.fillText(icon,60+(k%5-(cols-1)/2)*21,20+Math.floor(k/5)*21)
+ g.restore()
+ }
  for(let i=0;i<groups;i++){
  const y=102+(i-(groups-1)/2)*47
  rect(121,y-16,202,42,16,'#75362166')
  rect(121,y-20,202,40,16,grad(y-20,40,'#fffdf4','#ffe4b4'),'#99613d',2)
- for(let j=0;j<size;j++)g.fillText(icon,222+(j-(size-1)/2)*36,y)
+ for(let j=0;j<size;j++){
+ const k=i*size+j,x=222+(j-(size-1)/2)*39
+ locate(k,x,y,39,46)
+ if(share?marks[k]:!marks[k])g.fillText(icon,x,y)
+ else{
+ oval(x,y,14,14,share?'#fffbeb':'#247663',share?'#986535':'#fff4b5',2)
+ g.save();g.fillStyle=share?'#754728':'white';g.font='bold 22px system-ui';g.fillText(share?'+':'✓',x,y);g.restore()
+ }
+ }
  }
  }
  }finally{g.restore();g=old}
  }
- draw(0)
+ sync104()
  if(wheel){
  let turn=0
- const ride=button(T('Ride one stop','前進一站'),()=>{
+ const ride=button(T('Ride','前進一站'),()=>{
  const start=performance.now(),a=turn++*TAU/6
- ride.disabled=true
+ ride.disabled=busy=true
  function frame(now){
  if(!c.isConnected||!dlg.open)return
  const t=lively()&&!matchMedia('(prefers-reduced-motion: reduce)').matches?Math.max(0,Math.min(1,(now-start)/750)):1
  draw(a+TAU/6*t*t*(3-2*t))
- if(t<1)requestAnimationFrame(frame);else ride.disabled=false
+ if(t<1)requestAnimationFrame(frame);else ride.disabled=busy=false
  }
  frame(start)
- },box)
+ },controls)
  }
  const unit=wheel?T('cabins','個車廂'):T('groups','組')
  const facts=groups+' '+unit
@@ -9705,6 +9761,9 @@ function play103(v,back,round=0){
  const again=button(T('Play again','再玩一次'),()=>play103(v,back,round+1),box);again.hidden=true
  button('← '+T('Back to island','返回小島'),back,box).className='back103'
 }
+
+
+
 
 
 function isle30(tool=3,visit=false,pos=15){
