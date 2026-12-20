@@ -415,6 +415,13 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world .read115[hidden]{display:none}
 #world .tools115{display:flex;justify-content:center;gap:4px}
 #world .tools115 button{flex:1;padding:4px 2px;font-size:15px;margin:2px 0;min-height:44px}
+#world .solo120 .title120{outline:none;display:flex;align-items:center;justify-content:center;gap:7px}
+#world .solo120 .title120 canvas{width:48px;flex:none;margin:0}
+#world .solo120 input{width:40%;box-sizing:border-box;border:2px solid #377174;background:#fff;border-radius:12px;padding:8px 1px;font:bold 20px system-ui;text-align:center;color:#174854}
+#world .solo120 [role=status]{white-space:pre-line;color:#145859;font-weight:bold;margin:8px auto}
+#world .solo120 .tools115{margin:8px auto}
+#world .solo120 .tools115 button{font-size:18px}
+#world .solo120 .read115{font-size:22px}
 #world .act115 button{width:100%;margin:5px 0;min-height:44px}
 #world .wings115{display:grid;grid-template-columns:1fr 1fr;gap:9px;position:relative;background:linear-gradient(90deg,transparent 47%,#493454 47% 53%,transparent 53%);border-radius:48%;max-width:312px;margin:16px auto 0}
 #world .wings115>div{display:grid;grid-template-columns:repeat(3,1fr);border-radius:21px;background:#8750b2;overflow:hidden}
@@ -6037,6 +6044,102 @@ function piece112(i){
  line(-10,-25,9,-25,ink,3);line(5,-29,10,-25,ink,2);line(5,-21,10,-25,ink,2)
  }
 }
+function solo120(i,n,next,backFn){
+ const wing=i===8,map=i===9,clock=i===1
+ const m=n+(Math.random()<.5?5:7)
+ let r=riddle114(i,m)
+ for(let j=m-n+1;j<=12&&r.v===riddle114(i,n).v;j++)r=riddle114(i,n+j)
+ const east=1+(year+m)%4,north=1+(year*2+m)%3
+ const card=el('div');card.className='daily94 card114 solo120'
+ const heading=el('strong',card)
+ heading.className='title120'
+ art(heading,56,58,()=>at(28,55,.49,()=>bear(0,0,0,1,true,i)))
+ el('span',heading,T('Try on your own','自己試一試'))
+ heading.tabIndex=-1
+ el('div',card,wing?T('Copy the left wing in the mirror.','在右邊畫出左翼的鏡像。'):map?T('Show the route. Go east '+east+' then north '+north+'.','排出路線。先向東走 '+east+' 格，再向北走 '+north+' 格。'):r.text).className='page91'
+ const area=el('div',card)
+ let read,clue=()=>r.hint,solution=()=>r.hint+' = '+r.v
+ let helped=false,tries=0,done=false
+ const msg=el('div',card);msg.setAttribute('role','status')
+ const clear=()=>{if(!done)msg.textContent=''}
+ if(wing){
+ const wings=el('div',area);wings.className='wings115'
+ const left=el('div',wings),right=el('div',wings)
+ left.className='left115';right.className='right115'
+ const marks=new Set(),target=new Set()
+ const label=j=>T('Row '+(1+Math.floor(j/3))+', column '+(1+j%3),'第 '+(1+Math.floor(j/3))+' 行第 '+(1+j%3)+' 列')
+ for(let k=0;k<=year;k++)target.add((m*2+k*5+year)%9)
+ const flip=j=>j+2-2*(j%3)
+ if([...target].every(j=>target.has(flip(j)))){
+ const j=[0,3,6].find(x=>target.has(x))
+ if(j!==undefined){const free=[0,1,2,3,4,5,6,7,8].find(x=>!target.has(x));target.delete(j);target.add(free)}
+ else{target.delete([...target][0]);target.add(0)}
+ }
+ left.setAttribute('role','img');left.ariaLabel=T('Left dots. ','左翼圓點。')+[...target].map(j=>label(flip(j))).join(' · ')
+ for(let j=0;j<9;j++){
+ el('span',left,target.has(flip(j))?'●':'')
+ const dot=button('',()=>{if(done)return
+ if(marks.has(j))marks.delete(j);else marks.add(j)
+ dot.textContent=marks.has(j)?'●':'';dot.setAttribute('aria-pressed',marks.has(j));clear()
+ },right);dot.ariaLabel=label(j);dot.setAttribute('aria-pressed','false')
+ }
+ const mismatch=()=>[0,1,2,3,4,5,6,7,8].find(j=>marks.has(j)!==target.has(j))
+ read=()=>[marks.size?[...marks].sort().join(''):'',mismatch()===undefined]
+ clue=()=>{const j=mismatch();return j===undefined?T('Compare each row.','逐行比較。'):T('Check row '+(1+Math.floor(j/3))+' from the centre.','從中間向外看第 '+(1+Math.floor(j/3))+' 行。')}
+ solution=()=>T('Both wings match.','兩邊對稱了！')
+ }else if(map){
+ const path=el('div',area,'…');path.className='read115'
+ const buttons=el('div',area);buttons.className='tools115'
+ let route=''
+ const goal='→'.repeat(east)+'↑'.repeat(north)
+ for(const symbol of ['→','↑','⌫']){
+ const b=button(symbol,()=>{if(done)return
+ route=symbol==='⌫'?route.slice(0,-1):route+symbol
+ path.textContent=route||'…';clear()
+ for(const btn of buttons.children)btn.disabled=btn.textContent==='⌫'?!route:route.length>=goal.length
+ },buttons)
+ b.ariaLabel=symbol==='→'?T('Right','右'):symbol==='↑'?T('Up','上'):T('Undo','還原')
+ b.disabled=symbol==='⌫'
+ }
+ read=()=>[route,route===goal];clue=()=>T('East is →. North is ↑.','東是 →，北是 ↑。');solution=()=>goal
+ }else{
+ const field=()=>{const f=el('input',area);f.inputMode='numeric';f.autocomplete='off';f.maxLength=clock?2:5
+ f.oninput=clear;f.onkeydown=e=>{e.stopPropagation();if(e.key==='Enter'){e.preventDefault();check.click()}}
+ return f}
+ const a=field();a.ariaLabel=clock?T('Hour','時'):T('Answer','答案')
+ if(clock){
+ el('b',area,' : ');const b=field();b.ariaLabel=T('Minutes','分')
+ a.placeholder=T('Hour','時');b.placeholder=T('Min','分')
+ read=()=>{const h=a.value.trim(),m=b.value.trim()
+ return [/^\d{1,2}$/.test(h)&&+h>0&&+h<=12&&/^\d{1,2}$/.test(m)&&+m<60?Number(h)+':'+Number(m):'',+h*60 + +m===r.v]}
+ solution=()=>time99(r.v)
+ }else{
+ a.placeholder='?';el('b',area,i===3?T(' L',' 升'):i===5||i===7?T(' m',' 米'):'')
+ read=()=>{const v=a.value.trim();return [/^\d+$/.test(v)?String(Number(v)):'',Number(v)===r.v]}
+ }
+ }
+ const actions=el('div',card);actions.className='tools115'
+ button(T('Hint','提示'),()=>{if(done)return;helped=true;msg.textContent='💡 '+clue()},actions)
+ const check=button(T('Check','檢查'),()=>{
+ if(done)return
+ const [key,ok]=read()
+ if(!key){msg.textContent=clock?T('Enter hours and minutes.','請填寫時和分。'):T('Try an answer first.','先試答吧。');return}
+ if(!ok){tries++;msg.textContent=T('Try again or ask for a hint.','再試試，或看看提示。');return}
+ done=true;area.querySelectorAll('button,input').forEach(b=>b.disabled=true)
+ msg.textContent='✓ '+(helped?T('Solved with a hint!','借助提示答對了！'):tries?T('You fixed it without a hint!','你不用提示就改對了！'):T('First try, no hints!','不用提示，一次答對！'))+'\n'+solution()
+ actions.replaceChildren()
+ button(T('Try another','再試一題'),next,actions).className='go next115'
+ },actions);check.className='go check120'
+ button('← '+T('Riverside','返回河畔'),backFn,card).className='back114'
+ heading.focus();dlg.scrollTop=0
+}
+function offer120(card,i,n,next,backFn,row){
+ const open=button(T('Try on your own','自己試一試'),()=>{
+ card.remove();solo120(i,n,next,backFn)
+ },row);open.className='go open120'
+ button(T('Try another','再試一題'),next,row).className='next115'
+ dlg.scrollTop=dlg.scrollHeight
+}
 function guide117(msg,n){
  msg.style.whiteSpace='pre-line'
  let misses=0
@@ -6232,7 +6335,7 @@ function hands116(card,i,n,r,next,backFn){
  }
  done=true;controls.replaceChildren();row.replaceChildren()
  compare118();guide.win(map?T('Lake reached!','到達湖邊！'):r.hint+' = '+r.v+((hill||bridge)?' m':''))
- button(T('Try another','再試一題'),next,row).className='go next115'
+ offer120(card,i,n,next,backFn,row)
  },row).className='go check115'
  button('← '+T('Riverside','返回河畔'),backFn,card).className='back114'
  render()
@@ -6363,7 +6466,7 @@ function hands115(card,i,n,r,next,backFn){
  done=true
  tools.replaceChildren();row.replaceChildren();dots.forEach(dot=>dot.disabled=true)
  compare118();guide.win(clock?time99(current()):mirror?'':r.hint+' = '+r.v+(tank?T(' L',' 升'):''))
- button(T('Try another','再試一題'),next,row).className='go next115'
+ offer120(card,i,n,next,backFn,row)
  },row)
  check.className='go check115'
  button('← '+T('Riverside','返回河畔'),backFn,card).className='back114'
