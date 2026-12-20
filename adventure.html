@@ -404,7 +404,11 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world .budget107 button.project107 canvas{width:48px;height:auto;flex:none;margin:0}
 #world .budget107 .project107 strong{margin-left:auto;white-space:nowrap}
 #world .budget107 [hidden]{display:none!important}
-#world .voice110,#world .bond110{display:block;color:#205451;font-size:16px;line-height:1.3;padding:4px}#world .enter111{width:100%}#world .quest111{text-align:center}#world .quest111 canvas,#world .pie109 canvas{display:block;width:100%;height:auto;border-radius:12px}#world .pie109{text-align:center}#world .trade106{text-align:center;line-height:1.4}
+#world .voice110,#world .bond110{display:block;color:#205451;font-size:16px;line-height:1.3;padding:4px}#world .bank112{font-size:15px;line-height:1.4;text-align:center;color:#254a45;background:#fff6da;border-radius:12px;margin:4px 0}
+#world .bank112 canvas{display:block;width:100%;height:auto;border-radius:12px}
+#world .bank112 summary{cursor:pointer;font-weight:bold;padding:12px}
+#world .bank112 div{padding:7px}
+#world .enter111{width:100%}#world .quest111{text-align:center}#world .quest111 canvas,#world .pie109 canvas{display:block;width:100%;height:auto;border-radius:12px}#world .pie109{text-align:center}#world .trade106{text-align:center;line-height:1.4}
 #world .trade106 canvas{width:100%;height:auto;display:block;max-height:none;margin:4px auto 10px}
 #world .trade106 strong{display:block;margin-bottom:10px}
 #world.rain11 button.link106{display:block;width:100%;min-height:44px;font-size:16px;margin:5px 0}
@@ -5944,6 +5948,103 @@ function port99(box,k,p,home=false){
  draw(1)
  return [c,sail]
 }
+function built112(i){
+ const r=book11().jobs111?.[i]
+ return !!r&&(r.round>0||r.k===2)
+}
+function work112(i){
+ return T(['Open treasure chest','Clock tower','Fish survey board','Full water tank','Bakery oven','Repaired footbridge','Apple stall','Summit flag','Butterfly painting','Trail sign'],['打開的寶箱','鐘樓','魚類調查板','注滿的水箱','麵包店焗爐','修好的小橋','蘋果攤','山頂旗幟','蝴蝶畫','山徑路牌'])[i]
+}
+function piece112(i){
+ const wood='#804333',gold='#ffcc55',ink='#284861',ivory='#fff6da'
+ oval(1,1,i===5?38:21,5,'#29452e42')
+ const bar=(x,y,w,h,c)=>rect(x,y,w,h,2,c,wood,1.6)
+ const pole=x=>bar(x,-26,4,27,'#d39756')
+ switch(i){
+ case 0:
+ bar(-17,-32,34,20,'#d88338');bar(-14,-29,28,14,'#74352a')
+ for(let j=0;j<5;j++)oval(-12+j*6,-15-j%2*4,5,5,gold,'#b96822',1)
+ bar(-18,-14,36,14,'#de773e');for(let x of [-13,9])bar(x,-14,4,14,gold)
+ star(2,-26,8,'#fff5a4');break
+ case 1:
+ bar(-14,-43,28,44,'#ffdb80');rect(-5,-15,10,16,4,wood)
+ path('M-21 -41L0 -61L21 -41Z','#bf4744',wood,2)
+ oval(0,-29,11,11,ivory,wood,2);line(0,-36,0,-29,ink,2);line(0,-29,6,-26,ink,2);break
+ case 2:
+ pole(-14);pole(10);bar(-21,-33,42,27,ivory)
+ for(let j=0;j<2;j++){
+ const y=-25+j*11,col=j?'#2687ba':'#e45143'
+ oval(-10,y,5,3,col);path('M-13 '+y+'l-5 -4v8Z',col);oval(-8,y,1,1,ink)
+ rect(-2,y-3,19,6,2,col)
+ }break
+ case 3:
+ pole(-13);pole(9);rect(-17,-44,34,36,7,grad(-44,36,'#83ebff','#167ac5'),ink,2)
+ oval(0,-42,17,5,'#affbff',ink,2);line(-11,-35,-11,-18,'#ddffff',3)
+ for(let y=-32;y<-10;y+=6)line(8,y,15,y,ivory,2)
+ line(17,-17,23,-17,ink,4);line(23,-17,23,-11,ink,4);break
+ case 4:
+ bar(7,-44,9,20,'#ba5a40');rect(-21,-33,42,34,14,grad(-33,34,'#ffad6f','#b14531'),wood,2)
+ rect(-15,-23,30,21,9,'#572f2e');oval(0,-10,11,6,gold)
+ for(let x of [-6,0,6])line(x,-14,x+2,-10,ivory,2)
+ bar(-22,-4,44,5,'#e79957');break
+ case 5:
+ rect(-38,-8,76,15,3,wood)
+ for(let x=-36;x<36;x+=9)bar(x,-9,9,14,'#ffcf83')
+ for(let x=-36;x<=36;x+=18)bar(x-2,-22,4,17,'#ca5636')
+ line(-37,-20,37,-20,wood,5);line(-37,-21,37,-21,'#ff9b51',2);break
+ case 6:
+ pole(-18);pole(14);bar(-20,-13,40,13,'#dc923d')
+ for(let x=-14;x<=14;x+=7){oval(x,-15,4,5,'#ed403c',wood,1);oval(x+2,-20,3,2,'#429e45')}
+ for(let j=0;j<6;j++)rect(-24+j*8,-38,8,14,3,j%2?ivory:'#eb4856',wood,1)
+ break
+ case 7:
+ line(-7,0,-7,-32,wood,3);path('M-6 -31L18 -23L-6 -15Z','#f34150',wood,1.5);star(1,-23,4,ivory);break
+ case 8:
+ pole(-14);pole(10);bar(-23,-39,46,34,'#ffc462');rect(-20,-36,40,28,1,ivory)
+ for(let d of [-1,1]){oval(d*9,-26,8,8,'#9963d8');oval(d*7,-16,6,5,'#ed79ae');oval(d*10,-27,3,3,'#ffe680')}
+ oval(0,-22,2,10,ink);break
+ case 9:
+ pole(-2);path('M-19 -33H11L21 -25L11 -17H-19Z',gold,wood,2)
+ line(-10,-25,9,-25,ink,3);line(5,-29,10,-25,ink,2);line(5,-21,10,-25,ink,2)
+ }
+}
+function bank112(parent,focus=-1){
+ const ids=Array.from({length:10},(_,i)=>i).filter(built112)
+ if(!ids.length)return
+ const label=T('Village riverside','村莊河畔')
+ const box=el(focus<0?'details':'div',parent);box.className='bank112'
+ if(focus<0)el('summary',box,label+' · '+ids.length+'/10')
+ const c=art(box,360,198,()=>{
+ rect(0,0,360,198,0,grad(0,90,'#75cdf7','#fff8d8'))
+ oval(94,33,21,21,'#fff2a3')
+ for(let x of [32,186,340]){oval(x,31,31,6,'#fffef1');oval(x,26,14,10,'#fffef1')}
+ path('M0 85Q47 13 125 76Q182 20 245 68L293 35L360 80V132H0Z','#5ca58d')
+ path('M230 78L293 35L360 82Z','#43837a')
+ rect(0,76,360,122,0,grad(76,122,'#c2e878','#70bc67'))
+ path('M0 100Q100 81 181 101T360 99V119Q264 136 182 117T0 122Z','#fff0b6')
+ path('M156 198L169 121L192 116L212 198Z','#ffdfab')
+ path('M0 140Q70 157 132 133T275 136T360 123V198H0Z',grad(125,73,'#70dcde','#248abf'))
+ oval(119,134,35,17,'#94ca69');oval(232,133,36,18,'#94ca69')
+ for(let j=0;j<18;j++)line(j*19,161+j*7%32,j*19+11,161+j*7%32,'#baf9ff',2)
+ for(let x of [6,63,112,221,264,345]){
+ rect(x-3,69,6,18,2,'#8c5137');oval(x,64,12,17,grad(47,34,'#a8dc54','#20875c'));oval(x-4,57,5,6,'#e4f69988')
+ }
+ for(let x of [8,67,144,228,293,347]){oval(x,121,6,3,'#3b9854');oval(x,117,3,3,'#fff5b1')}
+ for(let x of [11,76,339]){oval(x,178,23,11,'#83c568');oval(x,183,22,6,'#388667')}
+ const pos=[[76,183],[141,84],[36,129],[318,95],[81,88],[175,137],[258,119],[300,38],[202,101],[112,132]]
+ for(let i of [7,1,3,4,8,9,6,2,0,5])if(ids.includes(i)){
+ const [x,y]=pos[i]
+ if(i===focus){oval(x,y-12,31,31,'#fff4a398');star(x+21,Math.max(10,y-34),8,'#ffe334')}
+ at(x,y,i===5?1:i===7 ? .86:1,()=>piece112(i))
+ }
+ })
+ c.removeAttribute('aria-hidden');c.setAttribute('role','img');c.setAttribute('aria-label',label+' · '+ids.map(i=>nameOf(i)+' · '+work112(i)).join(', '))
+ if(focus>=0)el('strong',box,label+' · '+work112(focus))
+ else el('div',box,ids.map(i=>nameOf(i)+' · '+work112(i)).join('  /  '))
+}
+
+
+
 function title111(i){
  return story110(i)[0]+' '+T(['Crack the code','Ring the bell','River survey','Fill the tank','Weigh the flour','Fix the bridge','Pack apples','Hill race','Mirror painting','Read the map'],['破解密碼','準時敲鐘','河流調查','注滿水箱','量麵粉','修好小橋','包裝蘋果','山坡賽跑','對稱畫','看地圖'])[i]
 }
@@ -5974,7 +6075,7 @@ function mission111(i,back){
  const box=el('div');box.className='daily94 quest111'
  const label=k===2?T('Mission complete','任務完成'):(k+1)+'/2'
  el('strong',box,nameOf(i)+' · '+label)
- art(box,336,114,()=>{
+ if(k===2)bank112(box,i);else art(box,336,114,()=>{
  rect(0,0,336,114,12,grad(0,114,'#8cdef9','#ffefbc'))
  oval(152,113,230,35,'#87c96d')
  at(56,106,.95,()=>bear(0,0,0,1,true,i))
@@ -6867,6 +6968,7 @@ function stage15(i,a,pet,t){
  for(let x=0;x<4;x++)oval(135+x*24,76,22,10+x*2,night?'#394667':'#76ba84')
  line(172,8,172,82,cream,4);line(125,44,218,44,cream,4)
  for(let x of [25,319]){line(x,0,x,36,wood,2);emoji11(x,53,28,['🌸','🌻','🍁','❄️'][season15()])}
+ if(built112(i))at(269,55,.78,()=>piece112(i))
  oval(172,138,149,18,night?'#9a8bd0':'#75b8ab','#fff4bb',3)
  if(a===3||a===0)rect(40,94,264,48,16,night?'#655693':'#db7056',wood,2)
  }else{
@@ -11087,6 +11189,7 @@ function inside56(i,h=host56(i)){
 function living33(){
  head11('🗺️ '+T('Village map','村莊地圖')+' · '+grade())
  button('🚪 '+title56(),()=>doors56()).className='go'
+ bank112(panel)
  link94(living33)
  invite93(living33)
  orderLink95(living33)
