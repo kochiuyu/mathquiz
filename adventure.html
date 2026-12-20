@@ -408,6 +408,11 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world .pause113[hidden]{display:none}
 #world .hands115 .page91{font-size:16px;line-height:1.22;padding:6px}
 #world .read115{font:bold 17px system-ui;color:#185754;margin:4px 0}
+#world .guess118{font:bold 14px system-ui;color:#284c74;margin:2px 0 5px}
+#world .guess118 button{background:#eef6ff;border-color:#6286a8;color:#20466b}
+#world .guess118 button[aria-pressed=true]{background:#275789;color:white}
+#world .guess118 button[aria-pressed=true]::before{content:'◆ ';font-size:11px}
+#world .read115[hidden]{display:none}
 #world .tools115{display:flex;justify-content:center;gap:4px}
 #world .tools115 button{flex:1;padding:4px 2px;font-size:15px;margin:2px 0;min-height:44px}
 #world .act115 button{width:100%;margin:5px 0;min-height:44px}
@@ -6041,6 +6046,56 @@ function guide117(msg,n){
  }
  }
 }
+function predict118(card,i,n,answer,unit){
+ const read=card.querySelector('.read115')
+ const strip=document.createElement('div')
+ strip.className='guess118'
+ strip.setAttribute('role','group')
+ const question=i===9?T('Total steps?','共幾步？'):i===8?T('Dots to add?','要補幾點？'):i===1?T('Bell time?','幾點響鐘？'):T('Your guess?','估一估？')
+ const title=question+T(' (optional)','（可略過）')
+ strip.setAttribute('aria-label',title)
+ el('div',strip,title)
+ const choices=el('div',strip);choices.className='tools115'
+ const step=i===1?(year<3?30:5):[3,5,7].includes(i)?unit:1
+ const fmt=i===1?time99:String
+ const pool=[-1,1,-2,2].map(k=>answer+k*step).filter(v=>v>0&&(i!==8||v<=9))
+ const values=[answer]
+ while(values.length<3)values.push(pool.splice(Math.floor(Math.random()*pool.length),1)[0])
+ for(let j=2;j>0;j--){const p=Math.floor(Math.random()*(j+1));[values[p],values[j]]=[values[j],values[p]]}
+ let guess=null
+ for(const value of values){
+ const pick=button(fmt(value),()=>{
+ guess=value
+ for(const btn of choices.children)btn.setAttribute('aria-pressed',String(btn===pick))
+ },choices)
+ pick.setAttribute('aria-pressed','false')
+ }
+ read.before(strip)
+ read.hidden=true
+ function lock(eCheck){
+ const height=strip.offsetHeight
+ strip.replaceChildren()
+ strip.style.minHeight=height+'px'
+ strip.style.display='grid'
+ strip.style.alignContent='center'
+ if(guess!==null)el('div',strip,T('Your guess: ','你的預測：')+fmt(guess))
+ read.hidden=false
+ strip.append(read)
+ if(eCheck)strip.replaceWith(read)
+ card.querySelector('.check115').addEventListener('click',()=>{strip.replaceWith(read)},{once:true,capture:true})
+ card.removeEventListener('click',before,true)
+ }
+ function before(e){
+ if(e.target.closest('.tools115 button,.right115 button,.check115')&&!strip.contains(e.target))lock(!!e.target.closest('.check115'))
+ }
+ card.addEventListener('click',before,true)
+ return ()=>{
+ if(guess===null)return
+ const correct=guess===answer
+ const line=correct?T('You predicted it! ','你估對了！')+fmt(answer):T('Your guess: ','你估的是 ')+fmt(guess)+T(' · Result: ',' · 結果是 ')+fmt(answer)
+ read.textContent=line
+ }
+}
 function hands116(card,i,n,r,next,backFn){
  card.classList.add('hands115')
  const a=2*year+n%4,b=year+1+n%3,d=a+b,u=year<3?1:year<5?10:25
@@ -6171,11 +6226,12 @@ function hands116(card,i,n,r,next,backFn){
  return
  }
  done=true;controls.replaceChildren();row.replaceChildren()
- guide.win(map?T('Lake reached!','到達湖邊！'):r.hint+' = '+r.v+((hill||bridge)?' m':''))
+ compare118();guide.win(map?T('Lake reached!','到達湖邊！'):r.hint+' = '+r.v+((hill||bridge)?' m':''))
  button(T('Try another','再試一題'),next,row).className='go next115'
  },row).className='go check115'
  button('← '+T('Riverside','返回河畔'),backFn,card).className='back114'
  render()
+ const compare118=predict118(card,i,n,map?east+north:r.v,u)
 }
 
 
@@ -6301,12 +6357,13 @@ function hands115(card,i,n,r,next,backFn){
  }
  done=true
  tools.replaceChildren();row.replaceChildren();dots.forEach(dot=>dot.disabled=true)
- guide.win(clock?time99(current()):mirror?'':r.hint+' = '+r.v+(tank?T(' L',' 升'):''))
+ compare118();guide.win(clock?time99(current()):mirror?'':r.hint+' = '+r.v+(tank?T(' L',' 升'):''))
  button(T('Try another','再試一題'),next,row).className='go next115'
  },row)
  check.className='go check115'
  button('← '+T('Riverside','返回河畔'),backFn,card).className='back114'
  update()
+ const compare118=predict118(card,i,n,mirror?goal.size:r.v,unit)
 }
 
 
