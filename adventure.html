@@ -571,6 +571,9 @@ dialog:has(.locals49) h2{font-size:clamp(16px,4.5vw,20px);margin:6px 34px 15px 5
 #world .grad55.diploma55{padding:10px;background:#fff7dc;border:5px double #b27626;border-radius:15px;color:#514019}
 #world .diploma55 strong{font-size:19px}
 #world .demo55{background:#e3f6ea;color:#12514e;border-radius:12px;padding:12px;font-size:18px;font-weight:800}
+#world .picker87 summary{padding:12px;cursor:pointer;font-weight:700}
+#world button small.cue87{display:block;font:600 14px/1.25 system-ui;margin:4px auto 0;white-space:normal;overflow-wrap:anywhere;color:inherit}
+#world .choose64 button:has(.cue87){display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:6px 2px}
 #world .doors56,#world .nav56,#world .row56{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:6px auto}
 #world .doors56,#world .hall56{max-width:480px;margin:auto}
 #world .doors56 button,#world .hall56 button{margin:0;padding:6px 3px;min-height:44px;font-size:16px;line-height:1.22;touch-action:manipulation}
@@ -798,8 +801,10 @@ function signs56(){
  }
  const u=x+(i===3?-79:80),v=y-9
  line(u,v,u,v+33,wood,5)
- rect(u-27,v-19,54,38,12,'#fff4c9','#704129',3)
- emoji11(u,v+9,25,['🥐','🎒','📚','🏡'][i])
+ const caption=T(['Bake','Maps','Read','Visit'],['烘焙','地圖','閱讀','作客'])[i]
+ rect(u-32,v-23,64,48,11,grad(v-23,48,'#fffbe7','#ffdc94'),'#704129',3)
+ emoji11(u,v,21,['🥐','🗺️','📚','🏡'][i])
+ g.save();g.font='bold 16px system-ui';g.textAlign='center';g.fillStyle='#523423';g.fillText(caption,u,v+18);g.restore()
  })
 }
 function doorHit56(x,y){
@@ -809,7 +814,7 @@ function doorHit56(x,y){
  if(hyp(x-1103,y-504)<36){play11(4);return true}
  return false
  }
- if(i===3)district62();else inside56(i);return true
+ inside56(i);return true
 }
 
 function house(school){
@@ -1514,7 +1519,7 @@ function village(){if(active63)return start63();syncVillage();
  button('👥 '+T('Profiles','學生檔案')+' · '+MQPupil.name,()=>location.assign(MQPupil.url+'&from=village')).className='quick13'
  art(panel,320,116,()=>{land();at(68,111,.74,()=>{tree(1);oak(oakLevel())});at(146,109,.85,()=>bear(0,0,0,1));for(let i=0;i<5;i++)plant(191+i*27,103,i)})
  el('p',panel,nameOf(buddy)+' · 🍯 '+state.total+' '+T('solved','題已完成')+'\n🌳 '+homeNote()+'\n'+milestone()).style.whiteSpace='pre-line'
- button('✦ '+grade()+T(' missions','任務')+' · ★ '+starCount,board).className='go';short23();let box=grid();for(let [title,cost,fn] of spots())button(title,fn,box,cost)
+ button('✦ '+grade()+T(' missions','任務')+' · ★ '+starCount,board).className='go';short23();let box=grid();spots().forEach(([title,cost,fn],i)=>cue87(button(title,fn,box,cost),spots87[i]))
  
  button(goal<0?T('New trail','新一輪挑戰'):T('Next puzzle →','下一題 →'),play).className='go'
  el('small',panel,T('Solve a puzzle to earn a jar. All buddies in this profile share one village.','每答對一題可得一罐蜂蜜。此學生檔案的伙伴共用村莊。'))
@@ -1569,14 +1574,18 @@ function garden(){
  button('🌱 '+T('Farm & market','農場與市集'),()=>show14());button(T('Grow with maths','答題種花'),play);back()
 }
 function playground(){
- page(T('Playground','遊樂場'))
+ head11('🛝 '+T('Playground','遊樂場'))
+ const play=()=>play11(10,'lab',-1,{title:T('Number patterns','數字規律'),back:playground,next:playground})
+ button('🔢 '+purpose87('play'),play).className='go'
  invite34(buddy)
- let box=grid();box.classList.add('friends')
+ const picker=el('details');picker.className='picker87'
+ el('summary',picker,T('Change buddy','更換伙伴'))
+ let box=grid();picker.append(box);box.classList.add('friends')
  for(let i=0;i<10;i++){
  let b=button('',()=>{buddy=i;params.set('learner',i);syncURL();save();ui();paint();playground()},box,0,i===buddy)
  art(b,60,80,()=>at(30,72,.56,()=>bear(0,0,0,1,false,i)));el('span',b,nameOf(i))}
- el('p',panel,T('Choose a friend to explore with.','選一位伙伴一起探索。'))
- button(T('Explore with ','和')+nameOf(buddy)+T('','出發'),()=>dlg.close()).className='go';back()
+ el('p',picker,T('Choose a friend to explore with.','選一位伙伴一起探索。'))
+ button(T('Explore with ','和')+nameOf(buddy)+T('','出發'),()=>dlg.close(),picker);back()
 }
 const milestones=[0,1,3,6,10,15]
 const builds=()=>[T('Old oak','大橡樹'),T('Lookout deck','觀景台'),T('Cosy cabin','溫暖木屋'),T('Berry roof','莓果屋頂'),T('Lanterns','燈籠'),T('Star flag','星星旗')]
@@ -6144,11 +6153,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-86a'))throw Error()
+ if(!await caches.has('mq-world-87a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-86a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-87a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -6748,6 +6757,77 @@ function draw22(k,r,parent=panel){
  return canvas
 }
 
+// Use the same activity cue on unlocks, place cards and search results.
+const purposes87={"wear": ["Dress your buddy", "替伙伴換衣服"],
+ "farm": ["Plant and harvest crops", "播種和收成"],
+ "play": ["Find the next number", "找出下一個數"],
+ "pets": ["Train a pet", "訓練寵物"],
+ "bakery": ["Pack buns for orders", "按訂單分麵包"],
+ "classroom": ["Read a treasure map", "看地圖尋寶"],
+ "neighbours": ["Move and design houses", "搬屋和設計房子"],
+ "rail": ["Open lines and ride trains", "開通路線和乘車"],
+ "abroad": ["Earn passport stamps", "收集護照印章"],
+ "cup": ["Play a six-question match", "挑戰六題比賽"],
+ "library": ["Solve story puzzles", "解開故事謎題"],
+ "visitHome": ["Visit a friend at home", "到朋友家作客"],
+ "locals": ["Meet the villagers", "認識村民"],
+ "weather": ["Explore weather changes", "認識天氣變化"],
+ "memory": ["Review skills to grow flowers", "溫習舊題種花"],
+ "teach": ["Correct a buddy’s mistake", "幫伙伴改錯"],
+ "school": ["Take three career classes", "上三堂職業體驗課"],
+ "design": ["Plan streets and parks", "規劃街道和公園"],
+ "shop": ["Run a shop", "經營店舖"],
+ "today": ["Solve today’s three puzzles", "做今天的三道題"],
+ "missions": ["Choose a maths lesson", "選數學課"],
+ "lab": ["Try maths tools", "試用數學工具"],
+ "games": ["Earn game badges", "玩遊戲賺徽章"],
+ "work": ["Try hands-on maths", "動手做數學"],
+ "party": ["Celebrate with fireworks", "放煙花慶祝"],
+ "museum": ["See your medals", "看自己的獎牌"],
+ "peak": ["Climb the mountain", "登上山頂"],
+ "adapt": ["Practise skills picked for you", "練習適合你的題目"],
+ "mail": ["Collect letters and gifts", "收信和禮物"],
+ "grow": ["Upgrade roads and bridges", "改善道路和橋樑"],
+ "craft": ["Make things from materials", "用材料做手工"],
+ "pack": ["Check your supplies", "查看物資"],
+ "dream": ["Choose home decorations", "挑選家居裝飾"],
+ "chat": ["Help with a buddy’s request", "完成伙伴的請求"],
+ "living": ["See how the village has grown", "看看村莊的變化"],
+ "grand": ["Join the lantern adventure", "參加花燈冒險"],
+ "park": ["Manage rides and tickets", "管理遊樂設施和門票"],
+ "isle": ["Decorate your island", "布置小島"],
+ "magic": ["Mix potions", "調配魔法藥水"],
+ "detective": ["Follow clues to solve a case", "跟線索破案"],
+ "stories": ["Read a maths adventure", "讀數學冒險故事"],
+ "rainbow": ["Bring back seven colours", "找回七種顏色"],
+ "worlds": ["Explore six new lands", "探索六個新天地"],
+ "trips": ["Choose an expedition", "選擇探險旅程"],
+ "build": ["Build village landmarks", "建造村莊地標"],
+ "engine": ["Test a design", "測試設計"],
+ "coop": ["Solve puzzles with a partner", "兩人合作解題"],
+ "fest": ["Join a festival", "參加節日活動"],
+ "buddy": ["Play with a friend", "和朋友一起玩"],
+ "eggs": ["Hatch a new pet", "孵化寵物"],
+ "occasions": ["Celebrate special days", "慶祝特別日子"],
+ "messages": ["Read buddy invitations", "看伙伴的邀請"],
+ "keepsakes": ["Revisit shared memories", "重溫和伙伴的回憶"],
+ "events": ["Find a village event", "找村莊活動"],
+ "visits": ["Invite a friend along", "邀請朋友同行"],
+ "indoors": ["Choose a building to enter", "選一間小屋進去"],
+ "graduate": ["Check your graduation progress", "查看畢業進度"],
+ "campaign": ["Choose how a story ends", "選擇故事結局"],
+ "nature": ["Change the time of day", "切換日夜景色"],
+ "home": ["Arrange your furniture", "布置家具"],
+ "garden": ["See flowers earned by solving puzzles", "看答題種出的花"],
+ "forest": ["Find the hidden star", "找出隱藏的星星"]}
+const gates87=['wear','farm','play','pets','bakery','classroom','neighbours','rail','abroad','cup']
+const spots87=['play','home','garden','wear','forest','missions']
+function purpose87(id){return purposes87[id]?.[+zh]||''}
+function cue87(b,id){
+ const text=purpose87(id)
+ if(text)el('small',b,text).className='cue87'
+ return b
+}
 function routes23(){
  return [
  ['abroad',1,'🚢',title50(),()=>abroad50(),'overseas travel cities passport Tokyo Paris Sydney 海外 旅行 護照 東京 巴黎 悉尼'],
@@ -6797,6 +6877,7 @@ function routes23(){
  ['keepsakes',3,'💞',title59(),()=>album59(),'buddy memories friends scrapbook memories 伙伴 回憶 相簿'],
  ['events',1,'🎪',title58(),()=>fair58(),'events surprise morning market lanterns seasons village 市集 活動 驚喜 花燈 四季'],
  ['visits',3,'🐾',title57(),()=>visits57(),'friends invitations villagers 伙伴 邀請 村民'],
+ ...['bakery','classroom','library','visitHome'].map((id,i)=>[id,[2,0,0,3][i],['🥐','🗺️','📚','🏡'][i],roomName56(i),()=>inside56(i),['buns 麵包','maps 地圖','stories 故事','friend 朋友'][i]]),
  ['indoors',1,'🚪',title56(),()=>doors56(),'rooms bakery school library homes interiors 麵包店 學校 圖書館 伙伴的家 室內'],
  ['graduate',0,'🎓',title55(),()=>grad55(),'graduation mastery certificate preview next year secondary 畢業 升班 預習 中一'],
  ['campaign',1,'📖',title54(),()=>shelf54(),'story campaigns adventures endings storybook 故事 選擇 結局'],
@@ -6848,13 +6929,13 @@ function guide23(group=-1){if(active63)return places63()
   list.replaceChildren()
   const fav=pins.map(id=>routes.find(r=>r[0]===id)).filter(Boolean)
   const defaults=['neighbours','occasions','messages','keepsakes']
-  const rows=q?routes.filter(r=>[r[0],r[2],r[3],r[5],cats[r[1]]].join(' ').toLowerCase().includes(q)):group===-1?(fav.length?fav:defaults.map(id=>routes.find(r=>r[0]===id))):routes.filter(r=>r[1]===group)
+  const rows=q?routes.filter(r=>[r[0],r[2],r[3],r[5],purpose87(r[0]),cats[r[1]]].join(' ').toLowerCase().includes(q)):group===-1?(fav.length?fav:defaults.map(id=>routes.find(r=>r[0]===id))):routes.filter(r=>r[1]===group)
   status.textContent=q?(rows.length?T('Places found','找到的地點')+' · '+rows.length:T('No matches. Try “pets”.','找不到。試試「寵物」。')):group===-1?(fav.length?T('Your favourites','我的最愛'):T('Try these or tap ☆ to save a place.','試試這些活動，或按 ☆ 收藏地點。')):T('Tap a place to go there.','按地點立即前往。')
   for(const r of rows){
    const [id,,icon,name,,,cost]=r,on=pins.includes(id)
    const row=el('div',list);row.className='place23'
    const a=button(icon+' '+name+' ›',()=>jump(r),row,cost||0)
-   a.className='quick13'
+   a.className='quick13';cue87(a,id)
    const star=button(on?'★':'☆',()=>{
     if(on)pins.splice(pins.indexOf(id),1);else pins.push(id)
     save();render(id)
@@ -8628,21 +8709,21 @@ function draw33(c,b,t,levels=book11().grow38){
  if(rain>19&&rain<28)for(let i=0;i<42;i++){let x=((i*97-t*32)%360+360)%360,y=(i*59+t*190)%360;line(x,y,x-2,y+8,'#e0fbffba',1.6)}
  }finally{g=prev}
 }
-function title56(){return T('Step inside','走進小屋')}
+function title56(){return T('Visit buildings','探訪小屋')}
 function roomName56(i){return T(['Bakery','Forest School','Library','Buddy homes'],['麵包店','森林學校','圖書館','伙伴的家'])[i]}
 function host56(i){const h=[4,1,8,(buddy+1)%10][i];return h===buddy?(h+1)%10:h}
 function doors56(){
  head11('🚪 '+title56()+' · '+grade())
- button('🏡 '+title62(),()=>district62()).className='quick13'
+ button('🏡 '+T('Design houses','設計房子'),()=>district62()).className='quick13'
  const list=el('div');list.className='doors56'
  sites56().forEach(([x,y],i)=>{
- const b=button('',()=>i===3?district62():inside56(i),list)
+ const b=button('',()=>inside56(i),list)
  art(b,180,125,()=>{
  rect(0,0,180,125,12,grad(0,125,'#87dafa','#fff5b9'))
  oval(94,113,125,31,'#7cbe68')
  at(90,111,.51,()=>front56(i))
  })
- el('strong',b,roomName56(i)+' ›')
+ el('strong',b,roomName56(i));cue87(b,['bakery','classroom','library','visitHome'][i])
  })
  button('← '+T('Village map','村莊地圖'),()=>living33())
 }
@@ -8653,12 +8734,12 @@ function interior56(i,h){
  for(let j=0;j<26;j++)rect(6+j*16,7,8,135,1,'#c3726020')
  for(let j=0;j<9;j++){
  const y=137+18*j
- rect(5,y,410,18,1,j%2?'#d9965a':'#e9ac72','#b3744c',1)
+ rect(5,y,410,18,1,grad(y,18,'#f9cf91',j%2?'#d9965a':'#e9ac72','#b57245'),'#b3744c',1)
  for(let x=22+j%2*51;x<414;x+=104)line(x,y,x,y+17,'#a35b3b',1.3)
  }
  rect(5,126,410,14,3,timber,ink,2);rect(5,5,410,10,4,trim)
  for(let x of [20,387])rect(x,11,13,127,3,timber,ink,2)
- oval(210,241,150,44,trim,ink,3);oval(210,241,142,38,null,'#ffe197',3)
+ oval(214,246,153,46,'#67362247');oval(210,241,150,44,grad(197,88,trim,trim,'#693737'),ink,3);oval(210,241,142,38,null,'#ffe197',3)
  for(let x=110;x<=310;x+=25)path('M'+x+' 234l6 6 -6 6 -6 -6Z','#ffe8a47a')
  function windowAt(x){
  rect(x-41,27,82,88,25,ink)
@@ -8681,9 +8762,10 @@ function interior56(i,h){
  }
  }
  function desk(x,y,w,c){
+ oval(x+7,y+29,w*.62,8,'#542c3044')
  for(let d of [-1,1])rect(x+d*(w/2-10)-4,y,9,30,2,timber,ink,2)
  rect(x-w/2,y-3,w,22,4,c,ink,2)
- rect(x-w/2-3,y-8,w+6,13,4,'#ffc97f',ink,2)
+ rect(x-w/2-3,y-8,w+6,13,4,grad(y-8,13,'#fff2ac','#ffc97f','#ca773c'),ink,2)
  }
  function lamp(x){
  line(x,5,x,28,ink,2);oval(x,43,20,19,'#fff8c060');oval(x,42,8,10,'#fffbaf',ink,2)
@@ -8713,8 +8795,8 @@ function interior56(i,h){
  }else if(i===1){
  windowAt(74);windowAt(346)
  rect(125,19,170,94,5,'#824c33',ink,3);rect(132,26,156,79,3,'#185755')
- g.textAlign='center';g.fillStyle='#fff6ca';g.font='bold 22px system-ui';g.fillText('3 + 4 = ?',210,62)
- for(let j=0;j<7;j++)star(153+j*19,84,7,j<3?'#ffee74':'#8ef2f2')
+ g.textAlign='center';g.fillStyle='#fff6ca';g.font='bold 22px system-ui';g.fillText(T('Treasure map','藏寶圖'),210,57)
+ for(let j=0;j<9;j++)oval(153+j*13,84+Math.sin(j*.75)*7,3,3,'#fff4bd');star(268,78,10,'#ffcf43')
  rect(124,105,172,8,2,'#db9a59',ink,1)
  for(let x of [78,210,342])desk(x,148,92,trim)
  emoji11(76,140,39,'🌍');emoji11(206,141,37,'✏️');emoji11(340,141,43,'🏆')
@@ -8738,8 +8820,8 @@ function interior56(i,h){
 }
 function actions56(i,h){
  return [
- [[T('Bake','烘焙'),()=>play11(1)],[T('Take orders','接訂單'),()=>counter24(0)],[T('Shop maths','買賣計算'),()=>play11(2)]],
- [[T('Maps','地圖'),()=>play11(13)],[T('Class','上課'),campus24],[T('Tournament','數學盃'),cup53]],
+ [[T('Pack buns','分麵包'),()=>play11(1)],[T('Take orders','接訂單'),()=>counter24(0)],[T('Pay for fruit','買水果'),()=>play11(2)]],
+ [[T('Find treasure','找寶藏'),()=>play11(13)],[T('Take a class','上課'),campus24],[T('Tournament','數學盃'),cup53]],
  [[T('Stories','故事館'),home13],[T('Choose a path','選擇路線'),shelf54],[T('Detective','小偵探'),()=>teach46()]],
  [[T('Play together','一起玩'),()=>activity15(h)],[T('Chat','聊天'),()=>meet(h)],[T('My home','我的家'),()=>room()]]
  ][i]
@@ -9263,7 +9345,7 @@ function grow38(last=-1){
 }
 
 
-function title39(){return T('Buddy Mailbox','伙伴信箱')}
+function title39(){return T('Buddy Mailbox','禮物信箱')}
 function post39(){return book11().post39??=Array(10).fill(0)}
 function unread39(){const n=post39().filter(x=>!x).length;return T(n+' unread',n+' 封未讀')}
 function letters39(){
@@ -10952,7 +11034,7 @@ function album59(h=-1,index=0){
 }
 
 // Local in-game mail. Rebuild the text in the selected language from activity IDs.
-function title60(){return T('Buddy messages','伙伴信箱')}
+function title60(){return T('Buddy messages','伙伴訊息')}
 function seen60(){return book11().inbox60?.[buddy]||[]}
 function badge60(){const n=notes60().filter(x=>!seen60().includes(x.id)).length;return n?' '+n:''}
 function notes60(date=date13()){
@@ -11386,7 +11468,7 @@ function page64(friends,p=0){
  const i=item,b=button('',()=>{buddy=i;params.set('learner',i);syncURL();save();ui();paint();start63()},list,0,i===buddy)
  art(b,70,78,()=>at(35,72,.64,()=>bear(0,0,0,1,false,i)));el('span',b,(i===buddy?'✓ ':'')+nameOf(i))
  }else{
- const [,icon,t,fn]=item,b=button('',()=>fn(),list);el('strong',b,icon);el('span',b,t)
+ const [k,icon,t,fn,id]=item,b=button('',()=>fn(),list);el('strong',b,icon);el('span',b,t);cue87(b,id)
  }}
  if(pages>1){
  const nav=el('div');nav.className='pages64'
@@ -11436,7 +11518,7 @@ function gates63(){return [
  [80,'🚂',title28(),()=>rail28()],
  [100,'🚢',title50(),()=>abroad50()],
  [150,'🏆',T('Village Cup','村莊盃'),()=>cup53()]
-]}
+].map((g,i)=>[...g,gates87[i]])}
 function village74(n){
  return '🌱 '+T('Village points','村莊積分')+' '+n
 }
@@ -11474,7 +11556,7 @@ function places63(){
  if(young64())return page64(false)
  head11('🌱 '+T('My places','我的地點'))
  const n=points63(),box=grid()
- for(const [k,icon,label,go] of gates63())if(k<=n)button(icon+' '+label,()=>go(),box)
+ for(const [k,icon,label,go,id] of gates63())if(k<=n)cue87(button(icon+' '+label,()=>go(),box),id)
  button(T('Back','返回'),start63)
 }
 function valley86(scene){
@@ -11545,8 +11627,7 @@ function reveal65(scene,open,fresh,a){
  return play
 }
 function explain65(b,i,play){
- const line=T(['Try on your crown!','Let’s plant a seed!','Pick a friend to play with!','Meet a little friend!','Help in the bakery!','Let’s learn in the forest!','Choose a spot for your home!','Plan a train ride!','Pick a city to visit!','Try a maths match!'],['戴上你的皇冠吧！','一起播種吧！','選個伙伴一起玩吧！','認識小寵物吧！','來麵包店幫忙吧！','一起到森林上課吧！','選個地方建屋吧！','計劃火車之旅吧！','選一個城市去旅行吧！','試試數學比賽吧！'])[i]
- el('small',b,nameOf(buddy)+T(' says “','說：「')+line+T('”','」'))
+ el('small',b,purpose87(gates87[i]))
  if(play)b.setAttribute('aria-live','polite')
 }
 
@@ -11663,7 +11744,7 @@ function start63(){
  main.className='go';main.id='continue44'
  el('small',main,(young64()?T('One puzzle · ','一題 · '):'')+games11()[i]+' · '+day.ids.map(j=>day.done.includes(j)?'✓':'○').join(''))
  const row=el('div',box);row.className='links63'
- for(const [icon,t,fn] of [['🛏️',T('My room','我的房間'),()=>room()],['🐾',T('Buddy','伙伴'),buddy63],['🏫',T('School','學校'),board],...(open.length?[['🗺️',T('Places','地點'),places63]]:[])]){
+ for(const [icon,t,fn] of [['🛏️',T('My room','我的房間'),()=>room()],['🐾',T('Buddy','伙伴'),buddy63],['🏫',T('Lessons','課堂'),board],...(open.length?[['🗺️',T('Places','地點'),places63]]:[])]){
  const b=button(icon,fn,row);el('small',b,t)}
  if(fresh){
  const b=button('🎉 '+T('You found ','你發現了')+fresh[1]+' '+fresh[2]+' ›',()=>{delete a.invite83;save();fresh[3]()},box);b.className='new63'
