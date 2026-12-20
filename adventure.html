@@ -242,6 +242,12 @@ dialog canvas.petPop10{width:54px;left:1px;background:#fff9e5;border-radius:22px
  #world.rain11:has(.practice82) [role=status]:empty{display:none}
  #world.rain11:has(.practice82) .action79{margin:4px 0;min-height:46px}
 }
+@media(max-width:480px),(max-height:620px){
+ #world.rain11:has(.practice82):not(:has(.hint85[open],.teach68[open])) > :is(.hint85,.teach68):not([hidden]){
+ display:inline-block;vertical-align:middle;box-sizing:border-box;width:49%;margin:3px 0;padding:2px;min-height:44px;text-align:center}
+ #world.rain11:has(.practice82) :is(.hint85,.teach68):not([open]) summary{padding:2px;min-height:40px;display:flex;align-items:center;justify-content:center;line-height:1.15}
+ #world.rain11 .practice82 .tank11{line-height:1.12}
+}
 #world.rain11 .task11{display:flex;align-items:center;gap:7px;text-align:left;font-size:17px}
 #world.rain11 .task11 canvas{width:20%;flex-shrink:0}
 #world.rain11 .field11{border-radius:15px;background:#e1f3ee;margin:7px 0;padding:8px;font-size:20px;text-align:center;font-weight:bold}
@@ -3122,7 +3128,7 @@ const trip=$('#trip'),frameHost=$('#lessonHost')
 function openMission(j,stage){
  syncVillage()
  state.quest??={};state.quest[year]=j.key;save()
- activeJob={j,stage,was:finished(j),had:passed.has(j.key+':'+stage),old:projectTotals[j.who]}
+ activeJob={j,stage,fromSchool:simple77()&&!!panel.querySelector('.school64'),was:finished(j),had:passed.has(j.key+':'+stage),old:projectTotals[j.who]}
  stop();dlg.close();trip.hidden=false
  $('#tripTitle').textContent=grade()+' · '+nameOf(j.who)+' · '+j.title[+zh]
  $('#returnMap').classList.remove('won');$('#returnMap').textContent=T('← Village','← 村莊')
@@ -3133,11 +3139,11 @@ function openMission(j,stage){
 function returnMap(){
  if(!activeJob)return
  syncVillage()
- const {j,stage,was,had,old}=activeJob
+ const {j,stage,was,had,old,fromSchool}=activeJob
  activeJob=null;trip.hidden=true;frameHost.removeAttribute('src')
  readCloset();ui();paint()
  if(active63){if(!had&&passed.has(j.key+':'+stage)&&state.quest?.[year]===j.key){delete state.quest[year];save()}return start63()}
- if(had||!passed.has(j.key+':'+stage)){meet(j.who,j);return}
+ if(had||!passed.has(j.key+':'+stage)){if(fromSchool)return journey44();meet(j.who,j);return}
  if(state.quest?.[year]===j.key){delete state.quest[year];save()}
  const i=j.who,grown=ranks(projectTotals[i])>ranks(old)
  page(T('Mission complete!','任務完成！'))
@@ -3146,7 +3152,7 @@ function returnMap(){
  if(!was&&milestones.includes(yearTotals.reduce((a,b)=>a+b,0)))button('🌳 '+T('Built ','建成了 ')+builds()[oakLevel()]+' →',room).className='go'
  petButton(i,!was)
  petPop10();yearTrack();celebrate=1.8
- button(T('See the village','看看村莊'),()=>dlg.close()).className='go'
+ button(T('See the village','看看村莊'),()=>fromSchool?journey44():dlg.close()).className='go'
  button(T('Choose another mission','選另一個任務'),board)
 }
 function watchMission(){
@@ -3690,13 +3696,15 @@ function play11(i,mode='lab',area=-1,task=null){
  el('strong',banner,q.label.replace(nameOf(sites11[i%7][3]),nameOf(host)))
  const hint=el('details');el('summary',hint,(stretch?'⭐ ':r.review?'🌱 ':'💡 ')+nameOf(host)+T('’s tip','的提示'))
  el('div',hint,q.hint);hint.open=!!r.review&&(!!r.pending||!r.history78)
- const demo=model12(i,q,mode==='seed63'&&!r.tries&&!r.wins&&!r.pending)
+ const draftId85=JSON.stringify([year,i,r.wins,turn.n,turn.format,turn.boost,q.kind])
+ const draft85=r.draft85?.id===draftId85?r.draft85.value:undefined
+ const demo=model12(i,q,draft85===undefined&&mode==='seed63'&&!r.tries&&!r.wins&&!r.pending)
  const markHelp=()=>{if(!locked&&!r.help78){r.help78=true;save()}}
  for(const part of [demo,hint]){
  part.addEventListener('toggle',()=>{if(part.open)markHelp()})
  part.addEventListener('click',()=>{if(part.open)markHelp()})
  }
- const field=el('div');field.className='field11';if(mode==='seed63')field.classList.add('practice82')
+ const field=el('div');field.className='field11';if(mode==='seed63'||mode==='daily')field.classList.add('practice82')
  const paper=!['fish','map','mirror','eggs'].includes(q.kind)
  if(paper){labels12();
  panel.classList.add('learn-question');panel.dataset.questionId=[year,i,r.wins,turn.n].join('-')
@@ -3711,10 +3719,22 @@ function play11(i,mode='lab',area=-1,task=null){
  check.classList.add('action79')
  let misses71=r.pending?1:0
  let v,locked=false,wrong=!!r.pending,refresh=()=>{},entry
- const set=x=>{if(locked)return;v=x;refresh()}
+ // Store only the current response on this pupil's year and skill record.
+ const set=x=>{
+ if(locked)return
+ v=x;refresh()
+ const value=entry?entry.value:x
+ if(entry?!/^\d{1,20}$/.test(value):value===null)delete r.draft85
+ else r.draft85={id:draftId85,value}
+ save()
+ }
  const control=(txt,fn,box=row)=>button(txt,()=>{if(!locked)fn()},box)
  const initial=()=>q.kind==='clock'?q.data[0]:Array.isArray(q.ans)?q.ans.map(()=>0):['eggs','map','pattern'].includes(q.kind)?null:0
- const clear=()=>{if(entry)entry.value='';set(initial())}
+ const clear=()=>{
+ if(locked)return
+ if(entry)entry.value=''
+ v=initial();refresh();delete r.draft85;save()
+ }
  function submit(){
  if(locked)return
  if(demo.open||hint.open)markHelp()
@@ -3736,7 +3756,7 @@ function play11(i,mode='lab',area=-1,task=null){
  tutor45(i,q,turn,v,host,check,entry||row.querySelector('button'),++misses71>=2)
  save();return
  }
- panel.querySelectorAll('.tutor45,.show45').forEach(e=>e.remove());locked=true;const prior70=points63();r.wins++;d[2]++
+ panel.querySelectorAll('.tutor45,.show45').forEach(e=>e.remove());locked=true;delete r.draft85;const prior70=points63();r.wins++;d[2]++
  const bloom70=points63()>prior70?gift70(state.growing63.best):null
  if(!wrong){r.first++;r.streak=(r.streak||0)+1}
  const independent78=!wrong&&!r.help78;delete r.help78
@@ -3844,7 +3864,20 @@ function play11(i,mode='lab',area=-1,task=null){
  }
  if(mode==='seed63'&&young64())assist64(q,field,row,entry,control,()=>v,set,check,nav,hint)
  if(!entry)control(T('Reset','重設'),clear)
- clear()
+ v=initial()
+ const valid=x=>Number.isInteger(x)&&x>=0&&x<=9999
+ if(entry){
+ if(typeof draft85==='string'&&/^\d{1,20}$/.test(draft85)){entry.value=draft85;v=Number(draft85)}
+ }else if(Array.isArray(v)){
+ if(Array.isArray(draft85)&&draft85.length===v.length&&draft85.every(valid))v=draft85
+ }else if(valid(draft85))v=draft85
+ refresh()
+ hint.classList.add('hint85')
+ if(ribbon&&matchMedia('(max-width:480px),(max-height:620px)').matches){
+ // Keep the question and controls together on small screens.
+ check.after(ribbon)
+ }
+ 
 }
 
 function family21(){button('📊 '+T('Family dashboard','家長專區'),()=>location.assign(link('parents.html'))).className='quick13'}
@@ -6087,11 +6120,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-83a'))throw Error()
+ if(!await caches.has('mq-world-85a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-83a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-85a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
