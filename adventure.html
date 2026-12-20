@@ -6087,11 +6087,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-82a'))throw Error()
+ if(!await caches.has('mq-world-83a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-82a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-83a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -11476,7 +11476,7 @@ function focus66(box,main,row,foot,day,pending,i,fresh){
  if(extra){
  const line=el('button',box,'🎉 '+fresh[1]+' '+fresh[2]+' ›')
  line.className='target63 found66';line.onclick=()=>extra.onclick()
- line.ariaLabel=extra.textContent;el('small',line,extra.querySelector('small').textContent);nav.before(line);state.growing63.seen=fresh[0]
+ line.ariaLabel=extra.textContent;el('small',line,extra.querySelector('small').textContent);nav.before(line)
  extra.remove()
  }
  foot.querySelector('select').remove()
@@ -11526,16 +11526,26 @@ function trim70(scene,n,compact=false){
  c.setAttribute('role','img');c.ariaLabel=gift70([64,32,16,8,4,2,1].find(k=>n>=k))
 }
 
+// One invitation per Hong Kong day. Access always depends on points alone.
+function invitation83(a,open,pending,today=date13()){
+ if(pending)return null
+ if(a.day83===today)return open.find(g=>g[0]===a.invite83)||null
+ const place=open.find(g=>g[0]>(a.seen||0))
+ if(!place)return null
+ a.day83=today
+ a.invite83=a.seen=place[0]
+ return place
+}
 function start63(){
  active63=true;syncVillage()
  const a=state.growing63,day=picks13(),n=points63(),all=gates63(),open=all.filter(g=>g[0]<=n),next=all[open.length]
- const fresh=open.at(-1)?.[0]>(a.seen||0)?open.at(-1):null
  const pending=Object.values(book11().resume44||{}).filter(v=>v.mode==='seed63').sort((x,y)=>y.when-x.when)[0]
+ const fresh=invitation83(a,open,pending)
  const i=pending?.i??day.ids.find(j=>!day.done.includes(j))??(n+year)%15
  head11('🌱 '+T('My village','我的村莊')+' · '+grade())
  exit79(true);const box=el('div');box.className='seed63'+(young64()?' young64':'')
  const scene=el('div',box);scene.className='sky63'
- const reveal=reveal65(scene,open,fresh,a)
+ const reveal=reveal65(scene,fresh?open.slice(0,open.indexOf(fresh)+1):open,fresh,a)
  if(n)trim70(scene,n)
  art(scene,100,108,()=>at(50,101,.95,()=>bear(0,0,0,1,true,buddy)))
  const badge=el('strong',scene);badge.className='count74'
@@ -11548,9 +11558,11 @@ function start63(){
  for(const [icon,t,fn] of [['🛏️',T('My room','我的房間'),()=>room()],['🐾',T('Buddy','伙伴'),buddy63],['🏫',T('School','學校'),board],...(open.length?[['🗺️',T('Places','地點'),places63]]:[])]){
  const b=button(icon,fn,row);el('small',b,t)}
  if(fresh){
- const b=button('🎉 '+T('You found ','你發現了')+fresh[1]+' '+fresh[2]+' ›',()=>{a.seen=fresh[0];save();fresh[3]()},box);b.className='new63'
- explain65(b,open.length-1,reveal)
- const later=button(T('Maybe later','稍後再去'),()=>{a.seen=fresh[0];save();start63()},box);later.className='later63'
+ const b=button('🎉 '+T('You found ','你發現了')+fresh[1]+' '+fresh[2]+' ›',()=>{delete a.invite83;save();fresh[3]()},box);b.className='new63'
+ explain65(b,open.indexOf(fresh),reveal)
+ const later=button(T('Maybe later','稍後再去'),()=>{delete a.invite83;save();start63()},box);later.className='later63'
+ }else if(pending){
+ // Leave the resume action in focus.
  }else if(next){
  const line=el('div',box,'🌱 '+(next[0]-n)+T(next[0]-n===1?' more point for ':' more points for ',' 分後發現 ')+next[1]+' '+next[2]);line.className='target63'
  const bar=el('progress',line);bar.max=next[0];bar.value=n;bar.ariaLabel=next[2]
