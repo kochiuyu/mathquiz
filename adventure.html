@@ -3261,6 +3261,7 @@ function meet(i,chosen){
  el('small',text,work[0]+' '+work[zh?2:1])
  if(index94(current94(day47()))===i)link94(()=>locals49())
  }
+ if(!chosen&&[6,4,1].includes(i))orderLink95(()=>locals49())
  if(!chosen&&[4,1,5].includes(i))invite93(()=>locals49(),panel,[4,1,5].indexOf(i))
  if(past)button('💞 '+title59(),()=>album59(i)).className='quick13'
  let need=[1,3,6][level]
@@ -5729,6 +5730,69 @@ function picnic93(back,j=-1){
 }
 
 
+function orderLink95(back,parent=panel){
+ const k=book11().order95?.step||0
+ button('🥖 '+(k===3?T('School deliveries','送麵包到學校'):k?T('Continue school order','繼續學校訂單'):T('Bread for school','送麵包到學校')),()=>order95(back),parent).className='quick13 link94 orderLink95'
+}
+function order95(back,move=false){
+ const r=book11().order95??={step:0,round:0},k=r.step,y=year,n=r.round
+ const a=[0,2,4,6,8,12,15][y]+(n%3)*(y===5?3:y===6?2:1),b=[0,1,3,3,4,6,9][y],bags=a+b
+ const per=[0,2,2,3,4,5,6][y],total=bags*per,groups=y<3?2:y===3?3:y===4?4:y===5?3:4
+ const flour=r.flour||bags,buns=r.buns||total,each=buns/groups
+ const [farmer,baker,teacher]=[6,4,1].map(i=>nameOf(i))
+ const from=[6,6,4,1][k],to=[4,4,1,6][k]
+ head11('🥖 '+T('Bread for school','送麵包到學校')+' · '+grade())
+ const box=el('div');box.className='daily94 order95'
+ const route=el('div',box,['🌾 '+T('Farm','農場'),'🥖 '+T('Bakery','麵包店'),'🎒 '+T('School','學校'),'✓ '+T('Delivered','已送達')][k]+' · '+[farmer,baker,teacher,teacher][k])
+ route.className='shift94'
+ const scene=art(box,360,126,()=>{
+ rect(0,0,360,126,0,grad(0,126,'#75ccfa','#fff7c3'))
+ oval(290,23,17,17,'#ffdf60')
+ oval(66,121,173,76,'#87c467');oval(315,120,170,64,'#54a37b')
+ rect(0,104,360,22,0,'#ffdb93')
+ at(54,106,.47,()=>k===0?house(false):front56(k===1?0:1))
+ if(!k)for(let x=18;x<90;x+=24)emoji11(x,112,33,'🌾')
+ at(119,120,1,()=>bear(0,0,0,1,true,from))
+ at(294,120,1,()=>bear(0,0,0,1,true,to))
+ if(k===3)for(let x=166;x<238;x+=32)at(x,111,.56,loaf88)
+ })
+ const tray=el('div',box,k===3?'💌':k===2?'🥖 × '+buns:'🌾 × '+(k?flour:'?'))
+ tray.style.cssText='position:absolute;left:57%;top:52%;transform:translate(-50%,-50%);background:#fff7cf;border:2px solid #88462a;border-radius:12px;padding:4px;font-weight:bold;white-space:nowrap'
+ const frame=el('div',box);frame.style.position='relative';frame.append(scene,tray)
+ if(move&&!quiet&&tray.animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)tray.animate([{left:'36%',top:'60%'},{left:'57%',top:'32%'},{left:'79%',top:'60%'},{left:'57%',top:'52%'}],{duration:1150,easing:'ease-in-out'})
+ const text=el('div',box,[
+ T(baker+' needs flour for school. I have '+a+' bags of flour. I made '+b+' more from wheat. How many bags can I send?',baker+' 要為學校做麵包。我把小麥磨成 '+a+' 袋麵粉，再磨了 '+b+' 袋。可送出多少袋？'),
+ T('Thanks, '+farmer+'! I have '+flour+' bags. Each makes '+per+' rolls. How many rolls can I send to '+teacher+'?', '謝謝'+farmer+'！收到 '+flour+' 袋麵粉，每袋做 '+per+' 個麵包。可送多少個給'+teacher+'？'),
+ T('Thanks, '+baker+'! Share '+buns+' rolls equally among '+groups+' classes. How many per class?', '謝謝'+baker+'！把 '+buns+' 個麵包平均分給 '+groups+' 班。每班有多少個？'),
+ T('Each of our '+groups+' classes got '+each+' rolls! Please take this thank-you card to '+baker+' too, '+farmer+'!',groups+' 班每班都有 '+each+' 個麵包！'+farmer+'，請把感謝卡也帶給'+baker+'！')
+ ][k]);text.className='page91'
+ const choices=el('div',box);choices.className='choices91'
+ const msg=el('div',box);msg.setAttribute('role','status')
+ const live=()=>box.isConnected&&r.step===k&&year===y
+ if(k<3){
+ const ans=[bags,flour*per,each][k],hint=[a+' + '+b,y<3?flour+' + '+flour:flour+' × '+per,y<3?'? + ? = '+buns:buns+' ÷ '+groups][k]
+ if(r.retry)msg.textContent=hint
+ const opts=[ans,ans+1,ans-1]
+ for(let j=0;j<3;j++){
+ const v=opts[(j+k+n+y)%3]
+ button(String(v),()=>{
+ if(!live())return
+ if(v!==ans){r.retry=true;save();msg.textContent=cheer(0,scene)+' '+hint;return}
+ if(k===0)r.flour=v
+ if(k===1)r.buns=v
+ const retry=r.retry;r.retry=false;r.step++;save();order95(back,true)
+ panel.querySelector('.order95 [role=status]').textContent=cheer(retry?2:1,panel.querySelector('.order95 canvas'))
+ },choices)
+ }
+ }else{
+ el('strong',choices,'🌾 '+flour+' → 🥖 '+buns+' → 🎒 '+groups+' × '+each)
+ button(T('New order','新訂單'),()=>{if(live()){book11().order95={round:n+1,step:0};save();order95(back)}},choices)
+ }
+ button('← '+T('Back','返回'),back,box)
+}
+
+
+
 function link92(back,parent=panel){
  const step=book11().bread92?.step||0
  const b=button('🌾 '+(step===4?T('Bread orders','麵包訂單'):step?T('Continue bread run','繼續麵包任務'):T('Bread for the village','村莊麵包任務')),()=>bread92(back),parent)
@@ -5834,6 +5898,7 @@ function show14(tab=0,msg='',pick=-1){
  if(msg){let a=el('p',panel,msg);a.className='note14';a.setAttribute('role','status')}
  if(tab===0)scene14(f)
  if(tab===0)invite93(()=>show14(0),panel,0)
+ if(tab===0)orderLink95(()=>show14(0))
  if(tab===0||tab===2)link92(()=>show14(tab))
  if(tab!==3)el('div',panel,s.slice(0,7).map((n,i)=>icons14[i]+n).join('  ')).className='stock14'
  const act=(label,q,fn,ok=true,parent=panel)=>{
@@ -6722,11 +6787,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-94a'))throw Error()
+ if(!await caches.has('mq-world-95a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-94a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-95a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -9560,6 +9625,7 @@ function inside56(i,h=host56(i)){
  button('🔎 '+T('Spot my mistake','找出錯處'),()=>teach46(),more)
  }
  if(i<3)invite93(()=>inside56(i,h),shell,i===0?0:1)
+ if(i===0||i===1)orderLink95(()=>inside56(i,h),shell)
  if(i===0)link92(()=>inside56(0,h))
  if(i===3)button('💛 '+T('Buddy time','伙伴時光'),()=>activity15(h),shell)
  const nav=el('div',shell);nav.className='nav56'
@@ -9582,6 +9648,7 @@ function living33(){
  button('🚪 '+title56(),()=>doors56()).className='go'
  link94(living33)
  invite93(living33)
+ orderLink95(living33)
  link92(living33)
  button('🏡 '+title62(),()=>district62()).className='quick13'
  button('🎪 '+title58(),()=>fair58()).className='quick13'
@@ -12240,6 +12307,7 @@ function places63(){
  head11('🌱 '+T('My places','我的地點'))
  link94(places63)
  invite93(places63)
+ orderLink95(places63)
  link92(places63)
  const n=points63(),box=grid()
  for(const [k,icon,label,go,id] of gates63())if(k<=n)cue87(button(icon+' '+label,()=>go(),box),id)
@@ -12359,6 +12427,7 @@ function focus66(box,main,row,foot,day,pending,i,fresh){
  sub.append(row)
  link94(start63,sub)
  invite93(start63,sub)
+ orderLink95(start63,sub)
  link92(start63,sub)
  if(world)sub.append(world)
  if(later){later.textContent='← '+T('My village','我的村莊');sub.append(later)}
