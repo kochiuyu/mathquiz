@@ -396,6 +396,8 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world.rain11 .cells30 button:focus-visible{outline:3px solid #122857;outline-offset:-4px}
 #world .note30{font-size:15px;font-weight:700;margin:6px 0}
 #world .palette30{margin-bottom:9px}
+#world .times108{font-size:16px;text-align:center;line-height:1.6;background:#fff0c8;border-radius:12px;color:#164658}
+#world .times108 summary{cursor:pointer;padding:9px}
 #world .budget107{text-align:center}
 #world .budget107 .hint104{margin:5px auto}
 #world.rain11 .budget107 button.project107{display:flex;width:100%;align-items:center;gap:5px;padding:3px 6px;margin:5px auto;font-size:15px}
@@ -5890,7 +5892,7 @@ function port99(box,k,p,home=false){
  for(let x of [9,96])rect(x,104,10,39,3,'#9a5639','#683f2f',2)
  if(k===4){
  oval(342,98,56,17,'#ffe39b')
- emoji11(326,96,56,'🌴')
+ if(!home&&owns108(2))beacon108(t);else emoji11(326,96,56,'🌴')
  at(home?236-110*t:72+164*t,128+3*Math.sin(t*19),.87,()=>{if(home)g.scale(-1,1);boat99(true)})
  return
  }
@@ -5961,6 +5963,12 @@ function ferry99(back,mood=0){
  const box=el('div');box.className='daily94 ferry99'
  el('div',box,(k===4?'✓ ':k+1+'/4 · ')+T(['Count seats','Pack life jackets','Sell tickets','Choose a ferry','Island arrival'],['點算座位','準備救生衣','出售船票','選擇班次','抵達小島'])[k]).className='shift94'
  const [c,sail]=port99(box,k,p)
+ if(owns108(2)&&k===3){
+ const timesBox=el('details',box);timesBox.className='times108'
+ el('summary',timesBox,T('Lighthouse · Arrival times','燈塔 · 到達時間'))
+ times.forEach(m=>el('div',timesBox,time99(m)+' → '+time99(m+duration)))
+ }
+ if(owns108(2)&&k===4)el('strong',box,T('The lighthouse guides us in.','燈塔指引渡輪靠岸。'))
  el('div',box,q).className='page91'
  const opts=el('div',box);opts.className='choices91'
  const msg=el('div',box);msg.setAttribute('role','status')
@@ -9642,6 +9650,68 @@ function pay107(n){
  const f=farm14()
  f.coins+=n;f.jobs107=(f.jobs107||0)+n
 }
+function owns108(i){return !!book11().farm14?.projects107?.includes(i)}
+function benefit108(i){
+ return T(['A second friend joins your next picnic.','Mill flour for wholemeal buns.','See arrival times and a guiding beam.'],['下次野餐會多一位朋友。','磨麵粉做全麥包。','顯示到達時間，並以燈光引航。'])[i]
+}
+function mill108(back){
+ if(!owns108(1))return back()
+ const f=farm14(),y=year,batch=f.milled108||0
+ const sacks=2+batch%3,per=y<=2?2:y+1,amount=sacks*per
+ const ready=f.flour108||0
+ head11(names107()[1]+' · '+grade())
+ const box=el('div');box.className='trade106 mill108'
+ art(box,336,144,()=>{
+ rect(0,0,336,144,0,grad(0,144,'#8ed7fc','#ffefba'))
+ oval(275,32,19,19,'#ffdf78')
+ oval(130,154,275,86,'#97cc58')
+ rect(0,114,336,30,0,'#ffdf94')
+ at(74,116,1.73,()=>build107(1))
+ at(255,119,1.03,()=>bear(0,0,0,1,true,buddy))
+ for(let i=0;i<(ready?1:sacks);i++){
+ const x=169+(i-((ready?1:sacks)-1)/2)*32
+ oval(x,124,17,4,'#6e411f44')
+ rect(x-15,88,30,35,9,ready?'#fff9e7':'#ecb360','#754324',2)
+ rect(x-12,83,24,7,3,'#ffe1a4','#754324',2)
+ emoji11(x,111,19,ready?'🥣':'🌾')
+ }
+ })
+ if(ready){
+ el('strong',box,T(ready+' cups of flour ready for the next fruit delivery.',ready+' 杯麵粉已備妥，下次送水果時一起送去。'))
+ button(T('Bakery request','麵包店委託'),()=>trade106(back),box).className='go'
+ }else{
+ el('strong',box,T(sacks+' sacks of wheat. Each makes '+per+' cups of flour. How many cups in all?',sacks+' 袋小麥，每袋可磨出 '+per+' 杯麵粉。共有多少杯？'))
+ const row=el('div',box);row.className='strip30'
+ const hint=el('div',box);hint.setAttribute('role','status')
+ const offset=Math.floor(Math.random()*3)
+ for(let j=0;j<3;j++){
+ const n=amount+j-offset
+ const a=button(String(n),()=>{
+ if(!box.isConnected||farm14()!==f||f.flour108||(f.milled108||0)!==batch)return
+ if(n!==amount){a.disabled=true;hint.textContent=(y<=2?Array(sacks).fill(per).join(' + '):sacks+' × '+per)+' = ?';return}
+ f.flour108=amount;f.milled108=batch+1;save();mill108(back)
+ },row)
+ }
+ }
+ if(!saved)el('small',box,T('Could not save on this device.','此裝置未能儲存。'))
+ button('← '+T('Back','返回'),back,box).className='millBack108'
+}
+function use108(i,back){
+ if(!owns108(i))return
+ if(i===0)trade106(back)
+ else if(i===1)mill108(back)
+ else ferry99(back)
+}
+function beacon108(t){
+ const x=72+164*t
+ g.save()
+ g.beginPath();g.moveTo(307,39);g.lineTo(x-37,128);g.lineTo(x+37,128);g.closePath()
+ g.fillStyle=grad(39,90,'#ffffadf5','#fff99842');g.fill()
+ for(let j=0;j<4;j++)oval(x+(292-x)*j/4,132-j*7,5,3,'#fff9a1','#87572d',1)
+ at(307,90,1.1,()=>build107(2))
+ g.restore()
+}
+
 function build107(i){
  const ink='#643c38'
  if(i===0){
@@ -9683,11 +9753,11 @@ function budget107(back,i=-1,notice=''){
  say(T('Delivery +4 · Picnic +2','送貨 +4 · 野餐 +2'))
  names.forEach((name,j)=>{
  const price=costs107[j],have=owned.includes(j)
- const a=button('',()=>{if(valid()&&!have)budget107(back,j)},box)
- a.className='project107';a.disabled=have
+ const a=button('',()=>{if(valid()){if(have)use108(j,()=>budget107(back));else budget107(back,j)}},box)
+ a.className='project107';if(have)a.title=benefit108(j)
  art(a,90,70,()=>at(45,66,1,()=>build107(j)))
  el('span',a,name)
- el('strong',a,have?'✓':price+' 🪙')
+ el('strong',a,have?T('Use ›','使用 ›'):price+' 🪙')
  })
  if(costs107[f.target107]&&!owned.includes(f.target107))say('🎯 '+names[f.target107]+' · '+(balance>=costs107[f.target107]?T('Ready!','可以買了！'):T('Need ','還差 ')+(costs107[f.target107]-balance)+' 🪙'))
  if(goal)say(name14(f.goal)+' · '+goal+' 🪙')
@@ -9696,6 +9766,7 @@ function budget107(back,i=-1,notice=''){
  return
  }
  scene105(box,-1,true,i)
+ say(benefit108(i))
  const left=balance-p
  el('strong',box,names[i]+' · '+p+' 🪙')
  const cancel=()=>budget107(back)
@@ -9744,7 +9815,7 @@ function link106(back,parent=panel){
 function visitor106(parent){
  const r=coast30().trade106
  if(!r||r.step<3)return
- el('div',parent,'🍞 '+nameOf(r.guest)+T(r.step===3?' is waiting for a picnic.':' enjoyed the picnic!',r.step===3?'在等你一起野餐。':'很喜歡這次野餐！')).className='hint104'
+ el('div',parent,'🍞 '+nameOf(r.guest)+(r.extra108!=null?T(' & ','和')+nameOf(r.extra108):'')+T(r.step===3?r.extra108!=null?' are waiting for a picnic.':' is waiting for a picnic.':' enjoyed the picnic!',r.step===3?'在等你一起野餐。':'很喜歡這次野餐！')).className='hint104'
 }
 function trade106(back){
  const r=route106(),b=coast30(),step=r.step,n=r.round,y=year
@@ -9752,8 +9823,10 @@ function trade106(back){
  const fruit=step?r.fruit:b.cells.includes(9)&&(!b.cells.includes(3)||n%2)?9:3
  const cherry=fruit===9
  const food=cherry?T('cherries','櫻桃'):T('coconuts','椰子')
- const bread=cherry?T('cherry buns','櫻桃包'):T('coconut buns','椰蓉包')
- const who=nameOf(step<2?baker:guest)
+ const whole=step>=2?r.used108:book11().farm14?.flour108
+ const bread=whole?(cherry?T('wholemeal cherry buns','全麥櫻桃包'):T('wholemeal coconut buns','全麥椰蓉包')):cherry?T('cherry buns','櫻桃包'):T('coconut buns','椰蓉包')
+ const extra=step>=3?r.extra108:step===2&&owns108(0)?Array.from({length:10},(_,i)=>(guest+i+1)%10).find(id=>id!==guest&&id!==buddy):null
+ const who=nameOf(step<2?baker:guest)+(extra!=null?T(' & ','和')+nameOf(extra):'')
  const valid=()=>box.isConnected&&year===y&&route106()===r&&r.step===step&&r.round===n
  const resume=()=>trade106(back)
  function commit(change){
@@ -9776,8 +9849,10 @@ function trade106(back){
  at(49,65,2.5,()=>detail101(fruit,false,0))
  if(step===1)at(260,66,2.3,()=>detail101(6,false,0))
  }
- for(const [x,id] of [[81,buddy],[254,step<2?baker:guest]]){
- oval(x,125,40,8,'#59372744');at(x,124,1.02,()=>bear(0,0,0,1,true,id))
+ if(step>=3&&extra!=null)at(262,107,1.7,()=>build107(0))
+ if(whole&&step<2){emoji11(164,37,31,'🥣')}
+ for(const [x,id] of [[70,buddy],[extra!=null?235:254,step<2?baker:guest],...(extra!=null?[[297,extra]]:[])]){
+ oval(x,125,40,8,'#59372744');at(x,124,extra!=null&&x>200 ? .78:1.02,()=>bear(0,0,0,1,true,id))
  }
  rect(119,91,99,38,10,grad(91,38,'#ffc779','#a65d26'),'#743d22',2)
  const pieces=step===1?r.qty:step===4?r.buns:5
@@ -9800,18 +9875,20 @@ function trade106(back){
  const prompt=[
  T('Please pick '+food+' for our '+bread+'!', '請幫我採'+food+'做'+bread+'！'),
  T('Your basket holds '+r.qty+' '+food+'. Send it to the bakery?', '籃中有 '+r.qty+(cherry?' 顆櫻桃':' 個椰子')+'，送去麵包店吧！'),
- T('The '+bread+' are ready. May I visit your island?',bread+'出爐了！我可以去你的小島嗎？'),
+ extra!=null?T('The '+bread+' are ready. Can we visit your picnic shelter?',bread+'出爐了！我們可以到野餐帳篷玩嗎？'):T('The '+bread+' are ready. May I visit your island?',bread+'出爐了！我可以去你的小島嗎？'),
  T('Can you share the '+bread+' equally at our picnic?', '可以幫我把'+bread+'平均分給大家嗎？'),
- T('We shared '+r.buns+' '+bread+'. Thanks for having me!', '我們分享了 '+r.buns+' 個'+bread+'。謝謝你招待我！')
+ T('We shared '+r.buns+' '+bread+'. Thanks for the picnic!', '我們分享了 '+r.buns+' 個'+bread+'。謝謝你招待我！')
  ][step]
  el('strong',box,who+' · '+prompt)
+ if(whole)el('div',box,step<2?T('Send '+whole+' cups of flour with the fruit.',whole+' 杯麵粉會隨水果送出。'):T('Baked with '+whole+' cups of mill flour.','用了風車磨出的 '+whole+' 杯麵粉。')).className='hint104 flour108'
  function mission(tile){
  if(!valid())return
  play103(tile,resume,n,{r,step,n,fruit,bread,back:resume})
  }
- const next=[()=>mission(fruit),()=>commit(()=>{r.step=2;r.sent+=r.qty;pay107(4)}),()=>commit(()=>{r.step=3;r.guest=guest}),()=>mission(4),()=>commit(()=>{r.round++;r.step=0})]
+ const next=[()=>mission(fruit),()=>commit(()=>{r.step=2;r.sent+=r.qty;r.used108=farm14().flour108||0;farm14().flour108=0;pay107(4)}),()=>commit(()=>{r.step=3;r.guest=guest;r.extra108=extra}),()=>mission(4),()=>commit(()=>{r.round++;r.step=0;delete r.extra108;delete r.used108})]
  button(T(['Pick fruit','Deliver to bakery +4 🪙','Welcome '+who,'Share buns +2 🪙','Next request'],['採水果','送到麵包店 +4 🪙','歡迎'+who,'分麵包 +2 🪙','下一個委託'])[step],next[step],box).className='go next106'
  const stats=el('div',box,T('Fruit delivered ','已送水果 ')+r.sent+' · '+T('Picnics ','野餐 ')+r.visits);stats.className='hint104'
+ if(owns108(1)&&!whole&&step<2)button(T('Mill flour first','先磨麵粉'),()=>mill108(resume),box).className='millLink108'
  wallet107(resume,box)
  if(!saved)el('div',box,T('Could not save. Keep this page open.','未能儲存，請保持此頁開啟。'))
  button('← '+T('Back','返回'),back,box).className='return106'
@@ -9838,7 +9915,7 @@ function scene105(parent,focus=-1,budget=false,preview=-1){
  rect(0,58,336,36,0,grad(58,36,'#c3e76f','#68b765'))
  oval(209,95,51,56,'#ffdb93');oval(209,99,46,55,'#23b5cc')
  for(let i=0;i<4;i++){
- const x=42+i*84,n=Math.min(3,levels[i])
+ const x=42+i*84,n=i===0&&b.trade106?.extra108!=null?3:Math.min(3,levels[i])
  if(projects.includes(i)||preview===i)at([42,147,239][i],[66,48,52][i],[.96,.74,.76][i],()=>build107(i))
  if(i===focus||preview===i)rect(x-40,2,80,90,11,'#fff6a645','#fff8bc',3)
  if(i===0){
@@ -9846,7 +9923,7 @@ function scene105(parent,focus=-1,budget=false,preview=-1){
  for(let j=0;j<6;j++)line(12+j*12,61,12+j*12,82,'#fff9ea88',4)
  for(let j=0;j<n;j++){
  const a=42+(j-(n-1)/2)*24
- at(a,65,.39,()=>bear(0,0,0,1,true,b.trade106?.step>=3?[b.trade106.guest,buddy,[0,1,2].find(id=>id!==buddy&&id!==b.trade106.guest)][j]:j?(buddy+j)%10:buddy))
+ at(a,65,.39,()=>bear(0,0,0,1,true,b.trade106?.step>=3?[b.trade106.guest,buddy,b.trade106.extra108??[0,1,2].find(id=>id!==buddy&&id!==b.trade106.guest)][j]:j?(buddy+j)%10:buddy))
  oval(a,72,10,5,'#fffde4')
  oval(a,71,7,4,'#bd7132');oval(a-2,70,1,1,'#633820');oval(a+2,72,1,1,'#633820')
  }
