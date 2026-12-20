@@ -3663,7 +3663,7 @@ function party11(guest=(buddy+1)%10,pose=0){
 }
 
 function play11(i,mode='lab',area=-1,task=null){
- const b=book11(),r=b.records[i]??={wins:0,first:0,tries:0},turn=variant12(i,r),q=turn.q,stretch=turn.boost>0
+ const b=book11(),r=b.records[i]??={wins:0,first:0,tries:0},turn=variant12(i,r),q=turn.q,stretch=turn.boost===2
  if(mode==='walk')setting12(q,i,area)
  ;(b.resume44??={})[i]={i,mode,area,s:task?.s,c:task?.c,egg:task?.egg,isle:task?.isle,path:task?.path,craft:task?.craft,when:Date.now()}
  save()
@@ -4411,22 +4411,47 @@ function values12(y,n,boost){
  return {a,b,z,u,k,m}
 }
 function mastered12(r){return !!r&&(r.legacy12||r.first>=3&&(!r.formats12||r.formats12===3))}
+// Keep the same curriculum and representations. Limit the workload of new draws.
+function fits81(i,y,n,boost,q){
+ if(boost===2)return true
+ const {a,b,k,z}=values12(y,n,boost),middle=boost===1
+ switch(i){
+ case 0:case 11:
+  return a<=(middle?[0,15,70,370,1700,4600,14000]:[0,10,40,220,1000,2700,8500])[y]
+ case 4:return k<=(middle?6:4)&&q.ans[1]<=(middle?6:4)
+ case 5:case 6:if(y>=3)return z<=(middle?3:1)
+  break
+ case 12:return q.ans.reduce((sum,x)=>sum+x,0)<=Math.ceil(q.ans.length*(middle?.5:.35))
+ case 13:return 2+n%4+(Math.floor(n/4)+y)%4<=(middle?6:4)
+ case 14:return q.data[0]<=(middle?32:22)
+ }
+ return k<=(middle?6:4)
+}
 function variant12(i,r){
  if(r.legacy12===undefined)r.legacy12=r.first>=3
- let harder=r.pending?r.harder:r.solo78>=2&&!r.review,boost=harder?2:0
+ const boost=r.pending?(r.level81??(r.harder?2:0)):r.review?0:Math.min(2,r.solo78||0)
  if(r.pending&&r.turn12===undefined){
  const n=r.wins+r.seed
  return {n,q:legacyPuzzle(i,year,n,boost),old:true,format:1,boost}
  }
  let n=r.turn12??Math.floor(Math.random()*216),q,signature
  let format=r.wins%2?2:1
- for(let j=0;j<64;j++,n++){
+ let best=null
+ for(let j=0;j<216;j++,n++){
  q=puzzle11(i,year,n,boost)
+ if(!r.pending&&!fits81(i,year,n,boost,q))continue
  if(format===2)q=transfer12(i,q,year,n,boost)
  signature=JSON.stringify(q.ans)
- if(r.pending||j===63||!(r.recent12||[]).slice(j<32?-3:-1).includes(signature))break
+ const rank=r.pending?0:(r.recent12||[]).slice(-3).lastIndexOf(signature)+1
+ if(!best||rank<best.rank)best={n,q,signature,rank}
+ if(!rank)break
  }
- r.turn12=n;r.harder=!!harder
+ if(best)({n,q,signature}=best)
+ else { // Future puzzle sets may have no candidate in the requested range.
+ n--;if(format===2)q=transfer12(i,q,year,n,boost)
+ signature=JSON.stringify(q.ans)
+ }
+ r.turn12=n;r.level81=boost;r.harder=boost===2
  
  return {n,q,format,boost,signature}
 }
@@ -6039,11 +6064,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-80a'))throw Error()
+ if(!await caches.has('mq-world-81a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-80a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-81a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
