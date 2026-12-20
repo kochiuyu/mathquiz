@@ -6027,6 +6027,20 @@ function piece112(i){
  line(-10,-25,9,-25,ink,3);line(5,-29,10,-25,ink,2);line(5,-21,10,-25,ink,2)
  }
 }
+function guide117(msg,n){
+ msg.style.whiteSpace='pre-line'
+ let misses=0
+ return {
+ hint(first,second){
+ const detailed=misses++%2
+ msg.textContent='💡 '+(detailed?second:first)
+ },
+ win(result){
+ const praise=misses?[T('You kept going!','你堅持做到了！'),T('Great retry!','再試就成功了！'),T('You fixed it!','你改對了！')]:[T('Nice work!','做得好！'),T('Spot on!','完全正確！'),T('You did it!','你做到了！')]
+ msg.textContent='✓ '+praise[n%3]+(result?'\n'+result:'')
+ }
+ }
+}
 function hands116(card,i,n,r,next,backFn){
  card.classList.add('hands115')
  const a=2*year+n%4,b=year+1+n%3,d=a+b,u=year<3?1:year<5?10:25
@@ -6035,16 +6049,18 @@ function hands116(card,i,n,r,next,backFn){
  const stop=coin?b+2:fish?d:bake?trays+1:bridge?2*a:d+2
  const target=coin||fish?b:bake?trays:bridge?2*a:d
  const task=coin?T('Start with '+a+' gold coins. Add '+b+' silver coins. How many in all?','有 '+a+' 枚金幣，加 '+b+' 枚銀幣。共有多少枚？'):
- fish?T('Net '+b+' red fish out of '+d+'. How many blue fish stay?',d+' 條魚中，撈起 '+b+' 條紅魚。還有多少條藍魚？'):
+ fish?T('Net all '+b+' red fish first. Of '+d+' fish, how many are blue?',d+' 條魚中，先撈起 '+b+' 條紅魚。還有多少條藍魚？'):
  bake?T('Bake '+trays+' trays of '+a+' rolls. How many rolls in all?','焗 '+trays+' 盤麵包，每盤 '+a+' 個。共有多少個？'):
- bridge?T('Build two spans of '+a*u+' m each. How long is the whole bridge?','建兩段橋，每段長 '+a*u+' 米。全橋長多少米？'):
+ bridge?T('Build two equal parts of '+a*u+' m each. How long is the whole bridge?','建兩段橋，每段長 '+a*u+' 米。全橋長多少米？'):
  map?T('From the hut, go '+east+(east===1?' square':' squares')+' east, then '+north+' north to the lake.','從小屋向東走 '+east+' 格，再向北走 '+north+' 格到湖邊。'):T('Climb '+a*u+' m, then '+b*u+' m more. How high is the flag?', '先爬 '+a*u+' 米，再爬 '+b*u+' 米到旗杆。旗杆離起點有多高？')
+ const stride=(bridge||hill)&&target>=15?(target%5===4&&target%4===0?4:5):3
  const hint=map?T('East → first, then north ↑.','先向東 →，再向北 ↑。'):r.hint
  el('div',card,task).className='page91'
  const scene=el('div',card),read=el('div',card)
  read.className='read115';read.setAttribute('aria-live','polite')
  const controls=el('div',card);controls.className='tools115'
  const msg=el('div',card);msg.setAttribute('role','status')
+ const guide=guide117(msg,n)
  const row=el('div',card);row.className='act115'
  let k=0,x=0,y=0,done=false
  const undo=[]
@@ -6055,13 +6071,13 @@ function hands116(card,i,n,r,next,backFn){
  render()
  }
  const previous=button(T('Undo','還原'),()=>move(-1),controls)
- const plus=button(coin?T('+1 silver','加銀幣'):fish?T('Net 1','撈 1 條'):bake?T('Bake 1 tray','焗一盤'):map?T('East →','東 →'):'+'+u+' m',()=>move(1),controls)
- const jump=map?button(T('North ↑','北 ↑'),()=>move(0,1),controls):!bake&&target>=5?button(coin?T('+3 silver','加 3 枚'):fish?T('Net 3','撈 3 條'):'+'+3*u+' m',()=>move(3),controls):null
+ const plus=button(coin?T('+1 silver','加 1 枚'):fish?T('Net 1','撈 1 條'):bake?T('Bake 1 tray','焗一盤'):map?T('East →','東 →'):'+'+u+' m',()=>move(1),controls)
+ const jump=map?button(T('North ↑','北 ↑'),()=>move(0,1),controls):target>=5?button(coin?T('+3 silver','加 3 枚'):fish?T('Net 3','撈 3 條'):bake?T('Bake 3 trays','焗三盤'):'+'+stride*u+' m',()=>move(stride),controls):null
  previous.className='undo116';plus.className='plus116';if(jump)jump.className='jump116'
  function render(){
  msg.textContent=''
  previous.disabled=!undo.length;plus.disabled=map?x>=5:k>=stop
- if(jump)jump.disabled=map?y>=4:k+3>stop
+ if(jump)jump.disabled=map?y>=4:k+stride>stop
  read.textContent=coin?T(k+' silver · '+(a+k)+' total','銀幣 '+k+' 枚 · 共 '+(a+k)+' 枚'):
  fish?T(k+' caught · '+(d-k)+' left','撈起 '+k+' 條 · 剩 '+(d-k)+' 條'):
  bake?T('Trays '+k+' · Rolls '+k*a,'已焗 '+k+' 盤 · 共 '+k*a+' 個'):
@@ -6138,9 +6154,24 @@ function hands116(card,i,n,r,next,backFn){
  button(T('Check','檢查'),()=>{
  if(done||!card.isConnected)return
  const ok=map?x===east&&y===north&&undo.every(([,xx,yy])=>!yy||xx===east):k===target
- if(!ok){msg.textContent='💡 '+hint;return}
+ if(!ok){
+ if(map){
+ const bad=[...undo,[0,x,y]].findIndex(([,xx,yy])=>xx>east||yy>north||yy&&xx!==east)
+ if(bad>=0){
+ const steps=undo.length-bad+1
+ guide.hint(x===east&&y===north?T('Right lake! Go east first.','湖找對了！要先向東。'):T('Back up to the turn.','退回轉彎處。'),T('Tap Undo '+steps+'×. Then check east.','按還原 '+steps+' 次，再看向東的格數。'))
+ }else guide.hint(hint,x<east?T('Move east '+(east-x)+' more.','再向東走 '+(east-x)+' 格。'):T('Move north '+(north-y)+' more.','再向北走 '+(north-y)+' 格。'))
+ }else if(k>target){
+ guide.hint(fish?T('A blue fish! Tap Undo.','撈到藍魚了！按還原。'):T('Too far. Tap Undo.','多了，按還原。'),T('Go back to '+target+' '+(coin?'silver coins':fish?'red fish':bake?'trays':'steps')+'.','回到 '+target+(coin?' 枚銀幣':fish?' 條紅魚':bake?' 盤':' 步')+'。'))
+ }else{
+ const more=target-k
+ guide.hint(bridge||hill?(k<a?T('First reach ','先到 ')+a*u+' m':T('First part done! Add the rest.','第一段完成！再加餘下的距離。')):hint,
+ coin?T('Add '+more+(more===1?' more silver coin.':' more silver coins.'),'再加 '+more+' 枚銀幣。'):fish?T('Net '+more+' more red fish.','再撈 '+more+' 條紅魚。'):bake?T('Bake '+more+(more===1?' more tray.':' more trays.'),'再焗 '+more+' 盤。'):T(more*u+' m to go.','還差 '+more*u+' 米。'))
+ }
+ return
+ }
  done=true;controls.replaceChildren();row.replaceChildren()
- msg.textContent='✓ '+(map?T('Lake reached!','到達湖邊！'):r.hint+' = '+r.v+((hill||bridge)?' m':''))
+ guide.win(map?T('Lake reached!','到達湖邊！'):r.hint+' = '+r.v+((hill||bridge)?' m':''))
  button(T('Try another','再試一題'),next,row).className='go next115'
  },row).className='go check115'
  button('← '+T('Riverside','返回河畔'),backFn,card).className='back114'
@@ -6158,12 +6189,13 @@ function hands115(card,i,n,r,next,backFn){
  const max=clock?120/step:bags?a:initial/step
  let count=0,done=false
  const current=()=>clock?initial+count*step:bags?count:initial-count*step
- const text=mirror?T('Tap the right wing to mirror the left.','點右邊翅膀，畫出左邊的鏡像。'):r.text
+ const text=mirror?T('Tap the right wing to mirror the left.','點右邊翅膀，畫出左邊的鏡像。'):i===6&&young?T('Sell '+b+' of '+d+' apples. How many remain?',d+' 個蘋果，賣出 '+b+' 個。還剩多少個？'):r.text
  el('div',card,text).className='page91'
  const scene=el('div',card);scene.className='work115'
  const read=el('div',card);read.className='read115';read.setAttribute('aria-live','polite')
  const tools=el('div',card);tools.className='tools115'
  const msg=el('div',card);msg.setAttribute('role','status')
+ const guide=guide117(msg,n)
  const row=el('div',card);row.className='act115'
  const dots=[],goal=new Set(),marked=new Set()
  const label=j=>T('Row '+(1+Math.floor(j/3))+', column '+(1+j%3),'第 '+(1+Math.floor(j/3))+' 行第 '+(1+j%3)+' 列')
@@ -6189,8 +6221,8 @@ function hands115(card,i,n,r,next,backFn){
  minus.className='minus115'
  const plus=button(clock?'+'+step+T(' min',' 分'):tank?T('Pour ','倒出 ')+unit+' L':bags?T('+1 each','每袋 +1'):T('Sell 1','賣 1 個'),()=>move(1),tools)
  plus.className='plus115'
- if(clock&&!young||bags){
- const jump=button(clock?T('+15 min','+15 分'):T('+3 each','每袋 +3'),()=>move(3),tools)
+ if(clock&&!young||bags||tank&&b>=5){
+ const jump=button(clock?T('+15 min','+15 分'):tank?T('Pour ','倒出 ')+3*unit+' L':T('+3 each','每袋 +3'),()=>move(3),tools)
  jump.className='jump115'
  }
  }
@@ -6205,7 +6237,7 @@ function hands115(card,i,n,r,next,backFn){
  tools.querySelector('.minus115').disabled=count===0
  tools.querySelector('.plus115').disabled=count>=max
  const jump=tools.querySelector('.jump115');if(jump)jump.disabled=count+3>max
- read.textContent=clock?time99(v):tank?T(v+' L left','剩下 '+v+' 升'):bags?T(v+' per bag · '+(initial-b*v)+' left','每袋 '+v+' 個 · 剩 '+(initial-b*v)+' 個'):T(v+' left · '+count+' sold','剩 '+v+' 個 · 賣出 '+count+' 個')
+ read.textContent=clock?time99(v):tank?T(count*unit+' L out · '+v+' L left','倒出 '+count*unit+' 升 · 剩 '+v+' 升'):bags?T(v+' per bag · '+(initial-b*v)+' left','每袋 '+v+' 個 · 剩 '+(initial-b*v)+' 個'):T(v+' left · '+count+' sold','剩 '+v+' 個 · 賣出 '+count+' 個')
  scene.replaceChildren()
  art(scene,336,132,()=>{
  rect(0,0,336,132,14,grad(0,132,'#81dbfb','#ffefb9'))
@@ -6250,10 +6282,26 @@ function hands115(card,i,n,r,next,backFn){
  const check=button(T('Check','檢查'),()=>{
  if(done)return
  const correct=mirror?goal.size===marked.size&&[...goal].every(j=>marked.has(j)):current()===r.v
- if(!correct){msg.textContent='💡 '+(mirror?T('Check each row from the centre out.','每行從中間向外看。'):r.hint);return}
+ if(!correct){
+ if(mirror){
+ const j=dots.findIndex((_,j)=>goal.has(j)!==marked.has(j))
+ const row=1+Math.floor(j/3)
+ guide.hint(T('Check row '+row+' from the centre.','從中間向外看第 '+row+' 行。'),label(j)+(marked.has(j)?T(': tap to erase.','，再點一下擦掉。'):T(': add a dot.','，補一點。')))
+ }else if(clock){
+ const diff=r.v-current(),mins=Math.abs(diff)
+ guide.hint(T(count*step+' of '+(r.v-initial)+' min. '+(diff<0?'Go back.':'Keep going.'),'已走 '+count*step+' 分鐘，目標 '+(r.v-initial)+' 分鐘。'+(diff<0?'往回調。':'繼續。')),diff<0?T('Go back '+mins+' min.','往回調 '+mins+' 分鐘。'):T('Add '+mins+' min.','再加 '+mins+' 分鐘。'))
+ }else if(bags){
+ const left=initial-b*count
+ guide.hint(T(left+' apples still to share.','還有 '+left+' 個蘋果要分。'),T('Divide '+left+' by '+b+'.','把 '+left+' 除以 '+b+'。'))
+ }else{
+ const gap=b-count
+ guide.hint(gap<0?T('Too many. Tap Undo.','多了，按還原。'):r.hint,gap<0?T('Tap Undo '+(-gap)+'×.','按還原 '+(-gap)+' 次。'):tank?T('Pour out '+gap*unit+' L more.','再倒出 '+gap*unit+' 升。'):T('Sell '+gap+' more.','再賣 '+gap+' 個。'))
+ }
+ return
+ }
  done=true
  tools.replaceChildren();row.replaceChildren();dots.forEach(dot=>dot.disabled=true)
- msg.textContent='✓ '+T('Well done!','做得好！')
+ guide.win(clock?time99(current()):mirror?'':r.hint+' = '+r.v+(tank?T(' L',' 升'):''))
  button(T('Try another','再試一題'),next,row).className='go next115'
  },row)
  check.className='go check115'
