@@ -1032,6 +1032,7 @@ function displayHosts(){
  if(hyp(x-P.x,y-P.y)<55)g.globalAlpha=.5
  const walker=residents9[i]
  shade15(x,y,.85);actor49(i,x,y,.86)
+ if(walker.mode==='delivery96'||walker.mode==='arrived96')emoji11(x+28,y-12,28,walker.mode==='arrived96'?'✅':i===6?'🌾':'🥖')
  g.globalAlpha=1
  say9(i,x,y)
  let label=(hosts9.includes(i)?emblems[hosts9.indexOf(i)]+' ':'')+nameOf(i);g.font='bold 16px system-ui'
@@ -5730,6 +5731,89 @@ function picnic93(back,j=-1){
 }
 
 
+function path96(leg){
+ const via=leg===1?[[1280,944],[1264,800],[1296,704],[1744,704],[1808,592],[1888,496]]:
+ [[1888,496],[1808,592],[1744,704],[1312,704],[1184,672],[992,656],[800,656],[864,496],[880,384]]
+ const points=[]
+ for(const [x,y] of via){
+ const node=place57(x,y)
+ if(!node)return []
+ if(!points.length){points.push(node);continue}
+ const [u,v]=points.at(-1),seg=path57({x:u,y:v},...node)
+ if(!seg)return []
+ points.push(...seg.reverse().slice(1))
+ }
+ return points
+}
+function watch96(frame,box,k,r,move){
+ if(trail12)return
+ const still=[...frame.children],paths=[null,path96(1),k>1&&path96(2)]
+ if(!paths[1].length||k>1&&!paths[2].length)return
+ const c=art(frame,360,152,()=>{});c.hidden=true;c.style.display='none'
+ const controls=el('div',box)
+ controls.style.cssText='display:flex;gap:4px;justify-content:center;flex-wrap:wrap;margin:4px auto'
+ const reduced=()=>!lively()||matchMedia('(prefers-reduced-motion: reduce)').matches
+ let raf=0,running=0
+ const buttons=[]
+ function reset(){
+ cancelAnimationFrame(raf);running=0
+ c.style.display='none';c.hidden=true
+ still.forEach(o=>o.style.display='')
+ buttons.forEach(([b,label])=>b.textContent=label)
+ }
+ function play(leg){
+ if(!box.isConnected)return
+ const stop=running===leg
+ reset();if(stop)return
+ running=leg
+ const p=paths[leg],id=leg===1?6:4,host=leg===1?4:1
+ const [endX,endY]=p.at(-1),face=leg===1?1:-1
+ const duration=leg===1?4950:6750,t0=performance.now()
+ const label=nameOf(id)+' → '+roomName56(leg-1)
+ c.removeAttribute('aria-hidden');c.setAttribute('role','img');c.setAttribute('aria-label',label)
+ still.forEach(o=>o.style.display='none');c.hidden=false;c.style.display='block'
+ buttons[leg-1][0].textContent=T('Skip','略過')
+ function draw(now){
+ if(!box.isConnected||!dlg.open||running!==leg)return
+ const elapsed=now-t0,t=reduced()?1:clamp((elapsed-400)/duration,0,1)
+ const u=t*(p.length-1),j=Math.min(p.length-2,Math.floor(u))
+ const [a,b]=p[j],[h,m]=p[j+1],x=a+(h-a)*(u-j),y=b+(m-b)*(u-j)
+ const dir=(Math.round(Math.atan2(h-a,m-b)*4/Math.PI)+8)%8
+ const zoom=.59,cx=x+face*32,cy=y-80
+ const prev=g;g=c.getContext('2d');g.save()
+ try{
+ g.translate(180,76);g.scale(zoom,zoom);g.translate(-cx,-cy)
+ const left=cx-310,top=cy-132
+ g.drawImage(map,left*density19,top*density19,620*density19,264*density19,left,top,620,264)
+ for(const o of items)if(Math.abs(o.x-cx)<500&&o.y>top-40&&o.y<top+560)g.drawImage(o.tile,o.x-140*o.k,o.y-230*o.k,280*o.k,255*o.k)
+ if(leg===1&&y>780)for(let i=0;i<6;i++)emoji11(1220+i*33,967,36,'🌾')
+ for(let z=j+3;z<p.length;z+=3)oval(...p[z],6,4,'#fffce0','#b57a3f',2)
+ const hx=endX+face*110
+ shade15(hx,endY,1);at(hx,endY,1.24,()=>bear(0,0,0,1,true,host))
+ shade15(x,y,1);at(x,y,1.24,()=>bear(t===1?0:dir,elapsed*.01,t>0&&t<1?1:0,elapsed/1000,t===1,id))
+ const pass=t===1?(reduced()?1:clamp((elapsed-duration-400)/550,0,1)):0
+ const px=x+face*(43+pass*44)
+ rect(px-31,y-55,62,48,14,'#fff3ce','#754021',3)
+ emoji11(px,y-18,35,pass===1?'✅':leg===1?'🌾':'🥖')
+ }finally{g.restore();g=prev}
+ const ctx=c.getContext('2d');ctx.save()
+ ctx.font='bold 17px system-ui';ctx.textAlign='left'
+ ctx.fillStyle='#164f43';ctx.fillRect(0,0,ctx.measureText(label).width+20,26)
+ ctx.fillStyle='white';ctx.fillText(label,9,19)
+ ctx.fillStyle='#ffbf36';ctx.fillRect(0,148,360*t,4);ctx.restore()
+ if(reduced()||elapsed>=duration+1050){
+ running=0;buttons[leg-1][0].textContent=buttons[leg-1][1]
+ }else raf=requestAnimationFrame(draw)
+ }
+ draw(t0)
+ }
+ for(let leg=1;leg<=Math.min(k,2);leg++){
+ const label=(reduced()?'🗺️ ':'▶ ')+(leg===1?T('Flour','麵粉'):T('Bread','麵包'))
+ buttons.push([button(label,()=>play(leg),controls),label])
+ }
+ if(k<3&&move)play(k)
+}
+
 function orderLink95(back,parent=panel){
  const k=book11().order95?.step||0
  button('🥖 '+(k===3?T('School deliveries','送麵包到學校'):k?T('Continue school order','繼續學校訂單'):T('Bread for school','送麵包到學校')),()=>order95(back),parent).className='quick13 link94 orderLink95'
@@ -5788,6 +5872,7 @@ function order95(back,move=false){
  el('strong',choices,'🌾 '+flour+' → 🥖 '+buns+' → 🎒 '+groups+' × '+each)
  button(T('New order','新訂單'),()=>{if(live()){book11().order95={round:n+1,step:0};save();order95(back)}},choices)
  }
+ if(k)watch96(frame,box,k,r,move)
  button('← '+T('Back','返回'),back,box)
 }
 
@@ -6787,11 +6872,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-95a'))throw Error()
+ if(!await caches.has('mq-world-96a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-95a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-96a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -11433,7 +11518,7 @@ function stroll(dt){
  if(!lively()||trail12)return
  dayClock+=dt;walk57+=dt
  if(guest57<0&&walk57>=next57&&!P.moving){
- const i=residents9.map((r,i)=>i).filter(i=>i!==buddy&&!['play','wait','court'].includes(residents9[i].mode)&&distance57(i)<670).sort((a,b)=>distance57(a)-distance57(b))[0]
+ const i=residents9.map((r,i)=>i).filter(i=>i!==buddy&&!['play','wait','court','pickup96','delivery96','arrived96'].includes(residents9[i].mode)&&distance57(i)<670).sort((a,b)=>distance57(a)-distance57(b))[0]
  if(i===undefined||!approach57(i))next57=walk57+3
  }
  for(let i=0;i<10;i++){
@@ -11457,6 +11542,12 @@ function stroll(dt){
  }
  if(r.path.length)continue
  r.pace=0
+ if(r.mode==='pickup96'){
+ const p=path96(i===6?1:2)
+ if(p.length){r.path=p.reverse();r.mode='delivery96';r.pace=1;continue}
+ r.mode='return'
+ }
+ if(r.mode==='delivery96'){r.mode='arrived96';r.until=walk57+3}
  if(r.mode==='coming'){r.mode='hello';r.until=walk57+12}
  if(r.mode==='travel'){r.mode='shop';r.until=walk57+5+i%4;r.t=0}
  if(r.mode==='court'){r.mode='wait';r.t=7}
@@ -11469,9 +11560,15 @@ function stroll(dt){
  }else if(r.mode==='wait'&&mate.mode==='wait'){
  r.mode=mate.mode='play';r.t=mate.t=12
  }else if(r.mode==='home'&&walk57>=r.until){
+ const leg=i===6?1:i===4?2:0
+ if(leg&&walk57>=(r.again96||0)&&(book11().order95?.step||0)>=leg){
+ r.again96=walk57+95
+ const start=path96(leg)[0]
+ if(start&&route57(i,'pickup96',start))continue
+ }
  const [x,y]=stops57[r.spot]
  if(!route57(i,'travel',place57(x+(i%5-2)*48,y+80+Math.floor(i/5)*48)))r.mode='return'
- }else if(r.mode==='return'||r.mode==='shop'&&walk57>=r.until){
+ }else if(r.mode==='return'||['arrived96','shop'].includes(r.mode)&&walk57>=r.until){
  if(!route57(i,'court',court57(r))){r.mode='home';r.until=walk57+4}
  }else if(r.mode==='shop'||r.mode==='home')r.t=walk57%5
  }
