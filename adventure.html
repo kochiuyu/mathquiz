@@ -3262,6 +3262,7 @@ function meet(i,chosen){
  el('small',text,work[0]+' '+work[zh?2:1])
  if(index94(current94(day47()))===i)link94(()=>locals49())
  }
+ if(!chosen&&i===3)ferryLink99(()=>locals49())
  if(!chosen&&i===5)entry98(()=>locals49())
  if(!chosen&&[6,4,1].includes(i))orderLink95(()=>locals49())
  if(!chosen&&[4,1,5].includes(i))invite93(()=>locals49(),panel,[4,1,5].indexOf(i))
@@ -5732,6 +5733,148 @@ function picnic93(back,j=-1){
 }
 
 
+function ferryLink99(back,parent=panel){
+ const k=book11().ferry99?.step||0
+ button('⛴️ '+(k===4?T('Island ferry','小島渡輪'):k?T('Continue ferry trip','繼續渡輪之旅'):T('Get the ferry ready','準備渡輪出航')),()=>ferry99(back),parent).className='quick13 link94'
+}
+function time99(m){return Math.floor(m/60)+':'+String(m%60).padStart(2,'0')}
+function plan99(y,n){
+ const rows=[0,2,2,3,4,5,6][y],cols=[0,2,4,4,5,6,7][y]+n%3
+ const seats=rows*cols,people=seats-1-(n%2),packed=Math.ceil(people/2),price=[0,1,2,3,4,6,8][y]
+ const interval=[0,60,30,20,15,15,10][y],duration=[0,60,30,25,35,45,55][y]
+ const start=(y===1?420:480)+(n%3)*60+(y>=3?40:0)
+ const times=[start,start+interval,start+2*interval],index=(y+n)%3,depart=times[index],arrive=depart+duration
+ const limit=y===1?depart:y===2?depart-15:arrive+5
+ return {rows,cols,seats,people,packed,price,times,depart,arrive,duration,limit}
+}
+function boat99(full){
+ const ink='#2c4054'
+ oval(0,2,94,10,'#13628188')
+ rect(-32,-99,17,36,5,'#da5745',ink,3)
+ rect(-36,-102,25,9,3,'#ffca65',ink,3)
+ rect(-57,-78,115,55,11,grad(-78,55,'#fffce4','#ffdf9e'),ink,3)
+ rect(-64,-81,129,12,6,'#128881',ink,3)
+ for(let j=-1;j<=1;j++){
+ rect(32*j-13,-63,26,29,6,grad(-63,29,'#3689ae','#94ecfa'),ink,2)
+ if(full)at(j*32,-34,.31,()=>bear(0,0,0,1,true,[6,7,3][j+1]))
+ }
+ path('M-96 -37H98Q86 -3 64 0H-66Q-87 -6 -96 -37Z',grad(-37,37,'#ff8f54','#d43d34'),ink,4)
+ line(-86,-26,88,-26,'#fff6d3',6)
+ for(let x of [-52,50]){oval(x,-20,12,12,'#fff5ce',ink,2);oval(x,-20,6,6,'#326786',ink,2)}
+ star(0,-19,11,'#ffdf56',ink,1.5)
+}
+function port99(box,k,p){
+ const c=art(box,360,156,()=>{}),ctx=c.getContext('2d')
+ c.removeAttribute('aria-hidden');c.setAttribute('role','img')
+ c.setAttribute('aria-label',[T(p.rows+' rows with '+p.cols+' seats each',p.rows+' 排座位，每排 '+p.cols+' 個'),T('Life jackets on the pier','碼頭上的救生衣'),T('Island ferry ticket','小島渡輪船票'),T('Departure times','開船時間')+' '+p.times.map(time99).join(', '),T('The ferry arrives at the island','渡輪抵達小島')][k])
+ function draw(t){
+ const prev=g;g=ctx;g.save()
+ try{
+ rect(0,0,360,156,0,grad(0,156,'#7acefc','#fff4c7'))
+ oval(54,28,17,17,'#ffe46b')
+ oval(36,83,81,34,'#6eb278');oval(308,88,97,44,'#509c75')
+ rect(0,80,360,76,0,grad(80,76,'#69dfdc','#2089b8'))
+ for(let i=0;i<18;i++){const x=(i*71+360-75*t)%360;line(x,89+i*37%65,x+16,89+i*37%65,'#bcf6ec',3)}
+ for(let i=0;i<5;i++)rect(i*22,111,22,23,2,'#da9751','#814728',2)
+ for(let x of [9,96])rect(x,104,10,39,3,'#9a5639','#683f2f',2)
+ if(k===4){
+ oval(342,98,56,17,'#ffe39b')
+ emoji11(326,96,56,'🌴')
+ at(72+164*t,128+3*Math.sin(t*19),.87,()=>boat99(true))
+ return
+ }
+ at(77,97,.66,()=>boat99(false))
+ at(55,145,.84,()=>bear(0,0,0,1,true,3))
+ const label=(s,x,y,size,colour='#fff6d0')=>{g.textAlign='center';g.fillStyle=colour;g.font='bold '+size+'px system-ui';g.fillText(s,x,y)}
+ const ink='#643825'
+ if(k===0){
+ rect(151,8,201,140,19,grad(8,140,'#fff9da','#f4be7c'),ink,3)
+ const dx=178/p.cols,dy=116/p.rows
+ for(let a=0;a<p.rows;a++)for(let b=0;b<p.cols;b++)at(162+(b+.5)*dx,20+(a+.5)*dy,Math.min(1.3,dx/29,dy/28),()=>{
+ rect(-11,-11,22,22,6,'#237c80','#204555',2)
+ rect(-9,-7,18,12,4,grad(-7,12,'#aef4dc','#58c9be'),'#204555',1.5)
+ line(-7,-8,7,-8,'#f1ffec',2)
+ })
+ }else if(k===1){
+ rect(159,13,183,132,16,'#18546a',ink,3)
+ for(let j of [-1,1])at(251+j*23,57,1,()=>{
+ rect(-21,-31,42,71,11,grad(-31,71,'#ffac39','#f6602e'),ink,3)
+ rect(-19,-14,38,10,2,'#fff5c7')
+ rect(-21,14,42,8,1,'#472f35')
+ })
+ label(T(p.packed+' packed','已有 '+p.packed+' 件'),251,130,21)
+ }else if(k===2){
+ rect(151,21,201,113,13,grad(21,113,'#fffde1','#ffcf74'),ink,3)
+ label(T('Island ferry','小島渡輪'),251,50,20,ink)
+ for(let i=0;i<10;i++)line(165+i*18,61,174+i*18,61,ink,2)
+ label('$'+p.price,251,106,39,ink)
+ }else{
+ rect(159,7,185,141,13,'#164c58',ink,3)
+ label(T('Sailings','開船時間'),252,33,19)
+ p.times.forEach((m,j)=>{rect(175,39+j*34,153,31,7,'#0e3543');label(time99(m),251,63+j*34,22)})
+ }
+ }finally{g.restore();g=prev}
+ }
+ let id=0
+ function sail(){
+ cancelAnimationFrame(id)
+ if(!lively()||matchMedia('(prefers-reduced-motion: reduce)').matches){draw(1);return}
+ const start=performance.now()
+ function tick(now){
+ if(!box.isConnected||!dlg.open)return
+ const t=clamp((now-start)/4400,0,1)
+ draw(t*t*(3-2*t))
+ if(t<1)id=requestAnimationFrame(tick)
+ }
+ tick(start)
+ }
+ draw(1)
+ return [c,sail]
+}
+function ferry99(back,mood=0){
+ const y=year,r=book11().ferry99??={step:0,round:0},k=r.step,n=r.round,p=plan99(y,n)
+ const {rows,cols,people,packed,price,times,duration,limit,depart,arrive}=p
+ const ans=[p.seats,people-packed,price*people,depart][k]
+ const q=[
+ T(rows+' rows, '+cols+' seats in each. How many passengers can sit down?',rows+' 排座位，每排 '+cols+' 個。可坐多少名乘客？'),
+ T(people+' passengers need a life jacket each. We have '+packed+'. How many more?',people+' 名乘客每人需要一件救生衣。已有 '+packed+' 件，還欠多少件？'),
+ T('Sell '+people+' tickets at $'+price+' each. How much do we collect?', '賣出 '+people+' 張船票，每張 $'+price+'。共收多少元？'),
+ y===1?T('We sail at '+depart/60+' o’clock. Tap our sailing.', '我們上午 '+depart/60+' 時出發。選出這班船。'):y===2?T('We are ready at '+time99(limit)+'. Which boat leaves next?', '我們在 '+time99(limit)+' 準備好。下一班船何時開出？'):T('The trip takes '+duration+' min. Pick the latest sailing that arrives by '+time99(limit)+'.','航程需時 '+duration+' 分鐘。要在 '+time99(limit)+' 或之前到達，最遲可乘哪班船？'),
+ T(people+' passengers reached the island! We collected $'+r.sales+'.',people+' 名乘客抵達小島！船票收入共 $'+r.sales+'。')
+ ][k]
+ const hint=[y<=2?Array(rows).fill(cols).join(' + '):rows+' × '+cols,people+' − '+packed,y===1?T('One dollar per person.','每人一元。'):people+' × '+price,y===1?T('Look for the hour before the dots.','看看冒號前的小時。'):y===2?T('Find the first time after ','找出以下時間之後的首班船：')+time99(limit):T('Subtract the trip time first. ','先減去航程時間。')+time99(limit)+' − '+duration+T(' min',' 分鐘')][k]
+ head11('⛴️ '+nameOf(3)+' · '+grade())
+ const box=el('div');box.className='daily94 ferry99'
+ el('div',box,(k===4?'✓ ':k+1+'/4 · ')+T(['Count seats','Pack life jackets','Sell tickets','Choose a ferry','Island arrival'],['點算座位','準備救生衣','出售船票','選擇班次','抵達小島'])[k]).className='shift94'
+ const [c,sail]=port99(box,k,p)
+ el('div',box,q).className='page91'
+ const opts=el('div',box);opts.className='choices91'
+ const msg=el('div',box);msg.setAttribute('role','status')
+ if(mood)msg.textContent=cheer(mood,c)
+ if(r.retry)msg.textContent=hint
+ const live=()=>box.isConnected&&year===y&&r.step===k
+ if(k===4){
+ el('strong',opts,time99(depart)+' → '+time99(arrive))
+ if(lively()&&!matchMedia('(prefers-reduced-motion: reduce)').matches)button(T('▶ Replay','▶ 重播'),sail,opts)
+ if(mood)sail()
+ button(T('Next trip','下一程'),()=>{if(live()){book11().ferry99={round:n+1,step:0,sailed:true};save();ferry99(back)}},box)
+ }else{
+ const vals=[ans,ans+1,ans-1]
+ for(let j=0;j<3;j++){
+ const v=k===3?times[j]:vals[(n+y+k+j)%3]
+ button(k===3?time99(v):k===2?'$'+v:String(v),()=>{
+ if(!live())return
+ if(v!==ans){r.retry=true;save();msg.textContent=cheer(0,c)+' '+hint;return}
+ if(k===2)r.sales=v
+ if(k===3)r.sailed=true
+ const cheerType=r.retry?2:1;r.retry=false;r.step++;save();ferry99(back,cheerType)
+ },opts)
+ }
+ }
+ button('← '+T('Back','返回'),back,box)
+}
+
+
 function entry98(back,parent=panel){
  const k=book11().rail98?.step||0
  button('🌉 '+(k===3?T('Cross the bridge','一起過橋'):k?T('Continue repairs','繼續修橋'):T('Repair the bridge','修理小橋')),()=>repair98(back),parent).className='quick13 link94'
@@ -5915,6 +6058,7 @@ function lunch97(){
  }
 }
 function town97(k,x,y,w=310,h=132){
+ if(state.rainbow?.[year]?.ferry99?.sailed&&Math.abs(x-1850)<w+90&&Math.abs(y-1090)<h+100)at(1850,1090,.82,()=>boat99(false))
  if(state.rainbow?.[year]?.rail98?.built&&Math.abs(x-1090)<w+140&&Math.abs(y-606)<h+60)at(973,610,1,()=>railArt98(4,state.rainbow[year].rail98.tri))
  if(Math.abs(x-1450)<w+100&&Math.abs(y-958)<h+130)at(1450,958,.78,()=>field97(k>0))
  if(Math.abs(x-1828)<w+100&&Math.abs(y-445)<h+130)at(1828,445,.68,()=>rack97(k>=2))
@@ -7085,11 +7229,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-98a'))throw Error()
+ if(!await caches.has('mq-world-99a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-98a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-99a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -9948,6 +10092,7 @@ function living33(){
  invite93(living33)
  orderLink95(living33)
  entry98(living33)
+ ferryLink99(living33)
  link92(living33)
  button('🏡 '+title62(),()=>district62()).className='quick13'
  button('🎪 '+title58(),()=>fair58()).className='quick13'
@@ -12621,6 +12766,7 @@ function places63(){
  invite93(places63)
  orderLink95(places63)
  entry98(places63)
+ ferryLink99(places63)
  link92(places63)
  const n=points63(),box=grid()
  for(const [k,icon,label,go,id] of gates63())if(k<=n)cue87(button(icon+' '+label,()=>go(),box),id)
@@ -12742,6 +12888,7 @@ function focus66(box,main,row,foot,day,pending,i,fresh){
  invite93(start63,sub)
  orderLink95(start63,sub)
  entry98(start63,sub)
+ ferryLink99(start63,sub)
  link92(start63,sub)
  if(world)sub.append(world)
  if(later){later.textContent='← '+T('My village','我的村莊');sub.append(later)}
@@ -12918,12 +13065,18 @@ track19(clamp(P.x-width/scale/2,0,W-width/scale),clamp(P.y-height/scale*(width>7
 X=clamp(X,0,W-width/scale);Y=clamp(Y,0,H-height/scale)
 g.setTransform(ratio*scale,0,0,ratio*scale,-X*ratio*scale,-Y*ratio*scale);g.lineCap=g.lineJoin='round'
 g.drawImage(map,X*density19,Y*density19,width*density19/scale,height*density19/scale,X,Y,width/scale,height/scale)
-for(let i=0;i<route.length;i+=2)oval(...route[i],4,3,'#fff5bc','#bc8748',1)
+if(state.rainbow?.[year]?.ferry99?.sailed&&Y+height/scale>954&&X+width/scale>1740){
+ path('M1740 1200Q1750 1060 1820 1015Q1850 1001 1888 994V1065H2005V970Q2130 935 2240 820V1200Z',grad(986,214,'#47bbc9','#259ab7'))
+ for(let j=0;j<15;j++){const u=1810+j*79%378,v=1072+j*47%110;line(u,v,u+22,v,'#a2eee8',4)}
+ }
+ for(let i=0;i<route.length;i+=2)oval(...route[i],4,3,'#fff5bc','#bc8748',1)
 if(route.length)oval(...route.at(-1),12,7,null,'white',3)
 for(let i=0;i<places.length;i++){let p=places[i];oval(p.x,p.y,35,16,'#fffbc749',won.has(i)?pine:'#fffadb',3)}
 ground48();river15();stream56();seasonArt15();scenery();let drawn=false;const near97=(state.rainbow?.[year]?.rail98?.built&&P.y>=610&&P.y<760&&Math.abs(P.x-1093)<190)||hyp(P.x-1450,P.y-958)<160||hyp(P.x-1828,P.y-445)<132||hyp(P.x-754,P.y-314)<130
 function player(){shade15(P.x,P.y,1.15);at(P.x,P.y,!classic?(height<490?1.18:width<700?1.48:1.32):1,()=>bear(P.d,P.phase,P.moving?(P.running?2:1):0,quiet?1:clock,!quiet&&celebrate>0))}
-for(let o of items){if(o.x<X-145||o.x>X+width/scale+145||o.y<Y-40||o.y>Y+height/scale+230)continue
+for(let o of items){
+ if(o.type!=null&&state.rainbow?.[year]?.ferry99?.sailed&&o.x>1690&&o.y>1035&&o.y>1065-(o.x-1830)*.36)continue
+ if(o.x<X-145||o.x>X+width/scale+145||o.y<Y-40||o.y>Y+height/scale+230)continue
 if(!drawn&&o.y>P.y&&!near97){player();drawn=true}
 g.globalAlpha=o.y>P.y&&o.y-P.y<135*o.k&&Math.abs(P.x-o.x)<70*o.k?.46:1;g.drawImage(o.tile,o.x-140*o.k,o.y-230*o.k,280*o.k,255*o.k);if(o.type!=null&&weather33(dayClock)===-1)cap48(o);g.globalAlpha=1}
 at(322,454,1.14,()=>{if(hyp(P.x-322,P.y-412)<65)g.globalAlpha=.5;oak(oakLevel())})
