@@ -404,7 +404,7 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world .budget107 button.project107 canvas{width:48px;height:auto;flex:none;margin:0}
 #world .budget107 .project107 strong{margin-left:auto;white-space:nowrap}
 #world .budget107 [hidden]{display:none!important}
-#world .trade106{text-align:center;line-height:1.4}
+#world .pie109 canvas{display:block;width:100%;height:auto;border-radius:12px}#world .pie109{text-align:center}#world .trade106{text-align:center;line-height:1.4}
 #world .trade106 canvas{width:100%;height:auto;display:block;max-height:none;margin:4px auto 10px}
 #world .trade106 strong{display:block;margin-bottom:10px}
 #world.rain11 button.link106{display:block;width:100%;min-height:44px;font-size:16px;margin:5px 0}
@@ -5944,11 +5944,77 @@ function port99(box,k,p,home=false){
  draw(1)
  return [c,sail]
 }
-function ferry99(back,mood=0){
- const visit=book11().ferry99
+function pie109(back){
+ const f=farm14(),r=f.pie109??={round:0,k:0},n=r.round,k=r.k,y=year
+ const guests=y===1?2:(y<3?2:y<5?3:4)+(y<5?n%2:0),each=y===1?2+n%2:(y<3?2:y<5?3:5)+n%3,pies=guests*each,berries=pies*2
+ const again=()=>pie109(back)
+ if(k===2)return ferry99(back,0,r.trip,()=>{r.k=3;save();again()})
+ const host=(buddy+1+n%9)%10
+ const task=[
+ y===1?T('Pick '+pies+' berries from each of two rows. How many in all?', '兩行各採 '+pies+' 粒士多啤梨，共採多少粒？'):y<=4?T(guests+' rows of '+each*2+' berries. How many can we pick?',guests+' 行，每行 '+each*2+' 粒士多啤梨，共採多少粒？'):T('80% of '+berries*5/4+' berries are ripe. How many can we pick?',berries*5/4+' 粒士多啤梨中有 80% 成熟了。可採多少粒？'),
+ T('We picked '+berries+' berries. Use 2 per pie. How many pies can we bake?', '採了 '+berries+' 粒士多啤梨。每個水果批用 2 粒，可焗多少個水果批？'),null,
+ T('Share '+pies+' pies equally among '+guests+' friends on the island. How many each?', '將 '+pies+' 個水果批平分給島上的 '+guests+' 位朋友，每人有多少個？'),
+ T(guests+' friends each got '+each+' pies. Thank you!',guests+' 位朋友每人收到 '+each+' 個水果批。謝謝你！')
+ ][k]
+ const ans=[berries,pies,null,each][k]
+ head11('🥧 '+T('Island pie delivery','小島水果批任務'))
+ const box=el('div');box.className='daily94 pie109'
+ el('strong',box,T(['1/4 · Harvest','2/4 · Bake',null,'4/4 · Deliver','✓ Delivered'],['1/4 · 採收','2/4 · 烘焙',null,'4/4 · 送貨','✓ 已送達'])[k])
+ art(box,336,122,()=>{
+ rect(0,0,336,122,0,grad(0,122,'#73d8fa','#fff5c4'))
+ oval(274,27,18,18,'#ffe695')
+ rect(0,70,336,52,0,grad(70,52,k>=3?'#55c8da':'#a8dc62',k>=3?'#087b99':'#519842'))
+ if(k===0){
+ const rows=y===1?2:guests,cols=berries/rows
+ const h=108/rows,w=214/cols
+ for(let i=0;i<rows;i++){
+ rect(108,7+i*h,214,h-1,9,grad(7+i*h,h,'#c78654','#885033'))
+ for(let j=0;j<cols;j++)emoji11(108+(j+.5)*w,7+(i+.5)*h,Math.min(34,h-1,w),'🍓')
+ }
+ }else if(k===1){
+ rect(108,4,204,110,12,'#ffdf9c','#86452c',3)
+ rect(124,29,172,71,12,'#603932')
+ for(let i=0;i<8;i++)rect(102+i*27,1,27,26,6,i%2?'#f25842':'#fff8db')
+ emoji11(164,65,26,'🍓');emoji11(189,65,26,'🍓');emoji11(213,65,22,'→');emoji11(250,65,38,'🥧')
+ }else{
+ oval(164,115,197,29,'#ffd98c')
+ at(268,109,.98,()=>bear(0,0,0,1,true,host))
+ emoji11(166,76,54,'🥧')
+ }
+ at(53,111,1,()=>bear(0,0,0,1,true,buddy))
+ })
+ el('div',box,task).className='page91'
+ const live=()=>box.isConnected&&year===y&&r.k===k&&r.round===n
+ if(k===4){
+ el('p',box,'🍓 '+berries+' → 🥧 '+pies+' → ⛴️ → 🎁 '+guests+' × '+each)
+ button(T('Back to farm','返回農場'),back,box).className='go'
+ button(T('New delivery','再送一次'),()=>{if(live()){f.pie109={round:n+1,k:0};save();again()}},box)
+ return
+ }
+ const row=el('div',box);row.className='choices91'
+ const msg=el('div',box);msg.setAttribute('role','status')
+ const hint=[y===1?pies+' + '+pies:y<=4?guests+' × '+each*2:berries*5/4+' ÷ 5 × 4',y===1?'🍓🍓 → 🥧  '+Array(pies).fill('••').join('  '):berries+' ÷ 2',null,y===1?Array(guests).fill('●'.repeat(each)).join('   '):pies+' ÷ '+guests][k]
+ for(let j=0;j<3;j++){
+ const v=ans+(j+k+n+y)%3-1
+ button(String(v),()=>{
+ if(!live())return
+ if(v!==ans){msg.textContent='💡 '+hint;return}
+ r.k++
+ if(k===1)r.trip={round:n,step:0,pies}
+ save();again()
+ },row)
+ }
+ button('← '+T('Farm','農場'),back,box)
+}
+
+
+
+
+function ferry99(back,mood=0,cargo=null,deliver=null){
+ const visit=cargo||book11().ferry99
  if(visit?.ashore)return walk100()
  if(visit?.home)return home100(visit,false)
- const y=year,r=book11().ferry99??={step:0,round:0},k=r.step,n=r.round,p=plan99(y,n)
+ const y=year,r=cargo||(book11().ferry99??={step:0,round:0}),k=r.step,n=r.round,p=plan99(y,n)
  const {rows,cols,people,packed,price,times,duration,limit,depart,arrive}=p
  const ans=[p.seats,people-packed,price*people,depart][k]
  const q=[
@@ -5959,9 +6025,9 @@ function ferry99(back,mood=0){
  T(people+' passengers reached the island! We collected $'+r.sales+'.',people+' 名乘客抵達小島！船票收入共 $'+r.sales+'。')
  ][k]
  const hint=[y<=2?Array(rows).fill(cols).join(' + '):rows+' × '+cols,people+' − '+packed,y===1?T('One dollar per person.','每人一元。'):people+' × '+price,y===1?T('Look for the hour before the dots.','看看冒號前的小時。'):y===2?T('Find the first time after ','找出以下時間之後的首班船：')+time99(limit):T('Subtract the trip time first. ','先減去航程時間。')+time99(limit)+' − '+duration+T(' min',' 分鐘')][k]
- head11('⛴️ '+nameOf(3)+' · '+grade())
+ head11(cargo?'3/4 · ⛴️ '+cargo.pies+T(' pies',' 個水果批'):'⛴️ '+nameOf(3)+' · '+grade())
  const box=el('div');box.className='daily94 ferry99'
- el('div',box,(k===4?'✓ ':k+1+'/4 · ')+T(['Count seats','Pack life jackets','Sell tickets','Choose a ferry','Island arrival'],['點算座位','準備救生衣','出售船票','選擇班次','抵達小島'])[k]).className='shift94'
+ el('div',box,(k===4?'✓ ':cargo?'':k+1+'/4 · ')+T(['Count seats','Pack life jackets','Sell tickets','Choose a ferry','Island arrival'],['點算座位','準備救生衣','出售船票','選擇班次','抵達小島'])[k]).className='shift94'
  const [c,sail]=port99(box,k,p)
  if(owns108(2)&&k===3){
  const timesBox=el('details',box);timesBox.className='times108'
@@ -5979,9 +6045,13 @@ function ferry99(back,mood=0){
  el('strong',opts,time99(depart)+' → '+time99(arrive))
  if(lively()&&!matchMedia('(prefers-reduced-motion: reduce)').matches)button(T('▶ Replay','▶ 重播'),sail,opts)
  if(mood)sail()
+ if(cargo){
+ button(T('Deliver pies','送水果批給朋友'),()=>{if(live())deliver()},box).className='go land100'
+ }else{
  const land=button('🏝️ '+T('Explore island','上岸遊覽'),walk100,box)
  land.className='go land100';land.style.width='100%'
  button(T('Next trip','下一程'),()=>{if(live()){book11().ferry99={round:n+1,step:0,sailed:true};save();ferry99(back)}},box)
+ }
  }else{
  const vals=[ans,ans+1,ans-1]
  for(let j=0;j<3;j++){
@@ -5991,7 +6061,7 @@ function ferry99(back,mood=0){
  if(v!==ans){r.retry=true;save();msg.textContent=cheer(0,c)+' '+hint;return}
  if(k===2)r.sales=v
  if(k===3)r.sailed=true
- const cheerType=r.retry?2:1;r.retry=false;r.step++;save();ferry99(back,cheerType)
+ const cheerType=r.retry?2:1;r.retry=false;r.step++;save();ferry99(back,cheerType,cargo,deliver)
  },opts)
  }
  }
@@ -6462,7 +6532,11 @@ function show14(tab=0,msg='',pick=-1){
  const nav=el('div');nav.className='nav14'
  T(['Farm','Make','Shop','Garden'],['農場','製作','商店','花園']).forEach((t,i)=>button(t,()=>show14(i),nav,0,i===tab))
  if(msg){let a=el('p',panel,msg);a.className='note14';a.setAttribute('role','status')}
- if(tab===0)scene14(f)
+ if(tab===0){
+ scene14(f)
+ const k=f.pie109?.k||0
+ button('🥧 '+(k===4?T('Pie delivery complete','水果批任務完成'):k?T('Continue pie delivery','繼續水果批任務'):T('Island pie delivery','小島水果批任務'))+' ›',()=>pie109(()=>show14(0)),panel).className='quick13 link94 entry109'
+ }
  if(tab===0)invite93(()=>show14(0),panel,0)
  if(tab===0)orderLink95(()=>show14(0))
  if(tab===2)wallet107(()=>show14(2))
