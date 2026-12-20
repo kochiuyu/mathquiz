@@ -588,6 +588,9 @@ dialog:has(.locals49) h2{font-size:clamp(16px,4.5vw,20px);margin:6px 34px 15px 5
 #world .hall56 select{width:100%;min-height:44px;border:2px solid #614439;border-radius:12px;padding:6px;background:#fffdf3;font:inherit;color:#253d38}
 
 #world .stage56 button span{display:grid;place-items:center;width:29px;height:29px;border-radius:50%;color:#fff;background:#164965;border:2px solid white;box-shadow:0 2px 0 #52384a77;font-size:16px}
+#world .stage56 button.object89{transform:none;min-width:0;min-height:0;border-radius:12px;place-items:start;outline:2px solid #fff8cebb;outline-offset:-2px;cursor:pointer}
+#world .stage56 button.object89 span{width:23px;height:23px;font-size:14px;background:#106155}
+#world .stage56 button.object89:hover,#world .stage56 button.object89:focus-visible{background:#fff7bc33;outline:4px solid #ffde54;outline-offset:-4px;box-shadow:inset 0 0 0 6px #543028}
 #world .stage56 canvas:focus-visible{outline:3px solid #146057;outline-offset:-4px}
 .pals57{display:grid;gap:10px;text-align:center;color:#174f44;max-width:380px;margin:auto}.pals57 canvas{width:100%;height:auto;border-radius:16px}.pals57 select{padding:9px;min-width:0;width:100%;border:2px solid #85bea9;border-radius:14px;color:#154c42;background:#f6fff9;font:bold 16px system-ui}.pals57>div{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pals57 button{margin:0;min-height:44px;line-height:1.15;font-size:15px}.pals57>.go{font-size:17px}
 .fair58{display:grid;gap:8px;text-align:center;color:#154b44;margin:auto;max-width:380px;grid-template-columns:minmax(0,1fr)}.fair58 canvas{width:100%;border-radius:14px}.fair58 button,.fair58 select{min-width:0;min-height:44px;line-height:1.15;margin:0;font:bold 16px system-ui;padding:6px;border-radius:13px}.fair58 select{width:100%;color:#214d46;background:#fff9e9;border:2px solid #d2aa64}.fair58 .hours58,.foot58{display:grid;gap:4px;grid-template-columns:repeat(4,minmax(0,1fr))}.fair58 .hours58 button{padding:1px;font-size:clamp(11px,3.35vw,14px)}.fair58 .hours58 button[aria-pressed=true]{color:white;background:#155e60}.fair58 .foot58{grid-template-columns:1fr 1fr}.flags58{display:flex;align-items:center;justify-content:space-around;flex-wrap:wrap;font-size:14px;font-weight:700}.flags58 span+span{color:#b65a04;font-size:19px;letter-spacing:1px}.fair58 small{font-size:13px;line-height:1.3}@media(max-height:680px){.fair58{gap:5px}.fair58 canvas{max-width:246px;justify-self:center}}
@@ -6200,11 +6203,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-88a'))throw Error()
+ if(!await caches.has('mq-world-89a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-88a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-89a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -8837,28 +8840,28 @@ function interior56(i,h){
  rect(271,y,117,7,2,'#ffc173',ink,1.5)
  }
  for(let j=0;j<7;j++)rect(271+j*17,17,17,25,7,j%2?paper:trim,ink,1)
- desk(208,147,121,trim);emoji11(177,141,32,'⚖️');emoji11(232,142,35,'🥐')
+ desk(208,147,121,trim);emoji11(177,141,32,'⚖️');emoji11(232,142,35,'🍎');emoji11(328,99,51,'📋')
  lamp(146);lamp(268)
  }else if(i===1){
  windowAt(74);windowAt(346)
  rect(125,19,170,94,5,'#824c33',ink,3);rect(132,26,156,79,3,'#185755')
- g.textAlign='center';g.fillStyle='#fff6ca';g.font='bold 22px system-ui';g.fillText(T('Treasure map','藏寶圖'),210,57)
+ g.textAlign='center';g.fillStyle='#fff6ca';g.font='bold 22px system-ui';g.fillText(T('Treasure','藏寶圖'),220,57)
  for(let j=0;j<9;j++)oval(153+j*13,84+Math.sin(j*.75)*7,3,3,'#fff4bd');star(268,78,10,'#ffcf43')
  rect(124,105,172,8,2,'#db9a59',ink,1)
  for(let x of [78,210,342])desk(x,148,92,trim)
- emoji11(76,140,39,'🌍');emoji11(206,141,37,'✏️');emoji11(340,141,43,'🏆')
+ emoji11(76,140,54,'✏️');emoji11(340,141,56,'🏆')
  }else if(i===2){
  shelf(86);shelf(334);windowAt(210)
- desk(210,146,112,trim);emoji11(209,141,43,'📖')
+ desk(210,146,112,trim);emoji11(209,141,54,'🪧');emoji11(86,112,55,'📖');emoji11(334,112,58,'🔎')
  lamp(151);lamp(269)
  }else{
  windowAt(210);shelf(338)
  rect(40,28,90,73,5,trim,ink,3);rect(45,33,80,63,4,paper)
- emoji11(85,81,39,residents[h][2])
+ emoji11(85,82,45,'💬');emoji11(338,107,52,'🏠')
  rect(33,108,114,54,15,trim,ink,3)
  rect(40,119,100,34,12,paper,ink,2);rect(31,139,119,29,12,trim,ink,3)
  for(let x of [40,140])rect(x-10,125,20,48,9,'#ffcb7c',ink,2)
- desk(210,145,96,trim);emoji11(210,140,38,['🍊','🫖','🐟','⛵','🥐','🪵','🥕','💌','📚','🍯'][h]);lamp(159);lamp(261)
+ desk(210,145,96,trim);emoji11(210,140,49,'🎲');lamp(159);lamp(261)
  }
  for(let x of [27,393]){
  path('M'+(x-17)+' 246h34l-5 28h-24Z','#d77850',ink,2)
@@ -8868,9 +8871,18 @@ function interior56(i,h){
 function actions56(i,h){
  return [
  [[T('Pack buns','分麵包'),()=>play11(1)],[T('Take orders','接訂單'),()=>counter24(0)],[T('Pay for fruit','買水果'),()=>play11(2)]],
- [[T('Find treasure','找寶藏'),()=>play11(13)],[T('Take a class','上課'),campus24],[T('Tournament','數學盃'),cup53]],
- [[T('Stories','故事館'),home13],[T('Choose a path','選擇路線'),shelf54],[T('Detective','小偵探'),()=>teach46()]],
+ [[T('Find treasure','找寶藏'),()=>play11(13)],[T('Take a class','上課'),campus24],[T('Maths Cup','數學盃'),cup53]],
+ [[T('Stories','故事館'),home13],[T('Choose a path','選擇路線'),shelf54],[T('Find clues','小偵探'),()=>teach46()]],
  [[T('Play together','一起玩'),()=>activity15(h)],[T('Chat','聊天'),()=>meet(h)],[T('My home','我的家'),()=>room()]]
+ ][i]
+}
+// Object bounds in the original 420 x 304 room illustration, in activity order.
+function objects89(i){
+ return [
+ [[28,24,122,126],[270,16,120,125],[150,92,120,84]],
+ [[123,17,174,97],[31,82,92,93],[297,82,92,93]],
+ [[29,18,114,127],[153,83,114,92],[277,18,114,127]],
+ [[158,85,103,90],[33,24,115,145],[282,18,112,127]]
  ][i]
 }
 function inside56(i,h=host56(i)){
@@ -8918,18 +8930,20 @@ function inside56(i,h=host56(i)){
  }
  fg.onclick=e=>{
  const r=fg.getBoundingClientRect(),u=(e.clientX-r.left)*420/r.width,v=(e.clientY-r.top)*304/r.height
- if(v<158){const j=Math.min(2,Math.floor(u/140));walk(78+j*132,222,actions[j][1])}
- else walk(clamp(u,57,363),clamp(v,207,287))
+ if(v>=175)walk(clamp(u,57,363),clamp(v,207,287))
  }
  paintRoom()
  const row=el('div',shell);row.className='row56'
  actions.forEach(([name,fn],j)=>{
- const pin=button('',()=>walk(78+j*132,222,fn),stage)
+ const [left,top,w,height]=objects89(i)[j]
+ const pin=button('',()=>walk(left+w/2,222,fn),stage)
+ pin.className='object89'
+ Object.assign(pin.style,{left:left/4.2+'%',top:top/3.04+'%',width:w/4.2+'%',height:height/3.04+'%'})
  el('span',pin,String(j+1))
- pin.style.left=(78+j*132)/4.2+'%';pin.ariaLabel=name;pin.title=name
+ pin.ariaLabel=(j+1)+' · '+name;pin.title=name
  button((j+1)+' · '+name,fn,row)
  })
- el('small',shell,T('Tap the floor to walk or a number to join in.','點地板走動，點數字參加活動。'))
+ el('small',shell,T('Tap a numbered object to start. Tap the floor to walk.','點有數字的物件開始，點地板走動。'))
  const nav=el('div',shell);nav.className='nav56'
  button('← '+title56(),doors56,nav)
  button(T('Go outside','走到屋外'),()=>{
