@@ -621,6 +621,18 @@ dialog:has(.locals49) h2{font-size:clamp(16px,4.5vw,20px);margin:6px 34px 15px 5
  #world.rain11 .room90 canvas.wall90{height:50px}
 }
 
+#world .quest91{max-width:420px;margin:auto;text-align:center;color:#41302b}
+#world .scene91{position:relative}
+#world .scene91 canvas:first-child{display:block;width:100%;height:auto;max-width:none;margin:0;border-radius:12px}
+#world .scene91 canvas+canvas{position:absolute;width:23%;height:auto;bottom:1%;margin:0 0 0 -11.5%;pointer-events:none}
+#world .scene91 span{position:absolute;font:bold 19px system-ui}
+#world .scene91 button{position:absolute;top:33%;transform:translate(-50%,-50%);width:25%;height:50%;min-height:44px;border:3px solid #fff1a1;background:#184a4877;color:white;text-shadow:0 2px 3px #321;font-size:24px;padding:0;margin:0}
+#world .scene91 button:disabled{background:#13594d;color:white;opacity:1}
+#world .page91{background:linear-gradient(96deg,#ffe4a7,#fff7df 9%,#fff7df 92%,#ffde99);border:2px solid #a86732;border-radius:8px;box-shadow:0 3px #925132;padding:9px;margin:6px 0;font:bold 17px/1.28 system-ui}
+#world .choices91{display:flex;gap:6px}
+#world .choices91 button{flex:1;min-width:0;background:#146456;color:white;font-size:18px;padding:6px;min-height:46px}
+#world .quest91 [role=status]{font:bold 16px/1.3 system-ui;color:#15534b}
+
 #world .stage56 canvas:focus-visible{outline:3px solid #146057;outline-offset:-4px}
 .pals57{display:grid;gap:10px;text-align:center;color:#174f44;max-width:380px;margin:auto}.pals57 canvas{width:100%;height:auto;border-radius:16px}.pals57 select{padding:9px;min-width:0;width:100%;border:2px solid #85bea9;border-radius:14px;color:#154c42;background:#f6fff9;font:bold 16px system-ui}.pals57>div{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pals57 button{margin:0;min-height:44px;line-height:1.15;font-size:15px}.pals57>.go{font-size:17px}
 .fair58{display:grid;gap:8px;text-align:center;color:#154b44;margin:auto;max-width:380px;grid-template-columns:minmax(0,1fr)}.fair58 canvas{width:100%;border-radius:14px}.fair58 button,.fair58 select{min-width:0;min-height:44px;line-height:1.15;margin:0;font:bold 16px system-ui;padding:6px;border-radius:13px}.fair58 select{width:100%;color:#214d46;background:#fff9e9;border:2px solid #d2aa64}.fair58 .hours58,.foot58{display:grid;gap:4px;grid-template-columns:repeat(4,minmax(0,1fr))}.fair58 .hours58 button{padding:1px;font-size:clamp(11px,3.35vw,14px)}.fair58 .hours58 button[aria-pressed=true]{color:white;background:#155e60}.fair58 .foot58{grid-template-columns:1fr 1fr}.flags58{display:flex;align-items:center;justify-content:space-around;flex-wrap:wrap;font-size:14px;font-weight:700}.flags58 span+span{color:#b65a04;font-size:19px;letter-spacing:1px}.fair58 small{font-size:13px;line-height:1.3}@media(max-height:680px){.fair58{gap:5px}.fair58 canvas{max-width:246px;justify-self:center}}
@@ -6305,11 +6317,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-90a'))throw Error()
+ if(!await caches.has('mq-world-91a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-90a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-91a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -8974,12 +8986,99 @@ function room90(i,h){
  const back=()=>inside56(i,h)
  play11(i?13:1,'lab',-1,{title:roomName56(i),room90:true,pal15:h,back,next:back})
 }
+// Optional room activities keep their own bookmarks, separate from scored lessons.
+function quest91(i,h,branch){
+ const team=i===3,friend=nameOf(h),key=team?'team'+h:'book'
+ const store=book11().quests91??={}
+ const s=store[key]??={round:0,found:0}
+ if(s.branch==null&&branch!=null){s.branch=branch;save()}
+ const n=s.round,moon=s.branch===1
+ const size=[0,4,10,20,40,90,150][year],a=size+n%4,b=2+(n+year)%Math.min(size-1,7)
+ const group=year>=3?year-1:1,sticks=b+(moon?1:0),part=sticks*group
+ const target=a+b*group,answer=team?target-part:moon?a-b:a+b
+ const title=team?T('Build a bridge','一起建橋'):moon?T('The missing stars','消失的星星'):T('The lantern parade','花燈巡遊')
+ head11((team?'🌉 ':'📖 ')+(s.branch==null?roomName56(i):title))
+ const box=el('div');box.className='quest91'
+ const stage=el('div',box);stage.className='scene91'
+ art(stage,420,245,()=>{
+ interior56(i,h)
+ if(team){
+ rect(5,174,410,65,9,grad(174,65,'#5abfd3','#227087'))
+ for(let j=0;j<5;j++){
+ const x=10+81*j
+ rect(x,185,76,23,6,(s.branch!=null&&j<2)||s.done?grad(185,23,'#ffea9a','#bc672e'):'#68373666','#653934',2)
+ if((s.branch!=null&&j<2)||s.done)for(let d of [9,66])oval(x+d,196,3,3,'#743e28')
+ }
+ }
+ })
+ const pal=art(stage,94,105,()=>at(47,98,.93,()=>bear(0,0,0,1,true,h)))
+ pal.style.left=team?'14%':'50%'
+ if(team){
+ const child=art(stage,94,105,()=>at(47,98,.93,()=>bear(0,0,0,1,false,buddy)))
+ child.style.left='86%'
+ }
+ const text=el('div',box);text.className='page91'
+ const actions=el('div',box);actions.className='choices91'
+ const msg=el('div',box);msg.setAttribute('role','status')
+ const choice=(label,fn)=>button(label,fn,actions)
+ const redraw=()=>{save();quest91(i,h)}
+ const exit=()=>inside56(i,h)
+ const sum=team?part+' + '+answer+' = '+target:a+(moon?' − ':' + ')+b+' = '+answer
+ if(s.done){
+ text.textContent=sum+' · '+(team?T('We finished the bridge together!','我們一起完成了橋！'):moon?T('The stars lit the way home.','星星照亮了回家的路。'):T('The lanterns lit up the village!','花燈照亮了村莊！'))
+ if(!team)for(let j=0;j<5;j++){
+ const light=el('span',stage,moon?'⭐':'🏮');light.style.left=(8+19*j)+'%';light.style.top=(12+j%2*16)+'%'
+ }
+ choice(T('Play again','再玩一次'),()=>{store[key]={round:n+1,found:0};redraw()})
+ }else if(!team&&s.branch==null){
+ text.textContent=T('Two stories have lost their last page. Which one will you finish?','兩個故事都遺失了最後一頁。你想完成哪一個？')
+ choice('🏮 '+T('Lanterns','花燈'),()=>quest91(i,h,0))
+ choice('⭐ '+T('Stars','星星'),()=>quest91(i,h,1))
+ }else if(!team&&s.found!==3){
+ const first=moon?T('Stars appeared.','星星出現了。'):T('Lanterns arrived.','花燈送到了。')
+ const second=moon?T('Some stars faded.','有些星星暗了。'):T('More arrived.','又送來了一些。')
+ text.textContent=(s.found&1?a+' '+(moon?T('stars','顆星星'):T('lanterns','盞花燈')):first)+' · '+(s.found&2?(moon?'− ':'+ ')+b:second)+' '+T('Search both shelves.','找找兩邊的書架。')
+ for(let j=0;j<2;j++){
+ const seen=s.found&(1<<j)
+ const pin=button(seen?String(j?b:a):'?',()=>{s.found|=1<<j;redraw()},stage)
+ pin.style.left=j?'79.5%':'20.5%'
+ pin.ariaLabel=(j?T('Right shelf','右邊書架'):T('Left shelf','左邊書架'))+(seen?' '+pin.textContent:'')
+ pin.disabled=!!seen
+ }
+ }else if(team&&s.branch==null){
+ text.textContent=friend+T(' needs a bridge. Choose '+group+(group===1?' bundle':' bundles')+'. Sticks per bundle:','需要一座橋。選擇 '+group+' 捆木材，每捆的數量如下。')
+ choice('🌲 '+T('Pine','松木')+' '+b,()=>quest91(i,h,0))
+ choice('🎋 '+T('Bamboo','竹')+' '+(b+1),()=>quest91(i,h,1))
+ }else{
+ const wood=moon?T('bamboo','竹'):T('pine','松木')
+ text.textContent=team?friend+T(': I brought '+group+' '+wood+' '+(group===1?'bundle':'bundles')+' with '+sticks+' sticks each. We need '+target+' sticks. How many will you bring?','：我帶來了 '+group+' 捆'+wood+'，每捆 '+sticks+' 根。共需要 '+target+' 根，你要帶多少根？'):moon?T(a+' stars shone. '+b+' faded. How many still shine?',a+' 顆星星中有 '+b+' 顆暗了。還有多少顆亮着？'):T(a+' lanterns arrived, then '+b+' more. How many can we hang?',a+' 盞花燈送到後，又來了 '+b+' 盞。我們能掛多少盞？')
+ if(team){
+ const load=el('span',stage,(moon?'🎋':'🌲')+' '+group+' × '+sticks);load.style.cssText='right:33%;top:44%;background:#fff2d2;padding:4px;border-radius:8px'
+ }
+ const hint=team?T('I have '+part+'. Try '+target+' − '+part+'.','我有 '+part+' 根。試試 '+target+' − '+part+'。'):moon?T('Count back '+b+' from '+a+'.','從 '+a+' 倒數 '+b+'。'):T('Count on '+b+' from '+a+'.','從 '+a+' 向前數 '+b+'。')
+ if(s.retry)msg.textContent=hint
+ const opts=[answer,answer+1,answer>1?answer-1:answer+2]
+ const offset=(n+year+h+s.branch)%3
+ for(let j=0;j<3;j++){
+ const pick=opts[(j+offset)%3]
+ choice(String(pick),()=>{
+ if(!box.isConnected||s.done)return
+ if(pick!==answer){s.retry=true;save();msg.textContent=cheer(0,pal)+' '+hint;return}
+ s.done=true;redraw()
+ const next=panel.querySelector('.quest91')
+ next.querySelector('[role=status]').textContent=cheer(s.retry?2:1,next.querySelector('canvas+canvas'))
+ })
+ }
+ }
+ button('← '+roomName56(i),exit,box)
+}
+
 function actions56(i,h){
  return [
  [[T('Pack buns','分麵包'),()=>room90(i,h)],[T('Take orders','接訂單'),()=>counter24(0)],[T('Pay for fruit','買水果'),()=>play11(2)]],
  [[T('Find treasure','找寶藏'),()=>room90(i,h)],[T('Take a class','上課'),campus24],[T('Maths Cup','數學盃'),cup53]],
- [[T('Stories','故事館'),home13],[T('Choose a path','選擇路線'),shelf54],[T('Find clues','小偵探'),()=>teach46()]],
- [[T('Play together','一起玩'),()=>activity15(h)],[T('Chat','聊天'),()=>meet(h)],[T('My home','我的家'),()=>room()]]
+ [[T('Storybook','故事書'),()=>quest91(2,h)],[T('Choose a path','選擇路線'),shelf54],[T('Find clues','找線索'),()=>quest91(2,h,1)]],
+ [[T('Team puzzle','合作解謎'),()=>quest91(3,h)],[T('Chat','聊天'),()=>meet(h)],[T('My home','我的家'),()=>room()]]
  ][i]
 }
 // Object bounds in the original 420 x 304 room illustration, in activity order.
@@ -8996,7 +9095,7 @@ function inside56(i,h=host56(i)){
  const actions=actions56(i,h).map(([name,fn])=>[name,()=>{
  if(!shell.isConnected)return
  fn()
- if(!panel.querySelector('.room90')&&dlg.open&&!panel.hidden&&!shell.isConnected)button('🚪 '+T('Back to ','返回')+roomName56(i),()=>inside56(i,h)).className='quick13'
+ if(!panel.querySelector('.room90,.quest91')&&dlg.open&&!panel.hidden&&!shell.isConnected)button('🚪 '+T('Back to ','返回')+roomName56(i),()=>inside56(i,h)).className='quick13'
  }])
  const shell=el('div');shell.className='hall56'
  if(i===3){
@@ -9050,6 +9149,12 @@ function inside56(i,h=host56(i)){
  button((j+1)+' · '+name,fn,row)
  })
  el('small',shell,T('Tap a numbered object to start. Tap the floor to walk.','點有數字的物件開始，點地板走動。'))
+ if(i===2){
+ const more=el('div',shell);more.className='nav56'
+ button('📚 '+T('All stories','所有故事'),home13,more)
+ button('🔎 '+T('Spot my mistake','找出錯處'),()=>teach46(),more)
+ }
+ if(i===3)button('💛 '+T('Buddy time','伙伴時光'),()=>activity15(h),shell)
  const nav=el('div',shell);nav.className='nav56'
  button('← '+title56(),doors56,nav)
  button(T('Go outside','走到屋外'),()=>{
