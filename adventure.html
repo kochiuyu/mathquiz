@@ -404,7 +404,7 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world .budget107 button.project107 canvas{width:48px;height:auto;flex:none;margin:0}
 #world .budget107 .project107 strong{margin-left:auto;white-space:nowrap}
 #world .budget107 [hidden]{display:none!important}
-#world .voice110,#world .bond110{display:block;color:#205451;font-size:16px;line-height:1.3;padding:4px}#world .pie109 canvas{display:block;width:100%;height:auto;border-radius:12px}#world .pie109{text-align:center}#world .trade106{text-align:center;line-height:1.4}
+#world .voice110,#world .bond110{display:block;color:#205451;font-size:16px;line-height:1.3;padding:4px}#world .enter111{width:100%}#world .quest111{text-align:center}#world .quest111 canvas,#world .pie109 canvas{display:block;width:100%;height:auto;border-radius:12px}#world .pie109{text-align:center}#world .trade106{text-align:center;line-height:1.4}
 #world .trade106 canvas{width:100%;height:auto;display:block;max-height:none;margin:4px auto 10px}
 #world .trade106 strong{display:block;margin-bottom:10px}
 #world.rain11 button.link106{display:block;width:100%;min-height:44px;font-size:16px;margin:5px 0}
@@ -5944,6 +5944,90 @@ function port99(box,k,p,home=false){
  draw(1)
  return [c,sail]
 }
+function title111(i){
+ return story110(i)[0]+' '+T(['Crack the code','Ring the bell','River survey','Fill the tank','Weigh the flour','Fix the bridge','Pack apples','Hill race','Mirror painting','Read the map'],['破解密碼','準時敲鐘','河流調查','注滿水箱','量麵粉','修好小橋','包裝蘋果','山坡賽跑','對稱畫','看地圖'])[i]
+}
+function job111(i,y,n){
+ const a=2+n%3+(y-1)*2,b=1+y+n%2,c=a+b,d=c+b,p=y<3?2:y+1,u=y<3?1:y<5?10:25,m=a*u,h=b*u
+ const pair=(v,en,cn,hint)=>({v,text:T(en,cn),hint})
+ switch(i){
+ case 0:return [pair(a+3*b,'Same jump each time. What comes next?','每次增加相同的數，下一個是甚麼？',c+' − '+a+' = '+b),pair(a+4*b,'Jump once more for the final code.','再跳一次，找出最後的密碼。',(a+3*b)+' + '+b)]
+ case 1:{
+ const start=7+n%3,span=y<3?1:y<5?15:35,t=y<3?start:60*start+45,fmt=v=>y<3?v+':00':time99(v)
+ return [pair(t+span,fmt(t)+' · Ring after '+span+(y<3?' hour. When?':' minutes. When?'),fmt(t)+' 開始，'+span+(y<3?' 小時':' 分鐘')+'後敲鐘。幾點敲？',y<3?start+' + 1':'60 − 45 = 15'),pair(t+2*span,'Ring again after '+span+(y<3?' hour. When?':' minutes. When?'),'再過 '+span+(y<3?' 小時':' 分鐘')+'再敲。幾點敲？',fmt(t+span)+' + '+span+(y<3?' h':' min'))].map(q=>({...q,fmt}))
+ }
+ case 2:return [pair(b,'We saw '+c+' red fish and '+a+' blue fish. How many more red fish?','有 '+c+' 條紅魚和 '+a+' 條藍魚。紅魚多多少條？',c+' − '+a),pair(a,'Those extra red fish swim away. How many red fish stay?','多出的紅魚游走了，還有多少條紅魚？',c+' − '+b)]
+ case 3:return [pair(m+h,'Mix '+m+' mL and '+h+' mL. How many mL now?',m+' 毫升加 '+h+' 毫升，共多少毫升？',m+' + '+h),pair(h,'The tank holds '+(m+2*h)+' mL. How many more mL to fill it?','水箱容量是 '+(m+2*h)+' 毫升。還欠多少毫升才滿？',(m+2*h)+' − '+(m+h))]
+ case 4:return [pair(m,'Bowl and flour weigh '+(m+h)+' g. The bowl weighs '+h+' g. How many grams of flour?','連碗共重 '+(m+h)+' 克，碗重 '+h+' 克。麵粉重多少克？',(m+h)+' − '+h),pair(2*m,'Two batches use the same amount each. How many grams in all?','兩份各用同樣多麵粉，共要多少克？',m+' + '+m)]
+ case 5:return [pair(c,'Join a '+a+' m plank and a '+b+' m plank end to end. How many metres?',a+' 米和 '+b+' 米的木板首尾相接，長多少米？',a+' + '+b),pair(b,'The gap is '+d+' m wide. How many metres are still missing?','河寬 '+d+' 米，還差多少米？',d+' − '+c)]
+ case 6:return [pair(a*p,p+' baskets hold '+a+' apples each. How many apples?',p+' 籃蘋果，每籃 '+a+' 個，共多少個？',y<3?a+' + '+a:p+' × '+a),pair(a*p-b,'Give away '+b+' apples. How many are left?','送出 '+b+' 個蘋果，還剩多少個？',a*p+' − '+b)]
+ case 7:return [pair(a,'The summit is '+c+' m up. I climbed '+b+' m. How many metres to go?','山頂高 '+c+' 米，已爬 '+b+' 米。還要爬多少米？',c+' − '+b),pair(a-1,'I climb one more metre. How many metres left?','再爬一米，還有多少米？',a+' − 1')]
+ case 8:return [pair(2*a,'One wing has '+a+' dots. The other mirrors it. How many dots in all?','一邊翅膀有 '+a+' 點，另一邊對稱。共有多少點？',a+' + '+a),pair(2*a+2,'Paint one more dot on each wing. How many dots now?','每邊翅膀各加一點，現在共有多少點？',2*a+' + 1 + 1')]
+ case 9:return [pair(a*u,'Each square is '+u+' m. Walk '+a+' squares east. How many metres?','每格 '+u+' 米，向東走 '+a+' 格。走了多少米？',a+' × '+u),pair((a+b)*u,'Each square is '+u+' m. Walk '+b+' more squares north. How many metres walked altogether?','每格 '+u+' 米，再向北走 '+b+' 格，全程共走多少米？',a*u+' + '+b+' × '+u)]
+ }
+}
+function mission111(i,back){
+ const book=book11(),jobs=book.jobs111??={},r=jobs[i]??={round:0,k:0},k=r.k,n=r.round
+ const qs=job111(i,year,n),q=qs[k],fmt=qs[0].fmt||String
+ const alive=()=>box.isConnected&&book11()===book&&r.k===k&&r.round===n
+ head11(title111(i))
+ const box=el('div');box.className='daily94 quest111'
+ const label=k===2?T('Mission complete','任務完成'):(k+1)+'/2'
+ el('strong',box,nameOf(i)+' · '+label)
+ art(box,336,114,()=>{
+ rect(0,0,336,114,12,grad(0,114,'#8cdef9','#ffefbc'))
+ oval(152,113,230,35,'#87c96d')
+ at(56,106,.95,()=>bear(0,0,0,1,true,i))
+ rect(114,14,210,88,13,'#9b7049')
+ rect(114,10,210,87,13,'#fff7d6','#b67a49',2)
+ if(i===8){
+ for(let side of [-1,1]){
+ oval(219+side*41,53,39,36,'#ac8bed')
+ const count=qs[0].v/2+(k===2?1:0)
+ for(let j=0;j<count;j++)oval(219+side*(19+j%4*14),32+Math.floor(j/4)*14,5,5,'#fff2ad')
+ }
+ oval(219,53,6,33,'#69465a')
+ }else if(i===2){
+ for(let j=0;j<2;j++)rect(128,25+j*33,8*(qs[1].v+(j||k===2?0:qs[0].v)),21,6,j?'#448dbc':'#dc4e59')
+ }else if(i===0){
+ const jump=qs[1].v-qs[0].v
+ g.fillStyle='#214c53';g.textAlign='center';g.font='bold 20px system-ui'
+ g.fillText(Array.from({length:k===0?4:5},(_,j)=>j<3+k?qs[0].v+(j-3)*jump:'?').join('  '),219,61,192)
+ }else{
+ const symbols=['','','','🧪 💧','🥣 ⚖️','🪵 🌉','🍎 🧺','🏃 ⛰️','','🗺️ 🧭']
+ if(i===1){
+ const mins=year<3?(7+n%3+k)*60:(7+n%3)*60+45+k*(year<5?15:35)
+ oval(219,53,37,37,'#fff','#277675',3)
+ for(let j=0;j<12;j++)oval(219+31*Math.sin(j*Math.PI/6),53-31*Math.cos(j*Math.PI/6),2,2,'#356260')
+ for(let [period,len,col] of [[720,18,'#214756'],[60,27,'#df543a']])line(219,53,219+len*Math.sin(mins*2*Math.PI/period),53-len*Math.cos(mins*2*Math.PI/period),col,4)
+ }else symbols[i].split(' ').forEach((v,j)=>emoji11(176+j*84,55,49,v))
+ }
+ })
+ const first=fmt(qs[0].v)
+ const units=['','',T(' fish',' 條魚'),' mL',' g',' m',T(' apples',' 個蘋果'),' m',T(' dots',' 點'),' m'][i]
+ if(k)el('div',box,'✓ '+first+units+(k===2?' → '+fmt(qs[1].v)+units:'')).className='voice110'
+ if(k===2){
+ el('div',box,T(['The lock opened!','Right on time!','My fish chart is ready!','A full tank!','Time to bake!','We can cross!','The apples are packed!','The summit is in sight!','The wings match!','Our route is mapped!'],['鎖打開了！','準時敲鐘！','魚類統計圖完成了！','水箱滿了！','可以開爐了！','可以過橋了！','蘋果裝好了！','看見山頂了！','翅膀對稱了！','路線畫好了！'])[i]).className='page91'
+ button(T('Buddy time','伙伴時光'),back,box).className='go'
+ button(T('New mission','新任務'),()=>{if(alive()){r.k=0;r.round++;save();mission111(i,back)}},box)
+ return
+ }
+ const seq=2+n%3+(year-1)*2,step=1+year+n%2
+ el('div',box,(i===0?[seq,seq+step,seq+2*step,...(k?[qs[0].v]:[]),'?'].join(', ')+' · ':'')+q.text).className='page91'
+ const row=el('div',box);row.className='choices91'
+ const msg=el('div',box);msg.setAttribute('role','status')
+ for(let j=0;j<3;j++){
+ const v=q.v+((n+i+2*k+j+year)%3-1)*(i===1&&year>2?5:1)
+ button(fmt(v),()=>{if(!alive())return
+ if(v!==q.v){msg.textContent='💡 '+q.hint;return}
+ r.k++;save();mission111(i,back)
+ },row)
+ }
+ button('← '+T('Buddy time','伙伴時光'),back,box)
+}
+
+
+
 function story110(i){
  return [
  ['🔎','Pies for my clue hunt?','尋寶遊戲要用水果批，可以幫忙嗎？','The last clue led us to your pies!','最後一條線索帶我們找到你的水果批！'],
@@ -6752,11 +6836,13 @@ function activity15(i=(buddy+1)%10,a=pals15[i][1],home=false){
  invite34(i)
  const speech=el('p',panel,talk15(i,a,pet));speech.className='talk15'
  if(memory15(i))el('small',panel,memory15(i))
+ const progress=book11().jobs111?.[i]?.k
+ button((progress===1?T('Continue · ','繼續 · '):progress===2?'✓ ':'')+title111(i),()=>mission111(i,()=>activity15(i,a,home)),panel).className='go enter111'
  invite110(i,a,home)
  button('🎁 '+T('Visit & celebrate','探訪與慶祝'),()=>social20(i))
  const box=el('div');box.className='acts15'
  actions15().forEach((n,j)=>button(n,()=>{chime15(j);activity15(i,j,home)},box,0,j===a))
- button('✦ '+T('Play together','一起挑戰')+' · '+games11()[k],()=>play11(k,'lab',-1,{pal15:i,title:nameOf(i)+' · '+games11()[k],back:()=>activity15(i,a,home),next:()=>activity15(i,7,home),win:()=>memory15(i)})).className='go'
+ button('✦ '+T('Play together','一起挑戰')+' · '+games11()[k],()=>play11(k,'lab',-1,{pal15:i,title:nameOf(i)+' · '+games11()[k],back:()=>activity15(i,a,home),next:()=>activity15(i,7,home),win:()=>memory15(i)})).className='quick13'
  if(home)button('← '+T('Treehouse','樹屋'),room);else back()
  let start=performance.now(),last=-100
  function tick(now){
