@@ -689,7 +689,53 @@ function tree(t){
 }
 
 function fence(x,y,n){block(x+n*17,y,34*n,17);for(let h of [12,25])line(x,y-h,x+34*n,y-h,'#98613c',8);for(let j=0;j<=n;j++){let u=x+j*34;rect(u-6,y-36,12,37,3,'#df9e57',wood,1.5);line(u-3,y-33,u-3,y-4,'#ffda88',2);oval(u,y-24,1.8,1.8,wood)}}
+function loaf88(){
+ const crust='#78381c'
+ oval(1,5,50,20,'#57203250')
+ rect(-49,-22,98,43,20,grad(-22,43,'#fff1a6','#f7ab35','#be551f'),crust,4)
+ for(let x of [-25,-3,19]){
+ line(x,-6,x+9,-19,crust,7);line(x-2,-6,x+7,-19,'#fff2b0',4)
+ }
+ oval(-30,6,8,3,'#ffdf81')
+}
+function feature88(i){
+ const ink='#583942',gold='#ffc452',ivory='#fff4cb'
+ if(i===0){
+ at(0,-143,1.16,loaf88)
+ for(let x of [-24,0,24])at(x,-172,1,()=>path('M0 0C12 -9 -10 -12 1 -23',null,ivory,5))
+ }else if(i===1){
+ // Folded treasure chart under the school flag
+ at(0,-119,1,()=>{
+ path('M-46 -25L-15 -33L15 -23L45 -31V20L15 28L-15 18L-46 26Z',grad(-33,61,'#fffbe2','#ffda88'),ink,4)
+ path('M-15 -31L15 -21V26L-15 16Z','#dc964977')
+ path('M-41 0L-31 -19L-20 0Z','#258865')
+ g.save();g.setLineDash([3,7]);path('M-33 12Q-21 -16 -5 4T24 -4',null,ink,4);g.restore()
+ line(19,-16,35,0,'#c43127',6);line(35,-16,19,0,'#c43127',6)
+ })
+ }else if(i===2){
+ at(0,-143,1,()=>{
+ path('M-56 -24Q-25 -29 0 -15Q25 -29 56 -24V32Q28 26 0 37Q-28 26 -56 32Z','#31618a',ink,4)
+ path('M-50 -31Q-21 -35 0 -21Q21 -35 50 -31V23Q21 18 0 31Q-21 18 -50 23Z',grad(-30,61,'#fffef4','#ffe4a6'),ink,3)
+ line(0,-20,0,28,'#ba8054',4)
+ for(let j of [-12,0,12])for(let d of [-1,1])line(d*12,j+4,d*39,j,'#96634c',3)
+ path('M25 -28L36 -30V7L30 0L25 8Z','#db4747')
+ })
+ }else{
+ // Two buddies peeking through a shared attic window
+ oval(0,-126,51,35,grad(-161,70,'#784134','#feda85'),ink,4)
+ for(let d of [-1,1])at(d*21,-120,1,()=>{
+ const fur=d<0?'#df8b41':'#ffebc3'
+ for(let x of [-14,14])oval(x,-15,8,9,fur,ink,3)
+ oval(0,0,20,18,grad(-18,36,ivory,fur),ink,3)
+ for(let x of [-8,8])oval(x,-2,2.6,3.5,ink)
+ oval(0,6,8,6,'#fffbea');oval(0,4,4,3,ink)
+ })
+ rect(-48,-104,96,9,4,gold,ink,3)
+ path('M0 -151C-30 -168 -6 -184 0 -170C6 -184 30 -168 0 -151Z','#ff6465',ink,3)
+ }
+}
 function front56(i){
+ oval(6,2,125,19,"#36243838")
  const ink='#583942',trim='#fff3ca',c=['#bf4b52','#287b71','#4a628e','#b34f36'][i],light=['#ff9985','#73ceac','#96afed','#ffac62'][i]
  if(i===1||i===3)house(i===1)
  else{
@@ -701,7 +747,7 @@ function front56(i){
  rect(x-21,-85,42,49,10,grad(-85,49,'#6392ae','#c1ecda'),trim,2)
  line(x,-84,x,-38,trim,3);line(x-20,-61,x+20,-61,trim,3)
  if(i===2)for(let j=0;j<5;j++)rect(x-19+j*8,-55+j%3*3,7,18-j%3*3,1,[c,'#e48859','#ffc75b'][j%3],ink,1)
- else emoji11(x,-38,31,'🥖')
+ else at(x,-48,.46,loaf88)
  rect(x-30,-36,60,8,3,'#cc8555',ink,2)
  }
  rect(-29,-92,58,96,23,ink);rect(-24,-87,48,88,21,c)
@@ -721,8 +767,8 @@ function front56(i){
  path('M-67 -103L0 -189L67 -103Z',trim,ink,4)
  path('M-68 -104L0 -191L68 -104',null,c,9)
  }
- oval(0,-139,35,30,'#ffd068',ink,4);oval(0,-139,30,25,trim,c,2)
- emoji11(0,-127,36,i?'📚':'🥐')
+
+
  }
  for(let side of [-1,1]){
  at(93*side,-8,1,()=>{
@@ -731,6 +777,7 @@ function front56(i){
  })
  at(36*side,-66,.9,()=>lantern56(c))
  }
+ feature88(i)
 }
 function lantern56(c){
  rect(-7,-11,14,22,5,'#ffe387',wood,2)
@@ -6153,11 +6200,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-87a'))throw Error()
+ if(!await caches.has('mq-world-88a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-87a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-88a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -11600,7 +11647,22 @@ function reveal65(scene,open,fresh,a){
  const tree=`<ellipse cx="5" rx="23" ry="5" fill="url(#shade86)"/><path d="M-4 0L-3-23H3L4 0Z" fill="#905334" stroke="#663628"/><path d="M-2 -2V-16" stroke="#f1b266" stroke-width="2"/><g stroke="#24674a" stroke-width="1.2" fill="url(#leaf86)"><circle cy="-24" r="16"/><circle cx="-9" cy="-24" r="10"/><circle cx="9" cy="-27" r="11"/><circle cy="-37" r="14"/></g><path d="M-8-41q2-4 6-5" fill="none" stroke="#fff594" stroke-width="2.4" stroke-linecap="round"/><g fill="#f55e32" stroke="#a23f26"><circle cx="-10" cy="-24" r="3"/><circle cx="10" cy="-30" r="3"/><circle cx="2" cy="-39" r="3"/></g>`
  function house(i){
  const roof=['#df6540','#885abb','#bb493a','#2b95ab','#d26b52','#e67946','#368558','#b95976','#376ba8','#257f97','#9360b1'][i]
- const badge=['♥','🎩','🌱','🛝','🐾','🥐','🌳','🏡','🚂','🚢','🏆'][i]
+ const badge=['♥','👕','🌽','123','🐾','🥖','🗺️','🏘️','🚂','✈','🏆'][i]
+ const detail=[
+ '',
+ '<path d="M43 46H77M46 45V66M74 45V66" fill="none"/><path d="M54 48L48 53L51 57L54 55V64H67V55L70 57L73 53L66 48Q60 55 54 48Z" fill="#ff8173"/>',
+ '<path d="M42 61H76L71 68H46Z" fill="#a7592e"/><path d="M51 61V44M64 61V39" stroke="#246a35" stroke-width="3"/><path d="M51 56Q36 54 41 46Q51 47 51 56M64 52Q67 39 76 43Q75 51 64 52" fill="#87cd43"/>',
+ '<path d="M41 67V44H53V67M41 53H53M41 60H53" fill="none"/><path d="M49 43H57Q60 59 76 60V66Q56 67 49 43Z" fill="#ff932f"/>',
+ '<path d="M44 66V51L58 40L73 51V66Z" fill="#ffcc64"/><path d="M52 66V58A6 6 0 0 1 64 58V66" fill="#57352e"/><path d="M41 52L58 38L76 52" fill="none" stroke="#b63f32" stroke-width="4"/>',
+ '<path d="M7 38H65L70 45H3Z" fill="#cc4433"/><path d="M16 39L14 45M31 39V45M46 39L47 45M59 39L61 45" stroke="#fff6db" stroke-width="7"/><rect x="42" y="55" width="31" height="12" rx="6" fill="#ffb332"/><path d="M51 56L48 61M59 56L56 61M67 56L64 61"/>',
+ '<path d="M43 46L54 42L64 46L76 42V64L64 68L54 64L43 68Z" fill="#ffedb6"/><path d="M47 60L54 51L60 59" fill="none" stroke="#269276" stroke-width="3"/><path d="M64 50L72 58M72 50L64 58" stroke="#c32b28" stroke-width="3"/>',
+ '<path d="M41 67V55L50 47L59 55V67Z" fill="#ffad68"/><path d="M55 67V51L66 40L77 51V67Z" fill="#9fe3df"/><path d="M62 67V57H69V67" fill="#824135"/>',
+ '<path d="M41 57H49V47H55V57H61V42H75V64H41Z" fill="#eb5854"/><path d="M65 46H71V53H65Z" fill="#bcfaff"/><circle cx="49" cy="65" r="4"/><circle cx="68" cy="65" r="4"/>',
+ '<path d="M41 55H77L69 66H49Z" fill="#ef6f44"/><path d="M58 53V32L74 53Z" fill="#fffbed"/><path d="M55 53V39L43 53Z" fill="#75dcec"/>',
+ '<path d="M43 47Q40 59 57 59Q75 59 74 47Z" fill="none" stroke="#eb9324" stroke-width="4"/><path d="M47 41H70Q70 56 61 59V63H68V67H49V63H56V59Q47 56 47 41Z" fill="#ffcb38"/>'
+ ][i]
+ const prop='<g stroke="#633829" stroke-linejoin="round" stroke-width="1.6">'+detail+'</g>'
+
  const top=i===2?'<path d="M3 37L11 17L36 5L61 17L69 37Z"/>':i===8?'<path d="M1 37L8 21H24V9H48V21H64L71 37Z"/>':i===10?'<path d="M4 36V10H14V20H25V10H47V20H58V10H68V36Z"/>':'<path d="M1 36L15 15H57L71 36Z"/><path d="M18 33L36 7L54 33Z"/>'
  return `<defs><linearGradient id="roof86${i}" x2=".15" y2="1"><stop stop-color="#ffda8c"/><stop offset=".43" stop-color="${roof}"/><stop offset=".8" stop-color="${roof}"/><stop offset="1" stop-color="#723832"/></linearGradient></defs>
  <ellipse cx="41" cy="65" rx="48" ry="9" fill="url(#shade86)"/>
@@ -11617,9 +11679,9 @@ function reveal65(scene,open,fresh,a){
  <path d="M20 64H40L43 68H17Z" fill="#ffe2a3"/>
  <g fill="url(#glass86)"><rect x="11" y="45" width="8" height="11" rx="3"/><rect x="40" y="45" width="8" height="11" rx="3"/><path d="M55 44L62 42V53L55 55Z"/></g>
  <circle cx="30" cy="27" r="12" fill="#ffce6b"/><circle cx="30" cy="26" r="10" stroke="none" fill="#fff7d7"/></g>
- <text x="30" y="31" font-size="14" text-anchor="middle" fill="#c84e36">${badge}</text>
+ <text x="30" y="31" font-size="${i===3?10:15}" font-weight="bold" text-anchor="middle" fill="#933f2a">${badge}</text>
  <g fill="url(#leaf86)"><circle cx="6" cy="61" r="6"/><circle cx="13" cy="63" r="5"/><circle cx="57" cy="61" r="6"/><circle cx="65" cy="58" r="8"/></g>
- <path d="M6 59h3M12 62h3M62 56h3M55 61h3" stroke="#fffbce" stroke-width="3"/>`
+ <path d="M6 59h3M12 62h3M62 56h3M55 61h3" stroke="#fffbce" stroke-width="3"/>${prop}`
 
  }
  const cloud='<path fill="#fffef2" d="M6 39C-7 30 1 12 14 15C20-3 43-3 48 16C64 9 74 36 55 39Z"/>'
