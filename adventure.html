@@ -396,6 +396,11 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world.rain11 .cells30 button:focus-visible{outline:3px solid #122857;outline-offset:-4px}
 #world .note30{font-size:15px;font-weight:700;margin:6px 0}
 #world .palette30{margin-bottom:9px}
+#world .life105{margin:5px auto 8px;width:100%;max-width:420px;color:#17454c}
+#world .life105 canvas{width:100%;display:block;margin:0;height:auto;max-height:none;border-radius:10px}
+#world .row105{display:grid;grid-template-columns:repeat(4,1fr);font-size:13px;line-height:1.15;font-weight:700;text-align:center}
+#world .row105 span{padding:4px 1px;white-space:pre-line;overflow-wrap:anywhere}
+#world .row105 .active105{background:#ffe49b;color:#633616;border-radius:7px}
 #world .stage104{position:relative;margin:3px auto}
 #world .play103 .stage104 canvas{margin:0}
 #world.rain11 .stage104 button{position:absolute;display:block;min-height:0;min-width:0;border:0;margin:0;padding:0;background:transparent;box-shadow:none;touch-action:manipulation;transform:none}
@@ -5773,6 +5778,7 @@ function walk100(){
  const map=el('div',box);map.className='map30'
  const pic=el('div',map),grid=el('div',map);grid.className='cells30'
  const play=button("",()=>{},box);play.className="action103"
+ scene105(box)
  const valid=()=>box.isConnected&&r.ashore&&year===y
  const tiles=b.cells.map((v,j)=>{
  const btn=button('',()=>{
@@ -9384,7 +9390,7 @@ function card51(pos){
  link100()
  const frame=el('div');frame.className='card51'
  const title=el('strong',frame,names[b.name])
- const image=el('div',frame);shore30(image,land,true,pos)
+ const image=el('div',frame);shore30(image,land,true,pos);scene105(frame)
  el('div',frame,nameOf(buddy)+' · '+grade()+' · 🧩 '+b.won.length+'/6')
  const row=el('div');row.className='bar51'
  button(T('Change name','更改島名'),()=>{b.name=(b.name+1)%names.length;title.textContent=names[b.name];save20()},row)
@@ -9618,18 +9624,78 @@ function preview102(btn,v,sky){
  })
  c.className='sample102';btn.prepend(c)
 }
+function project105(v){
+ return [2,1,2,0,0,1,2,1,3,0,2,3,3,1,3,2,3,3][v]
+}
+function jobs105(){
+ return T(['Welcome fish','Grow flowers','Line the shore with shells','Share coconuts','Serve cookies','Help bees pollinate','Equip a crew','Fund a garden','Raise fair flags','Share cherries','Welcome whales','Give a ride','Light the fair','Grow a pond garden','Open the slide','Restore the reef','Start the show','Light the fair'],
+ ['迎接小魚','種花','用貝殼布置海岸','分享椰子','送曲奇','幫蜜蜂授粉','準備救生衣','資助花園','掛上彩旗','分享櫻桃','迎接鯨魚','接載乘客','點亮燈籠','種植睡蓮','開放滑梯','修復珊瑚礁','開始表演','點亮遊樂場'])
+}
+function scene105(parent,focus=-1){
+ const b=coast30(),levels=b.life105||[0,0,0,0]
+ if(!levels.some(Boolean))return
+ const box=el('div',parent);box.className='life105'
+ const labels=T(['Picnic','Garden','Harbour','Fair'],['野餐','花園','海港','遊樂場'])
+ const pic=art(box,336,94,()=>{
+ rect(0,0,336,94,0,grad(0,94,'#8cdcfb','#fffbd6'))
+ oval(223,19,12,12,'#fff9bb')
+ for(let x of [20,112,290]){oval(x,22,21,6,'#ffffffbe');oval(x+6,18,11,8,'#ffffffbe')}
+ for(let x of [10,113,310])oval(x,74,90,42,'#88be69')
+ rect(0,58,336,36,0,grad(58,36,'#c3e76f','#68b765'))
+ oval(209,95,51,56,'#ffdb93');oval(209,99,46,55,'#23b5cc')
+ for(let i=0;i<4;i++){
+ const x=42+i*84,n=Math.min(3,levels[i])
+ if(i===focus)rect(x-40,2,80,90,11,'#fff6a645','#fff8bc',3)
+ if(i===0){
+ rect(6,60,73,24,8,'#e87a64')
+ for(let j=0;j<6;j++)line(12+j*12,61,12+j*12,82,'#fff9ea88',4)
+ for(let j=0;j<n;j++){
+ const a=42+(j-(n-1)/2)*24
+ at(a,65,.39,()=>bear(0,0,0,1,true,j?(buddy+j)%10:buddy))
+ oval(a,72,10,5,'#fffde4')
+ oval(a,71,7,4,'#bd7132');oval(a-2,70,1,1,'#633820');oval(a+2,72,1,1,'#633820')
+ }
+ }else if(i===1){
+ oval(x,75,36,10,'#986033')
+ for(let j=0;j<3;j++){
+ const a=x+(j-1)*23
+ if(j<n)at(a,60,j===1?1.12:.8,()=>detail101(j===1?9:5,false,j))
+ else{line(a,76,a,66,'#20774d',3);oval(a+3,66,6,3,'#458a35')}
+ }
+ }else if(i===2){
+ for(let j=0;j<5;j++)oval(185+(j*27)%52,61+j*7,8,1.5,'#ccffff')
+ if(n)at(206,48,1.08,()=>detail101(6,false,0))
+ if(n>1)at(232,75,.74,()=>detail101(10,false,0))
+ if(n>2)at(185,78,.61,()=>detail101(15,false,0))
+ }else{
+ if(n)at(x,48,1.42,()=>detail101(11,false,0))
+ if(n>1)at(270,72,.79,()=>detail101(16,false,0))
+ if(n>2)at(316,72,.72,()=>detail101(14,false,0))
+ }
+ }
+ })
+ const row=el('div',box);row.className='row105'
+ labels.forEach((word,i)=>{
+ const cell=el('span',row,word+'\n'+Math.min(levels[i],3)+'/3')
+ if(i===focus)cell.className='active105'
+ })
+}
+
+
 function action103(btn,v,back){
- btn.textContent=labels30()[v]+' · '+(v===4?T('Come inside','進屋'):v===11?T('Take a ride','坐摩天輪'):T('Play','玩遊戲'))+' ›'
+ btn.textContent=labels30()[v]+' · '+jobs105()[v]+' ›'
  btn.onclick=()=>play103(v,back)
 }
 function play103(v,back,round=0){
+ const island=coast30(),project=project105(v)
+ let done=false
  const wheel=v===11,home=v===4
  const item=T('fish|butterflies|shells|coconuts|cookies|bees|life jackets|coins|flags|cherries|bubbles|seats|lanterns|frogs|children|starfish|balls|stars','小魚|蝴蝶|貝殼|椰子|曲奇|蜜蜂|救生衣|硬幣|旗幟|櫻桃|泡泡|座位|燈籠|青蛙|小朋友|海星|皮球|星星').split('|')[v]
  const icon='🐟 🦋 🐚 🥥 🍪 🐝 🦺 🪙 🚩 🍒 🫧 💺 🏮 🐸 🧒 ⭐ ⚽ ⭐'.split(' ')[v]
  const groups=wheel?6:year<=2?2:year<=4?3:4
  const size=wheel?(year<=2?1:2+round%3):2+(round+v)%(year<=2?3:4)
  const total=groups*size,share=year>=5&&round%2===1
- head11(labels30()[v]+' · '+grade())
+ head11(jobs105()[v])
  const box=el('div');box.className='play103'
  const tip=el('div',box,wheel?T('Tap to board. Tap a full cabin to empty it.','點車廂讓乘客上車，坐滿再點可清空。'):share?T('Tap empty spaces to share equally.','點空格，平均分配物件。'):T('Tap to count. Tap again to put back.','點一下數一數，再點放回。'))
  tip.className='hint104'
@@ -9729,7 +9795,7 @@ function play103(v,back,round=0){
  const start=performance.now(),a=turn++*TAU/6
  ride.disabled=busy=true
  function frame(now){
- if(!c.isConnected||!dlg.open)return
+ if(done||!c.isConnected||!dlg.open)return
  const t=lively()&&!matchMedia('(prefers-reduced-motion: reduce)').matches?Math.max(0,Math.min(1,(now-start)/750)):1
  draw(a+TAU/6*t*t*(3-2*t))
  if(t<1)requestAnimationFrame(frame);else ride.disabled=busy=false
@@ -9751,10 +9817,33 @@ function play103(v,back,round=0){
  for(let i=0;i<3;i++){
  const n=options[(i+v+round)%3]
  const btn=button(String(n),()=>{
+ if(done||!box.isConnected||coast30()!==island)return
  if(n!==answer){
  msg.textContent=T('Try ','試試 ')+eq+' = ?';btn.disabled=true;return
  }
- msg.textContent='✓ '+eq+' = '+answer
+ done=true
+ const life=island.life105??=[0,0,0,0]
+ life[project]++
+ save()
+ const result=T(['Villagers enjoyed the picnic!','The garden is growing!','The harbour is bustling!','The fair is open!'],['村民享用了野餐！','花園長大了！','海港熱鬧起來了！','遊樂場開放了！'])[project]
+ const outcome=wheel?T(total+' passengers finished the ride!',total+' 位乘客完成了旅程！'):project===0?T('Villagers shared '+total+' '+item+'!','村民分享了 '+total+' '+measure+item+'！'):result
+ controls.remove();tip.remove()
+ if(wheel&&lively()&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ marks.fill(size);hits.forEach(h=>h.remove())
+ const start=performance.now(),from=angle104
+ function tour(now){
+ if(!stage.isConnected)return
+ const t=Math.max(0,Math.min(1,(now-start)/2200))
+ if(t===1||!lively()||!dlg.open){stage.remove();return}
+ draw(from+TAU*t*t*(3-2*t));requestAnimationFrame(tour)
+ }
+ tour(start)
+ }else stage.remove()
+ box.querySelector('.note30').remove()
+ const story=el('div',box);box.insertBefore(story,choices)
+ scene105(story,project)
+ el('strong',story,outcome)
+ msg.textContent='✓ '+eq+' = '+answer+' · '+T('Jobs done here','這區已完成的任務')+' '+life[project]+(saved?'':T(' · Could not save',' · 未能儲存'))
  choices.hidden=true;choices.style.display='none';again.hidden=false;again.focus()
  },choices)
  }
@@ -9785,6 +9874,7 @@ function isle30(tool=3,visit=false,pos=15){
  const artbox=el('div',map),cells=el('div',map);cells.className='cells30'
  const note=el('div');note.className='note30';note.setAttribute('role','status')
  const play=visit?button("",()=>{}):null;if(play)play.className="go action103"
+ if(visit)scene105(panel)
  const palette=el('div');palette.className='palette30'
  let reward,shownSky=-1;const tools=[],tiles=[]
  function persist(){save();if(!saved)note.textContent=T('Could not save. Keep this page open.','未能儲存，請保持此頁開啟。')}
