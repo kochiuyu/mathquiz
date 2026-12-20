@@ -5733,9 +5733,86 @@ function picnic93(back,j=-1){
 }
 
 
+function cell100(j){return 'ABCDEF'[j%6]+(1+Math.floor(j/6))}
+function link100(){
+ if(book11().ferry99?.ashore)button('⛴️ '+T('Back to ferry','返回渡輪'),walk100,panel).className='quick13 dock100'
+}
+function walk100(){
+ const r=book11().ferry99,b=coast30()
+ if(!r||r.step!==4)return
+ const y=year
+ if(!r.ashore){
+ const shore=b.cells.findIndex(v=>v===2)
+ r.pos??=shore>=0?shore:Math.max(0,b.cells.findIndex(v=>!sea30(v)))
+ r.ashore=true;r.home=false;save()
+ }
+ const hop=1+(r.round+y)%4,row=1+(2*r.round+y)%4
+ const origin=row*6+hop,dx=(hop<3?1:-1)*(y<3?1:2),dy=y<3?0:(row<3?1:-1)*(y>=5?2:1)
+ const dest=origin+dx+6*dy
+ const hx=(dx>0?'→ ':'← ')+Math.abs(dx),hy=dy?(dy>0?' ↓ ':' ↑ ')+Math.abs(dy):''
+ const words=T(Math.abs(dx)+(dx>0?' right':' left')+(dy?', '+Math.abs(dy)+(dy>0?' down':' up'):''),(dx>0?'向右':'向左')+Math.abs(dx)+' 格'+(dy?'，'+(dy>0?'向下':'向上')+Math.abs(dy)+' 格':''))
+ head11('🏝️ '+title30()+' · '+grade())
+ const box=el('div');box.className='walk100'
+ const info=el('div',box);info.className='note30';info.setAttribute('role','status')
+ const map=el('div',box);map.className='map30'
+ const pic=el('div',map),grid=el('div',map);grid.className='cells30'
+ const valid=()=>box.isConnected&&r.ashore&&year===y
+ const tiles=b.cells.map((v,j)=>{
+ const btn=button('',()=>{
+ if(!valid())return
+ const step=r.stamps||0
+ r.pos=j
+ if(step<2&&j===(step?dest:origin)){r.stamps=step+1;r.miss=0}
+ else if(step<2)r.miss=(r.miss||0)+1
+ save();render()
+ },grid)
+ btn.dataset.tile=j
+ return btn
+ })
+ function render(){
+ const s=r.stamps||0
+ shore30(pic,b,true,r.pos)
+ const ctx=pic.querySelector('canvas').getContext('2d')
+ ctx.save();ctx.font='bold 15px system-ui';ctx.textAlign='center'
+ tiles.forEach((btn,j)=>{
+ const x=j%6*56,v=Math.floor(j/6)*56,coord=cell100(j)
+ const marked=s>0&&j===origin||s===2&&j===dest
+ ctx.strokeStyle='#ffffff8c';ctx.lineWidth=1;ctx.strokeRect(x+.5,v+.5,55,55)
+ ctx.fillStyle=marked?'#98431b':'#114455';ctx.fillRect(x+1,v+1,26,18)
+ ctx.fillStyle='#fff';ctx.fillText(coord,x+14,v+15)
+ if(marked){ctx.fillStyle='#ffdb51';ctx.fillRect(x+30,v+1,23,18);ctx.fillStyle='#3a341c';ctx.fillText('✓',x+41,v+15)}
+ btn.ariaLabel=coord+' '+labels30()[b.cells[j]]+(marked?T(' · stamp',' · 印章'):'')+(r.pos===j?T(' · buddy',' · 伙伴'):'')
+ })
+ ctx.restore()
+ const clue=s===0?T('Tap '+cell100(origin)+' for a stamp.','點選 '+cell100(origin)+' 收集印章。'):s===1?T('From '+cell100(origin)+', move '+words+'.','從 '+cell100(origin)+' 出發，'+words+'。'):T('Both stamps found! Tap anywhere to explore.','集齊兩個印章了！點選任一格遊覽。')
+ info.textContent='⭐ '+s+'/2 · '+clue+(r.miss?' '+(s?hx+hy+(r.miss>1?' · '+T('Try ','試試 ')+cell100(dest):''):T('Column ','直行 ')+cell100(origin)[0]+T(', row ','，橫列 ')+(row+1)):'')
+ }
+ const bar=el('div',box);bar.className='bar51'
+ button('⛴️ '+T('Sail home','乘船回村'),()=>{if(valid())home100(r,true)},bar).className='go'
+ button('🧩 '+T('Build','拼圖'),()=>work51(),bar)
+ button('💌 '+T('Postcard','明信片'),()=>card51(r.pos),bar)
+ button('🛠️ '+T('Edit island','編輯小島'),()=>isle30(3,false,r.pos),bar)
+ render()
+}
+function home100(r,play){
+ r.ashore=false;r.home=true;save()
+ head11('⛴️ '+T('Village harbour','村莊海港')+' · '+grade())
+ const box=el('div');box.className='daily94 home100'
+ const [pic,sail]=port99(box,4,null,true)
+ el('div',box,T('Island stamps','小島印章')+' · ⭐ '+(r.stamps||0)+'/2').className='shift94'
+ const actions=el('div',box);actions.className='choices91'
+ button('🏡 '+T('Village','村莊'),start63,actions)
+ if(play)sail()
+ if(lively()&&!matchMedia('(prefers-reduced-motion: reduce)').matches)button(T('▶ Replay','▶ 重播'),sail,box)
+ button(T('Visit again','再遊小島'),walk100,box)
+ button(T('Next trip','下一程'),()=>{if(!box.isConnected)return
+ book11().ferry99={round:r.round+1,step:0,sailed:true};save();ferry99(start63)},box)
+}
+
+
 function ferryLink99(back,parent=panel){
  const k=book11().ferry99?.step||0
- button('⛴️ '+(k===4?T('Island ferry','小島渡輪'):k?T('Continue ferry trip','繼續渡輪之旅'):T('Get the ferry ready','準備渡輪出航')),()=>ferry99(back),parent).className='quick13 link94'
+ button('⛴️ '+(k===4?(book11().ferry99.ashore?T('Continue island visit','繼續遊覽小島'):T('Island ferry','小島渡輪')):k?T('Continue ferry trip','繼續渡輪之旅'):T('Get the ferry ready','準備渡輪出航')),()=>ferry99(back),parent).className='quick13 link94'
 }
 function time99(m){return Math.floor(m/60)+':'+String(m%60).padStart(2,'0')}
 function plan99(y,n){
@@ -5763,10 +5840,10 @@ function boat99(full){
  for(let x of [-52,50]){oval(x,-20,12,12,'#fff5ce',ink,2);oval(x,-20,6,6,'#326786',ink,2)}
  star(0,-19,11,'#ffdf56',ink,1.5)
 }
-function port99(box,k,p){
+function port99(box,k,p,home=false){
  const c=art(box,360,156,()=>{}),ctx=c.getContext('2d')
  c.removeAttribute('aria-hidden');c.setAttribute('role','img')
- c.setAttribute('aria-label',[T(p.rows+' rows with '+p.cols+' seats each',p.rows+' 排座位，每排 '+p.cols+' 個'),T('Life jackets on the pier','碼頭上的救生衣'),T('Island ferry ticket','小島渡輪船票'),T('Departure times','開船時間')+' '+p.times.map(time99).join(', '),T('The ferry arrives at the island','渡輪抵達小島')][k])
+ c.setAttribute('aria-label',home?T("Ferry returning to the village","渡輪返回村莊"):[T(p.rows+' rows with '+p.cols+' seats each',p.rows+' 排座位，每排 '+p.cols+' 個'),T('Life jackets on the pier','碼頭上的救生衣'),T('Island ferry ticket','小島渡輪船票'),T('Departure times','開船時間')+' '+p.times.map(time99).join(', '),T('The ferry arrives at the island','渡輪抵達小島')][k])
  function draw(t){
  const prev=g;g=ctx;g.save()
  try{
@@ -5780,7 +5857,7 @@ function port99(box,k,p){
  if(k===4){
  oval(342,98,56,17,'#ffe39b')
  emoji11(326,96,56,'🌴')
- at(72+164*t,128+3*Math.sin(t*19),.87,()=>boat99(true))
+ at(home?236-110*t:72+164*t,128+3*Math.sin(t*19),.87,()=>{if(home)g.scale(-1,1);boat99(true)})
  return
  }
  at(77,97,.66,()=>boat99(false))
@@ -5832,6 +5909,9 @@ function port99(box,k,p){
  return [c,sail]
 }
 function ferry99(back,mood=0){
+ const visit=book11().ferry99
+ if(visit?.ashore)return walk100()
+ if(visit?.home)return home100(visit,false)
  const y=year,r=book11().ferry99??={step:0,round:0},k=r.step,n=r.round,p=plan99(y,n)
  const {rows,cols,people,packed,price,times,duration,limit,depart,arrive}=p
  const ans=[p.seats,people-packed,price*people,depart][k]
@@ -5857,6 +5937,8 @@ function ferry99(back,mood=0){
  el('strong',opts,time99(depart)+' → '+time99(arrive))
  if(lively()&&!matchMedia('(prefers-reduced-motion: reduce)').matches)button(T('▶ Replay','▶ 重播'),sail,opts)
  if(mood)sail()
+ const land=button('🏝️ '+T('Explore island','上岸遊覽'),walk100,box)
+ land.className='go land100';land.style.width='100%'
  button(T('Next trip','下一程'),()=>{if(live()){book11().ferry99={round:n+1,step:0,sailed:true};save();ferry99(back)}},box)
  }else{
  const vals=[ans,ans+1,ans-1]
@@ -7229,11 +7311,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-99a'))throw Error()
+ if(!await caches.has('mq-world-100a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-99a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-100a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -9226,6 +9308,7 @@ function work51(i){
  const id=i+12,icon=icons30[id],draft=b.drafts[i]??={tiles:Array(16).fill(0),miss:false}
  const cells=draft.tiles
  head11(icon+' '+labels[id]+' · '+grade())
+ link100()
  const box=el('div');box.className='work51'
  const tabs=el('div',box);tabs.className='tabs51'
  for(let j=0;j<6;j++){
@@ -9281,6 +9364,7 @@ function card51(pos){
  const b=studio51(),land=coast30()
  const names=T(['Honey Bay','Coral Cove','Moonlight Isle','Sunflower Shore','Starfish Island','Rainbow Reef'],['蜂蜜灣','珊瑚灣','月光島','向日葵海岸','海星島','彩虹礁'])
  head11('💌 '+T('Island postcard','小島明信片'))
+ link100()
  const frame=el('div');frame.className='card51'
  const title=el('strong',frame,names[b.name])
  const image=el('div',frame);shore30(image,land,true,pos)
@@ -9349,6 +9433,7 @@ function shore30(box,b,visit,pos){
 function isle30(tool=3,visit=false,pos=15){
  const b=coast30(),names=labels30()
  head11('🏝️ '+title30()+' · '+grade())
+ link100()
  const shortcuts=el('div');shortcuts.className='bar51'
  const stamp=studio51()
  button('🧩 '+T('Build','拼圖')+' '+stamp.won.length+'/6',()=>work51(),shortcuts)
