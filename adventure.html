@@ -415,6 +415,9 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world .read115[hidden]{display:none}
 #world .tools115{display:flex;justify-content:center;gap:4px}
 #world .tools115 button{flex:1;padding:4px 2px;font-size:15px;margin:2px 0;min-height:44px}
+#world .demo124 button{margin:2px auto 6px;min-height:44px;font-size:16px;color:#15524b;background:#def8ec}
+#world .demo124>div{border-radius:14px;padding:9px;background:#fff3ce;color:#493918;font-size:16px;line-height:1.3;overflow-wrap:anywhere}
+#world .demo124>div>div{margin-top:6px}
 #world .solo120 .title120{outline:none;display:flex;align-items:center;justify-content:center;gap:7px}
 #world .solo120 .title120 canvas{width:48px;flex:none;margin:0}
 #world .solo120 input{width:40%;box-sizing:border-box;border:2px solid #377174;background:#fff;border-radius:12px;padding:8px 1px;font:bold 20px system-ui;text-align:center;color:#174854}
@@ -6087,6 +6090,32 @@ function pick121(ids,skills,today){
 function skill121(i){
  return T(['Add coins','Tell time','Count fish','Measure water','Count rolls','Measure the bridge',year<3?'Subtract apples':'Share apples','Add distances','Mirror dots','Follow directions'],['硬幣加法','計算時間','數魚','量水','數麵包','量橋長',year<3?'蘋果減法':'平分蘋果','距離加法','畫出鏡像','辨別方向'])[i]
 }
+function example124(i,m,r,east,north){
+ if(i===8)return [
+ T('Watch one row. The line is the mirror.','看一行，直線就是鏡子。'),
+ T('The dot is three spaces from the line.','圓點在離鏡子第三格。'),
+ '● ○ ○ │ ○ ○ ●',
+ T('Count three spaces on the other side too.','另一邊也從鏡子數到第三格。')]
+ if(i===9){
+ const a=east===2?1:2,b=north===1?2:1
+ return [T('Go east '+a+', then north '+b+'.','向東走 '+a+' 格，再向北走 '+b+' 格。'),
+ T('East goes right. ','向東就是向右。')+'→'.repeat(a),T('North goes up. ','向北就是向上。')+'↑'.repeat(b),
+ T('My route ','我的路線 ')+'→'.repeat(a)+'↑'.repeat(b)]
+ }
+ let j=m+1,x=riddle114(i,j)
+ while(j<m+12&&x.v===r.v)x=riddle114(i,++j)
+ if(i===1){
+ const h=7+j%3,mid=(h+1)*60
+ if(year<3)return [x.text,T('Move the hour hand on by one.','時針向前走一大格。'),time99(h*60)+' → '+time99(x.v)]
+ return [x.text,T('First reach the next hour.','先走到下一個整點。'),time99(mid-15)+' + 15 '+T('min','分')+' → '+time99(mid),
+ T('Minutes left ','餘下分鐘 ')+(x.v-mid+15)+' − 15 = '+(x.v-mid),time99(mid)+' → '+time99(x.v)]
+ }
+ const [a,op,b]=x.hint.split(' ')
+ const why=[T('Put both colours together.','把兩種硬幣合起來。'),null,T('Take the red fish away from the total.','從總數減去紅魚的數量。'),T('Subtract the water taken out.','減去取走的水量。'),year<3?T('Add the two equal groups.','把兩盤的數量相加。'):T('Multiply trays by rolls per tray.','盤數乘以每盤的麵包數。'),T('Add the trip there and the trip back.','把去程和回程相加。'),year<3?T('Take away the apples sold.','減去賣出的蘋果。'):T('Divide by the number of bags.','用蘋果總數除以袋數。'),T('Join the two distances.','把兩段距離相加。')][i]
+ const unit=i===3?T(' L',' 升'):i===5||i===7?T(' m',' 米'):''
+ const check=op==='+'?x.v+' − '+b+' = '+a:op==='−'?x.v+' + '+b+' = '+a:op==='÷'?x.v+' × '+b+' = '+a:x.v+' ÷ '+a+' = '+b
+ return [x.text,why,x.hint+' = '+x.v+unit,T('Check it backwards. ','反過來驗算。')+check]
+}
 function solo120(i,n,next,backFn){
  const wing=i===8,map=i===9,clock=i===1
  const m=n+(Math.random()<.5?5:7)
@@ -6096,7 +6125,7 @@ function solo120(i,n,next,backFn){
  const card=el('div');card.className='daily94 card114 solo120'
  const heading=el('strong',card)
  heading.className='title120'
- art(heading,56,58,()=>at(28,55,.49,()=>bear(0,0,0,1,true,i)))
+ art(heading,56,58,()=>at(28,55,.49,()=>bear(0,0,0,1,true,buddy)))
  el('span',heading,T('Try on your own','自己試一試'))
  heading.tabIndex=-1
  el('div',card,wing?T('Copy the left wing in the mirror.','在右邊畫出左翼的鏡像。'):map?T('Show the route. Go east '+east+' then north '+north+'.','排出路線。先向東走 '+east+' 格，再向北走 '+north+' 格。'):r.text).className='page91'
@@ -6163,12 +6192,41 @@ function solo120(i,n,next,backFn){
  }
  const actions=el('div',card);actions.className='tools115'
  button(T('Hint','提示'),()=>{if(done)return;helped=true;msg.textContent='💡 '+clue()},actions)
+ const missed=new Set(),prior=book11().river121?.[i]?.kind
+ const offer=el('div',card);offer.className='demo124';offer.hidden=true
+ const toggle=button(nameOf(buddy)+T(' · Show an example',' · 看例題'),()=>{
+ if(done)return
+ if(ex.hidden){
+ msg.textContent=''
+ helped=true
+ if(!ex.childElementCount){
+ el('strong',ex,T('My example','我的例題'))
+ for(const line of example124(i,m,r,east,north))el('div',ex,line)
+ }
+ ex.hidden=false
+ toggle.textContent=T('Hide example','收起例題')
+ offer.scrollIntoView({block:'nearest'})
+ }else{
+ ex.hidden=true;toggle.textContent=nameOf(buddy)+T(' · Show an example',' · 看例題')
+ heading.focus();dlg.scrollTop=0
+ }
+ toggle.setAttribute('aria-expanded',String(!ex.hidden))
+ },offer)
+ toggle.setAttribute('aria-expanded','false')
+ const ex=el('div',offer);ex.hidden=true
  const check=button(T('Check','檢查'),()=>{
  if(done)return
  const [key,ok]=read()
  if(!key){msg.textContent=clock?T('Enter hours and minutes.','請填寫時和分。'):T('Try an answer first.','先試答吧。');return}
- if(!ok){tries++;msg.textContent=T('Try again or ask for a hint.','再試試，或看看提示。');return}
+ if(!ok){tries++;missed.add(key)
+ if(missed.size>=2||prior==='hint'||prior==='retry'){
+ offer.hidden=false
+ msg.textContent=T('Want to see how I do it?','想看看我是怎樣做的嗎？')
+ offer.scrollIntoView({block:'nearest'});return
+ }
+ msg.textContent=T('Try again or ask for a hint.','再試試，或看看提示。');return}
  if(!card.isConnected)return
+ offer.remove()
  const recorded=store121(i,n,helped,tries)
  done=true;area.querySelectorAll('button,input').forEach(b=>b.disabled=true)
  msg.textContent='✓ '+(helped?T('Solved with a hint!','借助提示答對了！'):tries?T('You fixed it without a hint!','你不用提示就改對了！'):T('First try, no hints!','不用提示，一次答對！'))+'\n'+solution()
