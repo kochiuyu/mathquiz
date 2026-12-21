@@ -6099,11 +6099,31 @@ function piece112(i){
  line(-10,-25,9,-25,ink,3);line(5,-29,10,-25,ink,2);line(5,-21,10,-25,ink,2)
  }
 }
-function store121(i,n,helped,tries){
+// Older records kept just the most recent result. Count that success once.
+function level129(record){
+ return record?.kind==='solo'?(record.run129===2?2:1):0
+}
+function variant129(i,n,previous,offset){
+ const initial=riddle114(i,n).v
+ const old=Number.isInteger(previous)?riddle114(i,previous).v:null
+ for(let j=0;j<12;j++){
+ const m=n+offset+j
+ if(i>=8){
+ const period=i===8?9:12
+ if(m%period!==previous&&m%period!==n%period)return m
+ }else{
+ const value=riddle114(i,m).v
+ if(value!==initial&&value!==old)return m
+ }
+ }
+ return n+offset
+}
+function store121(i,n,helped,tries,variant129){
  const before=lastSaved11
  try{if(localStorage.getItem(key)!==before)return false}catch{return false}
  const book=book11(),skills=book.river121??={},old=skills[i]
- skills[i]={day:day47(),kind:helped?'hint':tries?'retry':'solo',next:(n+1)%12}
+ const run129=helped||tries?0:Math.min(2,level129(old)+1)
+ skills[i]={day:day47(),kind:helped?'hint':tries?'retry':'solo',next:(n+1)%12,run129,variant129}
  save()
  if(saved)return true
  if(old)skills[i]=old;else delete skills[i]
@@ -6374,11 +6394,10 @@ function guide125(ex,lines,steps,toggle){
  }
  render()
 }
-function solo120(i,n,next,backFn){
+function solo120(i,n,next,backFn,level=0,together=null){
  const wing=i===8,map=i===9,clock=i===1
- const m=n+(Math.random()<.5?5:7)
- let r=riddle114(i,m)
- for(let j=m-n+1;j<=12&&r.v===riddle114(i,n).v;j++)r=riddle114(i,n+j)
+ const m=variant129(i,n,book11().river121?.[i]?.variant129,Math.random()<.5?5:7)
+ const r=riddle114(i,m)
  const east=1+(year+m)%4,north=1+(year*2+m)%3
  const card=el('div');card.className='daily94 card114 solo120'
  const heading=el('strong',card)
@@ -6449,9 +6468,9 @@ function solo120(i,n,next,backFn){
  }
  }
  const actions=el('div',card);actions.className='tools115'
- button(T('Hint','提示'),()=>{if(done)return;helped=true;msg.textContent='💡 '+clue()},actions)
+ button(T('Hint','提示'),()=>{if(done)return;helped=true;msg.textContent='💡 '+clue();offer.hidden=false},actions)
  const missed=new Set(),prior=book11().river121?.[i]?.kind
- const offer=el('div',card);offer.className='demo124';offer.hidden=true
+ const offer=el('div',card);offer.className='demo124';offer.hidden=level!==1
  const toggle=button(nameOf(buddy)+T(' · Show an example',' · 看例題'),()=>{
  if(done)return
  if(ex.hidden){
@@ -6483,7 +6502,7 @@ function solo120(i,n,next,backFn){
  const [key,ok]=read()
  if(!key){msg.textContent=clock?T('Enter hours and minutes.','請填寫時和分。'):T('Try an answer first.','先試答吧。');return}
  if(!ok){tries++;missed.add(key)
- if(missed.size>=2||prior==='hint'||prior==='retry'){
+ if(level||missed.size>=2||prior==='hint'||prior==='retry'){
  offer.hidden=false
  msg.textContent=T('Want to see how I do it?','想看看我是怎樣做的嗎？')
  offer.scrollIntoView({block:'nearest'});return
@@ -6491,12 +6510,13 @@ function solo120(i,n,next,backFn){
  msg.textContent=T('Try again or ask for a hint.','再試試，或看看提示。');return}
  if(!card.isConnected)return
  offer.remove()
- const recorded=store121(i,n,helped,tries)
+ const recorded=store121(i,n,helped,tries,m%(i===8?9:12))
  done=true;area.querySelectorAll('button,input').forEach(b=>b.disabled=true)
  msg.textContent='✓ '+(helped?T('Solved with a hint!','借助提示答對了！'):tries?T('You fixed it without a hint!','你不用提示就改對了！'):T('First try, no hints!','不用提示，一次答對！'))+'\n'+solution()
  if(!recorded)el('small',card,T('Result not saved. Reload before continuing.','未能儲存結果，請重新載入。'))
  actions.replaceChildren()
  button(T('Try another','再試一題'),next,actions).className='go next115'
+ if(together&&recorded&&level129(book11().river121[i]))button(T('Practise together','一起練習'),together,actions).className='together129'
  },actions);check.className='go check120'
  button('← '+($('#close').dataset.dest==='practice122'?T('Village','村莊'):T('Riverside','返回河畔')),backFn,card).className='back114'
  heading.focus();dlg.scrollTop=0
@@ -6862,7 +6882,7 @@ function riddle114(i,n,y=year){
  case 9:return job(b*u,'The lake is '+d*u+' m away. The hut is '+a*u+' m away. How much farther is the lake in metres?', '到湖邊要走 '+d*u+' 米，到小屋要走 '+a*u+' 米。到湖邊多走多少米？',d*u+' − '+a*u)
  }
 }
-function practice122(i,n,goBack,home){
+function practice122(i,n,goBack,home,guided=false){
  const r=riddle114(i,n)
  head11(story110(i)[0]+' '+work112(i))
  const card=el('div');card.className='daily94 card114'
@@ -6872,6 +6892,11 @@ function practice122(i,n,goBack,home){
  close.dataset.dest='practice122'
  close.textContent='← '+T('Village','村莊')
  close.ariaLabel=T('Back to village','返回村莊')
+ }
+ const level=guided?0:level129(book11().river121?.[i])
+ if(level){
+ card.remove()
+ return solo120(i,n,()=>practice122(i,n+1,goBack,home),goBack,level,()=>practice122(i,n+1,goBack,home,true))
  }
  if([1,3,6,8].includes(i))return hands115(card,i,n,r,()=>practice122(i,n+1,goBack,home),goBack)
  return hands116(card,i,n,r,()=>practice122(i,n+1,goBack,home),goBack)
@@ -8705,11 +8730,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-101a'))throw Error()
+ if(!await caches.has('mq-world-129a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-101a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-129a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
