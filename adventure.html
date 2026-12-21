@@ -822,6 +822,28 @@ dialog:has(.locals49) h2{font-size:clamp(16px,4.5vw,20px);margin:6px 34px 15px 5
 .count74 span{display:block}.count74 span+span{color:#116249}
 .rewards74{margin:8px auto;padding:10px 14px;background:#fffaf0;border:1px solid #e7d8ba;border-radius:16px;text-align:left;font-size:15px;line-height:1.38;color:#394840}
 .rewards74 strong{display:block;color:#854b08;font-size:17px}.rewards74 strong+div+strong{color:#126147;margin-top:8px}
+#world .solo120.teaching128> :not(.title120):not(.demo124),
+#world .teaching128 .solved128+button{display:none!important}
+#world .solo120.teaching128{padding:4px;margin:2px auto;background:transparent;border:0;box-shadow:none}
+#world .teaching128 .title120{font-size:16px;line-height:1.15;margin:0 auto 3px}
+#world .teaching128 .title120 canvas{width:38px}
+#world .teaching128 .demo124{display:flex;flex-wrap:wrap;justify-content:space-evenly;align-items:center;gap:3px}
+#world .teaching128 .demo124>div{display:contents}
+#world .teaching128 .story128,#world .teaching128 .task128,#world .teaching128 .manual127{width:100%;margin:0;line-height:1.2;font-size:16px}
+#world .teaching128 .story128{font-weight:600;color:#28433d}
+#world .teaching128 .demo124 canvas.picture126{margin:3px auto}
+#world .teaching128 .manual127 button{background:#f1f7f4;box-shadow:none;border:1px solid #76a498}
+#world .teaching128 .manual127 span{font-weight:500;font-size:13px}
+#world .teaching128 .task128{padding:7px 5px 4px;background:#fff3ce;border-radius:14px;box-sizing:border-box;color:#4e361d}
+#world .teaching128 .task128 small{display:block}
+#world .teaching128 .task128 strong{display:block;outline:none}
+#world .teaching128 .choices125{margin-top:5px}
+#world .teaching128 .choices125 button{background:#116557;color:white;border:0;font-size:17px;margin:0 0 4px}
+#world .teaching128 .task128 [role=status]{margin:3px auto;font-size:15px}
+#world .teaching128 .task128 [role=status]:empty{display:none}
+#world .teaching128 .demo124>button,#world .teaching128 .demo124 .more128{font-size:14px;margin:0;padding:4px;background:transparent;border:0;box-shadow:none;color:#20564e;text-decoration:underline}
+#world .teaching128 .demo124>button{order:-1}
+#world .teaching128 .demo124 .story128,#world .teaching128 .demo124 .picture126,#world .teaching128 .demo124 .manual127,#world .teaching128 .demo124 .task128{order:-2}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -6308,15 +6330,19 @@ function picture126(ex,steps){
  }
 }
 function guide125(ex,lines,steps,toggle){
- el('div',ex,lines[0])
+ const caption=ex.closest('.solo120').querySelector('.title120 span')
+ el('div',ex,lines[0]).className='story128'
  const paintStep=picture126(ex,steps)
- const block=el('div',ex)
+ const block=el('div',ex);block.className='task128'
  const show=button(T('Show all steps','看完整步驟'),()=>finish(false),ex)
+ show.className='more128'
  let pos=0,retried=false
  function focus(node){
- node.tabIndex=-1;node.focus({preventScroll:true});ex.scrollIntoView({block:'nearest'})
+ node.tabIndex=-1;node.focus({preventScroll:true});dlg.scrollTop=0;node.scrollIntoView({block:'nearest'})
  }
  function finish(solved){
+ ex.classList.add('solved128')
+ caption.textContent=nameOf(buddy)+T(' · Example',' · 例題')
  paintStep(steps.length)
  block.replaceChildren()
  const title=el('strong',block,solved?(retried?T('You kept trying and got it!','你堅持做到了！'):T('You did it!','做到了！')):T('Here’s how','看看做法'))
@@ -6327,11 +6353,13 @@ function guide125(ex,lines,steps,toggle){
  focus(title)
  }
  function render(){
+ ex.classList.remove('solved128')
+ caption.textContent=nameOf(buddy)+T('’s example · ','的例題 · ')+(pos+1)+' / '+steps.length
  paintStep(pos)
  block.replaceChildren()
  const [prompt,answer,other,clue]=steps[pos]
- if(pos)el('div',block,'✓ '+steps.slice(0,pos).map(s=>s[1]).join(' · '))
- const title=el('strong',block,(pos+1)+'/'+steps.length+' · '+prompt)
+ if(pos&&steps.scene.i===1&&steps.length===3)el('small',block,'✓ '+steps.slice(0,pos).map(s=>s[1]+T(' min',' 分鐘')).join(' · '))
+ const title=el('strong',block,prompt)
  const row=el('div',block);row.className='choices125'
  const msg=el('div',block);msg.setAttribute('role','status')
  for(const value of Math.random()<.5?[answer,other]:[other,answer]){
@@ -6429,14 +6457,20 @@ function solo120(i,n,next,backFn){
  if(ex.hidden){
  msg.textContent=''
  helped=true
+ if(ex.childElementCount)heading.querySelector('span').textContent=ex.dataset.caption
  if(!ex.childElementCount){
- el('strong',ex,T('My example','我的例題'))
+
  const steps=[];guide125(ex,example124(i,m,r,east,north,steps),steps,toggle)
  }
  ex.hidden=false
- toggle.textContent=T('Hide example','收起例題')
- offer.scrollIntoView({block:'nearest'})
+ card.classList.add('teaching128')
+ offer.append(toggle)
+ toggle.textContent=T('← My question','← 我的題目')
+ heading.focus({preventScroll:true});dlg.scrollTop=0
  }else{
+ ex.dataset.caption=heading.querySelector('span').textContent
+ card.classList.remove('teaching128')
+ heading.querySelector('span').textContent=T('Try on your own','自己試一試')
  ex.hidden=true;toggle.textContent=nameOf(buddy)+T(' · Show an example',' · 看例題')
  heading.focus();dlg.scrollTop=0
  }
