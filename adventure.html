@@ -416,6 +416,10 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world .tools115{display:flex;justify-content:center;gap:4px}
 #world .tools115 button{flex:1;padding:4px 2px;font-size:15px;margin:2px 0;min-height:44px}
 #world .demo124 button{margin:2px auto 6px;min-height:44px;font-size:16px;color:#15524b;background:#def8ec}
+#world .demo124 .choices125{display:flex;gap:6px;margin-top:8px}
+#world .demo124 .choices125 button{flex:1;min-width:0;padding:5px 2px;white-space:normal;border:2px solid #38846d}
+#world .demo124 .return125{display:block;background:#15695b;color:white;margin:8px auto}
+#world .demo124>div>button{background:#fffaf3;font-size:14px}
 #world .demo124>div{border-radius:14px;padding:9px;background:#fff3ce;color:#493918;font-size:16px;line-height:1.3;overflow-wrap:anywhere}
 #world .demo124>div>div{margin-top:6px}
 #world .solo120 .title120{outline:none;display:flex;align-items:center;justify-content:center;gap:7px}
@@ -6090,7 +6094,10 @@ function pick121(ids,skills,today){
 function skill121(i){
  return T(['Add coins','Tell time','Count fish','Measure water','Count rolls','Measure the bridge',year<3?'Subtract apples':'Share apples','Add distances','Mirror dots','Follow directions'],['硬幣加法','計算時間','數魚','量水','數麵包','量橋長',year<3?'蘋果減法':'平分蘋果','距離加法','畫出鏡像','辨別方向'])[i]
 }
-function example124(i,m,r,east,north){
+function example124(i,m,r,east,north,steps=[]){
+ if(i===8)steps.push(
+ [T('● ○ ○ │ How far from the line?','● ○ ○ │ 圓點離直線幾格？'),'3','2',T('Start at the line and count left.','從直線向左數。')],
+ [T('● ○ ○ │ Which right side matches?','● ○ ○ │ 右邊應該怎樣排？'),'○ ○ ●','● ○ ○',T('Count three spaces to the right.','從直線向右數三格。')])
  if(i===8)return [
  T('Watch one row. The line is the mirror.','看一行，直線就是鏡子。'),
  T('The dot is three spaces from the line.','圓點在離鏡子第三格。'),
@@ -6098,6 +6105,9 @@ function example124(i,m,r,east,north){
  T('Count three spaces on the other side too.','另一邊也從鏡子數到第三格。')]
  if(i===9){
  const a=east===2?1:2,b=north===1?2:1
+ const right='→'.repeat(a),up='↑'.repeat(b)
+ steps.push([T('Which way first?','先走哪個方向？'),right,'↑'.repeat(a),T('East is right.','東在右邊。')],
+ [T('Now finish the route.','現在完成路線。'),right+up,right+'→'.repeat(b),T('Turn north. Go up.','轉向北，往上走。')])
  return [T('Go east '+a+', then north '+b+'.','向東走 '+a+' 格，再向北走 '+b+' 格。'),
  T('East goes right. ','向東就是向右。')+'→'.repeat(a),T('North goes up. ','向北就是向上。')+'↑'.repeat(b),
  T('My route ','我的路線 ')+'→'.repeat(a)+'↑'.repeat(b)]
@@ -6106,6 +6116,11 @@ function example124(i,m,r,east,north){
  while(j<m+12&&x.v===r.v)x=riddle114(i,++j)
  if(i===1){
  const h=7+j%3,mid=(h+1)*60
+ if(year<3)steps.push([T('How many hours forward?','向前走幾小時？'),'1','2',T('One hour means one step on the hour hand.','一小時，時針走一大格。')],
+ [T('When does the bell ring?','幾點響鐘？'),time99(x.v),time99(x.v-60),time99(h*60)+T(' plus one hour',' 加一小時')])
+ else steps.push([T('Minutes to the next hour?','還有幾分鐘到整點？'),'15','45','60 − 45 = ?'],
+ [T('How many minutes are left?','還剩多少分鐘？'),String(x.v-mid),String(x.v-mid+15),(x.v-mid+15)+' − 15 = ?'],
+ [T('When does the bell ring?','幾點響鐘？'),time99(x.v),time99(x.v-60),time99(mid)+' + '+(x.v-mid)+T(' min',' 分鐘')])
  if(year<3)return [x.text,T('Move the hour hand on by one.','時針向前走一大格。'),time99(h*60)+' → '+time99(x.v)]
  return [x.text,T('First reach the next hour.','先走到下一個整點。'),time99(mid-15)+' + 15 '+T('min','分')+' → '+time99(mid),
  T('Minutes left ','餘下分鐘 ')+(x.v-mid+15)+' − 15 = '+(x.v-mid),time99(mid)+' → '+time99(x.v)]
@@ -6114,7 +6129,47 @@ function example124(i,m,r,east,north){
  const why=[T('Put both colours together.','把兩種硬幣合起來。'),null,T('Take the red fish away from the total.','從總數減去紅魚的數量。'),T('Subtract the water taken out.','減去取走的水量。'),year<3?T('Add the two equal groups.','把兩盤的數量相加。'):T('Multiply trays by rolls per tray.','盤數乘以每盤的麵包數。'),T('Add the trip there and the trip back.','把去程和回程相加。'),year<3?T('Take away the apples sold.','減去賣出的蘋果。'):T('Divide by the number of bags.','用蘋果總數除以袋數。'),T('Join the two distances.','把兩段距離相加。')][i]
  const unit=i===3?T(' L',' 升'):i===5||i===7?T(' m',' 米'):''
  const check=op==='+'?x.v+' − '+b+' = '+a:op==='−'?x.v+' + '+b+' = '+a:op==='÷'?x.v+' × '+b+' = '+a:x.v+' ÷ '+a+' = '+b
+ const other={'+':'−','−':'+','×':'+','÷':'×'}[op]
+ steps.push([T('Which calculation fits?','應該用哪條算式？'),x.hint,other==='−'?Math.max(+a,+b)+' − '+Math.min(+a,+b):a+' '+other+' '+b,why],
+ [x.hint+' = ?',x.v+unit,(x.v+1)+unit,T('Which number fits? ','哪個數字合適？ ')+check.replace(/^\d+/,'□')])
  return [x.text,why,x.hint+' = '+x.v+unit,T('Check it backwards. ','反過來驗算。')+check]
+}
+
+function guide125(ex,lines,steps,toggle){
+ el('div',ex,lines[0])
+ const block=el('div',ex)
+ const show=button(T('Show all steps','看完整步驟'),()=>finish(false),ex)
+ let pos=0,retried=false
+ function focus(node){
+ node.tabIndex=-1;node.focus({preventScroll:true});ex.scrollIntoView({block:'nearest'})
+ }
+ function finish(solved){
+ block.replaceChildren()
+ const title=el('strong',block,solved?(retried?T('You kept trying and got it!','你堅持做到了！'):T('You did it!','做到了！')):T('Here’s how','看看做法'))
+ for(const line of lines.slice(1))el('div',block,line)
+ show.textContent=T('Try again','再試一次')
+ show.onclick=()=>{pos=0;retried=false;show.textContent=T('Show all steps','看完整步驟');show.onclick=()=>finish(false);render()}
+ button(T('Back to my question','回到我的題目'),()=>toggle.click(),block).className='return125'
+ focus(title)
+ }
+ function render(){
+ block.replaceChildren()
+ const [prompt,answer,other,clue]=steps[pos]
+ if(pos)el('div',block,'✓ '+steps.slice(0,pos).map(s=>s[1]).join(' · '))
+ const title=el('strong',block,(pos+1)+'/'+steps.length+' · '+prompt)
+ const row=el('div',block);row.className='choices125'
+ const msg=el('div',block);msg.setAttribute('role','status')
+ for(const value of Math.random()<.5?[answer,other]:[other,answer]){
+ const choice=button(value,()=>{
+ if(!choice.isConnected)return
+ if(value!==answer){retried=true;msg.textContent='💡 '+clue;msg.scrollIntoView({block:'nearest'});return}
+ if(++pos===steps.length)finish(true);else render()
+ },row)
+ if(value.includes('●'))choice.ariaLabel=T('Dot in column ','圓點在第 ')+(value.indexOf('●')/2+1)+T('',' 列')
+ }
+ if(pos||!ex.hidden)focus(title)
+ }
+ render()
 }
 function solo120(i,n,next,backFn){
  const wing=i===8,map=i===9,clock=i===1
@@ -6201,7 +6256,7 @@ function solo120(i,n,next,backFn){
  helped=true
  if(!ex.childElementCount){
  el('strong',ex,T('My example','我的例題'))
- for(const line of example124(i,m,r,east,north))el('div',ex,line)
+ const steps=[];guide125(ex,example124(i,m,r,east,north,steps),steps,toggle)
  }
  ex.hidden=false
  toggle.textContent=T('Hide example','收起例題')
