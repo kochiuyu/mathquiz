@@ -884,6 +884,7 @@ dialog #world .follow136 .open120 small{display:block;color:white;font-size:14px
 dialog #world .card114 strong.welcome138{display:flex;align-items:center;justify-content:center;gap:6px;background:#e1f4df;color:#164a42;border-radius:13px;font-size:14px;line-height:1.16;text-align:left;margin:0 auto 4px;padding:4px 6px}
 dialog #world .card114 strong.welcome138 canvas{width:40px;height:auto;flex:none;margin:0}
 dialog #world .welcome138 b{display:block;color:#11634c;font-size:14px}
+#world .plots131 button .resume139{display:block;width:fit-content;margin:1px 0 0;padding:1px 3px;border-radius:9px;background:#146451;color:white;font-size:12px;line-height:1.15;font-weight:700;white-space:nowrap}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -6223,7 +6224,11 @@ function garden131(back,index,bloom){
  advice.setAttribute('role','status')
  if(fresh&&lively())lead.querySelector('canvas').classList.add(drawFrom('pose130',0,['hop','bop','swing']))
  const idea=plan.total?T('Today ','今天 ')+plan.done+'/'+plan.total+' · '+step133(plan,skills):T('Build a place at Riverside to start.','先在河畔建一個地點吧！')
- advice.textContent=(fresh?T('It bloomed! ','開花了！'):'')+idea
+ // Mirror practice122's priority if both kinds of saved work exist.
+ const pending=ids.map(i=>!built112(i)?'':draft136(i)?T('Your question','自己試一試'):guided137(i)?T('Together','一起練習'):'')
+ const resume=T('Continue','繼續')
+ if(!fresh&&pending[suggested]){advice.textContent=T('Today ','今天 ')+plan.done+'/'+plan.total+' · '+resume+' · '+skill121(suggested)}
+ else advice.textContent=(fresh?T('It bloomed! ','開花了！'):'')+idea
  const grid=el('div',beds);grid.className='plots131'
  const note=el('div',beds);note.setAttribute('role','status')
  const again=()=>garden131(back,again.finished?undefined:index,again.bloom);again.garden131=true
@@ -6238,7 +6243,8 @@ function garden131(back,index,bloom){
  note.textContent=skill121(i)+' · '+stage(k)+' — '+(!open?T('Build this Riverside place first.','先建好這個河畔地點。'):!k?T('Finish a solo question to sprout.','完成一道「自己試一試」讓種子發芽。'):k===4?T('Hints won’t take your flower away.','即使需要提示，花朵也會保留。'):level129(skills[i])?T('One more first try without help!','再一次不用提示答對吧！'):T('Try on your own. Your plant stays.','自己試試吧！小植物會保留。'))
  if(i===suggested)note.textContent=stage(k)+' · '+T('Solve one “Try on your own” question. Hints are OK!','完成一題「自己試一試」，可以用提示！')
  go.hidden=!open
- go.textContent=T('Practise · ','練習 · ')+skill121(i)
+ if(pending[i])note.textContent=stage(k)+' · '+T('Saved','已儲存')+' · '+pending[i]
+ go.textContent=(pending[i]?resume+' · ':T('Practise · ','練習 · '))+skill121(i)
  }
  for(const i of ids){
  const b=button('',()=>select(i),grid)
@@ -6248,9 +6254,13 @@ function garden131(back,index,bloom){
   b.classList.add('new132')
   b.ariaLabel+=T(' · New flower',' · 新開的花')
  }
- el('span',b,(built112(i)?'':'🔒 ')+skill121(i))
+ const label=el('span',b,(built112(i)?'':'🔒 ')+skill121(i))
+ if(pending[i]){
+  b.ariaLabel+=' · '+resume+' · '+pending[i]
+  el('small',label,resume).className='resume139'
  }
- select(index??suggested??bloom??ids.find(built112)??0)
+ }
+ select(index??suggested??bloom??ids.find(i=>pending[i])??ids.find(built112)??0)
 }
 function level129(record){
  return record?.kind==='solo'?(record.run129===2?2:1):0
@@ -9080,11 +9090,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-138a'))throw Error()
+ if(!await caches.has('mq-world-139a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-138a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-139a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
