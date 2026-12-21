@@ -878,6 +878,9 @@ dialog #world .done134 summary{cursor:pointer;min-height:34px;display:list-item;
 dialog #world .solo120.finished135 [role=status]{font-size:15px;line-height:1.2;margin:4px auto}
 dialog #world .finished135 .tools115 button{font-size:15px;min-height:44px}
 dialog #world .finished135 .page91{font-size:16px;margin:4px auto}
+dialog #world .card114 .follow136{display:grid;grid-template-columns:1fr;gap:6px}
+dialog #world .card114 .follow136 button{font-size:16px;line-height:1.15;white-space:normal;min-height:44px;margin:0;padding:6px}
+dialog #world .follow136 .open120 small{display:block;color:white;font-size:14px}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -6543,9 +6546,15 @@ function guide125(ex,lines,steps,toggle){
  }
  render()
 }
+function draft136(i){
+ const d=book11().solo136?.[i]
+ if(d&&Number.isSafeInteger(d.m)&&d.m>=0&&Number.isSafeInteger(d.n)&&d.n>=0&&Array.isArray(d.values)&&d.values.every(v=>typeof v==='string'))return d
+}
 function solo120(i,n,next,backFn,level=0,together=null){
+ const draft=draft136(i)
+ n=draft?.n??n
  const wing=i===8,map=i===9,clock=i===1
- const m=variant129(i,n,book11().river121?.[i]?.variant129,Math.random()<.5?5:7)
+ const m=draft?.m??variant129(i,n,book11().river121?.[i]?.variant129,Math.random()<.5?5:7)
  const r=riddle114(i,m)
  const east=1+(year+m)%4,north=1+(year*2+m)%3
  const card=el('div');card.className='daily94 card114 solo120'
@@ -6557,14 +6566,32 @@ function solo120(i,n,next,backFn,level=0,together=null){
  el('div',card,wing?T('Copy the left wing in the mirror.','在右邊畫出左翼的鏡像。'):map?T('Show the route. Go east '+east+' then north '+north+'.','排出路線。先向東走 '+east+' 格，再向北走 '+north+' 格。'):r.text).className='page91'
  const area=el('div',card)
  let read,clue=()=>r.hint,solution=()=>r.hint+' = '+r.v
- let helped=false,tries=0,done=false
+ let helped=!!draft?.helped,tries=draft?.tries||0,done=false
  const msg=el('div',card);msg.setAttribute('role','status')
- const clear=()=>{if(!done)msg.textContent=''}
+ const missed=new Set(draft?.missed||[])
+ const warning=el('small',card);warning.hidden=true
+ let values=()=>Array.from(area.querySelectorAll('input'),f=>f.value.slice(0,f.maxLength))
+ function remember136(){
+  if(done||!card.isConnected)return
+  const before=lastSaved11
+  try{
+   if(localStorage.getItem(key)===before){
+    const drafts=book11().solo136??={}
+    drafts[i]={m,n,values:values(),helped,tries,missed:[...missed].slice(-2)}
+    save()
+    if(saved){warning.hidden=true;return}
+    lastSaved11=before
+   }
+  }catch{}
+  warning.hidden=false;warning.textContent=T('Answer not saved. Reload before continuing.','答案未儲存，請重新載入。')
+ }
+ const clear=()=>{if(!done){msg.textContent='';remember136()}}
  if(wing){
  const wings=el('div',area);wings.className='wings115'
  const left=el('div',wings),right=el('div',wings)
  left.className='left115';right.className='right115'
- const marks=new Set(),target=new Set()
+ const marks=new Set([...(draft?.values[0]||'')].filter(x=>/^[0-8]$/.test(x)).map(Number)),target=new Set()
+ values=()=>[[...marks].join('')]
  const label=j=>T('Row '+(1+Math.floor(j/3))+', column '+(1+j%3),'第 '+(1+Math.floor(j/3))+' 行第 '+(1+j%3)+' 列')
  for(let k=0;k<=year;k++)target.add((m*2+k*5+year)%9)
  const flip=j=>j+2-2*(j%3)
@@ -6579,7 +6606,7 @@ function solo120(i,n,next,backFn,level=0,together=null){
  const dot=button('',()=>{if(done)return
  if(marks.has(j))marks.delete(j);else marks.add(j)
  dot.textContent=marks.has(j)?'●':'';dot.setAttribute('aria-pressed',marks.has(j));clear()
- },right);dot.ariaLabel=label(j);dot.setAttribute('aria-pressed','false')
+ },right);dot.ariaLabel=label(j);dot.textContent=marks.has(j)?'●':'';dot.setAttribute('aria-pressed',marks.has(j))
  }
  const mismatch=()=>[0,1,2,3,4,5,6,7,8].find(j=>marks.has(j)!==target.has(j))
  read=()=>[marks.size?[...marks].sort().join(''):'',mismatch()===undefined]
@@ -6588,8 +6615,10 @@ function solo120(i,n,next,backFn,level=0,together=null){
  }else if(map){
  const path=el('div',area,'…');path.className='read115'
  const buttons=el('div',area);buttons.className='tools115'
- let route=''
  const goal='→'.repeat(east)+'↑'.repeat(north)
+ let route=(draft?.values[0]||'').replace(/[^→↑]/g,'').slice(0,goal.length)
+ path.textContent=route||'…'
+ values=()=>[route]
  for(const symbol of ['→','↑','⌫']){
  const b=button(symbol,()=>{if(done)return
  route=symbol==='⌫'?route.slice(0,-1):route+symbol
@@ -6597,11 +6626,12 @@ function solo120(i,n,next,backFn,level=0,together=null){
  for(const btn of buttons.children)btn.disabled=btn.textContent==='⌫'?!route:route.length>=goal.length
  },buttons)
  b.ariaLabel=symbol==='→'?T('Right','右'):symbol==='↑'?T('Up','上'):T('Undo','還原')
- b.disabled=symbol==='⌫'
+ b.disabled=symbol==='⌫'?!route:route.length>=goal.length
  }
  read=()=>[route,route===goal];clue=()=>T('East is →. North is ↑.','東是 →，北是 ↑。');solution=()=>goal
  }else{
  const field=()=>{const f=el('input',area);f.inputMode='numeric';f.autocomplete='off';f.maxLength=clock?2:5
+ f.value=(draft?.values[area.querySelectorAll('input').length-1]||'').slice(0,f.maxLength)
  f.oninput=clear;f.onkeydown=e=>{e.stopPropagation();if(e.key==='Enter'){e.preventDefault();check.click()}}
  return f}
  const a=field();a.ariaLabel=clock?T('Hour','時'):T('Answer','答案')
@@ -6617,14 +6647,14 @@ function solo120(i,n,next,backFn,level=0,together=null){
  }
  }
  const actions=el('div',card);actions.className='tools115'
- button(T('Hint','提示'),()=>{if(done)return;helped=true;msg.textContent='💡 '+clue();offer.hidden=false},actions)
- const missed=new Set(),prior=book11().river121?.[i]?.kind
- const offer=el('div',card);offer.className='demo124';offer.hidden=level!==1
+ button(T('Hint','提示'),()=>{if(done)return;helped=true;remember136();msg.textContent='💡 '+clue();offer.hidden=false},actions)
+ const prior=book11().river121?.[i]?.kind
+ const offer=el('div',card);offer.className='demo124';offer.hidden=level!==1&&!helped&&!tries
  const toggle=button(nameOf(buddy)+T(' · Show an example',' · 看例題'),()=>{
  if(done)return
  if(ex.hidden){
  msg.textContent=''
- helped=true
+ helped=true;remember136()
  if(ex.childElementCount)heading.querySelector('span').textContent=ex.dataset.caption
  if(!ex.childElementCount){
 
@@ -6650,7 +6680,7 @@ function solo120(i,n,next,backFn,level=0,together=null){
  if(done)return
  const [key,ok]=read()
  if(!key){msg.textContent=clock?T('Enter hours and minutes.','請填寫時和分。'):T('Try an answer first.','先試答吧。');return}
- if(!ok){tries++;missed.add(key)
+ if(!ok){tries++;missed.add(key);remember136()
  if(level||missed.size>=2||prior==='hint'||prior==='retry'){
  offer.hidden=false
  msg.textContent=T('Want to see how I do it?','想看看我是怎樣做的嗎？')
@@ -6660,7 +6690,10 @@ function solo120(i,n,next,backFn,level=0,together=null){
  if(!card.isConnected)return
  offer.remove()
  const previous130=book11().river121?.[i],before133=journey133()
+ const drafts=book11().solo136,priorDraft=drafts?.[i]
+ if(drafts)delete drafts[i]
  const recorded=store121(i,n,helped,tries,m%(i===8?9:12))
+ if(!recorded&&priorDraft)drafts[i]=priorDraft
  done=true;area.querySelectorAll('button,input').forEach(b=>b.disabled=true)
  const milestone=recorded&&milestone130(previous130,book11().river121[i])
  if(milestone){
@@ -6697,13 +6730,18 @@ function solo120(i,n,next,backFn,level=0,together=null){
  if(together&&recorded&&level129(book11().river121[i]))button(T('Practise together','一起練習'),together,actions).className='together129'
  },actions);check.className='go check120'
  button('← '+(backFn.garden131?gardenName131():$('#close').dataset.dest==='practice122'?T('Village','村莊'):T('Riverside','返回河畔')),backFn,card).className='back114'
+ if(!draft)remember136()
+ else heading.querySelector('span').textContent=T('Continue your question','繼續作答')
  heading.focus();dlg.scrollTop=0
 }
 function offer120(card,i,n,next,backFn,row){
- const open=button(T('Try on your own','自己試一試'),()=>{
+ const plan=journey133(),goal=plan.targets.includes(i)&&book11().river121?.[i]?.day!==plan.day
+ row.classList.add('follow136')
+ const open=button(goal?T('One more question to finish this skill','再答一題就完成這項技能'):T('Try on your own','自己試一試'),()=>{
  card.remove();solo120(i,n,next,backFn)
  },row);open.className='go open120'
- button(T('Try another','再試一題'),next,row).className='next115'
+ el('small',open,T('Hints are OK!','可以用提示！'))
+ button(T('Practise together again','再一起練習'),next,row).className='next115'
  dlg.scrollTop=dlg.scrollHeight
 }
 function guide117(msg,n){
@@ -7072,7 +7110,9 @@ function practice122(i,n,goBack,home,guided=false){
  close.ariaLabel=T('Back to village','返回村莊')
  }
  const level=guided?0:level129(book11().river121?.[i])
- if(level){
+ const draft=draft136(i)
+ if(level||draft){
+ n=draft?.n??n
  card.remove()
  return solo120(i,n,()=>practice122(i,n+1,goBack,home),goBack,level,()=>practice122(i,n+1,goBack,home,true))
  }
@@ -7099,6 +7139,10 @@ function shortcut122(main,back,resume){
   const done=el('details',box)
  el('summary',done,'✓ '+label+T(' complete!',' 完成！'))
  recap135(done,plan)
+  if(!resume&&picks13().done.length<3){
+   const optional=main.querySelector('strong')||main.firstChild
+   if(optional.nodeType===3||optional.tagName==='STRONG')optional.textContent=T('▶ Optional puzzle','▶ 自選挑戰')
+  }
   done.className='done134';main.after(done)
   return
  }
@@ -7109,7 +7153,7 @@ function shortcut122(main,back,resume){
   practice122(i,skills[i]?.next??0,home,true)
  },box)
  link.className='river122'
- el('small',link,step133(plan,skills)).className='why123'
+ el('small',link,draft136(i)?T('Continue · ','繼續 · ')+skill121(i):step133(plan,skills)).className='why123'
  if(resume)main.after(link)
  else{
   main.before(link)
@@ -8922,11 +8966,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-135a'))throw Error()
+ if(!await caches.has('mq-world-136a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-135a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-136a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
