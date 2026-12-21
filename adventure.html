@@ -6738,16 +6738,44 @@ function offer120(card,i,n,next,backFn,row){
  const plan=journey133(),goal=plan.targets.includes(i)&&book11().river121?.[i]?.day!==plan.day
  row.classList.add('follow136')
  const open=button(goal?T('One more question to finish this skill','再答一題就完成這項技能'):T('Try on your own','自己試一試'),()=>{
+ if(book11().hands137)delete book11().hands137[i]
  card.remove();solo120(i,n,next,backFn)
  },row);open.className='go open120'
  el('small',open,T('Hints are OK!','可以用提示！'))
- button(T('Practise together again','再一起練習'),next,row).className='next115'
+ button(T('Practise together again','再一起練習'),()=>{if(book11().hands137)delete book11().hands137[i];practice122(i,n+1,backFn,!!backFn.home134,true)},row).className='next115'
  dlg.scrollTop=dlg.scrollHeight
 }
-function guide117(msg,n){
+// One bounded guided draft per skill inside the pupil's year book.
+function guided137(i){
+ const d=book11().hands137?.[i]
+ return d&&Number.isSafeInteger(d.n)&&d.n>=0&&d.n<1000000?d:null
+}
+function track137(card,i,n,guide,guess,position){
+ const warning=el('small',card);warning.hidden=true
+ function record(){
+  if(!card.isConnected)return
+  const before=lastSaved11
+  try{
+   if(localStorage.getItem(key)===before){
+    const drafts=book11().hands137??={}
+    drafts[i]={n,...position(),...guess.snapshot(),misses:guide.misses}
+    save()
+    if(saved){warning.hidden=true;return}
+    lastSaved11=before
+   }
+  }catch{}
+  warning.hidden=false;warning.textContent=T('Moves not saved. Reload before continuing.','未能儲存進度，請重新載入。')
+ }
+ card.addEventListener('click',e=>{
+  if(e.target.closest('.tools115 button,.right115 button,.check115'))record()
+ })
+ if(!guided137(i))record()
+}
+function guide117(msg,n,draft){
  msg.style.whiteSpace='pre-line'
- let misses=0
+ let misses=Number.isSafeInteger(draft?.misses)?draft.misses:0
  return {
+ get misses(){return misses},
  hint(first,second){
  const detailed=misses++%2
  msg.textContent='💡 '+(detailed?second:first)
@@ -6774,17 +6802,22 @@ function predict118(card,i,n,answer,unit){
  const values=[answer]
  while(values.length<3)values.push(pool.splice(Math.floor(Math.random()*pool.length),1)[0])
  for(let j=2;j>0;j--){const p=Math.floor(Math.random()*(j+1));[values[p],values[j]]=[values[j],values[p]]}
- let guess=null
+ const savedGuess=guided137(i)
+ const options=savedGuess?.values
+ if(Array.isArray(options)&&options.length===3&&new Set(options).size===3&&options.includes(answer)&&options.every(v=>Number.isFinite(v)&&v>0&&Math.abs(v-answer)<=step*2))values.splice(0,3,...options)
+ let guess=values.includes(savedGuess?.guess)?savedGuess.guess:null
+ let locked=false,checked=false
  for(const value of values){
  const pick=button(fmt(value),()=>{
  guess=value
  for(const btn of choices.children)btn.setAttribute('aria-pressed',String(btn===pick))
  },choices)
- pick.setAttribute('aria-pressed','false')
+ pick.setAttribute('aria-pressed',String(guess===value))
  }
  read.before(strip)
  read.hidden=true
  function lock(eCheck){
+ locked=true;checked=eCheck
  const height=strip.offsetHeight
  strip.replaceChildren()
  strip.style.minHeight=height+'px'
@@ -6794,19 +6827,22 @@ function predict118(card,i,n,answer,unit){
  read.hidden=false
  strip.append(read)
  if(eCheck)strip.replaceWith(read)
- card.querySelector('.check115').addEventListener('click',()=>{strip.replaceWith(read)},{once:true,capture:true})
+ card.querySelector('.check115').addEventListener('click',()=>{checked=true;strip.replaceWith(read)},{once:true,capture:true})
  card.removeEventListener('click',before,true)
  }
  function before(e){
  if(e.target.closest('.tools115 button,.right115 button,.check115')&&!strip.contains(e.target))lock(!!e.target.closest('.check115'))
  }
  card.addEventListener('click',before,true)
- return ()=>{
+ if(savedGuess?.locked)lock(!!savedGuess.checked)
+ const compare=()=>{
  if(guess===null)return
  const correct=guess===answer
  const line=correct?T('You predicted it! ','你估對了！')+fmt(answer):T('Your guess: ','你估的是 ')+fmt(guess)+T(' · Result: ',' · 結果是 ')+fmt(answer)
  read.textContent=line
  }
+ compare.snapshot=()=>({guess,values,locked,checked})
+ return compare
 }
 function hands116(card,i,n,r,next,backFn){
  card.classList.add('hands115')
@@ -6827,10 +6863,15 @@ function hands116(card,i,n,r,next,backFn){
  read.className='read115';read.setAttribute('aria-live','polite')
  const controls=el('div',card);controls.className='tools115'
  const msg=el('div',card);msg.setAttribute('role','status')
- const guide=guide117(msg,n)
+ const draft=guided137(i),guide=guide117(msg,n,draft)
  const row=el('div',card);row.className='act115'
  let k=0,x=0,y=0,done=false
  const undo=[]
+ const valid=p=>Array.isArray(p)&&p.length===3&&p.every((v,j)=>Number.isInteger(v)&&v>=0&&v<=[map?0:stop,map?5:0,map?4:0][j])
+ if(valid(draft?.pos)&&Array.isArray(draft.undo)&&draft.undo.length<=40&&draft.undo.every(valid)){
+  ;[k,x,y]=draft.pos
+  undo.push(...draft.undo)
+ }
  function move(dx,dy=0){
  if(done)return
  if(dx<0){if(undo.length)[k,x,y]=undo.pop()}
@@ -6944,6 +6985,8 @@ function hands116(card,i,n,r,next,backFn){
  button('← '+(backFn.garden131?gardenName131():$('#close').dataset.dest==='practice122'?T('Village','村莊'):T('Riverside','返回河畔')),backFn,card).className='back114'
  render()
  const compare118=predict118(card,i,n,map?east+north:r.v,u)
+ if(draft?.done)card.querySelector('.check115').click()
+ track137(card,i,n,guide,compare118,()=>({done,pos:[k,x,y],undo:undo.slice()}))
 }
 
 
@@ -6963,9 +7006,11 @@ function hands115(card,i,n,r,next,backFn){
  const read=el('div',card);read.className='read115';read.setAttribute('aria-live','polite')
  const tools=el('div',card);tools.className='tools115'
  const msg=el('div',card);msg.setAttribute('role','status')
- const guide=guide117(msg,n)
+ const draft=guided137(i),guide=guide117(msg,n,draft)
  const row=el('div',card);row.className='act115'
  const dots=[],goal=new Set(),marked=new Set()
+ if(Number.isInteger(draft?.count)&&draft.count>=0&&draft.count<=max)count=draft.count
+ if(mirror&&Array.isArray(draft?.marked))for(const j of draft.marked)if(Number.isInteger(j)&&j>=0&&j<9)marked.add(j)
  const label=j=>T('Row '+(1+Math.floor(j/3))+', column '+(1+j%3),'第 '+(1+Math.floor(j/3))+' 行第 '+(1+j%3)+' 列')
  if(mirror){
  const wings=el('div',scene);wings.className='wings115'
@@ -7076,6 +7121,8 @@ function hands115(card,i,n,r,next,backFn){
  button('← '+(backFn.garden131?gardenName131():$('#close').dataset.dest==='practice122'?T('Village','村莊'):T('Riverside','返回河畔')),backFn,card).className='back114'
  update()
  const compare118=predict118(card,i,n,mirror?goal.size:r.v,unit)
+ if(draft?.done)card.querySelector('.check115').click()
+ track137(card,i,n,guide,compare118,()=>({done,count,marked:[...marked]}))
 }
 
 
@@ -7099,6 +7146,8 @@ function riddle114(i,n,y=year){
  }
 }
 function practice122(i,n,goBack,home,guided=false){
+ const savedHands=guided137(i)
+ if(savedHands&&!draft136(i)){guided=true;n=savedHands.n}
  const r=riddle114(i,n)
  head11(story110(i)[0]+' '+work112(i))
  const card=el('div');card.className='daily94 card114'
@@ -7153,7 +7202,7 @@ function shortcut122(main,back,resume){
   practice122(i,skills[i]?.next??0,home,true)
  },box)
  link.className='river122'
- el('small',link,draft136(i)?T('Continue · ','繼續 · ')+skill121(i):step133(plan,skills)).className='why123'
+ el('small',link,(draft136(i)||guided137(i))?T('Continue · ','繼續 · ')+skill121(i):step133(plan,skills)).className='why123'
  if(resume)main.after(link)
  else{
   main.before(link)
@@ -8966,11 +9015,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-136a'))throw Error()
+ if(!await caches.has('mq-world-137a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-136a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-137a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
