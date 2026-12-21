@@ -416,7 +416,11 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world .tools115{display:flex;justify-content:center;gap:4px}
 #world .tools115 button{flex:1;padding:4px 2px;font-size:15px;margin:2px 0;min-height:44px}
 #world .demo124 button{margin:2px auto 6px;min-height:44px;font-size:16px;color:#15524b;background:#def8ec}
-#world .demo124 canvas.picture126{display:block;width:100%!important;max-width:280px;height:auto!important;margin:6px auto;pointer-events:none}
+#world .demo124 canvas.picture126{display:block;width:100%!important;max-width:280px;height:auto!important;margin:6px auto;pointer-events:auto;cursor:pointer;user-select:none}
+#world .manual127:not([hidden]){display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:3px}
+#world .manual127 span{grid-column:1/-1;font-size:14px;color:#225a55}
+#world .manual127 button{padding:3px;margin:0;font-size:15px;line-height:1.15;white-space:normal}
+#world .manual127 button:disabled{opacity:.55}
 #world .demo124 .choices125{display:flex;gap:6px;margin-top:8px}
 #world .demo124 .choices125 button{flex:1;min-width:0;padding:5px 2px;white-space:normal;border:2px solid #38846d}
 #world .demo124 .return125{display:block;background:#15695b;color:white;margin:8px auto}
@@ -6151,7 +6155,20 @@ function picture126(ex,steps){
  function text(t,x,y,size=18){g.fillStyle=ink;g.font='bold '+size+'px system-ui';g.textAlign='center';g.textBaseline='middle';g.fillText(t,x,y)}
  function draw(p){
  g.clearRect(0,0,280,104);box(0,0,280,104,'#e0f5f5',14)
- if(i===1){
+ if(i===0){
+ const moved=Math.round(p*b)
+ box(5,5,190,94,'#fff9de',12)
+ const coin=(x,y,silver)=>{
+ dot(x,y,11,silver?'#526e82':'#aa6611');dot(x,y,9,silver?'#c5dae9':'#ffca3b');dot(x-3,y-3,3,'#fff8d4')
+ }
+ for(let k=0;k<a+moved;k++)coin(22+26*(k%7),21+30*Math.floor(k/7),k>=a)
+ if(moved<b){
+ text('←',209,48,22)
+ for(let k=b-moved-1;k>=0;k--)coin(246,39+k*2,true)
+ text('× '+(b-moved),246,81)
+ if(drag&&drag.moved)coin(drag.x,drag.y,true)
+ }else text('✓',238,52,30)
+ }else if(i===1){
  const minutes=start+p*(end-start)
  dot(61,52,49,ink);dot(61,52,46,'#fffef6')
  function hand(t,r,color,w,inner=0){const x=Math.sin(t*Math.PI*2),y=-Math.cos(t*Math.PI*2);line(61+x*inner,52+y*inner,61+x*r,52+y*r,color,w)}
@@ -6164,7 +6181,12 @@ function picture126(ex,steps){
  const y=14+77*b*p/a
  box(31,y,90,93-y,'#54bdeb',3);line(34,y,118,y,blue)
  for(let k=0;k<5;k++)line(32,15+k*19,43,15+k*19,ink,2)
- text(T('Start ','原有 ')+a+' L',199,29,16);text('− '+Math.round(b*p)+' L',198,70)
+ text(T('Start ','原有 ')+a+' L',199,16,16)
+ box(153,33,94,62,ink);box(156,36,88,56,'#fff')
+ const h=77*b*p/a
+ if(h>0)box(157,91-h,86,h,'#72d8ea',2)
+ text(Math.round(b*p)+' L',200,52,17)
+ text('→',139,55,20)
  for(let j=0;j<3;j++)dot(62+j*19,Math.min(89,y+6+j*3),2,'white')
  }else if(i===8){
  line(140,9,140,95,ink)
@@ -6198,24 +6220,82 @@ function picture126(ex,steps){
  for(let k=0;k<groups;k++){
  const x=8+k%cols*w,y=6+Math.floor(k/cols)*h
  box(x,y,w-4,h-4,'#af7443');box(x+2,y+2,w-8,h-8,'#ffedc5')
- if(i===6&&k>=Math.ceil(groups*p))text('🍎?',x+w/2-2,y+h/2-2,16)
- if(k<Math.ceil(groups*p))text((i===6?'🍎':'🥖')+'×'+each,x+w/2-2,y+h/2-2,Math.min(19,w/3.9))
+ if(i===6&&k>=Math.round(groups*p))text('🍎?',x+w/2-2,y+h/2-2,16)
+ if(k<Math.round(groups*p))text((i===6?'🍎':'🥖')+'×'+each,x+w/2-2,y+h/2-2,Math.min(19,w/3.9))
  }
  }else{
- const add=i===0,n=add?a+b:a,keep=add?a:a-b,cols=Math.min(8,n),dx=256/cols,dy=90/Math.ceil(n/cols)
+ const n=a,keep=a-b,cols=Math.min(8,n),dx=256/cols,dy=90/Math.ceil(n/cols)
  for(let k=0;k<n;k++){
- const tail=k>=keep,x=12+dx*(.5+k%cols),y=7+dy*(.5+Math.floor(k/cols))+(tail?(add?p-1:-p)*110:0)
- if(add){dot(x,y,13,tail?'#5a7383':'#b47a14');dot(x,y,11,tail?'#c2d6e0':'#ffca3b');dot(x-3,y-4,3,'#fff8d4')}
- else if(i===2){const color=tail?'#d8483c':blue;line(x-5,y,x-12,y-5,color,4);line(x-5,y,x-12,y+5,color,4);dot(x+2,y,9,color);dot(x+5,y-2,2,'white')}
+ const tail=k>=keep,x=12+dx*(.5+k%cols),y=7+dy*(.5+Math.floor(k/cols))
+ if(tail&&k>=n-Math.round(b*p))continue
+ if(i===2){const color=tail?'#d8483c':blue;line(x-5,y,x-12,y-5,color,4);line(x-5,y,x-12,y+5,color,4);dot(x+2,y,9,color);dot(x+5,y-2,2,'white')}
  else text('🍎',x,y,22)
  }
  }
  }
- let frame=0,last=0
+ let frame=0,last=0,drag=null
+ const unit=year<3?1:year<5?10:25
+ const count=[b,(end-start)/5,b,b/unit,op==='+'?2:a,2,b,2,1,2][i]
+ const forward=[T('Add coin','加硬幣'),T('+5 min','加 5 分鐘'),T('Net a fish','撈一條魚'),T('Pour ','倒出 ')+unit+' L',T('Fill tray','裝一盤'),T('Cross','過橋'),op==='÷'?T('Fill bag','裝一袋'):T('Sell apple','賣一個'),T('Climb','往上爬'),T('Reflect','照鏡子'),T('Walk','走一段')][i]
+ const prompt=[T('Drag a coin left or tap','把硬幣向左拖或輕按'),T('Turn the hand or tap','轉動分針或輕按'),T('Tap to catch red fish','輕按撈紅魚'),T('Drag down or tap','向下拖或輕按')][i]||T('Tap to try','輕按試試')
+ const tools=el('div',ex);tools.className='manual127'
+ const status=el('span',tools,prompt);status.setAttribute('aria-live','polite')
+ const undo=button('↶',()=>set(Math.round(last*count)-1),tools)
+ undo.ariaLabel=T('Undo one move','退回一步')
+ const add=button(forward,()=>set(Math.round(last*count)+1),tools)
+ const reset=button('↺',()=>set(0),tools)
+ reset.ariaLabel=T('Reset picture','重設圖畫')
+ const clamp=n=>Math.max(0,Math.min(count,n))
+ function sync(manual){
+ const n=Math.round(last*count)
+ undo.disabled=reset.disabled=n===0;add.disabled=n===count
+ status.textContent=manual?(n===count?'✓ ':'')+(i===1?time99(start+n*5):i===3?n*unit+' L':forward)+' · '+n+' / '+count:prompt
+ }
+ function set(n){
+ cancelAnimationFrame(frame);last=clamp(n)/count;draw(last);sync(true)
+ }
+ function point(e){
+ const rect=c.getBoundingClientRect()
+ return [(e.clientX-rect.left)*280/rect.width,(e.clientY-rect.top)*104/rect.height]
+ }
+ c.style.touchAction=i===1||i===3?'none':'pan-y'
+ c.onpointerdown=e=>{
+ if(drag||e.button!==0)return
+ const [x,y]=point(e)
+ if(i===0&&x<197)return
+ cancelAnimationFrame(frame)
+ drag={id:e.pointerId,x,y,x0:x,y0:y,angle:Math.atan2(y-52,x-61),n:last*count,old:last}
+ if(c.setPointerCapture&&c.hasPointerCapture(e.pointerId)===false&&e.isTrusted)c.setPointerCapture(e.pointerId)
+ }
+ c.onpointermove=e=>{
+ if(!drag||drag.id!==e.pointerId)return
+ const [x,y]=point(e),d=drag
+ if(!d.moved&&Math.hypot(x-d.x0,y-d.y0)<5)return
+ d.moved=true;d.x=x;d.y=y
+ if(i===0)draw(last)
+ if(i===1){
+ const angle=Math.atan2(y-52,x-61),delta=angle-d.angle
+ d.angle=angle
+ if(Math.hypot(x-61,y-52)>9)d.n=clamp(d.n+Math.atan2(Math.sin(delta),Math.cos(delta))*6/Math.PI)
+ set(Math.round(d.n))
+ }
+ if(i===3)set(Math.round(d.n+(y-d.y0)*count/65))
+ }
+ c.onpointerup=e=>{
+ if(!drag||e.pointerId!==drag.id)return
+ const d=drag;drag=null
+ if(!d.moved||i===0&&point(e)[0]<195)set(Math.round(last*count)+1)
+ else draw(last)
+ }
+ c.onpointercancel=c.onlostpointercapture=e=>{
+ if(!drag||e.pointerId!==drag.id)return
+ const old=drag.old;drag=null;set(Math.round(old*count))
+ }
+
  return pos=>{
  cancelAnimationFrame(frame)
  const to=pos===0?0:pos>=steps.length?1:i===1?(mid?(mid-start)/(end-start):0):[5,7,9].includes(i)?0.5:i===8||op==='÷'?0:1
- const from=pos?last:0;last=to
+ drag=null;const from=pos?last:0;last=to;tools.hidden=pos>=steps.length;sync(false)
  const reduced=()=>!lively()||matchMedia('(prefers-reduced-motion: reduce)').matches
  const begin=performance.now()
  function tick(now){
