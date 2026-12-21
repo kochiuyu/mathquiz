@@ -6147,11 +6147,26 @@ function growth131(r){
  return r?Math.max([1,3,4][level129(r)],r.best131===4?4:r.best131===3?3:1):0
 }
 function gardenName131(){return T('Skill Garden','技能花園')}
-function suggest132(ids,skills){
- const open=ids.filter(built112),pick=pick121(open,skills,day47())
- if(pick&&pick.kind!=='new')return pick.i
- return open.find(i=>level129(skills[i])===1&&growth131(skills[i])<4)
-   ??pick?.i??open.find(i=>growth131(skills[i])<4)
+// Keep the day's targets fixed once practice is saved. Completion comes from
+// the existing per-skill date, so a retry can never count as a second step.
+function journey133(book=book11(),day=day47()){
+ const skills=book.river121||{},prior=book.journey133
+ const open=Array.from({length:10},(_,i)=>i).filter(built112)
+ let targets=prior?.day===day&&Array.isArray(prior.targets)?prior.targets.filter(i=>open.includes(i)):[]
+ if(!targets.length){
+  const known=open.filter(i=>skills[i])
+  const review=pick121(known,skills,day)?.i
+   ??known.find(i=>level129(skills[i])===1&&growth131(skills[i])<4)
+   ??known.sort((a,b)=>skills[a].day-skills[b].day)[0]
+  const seed=open.find(i=>!skills[i])
+  targets=[review,seed].filter(i=>i!=null)
+ }
+ const left=targets.filter(i=>skills[i]?.day!==day)
+ return {day,targets,next:left[0],done:targets.length-left.length,total:targets.length}
+}
+function step133(plan,skills){
+ const i=plan.next
+ return i==null?T('Goal reached!','達標了！'):(skills[i]?T('Review · ','溫習 · '):T('New · ','新技能 · '))+skill121(i)
 }
 function garden131(back,index,bloom){
  head11('🌻 '+gardenName131()+' · '+grade())
@@ -6162,18 +6177,17 @@ function garden131(back,index,bloom){
  const lead=el('div',beds);lead.className='lead131'
  art(lead,58,62,()=>at(29,59,.54,()=>bear(0,0,0,1,true,buddy)))
  const words=el('div',lead)
- const suggested=suggest132(ids,skills)
+ const plan=journey133(),suggested=plan.next
  const fresh=bloom!=null&&levels[bloom]===4
  el('strong',words,nameOf(buddy)+' · 🌻 '+count+'/10')
  const advice=el('div',words)
  advice.setAttribute('role','status')
  if(fresh&&lively())lead.querySelector('canvas').classList.add(drawFrom('pose130',0,['hop','bop','swing']))
- const idea=suggested!=null?T('Let’s try ','一起試試「')+skill121(suggested)+T('!','」吧！'):
-   !ids.some(built112)?T('Build a place at Riverside to start.','先在河畔建一個地點吧！'):T('Every open plant has bloomed. Pick any!','已開放的植物都開花了！任選一盆吧！')
- advice.textContent=(fresh?T('Your flower opened! ','開花了！'):'')+idea
+ const idea=plan.total?T('Today ','今天 ')+plan.done+'/'+plan.total+' · '+step133(plan,skills):T('Build a place at Riverside to start.','先在河畔建一個地點吧！')
+ advice.textContent=(fresh?T('It bloomed! ','開花了！'):'')+idea
  const grid=el('div',beds);grid.className='plots131'
  const note=el('div',beds);note.setAttribute('role','status')
- const again=()=>garden131(back,again.bloom==null?index:undefined,again.bloom);again.garden131=true
+ const again=()=>garden131(back,again.finished?undefined:index,again.bloom);again.garden131=true
  const go=button('',()=>{if(built112(index))practice122(index,skills[index]?.next??0,again,false)},beds)
  go.className='go'
  button(T('← Back','← 返回'),back,beds)
@@ -6183,6 +6197,7 @@ function garden131(back,index,bloom){
  Array.from(grid.children).forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
  const k=levels[i],open=built112(i)
  note.textContent=skill121(i)+' · '+stage(k)+' — '+(!open?T('Build this Riverside place first.','先建好這個河畔地點。'):!k?T('Finish a solo question to sprout.','完成一道「自己試一試」讓種子發芽。'):k===4?T('Hints won’t take your flower away.','即使需要提示，花朵也會保留。'):level129(skills[i])?T('One more first try without help!','再一次不用提示答對吧！'):T('Try on your own. Your plant stays.','自己試試吧！小植物會保留。'))
+ if(i===suggested)note.textContent=stage(k)+' · '+T('Solve one “Try on your own” question. Hints are OK!','完成一題「自己試一試」，可以用提示！')
  go.hidden=!open
  go.textContent=T('Practise · ','練習 · ')+skill121(i)
  }
@@ -6220,10 +6235,13 @@ function store121(i,n,helped,tries,variant129){
  const before=lastSaved11
  try{if(localStorage.getItem(key)!==before)return false}catch{return false}
  const book=book11(),skills=book.river121??={},old=skills[i]
+ const previousPlan=book.journey133,{day,targets}=journey133(book)
+ if(targets.length)book.journey133={day,targets}
  const run129=helped||tries?0:Math.min(2,level129(old)+1)
- skills[i]={day:day47(),kind:helped?'hint':tries?'retry':'solo',next:(n+1)%12,run129,variant129,best131:Math.max(growth131(old),[1,3,4][run129])}
+ skills[i]={day,kind:helped?'hint':tries?'retry':'solo',next:(n+1)%12,run129,variant129,best131:Math.max(growth131(old),[1,3,4][run129])}
  save()
  if(saved)return true
+ if(previousPlan)book.journey133=previousPlan;else delete book.journey133
  if(old)skills[i]=old;else delete skills[i]
  lastSaved11=before
  return false
@@ -6608,7 +6626,7 @@ function solo120(i,n,next,backFn,level=0,together=null){
  msg.textContent=T('Try again or ask for a hint.','再試試，或看看提示。');return}
  if(!card.isConnected)return
  offer.remove()
- const previous130=book11().river121?.[i]
+ const previous130=book11().river121?.[i],before133=journey133()
  const recorded=store121(i,n,helped,tries,m%(i===8?9:12))
  done=true;area.querySelectorAll('button,input').forEach(b=>b.disabled=true)
  const milestone=recorded&&milestone130(previous130,book11().river121[i])
@@ -6623,7 +6641,21 @@ function solo120(i,n,next,backFn,level=0,together=null){
  else msg.textContent='✓ '+(helped?T('Solved with a hint!','借助提示答對了！'):tries?T('You fixed it without a hint!','你不用提示就改對了！'):T('First try, no hints!','不用提示，一次答對！'))+'\n'+solution()
  if(!recorded)el('small',card,T('Result not saved. Reload before continuing.','未能儲存結果，請重新載入。'))
  actions.replaceChildren()
- button(T('Try another','再試一題'),next,actions).className='go next115'
+ const plan=journey133()
+ const advanced=recorded&&plan.day===before133.day&&plan.done>before133.done
+ if(advanced){
+  el('strong',msg,T('Today ','今天 ')+plan.done+'/'+plan.total+' · '+step133(plan,book11().river121)).className='flower132'
+ }
+ if(advanced&&backFn.garden131){
+  backFn.finished=true
+  const follow=()=>{
+   const j=journey133().next
+   if(j==null||j!==plan.next||!built112(j))return backFn()
+   practice122(j,book11().river121[j]?.next??0,backFn,false)
+  }
+  button(plan.next==null?T('Finish','完成'):T('Next skill','下一項技能'),follow,actions).className='go next115'
+  button(T('Try another','再試一題'),next,actions)
+ }else button(T('Try another','再試一題'),next,actions).className='go next115'
  if(together&&recorded&&level129(book11().river121[i]))button(T('Practise together','一起練習'),together,actions).className='together129'
  },actions);check.className='go check120'
  button('← '+(backFn.garden131?gardenName131():$('#close').dataset.dest==='practice122'?T('Village','村莊'):T('Riverside','返回河畔')),backFn,card).className='back114'
@@ -8839,11 +8871,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-132a'))throw Error()
+ if(!await caches.has('mq-world-133a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-132a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-133a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
