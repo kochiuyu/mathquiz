@@ -442,6 +442,17 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world .bank112 .options114 summary{padding:8px 3px;font-size:15px;color:#155774}
 #world .bank112{font-size:15px;line-height:1.4;text-align:center;color:#254a45;background:#fff6da;border-radius:12px;margin:4px 0}
 #world .bank112 .pick121{display:block;width:96%;margin:6px auto;font-size:16px;min-height:44px;white-space:normal}
+#world button .why123{display:block;font-size:14px;line-height:1.24;margin-top:3px;font-weight:600;white-space:normal;text-align:center}
+@media(max-height:620px){
+#world .journey44.with122>div{gap:5px;line-height:1.15}
+#world .journey44.with122>button:not(.river122){padding:3px 5px;gap:5px;line-height:1.1}
+#world .journey44.with122>button:not(.river122) small{margin:0;line-height:1.1}
+#world .journey44.with122>button.river122{padding-inline:2px;font-size:14px}
+#world .seed63.with122 .sky63{height:94px}
+#world .seed63.with122 .sky63>canvas:not(.strip92){transform:scale(.84);transform-origin:bottom left}
+#world .with122 button.river122{padding-block:3px}
+#world .with122 button.river122 .why123{font-size:13px;margin-top:2px}
+}
 dialog #world button.river122{display:block;text-align:center;line-height:1.22;min-height:44px;padding:6px 4px;background:#e4f6ee;color:#135651;border:2px solid #73aa98;font-size:15px;white-space:normal;margin:0}
 @media(max-height:620px){
 #world .seed63.with122{gap:6px}
@@ -6543,6 +6554,16 @@ function practice122(i,n,goBack,home){
  if([1,3,6,8].includes(i))return hands115(card,i,n,r,()=>practice122(i,n+1,goBack,home),goBack)
  return hands116(card,i,n,r,()=>practice122(i,n+1,goBack,home),goBack)
 }
+function explain123(button,kind){
+ const line={
+ new:T('This one’s new. Try it with me!','這是新本領，一起試試吧！'),
+ hint:T('A hint helped. Let’s practise!','上次有提示，一起再練吧！'),
+ retry:T('You tried again and got it! One more?','你堅持做到了！再試一次嗎？'),
+ solo:T('You did it on your own! Remember how?','你自己做到了！還記得方法嗎？')
+ }[kind]
+ const note=el('span',button,nameOf(buddy)+T(' says “','說：「')+line+T('”','」'))
+ note.className='why123'
+}
 function shortcut122(main,back){
  const skills=book11().river121
  if(!skills)return
@@ -6554,6 +6575,7 @@ function shortcut122(main,back){
  const link=button(story110(i)[0]+' '+label+' · '+skill121(i)+' ›',()=>practice122(i,skills[i]?.next??0,back,true),main.parentElement)
  main.parentElement.classList.add('with122')
  link.className='river122'
+ explain123(link,kind)
  main.after(link)
 }
 function tap114(c,box,ids,focus,restore,actors,wasPaused){
@@ -6567,6 +6589,7 @@ function tap114(c,box,ids,focus,restore,actors,wasPaused){
  const reason=kind==='new'?T('Try a new skill','試試新技能'):kind==='hint'?T('Practise again','再練習'):kind==='retry'?T('Build confidence','鞏固練習'):T('Time to review','溫習時間')
  const pick=button(story110(i)[0]+' '+reason+' · '+skill121(i),()=>open(i),box)
  pick.className='go pick121'
+ explain123(pick,kind)
  c.before(pick)
  }
  function open(i,n=book11().river121?.[i]?.next??0){
