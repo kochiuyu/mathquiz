@@ -872,6 +872,12 @@ dialog #world .today134>button.river122 .why123{color:white;font-size:15px}
 dialog #world .today134>#continue44{background:#fff9e9;color:#214a40;border:2px solid #a9bca3;min-height:44px;padding:5px;font-size:16px}
 dialog #world .today134>#continue44 small,dialog #world .today134>#continue44 .goal69{color:#365848}
 dialog #world .with122>.done134{display:block;text-align:center;font-weight:700;background:#def5dc;color:#195740;border-radius:12px;padding:6px;font-size:15px}
+dialog #world .recap135{display:block;background:#ddf4de;color:#174e3a;border-radius:12px;padding:7px 5px;font-size:15px;line-height:1.22;margin-top:5px;font-weight:600;white-space:normal}
+dialog #world .recap135 strong{display:block;color:#105563;margin-top:4px}
+dialog #world .done134 summary{cursor:pointer;min-height:34px;display:list-item;line-height:1.3;padding-top:7px;box-sizing:border-box}
+dialog #world .solo120.finished135 [role=status]{font-size:15px;line-height:1.2;margin:4px auto}
+dialog #world .finished135 .tools115 button{font-size:15px;min-height:44px}
+dialog #world .finished135 .page91{font-size:16px;margin:4px auto}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -6134,11 +6140,33 @@ function milestone130(old,current){
  if(level129(old)===1)return 'pair'
  return Number.isInteger(old.day)&&current.day-old.day>=7?'recall':''
 }
+function did135(i){
+ return T(['added the coins','found the time','counted the blue fish','found how much water was left','counted the rolls','found the round-trip distance',year<3?'counted the apples left':'shared the apples equally','added the distances','matched the wings','followed the route'],['算出硬幣總數','算出時間','數對藍魚','算出剩下的水量','算出麵包總數','算出來回距離',year<3?'算出剩下的蘋果數':'平分蘋果','算出總距離','畫對鏡像','走對路線'])[i]
+}
+function recap135(parent,plan){
+ const line=plan.targets.map(did135).join(T(' and ','，還'))
+ const next=journey133(book11(),plan.day+1).next
+ const box=el('div',parent);box.className='recap135'
+ el('div',box,T('You '+line+'.','你'+line+'！'))
+ if(next!=null)el('strong',box,T('Tomorrow’s idea · ','明天試試 · ')+skill121(next))
+ return box
+}
+function finish135(plan,heading,msg,tries,helped){
+ const kind=tries?'retry':helped?'hint':'solo'
+ const phrases=tries?T(['You kept trying!','You found a way!','You stuck with it!'],['你堅持做到了！','再試就成功了！','你沒有放棄！']):
+  helped?T(['Good use of clues!','You used a hint well!','That clue helped!'],['你善用了提示！','你會用提示解題了！','提示幫上忙了！']):
+  T(['You did it!','Nice thinking!','Great work!'],['你做到了！','想得好！','做得好！'])
+ heading.classList.add('proud130')
+ heading.querySelector('span').textContent=nameOf(buddy)+' · '+drawFrom('finish135',kind,phrases)
+ const pic=heading.querySelector('canvas')
+ if(lively()&&!pic.matches('.hop,.bop,.swing'))pic.classList.add(drawFrom('pose130',0,['hop','bop','swing']))
+ recap135(msg,plan)
+}
 function celebrate130(i,kind,heading,msg,work){
  const recall=kind==='recall'
  const words=recall?T(['You remembered how, all on your own!','You came back and solved it without hints!'],['隔了一段時間，你還記得方法！','回來溫習，不用提示也做對了！']):
  T(['Twice in a row, all on your own!','Two in a row without hints!','You solved both on your own!'],['連續兩題都靠自己答對了！','不用提示，連續答對兩題！','兩題都自己做到了！'])
- const skill=T(['added the coins','found the time','counted the blue fish','found how much water was left','counted the rolls','found the round-trip distance',year<3?'counted the apples left':'shared the apples equally','added the distances','matched the wings','followed the route'],['算出硬幣總數','算出時間','數對藍魚','算出剩下的水量','算出麵包總數','算出來回距離',year<3?'算出剩下的蘋果數':'平分蘋果','算出總距離','畫對鏡像','走對路線'])[i]
+ const skill=did135(i)
  words.push(recall?T('You still knew how! You '+skill+'.','你還記得怎樣'+skill+'！'):T('You '+skill+' twice on your own!','你連續兩次自己'+skill+'了！'))
  heading.classList.add('proud130')
  heading.querySelector('span').textContent=nameOf(buddy)+' · '+skill121(i)
@@ -6651,6 +6679,11 @@ function solo120(i,n,next,backFn,level=0,together=null){
  if(advanced){
   el('strong',msg,T('Today ','今天 ')+plan.done+'/'+plan.total+' · '+step133(plan,book11().river121)).className='flower132'
  }
+ if(advanced&&plan.done===plan.total){
+  card.classList.add('finished135')
+  finish135(plan,heading,msg,tries,helped)
+  heading.focus();dlg.scrollTop=0
+ }
  if(advanced&&(backFn.garden131||backFn.home134)){
   backFn.finished=true
   const follow=()=>{
@@ -7063,7 +7096,9 @@ function shortcut122(main,back,resume){
  box.classList.add('with122')
  const label=T('Today’s skills','今天的技能')+' · '+plan.done+'/'+plan.total
  if(i==null){
-  const done=el('div',box,'✓ '+label+T(' complete!',' 完成！'))
+  const done=el('details',box)
+ el('summary',done,'✓ '+label+T(' complete!',' 完成！'))
+ recap135(done,plan)
   done.className='done134';main.after(done)
   return
  }
@@ -8887,11 +8922,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-134a'))throw Error()
+ if(!await caches.has('mq-world-135a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-134a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-135a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
