@@ -441,6 +441,7 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world .bank112 .options114:not([open]){display:inline-block;vertical-align:middle;margin:2px}#world .bank112>strong{display:block}#world .options114 button{display:block;width:100%;min-height:44px;margin:3px 0}
 #world .bank112 .options114 summary{padding:8px 3px;font-size:15px;color:#155774}
 #world .bank112{font-size:15px;line-height:1.4;text-align:center;color:#254a45;background:#fff6da;border-radius:12px;margin:4px 0}
+#world .bank112 .pick121{display:block;width:96%;margin:6px auto;font-size:16px;min-height:44px;white-space:normal}
 #world .bank112 canvas{display:block;width:100%;height:auto;border-radius:12px}
 #world .bank112 summary{cursor:pointer;font-weight:bold;padding:12px}
 #world .bank112 div{padding:7px}
@@ -6044,6 +6045,28 @@ function piece112(i){
  line(-10,-25,9,-25,ink,3);line(5,-29,10,-25,ink,2);line(5,-21,10,-25,ink,2)
  }
 }
+function store121(i,n,helped,tries){
+ const before=lastSaved11
+ try{if(localStorage.getItem(key)!==before)return false}catch{return false}
+ const book=book11(),skills=book.river121??={},old=skills[i]
+ skills[i]={day:day47(),kind:helped?'hint':tries?'retry':'solo',next:(n+1)%12}
+ save()
+ if(saved)return true
+ if(old)skills[i]=old;else delete skills[i]
+ lastSaved11=before
+ return false
+}
+function pick121(ids,skills,today){
+ if(!skills||!ids.some(i=>skills[i]))return null
+ const due=i=>skills[i].day+({hint:1,retry:3,solo:7}[skills[i].kind])
+ const ready=ids.filter(i=>skills[i]&&due(i)<=today)
+ ready.sort((a,b)=>due(a)-due(b)||skills[a].day-skills[b].day||a-b)
+ const i=ready[0]??ids.find(i=>!skills[i])
+ return i===undefined?null:{i,kind:skills[i]?.kind||'new'}
+}
+function skill121(i){
+ return T(['Add coins','Tell time','Count fish','Measure water','Count rolls','Measure the bridge',year<3?'Subtract apples':'Share apples','Add distances','Mirror dots','Follow directions'],['硬幣加法','計算時間','數魚','量水','數麵包','量橋長',year<3?'蘋果減法':'平分蘋果','距離加法','畫出鏡像','辨別方向'])[i]
+}
 function solo120(i,n,next,backFn){
  const wing=i===8,map=i===9,clock=i===1
  const m=n+(Math.random()<.5?5:7)
@@ -6125,8 +6148,11 @@ function solo120(i,n,next,backFn){
  const [key,ok]=read()
  if(!key){msg.textContent=clock?T('Enter hours and minutes.','請填寫時和分。'):T('Try an answer first.','先試答吧。');return}
  if(!ok){tries++;msg.textContent=T('Try again or ask for a hint.','再試試，或看看提示。');return}
+ if(!card.isConnected)return
+ const recorded=store121(i,n,helped,tries)
  done=true;area.querySelectorAll('button,input').forEach(b=>b.disabled=true)
  msg.textContent='✓ '+(helped?T('Solved with a hint!','借助提示答對了！'):tries?T('You fixed it without a hint!','你不用提示就改對了！'):T('First try, no hints!','不用提示，一次答對！'))+'\n'+solution()
+ if(!recorded)el('small',card,T('Result not saved. Reload before continuing.','未能儲存結果，請重新載入。'))
  actions.replaceChildren()
  button(T('Try another','再試一題'),next,actions).className='go next115'
  },actions);check.className='go check120'
@@ -6498,7 +6524,16 @@ function tap114(c,box,ids,focus,restore,actors,wasPaused){
 
  const choices=el('details',box);choices.className='options114'
  el('summary',choices,T('Tap or choose','點圖或選擇'))
- function open(i,n=0){
+ const skills=book11().river121
+ const suggestion=focus<0?pick121(ids,skills,day47()):null
+ if(suggestion){
+ const {i,kind}=suggestion
+ const reason=kind==='new'?T('Try a new skill','試試新技能'):kind==='hint'?T('Practise again','再練習'):kind==='retry'?T('Build confidence','鞏固練習'):T('Time to review','溫習時間')
+ const pick=button(story110(i)[0]+' '+reason+' · '+skill121(i),()=>open(i),box)
+ pick.className='go pick121'
+ c.before(pick)
+ }
+ function open(i,n=book11().river121?.[i]?.next??0){
  const paused=wasPaused()
  const goBack=()=>{
  restore()
