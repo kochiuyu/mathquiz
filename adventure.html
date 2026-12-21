@@ -885,6 +885,11 @@ dialog #world .card114 strong.welcome138{display:flex;align-items:center;justify
 dialog #world .card114 strong.welcome138 canvas{width:40px;height:auto;flex:none;margin:0}
 dialog #world .welcome138 b{display:block;color:#11634c;font-size:14px}
 #world .plots131 button .resume139{display:block;width:fit-content;margin:1px 0 0;padding:1px 3px;border-radius:9px;background:#146451;color:white;font-size:12px;line-height:1.15;font-weight:700;white-space:nowrap}
+#world .seed63 .soloNav{display:block}#world .soloNav button{width:100%}
+#world .seed63>#walkVillage,#world .simple77 #explore44{display:block;width:100%;background:#e3f2e3;color:#174935;border:2px solid #487863;border-radius:15px;padding:9px;min-height:44px}
+#world .simple77 #explore44 small{display:none}
+#world .nav66 #walkVillage small{line-height:1.1;white-space:normal}
+#rain11,#missions{min-height:44px;max-width:45vw}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -1515,10 +1520,11 @@ function link(file,extra={}){
  return base+file+'?'+q
 }
 function syncURL(){if(location.protocol==='file:')return;params.set('year',year);params.set('lang',zh?'zh':'en');if(location.search==="?"+params)return;try{history.replaceState(null,'','?'+params)}catch{}}
-function ui(){syncURL();if(trail12)return refresh12();$('#rain11').textContent='🧭 '+T('Start','出發')
- $('#missions').textContent='✦ '+grade()+T(' missions','任務')+' · '+yearTotals[year-1]+'/'+jobs[year-1].length
- 
- $('#town').textContent='🏡 '+T('Village','村莊')+' · '+state.total
+function ui(){syncURL();if(trail12)return refresh12();$('#rain11').textContent='← '+T('My village','我的村莊')
+ const task=savedVisit()
+ $('#missions').textContent=task?T('▶ Continue','▶ 繼續'):T('🏫 Lessons','🏫 課堂')
+ $('#missions').ariaLabel=task?T('Continue · ','繼續 · ')+task.title:$('#missions').textContent
+ $('#town').textContent='🗺️ '+T('Places','地點')
  $('#brand span').textContent=icons[buddy];$('#brand').title=nameOf(buddy);
 $('#home').textContent=T('Home','主頁');$('#home').href=link('index.html')
 $('#year').ariaLabel=T('Year','年級')
@@ -1815,7 +1821,7 @@ function village(){if(active63)return start63();syncVillage();
  button(goal<0?T('New trail','新一輪挑戰'):T('Next puzzle →','下一題 →'),play).className='go'
  el('small',panel,T('Solve a puzzle to earn a jar. All buddies in this profile share one village.','每答對一題可得一罐蜂蜜。此學生檔案的伙伴共用村莊。'))
 }
-$('#town').onclick=village
+$('#town').onclick=mapList
 function compare(){
  page(nameOf(buddy))
  const pick=el('select');pick.ariaLabel=T('Buddy','伙伴');pick.style.cssText='font:inherit;padding:6px;border-radius:12px;margin-bottom:6px'
@@ -3514,7 +3520,7 @@ window.addEventListener('storage',e=>{
  if(e.key===closet?.key){syncVillage();if(activeJob)watchMission();else ui()}
 })
 window.addEventListener('pageshow',()=>{syncVillage();ui()})
-$('#missions').onclick=board;$('#rain11').onclick=()=>journey44()
+$('#missions').onclick=()=>{const task=savedVisit();if(task)task.open();else board()};$('#rain11').onclick=villageStart
 
 
 syncVillage()
@@ -9166,11 +9172,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-140a'))throw Error()
+ if(!await caches.has('mq-world-141a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-140a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-141a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -13698,7 +13704,48 @@ function resume44(a){
  if(craft!=null)Object.assign(task,{craft,next:()=>make37(craft)})
  play11(i,mode==='daily'?'daily':path!=null?'grow':craft!=null?'pack':'journey',-1,task)
 }
+// A visit to the map never changes the family's chosen start.
+let growingVisit=false
+function villageStart(){
+ if(growingVisit&&year===growingVisit)return start63()
+ journey44()
+}
+function walkVillage(){
+ growingVisit=active63?year:false
+ active63=false
+ exit79()
+ dlg.close()
+ ui()
+ $('#rain11').focus({preventScroll:true})
+}
+function exploreLabel(){return T('Explore village','探索村莊')}
+function savedVisit(){
+ const b=book11()
+ const task=Object.values(b.resume44||{}).filter(x=>['seed63','daily'].includes(x.mode)&&games11()[x.i]).sort((a,b)=>b.when-a.when)[0]
+ if(task)return {title:games11()[task.i],open:()=>{if(task.mode==='seed63'){active63=true;play11(task.i,'seed63',-1,{title:games11()[task.i],daily:picks13(),back:start63,next:start63})}else resume44(task)}}
+ const i=[journey133().next,...Array.from({length:10},(_,i)=>i)].find(i=>i!=null&&built112(i)&&(draft136(i)||guided137(i)))
+ if(i!=null)return {title:skill121(i),open:()=>{
+  active63=growingVisit===year||guided63()
+  const back=()=>villageStart();back.home134=true
+  practice122(i,b.river121?.[i]?.next??0,back,true)
+ }}
+}
+function mapList(){
+ head11('🗺️ '+T('Places','地點'))
+ const saved=savedVisit()
+ if(saved)button(T('Continue · ','繼續 · ')+saved.title,saved.open).className='go'
+ for(const [i,p] of places.entries())button(p.icon+' '+p.name[+zh],()=>{visit(i);openCard(i)})
+ const row=grid()
+ button('🛏️ '+T('My room','我的房間'),()=>room(),row)
+ button('🐾 '+T('Buddy','伙伴'),buddy63,row)
+ if(gates63().some(g=>g[0]<=points63()))button(T('My places','我的地點'),()=>page64(false),row)
+ button(T('Village guide','村莊指南'),()=>guide23(),row)
+ button(T('More activities','更多活動'),village,row)
+ tasks119(mapList,panel)
+ button(T('← Map','← 地圖'),()=>dlg.close())
+}
 function journey44(){
+ growingVisit=false
  if(guided63())return start63()
  active63=false
  syncVillage()
@@ -13735,7 +13782,7 @@ function journey44(){
  const due47=order47().find(t=>t.ready&&t.i!==focus&&!b.resume44?.[t.i]&&!r[t.i]?.wait12)
  if(due47&&review==null)card('practice44','🌷',title47(),names[due47.i],()=>memory47(due47.i))
  else card('practice44','🎯',review!=null?T('Try a tricky one','再試難題'):T('Quick practice','輕鬆練習'),names[p],()=>resume44(b.resume44?.[p]||{i:p}))
- card('explore44','🗺️',T('Explore freely','自由探索'),T('Walk around the village','在村莊走走'),()=>dlg.close())
+ card('explore44','🗺️',exploreLabel(),T('Walk around the village','在村莊走走'),walkVillage)
  const foot=el('nav',box)
  button('🌱',settings63,foot).ariaLabel=T('Village settings','村莊設定');const mail=button('💌'+badge60(),()=>inbox60(),foot);mail.ariaLabel=title60()+badge60();mail.title=mail.ariaLabel;mail.className='mail60'
  button(T('All places','所有地點'),()=>guide23(),foot)
@@ -13757,15 +13804,15 @@ function journey44(){
   schoolButton.id='school77'
   const toggle=button('',()=>show(!expanded),box)
   toggle.id='toggle77'
-  toggle.setAttribute('aria-controls','practice44 explore44 tools77')
-  practice.before(schoolButton,toggle)
+  toggle.setAttribute('aria-controls','practice44 tools77')
+  practice.before(walk,schoolButton,toggle)
   box.append(foot)
   let expanded=false
   function show(open){
    expanded=open
-   for(const item of [practice,walk,tools])item.hidden=!open
+   for(const item of [practice,tools])item.hidden=!open
    toggle.setAttribute('aria-expanded',String(open))
-   toggle.textContent=open?T('− Fewer choices','− 收起選項'):T('🗺️ Full exploration','🗺️ 自由探索')
+   toggle.textContent=open?T('− Fewer choices','− 收起選項'):T('More choices','更多選項')
   }
   show(false)
  }
@@ -15513,17 +15560,10 @@ function focus66(box,main,row,foot,day,pending,i,fresh){
  const world=box.querySelector(':scope > button:not(.go):not(.new63):not(.later63)')
  const nav=el('div',box);nav.className='links63 nav66'
  nav.append(school)
- const more=button('🗺️',()=>{
- head11('🗺️ '+T('Explore','探索')+' · '+grade())
- const sub=el('div');sub.className='seed63 young64'
- if(extra)sub.append(extra)
- sub.append(row)
- tasks119(()=>more.onclick(),sub)
- if(world)sub.append(world)
- if(later){later.textContent='← '+T('My village','我的村莊');sub.append(later)}
- else button('← '+T('My village','我的村莊'),start63,sub)
- },nav)
- el('small',more,T('Explore','探索'))
+ const more=button('🗺️',walkVillage,nav)
+ el('small',more,exploreLabel())
+ more.id='walkVillage'
+ nav.prepend(more)
  row.remove();later?.remove();world?.remove()
  if(extra){
  const line=el('button',box,'🎉 '+fresh[1]+' '+fresh[2]+' ›')
@@ -15628,16 +15668,25 @@ function start63(){
  select.value=year;select.onchange=()=>{year=+select.value;loadRound();ui();journey44()}
  button('⚙ '+T('Parents','家長'),settings63,foot)
  if(young64())focus66(box,main,row,foot,day,pending,i,fresh)
+ if(!young64()){
+  const walk=button('🗺️ '+exploreLabel(),walkVillage,box)
+  walk.id='walkVillage'
+  row.before(walk)
+  const lessons=row.children[2]
+  row.replaceChildren(lessons)
+  row.classList.add('soloNav')
+ }
  if(!young64()&&!pending){
  main.firstChild.textContent='▶ '+(day.done.length===3?T('Extra puzzle','加練一題'):T('Try one puzzle','試做一題'))
  }
- intro69(main,day,i,pending)
+ if(pending)main.querySelector('small').textContent=games11()[i]
+ else intro69(main,day,i,pending)
  shortcut122(main,start63,pending)
  save20();dlg.scrollTop=0
 }
 
 let fast=false,lastNear=-2;ui()
-$('#year').onchange=e=>{e.target.blur();stop();year=+e.target.value;celebrate=0;loadRound();ui()}
+$('#year').onchange=e=>{e.target.blur();stop();growingVisit=false;year=+e.target.value;celebrate=0;loadRound();ui()}
 $('#quick').onclick=()=>{if(goal<0)return play();if(goal>=0){hideHint();Object.assign(P,{x:places[goal].x,y:places[goal].y,d:0});paint();openCard(goal)}}
 
 $('#lang').onclick=()=>{zh=!zh;ui()}
@@ -15654,7 +15703,7 @@ if(i<0){
 $('h2').textContent=i===-1?T('How to play','玩法'):T('Honey picnic!','蜂蜜野餐！')
 $('#pic').textContent=i===-1?'':'🍯 🍯 🍯'
 $('#question').textContent=i===-1?T('Tap Play now to skip the walk, or follow the arrow and tap Play when you arrive. Solve three puzzles to collect honey.','按「立即挑戰」可跳過步行。也可按箭嘴步行到下一站，再按「挑戰」。解開三道題目，收集蜂蜜。'):T('You found all three jars. Your buddy is ready for a picnic!','你集齊三罐蜂蜜了！伙伴準備好去野餐了！')
-$('#msg').textContent=i===-1?T('Walk with the stick, tap the ground or use WASD. Shift runs. Space opens a stop. Tap a villager or Missions. Choose your year at the top. Your village grows across all years.','拖動搖桿、點地面或用方向鍵移動。Shift 跑步，空白鍵挑戰。輕觸村民或任務，在上方選年級。不同年級一起建設同一條村莊。'):T('Explore freely or start a fresh trail.','繼續探索，或重新出發。')
+$('#msg').textContent=i===-1?T('Walk with the stick, tap the ground or use WASD. Shift runs. Space opens a stop. Tap a villager or Places. Choose your year at the top. Your village grows across all years.','拖動搖桿、點地面或用方向鍵移動。Shift 跑步，空白鍵挑戰。輕觸村民或地點，在上方選年級。不同年級一起建設同一條村莊。'):T('Explore freely or start a fresh trail.','繼續探索，或重新出發。')
 if(i===-2){let btn=document.createElement('button');btn.textContent=T('Play again','再玩一次');btn.onclick=()=>{won.clear();cards=round();save();Object.assign(P,{x:800,y:674,d:0});ui();dlg.close()};$('#choices').append(btn)}
 }else{
 $('h2').textContent=p.name[+zh];const card=cards[i]
