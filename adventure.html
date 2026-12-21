@@ -881,6 +881,9 @@ dialog #world .finished135 .page91{font-size:16px;margin:4px auto}
 dialog #world .card114 .follow136{display:grid;grid-template-columns:1fr;gap:6px}
 dialog #world .card114 .follow136 button{font-size:16px;line-height:1.15;white-space:normal;min-height:44px;margin:0;padding:6px}
 dialog #world .follow136 .open120 small{display:block;color:white;font-size:14px}
+dialog #world .card114 strong.welcome138{display:flex;align-items:center;justify-content:center;gap:6px;background:#e1f4df;color:#164a42;border-radius:13px;font-size:14px;line-height:1.16;text-align:left;margin:0 auto 4px;padding:4px 6px}
+dialog #world .card114 strong.welcome138 canvas{width:40px;height:auto;flex:none;margin:0}
+dialog #world .welcome138 b{display:block;color:#11634c;font-size:14px}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -6546,6 +6549,66 @@ function guide125(ex,lines,steps,toggle){
  }
  render()
 }
+// A returning pupil sees one cue in the existing heading. It lasts only
+// until the next action, so it cannot describe an earlier move as current.
+function welcome138(card,words,solo=false){
+ const heading=card.querySelector('strong')
+ const original=[...heading.childNodes]
+ const line=el('span',heading)
+ el('b',line,nameOf(buddy)+T(' · Welcome back!',' · 歡迎回來！'))
+ el('span',line,words)
+ const picture=solo?heading.querySelector('canvas'):art(heading,56,58,()=>at(28,55,.49,()=>bear(0,0,0,1,true,buddy)))
+ heading.replaceChildren(picture,line)
+ heading.classList.add('welcome138')
+ const clear=()=>{
+  heading.classList.remove('welcome138')
+  heading.replaceChildren(...original)
+  card.removeEventListener('input',clear,true)
+  card.removeEventListener('click',action,true)
+ }
+ function action(e){if(e.target.closest('button'))clear()}
+ card.addEventListener('input',clear,true)
+ card.addEventListener('click',action,true)
+}
+function soloCue138(i,d){
+ const entered=d.values.some(v=>v.trim())
+ if(d.tries)return T('You tried this one. Check your work and try again.','你試過這題了。看看做法，再試一次。')
+ if(d.helped)return T('We used a clue. Try the question now.','看過提示了。現在試試這題吧！')
+ if(!entered)return T('Let’s try ','一起試試「')+skill121(i)+T('.','」。')
+ if(i===1&&d.values.some(v=>!v.trim()))return d.values[0]?T('Hour saved. Add the minutes.','時數已填，請填分鐘。'):T('Minutes saved. Add the hour.','分鐘已填，請填時數。')
+ if(i===8)return T('Dots saved. Compare both wings.','圓點已保留。比較兩邊翅膀吧！')
+ if(i===9)return T('Route saved. Check the arrows.','路線已保留。看看箭頭吧！')
+ return skill121(i)+T(' · Check your saved answer.',' · 看看上次填的答案。')
+}
+function handsCue138(i,d){
+ if(d.done)return T('We finished this part. Try one on your own!','這部分完成了！自己試一題吧！')
+ if(!d.locked&&d.guess!=null)return T('Guess saved. Let’s test it!','猜好了。動手驗證吧！')
+ const [k,x,y]=d.pos||[0,0,0],c=d.count||0,u=year<3?1:year<5?10:25
+ if(!k&&!x&&!y&&!c&&!d.marked?.length)return T('Let’s go back to ','繼續練習「')+skill121(i)+T('.','」。')
+ return T([
+  k+' silver so far. Count both colours.',
+  'Clock moved '+c*(year<3?30:5)+' min. Check the bell time.',
+  'Caught '+k+'. Count the blue fish.',
+  'Poured out '+c*u+' L. Check what’s left.',
+  'Trays baked: '+k+'. Count the rolls.',
+  'Built '+k*u+' m. Check both parts.',
+  year<3?'Sold '+c+'. Count the apples left.':c+' per bag. Check the sharing.',
+  'Climbed '+k*u+' m. Look for the flag.',
+  'Dots saved: '+(d.marked?.length||0)+'. Compare the wings.',
+  'East '+x+', north '+y+'. Check your route.'
+ ],[
+  '已加 '+k+' 枚銀幣。數數兩種硬幣。',
+  '時鐘已調前 '+c*(year<3?30:5)+' 分鐘。看看響鐘時間。',
+  '撈了 '+k+' 條。數數藍魚吧！',
+  '倒出了 '+c*u+' 升。看看還剩多少。',
+  '焗了 '+k+' 盤。數數麵包吧！',
+  '已建 '+k*u+' 米。看看兩段橋吧！',
+  year<3?'賣了 '+c+' 個。數數剩下的蘋果。':'每袋 '+c+' 個。看看分好了嗎？',
+  '已爬 '+k*u+' 米。找找旗杆吧！',
+  '已畫 '+(d.marked?.length||0)+' 點。比較兩邊翅膀。',
+  '向東 '+x+' 格，向北 '+y+' 格。看看路線吧！'
+ ])[i]
+}
 function draft136(i){
  const d=book11().solo136?.[i]
  if(d&&Number.isSafeInteger(d.m)&&d.m>=0&&Number.isSafeInteger(d.n)&&d.n>=0&&Array.isArray(d.values)&&d.values.every(v=>typeof v==='string'))return d
@@ -6731,7 +6794,7 @@ function solo120(i,n,next,backFn,level=0,together=null){
  },actions);check.className='go check120'
  button('← '+(backFn.garden131?gardenName131():$('#close').dataset.dest==='practice122'?T('Village','村莊'):T('Riverside','返回河畔')),backFn,card).className='back114'
  if(!draft)remember136()
- else heading.querySelector('span').textContent=T('Continue your question','繼續作答')
+ else welcome138(card,soloCue138(i,draft),true)
  heading.focus();dlg.scrollTop=0
 }
 function offer120(card,i,n,next,backFn,row){
@@ -6769,7 +6832,9 @@ function track137(card,i,n,guide,guess,position){
  card.addEventListener('click',e=>{
   if(e.target.closest('.tools115 button,.right115 button,.check115'))record()
  })
- if(!guided137(i))record()
+ const prior=guided137(i)
+ if(!prior)record()
+ else welcome138(card,handsCue138(i,prior))
 }
 function guide117(msg,n,draft){
  msg.style.whiteSpace='pre-line'
@@ -9015,11 +9080,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-137a'))throw Error()
+ if(!await caches.has('mq-world-138a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-137a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-138a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
