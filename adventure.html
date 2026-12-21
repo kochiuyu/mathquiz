@@ -844,6 +844,14 @@ dialog:has(.locals49) h2{font-size:clamp(16px,4.5vw,20px);margin:6px 34px 15px 5
 #world .teaching128 .demo124>button,#world .teaching128 .demo124 .more128{font-size:14px;margin:0;padding:4px;background:transparent;border:0;box-shadow:none;color:#20564e;text-decoration:underline}
 #world .teaching128 .demo124>button{order:-1}
 #world .teaching128 .demo124 .story128,#world .teaching128 .demo124 .picture126,#world .teaching128 .demo124 .manual127,#world .teaching128 .demo124 .task128{order:-2}
+#world .solo120 .proud130{color:#165347;font-size:17px;line-height:1.15}
+#world .solo120 .win130{border-radius:14px;background:#fff1c1;color:#594009;padding:7px;font-size:16px;line-height:1.2}
+#world .solo120 .win130 span{display:block;color:#13574d;margin-top:4px}
+@media(prefers-reduced-motion:no-preference){
+#world .proud130 canvas.hop{animation:hop .6s}
+#world .proud130 canvas.bop{animation:bop .5s}
+#world .proud130 canvas.swing{animation:swing .6s}
+}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -6100,6 +6108,26 @@ function piece112(i){
  }
 }
 // Older records kept just the most recent result. Count that success once.
+// Recognise a completed pair once, and recall after the existing seven-day interval.
+function milestone130(old,current){
+ if(level129(current)!==2||!level129(old))return ''
+ if(level129(old)===1)return 'pair'
+ return Number.isInteger(old.day)&&current.day-old.day>=7?'recall':''
+}
+function celebrate130(i,kind,heading,msg,work){
+ const recall=kind==='recall'
+ const words=recall?T(['You remembered how, all on your own!','You came back and solved it without hints!'],['隔了一段時間，你還記得方法！','回來溫習，不用提示也做對了！']):
+ T(['Twice in a row, all on your own!','Two in a row without hints!','You solved both on your own!'],['連續兩題都靠自己答對了！','不用提示，連續答對兩題！','兩題都自己做到了！'])
+ const skill=T(['added the coins','found the time','counted the blue fish','found how much water was left','counted the rolls','found the round-trip distance',year<3?'counted the apples left':'shared the apples equally','added the distances','matched the wings','followed the route'],['算出硬幣總數','算出時間','數對藍魚','算出剩下的水量','算出麵包總數','算出來回距離',year<3?'算出剩下的蘋果數':'平分蘋果','算出總距離','畫對鏡像','走對路線'])[i]
+ words.push(recall?T('You still knew how! You '+skill+'.','你還記得怎樣'+skill+'！'):T('You '+skill+' twice on your own!','你連續兩次自己'+skill+'了！'))
+ heading.classList.add('proud130')
+ heading.querySelector('span').textContent=nameOf(buddy)+' · '+skill121(i)
+ const pic=heading.querySelector('canvas')
+ if(lively())pic.classList.add(drawFrom('pose130',0,['hop','bop','swing']))
+ msg.classList.add('win130')
+ msg.textContent=(recall?'🌱 ':'👏 ')+words[drawFrom('praise130',kind,words.map((_,j)=>j))]
+ el('span',msg,'✓ '+work)
+}
 function level129(record){
  return record?.kind==='solo'?(record.run129===2?2:1):0
 }
@@ -6510,9 +6538,12 @@ function solo120(i,n,next,backFn,level=0,together=null){
  msg.textContent=T('Try again or ask for a hint.','再試試，或看看提示。');return}
  if(!card.isConnected)return
  offer.remove()
+ const previous130=book11().river121?.[i]
  const recorded=store121(i,n,helped,tries,m%(i===8?9:12))
  done=true;area.querySelectorAll('button,input').forEach(b=>b.disabled=true)
- msg.textContent='✓ '+(helped?T('Solved with a hint!','借助提示答對了！'):tries?T('You fixed it without a hint!','你不用提示就改對了！'):T('First try, no hints!','不用提示，一次答對！'))+'\n'+solution()
+ const milestone=recorded&&milestone130(previous130,book11().river121[i])
+ if(milestone)celebrate130(i,milestone,heading,msg,solution())
+ else msg.textContent='✓ '+(helped?T('Solved with a hint!','借助提示答對了！'):tries?T('You fixed it without a hint!','你不用提示就改對了！'):T('First try, no hints!','不用提示，一次答對！'))+'\n'+solution()
  if(!recorded)el('small',card,T('Result not saved. Reload before continuing.','未能儲存結果，請重新載入。'))
  actions.replaceChildren()
  button(T('Try another','再試一題'),next,actions).className='go next115'
@@ -8730,11 +8761,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-129a'))throw Error()
+ if(!await caches.has('mq-world-130a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-129a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-130a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
