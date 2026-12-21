@@ -867,6 +867,11 @@ dialog:has(.locals49) h2{font-size:clamp(16px,4.5vw,20px);margin:6px 34px 15px 5
 #world .plots131 canvas{width:39px;flex:none;height:auto;margin:0}
 #world .beds131>button,#world button.link131{margin:0;min-height:44px;font-size:16px;padding:5px;white-space:normal}
 #world .beds131>button[hidden]{display:none}
+dialog #world .today134>button.river122{background:#126258;color:white;border-color:#094935;font-size:17px;padding:7px 4px;white-space:normal}
+dialog #world .today134>button.river122 .why123{color:white;font-size:15px}
+dialog #world .today134>#continue44{background:#fff9e9;color:#214a40;border:2px solid #a9bca3;min-height:44px;padding:5px;font-size:16px}
+dialog #world .today134>#continue44 small,dialog #world .today134>#continue44 .goal69{color:#365848}
+dialog #world .with122>.done134{display:block;text-align:center;font-weight:700;background:#def5dc;color:#195740;border-radius:12px;padding:6px;font-size:15px}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
 <canvas aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
@@ -6646,12 +6651,12 @@ function solo120(i,n,next,backFn,level=0,together=null){
  if(advanced){
   el('strong',msg,T('Today ','今天 ')+plan.done+'/'+plan.total+' · '+step133(plan,book11().river121)).className='flower132'
  }
- if(advanced&&backFn.garden131){
+ if(advanced&&(backFn.garden131||backFn.home134)){
   backFn.finished=true
   const follow=()=>{
    const j=journey133().next
    if(j==null||j!==plan.next||!built112(j))return backFn()
-   practice122(j,book11().river121[j]?.next??0,backFn,false)
+   practice122(j,book11().river121[j]?.next??0,backFn,!!backFn.home134)
   }
   button(plan.next==null?T('Finish','完成'):T('Next skill','下一項技能'),follow,actions).className='go next115'
   button(T('Try another','再試一題'),next,actions)
@@ -7051,19 +7056,30 @@ function explain123(button,kind){
  const note=el('span',button,nameOf(buddy)+T(' says “','說：「')+line+T('”','」'))
  note.className='why123'
 }
-function shortcut122(main,back){
- const skills=book11().river121
- if(!skills)return
- const ids=Array.from({length:10},(_,i)=>i).filter(built112)
- const pick=pick121(ids,skills,day47())
- if(!pick)return
- const {i,kind}=pick
- const label=kind==='new'?T('Try','試試'):kind==='hint'?T('Practise','練習'):T('Review','溫習')
- const link=button(story110(i)[0]+' '+label+' · '+skill121(i)+' ›',()=>practice122(i,skills[i]?.next??0,back,true),main.parentElement)
- main.parentElement.classList.add('with122')
+function shortcut122(main,back,resume){
+ const plan=journey133(),skills=book11().river121||{}
+ if(!plan.total)return
+ const box=main.parentElement,i=plan.next
+ box.classList.add('with122')
+ const label=T('Today’s skills','今天的技能')+' · '+plan.done+'/'+plan.total
+ if(i==null){
+  const done=el('div',box,'✓ '+label+T(' complete!',' 完成！'))
+  done.className='done134';main.after(done)
+  return
+ }
+ const home=()=>back()
+ home.home134=true
+ const link=button('🌱 '+label+' ›',()=>{
+  if(journey133().next!==i||!built112(i))return back()
+  practice122(i,skills[i]?.next??0,home,true)
+ },box)
  link.className='river122'
- explain123(link,kind)
- main.after(link)
+ el('small',link,step133(plan,skills)).className='why123'
+ if(resume)main.after(link)
+ else{
+  main.before(link)
+  box.classList.add('today134')
+ }
 }
 function tap114(c,box,ids,focus,restore,actors,wasPaused){
 
@@ -8871,11 +8887,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-133a'))throw Error()
+ if(!await caches.has('mq-world-134a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-133a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-134a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
@@ -13474,7 +13490,7 @@ function journey44(){
   }
   show(false)
  }
- shortcut122(box.querySelector('#continue44'),journey44)
+ shortcut122(box.querySelector('#continue44'),journey44,more)
  dlg.scrollTop=0
 }
 
@@ -15337,7 +15353,7 @@ function start63(){
  main.firstChild.textContent='▶ '+(day.done.length===3?T('Extra puzzle','加練一題'):T('Try one puzzle','試做一題'))
  }
  intro69(main,day,i,pending)
- shortcut122(main,start63)
+ shortcut122(main,start63,pending)
  save20();dlg.scrollTop=0
 }
 
