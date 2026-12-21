@@ -442,6 +442,15 @@ html:root{scrollbar-gutter:auto!important;overflow:hidden}
 #world .bank112 .options114 summary{padding:8px 3px;font-size:15px;color:#155774}
 #world .bank112{font-size:15px;line-height:1.4;text-align:center;color:#254a45;background:#fff6da;border-radius:12px;margin:4px 0}
 #world .bank112 .pick121{display:block;width:96%;margin:6px auto;font-size:16px;min-height:44px;white-space:normal}
+dialog #world button.river122{display:block;text-align:center;line-height:1.22;min-height:44px;padding:6px 4px;background:#e4f6ee;color:#135651;border:2px solid #73aa98;font-size:15px;white-space:normal;margin:0}
+@media(max-height:620px){
+#world .seed63.with122{gap:6px}
+#world .with122 .target63:not(.found66){padding:4px;font-size:14px}
+#world .with122 .target63 progress{display:none}
+#world .with122 .links63 button{padding-block:4px}
+#world .journey44.with122>button:not(.river122){padding-block:4px;min-height:44px}
+#world .journey44.with122>div{font-size:14px;padding:2px}
+}
 #world .bank112 canvas{display:block;width:100%;height:auto;border-radius:12px}
 #world .bank112 summary{cursor:pointer;font-weight:bold;padding:12px}
 #world .bank112 div{padding:7px}
@@ -3424,7 +3433,7 @@ $('#missions').onclick=board;$('#rain11').onclick=()=>journey44()
 
 syncVillage()
 function discard(){sceneToken15++;panel.classList.remove('enter15','rain11','learn-question','farm14');delete panel.dataset.questionId;draft=null;tryId=-1;dlg.querySelector('.petPop10')?.remove()}
-dlg.addEventListener('close',()=>{if(dlg.open)return;discard();if(active63&&!activeJob)start63()})
+dlg.addEventListener('close',()=>{if(dlg.open)return;discard();if($('#close').dataset.dest==='practice122'&&!active63)journey44();else if(active63&&!activeJob)start63()})
 // A separate chapter book for each school year. No changes to lesson scores.
 const colours11=['#f65358','#ff9232','#ffcf2c','#51c977','#40adf7','#5763c7','#ab62dc']
 const sites11=[
@@ -6156,7 +6165,7 @@ function solo120(i,n,next,backFn){
  actions.replaceChildren()
  button(T('Try another','再試一題'),next,actions).className='go next115'
  },actions);check.className='go check120'
- button('← '+T('Riverside','返回河畔'),backFn,card).className='back114'
+ button('← '+($('#close').dataset.dest==='practice122'?T('Village','村莊'):T('Riverside','返回河畔')),backFn,card).className='back114'
  heading.focus();dlg.scrollTop=0
 }
 function offer120(card,i,n,next,backFn,row){
@@ -6363,7 +6372,7 @@ function hands116(card,i,n,r,next,backFn){
  compare118();guide.win(map?T('Lake reached!','到達湖邊！'):r.hint+' = '+r.v+((hill||bridge)?' m':''))
  offer120(card,i,n,next,backFn,row)
  },row).className='go check115'
- button('← '+T('Riverside','返回河畔'),backFn,card).className='back114'
+ button('← '+($('#close').dataset.dest==='practice122'?T('Village','村莊'):T('Riverside','返回河畔')),backFn,card).className='back114'
  render()
  const compare118=predict118(card,i,n,map?east+north:r.v,u)
 }
@@ -6495,7 +6504,7 @@ function hands115(card,i,n,r,next,backFn){
  offer120(card,i,n,next,backFn,row)
  },row)
  check.className='go check115'
- button('← '+T('Riverside','返回河畔'),backFn,card).className='back114'
+ button('← '+($('#close').dataset.dest==='practice122'?T('Village','村莊'):T('Riverside','返回河畔')),backFn,card).className='back114'
  update()
  const compare118=predict118(card,i,n,mirror?goal.size:r.v,unit)
 }
@@ -6519,6 +6528,33 @@ function riddle114(i,n,y=year){
  case 8:return job(b,'One wing has '+d+' dots. The other has '+a+'. How many dots must I add to match?', '一邊翅膀有 '+d+' 點，另一邊有 '+a+' 點。要補多少點才一樣多？',d+' − '+a)
  case 9:return job(b*u,'The lake is '+d*u+' m away. The hut is '+a*u+' m away. How much farther is the lake in metres?', '到湖邊要走 '+d*u+' 米，到小屋要走 '+a*u+' 米。到湖邊多走多少米？',d*u+' − '+a*u)
  }
+}
+function practice122(i,n,goBack,home){
+ const r=riddle114(i,n)
+ head11(story110(i)[0]+' '+work112(i))
+ const card=el('div');card.className='daily94 card114'
+ el('strong',card,nameOf(i)+' · '+T('Riverside maths','河畔數學'))
+ if(home){
+ const close=$('#close')
+ close.dataset.dest='practice122'
+ close.textContent='← '+T('Village','村莊')
+ close.ariaLabel=T('Back to village','返回村莊')
+ }
+ if([1,3,6,8].includes(i))return hands115(card,i,n,r,()=>practice122(i,n+1,goBack,home),goBack)
+ return hands116(card,i,n,r,()=>practice122(i,n+1,goBack,home),goBack)
+}
+function shortcut122(main,back){
+ const skills=book11().river121
+ if(!skills)return
+ const ids=Array.from({length:10},(_,i)=>i).filter(built112)
+ const pick=pick121(ids,skills,day47())
+ if(!pick)return
+ const {i,kind}=pick
+ const label=kind==='new'?T('Try','試試'):kind==='hint'?T('Practise','練習'):T('Review','溫習')
+ const link=button(story110(i)[0]+' '+label+' · '+skill121(i)+' ›',()=>practice122(i,skills[i]?.next??0,back,true),main.parentElement)
+ main.parentElement.classList.add('with122')
+ link.className='river122'
+ main.after(link)
 }
 function tap114(c,box,ids,focus,restore,actors,wasPaused){
 
@@ -6547,12 +6583,7 @@ function tap114(c,box,ids,focus,restore,actors,wasPaused){
  else list.querySelector('summary').focus()
  scene.scrollIntoView({block:'nearest'})
  }
- const r=riddle114(i,n)
- head11(story110(i)[0]+' '+work112(i))
- const card=el('div');card.className='daily94 card114'
- el('strong',card,nameOf(i)+' · '+T('Riverside maths','河畔數學'))
- if([1,3,6,8].includes(i))return hands115(card,i,n,r,()=>open(i,n+1),goBack)
- return hands116(card,i,n,r,()=>open(i,n+1),goBack)
+ practice122(i,n,goBack,false)
  }
  for(const i of ids){
  const b=button(story110(i)[0]+' '+nameOf(i)+' · '+work112(i),()=>open(i),choices)
@@ -12932,6 +12963,7 @@ function journey44(){
   }
   show(false)
  }
+ shortcut122(box.querySelector('#continue44'),journey44)
  dlg.scrollTop=0
 }
 
@@ -14793,6 +14825,7 @@ function start63(){
  main.firstChild.textContent='▶ '+(day.done.length===3?T('Extra puzzle','加練一題'):T('Try one puzzle','試做一題'))
  }
  intro69(main,day,i,pending)
+ shortcut122(main,start63)
  save20();dlg.scrollTop=0
 }
 
@@ -14828,7 +14861,7 @@ function finish(){done.hidden=false;$('#choices').replaceChildren();$('#pic').te
 if(won.has(i))finish();else{done.hidden=true;for(let v of card.options){let btn=document.createElement('button');btn.textContent=v;btn.onclick=()=>{if(v===card.ans)finish();else{card.tries=++tries;save();$('#lesson').hidden=false;$('#msg').textContent=cheer(0)+' '+card.hint[+zh]}};$('#choices').append(btn)}}}
 if(!dlg.open)dlg.showModal()
 }
-$('#close').onclick=()=>$('#close').dataset.dest==='home'?location.assign($('#home').href):dlg.close()
+$('#close').onclick=()=>$('#close').dataset.dest==='practice122'?(active63?start63():journey44()):$('#close').dataset.dest==='home'?location.assign($('#home').href):dlg.close()
 const joy=$('#joy')
 function steer(e){let r=joy.getBoundingClientRect(),dx=e.clientX-r.left-r.width/2,dy=e.clientY-r.top-r.height/2,l=hyp(dx,dy),m=Math.min(l,r.width*.28);stick=l>7?[dx/l,dy/l]:[0,0];$('#knob').style.transform='translate('+stick[0]*m+'px,'+stick[1]*m+'px)'}
 joy.onpointerdown=e=>{if(finger!==null)return;finger=e.pointerId;joy.setPointerCapture(finger);route=[];hideHint();steer(e)}
