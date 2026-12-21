@@ -852,6 +852,12 @@ dialog:has(.locals49) h2{font-size:clamp(16px,4.5vw,20px);margin:6px 34px 15px 5
 #world .proud130 canvas.bop{animation:bop .5s}
 #world .proud130 canvas.swing{animation:swing .6s}
 }
+#world .flower132{display:block;color:#145438}
+#world .plots131 button.new132{box-shadow:inset 0 0 0 2px #e39525,0 2px #789867;background:#fff2b9}
+@media(prefers-reduced-motion:no-preference){
+ #world .plots131 .new132 canvas{animation:bloom132 .8s ease-out;transform-origin:50% 90%}
+ @keyframes bloom132{0%{transform:scale(.7)}45%{transform:scale(1.12) rotate(-9deg)}75%{transform:rotate(6deg)}}
+}
 #world .beds131{display:grid;gap:5px;color:#164638;text-align:center;font-size:14px;line-height:1.2}
 #world .lead131{display:flex;text-align:left;align-items:center;gap:6px}
 #world .lead131 canvas{width:54px;flex:none;margin:0}
@@ -6141,7 +6147,13 @@ function growth131(r){
  return r?Math.max([1,3,4][level129(r)],r.best131===4?4:r.best131===3?3:1):0
 }
 function gardenName131(){return T('Skill Garden','技能花園')}
-function garden131(back,index){
+function suggest132(ids,skills){
+ const open=ids.filter(built112),pick=pick121(open,skills,day47())
+ if(pick&&pick.kind!=='new')return pick.i
+ return open.find(i=>level129(skills[i])===1&&growth131(skills[i])<4)
+   ??pick?.i??open.find(i=>growth131(skills[i])<4)
+}
+function garden131(back,index,bloom){
  head11('🌻 '+gardenName131()+' · '+grade())
  const beds=el('div');beds.className='beds131'
  const skills=book11().river121||{},ids=Array.from({length:10},(_,i)=>i)
@@ -6150,11 +6162,18 @@ function garden131(back,index){
  const lead=el('div',beds);lead.className='lead131'
  art(lead,58,62,()=>at(29,59,.54,()=>bear(0,0,0,1,true,buddy)))
  const words=el('div',lead)
- el('strong',words,T('In bloom · ','已開花 · ')+count+'/10')
- el('div',words,T('Get two right in a row on your first try without hints.','連續兩題不用提示，一次答對就會開花！'))
+ const suggested=suggest132(ids,skills)
+ const fresh=bloom!=null&&levels[bloom]===4
+ el('strong',words,nameOf(buddy)+' · 🌻 '+count+'/10')
+ const advice=el('div',words)
+ advice.setAttribute('role','status')
+ if(fresh&&lively())lead.querySelector('canvas').classList.add(drawFrom('pose130',0,['hop','bop','swing']))
+ const idea=suggested!=null?T('Let’s try ','一起試試「')+skill121(suggested)+T('!','」吧！'):
+   !ids.some(built112)?T('Build a place at Riverside to start.','先在河畔建一個地點吧！'):T('Every open plant has bloomed. Pick any!','已開放的植物都開花了！任選一盆吧！')
+ advice.textContent=(fresh?T('Your flower opened! ','開花了！'):'')+idea
  const grid=el('div',beds);grid.className='plots131'
  const note=el('div',beds);note.setAttribute('role','status')
- const again=()=>garden131(back,index);again.garden131=true
+ const again=()=>garden131(back,again.bloom==null?index:undefined,again.bloom);again.garden131=true
  const go=button('',()=>{if(built112(index))practice122(index,skills[index]?.next??0,again,false)},beds)
  go.className='go'
  button(T('← Back','← 返回'),back,beds)
@@ -6171,9 +6190,13 @@ function garden131(back,index){
  const b=button('',()=>select(i),grid)
  b.ariaLabel=skill121(i)+' · '+stage(levels[i])+(!built112(i)?T(' · Locked',' · 未開放'):'')
  art(b,64,64,()=>pot47(i,levels[i]))
+ if(fresh&&i===bloom){
+  b.classList.add('new132')
+  b.ariaLabel+=T(' · New flower',' · 新開的花')
+ }
  el('span',b,(built112(i)?'':'🔒 ')+skill121(i))
  }
- select(index??pick121(ids.filter(built112),skills,day47())?.i??ids.find(built112)??0)
+ select(index??suggested??bloom??ids.find(built112)??0)
 }
 function level129(record){
  return record?.kind==='solo'?(record.run129===2?2:1):0
@@ -6589,7 +6612,14 @@ function solo120(i,n,next,backFn,level=0,together=null){
  const recorded=store121(i,n,helped,tries,m%(i===8?9:12))
  done=true;area.querySelectorAll('button,input').forEach(b=>b.disabled=true)
  const milestone=recorded&&milestone130(previous130,book11().river121[i])
- if(milestone)celebrate130(i,milestone,heading,msg,solution())
+ if(milestone){
+  celebrate130(i,milestone,heading,msg,solution())
+  if(growth131(previous130)<4&&growth131(book11().river121[i])===4){
+   if(backFn.garden131)backFn.bloom=i
+   const line=el('strong',msg,'🌻 '+drawFrom('flower132',0,T(['Your flower opened!','You grew a flower!','Look, a new flower!'],['你的花開了！','你種出一朵花了！','看，新花開了！'])))
+   line.className='flower132'
+  }
+ }
  else msg.textContent='✓ '+(helped?T('Solved with a hint!','借助提示答對了！'):tries?T('You fixed it without a hint!','你不用提示就改對了！'):T('First try, no hints!','不用提示，一次答對！'))+'\n'+solution()
  if(!recorded)el('small',card,T('Result not saved. Reload before continuing.','未能儲存結果，請重新載入。'))
  actions.replaceChildren()
@@ -8809,11 +8839,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-131a'))throw Error()
+ if(!await caches.has('mq-world-132a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-131a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-132a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
