@@ -6208,6 +6208,82 @@ function step133(plan,skills){
  const i=plan.next
  return i==null?T('Goal reached!','達標了！'):(skills[i]?T('Review · ','溫習 · '):T('New · ','新技能 · '))+skill121(i)
 }
+// Each glazed planter carries the same picture from seed to bloom.
+function skillPot140(i,n){
+ const ink='#49342f',white='#fffbed',gold='#ffbc24',blue='#1776aa'
+ const [light,dark]=[['#ffe187','#cd6a1b'],['#a2dfff','#4366a2'],['#8af5db','#147f82'],['#b0edff','#337ace'],['#ffd79a','#b75936'],['#ffb491','#ab4932'],['#dcf587','#539445'],['#c4c9ff','#6350a0'],['#ffb8e4','#b54076'],['#9de4d7','#14725c']][i]
+ oval(32,60,26,3.3,'#49342f42')
+ path('M7 31H57L52 55Q51 61 44 61H20Q13 61 12 55Z',grad(31,30,dark,light,dark),ink,2)
+ rect(4,26,56,10,5,grad(26,10,white,light,dark),ink,2)
+ oval(32,27,24,3.7,'#714229')
+ if(!n)oval(32,24,7,4.5,'#ffe093','#754427',2,-.43)
+ else{
+ line(32,27,32,12,'#226943',3.6)
+ for(const d of [-1,1]){
+ oval(32+10*d,20,11,5,grad(14,11,'#bce952','#38a856'),'#245838',1.7,-.4*d)
+ line(32,25,32+13*d,19,'#287739',1.4)
+ }
+ if(n===3)oval(32,10,6.8,8.4,grad(2,16,'#fff0be',light,dark),ink,1.7)
+ if(n===4){
+ const count=5+i%3
+ for(let j=0;j<count;j++){
+ const a=j*TAU/count-Math.PI/2
+ oval(32+8*Math.cos(a),12+6*Math.sin(a),5.7,5,light,dark,1.8,a)
+ }
+ oval(32,12,5.4,5.4,gold,ink,1.6)
+ oval(30,10,1.8,1.5,white)
+ }
+ }
+ rect(14,33,36,26,10,grad(33,26,white,'#ffefca'),ink,1.6)
+ at(32,46,1,()=>{
+ switch(i){
+ case 0:
+ for(const x of [-6,5]){
+ oval(x,x<0?2:-2,8,8,grad(-8,16,'#fff377',gold,'#de7e13'),'#8c4c0e',2)
+ oval(x,x<0?2:-2,4.5,4.5,null,'#c88613',1.8)
+ oval(x-2,x<0?0:-4,2,2,white)
+ }break
+ case 1:
+ oval(0,0,10,10,white,'#214f76',2.8)
+ path('M0 -7V0L6 3',null,ink,3);oval(0,0,2,2,'#db443c');break
+ case 2:
+ path('M-5 0L-14 -7V7Z',gold,ink,2)
+ oval(3,0,11,7.6,grad(-8,16,'#ffd24d','#ff7035'),ink,2)
+ path('M1 -6Q-3 0 1 6',null,white,3)
+ oval(8,-1,2,2,ink);break
+ case 3:
+ path('M-8 -10V7Q-8 10 -5 10H5Q8 10 8 7V-10H11',white,ink,2.4)
+ rect(-6.5,-2,13,10,2,grad(-2,10,'#51e0fa',blue))
+ for(let y of [-6,-1,4])line(-7,y,-3,y,ink,2)
+ break
+ case 4:
+ oval(0,1,14,8.8,grad(-8,17,'#ffdd78','#d47523'),ink,2,-.32)
+ for(let x of [-7,0,7])line(x-2,-5-x*.28,x+1,-1-x*.28,'#874319',2.4)
+ break
+ case 5:
+ for(let x of [-10,10])rect(x-2,-9,4,17,1,'#c87936',ink,1.6)
+ path('M-14 1Q0 -6 14 1V8H10Q0 -3 -10 8H-14Z','#e16b36',ink,2)
+ path('M-14 10Q-9 7 -4 10T6 10T14 10',null,blue,2.6);break
+ case 6:
+ line(0,-3,-2,-10,ink,2.6);oval(5,-8,5,2.7,'#5fa236','#286337',1,-.45)
+ path('M0 -4C-13 -10 -14 6 -5 10Q0 9 5 10C14 6 13 -10 0 -4Z',grad(-5,15,'#ff7864','#cf242f'),ink,2)
+ oval(-6,0,2,3,white,null,0,.5);break
+ case 7:
+ g.rotate(-.38);rect(-14,-6,28,12,2,gold,ink,2)
+ for(let x=-10;x<=10;x+=5)line(x,-5,x,x%10? -2:1,ink,2)
+ break
+ case 8:
+ line(0,-10,0,10,ink,2)
+ for(const d of [-1,1]){oval(d*9,-5,4,4,'#c02f69');oval(d*5,5,4,4,blue)}
+ break
+ case 9:
+ oval(0,0,10,10,white,'#215965',2)
+ path('M-7 8L-3 -3L8 -8L3 3Z','#ef4936',ink,1.5)
+ path('M-7 8L-3 -3L3 3Z',blue);oval(0,0,2,2,white)
+ }
+ })
+}
+
 function garden131(back,index,bloom){
  head11('🌻 '+gardenName131()+' · '+grade())
  const beds=el('div');beds.className='beds131'
@@ -6249,7 +6325,7 @@ function garden131(back,index,bloom){
  for(const i of ids){
  const b=button('',()=>select(i),grid)
  b.ariaLabel=skill121(i)+' · '+stage(levels[i])+(!built112(i)?T(' · Locked',' · 未開放'):'')
- art(b,64,64,()=>pot47(i,levels[i]))
+ art(b,64,64,()=>skillPot140(i,levels[i]))
  if(fresh&&i===bloom){
   b.classList.add('new132')
   b.ariaLabel+=T(' · New flower',' · 新開的花')
@@ -9090,11 +9166,11 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-139a'))throw Error()
+ if(!await caches.has('mq-world-140a'))throw Error()
  msg.textContent='';offline.textContent=ready
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
- if('caches' in window)caches.has('mq-world-139a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
+ if('caches' in window)caches.has('mq-world-140a').then(ok=>{if(ok)offline.textContent=ready}).catch(()=>{})
  el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
 }
 function track19(x,y){
