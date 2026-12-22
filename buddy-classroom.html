@@ -1,0 +1,369 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>MathQuiz · Buddy classroom · 伙伴小教室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#f9f6da,#b1ded2 72%);min-height:100vh;color:#274641;font:700 17px/1.32 'Trebuchet MS',system-ui,sans-serif}main{margin:auto;width:min(100%,560px);padding:12px}header,nav,.buttons,.stage{display:flex;align-items:center;justify-content:space-between;gap:8px}header{font-size:15px}button,input{font:inherit;color:inherit;border-radius:16px;border:2px solid #805434;background:#fff9e8;padding:8px 13px;min-height:44px;box-shadow:0 3px #81512f;cursor:pointer}button:active{transform:translateY(2px);box-shadow:none}button:focus-visible,input:focus-visible{outline:4px solid #ec953c;outline-offset:2px}h1{font-size:clamp(22px,5vw,30px);margin:14px 0 10px;letter-spacing:-.5px}
+article{border:3px solid #75492f;border-radius:26px;background:#fffae9;overflow:hidden;box-shadow:0 5px #aa734b,0 14px 25px #35625335}.room{position:relative;background:#9ddce8;overflow:hidden;height:clamp(148px,41vw,215px)}
+.scene{width:100%;height:100%;position:absolute}#pet{position:absolute;height:99%;left:1%;bottom:-4%;overflow:visible}.talk{position:absolute;left:44%;right:4%;top:46%;transform:translateY(-50%);border:2px solid #73452e;border-radius:19px;background:#fffdf2;padding:10px;box-shadow:0 4px #87573340;font-size:clamp(14px,3.7vw,19px)}.talk b{display:block;color:#a34424;font-size:.83em;margin-bottom:4px}.talk:after{content:'';position:absolute;left:-8px;top:49%;padding:6px;transform:rotate(45deg);background:#fffdf2;border:solid #73452e;border-width:0 0 2px 2px}
+.board{background:radial-gradient(ellipse at top,#286159,#103f39);color:#fffce9;border-block:7px solid #db9658;box-shadow:inset 0 0 0 2px #74462c,inset 0 5px 14px #102b27;position:relative;text-align:center;padding:13px 14px 17px}.stage{font-size:14px;color:#ffe5a3}.track{display:flex;gap:6px}.track i{height:8px;width:23px;background:#ffffff47;border-radius:5px}.track .on{background:#ffd279}#sum{font-size:clamp(26px,7vw,40px);margin:11px 0;font-weight:800;white-space:nowrap}#sum span{color:#ffda79}#model{font-size:19px;min-height:26px}.frame{display:inline-grid;grid-template-columns:repeat(5,1fr);gap:3px;vertical-align:middle}.frame i{width:17px;height:17px;border-radius:50%;background:radial-gradient(circle at 32% 26%,#fff6b2,#ffc44d 51%,#b36c17);box-shadow:0 2px #132e26}.frame .blue{background:radial-gradient(circle at 32% 26%,white,#81e5e0 51%,#3b949b)}.board:after{content:'';position:absolute;bottom:2px;right:9%;width:31px;height:6px;background:ivory;border-radius:4px;box-shadow:0 1px #998469}
+.buttons{padding:15px;justify-content:center;flex-wrap:wrap}.go{background:linear-gradient(#198476,#096256);color:white;border-color:#114b44;box-shadow:0 4px #0b403a,inset 0 2px #ffffff40;flex:1}input{cursor:text;text-align:center;width:92px;background:white;font-size:23px}footer{text-align:center;font-size:13px;margin:15px 0;color:#395e56}#repeat{font-size:14px}svg *{stroke-linejoin:round;stroke-linecap:round}
+#head,#paw,#body,.eyes{transform-box:fill-box;transform-origin:50% 85%}#paw{transform-origin:25% 88%}#head{animation:breathe 4s ease-in-out infinite}.eyes{animation:blink 5s infinite;transform-origin:center}.happy,.spark{display:none}.win .happy,.win .spark,.retry .spark{display:block}.win .eyes,.win .smile{display:none}.win #body{animation:jump .6s}.retry #body{animation:nod .7s}.retry #head{animation:none;transform:rotate(7deg)}.teach #paw,.win #paw{animation:wave 1.1s 2}.retry #paw{transform:rotate(-22deg)}@keyframes breathe{50%{transform:translateY(2px) rotate(-2deg)}}@keyframes blink{47%,52%{transform:scaleY(1)}50%{transform:scaleY(.08)}}@keyframes wave{25%,75%{transform:rotate(-21deg)}50%{transform:rotate(9deg)}}@keyframes jump{40%{transform:translateY(-13px) rotate(-5deg)}}@keyframes nod{40%{transform:rotate(6deg) translateY(4px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}@media(max-width:380px){main{padding:8px}.talk{padding:7px;left:48%;right:2%}#pet{left:0;height:96%}.buttons{padding:12px}.room{height:141px}h1{margin:10px 0}.board{padding:11px}#sum{margin:7px 0}}
+select{max-width:45%;font:inherit;min-height:44px;border:2px solid #825633;background:#fffae9;color:#284741;border-radius:16px;padding:4px 8px}
+.embedded{background:transparent;min-height:0}.embedded header,.embedded h1,.embedded footer{display:none}
+.embedded main{padding:2px 1px 9px}
+@media(max-width:300px){.room{height:129px}.talk{font-size:13px}.buttons{padding:10px 6px}button{padding:7px 10px}}
+.fitting{display:flex;align-items:center;justify-content:space-between;font-size:14px;margin-top:14px}.embedded .fitting{display:none}#outfit{max-width:53%}</style>
+<main><header><strong id=brand></strong><select id=chooser aria-label="Buddy · 伙伴"></select><button id=lang></button></header><h1 id=title></h1><article>
+<div class=room>
+<svg class=scene viewBox="0 0 500 200" preserveAspectRatio="none" aria-hidden=true>
+<defs><linearGradient id=sky x2="0" y2="1"><stop stop-color="#7ecced"/><stop offset="1" stop-color="#fffaca"/></linearGradient><linearGradient id=wood x2="0" y2="1"><stop stop-color="#ffd697"/><stop offset="1" stop-color="#c98046"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0H500V200H0Z"/><circle cx="221" cy="55" r="31" fill="#fff4ad"/>
+<path fill="#fffdf1" d="M0 59Q13 42 31 48Q59 5 96 46Q135 37 148 65H0M284 52Q304 27 322 40Q359 3 391 40Q423 38 431 55Z"/>
+<path fill="#68bfa7" d="M0 133Q120 13 264 139Q420 8 500 99V190H0"/><path fill="#b3d66c" d="M0 115Q113 175 320 111T500 124V199H0"/>
+<g fill="url(#wood)" stroke="#925630" stroke-width="3"><path d="M0 0H15V179H0M485 0H500V180H485M170 0H181V174H170M335 0H346V176H335M0 73H500V82H0"/><path d="M0 165H500V203H0Z"/></g>
+<path d="M0 186H500" stroke="#af6937" stroke-width="3"/>
+<g transform="translate(370 131)" stroke="#754533" stroke-width="3"><rect width="87" height="15" rx="5" y="19" fill="#e88353"/><rect width="70" height="15" rx="4" x="8" y="4" fill="#61bcb3"/><path stroke="#fff8d4" stroke-width="6" d="M13 26H82M21 11H73"/></g>
+<path d="M0 0H500V13Q467 35 430 13Q395 35 360 13Q325 35 290 13Q255 35 220 13Q185 35 150 13Q115 35 80 13Q40 35 0 13Z" fill="#e79d55" stroke="#995731" stroke-width="3"/></svg><svg id=pet viewBox="0 0 210 220" role=img aria-label="Otter · 水獺">
+<defs>
+<radialGradient id=fur cx=".38" cy=".24" r=".76"><stop stop-color="#f7be7e"/><stop offset=".52" stop-color="#c77d49"/><stop offset=".88" stop-color="#975333"/><stop offset="1" stop-color="#723421"/></radialGradient>
+<radialGradient id=cream cx=".45" cy=".35" r=".7"><stop stop-color="#fff8d9"/><stop offset=".75" stop-color="#ffdda4"/><stop offset="1" stop-color="#dc9357"/></radialGradient>
+<linearGradient id=iris x2="0" y2="1"><stop stop-color="#241720"/><stop offset=".66" stop-color="#44272a"/><stop offset="1" stop-color="#b76c38"/></linearGradient>
+<linearGradient id=scarf x2=".25" y2="1"><stop stop-color="#79ece0"/><stop offset=".5" stop-color="#1da89d"/><stop offset="1" stop-color="#096965"/></linearGradient>
+<g id=eye><ellipse rx="15" ry="19" fill="#fffae8" stroke-width="1.5"/><ellipse cx="1" cy="1" rx="13" ry="17" fill="url(#iris)" stroke-width="2"/><circle cy="-2" r="9" fill="#22161b" stroke="none"/><circle cx="-4" cy="-8" r="5" fill="white" stroke="none"/><circle cx="6" cy="4" r="2.5" fill="#fff" stroke="none"/></g>
+</defs>
+<g id=body stroke="#542d22" stroke-width="3.4" fill="url(#fur)">
+<path d="M37 230Q26 141 96 139Q164 140 165 230"/><ellipse cx="100" cy="213" rx="39" ry="43" fill="url(#cream)" stroke="none"/>
+<g id="baseScarf"><path d="M42 155Q92 177 151 152L156 174Q110 209 41 174Z" fill="url(#scarf)"/><path d="M111 183L144 206L148 181Z" fill="url(#scarf)"/><circle cx="110" cy="182" r="11" fill="#ffbc39"/><circle cx="107" cy="179" r="4" fill="#fff6a4" stroke="none"/>
+</g><g id=head>
+<circle cx="34" cy="56" r="22"/><circle cx="157" cy="56" r="22"/><g fill="#894732" stroke="#f5b374" stroke-width="3"><circle cx="34" cy="56" r="13"/><circle cx="157" cy="56" r="13"/></g>
+<path d="M12 101Q13 25 85 24Q72 13 92 17Q103 19 108 26Q122 15 124 29Q175 39 179 101C186 151 148 171 97 171S5 149 12 101Z"/>
+<path d="M29 79Q41 40 77 38" stroke="#ffe2a4" opacity=".55" stroke-width="6" fill="none"/>
+<path d="M20 119Q25 100 56 107Q72 110 80 102Q96 91 113 102Q126 110 142 107Q168 101 172 120C177 150 130 166 97 166S16 150 20 119" stroke="none" fill="url(#cream)"/>
+<path d="M47 69Q54 62 64 65M126 65Q135 62 143 69" fill="none" stroke-width="5"/>
+<g class=eyes><use href="#eye" x="59" y="90"/><use href="#eye" x="133" y="90"/></g>
+<g class=happy><path d="M44 94Q57 71 73 93M119 94Q133 71 148 93" fill="none" stroke-width="7"/><path d="M78 127Q96 132 114 127Q109 160 91 149Q81 145 78 127" fill="#762b32"/><path d="M86 141Q94 135 106 141Q98 155 86 141" fill="#ff9183" stroke="none"/></g>
+<g fill="#ff907a" stroke="none" opacity=".7"><ellipse cx="44" cy="113" rx="13" ry="7"/><ellipse cx="148" cy="113" rx="13" ry="7"/></g>
+<path d="M84 110C83 100 110 100 108 110Q96 128 84 110" fill="url(#iris)"/><path d="M90 107L96 106" stroke="#ffcfa7" stroke-width="3"/>
+<path class=smile d="M96 119V124Q86 136 77 125M96 124Q107 136 115 125" fill="none"/>
+<path d="M49 122L10 116M47 130L14 137M143 122L182 116M145 130L178 137" stroke-width="2.4"/>
+</g>
+<path d="M34 215Q27 177 52 178Q74 183 63 214M40 192L41 199M50 191L51 198"/>
+<g id=paw><path d="M143 216Q134 187 158 171C155 152 169 151 174 159C182 143 193 154 190 163C204 161 205 176 196 185Q189 203 170 219"/><ellipse cx="177" cy="182" rx="12" ry="10" fill="#ffbd95" stroke-width="2"/></g>
+<path class=spark fill="#ffdb52" stroke="#a05322" stroke-width="2" d="M186 25L190 40L203 45L190 50L186 65L181 50L168 45L181 40Z M18 18L21 27L30 30L21 33L18 42L15 33L6 30L15 27Z"/>
+</g></svg>
+<div class=talk><b id=nameTag></b><span role=status id=message></span></div></div>
+<div class=board><div class=stage><span id=phase></span><div class=track></div></div><div id=sum></div><div id=model></div></div>
+<form class=buttons></form></article><label class="fitting"><span id="tryLabel"></span><select id="outfit"></select></label><footer id=note></footer></main><script>
+const el=id=>document.getElementById(id),form=document.querySelector('form'),t=(a,b)=>zh?b:a;
+let zh=new URLSearchParams(location.search).get('lang')==='zh',stage=0,alt=false,miss=false,done=false;
+const nums=()=>[[6,5,4],[7,4,3],alt?[7,6,3]:[8,9,2]][stage];
+const names=['Fox','Owl','Otter','Platypus','Panda','Tortoise','Rabbit','Kangaroo','Koala','Bear'],cn=['狐狸','貓頭鷹','水獺','鴨嘴獸','熊貓','陸龜','兔子','袋鼠','樹熊','棕熊'];
+const colors=['ffd785 f88935 d54e21 ab351d','ffdb94 d59a52 98502d 65321d','f7be7e c77d49 975333 723421','f1ba93 aa7462 794c45 553139','ffffff fffaf1 e0e1da bcb6aa','e0f995 9cca59 568943 36683e','ffffff fff7ed f1d5d4 d9adab','ffdc9c d99b59 b97238 93552d','eef3ff aebed0 768599 536079','f6b471 b56f42 8d492b 5e311f'];
+const params=new URLSearchParams(location.search),embedded=window!==parent&&params.has('lessonMode')&&(()=>{try{return !!parent.MathQuizBuddyRewardData}catch{return false}})();
+let who=Number(params.get('learner')??2);if(!Number.isInteger(who)||!names[who])who=2;
+const original="\n<circle cx=\"34\" cy=\"56\" r=\"22\"/><circle cx=\"157\" cy=\"56\" r=\"22\"/><g fill=\"#894732\" stroke=\"#f5b374\" stroke-width=\"3\"><circle cx=\"34\" cy=\"56\" r=\"13\"/><circle cx=\"157\" cy=\"56\" r=\"13\"/></g>\n<path d=\"M12 101Q13 25 85 24Q72 13 92 17Q103 19 108 26Q122 15 124 29Q175 39 179 101C186 151 148 171 97 171S5 149 12 101Z\"/>\n<path d=\"M29 79Q41 40 77 38\" stroke=\"#ffe2a4\" opacity=\".55\" stroke-width=\"6\" fill=\"none\"/>\n<path d=\"M20 119Q25 100 56 107Q72 110 80 102Q96 91 113 102Q126 110 142 107Q168 101 172 120C177 150 130 166 97 166S16 150 20 119\" stroke=\"none\" fill=\"url(#cream)\"/>\n<path d=\"M47 69Q54 62 64 65M126 65Q135 62 143 69\" fill=\"none\" stroke-width=\"5\"/>\n<g class=eyes><use href=\"#eye\" x=\"59\" y=\"90\"/><use href=\"#eye\" x=\"133\" y=\"90\"/></g>\n<g class=happy><path d=\"M44 94Q57 71 73 93M119 94Q133 71 148 93\" fill=\"none\" stroke-width=\"7\"/><path d=\"M78 127Q96 132 114 127Q109 160 91 149Q81 145 78 127\" fill=\"#762b32\"/><path d=\"M86 141Q94 135 106 141Q98 155 86 141\" fill=\"#ff9183\" stroke=\"none\"/></g>\n<g fill=\"#ff907a\" stroke=\"none\" opacity=\".7\"><ellipse cx=\"44\" cy=\"113\" rx=\"13\" ry=\"7\"/><ellipse cx=\"148\" cy=\"113\" rx=\"13\" ry=\"7\"/></g>\n<path d=\"M84 110C83 100 110 100 108 110Q96 128 84 110\" fill=\"url(#iris)\"/><path d=\"M90 107L96 106\" stroke=\"#ffcfa7\" stroke-width=\"3\"/>\n<path class=smile d=\"M96 119V124Q86 136 77 125M96 124Q107 136 115 125\" fill=\"none\"/>\n<path d=\"M49 122L10 116M47 130L14 137M143 122L182 116M145 130L178 137\" stroke-width=\"2.4\"/>";
+function draw(){
+const k=who,ink='#302b39',fur='url(#fur)',cream='url(#cream)',h=el('head');
+function pair(mark){return mark+'<g transform="translate(192 0) scale(-1 1)">'+mark+'</g>'}
+function path(d,fill){return '<path d="'+d+'" fill="'+fill+'"/>'}
+function oval(x,y,w,r,f){return '<ellipse cx="'+x+'" cy="'+y+'" rx="'+w+'" ry="'+r+'" fill="'+f+'"/>'}
+const ear=original.slice(0,original.indexOf('<path')),tip=pair(path('M19 86Q5 44 14 9Q52 18 70 54Z',fur)+path('M25 65L23 26L52 51Z','#ffb18f'));
+let ears=[tip,pair(path('M18 83L13 18Q54 47 82 35Z',fur)),ear,'',pair(oval(35,46,28,28,ink)+oval(35,46,15,15,'#645461')),'',
+pair(path('M41 65C-10 -14 46 -79 73 44Z',fur)+path('M49 45C19 -17 46 -52 60 39Z','#f8a9b2')),
+pair(path('M37 67Q1 40 17 -23Q58 -13 69 54Z',fur)+path('M39 46Q20 19 25 -8Q50 9 56 37Z','#945236')),
+pair(oval(34,65,34,39,fur)+oval(34,65,25,28,'#fff8ed')+oval(34,64,16,19,'#f5b8b3')),pair(oval(40,48,29,30,fur)+oval(40,48,18,18,'#713d31'))][k];
+const face=['<path d="M15 94 Q48 87 96 119 Q144 87 177 94 Q182 167 96 166 Q14 167 15 94" fill="#fff6de" stroke="none"/>',
+pair(oval(60,89,39,43,cream)+oval(60,90,26,28,'#dc8a42')),'',
+path('M96 103Q108 103 126 114C178 143 129 158 96 157C53 158 18 136 65 114Z','#eca248'),
+pair('<g transform="rotate(27 57 90)">'+oval(57,90,25,34,ink)+'</g>'),
+'<g stroke="none" fill="#638d3d"><circle cx="96" cy="49" r="8"/><circle cx="77" cy="53" r="5"/><circle cx="115" cy="53" r="5"/></g>',
+oval(96,125,40,25,'#fffdf8'),oval(96,120,37,34,cream),'',oval(96,122,42,33,cream)][k];
+const noses={1:path('M82 109Q96 95 110 109L96 124Z','#ffac32'),3:pair(oval(86,113,2,1,'#613729')),5:pair(oval(90,113,1,1,'#31422c')),6:path('M86 113Q96 104 106 113Q96 126 86 113','#f17f8a'),8:oval(96,103,15,20,ink)+path('M89 96L95 91','#fff')};
+h.innerHTML='<g class="ears">'+ears+'</g>'+original.slice(ear.length).replace(/<path d="M49 122[^>]+\/>/,k===2||k===6?'$&':'').replace(/<path d="M20 119[^>]+\/>/,[0,2,5].includes(k)?'$&':'').replace('<g class=eyes>',face+'<g class=eyes>').replace(/<path d="M84 110[^>]+\/><path d="M90 107[^>]+\/>/,noses[k]||'$&');
+el('pet').setAttribute('viewBox',k===6?'0 -53 210 273':k===7?'0 -32 210 252':'0 0 210 220');
+el('fur').querySelectorAll('stop').forEach((s,i)=>s.setAttribute('stop-color','#'+colors[k].split(' ')[i]));
+el('paw').style.fill=k===4?ink:fur;
+el('body').querySelectorAll('.detail').forEach(n=>n.remove());
+if(k===5)el('body').insertAdjacentHTML('afterbegin','<g class="detail" stroke="#325338" fill="#568348"><path d="M12 218Q-2 132 94 133Q188 132 182 218L157 211Q96 160 38 211Z"/><path d="M12 188L34 184L42 160M34 184L44 199M153 157L161 185L182 190" fill="none" stroke="#b8ce6a"/></g>');
+if(k===4)h.querySelector('.happy path').setAttribute('stroke','#fff2c8');
+if(k===1)el('paw').insertAdjacentHTML('beforeend','<path class="detail" d="M147 210Q140 187 187 150Q203 179 178 204L175 193L161 209L162 198Z" fill="url(#fur)"/>');
+el('pet').setAttribute('aria-label',t(names[k],cn[k]));
+el('chooser').replaceChildren(...names.map((n,i)=>new Option(t(n,cn[i]),i,false,k===i)));
+}
+el('chooser').onchange=e=>{who=+e.target.value;render()};
+if(embedded)document.body.classList.add('embedded');
+
+
+const demoCloset=embedded?null:(()=>{
+const hoods=[
+ ['fox','Fox','狐狸',3,'#fa873a','#b34d2a','#fff1d6','M11 28Q7 -2 14 3L36 16Z','M16 21L14 8 27 16Z'],
+ ['panda','Panda','熊貓',3,'#fff9ec','#374052','#485064'],
+ ['rabbit','Rabbit','兔子',4,'#fff1ee','#ab607c','#ef9cb3','M21 23Q7 1 19 1Q28 1 35 19Z','M25 18Q15 4 20 5L31 18Z'],
+ ['owl','Owl','貓頭鷹',4,'#aca0ef','#615797','#fff4d8','M12 29L9 6 36 17Z','M16 21L14 13 26 17Z'],
+ ['otter','Otter','水獺',4,'#bb835c','#704433','#ffddac'],
+ ['bear','Brown bear','棕熊',4,'#b97143','#643720','#f4ba78'],
+ ['koala','Koala','樹熊',4,'#adc4d7','#4b6681','#f6a3af'],
+ ['kangaroo','Kangaroo','袋鼠',5,'#e2a366','#925333','#ffd5af','M18 24Q1 2 9 2Q22 1 33 20Z','M20 19L11 6Q19 8 27 19Z'],
+ ['platypus','Platypus','鴨嘴獸',5,'#66c4bf','#256977','#ffc258'],
+ ['tortoise','Tortoise','陸龜',5,'#9bd677','#386e53','#ffdf73']
+].map(([pet,en,zh,cost,fur,edge,accent,ear,inner])=>{
+ const pair=part=>part+'<g transform="translate(96 0) scale(-1 1)">'+part+'</g>';
+ const panda=pet==='panda', owl=pet==='owl', turtle=pet==='tortoise', bill=pet==='platypus';
+ const r=pet==='koala'?12:panda||pet==='bear'?10:7;
+ const ears=ear? `<path d="${ear}"/><path d="${inner}" fill="${accent}" stroke="none"/>`:
+  turtle||bill?'':`<circle cx="16" cy="19" r="${r}" fill="${panda?accent:fur}"/><circle cx="16" cy="19" r="${r-4}" fill="${panda?'#76798b':accent}" stroke="none"/>`;
+ const mask=pet==='bear'?'<ellipse cx="43" cy="24" rx="5" ry="4.5" fill="#ffda99"/>':panda?'<ellipse cx="34" cy="21" rx="6" ry="7" transform="rotate(26 34 21)" fill="#384155"/>':
+  owl?'<circle cx="34" cy="21" r="8" fill="#fff6e0"/>':
+  pet==='fox'?'<path d="M17 29Q27 12 48 26V28Q24 28 13 43Z" fill="#fff4da"/>':
+  pet==='otter'?'<ellipse cx="44" cy="26" rx="7" ry="4" fill="#ffe6bf"/><path d="M37 25l-11-2m11 4-10 2" stroke="#734834" stroke-width="1.4"/>':
+  turtle?'<path d="M38 12L42 6H48V16H42Z" fill="#5eaa67"/>':'';
+ const nose=bill?'<path d="M36 26Q38 21 48 21T60 26Q60 30 48 30T36 26Z" fill="#ffb54d" stroke="#995a22" stroke-width="1.3"/>':
+  owl?'<path d="M43 22L48 28 53 22 48 19Z" fill="#fcab37"/>':
+  pet==='koala'?'<rect x="44" y="16" width="8" height="12" rx="4" fill="#334458"/>':
+  turtle?'<path d="M43 24q5 5 10 0" fill="none" stroke="#244939"/>':
+  `<path d="M44 22Q48 20 52 22Q48 29 44 22" fill="${pet==='rabbit'?'#cf6385':'#353240'}"/><path d="M43 26q3 3 5 0 2 3 5 0" stroke="#493643" stroke-width="1.35" fill="none"/>`;
+ const art=`<g fill="${fur}" stroke="${edge}">
+  ${pair(ears)}
+  <path fill-rule="evenodd" d="M5 55Q5 10 48 9Q91 10 91 55Q91 90 48 90Q5 90 5 55Z M15 57a33 26 0 1 0 66 0a33 26 0 1 0-66 0Z"/>
+  <g stroke="none">${pair(mask+'<circle cx="34" cy="21" r="3.4" fill="#202d3e"/><circle cx="33" cy="20" r="1.15" fill="white"/>')}${nose}</g>
+  <ellipse cx="48" cy="57" rx="34" ry="27" fill="none" stroke="#fff5db" stroke-width="3"/>
+  <ellipse cx="48" cy="57" rx="36.5" ry="29.5" fill="none" stroke-dasharray="2 4" stroke-width="1.25"/>
+  ${pair('<path d="M47 86Q30 75 32 89Q32 98 47 90Z" fill="'+accent+'"/>')}
+  <circle cx="48" cy="88" r="6" fill="#ffca53" stroke="#90542c"/><path d="M48 83.7l1.3 2.7 3 .4-2.2 2.1.5 3-2.6-1.4-2.6 1.4.5-3-2.2-2.1 3-.4z" fill="#fffce6" stroke="none"/>
+ <path d="M11 47Q14 33 20 30M76 30Q83 36 85 47M39 13Q48 11 56 13" stroke="#fff" stroke-opacity=".55" stroke-width="1.4" fill="none"/>
+ <path d="M35 87l7 1m19-1-7 1" stroke="#fff" stroke-opacity=".6" fill="none" stroke-width="1"/>
+ </g>`;
+ return {id:'hood-'+pet,cost,name:[en+' hood',zh+'頭套'],art,hood:fur};
+});
+const looks=[
+ {id:'plain',cost:0,name:['Everyday','平日模樣'],art:''},
+ ...hoods,
+ {id:'scarf',cost:2,name:['Rainbow scarf','彩虹圍巾'],art:'<path d="M21 73q27 12 54 0l-3 11q-24 11-48 0z" fill="#ef667a" stroke="#704256"/><path d="M56 82l14 3-5 11-13-3z" fill="#f6c94f" stroke="#704256"/><path d="M28 80l4 7m9-4 2 7m10-7 1 6" stroke="#ffe3a5" stroke-width="4"/>'},
+ {id:'glasses',cost:2,name:['Rainbow glasses','彩虹眼鏡'],art:'<g stroke="#6755b3" stroke-width="4"><circle cx="32" cy="48" r="15" fill="#e5f6fc" fill-opacity=".3"/><circle cx="64" cy="48" r="15" fill="#e5f6fc" fill-opacity=".3"/><path d="M47 47q1-3 2 0M17 45l-6-4m68 4 6-4"/></g><path d="M22 42l5-5m28 5 5-5" stroke="white" stroke-width="3"/>'},
+ {id:'explorer',cost:3,name:['Explorer hat','探險帽'],art:'<path d="M25 26l5-15q18-10 36 0l5 15z" fill="#efc47f" stroke="#785535"/><path d="M27 20h42v8H25z" fill="#59aa93" stroke="#426e58"/><ellipse cx="48" cy="28" rx="38" ry="7" fill="#edc47e" stroke="#785535"/><path d="M42 9l-3 8" stroke="#fff2c7" stroke-width="4"/>'},
+ {id:'crown',cost:3,name:['Star crown','星星皇冠'],art:'<path d="M23 29l-5-17 18 7L48 5l12 14 18-7-5 17z" fill="#ffd15d" stroke="#9f692d"/><path d="M23 29h50v7H23z" fill="#f4ad61" stroke="#9f692d"/><path d="M48 14l2 4 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1z" fill="#fff7d4" stroke="#c08a31" stroke-width="1"/>'},
+ {id:'space',cost:5,name:['Space explorer','太空探險家'],art:'<circle cx="48" cy="45" r="42" fill="#a9e5f1" fill-opacity=".14" stroke="#4c78b3" stroke-width="4"/><path d="M20 81h56l5 12H15z" fill="#e0e6fc" stroke="#4c78b3"/><rect x="4" y="40" width="10" height="20" rx="4" fill="#b4c5ed" stroke="#4c78b3"/><rect x="82" y="40" width="10" height="20" rx="4" fill="#b4c5ed" stroke="#4c78b3"/><path d="M25 18q8-7 18-7" stroke="white" stroke-width="5"/><circle cx="67" cy="88" r="3" fill="#ef6d7e" stroke="none"/>'},
+ {"id":"raincoat","cost":3,"name":["Sunny raincoat","晴天雨衣"],"art":"<path d=\"M15 69Q7 24 27 14Q48 0 69 14Q89 24 81 69\" fill=\"none\" stroke=\"#e4ae27\" stroke-width=\"8\"/><path d=\"M23 76l-8 18h66l-8-18-13 9H36z\" fill=\"#ffdf58\" stroke=\"#986b25\"/><path d=\"M48 86v8m-13-7-5 6m31-6 5 6\" stroke=\"#c69020\"/><circle cx=\"51\" cy=\"90\" r=\"1.5\" fill=\"#388d92\" stroke=\"none\"/><path d=\"M5 15q-5 7 0 9 5-2 0-9zm82-8q-5 7 0 9 5-2 0-9z\" fill=\"#65c7e0\" stroke=\"#397d9e\" stroke-width=\"1.5\"/>"},
+ {"id":"chef","cost":3,"name":["Little chef","小廚師"],"art":"<path d=\"M24 25V15C9 9 22 0 34 7C39 0 57 0 62 7C74 0 87 9 72 15v10z\" fill=\"#fffdf7\" stroke=\"#558b9b\"/><path d=\"M24 23h48v10H24z\" fill=\"#b6e8ea\" stroke=\"#558b9b\"/><path d=\"M31 78l-7 16h48l-7-16-7 5H38z\" fill=\"#fffdf7\" stroke=\"#558b9b\"/><path d=\"M37 84v7h22v-7\" fill=\"#ed7584\" stroke=\"#a64b62\"/><path d=\"M43 10v8m10-8v8\" stroke=\"#c9e8eb\"/>"},
+ {"id":"detective","cost":4,"name":["Clever detective","小偵探"],"art":"<path d=\"M22 26l8-14q18-10 36 0l8 14z\" fill=\"#d2a575\" stroke=\"#76523b\"/><path d=\"M35 11v15m13-17v17m13-15v15M25 20h46\" stroke=\"#ab7c55\" stroke-width=\"1.5\"/><path d=\"M13 28q15-9 35-4 20-5 35 4l-8 6H21z\" fill=\"#bd8a5a\" stroke=\"#76523b\"/><path d=\"M29 78l-9 16h43L57 83H40z\" fill=\"#d8b993\" stroke=\"#76523b\"/><circle cx=\"75\" cy=\"69\" r=\"11\" fill=\"#c9eff6\" fill-opacity=\".5\" stroke=\"#3b8d9b\" stroke-width=\"4\"/><path d=\"M82 78l9 12\" stroke=\"#906443\" stroke-width=\"6\"/><path d=\"M70 65l4-3\" stroke=\"white\" stroke-width=\"3\"/>"},
+ {"id":"pirate","cost":4,"name":["Treasure captain","尋寶船長"],"art":"<path d=\"M13 29Q11 13 26 18Q48-3 70 18Q85 13 83 29L68 34H28z\" fill=\"#57558f\" stroke=\"#37376a\"/><path d=\"M16 29q32-8 64 0\" fill=\"none\" stroke=\"#f4c95e\" stroke-width=\"4\"/><path d=\"M48 10l2 4 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1z\" fill=\"#ffdf75\" stroke=\"#9b733b\" stroke-width=\"1\"/><path d=\"M23 78l25 9 25-9-3 13-22 4-22-4z\" fill=\"#e76d70\" stroke=\"#9b4958\"/><path d=\"M55 86l10 3-4 6-9-5z\" fill=\"#f8be58\" stroke=\"#9b4958\"/>"},
+ {"id":"wizard","cost":5,"name":["Star wizard","星光魔法師"],"art":"<path d=\"M24 28L45 2q5 5 7 14L68 28z\" fill=\"#7f64ca\" stroke=\"#51458c\"/><ellipse cx=\"47\" cy=\"29\" rx=\"34\" ry=\"6\" fill=\"#9a79e0\" stroke=\"#51458c\"/><path d=\"M44 10l2 3 4 1-3 2 1 4-4-2-3 2 1-4-3-2 4-1z\" fill=\"#ffe58b\" stroke=\"none\"/><path d=\"M25 79l-8 15h62l-8-15-23 10z\" fill=\"#7f64ca\" stroke=\"#51458c\"/><path d=\"M48 86l2 3 4 1-3 2v3l-3-2-3 2v-3l-3-2 4-1z\" fill=\"#ffe58b\" stroke=\"none\"/><path d=\"M80 54l10 23\" stroke=\"#b98154\" stroke-width=\"4\"/><path d=\"M78 43l2 5 5 1-4 3 1 5-4-3-5 3 2-5-4-3 5-1z\" fill=\"#ffe58b\" stroke=\"#bf8f37\" stroke-width=\"1.5\"/>"},
+ {"id":"hero","cost":4,"name":["Rainbow hero","彩虹小英雄"],"art":"<path d=\"M23 73l-11 21h72L73 73 48 85z\" fill=\"#eb6576\" stroke=\"#9a4661\"/><path d=\"M26 77l-5 17m49-17 5 17\" stroke=\"#ffd083\" stroke-width=\"4\"/><path d=\"M29 37q10-6 19 1 10-7 20-1l5 12q-12 11-25 0-13 11-25 0z\" fill=\"#50b8ce\" fill-opacity=\".8\" stroke=\"#27738a\"/><ellipse cx=\"33\" cy=\"46\" rx=\"7\" ry=\"6\" fill=\"#fff9df\" stroke=\"#27738a\"/><ellipse cx=\"63\" cy=\"46\" rx=\"7\" ry=\"6\" fill=\"#fff9df\" stroke=\"#27738a\"/><circle cx=\"33\" cy=\"46\" r=\"2.5\" fill=\"#263f50\" stroke=\"none\"/><circle cx=\"63\" cy=\"46\" r=\"2.5\" fill=\"#263f50\" stroke=\"none\"/><path d=\"M48 83l2 4 5 1-4 3 1 4-4-2-4 2 1-4-4-3 5-1z\" fill=\"#ffe489\" stroke=\"#c18b39\" stroke-width=\"1\"/>"},
+ {"id":"gardener","cost":3,"name":["Flower gardener","花園小園丁"],"art":"<path d=\"M25 26l6-13q17-7 34 0l6 13z\" fill=\"#efd59b\" stroke=\"#927145\"/><path d=\"M27 20h42v8H27z\" fill=\"#8bc89b\" stroke=\"#477d5d\"/><ellipse cx=\"48\" cy=\"28\" rx=\"36\" ry=\"6\" fill=\"#f1dba9\" stroke=\"#927145\"/><g fill=\"#ef9cba\" stroke=\"#b56485\" stroke-width=\"1.5\"><circle cx=\"65\" cy=\"16\" r=\"4\"/><circle cx=\"72\" cy=\"19\" r=\"4\"/><circle cx=\"70\" cy=\"26\" r=\"4\"/><circle cx=\"62\" cy=\"26\" r=\"4\"/><circle cx=\"59\" cy=\"19\" r=\"4\"/></g><circle cx=\"65\" cy=\"21\" r=\"3.5\" fill=\"#ffdf77\" stroke=\"#b08a3c\" stroke-width=\"1\"/><path d=\"M29 78l-7 16h52l-7-16-9 6H38z\" fill=\"#8bc89b\" stroke=\"#477d5d\"/><path d=\"M40 86v5h16v-5\" fill=\"#f8d5df\" stroke=\"#b56485\"/>"},
+ {"id":"bee","cost":4,"name":["Bumblebee","小蜜蜂"],"art":"<path d=\"M33 22l-7-14m37 14 7-14\" fill=\"none\" stroke=\"#6c5c4b\" stroke-width=\"3\"/><circle cx=\"24\" cy=\"6\" r=\"4\" fill=\"#f9cf5c\" stroke=\"#6c5c4b\"/><circle cx=\"72\" cy=\"6\" r=\"4\" fill=\"#f9cf5c\" stroke=\"#6c5c4b\"/><ellipse cx=\"9\" cy=\"74\" rx=\"6\" ry=\"11\" transform=\"rotate(-25 9 74)\" fill=\"#dcf1f3\" stroke=\"#78aab2\"/><ellipse cx=\"87\" cy=\"74\" rx=\"6\" ry=\"11\" transform=\"rotate(25 87 74)\" fill=\"#dcf1f3\" stroke=\"#78aab2\"/><path d=\"M28 78l-8 16h56l-8-16-20 8z\" fill=\"#f9d669\" stroke=\"#8a7142\"/><path d=\"M26 85h44m-47 7h50\" stroke=\"#665b54\" stroke-width=\"4\"/>"},
+ {"id":"dinosaur","cost":5,"name":["Little dinosaur","小恐龍"],"art":"<path d=\"M16 68Q7 35 20 23Q24 9 48 10Q72 9 76 23Q89 35 80 68\" fill=\"none\" stroke=\"#82c68b\" stroke-width=\"9\"/><path d=\"M23 24l2-14 12 6m1-3L48 2l10 11m1 3 12-6 2 14\" fill=\"#f4c778\" stroke=\"#54895b\" stroke-width=\"2\"/><path d=\"M25 77l-9 17h64l-9-17-14 8H39z\" fill=\"#91cf94\" stroke=\"#54895b\"/><ellipse cx=\"48\" cy=\"89\" rx=\"10\" ry=\"4\" fill=\"#f8e2a3\" stroke=\"none\"/><path d=\"M22 83l5 3m47-3-5 3\" stroke=\"#54895b\" stroke-width=\"3\"/>"},
+ {"id":"party","cost":3,"name":["Party star","派對小明星"],"art":"<path d=\"M25 29L45 6l23 23z\" fill=\"#ed91ae\" stroke=\"#aa5b83\"/><path d=\"M32 21l24-3m-19-5 15-1\" stroke=\"#ffe18a\" stroke-width=\"4\"/><ellipse cx=\"47\" cy=\"29\" rx=\"28\" ry=\"4\" fill=\"#c8a0e3\" stroke=\"#85629e\"/><circle cx=\"45\" cy=\"5\" r=\"3.5\" fill=\"#ffdc77\" stroke=\"#b98d41\" stroke-width=\"1.5\"/><path d=\"M48 83l-15-7-4 11 19-1 19 1-4-11z\" fill=\"#ae95d9\" stroke=\"#79619e\"/><circle cx=\"48\" cy=\"84\" r=\"4\" fill=\"#ffe18a\" stroke=\"#b98d41\"/><path d=\"M9 34l-4 4m78-3 6 2M12 16l4 3m68-9-2 5\" stroke=\"#68b9bb\" stroke-width=\"3\"/>"},
+ {"id":"music","cost":4,"name":["Music buddy","音樂伙伴"],"art":"<path d=\"M13 45Q9 9 48 9q39 0 35 36\" fill=\"none\" stroke=\"#c187c8\" stroke-width=\"7\"/><path d=\"M22 25q26-22 52 0\" fill=\"none\" stroke=\"#f8c7e4\" stroke-width=\"3\"/><rect x=\"6\" y=\"38\" width=\"12\" height=\"25\" rx=\"5\" fill=\"#c4a4df\" stroke=\"#80619c\"/><rect x=\"78\" y=\"38\" width=\"12\" height=\"25\" rx=\"5\" fill=\"#c4a4df\" stroke=\"#80619c\"/><path d=\"M11 43v13m74-13v13\" stroke=\"#f4daee\" stroke-width=\"3\"/><path d=\"M27 78l-8 16h58l-8-16-11 7H38z\" fill=\"#8ccbd5\" stroke=\"#4a8a99\"/><path d=\"M43 90v-7l9-2v7\" stroke=\"#4e7c98\" stroke-width=\"2\"/><ellipse cx=\"40\" cy=\"90\" rx=\"3\" ry=\"2\" fill=\"#4e7c98\" stroke=\"none\"/><ellipse cx=\"49\" cy=\"88\" rx=\"3\" ry=\"2\" fill=\"#4e7c98\" stroke=\"none\"/>"},
+ {"id":"sailor","cost":4,"name":["Ocean sailor","海洋小水手"],"art":"<path d=\"M23 24q2-17 25-17t25 17z\" fill=\"#fffaf0\" stroke=\"#4d789d\"/><path d=\"M22 23h52v9H22z\" fill=\"#96d4df\" stroke=\"#4d789d\"/><path d=\"M32 14q16-7 32 0\" fill=\"none\" stroke=\"#c4dfec\" stroke-width=\"3\"/><path d=\"M25 77l-9 17h64l-9-17-23 10z\" fill=\"#729ec4\" stroke=\"#4d789d\"/><path d=\"M30 79l18 10 18-10\" fill=\"none\" stroke=\"#fffaf0\" stroke-width=\"3\"/><path d=\"M48 87l-9-8-5 9 14 2 14-2-5-9z\" fill=\"#eaa0b2\" stroke=\"#ac6a85\"/><circle cx=\"48\" cy=\"88\" r=\"3\" fill=\"#ffdf84\" stroke=\"#bd974c\" stroke-width=\"1\"/>"},
+ {"id":"butterfly","cost":4,"name":["Butterfly buddy","蝴蝶伙伴"],"art":"<path d=\"M19 70C3 66 1 44 10 41q12-3 12 22z\" fill=\"#e8b7e0\" stroke=\"#a06da8\"/><path d=\"M77 70c16-4 18-26 9-29-12-3-12 22-12 22z\" fill=\"#e8b7e0\" stroke=\"#a06da8\"/><path d=\"M19 69Q4 63 4 79q3 12 19 1m54-11q15-6 15 10-3 12-19 1\" fill=\"#c8d5f2\" stroke=\"#8692c4\"/><path d=\"M24 29q24-10 48 0\" fill=\"none\" stroke=\"#b98dc9\" stroke-width=\"4\"/><path d=\"M48 25l-9-6-3 10 12-1 12 1-3-10z\" fill=\"#f4c7e4\" stroke=\"#a06da8\"/><circle cx=\"48\" cy=\"26\" r=\"3\" fill=\"#ffe598\" stroke=\"#b18c45\"/><path d=\"M27 78l-9 16h60l-9-16-21 9z\" fill=\"#c6afe6\" stroke=\"#8d72b0\"/><path d=\"M48 85l2 3 4 1-3 2v3l-3-2-3 2v-3l-3-2 4-1z\" fill=\"#ffe598\" stroke=\"none\"/>"},
+ {"id":"pyjamas","cost":3,"name":["Cosy pyjamas","舒適睡衣"],"art":"<path d=\"M24 28Q27 8 52 8q17-2 22 12-13-8-17 9z\" fill=\"#91b7df\" stroke=\"#577fa9\"/><path d=\"M24 26h35v8H24z\" fill=\"#d5e7f5\" stroke=\"#577fa9\"/><circle cx=\"74\" cy=\"20\" r=\"5\" fill=\"#fff1c5\" stroke=\"#b8a575\"/><path d=\"M44 12q-8 7 1 12-13 2-12-6 1-6 11-6z\" fill=\"#ffe498\" stroke=\"none\"/><path d=\"M27 78l-7 16h56l-7-16-13 7-8-4-8 4z\" fill=\"#abc9e9\" stroke=\"#577fa9\"/><path d=\"M40 84l8 4 8-4m-8 4v6\" fill=\"none\" stroke=\"#f6f5e9\" stroke-width=\"2\"/><circle cx=\"52\" cy=\"91\" r=\"1.4\" fill=\"#577fa9\" stroke=\"none\"/>"},
+ {"id":"robot","cost":5,"name":["Robot buddy","機械伙伴"],"art":"<path d=\"M48 19V9\" fill=\"none\" stroke=\"#648f99\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"6\" r=\"4\" fill=\"#eaa5bc\" stroke=\"#a66d87\"/><path d=\"M18 37V25q30-13 60 0v12\" fill=\"none\" stroke=\"#7eacb4\" stroke-width=\"6\"/><rect x=\"6\" y=\"38\" width=\"10\" height=\"20\" rx=\"3\" fill=\"#b7d8df\" stroke=\"#648f99\"/><rect x=\"80\" y=\"38\" width=\"10\" height=\"20\" rx=\"3\" fill=\"#b7d8df\" stroke=\"#648f99\"/><path d=\"M10 44v8m76-8v8\" stroke=\"#e9f5f6\" stroke-width=\"2\"/><path d=\"M27 78l-8 16h58l-8-16-21 7z\" fill=\"#c4dce0\" stroke=\"#648f99\"/><rect x=\"34\" y=\"85\" width=\"28\" height=\"7\" rx=\"2\" fill=\"#8fb4be\" stroke=\"#648f99\" stroke-width=\"1.5\"/><circle cx=\"41\" cy=\"88.5\" r=\"2\" fill=\"#f6ce77\" stroke=\"none\"/><circle cx=\"49\" cy=\"88.5\" r=\"2\" fill=\"#ec9fb7\" stroke=\"none\"/><path d=\"M55 87h4m-4 3h4\" stroke=\"#f1faf9\" stroke-width=\"1.5\"/>"},
+ {"id":"strawberry","cost":4,"name":["Strawberry buddy","士多啤梨伙伴"],"art":"<path d=\"M21 29q2-19 27-19t27 19z\" fill=\"#eb829b\" stroke=\"#b75d7c\"/><path d=\"M34 12l8-6 6 5 6-5 8 6-9 2-5 7-5-7z\" fill=\"#84bd87\" stroke=\"#55855e\" stroke-width=\"1.5\"/><path d=\"M48 11V5l4-2\" fill=\"none\" stroke=\"#55855e\" stroke-width=\"3\"/><path d=\"M30 22l1 3m8-6 1 3m15-3 1 3m8 0 1 3\" stroke=\"#ffdf9b\" stroke-width=\"2\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#ed8ca2\" stroke=\"#b75d7c\"/><path d=\"M29 78l9 7 10-3 10 3 9-7\" fill=\"#95ca93\" stroke=\"#55855e\" stroke-width=\"1.5\"/><path d=\"M31 88l1 3m8-4 1 3m15-3 1 3m8-2 1 3\" stroke=\"#ffe1a4\" stroke-width=\"2\"/>"},
+ {"id":"winter","cost":4,"name":["Snow buddy","冬日伙伴"],"art":"<path d=\"M23 27q1-17 25-17t25 17z\" fill=\"#9acfe3\" stroke=\"#6091b2\"/><circle cx=\"48\" cy=\"6\" r=\"5\" fill=\"#f9f3e3\" stroke=\"#9db6c2\" stroke-width=\"1.5\"/><path d=\"M22 25h52v9H22z\" fill=\"#d8eaf3\" stroke=\"#6091b2\"/><path d=\"M29 28l4 3 4-3 4 3 4-3 4 3 4-3 4 3 4-3 4 3 4-3\" fill=\"none\" stroke=\"#91b8d0\" stroke-width=\"1.5\"/><path d=\"M23 76q25 13 50 0l-3 10q-22 10-44 0z\" fill=\"#df9aad\" stroke=\"#a66c85\"/><path d=\"M55 85l12 2-4 8-11-4z\" fill=\"#eed4df\" stroke=\"#a66c85\"/><path d=\"M31 81l2 7m10-4 1 7\" stroke=\"#f9e7ec\" stroke-width=\"3\"/>"},
+ {"id":"painter","cost":3,"name":["Little painter","小畫家"],"art":"<ellipse cx=\"47\" cy=\"21\" rx=\"31\" ry=\"12\" transform=\"rotate(-7 47 21)\" fill=\"#a793d5\" stroke=\"#7762a3\"/><path d=\"M47 9l3-5\" fill=\"none\" stroke=\"#7762a3\" stroke-width=\"4\"/><path d=\"M27 27h41v7H27z\" fill=\"#c7b8e7\" stroke=\"#7762a3\"/><path d=\"M29 78l-8 16h54l-8-16-19 8z\" fill=\"#fff7e5\" stroke=\"#9b9db4\"/><circle cx=\"36\" cy=\"88\" r=\"2.5\" fill=\"#ec99b1\" stroke=\"none\"/><circle cx=\"46\" cy=\"90\" r=\"2.5\" fill=\"#8ac4d9\" stroke=\"none\"/><circle cx=\"57\" cy=\"88\" r=\"2.5\" fill=\"#f1cc72\" stroke=\"none\"/><path d=\"M77 69l12 21\" fill=\"none\" stroke=\"#ac875a\" stroke-width=\"4\"/><path d=\"M73 59l8 5-4 7-6-5z\" fill=\"#b4ced9\" stroke=\"#75929f\" stroke-width=\"1.5\"/><path d=\"M73 59q-3-8 3-10 6 5 5 15z\" fill=\"#e994b1\" stroke=\"#ad668a\" stroke-width=\"1.5\"/>"},
+ {"id":"sports","cost":3,"name":["Sports star","運動小健將"],"art":"<path d=\"M24 27q2-15 24-15t24 15z\" fill=\"#86cdbb\" stroke=\"#4d927f\"/><path d=\"M18 29q26-9 55-2l12 7q-37 4-67-5z\" fill=\"#b5e3d2\" stroke=\"#4d927f\"/><path d=\"M43 16l2 3 4 1-3 2v4l-3-2-3 2 1-4-3-2 4-1z\" fill=\"#ffdd82\" stroke=\"none\"/><path d=\"M26 78l-9 16h62l-9-16-22 9z\" fill=\"#78b9d5\" stroke=\"#4d7f9f\"/><path d=\"M35 81l13 9 13-9\" fill=\"none\" stroke=\"#fff6dd\" stroke-width=\"3\"/><path d=\"M48 87l2 3 4 1-3 2v2l-3-1-3 1v-2l-3-2 4-1z\" fill=\"#ffe394\" stroke=\"none\"/><circle cx=\"80\" cy=\"77\" r=\"9\" fill=\"#fffaf0\" stroke=\"#60869c\"/><path d=\"M80 72l4 3-1 5h-6l-1-5z\" fill=\"#7da5bb\" stroke=\"#60869c\" stroke-width=\"1\"/><path d=\"M72 73l4 2m8 0 4-2m-6 7 3 5m-7-5-3 5\" fill=\"none\" stroke=\"#60869c\" stroke-width=\"1\"/>"},
+ {"id":"scientist","cost":5,"name":["Little scientist","小科學家"],"art":"<g fill=\"#d9f4ee\" fill-opacity=\".22\" stroke=\"#55a99e\" stroke-width=\"2.5\"><rect x=\"19\" y=\"35\" width=\"26\" height=\"24\" rx=\"9\"/><rect x=\"51\" y=\"35\" width=\"26\" height=\"24\" rx=\"9\"/></g><path d=\"M45 44h6m-32-1-6-3m64 3 6-3\" fill=\"none\" stroke=\"#55a99e\" stroke-width=\"2.5\"/><path d=\"M27 78l-8 16h58l-8-16-21 8z\" fill=\"#fffaf0\" stroke=\"#83a5ac\"/><path d=\"M38 81l10 10 10-10m-10 10v3\" fill=\"none\" stroke=\"#b8dad5\" stroke-width=\"2\"/><rect x=\"56\" y=\"85\" width=\"7\" height=\"5\" rx=\"1\" fill=\"#9ed3c8\" stroke=\"none\"/><path d=\"M9 66h8m-7 1v12l-4 9q6 5 12 0l-4-9V67\" fill=\"#e5f4f3\" stroke=\"#73a6ad\" stroke-width=\"1.5\"/><path d=\"M8 84h8l2 4q-6 4-12 0z\" fill=\"#c2a2dd\" stroke=\"none\"/><circle cx=\"11\" cy=\"80\" r=\"1.5\" fill=\"#a682c5\" stroke=\"none\"/>"},
+ {"id":"cloud","cost":4,"name":["Cloud buddy","雲朵伙伴"],"art":"<path d=\"M24 28C12 21 21 11 33 15 35 3 56 3 59 15 72 8 83 20 72 28z\" fill=\"#fffaf0\" stroke=\"#87b2c6\"/><path d=\"M24 27h48v6H24z\" fill=\"#d9ecf4\" stroke=\"#87b2c6\"/><path d=\"M27 78l-9 16h60l-9-16-21 8z\" fill=\"#aad9e8\" stroke=\"#6e9fbd\"/><path d=\"M34 92q14-17 28 0\" fill=\"none\" stroke=\"#eba4bc\" stroke-width=\"3\"/><path d=\"M38 92q10-12 20 0\" fill=\"none\" stroke=\"#f6d68f\" stroke-width=\"3\"/><path d=\"M42 92q6-7 12 0\" fill=\"none\" stroke=\"#a8c89e\" stroke-width=\"3\"/>"},
+ {"id":"ladybird","cost":4,"name":["Little ladybird","小瓢蟲"],"art":"<path d=\"M33 22l-7-13m37 13 7-13\" fill=\"none\" stroke=\"#6b5657\" stroke-width=\"2.5\"/><circle cx=\"25\" cy=\"6\" r=\"3.5\" fill=\"#79565b\" stroke=\"none\"/><circle cx=\"71\" cy=\"6\" r=\"3.5\" fill=\"#79565b\" stroke=\"none\"/><path d=\"M23 29q3-16 25-16t25 16z\" fill=\"#e98f9f\" stroke=\"#ab5b73\"/><g fill=\"#835966\" stroke=\"none\"><circle cx=\"35\" cy=\"24\" r=\"3\"/><circle cx=\"61\" cy=\"24\" r=\"3\"/><circle cx=\"48\" cy=\"19\" r=\"2.5\"/></g><path d=\"M27 78l-9 16h60l-9-16-21 8z\" fill=\"#ea93a2\" stroke=\"#ab5b73\"/><path d=\"M48 85v9\" fill=\"none\" stroke=\"#885b67\" stroke-width=\"2\"/><circle cx=\"33\" cy=\"87\" r=\"3.5\" fill=\"#835966\" stroke=\"none\"/><circle cx=\"63\" cy=\"87\" r=\"3.5\" fill=\"#835966\" stroke=\"none\"/>"},
+ {"id":"pilot","cost":4,"name":["Little pilot","小飛行員"],"art":"<path d=\"M22 27q2-19 26-19t26 19z\" fill=\"#84a5cf\" stroke=\"#52739d\"/><path d=\"M22 25h52v8H22z\" fill=\"#b7cdec\" stroke=\"#52739d\"/><path d=\"M42 18l-12-3 4 6 11 2m9-5 12-3-4 6-11 2\" fill=\"#f5d38a\" stroke=\"#b39455\" stroke-width=\"1.3\"/><circle cx=\"48\" cy=\"20\" r=\"4\" fill=\"#ffe2a1\" stroke=\"#b39455\" stroke-width=\"1.3\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#8dacd3\" stroke=\"#52739d\"/><path d=\"M34 80l14 11 14-11\" fill=\"none\" stroke=\"#fff2d9\" stroke-width=\"3\"/><path d=\"M49 88l6 1 4 5H49z\" fill=\"#fff2d9\" stroke=\"#b4b7b8\" stroke-width=\"1\"/>"},
+ {"id":"bunny","cost":5,"name":["Moon bunny","月兔伙伴"],"art":"<path d=\"M30 29C23 11 28 2 34 3q10 3 6 24m26 2C73 11 68 2 62 3q-10 3-6 24\" fill=\"#fff7eb\" stroke=\"#9b91ba\"/><path d=\"M32 23q-6-15 0-15 5 1 3 15m29 0q6-15 0-15-5 1-3 15\" fill=\"#efc5d7\" stroke=\"none\"/><path d=\"M24 27h48v7H24z\" fill=\"#cbbde4\" stroke=\"#9b91ba\"/><path d=\"M50 26q-5 4 1 7-9 1-8-4 1-4 7-3z\" fill=\"#ffe5a2\" stroke=\"none\"/><path d=\"M27 78l-9 16h60l-9-16-21 9z\" fill=\"#c7b9e1\" stroke=\"#9b91ba\"/><path d=\"M50 85q-7 4 0 8-11 1-9-5 2-4 9-3z\" fill=\"#ffe5a2\" stroke=\"none\"/>"},
+ {"id":"unicorn","cost":5,"name":["Rainbow unicorn","彩虹獨角獸"],"art":"<path d=\"M41 27L48 3l7 24z\" fill=\"#e4c6ef\" stroke=\"#a581b7\"/><path d=\"M45 12l6 3m-8 4 10 3\" fill=\"none\" stroke=\"#f3e2ab\" stroke-width=\"2\"/><path d=\"M24 27h48v7H24z\" fill=\"#a9d9d6\" stroke=\"#6ea4a7\"/><circle cx=\"48\" cy=\"30\" r=\"3.5\" fill=\"#efbddb\" stroke=\"#b384a4\" stroke-width=\"1\"/><path d=\"M12 20l2 4 4 1-4 2-2 4-1-4-4-2 4-1zm72 0 1 4 4 1-4 2-1 4-2-4-4-2 4-1z\" fill=\"#f2db8d\" stroke=\"none\"/><path d=\"M26 78l-9 16h62l-9-16-22 9z\" fill=\"#d4b9e5\" stroke=\"#9a7bb2\"/><path d=\"M33 92q15-17 30 0\" fill=\"none\" stroke=\"#efb7ce\" stroke-width=\"3\"/><path d=\"M38 92q10-11 20 0\" fill=\"none\" stroke=\"#ffe4a5\" stroke-width=\"3\"/><path d=\"M43 92q5-5 10 0\" fill=\"none\" stroke=\"#a4d6ca\" stroke-width=\"3\"/>"},
+ {"id":"firefighter","cost":4,"name":["Little firefighter","小消防員"],"art":"<path d=\"M22 27q2-19 26-19t26 19z\" fill=\"#e6939c\" stroke=\"#a96576\"/><path d=\"M43 12h10v15H43z\" fill=\"#f7d38c\" stroke=\"#b39355\" stroke-width=\"1.5\"/><ellipse cx=\"48\" cy=\"29\" rx=\"36\" ry=\"6\" fill=\"#efb1ac\" stroke=\"#a96576\"/><path d=\"M48 16l2 3 4 1-3 2v3l-3-2-3 2v-3l-3-2 4-1z\" fill=\"#fff3cf\" stroke=\"none\"/><path d=\"M26 78l-9 16h62l-9-16-22 8z\" fill=\"#db8d99\" stroke=\"#a96576\"/><path d=\"M28 84l20 8 20-8\" fill=\"none\" stroke=\"#f5da90\" stroke-width=\"4\"/><circle cx=\"48\" cy=\"88\" r=\"2\" fill=\"#fff0bf\" stroke=\"none\"/>"},
+ {"id":"watermelon","cost":4,"name":["Watermelon buddy","西瓜伙伴"],"art":"<path d=\"M22 28q2-18 26-18t26 18z\" fill=\"#9bc88d\" stroke=\"#63966f\"/><path d=\"M32 23q4-9 11-11m10 0q7 2 11 11\" fill=\"none\" stroke=\"#74aa79\" stroke-width=\"3\"/><ellipse cx=\"48\" cy=\"29\" rx=\"28\" ry=\"6\" fill=\"#f0a7b4\" stroke=\"#f8e2c6\" stroke-width=\"3\"/><g fill=\"#906578\" stroke=\"none\"><ellipse cx=\"35\" cy=\"28\" rx=\"1.5\" ry=\"2\"/><ellipse cx=\"48\" cy=\"31\" rx=\"1.5\" ry=\"2\"/><ellipse cx=\"61\" cy=\"28\" rx=\"1.5\" ry=\"2\"/></g><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#eca7b4\" stroke=\"#a97685\"/><path d=\"M26 79l22 9 22-9\" fill=\"none\" stroke=\"#a6d199\" stroke-width=\"4\"/><path d=\"M33 88l1 3m13-1 1 3m13-5 1 3\" stroke=\"#906578\" stroke-width=\"2\"/>"},
+ {"id":"postie","cost":3,"name":["Little postie","小郵差"],"art":"<path d=\"M22 27q2-18 26-18t26 18z\" fill=\"#8ebcda\" stroke=\"#5f8db0\"/><path d=\"M22 25h52v8H22z\" fill=\"#c3ddec\" stroke=\"#5f8db0\"/><rect x=\"40\" y=\"15\" width=\"16\" height=\"10\" rx=\"2\" fill=\"#fff0ca\" stroke=\"#b79b63\" stroke-width=\"1.2\"/><path d=\"M41 16l7 5 7-5\" fill=\"none\" stroke=\"#b79b63\" stroke-width=\"1.2\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#9ac3de\" stroke=\"#5f8db0\"/><path d=\"M31 79l35 15\" fill=\"none\" stroke=\"#d6b783\" stroke-width=\"4\"/><rect x=\"61\" y=\"83\" width=\"16\" height=\"11\" rx=\"3\" fill=\"#e7cc9f\" stroke=\"#b39869\" stroke-width=\"1.5\"/><path d=\"M64 86h10v6H64z\" fill=\"#fff2d5\" stroke=\"#b39869\" stroke-width=\"1\"/><path d=\"M64 86l5 3 5-3\" fill=\"none\" stroke=\"#b39869\" stroke-width=\"1\"/>"},
+ {"id":"penguin","cost":5,"name":["Tiny penguin","小企鵝"],"art":"<path d=\"M16 68Q8 33 23 20q25-14 50 0 15 13 7 48\" fill=\"none\" stroke=\"#8096a4\" stroke-width=\"9\"/><path d=\"M23 25q25-11 50 0\" fill=\"none\" stroke=\"#e8eee9\" stroke-width=\"5\"/><path d=\"M43 25q5-3 10 0l-5 6z\" fill=\"#f4c486\" stroke=\"#c49b62\" stroke-width=\"1\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#8ca4b0\" stroke=\"#647f90\"/><ellipse cx=\"48\" cy=\"88\" rx=\"15\" ry=\"5\" fill=\"#fff5dd\" stroke=\"none\"/><path d=\"M26 79l-10 10 6 4 10-11m38-3 10 10-6 4-10-11\" fill=\"#819ba9\" stroke=\"#647f90\" stroke-width=\"1.5\"/>"},
+ {"id":"sunflower","cost":4,"name":["Sunflower buddy","向日葵伙伴"],"art":"<g fill=\"#f8d77d\" stroke=\"#cba656\" stroke-width=\"1.3\"><ellipse cx=\"25\" cy=\"20\" rx=\"10\" ry=\"6\" transform=\"rotate(30 25 20)\"/><ellipse cx=\"34\" cy=\"11\" rx=\"10\" ry=\"6\" transform=\"rotate(55 34 11)\"/><ellipse cx=\"48\" cy=\"9\" rx=\"7\" ry=\"7\"/><ellipse cx=\"62\" cy=\"11\" rx=\"10\" ry=\"6\" transform=\"rotate(-55 62 11)\"/><ellipse cx=\"71\" cy=\"20\" rx=\"10\" ry=\"6\" transform=\"rotate(-30 71 20)\"/><ellipse cx=\"31\" cy=\"29\" rx=\"10\" ry=\"5\"/><ellipse cx=\"65\" cy=\"29\" rx=\"10\" ry=\"5\"/></g><ellipse cx=\"48\" cy=\"22\" rx=\"24\" ry=\"10\" fill=\"#c8a774\" stroke=\"#9f825b\"/><g fill=\"#f9dda3\" stroke=\"none\"><circle cx=\"40\" cy=\"21\" r=\"1.5\"/><circle cx=\"48\" cy=\"18\" r=\"1.5\"/><circle cx=\"56\" cy=\"21\" r=\"1.5\"/><circle cx=\"44\" cy=\"26\" r=\"1.5\"/><circle cx=\"52\" cy=\"26\" r=\"1.5\"/></g><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#e8c881\" stroke=\"#ba9a60\"/><path d=\"M48 86q-18-13-20-5 1 9 20 5 19 4 20-5-2-8-20 5z\" fill=\"#9dc28b\" stroke=\"#6f9763\" stroke-width=\"1.5\"/>"},
+ {"id":"dragon","cost":5,"name":["Little dragon","小飛龍"],"art":"<path d=\"M15 36Q9 21 24 15q24-16 48 0 15 6 9 21\" fill=\"none\" stroke=\"#92c7ab\" stroke-width=\"8\"/><path d=\"M30 14l-3-9 12 5m18 0 12-5-3 9\" fill=\"#f5d696\" stroke=\"#b49565\" stroke-width=\"1.5\"/><path d=\"M42 18l6-12 6 12-6 6z\" fill=\"#b9a1d5\" stroke=\"#8d79ae\" stroke-width=\"1.5\"/><path d=\"M24 79L8 72l3 19 19-3m42-9 16-7-3 19-19-3\" fill=\"#b8a2d7\" stroke=\"#8d79ae\" stroke-width=\"1.5\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#9bceb0\" stroke=\"#659c83\"/><path d=\"M41 86h14l5 8H36z\" fill=\"#f5dfad\" stroke=\"none\"/><path d=\"M44 90h8\" stroke=\"#c2ad82\" stroke-width=\"1.5\"/>"},
+ {"id":"mermaid","cost":5,"name":["Sea sparkle","海洋精靈"],"art":"<path d=\"M24 27q24-12 48 0v6H24z\" fill=\"#9ed8ce\" stroke=\"#639f9a\"/><path d=\"M48 10l3 7 8 1-6 5 2 8-7-4-7 4 2-8-6-5 8-1z\" fill=\"#f5d8a0\" stroke=\"#be9a66\" stroke-width=\"1.5\"/><circle cx=\"30\" cy=\"27\" r=\"3\" fill=\"#fff2dc\" stroke=\"none\"/><circle cx=\"66\" cy=\"27\" r=\"3\" fill=\"#fff2dc\" stroke=\"none\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#a9d8d0\" stroke=\"#699e9d\"/><path d=\"M26 81q6 10 12 0 5 10 10 4 5 6 10-4 6 10 12 0M32 90q6 7 12 0m8 0q6 7 12 0\" fill=\"none\" stroke=\"#76b7ad\" stroke-width=\"1.5\"/><path d=\"M48 89q-12-11-17-4 0 7 17 4 17 3 17-4-5-7-17 4z\" fill=\"#ccb6e5\" stroke=\"#9a83b5\" stroke-width=\"1.3\"/><circle cx=\"10\" cy=\"37\" r=\"4\" fill=\"#e2f4f4\" stroke=\"#8fc6cb\" stroke-width=\"1.3\"/><circle cx=\"85\" cy=\"24\" r=\"3\" fill=\"#e2f4f4\" stroke=\"#8fc6cb\" stroke-width=\"1.3\"/>"},
+ {"id":"icecream","cost":4,"name":["Ice-cream swirl","雪糕旋風"],"art":"<path d=\"M28 24q-6-10 6-12-3-9 10-10 10-1 11 7 14-1 12 11 8 2 4 9H27z\" fill=\"#f7c5d7\" stroke=\"#b88caa\" stroke-width=\"1.5\"/><path d=\"M30 18q16 8 36-1m-28-6q9 4 17-2\" fill=\"none\" stroke=\"#fff0dc\" stroke-width=\"3\"/><path d=\"M25 28h46l-5 7H30z\" fill=\"#efd2a2\" stroke=\"#b99b6b\" stroke-width=\"1.5\"/><path d=\"M41 7l3 2m13 10 3-2m-26 5 3-1\" stroke=\"#a5c9bc\" stroke-width=\"2\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#ebc99c\" stroke=\"#b99b6b\"/><path d=\"M31 83l14 11m0-8 10 8m6-12 8 6m-35 4 12-8m7 10 13-10\" fill=\"none\" stroke=\"#c9a777\" stroke-width=\"1.5\"/><path d=\"M26 79l22 9 22-9\" fill=\"none\" stroke=\"#f4bad2\" stroke-width=\"4\"/>"},
+ {"id":"knight","cost":4,"name":["Kind knight","小小騎士"],"art":"<path d=\"M23 28q0-18 25-19 25 1 25 19z\" fill=\"#b7cadf\" stroke=\"#7e96b3\"/><path d=\"M43 12h10v15H43z\" fill=\"#dfebf1\" stroke=\"#95abc0\" stroke-width=\"1.3\"/><path d=\"M23 28h50v7H23z\" fill=\"#95b2ce\" stroke=\"#6e89a8\"/><path d=\"M48 9q3-9 16-6-2 10-16 6z\" fill=\"#e3a9c0\" stroke=\"#b77d9c\" stroke-width=\"1.3\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#afc4dc\" stroke=\"#7e96b3\"/><path d=\"M48 86v8m-17-9 4 9m30-9-4 9\" stroke=\"#dfe9ee\" stroke-width=\"2\"/><path d=\"M72 74l15 5-1 10-8 6-8-9z\" fill=\"#d4bee7\" stroke=\"#9b85b4\" stroke-width=\"1.5\"/><path d=\"M78 81q-6-5-5 1l6 6 4-7q0-5-5 0z\" fill=\"#fff0ca\" stroke=\"none\"/>"},
+ {"id":"acorn","cost":3,"name":["Acorn friend","橡果朋友"],"art":"<path d=\"M21 27q0-18 27-18t27 18z\" fill=\"#d6b38e\" stroke=\"#a38161\"/><path d=\"M46 9q-3-6 4-7l3 2-3 6\" fill=\"#a7825e\" stroke=\"#896a4e\" stroke-width=\"1.5\"/><path d=\"M30 17l5 8m6-11 5 11m7-11 5 11m7-8 4 8\" stroke=\"#b28d69\" stroke-width=\"2\"/><path d=\"M20 26h56v7H20z\" fill=\"#ba946d\" stroke=\"#896a4e\"/><path d=\"M52 7q8-10 17-3-6 11-17 3z\" fill=\"#b4c891\" stroke=\"#829965\" stroke-width=\"1.3\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#d9b996\" stroke=\"#a38161\"/><path d=\"M48 87q-17-16-21-8 0 10 21 8 21 2 21-8-4-8-21 8z\" fill=\"#b8cc99\" stroke=\"#839b69\" stroke-width=\"1.3\"/><circle cx=\"48\" cy=\"88\" r=\"3\" fill=\"#f6e0b3\" stroke=\"none\"/>"},
+ {"id":"train","cost":4,"name":["Train conductor","小車長"],"art":"<path d=\"M22 26l4-14q22-9 44 0l4 14z\" fill=\"#a3bedc\" stroke=\"#6e90b5\"/><path d=\"M23 23h50v7H23z\" fill=\"#d6a5b8\" stroke=\"#aa7d96\"/><path d=\"M26 30h44q-22 11-44 0z\" fill=\"#7e9fc2\" stroke=\"#617f9f\"/><rect x=\"38\" y=\"13\" width=\"20\" height=\"10\" rx=\"3\" fill=\"#fff0c5\" stroke=\"#c0a270\" stroke-width=\"1.3\"/><path d=\"M42 16h12m-10 4h8\" stroke=\"#b59b71\" stroke-width=\"1.5\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#a3bedc\" stroke=\"#6e90b5\"/><path d=\"M40 83l8 4 8-4-4 10h-8z\" fill=\"#dfadbc\" stroke=\"#aa7d96\" stroke-width=\"1.3\"/><circle cx=\"30\" cy=\"90\" r=\"2\" fill=\"#f4dba6\" stroke=\"none\"/><circle cx=\"66\" cy=\"90\" r=\"2\" fill=\"#f4dba6\" stroke=\"none\"/>"},
+ {"id":"panda","cost":5,"name":["Panda cuddle","熊貓抱抱"],"art":"<circle cx=\"22\" cy=\"17\" r=\"10\" fill=\"#81939b\" stroke=\"#5d7481\"/><circle cx=\"74\" cy=\"17\" r=\"10\" fill=\"#81939b\" stroke=\"#5d7481\"/><circle cx=\"22\" cy=\"17\" r=\"5\" fill=\"#b1bec0\" stroke=\"none\"/><circle cx=\"74\" cy=\"17\" r=\"5\" fill=\"#b1bec0\" stroke=\"none\"/><path d=\"M20 31q28-17 56 0\" fill=\"none\" stroke=\"#f3f0dd\" stroke-width=\"10\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#91a2a7\" stroke=\"#657e89\"/><ellipse cx=\"48\" cy=\"89\" rx=\"15\" ry=\"5\" fill=\"#faf2df\" stroke=\"none\"/><path d=\"M30 81l-6 9m42-9 6 9\" stroke=\"#657e89\" stroke-width=\"4\"/><path d=\"M81 92l1-15m-1 4q-8-7-10-1 2 5 10 1m1 3q9-7 10-1-2 5-10 1\" fill=\"#adc99b\" stroke=\"#73986e\" stroke-width=\"1.5\"/>"},
+ {"id":"peach","cost":4,"name":["Peachy buddy","蜜桃伙伴"],"art":"<path d=\"M25 28q-6-18 10-19 8 0 13 5 5-5 13-5 16 1 10 19l-23 6z\" fill=\"#f2b6bb\" stroke=\"#bd8b9c\"/><path d=\"M48 14q-6 8 0 17\" fill=\"none\" stroke=\"#d393a6\" stroke-width=\"2\"/><path d=\"M47 13q7-14 19-9-1 12-19 9z\" fill=\"#b1cf9f\" stroke=\"#7e9e76\" stroke-width=\"1.5\"/><path d=\"M27 28q21 9 42 0\" fill=\"none\" stroke=\"#f8dcc7\" stroke-width=\"3\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#efb6b9\" stroke=\"#bd8b9c\"/><path d=\"M26 79l22 9 22-9\" fill=\"none\" stroke=\"#f7dcc6\" stroke-width=\"4\"/><path d=\"M48 87q-13-13-16-6 0 8 16 6 16 2 16-6-3-7-16 6z\" fill=\"#b7d1a6\" stroke=\"#7e9e76\" stroke-width=\"1.2\"/>"},
+ {"id":"doctor","cost":4,"name":["Caring doctor","愛心小醫生"],"art":"<path d=\"M23 28l2-15q23-8 46 0l2 15z\" fill=\"#c2e2df\" stroke=\"#7faeb1\"/><path d=\"M24 24h48v9H24z\" fill=\"#edf5eb\" stroke=\"#91b7b8\"/><path d=\"M48 15q-7-7-9-1-1 5 9 10 10-5 9-10-2-6-9 1z\" fill=\"#e6acbc\" stroke=\"none\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#eef3e9\" stroke=\"#91b7b8\"/><path d=\"M29 79l8 15m30-15-8 15\" stroke=\"#b9d7d2\" stroke-width=\"2\"/><path d=\"M36 81v6q0 6 7 6h10q7 0 7-6v-6\" fill=\"none\" stroke=\"#7cacc0\" stroke-width=\"2\"/><circle cx=\"60\" cy=\"87\" r=\"4\" fill=\"#b7d9df\" stroke=\"#7cacc0\" stroke-width=\"1.5\"/><circle cx=\"48\" cy=\"89\" r=\"1.5\" fill=\"#d8ad89\" stroke=\"none\"/>"},
+ {"id":"jellyfish","cost":5,"name":["Jellyfish float","水母伙伴"],"art":"<path d=\"M18 28q1-24 30-24t30 24q-6 8-12 0-6 8-12 0-6 8-12 0-6 8-12 0-6 8-12 0z\" fill=\"#ccb9e5\" stroke=\"#9b85bc\"/><path d=\"M32 14q5-5 11-5\" fill=\"none\" stroke=\"#f5e7fa\" stroke-width=\"3\"/><circle cx=\"57\" cy=\"16\" r=\"2\" fill=\"#aa94c6\" stroke=\"none\"/><circle cx=\"65\" cy=\"21\" r=\"2\" fill=\"#aa94c6\" stroke=\"none\"/><path d=\"M17 31q-6 8 0 15t-1 16m64-31q6 8 0 15t1 16\" fill=\"none\" stroke=\"#a4ced6\" stroke-width=\"3\"/><path d=\"M10 34q-7 10 0 17m76-17q7 10 0 17\" fill=\"none\" stroke=\"#e2b9d8\" stroke-width=\"2\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#cdbce6\" stroke=\"#9b85bc\"/><path d=\"M28 87q6 8 12 0 8 9 16 0 6 8 12 0\" fill=\"none\" stroke=\"#a0cfd8\" stroke-width=\"3\"/>"},
+ {"id":"lantern","cost":3,"name":["Lantern glow","小燈籠"],"art":"<path d=\"M25 26q0-17 23-17t23 17z\" fill=\"#efb0a4\" stroke=\"#b77e79\"/><path d=\"M35 14q-6 7 0 13m13-17v17m13-13q6 7 0 13\" fill=\"none\" stroke=\"#d8938c\" stroke-width=\"2\"/><path d=\"M27 26h42v6H27z\" fill=\"#f4d59b\" stroke=\"#b89d70\" stroke-width=\"1.5\"/><rect x=\"38\" y=\"6\" width=\"20\" height=\"5\" rx=\"2\" fill=\"#f4d59b\" stroke=\"#b89d70\" stroke-width=\"1.3\"/><path d=\"M44 6q4-6 8 0\" fill=\"none\" stroke=\"#b89d70\" stroke-width=\"1.5\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#eeb1a6\" stroke=\"#b77e79\"/><path d=\"M26 79l22 9 22-9\" fill=\"none\" stroke=\"#f5daaa\" stroke-width=\"3\"/><path d=\"M48 88v6m-3-3h6\" stroke=\"#f5daaa\" stroke-width=\"2\"/><path d=\"M82 78v7m-3-1 3 8 3-8\" fill=\"#f3d29b\" stroke=\"#b89d70\" stroke-width=\"1.3\"/><ellipse cx=\"82\" cy=\"71\" rx=\"8\" ry=\"10\" fill=\"#f2beab\" stroke=\"#b77e79\" stroke-width=\"1.5\"/><path d=\"M82 62q-4 9 0 18m0-18q4 9 0 18\" fill=\"none\" stroke=\"#d79986\" stroke-width=\"1.3\"/>"},
+ {"id":"giraffe","cost":5,"name":["Giraffe giggle","長頸鹿伙伴"],"art":"<path d=\"M31 24l-5-13m39 13 5-13\" stroke=\"#cfac74\" stroke-width=\"5\"/><circle cx=\"25\" cy=\"9\" r=\"5\" fill=\"#ad8864\" stroke=\"#8f7055\" stroke-width=\"1.3\"/><circle cx=\"71\" cy=\"9\" r=\"5\" fill=\"#ad8864\" stroke=\"#8f7055\" stroke-width=\"1.3\"/><path d=\"M22 26q-16-15-13-4 0 12 13 9m52-5q16-15 13-4 0 12-13 9\" fill=\"#efd7a3\" stroke=\"#bd9b68\" stroke-width=\"1.5\"/><path d=\"M25 26q23-12 46 0v7H25z\" fill=\"#f2d39a\" stroke=\"#bd9b68\"/><path d=\"M32 25l6-2 3 5-7 3m20-6 5-2 5 6-7 2\" fill=\"#c39c70\" stroke=\"none\"/><path d=\"M26 78l-8 16h60l-8-16-22 9z\" fill=\"#f0d39c\" stroke=\"#bd9b68\"/><path d=\"M27 83l7-2 5 6-8 5m24-7 8-3 5 7-9 4m-14-4 6 1-1 4h-7\" fill=\"#c39c70\" stroke=\"none\"/>"},
+ {id:'frog',cost:3,name:['Pond frog','池塘小青蛙'],art:`
+  <path d="M22 30q0-10 5-14a9 9 0 1 1 17 1h8a9 9 0 1 1 17-1q5 4 5 14z" fill="#a3cf7b" stroke="#4e805f"/>
+  <g fill="#f6f7df" stroke="#4e805f"><circle cx="35" cy="14" r="5"/><circle cx="61" cy="14" r="5"/></g>
+  <path d="M35 14v1m26-1v1" stroke="#35584b" stroke-width="3"/>
+  <path d="M26 80q10 2 18 8l4-6 4 6q8-6 18-8-4 13-22 14T26 80z" fill="#71b78e" stroke="#4e805f"/>
+  <path d="M36 87l7 3m17-3-7 3" stroke="#d2e6a2"/>
+ `},
+ {id:'carrot',cost:3,name:['Carrot sprout','胡蘿蔔芽'],art:`
+  <path d="M46 20Q35 9 39 3q8 1 11 13 0-11 9-14 4 9-7 19z" fill="#75b48a" stroke="#487657"/>
+  <path d="M22 30q7-16 26-16t26 16z" fill="#f7a263" stroke="#a26042"/>
+  <path d="M32 23h8m14-3h6m-3 7h8" stroke="#cc774f"/>
+  <path d="M29 78q19 10 38 0l-7 16-12-6-12 6z" fill="#f7a263" stroke="#a26042"/>
+  <path d="M48 87q-7-9-11-4 3 7 11 4 7-9 11-4-3 7-11 4z" fill="#87bf83" stroke="#487657"/>
+ `},
+ {id:'paper-crane',cost:5,name:['Paper crane','摺紙鶴'],art:`
+  <path d="M16 26l10-19 23 15L70 5l11 20-27 7-9 3z" fill="#c9b9e8" stroke="#7964ae"/>
+  <path d="M26 7l19 28 4-13L70 5 54 32m-38-6 29 9 36-10" fill="none" stroke="#7964ae"/>
+  <path d="M24 17l9-3m36 0 7 5" stroke="#f1e8fa"/>
+  <path d="M26 80l22 5 22-5-6 13-16-3-16 3z" fill="#aebadf" stroke="#687fa9"/>
+  <path d="M39 83l10 10 11-10" fill="#e4ddf6" stroke="#7964ae"/>
+ `},
+ {id:'lifeguard',cost:4,name:['Beach lifeguard','海灘救生員'],art:`
+  <path d="M22 25q4-15 26-15t26 15l-9 8H31z" fill="#f18a81" stroke="#a84f53"/>
+  <path d="M22 25q26-5 52 0l-2 6H24z" fill="#fff2de" stroke="#a84f53"/>
+  <path d="M45 16h6" stroke="#fff2de"/>
+  <path d="M28 77l20 8 20-8" fill="none" stroke="#ad5659" stroke-width="3"/>
+  <ellipse cx="48" cy="87" rx="15" ry="8" fill="#f18a81" stroke="#a84f53"/>
+  <ellipse cx="48" cy="87" rx="7" ry="3" fill="#fff2de" stroke="#a84f53"/>
+  <path d="M37 83l3 2m16 4 3 2m-22 0 3-2m16-4 3-2" stroke="#fff2de"/>
+ `},
+ {id:'acrobat',cost:4,name:['Circus acrobat','馬戲團小雜技員'],art:`
+  <path d="M20 25q5-18 20-14 8 2 8 12 0-10 8-12 15-4 20 14l-15-4-13 12-13-12z" fill="#ae9bdc" stroke="#6c569b"/>
+  <circle cx="20" cy="25" r="4" fill="#f9d27b" stroke="#a67949"/>
+  <circle cx="76" cy="25" r="4" fill="#f9d27b" stroke="#a67949"/>
+  <path d="M27 78l11 4 10-1 10 1 11-4-4 11-9 4-8-4-8 4-9-4z" fill="#ae9bdc" stroke="#6c569b"/>
+  <path d="M35 84l5 5 8-5 8 5 5-5" fill="none" stroke="#fff0bd"/>
+ `},
+ {id:'cherry-blossom',cost:4,name:['Cherry blossom','櫻花伙伴'],art:`
+  <path d="M20 28q28-16 56 0" fill="none" stroke="#658c76" stroke-width="4"/>
+  <g fill="#f2a9c0" stroke="#ad607e" stroke-width="1.5">
+   <path d="M32 24c-10 4-12-6-7-8-4-7 4-11 8-5 5-6 13 0 8 6 7 4 2 12-5 7-1 5-4 5-4 0z"/>
+   <path d="M58 23c-8 4-11-4-6-7-4-5 3-9 6-4 4-5 11-1 7 4 5 3 2 11-4 7l-2 3z"/>
+  </g>
+  <g fill="#fff0bb" stroke="none"><circle cx="33" cy="18" r="2.4"/><circle cx="59" cy="17" r="2"/></g>
+  <path d="M26 80q22 9 44 0l-6 11q-16 6-32 0z" fill="#f2a9c0" stroke="#ad607e"/>
+  <path d="M45 86q3-5 6 0-3 7-6 0z" fill="#fff0bb" stroke="#ad607e"/>
+ `},
+ {id:'roller-skater',cost:4,name:['Roller skater','滾軸溜冰小將'],art:`
+  <path d="M22 28q0-18 26-18t26 18z" fill="#83c6ca" stroke="#487d90"/>
+  <path d="M33 25q0-9 8-12m22 12q0-9-8-12M23 28h50" fill="none" stroke="#487d90"/>
+  <path d="M25 29l8 8 7-7m31-1-8 8-7-7" fill="none" stroke="#e08194"/>
+  <path d="M26 80l22 5 22-5-5 13H31z" fill="#83c6ca" stroke="#487d90"/>
+  <path d="M35 91l5-6 5 5 6-5 5 5 5-5" fill="none" stroke="#f7e9af"/>
+ `},
+ {id:'dumpling',cost:3,name:['Dumpling buddy','餃子伙伴'],art:`
+  <path d="M19 29q3-12 8-11 2-8 8-6 5-8 13-4 8-4 13 4 6-2 8 6 5-1 8 11-29 9-58 0z" fill="#f7e6bd" stroke="#ae8765"/>
+  <path d="M25 26l5-6m7 3 2-7m9 6v-8m9 9-2-7m16 10-5-6" stroke="#c6a17a"/>
+  <path d="M29 79q19 13 38 0-2 14-19 15T29 79z" fill="#f7e6bd" stroke="#ae8765"/>
+  <path d="M44 88q-9-4-7-8 7 0 9 7 5-8 12-6-1 6-11 8z" fill="#8abf8b" stroke="#538263" stroke-width="1.3"/>
+ `},
+ {id:'crab',cost:5,name:['Rockpool crab','潮池小螃蟹'],art:`
+  <path d="M26 26l-7-9q-7 3-12-4-2-5 1-8l5 5 1-7q9 1 8 10l10 11m38 2 7-9q7 3 12-4 2-5-1-8l-5 5-1-7q-9 1-8 10L64 24" fill="#f39183" stroke="#ad5758"/>
+  <path d="M25 29q4-16 23-16t23 16z" fill="#f39183" stroke="#ad5758"/>
+  <path d="M39 17l-2-6m20 6 2-6" stroke="#ad5758"/>
+  <g fill="#fff2dc" stroke="#ad5758"><circle cx="37" cy="10" r="4"/><circle cx="59" cy="10" r="4"/></g>
+  <path d="M26 80q22 12 44 0l-5 10-17 4-17-4z" fill="#f3b09c" stroke="#ad5758"/>
+  <path d="M35 87h26m-19 4h12" stroke="#d78678" stroke-width="1.5"/>
+ `},
+ {id:'builder',cost:4,name:['Little builder','小小建築工'],art:`
+  <path d="M23 25q2-16 25-16t25 16z" fill="#f2cb69" stroke="#9a6b3d"/>
+  <path d="M41 24v-9q0-8 7-8t7 8v9" fill="#ffe197" stroke="#9a6b3d"/>
+  <path d="M20 24h56q4 0 4 4t-4 4H20q-4 0-4-4t4-4z" fill="#f2cb69" stroke="#9a6b3d"/>
+  <path d="M27 78l21 7 21-7-4 15H31z" fill="#ee9e65" stroke="#a76c48"/>
+  <path d="M33 83l11 6m19-6-11 6" stroke="#fae9b2" stroke-width="3"/>
+ `}
+];
+const layers=['head','body','extra'];
+const patterns={
+ scarf:'eee', glasses:'ee', space:'hbhhhb',raincoat:'hbbbh',chef:'hhbbh',
+ detective:'hhhbeee',wizard:'hhhbbe'+'e',hero:'bbeeeeeb',
+ bee:'hhhbbbb',party:'hhhhbbh',butterfly:'bbbhhhbb',painter:'hhhbbbbeee',
+ sports:'hhhbbbeee',scientist:'eebbbeee',mermaid:'hhhhbbbhh',
+ knight:'hhhhbbe'+'e',lantern:'hhhhhbbbbe'+'e'
+};
+const headCounts={pirate:3,gardener:5,dinosaur:2,music:5,sailor:3,pyjamas:4,robot:6,
+ strawberry:4,winter:4,cloud:2,ladybird:5,pilot:4,bunny:4,unicorn:5,firefighter:4,
+ watermelon:4,postie:4,penguin:3,sunflower:3,dragon:3,icecream:4,acorn:5,train:5,
+ panda:5,peach:4,doctor:3,jellyfish:6,giraffe:6,frog:3,carrot:3,'paper-crane':3,
+ lifeguard:3,acrobat:3,'cherry-blossom':3,'roller-skater':3,dumpling:2,crab:4,builder:3};
+const pieces=new Map();
+for(const item of looks.slice(1)){
+ const part={head:'',body:'',extra:''};
+ const tags=item.art.match(/<g\b[^>]*>[\s\S]*?<\/g>|<[^>]+\/>/g)||[];
+ if(item.hood||!(item.id in patterns||item.id in headCounts))part.head=item.art;
+ else {
+  const pattern=patterns[item.id];
+  tags.forEach((tag,i)=>{
+   const letter=pattern?pattern[i]:i<headCounts[item.id]?'h':'b';
+   part[{h:'head',b:'body',e:'extra'}[letter]]+=tag;
+  });
+ }
+ pieces.set(item.id,part);
+}
+function outfit(id){
+ return layers.map(k=>pieces.get(id)?.[k]?id:'plain');
+}
+return {looks,layers,pieces,outfit}})();
+const closet=embedded?parent.MathQuizBuddyRewardData:demoCloset;
+let trial=['plain','plain','plain'];
+function wear(){
+ const pet=el('pet'),head=el('head'),body=el('body');
+ pet.querySelectorAll('.clothing').forEach(g=>g.remove());
+ let outfit=trial;
+ if(embedded){
+   const buddy=parent.MathQuizBuddy;
+   outfit=buddy?.context().slot===who?buddy.view().layers:['plain','plain','plain'];
+ }
+ const [hat,coat,item]=outfit;
+ const hood=hat.startsWith('hood-');
+ el('baseScarf').style.display=coat==='plain'&&item!=='scarf'?'':'none';
+ function mount(index,target,transform,before=null){
+   let name=outfit[index],key=closet.layers[index],art=closet.pieces.get(name)?.[key];
+   if(!art)return;
+   const g=document.createElementNS('http://www.w3.org/2000/svg','g');
+   g.setAttribute('class','clothing');g.setAttribute('data-piece',key+'-'+name);
+   g.setAttribute('transform',transform);g.setAttribute('stroke','none');g.setAttribute('stroke-width','2');g.setAttribute('fill','black');
+   g.innerHTML=art;
+   if(name==='hero' && key==='extra'){
+    g.querySelectorAll('ellipse,circle').forEach(n=>n.remove());
+    g.firstElementChild.setAttribute('fill-opacity','.32');
+    g.setAttribute('transform','translate(-23 -17) scale(2.48 2.45)');
+   }
+   target.insertBefore(g,before);
+ }
+ let raised=hat!=='plain';
+ let top=Math.min(raised?-23:0,who===6&&!hood?-53:who===7&&!hood?-32:0);
+ pet.setAttribute('viewBox','-5 '+top+' 214 '+(220-top));
+ if(hood){
+  let ears=head.querySelector('.ears');if(ears)ears.style.display='none';
+ }
+ const wide=['raincoat','dinosaur','music','robot','penguin','jellyfish'].includes(hat);
+ mount(0,head,hood?'translate(-12 -20) scale(2.25 2)':hat==='space'?'translate(-7 -14) scale(2.15 2.2)':wide?'translate(-13 -14) scale(2.27 2.05)':'translate(0 -14) scale(2)');
+ mount(1,body,'translate(0 -5) scale(2 2.28)',head);
+ if(item==='scarf')mount(2,body,'translate(0 9) scale(2 2.05)',head);
+ else if(['glasses','hero','scientist'].includes(item))mount(2,head,'translate(-13 -10) scale(2.27 2.08)');
+ else mount(2,body,'translate(0 -3) scale(2 2.1)');
+ if(!embedded){
+  el('tryLabel').textContent=t('Try on an outfit','試穿造型');
+  el('outfit').replaceChildren(...closet.looks.map(l=>new Option(l.name[zh?1:0],l.id,false,closet.outfit(l.id).join()===trial.join())));
+ }
+}
+el('outfit').onchange=e=>{trial=closet.outfit(e.target.value);draw();wear()};
+
+function render(){
+draw();wear();
+document.documentElement.lang=zh?'zh-Hant':'en';
+el('brand').textContent=t('P1 · Buddy','小一 · 伙伴');
+el('lang').textContent=t('中文','English');
+el('title').textContent=t('Add three numbers','三個數相加');
+el('nameTag').textContent=t(names[who],cn[who]);
+el('phase').textContent=(stage+1)+' / 3  ·  '+[t('Watch','看一看'),t('Together','一起試'),t('On your own','自己試')][stage];
+document.querySelector('.track').innerHTML=[0,1,2].map(i=>'<i class="'+(stage>=i?'on':'')+'"></i>').join('');
+el('note').textContent=t('Preview  ·  Practice only, no score saved','預覽  ·  只供練習，不記分');
+let [a,b,c]=nums(),show=stage<2||miss||done,hi=x=>show?'<span>'+x+'</span>':x;
+el('sum').innerHTML=hi(a)+' + '+b+' + '+hi(c)+' = '+(!stage||done?10+b:'?');
+el('model').innerHTML=show?'<span class=frame aria-hidden=true>'+Array.from({length:10},(_,i)=>'<i class="'+(i<a?'':'blue')+'"></i>').join('')+'</span>　'+a+' + '+c+' = 10':t('Which two make 10?','哪兩個數合起來是 10？');
+el('message').textContent=done?(miss?t('You kept trying! ','你堅持再試，成功了！'):t('That’s right! ','答對了！'))+'10 + '+b+' = '+(10+b):miss?t('You have 10. Add '+b+' more.','已有 10，再加 '+b+'。'):[t('Pair 6 and 4 to make 10. Then add 5.','6 和 4 湊成 10，再加 5。'),t('7 and 3 make 10. What comes next?','7 和 3 湊成 10，下一步呢？'),t('Your turn! Find the total.','到你了！總和是多少？')][stage];
+let pet=el('pet');pet.removeAttribute('class');void pet.getBoundingClientRect();pet.setAttribute('class',done?'win':miss?'retry':stage===2?'think':'teach');
+let old=form.querySelector('input')?.value||'';
+form.replaceChildren();
+if(stage&&!done){let f=document.createElement('input');f.inputMode='numeric';f.autocomplete='off';f.maxLength=3;f.placeholder='?';f.value=old;f.setAttribute('aria-labelledby','sum');form.append(f)}
+let go=document.createElement('button');go.className='go';go.textContent=stage&&!done?t('Check','核對'):stage===2?t('New question','換一題'):t('Next →','下一步 →');form.append(go);
+if(stage===2&&done){let r=document.createElement('button');r.type='button';r.id='repeat';r.textContent=t('Repeat steps','重溫步驟');r.onclick=()=>{stage=0;done=miss=false;render();form.firstChild.focus()};form.append(r)}
+if(embedded && stage===2 && done){
+ const practice=document.createElement('button');practice.type='button';practice.textContent=t('Practise','自己練習');
+ practice.onclick=()=>window.dispatchEvent(new Event('classroom-practice'));form.prepend(practice);
+}
+}
+form.onsubmit=e=>{e.preventDefault();if(stage&&!done){let f=form.firstChild,v=f.value.trim().replace(/[０-９]/g,x=>String(x.charCodeAt(0)-65296));if(!/^\d+$/.test(v)){el('message').textContent=t('Enter a number.','請輸入數字。');f.focus();return}done=+v===10+nums()[1];if(!done)miss=true}
+else{if(stage===2)alt=!alt;else stage++;done=miss=false}
+render();form.firstChild.focus();form.firstChild.select?.()};
+el('lang').onclick=()=>{zh=!zh;render()};render();
+</script></html>
+
