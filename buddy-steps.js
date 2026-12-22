@@ -1,9 +1,12 @@
 (()=>{
 'use strict';
 function setup(){
- const example=document.querySelector('.mq-worked-example');
+ const params=new URLSearchParams(location.search);
+ const fallback=location.pathname.endsWith('/learn.html') && params.get('stage')==='learn' &&
+   params.get('lesson')==='addthree' && params.get('path')==='calculate';
+ const example=document.querySelector('.mq-worked-example') || (fallback && document.querySelector('#learn-app > h1'));
  if(!example||document.getElementById('bridge-step'))return;
- const id=example.dataset.workedExample, count=id==='count';
+ const id=example.dataset.workedExample || 'addthree', count=id==='count';
  const zh=new URLSearchParams(location.search).get('lang')==='zh',t=(a,b)=>zh?b:a;
  const primaryOne=!/^p[2-6]-/.test(id);
  // Each row contains a model, a supported calculation and a new problem.
@@ -55,7 +58,7 @@ function setup(){
  #bridge-step :focus-visible{outline:3px solid #4267be;outline-offset:2px}
  @media print{#bridge-step{display:none}}
  </style><div></div>`;
- example.before(root);
+ if(example.matches('h1'))example.after(root);else example.before(root);
  const box=root.lastElementChild;
  const start=t('Try with your buddy','跟伙伴試一試');
  const tasks=row?[
@@ -71,23 +74,67 @@ function setup(){
  [t('400 − 156 · After both trades, how many tens are left?','400 − 156 · 換了兩次後，十位還有多少個十？'),9,t('You had 10 tens and traded one for 10 ones.','原有 10 個十，拿走 1 個十換成 10 個一。')],
  [t('Now solve 600 − 237.','自己計算 600 − 237。'),363,t('Regroup 600 as 5 hundreds, 9 tens and 10 ones. Start with the ones.','把 600 換成 5 百、9 十和 10 個一。先算個位。')]
  ];
+ // Keep each question, answer, hint and optional explanation together.
+ const grouping=id==='p6-fractiondivision';
+ const variants={
+ count:[tasks[2][0],9,t('Count the five on top, then the ones below.','先數上排的五個，再數下排的圓片。')],
+ add:['5 + 3 = ?',8,t('Count on three from five.','從 5 開始向上數三次。')],
+ bonds:['? + 5 = 14',9,t('Count from 5 up to 14.','從 5 數到 14，數了多少步？')],
+ takeaway:['13 − 6 = ?',7,t('Take away 3 to reach 10. How many more must go?','先減 3 到 10，還要減多少？')],
+ columnadd:['53 + 26 = ?',79,t('Add the ones, then the tens.','先加個位，再加十位。')],
+ addthree:['7 + 6 + 3 = ?',16,t('Make ten with 7 and 3.','先用 7 和 3 湊十。')],
+ columnsubtract:['86 − 23 = ?',63,t('Add 23 back to check.','加回 23 驗算。')],
+ 'p2-carry':['467 + 185 = ?',652,t('Carry from ones and tens.','個位和十位都要進位。')],
+ 'p2-smartadd':['26 + 37 + 74 = ?',137,t('Pair 26 with 74.','先把 26 和 74 相加。')],
+ 'p2-borrow':['583 − 257 = ?',326,t('Trade one ten for ten ones.','把一個十換成十個一。')],
+ 'p2-subzeros':['700 − 348 = ?',352,t('Rename 700 as 6 hundreds, 9 tens and 10 ones.','把 700 換成 6 百、9 十和 10 個一。')],
+ 'p2-repeated':['6 × 4 = ?',24,t('Add four lots of 6.','把 4 個 6 相加。')],
+ 'p2-share':[t('28 buns shared equally on 4 trays. How many per tray?','28 個包平均放在 4 個盤，每盤多少個？'),7,t('Multiply by 4 to check.','乘 4 驗算。')],
+ 'p2-group':[t('30 buns, 5 per bag. How many bags?','30 個包，每袋裝 5 個，要多少袋？'),6,t('Count jumps of 5 up to 30.','每次跳 5，到 30 要跳多少次？')],
+ 'p3-splitproduct':['32 × 4 = ?',128,t('Multiply 30 and 2 separately.','把 30 和 2 分別乘 4。')],
+ 'p3-shareplaces':['96 ÷ 3 = ?',32,t('Share 90 and 6 separately.','把 90 和 6 分別除以 3。')],
+ 'p3-mixedpriority':['50 − 7 × 5 = ?',15,t('Multiply first.','先做乘法。')],
+ 'p3-equalparts':[t('A strip has 10 equal parts. Four are shaded. What is the denominator?','紙條分成 10 等份，其中 4 份塗色。分母是多少？'),10,t('Count all equal parts.','數出全部等份。')],
+ 'p4-splitproduct':['24 × 32 = ?',768,t('Split 32 into 30 and 2.','把 32 分成 30 和 2。')],
+ 'p4-trialquotient':[t('How many full groups of 32 fit in 231?','231 最多可分成多少個完整的 32？'),7,t('Compare multiples of 32 with 231.','把 32 的倍數與 231 比較。')],
+ 'p4-addlikeparts':['3/13 + 5/13 = ?/13',8,t('Add the numerators.','把分子相加。')],
+ 'p4-equalpriority':['48 ÷ 6 × 5 = ?',40,t('Work from left to right.','從左至右計算。')],
+ 'p5-fractionof':['2/3 × 3/5 = ?/5',2,t('Simplify to fifths.','約成分母是 5 的分數。'),'6/15 = 2/5'],
+ 'p5-decwhole':['1.35 × 4 = ?',5.4,t('Multiply 135 hundredths by 4.','把 135 個百分之一乘 4。'),'540 ÷ 100 = 5.4'],
+ 'p5-trianglearea':[t('Triangle area 45 cm², base 10 cm. Height in cm?','三角形面積 45 平方厘米，底 10 厘米。高多少厘米？'),9,tasks[2][2],'45 × 2 ÷ 10 = 9 cm'],
+ 'p5-volumerule':[t('Cuboid volume 108 cm³, base area 18 cm². Height in cm?','長方體體積 108 立方厘米，底面積 18 平方厘米。高多少厘米？'),6,tasks[2][2],'108 ÷ 18 = 6 cm'],
+ 'p5-twostep':[t('Four identical pens and a $5 bag cost $37. Price per pen in dollars?','4 枝同價的筆和一個 5 元的袋共 37 元。每枝筆多少元？'),8,tasks[2][2],'(37 − 5) ÷ 4 = 8'],
+ 'p6-fractiondivision':[t('How many 3/8 L bottles can you fill with 1½ L?','把 1½ 升水裝入每瓶容量 3/8 升的瓶子，可裝滿多少瓶？'),4,t('Write 1½ as eighths. Count groups of three eighths.','把 1½ 化成八分之幾，再每三份分一組。'),'12/8 ÷ 3/8 = 12 ÷ 3 = 4'],
+ 'p6-percentamount':[t('A $300 coat is 15% off. How many dollars do you pay?','外套原價 300 元，減價 15%。要付多少元？'),255,tasks[2][2],'300 − 300 × 0.15 = 255'],
+ 'p6-fairspeed':[t('At constant speed, a car travels 80 m in 5 s. How many metres in 12 s?','汽車勻速行駛，5 秒行 80 米。12 秒行多少米？'),192,tasks[2][2],'80 ÷ 5 × 12 = 192 m'],
+ 'p6-brackets':['6(x − 3) = 54, x = ?',12,t('Divide by 6. Then add 3.','先除以 6，再加 3。'),'x − 3 = 9 → x = 12']
+ };
+ const finals=[[...tasks[2],row?.[13]],variants[id]];
+ if(grouping)finals.push([t('How many 1/4 L cups fill 1¾ L?','用容量 1/4 升的杯，要多少杯才有 1¾ 升？'),7,t('Count quarters in one litre, then add three more.','先數一升有多少個四分之一升，再加三個。'),'7/4 ÷ 1/4 = 7']);
+ let round=0;
  function reset(){
  box.innerHTML='<button type="button">'+start+' →</button>';
  box.firstChild.onclick=()=>show(0);
  }
  function show(n){
- const [question,answer,clue]=tasks[n];
+ const [question,answer,clue,method]=n===2?finals[round]:tasks[n];
  const senior=row&&row.length>13;
  const picture=id==='p4-addlikeparts'&&n===2?t('Enter the missing numerator.','填上分子。'):row?(n===2?'':'<b>'+row[n?5:1]+'</b>'):count?'<div class="dots">'+Array.from({length:answer},(_,i)=>'<i aria-label="'+t('counter','圓片')+'" role="img">'+(!n?i+1:'')+'</i>').join('')+'</div>':n===0?'<b>500 = 400 + 100<br> = 400 + 90 + 10<br>500 − 268 = 232</b>':n===1?'400 = 300 + 100<br>100 = ? × 10 + 10 × 1':'';
  box.innerHTML=`<section><b>${n+1} / 3 · ${[t('Watch','看一看'),t('Together','一起試'),t('On your own','自己試')][n]}</b><h3 tabindex="-1" id="bridge-q">${question}</h3>${picture}<output aria-live="polite"></output><div></div><button type="button" class="quiet">${t('Back to lesson','返回課堂')}</button></section>`;
  const panel=box.firstChild,msg=panel.querySelector('output'),actions=msg.nextElementSibling;
  panel.lastElementChild.onclick=()=>{reset();box.firstChild.focus()};
  function next(){
- actions.innerHTML='<button type="button">'+(n===2?t('Try again','再試一次'):t('Next →','下一步 →'))+'</button>';
- actions.firstChild.onclick=()=>show((n+1)%3);
+ actions.innerHTML='<button type="button">'+(n===2?t('New question','換一題'):t('Next →','下一步 →'))+'</button>';
+ actions.firstChild.onclick=()=>{
+   if(n===2)round=(round+1)%finals.length;
+   show(n===2?2:n+1);
+ };
  if(n===2){
+ const repeat=document.createElement('button');
+ repeat.type='button';repeat.className='quiet';repeat.textContent=t('Repeat steps','重溫步驟');
+ repeat.onclick=()=>show(0);actions.append(repeat);
  const practice=document.querySelector(primaryOne?'a.mq-path-phase[href*="stage=practice"]':'a.mq-path-phase[href*="stage=easy"]');
- if(practice){const link=document.createElement('a');link.href=practice.href;link.textContent=t('Practise','自己練習');if(!primaryOne&&new URLSearchParams(location.search).get('stage')==='easy')link.onclick=e=>{const jump=document.querySelector('.mq-try-now');if(jump){e.preventDefault();reset();jump.click()}};actions.prepend(link)}
+ if(practice){const link=document.createElement('a');link.href=practice.href;link.textContent=grouping?t('Related: decimals','相關練習：小數'):t('Practise','自己練習');link.className='quiet';if(!primaryOne&&new URLSearchParams(location.search).get('stage')==='easy')link.onclick=e=>{const jump=document.querySelector('.mq-try-now');if(jump){e.preventDefault();reset();jump.click()}};actions.append(link)}
  }
  }
  if(!n){msg.textContent=clue;next()}
@@ -100,10 +147,10 @@ function setup(){
  const v=field.value.trim().replace(/[０-９]/g,c=>String(c.charCodeAt(0)-65296));
  if(!(id==='p5-decwhole'?/^(?:\d+|\d*\.\d+)$/:/^\d+$/).test(v)){msg.textContent=t('Enter a number.','請輸入數字。');field.focus();return}
  if(+v!==answer){missed=true;msg.textContent=t('Try again. ','再試試。')+clue;field.focus();field.select();return}
- msg.textContent=(missed?t('You kept trying! ','你堅持再試，成功了！'):t('That’s right! ','答對了！'))+(row?(question.includes('=')&&question.includes('?')?question.replace('?',answer):String(answer)):count?t(answer+' counters.',answer+' 個圓片。'):n===1?'400 = 300 + 90 + 10':'363 + 237 = 600');
+ msg.textContent=(missed?t('You kept trying! ','你堅持再試，成功了！'):t('That’s right! ','答對了！'))+(row?(question.includes('=')&&question.includes('?')?question.replace('?',answer):String(answer)):count?t(answer+' counters.',answer+' 個圓片。'):n===1?'400 = 300 + 90 + 10':answer+' + '+(round?'348 = 700':'237 = 600'));
  if(senior&&n===2){
  const explain=document.createElement('details');
- explain.innerHTML='<summary>'+t('Explain your first step. Then check.','說明第一步，再核對。')+'</summary><b>'+row[13]+'</b>';
+ explain.innerHTML='<summary>'+t('Explain your first step. Then check.','說明第一步，再核對。')+'</summary><b>'+method+'</b>';
  msg.after(explain);
  }
  next();actions.firstChild.focus();
@@ -115,5 +162,11 @@ function setup(){
  }
  reset();
 }
-if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setup);else setup();
+function mount(){
+ setup();
+ const app=document.querySelector('#learn-app');
+ if(app && new URLSearchParams(location.search).get('lesson')==='addthree')
+   new MutationObserver(setup).observe(app,{childList:true,subtree:true});
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();
 })();
