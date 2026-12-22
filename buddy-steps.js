@@ -7,7 +7,16 @@ function setup(){
  const zh=new URLSearchParams(location.search).get('lang')==='zh',t=(a,b)=>zh?b:a;
  const primaryOne=!/^p[2-6]-/.test(id);
  // Each row contains a model, a supported calculation and a new problem.
- const lessons={ 
+ const lessons={
+"p5-fractionof":["1/2 × 3/5 = 3/10","(1 × 3) / (2 × 5)","Multiply the numerators and the denominators separately.","分子乘分子，分母乘分母。","2/3 × 3/7 = ?/21","2 × 3 = ?,   3 × 7 = 21",6,"Fill in the numerator before simplifying.","先填上未約分的分子。","3/4 × 2/5 = ?/10",3,"Simplify the product to tenths.","把乘積約成分母是 10 的分數。","6/20 = 3/10"],
+"p5-decwhole":["1.4 × 3 = 4.2","14 × 3 = 42","42 tenths make 4.2.","42 個十分之一就是 4.2。","2.3 × 4 = ?","23 × 4 = 92",9.2,"Write 92 tenths as a decimal.","把 92 個十分之一寫成小數。","1.25 × 6 = ?",7.5,"Multiply 125 hundredths by 6.","把 125 個百分之一乘 6。","750 ÷ 100 = 7.5"],
+"p5-trianglearea":["△  8 cm × 5 cm ÷ 2 = 20 cm²","8 × 5 = 40","Two identical triangles form a parallelogram. Use perpendicular height.","兩個相同的三角形可拼成平行四邊形，要用垂直高度。",t("Triangle base 12 cm, height 7 cm. Area in cm²?","三角形底 12 厘米，高 7 厘米。面積是多少平方厘米？"),"12 × 7 ÷ 2",42,"Halve the product.","把乘積除以 2。",t("Triangle area 36 cm², base 9 cm. Height in cm?","三角形面積 36 平方厘米，底 9 厘米。高多少厘米？"),8,"Double the area before dividing by the base.","先把面積乘 2，再除以底。","36 × 2 ÷ 9 = 8 cm"],
+"p5-volumerule":["4 cm × 3 cm × 2 cm = 24 cm³","4 × 3 = 12","Two layers of 12 unit cubes make 24.","每層 12 個單位立方體，兩層共 24 個。",t("Cuboid 5 × 4 × 3 cm. Volume in cm³?","長方體長、闊、高為 5、4、3 厘米。體積是多少立方厘米？"),"20 × 3",60,"Count 3 layers of 20.","每層 20 個，共 3 層。",t("Cuboid volume 120 cm³, base area 24 cm². Height in cm?","長方體體積 120 立方厘米，底面積 24 平方厘米。高多少厘米？"),5,"Divide the volume by the base area.","把體積除以底面積。","120 ÷ 24 = 5 cm"],
+"p5-twostep":["3x + 5 = 26","3x = 21 → x = 7","Undo the addition first, then divide both sides by 3.","兩邊先減去 5，再同除以 3。","4x + 6 = 38,   x = ?","4x = 32",8,"Divide 32 by 4.","把 32 除以 4。",t("Five identical pens and a $3 bag cost $48. Price per pen in dollars?","5 枝同價的筆和一個 3 元的袋共 48 元。每枝筆多少元？"),9,"Subtract the bag price, then share the rest equally.","先減去袋的價錢，再把餘款平分。","(48 − 3) ÷ 5 = 9"],
+"p6-fractiondivision":["3/4 ÷ 1/4 = 3","0.75 ÷ 0.25 = 3","Count how many quarters fit in three quarters.","看看四分之三包含多少個四分之一。","5/8 ÷ 1/8 = ?","0.625 ÷ 0.125",5,"Count the eighths.","數數有多少個八分之一。",t("How many 1/4 L cups fill 1½ L?","用容量 1/4 升的杯，要多少杯才有 1½ 升？"),6,"Convert both amounts to decimals.","把兩個容量都化成小數。","1.5 ÷ 0.25 = 6"],
+"p6-percentamount":["25% × 80 = 20","25% = 1/4","One quarter of 80 is 20.","80 的四分之一是 20。","15% × 120 = ?","10% → 12,   5% → 6",18,"Add the two parts.","把兩部分相加。",t("A $240 jacket is 15% off. How many dollars do you pay?","外套原價 240 元，減價 15%。要付多少元？"),204,"Subtract the discount from the original price.","從原價減去折扣金額。","240 × 0.15 = 36 → 240 − 36 = 204"],
+"p6-fairspeed":["60 m ÷ 12 s = 5 m/s","60 : 12 = 5 : 1","Compare distances in the same amount of time.","比較相同時間內走過的距離。",t("At constant speed, 42 m takes 7 s. How many metres in 1 s?","勻速走 42 米需 7 秒。每秒走多少米？"),"42 : 7 = ? : 1",6,"Divide both quantities by 7.","把兩個數量都除以 7。",t("At constant speed, a car travels 72 m in 6 s. How many metres in 15 s?","汽車勻速行駛，6 秒行 72 米。15 秒行多少米？"),180,"Find the distance in one second first.","先求每秒行多少米。","72 ÷ 6 × 15 = 180 m"],
+"p6-brackets":["3(x + 2) = 21","x + 2 = 7 → x = 5","Divide both sides by 3 to isolate the bracket.","兩邊同除以 3，先求括號內的值。","4(x + 3) = 44,   x = ?","x + 3 = 11",8,"Subtract 3 from both sides.","兩邊同減 3。","5(x − 4) = 35,   x = ?",11,"Divide by 5, then undo the subtraction.","先除以 5，再用加法還原。","x − 4 = 7 → x = 11"], 
  'p3-splitproduct':['23 × 3 = 69','20 × 3 = 60 · 3 × 3 = 9','Multiply the tens and ones separately. Then add.','把十位和個位分開乘，再相加。','32 × 4 = ?','30 × 4 = 120 · 2 × 4 = 8',128,'Join 120 and 8.','把 120 和 8 相加。','43 × 3 = ?',129,'Split 43 into 40 and 3. Multiply both by 3.','把 43 分成 40 和 3，各乘 3。'],
  'p3-shareplaces':['84 ÷ 4 = 21','80 ÷ 4 = 20 · 4 ÷ 4 = 1','Share the tens first, then share the ones.','先平分整十的部分，再平分個位。','69 ÷ 3 = ?','60 ÷ 3 = 20 · 9 ÷ 3 = 3',23,'Add the two shares.','把兩部分的商相加。','88 ÷ 2 = ?',44,'Halve 80 and halve 8.','分別找出 80 和 8 的一半。'],
  'p3-mixedpriority':['6 + 3 × 4 = 18','3 × 4 = 12 · 6 + 12 = 18','Multiply before adding.','先乘後加。','9 + 5 × 3 = ?','5 × 3 = 15',24,'Add 9 to the product.','把 9 加到乘積上。','40 − 6 × 4 = ?',16,'Multiply 6 by 4 before subtracting.','先算 6 乘 4，再做減法。'],
@@ -68,6 +77,7 @@ function setup(){
  }
  function show(n){
  const [question,answer,clue]=tasks[n];
+ const senior=row&&row.length>13;
  const picture=id==='p4-addlikeparts'&&n===2?t('Enter the missing numerator.','填上分子。'):row?(n===2?'':'<b>'+row[n?5:1]+'</b>'):count?'<div class="dots">'+Array.from({length:answer},(_,i)=>'<i aria-label="'+t('counter','圓片')+'" role="img">'+(!n?i+1:'')+'</i>').join('')+'</div>':n===0?'<b>500 = 400 + 100<br> = 400 + 90 + 10<br>500 − 268 = 232</b>':n===1?'400 = 300 + 100<br>100 = ? × 10 + 10 × 1':'';
  box.innerHTML=`<section><b>${n+1} / 3 · ${[t('Watch','看一看'),t('Together','一起試'),t('On your own','自己試')][n]}</b><h3 tabindex="-1" id="bridge-q">${question}</h3>${picture}<output aria-live="polite"></output><div></div><button type="button" class="quiet">${t('Back to lesson','返回課堂')}</button></section>`;
  const panel=box.firstChild,msg=panel.querySelector('output'),actions=msg.nextElementSibling;
@@ -85,11 +95,17 @@ function setup(){
  actions.innerHTML='<input aria-labelledby="bridge-q" inputmode="numeric" autocomplete="off" maxlength="4"> <button type="button">'+t('Check','核對')+'</button>';
  let missed=false;
  const field=actions.firstChild;
+ if(id==='p5-decwhole'){field.inputMode='decimal';field.maxLength=8}
  function check(){
  const v=field.value.trim().replace(/[０-９]/g,c=>String(c.charCodeAt(0)-65296));
- if(!/^\d+$/.test(v)){msg.textContent=t('Enter a number.','請輸入數字。');field.focus();return}
+ if(!(id==='p5-decwhole'?/^(?:\d+|\d*\.\d+)$/:/^\d+$/).test(v)){msg.textContent=t('Enter a number.','請輸入數字。');field.focus();return}
  if(+v!==answer){missed=true;msg.textContent=t('Try again. ','再試試。')+clue;field.focus();field.select();return}
- msg.textContent=(missed?t('You kept trying! ','你堅持再試，成功了！'):t('That’s right! ','答對了！'))+(row?(question.includes('=')?question.replace('?',answer):String(answer)):count?t(answer+' counters.',answer+' 個圓片。'):n===1?'400 = 300 + 90 + 10':'363 + 237 = 600');
+ msg.textContent=(missed?t('You kept trying! ','你堅持再試，成功了！'):t('That’s right! ','答對了！'))+(row?(question.includes('=')&&question.includes('?')?question.replace('?',answer):String(answer)):count?t(answer+' counters.',answer+' 個圓片。'):n===1?'400 = 300 + 90 + 10':'363 + 237 = 600');
+ if(senior&&n===2){
+ const explain=document.createElement('details');
+ explain.innerHTML='<summary>'+t('Explain your first step. Then check.','說明第一步，再核對。')+'</summary><b>'+row[13]+'</b>';
+ msg.after(explain);
+ }
  next();actions.firstChild.focus();
  }
  actions.lastChild.onclick=check;
