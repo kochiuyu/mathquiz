@@ -43,6 +43,15 @@ select{max-width:45%;font:inherit;min-height:44px;border:2px solid #825633;backg
 .pile{display:grid;grid-template-columns:repeat(3,12px);gap:3px;padding:4px;background:#fde3a6;border:2px solid #d99448;border-radius:10px;box-shadow:0 2px #733921}
 .pile i{width:12px;height:12px;background:radial-gradient(circle at 35% 25%,#fff8c8,#ee9940 65%,#ad5426);border-radius:100% 100% 72% 72%;border:1px solid #a55222}
 @media(max-width:340px){#sum{font-size:22px}.pile{grid-template-columns:repeat(3,10px);gap:2px}.pile i{width:10px;height:10px}}
+.split,.strip,.flow{display:flex;justify-content:center;gap:5px;margin:6px auto;max-width:280px}
+.flow{flex-direction:column;gap:1px;align-items:center}
+.split b,.flow b{background:#123d39;color:#ffdf87;border:1px solid #ffd376;border-radius:11px;padding:4px;font:700 17px/1.12 system-ui;min-width:42%}
+.split b+b{color:#baf7f1;border-color:#9ce6df}
+.flow b{min-width:75%}
+.strip{gap:2px}
+.strip i{flex:1;min-width:0;background:#f9f7df;color:#163e37;border-radius:3px;font:800 14px/42px system-ui;height:42px}
+.strip .gold{background:repeating-linear-gradient(135deg,#ffbf48 0 5px,#ffda82 5px 9px)}
+.board:has(.third) #sum{font-size:clamp(19px,6vw,27px)}
 </style>
 
 <main><header><strong id=brand></strong><select id=chooser aria-label="Buddy · 伙伴"></select><button id=lang></button></header><select id=topic aria-label="Activity · 活動"></select><h1 id=title></h1><article>
@@ -694,6 +703,10 @@ el('outfit').onchange=e=>{trial=closet.outfit(e.target.value);draw();wear()};
 
 
 const lessons={
+ 'p3-splitproduct':['Split and multiply','分拆乘法',[[23,3],[32,4],[43,3],[24,3]]],
+ 'p3-shareplaces':['Divide tens and ones','分拆除法',[[84,4],[69,3],[88,2],[96,3]]],
+ 'p3-mixedpriority':['Multiply first','先乘後加減',[[6,3,4],[9,5,3],[40,6,4],[50,7,5]]],
+ 'p3-equalparts':['Equal parts','等份與分數',[[3,5],[2,6],[3,8],[4,10]]],
  'p2-carry':['Addition with carrying','進位加法',[[148,125],[236,147],[358,267],[467,185]]],
  'p2-smartadd':['Make a hundred','湊成一百',[[25,16,75],[40,27,60],[35,48,65],[26,37,74]]],
  'p2-borrow':['Subtract with regrouping','退位減法',[[154,128],[263,137],[472,246],[583,257]]],
@@ -718,7 +731,7 @@ const lessons={
 
 };
 
-let lesson=Object.hasOwn(lessons,params.get('lesson'))?params.get('lesson'):'p2-carry';
+let lesson=Object.hasOwn(lessons,params.get('lesson'))?params.get('lesson'):'p3-splitproduct';
 
 el('topic').onchange=e=>{lesson=e.target.value;stage=0;alt=miss=done=false;render()};
 
@@ -728,6 +741,10 @@ function answer(){
 
  const [a,b,c=0]=values();
 
+ if(lesson==='p3-splitproduct')return a*b;
+ if(lesson==='p3-shareplaces')return a/b;
+ if(lesson==='p3-mixedpriority')return stage===2?a-b*c:a+b*c;
+ if(lesson==='p3-equalparts')return b;
  if(lesson==='p2-repeated')return a*b;
  if(['p2-share','p2-group'].includes(lesson))return a/b;
  if(lesson==='p2-subzeros'&&stage===1)return 9;
@@ -758,7 +775,28 @@ function paintMath(){
 
  let prompt='',board='',math='',recap=String(ans);
 
- if(lesson.startsWith('p2-')){
+ if(lesson.startsWith('p3-')){
+  model.className='third';
+  if(lesson==='p3-equalparts'){
+   math=a+' / '+result;
+   const desc=t(a+' shaded, '+(b-a)+' unshaded equal parts',a+' 份塗色，'+(b-a)+' 份沒有塗色，每份相等');
+   board='<div class="strip" role="img" aria-label="'+desc+'">'+Array.from({length:b},(_,i)=>'<i class="'+(i<a?'gold':'')+'">'+(miss&&!done?i+1:'')+'</i>').join('')+'</div>'+t('Denominator','分母')+' = '+result;
+   prompt=!stage?t('3 shaded parts out of 5. The denominator is 5.','5 等份中有 3 份塗色，分母是 5。'):miss?t('Count every part, even the blank ones.','每一份都要數，包括沒有塗色的。'):t('What is the denominator?','分母是多少？');
+   recap=t(b+' equal parts.',b+' 等份。');
+  }else if(lesson==='p3-mixedpriority'){
+   const op=stage===2?' − ':' + ',product=b+' × '+c;
+   math=a+op+(hint?'<span>'+product+'</span>':product)+' = '+result;
+   board=hint?'<div class="flow"><b>'+product+' = '+b*c+'</b>↓<b>'+a+op+b*c+' = '+result+'</b></div>':'';
+   prompt=miss?t('Use '+b*c+' in place of the product.','把乘法部分換成 '+b*c+'。'):t('Which comes first? Multiply before you add or subtract.','先算哪一步？先乘，後加減。');
+   recap=a+op+b*c+' = '+ans;
+  }else{
+   const div=lesson==='p3-shareplaces',op=div?' ÷ ':' × ',x=a-a%10,y=a%10,part=n=>div?n/b:n*b;
+   math=a+op+b+' = '+result;
+   board=hint?'<div class="split">'+[x,y].map((n,i)=>'<b>'+t(i?'Ones':'Tens',i?'個位':'十位')+'<br>'+n+op+b+'<br>↓<br>'+part(n)+'</b>').join('')+'</div>'+part(x)+' + '+part(y)+' = '+result:'';
+   prompt=miss?t('Add the two results.','把兩個結果相加。'):hint?t('Split '+a+' into '+x+' and '+y+'. '+(div?'Divide':'Multiply')+' both by '+b+'.','把 '+a+' 分成 '+x+' 和 '+y+'，分別'+(div?'除以':'乘')+b+'。'):t('Try splitting tens and ones.','試把十位和個位分開算。');
+   recap=part(x)+' + '+part(y)+' = '+ans;
+  }
+ }else if(lesson.startsWith('p2-')){
  const kind=lesson.slice(3);
  const group=(size,qty)=>'<div class="piles" aria-hidden="true">'+Array.from({length:qty},()=>'<div class="pile">'+Array.from({length:size},()=>'<i></i>').join('')+'</div>').join('')+'</div>';
  if(kind==='smartadd'){
@@ -877,7 +915,7 @@ draw();wear();
 
 document.documentElement.lang=zh?'zh-Hant':'en';
 
-el('brand').textContent=lesson.startsWith('p2-')?t('P2 · Buddy','小二 · 伙伴'):t('P1 · Buddy','小一 · 伙伴');
+el('brand').textContent=lesson.startsWith('p3-')?t('P3 · Buddy','小三 · 伙伴'):lesson.startsWith('p2-')?t('P2 · Buddy','小二 · 伙伴'):t('P1 · Buddy','小一 · 伙伴');
 
 el('lang').textContent=t('中文','English');
 
