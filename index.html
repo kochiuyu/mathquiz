@@ -69,7 +69,27 @@ let a=document.createElement('a'),p=new URLSearchParams(location.search)
 a.href='parents.html?'+new URLSearchParams([...p].filter(([k])=>['lang','year','learner','learnTest','badgeTest'].includes(k)))
 a.textContent=p.get('lang')==='zh'?'📊 家長專區':'📊 Family dashboard'
 a.style.cssText='display:block;width:fit-content;margin:10px auto;padding:10px 19px;border-radius:24px;background:#104e48;color:white;font:600 15px system-ui;text-decoration:none'
-document.body.append(a)
+const teacher=p.get('view')==='teacher',builder=p.get('view')==='build'
+const year=p.get('year')
+if(teacher || (builder && /^[1-6]$/.test(year))){
+ a.textContent='← '+(p.get('lang')==='zh'?'家長專區':'Family dashboard')
+ a.className='family-return'
+ const style=document.createElement('style')
+ style.textContent='@media print{.family-return{display:none!important}}'
+ document.head.append(style)
+ const main=document.querySelector('main')
+ if(main)main.before(a)
+ else document.body.prepend(a)
+ if(teacher && /^[1-6]$/.test(year))addEventListener('DOMContentLoaded',()=>{
+  for(const link of document.querySelectorAll('a[href*="view=build"]')){
+   const u=new URL(link.href)
+   if(u.origin!==location.origin || u.searchParams.get('items') || u.searchParams.get('view')!=='build')continue
+   u.searchParams.set('p',year)
+   u.searchParams.set('year',year)
+   link.href=u.href
+  }
+ })
+}else document.body.append(a)
 }
 </script></body></html>
 

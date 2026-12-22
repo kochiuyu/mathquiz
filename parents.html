@@ -183,6 +183,9 @@ function render(){
  sel.onchange=()=>location.assign(url('parents.html',{year:sel.value}))
  link(row,T('中文','English'),url('parents.html',{lang:zh?'en':'zh'}))
  link(row,T('Profiles','學生檔案'),MQPupil.url)
+ let studio=add(main,'div','','row noPrint')
+ studio.style.margin='8px 0 14px'
+ link(studio,T('Quiz Studio · Find or create a quiz →','小測工作室 · 選用或建立小測 →'),url('index.html',{view:'teacher'}))
  let hero=add(main,'section','','hero')
  add(hero,'div','MATHQUIZ   /   '+grade(y)+'   ·   '+MQPupil.name,'chip')
  add(hero,'h1',T('Learning at a glance','學習概覽'))
