@@ -5,9 +5,17 @@ function setup(){
  if(!example||document.getElementById('bridge-step'))return;
  const id=example.dataset.workedExample, count=id==='count';
  const zh=new URLSearchParams(location.search).get('lang')==='zh',t=(a,b)=>zh?b:a;
- const primaryOne=!id.startsWith('p2-');
+ const primaryOne=!/^p[2-6]-/.test(id);
  // Each row contains a model, a supported calculation and a new problem.
- const lessons={
+ const lessons={ 
+ 'p3-splitproduct':['23 × 3 = 69','20 × 3 = 60 · 3 × 3 = 9','Multiply the tens and ones separately. Then add.','把十位和個位分開乘，再相加。','32 × 4 = ?','30 × 4 = 120 · 2 × 4 = 8',128,'Join 120 and 8.','把 120 和 8 相加。','43 × 3 = ?',129,'Split 43 into 40 and 3. Multiply both by 3.','把 43 分成 40 和 3，各乘 3。'],
+ 'p3-shareplaces':['84 ÷ 4 = 21','80 ÷ 4 = 20 · 4 ÷ 4 = 1','Share the tens first, then share the ones.','先平分整十的部分，再平分個位。','69 ÷ 3 = ?','60 ÷ 3 = 20 · 9 ÷ 3 = 3',23,'Add the two shares.','把兩部分的商相加。','88 ÷ 2 = ?',44,'Halve 80 and halve 8.','分別找出 80 和 8 的一半。'],
+ 'p3-mixedpriority':['6 + 3 × 4 = 18','3 × 4 = 12 · 6 + 12 = 18','Multiply before adding.','先乘後加。','9 + 5 × 3 = ?','5 × 3 = 15',24,'Add 9 to the product.','把 9 加到乘積上。','40 − 6 × 4 = ?',16,'Multiply 6 by 4 before subtracting.','先算 6 乘 4，再做減法。'],
+ 'p3-equalparts':[t('3 of 5 equal parts','5 等份中的 3 份'),'■ ■ ■ □ □   →   3/5','The bottom number counts all equal parts. The top counts the shaded ones.','分母是總份數，分子是塗色的份數。',t('How many equal parts in all?','共有多少等份？'),'■ ■ □ □ □ □',6,'Count both filled and empty squares.','數出所有實心和空心方格。',t('A strip has 8 equal parts. Three are shaded. What is the denominator?','紙條分成 8 等份，其中 3 份塗色。分母是多少？'),8,'Use the total number of equal parts.','要看總共分成多少等份。'],
+ 'p4-splitproduct':['24 × 13 = 312','24 × 10 = 240 · 24 × 3 = 72','Split 13 into 10 and 3. Add both products.','把 13 分成 10 和 3，再把兩個乘積相加。','32 × 14 = ?','32 × 10 = 320 · 32 × 4 = 128',448,'Add 320 and 128.','把 320 和 128 相加。','26 × 23 = ?',598,'Multiply 26 by 20, then by 3. Add.','分別算 26 乘 20 和 26 乘 3，再相加。'],
+ 'p4-trialquotient':['156 = 24 × 6 + 12','24 × 6 = 144 · 24 × 7 = 168','Six groups fit. Twelve are left.','可分成 6 組，餘 12。',t('How many full groups of 32 fit in 230?','230 最多可分成多少個完整的 32？'),'32 × 7 = 224 · 32 × 8 = 256',7,'Choose the larger product that does not exceed 230.','找出不超過 230 的最大倍數。',t('How many full groups of 43 fit in 359?','359 最多可分成多少個完整的 43？'),8,'Compare 43 × 8 and 43 × 9 with 359.','把 43 × 8 和 43 × 9 分別與 359 比較。'],
+ 'p4-addlikeparts':['2/9 + 3/9 = 5/9','2 + 3 = 5','Both parts are ninths. Add the numerators and keep the denominator.','每份都是九分之一。分母不變，只把分子相加。','3/8 + 2/8 = ?/8',t('Enter the missing numerator.','填上分子。'),5,'Add 3 and 2.','把 3 和 2 相加。','4/11 + 5/11 = ?/11',9,'How many elevenths altogether?','共有多少個十一分之一？'],
+ 'p4-equalpriority':['36 ÷ 6 × 2 = 12','36 ÷ 6 = 6 · 6 × 2 = 12','Multiplication and division have equal priority. Work from left to right.','乘除同級，從左到右計算。','48 ÷ 8 × 5 = ?','48 ÷ 8 = 6',30,'Multiply the quotient by 5.','把商乘 5。','72 ÷ 9 × 7 = ?',56,'Start with 72 divided by 9.','先算 72 除以 9。'],
  add:['3 + 2 = 5','● ● ●  +  ● ●','Join both groups.','把兩組合起來。','4 + 3 = ?','● ● ● ●  +  ● ● ●',7,'Start at 4. Count on three times.','從 4 開始，向上數三次。','6 + 3 = ?',9,'Count on from 6.','從 6 開始向上數。'],
  bonds:['3 + 5 = 8','8 − 3 = 5','Take one part away to find the other.','從總數減去一部分，就找到另一部分。','4 + ? = 9','9 − 4 = ?',5,'Count from 4 up to 9.','從 4 數到 9，數了多少步？','? + 6 = 13',7,'Take 6 away from 13.','從 13 減去 6。'],
  takeaway:['7 − 2 = 5','● ● ● ● ●  × ×','Cross out two. Count what stays.','劃去兩個，數數剩下多少。','9 − 3 = ?','● ● ● ● ● ●  × × ×',6,'Count only the dots.','只數剩下的圓點。','12 − 4 = ?',8,'Take away 2 to reach 10, then take away 2 more.','先減 2 到 10，再減 2。'],
@@ -60,7 +68,7 @@ function setup(){
  }
  function show(n){
  const [question,answer,clue]=tasks[n];
- const picture=row?(n===2?'':'<b>'+row[n?5:1]+'</b>'):count?'<div class="dots">'+Array.from({length:answer},(_,i)=>'<i aria-label="'+t('counter','圓片')+'" role="img">'+(!n?i+1:'')+'</i>').join('')+'</div>':n===0?'<b>500 = 400 + 100<br> = 400 + 90 + 10<br>500 − 268 = 232</b>':n===1?'400 = 300 + 100<br>100 = ? × 10 + 10 × 1':'';
+ const picture=id==='p4-addlikeparts'&&n===2?t('Enter the missing numerator.','填上分子。'):row?(n===2?'':'<b>'+row[n?5:1]+'</b>'):count?'<div class="dots">'+Array.from({length:answer},(_,i)=>'<i aria-label="'+t('counter','圓片')+'" role="img">'+(!n?i+1:'')+'</i>').join('')+'</div>':n===0?'<b>500 = 400 + 100<br> = 400 + 90 + 10<br>500 − 268 = 232</b>':n===1?'400 = 300 + 100<br>100 = ? × 10 + 10 × 1':'';
  box.innerHTML=`<section><b>${n+1} / 3 · ${[t('Watch','看一看'),t('Together','一起試'),t('On your own','自己試')][n]}</b><h3 tabindex="-1" id="bridge-q">${question}</h3>${picture}<output aria-live="polite"></output><div></div><button type="button" class="quiet">${t('Back to lesson','返回課堂')}</button></section>`;
  const panel=box.firstChild,msg=panel.querySelector('output'),actions=msg.nextElementSibling;
  panel.lastElementChild.onclick=()=>{reset();box.firstChild.focus()};
