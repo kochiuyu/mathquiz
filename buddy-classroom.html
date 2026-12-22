@@ -10,8 +10,14 @@ select{max-width:45%;font:inherit;min-height:44px;border:2px solid #825633;backg
 .embedded{background:transparent;min-height:0}.embedded header,.embedded h1,.embedded footer{display:none}
 .embedded main{padding:2px 1px 9px}
 @media(max-width:300px){.room{height:129px}.talk{font-size:13px}.buttons{padding:10px 6px}button{padding:7px 10px}}
-.fitting{display:flex;align-items:center;justify-content:space-between;font-size:14px;margin-top:14px}.embedded .fitting{display:none}#outfit{max-width:53%}</style>
-<main><header><strong id=brand></strong><select id=chooser aria-label="Buddy · 伙伴"></select><button id=lang></button></header><h1 id=title></h1><article>
+.fitting{display:flex;align-items:center;justify-content:space-between;font-size:14px;margin-top:14px}.embedded .fitting{display:none}#outfit{max-width:53%}#topic{margin-top:12px;width:100%;max-width:100%;font-size:17px}.embedded #topic,body:not(.embedded) h1{display:none}body:not(.embedded) article{margin-top:12px}
+.counters{display:inline-grid;grid-template-columns:repeat(5,1fr);gap:5px;vertical-align:middle}.counters i{width:clamp(19px,5vw,25px);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 32% 24%,#fffaca,#ffcb4b 51%,#c77a18);box-shadow:0 2px #142b27;color:#42371c;font:800 14px system-ui}.counters .cool{background:radial-gradient(circle at 32% 24%,white,#81e5e0 51%,#3b949b)}.counters .off{background:#9cbbb0;color:#421f1b}.off:after{content:'×';font:bold 19px/1 system-ui}
+.bar{margin:auto;max-width:232px;display:flex;border:2px solid white;border-radius:10px;overflow:hidden;color:#132f28}.bar b{padding:6px 0;background:#ffda79}.bar b+b{background:#8de7dc;border-left:2px solid #244e44}
+.columns{display:grid;grid-template-columns:28px 62px 62px;justify-content:center;font:bold 24px/1.12 system-ui;font-variant-numeric:tabular-nums;margin-top:4px}.columns small{font-size:14px;color:#fff6df;padding-bottom:4px}.columns :nth-child(3n){color:#ffda79}.columns :nth-last-child(-n+3){border-top:2px solid white;padding-top:3px;margin-top:3px}
+#sum.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+@media(max-width:310px){#model{font-size:16px}.talk{font-size:13px}.counters{gap:4px}}
+</style>
+<main><header><strong id=brand></strong><select id=chooser aria-label="Buddy · 伙伴"></select><button id=lang></button></header><select id=topic aria-label="Activity · 活動"></select><h1 id=title></h1><article>
 <div class=room>
 <svg class=scene viewBox="0 0 500 200" preserveAspectRatio="none" aria-hidden=true>
 <defs><linearGradient id=sky x2="0" y2="1"><stop stop-color="#7ecced"/><stop offset="1" stop-color="#fffaca"/></linearGradient><linearGradient id=wood x2="0" y2="1"><stop stop-color="#ffd697"/><stop offset="1" stop-color="#c98046"/></linearGradient></defs>
@@ -54,7 +60,6 @@ select{max-width:45%;font:inherit;min-height:44px;border:2px solid #825633;backg
 <form class=buttons></form></article><label class="fitting"><span id="tryLabel"></span><select id="outfit"></select></label><footer id=note></footer></main><script>
 const el=id=>document.getElementById(id),form=document.querySelector('form'),t=(a,b)=>zh?b:a;
 let zh=new URLSearchParams(location.search).get('lang')==='zh',stage=0,alt=false,miss=false,done=false;
-const nums=()=>[[6,5,4],[7,4,3],alt?[7,6,3]:[8,9,2]][stage];
 const names=['Fox','Owl','Otter','Platypus','Panda','Tortoise','Rabbit','Kangaroo','Koala','Bear'],cn=['狐狸','貓頭鷹','水獺','鴨嘴獸','熊貓','陸龜','兔子','袋鼠','樹熊','棕熊'];
 const colors=['ffd785 f88935 d54e21 ab351d','ffdb94 d59a52 98502d 65321d','f7be7e c77d49 975333 723421','f1ba93 aa7462 794c45 553139','ffffff fffaf1 e0e1da bcb6aa','e0f995 9cca59 568943 36683e','ffffff fff7ed f1d5d4 d9adab','ffdc9c d99b59 b97238 93552d','eef3ff aebed0 768599 536079','f6b471 b56f42 8d492b 5e311f'];
 const params=new URLSearchParams(location.search),embedded=window!==parent&&params.has('lessonMode')&&(()=>{try{return !!parent.MathQuizBuddyRewardData}catch{return false}})();
@@ -336,20 +341,77 @@ function wear(){
 }
 el('outfit').onchange=e=>{trial=closet.outfit(e.target.value);draw();wear()};
 
+const lessons={
+ count:['Count carefully','逐一數清楚',[[3,0],[5,0],[7,0],[9,0]]],
+ add:['Add two numbers','兩個數相加',[[3,2],[4,3],[6,3],[5,3]]],
+ bonds:['Find the missing number','找出未知數',[[3,5],[4,5],[6,7],[5,9]]],
+ takeaway:['Take away','減法',[[7,2],[9,3],[12,4],[13,6]]],
+ columnadd:['Column addition','直式加法',[[23,14],[34,25],[46,32],[53,26]]],
+ addthree:['Add three numbers','三個數相加',[[6,5,4],[7,4,3],[8,9,2],[7,6,3]]],
+ columnsubtract:['Column subtraction','直式減法',[[56,23],[68,24],[97,35],[86,23]]]
+};
+let lesson=Object.hasOwn(lessons,params.get('lesson'))?params.get('lesson'):'addthree';
+el('topic').onchange=e=>{lesson=e.target.value;stage=0;alt=miss=done=false;render()};
+const values=()=>lessons[lesson][2][stage+(stage===2&&alt?1:0)];
+function answer(){
+ const [a,b,c=0]=values();
+ if(lesson==='bonds')return b;
+ return lesson==='takeaway'||lesson==='columnsubtract'?a-b:a+b+c;
+}
+function paintMath(){
+ const [a,b,c]=values(),ans=answer(),reveal=!stage||done,hint=stage<2||miss||done,result=reveal?ans:'?',sum=el('sum'),model=el('model');
+ const name=x=>x[zh?1:0];
+ el('title').textContent=name(lessons[lesson]);
+ el('topic').replaceChildren(...Object.entries(lessons).map(([id,l])=>new Option(name(l),id,false,id===lesson)));
+ sum.className='';model.className='';
+ function dots(n,split,subtract=false){
+ return '<span class="counters">'+Array.from({length:n},(_,i)=>'<i role="img" aria-label="'+(subtract&&i>=split?t('removed','已拿走'):t('counter','圓片'))+'" class="'+(i>=split?(subtract?'off':'cool'):'')+'">'+(!stage&&lesson==='count'?i+1:'')+'</i>').join('')+'</span>';
+ }
+ let prompt='',board='',math='',recap=String(ans);
+ if(lesson==='count'){
+ math=t('How many?','有多少個？')+(reveal?' '+ans:'');
+ board=dots(a,a);
+ prompt=miss?t('Count each row once.','每排只數一次。'):!stage?t('Point once to each counter.','每個圓片只指一次。'):t('Count from left to right.','從左至右逐一數。');
+ recap=t(ans+' counters.',ans+' 個圓片。');
+ }else if(lesson==='addthree'){
+ let hi=x=>hint?'<span>'+x+'</span>':x;
+ math=hi(a)+' + '+b+' + '+hi(c)+' = '+result;
+ board=hint?dots(10,a)+'　'+a+' + '+c+' = 10':t('Which two make 10?','哪兩個數合起來是 10？');
+ prompt=miss?t('You have 10. Add '+b+' more.','已有 10，再加 '+b+'。'):[t('Pair 6 and 4 to make 10. Then add 5.','6 和 4 湊成 10，再加 5。'),t('7 and 3 make 10. What comes next?','7 和 3 湊成 10，下一步呢？'),t('Your turn! Find the total.','到你了！總和是多少？')][stage];
+ recap='10 + '+b+' = '+ans;
+ }else if(lesson==='bonds'){
+ let left=stage===2?result:a,right=stage===2?a:result;
+ math=left+' + '+right+' = '+(a+b);
+ board='<div class="bar"><b style="flex:'+(stage===2?b:a)+'">'+left+'</b><b style="flex:'+(stage===2?a:b)+'">'+right+'</b></div>';
+ prompt=miss?t('Count up from '+a+' to '+(a+b)+'.','由 '+a+' 數到 '+(a+b)+'，共幾步？'):!stage?t('Two parts make one whole.','兩部分合起來就是總數。'):t('What is the other part?','另一部分是多少？');
+ recap=math;
+ }else{
+ const sub=lesson==='takeaway'||lesson==='columnsubtract',op=sub?'−':'+';
+ math=a+' '+op+' '+b+' = '+result;recap=math;
+ if(lesson.startsWith('column')){
+ sum.className='sr';
+ const line=(sign,n)=>'<span>'+sign+'</span><b>'+String(n)[0]+'</b><b>'+String(n)[1]+'</b>';
+ board='<div class="columns" aria-hidden="true"><span></span><small>'+t('Tens','十位')+'</small><small>'+t('Ones','個位')+'</small>'+line('',a)+line(op,b)+line('',reveal?ans:'??')+'</div>';
+ prompt=miss?t('Start with '+a%10+' '+op+' '+b%10+'. Then the tens.','先算 '+a%10+' '+op+' '+b%10+'，再算十位。'):!stage?t('Line up tens and ones.','十位對十位，個位對個位。'):t('Ones first, then tens.','先算個位，再算十位。');
+ }else{
+ board=sub?dots(a,a-b,true):dots(ans,a);
+ prompt=sub?(miss?t('Count only the dots left.','只數剩下的圓片。'):t('Cross out '+b+'. How many are left?','劃去 '+b+' 個，還剩多少個？')):(miss?t('Start at '+a+'. Count on '+b+'.','從 '+a+' 開始向上數 '+b+' 次。'):t('Join both groups.','把兩組合起來。'));
+ }
+ }
+ sum.innerHTML=math;model.innerHTML=board;
+ el('message').textContent=done?(miss?t('You kept trying! ','你堅持再試，成功了！'):t('That’s right! ','答對了！'))+recap:prompt;
+}
+
 function render(){
 draw();wear();
 document.documentElement.lang=zh?'zh-Hant':'en';
 el('brand').textContent=t('P1 · Buddy','小一 · 伙伴');
 el('lang').textContent=t('中文','English');
-el('title').textContent=t('Add three numbers','三個數相加');
 el('nameTag').textContent=t(names[who],cn[who]);
 el('phase').textContent=(stage+1)+' / 3  ·  '+[t('Watch','看一看'),t('Together','一起試'),t('On your own','自己試')][stage];
 document.querySelector('.track').innerHTML=[0,1,2].map(i=>'<i class="'+(stage>=i?'on':'')+'"></i>').join('');
 el('note').textContent=t('Preview  ·  Practice only, no score saved','預覽  ·  只供練習，不記分');
-let [a,b,c]=nums(),show=stage<2||miss||done,hi=x=>show?'<span>'+x+'</span>':x;
-el('sum').innerHTML=hi(a)+' + '+b+' + '+hi(c)+' = '+(!stage||done?10+b:'?');
-el('model').innerHTML=show?'<span class=frame aria-hidden=true>'+Array.from({length:10},(_,i)=>'<i class="'+(i<a?'':'blue')+'"></i>').join('')+'</span>　'+a+' + '+c+' = 10':t('Which two make 10?','哪兩個數合起來是 10？');
-el('message').textContent=done?(miss?t('You kept trying! ','你堅持再試，成功了！'):t('That’s right! ','答對了！'))+'10 + '+b+' = '+(10+b):miss?t('You have 10. Add '+b+' more.','已有 10，再加 '+b+'。'):[t('Pair 6 and 4 to make 10. Then add 5.','6 和 4 湊成 10，再加 5。'),t('7 and 3 make 10. What comes next?','7 和 3 湊成 10，下一步呢？'),t('Your turn! Find the total.','到你了！總和是多少？')][stage];
+paintMath();
 let pet=el('pet');pet.removeAttribute('class');void pet.getBoundingClientRect();pet.setAttribute('class',done?'win':miss?'retry':stage===2?'think':'teach');
 let old=form.querySelector('input')?.value||'';
 form.replaceChildren();
@@ -361,9 +423,8 @@ if(embedded && stage===2 && done){
  practice.onclick=()=>window.dispatchEvent(new Event('classroom-practice'));form.prepend(practice);
 }
 }
-form.onsubmit=e=>{e.preventDefault();if(stage&&!done){let f=form.firstChild,v=f.value.trim().replace(/[０-９]/g,x=>String(x.charCodeAt(0)-65296));if(!/^\d+$/.test(v)){el('message').textContent=t('Enter a number.','請輸入數字。');f.focus();return}done=+v===10+nums()[1];if(!done)miss=true}
+form.onsubmit=e=>{e.preventDefault();if(stage&&!done){let f=form.firstChild,v=f.value.trim().replace(/[０-９]/g,x=>String(x.charCodeAt(0)-65296));if(!/^\d+$/.test(v)){el('message').textContent=t('Enter a number.','請輸入數字。');f.focus();return}done=+v===answer();if(!done)miss=true}
 else{if(stage===2)alt=!alt;else stage++;done=miss=false}
 render();form.firstChild.focus();form.firstChild.select?.()};
 el('lang').onclick=()=>{zh=!zh;render()};render();
 </script></html>
-
