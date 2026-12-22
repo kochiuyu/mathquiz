@@ -67,6 +67,14 @@ select{max-width:45%;font:inherit;min-height:44px;border:2px solid #825633;backg
 .tiles i{height:20px;background:#fff5d8;border-radius:3px}
 .tiles .row5{background:#75e0ca}.tiles .col5{background:#85baf1}.tiles .row5.col5{background:repeating-linear-gradient(135deg,#fdb23d 0 4px,#ffdc76 4px 8px)}
 .chunks{display:flex;justify-content:center;gap:3px;margin:10px auto}.chunks i{background:#8de4d8;color:#113734;border-radius:5px;padding:5px;width:15%}.chunks i:last-child{background:#ffcd62}
+.sixstrip,.equal6,.pct6{display:flex;max-width:246px;margin:8px auto}
+.sixstrip i{flex:1;height:26px;background:#f5f4dc;border:1px solid #15483e;border-radius:4px}
+.sixstrip .wet{background:#8be0d1;border-block:3px solid #ffce60}
+.sixstrip .start{border-left:3px solid #ffce60;margin-left:3px}.sixstrip .end{border-right:3px solid #ffce60;margin-right:3px}
+.pct6{height:24px;background:#8be0d1;border-radius:6px;overflow:hidden;position:relative}
+.pct6 b{background:#ffcb60}.pct6:after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(90deg,#16443c 0 1px,transparent 1px 5%)}
+.equal6{flex-wrap:wrap;justify-content:center;gap:4px}.equal6 b{background:#ffdf87;color:#133936;border-radius:6px;min-width:27%;font:700 15px/28px system-ui}
+.speed6{margin:6px auto;border-spacing:3px;font:700 15px system-ui}.speed6 th{font-size:13px;text-align:left}.speed6 td{background:#85dfd0;color:#123a34;min-width:28px;padding:5px 3px;border-radius:5px}.speed6 td:last-child{background:#ffdb79}
 </style>
 
 <main><header><strong id=brand></strong><select id=chooser aria-label="Buddy · 伙伴"></select><button id=lang></button></header><select id=topic aria-label="Activity · 活動"></select><h1 id=title></h1><article>
@@ -718,6 +726,10 @@ el('outfit').onchange=e=>{trial=closet.outfit(e.target.value);draw();wear()};
 
 
 const lessons={
+ 'p6-fractiondivision':['Divide fractions','分數除法',[[3,4,1],[5,8,1],[6,4,1],[12,8,3],[7,4,1]]],
+ 'p6-percentamount':['Percentages and discounts','百分數與折扣',[[80,25],[120,15],[240,15],[300,15]]],
+ 'p6-brackets':['Equations with brackets','含括號的方程式',[[3,2,21],[4,3,44],[5,-4,35],[6,-3,54]]],
+ 'p6-fairspeed':['Constant speed','勻速運動',[[60,12,1],[42,7,1],[72,6,15],[80,5,12]]],
  'p5-fractionof':['Multiply fractions','分數乘法',[[1,2,3,5,1],[2,3,3,7,1],[3,4,2,5,2],[2,3,3,5,3]]],
  'p5-decwhole':['Multiply decimals','小數乘法',[[14,3,10],[23,4,10],[125,6,100],[135,4,100]]],
  'p5-twostep':['Two-step equations','兩步方程式',[[3,5,26],[4,6,38],[5,3,48],[4,5,37]]],
@@ -755,16 +767,20 @@ const lessons={
 
 };
 
-let lesson=Object.hasOwn(lessons,params.get('lesson'))?params.get('lesson'):'p5-fractionof';
+let lesson=Object.hasOwn(lessons,params.get('lesson'))?params.get('lesson'):'p6-fractiondivision';
 
 el('topic').onchange=e=>{lesson=e.target.value;stage=0;alt=miss=done=false;render()};
 
-const values=()=>lessons[lesson][2][stage+(stage===2&&alt?1:0)];
+const values=()=>lessons[lesson][2][stage+(stage===2?Number(alt):0)];
 
 function answer(){
 
  const [a,b,c=0]=values();
 
+ if(lesson==='p6-fractiondivision')return a/c;
+ if(lesson==='p6-percentamount')return a*(stage===2?100-b:b)/100;
+ if(lesson==='p6-brackets')return c/a-b;
+ if(lesson==='p6-fairspeed')return a/b*c;
  if(lesson==='p5-fractionof')return a*c/values()[4];
  if(lesson==='p5-decwhole')return a*b/c;
  if(lesson==='p5-twostep')return (c-b)/a;
@@ -807,7 +823,50 @@ function paintMath(){
 
  let prompt='',board='',math='',recap=String(ans);
 
- if(lesson.startsWith('p5-')){
+ if(lesson.startsWith('p6-')){
+  model.className='third fifth sixth';
+  const solo=stage===2;
+  let method='';
+  if(lesson==='p6-fractiondivision'){
+   const amount=solo?(a/b===1.5?'1½':'1¾'):a+'/'+b,unit=c+'/'+b;
+   math=amount+' ÷ '+unit+' = '+result;
+   const strip=n=>'<div class="sixstrip" style="--div:'+b+'">'+Array.from({length:solo?a:b},(_,j)=>'<i class="'+(j<n?('wet '+(j%c===0?'start':'')+(j%c===c-1?' end':'')):'')+'"></i>').join('')+'</div>';
+   board=hint?'<div aria-hidden="true">'+strip(a)+'</div>'+a+'/'+b+' ÷ '+unit+' = '+a+' ÷ '+c+(reveal?' = '+ans:''):'';
+   prompt=solo?t('How many '+unit+' L bottles can you fill with '+amount+' L?',amount+' 升可裝滿多少瓶 '+unit+' 升的水？'):t('Count the groups of '+unit+'.','數一數有多少組 '+unit+'。');
+   if(miss)prompt=t('Count groups of '+c+' shaded '+(c===1?'part.':'parts.'),'每 '+c+' 個塗色格為一組，數一數有幾組。');
+   recap=a+' ÷ '+c+' = '+ans;
+   method=amount+' = '+a+'/'+b+' → '+recap;
+  }else if(lesson==='p6-percentamount'){
+   const cut=a*b/100;
+   math=solo?t('$'+a+' · '+b+'% off',a+' 元 · 減價 '+b+'%'):b+'% × '+a+' = '+result;
+   board='<div class="pct6" aria-hidden="true"><b style="width:'+b+'%"></b></div>';
+   if(solo){
+    board+=t('Save 15%','減價 15%')+(hint?' = $'+cut:'')+'<br>'+t('Pay $','應付金額（元） = ')+result;
+    prompt=miss?t('Subtract the saving from $'+a+'.','從原價減去折扣金額。'):t('What do you pay for the coat in dollars?','買這件外套要付多少元？');
+    method=a+' × 0.15 = '+cut+' → '+a+' − '+cut+' = '+ans;
+    recap='$'+ans;
+   }else{
+    board+=stage?'10% = 12　5% = 6':'25% = 1/4';
+    prompt=stage?t('Add the 10% and 5% amounts.','把 10% 和 5% 的金額相加。'):t('One quarter of 80 is 20.','80 的四分之一是 20。');
+    recap='12 + 6 = 18';
+   }
+  }else if(lesson==='p6-brackets'){
+   const x='x'+(b>0?' + ':' − ')+Math.abs(b);
+   math=a+'('+x+') = '+c;
+   board='<div class="equal6" aria-hidden="true">'+'<b>'.concat(x,'</b>').repeat(a)+'</div>'+(hint?x+' = '+c/a+'<br>':'')+'x = '+result;
+   prompt=miss?(b<0?t('Add '+(-b)+' to both sides.','兩邊同加 '+(-b)+'。'):t('Subtract '+b+' from both sides.','兩邊同減 '+b+'。')):solo?t('Find x. Start with one group.','求 x。先想一組的值。'):t('Divide both sides by '+a+' first.','兩邊先同除以 '+a+'。');
+   recap='x = '+ans;
+   method=x+' = '+c/a+' → x = '+c/a+' + '+(-b)+' = '+ans;
+  }else{
+   math=a+' m '+t('in ','用時 ')+b+' s';
+   const row=(key,vals)=>'<tr><th>'+key+'</th>'+vals.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+   board='<table class="speed6">'+row(t('Time (s)','時間（秒）'),solo?[b,1,c]:[b,1])+row(t('Distance (m)','距離（米）'),solo?[a,hint?a/b:'…',result]:[a,result])+'</table>';
+   prompt=miss?(solo?t('Multiply '+a/b+' by '+c+'.','把 '+a/b+' 乘 '+c+'。'):t('Divide '+a+' by '+b+'.','把 '+a+' 除以 '+b+'。')):t('At the same speed, how many metres in '+c+' s?','保持相同速度，'+c+' 秒走多少米？');
+   recap=ans+' m';
+   method=a+' ÷ '+b+' = '+a/b+' → '+a/b+' × '+c+' = '+ans+' m';
+  }
+  if(solo&&done)board+='<details><summary>'+t('Explain your first step. Then check.','說明第一步，再核對。')+'</summary>'+method+'</details>';
+ }else if(lesson.startsWith('p5-')){
   model.className='third fifth';
   const solo=stage===2;
   let method='';
@@ -1029,7 +1088,7 @@ draw();wear();
 
 document.documentElement.lang=zh?'zh-Hant':'en';
 
-el('brand').textContent=lesson.startsWith('p5-')?t('P5 · Buddy','小五 · 伙伴'):lesson.startsWith('p4-')?t('P4 · Buddy','小四 · 伙伴'):lesson.startsWith('p3-')?t('P3 · Buddy','小三 · 伙伴'):lesson.startsWith('p2-')?t('P2 · Buddy','小二 · 伙伴'):t('P1 · Buddy','小一 · 伙伴');
+el('brand').textContent=lesson.startsWith('p6-')?t('P6 · Buddy','小六 · 伙伴'):lesson.startsWith('p5-')?t('P5 · Buddy','小五 · 伙伴'):lesson.startsWith('p4-')?t('P4 · Buddy','小四 · 伙伴'):lesson.startsWith('p3-')?t('P3 · Buddy','小三 · 伙伴'):lesson.startsWith('p2-')?t('P2 · Buddy','小二 · 伙伴'):t('P1 · Buddy','小一 · 伙伴');
 
 el('lang').textContent=t('中文','English');
 
@@ -1049,7 +1108,7 @@ let old=form.querySelector('input')?.value||'';
 
 form.replaceChildren();
 
-if(stage&&!done){let f=document.createElement('input');const decimal=lesson==='p5-decwhole';f.inputMode=decimal?'decimal':'numeric';f.autocomplete='off';f.maxLength=decimal?8:3;f.placeholder='?';f.value=old;f.setAttribute('aria-labelledby',lesson.startsWith('p5-')?'message sum model':lesson==='p4-trialquotient'?'message sum':'sum');form.append(f)}
+if(stage&&!done){let f=document.createElement('input');const decimal=lesson==='p5-decwhole';f.inputMode=decimal?'decimal':'numeric';f.autocomplete='off';f.maxLength=decimal?8:3;f.placeholder='?';f.value=old;f.setAttribute('aria-labelledby',/^p[56]-/.test(lesson)?'message sum model':lesson==='p4-trialquotient'?'message sum':'sum');form.append(f)}
 
 let go=document.createElement('button');go.className='go';go.textContent=stage&&!done?t('Check','核對'):stage===2?t('New question','換一題'):t('Next →','下一步 →');form.append(go);
 
@@ -1057,7 +1116,7 @@ if(stage===2&&done){let r=document.createElement('button');r.type='button';r.id=
 
 if(embedded && stage===2 && done){
 
- const practice=document.createElement('button');practice.type='button';practice.textContent=t('Practise','自己練習');
+ const practice=document.createElement('button');practice.type='button';practice.textContent=lesson==='p6-fractiondivision'?t('Related: decimals','相關練習：小數'):t('Practise','自己練習');
 
  practice.onclick=()=>window.dispatchEvent(new Event('classroom-practice'));form.prepend(practice);
 
@@ -1067,7 +1126,7 @@ if(embedded && stage===2 && done){
 
 form.onsubmit=e=>{e.preventDefault();if(stage&&!done){let f=form.firstChild,v=f.value.trim().replace(/[０-９]/g,x=>String(x.charCodeAt(0)-65296));if(lesson==='p5-decwhole')v=v.replace(/[．。]/g,'.');if(!(lesson==='p5-decwhole'?/^(?:\d+|\d*\.\d+)$/:/^\d+$/).test(v)){el('message').textContent=t('Enter a number.','請輸入數字。');f.focus();return}done=+v===answer();if(!done)miss=true}
 
-else{if(stage===2)alt=!alt;else stage++;done=miss=false}
+else{if(stage===2)alt=(Number(alt)+1)%(lessons[lesson][2].length-2);else stage++;done=miss=false}
 
 render();form.firstChild.focus();form.firstChild.select?.()};
 
