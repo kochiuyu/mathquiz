@@ -726,44 +726,44 @@ el('outfit').onchange=e=>{trial=closet.outfit(e.target.value);draw();wear()};
 
 
 const lessons={
- 'p6-fractiondivision':['Divide fractions','分數除法',[[3,4,1],[5,8,1],[6,4,1],[12,8,3],[7,4,1]]],
- 'p6-percentamount':['Percentages and discounts','百分數與折扣',[[80,25],[120,15],[240,15],[300,15]]],
- 'p6-brackets':['Equations with brackets','含括號的方程式',[[3,2,21],[4,3,44],[5,-4,35],[6,-3,54]]],
- 'p6-fairspeed':['Constant speed','勻速運動',[[60,12,1],[42,7,1],[72,6,15],[80,5,12]]],
- 'p5-fractionof':['Multiply fractions','分數乘法',[[1,2,3,5,1],[2,3,3,7,1],[3,4,2,5,2],[2,3,3,5,3]]],
- 'p5-decwhole':['Multiply decimals','小數乘法',[[14,3,10],[23,4,10],[125,6,100],[135,4,100]]],
- 'p5-twostep':['Two-step equations','兩步方程式',[[3,5,26],[4,6,38],[5,3,48],[4,5,37]]],
- 'p5-trianglearea':['Triangle area','三角形面積',[[8,5],[12,7],[9,8],[10,9]]],
- 'p5-volumerule':['Cuboid volume','長方體體積',[[4,3,2],[5,4,3],[6,4,5],[6,3,6]]],
- 'p4-splitproduct':['Two-digit multiplication','兩位數乘法',[[24,13],[32,14],[26,23],[24,32]]],
- 'p4-trialquotient':['Find the whole groups','試商與餘數',[[156,24],[230,32],[359,43],[231,32]]],
- 'p4-addlikeparts':['Add like fractions','同分母分數加法',[[2,3,9],[3,2,8],[4,5,11],[3,5,13]]],
- 'p4-equalpriority':['Multiply and divide','乘除混合運算',[[36,6,2],[48,8,5],[72,9,7],[48,6,5]]],
- 'p3-splitproduct':['Split and multiply','分拆乘法',[[23,3],[32,4],[43,3],[24,3]]],
- 'p3-shareplaces':['Divide tens and ones','分拆除法',[[84,4],[69,3],[88,2],[96,3]]],
- 'p3-mixedpriority':['Multiply first','先乘後加減',[[6,3,4],[9,5,3],[40,6,4],[50,7,5]]],
- 'p3-equalparts':['Equal parts','等份與分數',[[3,5],[2,6],[3,8],[4,10]]],
- 'p2-carry':['Addition with carrying','進位加法',[[148,125],[236,147],[358,267],[467,185]]],
- 'p2-smartadd':['Make a hundred','湊成一百',[[25,16,75],[40,27,60],[35,48,65],[26,37,74]]],
- 'p2-borrow':['Subtract with regrouping','退位減法',[[154,128],[263,137],[472,246],[583,257]]],
- 'p2-repeated':['Equal groups','相同數量的組別',[[3,3],[4,3],[5,4],[6,4]]],
- 'p2-subzeros':['Subtract across zeros','連續退位減法',[[500,268],[400,156],[600,237],[700,348]]],
- 'p2-share':['Share equally','平均分配',[[12,3],[15,3],[24,4],[28,4]]],
- 'p2-group':['Make groups','按量分組',[[12,4],[20,5],[35,5],[30,5]]],
+ 'p6-fractiondivision':['Divide fractions','分數除法',[[3,4,1],[5,8,1],[6,4,1],[12,8,3],[7,4,1],[10, 8, 2]]],
+ 'p6-percentamount':['Percentages and discounts','百分數與折扣',[[80,25],[120,15],[240,15],[300,15],[180, 15], [360, 15]]],
+ 'p6-brackets':['Equations with brackets','含括號的方程式',[[3,2,21],[4,3,44],[5,-4,35],[6,-3,54],[3, -5, 27], [4, -2, 44]]],
+ 'p6-fairspeed':['Constant speed','勻速運動',[[60,12,1],[42,7,1],[72,6,15],[80,5,12],[54, 9, 14], [84, 7, 11]]],
+ 'p5-fractionof':['Multiply fractions','分數乘法',[[1,2,3,5,1],[2,3,3,7,1],[3,4,2,5,2],[2,3,3,5,3],[4, 5, 2, 6, 2], [5, 7, 2, 8, 2]]],
+ 'p5-decwhole':['Multiply decimals','小數乘法',[[14,3,10],[23,4,10],[125,6,100],[135,4,100],[115, 3, 100], [145, 5, 100]]],
+ 'p5-twostep':['Two-step equations','兩步方程式',[[3,5,26],[4,6,38],[5,3,48],[4,5,37],[3, 4, 25], [4, 7, 51]]],
+ 'p5-trianglearea':['Triangle area','三角形面積',[[8,5],[12,7],[9,8],[10,9],[12, 6], [8, 7]]],
+ 'p5-volumerule':['Cuboid volume','長方體體積',[[4,3,2],[5,4,3],[6,4,5],[6,3,6],[5, 5, 4], [4, 4, 7]]],
+ 'p4-splitproduct':['Two-digit multiplication','兩位數乘法',[[24,13],[32,14],[26,23],[24,32],[31, 24], [23, 31]]],
+ 'p4-trialquotient':['Find the whole groups','試商與餘數',[[156,24],[230,32],[359,43],[231,32],[178, 34], [269, 42]]],
+ 'p4-addlikeparts':['Add like fractions','同分母分數加法',[[2,3,9],[3,2,8],[4,5,11],[3,5,13],[2, 5, 12], [3, 3, 10]]],
+ 'p4-equalpriority':['Multiply and divide','乘除混合運算',[[36,6,2],[48,8,5],[72,9,7],[48,6,5],[63, 7, 4], [54, 6, 3]]],
+ 'p3-splitproduct':['Multiply by one digit','乘以一位數',[[23,3],[32,4],[43,3],[24,3],[31, 5], [42, 4]]],
+ 'p3-shareplaces':['Divide by one digit','除以一位數',[[84,4],[69,3],[88,2],[96,3],[66, 3], [84, 2]]],
+ 'p3-mixedpriority':['Mixed operations','混合運算',[[6,3,4],[9,5,3],[40,6,4],[50,7,5],[60, 8, 4], [48, 5, 6]]],
+ 'p3-equalparts':['Equal parts','等份與分數',[[3,5],[2,6],[3,8],[4,10],[2, 7], [5, 9]]],
+ 'p2-carry':['Three-digit addition','三位數加法',[[148,125],[236,147],[358,267],[467,185],[279, 154], [386, 278]]],
+ 'p2-smartadd':['Add three two-digit numbers','三個兩位數相加',[[25,16,75],[40,27,60],[35,48,65],[26,37,74],[42, 29, 58], [67, 34, 33]]],
+ 'p2-borrow':['Three-digit subtraction','三位數減法',[[154,128],[263,137],[472,246],[583,257],[651, 328], [794, 438]]],
+ 'p2-repeated':['Equal groups','相同數量的組別',[[3,3],[4,3],[5,4],[6,4],[4, 4], [3, 5]]],
+ 'p2-subzeros':['Subtract from hundreds','整百數減法',[[500,268],[400,156],[600,237],[700,348],[800, 465], [500, 283]]],
+ 'p2-share':['Share equally','平均分配',[[12,3],[15,3],[24,4],[28,4],[16, 4], [15, 5]]],
+ 'p2-group':['Make groups','按量分組',[[12,4],[20,5],[35,5],[30,5],[16, 4], [15, 3]]],
 
- count:['Count carefully','逐一數清楚',[[3,0],[5,0],[7,0],[9,0]]],
+ count:['Count carefully','逐一數清楚',[[3,0],[5,0],[7,0],[9,0],[6, 0], [8, 0]]],
 
- add:['Add two numbers','兩個數相加',[[3,2],[4,3],[6,3],[5,3]]],
+ add:['Add two numbers','兩個數相加',[[3,2],[4,3],[6,3],[5,3],[4, 2], [7, 3]]],
 
- bonds:['Find the missing number','找出未知數',[[3,5],[4,5],[6,7],[5,9]]],
+ bonds:['Find the missing number','找出未知數',[[3,5],[4,5],[6,7],[5,9],[8, 4], [7, 5]]],
 
- takeaway:['Take away','減法',[[7,2],[9,3],[12,4],[13,6]]],
+ takeaway:['Take away','減法',[[7,2],[9,3],[12,4],[13,6],[11, 5], [14, 9]]],
 
- columnadd:['Column addition','直式加法',[[23,14],[34,25],[46,32],[53,26]]],
+ columnadd:['Column addition','直式加法',[[23,14],[34,25],[46,32],[53,26],[32, 45], [61, 27]]],
 
- addthree:['Add three numbers','三個數相加',[[6,5,4],[7,4,3],[8,9,2],[7,6,3]]],
+ addthree:['Add three numbers','三個數相加',[[6,5,4],[7,4,3],[8,9,2],[7,6,3],[4, 8, 6], [9, 5, 1]]],
 
- columnsubtract:['Column subtraction','直式減法',[[56,23],[68,24],[97,35],[86,23]]]
+ columnsubtract:['Column subtraction','直式減法',[[56,23],[68,24],[97,35],[86,23],[78, 34], [95, 42]]]
 
 };
 
@@ -803,6 +803,41 @@ function answer(){
 
 }
 
+function nextClue(a,b,c){
+ const solo=stage===2,u=a%10,v=b%10,x=a-u,y=b-v;
+ switch(lesson){
+ case 'count':return t('Point to 1, 2, 3. Keep counting from 4.','指着圓片數 1、2、3，再從 4 數下去。');
+ case 'add':return t('One more is '+(a+1)+'. Count '+(b-1)+' more.', '多 1 個是 '+(a+1)+'，再數 '+(b-1)+' 個。');
+ case 'takeaway':return t('Take 2 off first. Now try ','先減 2，再算 ')+(a-2)+' − '+(b-2)+'.';
+ case 'bonds':return t('Take the known part away. ','從總數減去已知部分。')+(a+b)+' − '+a+' = ?';
+ case 'columnadd':return u+' + '+v+' = '+(u+v)+t(' ones. Now add ',' 個一。再算 ')+x+' + '+y+'.';
+ case 'columnsubtract':return u+' − '+v+' = '+(u-v)+t(' ones. Now try ',' 個一。再算 ')+x+' − '+y+'.';
+ case 'addthree':case 'p2-smartadd':return t('Swap the last two. ','交換後兩個數。')+'('+a+' + '+c+') + '+b+' = ?';
+ case 'p2-carry':return t('Write ','個位寫 ')+(u+v-10)+t('. Tens: ','。十位算 ')+Math.floor(a/10)%10+' + '+Math.floor(b/10)%10+' + 1.';
+ case 'p2-borrow':return (10+u)+' − '+v+' = '+(10+u-v)+t(' ones. Tens: ',' 個一。十位算 ')+(Math.floor(a/10)%10-1)+' − '+Math.floor(b/10)%10+'.';
+ case 'p2-subzeros':return solo?t('Ones: ','個位算 ')+'10 − '+v+t('. Tens: ','。十位算 ')+'9 − '+Math.floor(b/10)%10+'.':t('300 + ? tens + 10 ones = 400. Fill in the tens.','300 + ? 個十 + 10 個一 = 400。填上十的個數。');
+ case 'p2-repeated':return t('Two groups make ','兩組共 ')+2*a+t('. Add ','。再加 ')+(b-2)+t(' more groups of ',' 組，每組 ')+a+'.';
+ case 'p2-share':return t('Give each tray 2. Share the last ','每盤先放 2 個。餘下 ')+(a-2*b)+t(' equally. Add 2 per tray.',' 個平均分，再每盤加回 2 個。');
+ case 'p2-group':return t('Two bags use ','兩袋用了 ')+2*b+t('. How many more bags for ',' 個。剩下 ')+(a-2*b)+t('? Include the first two.',' 個要幾袋？加回兩袋。');
+ case 'p3-equalparts':return a+t(' shaded + ',' 份塗色 + ')+(b-a)+t(' blank. How many in all?',' 份空白。共有幾份？');
+ case 'p3-splitproduct':return x+' × '+b+' = '+x*b+t('. Add ','。再加 ')+u+' × '+b+'.';
+ case 'p3-shareplaces':return x+' ÷ '+b+' = '+x/b+t('. Add ','。再加 ')+u+' ÷ '+b+'.';
+ case 'p3-mixedpriority':return solo?t('Count up from ','從 ')+b*c+t(' to ',' 數到 ')+a+t('. How far?','，相差多少？'):t('Make 10 first. ','先湊十。')+'9 + 15 = 10 + 14.';
+ case 'p4-splitproduct':return a+' × '+y+' = '+a*y+t('. Add ','。再加 ')+a+' × '+v+'.';
+ case 'p4-trialquotient':return b+' × '+(Math.floor(a/b)+1)+' = '+(a-a%b+b)+t('. One group too many.','。多了一組。');
+ case 'p4-addlikeparts':return t('Start at ','從 ')+a+t('. Count on ',' 開始再數 ')+b+t(' steps. Write the top number.',' 步，填上分子。');
+ case 'p4-equalpriority':return t('Double ','把 ')+a/b+t(' to get ',' 加倍得 ')+2*a/b+t('. Add ','。再加 ')+(c-2)+' × '+a/b+'.';
+ case 'p5-fractionof':return solo?a+' × '+c+' = '+a*c+t('. Top number: ','。分子算 ')+a*c+' ÷ '+values()[4]+'.':t('Two gold rows, 3 tiles each. Try 2 × 3.','金色有兩行，每行 3 格。試算 2 × 3。');
+ case 'p5-decwhole':return a*b+' = '+Math.floor(a*b/c)+' × '+c+' + '+(a*b%c)+t('. Write the rest as a decimal.','。把餘下部分寫成小數。');
+ case 'p5-twostep':return c+' − '+b+' = '+(c-b)+'. '+a+' × ? = '+(c-b);
+ case 'p5-trianglearea':return solo?t('Two triangles make a rectangle. ','兩個三角形拼成長方形。')+a+' × ? = '+a*b:t('Half the base is 6. Try 6 × 7.','底的一半是 6。試算 6 × 7。');
+ case 'p5-volumerule':return solo?t('Count layers. ','有幾層？')+a*b+' × ? = '+a*b*c:t('Each layer has 20. Try 20 + 20 + 20.','每層有 20 個。試算 20 + 20 + 20。');
+ case 'p6-fractiondivision':return t('Each bottle takes ','每瓶裝 ')+c+t(' parts. ',' 份。')+c+' × ? = '+a;
+ case 'p6-percentamount':return solo?t('Price paid + saving = original. ','實付加節省等於原價。')+'? + '+a*b/100+' = '+a:t('Half of 12 is 6. Add 12 + 6.','12 的一半是 6。算一算 12 + 6。');
+ case 'p6-brackets':return c+' ÷ '+a+' = '+c/a+'. x = '+c/a+(b<0?' + ':' − ')+Math.abs(b);
+ case 'p6-fairspeed':return solo?t('Split the time. ','把時間分拆。')+10*a/b+' + '+(c-10)+' × '+a/b+' = ?':t('7 seconds at ? m/s. 7 × ? = 42.','每秒走多少米？7 × ? = 42。');
+ }
+}
 function paintMath(){
 
  const [a,b,c]=values(),ans=answer(),reveal=!stage||done,hint=stage<2||miss||done,result=reveal?ans:'?',sum=el('sum'),model=el('model');
@@ -828,7 +863,7 @@ function paintMath(){
   const solo=stage===2;
   let method='';
   if(lesson==='p6-fractiondivision'){
-   const amount=solo?(a/b===1.5?'1½':'1¾'):a+'/'+b,unit=c+'/'+b;
+   const amount=solo?(a/b===1.5?'1½':a/b===1.25?'1¼':'1¾'):a+'/'+b,unit=c+'/'+b;
    math=amount+' ÷ '+unit+' = '+result;
    const strip=n=>'<div class="sixstrip" style="--div:'+b+'">'+Array.from({length:solo?a:b},(_,j)=>'<i class="'+(j<n?('wet '+(j%c===0?'start':'')+(j%c===c-1?' end':'')):'')+'"></i>').join('')+'</div>';
    board=hint?'<div aria-hidden="true">'+strip(a)+'</div>'+a+'/'+b+' ÷ '+unit+' = '+a+' ÷ '+c+(reveal?' = '+ans:''):'';
@@ -1074,6 +1109,23 @@ function paintMath(){
 
  }
 
+ // Keep the task visible. Give strategy cues only once help is needed.
+ if(stage===2&&!miss&&!done){
+  if(['addthree','p2-smartadd'].includes(lesson))board='';
+  if(['add','addthree','p2-smartadd','columnadd','p2-carry'].includes(lesson))prompt=t('Find the total.','總和是多少？');
+  if(['columnsubtract','p2-subzeros','p2-borrow','takeaway'].includes(lesson))prompt=t('How many are left?','還剩多少？');
+  if(lesson==='count')prompt=t('How many counters?','有多少個圓片？');
+  if(['p3-mixedpriority','p3-splitproduct','p3-shareplaces','p4-splitproduct','p4-equalpriority'].includes(lesson))prompt=t('What is the answer?','答案是多少？');
+  if(lesson==='p6-brackets')prompt=t('Find x.','求 x。');
+  if(lesson==='p6-fairspeed')board='';
+  if(lesson==='p6-brackets'||lesson==='p5-twostep')board='x = ?';
+  if(lesson==='p5-fractionof')board='';
+ }
+ if(miss&&!done){
+  if(lesson==='p2-borrow')prompt=t('The ones now show '+(10+a%10)+'. Subtract '+b%10+'.','個位現在有 '+(10+a%10)+' 個一，減去 '+b%10+'。');
+  if(lesson==='p6-percentamount'&&stage===1)prompt=t('Find half of 12 for 5%. Add it to 12.','5% 是 10% 的一半。把 12 的一半加到 12。');
+  if(miss>=2)prompt=nextClue(a,b,c);
+ }
  sum.innerHTML=math;model.innerHTML=board;
 
  el('message').textContent=done?(miss?t('You kept trying! ','你堅持再試，成功了！'):t('That’s right! ','答對了！'))+recap:prompt;
@@ -1124,7 +1176,7 @@ if(embedded && stage===2 && done){
 
 }
 
-form.onsubmit=e=>{e.preventDefault();if(stage&&!done){let f=form.firstChild,v=f.value.trim().replace(/[０-９]/g,x=>String(x.charCodeAt(0)-65296));if(lesson==='p5-decwhole')v=v.replace(/[．。]/g,'.');if(!(lesson==='p5-decwhole'?/^(?:\d+|\d*\.\d+)$/:/^\d+$/).test(v)){el('message').textContent=t('Enter a number.','請輸入數字。');f.focus();return}done=+v===answer();if(!done)miss=true}
+form.onsubmit=e=>{e.preventDefault();if(stage&&!done){let f=form.firstChild,v=f.value.trim().replace(/[０-９]/g,x=>String(x.charCodeAt(0)-65296));if(lesson==='p5-decwhole')v=v.replace(/[．。]/g,'.');if(!(lesson==='p5-decwhole'?/^(?:\d+|\d*\.\d+)$/:/^\d+$/).test(v)){el('message').textContent=t('Enter a number.','請輸入數字。');f.focus();return}done=+v===answer();if(!done)miss=Number(miss)+1}
 
 else{if(stage===2)alt=(Number(alt)+1)%(lessons[lesson][2].length-2);else stage++;done=miss=false}
 
