@@ -116,7 +116,7 @@ function setup(){
  function reset(){
  box.innerHTML='<button type="button">'+start+' →</button>';
  box.firstChild.onclick=()=>{
- if(!primaryOne&&!/^p[234]-/.test(id))return show(0);
+ if(!primaryOne&&!/^p[2345]-/.test(id))return show(0);
  const frame=document.createElement('iframe'),back=document.createElement('button');
  frame.title=t('Buddy classroom','伙伴小教室');
  frame.style.cssText='display:block;width:100%;max-width:560px;height:420px;margin:auto;border:0';
@@ -138,7 +138,7 @@ function setup(){
  });
  doc.querySelector('.go').focus({preventScroll:true});frame.scrollIntoView({block:'center'});
  };
- frame.src='buddy-classroom.html?v=6&lessonMode=1&lesson='+encodeURIComponent(id)+'&learner='+learner+'&lang='+(zh?'zh':'en');
+ frame.src='buddy-classroom.html?v=7&lessonMode=1&lesson='+encodeURIComponent(id)+'&learner='+learner+'&lang='+(zh?'zh':'en');
  box.replaceChildren(frame,back);
  };
  }

@@ -59,6 +59,14 @@ select{max-width:45%;font:inherit;min-height:44px;border:2px solid #825633;backg
 .trial{border-radius:6px;background:linear-gradient(#ffdf87,#ffbe50);color:#153937;width:var(--w);font:800 17px/32px system-ui;margin:5px 0}
 .trial+.trial{background:linear-gradient(#a3f2ed,#66d7cb)}
 .board:has(.fourth) #sum{font-size:clamp(17px,5.6vw,25px)}
+.fifth svg{display:block;width:100%;max-width:220px;height:96px;margin:auto;fill:#fffbe1;text-anchor:middle;font:700 14px system-ui}
+.board:has(.fifth) #sum{font-size:clamp(16px,5.5vw,24px)}
+.board #model.fifth{font-size:17px}
+.fifth details{font-size:14px;margin-top:6px}.fifth summary{cursor:pointer;padding:9px 0;color:#ffe294}
+.tiles{display:grid;grid-template-columns:repeat(var(--cols),1fr);gap:3px;max-width:192px;margin:7px auto}
+.tiles i{height:20px;background:#fff5d8;border-radius:3px}
+.tiles .row5{background:#75e0ca}.tiles .col5{background:#85baf1}.tiles .row5.col5{background:repeating-linear-gradient(135deg,#fdb23d 0 4px,#ffdc76 4px 8px)}
+.chunks{display:flex;justify-content:center;gap:3px;margin:10px auto}.chunks i{background:#8de4d8;color:#113734;border-radius:5px;padding:5px;width:15%}.chunks i:last-child{background:#ffcd62}
 </style>
 
 <main><header><strong id=brand></strong><select id=chooser aria-label="Buddy · 伙伴"></select><button id=lang></button></header><select id=topic aria-label="Activity · 活動"></select><h1 id=title></h1><article>
@@ -710,6 +718,11 @@ el('outfit').onchange=e=>{trial=closet.outfit(e.target.value);draw();wear()};
 
 
 const lessons={
+ 'p5-fractionof':['Multiply fractions','分數乘法',[[1,2,3,5,1],[2,3,3,7,1],[3,4,2,5,2],[2,3,3,5,3]]],
+ 'p5-decwhole':['Multiply decimals','小數乘法',[[14,3,10],[23,4,10],[125,6,100],[135,4,100]]],
+ 'p5-twostep':['Two-step equations','兩步方程式',[[3,5,26],[4,6,38],[5,3,48],[4,5,37]]],
+ 'p5-trianglearea':['Triangle area','三角形面積',[[8,5],[12,7],[9,8],[10,9]]],
+ 'p5-volumerule':['Cuboid volume','長方體體積',[[4,3,2],[5,4,3],[6,4,5],[6,3,6]]],
  'p4-splitproduct':['Two-digit multiplication','兩位數乘法',[[24,13],[32,14],[26,23],[24,32]]],
  'p4-trialquotient':['Find the whole groups','試商與餘數',[[156,24],[230,32],[359,43],[231,32]]],
  'p4-addlikeparts':['Add like fractions','同分母分數加法',[[2,3,9],[3,2,8],[4,5,11],[3,5,13]]],
@@ -742,7 +755,7 @@ const lessons={
 
 };
 
-let lesson=Object.hasOwn(lessons,params.get('lesson'))?params.get('lesson'):'p4-splitproduct';
+let lesson=Object.hasOwn(lessons,params.get('lesson'))?params.get('lesson'):'p5-fractionof';
 
 el('topic').onchange=e=>{lesson=e.target.value;stage=0;alt=miss=done=false;render()};
 
@@ -752,6 +765,11 @@ function answer(){
 
  const [a,b,c=0]=values();
 
+ if(lesson==='p5-fractionof')return a*c/values()[4];
+ if(lesson==='p5-decwhole')return a*b/c;
+ if(lesson==='p5-twostep')return (c-b)/a;
+ if(lesson==='p5-trianglearea')return stage===2?b:a*b/2;
+ if(lesson==='p5-volumerule')return stage===2?c:a*b*c;
  if(lesson==='p4-trialquotient')return Math.floor(a/b);
  if(lesson==='p4-addlikeparts')return a+b;
  if(lesson==='p4-equalpriority')return a/b*c;
@@ -789,7 +807,60 @@ function paintMath(){
 
  let prompt='',board='',math='',recap=String(ans);
 
- if(lesson.startsWith('p4-')){
+ if(lesson.startsWith('p5-')){
+  model.className='third fifth';
+  const solo=stage===2;
+  let method='';
+  if(lesson==='p5-fractionof'){
+   const [,,,d,k]=values(),den=b*d/k;
+   math=a+'/'+b+' × '+c+'/'+d+' = '+result+'/'+den;
+   board='<div class="tiles" style="--cols:'+d+'" aria-hidden="true">'+Array.from({length:b*d},(_,i)=>'<i class="'+(i<a*d?'row5 ':'')+(i%d<c?'col5':'')+'"></i>').join('')+'</div>';
+   if(hint)board+=k>1?a*c+'/'+b*d+' → '+result+'/'+den:'('+a+' × '+c+') / ('+b+' × '+d+')';
+   prompt=!stage?t('Gold shows the overlap. Count 3 of 10 parts.','金色是重疊部分，佔 10 份中的 3 份。'):miss?(k>1?t('Divide both numbers by '+k+'.','分子、分母同除以 '+k+'。'):t('Count just the gold tiles.','只數金色的格子。')):t('Fill in the missing numerator.','填上缺少的分子。');
+   recap=ans+'/'+den;
+   method=t('Multiply across, then divide both by '+k+'.','分子乘分子，分母乘分母，再同除以 '+k+'。');
+  }else if(lesson==='p5-decwhole'){
+   math=a/c+' × '+b+' = '+result;
+   const unit=c===10?t('tenths','個十分之一'):t('hundredths','個百分之一');
+   board=hint?'<div class="flow"><b>'+a+' × '+b+' = '+a*b+'</b>↓<b>'+a*b+' '+unit+'</b></div>':'';
+   prompt=miss?t('Divide '+a*b+' by '+c+'.','把 '+a*b+' 除以 '+c+'。'):hint?t('Start with '+a+' '+unit+'.','先用 '+a+' '+unit+' 來算。'):t('Write the product as a decimal.','用小數寫出乘積。');
+   recap=a*b+' ÷ '+c+' = '+ans;
+   method=t('Count hundredths first. Then divide by 100.','先算有多少個百分之一，再除以 100。');
+  }else if(lesson==='p5-twostep'){
+   math=solo?t(a+' pens + $'+b+' bag = $'+c,a+' 枝筆 + '+b+' 元的袋 = '+c+' 元'):a+'x + '+b+' = '+c;
+   board='<div class="chunks" aria-hidden="true">'+'<i>x</i>'.repeat(a)+'<i>'+b+'</i></div>'+(hint?a+'x = '+(c-b)+' → ':'')+'x = '+result;
+   prompt=miss?t('Divide '+(c-b)+' by '+a+'.','把 '+(c-b)+' 除以 '+a+'。'):solo?t('Each pen costs the same. How many dollars per pen?','每枝筆同價，每枝多少元？'):t('Subtract '+b+' from both sides. Then divide by '+a+'.','兩邊先減 '+b+'，再同除以 '+a+'。');
+   recap='x = '+ans;
+   method=t('Subtract the bag price, then share the rest equally.','先減去袋的價錢，再平均分配餘款。');
+  }else{
+   const tri=lesson==='p5-trianglearea',measure=tri?a*b/2:a*b*c,u=tri?' cm²':' cm³';
+   math=solo?(tri?t('Area','面積'):t('Volume','體積'))+' = '+measure+u:(tri?t('Area','面積'):t('Volume','體積'))+' = '+result+u;
+   const h=solo?result:tri?b:c;
+   let art;
+   if(tri){
+    art='<path fill="#ffca60" d="M48 72H188L90 9Z"/><path fill="none" stroke="#153f3b" stroke-dasharray="4 2" stroke-width="2" d="M90 9V72"/><path fill="none" stroke="#153f3b" d="M90 63h9v9"/><text x="118" y="89">'+a+' cm</text><text x="45" y="35">'+h+' cm</text><path stroke="white" d="M67 39H90"/>';
+    prompt=solo?t('Find the perpendicular height in cm.','垂直高度是多少厘米？'):t('Use the dashed height. Find the area in cm².','用虛線所示的高，求面積（平方厘米）。');
+    method=t('Double the area, then divide by the base.','把面積乘 2，再除以底。');
+    recap=solo?measure+' × 2 ÷ '+a+' = '+b+' cm':a+' × '+b+' ÷ 2 = '+measure+u;
+   }else{
+    art='<g stroke="#163c37" stroke-width="1.5"><path fill="#f9be58" d="M52 30h92v44H52Z"/><path fill="#ffe49f" d="M52 30l32 -22h92l-32 22Z"/><path fill="#6fdac5" d="M144 30l32 -22v44l-32 22Z"/>';
+    if(!solo){
+     for(let j=1;j<c;j++)art+='<path fill="none" d="M52 '+(30+j*44/c)+'h92l32 -22"/>';
+     for(let j=1;j<a;j++)art+='<path fill="none" d="M'+(52+j*92/a)+' 74v-44l32 -22"/>';
+     for(let j=1;j<b;j++)art+='<path fill="none" d="M'+(52+j*32/b)+' '+(30-j*22/b)+'h92v44"/>';
+    }
+    art+='</g><text x="27" y="56">'+h+' cm</text><text x="98" y="90">'+(solo?t('Base','底面積')+' '+a*b+' cm²':a+' cm')+'</text>'+(solo?'':'<text x="184" y="71">'+b+' cm</text>');
+    prompt=solo?t('Find the height in cm.','高是多少厘米？'):t(c+' layers of '+a*b+' cubes. Find the volume in cm³.',c+' 層，每層 '+a*b+' 個單位立方體。體積是多少立方厘米？');
+    method=t('Divide volume by base area.','用體積除以底面積。');
+    recap=solo?measure+' ÷ '+a*b+' = '+c+' cm':a*b+' × '+c+' = '+measure+u;
+   }
+   if(miss)prompt=solo?method:tri?t('Halve '+a*b+'.','把 '+a*b+' 除以 2。'):t('Multiply '+a*b+' by '+c+'.','把 '+a*b+' 乘 '+c+'。');
+   const label=tri?t('Base ','底 ')+a+' cm':t('Base area ','底面積 ')+a*b+' cm²';
+   board='<svg viewBox="0 0 220 96" role="img" aria-label="'+label+t(', height ','，高 ')+h+' cm">'+art+'</svg>';
+   if(hint)board+=solo?(tri?measure+' × 2 ÷ '+a:measure+' ÷ '+a*b)+' = '+result+' cm':(tri?a+' × '+b+' ÷ 2':a+' × '+b+' × '+c)+' = '+result+u;
+  }
+  if(solo&&done)board+='<details><summary>'+t('Explain your first step. Then check.','說明第一步，再核對。')+'</summary>'+method+'</details>';
+ }else if(lesson.startsWith('p4-')){
   model.className='third fourth';
   if(lesson==='p4-splitproduct'){
    const x=b-b%10,y=b%10;
@@ -958,7 +1029,7 @@ draw();wear();
 
 document.documentElement.lang=zh?'zh-Hant':'en';
 
-el('brand').textContent=lesson.startsWith('p4-')?t('P4 · Buddy','小四 · 伙伴'):lesson.startsWith('p3-')?t('P3 · Buddy','小三 · 伙伴'):lesson.startsWith('p2-')?t('P2 · Buddy','小二 · 伙伴'):t('P1 · Buddy','小一 · 伙伴');
+el('brand').textContent=lesson.startsWith('p5-')?t('P5 · Buddy','小五 · 伙伴'):lesson.startsWith('p4-')?t('P4 · Buddy','小四 · 伙伴'):lesson.startsWith('p3-')?t('P3 · Buddy','小三 · 伙伴'):lesson.startsWith('p2-')?t('P2 · Buddy','小二 · 伙伴'):t('P1 · Buddy','小一 · 伙伴');
 
 el('lang').textContent=t('中文','English');
 
@@ -978,7 +1049,7 @@ let old=form.querySelector('input')?.value||'';
 
 form.replaceChildren();
 
-if(stage&&!done){let f=document.createElement('input');f.inputMode='numeric';f.autocomplete='off';f.maxLength=3;f.placeholder='?';f.value=old;f.setAttribute('aria-labelledby',lesson==='p4-trialquotient'?'message sum':'sum');form.append(f)}
+if(stage&&!done){let f=document.createElement('input');const decimal=lesson==='p5-decwhole';f.inputMode=decimal?'decimal':'numeric';f.autocomplete='off';f.maxLength=decimal?8:3;f.placeholder='?';f.value=old;f.setAttribute('aria-labelledby',lesson.startsWith('p5-')?'message sum model':lesson==='p4-trialquotient'?'message sum':'sum');form.append(f)}
 
 let go=document.createElement('button');go.className='go';go.textContent=stage&&!done?t('Check','核對'):stage===2?t('New question','換一題'):t('Next →','下一步 →');form.append(go);
 
@@ -994,7 +1065,7 @@ if(embedded && stage===2 && done){
 
 }
 
-form.onsubmit=e=>{e.preventDefault();if(stage&&!done){let f=form.firstChild,v=f.value.trim().replace(/[０-９]/g,x=>String(x.charCodeAt(0)-65296));if(!/^\d+$/.test(v)){el('message').textContent=t('Enter a number.','請輸入數字。');f.focus();return}done=+v===answer();if(!done)miss=true}
+form.onsubmit=e=>{e.preventDefault();if(stage&&!done){let f=form.firstChild,v=f.value.trim().replace(/[０-９]/g,x=>String(x.charCodeAt(0)-65296));if(lesson==='p5-decwhole')v=v.replace(/[．。]/g,'.');if(!(lesson==='p5-decwhole'?/^(?:\d+|\d*\.\d+)$/:/^\d+$/).test(v)){el('message').textContent=t('Enter a number.','請輸入數字。');f.focus();return}done=+v===answer();if(!done)miss=true}
 
 else{if(stage===2)alt=!alt;else stage++;done=miss=false}
 
