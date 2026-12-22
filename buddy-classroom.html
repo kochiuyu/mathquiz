@@ -52,6 +52,13 @@ select{max-width:45%;font:inherit;min-height:44px;border:2px solid #825633;backg
 .strip i{flex:1;min-width:0;background:#f9f7df;color:#163e37;border-radius:3px;font:800 14px/42px system-ui;height:42px}
 .strip .gold{background:repeating-linear-gradient(135deg,#ffbf48 0 5px,#ffda82 5px 9px)}
 .board:has(.third) #sum{font-size:clamp(19px,6vw,27px)}
+.fourth .aqua{background:radial-gradient(#228d92 1px,#80eee0 2px) 0 0/7px 7px}
+.fourth .strip i{height:30px}
+.limit{position:relative;margin:10px auto;max-width:260px}
+.limit{margin-top:28px}.limit span{position:absolute;top:-25px;left:var(--mark);transform:translateX(-50%);font:800 15px system-ui;color:#fff}.limit:after{content:"";position:absolute;top:-4px;bottom:-4px;left:var(--mark);border-left:3px dashed white;filter:drop-shadow(1px 0 #103f39)}
+.trial{border-radius:6px;background:linear-gradient(#ffdf87,#ffbe50);color:#153937;width:var(--w);font:800 17px/32px system-ui;margin:5px 0}
+.trial+.trial{background:linear-gradient(#a3f2ed,#66d7cb)}
+.board:has(.fourth) #sum{font-size:clamp(17px,5.6vw,25px)}
 </style>
 
 <main><header><strong id=brand></strong><select id=chooser aria-label="Buddy · 伙伴"></select><button id=lang></button></header><select id=topic aria-label="Activity · 活動"></select><h1 id=title></h1><article>
@@ -703,6 +710,10 @@ el('outfit').onchange=e=>{trial=closet.outfit(e.target.value);draw();wear()};
 
 
 const lessons={
+ 'p4-splitproduct':['Two-digit multiplication','兩位數乘法',[[24,13],[32,14],[26,23],[24,32]]],
+ 'p4-trialquotient':['Find the whole groups','試商與餘數',[[156,24],[230,32],[359,43],[231,32]]],
+ 'p4-addlikeparts':['Add like fractions','同分母分數加法',[[2,3,9],[3,2,8],[4,5,11],[3,5,13]]],
+ 'p4-equalpriority':['Multiply and divide','乘除混合運算',[[36,6,2],[48,8,5],[72,9,7],[48,6,5]]],
  'p3-splitproduct':['Split and multiply','分拆乘法',[[23,3],[32,4],[43,3],[24,3]]],
  'p3-shareplaces':['Divide tens and ones','分拆除法',[[84,4],[69,3],[88,2],[96,3]]],
  'p3-mixedpriority':['Multiply first','先乘後加減',[[6,3,4],[9,5,3],[40,6,4],[50,7,5]]],
@@ -731,7 +742,7 @@ const lessons={
 
 };
 
-let lesson=Object.hasOwn(lessons,params.get('lesson'))?params.get('lesson'):'p3-splitproduct';
+let lesson=Object.hasOwn(lessons,params.get('lesson'))?params.get('lesson'):'p4-splitproduct';
 
 el('topic').onchange=e=>{lesson=e.target.value;stage=0;alt=miss=done=false;render()};
 
@@ -741,7 +752,10 @@ function answer(){
 
  const [a,b,c=0]=values();
 
- if(lesson==='p3-splitproduct')return a*b;
+ if(lesson==='p4-trialquotient')return Math.floor(a/b);
+ if(lesson==='p4-addlikeparts')return a+b;
+ if(lesson==='p4-equalpriority')return a/b*c;
+ if(lesson==='p4-splitproduct'||lesson==='p3-splitproduct')return a*b;
  if(lesson==='p3-shareplaces')return a/b;
  if(lesson==='p3-mixedpriority')return stage===2?a-b*c:a+b*c;
  if(lesson==='p3-equalparts')return b;
@@ -775,7 +789,36 @@ function paintMath(){
 
  let prompt='',board='',math='',recap=String(ans);
 
- if(lesson.startsWith('p3-')){
+ if(lesson.startsWith('p4-')){
+  model.className='third fourth';
+  if(lesson==='p4-splitproduct'){
+   const x=b-b%10,y=b%10;
+   math=a+' × '+b+' = '+result;
+   board=hint?'<div class="split">'+[x,y].map(n=>'<b>'+a+' × '+n+'<br>↓<br>'+a*n+'</b>').join('')+'</div>'+a*x+' + '+a*y+' = '+result:'';
+   prompt=miss?t('Add the two products.','把兩個乘積相加。'):hint?t('Split '+b+' into '+x+' and '+y+'. Multiply each by '+a+'.','把 '+b+' 分成 '+x+' 和 '+y+'，再分別乘 '+a+'。'):t('Try splitting '+b+' into tens and ones.','試把 '+b+' 分拆成整十數和個位數。');
+   recap=a*x+' + '+a*y+' = '+ans;
+  }else if(lesson==='p4-trialquotient'){
+   const r=a%b;
+   math=a+' ÷ '+b;
+   const bar=n=>'<div class="trial" style="--w:'+100*(n*b)/((ans+1)*b)+'%">'+b+' × '+n+' = '+b*n+'</div>';
+   board=hint?'<div class="limit" style="--mark:'+100*a/((ans+1)*b)+'%"><span>'+a+'</span>'+bar(ans)+bar(ans+1)+'</div>':'';
+   board+=reveal?b+' × '+ans+' + '+r+' = '+a:t('Full groups = ?','完整組數 = ?');
+   prompt=miss?t('How many groups fit before the line?','哪一組沒有越過虛線？填上組數。'):!stage?t('6 groups fit. One more would pass 156.','可分成 6 組，再加一組就超過 156。'):t('How many full groups of '+b+' fit in '+a+'?',a+' 每 '+b+' 個一組，最多有幾組？');
+   recap=t(ans+' groups, '+r+' left.',ans+' 組，餘 '+r+'。');
+  }else if(lesson==='p4-addlikeparts'){
+   math=a+'/'+c+' + '+b+'/'+c+' = '+result+'/'+c;
+   const strip=(n,m)=>'<div class="strip" aria-hidden="true">'+Array.from({length:c},(_,i)=>'<i class="'+(i<n?'gold':i<n+m?'aqua':'')+'"></i>').join('')+'</div>';
+   board=(hint?strip(a,b):strip(a,0)+strip(0,b))+(hint?a+' + '+b+' = '+result:t('Numerator = ?','分子 = ?'));
+   prompt=miss?t('Count both colours. Keep '+c+' below.','數出兩種顏色的總份數，分母仍是 '+c+'。'):!stage?t('Add the shaded parts. Each is one ninth.','每份是九分之一，把塗色的份數相加。'):t('What is the missing numerator?','缺少的分子是多少？');
+   recap=ans+'/'+c;
+  }else{
+   const first=a+' ÷ '+b;
+   math=(hint?'<span>'+first+'</span>':first)+' × '+c+' = '+result;
+   board=hint?'<div class="flow"><b>'+first+' = '+a/b+'</b>↓<b>'+a/b+' × '+c+' = '+result+'</b></div>':'';
+   prompt=miss?t('Now multiply '+a/b+' by '+c+'.','現在把 '+a/b+' 乘 '+c+'。'):hint?t('Go left to right. Here, divide first.','乘除同級，從左到右，這裏先除。'):t('Which operation comes first here? Find the final answer.','這裏先算哪一步？算出最後答案。');
+   recap=a/b+' × '+c+' = '+ans;
+  }
+ }else if(lesson.startsWith('p3-')){
   model.className='third';
   if(lesson==='p3-equalparts'){
    math=a+' / '+result;
@@ -915,7 +958,7 @@ draw();wear();
 
 document.documentElement.lang=zh?'zh-Hant':'en';
 
-el('brand').textContent=lesson.startsWith('p3-')?t('P3 · Buddy','小三 · 伙伴'):lesson.startsWith('p2-')?t('P2 · Buddy','小二 · 伙伴'):t('P1 · Buddy','小一 · 伙伴');
+el('brand').textContent=lesson.startsWith('p4-')?t('P4 · Buddy','小四 · 伙伴'):lesson.startsWith('p3-')?t('P3 · Buddy','小三 · 伙伴'):lesson.startsWith('p2-')?t('P2 · Buddy','小二 · 伙伴'):t('P1 · Buddy','小一 · 伙伴');
 
 el('lang').textContent=t('中文','English');
 
@@ -935,7 +978,7 @@ let old=form.querySelector('input')?.value||'';
 
 form.replaceChildren();
 
-if(stage&&!done){let f=document.createElement('input');f.inputMode='numeric';f.autocomplete='off';f.maxLength=3;f.placeholder='?';f.value=old;f.setAttribute('aria-labelledby','sum');form.append(f)}
+if(stage&&!done){let f=document.createElement('input');f.inputMode='numeric';f.autocomplete='off';f.maxLength=3;f.placeholder='?';f.value=old;f.setAttribute('aria-labelledby',lesson==='p4-trialquotient'?'message sum':'sum');form.append(f)}
 
 let go=document.createElement('button');go.className='go';go.textContent=stage&&!done?t('Check','核對'):stage===2?t('New question','換一題'):t('Next →','下一步 →');form.append(go);
 
