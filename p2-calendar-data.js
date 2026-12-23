@@ -192,5 +192,146 @@ const D={version:1,path:'calendar',code:'2M2 · 5–10',storageKey:'mathquiz-p2-
 for(const l of lessons){
  l.practice.difficult=l.practice.difficult.map(q=>calendarReasoning[q.id]?{...(q.id==="cf-d1"?event(q.id,2028,4,29,5,"start"):q),...calendarReasoning[q.id]}:q);
 }
+const calendarPractice={
+  "ce-n0": {
+    "args": [
+      2027,
+      6,
+      28,
+      5,
+      "count"
+    ],
+    "prompt": [
+      "A swimming course runs daily from 28 June to 2 July 2027, including both dates. How many lessons are there?",
+      "游泳班由2027年6月28日至7月2日每天上課一次，首尾兩天都計。共有多少課？"
+    ],
+    "hint": [
+      "Find the last date in June before counting the July lessons.",
+      "先找出6月最後一天，再數7月的課堂。"
+    ],
+    "solution": [
+      "June has lessons on 28, 29 and 30 June. Add 1 and 2 July. There are 3 + 2 = 5 lessons.",
+      "6月28、29、30日有3課，7月1、2日有2課，共3 + 2 = 5課。"
+    ],
+    "explain": true
+  },
+  "ce-n1": {
+    "args": [
+      2027,
+      2,
+      27,
+      4,
+      "count"
+    ],
+    "prompt": [
+      "A library closes on 27 February 2027 and reopens on 3 March. How many days is it closed?",
+      "圖書館由2027年2月27日起休館，3月3日重開。共休館多少天？"
+    ],
+    "hint": [
+      "Decide whether the reopening day counts as a closed day.",
+      "想想重開當天是否休館。"
+    ],
+    "solution": [
+      "The library is closed on 27 and 28 February and on 1 and 2 March. It opens on 3 March, so only 4 days count.",
+      "2月27、28日及3月1、2日休館，3月3日已重開，所以只計4天。"
+    ],
+    "explain": true
+  },
+  "ce-n2": {
+    "args": [
+      2028,
+      2,
+      28,
+      3,
+      "count"
+    ],
+    "prompt": [
+      "Yan waters a plant once a day from 28 February to 1 March 2028, including both dates. How many times does she water it?",
+      "欣欣由2028年2月28日至3月1日每天澆花一次，首尾兩天都計。她共澆花多少次？"
+    ],
+    "hint": [
+      "Look at the last row of the February calendar.",
+      "看看2月月曆的最後一行。"
+    ],
+    "solution": [
+      "February 2028 has a 29th day. Count 28 February, 29 February and 1 March. That makes 3 times.",
+      "2028年2月有29日。數2月28日、29日和3月1日，共3次。"
+    ],
+    "explain": true
+  },
+  "cf-n0": {
+    "args": [
+      2027,
+      6,
+      29,
+      4,
+      "start"
+    ],
+    "prompt": [
+      "A four-day book fair closes at the end of 2 July 2027. On what date did it open? Give the month and day.",
+      "書展連續舉行4天，2027年7月2日是最後一天。書展在何月何日開幕？"
+    ],
+    "hint": [
+      "Label the closing date as day 4.",
+      "把最後一天標為第4天。"
+    ],
+    "solution": [
+      "Counting back from day 4 gives 2 July, 1 July, 30 June and 29 June. The fair opened on 29 June.",
+      "由第4天倒數，依次是7月2日、7月1日、6月30日和6月29日。書展於6月29日開幕。"
+    ],
+    "explain": true
+  },
+  "cf-n1": {
+    "args": [
+      2027,
+      7,
+      30,
+      5,
+      "finish"
+    ],
+    "prompt": [
+      "A five-day bus pass is valid from 30 July 2027, counting that day. What is the last date you can use it?",
+      "一張巴士票由2027年7月30日起連續5天有效，當天算第1天。最後可在何月何日使用？"
+    ],
+    "hint": [
+      "How many of the five days fall in July?",
+      "5天之中有幾天在7月？"
+    ],
+    "solution": [
+      "30 and 31 July use two days. The other three are 1, 2 and 3 August. The last day is 3 August.",
+      "7月30、31日佔2天。餘下3天是8月1、2、3日，最後一天是8月3日。"
+    ],
+    "explain": true
+  },
+  "cf-n2": {
+    "args": [
+      2027,
+      9,
+      28,
+      5,
+      "start"
+    ],
+    "prompt": [
+      "A team practises on five consecutive days. Its fifth practice is on 2 October 2027. On what date is its first practice?",
+      "球隊連續5天每天練習一次。第5次在2027年10月2日。第1次在何月何日？"
+    ],
+    "hint": [
+      "Count how many practices took place before October.",
+      "先想想10月之前有多少次練習。"
+    ],
+    "solution": [
+      "1 and 2 October are practices 4 and 5. The last three days of September are 28, 29 and 30 September. The first practice is on 28 September.",
+      "10月1、2日是第4、5次。9月最後3天是28、29、30日，所以第1次練習在9月28日。"
+    ],
+    "explain": true
+  }
+};
+for(const l of lessons){
+ l.practice.normal=l.practice.normal.map(q=>{
+  if(!calendarPractice[q.id])return q;
+  const {args,...text}=calendarPractice[q.id];
+  return {...event(q.id+'-r2',...args),...text};
+ });
+}
 D.all=[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...check];root.MathQuizP2Calendar=D;if(typeof module!=='undefined')module.exports=D;
 })(typeof window!=='undefined'?window:globalThis);
