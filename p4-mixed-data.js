@@ -268,294 +268,132 @@ window.MathQuizP4MixedData={
       ],
       "normal": [
         {
-          "id": "p4-splitjoinproducts-normal-1",
+          "id": "p4-splitjoinproducts-normal-1-r2",
           "lesson": "p4-splitjoinproducts",
           "objective": "4N5.1",
-          "kind": "distribute",
-          "type": "choice",
-          "answer": "1",
+          "kind": "story",
+          "type": "number",
+          "answer": "160",
           "prompt": [
-            "Join the products: 8 × 17 + 8 × 3",
-            "合併乘積：8 × 17 + 8 × 3"
+            "Each of 8 trays holds 17 red and 3 green apples. Combine the two groups on each tray. How many apples altogether?",
+            "8盤蘋果，每盤有17個紅蘋果和3個青蘋果。先合併每盤的兩種蘋果，共有多少個？"
           ],
           "hint": [
-            "The multiplier belongs to both parts.",
-            "兩部分都要乘相同的數。"
+            "What is repeated 8 times?",
+            "甚麼數量重複了8次？"
           ],
           "feedback": [
-            "8 × (17 + 3) = 160",
-            "8 × (17 + 3) = 160"
+            "Each tray has 20 apples. Count all 8 trays. 8 × (17 + 3) = 160.",
+            "每盤有20個，要計算8盤的總數。8 × (17 + 3) = 160。"
           ],
-          "a": 8,
-          "b": 17,
-          "c": 3,
-          "join": true,
-          "expression": "8 × 17 + 8 × 3",
-          "options": [
-            [
-              "0",
-              [
-                "8 + 17 + 3",
-                "8 + 17 + 3"
-              ]
-            ],
-            [
-              "1",
-              [
-                "8 × (17 + 3)",
-                "8 × (17 + 3)"
-              ]
-            ],
-            [
-              "2",
-              [
-                "8 × 17 + 3",
-                "8 × 17 + 3"
-              ]
-            ]
-          ]
+          "expression": "8 × (17 + 3)"
         },
         {
-          "id": "p4-splitjoinproducts-normal-2",
+          "id": "p4-splitjoinproducts-normal-2-r2",
           "lesson": "p4-splitjoinproducts",
           "objective": "4N5.1",
-          "kind": "distribute",
-          "type": "choice",
-          "answer": "0",
+          "kind": "story",
+          "type": "number",
+          "answer": "198",
           "prompt": [
-            "Split the product: 9 × (18 + 4)",
-            "拆開乘積：9 × (18 + 4)"
+            "Nine teams each have 18 pupils and 4 adults. Count pupils and adults separately, then find the total number of people.",
+            "9隊各有18名學生和4名成人。分別計算學生和成人的人數，再求總人數。"
           ],
           "hint": [
-            "The multiplier belongs to both parts.",
-            "兩部分都要乘相同的數。"
+            "Both groups are in every team.",
+            "每一隊都有這兩類人。"
           ],
           "feedback": [
-            "9 × 18 + 9 × 4 = 198",
-            "9 × 18 + 9 × 4 = 198"
+            "There are 162 pupils and 36 adults. Add the two groups. 9 × 18 + 9 × 4 = 198.",
+            "學生有162人，成人有36人，把兩組人數相加。9 × 18 + 9 × 4 = 198。"
           ],
-          "a": 9,
-          "b": 18,
-          "c": 4,
-          "join": false,
-          "expression": "9 × (18 + 4)",
-          "options": [
-            [
-              "0",
-              [
-                "9 × 18 + 9 × 4",
-                "9 × 18 + 9 × 4"
-              ]
-            ],
-            [
-              "1",
-              [
-                "9 × 18 + 4",
-                "9 × 18 + 4"
-              ]
-            ],
-            [
-              "2",
-              [
-                "9 + 18 + 4",
-                "9 + 18 + 4"
-              ]
-            ]
-          ]
+          "expression": "9 × 18 + 9 × 4"
         },
         {
-          "id": "p4-splitjoinproducts-normal-3",
+          "id": "p4-splitjoinproducts-normal-3-r2",
           "lesson": "p4-splitjoinproducts",
           "objective": "4N5.1",
-          "kind": "distribute",
-          "type": "choice",
-          "answer": "2",
+          "kind": "story",
+          "type": "number",
+          "answer": "240",
           "prompt": [
-            "Join the products: 10 × 19 + 10 × 5",
-            "合併乘積：10 × 19 + 10 × 5"
+            "Ten rows each have 19 seats. Add 5 seats to every row. How many seats are there now?",
+            "有10行座位，每行19個。每行增加5個座位，現在共有多少個座位？"
           ],
           "hint": [
-            "The multiplier belongs to both parts.",
-            "兩部分都要乘相同的數。"
+            "Find the new size of one row.",
+            "先求現在每行有多少個座位。"
           ],
           "feedback": [
-            "10 × (19 + 5) = 240",
-            "10 × (19 + 5) = 240"
+            "All 10 rows now have 24 seats each. 10 × (19 + 5) = 240.",
+            "現在10行各有24個座位。10 × (19 + 5) = 240。"
           ],
-          "a": 10,
-          "b": 19,
-          "c": 5,
-          "join": true,
-          "expression": "10 × 19 + 10 × 5",
-          "options": [
-            [
-              "0",
-              [
-                "10 × 19 + 5",
-                "10 × 19 + 5"
-              ]
-            ],
-            [
-              "1",
-              [
-                "10 + 19 + 5",
-                "10 + 19 + 5"
-              ]
-            ],
-            [
-              "2",
-              [
-                "10 × (19 + 5)",
-                "10 × (19 + 5)"
-              ]
-            ]
-          ]
+          "expression": "10 × (19 + 5)"
         }
       ],
       "difficult": [
         {
-          "id": "p4-splitjoinproducts-difficult-1",
+          "id": "p4-splitjoinproducts-difficult-1-r2",
           "lesson": "p4-splitjoinproducts",
           "objective": "4N5.1",
-          "kind": "distribute",
-          "type": "choice",
-          "answer": "1",
+          "kind": "story",
+          "type": "number",
+          "answer": "60",
           "prompt": [
-            "Split the product: 11 × (20 + 6)",
-            "拆開乘積：11 × (20 + 6)"
+            "For 11 packets of 26 beads, Yan works out 11 × 20 + 6. How many beads has she missed? Explain your reasoning.",
+            "11包珠子，每包26粒。欣欣用11 × 20 + 6計算。她少算了多少粒？說明理由。"
           ],
           "hint": [
-            "The multiplier belongs to both parts.",
-            "兩部分都要乘相同的數。"
+            "How often should the extra 6 appear?",
+            "額外的6粒應計多少次？"
           ],
           "feedback": [
-            "11 × 20 + 11 × 6 = 286",
-            "11 × 20 + 11 × 6 = 286"
+            "She counted the extra 6 in just one packet. Ten packets still need 6 each. 11 × 6 − 6 = 60.",
+            "她只計了一包的額外6粒，還有10包各欠6粒。11 × 6 − 6 = 60。"
           ],
-          "a": 11,
-          "b": 20,
-          "c": 6,
-          "join": false,
-          "expression": "11 × (20 + 6)",
-          "options": [
-            [
-              "0",
-              [
-                "11 + 20 + 6",
-                "11 + 20 + 6"
-              ]
-            ],
-            [
-              "1",
-              [
-                "11 × 20 + 11 × 6",
-                "11 × 20 + 11 × 6"
-              ]
-            ],
-            [
-              "2",
-              [
-                "11 × 20 + 6",
-                "11 × 20 + 6"
-              ]
-            ]
-          ]
+          "expression": "11 × 6 − 6"
         },
         {
-          "id": "p4-splitjoinproducts-difficult-2",
+          "id": "p4-splitjoinproducts-difficult-2-r2",
           "lesson": "p4-splitjoinproducts",
           "objective": "4N5.1",
-          "kind": "distribute",
-          "type": "choice",
-          "answer": "0",
+          "kind": "story",
+          "type": "number",
+          "answer": "7",
           "prompt": [
-            "Join the products: 12 × 21 + 12 × 7",
-            "合併乘積：12 × 21 + 12 × 7"
+            "A hall has 12 rows. Each row has 21 fixed seats and the same number of folding seats. There are 336 seats altogether. How many folding seats per row? Explain your reasoning.",
+            "禮堂有12行座位，每行有21個固定座位和相同數目的摺椅。共有336個座位，每行有多少張摺椅？說明理由。"
           ],
           "hint": [
-            "The multiplier belongs to both parts.",
-            "兩部分都要乘相同的數。"
+            "Undo the multiplication by the number of rows.",
+            "先倒推每行的座位總數。"
           ],
           "feedback": [
-            "12 × (21 + 7) = 336",
-            "12 × (21 + 7) = 336"
+            "Each row has 28 seats. Remove the 21 fixed seats from that count. 336 ÷ 12 − 21 = 7.",
+            "每行共28個座位，扣除21個固定座位。336 ÷ 12 − 21 = 7。"
           ],
-          "a": 12,
-          "b": 21,
-          "c": 7,
-          "join": true,
-          "expression": "12 × 21 + 12 × 7",
-          "options": [
-            [
-              "0",
-              [
-                "12 × (21 + 7)",
-                "12 × (21 + 7)"
-              ]
-            ],
-            [
-              "1",
-              [
-                "12 × 21 + 7",
-                "12 × 21 + 7"
-              ]
-            ],
-            [
-              "2",
-              [
-                "12 + 21 + 7",
-                "12 + 21 + 7"
-              ]
-            ]
-          ]
+          "expression": "336 ÷ 12 − 21"
         },
         {
-          "id": "p4-splitjoinproducts-difficult-3",
+          "id": "p4-splitjoinproducts-difficult-3-r2",
           "lesson": "p4-splitjoinproducts",
           "objective": "4N5.1",
-          "kind": "distribute",
-          "type": "choice",
-          "answer": "2",
+          "kind": "story",
+          "type": "number",
+          "answer": "39",
           "prompt": [
-            "Split the product: 13 × (22 + 3)",
-            "拆開乘積：13 × (22 + 3)"
+            "A pupil changes 13 × 25 into 13 × 22. What number must be added to the second product to restore the first? Explain your reasoning.",
+            "同學把13 × 25改成13 × 22。要在第二個積加上多少，才能得到原來的積？說明理由。"
           ],
           "hint": [
-            "The multiplier belongs to both parts.",
-            "兩部分都要乘相同的數。"
+            "Compare one group before comparing all 13.",
+            "先比較一組，再比較13組。"
           ],
           "feedback": [
-            "13 × 22 + 13 × 3 = 325",
-            "13 × 22 + 13 × 3 = 325"
+            "Each of 13 groups is short by 3. Adding just 3 would fix only one group. 13 × (25 − 22) = 39.",
+            "13組各少3，只加3只能補回一組。13 × (25 − 22) = 39。"
           ],
-          "a": 13,
-          "b": 22,
-          "c": 3,
-          "join": false,
-          "expression": "13 × (22 + 3)",
-          "options": [
-            [
-              "0",
-              [
-                "13 × 22 + 3",
-                "13 × 22 + 3"
-              ]
-            ],
-            [
-              "1",
-              [
-                "13 + 22 + 3",
-                "13 + 22 + 3"
-              ]
-            ],
-            [
-              "2",
-              [
-                "13 × 22 + 13 × 3",
-                "13 × 22 + 13 × 3"
-              ]
-            ]
-          ]
+          "expression": "13 × (25 − 22)"
         }
       ]
     },
@@ -687,132 +525,132 @@ window.MathQuizP4MixedData={
       ],
       "normal": [
         {
-          "id": "p4-divisionmix-normal-1",
+          "id": "p4-divisionmix-normal-1-r2",
           "lesson": "p4-divisionmix",
           "objective": "4N5.2",
-          "kind": "division",
+          "kind": "story",
           "type": "number",
           "answer": "12",
           "prompt": [
-            "144 ÷ (6 × 2) = ?",
-            "144 ÷ (6 × 2) = ?"
+            "Share 144 cards equally among 6 teams of 2 players. How many cards does each player get?",
+            "6隊各有2名隊員，所有隊員平分144張卡。每人分得多少張？"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Count the players first.",
+            "先求隊員總數。"
           ],
           "feedback": [
-            "144 ÷ (6 × 2) = 12",
-            "144 ÷ (6 × 2) = 12"
+            "There are 12 players. Share the cards among all of them. 144 ÷ (6 × 2) = 12.",
+            "共有12人，把卡平均分給他們。144 ÷ (6 × 2) = 12。"
           ],
           "expression": "144 ÷ (6 × 2)"
         },
         {
-          "id": "p4-divisionmix-normal-2",
+          "id": "p4-divisionmix-normal-2-r2",
           "lesson": "p4-divisionmix",
           "objective": "4N5.2",
-          "kind": "division",
+          "kind": "story",
           "type": "number",
           "answer": "32",
           "prompt": [
-            "16 + 78 ÷ 6 + 3 = ?",
-            "16 + 78 ÷ 6 + 3 = ?"
+            "Jo has 16 stickers. Six children including Jo share 78 more equally. Jo then gets 3 extra. How many does Jo have?",
+            "小祖有16張貼紙。他和另外5人平分78張貼紙後，再獲3張。小祖現有多少張？"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Only the 78 stickers are shared.",
+            "只有78張貼紙需要平分。"
           ],
           "feedback": [
-            "16 + 78 ÷ 6 + 3 = 32",
-            "16 + 78 ÷ 6 + 3 = 32"
+            "Jo gets 13 from the shared pile. Add 13 and 3 to the original 16. 16 + 78 ÷ 6 + 3 = 32.",
+            "小祖分得13張，原有的16張再加13張及3張。16 + 78 ÷ 6 + 3 = 32。"
           ],
           "expression": "16 + 78 ÷ 6 + 3"
         },
         {
-          "id": "p4-divisionmix-normal-3",
+          "id": "p4-divisionmix-normal-3-r2",
           "lesson": "p4-divisionmix",
           "objective": "4N5.2",
-          "kind": "division",
+          "kind": "story",
           "type": "number",
           "answer": "21",
           "prompt": [
-            "144 ÷ 6 − 2 − 1 = ?",
-            "144 ÷ 6 − 2 − 1 = ?"
+            "Pack 144 buns equally into 6 boxes. From one box, sell 2 buns and give away 1. How many are left in that box?",
+            "把144個麵包平均放入6盒。從其中一盒賣出2個，再送出1個。這盒還有多少個？"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Begin with the contents of one full box.",
+            "先求原來每盒的數量。"
           ],
           "feedback": [
-            "144 ÷ 6 − 2 − 1 = 21",
-            "144 ÷ 6 − 2 − 1 = 21"
+            "A full box holds 24. Three buns leave that box. 144 ÷ 6 − 2 − 1 = 21.",
+            "原來每盒24個，這盒共取走3個。144 ÷ 6 − 2 − 1 = 21。"
           ],
           "expression": "144 ÷ 6 − 2 − 1"
         }
       ],
       "difficult": [
         {
-          "id": "p4-divisionmix-difficult-1",
+          "id": "p4-divisionmix-difficult-1-r2",
           "lesson": "p4-divisionmix",
           "objective": "4N5.2",
-          "kind": "division",
+          "kind": "story",
           "type": "number",
           "answer": "15",
           "prompt": [
-            "180 ÷ 6 × 2 ÷ 4 = ?",
-            "180 ÷ 6 × 2 ÷ 4 = ?"
+            "Share 180 counters equally among 6 teams. Two teams pool their shares and divide them equally among 4 children. Pat divides by 2 for the pooling step. How many counters should each child get? Explain your reasoning.",
+            "6隊平分180粒棋子。其中兩隊合併所得，再由4名小朋友平分。小柏在合併時除以2。每名小朋友應得多少粒？說明理由。"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Does pooling two shares make more or less than one share?",
+            "合併兩份後比一份多還是少？"
           ],
           "feedback": [
-            "180 ÷ 6 × 2 ÷ 4 = 15",
-            "180 ÷ 6 × 2 ÷ 4 = 15"
+            "Each team has 30. Pooling gives 60, which is then shared by 4 children. 180 ÷ 6 × 2 ÷ 4 = 15.",
+            "每隊有30粒，合併後有60粒，再由4人平分。180 ÷ 6 × 2 ÷ 4 = 15。"
           ],
           "expression": "180 ÷ 6 × 2 ÷ 4"
         },
         {
-          "id": "p4-divisionmix-difficult-2",
+          "id": "p4-divisionmix-difficult-2-r2",
           "lesson": "p4-divisionmix",
           "objective": "4N5.2",
-          "kind": "division",
+          "kind": "story",
           "type": "number",
-          "answer": "36",
+          "answer": "102",
           "prompt": [
-            "(96 + 6) ÷ 3 + 2 = ?",
-            "(96 + 6) ÷ 3 + 2 = ?"
+            "Three boxes held equal numbers of pens. After 2 more pens were added to each box, each held 36. How many pens were there originally in total? Explain your reasoning.",
+            "3盒筆原來每盒一樣多。每盒加入2枝後，每盒有36枝。原來共有多少枝？說明理由。"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Undo the change in one box first.",
+            "先還原一盒的數量。"
           ],
           "feedback": [
-            "(96 + 6) ÷ 3 + 2 = 36",
-            "(96 + 6) ÷ 3 + 2 = 36"
+            "Remove the 2 added pens from each box. Each originally held 34. (36 − 2) × 3 = 102.",
+            "每盒扣除加入的2枝，原來每盒34枝。(36 − 2) × 3 = 102。"
           ],
-          "expression": "(96 + 6) ÷ 3 + 2"
+          "expression": "(36 − 2) × 3"
         },
         {
-          "id": "p4-divisionmix-difficult-3",
+          "id": "p4-divisionmix-difficult-3-r2",
           "lesson": "p4-divisionmix",
           "objective": "4N5.2",
-          "kind": "division",
+          "kind": "story",
           "type": "number",
-          "answer": "39",
+          "answer": "4",
           "prompt": [
-            "(126 − 6) ÷ 3 − 1 = ?",
-            "(126 − 6) ÷ 3 − 1 = ?"
+            "Plan A shares 126 cards equally among 3 groups. Plan B sets aside 6 first, shares the rest equally among 3 groups, then takes 2 back from each group. How many fewer cards per group under B? Explain your reasoning.",
+            "甲方案把126張卡平分給3組。乙方案先留起6張，把餘下的平分給3組，再從每組收回2張。乙方案每組少得多少張？說明理由。"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "The first 6 come from the whole pile. The last 2 come from each group.",
+            "最初的6張從總數扣除，最後的2張從每組扣除。"
           ],
           "feedback": [
-            "(126 − 6) ÷ 3 − 1 = 39",
-            "(126 − 6) ÷ 3 − 1 = 39"
+            "A gives 42 each. B gives 40 each before taking 2 back, leaving 38 each. 42 − (40 − 2) = 4.",
+            "甲每組42張。乙每組先得40張，再收回2張，餘下38張。42 − (40 − 2) = 4。"
           ],
-          "expression": "(126 − 6) ÷ 3 − 1"
+          "expression": "42 − (40 − 2)"
         }
       ]
     },
@@ -944,132 +782,132 @@ window.MathQuizP4MixedData={
       ],
       "normal": [
         {
-          "id": "p4-equalpriority-normal-1",
+          "id": "p4-equalpriority-normal-1-r2",
           "lesson": "p4-equalpriority",
           "objective": "4N5.3",
-          "kind": "priority",
+          "kind": "story",
           "type": "number",
           "answer": "48",
           "prompt": [
-            "53 − 10 + 5 = ?",
-            "53 − 10 + 5 = ?"
+            "A bus carries 53 people. At a stop 10 get off and 5 get on. How many people are now on board?",
+            "巴士上有53人。到站後10人下車，5人上車。現在車上有多少人？"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Track the changes in order.",
+            "按次序記錄人數變化。"
           ],
           "feedback": [
-            "53 − 10 + 5 = 48",
-            "53 − 10 + 5 = 48"
+            "After 10 leave, 43 remain. Add the 5 who board. 53 − 10 + 5 = 48.",
+            "10人下車後餘43人，再加上車的5人。53 − 10 + 5 = 48。"
           ],
           "expression": "53 − 10 + 5"
         },
         {
-          "id": "p4-equalpriority-normal-2",
+          "id": "p4-equalpriority-normal-2-r2",
           "lesson": "p4-equalpriority",
           "objective": "4N5.3",
-          "kind": "priority",
+          "kind": "story",
           "type": "number",
           "answer": "39",
           "prompt": [
-            "156 ÷ 6 × 3 ÷ 2 = ?",
-            "156 ÷ 6 × 3 ÷ 2 = ?"
+            "Six equal bags hold 156 marbles altogether. Two friends share the contents of 3 bags equally. How many marbles does each get?",
+            "6袋波子合共156粒，每袋一樣多。兩人平分其中3袋，每人得多少粒？"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Find the contents of one bag.",
+            "先求一袋有多少粒。"
           ],
           "feedback": [
-            "156 ÷ 6 × 3 ÷ 2 = 39",
-            "156 ÷ 6 × 3 ÷ 2 = 39"
+            "One bag holds 26. Three hold 78. Share these between two people. 156 ÷ 6 × 3 ÷ 2 = 39.",
+            "一袋26粒，3袋78粒，再由兩人平分。156 ÷ 6 × 3 ÷ 2 = 39。"
           ],
           "expression": "156 ÷ 6 × 3 ÷ 2"
         },
         {
-          "id": "p4-equalpriority-normal-3",
+          "id": "p4-equalpriority-normal-3-r2",
           "lesson": "p4-equalpriority",
           "objective": "4N5.3",
-          "kind": "priority",
+          "kind": "story",
           "type": "number",
           "answer": "42",
           "prompt": [
-            "57 − 20 + 8 − 3 = ?",
-            "57 − 20 + 8 − 3 = ?"
+            "A shelf has 57 books. Pupils borrow 20, return 8 and then borrow 3. How many books remain?",
+            "書架上有57本書。同學借走20本，歸還8本後又借走3本。還有多少本？"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Which action puts books back?",
+            "哪個動作令書架上的書增加？"
           ],
           "feedback": [
-            "57 − 20 + 8 − 3 = 42",
-            "57 − 20 + 8 − 3 = 42"
+            "The counts go from 57 to 37, then 45, then 42. 57 − 20 + 8 − 3 = 42.",
+            "本數由57減至37，再增至45，最後減至42。57 − 20 + 8 − 3 = 42。"
           ],
           "expression": "57 − 20 + 8 − 3"
         }
       ],
       "difficult": [
         {
-          "id": "p4-equalpriority-difficult-1",
+          "id": "p4-equalpriority-difficult-1-r2",
           "lesson": "p4-equalpriority",
           "objective": "4N5.3",
-          "kind": "priority",
+          "kind": "story",
           "type": "number",
-          "answer": "35",
+          "answer": "13",
           "prompt": [
-            "90 ÷ 6 × 2 + 5 = ?",
-            "90 ÷ 6 × 2 + 5 = ?"
+            "Ming gets 37 for 96 ÷ 6 × 2 + 5. What result would he get if he incorrectly multiplied 6 by 2 before dividing? Explain your reasoning.",
+            "小明算出96 ÷ 6 × 2 + 5等於37。若他錯誤地先算6 × 2才做除法，會得出甚麼結果？說明理由。"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Show the mistaken grouping with brackets.",
+            "用括號表示錯誤的分組。"
           ],
           "feedback": [
-            "90 ÷ 6 × 2 + 5 = 35",
-            "90 ÷ 6 × 2 + 5 = 35"
+            "The correct order gives 32 + 5. The mistaken grouping divides by 12 instead. 96 ÷ (6 × 2) + 5 = 13.",
+            "正確次序得32加5，錯誤分組卻變成除以12。96 ÷ (6 × 2) + 5 = 13。"
           ],
-          "expression": "90 ÷ 6 × 2 + 5"
+          "expression": "96 ÷ (6 × 2) + 5"
         },
         {
-          "id": "p4-equalpriority-difficult-2",
+          "id": "p4-equalpriority-difficult-2-r2",
           "lesson": "p4-equalpriority",
           "objective": "4N5.3",
-          "kind": "priority",
+          "kind": "story",
           "type": "number",
-          "answer": "64",
+          "answer": "12",
           "prompt": [
-            "74 − 14 + 6 − 2 = ?",
-            "74 − 14 + 6 − 2 = ?"
+            "For 74 − 14 + 6 − 2, Kai uses 74 − (14 + 6) − 2. How much lower is Kai’s answer? Explain your reasoning.",
+            "計算74 − 14 + 6 − 2時，小啟用了74 − (14 + 6) − 2。他的答案比正確答案小多少？說明理由。"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Check whether 6 is added or taken away in each calculation.",
+            "比較兩式中6是加上還是減去。"
           ],
           "feedback": [
-            "74 − 14 + 6 − 2 = 64",
-            "74 − 14 + 6 − 2 = 64"
+            "The correct result is 64. Kai gets 52. Changing plus 6 to minus 6 changes the result by twice 6. 6 + 6 = 12.",
+            "正確結果是64，小啟得52。加6變成減6，相差兩個6。6 + 6 = 12。"
           ],
-          "expression": "74 − 14 + 6 − 2"
+          "expression": "6 + 6"
         },
         {
-          "id": "p4-equalpriority-difficult-3",
+          "id": "p4-equalpriority-difficult-3-r2",
           "lesson": "p4-equalpriority",
           "objective": "4N5.3",
-          "kind": "priority",
+          "kind": "story",
           "type": "number",
-          "answer": "204",
+          "answer": "306",
           "prompt": [
-            "306 ÷ 3 ÷ 2 × 4 = ?",
-            "306 ÷ 3 ÷ 2 × 4 = ?"
+            "A hidden number is divided by 3, then divided by 2, then multiplied by 4 to give 204. What is the hidden number? Explain your reasoning.",
+            "一個數先除以3，再除以2，最後乘4得204。原數是多少？說明理由。"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Undo the last operation first.",
+            "從最後一步倒推。"
           ],
           "feedback": [
-            "306 ÷ 3 ÷ 2 × 4 = 204",
-            "306 ÷ 3 ÷ 2 × 4 = 204"
+            "Undo multiplication by 4 to get 51. Undo the two divisions to get 102 and then 306. 204 ÷ 4 × 2 × 3 = 306.",
+            "先除以4得51，再依次乘2和3，得102和306。204 ÷ 4 × 2 × 3 = 306。"
           ],
-          "expression": "306 ÷ 3 ÷ 2 × 4"
+          "expression": "204 ÷ 4 × 2 × 3"
         }
       ]
     },
@@ -1201,132 +1039,132 @@ window.MathQuizP4MixedData={
       ],
       "normal": [
         {
-          "id": "p4-fivenumbers-normal-1",
+          "id": "p4-fivenumbers-normal-1-r2",
           "lesson": "p4-fivenumbers",
           "objective": "4N5.3",
-          "kind": "five",
+          "kind": "story",
           "type": "number",
           "answer": "62",
           "prompt": [
-            "(23 − 4) × 3 + 10 ÷ 2 = ?",
-            "(23 − 4) × 3 + 10 ÷ 2 = ?"
+            "Three classes each have 23 pupils with 4 absent per class. Half of 10 helpers also attend. How many people attend in total?",
+            "3班各有23名學生，每班4人缺席。另有10名助手中的一半出席。共有多少人出席？"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Count pupils and helpers separately.",
+            "分別計算學生和助手的人數。"
           ],
           "feedback": [
-            "(23 − 4) × 3 + 10 ÷ 2 = 62",
-            "(23 − 4) × 3 + 10 ÷ 2 = 62"
+            "Each class sends 19 pupils. Add 5 helpers to the 57 pupils. (23 − 4) × 3 + 10 ÷ 2 = 62.",
+            "每班19人出席，57名學生再加5名助手。(23 − 4) × 3 + 10 ÷ 2 = 62。"
           ],
           "expression": "(23 − 4) × 3 + 10 ÷ 2"
         },
         {
-          "id": "p4-fivenumbers-normal-2",
+          "id": "p4-fivenumbers-normal-2-r2",
           "lesson": "p4-fivenumbers",
           "objective": "4N5.3",
-          "kind": "five",
+          "kind": "story",
           "type": "number",
           "answer": "29",
           "prompt": [
-            "22 + 24 ÷ 6 × 3 − 5 = ?",
-            "22 + 24 ÷ 6 × 3 − 5 = ?"
+            "A stall has 22 badges. Six equal packs hold 24 more badges in total. The stall receives 3 packs and sells 5 badges. How many remain at the stall?",
+            "攤位有22個襟章。另有24個襟章平均分成6包。攤位收到3包後賣出5個，現有多少個？"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Find how many arrive in the three packs.",
+            "先求3包合共有多少個。"
           ],
           "feedback": [
-            "22 + 24 ÷ 6 × 3 − 5 = 29",
-            "22 + 24 ÷ 6 × 3 − 5 = 29"
+            "Each pack holds 4. The stall receives 12, making 34 before the sale. 22 + 24 ÷ 6 × 3 − 5 = 29.",
+            "每包4個，收到12個，出售前有34個。22 + 24 ÷ 6 × 3 − 5 = 29。"
           ],
           "expression": "22 + 24 ÷ 6 × 3 − 5"
         },
         {
-          "id": "p4-fivenumbers-normal-3",
+          "id": "p4-fivenumbers-normal-3-r2",
           "lesson": "p4-fivenumbers",
           "objective": "4N5.3",
-          "kind": "five",
+          "kind": "story",
           "type": "number",
           "answer": "77",
           "prompt": [
-            "(22 + 5) × (9 − 6) − 4 = ?",
-            "(22 + 5) × (9 − 6) − 4 = ?"
+            "Each tray holds 22 red and 5 yellow flowers. Of 9 trays, 6 are sold. Four flowers on the remaining trays wilt. How many fresh flowers remain?",
+            "每盤有22朵紅花和5朵黃花。9盤中售出6盤，餘下的花有4朵枯萎。還有多少朵鮮花？"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Find the number of remaining trays and the flowers per tray.",
+            "先求餘下的盤數和每盤花的數量。"
           ],
           "feedback": [
-            "(22 + 5) × (9 − 6) − 4 = 77",
-            "(22 + 5) × (9 − 6) − 4 = 77"
+            "Three trays of 27 hold 81 flowers. Take away the 4 wilted flowers once. (22 + 5) × (9 − 6) − 4 = 77.",
+            "餘下3盤，每盤27朵，共81朵。枯萎的4朵只扣一次。(22 + 5) × (9 − 6) − 4 = 77。"
           ],
           "expression": "(22 + 5) × (9 − 6) − 4"
         }
       ],
       "difficult": [
         {
-          "id": "p4-fivenumbers-difficult-1",
+          "id": "p4-fivenumbers-difficult-1-r2",
           "lesson": "p4-fivenumbers",
           "objective": "4N5.3",
-          "kind": "five",
+          "kind": "story",
           "type": "number",
-          "answer": "61",
+          "answer": "45",
           "prompt": [
-            "90 ÷ 3 × 2 − 6 + 7 = ?",
-            "90 ÷ 3 × 2 − 6 + 7 = ?"
+            "One pupil gets 61 for 90 ÷ 3 × 2 − 6 + 7. Another groups 3 × 2 first. How far apart are their answers? Explain your reasoning.",
+            "一名同學算出90 ÷ 3 × 2 − 6 + 7等於61，另一名先算3 × 2。兩個答案相差多少？說明理由。"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "The last two operations are the same in both methods.",
+            "兩種方法的最後兩步相同。"
           ],
           "feedback": [
-            "90 ÷ 3 × 2 − 6 + 7 = 61",
-            "90 ÷ 3 × 2 − 6 + 7 = 61"
+            "The first three numbers give 60 or 15. Subtracting 6 and adding 7 to both leaves the gap unchanged. 90 ÷ 3 × 2 − 90 ÷ (3 × 2) = 45.",
+            "前三個數分別算得60和15。兩者都減6再加7，差距不變。90 ÷ 3 × 2 − 90 ÷ (3 × 2) = 45。"
           ],
-          "expression": "90 ÷ 3 × 2 − 6 + 7"
+          "expression": "90 ÷ 3 × 2 − 90 ÷ (3 × 2)"
         },
         {
-          "id": "p4-fivenumbers-difficult-2",
+          "id": "p4-fivenumbers-difficult-2-r2",
           "lesson": "p4-fivenumbers",
           "objective": "4N5.3",
-          "kind": "five",
+          "kind": "story",
           "type": "number",
-          "answer": "91",
+          "answer": "87",
           "prompt": [
-            "89 − 18 ÷ 3 + 4 × 2 = ?",
-            "89 − 18 ÷ 3 + 4 × 2 = ?"
+            "Find the missing starting number in □ − 18 ÷ 3 + 4 × 2 = 89. Explain your reasoning.",
+            "求算式□ − 18 ÷ 3 + 4 × 2 = 89中的原數。說明理由。"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Simplify the division and multiplication before working backwards.",
+            "先算除法和乘法，再倒推。"
           ],
           "feedback": [
-            "89 − 18 ÷ 3 + 4 × 2 = 91",
-            "89 − 18 ÷ 3 + 4 × 2 = 91"
+            "Taking away 6 and adding 8 increases the number by 2. Undo that increase. 89 − 4 × 2 + 18 ÷ 3 = 87.",
+            "減6再加8，即比原數多2，所以從89減去2。89 − 4 × 2 + 18 ÷ 3 = 87。"
           ],
-          "expression": "89 − 18 ÷ 3 + 4 × 2"
+          "expression": "89 − 4 × 2 + 18 ÷ 3"
         },
         {
-          "id": "p4-fivenumbers-difficult-3",
+          "id": "p4-fivenumbers-difficult-3-r2",
           "lesson": "p4-fivenumbers",
           "objective": "4N5.3",
-          "kind": "five",
+          "kind": "story",
           "type": "number",
-          "answer": "32",
+          "answer": "10",
           "prompt": [
-            "(40 − 6) ÷ 2 + 3 × 5 = ?",
-            "(40 − 6) ÷ 2 + 3 × 5 = ?"
+            "A pupil wants (40 − □) ÷ 2 + 3 × 5 to equal 30. Which number goes in the box? Explain your reasoning.",
+            "要使(40 − □) ÷ 2 + 3 × 5等於30，方格內應填甚麼數？說明理由。"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Find what the division must give.",
+            "先求除法部分應得多少。"
           ],
           "feedback": [
-            "(40 − 6) ÷ 2 + 3 × 5 = 32",
-            "(40 − 6) ÷ 2 + 3 × 5 = 32"
+            "The product contributes 15, so the division gives 15. The brackets must give 30. Subtract 10 from 40. 40 − (30 − 3 × 5) × 2 = 10.",
+            "乘積是15，所以商是15。括號內應得30，40要減去10。40 − (30 − 3 × 5) × 2 = 10。"
           ],
-          "expression": "(40 − 6) ÷ 2 + 3 × 5"
+          "expression": "40 − (30 − 3 × 5) × 2"
         }
       ]
     },
@@ -1533,220 +1371,190 @@ window.MathQuizP4MixedData={
       ],
       "normal": [
         {
-          "id": "p4-findonefirst-normal-1",
+          "id": "p4-findonefirst-normal-1-r2",
           "lesson": "p4-findonefirst",
           "objective": "4N5.4",
-          "kind": "unitary",
+          "kind": "story",
           "type": "fields",
           "answer": "12,16",
           "prompt": [
-            "10 notebooks cost $120. Same price each. How many for $192?",
-            "10本簿共120元，單價不變。192元可買多少本？"
+            "Ten identical notebooks cost $120. Find the price of one and how many $192 can buy at that price.",
+            "10本相同的簿共售120元。求每本售價和192元可以買多少本。"
           ],
           "hint": [
-            "Find one notebook’s price first.",
-            "先求一本簿的價錢。"
+            "How many equal prices make $120?",
+            "120元包括多少份相同的價錢？"
           ],
           "feedback": [
-            "120 ÷ 10 = $12 each. 192 ÷ 12 = 16 notebooks.",
-            "120 ÷ 10 = 12元一本。192 ÷ 12 = 16本。"
+            "One costs $120 ÷ 10 = $12. Divide the budget by this price. 192 ÷ (120 ÷ 10) = 16.",
+            "每本售120 ÷ 10 = 12元。把預算除以每本售價。192 ÷ (120 ÷ 10) = 16。"
           ],
-          "quantity": 10,
-          "price": 12,
-          "total": 120,
-          "target": 14,
-          "budget": 192,
-          "inverse": true,
+          "expression": "192 ÷ (120 ÷ 10)",
           "fields": [
             [
-              "Dollars for one notebook",
-              "每本多少元"
+              "Dollars per notebook",
+              "每本售價（元）"
             ],
             [
-              "Number of notebooks",
-              "多少本"
+              "Notebooks",
+              "簿的本數"
             ]
           ]
         },
         {
-          "id": "p4-findonefirst-normal-2",
+          "id": "p4-findonefirst-normal-2-r2",
           "lesson": "p4-findonefirst",
           "objective": "4N5.4",
-          "kind": "unitary",
+          "kind": "story",
           "type": "fields",
           "answer": "13,195",
           "prompt": [
-            "11 notebooks cost $143. Same price each. Cost of 15?",
-            "11本簿共143元，單價不變。15本共多少元？"
+            "Eleven equal rolls contain 143 m of ribbon. Find the length of one roll and the total length of 15 rolls in metres.",
+            "11卷同樣長的絲帶共長143米。求每卷長度和15卷的總長度，以米計。"
           ],
           "hint": [
-            "Find one notebook’s price first.",
-            "先求一本簿的價錢。"
+            "How many metres belong to one roll?",
+            "每卷佔多少米？"
           ],
           "feedback": [
-            "143 ÷ 11 = $13 each. 13 × 15 = $195.",
-            "143 ÷ 11 = 13元一本。13 × 15 = 195元。"
+            "Each roll is 143 ÷ 11 = 13 m. Multiply by the new number of rolls. 143 ÷ 11 × 15 = 195.",
+            "每卷長143 ÷ 11 = 13米，再乘新的卷數。143 ÷ 11 × 15 = 195。"
           ],
-          "quantity": 11,
-          "price": 13,
-          "total": 143,
-          "target": 15,
-          "budget": 221,
-          "inverse": false,
+          "expression": "143 ÷ 11 × 15",
           "fields": [
             [
-              "Dollars for one notebook",
-              "每本多少元"
+              "Metres per roll",
+              "每卷長度（米）"
             ],
             [
-              "Dollars in total",
-              "共多少元"
+              "Total metres",
+              "總長度（米）"
             ]
           ]
         },
         {
-          "id": "p4-findonefirst-normal-3",
+          "id": "p4-findonefirst-normal-3-r2",
           "lesson": "p4-findonefirst",
           "objective": "4N5.4",
-          "kind": "unitary",
+          "kind": "story",
           "type": "fields",
           "answer": "14,18",
           "prompt": [
-            "12 notebooks cost $168. Same price each. How many for $252?",
-            "12本簿共168元，單價不變。252元可買多少本？"
+            "Twelve equal boxes hold 168 oranges. Find the number per box and how many full boxes hold 252 oranges.",
+            "12箱橙共168個，每箱一樣多。求每箱的橙數和252個橙可裝滿多少箱。"
           ],
           "hint": [
-            "Find one notebook’s price first.",
-            "先求一本簿的價錢。"
+            "The number per box stays fixed.",
+            "每箱的數量不變。"
           ],
           "feedback": [
-            "168 ÷ 12 = $14 each. 252 ÷ 14 = 18 notebooks.",
-            "168 ÷ 12 = 14元一本。252 ÷ 14 = 18本。"
+            "Each box holds 168 ÷ 12 = 14 oranges. Group 252 oranges in sets of 14. 252 ÷ (168 ÷ 12) = 18.",
+            "每箱有168 ÷ 12 = 14個橙，再把252個橙每14個分成一箱。252 ÷ (168 ÷ 12) = 18。"
           ],
-          "quantity": 12,
-          "price": 14,
-          "total": 168,
-          "target": 16,
-          "budget": 252,
-          "inverse": true,
+          "expression": "252 ÷ (168 ÷ 12)",
           "fields": [
             [
-              "Dollars for one notebook",
-              "每本多少元"
+              "Oranges per box",
+              "每箱橙數"
             ],
             [
-              "Number of notebooks",
-              "多少本"
+              "Full boxes",
+              "整箱數"
             ]
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-findonefirst-difficult-1",
+          "id": "p4-findonefirst-difficult-1-r2",
           "lesson": "p4-findonefirst",
           "objective": "4N5.4",
-          "kind": "unitary",
+          "kind": "story",
           "type": "fields",
-          "answer": "15,255",
+          "answer": "15,17",
           "prompt": [
-            "13 notebooks cost $195. Same price each. Cost of 17?",
-            "13本簿共195元，單價不變。17本共多少元？"
+            "Thirteen tickets cost $195 before fees. A new order costs $270 including one $15 fee. Find the unchanged price per ticket and the number ordered. Explain your reasoning.",
+            "13張票未計手續費共195元。新訂單共270元，已包括一次15元手續費。票價不變，求每張票價和新訂的票數。說明理由。"
           ],
           "hint": [
-            "Find one notebook’s price first.",
-            "先求一本簿的價錢。"
+            "Only part of the new payment buys tickets.",
+            "新訂單的款項只有一部分用來買票。"
           ],
           "feedback": [
-            "195 ÷ 13 = $15 each. 15 × 17 = $255.",
-            "195 ÷ 13 = 15元一本。15 × 17 = 255元。"
+            "One ticket costs $195 ÷ 13 = $15. The tickets alone cost $255. (270 − 15) ÷ (195 ÷ 13) = 17.",
+            "每張票195 ÷ 13 = 15元。扣除手續費，票款是255元。(270 − 15) ÷ (195 ÷ 13) = 17。"
           ],
-          "quantity": 13,
-          "price": 15,
-          "total": 195,
-          "target": 17,
-          "budget": 285,
-          "inverse": false,
+          "expression": "(270 − 15) ÷ (195 ÷ 13)",
           "fields": [
             [
-              "Dollars for one notebook",
-              "每本多少元"
+              "Dollars per ticket",
+              "每張票價（元）"
             ],
             [
-              "Dollars in total",
-              "共多少元"
+              "Tickets",
+              "票數"
             ]
           ]
         },
         {
-          "id": "p4-findonefirst-difficult-2",
+          "id": "p4-findonefirst-difficult-2-r2",
           "lesson": "p4-findonefirst",
           "objective": "4N5.4",
-          "kind": "unitary",
+          "kind": "story",
           "type": "fields",
-          "answer": "16,20",
+          "answer": "16,19",
           "prompt": [
-            "14 notebooks cost $224. Same price each. How many for $320?",
-            "14本簿共224元，單價不變。320元可買多少本？"
+            "Fourteen identical pens cost $224. You have $320 but must keep $16. Find the price per pen and the most pens you can buy. Explain your reasoning.",
+            "14枝相同的筆售224元。你有320元，但必須留下16元。求每枝售價和最多可買的枝數。說明理由。"
           ],
           "hint": [
-            "Find one notebook’s price first.",
-            "先求一本簿的價錢。"
+            "Check how much is available to spend.",
+            "先確定可用的金額。"
           ],
           "feedback": [
-            "224 ÷ 14 = $16 each. 320 ÷ 16 = 20 notebooks.",
-            "224 ÷ 14 = 16元一本。320 ÷ 16 = 20本。"
+            "One pen costs $224 ÷ 14 = $16. The available $304 buys one fewer pen than $320. (320 − 16) ÷ (224 ÷ 14) = 19.",
+            "每枝224 ÷ 14 = 16元。可用304元，比用320元少買一枝。(320 − 16) ÷ (224 ÷ 14) = 19。"
           ],
-          "quantity": 14,
-          "price": 16,
-          "total": 224,
-          "target": 18,
-          "budget": 320,
-          "inverse": true,
+          "expression": "(320 − 16) ÷ (224 ÷ 14)",
           "fields": [
             [
-              "Dollars for one notebook",
-              "每本多少元"
+              "Dollars per pen",
+              "每枝售價（元）"
             ],
             [
-              "Number of notebooks",
-              "多少本"
+              "Pens",
+              "筆的枝數"
             ]
           ]
         },
         {
-          "id": "p4-findonefirst-difficult-3",
+          "id": "p4-findonefirst-difficult-3-r2",
           "lesson": "p4-findonefirst",
           "objective": "4N5.4",
-          "kind": "unitary",
+          "kind": "story",
           "type": "fields",
-          "answer": "17,323",
+          "answer": "17,289",
           "prompt": [
-            "15 notebooks cost $255. Same price each. Cost of 19?",
-            "15本簿共255元，單價不變。19本共多少元？"
+            "Fifteen identical bags cost $255. A school needs 19 bags but already owns 2. Find the price of one and the cost of buying only the missing bags. Explain your reasoning.",
+            "15個相同的袋售255元。學校需要19個，已有2個。求每個售價和只買欠缺的袋所需的金額。說明理由。"
           ],
           "hint": [
-            "Find one notebook’s price first.",
-            "先求一本簿的價錢。"
+            "Separate the number needed from the number to buy.",
+            "分清所需數量和要購買的數量。"
           ],
           "feedback": [
-            "255 ÷ 15 = $17 each. 17 × 19 = $323.",
-            "255 ÷ 15 = 17元一本。17 × 19 = 323元。"
+            "Each costs $255 ÷ 15 = $17. Only 17 bags must be bought. 255 ÷ 15 × (19 − 2) = 289.",
+            "每個售255 ÷ 15 = 17元。只須購買17個袋。255 ÷ 15 × (19 − 2) = 289。"
           ],
-          "quantity": 15,
-          "price": 17,
-          "total": 255,
-          "target": 19,
-          "budget": 357,
-          "inverse": false,
+          "expression": "255 ÷ 15 × (19 − 2)",
           "fields": [
             [
-              "Dollars for one notebook",
-              "每本多少元"
+              "Dollars per bag",
+              "每個售價（元）"
             ],
             [
-              "Dollars in total",
-              "共多少元"
+              "Total cost in dollars",
+              "總價（元）"
             ]
           ]
         }
@@ -1905,162 +1713,132 @@ window.MathQuizP4MixedData={
       ],
       "normal": [
         {
-          "id": "p4-linkedproblems-normal-1",
+          "id": "p4-linkedproblems-normal-1-r2",
           "lesson": "p4-linkedproblems",
           "objective": "4N5.4",
           "kind": "story",
           "type": "number",
           "answer": "147",
           "prompt": [
-            "9 tickets cost $99. Same price each. Buy 12 tickets and pay a $15 booking fee. Total?",
-            "9張票共99元，票價不變。買12張，另付手續費15元，共多少元？"
+            "Nine tickets cost $99. Buy 12 at the same price per ticket and pay one $15 booking fee. What is the total in dollars?",
+            "9張票售99元。按相同單價買12張，另付一次15元手續費。共付多少元？"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "The fee is charged once per order.",
+            "每張訂單只收一次手續費。"
           ],
           "feedback": [
-            "99 ÷ 9 × 12 + 15 = 147 dollars.",
-            "99 ÷ 9 × 12 + 15 = 147元。"
+            "Each ticket costs $11. Twelve cost $132 before the fee. 99 ÷ 9 × 12 + 15 = 147.",
+            "每張11元，12張共132元，最後加手續費。99 ÷ 9 × 12 + 15 = 147。"
           ],
-          "expression": "99 ÷ 9 × 12 + 15",
-          "storyType": 2,
-          "answerLabel": [
-            "dollars",
-            "元"
-          ]
+          "expression": "99 ÷ 9 × 12 + 15"
         },
         {
-          "id": "p4-linkedproblems-normal-2",
+          "id": "p4-linkedproblems-normal-2-r2",
           "lesson": "p4-linkedproblems",
           "objective": "4N5.4",
           "kind": "story",
           "type": "number",
           "answer": "122",
           "prompt": [
-            "10 boxes hold 12 pencils each. Add 16, then give away 14. How many remain?",
-            "10盒，每盒12枝鉛筆。另加16枝，再送出14枝，剩多少枝？"
+            "A class has 10 boxes of 12 pencils. It receives 16 loose pencils and gives away 14 pencils. How many remain?",
+            "班上有10盒鉛筆，每盒12枝。另收到16枝散裝鉛筆，再送出14枝。還有多少枝？"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Count the boxed pencils first.",
+            "先求盒內的鉛筆總數。"
           ],
           "feedback": [
-            "10 × 12 + 16 − 14 = 122 pencils.",
-            "10 × 12 + 16 − 14 = 122枝。"
+            "The boxes hold 120 pencils. The loose pencils increase the total by 2 after the gift. 10 × 12 + 16 − 14 = 122.",
+            "盒內共120枝，收到和送出後淨增2枝。10 × 12 + 16 − 14 = 122。"
           ],
-          "expression": "10 × 12 + 16 − 14",
-          "storyType": 0,
-          "answerLabel": [
-            "pencils",
-            "枝"
-          ]
+          "expression": "10 × 12 + 16 − 14"
         },
         {
-          "id": "p4-linkedproblems-normal-3",
+          "id": "p4-linkedproblems-normal-3-r2",
           "lesson": "p4-linkedproblems",
           "objective": "4N5.4",
           "kind": "story",
           "type": "number",
           "answer": "13",
           "prompt": [
-            "143 beads and 26 more. Put 13 in each bag. How many bags?",
-            "有143粒珠，再加26粒，每袋放13粒，可裝多少袋？"
+            "Combine 143 blue beads with 26 white beads. Put 13 beads in each bag, mixing colours freely. How many full bags are there?",
+            "把143粒藍珠和26粒白珠混合，每袋裝13粒，顏色不限。可裝滿多少袋？"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Which total must be shared into bags?",
+            "要把哪個總數分袋？"
           ],
           "feedback": [
-            "(143 + 26) ÷ 13 = 13 bags.",
-            "(143 + 26) ÷ 13 = 13袋。"
+            "There are 169 beads. Thirteen groups of 13 use all of them. (143 + 26) ÷ 13 = 13.",
+            "共有169粒，每袋13粒，剛好全部裝完。(143 + 26) ÷ 13 = 13。"
           ],
-          "expression": "(143 + 26) ÷ 13",
-          "storyType": 1,
-          "answerLabel": [
-            "bags",
-            "袋"
-          ]
+          "expression": "(143 + 26) ÷ 13"
         }
       ],
       "difficult": [
         {
-          "id": "p4-linkedproblems-difficult-1",
+          "id": "p4-linkedproblems-difficult-1-r2",
           "lesson": "p4-linkedproblems",
           "objective": "4N5.4",
           "kind": "story",
           "type": "number",
-          "answer": "228",
+          "answer": "15",
           "prompt": [
-            "12 tickets cost $168. Same price each. Buy 15 tickets and pay a $18 booking fee. Total?",
-            "12張票共168元，票價不變。買15張，另付手續費18元，共多少元？"
+            "Twelve tickets cost $168 before fees. Another group pays $228 including a single $18 fee. How many tickets did they buy at the same price? Explain your reasoning.",
+            "12張票未計手續費共168元。另一組共付228元，已包括一次18元手續費。票價不變，他們買了多少張票？說明理由。"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Compare ticket costs without the fee.",
+            "比較不包括手續費的票款。"
           ],
           "feedback": [
-            "168 ÷ 12 × 15 + 18 = 228 dollars.",
-            "168 ÷ 12 × 15 + 18 = 228元。"
+            "Each ticket costs $14. After the fee is removed, $210 pays for tickets. (228 − 18) ÷ (168 ÷ 12) = 15.",
+            "每張14元。扣除手續費後，票款是210元。(228 − 18) ÷ (168 ÷ 12) = 15。"
           ],
-          "expression": "168 ÷ 12 × 15 + 18",
-          "storyType": 2,
-          "answerLabel": [
-            "dollars",
-            "元"
-          ]
+          "expression": "(228 − 18) ÷ (168 ÷ 12)"
         },
         {
-          "id": "p4-linkedproblems-difficult-2",
+          "id": "p4-linkedproblems-difficult-2-r2",
           "lesson": "p4-linkedproblems",
           "objective": "4N5.4",
           "kind": "story",
           "type": "number",
-          "answer": "197",
+          "answer": "2",
           "prompt": [
-            "13 boxes hold 15 pencils each. Add 19, then give away 17. How many remain?",
-            "13盒，每盒15枝鉛筆。另加19枝，再送出17枝，剩多少枝？"
+            "A school has 13 boxes of 15 pencils. After receiving 19 more and giving away 17, it fills boxes of 15 again. How many loose pencils remain? Explain your reasoning.",
+            "學校有13盒鉛筆，每盒15枝。再收到19枝並送出17枝後，重新每15枝裝滿一盒。還餘多少枝散裝鉛筆？說明理由。"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Decide whether the extra pencils can fill another box.",
+            "看看多出的鉛筆能否再裝滿一盒。"
           ],
           "feedback": [
-            "13 × 15 + 19 − 17 = 197 pencils.",
-            "13 × 15 + 19 − 17 = 197枝。"
+            "There are now 197 pencils. Thirteen full boxes use 195. There are too few left for another box. (13 × 15 + 19 − 17) − 13 × 15 = 2.",
+            "現有197枝，13整盒用去195枝，餘下的不夠再裝滿一盒。(13 × 15 + 19 − 17) − 13 × 15 = 2。"
           ],
-          "expression": "13 × 15 + 19 − 17",
-          "storyType": 0,
-          "answerLabel": [
-            "pencils",
-            "枝"
-          ]
+          "expression": "(13 × 15 + 19 − 17) − 13 × 15"
         },
         {
-          "id": "p4-linkedproblems-difficult-3",
+          "id": "p4-linkedproblems-difficult-3-r2",
           "lesson": "p4-linkedproblems",
           "objective": "4N5.4",
           "kind": "story",
           "type": "number",
           "answer": "16",
           "prompt": [
-            "224 beads and 32 more. Put 16 in each bag. How many bags?",
-            "有224粒珠，再加32粒，每袋放16粒，可裝多少袋？"
+            "A club has 224 beads and gets 32 more. A pupil says 15 bags of 16 beads will hold them all. How many bags of that size are actually needed? Explain your reasoning.",
+            "學會有224粒珠子，再收到32粒。同學說15個每個可裝16粒的袋就足夠。實際最少需要多少個這樣的袋？說明理由。"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Compare the capacity of 15 bags with the bead total.",
+            "把15個袋的容量和珠子總數比較。"
           ],
           "feedback": [
-            "(224 + 32) ÷ 16 = 16 bags.",
-            "(224 + 32) ÷ 16 = 16袋。"
+            "Fifteen bags hold 240 beads. There are 256 beads, so another full bag is needed. (224 + 32) ÷ 16 = 16.",
+            "15個袋可裝240粒，共有256粒，還需多一整袋。(224 + 32) ÷ 16 = 16。"
           ],
-          "expression": "(224 + 32) ÷ 16",
-          "storyType": 1,
-          "answerLabel": [
-            "bags",
-            "袋"
-          ]
+          "expression": "(224 + 32) ÷ 16"
         }
       ]
     }
