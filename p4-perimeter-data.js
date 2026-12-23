@@ -2448,7 +2448,7 @@ window.MathQuizP4PerimeterData={
       "normal": [
         {
           "type": "number",
-          "id": "p4-squareboundary-normal-1",
+          "id": "p4-squareboundary-normal-1-r2",
           "lesson": "p4-squareboundary",
           "objective": "4M1.3",
           "kind": "perimeter",
@@ -2485,18 +2485,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "28",
+          "answer": "3",
           "prompt": [
-            "Find the square’s perimeter in cm.",
-            "求正方形周界，單位是厘米。"
+            "A 31 cm ribbon goes once around this square without overlap. How many centimetres are left?",
+            "用一條長 31 厘米的絲帶圍這正方形一周，不重疊。剩下多少厘米？"
           ],
           "feedback": [
-            "7 × 4 = 28 cm.",
-            "7 × 4 = 28厘米。"
+            "4 × 7 = 28 cm used. 31 − 28 = 3 cm left.",
+            "用去 4 × 7 = 28 厘米，剩下 31 − 28 = 3 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Find the length used along four equal sides.",
+            "先求四條相等的邊共用多少絲帶。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -2505,7 +2505,7 @@ window.MathQuizP4PerimeterData={
         },
         {
           "type": "number",
-          "id": "p4-squareboundary-normal-2",
+          "id": "p4-squareboundary-normal-2-r2",
           "lesson": "p4-squareboundary",
           "objective": "4M1.3",
           "kind": "perimeter",
@@ -2542,18 +2542,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "32",
+          "answer": "24",
           "prompt": [
-            "Find the square’s perimeter in cm.",
-            "求正方形周界，單位是厘米。"
+            "One side of this square already has a trim. How many centimetres of trim will cover the remaining sides?",
+            "這正方形已有一邊貼上花邊。其餘各邊共要多少厘米花邊？"
           ],
           "feedback": [
-            "8 × 4 = 32 cm.",
-            "8 × 4 = 32厘米。"
+            "Three sides need trim. 3 × 8 = 24 cm.",
+            "還有三邊要貼，3 × 8 = 24 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Count only the sides still bare.",
+            "只數還沒有貼花邊的邊。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -2562,7 +2562,7 @@ window.MathQuizP4PerimeterData={
         },
         {
           "type": "number",
-          "id": "p4-squareboundary-normal-3",
+          "id": "p4-squareboundary-normal-3-r2",
           "lesson": "p4-squareboundary",
           "objective": "4M1.3",
           "kind": "side",
@@ -2604,18 +2604,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "9",
+          "answer": "18",
           "prompt": [
-            "Square perimeter: 36 cm. Find one side.",
-            "正方形周界是36厘米，求邊長。"
+            "This square has perimeter 36 cm. What is the combined length of two adjacent sides in cm?",
+            "這正方形的周界是 36 厘米。兩條鄰邊共長多少厘米？"
           ],
           "feedback": [
-            "36 ÷ 4 = 9 cm.",
-            "36 ÷ 4 = 9厘米。"
+            "Two equal sides form half the boundary. 36 ÷ 2 = 18 cm.",
+            "兩邊共佔周界一半，36 ÷ 2 = 18 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "What fraction of the boundary do two sides cover?",
+            "兩邊佔周界的幾分之幾？"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -3109,7 +3109,7 @@ window.MathQuizP4PerimeterData={
       "normal": [
         {
           "type": "number",
-          "id": "p4-rectangleboundary-normal-1",
+          "id": "p4-rectangleboundary-normal-1-r2",
           "lesson": "p4-rectangleboundary",
           "objective": "4M1.3",
           "kind": "perimeter",
@@ -3146,18 +3146,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "24",
+          "answer": "6",
           "prompt": [
-            "Find the rectangle’s perimeter in cm.",
-            "求長方形周界，單位是厘米。"
+            "A 30 cm wire is bent around this rectangle once. How many centimetres are left over?",
+            "把長 30 厘米的鐵線沿這長方形圍一周，餘下多少厘米？"
           ],
           "feedback": [
-            "(10 + 2) × 2 = 24 cm.",
-            "（10＋2）× 2 = 24厘米。"
+            "The boundary is 2 × (10 + 2) = 24 cm. 30 − 24 = 6 cm.",
+            "周界是 2 × (10 + 2) = 24 厘米，餘下 30 − 24 = 6 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Count both long sides and both short sides.",
+            "兩條長邊和兩條短邊都要算。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -3166,7 +3166,7 @@ window.MathQuizP4PerimeterData={
         },
         {
           "type": "number",
-          "id": "p4-rectangleboundary-normal-2",
+          "id": "p4-rectangleboundary-normal-2-r2",
           "lesson": "p4-rectangleboundary",
           "objective": "4M1.3",
           "kind": "perimeter",
@@ -3203,18 +3203,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "28",
+          "answer": "56",
           "prompt": [
-            "Find the rectangle’s perimeter in cm.",
-            "求長方形周界，單位是厘米。"
+            "A toy car follows the edge of this rectangle for two complete laps. How many centimetres does it travel?",
+            "玩具車沿這長方形的邊走兩周，共走多少厘米？"
           ],
           "feedback": [
-            "(11 + 3) × 2 = 28 cm.",
-            "（11＋3）× 2 = 28厘米。"
+            "One lap is 2 × (11 + 3) = 28 cm. Two laps cover 56 cm.",
+            "一周是 2 × (11 + 3) = 28 厘米，兩周共 56 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Find the distance for one lap first.",
+            "先求走一周的距離。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -3223,7 +3223,7 @@ window.MathQuizP4PerimeterData={
         },
         {
           "type": "number",
-          "id": "p4-rectangleboundary-normal-3",
+          "id": "p4-rectangleboundary-normal-3-r2",
           "lesson": "p4-rectangleboundary",
           "objective": "4M1.3",
           "kind": "width",
@@ -3263,18 +3263,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "4",
+          "answer": "8",
           "prompt": [
-            "Perimeter: 32 cm. Find the missing width.",
-            "周界是32厘米，求未知的闊。"
+            "This rectangle has perimeter 32 cm. How many centimetres shorter is its width than its length?",
+            "這長方形的周界是 32 厘米。闊比長短多少厘米？"
           ],
           "feedback": [
-            "32 ÷ 2 − 12 = 4 cm.",
-            "32 ÷ 2 − 12 = 4厘米。"
+            "The width is 32 ÷ 2 − 12 = 4 cm. The difference is 12 − 4 = 8 cm.",
+            "闊是 32 ÷ 2 − 12 = 4 厘米，相差 12 − 4 = 8 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Half the perimeter includes one length and one width.",
+            "周界的一半是長與闊的和。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -3871,7 +3871,7 @@ window.MathQuizP4PerimeterData={
       "normal": [
         {
           "type": "number",
-          "id": "p4-joinedboundary-normal-1",
+          "id": "p4-joinedboundary-normal-1-r2",
           "lesson": "p4-joinedboundary",
           "objective": "4M1.3",
           "kind": "notch",
@@ -3928,18 +3928,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "42",
+          "answer": "8",
           "prompt": [
-            "Find the outside perimeter in cm.",
-            "求外邊界的周界，單位是厘米。"
+            "A 50 cm cord follows the entire boundary, including the notch. How many centimetres remain?",
+            "用長 50 厘米的繩沿整個邊界圍一周，包括凹位。餘下多少厘米？"
           ],
           "feedback": [
-            "2 + 3 + 2 + 3 + 7 + 7 + 11 + 7 = 42 cm. Internal joins are not counted.",
-            "2＋3＋2＋3＋7＋7＋11＋7 = 42厘米。不計內部接縫。"
+            "2 + 3 + 2 + 3 + 7 + 7 + 11 + 7 = 42 cm. 50 − 42 = 8 cm.",
+            "周界是 2 + 3 + 2 + 3 + 7 + 7 + 11 + 7 = 42 厘米，餘下 50 − 42 = 8 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Include all three edges inside the notch.",
+            "凹位內的三條邊都要計算。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -3948,7 +3948,7 @@ window.MathQuizP4PerimeterData={
         },
         {
           "type": "number",
-          "id": "p4-joinedboundary-normal-2",
+          "id": "p4-joinedboundary-normal-2-r2",
           "lesson": "p4-joinedboundary",
           "objective": "4M1.3",
           "kind": "joined",
@@ -4005,18 +4005,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "34",
+          "answer": "22",
           "prompt": [
-            "Find the outside perimeter in cm.",
-            "求外邊界的周界，單位是厘米。"
+            "The 12 cm edge is already painted. How many centimetres of boundary still need painting?",
+            "長 12 厘米的邊已塗色。還有多少厘米的邊界要塗色？"
           ],
           "feedback": [
-            "12 + 2 + 9 + 3 + 3 + 5 = 34 cm. Internal joins are not counted.",
-            "12＋2＋9＋3＋3＋5 = 34厘米。不計內部接縫。"
+            "The five remaining edges total 2 + 9 + 3 + 3 + 5 = 22 cm.",
+            "餘下五邊共長 2 + 9 + 3 + 3 + 5 = 22 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Trace the remaining edges around the corner.",
+            "沿着其餘的邊數，留意轉角。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -4025,7 +4025,7 @@ window.MathQuizP4PerimeterData={
         },
         {
           "type": "number",
-          "id": "p4-joinedboundary-normal-3",
+          "id": "p4-joinedboundary-normal-3-r2",
           "lesson": "p4-joinedboundary",
           "objective": "4M1.3",
           "kind": "joined",
@@ -4085,18 +4085,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "38",
+          "answer": "14",
           "prompt": [
-            "Find the outside perimeter in cm.",
-            "求外邊界的周界，單位是厘米。"
+            "Two edge lengths are missing. How many centimetres do these two edges measure altogether?",
+            "兩條邊的長度未標明。這兩條邊共長多少厘米？"
           ],
           "feedback": [
-            "13 + 2 + 10 + 4 + 3 + 6 = 38 cm. Internal joins are not counted.",
-            "13＋2＋10＋4＋3＋6 = 38厘米。不計內部接縫。"
+            "The missing lengths are 13 − 3 = 10 cm and 6 − 2 = 4 cm. Together they measure 14 cm.",
+            "兩邊分別長 13 − 3 = 10 厘米和 6 − 2 = 4 厘米，合共 14 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Compare horizontal lengths first, then vertical lengths.",
+            "先比較橫邊，再比較直邊。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -4650,7 +4650,7 @@ window.MathQuizP4PerimeterData={
       "normal": [
         {
           "type": "number",
-          "id": "p4-boundaryproblems-normal-1",
+          "id": "p4-boundaryproblems-normal-1-r2",
           "lesson": "p4-boundaryproblems",
           "objective": "4M1.3",
           "kind": "perimeter",
@@ -4687,18 +4687,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "m",
           "extra": 0,
-          "answer": "36",
+          "answer": "4",
           "prompt": [
-            "Ribbon goes once around this display. How many metres?",
-            "絲帶沿展示板圍一圈，需要多少米？"
+            "A builder has 40 m of fencing. After fencing this entire garden once, how many metres are left?",
+            "工人有 40 米圍欄。沿這花園圍一周後，剩下多少米圍欄？"
           ],
           "feedback": [
-            "(14 + 4) × 2 = 36 m.",
-            "（14＋4）× 2 = 36米。"
+            "2 × (14 + 4) = 36 m. The builder has 40 − 36 = 4 m left.",
+            "周界是 2 × (14 + 4) = 36 米，剩下 40 − 36 = 4 米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Compare the supply with one perimeter.",
+            "把現有圍欄長度與周界比較。"
           ],
           "answerLabel": [
             "Answer (m)",
@@ -4707,7 +4707,7 @@ window.MathQuizP4PerimeterData={
         },
         {
           "type": "number",
-          "id": "p4-boundaryproblems-normal-2",
+          "id": "p4-boundaryproblems-normal-2-r2",
           "lesson": "p4-boundaryproblems",
           "objective": "4M1.3",
           "kind": "fence",
@@ -4744,18 +4744,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "m",
           "extra": 2,
-          "answer": "38",
+          "answer": "36",
           "prompt": [
-            "A 2 m gate needs no fence. Metres of fencing needed?",
-            "2米門口不用圍欄，需要多少米圍欄？"
+            "Two gates, each 2 m wide, need no fencing. How many metres of fencing cover the rest of the boundary?",
+            "有兩道閘門，每道闊 2 米，不用裝圍欄。其餘邊界要裝多少米圍欄？"
           ],
           "feedback": [
-            "40 − 2 = 38 m of fencing.",
-            "40 − 2 = 38米圍欄。"
+            "The perimeter is 40 m. The gates use 4 m, leaving 36 m to fence.",
+            "周界是 40 米，兩道閘門共闊 4 米，要裝 36 米圍欄。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Allow for both openings.",
+            "兩道閘門的闊度都要扣除。"
           ],
           "answerLabel": [
             "Answer (m)",
@@ -4764,7 +4764,7 @@ window.MathQuizP4PerimeterData={
         },
         {
           "type": "number",
-          "id": "p4-boundaryproblems-normal-3",
+          "id": "p4-boundaryproblems-normal-3-r2",
           "lesson": "p4-boundaryproblems",
           "objective": "4M1.3",
           "kind": "laps",
@@ -4801,18 +4801,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "m",
           "extra": 2,
-          "answer": "88",
+          "answer": "12",
           "prompt": [
-            "Walk twice around this garden. How many metres?",
-            "沿這個花園走兩圈，共走多少米？"
+            "Mei plans to walk 100 m. After two laps of this garden, how many more metres must she walk?",
+            "小美打算步行 100 米。繞這花園走兩周後，還要走多少米？"
           ],
           "feedback": [
-            "One lap: 44 m. Two laps: 88 m.",
-            "一圈44米，兩圈88米。"
+            "One lap is 44 m. Two laps cover 88 m, leaving 100 − 88 = 12 m.",
+            "一周長 44 米，兩周共走 88 米，還要走 100 − 88 = 12 米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Compare the distance for two laps with her goal.",
+            "把兩周的路程和目標比較。"
           ],
           "answerLabel": [
             "Answer (m)",
