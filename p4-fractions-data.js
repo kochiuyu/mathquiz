@@ -293,323 +293,125 @@ window.MathQuizP4FractionsData={
       ],
       "normal": [
         {
-          "id": "p4-fractionforms-normal-1",
+          "id": "p4-fractionforms-normal-1-r2",
           "lesson": "p4-fractionforms",
           "objective": "4N6.1",
           "kind": "forms",
-          "n": 2,
-          "d": 1,
-          "type": "choice",
-          "written": "2",
+          "type": "number",
+          "answer": "3",
           "prompt": [
-            "Name the written form: 2.",
-            "按寫法分類：2。"
+            "How many of 1/5, 4/5, 5/5 and 6/7 are proper fractions?",
+            "1/5、4/5、5/5和6/7中有多少個真分數？"
           ],
-          "options": [
-            [
-              "proper",
-              [
-                "Proper fraction",
-                "真分數"
-              ]
-            ],
-            [
-              "improper",
-              [
-                "Improper fraction",
-                "假分數"
-              ]
-            ],
-            [
-              "mixed",
-              [
-                "Mixed number",
-                "帶分數"
-              ]
-            ],
-            [
-              "whole",
-              [
-                "Whole number",
-                "整數"
-              ]
-            ]
-          ],
-          "answer": "whole",
           "hint": [
-            "For a fraction, compare numerator and denominator. A mixed number has a whole part and a proper fraction.",
-            "分數要比較分子和分母；帶分數有整數部分和真分數。"
+            "Compare each numerator with its own denominator.",
+            "逐一比較分子和分母。"
           ],
           "feedback": [
-            "2: written as a whole number.",
-            "2：以整數形式寫出。"
+            "1/5, 4/5 and 6/7 are below 1. The other fraction equals 1, so there are 3.",
+            "1/5、4/5、6/7都小於1。5/5等於1，所以有3個真分數。"
           ]
         },
         {
-          "id": "p4-fractionforms-normal-2",
+          "id": "p4-fractionforms-normal-2-r2",
           "lesson": "p4-fractionforms",
           "objective": "4N6.1",
           "kind": "forms",
-          "n": 9,
-          "d": 4,
-          "type": "choice",
-          "written": "9/4",
+          "type": "number",
+          "answer": "5",
           "prompt": [
-            "Name the written form: 9/4.",
-            "按寫法分類：9/4。"
+            "What is the smallest whole number that can fill □ so that □/5 is an improper fraction?",
+            "要使□/5成為假分數，方格內最小可填哪個非負整數？"
           ],
-          "options": [
-            [
-              "proper",
-              [
-                "Proper fraction",
-                "真分數"
-              ]
-            ],
-            [
-              "improper",
-              [
-                "Improper fraction",
-                "假分數"
-              ]
-            ],
-            [
-              "mixed",
-              [
-                "Mixed number",
-                "帶分數"
-              ]
-            ],
-            [
-              "whole",
-              [
-                "Whole number",
-                "整數"
-              ]
-            ]
-          ],
-          "answer": "improper",
           "hint": [
-            "For a fraction, compare numerator and denominator. A mixed number has a whole part and a proper fraction.",
-            "分數要比較分子和分母；帶分數有整數部分和真分數。"
+            "Can an improper fraction equal one whole?",
+            "假分數可以等於1嗎？"
           ],
           "feedback": [
-            "9/4: the numerator is at least the denominator, even when the value is a whole number.",
-            "9/4：分子不小於分母，即使數值是整數，這種寫法仍是假分數。"
+            "5/5 is already improper. A numerator below 5 would give a proper fraction.",
+            "5/5已是假分數。分子小於5便是真分數。"
           ]
         },
         {
-          "id": "p4-fractionforms-normal-3",
+          "id": "p4-fractionforms-normal-3-r2",
           "lesson": "p4-fractionforms",
           "objective": "4N6.1",
           "kind": "forms",
-          "n": 6,
-          "d": 3,
-          "type": "choice",
-          "written": "6/3",
+          "type": "number",
+          "answer": "6",
           "prompt": [
-            "Name the written form: 6/3.",
-            "按寫法分類：6/3。"
+            "A mixed number has whole part 2 and fractional part □/7. What is the largest possible numerator of that proper fraction?",
+            "一個帶分數的整數部分是2，分數部分是□/7。這個真分數的分子最大是多少？"
           ],
-          "options": [
-            [
-              "proper",
-              [
-                "Proper fraction",
-                "真分數"
-              ]
-            ],
-            [
-              "improper",
-              [
-                "Improper fraction",
-                "假分數"
-              ]
-            ],
-            [
-              "mixed",
-              [
-                "Mixed number",
-                "帶分數"
-              ]
-            ],
-            [
-              "whole",
-              [
-                "Whole number",
-                "整數"
-              ]
-            ]
-          ],
-          "answer": "improper",
           "hint": [
-            "For a fraction, compare numerator and denominator. A mixed number has a whole part and a proper fraction.",
-            "分數要比較分子和分母；帶分數有整數部分和真分數。"
+            "The fractional part must be less than one whole.",
+            "分數部分必須小於1。"
           ],
           "feedback": [
-            "6/3: the numerator is at least the denominator, even when the value is a whole number.",
-            "6/3：分子不小於分母，即使數值是整數，這種寫法仍是假分數。"
+            "6/7 is just below 1. With 7/7 we would have another whole, so the largest numerator is 6.",
+            "6/7比1少1/7。7/7已是另一個整體，所以分子最大是6。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-fractionforms-difficult-1",
+          "id": "p4-fractionforms-difficult-1-r2",
           "lesson": "p4-fractionforms",
           "objective": "4N6.1",
           "kind": "forms",
-          "n": 8,
-          "d": 3,
-          "type": "choice",
-          "written": "2 2/3",
+          "type": "number",
+          "answer": "2",
           "prompt": [
-            "Name the written form: 2 2/3.",
-            "按寫法分類：2 2/3。"
+            "Jo says an improper fraction cannot equal a whole number. How many of 6/3, 7/3 and 9/3 disprove this? Explain your thinking.",
+            "小祖說假分數不可能等於整數。6/3、7/3和9/3中，有多少個能推翻這說法？說明理由。"
           ],
-          "options": [
-            [
-              "proper",
-              [
-                "Proper fraction",
-                "真分數"
-              ]
-            ],
-            [
-              "improper",
-              [
-                "Improper fraction",
-                "假分數"
-              ]
-            ],
-            [
-              "mixed",
-              [
-                "Mixed number",
-                "帶分數"
-              ]
-            ],
-            [
-              "whole",
-              [
-                "Whole number",
-                "整數"
-              ]
-            ]
-          ],
-          "answer": "mixed",
           "hint": [
-            "For a fraction, compare numerator and denominator. A mixed number has a whole part and a proper fraction.",
-            "分數要比較分子和分母；帶分數有整數部分和真分數。"
+            "Look for complete groups of three thirds.",
+            "看看哪些可以每3個三分之一湊成一組而沒有餘下。"
           ],
           "feedback": [
-            "2 2/3: a whole part with a proper fraction.",
-            "2 2/3：整數部分加上一個真分數。"
+            "6/3 = 2 and 9/3 = 3, but 7/3 has a third left over. There are 2 counterexamples.",
+            "6/3 = 2，9/3 = 3，只有7/3多出1/3，所以有2個反例。"
           ]
         },
         {
-          "id": "p4-fractionforms-difficult-2",
+          "id": "p4-fractionforms-difficult-2-r2",
           "lesson": "p4-fractionforms",
           "objective": "4N6.1",
           "kind": "forms",
-          "n": 5,
-          "d": 6,
-          "type": "choice",
-          "written": "5/6",
+          "type": "number",
+          "answer": "4",
           "prompt": [
-            "Name the written form: 5/6.",
-            "按寫法分類：5/6。"
+            "How many different positive whole numerators give a proper fraction with denominator 5? Count all possibilities. Explain your thinking.",
+            "分母是5，分子是正整數。可組成多少個不同的真分數？說明理由。"
           ],
-          "options": [
-            [
-              "proper",
-              [
-                "Proper fraction",
-                "真分數"
-              ]
-            ],
-            [
-              "improper",
-              [
-                "Improper fraction",
-                "假分數"
-              ]
-            ],
-            [
-              "mixed",
-              [
-                "Mixed number",
-                "帶分數"
-              ]
-            ],
-            [
-              "whole",
-              [
-                "Whole number",
-                "整數"
-              ]
-            ]
-          ],
-          "answer": "proper",
           "hint": [
-            "For a fraction, compare numerator and denominator. A mixed number has a whole part and a proper fraction.",
-            "分數要比較分子和分母；帶分數有整數部分和真分數。"
+            "Check both the smallest and the largest numerator allowed.",
+            "找出最小和最大的可用分子。"
           ],
           "feedback": [
-            "5/6: the numerator is smaller than the denominator.",
-            "5/6：分子小於分母。"
+            "The numerators are 1, 2, 3 and 4. Zero is excluded and 5/5 equals 1.",
+            "分子可用1、2、3、4，共4個。0不是正整數，5/5又等於1。"
           ]
         },
         {
-          "id": "p4-fractionforms-difficult-3",
+          "id": "p4-fractionforms-difficult-3-r2",
           "lesson": "p4-fractionforms",
           "objective": "4N6.1",
           "kind": "forms",
-          "n": 3,
-          "d": 1,
-          "type": "choice",
-          "written": "3/1",
+          "type": "number",
+          "answer": "3",
           "prompt": [
-            "Name the written form: 3/1.",
-            "按寫法分類：3/1。"
+            "Kit writes 2 5/4 as a mixed number. After regrouping, what is the correct whole part? Explain your thinking.",
+            "小傑把2加5/4寫成帶分數2又5/4。重新組合後，正確的整數部分是多少？說明理由。"
           ],
-          "options": [
-            [
-              "proper",
-              [
-                "Proper fraction",
-                "真分數"
-              ]
-            ],
-            [
-              "improper",
-              [
-                "Improper fraction",
-                "假分數"
-              ]
-            ],
-            [
-              "mixed",
-              [
-                "Mixed number",
-                "帶分數"
-              ]
-            ],
-            [
-              "whole",
-              [
-                "Whole number",
-                "整數"
-              ]
-            ]
-          ],
-          "answer": "improper",
           "hint": [
-            "For a fraction, compare numerator and denominator. A mixed number has a whole part and a proper fraction.",
-            "分數要比較分子和分母；帶分數有整數部分和真分數。"
+            "Check whether the fractional part contains a whole.",
+            "看看分數部分能否湊成一個整體。"
           ],
           "feedback": [
-            "3/1: the numerator is at least the denominator, even when the value is a whole number.",
-            "3/1：分子不小於分母，即使數值是整數，這種寫法仍是假分數。"
+            "5/4 is 1 1/4. Adding 2 gives 3 1/4, with whole part 3.",
+            "5/4是1又1/4，加2得3又1/4，整數部分是3。"
           ]
         }
       ]
@@ -777,173 +579,173 @@ window.MathQuizP4FractionsData={
       ],
       "normal": [
         {
-          "id": "p4-fractionregroup-normal-1",
+          "id": "p4-fractionregroup-normal-1-r2",
           "lesson": "p4-fractionregroup",
           "objective": "4N6.2",
           "kind": "mixed",
+          "type": "fraction",
           "n": 8,
           "d": 3,
-          "type": "fraction",
           "fracSpec": {
             "n": 8,
             "d": 3,
             "lowest": false,
             "mode": "mixed"
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
-          "prompt": [
-            "Write 8/3 as a mixed number or whole number.",
-            "把8/3寫成帶分數或整數。"
-          ],
           "answer": "2 2/3",
+          "prompt": [
+            "Eight pieces of ribbon are each 1/3 m long. Write the total in metres as a mixed number.",
+            "8段絲帶每段長1/3米。用帶分數寫出總長多少米。"
+          ],
+          "hint": [
+            "Group the pieces that make one metre.",
+            "把剛好湊成1米的小段分組。"
+          ],
           "feedback": [
-            "8 ÷ 3 = 2, remainder 2. 8/3 = 2 2/3.",
-            "8 ÷ 3 = 2，餘2。8/3 = 2 2/3。"
+            "8 thirds make 2 groups of 3 with 2 thirds left. Total length is 2 2/3 m.",
+            "8個三分之一可分成兩組，每組3個，餘2個。共長2又2/3米。"
           ]
         },
         {
-          "id": "p4-fractionregroup-normal-2",
+          "id": "p4-fractionregroup-normal-2-r2",
           "lesson": "p4-fractionregroup",
           "objective": "4N6.2",
           "kind": "mixed",
-          "n": 6,
-          "d": 2,
           "type": "fraction",
+          "n": 3,
+          "d": 1,
           "fracSpec": {
-            "n": 6,
-            "d": 2,
+            "n": 3,
+            "d": 1,
             "lowest": false,
             "mode": "mixed"
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
-          "prompt": [
-            "Write 6/2 as a mixed number or whole number.",
-            "把6/2寫成帶分數或整數。"
-          ],
           "answer": "3",
+          "prompt": [
+            "Each scoop holds 1/4 L. Write the volume of 12 full scoops in litres as a whole number.",
+            "每勺盛1/4升。用整數寫出12滿勺合共多少升。"
+          ],
+          "hint": [
+            "How many scoops fill one litre?",
+            "多少勺湊成1升？"
+          ],
           "feedback": [
-            "6 ÷ 2 = 3, remainder 0. 6/2 = 3.",
-            "6 ÷ 2 = 3，餘0。6/2 = 3。"
+            "4 scoops make 1 L. 12 ÷ 4 = 3, giving 3 L.",
+            "4勺是1升。12 ÷ 4 = 3，共3升。"
           ]
         },
         {
-          "id": "p4-fractionregroup-normal-3",
+          "id": "p4-fractionregroup-normal-3-r2",
           "lesson": "p4-fractionregroup",
           "objective": "4N6.2",
           "kind": "mixed",
+          "type": "fraction",
           "n": 11,
           "d": 4,
-          "type": "fraction",
           "fracSpec": {
             "n": 11,
             "d": 4,
             "lowest": false,
             "mode": "mixed"
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
-          "prompt": [
-            "Write 11/4 as a mixed number or whole number.",
-            "把11/4寫成帶分數或整數。"
-          ],
           "answer": "2 3/4",
+          "prompt": [
+            "Eleven quarter sheets are joined without overlap. Write the total in sheets as a mixed number.",
+            "把11張各佔一整張紙1/4的小紙片拼起來，不重疊。用帶分數寫出共佔多少張紙。"
+          ],
+          "hint": [
+            "Set aside all complete sets of four.",
+            "先取出每4片一組的完整組別。"
+          ],
           "feedback": [
-            "11 ÷ 4 = 2, remainder 3. 11/4 = 2 3/4.",
-            "11 ÷ 4 = 2，餘3。11/4 = 2 3/4。"
+            "11 = 2 × 4 + 3, so 11/4 is 2 3/4 sheets.",
+            "11 = 2 × 4 + 3，所以11/4是2又3/4張。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-fractionregroup-difficult-1",
+          "id": "p4-fractionregroup-difficult-1-r2",
           "lesson": "p4-fractionregroup",
           "objective": "4N6.2",
           "kind": "mixed",
-          "n": 12,
-          "d": 4,
           "type": "fraction",
+          "n": 16,
+          "d": 5,
           "fracSpec": {
-            "n": 12,
-            "d": 4,
+            "n": 16,
+            "d": 5,
             "lowest": false,
             "mode": "mixed"
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
+          "answer": "3 1/5",
           "prompt": [
-            "Write 12/4 as a mixed number or whole number.",
-            "把12/4寫成帶分數或整數。"
+            "Yan writes 16/5 as 3 1/3 because the quotient is 3. Correct the mixed number. Explain your thinking.",
+            "小欣因為商是3，把16/5寫成3又1/3。改正這個帶分數。說明理由。"
           ],
-          "answer": "3",
+          "hint": [
+            "What size are the parts left over?",
+            "餘下的小份原來是幾分之一？"
+          ],
           "feedback": [
-            "12 ÷ 4 = 3, remainder 0. 12/4 = 3.",
-            "12 ÷ 4 = 3，餘0。12/4 = 3。"
+            "16 ÷ 5 leaves 1 after 3 wholes. It is still one fifth, so write 3 1/5.",
+            "16 ÷ 5得3餘1，餘下的仍是五分之一，所以是3又1/5。"
           ]
         },
         {
-          "id": "p4-fractionregroup-difficult-2",
+          "id": "p4-fractionregroup-difficult-2-r2",
           "lesson": "p4-fractionregroup",
           "objective": "4N6.2",
           "kind": "mixed",
+          "type": "fraction",
           "n": 14,
           "d": 5,
-          "type": "fraction",
           "fracSpec": {
             "n": 14,
             "d": 5,
             "lowest": false,
             "mode": "mixed"
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
-          "prompt": [
-            "Write 14/5 as a mixed number or whole number.",
-            "把14/5寫成帶分數或整數。"
-          ],
           "answer": "2 4/5",
+          "prompt": [
+            "A strip has 19 fifths of a metre. One whole metre is removed. Write the remainder in metres as a mixed number. Explain your thinking.",
+            "紙帶長19/5米，剪去整整1米。用帶分數寫出餘下多少米。說明理由。"
+          ],
+          "hint": [
+            "Remove a whole group of fifths.",
+            "減去一整組五分之一。"
+          ],
           "feedback": [
-            "14 ÷ 5 = 2, remainder 4. 14/5 = 2 4/5.",
-            "14 ÷ 5 = 2，餘4。14/5 = 2 4/5。"
+            "19 − 5 = 14 fifths remain. 14 ÷ 5 gives 2 remainder 4, so 2 4/5 m remain.",
+            "餘下19 − 5 = 14個五分之一米。14 ÷ 5得2餘4，餘下2又4/5米。"
           ]
         },
         {
-          "id": "p4-fractionregroup-difficult-3",
+          "id": "p4-fractionregroup-difficult-3-r2",
           "lesson": "p4-fractionregroup",
           "objective": "4N6.2",
           "kind": "mixed",
+          "type": "fraction",
           "n": 17,
           "d": 6,
-          "type": "fraction",
           "fracSpec": {
             "n": 17,
             "d": 6,
             "lowest": false,
             "mode": "mixed"
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
-          "prompt": [
-            "Write 17/6 as a mixed number or whole number.",
-            "把17/6寫成帶分數或整數。"
-          ],
           "answer": "2 5/6",
+          "prompt": [
+            "One sixth of a litre is missing from three full litres. Write the amount left in litres as a mixed number. Explain your thinking.",
+            "距離滿3升還差1/6升。用帶分數寫出現有多少升。說明理由。"
+          ],
+          "hint": [
+            "Trade one whole for sixths.",
+            "把1升換成若干個六分之一升。"
+          ],
           "feedback": [
-            "17 ÷ 6 = 2, remainder 5. 17/6 = 2 5/6.",
-            "17 ÷ 6 = 2，餘5。17/6 = 2 5/6。"
+            "3 L is 18 sixths. 17 sixths remain, or 2 5/6 L.",
+            "3升是18個六分之一升，餘17個，即2又5/6升。"
           ]
         }
       ]
@@ -1121,13 +923,13 @@ window.MathQuizP4FractionsData={
       ],
       "normal": [
         {
-          "id": "p4-fractionimproper-normal-1",
+          "id": "p4-fractionimproper-normal-1-r2",
           "lesson": "p4-fractionimproper",
           "objective": "4N6.2",
           "kind": "improper",
+          "type": "fraction",
           "n": 8,
           "d": 3,
-          "type": "fraction",
           "fracSpec": {
             "n": 8,
             "d": 3,
@@ -1135,29 +937,28 @@ window.MathQuizP4FractionsData={
             "mode": "denominator",
             "denominator": 3
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
-          "written": "2 2/3",
-          "prompt": [
-            "Write 2 2/3 as an improper fraction with denominator 3.",
-            "把2 2/3寫成分母是3的假分數。"
-          ],
           "answer": "8/3",
+          "prompt": [
+            "A walk covers 2 whole kilometres and another 2/3 km. Write the distance in km as an improper fraction with denominator 3.",
+            "走了2公里，再走2/3公里。用分母是3的假分數表示總路程有多少公里。"
+          ],
+          "hint": [
+            "Count all the thirds in the whole kilometres first.",
+            "先數整公里有多少個三分之一公里。"
+          ],
           "feedback": [
-            "2 × 3 + 2 = 8. There are 8 parts of size 1/3.",
-            "2 × 3 + 2 = 8，共有8份1/3。"
+            "2 × 3 + 2 = 8 thirds. The distance is 8/3 km.",
+            "2 × 3 + 2 = 8，共8/3公里。"
           ]
         },
         {
-          "id": "p4-fractionimproper-normal-2",
+          "id": "p4-fractionimproper-normal-2-r2",
           "lesson": "p4-fractionimproper",
           "objective": "4N6.2",
           "kind": "improper",
+          "type": "fraction",
           "n": 6,
           "d": 2,
-          "type": "fraction",
           "fracSpec": {
             "n": 6,
             "d": 2,
@@ -1165,29 +966,28 @@ window.MathQuizP4FractionsData={
             "mode": "denominator",
             "denominator": 2
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
-          "written": "3",
-          "prompt": [
-            "Write 3 as an improper fraction with denominator 2.",
-            "把3寫成分母是2的假分數。"
-          ],
           "answer": "6/2",
+          "prompt": [
+            "Each bottle holds half a litre. Express 3 L as an improper fraction of a litre with denominator 2.",
+            "每瓶容量是半升。用分母是2的假分數表示3升是多少升。"
+          ],
+          "hint": [
+            "Count the half-litres needed.",
+            "數出有多少個半升。"
+          ],
           "feedback": [
-            "3 × 2 + 0 = 6. There are 6 parts of size 1/2.",
-            "3 × 2 + 0 = 6，共有6份1/2。"
+            "3 × 2 = 6 halves. Write 6/2 L to show the half-litre units.",
+            "3 × 2 = 6，有6個半升，寫成6/2升。"
           ]
         },
         {
-          "id": "p4-fractionimproper-normal-3",
+          "id": "p4-fractionimproper-normal-3-r2",
           "lesson": "p4-fractionimproper",
           "objective": "4N6.2",
           "kind": "improper",
+          "type": "fraction",
           "n": 11,
           "d": 4,
-          "type": "fraction",
           "fracSpec": {
             "n": 11,
             "d": 4,
@@ -1195,61 +995,30 @@ window.MathQuizP4FractionsData={
             "mode": "denominator",
             "denominator": 4
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
-          "written": "2 3/4",
-          "prompt": [
-            "Write 2 3/4 as an improper fraction with denominator 4.",
-            "把2 3/4寫成分母是4的假分數。"
-          ],
           "answer": "11/4",
+          "prompt": [
+            "A roll is 2 3/4 m long. Write its length in metres as an improper fraction with denominator 4.",
+            "一卷布長2又3/4米。用分母是4的假分數寫出米數。"
+          ],
+          "hint": [
+            "Each whole metre gives four quarters.",
+            "每米有4個四分之一米。"
+          ],
           "feedback": [
-            "2 × 4 + 3 = 11. There are 11 parts of size 1/4.",
-            "2 × 4 + 3 = 11，共有11份1/4。"
+            "8 quarters plus 3 quarters give 11/4 m.",
+            "8個四分之一米加3個四分之一米，得11/4米。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-fractionimproper-difficult-1",
+          "id": "p4-fractionimproper-difficult-1-r2",
           "lesson": "p4-fractionimproper",
           "objective": "4N6.2",
           "kind": "improper",
-          "n": 12,
-          "d": 4,
           "type": "fraction",
-          "fracSpec": {
-            "n": 12,
-            "d": 4,
-            "lowest": false,
-            "mode": "denominator",
-            "denominator": 4
-          },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
-          "written": "3",
-          "prompt": [
-            "Write 3 as an improper fraction with denominator 4.",
-            "把3寫成分母是4的假分數。"
-          ],
-          "answer": "12/4",
-          "feedback": [
-            "3 × 4 + 0 = 12. There are 12 parts of size 1/4.",
-            "3 × 4 + 0 = 12，共有12份1/4。"
-          ]
-        },
-        {
-          "id": "p4-fractionimproper-difficult-2",
-          "lesson": "p4-fractionimproper",
-          "objective": "4N6.2",
-          "kind": "improper",
           "n": 13,
           "d": 5,
-          "type": "fraction",
           "fracSpec": {
             "n": 13,
             "d": 5,
@@ -1257,29 +1026,28 @@ window.MathQuizP4FractionsData={
             "mode": "denominator",
             "denominator": 5
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
-          "written": "2 3/5",
-          "prompt": [
-            "Write 2 3/5 as an improper fraction with denominator 5.",
-            "把2 3/5寫成分母是5的假分數。"
-          ],
           "answer": "13/5",
+          "prompt": [
+            "Jo writes 2 3/5 as 5/5 by adding 2 and 3. Correct the answer using denominator 5. Explain your thinking.",
+            "小祖把2和3相加，把2又3/5寫成5/5。用分母5改正答案。說明理由。"
+          ],
+          "hint": [
+            "Are two wholes the same as two fifths?",
+            "兩個整體等於兩個五分之一嗎？"
+          ],
           "feedback": [
-            "2 × 5 + 3 = 13. There are 13 parts of size 1/5.",
-            "2 × 5 + 3 = 13，共有13份1/5。"
+            "2 wholes supply 10 fifths. Add 3 more to get 13/5.",
+            "2個整體有10個五分之一，再加3個得13/5。"
           ]
         },
         {
-          "id": "p4-fractionimproper-difficult-3",
+          "id": "p4-fractionimproper-difficult-2-r2",
           "lesson": "p4-fractionimproper",
           "objective": "4N6.2",
           "kind": "improper",
+          "type": "fraction",
           "n": 17,
           "d": 6,
-          "type": "fraction",
           "fracSpec": {
             "n": 17,
             "d": 6,
@@ -1287,19 +1055,47 @@ window.MathQuizP4FractionsData={
             "mode": "denominator",
             "denominator": 6
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
-          "written": "2 5/6",
-          "prompt": [
-            "Write 2 5/6 as an improper fraction with denominator 6.",
-            "把2 5/6寫成分母是6的假分數。"
-          ],
           "answer": "17/6",
+          "prompt": [
+            "A ribbon is one sixth of a metre shorter than 3 m. Write its length in metres as an improper fraction with denominator 6. Explain your thinking.",
+            "絲帶比3米短1/6米。用分母是6的假分數寫出長度是多少米。說明理由。"
+          ],
+          "hint": [
+            "Express 3 m in sixths before removing a piece.",
+            "先把3米化成若干個六分之一米。"
+          ],
           "feedback": [
-            "2 × 6 + 5 = 17. There are 17 parts of size 1/6.",
-            "2 × 6 + 5 = 17，共有17份1/6。"
+            "3 × 6 − 1 = 17 sixths, so the length is 17/6 m.",
+            "3 × 6 − 1 = 17，長度是17/6米。"
+          ]
+        },
+        {
+          "id": "p4-fractionimproper-difficult-3-r2",
+          "lesson": "p4-fractionimproper",
+          "objective": "4N6.2",
+          "kind": "improper",
+          "type": "fraction",
+          "n": 15,
+          "d": 4,
+          "fracSpec": {
+            "n": 15,
+            "d": 4,
+            "lowest": false,
+            "mode": "denominator",
+            "denominator": 4
+          },
+          "answer": "15/4",
+          "prompt": [
+            "The whole part of a mixed number is 3. Its fractional part is the largest proper fraction with denominator 4. Write the number as an improper fraction with denominator 4. Explain your thinking.",
+            "一個帶分數的整數部分是3，分數部分是分母為4的最大真分數。用分母是4的假分數寫出這個數。說明理由。"
+          ],
+          "hint": [
+            "Find the largest allowed numerator first.",
+            "先找出真分數可用的最大分子。"
+          ],
+          "feedback": [
+            "The fraction is 3/4. Three wholes give 12 quarters, so the result is 15/4.",
+            "分數部分是3/4。3個整體有12個四分之一，合共15/4。"
           ]
         }
       ]
@@ -1477,185 +1273,179 @@ window.MathQuizP4FractionsData={
       ],
       "normal": [
         {
-          "id": "p4-fractionexpand-normal-1",
+          "id": "p4-fractionexpand-normal-1-r2",
           "lesson": "p4-fractionexpand",
           "objective": "4N6.3",
           "kind": "expand",
-          "n": 4,
-          "d": 5,
           "type": "fraction",
+          "n": 12,
+          "d": 15,
           "fracSpec": {
-            "n": 4,
-            "d": 5,
+            "n": 12,
+            "d": 15,
             "lowest": false,
             "mode": "denominator",
             "denominator": 15
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
-          "scale": 3,
-          "prompt": [
-            "Write 4/5 with denominator 15.",
-            "把4/5擴成分母是15的分數。"
-          ],
           "answer": "12/15",
+          "prompt": [
+            "Four of five equal strips are coloured. Each strip is cut into three equal parts. Write the coloured fraction with denominator 15.",
+            "5條相等的紙條中有4條塗色。每條平均剪成3份。用分母15寫出塗色部分佔全部的分數。"
+          ],
+          "hint": [
+            "Split each coloured strip too.",
+            "塗色紙條也要同樣分割。"
+          ],
           "feedback": [
-            "Multiply both by 3: 4/5 = 12/15.",
-            "分子和分母同乘3：4/5 = 12/15。"
+            "4 × 3 = 12 coloured pieces out of 5 × 3 = 15, giving 12/15.",
+            "塗色有4 × 3 = 12份，全部有5 × 3 = 15份，所以是12/15。"
           ]
         },
         {
-          "id": "p4-fractionexpand-normal-2",
+          "id": "p4-fractionexpand-normal-2-r2",
           "lesson": "p4-fractionexpand",
           "objective": "4N6.3",
           "kind": "expand",
-          "n": 7,
-          "d": 4,
           "type": "fraction",
+          "n": 6,
+          "d": 8,
           "fracSpec": {
-            "n": 7,
-            "d": 4,
+            "n": 6,
+            "d": 8,
+            "lowest": false,
+            "mode": "denominator",
+            "denominator": 8
+          },
+          "answer": "6/8",
+          "prompt": [
+            "A jug is 3/4 full. Its scale shows eighths. Write the fraction filled with denominator 8.",
+            "水壺裝了容量的3/4。刻度把容量分成8等份。用分母8表示水量佔容量的分數。"
+          ],
+          "hint": [
+            "How many eighths make one quarter?",
+            "多少個八分之一等於四分之一？"
+          ],
+          "feedback": [
+            "Each quarter is 2 eighths. Three quarters make 6/8.",
+            "每個四分之一是2個八分之一，3個四分之一是6/8。"
+          ]
+        },
+        {
+          "id": "p4-fractionexpand-normal-3-r2",
+          "lesson": "p4-fractionexpand",
+          "objective": "4N6.3",
+          "kind": "expand",
+          "type": "fraction",
+          "n": 10,
+          "d": 12,
+          "fracSpec": {
+            "n": 10,
+            "d": 12,
             "lowest": false,
             "mode": "denominator",
             "denominator": 12
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
-          "scale": 3,
+          "answer": "10/12",
           "prompt": [
-            "Write 7/4 with denominator 12.",
-            "把7/4擴成分母是12的分數。"
+            "Five of six equal rows are planted. Each row is split into two equal sections. Write the planted fraction with denominator 12.",
+            "6行相等的田地中有5行已種植。每行再平分成兩段。用分母12表示已種植的部分。"
           ],
-          "answer": "21/12",
-          "feedback": [
-            "Multiply both by 3: 7/4 = 21/12.",
-            "分子和分母同乘3：7/4 = 21/12。"
-          ]
-        },
-        {
-          "id": "p4-fractionexpand-normal-3",
-          "lesson": "p4-fractionexpand",
-          "objective": "4N6.3",
-          "kind": "expand",
-          "n": 2,
-          "d": 1,
-          "type": "fraction",
-          "fracSpec": {
-            "n": 2,
-            "d": 1,
-            "lowest": false,
-            "mode": "denominator",
-            "denominator": 4
-          },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "The size of each part halves.",
+            "每份大小減半。"
           ],
-          "scale": 4,
-          "prompt": [
-            "Write 2/1 with denominator 4.",
-            "把2/1擴成分母是4的分數。"
-          ],
-          "answer": "8/4",
           "feedback": [
-            "Multiply both by 4: 2/1 = 8/4.",
-            "分子和分母同乘4：2/1 = 8/4。"
+            "Both counts double. 5/6 = 10/12.",
+            "兩個數量都加倍。5/6 = 10/12。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-fractionexpand-difficult-1",
+          "id": "p4-fractionexpand-difficult-1-r2",
           "lesson": "p4-fractionexpand",
           "objective": "4N6.3",
           "kind": "expand",
-          "n": 5,
-          "d": 4,
           "type": "fraction",
+          "n": 9,
+          "d": 12,
           "fracSpec": {
-            "n": 5,
-            "d": 4,
-            "lowest": false,
-            "mode": "denominator",
-            "denominator": 8
-          },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
-          "scale": 2,
-          "prompt": [
-            "Write 5/4 with denominator 8.",
-            "把5/4擴成分母是8的分數。"
-          ],
-          "answer": "10/8",
-          "feedback": [
-            "Multiply both by 2: 5/4 = 10/8.",
-            "分子和分母同乘2：5/4 = 10/8。"
-          ]
-        },
-        {
-          "id": "p4-fractionexpand-difficult-2",
-          "lesson": "p4-fractionexpand",
-          "objective": "4N6.3",
-          "kind": "expand",
-          "n": 7,
-          "d": 6,
-          "type": "fraction",
-          "fracSpec": {
-            "n": 7,
-            "d": 6,
+            "n": 9,
+            "d": 12,
             "lowest": false,
             "mode": "denominator",
             "denominator": 12
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
-          "scale": 2,
+          "answer": "9/12",
           "prompt": [
-            "Write 7/6 with denominator 12.",
-            "把7/6擴成分母是12的分數。"
+            "Kit adds 8 to both numbers in 3/4 to get 11/12. Correct the fraction with denominator 12. Explain your thinking.",
+            "小傑把3/4的分子和分母都加8，得11/12。用分母12寫出正確答案。說明理由。"
           ],
+          "hint": [
+            "How many times as large is the new denominator?",
+            "新分母是原分母的多少倍？"
+          ],
+          "feedback": [
+            "12 ÷ 4 = 3. Triple both numbers, giving 9/12. Adding 8 changed the value.",
+            "12 ÷ 4 = 3，分子和分母同乘3得9/12。同加8會改變數值。"
+          ]
+        },
+        {
+          "id": "p4-fractionexpand-difficult-2-r2",
+          "lesson": "p4-fractionexpand",
+          "objective": "4N6.3",
+          "kind": "expand",
+          "type": "fraction",
+          "n": 14,
+          "d": 12,
+          "fracSpec": {
+            "n": 14,
+            "d": 12,
+            "lowest": false,
+            "mode": "denominator",
+            "denominator": 12
+          },
           "answer": "14/12",
+          "prompt": [
+            "Jo says 7/6 cannot be written in twelfths because it exceeds one. Write the equivalent fraction with denominator 12. Explain your thinking.",
+            "小祖說7/6大於1，不能用十二分之一表示。寫出分母12的等值分數。說明理由。"
+          ],
+          "hint": [
+            "The numerator may exceed the denominator.",
+            "分子可以大於分母。"
+          ],
           "feedback": [
-            "Multiply both by 2: 7/6 = 14/12.",
-            "分子和分母同乘2：7/6 = 14/12。"
+            "Every sixth is two twelfths, even beyond one whole. 7 × 2 = 14, so use 14/12.",
+            "超過1也可以把每個六分之一分成兩個十二分之一。7 × 2 = 14，得14/12。"
           ]
         },
         {
-          "id": "p4-fractionexpand-difficult-3",
+          "id": "p4-fractionexpand-difficult-3-r2",
           "lesson": "p4-fractionexpand",
           "objective": "4N6.3",
           "kind": "expand",
-          "n": 4,
-          "d": 3,
           "type": "fraction",
+          "n": 15,
+          "d": 20,
           "fracSpec": {
-            "n": 4,
-            "d": 3,
+            "n": 15,
+            "d": 20,
             "lowest": false,
             "mode": "denominator",
-            "denominator": 12
+            "denominator": 20
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
-          "scale": 4,
+          "answer": "15/20",
           "prompt": [
-            "Write 4/3 with denominator 12.",
-            "把4/3擴成分母是12的分數。"
+            "A picture has 8 equal parts and 2 are blank. Write the shaded fraction with denominator 20. Explain your thinking.",
+            "圖形平分成8份，當中2份空白。用分母20表示塗色部分。說明理由。"
           ],
-          "answer": "16/12",
+          "hint": [
+            "Try simplifying before expanding.",
+            "試試先約分再擴分。"
+          ],
           "feedback": [
-            "Multiply both by 4: 4/3 = 16/12.",
-            "分子和分母同乘4：4/3 = 16/12。"
+            "6/8 = 3/4. Multiply both by 5 to get 15/20.",
+            "6/8約分得3/4，分子和分母同乘5得15/20。"
           ]
         }
       ]
@@ -1823,173 +1613,173 @@ window.MathQuizP4FractionsData={
       ],
       "normal": [
         {
-          "id": "p4-fractionreduce-normal-1",
+          "id": "p4-fractionreduce-normal-1-r2",
           "lesson": "p4-fractionreduce",
           "objective": "4N6.3",
           "kind": "reduce",
-          "n": 9,
-          "d": 6,
           "type": "fraction",
+          "n": 2,
+          "d": 3,
           "fracSpec": {
-            "n": 9,
-            "d": 6,
+            "n": 2,
+            "d": 3,
             "lowest": true,
             "mode": "general"
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
+          "answer": "2/3",
           "prompt": [
-            "Reduce 9/6 to lowest terms.",
-            "把9/6約成最簡分數。"
+            "A class fills 8 of 12 equal shelves. What fraction is filled? Write it in lowest terms.",
+            "全班放滿了12個相同書架中的8個。用最簡分數表示放滿的書架佔全部的幾分之幾。"
           ],
-          "answer": "3/2",
+          "hint": [
+            "Group shelves using the largest common factor.",
+            "用最大公因數把書架分組。"
+          ],
           "feedback": [
-            "Divide both by 3: 9/6 = 3/2.",
-            "分子和分母同除以3：9/6 = 3/2。"
+            "8/12 becomes 2/3 when both numbers are divided by 4.",
+            "8/12的分子和分母同除以4，得2/3。"
           ]
         },
         {
-          "id": "p4-fractionreduce-normal-2",
+          "id": "p4-fractionreduce-normal-2-r2",
           "lesson": "p4-fractionreduce",
           "objective": "4N6.3",
           "kind": "reduce",
-          "n": 12,
-          "d": 8,
           "type": "fraction",
+          "n": 3,
+          "d": 4,
           "fracSpec": {
-            "n": 12,
-            "d": 8,
+            "n": 3,
+            "d": 4,
             "lowest": true,
             "mode": "general"
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
+          "answer": "3/4",
           "prompt": [
-            "Reduce 12/8 to lowest terms.",
-            "把12/8約成最簡分數。"
+            "Of 20 equal tiles, 5 are white and the rest are blue. Write the blue fraction in lowest terms.",
+            "20塊相同的磚中，5塊是白色，其餘是藍色。用最簡分數表示藍磚佔全部的幾分之幾。"
           ],
-          "answer": "3/2",
+          "hint": [
+            "Find the blue count before reducing.",
+            "先求藍磚數量，再約分。"
+          ],
           "feedback": [
-            "Divide both by 4: 12/8 = 3/2.",
-            "分子和分母同除以4：12/8 = 3/2。"
+            "15 are blue. Divide both parts of 15/20 by 5 to get 3/4.",
+            "藍磚有15塊。15/20的分子和分母同除以5，得3/4。"
           ]
         },
         {
-          "id": "p4-fractionreduce-normal-3",
+          "id": "p4-fractionreduce-normal-3-r2",
           "lesson": "p4-fractionreduce",
           "objective": "4N6.3",
           "kind": "reduce",
-          "n": 6,
+          "type": "fraction",
+          "n": 3,
           "d": 2,
-          "type": "fraction",
           "fracSpec": {
-            "n": 6,
+            "n": 3,
             "d": 2,
             "lowest": true,
             "mode": "general"
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
+          "answer": "3/2",
           "prompt": [
-            "Reduce 6/2 to lowest terms.",
-            "把6/2約成最簡分數。"
+            "Nine pieces are each 1/6 m long. Write their total length in metres in lowest terms.",
+            "9段繩每段長1/6米。把總長度以米為單位寫成最簡分數。"
           ],
-          "answer": "3",
+          "hint": [
+            "Start with the total number of sixths.",
+            "先數共有多少個六分之一。"
+          ],
           "feedback": [
-            "Divide both by 2: 6/2 = 3/1.",
-            "分子和分母同除以2：6/2 = 3/1。"
+            "9/6 m simplifies to 3/2 m by dividing both numbers by 3.",
+            "9/6米的分子和分母同除以3，得3/2米。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-fractionreduce-difficult-1",
+          "id": "p4-fractionreduce-difficult-1-r2",
           "lesson": "p4-fractionreduce",
           "objective": "4N6.3",
           "kind": "reduce",
-          "n": 14,
-          "d": 8,
           "type": "fraction",
+          "n": 2,
+          "d": 5,
           "fracSpec": {
-            "n": 14,
-            "d": 8,
+            "n": 2,
+            "d": 5,
             "lowest": true,
             "mode": "general"
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
+          "answer": "2/5",
           "prompt": [
-            "Reduce 14/8 to lowest terms.",
-            "把14/8約成最簡分數。"
+            "Jo reduces 12/30 to 6/15 and stops. Finish reducing to lowest terms. Explain your thinking.",
+            "小祖把12/30約成6/15便停下。繼續約成最簡分數。說明理由。"
           ],
-          "answer": "7/4",
+          "hint": [
+            "Do the new numbers still share a factor greater than 1?",
+            "新的分子和分母還有大於1的公因數嗎？"
+          ],
           "feedback": [
-            "Divide both by 2: 14/8 = 7/4.",
-            "分子和分母同除以2：14/8 = 7/4。"
+            "6 and 15 both divide by 3. This gives 2/5, whose only common factor is 1.",
+            "6和15還可同除以3，得2/5。2和5的公因數只有1。"
           ]
         },
         {
-          "id": "p4-fractionreduce-difficult-2",
+          "id": "p4-fractionreduce-difficult-2-r2",
           "lesson": "p4-fractionreduce",
           "objective": "4N6.3",
           "kind": "reduce",
-          "n": 18,
-          "d": 12,
           "type": "fraction",
+          "n": 5,
+          "d": 6,
           "fracSpec": {
-            "n": 18,
-            "d": 12,
+            "n": 5,
+            "d": 6,
             "lowest": true,
             "mode": "general"
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
+          "answer": "5/6",
           "prompt": [
-            "Reduce 18/12 to lowest terms.",
-            "把18/12約成最簡分數。"
+            "Yan subtracts 2 from both numbers in 10/12 to get 8/10. Replace that answer with the correct fraction in lowest terms. Explain your thinking.",
+            "小欣把10/12的分子和分母都減2，得8/10。改寫正確的最簡分數。說明理由。"
           ],
-          "answer": "3/2",
+          "hint": [
+            "Which operation keeps the relative sizes unchanged?",
+            "想想哪種運算能保持分數的值。"
+          ],
           "feedback": [
-            "Divide both by 6: 18/12 = 3/2.",
-            "分子和分母同除以6：18/12 = 3/2。"
+            "Divide both by 2 to get 5/6. Subtracting 2 changes the value because 8/10 equals 4/5.",
+            "同除以2得5/6。同減2會改變數值，因為8/10等於4/5。"
           ]
         },
         {
-          "id": "p4-fractionreduce-difficult-3",
+          "id": "p4-fractionreduce-difficult-3-r2",
           "lesson": "p4-fractionreduce",
           "objective": "4N6.3",
           "kind": "reduce",
-          "n": 15,
-          "d": 9,
           "type": "fraction",
+          "n": 3,
+          "d": 5,
           "fracSpec": {
-            "n": 15,
-            "d": 9,
+            "n": 3,
+            "d": 5,
             "lowest": true,
             "mode": "general"
           },
-          "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
-          ],
+          "answer": "3/5",
           "prompt": [
-            "Reduce 15/9 to lowest terms.",
-            "把15/9約成最簡分數。"
+            "18 out of 30 cards are red. Each card is copied once. Write the fraction of red cards among originals and copies in lowest terms. Explain your thinking.",
+            "30張卡中有18張紅卡。每張複印一次。把原卡和複印卡合起來，紅卡佔全部的幾分之幾？用最簡分數表示。說明理由。"
           ],
-          "answer": "5/3",
+          "hint": [
+            "Track both totals after copying.",
+            "分別計算複印後的紅卡數和總數。"
+          ],
           "feedback": [
-            "Divide both by 3: 15/9 = 5/3.",
-            "分子和分母同除以3：15/9 = 5/3。"
+            "36 of 60 are red. Divide by 12 to get 3/5. Doubling both counts keeps the fraction unchanged.",
+            "60張中有36張紅卡。同除以12得3/5。兩個數量都加倍，分數的值不變。"
           ]
         }
       ]
@@ -2267,305 +2057,125 @@ window.MathQuizP4FractionsData={
       ],
       "normal": [
         {
-          "id": "p4-fractioncompare-normal-1",
+          "id": "p4-fractioncompare-normal-1-r2",
           "lesson": "p4-fractioncompare",
           "objective": "4N6.4",
           "kind": "compare",
-          "n": 7,
-          "d": 3,
-          "type": "choice",
-          "left": "2 1/3",
-          "right": "2",
-          "leftN": 7,
-          "rightN": 6,
-          "denominator": 3,
+          "type": "number",
+          "answer": "7",
           "prompt": [
-            "Choose the sign: 2 1/3 □ 2.",
-            "選符號：2 1/3 □ 2。"
+            "A walk must exceed 2 km. What is the smallest number of 1/3 km sections needed?",
+            "路程要超過2公里。每段長1/3公里，最少要走多少段？"
           ],
-          "options": [
-            [
-              "<",
-              [
-                "<  Less than",
-                "<  小於"
-              ]
-            ],
-            [
-              "=",
-              [
-                "=  Equal to",
-                "=  等於"
-              ]
-            ],
-            [
-              ">",
-              [
-                ">  Greater than",
-                ">  大於"
-              ]
-            ]
-          ],
-          "answer": ">",
           "hint": [
-            "Count parts of the same size. A whole contains one denominator-full of parts.",
-            "數同樣大小的份，一個整體的小份數等於分母。"
+            "Express 2 km in thirds and check the word exceed.",
+            "把2公里化成若干個三分之一公里，留意「超過」。"
           ],
           "feedback": [
-            "Count parts of size 1/3: 7 > 6. So 2 1/3 > 2.",
-            "都用1/3計：7 > 6，所以2 1/3 > 2。"
+            "6 sections equal 2 km. One more is needed, making 7.",
+            "6段剛好2公里，再走一段才超過，共7段。"
           ]
         },
         {
-          "id": "p4-fractioncompare-normal-2",
+          "id": "p4-fractioncompare-normal-2-r2",
           "lesson": "p4-fractioncompare",
           "objective": "4N6.4",
           "kind": "compare",
-          "n": 9,
-          "d": 4,
-          "type": "choice",
-          "left": "2 1/4",
-          "right": "7/4",
-          "leftN": 9,
-          "rightN": 7,
-          "denominator": 4,
+          "type": "number",
+          "answer": "2",
           "prompt": [
-            "Choose the sign: 2 1/4 □ 7/4.",
-            "選符號：2 1/4 □ 7/4。"
+            "How many of 3/4, 4/4 and 5/4 are at least one whole?",
+            "3/4、4/4和5/4之中，有多少個不小於1？"
           ],
-          "options": [
-            [
-              "<",
-              [
-                "<  Less than",
-                "<  小於"
-              ]
-            ],
-            [
-              "=",
-              [
-                "=  Equal to",
-                "=  等於"
-              ]
-            ],
-            [
-              ">",
-              [
-                ">  Greater than",
-                ">  大於"
-              ]
-            ]
-          ],
-          "answer": ">",
           "hint": [
-            "Count parts of the same size. A whole contains one denominator-full of parts.",
-            "數同樣大小的份，一個整體的小份數等於分母。"
+            "Include equality.",
+            "相等也要計算。"
           ],
           "feedback": [
-            "Count parts of size 1/4: 9 > 7. So 2 1/4 > 7/4.",
-            "都用1/4計：9 > 7，所以2 1/4 > 7/4。"
+            "4/4 equals 1 and 5/4 exceeds it. Two qualify.",
+            "4/4等於1，5/4大於1，共2個符合。"
           ]
         },
         {
-          "id": "p4-fractioncompare-normal-3",
+          "id": "p4-fractioncompare-normal-3-r2",
           "lesson": "p4-fractioncompare",
           "objective": "4N6.4",
           "kind": "compare",
-          "n": 11,
-          "d": 4,
-          "type": "choice",
-          "left": "2 3/4",
-          "right": "11/4",
-          "leftN": 11,
-          "rightN": 11,
-          "denominator": 4,
+          "type": "number",
+          "answer": "9",
           "prompt": [
-            "Choose the sign: 2 3/4 □ 11/4.",
-            "選符號：2 3/4 □ 11/4。"
+            "A bottle holds 2 1/4 L. How many full quarter-litre cups equal its capacity?",
+            "水瓶容量是2又1/4升。多少滿杯水剛好相等？每杯盛1/4升。"
           ],
-          "options": [
-            [
-              "<",
-              [
-                "<  Less than",
-                "<  小於"
-              ]
-            ],
-            [
-              "=",
-              [
-                "=  Equal to",
-                "=  等於"
-              ]
-            ],
-            [
-              ">",
-              [
-                ">  Greater than",
-                ">  大於"
-              ]
-            ]
-          ],
-          "answer": "=",
           "hint": [
-            "Count parts of the same size. A whole contains one denominator-full of parts.",
-            "數同樣大小的份，一個整體的小份數等於分母。"
+            "Compare the capacity and cup volume in quarters.",
+            "用四分之一升為單位比較容量。"
           ],
           "feedback": [
-            "Count parts of size 1/4: 11 = 11. So 2 3/4 = 11/4.",
-            "都用1/4計：11 = 11，所以2 3/4 = 11/4。"
+            "2 wholes make 8 quarters. One more gives 9 cups.",
+            "2升是8個四分之一升，再加1個，共9杯。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-fractioncompare-difficult-1",
+          "id": "p4-fractioncompare-difficult-1-r2",
           "lesson": "p4-fractioncompare",
           "objective": "4N6.4",
           "kind": "compare",
-          "n": 13,
-          "d": 5,
-          "type": "choice",
-          "left": "2 3/5",
-          "right": "2 4/5",
-          "leftN": 13,
-          "rightN": 14,
-          "denominator": 5,
+          "type": "number",
+          "answer": "4",
           "prompt": [
-            "Choose the sign: 2 3/5 □ 2 4/5.",
-            "選符號：2 3/5 □ 2 4/5。"
+            "How many whole numbers can replace □ so that 1 < □/5 < 2? Explain your thinking.",
+            "有多少個整數可填入方格，使1 < □/5 < 2？說明理由。"
           ],
-          "options": [
-            [
-              "<",
-              [
-                "<  Less than",
-                "<  小於"
-              ]
-            ],
-            [
-              "=",
-              [
-                "=  Equal to",
-                "=  等於"
-              ]
-            ],
-            [
-              ">",
-              [
-                ">  Greater than",
-                ">  大於"
-              ]
-            ]
-          ],
-          "answer": "<",
           "hint": [
-            "Count parts of the same size. A whole contains one denominator-full of parts.",
-            "數同樣大小的份，一個整體的小份數等於分母。"
+            "Express both limits in fifths.",
+            "把兩個界限都化成分母是5的分數。"
           ],
           "feedback": [
-            "Count parts of size 1/5: 13 < 14. So 2 3/5 < 2 4/5.",
-            "都用1/5計：13 < 14，所以2 3/5 < 2 4/5。"
+            "The numerator must lie strictly between 5 and 10. The choices are 6, 7, 8 and 9, giving 4.",
+            "分子要大於5而小於10，可填6、7、8、9，共4個。"
           ]
         },
         {
-          "id": "p4-fractioncompare-difficult-2",
+          "id": "p4-fractioncompare-difficult-2-r2",
           "lesson": "p4-fractioncompare",
           "objective": "4N6.4",
           "kind": "compare",
-          "n": 16,
-          "d": 6,
-          "type": "choice",
-          "left": "16/6",
-          "right": "2 3/6",
-          "leftN": 16,
-          "rightN": 15,
-          "denominator": 6,
+          "type": "number",
+          "answer": "1",
           "prompt": [
-            "Choose the sign: 16/6 □ 2 3/6.",
-            "選符號：16/6 □ 2 3/6。"
+            "Two ropes measure 16/6 m and 2 3/6 m. By how many sixths of a metre does the longer exceed the shorter? Explain your thinking.",
+            "兩條繩分別長16/6米和2又3/6米。長繩比短繩多多少個六分之一米？說明理由。"
           ],
-          "options": [
-            [
-              "<",
-              [
-                "<  Less than",
-                "<  小於"
-              ]
-            ],
-            [
-              "=",
-              [
-                "=  Equal to",
-                "=  等於"
-              ]
-            ],
-            [
-              ">",
-              [
-                ">  Greater than",
-                ">  大於"
-              ]
-            ]
-          ],
-          "answer": ">",
           "hint": [
-            "Count parts of the same size. A whole contains one denominator-full of parts.",
-            "數同樣大小的份，一個整體的小份數等於分母。"
+            "Count sixths in both lengths.",
+            "把兩個長度都換成若干個六分之一米。"
           ],
           "feedback": [
-            "Count parts of size 1/6: 16 > 15. So 16/6 > 2 3/6.",
-            "都用1/6計：16 > 15，所以16/6 > 2 3/6。"
+            "2 3/6 is 15 sixths. The first rope is longer by 16 − 15 = 1 sixth.",
+            "2又3/6是15個六分之一。第一條較長，多16 − 15 = 1個六分之一米。"
           ]
         },
         {
-          "id": "p4-fractioncompare-difficult-3",
+          "id": "p4-fractioncompare-difficult-3-r2",
           "lesson": "p4-fractioncompare",
           "objective": "4N6.4",
           "kind": "compare",
-          "n": 15,
-          "d": 8,
-          "type": "choice",
-          "left": "15/8",
-          "right": "2",
-          "leftN": 15,
-          "rightN": 16,
-          "denominator": 8,
+          "type": "number",
+          "answer": "3",
           "prompt": [
-            "Choose the sign: 15/8 □ 2.",
-            "選符號：15/8 □ 2。"
+            "Kit says all four cards show different values. The cards read 1 2/4, 6/4, 1 3/4 and 8/4. How many different values are there? Explain your thinking.",
+            "小傑說四張卡的數值都不同。卡上寫着1又2/4、6/4、1又3/4和8/4。實際有多少個不同數值？說明理由。"
           ],
-          "options": [
-            [
-              "<",
-              [
-                "<  Less than",
-                "<  小於"
-              ]
-            ],
-            [
-              "=",
-              [
-                "=  Equal to",
-                "=  等於"
-              ]
-            ],
-            [
-              ">",
-              [
-                ">  Greater than",
-                ">  大於"
-              ]
-            ]
-          ],
-          "answer": "<",
           "hint": [
-            "Count parts of the same size. A whole contains one denominator-full of parts.",
-            "數同樣大小的份，一個整體的小份數等於分母。"
+            "Compare all four cards in quarters.",
+            "把四張卡都化成分母是4的分數再比較。"
           ],
           "feedback": [
-            "Count parts of size 1/8: 15 < 16. So 15/8 < 2.",
-            "都用1/8計：15 < 16，所以15/8 < 2。"
+            "In quarters the counts are 6, 6, 7 and 8. The first two match, leaving 3 different values.",
+            "用四分之一作單位，分別是6、6、7和8。首兩張相等，共3個不同數值。"
           ]
         }
       ]
