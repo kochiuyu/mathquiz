@@ -363,5 +363,334 @@ const D={version:1,path:'division',code:'2N6',storageKey:'mathquiz-p2-division-v
 for(const lesson of lessons)for(const level of ['normal','difficult']){
  lesson.practice[level]=lesson.practice[level].map(q=>applications[q.id]?{...applications[q.id],visual:q.visual}:q);
 }
+const reasoningTasks={
+  "dc-n1": {
+    "id": "dc-n1-r2",
+    "type": "number",
+    "prompt": [
+      "Four bags hold 5 marbles each. Three marbles are loose. What total should a division check give?",
+      "4袋各有5粒彈珠，另有3粒散裝彈珠。用乘法驗算除法時，應計得原來有多少粒？"
+    ],
+    "answer": "23",
+    "hint": [
+      "Count the loose marbles too.",
+      "別漏了散裝的彈珠。"
+    ],
+    "solution": [
+      "4 × 5 + 3 = 23 marbles. The product counts only the bagged ones.",
+      "4 × 5＋3＝23粒。乘積只包括袋內的彈珠。"
+    ],
+    "explain": true
+  },
+  "dc-n2": {
+    "id": "dc-n2-r2",
+    "type": "number",
+    "prompt": [
+      "38 pencils fill 6 boxes of 6 with some left. What must you add to 6 × 6 to check the total?",
+      "38枝鉛筆，每盒6枝，裝滿6盒。驗算時，6 × 6還要加多少才等於總數？"
+    ],
+    "answer": "2",
+    "hint": [
+      "Compare the boxed pencils with all 38.",
+      "比較盒內的枝數和總數38。"
+    ],
+    "solution": [
+      "6 × 6 = 36. The remaining 38 − 36 = 2 pencils complete the check.",
+      "6 × 6＝36，還有38－36＝2枝。驗算：36＋2＝38。"
+    ],
+    "explain": true
+  },
+  "dc-n3": {
+    "id": "dc-n3-r2",
+    "type": "number",
+    "prompt": [
+      "Of 47 stickers, 7 are set aside. The rest fill 5 pages equally. How many stickers are on each full page?",
+      "47張貼紙中先留起7張，其餘平均貼滿5頁。每頁貼了多少張？"
+    ],
+    "answer": "8",
+    "hint": [
+      "Which stickers are on the pages?",
+      "哪些貼紙已貼在頁上？"
+    ],
+    "solution": [
+      "47 − 7 = 40. Each page has 8 stickers. Check 5 × 8 + 7 = 47.",
+      "47－7＝40，每頁有8張。驗算：5 × 8＋7＝47。"
+    ],
+    "explain": true
+  },
+  "dc-d1": {
+    "id": "dc-d1-r2",
+    "type": "number",
+    "prompt": [
+      "Ming writes 59 ÷ 9 = 5 remainder 14. His check gives 59. What is the correct quotient? Explain how you know.",
+      "小明寫59 ÷ 9＝5餘14，驗算得到59。正確的商是多少？ 說明理由。"
+    ],
+    "answer": "6",
+    "hint": [
+      "Can the remainder still form a full group?",
+      "餘數還能組成一整組嗎？"
+    ],
+    "solution": [
+      "14 makes another group of 9 with 5 left. The quotient is 6. Check 9 × 6 + 5 = 59.",
+      "14還能分出一組9，餘5。商是6，驗算：9 × 6＋5＝59。"
+    ],
+    "explain": true
+  },
+  "dc-d2": {
+    "id": "dc-d2-r2",
+    "type": "number",
+    "prompt": [
+      "Dividing by 5 gives a quotient of 7. What is the largest possible starting number? Explain how you know.",
+      "一個數除以5，商是7。被除數最大是多少？ 說明理由。"
+    ],
+    "answer": "39",
+    "hint": [
+      "When would the quotient become 8?",
+      "甚麼時候商會變成8？"
+    ],
+    "solution": [
+      "5 × 7 = 35. At most 4 can remain, so the largest total is 39. At 40 the quotient is 8.",
+      "5 × 7＝35，最多餘4，所以最大是39。到40時商已是8。"
+    ],
+    "explain": true
+  },
+  "dc-d3": {
+    "id": "dc-d3-r2",
+    "type": "number",
+    "prompt": [
+      "Yan checks 26 ÷ □ = 6 remainder 2. What number goes in the box? Explain how you know.",
+      "欣欣要驗算26 ÷ □＝6餘2。方格內是哪個數？ 說明理由。"
+    ],
+    "answer": "4",
+    "hint": [
+      "Set aside the remainder before using the six times table.",
+      "先扣除餘數，再用6的乘法表。"
+    ],
+    "solution": [
+      "26 − 2 = 24. Since 4 × 6 = 24 and 2 is less than 4, the divisor is 4.",
+      "26－2＝24。4 × 6＝24，而且餘數2小於4，所以除數是4。"
+    ],
+    "explain": true
+  },
+  "dz-n1": {
+    "id": "dz-n1-r2",
+    "type": "number",
+    "prompt": [
+      "There are no apples in a basket. Share its contents equally among 5 children. How many apples does each get?",
+      "籃內沒有蘋果。把籃內的蘋果平均分給5人，每人分得多少個？"
+    ],
+    "answer": "0",
+    "hint": [
+      "How many apples are available to share?",
+      "有多少個蘋果可分？"
+    ],
+    "solution": [
+      "0 ÷ 5 = 0. Each child gets 0 apples.",
+      "0 ÷ 5＝0，每人分得0個。"
+    ],
+    "explain": true
+  },
+  "dz-n2": {
+    "id": "dz-n2-r2",
+    "type": "number",
+    "prompt": [
+      "Put 7 badges into packets, one badge per packet. How many packets do you use?",
+      "把7個襟章裝袋，每袋1個。共用多少個袋？"
+    ],
+    "answer": "7",
+    "hint": [
+      "Match each badge to a packet.",
+      "把每個襟章配上一個袋。"
+    ],
+    "solution": [
+      "7 ÷ 1 = 7. Each badge needs its own packet.",
+      "7 ÷ 1＝7，每個襟章各用一袋。"
+    ],
+    "explain": true
+  },
+  "dz-n3": {
+    "id": "dz-n3-r2",
+    "type": "number",
+    "prompt": [
+      "Share 8 crayons equally among 8 children. How many crayons does each get?",
+      "把8枝蠟筆平均分給8人，每人分得多少枝？"
+    ],
+    "answer": "1",
+    "hint": [
+      "Give out one round of crayons.",
+      "試每人先分一枝。"
+    ],
+    "solution": [
+      "8 ÷ 8 = 1. After one round, none remain.",
+      "8 ÷ 8＝1，每人分得1枝，剛好分完。"
+    ],
+    "explain": true
+  },
+  "dz-d1": {
+    "id": "dz-d1-r2",
+    "type": "number",
+    "prompt": [
+      "When 4 children share some whole biscuits equally, each gets 0. What is the largest number of biscuits that could be left? Explain how you know.",
+      "4人平均分整塊餅乾，每人分得0塊。最多可能餘下多少塊？ 說明理由。"
+    ],
+    "answer": "3",
+    "hint": [
+      "How many biscuits would make a complete round?",
+      "要有多少塊才夠每人分一塊？"
+    ],
+    "solution": [
+      "3 biscuits are too few for a round. With 4, each gets 1, so at most 3 remain.",
+      "3塊不夠每人一塊。若有4塊，每人就分得1塊，所以最多餘3塊。"
+    ],
+    "explain": true
+  },
+  "dz-d2": {
+    "id": "dz-d2-r2",
+    "type": "number",
+    "prompt": [
+      "Bo says 9 ÷ 1 and 9 ÷ 9 both give 1. Which divisor gives a quotient of 1? Explain how you know.",
+      "阿寶說9 ÷ 1和9 ÷ 9的商都是1。哪個除數才使商是1？ 說明理由。"
+    ],
+    "answer": "9",
+    "hint": [
+      "Compare sharing among one child and nine children.",
+      "比較分給一人和平均分給九人。"
+    ],
+    "solution": [
+      "One child gets all 9. Nine children each get 1, so the divisor is 9.",
+      "分給一人就得到全部9個。平均分給9人，每人才得1個，所以除數是9。"
+    ],
+    "explain": true
+  },
+  "dz-d3": {
+    "id": "dz-d3-r2",
+    "type": "number",
+    "prompt": [
+      "A pupil writes 8 ÷ 1 = 7 remainder 1. What is the correct remainder? Explain how you know.",
+      "同學寫8 ÷ 1＝7餘1。正確的餘數是多少？ 說明理由。"
+    ],
+    "answer": "0",
+    "hint": [
+      "Can a spare object make a group of one?",
+      "剩下的一件能否自成一組？"
+    ],
+    "solution": [
+      "One more group can be made. 8 ÷ 1 = 8 with 0 left. The remainder must be less than 1.",
+      "剩下的1件可再成一組。8 ÷ 1＝8餘0，餘數必須小於1。"
+    ],
+    "explain": true
+  },
+  "dt-n1": {
+    "id": "dt-n1-r2",
+    "type": "number",
+    "prompt": [
+      "23 buns are packed in bags of 4. Only full bags can be sold. How many bags can be sold?",
+      "23個麵包，每袋裝4個，只出售滿袋的麵包。可出售多少袋？"
+    ],
+    "answer": "5",
+    "hint": [
+      "Do loose buns count as a full bag?",
+      "散裝的麵包能算作一滿袋嗎？"
+    ],
+    "solution": [
+      "23 ÷ 4 = 5 remainder 3. The 3 loose buns cannot fill a bag, so sell 5 bags.",
+      "23 ÷ 4＝5餘3。餘下3個不足一袋，可賣5袋。"
+    ],
+    "explain": true
+  },
+  "dt-n2": {
+    "id": "dt-n2-r2",
+    "type": "number",
+    "prompt": [
+      "Share 23 whole buns equally among 4 children. How many buns remain after everyone gets as many as possible?",
+      "把23個麵包平均分給4人，不可切開。每人分得最多後，還餘多少個？"
+    ],
+    "answer": "3",
+    "hint": [
+      "How many buns go to the children in total?",
+      "4人共分去了多少個？"
+    ],
+    "solution": [
+      "Each gets 5. They take 4 × 5 = 20, leaving 23 − 20 = 3 buns.",
+      "每人5個，共分去4 × 5＝20個，餘下23－20＝3個。"
+    ],
+    "explain": true
+  },
+  "dt-n3": {
+    "id": "dt-n3-r2",
+    "type": "number",
+    "prompt": [
+      "Each table seats 4 children. What is the fewest tables needed for 23 children?",
+      "每張桌子可坐4人。23人全部入座，最少要多少張桌子？"
+    ],
+    "answer": "6",
+    "hint": [
+      "Everyone needs a seat.",
+      "每人都要有座位。"
+    ],
+    "solution": [
+      "5 tables seat 20 children. The other 3 share one more table, making 6 tables.",
+      "5張坐20人，餘下3人還要1張，共6張。"
+    ],
+    "explain": true
+  },
+  "dt-d1": {
+    "id": "dt-d1-r2",
+    "type": "number",
+    "prompt": [
+      "A boat carries 5 pupils per trip. Seven pupils are waiting. One pupil says one trip is enough because 7 ÷ 5 gives 1 remainder 2. How many trips are needed? Explain how you know.",
+      "小船每程載5名學生。7名學生等候上船。有同學說7 ÷ 5＝1餘2，所以一程就夠。最少要多少程？ 說明理由。"
+    ],
+    "answer": "2",
+    "hint": [
+      "What does the remainder count?",
+      "餘數代表甚麼？"
+    ],
+    "solution": [
+      "The 2 pupils left on shore need a second trip. One full trip and one more make 2 trips.",
+      "餘下2名學生仍在岸上，要再走一程。共需1＋1＝2程。"
+    ],
+    "explain": true
+  },
+  "dt-d2": {
+    "id": "dt-d2-r2",
+    "type": "number",
+    "prompt": [
+      "46 pupils sit at tables of 5. They use as few tables as possible. How many seats are empty at those tables? Explain how you know.",
+      "46名學生入座，每桌5個座位，所用的桌子最少。這些桌子共有多少個空位？ 說明理由。"
+    ],
+    "answer": "4",
+    "hint": [
+      "The remainder counts pupils, not empty seats.",
+      "餘數代表學生人數，想想怎樣求空位數目。"
+    ],
+    "solution": [
+      "9 tables seat 45, so 10 are needed. There are 50 − 46 = 4 empty seats.",
+      "9桌只坐45人，要用10桌。共有50－46＝4個空位。"
+    ],
+    "explain": true
+  },
+  "dt-d3": {
+    "id": "dt-d3-r2",
+    "type": "number",
+    "prompt": [
+      "29 oranges fill bags of 6 with some left. Two more oranges arrive. How many more are now needed to fill the last bag? Explain how you know.",
+      "29個橙每袋裝6個。再送來2個橙，現在還欠多少個才可裝滿最後一袋？ 說明理由。"
+    ],
+    "answer": "5",
+    "hint": [
+      "Check whether the new oranges complete a bag first.",
+      "先看看新送來的橙能否湊滿一袋。"
+    ],
+    "solution": [
+      "31 oranges fill 5 bags with 1 left. The last bag needs 6 − 1 = 5 more oranges.",
+      "31個橙可裝滿5袋，餘1個。最後一袋還欠6－1＝5個。"
+    ],
+    "explain": true
+  }
+};
+for(const lesson of lessons)for(const stage of ['normal','difficult']){
+ lesson.practice[stage]=lesson.practice[stage].map(q=>reasoningTasks[q.id]||q);
+}
 D.all=[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...sample];root.MathQuizP2Division=D;if(typeof module!=='undefined')module.exports=D;
 })(typeof window!=='undefined'?window:globalThis);
