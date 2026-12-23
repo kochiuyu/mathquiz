@@ -203,215 +203,125 @@ window.MathQuizP4FactorsData={
       ],
       "normal": [
         {
-          "id": "p4-positivemultiples-normal-1",
+          "id": "p4-positivemultiples-normal-1-r2",
           "lesson": "p4-positivemultiples",
           "objective": "4N3.1",
-          "n": 5,
-          "maxAnswer": 300,
-          "type": "fields",
-          "fields": [
-            [
-              "First positive multiple",
-              "第一個正倍數"
-            ],
-            [
-              "Second",
-              "第二個"
-            ],
-            [
-              "Third",
-              "第三個"
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "35",
           "prompt": [
-            "Write the first three positive multiples of 5.",
-            "寫出5的首三個正倍數。"
+            "Badges come in packs of 5. What is the smallest number of badges you can buy in whole packs if you need at least 33?",
+            "襟章每包5個，只可整包購買。最少要買多少個才夠33人每人一個？"
           ],
-          "answer": "5,10,15",
           "hint": [
-            "Start at the number, not at 0.",
-            "由該數開始，不是由0開始。"
+            "Find the multiples just below and above 33.",
+            "找出最接近33而比它小及比它大的兩個5的倍數。"
           ],
           "feedback": [
-            "5, 10, 15: add 5 each time.",
-            "5、10、15：每次加5。"
+            "6 packs give 30, too few. 7 packs give 35 badges.",
+            "6包只有30個，不足夠。7包有35個。"
           ]
         },
         {
-          "id": "p4-positivemultiples-normal-2",
+          "id": "p4-positivemultiples-normal-2-r2",
           "lesson": "p4-positivemultiples",
           "objective": "4N3.1",
-          "n": 7,
-          "maxAnswer": 300,
-          "type": "fields",
-          "fields": [
-            [
-              "First positive multiple",
-              "第一個正倍數"
-            ],
-            [
-              "Second",
-              "第二個"
-            ],
-            [
-              "Third",
-              "第三個"
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "42",
           "prompt": [
-            "Write the first three positive multiples of 7.",
-            "寫出7的首三個正倍數。"
+            "A flag marks every seventh metre from the start of a race. How far from the start in metres is the sixth flag if the first is at 7 m?",
+            "從起點起每隔7米插一面旗，第一面在7米處。第六面離起點多少米？"
           ],
-          "answer": "7,14,21",
           "hint": [
-            "Start at the number, not at 0.",
-            "由該數開始，不是由0開始。"
+            "The first flag is one interval from the start.",
+            "第一面旗離起點一格。"
           ],
           "feedback": [
-            "7, 14, 21: add 7 each time.",
-            "7、14、21：每次加7。"
+            "6 × 7 = 42 m. There are six intervals from the start.",
+            "從起點起有6段，6 × 7 = 42米。"
           ]
         },
         {
-          "id": "p4-positivemultiples-normal-3",
+          "id": "p4-positivemultiples-normal-3-r2",
           "lesson": "p4-positivemultiples",
           "objective": "4N3.1",
-          "n": 8,
-          "maxAnswer": 300,
-          "type": "fields",
-          "fields": [
-            [
-              "First positive multiple",
-              "第一個正倍數"
-            ],
-            [
-              "Second",
-              "第二個"
-            ],
-            [
-              "Third",
-              "第三個"
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "48",
           "prompt": [
-            "Write the first three positive multiples of 8.",
-            "寫出8的首三個正倍數。"
+            "You have 53 chairs. What is the greatest number you can arrange in full rows of 8?",
+            "有53張椅子，每行排8張。只計排滿的行，最多可排多少張椅子？"
           ],
-          "answer": "8,16,24",
           "hint": [
-            "Start at the number, not at 0.",
-            "由該數開始，不是由0開始。"
+            "Find the largest multiple of 8 no greater than 53.",
+            "找不超過53的最大8的倍數。"
           ],
           "feedback": [
-            "8, 16, 24: add 8 each time.",
-            "8、16、24：每次加8。"
+            "6 × 8 = 48 seats fit. 7 × 8 = 56 exceeds 53.",
+            "6 × 8 = 48個可行，7 × 8 = 56個超過53個。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-positivemultiples-difficult-1",
+          "id": "p4-positivemultiples-difficult-1-r2",
           "lesson": "p4-positivemultiples",
           "objective": "4N3.1",
-          "n": 9,
-          "maxAnswer": 300,
-          "type": "fields",
-          "fields": [
-            [
-              "First positive multiple",
-              "第一個正倍數"
-            ],
-            [
-              "Second",
-              "第二個"
-            ],
-            [
-              "Third",
-              "第三個"
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "45",
           "prompt": [
-            "Write the first three positive multiples of 9.",
-            "寫出9的首三個正倍數。"
+            "Jo counts 0 as the first positive multiple of 9 and gets 36 as the fifth. What is the correct fifth positive multiple? Explain your thinking.",
+            "小祖把0當成9的第一個正倍數，說第五個是36。正確的第五個正倍數是多少？說明理由。"
           ],
-          "answer": "9,18,27",
           "hint": [
-            "Start at the number, not at 0.",
-            "由該數開始，不是由0開始。"
+            "Think about the meaning of positive.",
+            "想想正數的意思。"
           ],
           "feedback": [
-            "9, 18, 27: add 9 each time.",
-            "9、18、27：每次加9。"
+            "0 is not positive. Start at 9 and count 9, 18, 27, 36, 45.",
+            "0不是正數。由9開始數，依次是9、18、27、36、45。"
           ]
         },
         {
-          "id": "p4-positivemultiples-difficult-2",
+          "id": "p4-positivemultiples-difficult-2-r2",
           "lesson": "p4-positivemultiples",
           "objective": "4N3.1",
-          "n": 11,
-          "maxAnswer": 300,
-          "type": "fields",
-          "fields": [
-            [
-              "First positive multiple",
-              "第一個正倍數"
-            ],
-            [
-              "Second",
-              "第二個"
-            ],
-            [
-              "Third",
-              "第三個"
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "3",
           "prompt": [
-            "Write the first three positive multiples of 11.",
-            "寫出11的首三個正倍數。"
+            "How many multiples of 11 are greater than 33 but less than 77? Explain your thinking.",
+            "大於33而小於77的11的倍數共有多少個？說明理由。"
           ],
-          "answer": "11,22,33",
           "hint": [
-            "Start at the number, not at 0.",
-            "由該數開始，不是由0開始。"
+            "Check which endpoints can be included.",
+            "留意兩端的數能否包括在內。"
           ],
           "feedback": [
-            "11, 22, 33: add 11 each time.",
-            "11、22、33：每次加11。"
+            "44, 55 and 66 qualify. Both ends are excluded, leaving 3 numbers.",
+            "只有44、55、66。兩端都不包括，共3個。"
           ]
         },
         {
-          "id": "p4-positivemultiples-difficult-3",
+          "id": "p4-positivemultiples-difficult-3-r2",
           "lesson": "p4-positivemultiples",
           "objective": "4N3.1",
-          "n": 12,
-          "maxAnswer": 300,
-          "type": "fields",
-          "fields": [
-            [
-              "First positive multiple",
-              "第一個正倍數"
-            ],
-            [
-              "Second",
-              "第二個"
-            ],
-            [
-              "Third",
-              "第三個"
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "84",
           "prompt": [
-            "Write the first three positive multiples of 12.",
-            "寫出12的首三個正倍數。"
+            "Two consecutive positive multiples of 12 add to 156. What is the larger one? Explain your thinking.",
+            "兩個相鄰的12的正倍數相加得156。較大的是多少？說明理由。"
           ],
-          "answer": "12,24,36",
           "hint": [
-            "Start at the number, not at 0.",
-            "由該數開始，不是由0開始。"
+            "Take away the gap to make the two numbers equal.",
+            "先減去兩數的差，使兩數相等。"
           ],
           "feedback": [
-            "12, 24, 36: add 12 each time.",
-            "12、24、36：每次加12。"
+            "The gap is 12. (156 − 12) ÷ 2 = 72. The larger is 72 + 12 = 84.",
+            "兩數相差12。(156 − 12) ÷ 2 = 72。較大的是72 + 12 = 84。"
           ]
         }
       ]
@@ -549,137 +459,125 @@ window.MathQuizP4FactorsData={
       ],
       "normal": [
         {
-          "id": "p4-factorpairs-normal-1",
+          "id": "p4-factorpairs-normal-1-r2",
           "lesson": "p4-factorpairs",
           "objective": "4N3.2",
-          "n": 12,
-          "maxAnswer": 300,
-          "given": 2,
           "type": "number",
-          "prompt": [
-            "2 × □ = 12. Fill the missing factor.",
-            "2 × □ = 12，填上另一個因數。"
-          ],
+          "maxAnswer": 10000,
           "answer": "6",
+          "prompt": [
+            "Arrange 24 tiles in 4 equal rows. How many tiles go in each row?",
+            "把24塊磚排成4行，每行一樣多。每行有多少塊？"
+          ],
           "hint": [
-            "Make equal rows or divide exactly.",
-            "排成等長的行，或用整除。"
+            "Find the partner of 4 in a factor pair of 24.",
+            "在24的因數配對中，找出和4配成一對的數。"
           ],
           "feedback": [
-            "2 × 6 = 12. Both numbers are factors of 12.",
-            "2 × 6 = 12，這兩個數都是12的因數。"
+            "4 × 6 = 24, so each row has 6 tiles.",
+            "4 × 6 = 24，每行6塊。"
           ]
         },
         {
-          "id": "p4-factorpairs-normal-2",
+          "id": "p4-factorpairs-normal-2-r2",
           "lesson": "p4-factorpairs",
           "objective": "4N3.2",
-          "n": 16,
-          "maxAnswer": 300,
-          "given": 2,
           "type": "number",
-          "prompt": [
-            "2 × □ = 16. Fill the missing factor.",
-            "2 × □ = 16，填上另一個因數。"
-          ],
+          "maxAnswer": 10000,
           "answer": "8",
+          "prompt": [
+            "A rectangle has an area of 40 cm² and a width of 5 cm. What is its length in cm?",
+            "長方形面積是40平方厘米，闊5厘米。長是多少厘米？"
+          ],
           "hint": [
-            "Make equal rows or divide exactly.",
-            "排成等長的行，或用整除。"
+            "Find two factors that give the area.",
+            "找出乘積等於面積的兩個因數。"
           ],
           "feedback": [
-            "2 × 8 = 16. Both numbers are factors of 16.",
-            "2 × 8 = 16，這兩個數都是16的因數。"
+            "5 × 8 = 40. The length is 8 cm.",
+            "5 × 8 = 40，所以長8厘米。"
           ]
         },
         {
-          "id": "p4-factorpairs-normal-3",
+          "id": "p4-factorpairs-normal-3-r2",
           "lesson": "p4-factorpairs",
           "objective": "4N3.2",
-          "n": 20,
-          "maxAnswer": 300,
-          "given": 2,
           "type": "number",
+          "maxAnswer": 10000,
+          "answer": "7",
           "prompt": [
-            "2 × □ = 20. Fill the missing factor.",
-            "2 × □ = 20，填上另一個因數。"
+            "A florist uses all 42 flowers in bunches of 6. How many bunches are made?",
+            "花店把42枝花全部紮成每束6枝。可紮成多少束？"
           ],
-          "answer": "10",
           "hint": [
-            "Make equal rows or divide exactly.",
-            "排成等長的行，或用整除。"
+            "The number of bunches and the flowers per bunch form a factor pair.",
+            "束數和每束的花數是一對因數。"
           ],
           "feedback": [
-            "2 × 10 = 20. Both numbers are factors of 20.",
-            "2 × 10 = 20，這兩個數都是20的因數。"
+            "6 × 7 = 42, giving 7 bunches.",
+            "6 × 7 = 42，可紮成7束。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-factorpairs-difficult-1",
+          "id": "p4-factorpairs-difficult-1-r2",
           "lesson": "p4-factorpairs",
           "objective": "4N3.2",
-          "n": 27,
-          "maxAnswer": 300,
-          "given": 3,
           "type": "number",
-          "prompt": [
-            "3 × □ = 27. Fill the missing factor.",
-            "3 × □ = 27，填上另一個因數。"
-          ],
+          "maxAnswer": 10000,
           "answer": "9",
+          "prompt": [
+            "A factor pair of 36 has a difference of 5. Enter the larger factor. Explain your thinking.",
+            "36的一對因數相差5，填寫較大的因數。說明理由。"
+          ],
           "hint": [
-            "Make equal rows or divide exactly.",
-            "排成等長的行，或用整除。"
+            "List factor pairs and check their differences.",
+            "列出因數配對，再比較差。"
           ],
           "feedback": [
-            "3 × 9 = 27. Both numbers are factors of 27.",
-            "3 × 9 = 27，這兩個數都是27的因數。"
+            "1 × 36, 2 × 18, 3 × 12, 4 × 9 and 6 × 6 give only one gap of 5. It is 9 − 4.",
+            "配對有1和36、2和18、3和12、4和9、6和6。只有9 − 4 = 5，較大的是9。"
           ]
         },
         {
-          "id": "p4-factorpairs-difficult-2",
+          "id": "p4-factorpairs-difficult-2-r2",
           "lesson": "p4-factorpairs",
           "objective": "4N3.2",
-          "n": 32,
-          "maxAnswer": 300,
-          "given": 2,
           "type": "number",
+          "maxAnswer": 10000,
+          "answer": "3",
           "prompt": [
-            "2 × □ = 32. Fill the missing factor.",
-            "2 × □ = 32，填上另一個因數。"
+            "How many different rectangular arrays can you make with 32 tiles? Count a turned array only once. Explain your thinking.",
+            "用32塊方磚可排成多少種不同的長方形？旋轉後相同的只計一次。說明理由。"
           ],
-          "answer": "16",
           "hint": [
-            "Make equal rows or divide exactly.",
-            "排成等長的行，或用整除。"
+            "Stop when a pair repeats in reverse.",
+            "因數配對次序倒轉後重複時便可停止。"
           ],
           "feedback": [
-            "2 × 16 = 32. Both numbers are factors of 32.",
-            "2 × 16 = 32，這兩個數都是32的因數。"
+            "1 × 32, 2 × 16 and 4 × 8 give 3 arrays. 8 × 4 repeats the last one.",
+            "1 × 32、2 × 16和4 × 8共3種。8 × 4與最後一種相同。"
           ]
         },
         {
-          "id": "p4-factorpairs-difficult-3",
+          "id": "p4-factorpairs-difficult-3-r2",
           "lesson": "p4-factorpairs",
           "objective": "4N3.2",
-          "n": 45,
-          "maxAnswer": 300,
-          "given": 3,
           "type": "number",
+          "maxAnswer": 10000,
+          "answer": "5",
           "prompt": [
-            "3 × □ = 45. Fill the missing factor.",
-            "3 × □ = 45，填上另一個因數。"
+            "A teacher seats 45 pupils in equal rows. There are more than 3 rows and fewer rows than pupils in each row. How many rows are there? Explain your thinking.",
+            "老師把45人排成每行人數相同的隊伍。行數多於3，但少於每行的人數。共有多少行？說明理由。"
           ],
-          "answer": "15",
           "hint": [
-            "Make equal rows or divide exactly.",
-            "排成等長的行，或用整除。"
+            "Only the smaller factor of each unequal pair can be the row count.",
+            "每對因數中只有較小的數可作行數。"
           ],
           "feedback": [
-            "3 × 15 = 45. Both numbers are factors of 45.",
-            "3 × 15 = 45，這兩個數都是45的因數。"
+            "The pairs are 1 × 45, 3 × 15 and 5 × 9. Only 5 rows fit both clues.",
+            "配對是1 × 45、3 × 15和5 × 9。只有5行同時符合兩個條件。"
           ]
         }
       ]
@@ -812,131 +710,125 @@ window.MathQuizP4FactorsData={
       ],
       "normal": [
         {
-          "id": "p4-allfactors-normal-1",
+          "id": "p4-allfactors-normal-1-r2",
           "lesson": "p4-allfactors",
           "objective": "4N3.2",
-          "n": 14,
-          "maxAnswer": 100,
-          "type": "factorlist",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "4",
           "prompt": [
-            "Write every factor of 14. Separate numbers with commas.",
-            "寫出14的所有因數，用逗號分隔。"
+            "Share 14 oranges equally with none left. How many different group sizes are possible, including 1 and 14?",
+            "把14個橙平均分組，沒有餘下。每組的個數有多少種可能？包括1和14。"
           ],
-          "answer": "1,2,7,14",
           "hint": [
-            "Pair small and large factors, starting at 1. List each once.",
-            "由1開始配大小因數，每個只寫一次。"
+            "List both numbers in each factor pair.",
+            "每對因數的兩個數都要記下。"
           ],
           "feedback": [
-            "Every factor: 1, 2, 7, 14.",
-            "所有因數：1、2、7、14。"
+            "1 × 14 and 2 × 7 give four sizes, 1, 2, 7 and 14.",
+            "1 × 14和2 × 7給出1、2、7、14，共4種。"
           ]
         },
         {
-          "id": "p4-allfactors-normal-2",
+          "id": "p4-allfactors-normal-2-r2",
           "lesson": "p4-allfactors",
           "objective": "4N3.2",
-          "n": 21,
-          "maxAnswer": 100,
-          "type": "factorlist",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "7",
           "prompt": [
-            "Write every factor of 21. Separate numbers with commas.",
-            "寫出21的所有因數，用逗號分隔。"
+            "A list of the factors of 21 reads 1, 3, □, 21. Fill the gap.",
+            "21的因數依次是1、3、□、21。填上欠缺的數。"
           ],
-          "answer": "1,3,7,21",
           "hint": [
-            "Pair small and large factors, starting at 1. List each once.",
-            "由1開始配大小因數，每個只寫一次。"
+            "Find the partner of 3.",
+            "找出與3配對的因數。"
           ],
           "feedback": [
-            "Every factor: 1, 3, 7, 21.",
-            "所有因數：1、3、7、21。"
+            "3 × 7 = 21, so the missing factor is 7.",
+            "3 × 7 = 21，欠缺的是7。"
           ]
         },
         {
-          "id": "p4-allfactors-normal-3",
+          "id": "p4-allfactors-normal-3-r2",
           "lesson": "p4-allfactors",
           "objective": "4N3.2",
-          "n": 28,
-          "maxAnswer": 100,
-          "type": "factorlist",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "14",
           "prompt": [
-            "Write every factor of 28. Separate numbers with commas.",
-            "寫出28的所有因數，用逗號分隔。"
+            "Split 28 cards into at least two equal piles. What is the largest possible number of cards per pile?",
+            "把28張卡平分成最少兩疊。每疊最多有多少張？"
           ],
-          "answer": "1,2,4,7,14,28",
           "hint": [
-            "Pair small and large factors, starting at 1. List each once.",
-            "由1開始配大小因數，每個只寫一次。"
+            "Which factor is just below 28 in the ordered list of factors?",
+            "順序列出因數，看看28之前是哪個數。"
           ],
           "feedback": [
-            "Every factor: 1, 2, 4, 7, 14, 28.",
-            "所有因數：1、2、4、7、14、28。"
+            "The factors are 1, 2, 4, 7, 14 and 28. Two piles give 14 each. One pile is excluded.",
+            "因數有1、2、4、7、14、28。不能只分一疊，分兩疊每疊有14張。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-allfactors-difficult-1",
+          "id": "p4-allfactors-difficult-1-r2",
           "lesson": "p4-allfactors",
           "objective": "4N3.2",
-          "n": 40,
-          "maxAnswer": 100,
-          "type": "factorlist",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "8",
           "prompt": [
-            "Write every factor of 40. Separate numbers with commas.",
-            "寫出40的所有因數，用逗號分隔。"
+            "Kit lists 1, 2, 4, 5, 10, 20, 40 as all the factors of 40. Which factor did Kit miss? Explain your thinking.",
+            "小傑列出40的所有因數為1、2、4、5、10、20、40。他漏了哪個因數？說明理由。"
           ],
-          "answer": "1,2,4,5,8,10,20,40",
           "hint": [
-            "Pair small and large factors, starting at 1. List each once.",
-            "由1開始配大小因數，每個只寫一次。"
+            "Check whether every factor has a partner.",
+            "核對每個因數是否都有配對。"
           ],
           "feedback": [
-            "Every factor: 1, 2, 4, 5, 8, 10, 20, 40.",
-            "所有因數：1、2、4、5、8、10、20、40。"
+            "1 × 40, 2 × 20 and 4 × 10 are complete. The pair 5 × 8 is missing 8 from the list.",
+            "1和40、2和20、4和10都齊全。5 × 8 = 40，漏了8。"
           ]
         },
         {
-          "id": "p4-allfactors-difficult-2",
+          "id": "p4-allfactors-difficult-2-r2",
           "lesson": "p4-allfactors",
           "objective": "4N3.2",
-          "n": 60,
-          "maxAnswer": 100,
-          "type": "factorlist",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "9",
           "prompt": [
-            "Write every factor of 60. Separate numbers with commas.",
-            "寫出60的所有因數，用逗號分隔。"
+            "Mei finds five factor pairs for 36 and says it has ten different factors. How many different factors does it have? Explain your thinking.",
+            "小美找到36的五對因數，說共有十個不同因數。實際有多少個不同因數？說明理由。"
           ],
-          "answer": "1,2,3,4,5,6,10,12,15,20,30,60",
           "hint": [
-            "Pair small and large factors, starting at 1. List each once.",
-            "由1開始配大小因數，每個只寫一次。"
+            "Check whether a pair contains the same number twice.",
+            "看看有沒有一對因數是相同的數。"
           ],
           "feedback": [
-            "Every factor: 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60.",
-            "所有因數：1、2、3、4、5、6、10、12、15、20、30、60。"
+            "1 × 36, 2 × 18, 3 × 12, 4 × 9 and 6 × 6 give 9 different factors. Count 6 once.",
+            "1 × 36、2 × 18、3 × 12、4 × 9和6 × 6中，6只計一次，共9個不同因數。"
           ]
         },
         {
-          "id": "p4-allfactors-difficult-3",
+          "id": "p4-allfactors-difficult-3-r2",
           "lesson": "p4-allfactors",
           "objective": "4N3.2",
-          "n": 100,
-          "maxAnswer": 100,
-          "type": "factorlist",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "3",
           "prompt": [
-            "Write every factor of 100. Separate numbers with commas.",
-            "寫出100的所有因數，用逗號分隔。"
+            "How many factors of 60 are greater than 5 but less than 15? Explain your thinking.",
+            "60的因數中，有多少個大於5而小於15？說明理由。"
           ],
-          "answer": "1,2,4,5,10,20,25,50,100",
           "hint": [
-            "Pair small and large factors, starting at 1. List each once.",
-            "由1開始配大小因數，每個只寫一次。"
+            "Test each whole number between the limits.",
+            "逐一試除範圍內的整數。"
           ],
           "feedback": [
-            "Every factor: 1, 2, 4, 5, 10, 20, 25, 50, 100.",
-            "所有因數：1、2、4、5、10、20、25、50、100。"
+            "6 × 10 and 5 × 12 give the three qualifying factors 6, 10 and 12. Neither endpoint counts.",
+            "6 × 10和5 × 12中，6、10、12符合條件，共3個。兩端都不計。"
           ]
         }
       ]
@@ -1159,239 +1051,125 @@ window.MathQuizP4FactorsData={
       ],
       "normal": [
         {
-          "id": "p4-factorrelations-normal-1",
+          "id": "p4-factorrelations-normal-1-r2",
           "lesson": "p4-factorrelations",
           "objective": "4N3.3",
-          "n": 49,
-          "maxAnswer": 300,
-          "a": 7,
-          "b": 7,
-          "type": "choice",
-          "options": [
-            [
-              "true",
-              [
-                "True",
-                "正確"
-              ]
-            ],
-            [
-              "false",
-              [
-                "False",
-                "不正確"
-              ]
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "7",
           "prompt": [
-            "7 is a factor of 49, and 49 is a multiple of 7.",
-            "7是49的因數，49是7的倍數。"
+            "49 pupils form equal teams. Which team size divides 49 exactly, 6, 7 or 8?",
+            "49人平均分隊，每隊6、7或8人，哪個人數可剛好分完？"
           ],
-          "answer": "true",
           "hint": [
-            "Use 7 × 7 = 49.",
-            "用7 × 7 = 49。"
+            "Look for a factor of 49.",
+            "找出49的因數。"
           ],
           "feedback": [
-            "49 ÷ 7 = 7, exactly. So 7 is a factor and 49 is its multiple.",
-            "49 ÷ 7 = 7，沒有餘數。所以7是因數，49是它的倍數。"
+            "7 × 7 = 49. Teams of 7 fit exactly.",
+            "7 × 7 = 49，每隊7人剛好分完。"
           ]
         },
         {
-          "id": "p4-factorrelations-normal-2",
+          "id": "p4-factorrelations-normal-2-r2",
           "lesson": "p4-factorrelations",
           "objective": "4N3.3",
-          "n": 48,
-          "maxAnswer": 300,
-          "a": 6,
-          "b": 8,
-          "type": "choice",
-          "options": [
-            [
-              "true",
-              [
-                "True",
-                "正確"
-              ]
-            ],
-            [
-              "false",
-              [
-                "False",
-                "不正確"
-              ]
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "48",
           "prompt": [
-            "6 is a factor of 48, and 48 is a multiple of 6.",
-            "6是48的因數，48是6的倍數。"
+            "A printer makes sheets of 6 labels. Which total is possible with full sheets, 46, 48 or 50?",
+            "每張紙上有6枚標貼。只用整張，標貼總數可以是46、48還是50？"
           ],
-          "answer": "true",
           "hint": [
-            "Use 6 × 8 = 48.",
-            "用6 × 8 = 48。"
+            "The total must be a multiple of 6.",
+            "總數必須是6的倍數。"
           ],
           "feedback": [
-            "48 ÷ 6 = 8, exactly. So 6 is a factor and 48 is its multiple.",
-            "48 ÷ 6 = 8，沒有餘數。所以6是因數，48是它的倍數。"
+            "8 × 6 = 48. The next multiple is 54 and the previous one is 42.",
+            "8 × 6 = 48。前一個倍數是42，後一個是54。"
           ]
         },
         {
-          "id": "p4-factorrelations-normal-3",
+          "id": "p4-factorrelations-normal-3-r2",
           "lesson": "p4-factorrelations",
           "objective": "4N3.3",
-          "n": 72,
-          "maxAnswer": 300,
-          "a": 9,
-          "b": 8,
-          "type": "choice",
-          "options": [
-            [
-              "true",
-              [
-                "True",
-                "正確"
-              ]
-            ],
-            [
-              "false",
-              [
-                "False",
-                "不正確"
-              ]
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "8",
           "prompt": [
-            "72 is a factor of 9, and 9 is a multiple of 72.",
-            "72是9的因數，9是72的倍數。"
+            "72 is a multiple of 9. What number pairs with 9 to make 72?",
+            "72是9的倍數。9要乘多少才得72？"
           ],
-          "answer": "false",
           "hint": [
-            "Use 9 × 8 = 72.",
-            "用9 × 8 = 72。"
+            "Use division to find the other factor.",
+            "用除法找另一個因數。"
           ],
           "feedback": [
-            "72 ÷ 9 = 8, exactly. So 9 is a factor and 72 is its multiple.",
-            "72 ÷ 9 = 8，沒有餘數。所以9是因數，72是它的倍數。"
+            "72 ÷ 9 = 8, so 9 and 8 are both factors of 72.",
+            "72 ÷ 9 = 8，所以9和8都是72的因數。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-factorrelations-difficult-1",
+          "id": "p4-factorrelations-difficult-1-r2",
           "lesson": "p4-factorrelations",
           "objective": "4N3.3",
-          "n": 66,
-          "maxAnswer": 300,
-          "a": 11,
-          "b": 6,
-          "type": "choice",
-          "options": [
-            [
-              "true",
-              [
-                "True",
-                "正確"
-              ]
-            ],
-            [
-              "false",
-              [
-                "False",
-                "不正確"
-              ]
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "6",
           "prompt": [
-            "66 is a factor of 11, and 11 is a multiple of 66.",
-            "66是11的因數，11是66的倍數。"
+            "Jo says 66 is a factor of 11 because 11 × 6 = 66. Correct the statement by completing this sentence. 66 is how many times 11? Explain your thinking.",
+            "小祖說11 × 6 = 66，所以66是11的因數。改正這說法，填寫66是11的多少倍。說明理由。"
           ],
-          "answer": "false",
           "hint": [
-            "Use 11 × 6 = 66.",
-            "用11 × 6 = 66。"
+            "Which number divides the other exactly?",
+            "哪個數能整除另一個數？"
           ],
           "feedback": [
-            "66 ÷ 11 = 6, exactly. So 11 is a factor and 66 is its multiple.",
-            "66 ÷ 11 = 6，沒有餘數。所以11是因數，66是它的倍數。"
+            "11 divides 66 exactly. So 11 is a factor of 66 and 66 is 6 times 11.",
+            "11能整除66，所以11是66的因數，66是11的6倍。"
           ]
         },
         {
-          "id": "p4-factorrelations-difficult-2",
+          "id": "p4-factorrelations-difficult-2-r2",
           "lesson": "p4-factorrelations",
           "objective": "4N3.3",
-          "n": 84,
-          "maxAnswer": 300,
-          "a": 12,
-          "b": 7,
-          "type": "choice",
-          "options": [
-            [
-              "true",
-              [
-                "True",
-                "正確"
-              ]
-            ],
-            [
-              "false",
-              [
-                "False",
-                "不正確"
-              ]
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "12",
           "prompt": [
-            "12 is a factor of 84, and 84 is a multiple of 12.",
-            "12是84的因數，84是12的倍數。"
+            "Find the smallest positive multiple of 4 that is a factor of 36 but is not a factor of 20. Explain your thinking.",
+            "找出最小的4的正倍數，使它是36的因數但不是20的因數。說明理由。"
           ],
-          "answer": "true",
           "hint": [
-            "Use 12 × 7 = 84.",
-            "用12 × 7 = 84。"
+            "Test multiples of 4 in order against both numbers.",
+            "順序列出4的倍數，逐一核對兩個條件。"
           ],
           "feedback": [
-            "84 ÷ 12 = 7, exactly. So 12 is a factor and 84 is its multiple.",
-            "84 ÷ 12 = 7，沒有餘數。所以12是因數，84是它的倍數。"
+            "4 divides both. 8 does not divide 36 exactly. 12 divides 36 but not 20, so 12 is first.",
+            "4能整除兩數。8不能整除36。12能整除36但不能整除20，所以最小是12。"
           ]
         },
         {
-          "id": "p4-factorrelations-difficult-3",
+          "id": "p4-factorrelations-difficult-3-r2",
           "lesson": "p4-factorrelations",
           "objective": "4N3.3",
-          "n": 1,
-          "maxAnswer": 300,
-          "a": 1,
-          "b": 1,
-          "type": "choice",
-          "options": [
-            [
-              "true",
-              [
-                "True",
-                "正確"
-              ]
-            ],
-            [
-              "false",
-              [
-                "False",
-                "不正確"
-              ]
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "18",
           "prompt": [
-            "1 is a factor of 1, and 1 is a multiple of 1.",
-            "1是1的因數，1是1的倍數。"
+            "A positive number is both a factor of 18 and a multiple of 18. What is it? Explain your thinking.",
+            "一個正數既是18的因數，又是18的倍數。它是多少？說明理由。"
           ],
-          "answer": "true",
           "hint": [
-            "Use 1 × 1 = 1.",
-            "用1 × 1 = 1。"
+            "Compare the largest factor with the first positive multiple.",
+            "比較最大因數與第一個正倍數。"
           ],
           "feedback": [
-            "1 ÷ 1 = 1, exactly. So 1 is a factor and 1 is its multiple.",
-            "1 ÷ 1 = 1，沒有餘數。所以1是因數，1是它的倍數。"
+            "No factor exceeds 18 and no positive multiple is below 18. Only 18 works.",
+            "因數最大是18，正倍數最小是18，所以只有18符合。"
           ]
         }
       ]
@@ -1639,269 +1417,125 @@ window.MathQuizP4FactorsData={
       ],
       "normal": [
         {
-          "id": "p4-primecomposite-normal-1",
+          "id": "p4-primecomposite-normal-1-r2",
           "lesson": "p4-primecomposite",
           "objective": "4N3.4",
-          "n": 9,
-          "maxAnswer": 300,
-          "type": "choice",
-          "options": [
-            [
-              "prime",
-              [
-                "Prime",
-                "質數"
-              ]
-            ],
-            [
-              "composite",
-              [
-                "Composite",
-                "合成數"
-              ]
-            ],
-            [
-              "neither",
-              [
-                "Neither",
-                "兩者皆非"
-              ]
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "11",
           "prompt": [
-            "Classify 9.",
-            "把9分類。"
+            "Which of 9, 11 and 15 can only be arranged as one row or one column of counters?",
+            "把9、11或15粒圓片排成長方形陣列，哪個數只能排成一行或一列？"
           ],
-          "answer": "composite",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "Look for a number with only two factors.",
+            "找出只有兩個因數的數。"
           ],
           "feedback": [
-            "Factors: 1, 3, 9. More than two factors.",
-            "因數：1、3、9。多於兩個因數。"
+            "9 = 3 × 3 and 15 = 3 × 5. Only 11 has just 1 and itself as factors.",
+            "9 = 3 × 3，15 = 3 × 5。只有11的因數只有1和它本身。"
           ]
         },
         {
-          "id": "p4-primecomposite-normal-2",
+          "id": "p4-primecomposite-normal-2-r2",
           "lesson": "p4-primecomposite",
           "objective": "4N3.4",
-          "n": 11,
-          "maxAnswer": 300,
-          "type": "choice",
-          "options": [
-            [
-              "prime",
-              [
-                "Prime",
-                "質數"
-              ]
-            ],
-            [
-              "composite",
-              [
-                "Composite",
-                "合成數"
-              ]
-            ],
-            [
-              "neither",
-              [
-                "Neither",
-                "兩者皆非"
-              ]
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "3",
           "prompt": [
-            "Classify 11.",
-            "把11分類。"
+            "A square of 9 tiles shows that 9 is composite. What factor other than 1 and 9 does the square show?",
+            "9塊方磚排成正方形，證明9是合成數。除了1和9，圖形還顯示哪個因數？"
           ],
-          "answer": "prime",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "Think about the number in each row.",
+            "想想每行有多少塊。"
           ],
           "feedback": [
-            "Factors: 1, 11. Exactly two factors.",
-            "因數：1、11。恰有兩個因數。"
+            "3 rows of 3 make 9. The extra factor is 3.",
+            "3行，每行3塊，3 × 3 = 9，所以另一個因數是3。"
           ]
         },
         {
-          "id": "p4-primecomposite-normal-3",
+          "id": "p4-primecomposite-normal-3-r2",
           "lesson": "p4-primecomposite",
           "objective": "4N3.4",
-          "n": 15,
-          "maxAnswer": 300,
-          "type": "choice",
-          "options": [
-            [
-              "prime",
-              [
-                "Prime",
-                "質數"
-              ]
-            ],
-            [
-              "composite",
-              [
-                "Composite",
-                "合成數"
-              ]
-            ],
-            [
-              "neither",
-              [
-                "Neither",
-                "兩者皆非"
-              ]
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "2",
           "prompt": [
-            "Classify 15.",
-            "把15分類。"
+            "How many of 13, 15, 17 and 21 are prime numbers?",
+            "13、15、17和21之中有多少個質數？"
           ],
-          "answer": "composite",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "Test whether a number can form several rows with several in each row.",
+            "試試能否排成多行，每行也多於一個。"
           ],
           "feedback": [
-            "Factors: 1, 3, 5, 15. More than two factors.",
-            "因數：1、3、5、15。多於兩個因數。"
+            "15 = 3 × 5 and 21 = 3 × 7. Only 13 and 17 are prime, so there are 2.",
+            "15 = 3 × 5，21 = 3 × 7。質數只有13和17，共2個。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-primecomposite-difficult-1",
+          "id": "p4-primecomposite-difficult-1-r2",
           "lesson": "p4-primecomposite",
           "objective": "4N3.4",
-          "n": 21,
-          "maxAnswer": 300,
-          "type": "choice",
-          "options": [
-            [
-              "prime",
-              [
-                "Prime",
-                "質數"
-              ]
-            ],
-            [
-              "composite",
-              [
-                "Composite",
-                "合成數"
-              ]
-            ],
-            [
-              "neither",
-              [
-                "Neither",
-                "兩者皆非"
-              ]
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "9",
           "prompt": [
-            "Classify 21.",
-            "把21分類。"
+            "Pak thinks every odd number greater than 1 is prime. Find the smallest odd number greater than 1 that proves him wrong. Explain your thinking.",
+            "小柏認為所有大於1的單數都是質數。找出最小而能推翻這說法的大於1的單數。說明理由。"
           ],
-          "answer": "composite",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "Try the odd numbers in increasing order.",
+            "由小至大試單數。"
           ],
           "feedback": [
-            "Factors: 1, 3, 7, 21. More than two factors.",
-            "因數：1、3、7、21。多於兩個因數。"
+            "3, 5 and 7 are prime. 9 = 3 × 3, so 9 is the first odd composite number.",
+            "3、5、7是質數。9 = 3 × 3，所以9是最小的單數合成數。"
           ]
         },
         {
-          "id": "p4-primecomposite-difficult-2",
+          "id": "p4-primecomposite-difficult-2-r2",
           "lesson": "p4-primecomposite",
           "objective": "4N3.4",
-          "n": 25,
-          "maxAnswer": 300,
-          "type": "choice",
-          "options": [
-            [
-              "prime",
-              [
-                "Prime",
-                "質數"
-              ]
-            ],
-            [
-              "composite",
-              [
-                "Composite",
-                "合成數"
-              ]
-            ],
-            [
-              "neither",
-              [
-                "Neither",
-                "兩者皆非"
-              ]
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "1",
           "prompt": [
-            "Classify 25.",
-            "把25分類。"
+            "Jo splits the whole numbers 1 to 10 into primes and composite numbers. Which number cannot go in either group? Explain your thinking.",
+            "小祖把1至10的整數分為質數和合成數。哪個數不屬於這兩類？說明理由。"
           ],
-          "answer": "composite",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "Count the factors each group requires.",
+            "想想兩類各要有多少個因數。"
           ],
           "feedback": [
-            "Factors: 1, 5, 25. More than two factors.",
-            "因數：1、5、25。多於兩個因數。"
+            "A prime has two factors and a composite number has more than two. 1 has just one factor.",
+            "質數有兩個因數，合成數有多於兩個因數。1只有一個因數。"
           ]
         },
         {
-          "id": "p4-primecomposite-difficult-3",
+          "id": "p4-primecomposite-difficult-3-r2",
           "lesson": "p4-primecomposite",
           "objective": "4N3.4",
-          "n": 49,
-          "maxAnswer": 300,
-          "type": "choice",
-          "options": [
-            [
-              "prime",
-              [
-                "Prime",
-                "質數"
-              ]
-            ],
-            [
-              "composite",
-              [
-                "Composite",
-                "合成數"
-              ]
-            ],
-            [
-              "neither",
-              [
-                "Neither",
-                "兩者皆非"
-              ]
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "2",
           "prompt": [
-            "Classify 49.",
-            "把49分類。"
+            "Two prime numbers add to 19. What must the smaller prime be? Explain your thinking.",
+            "兩個質數相加得19。較小的質數必定是多少？說明理由。"
           ],
-          "answer": "composite",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "Can two odd numbers make an odd sum?",
+            "兩個單數的和可以是單數嗎？"
           ],
           "feedback": [
-            "Factors: 1, 7, 49. More than two factors.",
-            "因數：1、7、49。多於兩個因數。"
+            "One prime must be even. The only even prime is 2, and 2 + 17 = 19.",
+            "其中一個必須是雙數。唯一的雙數質數是2，且2 + 17 = 19。"
           ]
         }
       ]
@@ -2149,269 +1783,125 @@ window.MathQuizP4FactorsData={
       ],
       "normal": [
         {
-          "id": "p4-sievehundred-normal-1",
+          "id": "p4-sievehundred-normal-1-r2",
           "lesson": "p4-sievehundred",
           "objective": "4N3.4",
-          "n": 17,
-          "maxAnswer": 300,
-          "type": "choice",
-          "options": [
-            [
-              "prime",
-              [
-                "Prime",
-                "質數"
-              ]
-            ],
-            [
-              "composite",
-              [
-                "Composite",
-                "合成數"
-              ]
-            ],
-            [
-              "neither",
-              [
-                "Neither",
-                "兩者皆非"
-              ]
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "21",
           "prompt": [
-            "Classify 17.",
-            "把17分類。"
+            "In a sieve from 1 to 100, cross out multiples of 3 greater than 3. Which of 19, 21 and 23 is crossed out?",
+            "在1至100的數表中劃去大於3的3的倍數。19、21、23之中會劃去哪個？"
           ],
-          "answer": "prime",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "Count in threes near 20.",
+            "在20附近每次加3數下去。"
           ],
           "feedback": [
-            "Factors: 1, 17. Exactly two factors.",
-            "因數：1、17。恰有兩個因數。"
+            "18, 21 and 24 are consecutive multiples of 3. Only 21 is listed.",
+            "18、21、24是相鄰的3的倍數。選項中只有21符合。"
           ]
         },
         {
-          "id": "p4-sievehundred-normal-2",
+          "id": "p4-sievehundred-normal-2-r2",
           "lesson": "p4-sievehundred",
           "objective": "4N3.4",
-          "n": 19,
-          "maxAnswer": 300,
-          "type": "choice",
-          "options": [
-            [
-              "prime",
-              [
-                "Prime",
-                "質數"
-              ]
-            ],
-            [
-              "composite",
-              [
-                "Composite",
-                "合成數"
-              ]
-            ],
-            [
-              "neither",
-              [
-                "Neither",
-                "兩者皆非"
-              ]
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "25",
           "prompt": [
-            "Classify 19.",
-            "把19分類。"
+            "After crossing out even numbers above 2 and multiples of 3 above 3, which number from 24 to 28 is still unmarked?",
+            "劃去大於2的雙數和大於3的3的倍數後，24至28中哪個數仍未劃去？"
           ],
-          "answer": "prime",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "Check the odd numbers against the second rule.",
+            "再用第二個條件檢查單數。"
           ],
           "feedback": [
-            "Factors: 1, 19. Exactly two factors.",
-            "因數：1、19。恰有兩個因數。"
+            "24, 26 and 28 are even. 27 = 3 × 9. That leaves 25, which will be crossed out later.",
+            "24、26、28是雙數，27 = 3 × 9。餘下25，稍後才會劃去。"
           ]
         },
         {
-          "id": "p4-sievehundred-normal-3",
+          "id": "p4-sievehundred-normal-3-r2",
           "lesson": "p4-sievehundred",
           "objective": "4N3.4",
-          "n": 23,
-          "maxAnswer": 300,
-          "type": "choice",
-          "options": [
-            [
-              "prime",
-              [
-                "Prime",
-                "質數"
-              ]
-            ],
-            [
-              "composite",
-              [
-                "Composite",
-                "合成數"
-              ]
-            ],
-            [
-              "neither",
-              [
-                "Neither",
-                "兩者皆非"
-              ]
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "35",
           "prompt": [
-            "Classify 23.",
-            "把23分類。"
+            "When sieving by 5, which of 30, 35 and 40 is crossed out for the first time if 2 and 3 have already been used?",
+            "已用2和3篩數，現在用5。30、35和40之中，哪個數這時才首次被劃去？"
           ],
-          "answer": "prime",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "Ignore numbers already marked in earlier rounds.",
+            "先排除早已劃去的數。"
           ],
           "feedback": [
-            "Factors: 1, 23. Exactly two factors.",
-            "因數：1、23。恰有兩個因數。"
+            "30 and 40 were marked as even. 35 = 5 × 7 has no factor 2 or 3, so it is newly marked.",
+            "30和40是雙數，早已劃去。35 = 5 × 7，沒有因數2或3，這時才劃去。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-sievehundred-difficult-1",
+          "id": "p4-sievehundred-difficult-1-r2",
           "lesson": "p4-sievehundred",
           "objective": "4N3.4",
-          "n": 29,
-          "maxAnswer": 300,
-          "type": "choice",
-          "options": [
-            [
-              "prime",
-              [
-                "Prime",
-                "質數"
-              ]
-            ],
-            [
-              "composite",
-              [
-                "Composite",
-                "合成數"
-              ]
-            ],
-            [
-              "neither",
-              [
-                "Neither",
-                "兩者皆非"
-              ]
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "7",
           "prompt": [
-            "Classify 29.",
-            "把29分類。"
+            "After sieving by 2, 3 and 5, Yan calls 77 prime. Which smallest prime factor did Yan overlook? Explain your thinking.",
+            "小欣用2、3和5篩數後說77是質數。她漏了77的哪個最小質因數？說明理由。"
           ],
-          "answer": "prime",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "Try the next prime after 5.",
+            "試試5之後的下一個質數。"
           ],
           "feedback": [
-            "Factors: 1, 29. Exactly two factors.",
-            "因數：1、29。恰有兩個因數。"
+            "77 = 7 × 11. The smaller factor 7 shows why stopping at 5 was too early.",
+            "77 = 7 × 11。較小的因數7說明篩到5便停止是太早了。"
           ]
         },
         {
-          "id": "p4-sievehundred-difficult-2",
+          "id": "p4-sievehundred-difficult-2-r2",
           "lesson": "p4-sievehundred",
           "objective": "4N3.4",
-          "n": 77,
-          "maxAnswer": 300,
-          "type": "choice",
-          "options": [
-            [
-              "prime",
-              [
-                "Prime",
-                "質數"
-              ]
-            ],
-            [
-              "composite",
-              [
-                "Composite",
-                "合成數"
-              ]
-            ],
-            [
-              "neither",
-              [
-                "Neither",
-                "兩者皆非"
-              ]
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "49",
           "prompt": [
-            "Classify 77.",
-            "把77分類。"
+            "Use 2, 3 and 5 first in a sieve to 100. What is the smallest number newly crossed out when you use 7, keeping 7 itself? Explain your thinking.",
+            "在100以內先用2、3、5篩數，再用7並保留7本身。首次被劃去的最小7的倍數是多少？說明理由。"
           ],
-          "answer": "composite",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "Check which earlier multiples of 7 already have a mark.",
+            "檢查較小的7的倍數是否已劃去。"
           ],
           "feedback": [
-            "Factors: 1, 7, 11, 77. More than two factors.",
-            "因數：1、7、11、77。多於兩個因數。"
+            "14, 21, 28, 35 and 42 already have marks. 7 × 7 = 49 is the first new one.",
+            "14、21、28、35、42早已劃去。7 × 7 = 49是第一個新劃去的數。"
           ]
         },
         {
-          "id": "p4-sievehundred-difficult-3",
+          "id": "p4-sievehundred-difficult-3-r2",
           "lesson": "p4-sievehundred",
           "objective": "4N3.4",
-          "n": 97,
-          "maxAnswer": 300,
-          "type": "choice",
-          "options": [
-            [
-              "prime",
-              [
-                "Prime",
-                "質數"
-              ]
-            ],
-            [
-              "composite",
-              [
-                "Composite",
-                "合成數"
-              ]
-            ],
-            [
-              "neither",
-              [
-                "Neither",
-                "兩者皆非"
-              ]
-            ]
-          ],
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "97",
           "prompt": [
-            "Classify 97.",
-            "把97分類。"
+            "A pupil keeps 91 and 97 as primes after sieving to 100. Which one should remain after checking 2, 3, 5 and 7? Explain your thinking.",
+            "同學篩選100以內的質數時保留了91和97。用2、3、5和7檢查後，應留下哪一個？說明理由。"
           ],
-          "answer": "prime",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "Check for a factor pair with both numbers greater than 1.",
+            "試找兩個數都大於1的因數配對。"
           ],
           "feedback": [
-            "Factors: 1, 97. Exactly two factors.",
-            "因數：1、97。恰有兩個因數。"
+            "91 = 7 × 13. None of 2, 3, 5 or 7 divides 97. Any composite below 100 has a factor from 2 to 9, so 97 remains.",
+            "91 = 7 × 13。2、3、5和7都不能整除97。小於100的合成數必有一個2至9的因數，所以保留97。"
           ]
         }
       ]

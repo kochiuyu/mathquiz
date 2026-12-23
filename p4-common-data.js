@@ -213,228 +213,126 @@ window.MathQuizP4CommonData={
       ],
       "normal": [
         {
-          "id": "p4-commonmultiples-normal-1",
+          "id": "p4-commonmultiples-normal-1-r2",
           "lesson": "p4-commonmultiples",
-          "a": 15,
-          "b": 20,
-          "maxAnswer": 10000,
           "objective": "4N4.1",
-          "kind": "multiples",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "24",
+          "prompt": [
+            "A class can stand in rows of 4 or 6 with nobody left over. Which class size fits, 20, 24 or 30?",
+            "全班每行站4人或6人都剛好排完。全班是20、24還是30人？"
+          ],
           "hint": [
-            "Find the first shared multiple. Keep counting in that step.",
-            "找第一個公倍數，再按這個步距繼續數。"
+            "Check both row sizes for each choice.",
+            "每個選項都要用兩種排法檢查。"
           ],
           "feedback": [
-            "60, 120, 180. They are multiples of the L.C.M., 60.",
-            "60、120、180，它們都是最小公倍數60的倍數。"
-          ],
-          "type": "fields",
-          "fields": [
-            [
-              "First",
-              "第一個"
-            ],
-            [
-              "Second",
-              "第二個"
-            ],
-            [
-              "Third",
-              "第三個"
-            ]
-          ],
-          "prompt": [
-            "Write the first three positive common multiples of 15 and 20.",
-            "寫出15和20的首三個正公倍數。"
-          ],
-          "answer": "60,120,180"
+            "24 = 4 × 6 = 6 × 4. 20 fails for 6 and 30 fails for 4.",
+            "24 = 4 × 6 = 6 × 4。20不能被6整除，30不能被4整除。"
+          ]
         },
         {
-          "id": "p4-commonmultiples-normal-2",
+          "id": "p4-commonmultiples-normal-2-r2",
           "lesson": "p4-commonmultiples",
-          "a": 6,
-          "b": 15,
-          "maxAnswer": 10000,
           "objective": "4N4.1",
-          "kind": "multiples",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "30",
+          "prompt": [
+            "One light flashes every 6 seconds and another every 10 seconds. Both flash now. At which second from 20 to 40 will they flash together?",
+            "兩盞燈分別每6秒和每10秒閃一次，現在同時閃。由第20秒至第40秒，在哪一秒會同時閃？"
+          ],
           "hint": [
-            "Find the first shared multiple. Keep counting in that step.",
-            "找第一個公倍數，再按這個步距繼續數。"
+            "Check the multiples of 10 in the interval.",
+            "檢查範圍內10的倍數。"
           ],
           "feedback": [
-            "30, 60, 90. They are multiples of the L.C.M., 30.",
-            "30、60、90，它們都是最小公倍數30的倍數。"
-          ],
-          "type": "fields",
-          "fields": [
-            [
-              "First",
-              "第一個"
-            ],
-            [
-              "Second",
-              "第二個"
-            ],
-            [
-              "Third",
-              "第三個"
-            ]
-          ],
-          "prompt": [
-            "Write the first three positive common multiples of 6 and 15.",
-            "寫出6和15的首三個正公倍數。"
-          ],
-          "answer": "30,60,90"
+            "Of 20, 30 and 40, only 30 is also a multiple of 6. They meet at 30 seconds.",
+            "20、30、40中，只有30也是6的倍數，所以是第30秒。"
+          ]
         },
         {
-          "id": "p4-commonmultiples-normal-3",
+          "id": "p4-commonmultiples-normal-3-r2",
           "lesson": "p4-commonmultiples",
-          "a": 7,
-          "b": 9,
-          "maxAnswer": 10000,
           "objective": "4N4.1",
-          "kind": "multiples",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "3",
+          "prompt": [
+            "How many numbers from 1 to 50 are multiples of both 3 and 5?",
+            "1至50中有多少個數是3和5的公倍數？"
+          ],
           "hint": [
-            "Find the first shared multiple. Keep counting in that step.",
-            "找第一個公倍數，再按這個步距繼續數。"
+            "Count each shared number once.",
+            "每個公倍數只計一次。"
           ],
           "feedback": [
-            "63, 126, 189. They are multiples of the L.C.M., 63.",
-            "63、126、189，它們都是最小公倍數63的倍數。"
-          ],
-          "type": "fields",
-          "fields": [
-            [
-              "First",
-              "第一個"
-            ],
-            [
-              "Second",
-              "第二個"
-            ],
-            [
-              "Third",
-              "第三個"
-            ]
-          ],
-          "prompt": [
-            "Write the first three positive common multiples of 7 and 9.",
-            "寫出7和9的首三個正公倍數。"
-          ],
-          "answer": "63,126,189"
+            "15, 30 and 45 are shared. The next is 60, so there are 3.",
+            "公倍數有15、30、45，下一個是60，所以共3個。"
+          ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-commonmultiples-difficult-1",
+          "id": "p4-commonmultiples-difficult-1-r2",
           "lesson": "p4-commonmultiples",
-          "a": 5,
-          "b": 8,
-          "maxAnswer": 10000,
           "objective": "4N4.1",
-          "kind": "multiples",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "48",
+          "prompt": [
+            "Jo lists 24, 36, 48 and 72 as common multiples of 8 and 12. After removing the mistake, what is the second number left? Explain your thinking.",
+            "小祖把24、36、48、72列為8和12的公倍數。刪去錯誤的數後，第二個數是多少？說明理由。"
+          ],
           "hint": [
-            "Find the first shared multiple. Keep counting in that step.",
-            "找第一個公倍數，再按這個步距繼續數。"
+            "Check whether each entry divides evenly by 8.",
+            "檢查各數能否被8整除。"
           ],
           "feedback": [
-            "40, 80, 120. They are multiples of the L.C.M., 40.",
-            "40、80、120，它們都是最小公倍數40的倍數。"
-          ],
-          "type": "fields",
-          "fields": [
-            [
-              "First",
-              "第一個"
-            ],
-            [
-              "Second",
-              "第二個"
-            ],
-            [
-              "Third",
-              "第三個"
-            ]
-          ],
-          "prompt": [
-            "Write the first three positive common multiples of 5 and 8.",
-            "寫出5和8的首三個正公倍數。"
-          ],
-          "answer": "40,80,120"
+            "36 is not a multiple of 8. The list becomes 24, 48, 72, with 48 second.",
+            "36不是8的倍數。餘下24、48、72，第二個是48。"
+          ]
         },
         {
-          "id": "p4-commonmultiples-difficult-2",
+          "id": "p4-commonmultiples-difficult-2-r2",
           "lesson": "p4-commonmultiples",
-          "a": 4,
-          "b": 12,
-          "maxAnswer": 10000,
           "objective": "4N4.1",
-          "kind": "multiples",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "60",
+          "prompt": [
+            "Two stamps repeat every 4 and 6 spaces. They coincide at space 0. What is the last space before 70 where both appear? Explain your thinking.",
+            "兩個圖案從第0格起分別每4格和6格出現一次。第70格前最後一次同時出現在哪一格？說明理由。"
+          ],
           "hint": [
-            "Find the first shared multiple. Keep counting in that step.",
-            "找第一個公倍數，再按這個步距繼續數。"
+            "Find the gap between shared positions.",
+            "找出相鄰重疊位置的間距。"
           ],
           "feedback": [
-            "12, 24, 36. They are multiples of the L.C.M., 12.",
-            "12、24、36，它們都是最小公倍數12的倍數。"
-          ],
-          "type": "fields",
-          "fields": [
-            [
-              "First",
-              "第一個"
-            ],
-            [
-              "Second",
-              "第二個"
-            ],
-            [
-              "Third",
-              "第三個"
-            ]
-          ],
-          "prompt": [
-            "Write the first three positive common multiples of 4 and 12.",
-            "寫出4和12的首三個正公倍數。"
-          ],
-          "answer": "12,24,36"
+            "They coincide every 12 spaces. 5 × 12 = 60 and 6 × 12 = 72 goes too far.",
+            "每12格重疊一次。5 × 12 = 60，6 × 12 = 72已超過範圍。"
+          ]
         },
         {
-          "id": "p4-commonmultiples-difficult-3",
+          "id": "p4-commonmultiples-difficult-3-r2",
           "lesson": "p4-commonmultiples",
-          "a": 1,
-          "b": 8,
-          "maxAnswer": 10000,
           "objective": "4N4.1",
-          "kind": "multiples",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "2",
+          "prompt": [
+            "Two bells ring together now, then every 8 and 12 minutes respectively. How many more times do they ring together in the next hour? Explain your thinking.",
+            "兩個鐘現在同時響，之後分別每8分鐘和12分鐘響一次。未來一小時內還會同時響多少次？說明理由。"
+          ],
           "hint": [
-            "Find the first shared multiple. Keep counting in that step.",
-            "找第一個公倍數，再按這個步距繼續數。"
+            "Do not count the ring at the start.",
+            "不計開始時的一次。"
           ],
           "feedback": [
-            "8, 16, 24. They are multiples of the L.C.M., 8.",
-            "8、16、24，它們都是最小公倍數8的倍數。"
-          ],
-          "type": "fields",
-          "fields": [
-            [
-              "First",
-              "第一個"
-            ],
-            [
-              "Second",
-              "第二個"
-            ],
-            [
-              "Third",
-              "第三個"
-            ]
-          ],
-          "prompt": [
-            "Write the first three positive common multiples of 1 and 8.",
-            "寫出1和8的首三個正公倍數。"
-          ],
-          "answer": "8,16,24"
+            "They ring together after 24 and 48 minutes. The next is at 72 minutes, so count 2.",
+            "24和48分鐘後同時響，再下一次要72分鐘後，所以共2次。"
+          ]
         }
       ]
     },
@@ -576,144 +474,126 @@ window.MathQuizP4CommonData={
       ],
       "normal": [
         {
-          "id": "p4-commonfactors-normal-1",
+          "id": "p4-commonfactors-normal-1-r2",
           "lesson": "p4-commonfactors",
-          "a": 6,
-          "b": 15,
-          "maxAnswer": 10000,
           "objective": "4N4.1",
-          "kind": "factors",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "4",
+          "prompt": [
+            "Pack 12 red beads and 20 blue beads separately. Which bag size works for both colours without leftovers, 3, 4 or 5 beads?",
+            "12粒紅珠和20粒藍珠分色裝袋。每袋裝3、4還是5粒，兩種都能剛好裝完？"
+          ],
           "hint": [
-            "List all factors of each number. Keep those in both lists.",
-            "列出兩個數的所有因數，找兩表都有的數。"
+            "The same size must divide both counts.",
+            "每袋粒數要能整除兩個數。"
           ],
           "feedback": [
-            "All common factors: 1, 3.",
-            "所有公因數：1、3。"
-          ],
-          "type": "factorlist",
-          "prompt": [
-            "Write every common factor of 6 and 15. Use commas.",
-            "寫出6和15的所有公因數，用逗號分隔。"
-          ],
-          "answer": "1,3"
+            "12 ÷ 4 = 3 and 20 ÷ 4 = 5. Use 4 beads per bag.",
+            "12 ÷ 4 = 3，20 ÷ 4 = 5，每袋4粒。"
+          ]
         },
         {
-          "id": "p4-commonfactors-normal-2",
+          "id": "p4-commonfactors-normal-2-r2",
           "lesson": "p4-commonfactors",
-          "a": 7,
-          "b": 9,
-          "maxAnswer": 10000,
           "objective": "4N4.1",
-          "kind": "factors",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "4",
+          "prompt": [
+            "Two classes of 18 and 24 each form equal teams. Both classes need the same number of teams. How many team counts work, including one team per class?",
+            "18人和24人分別平均分隊，兩邊隊數要相同。包括只分一隊，共有多少種隊數可選？"
+          ],
           "hint": [
-            "List all factors of each number. Keep those in both lists.",
-            "列出兩個數的所有因數，找兩表都有的數。"
+            "List factors of both totals.",
+            "列出兩個總數的因數。"
           ],
           "feedback": [
-            "All common factors: 1.",
-            "所有公因數：1。"
-          ],
-          "type": "factorlist",
-          "prompt": [
-            "Write every common factor of 7 and 9. Use commas.",
-            "寫出7和9的所有公因數，用逗號分隔。"
-          ],
-          "answer": "1"
+            "The shared factors are 1, 2, 3 and 6. There are 4 choices.",
+            "公因數是1、2、3、6，共4種。"
+          ]
         },
         {
-          "id": "p4-commonfactors-normal-3",
+          "id": "p4-commonfactors-normal-3-r2",
           "lesson": "p4-commonfactors",
-          "a": 5,
-          "b": 8,
-          "maxAnswer": 10000,
           "objective": "4N4.1",
-          "kind": "factors",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "5",
+          "prompt": [
+            "Which common factor of 15 and 25 is greater than 1?",
+            "15和25大於1的公因數是多少？"
+          ],
           "hint": [
-            "List all factors of each number. Keep those in both lists.",
-            "列出兩個數的所有因數，找兩表都有的數。"
+            "Start with the factors of 15.",
+            "先列出15的因數。"
           ],
           "feedback": [
-            "All common factors: 1.",
-            "所有公因數：1。"
-          ],
-          "type": "factorlist",
-          "prompt": [
-            "Write every common factor of 5 and 8. Use commas.",
-            "寫出5和8的所有公因數，用逗號分隔。"
-          ],
-          "answer": "1"
+            "Of 1, 3, 5 and 15, only 1 and 5 divide 25. Exclude 1 to get 5.",
+            "1、3、5、15中，只有1和5能整除25。除去1，得5。"
+          ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-commonfactors-difficult-1",
+          "id": "p4-commonfactors-difficult-1-r2",
           "lesson": "p4-commonfactors",
-          "a": 4,
-          "b": 12,
-          "maxAnswer": 10000,
           "objective": "4N4.1",
-          "kind": "factors",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "2",
+          "prompt": [
+            "Jo says 1 and 4 are the only common factors of 12 and 20. Which one is missing? Explain your thinking.",
+            "小祖說12和20的公因數只有1和4。漏了哪一個？說明理由。"
+          ],
           "hint": [
-            "List all factors of each number. Keep those in both lists.",
-            "列出兩個數的所有因數，找兩表都有的數。"
+            "Check the factors of 4 too.",
+            "也檢查4的因數。"
           ],
           "feedback": [
-            "All common factors: 1, 2, 4.",
-            "所有公因數：1、2、4。"
-          ],
-          "type": "factorlist",
-          "prompt": [
-            "Write every common factor of 4 and 12. Use commas.",
-            "寫出4和12的所有公因數，用逗號分隔。"
-          ],
-          "answer": "1,2,4"
+            "Both numbers are even. The full list is 1, 2, 4. The missing factor is 2.",
+            "兩數都是雙數。完整列表為1、2、4，欠了2。"
+          ]
         },
         {
-          "id": "p4-commonfactors-difficult-2",
+          "id": "p4-commonfactors-difficult-2-r2",
           "lesson": "p4-commonfactors",
-          "a": 1,
-          "b": 8,
-          "maxAnswer": 10000,
           "objective": "4N4.1",
-          "kind": "factors",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "6",
+          "prompt": [
+            "A teacher wants more than 3 but fewer than 9 identical packs from 24 pens and 30 rulers. Use every item. How many packs are possible? Explain your thinking.",
+            "老師把24枝筆和30把尺全部分成相同的文具包，包數多於3而少於9。可分成多少包？說明理由。"
+          ],
           "hint": [
-            "List all factors of each number. Keep those in both lists.",
-            "列出兩個數的所有因數，找兩表都有的數。"
+            "Test only the allowed pack counts.",
+            "只檢查範圍內的包數。"
           ],
           "feedback": [
-            "All common factors: 1.",
-            "所有公因數：1。"
-          ],
-          "type": "factorlist",
-          "prompt": [
-            "Write every common factor of 1 and 8. Use commas.",
-            "寫出1和8的所有公因數，用逗號分隔。"
-          ],
-          "answer": "1"
+            "The common factors are 1, 2, 3 and 6. Only 6 fits, giving 4 pens and 5 rulers per pack.",
+            "公因數為1、2、3、6。只有6符合，每包4枝筆和5把尺。"
+          ]
         },
         {
-          "id": "p4-commonfactors-difficult-3",
+          "id": "p4-commonfactors-difficult-3-r2",
           "lesson": "p4-commonfactors",
-          "a": 6,
-          "b": 6,
-          "maxAnswer": 10000,
           "objective": "4N4.1",
-          "kind": "factors",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "1",
+          "prompt": [
+            "Two consecutive whole numbers are 35 and 36. What is their only common factor? Explain your thinking.",
+            "35和36是相鄰整數。它們唯一的公因數是多少？說明理由。"
+          ],
           "hint": [
-            "List all factors of each number. Keep those in both lists.",
-            "列出兩個數的所有因數，找兩表都有的數。"
+            "If a number divides both totals, it divides their difference too.",
+            "若一個數能整除兩數，也能整除兩數的差。"
           ],
           "feedback": [
-            "All common factors: 1, 2, 3, 6.",
-            "所有公因數：1、2、3、6。"
-          ],
-          "type": "factorlist",
-          "prompt": [
-            "Write every common factor of 6 and 6. Use commas.",
-            "寫出6和6的所有公因數，用逗號分隔。"
-          ],
-          "answer": "1,2,3,6"
+            "36 − 35 = 1. Only 1 divides that difference and both numbers.",
+            "36 − 35 = 1，只有1能整除這個差和兩個原數。"
+          ]
         }
       ]
     },
@@ -855,144 +735,126 @@ window.MathQuizP4CommonData={
       ],
       "normal": [
         {
-          "id": "p4-listlcm-normal-1",
+          "id": "p4-listlcm-normal-1-r2",
           "lesson": "p4-listlcm",
-          "a": 7,
-          "b": 9,
-          "maxAnswer": 10000,
           "objective": "4N4.3",
-          "kind": "lcm",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "18",
+          "prompt": [
+            "Buses leave together at noon, then every 6 and 9 minutes. List departure times. How many minutes until the next joint departure?",
+            "兩線巴士中午同時開出，之後分別每6和9分鐘開出。列出時間，求多少分鐘後再同時開出。"
+          ],
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Look for the first match after noon.",
+            "找中午之後第一次相同的時間。"
           ],
           "feedback": [
-            "L.C.M. = 63; H.C.F. = 1.",
-            "最小公倍數 = 63；最大公因數 = 1。"
-          ],
-          "type": "number",
-          "prompt": [
-            "Use lists. Find the L.C.M. of 7 and 9.",
-            "用列舉法求7和9的最小公倍數。"
-          ],
-          "answer": "63"
+            "6, 12, 18 and 9, 18 first match at 18 minutes.",
+            "6、12、18和9、18首次相同是18分鐘。"
+          ]
         },
         {
-          "id": "p4-listlcm-normal-2",
+          "id": "p4-listlcm-normal-2-r2",
           "lesson": "p4-listlcm",
-          "a": 5,
-          "b": 8,
-          "maxAnswer": 10000,
           "objective": "4N4.3",
-          "kind": "lcm",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "40",
+          "prompt": [
+            "One box holds 5 cakes, another holds 8. List multiples to find the smallest positive number of cakes that fills either size of box exactly.",
+            "兩款盒分別裝5個和8個蛋糕。列出倍數，求用任何一款盒都剛好裝完的最少蛋糕數，蛋糕數須大於0。"
+          ],
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Check multiples of 8 for an ending of 0 or 5.",
+            "找出個位是0或5的8的倍數。"
           ],
           "feedback": [
-            "L.C.M. = 40; H.C.F. = 1.",
-            "最小公倍數 = 40；最大公因數 = 1。"
-          ],
-          "type": "number",
-          "prompt": [
-            "Use lists. Find the L.C.M. of 5 and 8.",
-            "用列舉法求5和8的最小公倍數。"
-          ],
-          "answer": "40"
+            "8, 16, 24, 32, 40 first reaches a multiple of 5 at 40 cakes.",
+            "8、16、24、32、40中，首個5的倍數是40，所以要40個。"
+          ]
         },
         {
-          "id": "p4-listlcm-normal-3",
+          "id": "p4-listlcm-normal-3-r2",
           "lesson": "p4-listlcm",
-          "a": 4,
-          "b": 12,
-          "maxAnswer": 10000,
           "objective": "4N4.3",
-          "kind": "lcm",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "12",
+          "prompt": [
+            "List the first few multiples of 4 and 12. What is the first positive number on both lists?",
+            "列出4和12的首幾個正倍數。兩列首個相同的數是多少？"
+          ],
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Check the larger number itself.",
+            "先看看較大的數本身。"
           ],
           "feedback": [
-            "L.C.M. = 12; H.C.F. = 4.",
-            "最小公倍數 = 12；最大公因數 = 4。"
-          ],
-          "type": "number",
-          "prompt": [
-            "Use lists. Find the L.C.M. of 4 and 12.",
-            "用列舉法求4和12的最小公倍數。"
-          ],
-          "answer": "12"
+            "4, 8, 12 reaches the first multiple of 12, so the L.C.M. is 12.",
+            "4、8、12已到12的首個正倍數，所以最小公倍數是12。"
+          ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-listlcm-difficult-1",
+          "id": "p4-listlcm-difficult-1-r2",
           "lesson": "p4-listlcm",
-          "a": 1,
-          "b": 8,
-          "maxAnswer": 10000,
           "objective": "4N4.3",
-          "kind": "lcm",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "24",
+          "prompt": [
+            "Kit multiplies 6 by 8 to find their L.C.M. By how much is his answer too large? Explain your thinking.",
+            "小傑把6乘8當作它們的最小公倍數。他的答案大了多少？說明理由。"
+          ],
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "List multiples before finding the difference.",
+            "先列倍數，再求差。"
           ],
           "feedback": [
-            "L.C.M. = 8; H.C.F. = 1.",
-            "最小公倍數 = 8；最大公因數 = 1。"
-          ],
-          "type": "number",
-          "prompt": [
-            "Use lists. Find the L.C.M. of 1 and 8.",
-            "用列舉法求1和8的最小公倍數。"
-          ],
-          "answer": "8"
+            "8, 16, 24 first matches a multiple of 6 at 24. His answer exceeds it by 48 − 24 = 24.",
+            "8、16、24中，24才是首個6的倍數。他多算了48 − 24 = 24。"
+          ]
         },
         {
-          "id": "p4-listlcm-difficult-2",
+          "id": "p4-listlcm-difficult-2-r2",
           "lesson": "p4-listlcm",
-          "a": 6,
-          "b": 6,
-          "maxAnswer": 10000,
           "objective": "4N4.3",
-          "kind": "lcm",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "15",
+          "prompt": [
+            "The L.C.M. of 6 and a missing number is 30. Which number fits, 9, 12 or 15? Explain your thinking.",
+            "6和某數的最小公倍數是30。某數是9、12還是15？說明理由。"
+          ],
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "First check which candidates divide 30.",
+            "先檢查哪個數能整除30。"
           ],
           "feedback": [
-            "L.C.M. = 6; H.C.F. = 6.",
-            "最小公倍數 = 6；最大公因數 = 6。"
-          ],
-          "type": "number",
-          "prompt": [
-            "Use lists. Find the L.C.M. of 6 and 6.",
-            "用列舉法求6和6的最小公倍數。"
-          ],
-          "answer": "6"
+            "9 and 12 do not divide 30. The multiples 15, 30 first meet those of 6 at 30, so 15 fits.",
+            "9和12不能整除30。15、30中，30是首個6的倍數，所以選15。"
+          ]
         },
         {
-          "id": "p4-listlcm-difficult-3",
+          "id": "p4-listlcm-difficult-3-r2",
           "lesson": "p4-listlcm",
-          "a": 4,
-          "b": 6,
-          "maxAnswer": 10000,
           "objective": "4N4.3",
-          "kind": "lcm",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "36",
+          "prompt": [
+            "Two lights flash every 9 and 12 seconds. Starting together, they have already flashed together again at 72 seconds. How many seconds earlier was their first repeat together? Explain your thinking.",
+            "兩燈每9和12秒閃一次，起初同時閃，第72秒也同時閃。首次再同時閃比第72秒早多少秒？說明理由。"
+          ],
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Find the first match in the two lists.",
+            "找兩列倍數首次重合的位置。"
           ],
           "feedback": [
-            "L.C.M. = 12; H.C.F. = 2.",
-            "最小公倍數 = 12；最大公因數 = 2。"
-          ],
-          "type": "number",
-          "prompt": [
-            "Use lists. Find the L.C.M. of 4 and 6.",
-            "用列舉法求4和6的最小公倍數。"
-          ],
-          "answer": "12"
+            "12, 24, 36 first meets 9, 18, 27, 36 at 36. The gap is 72 − 36 = 36 seconds.",
+            "12、24、36與9、18、27、36首次重合是36，相差72 − 36 = 36秒。"
+          ]
         }
       ]
     },
@@ -1134,144 +996,126 @@ window.MathQuizP4CommonData={
       ],
       "normal": [
         {
-          "id": "p4-listhcf-normal-1",
+          "id": "p4-listhcf-normal-1-r2",
           "lesson": "p4-listhcf",
-          "a": 5,
-          "b": 8,
-          "maxAnswer": 10000,
           "objective": "4N4.3",
-          "kind": "hcf",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "6",
+          "prompt": [
+            "Cut ribbons of 18 cm and 30 cm into equal whole-centimetre pieces without waste. List factors to find the longest length in cm.",
+            "18厘米和30厘米的絲帶剪成等長的整厘米小段，不剩餘。列出因數，求每段最長多少厘米。"
+          ],
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Look for the largest shared factor.",
+            "找最大的公因數。"
           ],
           "feedback": [
-            "L.C.M. = 40; H.C.F. = 1.",
-            "最小公倍數 = 40；最大公因數 = 1。"
-          ],
-          "type": "number",
-          "prompt": [
-            "Use lists. Find the H.C.F. of 5 and 8.",
-            "用列舉法求5和8的最大公因數。"
-          ],
-          "answer": "1"
+            "The common factors are 1, 2, 3, 6. The longest piece is 6 cm.",
+            "公因數是1、2、3、6，每段最長6厘米。"
+          ]
         },
         {
-          "id": "p4-listhcf-normal-2",
+          "id": "p4-listhcf-normal-2-r2",
           "lesson": "p4-listhcf",
-          "a": 4,
-          "b": 12,
-          "maxAnswer": 10000,
           "objective": "4N4.3",
-          "kind": "hcf",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "8",
+          "prompt": [
+            "Make as many identical bags as possible using all 16 apples and 24 oranges. How many bags can you make?",
+            "用盡16個蘋果和24個橙，最多可分成多少袋相同的水果？"
+          ],
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "List the possible bag counts for both fruits.",
+            "分別列出兩種水果可分的袋數。"
           ],
           "feedback": [
-            "L.C.M. = 12; H.C.F. = 4.",
-            "最小公倍數 = 12；最大公因數 = 4。"
-          ],
-          "type": "number",
-          "prompt": [
-            "Use lists. Find the H.C.F. of 4 and 12.",
-            "用列舉法求4和12的最大公因數。"
-          ],
-          "answer": "4"
+            "1, 2, 4 and 8 divide both totals. At most 8 bags are possible.",
+            "1、2、4、8都能整除兩數，所以最多8袋。"
+          ]
         },
         {
-          "id": "p4-listhcf-normal-3",
+          "id": "p4-listhcf-normal-3-r2",
           "lesson": "p4-listhcf",
-          "a": 1,
-          "b": 8,
-          "maxAnswer": 10000,
           "objective": "4N4.3",
-          "kind": "hcf",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "1",
+          "prompt": [
+            "List factors to find the longest whole-centimetre stick that measures both 8 cm and 15 cm exactly. Enter its length in cm.",
+            "列出因數，找出能剛好量度8厘米和15厘米的最長整厘米木棒。填寫厘米數。"
+          ],
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Compare the lists, including 1.",
+            "比較兩列因數，包括1。"
           ],
           "feedback": [
-            "L.C.M. = 8; H.C.F. = 1.",
-            "最小公倍數 = 8；最大公因數 = 1。"
-          ],
-          "type": "number",
-          "prompt": [
-            "Use lists. Find the H.C.F. of 1 and 8.",
-            "用列舉法求1和8的最大公因數。"
-          ],
-          "answer": "1"
+            "8 has factors 1, 2, 4, 8. For 15 they are 1, 3, 5, 15. Only 1 cm works.",
+            "8的因數有1、2、4、8，15的有1、3、5、15。只有1厘米符合。"
+          ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-listhcf-difficult-1",
+          "id": "p4-listhcf-difficult-1-r2",
           "lesson": "p4-listhcf",
-          "a": 6,
-          "b": 6,
-          "maxAnswer": 10000,
           "objective": "4N4.3",
-          "kind": "hcf",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "4",
+          "prompt": [
+            "Mei says 8 is the H.C.F. of 16 and 28 because 8 divides 16. Find the correct H.C.F. Explain your thinking.",
+            "小美說8能整除16，所以8是16和28的最大公因數。求正確答案。說明理由。"
+          ],
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Test her choice against the second number too.",
+            "用另一個數核對她的選擇。"
           ],
           "feedback": [
-            "L.C.M. = 6; H.C.F. = 6.",
-            "最小公倍數 = 6；最大公因數 = 6。"
-          ],
-          "type": "number",
-          "prompt": [
-            "Use lists. Find the H.C.F. of 6 and 6.",
-            "用列舉法求6和6的最大公因數。"
-          ],
-          "answer": "6"
+            "8 does not divide 28 exactly. Only 1, 2 and 4 divide both, so 4 is greatest.",
+            "8不能整除28。公因數只有1、2和4，所以最大是4。"
+          ]
         },
         {
-          "id": "p4-listhcf-difficult-2",
+          "id": "p4-listhcf-difficult-2-r2",
           "lesson": "p4-listhcf",
-          "a": 4,
-          "b": 6,
-          "maxAnswer": 10000,
           "objective": "4N4.3",
-          "kind": "hcf",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "9",
+          "prompt": [
+            "Share 20 red and 25 blue flags equally among the largest possible number of teams, with none left of either colour. How many flags does each team get altogether? Explain your thinking.",
+            "20面紅旗和25面藍旗按顏色平分給最多的隊伍，沒有剩餘。每隊共得多少面旗？說明理由。"
+          ],
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Find the team count first.",
+            "先求隊數。"
           ],
           "feedback": [
-            "L.C.M. = 12; H.C.F. = 2.",
-            "最小公倍數 = 12；最大公因數 = 2。"
-          ],
-          "type": "number",
-          "prompt": [
-            "Use lists. Find the H.C.F. of 4 and 6.",
-            "用列舉法求4和6的最大公因數。"
-          ],
-          "answer": "2"
+            "The shared factors are 1 and 5. Each of 5 teams gets 4 + 5 = 9 flags.",
+            "公因數為1和5。分給5隊，每隊得4 + 5 = 9面。"
+          ]
         },
         {
-          "id": "p4-listhcf-difficult-3",
+          "id": "p4-listhcf-difficult-3-r2",
           "lesson": "p4-listhcf",
-          "a": 6,
-          "b": 8,
-          "maxAnswer": 10000,
           "objective": "4N4.3",
-          "kind": "hcf",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "9",
+          "prompt": [
+            "One ribbon is 27 cm. A second is either 18 cm or 24 cm. Choose the ribbon giving the longest identical whole-centimetre pieces without waste. How long is each piece in cm? Explain your thinking.",
+            "一條絲帶長27厘米，另一條可選18或24厘米。兩條要剪成等長整厘米小段而不剩餘。選最有利的長度，每段最長多少厘米？說明理由。"
+          ],
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Compare both greatest common factors.",
+            "比較兩種配搭的最大公因數。"
           ],
           "feedback": [
-            "L.C.M. = 24; H.C.F. = 2.",
-            "最小公倍數 = 24；最大公因數 = 2。"
-          ],
-          "type": "number",
-          "prompt": [
-            "Use lists. Find the H.C.F. of 6 and 8.",
-            "用列舉法求6和8的最大公因數。"
-          ],
-          "answer": "2"
+            "27 and 18 share 1, 3, 9. With 24 only 1 and 3 remain. Choose 18 for pieces of 9 cm.",
+            "27和18的公因數是1、3、9，配24則只有1、3。選18厘米可剪成每段9厘米。"
+          ]
         }
       ]
     },
@@ -1463,204 +1307,126 @@ window.MathQuizP4CommonData={
       ],
       "normal": [
         {
-          "id": "p4-shortdivision-normal-1",
+          "id": "p4-shortdivision-normal-1-r2",
           "lesson": "p4-shortdivision",
-          "a": 4,
-          "b": 12,
-          "maxAnswer": 10000,
           "objective": "4N4.4",
-          "kind": "ladder",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "6",
+          "prompt": [
+            "Use short division to find the largest number of identical sets from 18 pens and 24 pencils. Use all items.",
+            "用短除法把18枝原子筆和24枝鉛筆全部分成相同的套裝，最多有多少套？"
+          ],
           "hint": [
-            "Keep your ladder steps. Stop when 1 is the only common factor.",
-            "保留短除法步驟，直到公因數只有1。"
+            "Multiply only the shared divisors.",
+            "只把共同除數相乘。"
           ],
           "feedback": [
-            "L.C.M. = 12; H.C.F. = 4.",
-            "最小公倍數 = 12；最大公因數 = 4。"
-          ],
-          "type": "fields",
-          "fields": [
-            [
-              "L.C.M.",
-              "最小公倍數"
-            ],
-            [
-              "H.C.F.",
-              "最大公因數"
-            ]
-          ],
-          "prompt": [
-            "Use short division for 4 and 12. Write the L.C.M., then H.C.F.",
-            "用短除法處理4和12，寫最小公倍數，再寫最大公因數。"
-          ],
-          "answer": "12,4"
+            "Divide both by 2 then 3 to leave 3 and 4. The H.C.F. is 2 × 3 = 6 sets.",
+            "先同除以2再同除以3，餘下3和4。最大公因數是2 × 3 = 6，共6套。"
+          ]
         },
         {
-          "id": "p4-shortdivision-normal-2",
+          "id": "p4-shortdivision-normal-2-r2",
           "lesson": "p4-shortdivision",
-          "a": 1,
-          "b": 8,
-          "maxAnswer": 10000,
           "objective": "4N4.4",
-          "kind": "ladder",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "60",
+          "prompt": [
+            "Use short division for 12 and 15. Find the smallest positive number divisible by both.",
+            "用短除法求能被12和15整除的最小正數。"
+          ],
           "hint": [
-            "Keep your ladder steps. Stop when 1 is the only common factor.",
-            "保留短除法步驟，直到公因數只有1。"
+            "Include the two final quotients for the L.C.M.",
+            "求最小公倍數也要乘最後兩個商。"
           ],
           "feedback": [
-            "L.C.M. = 8; H.C.F. = 1.",
-            "最小公倍數 = 8；最大公因數 = 1。"
-          ],
-          "type": "fields",
-          "fields": [
-            [
-              "L.C.M.",
-              "最小公倍數"
-            ],
-            [
-              "H.C.F.",
-              "最大公因數"
-            ]
-          ],
-          "prompt": [
-            "Use short division for 1 and 8. Write the L.C.M., then H.C.F.",
-            "用短除法處理1和8，寫最小公倍數，再寫最大公因數。"
-          ],
-          "answer": "8,1"
+            "Divide by 3 to leave 4 and 5. The L.C.M. is 3 × 4 × 5 = 60.",
+            "同除以3得4和5。最小公倍數是3 × 4 × 5 = 60。"
+          ]
         },
         {
-          "id": "p4-shortdivision-normal-3",
+          "id": "p4-shortdivision-normal-3-r2",
           "lesson": "p4-shortdivision",
-          "a": 6,
-          "b": 6,
-          "maxAnswer": 10000,
           "objective": "4N4.4",
-          "kind": "ladder",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "4",
+          "prompt": [
+            "In short division, 16 and 28 become 8 and 14, then 4 and 7. Find the H.C.F.",
+            "短除法中，16和28先變成8和14，再變成4和7。求最大公因數。"
+          ],
           "hint": [
-            "Keep your ladder steps. Stop when 1 is the only common factor.",
-            "保留短除法步驟，直到公因數只有1。"
+            "Recover the divisor at each step.",
+            "找出每一步的除數。"
           ],
           "feedback": [
-            "L.C.M. = 6; H.C.F. = 6.",
-            "最小公倍數 = 6；最大公因數 = 6。"
-          ],
-          "type": "fields",
-          "fields": [
-            [
-              "L.C.M.",
-              "最小公倍數"
-            ],
-            [
-              "H.C.F.",
-              "最大公因數"
-            ]
-          ],
-          "prompt": [
-            "Use short division for 6 and 6. Write the L.C.M., then H.C.F.",
-            "用短除法處理6和6，寫最小公倍數，再寫最大公因數。"
-          ],
-          "answer": "6,6"
+            "Both steps divide by 2. Since 4 and 7 share only 1, the H.C.F. is 2 × 2 = 4.",
+            "兩步都除以2。4和7的公因數只有1，所以最大公因數是2 × 2 = 4。"
+          ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-shortdivision-difficult-1",
+          "id": "p4-shortdivision-difficult-1-r2",
           "lesson": "p4-shortdivision",
-          "a": 4,
-          "b": 6,
-          "maxAnswer": 10000,
           "objective": "4N4.4",
-          "kind": "ladder",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "12",
+          "prompt": [
+            "Jo divides 24 and 36 by 2 and stops, calling 2 the H.C.F. Complete the short division. What is the H.C.F.? Explain your thinking.",
+            "小祖把24和36同除以2便停下，說最大公因數是2。完成短除法，求最大公因數。說明理由。"
+          ],
           "hint": [
-            "Keep your ladder steps. Stop when 1 is the only common factor.",
-            "保留短除法步驟，直到公因數只有1。"
+            "Can the quotients still be divided together?",
+            "兩個商還可同除以甚麼數？"
           ],
           "feedback": [
-            "L.C.M. = 12; H.C.F. = 2.",
-            "最小公倍數 = 12；最大公因數 = 2。"
-          ],
-          "type": "fields",
-          "fields": [
-            [
-              "L.C.M.",
-              "最小公倍數"
-            ],
-            [
-              "H.C.F.",
-              "最大公因數"
-            ]
-          ],
-          "prompt": [
-            "Use short division for 4 and 6. Write the L.C.M., then H.C.F.",
-            "用短除法處理4和6，寫最小公倍數，再寫最大公因數。"
-          ],
-          "answer": "12,2"
+            "12 and 18 still share 6. Dividing by 6 leaves 2 and 3. The H.C.F. is 2 × 6 = 12.",
+            "12和18還可同除以6，得2和3。最大公因數是2 × 6 = 12。"
+          ]
         },
         {
-          "id": "p4-shortdivision-difficult-2",
+          "id": "p4-shortdivision-difficult-2-r2",
           "lesson": "p4-shortdivision",
-          "a": 6,
-          "b": 8,
-          "maxAnswer": 10000,
           "objective": "4N4.4",
-          "kind": "ladder",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "40",
+          "prompt": [
+            "In short division for 8 and 20, Mei divides by 2 twice and gets 2 and 5. She calls 10 the L.C.M. What should it be? Explain your thinking.",
+            "小美把8和20同除以2兩次，得2和5。她說最小公倍數是10。正確是多少？說明理由。"
+          ],
           "hint": [
-            "Keep your ladder steps. Stop when 1 is the only common factor.",
-            "保留短除法步驟，直到公因數只有1。"
+            "Check whether the answer is a multiple of 20.",
+            "看看答案是否20的倍數。"
           ],
           "feedback": [
-            "L.C.M. = 24; H.C.F. = 2.",
-            "最小公倍數 = 24；最大公因數 = 2。"
-          ],
-          "type": "fields",
-          "fields": [
-            [
-              "L.C.M.",
-              "最小公倍數"
-            ],
-            [
-              "H.C.F.",
-              "最大公因數"
-            ]
-          ],
-          "prompt": [
-            "Use short division for 6 and 8. Write the L.C.M., then H.C.F.",
-            "用短除法處理6和8，寫最小公倍數，再寫最大公因數。"
-          ],
-          "answer": "24,2"
+            "She omitted both shared divisors. 2 × 2 × 2 × 5 = 40, a multiple of both numbers.",
+            "她漏乘兩個共同除數。2 × 2 × 2 × 5 = 40，是兩數的公倍數。"
+          ]
         },
         {
-          "id": "p4-shortdivision-difficult-3",
+          "id": "p4-shortdivision-difficult-3-r2",
           "lesson": "p4-shortdivision",
-          "a": 8,
-          "b": 12,
-          "maxAnswer": 10000,
           "objective": "4N4.4",
-          "kind": "ladder",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "30",
+          "prompt": [
+            "Short division uses shared divisors 2 and 3, then stops at 4 and 5. The first starting number was 24. What was the second? Explain your thinking.",
+            "短除法先後用共同除數2和3，最後得4和5。第一個原數是24，第二個是多少？說明理由。"
+          ],
           "hint": [
-            "Keep your ladder steps. Stop when 1 is the only common factor.",
-            "保留短除法步驟，直到公因數只有1。"
+            "Reverse each division on the second side.",
+            "把第二列的除法逐步倒推。"
           ],
           "feedback": [
-            "L.C.M. = 24; H.C.F. = 4.",
-            "最小公倍數 = 24；最大公因數 = 4。"
-          ],
-          "type": "fields",
-          "fields": [
-            [
-              "L.C.M.",
-              "最小公倍數"
-            ],
-            [
-              "H.C.F.",
-              "最大公因數"
-            ]
-          ],
-          "prompt": [
-            "Use short division for 8 and 12. Write the L.C.M., then H.C.F.",
-            "用短除法處理8和12，寫最小公倍數，再寫最大公因數。"
-          ],
-          "answer": "24,4"
+            "Work backwards from 5. 5 × 3 × 2 = 30. The other side gives 4 × 3 × 2 = 24.",
+            "從5倒推，5 × 3 × 2 = 30。另一邊4 × 3 × 2 = 24。"
+          ]
         }
       ]
     },
@@ -1823,182 +1589,126 @@ window.MathQuizP4CommonData={
       ],
       "normal": [
         {
-          "id": "p4-comparecommon-normal-1",
+          "id": "p4-comparecommon-normal-1-r2",
           "lesson": "p4-comparecommon",
-          "a": 1,
-          "b": 8,
-          "maxAnswer": 10000,
           "objective": "4N4.2",
-          "kind": "compare",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "12",
+          "prompt": [
+            "One drum sounds every 4 beats, another every 6 beats. They sound together now. How many beats until they next sound together?",
+            "兩面鼓每4拍和6拍各響一次。現在同時響，多少拍後再同時響？"
+          ],
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Are you looking for a shared interval or equal parts?",
+            "要找共同出現的拍數，還是平分的份數？"
           ],
           "feedback": [
-            "No. 8 is a smaller common multiple and is the L.C.M.",
-            "不是。8是較小的公倍數，也是最小公倍數。"
-          ],
-          "type": "choice",
-          "context": "claim",
-          "prompt": [
-            "16 is a common multiple of 1 and 8. Is it the least?",
-            "16是1和8的公倍數，它是最小的嗎？"
-          ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "是"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不是"
-              ]
-            ]
-          ],
-          "answer": "no"
+            "The first shared positive multiple is 12. That is 3 groups of 4 and 2 groups of 6.",
+            "最小公倍數是12，即3組4拍或2組6拍。"
+          ]
         },
         {
-          "id": "p4-comparecommon-normal-2",
+          "id": "p4-comparecommon-normal-2-r2",
           "lesson": "p4-comparecommon",
-          "a": 6,
-          "b": 6,
-          "maxAnswer": 10000,
           "objective": "4N4.2",
-          "kind": "compare",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "5",
+          "prompt": [
+            "Cut 15 cm and 20 cm strips into the longest equal whole-centimetre lengths with none left. How long is one piece in cm?",
+            "把15厘米和20厘米的紙條剪成最長的等長整厘米小段，不剩餘。每段長多少厘米？"
+          ],
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "The length must divide both strips exactly.",
+            "每段長度須能整除兩條紙條的長度。"
           ],
           "feedback": [
-            "The first shared time is 6 minutes: the L.C.M.",
-            "首次共同時間是6分鐘，即最小公倍數。"
-          ],
-          "type": "number",
-          "context": "bells",
-          "prompt": [
-            "Two bells ring together now, then every 6 and 6 minutes. How many minutes until they next ring together?",
-            "兩個鐘現在同時響，之後分別每6分鐘和6分鐘響一次。再過多少分鐘首次同時響？"
-          ],
-          "answer": "6"
+            "The greatest common factor is 5. The strips give 3 and 4 pieces of 5 cm.",
+            "最大公因數是5。兩條分別剪成3和4段，每段5厘米。"
+          ]
         },
         {
-          "id": "p4-comparecommon-normal-3",
+          "id": "p4-comparecommon-normal-3-r2",
           "lesson": "p4-comparecommon",
-          "a": 4,
-          "b": 6,
-          "maxAnswer": 10000,
           "objective": "4N4.2",
-          "kind": "compare",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "24",
+          "prompt": [
+            "Buns come in packs of 6 and drinks in packs of 8. Buy the same positive number of each with no packs opened. What is the least number of buns?",
+            "麵包每包6個，飲品每包8盒。只買整包，兩種數量相同且都要買。最少買多少個麵包？"
+          ],
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Each total must be a whole number of packs.",
+            "兩種都要剛好買整包。"
           ],
           "feedback": [
-            "2 cm divides both lengths exactly: the H.C.F.",
-            "2厘米能整除兩個長度，即最大公因數。"
-          ],
-          "type": "number",
-          "context": "ribbon",
-          "prompt": [
-            "Cut 4 cm and 6 cm ribbons into equal whole-centimetre pieces, with none left. What is the longest piece length in cm?",
-            "把4厘米和6厘米絲帶剪成等長的整厘米小段，不剩餘。每段最長多少厘米？"
-          ],
-          "answer": "2"
+            "4 packs of buns and 3 packs of drinks give 24 of each, the first common multiple above zero.",
+            "麵包4包、飲品3包各有24件。24是最小公倍數。"
+          ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-comparecommon-difficult-1",
+          "id": "p4-comparecommon-difficult-1-r2",
           "lesson": "p4-comparecommon",
-          "a": 6,
-          "b": 8,
-          "maxAnswer": 10000,
           "objective": "4N4.2",
-          "kind": "compare",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "6",
+          "prompt": [
+            "A pupil says 72 is the most identical packs possible from 18 apples and 24 pears. Use all the fruit. What is the correct maximum? Explain your thinking.",
+            "同學說18個蘋果和24個梨最多可分成72袋相同的水果。用盡水果，正確最多是多少袋？說明理由。"
+          ],
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Can the number of packs exceed the number of apples?",
+            "袋數可超過蘋果數嗎？"
           ],
           "feedback": [
-            "No. 24 is a smaller common multiple and is the L.C.M.",
-            "不是。24是較小的公倍數，也是最小公倍數。"
-          ],
-          "type": "choice",
-          "context": "claim",
-          "prompt": [
-            "48 is a common multiple of 6 and 8. Is it the least?",
-            "48是6和8的公倍數，它是最小的嗎？"
-          ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "是"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不是"
-              ]
-            ]
-          ],
-          "answer": "no"
+            "72 is a common multiple. We need the H.C.F., 6. Each bag has 3 apples and 4 pears.",
+            "72是公倍數。應求最大公因數6，每袋3個蘋果和4個梨。"
+          ]
         },
         {
-          "id": "p4-comparecommon-difficult-2",
+          "id": "p4-comparecommon-difficult-2-r2",
           "lesson": "p4-comparecommon",
-          "a": 8,
-          "b": 12,
-          "maxAnswer": 10000,
           "objective": "4N4.2",
-          "kind": "compare",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "4",
+          "prompt": [
+            "Two lights flash together now and then every 6 and 8 seconds respectively. Including now, how many times do they flash together in the first 75 seconds? Explain your thinking.",
+            "兩燈現在同時閃，之後分別每6和8秒閃一次。包括現在，首75秒內共同時閃多少次？說明理由。"
+          ],
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Find the interval, then include the starting flash.",
+            "先找間隔，再計開始的一次。"
           ],
           "feedback": [
-            "The first shared time is 24 minutes: the L.C.M.",
-            "首次共同時間是24分鐘，即最小公倍數。"
-          ],
-          "type": "number",
-          "context": "bells",
-          "prompt": [
-            "Two bells ring together now, then every 8 and 12 minutes. How many minutes until they next ring together?",
-            "兩個鐘現在同時響，之後分別每8分鐘和12分鐘響一次。再過多少分鐘首次同時響？"
-          ],
-          "answer": "24"
+            "The L.C.M. is 24. Count 0, 24, 48 and 72 seconds for 4 flashes together.",
+            "最小公倍數是24。在第0、24、48、72秒同時閃，共4次。"
+          ]
         },
         {
-          "id": "p4-comparecommon-difficult-3",
+          "id": "p4-comparecommon-difficult-3-r2",
           "lesson": "p4-comparecommon",
-          "a": 9,
-          "b": 12,
-          "maxAnswer": 10000,
           "objective": "4N4.2",
-          "kind": "compare",
+          "type": "number",
+          "maxAnswer": 10000,
+          "answer": "7",
+          "prompt": [
+            "Cut 18 cm and 24 cm ribbons into the longest equal whole-centimetre pieces with no waste. How many pieces are there altogether? Explain your thinking.",
+            "把18厘米和24厘米的絲帶剪成最長的等長整厘米小段，不剩餘。共有多少段？說明理由。"
+          ],
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "The H.C.F. gives a length, not a count.",
+            "最大公因數表示長度，要再求段數。"
           ],
           "feedback": [
-            "3 cm divides both lengths exactly: the H.C.F.",
-            "3厘米能整除兩個長度，即最大公因數。"
-          ],
-          "type": "number",
-          "context": "ribbon",
-          "prompt": [
-            "Cut 9 cm and 12 cm ribbons into equal whole-centimetre pieces, with none left. What is the longest piece length in cm?",
-            "把9厘米和12厘米絲帶剪成等長的整厘米小段，不剩餘。每段最長多少厘米？"
-          ],
-          "answer": "3"
+            "The longest length is 6 cm. 18 ÷ 6 + 24 ÷ 6 = 3 + 4 = 7 pieces.",
+            "每段最長6厘米。18 ÷ 6 + 24 ÷ 6 = 3 + 4 = 7段。"
+          ]
         }
       ]
     }
