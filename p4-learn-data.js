@@ -148,149 +148,125 @@ window.MathQuizP4Data={
       ],
       "normal": [
         {
-          "id": "p4-tensproduct-normal-1",
+          "id": "p4-tensproduct-normal-1-r2",
           "lesson": "p4-tensproduct",
           "objective": "4N1.1",
           "type": "number",
           "prompt": [
-            "26 × 40 = ?",
-            "26 × 40 = ？"
+            "A printer makes 26 cards per minute for 40 minutes. How many cards does it print?",
+            "印刷機每分鐘印26張卡，40分鐘共印多少張？"
           ],
           "answer": "1040",
           "feedback": [
-            "26 × 40 = 1040.",
-            "26 × 40 = 1040。"
-          ],
-          "factors": [
-            26,
-            40
+            "26 × 4 = 104. Four tens of minutes give 104 × 10 = 1040 cards.",
+            "26 × 4 = 104，40分鐘共印104 × 10 = 1040張。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the ones fact, then multiply by 10.",
-            "用個位乘法，再乘10。"
+            "Think of 40 as four tens.",
+            "把40看作4個十。"
           ]
         },
         {
-          "id": "p4-tensproduct-normal-2",
+          "id": "p4-tensproduct-normal-2-r2",
           "lesson": "p4-tensproduct",
           "objective": "4N1.1",
           "type": "number",
           "prompt": [
-            "38 × 50 = ?",
-            "38 × 50 = ？"
+            "Each of 38 classes gets 50 notebooks. How many notebooks are needed?",
+            "38班各得50本簿，共需多少本？"
           ],
           "answer": "1900",
           "feedback": [
-            "38 × 50 = 1900.",
-            "38 × 50 = 1900。"
-          ],
-          "factors": [
-            38,
-            50
+            "38 × 5 = 190. Ten times as many gives 1900 notebooks.",
+            "38 × 5 = 190，再乘10得1900本。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the ones fact, then multiply by 10.",
-            "用個位乘法，再乘10。"
+            "Find the total for 5 per class first.",
+            "先想每班5本時的總數。"
           ]
         },
         {
-          "id": "p4-tensproduct-normal-3",
+          "id": "p4-tensproduct-normal-3-r2",
           "lesson": "p4-tensproduct",
           "objective": "4N1.1",
           "type": "number",
           "prompt": [
-            "64 × 30 = ?",
-            "64 × 30 = ？"
+            "One roll has 64 m of string. How many metres are in 30 rolls?",
+            "每卷繩長64米，30卷合共長多少米？"
           ],
           "answer": "1920",
           "feedback": [
-            "64 × 30 = 1920.",
-            "64 × 30 = 1920。"
-          ],
-          "factors": [
-            64,
-            30
+            "64 × 3 = 192 m. For 30 rolls, 192 × 10 = 1920 m.",
+            "3卷長64 × 3 = 192米，30卷長192 × 10 = 1920米。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the ones fact, then multiply by 10.",
-            "用個位乘法，再乘10。"
+            "Find the length of 3 rolls first.",
+            "先求3卷的總長度。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-tensproduct-difficult-1",
+          "id": "p4-tensproduct-difficult-1-r2",
           "lesson": "p4-tensproduct",
           "objective": "4N1.1",
           "type": "number",
           "prompt": [
-            "75 × 80 = ?",
-            "75 × 80 = ？"
+            "Yan says 75 × 80 must end in exactly one zero because only 80 ends in zero. Find the product and explain why there are more zeros.",
+            "欣說75 × 80只有80以0結尾，所以積的末尾一定只有一個0。求積，並解釋為甚麼末尾有更多個0。"
           ],
           "answer": "6000",
           "feedback": [
-            "75 × 80 = 6000.",
-            "75 × 80 = 6000。"
-          ],
-          "factors": [
-            75,
-            80
+            "75 × 8 = 600 already ends in two zeros. Multiplying by 10 gives 6000, with three zeros.",
+            "75 × 8 = 600，末尾已有兩個0。再乘10得6000，末尾有三個0。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the ones fact, then multiply by 10.",
-            "用個位乘法，再乘10。"
+            "Check the last digits of 75 × 8 first.",
+            "先看看75 × 8的末尾。"
           ]
         },
         {
-          "id": "p4-tensproduct-difficult-2",
+          "id": "p4-tensproduct-difficult-2-r2",
           "lesson": "p4-tensproduct",
           "objective": "4N1.1",
           "type": "number",
           "prompt": [
-            "90 × 60 = ?",
-            "90 × 60 = ？"
+            "Lok writes 90 × 60 = 540. Correct the product and explain which factor of ten he missed.",
+            "樂寫了90 × 60 = 540。改正這個積，解釋漏乘了甚麼。"
           ],
           "answer": "5400",
           "feedback": [
-            "90 × 60 = 5400.",
-            "90 × 60 = 5400。"
-          ],
-          "factors": [
-            90,
-            60
+            "9 × 6 = 54. Both factors are tens, so multiply by 10 twice. 54 × 100 = 5400.",
+            "9 × 6 = 54。兩個因數都是整十數，要乘兩次10。54 × 100 = 5400。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the ones fact, then multiply by 10.",
-            "用個位乘法，再乘10。"
+            "How many tens are in each factor?",
+            "兩個因數各有多少個十？"
           ]
         },
         {
-          "id": "p4-tensproduct-difficult-3",
+          "id": "p4-tensproduct-difficult-3-r2",
           "lesson": "p4-tensproduct",
           "objective": "4N1.1",
           "type": "number",
           "prompt": [
-            "84 × 90 = ?",
-            "84 × 90 = ？"
+            "A shop orders 90 boxes of 84 pens but receives 80 boxes. How many pens are missing? Explain how to avoid working out both totals.",
+            "商店訂了90盒筆，每盒84枝，卻只收到80盒。少了多少枝？說明怎樣不用分別計算兩個總數。"
           ],
-          "answer": "7560",
+          "answer": "840",
           "feedback": [
-            "84 × 90 = 7560.",
-            "84 × 90 = 7560。"
-          ],
-          "factors": [
-            84,
-            90
+            "90 − 80 = 10 boxes are missing. Each has 84 pens, so 84 × 10 = 840 pens are missing.",
+            "少了90 − 80 = 10盒，每盒84枝，所以少了84 × 10 = 840枝。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the ones fact, then multiply by 10.",
-            "用個位乘法，再乘10。"
+            "What stays the same in every box?",
+            "每盒的甚麼數量相同？"
           ]
         }
       ]
@@ -480,27 +456,23 @@ window.MathQuizP4Data={
       ],
       "normal": [
         {
-          "id": "p4-splitproduct-normal-1",
+          "id": "p4-splitproduct-normal-1-r2",
           "lesson": "p4-splitproduct",
           "objective": "4N1.1",
           "type": "fields",
           "prompt": [
-            "42 × 23: fill both partial rows, then add.",
-            "42 × 23：填兩行部分積，再相加。"
+            "There are 23 rows of 42 seats. Split the rows into 3 and 20. Record the two seat counts and the total.",
+            "有23行座位，每行42個。把行數分成3行和20行，分別填上兩組座位數和總數。"
           ],
           "answer": "126,840,966",
           "feedback": [
-            "42 × 3 = 126; 42 × 20 = 840. Add both rows.",
-            "42 × 3 = 126；42 × 20 = 840。把兩行相加。"
-          ],
-          "factors": [
-            42,
-            23
+            "42 × 3 = 126 and 42 × 20 = 840. There are 126 + 840 = 966 seats.",
+            "42 × 3 = 126，42 × 20 = 840，合共126 + 840 = 966個座位。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Split the two-digit factor into tens and ones.",
-            "把兩位數拆成十和個。"
+            "Each row has the same number of seats.",
+            "每行的座位數相同。"
           ],
           "fields": [
             [
@@ -518,139 +490,105 @@ window.MathQuizP4Data={
           ]
         },
         {
-          "id": "p4-splitproduct-normal-2",
+          "id": "p4-splitproduct-normal-2-r2",
           "lesson": "p4-splitproduct",
           "objective": "4N1.1",
           "type": "number",
           "prompt": [
-            "51 × 24 = ?",
-            "51 × 24 = ？"
+            "Each of 24 pupils collects 51 stamps. How many stamps do they collect in all?",
+            "24名學生每人收集51枚郵票，共收集多少枚？"
           ],
           "answer": "1224",
           "feedback": [
-            "51 × 4 = 204; 51 × 20 = 1020. Add both rows.",
-            "51 × 4 = 204；51 × 20 = 1020。把兩行相加。"
-          ],
-          "factors": [
-            51,
-            24
+            "51 × 20 = 1020 and 51 × 4 = 204. Total = 1224 stamps.",
+            "51 × 20 = 1020，51 × 4 = 204，合共1224枚郵票。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Split the two-digit factor into tens and ones.",
-            "把兩位數拆成十和個。"
+            "Split 24 into tens and ones.",
+            "把24拆成整十和個位部分。"
           ]
         },
         {
-          "id": "p4-splitproduct-normal-3",
+          "id": "p4-splitproduct-normal-3-r2",
           "lesson": "p4-splitproduct",
           "objective": "4N1.1",
           "type": "number",
           "prompt": [
-            "32 × 31 = ?",
-            "32 × 31 = ？"
+            "Each page holds 32 photos. How many photos fill 31 pages?",
+            "每頁可放32張相片，放滿31頁共需多少張？"
           ],
           "answer": "992",
           "feedback": [
-            "32 × 1 = 32; 32 × 30 = 960. Add both rows.",
-            "32 × 1 = 32；32 × 30 = 960。把兩行相加。"
-          ],
-          "factors": [
-            32,
-            31
+            "32 × 30 + 32 = 960 + 32 = 992 photos.",
+            "32 × 30 + 32 = 960 + 32 = 992張相片。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Split the two-digit factor into tens and ones.",
-            "把兩位數拆成十和個。"
+            "Start with 30 pages.",
+            "先計30頁。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-splitproduct-difficult-1",
-          "lesson": "p4-splitproduct",
-          "objective": "4N1.1",
-          "type": "fields",
-          "prompt": [
-            "63 × 42: fill both partial rows, then add.",
-            "63 × 42：填兩行部分積，再相加。"
-          ],
-          "answer": "126,2520,2646",
-          "feedback": [
-            "63 × 2 = 126; 63 × 40 = 2520. Add both rows.",
-            "63 × 2 = 126；63 × 40 = 2520。把兩行相加。"
-          ],
-          "factors": [
-            63,
-            42
-          ],
-          "maxAnswer": 99999,
-          "hint": [
-            "Split the two-digit factor into tens and ones.",
-            "把兩位數拆成十和個。"
-          ],
-          "fields": [
-            [
-              "Ones-row value",
-              "個位那行的值"
-            ],
-            [
-              "Tens-row value",
-              "十位那行的值"
-            ],
-            [
-              "Total",
-              "總積"
-            ]
-          ]
-        },
-        {
-          "id": "p4-splitproduct-difficult-2",
+          "id": "p4-splitproduct-difficult-1-r2",
           "lesson": "p4-splitproduct",
           "objective": "4N1.1",
           "type": "number",
           "prompt": [
-            "71 × 36 = ?",
-            "71 × 36 = ？"
+            "For 63 × 42, Tim adds 126 and 252. What should replace 252? Explain the place value error.",
+            "添計算63 × 42時，把126和252相加。應把252改為多少？解釋數位上的錯誤。"
           ],
-          "answer": "2556",
+          "answer": "2520",
           "feedback": [
-            "71 × 6 = 426; 71 × 30 = 2130. Add both rows.",
-            "71 × 6 = 426；71 × 30 = 2130。把兩行相加。"
-          ],
-          "factors": [
-            71,
-            36
+            "The 4 means 40. The second row is 63 × 40 = 2520. The product is 2520 + 126 = 2646.",
+            "4代表40，第二行是63 × 40 = 2520。積是2520 + 126 = 2646。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Split the two-digit factor into tens and ones.",
-            "把兩位數拆成十和個。"
+            "What does the 4 in 42 stand for?",
+            "42中的4代表多少？"
           ]
         },
         {
-          "id": "p4-splitproduct-difficult-3",
+          "id": "p4-splitproduct-difficult-2-r2",
           "lesson": "p4-splitproduct",
           "objective": "4N1.1",
           "type": "number",
           "prompt": [
-            "82 × 47 = ?",
-            "82 × 47 = ？"
+            "To find 71 × 36, Mei uses 70 × 36 and adds 1. What number should she add instead? Explain.",
+            "美計算71 × 36時，先算70 × 36再加1。應改為加多少？解釋原因。"
           ],
-          "answer": "3854",
+          "answer": "36",
           "feedback": [
-            "82 × 7 = 574; 82 × 40 = 3280. Add both rows.",
-            "82 × 7 = 574；82 × 40 = 3280。把兩行相加。"
-          ],
-          "factors": [
-            82,
-            47
+            "Each of 36 groups is short by 1. Add 1 × 36 = 36 to get 2556.",
+            "36組每組少1，要加1 × 36 = 36，才得2556。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Split the two-digit factor into tens and ones.",
-            "把兩位數拆成十和個。"
+            "How many groups each need one more?",
+            "有多少組各欠1？"
+          ]
+        },
+        {
+          "id": "p4-splitproduct-difficult-3-r2",
+          "lesson": "p4-splitproduct",
+          "objective": "4N1.1",
+          "type": "number",
+          "prompt": [
+            "The two rows for 82 × □ are 574 and 3280. Find the two-digit multiplier. Explain how each row gives a digit.",
+            "82 × □的兩行部分積是574和3280。求這個兩位數乘數，說明如何從每行找到一個數字。"
+          ],
+          "answer": "47",
+          "feedback": [
+            "82 × 7 = 574 and 82 × 40 = 3280. The multiplier is 40 + 7 = 47.",
+            "82 × 7 = 574，82 × 40 = 3280，所以乘數是40 + 7 = 47。"
+          ],
+          "maxAnswer": 99999,
+          "hint": [
+            "Match each row to a multiple of 82.",
+            "找出每行是82的多少倍。"
           ]
         }
       ]
@@ -840,27 +778,23 @@ window.MathQuizP4Data={
       ],
       "normal": [
         {
-          "id": "p4-carryproduct-normal-1",
+          "id": "p4-carryproduct-normal-1-r2",
           "lesson": "p4-carryproduct",
           "objective": "4N1.1",
           "type": "fields",
           "prompt": [
-            "58 × 24: fill both partial rows, then add.",
-            "58 × 24：填兩行部分積，再相加。"
+            "A bakery fills 24 trays with 58 tarts each. Record the counts for 4 trays, 20 trays and all trays.",
+            "餅店每盤放58個蛋撻，共放滿24盤。求4盤、20盤和全部的蛋撻數量。"
           ],
           "answer": "232,1160,1392",
           "feedback": [
-            "58 × 4 = 232; 58 × 20 = 1160. Add both rows.",
-            "58 × 4 = 232；58 × 20 = 1160。把兩行相加。"
-          ],
-          "factors": [
-            58,
-            24
+            "58 × 4 = 232 and 58 × 20 = 1160. Together they make 1392 tarts.",
+            "58 × 4 = 232，58 × 20 = 1160，共有1392個蛋撻。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "The tens row counts tens, not ones.",
-            "十位那行數的是十，不是個。"
+            "Exchange each ten ones before adding the rows.",
+            "每滿十個一便進位，再把兩行相加。"
           ],
           "fields": [
             [
@@ -878,139 +812,105 @@ window.MathQuizP4Data={
           ]
         },
         {
-          "id": "p4-carryproduct-normal-2",
+          "id": "p4-carryproduct-normal-2-r2",
           "lesson": "p4-carryproduct",
           "objective": "4N1.1",
           "type": "number",
           "prompt": [
-            "69 × 35 = ?",
-            "69 × 35 = ？"
+            "A bus has 69 seats. How many seats are on 35 such buses?",
+            "每輛巴士有69個座位，35輛共有多少個座位？"
           ],
           "answer": "2415",
           "feedback": [
-            "69 × 5 = 345; 69 × 30 = 2070. Add both rows.",
-            "69 × 5 = 345；69 × 30 = 2070。把兩行相加。"
-          ],
-          "factors": [
-            69,
-            35
+            "69 × 5 = 345 and 69 × 30 = 2070. Add to get 2415 seats.",
+            "69 × 5 = 345，69 × 30 = 2070，相加得2415個座位。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "The tens row counts tens, not ones.",
-            "十位那行數的是十，不是個。"
+            "Work out 5 buses and 30 buses separately.",
+            "分別求5輛和30輛的座位數。"
           ]
         },
         {
-          "id": "p4-carryproduct-normal-3",
+          "id": "p4-carryproduct-normal-3-r2",
           "lesson": "p4-carryproduct",
           "objective": "4N1.1",
           "type": "number",
           "prompt": [
-            "76 × 46 = ?",
-            "76 × 46 = ？"
+            "A runner trains for 76 minutes a day for 46 days. How many minutes in all?",
+            "跑手每天訓練76分鐘，46天共訓練多少分鐘？"
           ],
           "answer": "3496",
           "feedback": [
-            "76 × 6 = 456; 76 × 40 = 3040. Add both rows.",
-            "76 × 6 = 456；76 × 40 = 3040。把兩行相加。"
-          ],
-          "factors": [
-            76,
-            46
+            "76 × 6 + 76 × 40 = 456 + 3040 = 3496 minutes.",
+            "76 × 6 + 76 × 40 = 456 + 3040 = 3496分鐘。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "The tens row counts tens, not ones.",
-            "十位那行數的是十，不是個。"
+            "Track the carries in both rows.",
+            "留意兩行各自的進位。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-carryproduct-difficult-1",
-          "lesson": "p4-carryproduct",
-          "objective": "4N1.1",
-          "type": "fields",
-          "prompt": [
-            "87 × 68: fill both partial rows, then add.",
-            "87 × 68：填兩行部分積，再相加。"
-          ],
-          "answer": "696,5220,5916",
-          "feedback": [
-            "87 × 8 = 696; 87 × 60 = 5220. Add both rows.",
-            "87 × 8 = 696；87 × 60 = 5220。把兩行相加。"
-          ],
-          "factors": [
-            87,
-            68
-          ],
-          "maxAnswer": 99999,
-          "hint": [
-            "The tens row counts tens, not ones.",
-            "十位那行數的是十，不是個。"
-          ],
-          "fields": [
-            [
-              "Ones-row value",
-              "個位那行的值"
-            ],
-            [
-              "Tens-row value",
-              "十位那行的值"
-            ],
-            [
-              "Total",
-              "總積"
-            ]
-          ]
-        },
-        {
-          "id": "p4-carryproduct-difficult-2",
+          "id": "p4-carryproduct-difficult-1-r2",
           "lesson": "p4-carryproduct",
           "objective": "4N1.1",
           "type": "number",
           "prompt": [
-            "96 × 79 = ?",
-            "96 × 79 = ？"
+            "In 87 × 68, Wai writes 646 for 87 × 8. He kept the 6 from 56 but forgot the carry. How much must he add to this row? Explain.",
+            "偉計算87 × 68時，把87 × 8寫成646。他寫下56的6，卻忘了進位。這一行要加回多少？解釋原因。"
           ],
-          "answer": "7584",
+          "answer": "50",
           "feedback": [
-            "96 × 9 = 864; 96 × 70 = 6720. Add both rows.",
-            "96 × 9 = 864；96 × 70 = 6720。把兩行相加。"
-          ],
-          "factors": [
-            96,
-            79
+            "7 × 8 gives 56 ones. The missing 5 tens are worth 50. The row should be 696.",
+            "7 × 8得56個一，漏了5個十，即50。這行應是696。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "The tens row counts tens, not ones.",
-            "十位那行數的是十，不是個。"
+            "What is the value of the 5 in 56?",
+            "56中的5代表多少？"
           ]
         },
         {
-          "id": "p4-carryproduct-difficult-3",
+          "id": "p4-carryproduct-difficult-2-r2",
           "lesson": "p4-carryproduct",
           "objective": "4N1.1",
           "type": "number",
           "prompt": [
-            "98 × 87 = ?",
-            "98 × 87 = ？"
+            "For 96 × 79, the rows are 864 and 6720. A pupil writes 6584. By how much is this too small? Explain using the columns.",
+            "計算96 × 79，兩行是864和6720。有同學寫出6584。答案小了多少？用直式的數位解釋。"
           ],
-          "answer": "8526",
+          "answer": "1000",
           "feedback": [
-            "98 × 7 = 686; 98 × 80 = 7840. Add both rows.",
-            "98 × 7 = 686；98 × 80 = 7840。把兩行相加。"
-          ],
-          "factors": [
-            98,
-            87
+            "864 + 6720 = 7584. 8 hundreds plus 7 hundreds give 15 hundreds. Carry 1 thousand. 7584 − 6584 = 1000.",
+            "864 + 6720 = 7584。百位相加得8 + 7 = 15個百，要向千位進1。7584 − 6584 = 1000。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "The tens row counts tens, not ones.",
-            "十位那行數的是十，不是個。"
+            "Check the hundreds and thousands after adding the tens.",
+            "加完十位後，檢查百位和千位。"
+          ]
+        },
+        {
+          "id": "p4-carryproduct-difficult-3-r2",
+          "lesson": "p4-carryproduct",
+          "objective": "4N1.1",
+          "type": "number",
+          "prompt": [
+            "To check 98 × 87, start with 100 × 87. How much must you subtract? Explain why subtracting just 2 fails.",
+            "用100 × 87來檢查98 × 87。要減去多少？解釋為何只減2不對。"
+          ],
+          "answer": "174",
+          "feedback": [
+            "There are 2 extra groups of 87. Subtract 2 × 87 = 174 to get 8526.",
+            "多計了2組87，要減2 × 87 = 174，才得8526。"
+          ],
+          "maxAnswer": 99999,
+          "hint": [
+            "How many groups have been added?",
+            "多計了多少組？"
           ]
         }
       ]
@@ -1200,27 +1100,23 @@ window.MathQuizP4Data={
       ],
       "normal": [
         {
-          "id": "p4-threeproduct-normal-1",
+          "id": "p4-threeproduct-normal-1-r2",
           "lesson": "p4-threeproduct",
           "objective": "4N1.1",
           "type": "fields",
           "prompt": [
-            "406 × 32: fill both partial rows, then add.",
-            "406 × 32：填兩行部分積，再相加。"
+            "Each roll holds 406 labels. For 32 rolls, find the labels on 2 rolls, 30 rolls and all rolls.",
+            "每卷有406張標籤，共32卷。求2卷、30卷和全部的標籤數量。"
           ],
           "answer": "812,12180,12992",
           "feedback": [
-            "406 × 2 = 812; 406 × 30 = 12180. Add both rows.",
-            "406 × 2 = 812；406 × 30 = 12180。把兩行相加。"
-          ],
-          "factors": [
-            406,
-            32
+            "406 × 2 = 812 and 406 × 30 = 12180. The sum is 12992 labels.",
+            "406 × 2 = 812，406 × 30 = 12180，合共12992張標籤。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the two-digit factor for the two partial rows.",
-            "用兩位數的因數拆成兩行部分積。"
+            "Keep the zero in the tens place when multiplying.",
+            "相乘時留意十位的0。"
           ],
           "fields": [
             [
@@ -1238,139 +1134,105 @@ window.MathQuizP4Data={
           ]
         },
         {
-          "id": "p4-threeproduct-normal-2",
+          "id": "p4-threeproduct-normal-2-r2",
           "lesson": "p4-threeproduct",
           "objective": "4N1.1",
           "type": "number",
           "prompt": [
-            "43 × 507 = ?",
-            "43 × 507 = ？"
+            "A school prints 507 notices each week for 43 weeks. How many notices is that?",
+            "學校每星期印507張通告，43星期共印多少張？"
           ],
           "answer": "21801",
           "feedback": [
-            "507 × 3 = 1521; 507 × 40 = 20280. Add both rows.",
-            "507 × 3 = 1521；507 × 40 = 20280。把兩行相加。"
-          ],
-          "factors": [
-            43,
-            507
+            "507 × 40 + 507 × 3 = 20280 + 1521 = 21801 notices.",
+            "507 × 40 + 507 × 3 = 20280 + 1521 = 21801張通告。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the two-digit factor for the two partial rows.",
-            "用兩位數的因數拆成兩行部分積。"
+            "Split the weeks into 40 and 3.",
+            "把星期數拆成40和3。"
           ]
         },
         {
-          "id": "p4-threeproduct-normal-3",
+          "id": "p4-threeproduct-normal-3-r2",
           "lesson": "p4-threeproduct",
           "objective": "4N1.1",
           "type": "number",
           "prompt": [
-            "620 × 40 = ?",
-            "620 × 40 = ？"
+            "A track is 620 m around. How many metres are 40 laps?",
+            "跑道每圈長620米，40圈共長多少米？"
           ],
           "answer": "24800",
           "feedback": [
-            "620 × 0 = 0; 620 × 40 = 24800. Add both rows.",
-            "620 × 0 = 0；620 × 40 = 24800。把兩行相加。"
-          ],
-          "factors": [
-            620,
-            40
+            "62 × 4 = 248. Both numbers were divided by 10, so multiply 248 by 100 to get 24800 m.",
+            "62 × 4 = 248。兩個數都先除以10，所以要把248乘100，得24800米。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the two-digit factor for the two partial rows.",
-            "用兩位數的因數拆成兩行部分積。"
+            "Look for a factor of ten in both numbers.",
+            "想想兩個數各有多少個十。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-threeproduct-difficult-1",
-          "lesson": "p4-threeproduct",
-          "objective": "4N1.1",
-          "type": "fields",
-          "prompt": [
-            "708 × 65: fill both partial rows, then add.",
-            "708 × 65：填兩行部分積，再相加。"
-          ],
-          "answer": "3540,42480,46020",
-          "feedback": [
-            "708 × 5 = 3540; 708 × 60 = 42480. Add both rows.",
-            "708 × 5 = 3540；708 × 60 = 42480。把兩行相加。"
-          ],
-          "factors": [
-            708,
-            65
-          ],
-          "maxAnswer": 99999,
-          "hint": [
-            "Use the two-digit factor for the two partial rows.",
-            "用兩位數的因數拆成兩行部分積。"
-          ],
-          "fields": [
-            [
-              "Ones-row value",
-              "個位那行的值"
-            ],
-            [
-              "Tens-row value",
-              "十位那行的值"
-            ],
-            [
-              "Total",
-              "總積"
-            ]
-          ]
-        },
-        {
-          "id": "p4-threeproduct-difficult-2",
+          "id": "p4-threeproduct-difficult-1-r2",
           "lesson": "p4-threeproduct",
           "objective": "4N1.1",
           "type": "number",
           "prompt": [
-            "79 × 809 = ?",
-            "79 × 809 = ？"
+            "A pupil uses 780 × 65 instead of 708 × 65. How much too large is the product? Explain using the value of the 8.",
+            "有同學把708 × 65錯算成780 × 65。積大了多少？用8的數值來解釋。"
           ],
-          "answer": "63911",
+          "answer": "4680",
           "feedback": [
-            "809 × 9 = 7281; 809 × 70 = 56630. Add both rows.",
-            "809 × 9 = 7281；809 × 70 = 56630。把兩行相加。"
-          ],
-          "factors": [
-            79,
-            809
+            "The 8 is worth 80 instead of 8. Each group gains 72, so the excess is 72 × 65 = 4680.",
+            "8的數值由8變成80。每組多72，積就大了72 × 65 = 4680。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the two-digit factor for the two partial rows.",
-            "用兩位數的因數拆成兩行部分積。"
+            "Compare one group before multiplying.",
+            "先比較一組相差多少。"
           ]
         },
         {
-          "id": "p4-threeproduct-difficult-3",
+          "id": "p4-threeproduct-difficult-2-r2",
           "lesson": "p4-threeproduct",
           "objective": "4N1.1",
           "type": "number",
           "prompt": [
-            "999 × 99 = ?",
-            "999 × 99 = ？"
+            "Wing calculates 809 × 79 using 809 × 80 − 79. What should he subtract instead? Explain.",
+            "榮用809 × 80 − 79來計算809 × 79。應改為減去多少？解釋原因。"
+          ],
+          "answer": "809",
+          "feedback": [
+            "80 groups contain one more group than 79. Each group has 809, so subtract 809 to get 63911.",
+            "80組比79組多1組。每組有809，所以要減去809，得63911。"
+          ],
+          "maxAnswer": 99999,
+          "hint": [
+            "Which number counts the groups?",
+            "哪個數表示組數？"
+          ]
+        },
+        {
+          "id": "p4-threeproduct-difficult-3-r2",
+          "lesson": "p4-threeproduct",
+          "objective": "4N1.1",
+          "type": "number",
+          "prompt": [
+            "A pupil says 999 × 99 is only 1 less than 99000. Find the correct product and explain the size of the gap.",
+            "有同學說999 × 99只比99000少1。求正確的積，並解釋相差多少。"
           ],
           "answer": "98901",
           "feedback": [
-            "999 × 9 = 8991; 999 × 90 = 89910. Add both rows.",
-            "999 × 9 = 8991；999 × 90 = 89910。把兩行相加。"
-          ],
-          "factors": [
-            999,
-            99
+            "1000 × 99 = 99000. Each of 99 groups loses 1, so the product is 99000 − 99 = 98901.",
+            "1000 × 99 = 99000。99組每組少1，所以積是99000 − 99 = 98901。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the two-digit factor for the two partial rows.",
-            "用兩位數的因數拆成兩行部分積。"
+            "Write 99000 as 99 equal groups.",
+            "把99000看作相等的99組。"
           ]
         }
       ]
@@ -1598,245 +1460,125 @@ window.MathQuizP4Data={
       ],
       "normal": [
         {
-          "id": "p4-groupfactors-normal-1",
+          "id": "p4-groupfactors-normal-1-r2",
           "lesson": "p4-groupfactors",
           "objective": "4N1.2",
-          "type": "fields",
+          "type": "number",
           "prompt": [
-            "25 × 16 × 4: choose any pair first. Record its product, then the total.",
-            "25 × 16 × 4：先選任意一對相乘，記錄所得的積，再求總積。"
+            "There are 16 boxes of 4 packs each. Each pack has 25 cards. How many cards are there?",
+            "16盒卡，每盒4包，每包25張。共有多少張卡？"
           ],
-          "answer": "100,1600",
+          "answer": "1600",
           "feedback": [
-            "25 × 16 × 4 = 1600.",
-            "25 × 16 × 4 = 1600。"
+            "25 × 4 = 100 cards per box. 100 × 16 = 1600 cards.",
+            "每盒有25 × 4 = 100張，共有100 × 16 = 1600張。"
           ],
-          "factors": [
-            25,
-            16,
-            4
-          ],
-          "maxAnswer": 1000000,
+          "maxAnswer": 99999,
           "hint": [
-            "Which pair makes 100 or 1000? Other pairs are valid too.",
-            "哪一對可組成100或1000？其他配對也可以。"
-          ],
-          "fields": [
-            [
-              "Your first pair’s product",
-              "先乘的一對所得的積"
-            ],
-            [
-              "Final product",
-              "最後的積"
-            ]
-          ],
-          "accepted": [
-            "400,1600",
-            "100,1600",
-            "64,1600"
+            "Which pair gives a whole hundred?",
+            "哪兩個數相乘得整百？"
           ]
         },
         {
-          "id": "p4-groupfactors-normal-2",
+          "id": "p4-groupfactors-normal-2-r2",
           "lesson": "p4-groupfactors",
           "objective": "4N1.2",
-          "type": "fields",
+          "type": "number",
           "prompt": [
-            "5 × 23 × 20: choose any pair first. Record its product, then the total.",
-            "5 × 23 × 20：先選任意一對相乘，記錄所得的積，再求總積。"
+            "Five classes each collect 23 bags of 20 cans. How many cans are collected?",
+            "5班各收集23袋鋁罐，每袋20個。共收集多少個？"
           ],
-          "answer": "100,2300",
+          "answer": "2300",
           "feedback": [
-            "5 × 23 × 20 = 2300.",
-            "5 × 23 × 20 = 2300。"
+            "5 × 20 = 100. There are 23 sets of 100 cans, or 2300 cans.",
+            "5 × 20 = 100。共有23組100個，即2300個鋁罐。"
           ],
-          "factors": [
-            5,
-            23,
-            20
-          ],
-          "maxAnswer": 1000000,
+          "maxAnswer": 99999,
           "hint": [
-            "Which pair makes 100 or 1000? Other pairs are valid too.",
-            "哪一對可組成100或1000？其他配對也可以。"
-          ],
-          "fields": [
-            [
-              "Your first pair’s product",
-              "先乘的一對所得的積"
-            ],
-            [
-              "Final product",
-              "最後的積"
-            ]
-          ],
-          "accepted": [
-            "115,2300",
-            "100,2300",
-            "460,2300"
+            "Try grouping the factors 5 and 20.",
+            "試把5和20先相乘。"
           ]
         },
         {
-          "id": "p4-groupfactors-normal-3",
+          "id": "p4-groupfactors-normal-3-r2",
           "lesson": "p4-groupfactors",
           "objective": "4N1.2",
-          "type": "fields",
+          "type": "number",
           "prompt": [
-            "8 × 11 × 125: choose any pair first. Record its product, then the total.",
-            "8 × 11 × 125：先選任意一對相乘，記錄所得的積，再求總積。"
+            "Eleven cartons each hold 8 packets of 125 g of tea. How many grams of tea are there?",
+            "11箱茶葉，每箱8包，每包125克。共有多少克茶葉？"
           ],
-          "answer": "1000,11000",
+          "answer": "11000",
           "feedback": [
-            "8 × 11 × 125 = 11000.",
-            "8 × 11 × 125 = 11000。"
+            "125 × 8 = 1000 g per carton. 1000 × 11 = 11000 g.",
+            "每箱有125 × 8 = 1000克，合共1000 × 11 = 11000克。"
           ],
-          "factors": [
-            8,
-            11,
-            125
-          ],
-          "maxAnswer": 1000000,
+          "maxAnswer": 99999,
           "hint": [
-            "Which pair makes 100 or 1000? Other pairs are valid too.",
-            "哪一對可組成100或1000？其他配對也可以。"
-          ],
-          "fields": [
-            [
-              "Your first pair’s product",
-              "先乘的一對所得的積"
-            ],
-            [
-              "Final product",
-              "最後的積"
-            ]
-          ],
-          "accepted": [
-            "88,11000",
-            "1000,11000",
-            "1375,11000"
+            "Find the mass in one carton.",
+            "先求一箱茶葉的重量。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-groupfactors-difficult-1",
+          "id": "p4-groupfactors-difficult-1-r2",
           "lesson": "p4-groupfactors",
           "objective": "4N1.2",
-          "type": "fields",
+          "type": "number",
           "prompt": [
-            "25 × 99 × 40: choose any pair first. Record its product, then the total.",
-            "25 × 99 × 40：先選任意一對相乘，記錄所得的積，再求總積。"
+            "Mei replaces 25 × 99 × 40 with 25 × 100 × 40. How much must she subtract? Explain what one extra group contains.",
+            "美把25 × 99 × 40改為25 × 100 × 40。她要減去多少？解釋多算的一組有多少。"
           ],
-          "answer": "1000,99000",
+          "answer": "1000",
           "feedback": [
-            "25 × 99 × 40 = 99000.",
-            "25 × 99 × 40 = 99000。"
+            "Changing 99 to 100 adds one group of 25 × 40 = 1000. Subtract 1000.",
+            "把99改為100，多算了一組25 × 40 = 1000，所以要減去1000。"
           ],
-          "factors": [
-            25,
-            99,
-            40
-          ],
-          "maxAnswer": 1000000,
+          "maxAnswer": 99999,
           "hint": [
-            "Which pair makes 100 or 1000? Other pairs are valid too.",
-            "哪一對可組成100或1000？其他配對也可以。"
-          ],
-          "fields": [
-            [
-              "Your first pair’s product",
-              "先乘的一對所得的積"
-            ],
-            [
-              "Final product",
-              "最後的積"
-            ]
-          ],
-          "accepted": [
-            "2475,99000",
-            "1000,99000",
-            "3960,99000"
+            "Which factor increased by one?",
+            "哪個因數增加了1？"
           ]
         },
         {
-          "id": "p4-groupfactors-difficult-2",
+          "id": "p4-groupfactors-difficult-2-r2",
           "lesson": "p4-groupfactors",
           "objective": "4N1.2",
-          "type": "fields",
+          "type": "number",
           "prompt": [
-            "125 × 64 × 8: choose any pair first. Record its product, then the total.",
-            "125 × 64 × 8：先選任意一對相乘，記錄所得的積，再求總積。"
+            "125 × 64 × 8 = 125 × 32 × □. Find the missing number. Explain why the product stays the same.",
+            "125 × 64 × 8 = 125 × 32 × □。填哪個數？解釋為何積不變。"
           ],
-          "answer": "1000,64000",
+          "answer": "16",
           "feedback": [
-            "125 × 64 × 8 = 64000.",
-            "125 × 64 × 8 = 64000。"
+            "64 was halved. Double 8 to 16 so that 32 × 16 still equals 64 × 8.",
+            "64減半，8便要加倍成16，才有32 × 16 = 64 × 8。"
           ],
-          "factors": [
-            125,
-            64,
-            8
-          ],
-          "maxAnswer": 1000000,
+          "maxAnswer": 99999,
           "hint": [
-            "Which pair makes 100 or 1000? Other pairs are valid too.",
-            "哪一對可組成100或1000？其他配對也可以。"
-          ],
-          "fields": [
-            [
-              "Your first pair’s product",
-              "先乘的一對所得的積"
-            ],
-            [
-              "Final product",
-              "最後的積"
-            ]
-          ],
-          "accepted": [
-            "8000,64000",
-            "1000,64000",
-            "512,64000"
+            "What happened to 64?",
+            "64變成了原來的幾分之幾？"
           ]
         },
         {
-          "id": "p4-groupfactors-difficult-3",
+          "id": "p4-groupfactors-difficult-3-r2",
           "lesson": "p4-groupfactors",
           "objective": "4N1.2",
-          "type": "fields",
+          "type": "number",
           "prompt": [
-            "50 × 73 × 20: choose any pair first. Record its product, then the total.",
-            "50 × 73 × 20：先選任意一對相乘，記錄所得的積，再求總積。"
+            "A pupil writes 50 × 73 × 20 = 1000. Which factor was left out? Explain how to finish the calculation.",
+            "有同學寫了50 × 73 × 20 = 1000。漏乘了哪個因數？解釋怎樣完成計算。"
           ],
-          "answer": "1000,73000",
+          "answer": "73",
           "feedback": [
-            "50 × 73 × 20 = 73000.",
-            "50 × 73 × 20 = 73000。"
+            "50 × 20 = 1000. The missing factor is 73, so the product is 1000 × 73 = 73000.",
+            "50 × 20 = 1000。漏乘了73，正確的積是1000 × 73 = 73000。"
           ],
-          "factors": [
-            50,
-            73,
-            20
-          ],
-          "maxAnswer": 1000000,
+          "maxAnswer": 99999,
           "hint": [
-            "Which pair makes 100 or 1000? Other pairs are valid too.",
-            "哪一對可組成100或1000？其他配對也可以。"
-          ],
-          "fields": [
-            [
-              "Your first pair’s product",
-              "先乘的一對所得的積"
-            ],
-            [
-              "Final product",
-              "最後的積"
-            ]
-          ],
-          "accepted": [
-            "3650,73000",
-            "1000,73000",
-            "1460,73000"
+            "Find the pair already used.",
+            "找出已相乘的兩個數。"
           ]
         }
       ]
@@ -1984,149 +1726,125 @@ window.MathQuizP4Data={
       ],
       "normal": [
         {
-          "id": "p4-productstories-normal-1",
+          "id": "p4-productstories-normal-1-r2",
           "lesson": "p4-productstories",
           "objective": "4N1.3",
           "type": "number",
           "prompt": [
-            "32 bags have 26 marbles each. How many marbles altogether?",
-            "32袋，每袋有26粒彈珠，共有多少粒彈珠？"
+            "There are 32 bags of 26 marbles. One marble is taken from each bag. How many marbles remain in all?",
+            "32袋波子，每袋26粒。每袋取走1粒後，合共餘下多少粒？"
           ],
-          "answer": "832",
+          "answer": "800",
           "feedback": [
-            "32 × 26 = 832.",
-            "32 × 26 = 832。"
-          ],
-          "factors": [
-            32,
-            26
+            "26 − 1 = 25 marbles per bag. 25 × 32 = 800 marbles remain.",
+            "每袋餘下26 − 1 = 25粒，共餘下25 × 32 = 800粒。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Each box has the same number.",
-            "每盒的數量相同。"
+            "How many remain in one bag?",
+            "每袋還有多少粒？"
           ]
         },
         {
-          "id": "p4-productstories-normal-2",
+          "id": "p4-productstories-normal-2-r2",
           "lesson": "p4-productstories",
           "objective": "4N1.3",
           "type": "number",
           "prompt": [
-            "45 boxes have 38 pencils each. How many pencils altogether?",
-            "45盒，每盒有38枝鉛筆，共有多少枝鉛筆？"
+            "A shop receives 45 boxes of 38 pencils. Two whole boxes are returned. How many pencils does the shop keep?",
+            "商店收到45盒鉛筆，每盒38枝。退回兩整盒後，店內留下多少枝？"
           ],
-          "answer": "1710",
+          "answer": "1634",
           "feedback": [
-            "45 × 38 = 1710.",
-            "45 × 38 = 1710。"
-          ],
-          "factors": [
-            45,
-            38
+            "45 − 2 = 43 boxes remain. 38 × 43 = 1634 pencils.",
+            "留下45 − 2 = 43盒，共38 × 43 = 1634枝鉛筆。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Each box has the same number.",
-            "每盒的數量相同。"
+            "Count the boxes kept.",
+            "先算留下多少盒。"
           ]
         },
         {
-          "id": "p4-productstories-normal-3",
+          "id": "p4-productstories-normal-3-r2",
           "lesson": "p4-productstories",
           "objective": "4N1.3",
           "type": "number",
           "prompt": [
-            "52 rows have 47 seats each. How many seats altogether?",
-            "52排，每排有47個座位，共有多少個座位？"
+            "A hall has 52 rows of 47 seats and 20 extra chairs. How many people can sit down?",
+            "禮堂有52行座位，每行47個，另加20張椅子。共可坐多少人？"
           ],
-          "answer": "2444",
+          "answer": "2464",
           "feedback": [
-            "52 × 47 = 2444.",
-            "52 × 47 = 2444。"
-          ],
-          "factors": [
-            52,
-            47
+            "47 × 52 = 2444 seats. Add 20 once to get 2464 seats.",
+            "47 × 52 = 2444個座位。另加20個，共2464個座位。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Each box has the same number.",
-            "每盒的數量相同。"
+            "Are the extra chairs counted once or in every row?",
+            "額外的椅子只加一次，還是每行都加？"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-productstories-difficult-1",
+          "id": "p4-productstories-difficult-1-r2",
           "lesson": "p4-productstories",
           "objective": "4N1.3",
           "type": "number",
           "prompt": [
-            "123 packs have 48 stickers each. How many stickers altogether?",
-            "123包，每包有48張貼紙，共有多少張貼紙？"
+            "A club needs 6000 stickers. It has 123 packs of 48. How many more stickers are needed? Explain why estimating 50 per pack might mislead you.",
+            "學會需要6000張貼紙，現有123包，每包48張。還欠多少張？解釋為何估作每包50張會誤導你。"
           ],
-          "answer": "5904",
+          "answer": "96",
           "feedback": [
-            "123 × 48 = 5904.",
-            "123 × 48 = 5904。"
-          ],
-          "factors": [
-            123,
-            48
+            "50 × 123 = 6150 looks enough. But 48 × 123 = 5904, leaving a gap of 6000 − 5904 = 96 stickers.",
+            "50 × 123 = 6150，看似足夠。但48 × 123 = 5904，還欠6000 − 5904 = 96張。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Each box has the same number.",
-            "每盒的數量相同。"
+            "Compare the estimated and actual totals with the target.",
+            "把估算和實際總數分別跟目標比較。"
           ]
         },
         {
-          "id": "p4-productstories-difficult-2",
+          "id": "p4-productstories-difficult-2-r2",
           "lesson": "p4-productstories",
           "objective": "4N1.3",
           "type": "number",
           "prompt": [
-            "56 shelves have 207 books each. How many books altogether?",
-            "56層書架，每層有207本書，共有多少本書？"
+            "Plan A has 56 shelves of 207 books. Plan B has 55 shelves of 210 books. How many more books does A hold? Explain how one extra shelf offsets fewer books per shelf.",
+            "甲方案有56層書架，每層放207本書。乙方案有55層，每層放210本。甲比乙多放多少本？解釋多一層怎樣補足每層少放的書。"
           ],
-          "answer": "11592",
+          "answer": "42",
           "feedback": [
-            "56 × 207 = 11592.",
-            "56 × 207 = 11592。"
-          ],
-          "factors": [
-            56,
-            207
+            "A loses 3 × 55 = 165 books on the first 55 shelves but gains 207 on the last. A holds 207 − 165 = 42 more books.",
+            "甲在首55層少放3 × 55 = 165本，最後一層多放207本，所以多放207 − 165 = 42本。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Each box has the same number.",
-            "每盒的數量相同。"
+            "Compare 55 shelves before counting the extra shelf.",
+            "先比較55層，再計多出的一層。"
           ]
         },
         {
-          "id": "p4-productstories-difficult-3",
+          "id": "p4-productstories-difficult-3-r2",
           "lesson": "p4-productstories",
           "objective": "4N1.3",
           "type": "number",
           "prompt": [
-            "319 trays have 64 cakes each. How many cakes altogether?",
-            "319盤，每盤有64個蛋糕，共有多少個蛋糕？"
+            "A bakery promises 20448 cakes. It fills 319 trays with 64 cakes each. How many more cakes are needed? Explain why one more full tray would be too many.",
+            "餅店要交付20448件蛋糕。已放滿319盤，每盤64件。還欠多少件？解釋為何再加一整盤會太多。"
           ],
-          "answer": "20416",
+          "answer": "32",
           "feedback": [
-            "319 × 64 = 20416.",
-            "319 × 64 = 20416。"
-          ],
-          "factors": [
-            319,
-            64
+            "319 × 64 = 20416. Another 32 cakes are needed. A full tray would bring the total to 20480, which is 32 too many.",
+            "319 × 64 = 20416，還欠32件。加一整盤便有20480件，多了32件。"
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Each box has the same number.",
-            "每盒的數量相同。"
+            "Try using 320 trays as a check.",
+            "試用320盤驗算。"
           ]
         }
       ]

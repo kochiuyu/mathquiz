@@ -188,45 +188,24 @@ window.MathQuizP4DivisionData={
       ],
       "normal": [
         {
-          "id": "p4-trialquotient-normal-1",
+          "id": "p4-trialquotient-normal-1-r2",
           "lesson": "p4-trialquotient",
           "objective": "4N2.1",
-          "n": 91,
-          "d": 14,
-          "maxAnswer": 999,
           "type": "fields",
-          "fields": [
-            [
-              "Quotient",
-              "商"
-            ],
-            [
-              "Remainder (write 0 if none)",
-              "餘數（沒有則寫0）"
-            ]
+          "prompt": [
+            "A florist has 91 roses. Each bunch needs 14 roses. Divide 91 by 14 to find the full bunches and roses left.",
+            "花店有91枝玫瑰，每14枝紮成一束。計算91除以14，求整束數和餘下的枝數。"
           ],
           "answer": "6,7",
-          "prompt": [
-            "91 ÷ 14 = ?",
-            "91 ÷ 14 = ？"
-          ],
-          "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
-          ],
           "feedback": [
-            "91 = 14 × 6 + 7. The remainder 7 is smaller than 14.",
-            "91 = 14 × 6 + 7。餘數7小於14。"
-          ]
-        },
-        {
-          "id": "p4-trialquotient-normal-2",
-          "lesson": "p4-trialquotient",
-          "objective": "4N2.1",
-          "n": 98,
-          "d": 17,
+            "14 × 6 = 84 and 14 × 7 = 98 is too many. There are 6 bunches and 7 roses left.",
+            "14 × 6 = 84，14 × 7 = 98，超過91。可紮6束，餘7枝。"
+          ],
           "maxAnswer": 999,
-          "type": "fields",
+          "hint": [
+            "Try multiples of 14 close to 91.",
+            "試找接近91的14的倍數。"
+          ],
           "fields": [
             [
               "Quotient",
@@ -236,29 +215,27 @@ window.MathQuizP4DivisionData={
               "Remainder (write 0 if none)",
               "餘數（沒有則寫0）"
             ]
+          ]
+        },
+        {
+          "id": "p4-trialquotient-normal-2-r2",
+          "lesson": "p4-trialquotient",
+          "objective": "4N2.1",
+          "type": "fields",
+          "prompt": [
+            "Share 98 counters equally among 17 pupils, giving each as many whole counters as possible. Find each share and the remainder.",
+            "98粒棋子平分給17名學生，每人盡量多取相同數量。求每人的粒數和餘數。"
           ],
           "answer": "5,13",
-          "prompt": [
-            "98 ÷ 17 = ?",
-            "98 ÷ 17 = ？"
-          ],
-          "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
-          ],
           "feedback": [
-            "98 = 17 × 5 + 13. The remainder 13 is smaller than 17.",
-            "98 = 17 × 5 + 13。餘數13小於17。"
-          ]
-        },
-        {
-          "id": "p4-trialquotient-normal-3",
-          "lesson": "p4-trialquotient",
-          "objective": "4N2.1",
-          "n": 87,
-          "d": 19,
+            "17 × 5 = 85. The 13 left cannot give all 17 pupils another counter. Each gets 5.",
+            "17 × 5 = 85，餘下13粒不夠再分給17人，所以每人得5粒。"
+          ],
           "maxAnswer": 999,
-          "type": "fields",
+          "hint": [
+            "Test your share by multiplying it by 17.",
+            "把每人的粒數乘17來檢查。"
+          ],
           "fields": [
             [
               "Quotient",
@@ -268,117 +245,98 @@ window.MathQuizP4DivisionData={
               "Remainder (write 0 if none)",
               "餘數（沒有則寫0）"
             ]
+          ]
+        },
+        {
+          "id": "p4-trialquotient-normal-3-r2",
+          "lesson": "p4-trialquotient",
+          "objective": "4N2.1",
+          "type": "fields",
+          "prompt": [
+            "How many 19 cm strips can you cut from 87 cm of ribbon? Give the full strip count and leftover centimetres.",
+            "把87厘米長的絲帶剪成每段19厘米。最多可剪多少段？餘下多少厘米？"
           ],
           "answer": "4,11",
-          "prompt": [
-            "87 ÷ 19 = ?",
-            "87 ÷ 19 = ？"
-          ],
-          "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
-          ],
           "feedback": [
-            "87 = 19 × 4 + 11. The remainder 11 is smaller than 19.",
-            "87 = 19 × 4 + 11。餘數11小於19。"
+            "19 × 4 = 76 cm. Four strips leave 87 − 76 = 11 cm.",
+            "19 × 4 = 76厘米，可剪4段，餘下87 − 76 = 11厘米。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Check if another strip would fit.",
+            "檢查餘下的長度是否足夠再剪一段。"
+          ],
+          "fields": [
+            [
+              "Quotient",
+              "商"
+            ],
+            [
+              "Remainder (write 0 if none)",
+              "餘數（沒有則寫0）"
+            ]
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-trialquotient-difficult-1",
+          "id": "p4-trialquotient-difficult-1-r2",
           "lesson": "p4-trialquotient",
           "objective": "4N2.1",
-          "n": 143,
-          "d": 13,
-          "maxAnswer": 999,
-          "type": "fields",
-          "fields": [
-            [
-              "Quotient",
-              "商"
-            ],
-            [
-              "Remainder (write 0 if none)",
-              "餘數（沒有則寫0）"
-            ]
-          ],
-          "answer": "11,0",
+          "type": "number",
           "prompt": [
-            "143 ÷ 13 = ?",
-            "143 ÷ 13 = ？"
+            "Yan writes 143 ÷ 13 = 10 remainder 13. Find the correct quotient and explain why her remainder is impossible.",
+            "欣寫了143 ÷ 13得10餘13。求正確的商，解釋為何她的餘數不合理。"
           ],
-          "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
-          ],
+          "answer": "11",
           "feedback": [
-            "143 = 13 × 11 + 0. The remainder 0 is smaller than 13.",
-            "143 = 13 × 11 + 0。餘數0小於13。"
+            "The remaining 13 makes one more group. 13 × 11 = 143, so the quotient is 11 with no remainder.",
+            "餘下的13剛好再成一組。13 × 11 = 143，所以商是11，餘0。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Compare the remainder with the divisor.",
+            "比較餘數和除數。"
           ]
         },
         {
-          "id": "p4-trialquotient-difficult-2",
+          "id": "p4-trialquotient-difficult-2-r2",
           "lesson": "p4-trialquotient",
           "objective": "4N2.1",
-          "n": 187,
-          "d": 17,
-          "maxAnswer": 999,
-          "type": "fields",
-          "fields": [
-            [
-              "Quotient",
-              "商"
-            ],
-            [
-              "Remainder (write 0 if none)",
-              "餘數（沒有則寫0）"
-            ]
-          ],
-          "answer": "11,0",
+          "type": "number",
           "prompt": [
-            "187 ÷ 17 = ?",
-            "187 ÷ 17 = ？"
+            "A pupil tries 12 as the quotient for 187 ÷ 17. By how much does the trial product exceed 187? Explain how to adjust the trial.",
+            "有同學計算187 ÷ 17時試商12。試乘所得的積比187大多少？解釋如何調整試商。"
           ],
-          "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
-          ],
+          "answer": "17",
           "feedback": [
-            "187 = 17 × 11 + 0. The remainder 0 is smaller than 17.",
-            "187 = 17 × 11 + 0。餘數0小於17。"
+            "17 × 12 = 204, which is 17 too high. Remove one group of 17 to get a quotient of 11.",
+            "17 × 12 = 204，多了17。減去一組17，商改為11。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Compare 17 × 12 with 187.",
+            "比較17 × 12和187。"
           ]
         },
         {
-          "id": "p4-trialquotient-difficult-3",
+          "id": "p4-trialquotient-difficult-3-r2",
           "lesson": "p4-trialquotient",
           "objective": "4N2.1",
-          "n": 234,
-          "d": 18,
-          "maxAnswer": 999,
-          "type": "fields",
-          "fields": [
-            [
-              "Quotient",
-              "商"
-            ],
-            [
-              "Remainder (write 0 if none)",
-              "餘數（沒有則寫0）"
-            ]
-          ],
-          "answer": "13,0",
+          "type": "number",
           "prompt": [
-            "234 ÷ 18 = ?",
-            "234 ÷ 18 = ？"
+            "A number divided by 18 has quotient 13. Find the largest possible number. Explain what happens if you add 1.",
+            "一個數除以18，商是13。求這個數的最大可能值。解釋再加1會怎樣。"
           ],
-          "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
-          ],
+          "answer": "251",
           "feedback": [
-            "234 = 18 × 13 + 0. The remainder 0 is smaller than 18.",
-            "234 = 18 × 13 + 0。餘數0小於18。"
+            "14 × 18 = 252 starts the next quotient. The largest number is 251, giving 13 remainder 17.",
+            "14 × 18 = 252，商變成14。最大可填251，商13餘17。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Find the next whole group of 18.",
+            "想想再多一整組18的總數。"
           ]
         }
       ]
@@ -566,143 +524,86 @@ window.MathQuizP4DivisionData={
       ],
       "normal": [
         {
-          "id": "p4-dividecolumns-normal-1",
+          "id": "p4-dividecolumns-normal-1-r2",
           "lesson": "p4-dividecolumns",
           "objective": "4N2.1",
-          "n": 455,
-          "d": 13,
-          "maxAnswer": 999,
-          "type": "fields",
-          "fields": [
-            [
-              "Quotient",
-              "商"
-            ],
-            [
-              "Remainder (write 0 if none)",
-              "餘數（沒有則寫0）"
-            ]
-          ],
-          "answer": "35,0",
+          "type": "number",
           "prompt": [
-            "455 ÷ 13 = ?",
-            "455 ÷ 13 = ？"
+            "Share 455 books equally among 13 classes. How many books does each class get?",
+            "455本書平分給13班，每班得多少本？"
           ],
-          "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
-          ],
+          "answer": "35",
           "feedback": [
-            "455 = 13 × 35 + 0. The remainder 0 is smaller than 13.",
-            "455 = 13 × 35 + 0。餘數0小於13。"
+            "13 × 30 = 390. The remaining 65 gives 5 more per class. Each gets 35 books.",
+            "13 × 30 = 390，餘下65本，每班再得5本，合共35本。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Try sharing whole tens of books first.",
+            "先試每班可分得多少個「十」。"
           ]
         },
         {
-          "id": "p4-dividecolumns-normal-2",
+          "id": "p4-dividecolumns-normal-2-r2",
           "lesson": "p4-dividecolumns",
           "objective": "4N2.1",
-          "n": 578,
-          "d": 17,
-          "maxAnswer": 999,
-          "type": "fields",
-          "fields": [
-            [
-              "Quotient",
-              "商"
-            ],
-            [
-              "Remainder (write 0 if none)",
-              "餘數（沒有則寫0）"
-            ]
-          ],
-          "answer": "34,0",
+          "type": "number",
           "prompt": [
-            "578 ÷ 17 = ?",
-            "578 ÷ 17 = ？"
+            "A printer uses 17 sheets per booklet. How many booklets can be made with 578 sheets?",
+            "每本小冊子需17張紙，578張紙可製作多少本？"
           ],
-          "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
-          ],
+          "answer": "34",
           "feedback": [
-            "578 = 17 × 34 + 0. The remainder 0 is smaller than 17.",
-            "578 = 17 × 34 + 0。餘數0小於17。"
+            "17 × 30 = 510. Another 68 sheets make 4 booklets, giving 34 in all.",
+            "17 × 30 = 510，餘下68張可再做4本，共34本。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Find a multiple of 17 close to 578 using whole tens.",
+            "先把17乘整十數，找出接近578的積。"
           ]
         },
         {
-          "id": "p4-dividecolumns-normal-3",
+          "id": "p4-dividecolumns-normal-3-r2",
           "lesson": "p4-dividecolumns",
           "objective": "4N2.1",
-          "n": 682,
-          "d": 22,
-          "maxAnswer": 999,
-          "type": "fields",
-          "fields": [
-            [
-              "Quotient",
-              "商"
-            ],
-            [
-              "Remainder (write 0 if none)",
-              "餘數（沒有則寫0）"
-            ]
-          ],
-          "answer": "31,0",
+          "type": "number",
           "prompt": [
-            "682 ÷ 22 = ?",
-            "682 ÷ 22 = ？"
+            "A 682 cm cord is cut into 22 equal pieces. Find the length of each in centimetres.",
+            "把682厘米長的繩剪成相等的22段。每段長多少厘米？"
           ],
-          "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
-          ],
+          "answer": "31",
           "feedback": [
-            "682 = 22 × 31 + 0. The remainder 0 is smaller than 22.",
-            "682 = 22 × 31 + 0。餘數0小於22。"
+            "22 × 30 = 660 cm. The extra 22 cm gives 1 cm more per piece, so each is 31 cm.",
+            "22 × 30 = 660厘米。餘下22厘米，每段再分得1厘米，所以每段長31厘米。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Check how close 30 cm per piece would be.",
+            "試算每段30厘米時共長多少。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-dividecolumns-difficult-1",
+          "id": "p4-dividecolumns-difficult-1-r2",
           "lesson": "p4-dividecolumns",
           "objective": "4N2.1",
-          "n": 765,
-          "d": 24,
-          "maxAnswer": 999,
           "type": "fields",
-          "fields": [
-            [
-              "Quotient",
-              "商"
-            ],
-            [
-              "Remainder (write 0 if none)",
-              "餘數（沒有則寫0）"
-            ]
+          "prompt": [
+            "For 765 ÷ 24, Lok records 30 remainder 45. Correct both entries and explain how to repair his last step.",
+            "樂計算765 ÷ 24得30餘45。改正商和餘數，解釋怎樣修正最後一步。"
           ],
           "answer": "31,21",
-          "prompt": [
-            "765 ÷ 24 = ?",
-            "765 ÷ 24 = ？"
-          ],
-          "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
-          ],
           "feedback": [
-            "765 = 24 × 31 + 21. The remainder 21 is smaller than 24.",
-            "765 = 24 × 31 + 21。餘數21小於24。"
-          ]
-        },
-        {
-          "id": "p4-dividecolumns-difficult-2",
-          "lesson": "p4-dividecolumns",
-          "objective": "4N2.1",
-          "n": 847,
-          "d": 28,
+            "45 = 24 + 21. Increase the quotient by 1 to 31 and leave 21. Check that 24 × 31 + 21 = 765.",
+            "45 = 24 + 21。商加1變成31，餘21。驗算得24 × 31 + 21 = 765。"
+          ],
           "maxAnswer": 999,
-          "type": "fields",
+          "hint": [
+            "Can 45 make another group of 24?",
+            "45還能再分出一組24嗎？"
+          ],
           "fields": [
             [
               "Quotient",
@@ -712,51 +613,46 @@ window.MathQuizP4DivisionData={
               "Remainder (write 0 if none)",
               "餘數（沒有則寫0）"
             ]
-          ],
-          "answer": "30,7",
-          "prompt": [
-            "847 ÷ 28 = ?",
-            "847 ÷ 28 = ？"
-          ],
-          "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
-          ],
-          "feedback": [
-            "847 = 28 × 30 + 7. The remainder 7 is smaller than 28.",
-            "847 = 28 × 30 + 7。餘數7小於28。"
           ]
         },
         {
-          "id": "p4-dividecolumns-difficult-3",
+          "id": "p4-dividecolumns-difficult-2-r2",
           "lesson": "p4-dividecolumns",
           "objective": "4N2.1",
-          "n": 956,
-          "d": 37,
-          "maxAnswer": 999,
-          "type": "fields",
-          "fields": [
-            [
-              "Quotient",
-              "商"
-            ],
-            [
-              "Remainder (write 0 if none)",
-              "餘數（沒有則寫0）"
-            ]
-          ],
-          "answer": "25,31",
+          "type": "number",
           "prompt": [
-            "956 ÷ 37 = ?",
-            "956 ÷ 37 = ？"
+            "A pupil divides 847 by 28 and writes a quotient of 3. What is the correct remainder? Explain which place the 3 belongs in.",
+            "有同學計算847 ÷ 28，寫出商是3。正確的餘數是多少？解釋3應寫在哪個數位。"
           ],
-          "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
-          ],
+          "answer": "7",
           "feedback": [
-            "956 = 37 × 25 + 31. The remainder 31 is smaller than 37.",
-            "956 = 37 × 25 + 31。餘數31小於37。"
+            "84 tens divided by 28 gives 3 tens. The quotient is 30. 847 − 28 × 30 = 7.",
+            "84個十除以28得3個十，商是30。餘數是847 − 28 × 30 = 7。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "The first 84 in 847 represents how many tens?",
+            "847左邊的84代表多少個十？"
+          ]
+        },
+        {
+          "id": "p4-dividecolumns-difficult-3-r2",
+          "lesson": "p4-dividecolumns",
+          "objective": "4N2.1",
+          "type": "number",
+          "prompt": [
+            "When 95□ is divided by 37, the quotient is 25 and the remainder is 31. Find the hidden digit and explain how to check it.",
+            "95□除以37，商25餘31。求被遮住的數字，並說明怎樣驗算。"
+          ],
+          "answer": "6",
+          "feedback": [
+            "37 × 25 + 31 = 925 + 31 = 956. The digit is 6 and 31 is smaller than 37.",
+            "37 × 25 + 31 = 925 + 31 = 956，所以填6，且31小於37。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Rebuild the dividend from the groups and the leftover.",
+            "把整組和餘數合起來求被除數。"
           ]
         }
       ]
@@ -944,45 +840,24 @@ window.MathQuizP4DivisionData={
       ],
       "normal": [
         {
-          "id": "p4-quotientzero-normal-1",
+          "id": "p4-quotientzero-normal-1-r2",
           "lesson": "p4-quotientzero",
           "objective": "4N2.1",
-          "n": 402,
-          "d": 20,
-          "maxAnswer": 999,
           "type": "fields",
-          "fields": [
-            [
-              "Quotient",
-              "商"
-            ],
-            [
-              "Remainder (write 0 if none)",
-              "餘數（沒有則寫0）"
-            ]
+          "prompt": [
+            "Pack 402 cards into sets of 20. Find the full sets and cards left.",
+            "402張卡每20張分成一套。可分成多少整套？餘下多少張？"
           ],
           "answer": "20,2",
-          "prompt": [
-            "402 ÷ 20 = ?",
-            "402 ÷ 20 = ？"
-          ],
-          "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
-          ],
           "feedback": [
-            "402 = 20 × 20 + 2. The remainder 2 is smaller than 20.",
-            "402 = 20 × 20 + 2。餘數2小於20。"
-          ]
-        },
-        {
-          "id": "p4-quotientzero-normal-2",
-          "lesson": "p4-quotientzero",
-          "objective": "4N2.1",
-          "n": 605,
-          "d": 30,
+            "20 × 20 = 400. There are 20 sets and 2 cards left.",
+            "20 × 20 = 400，可分成20套，餘2張。"
+          ],
           "maxAnswer": 999,
-          "type": "fields",
+          "hint": [
+            "Check the place of the final zero in your quotient.",
+            "留意商末位的0。"
+          ],
           "fields": [
             [
               "Quotient",
@@ -992,29 +867,27 @@ window.MathQuizP4DivisionData={
               "Remainder (write 0 if none)",
               "餘數（沒有則寫0）"
             ]
-          ],
-          "answer": "20,5",
-          "prompt": [
-            "605 ÷ 30 = ?",
-            "605 ÷ 30 = ？"
-          ],
-          "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
-          ],
-          "feedback": [
-            "605 = 30 × 20 + 5. The remainder 5 is smaller than 30.",
-            "605 = 30 × 20 + 5。餘數5小於30。"
           ]
         },
         {
-          "id": "p4-quotientzero-normal-3",
+          "id": "p4-quotientzero-normal-2-r2",
           "lesson": "p4-quotientzero",
           "objective": "4N2.1",
-          "n": 808,
-          "d": 40,
-          "maxAnswer": 999,
           "type": "fields",
+          "prompt": [
+            "Share 605 whole stickers equally among 20 pupils. Give the greatest share per pupil and the remainder.",
+            "605張貼紙平分給20人。求每人最多可得的張數和餘數。"
+          ],
+          "answer": "30,5",
+          "feedback": [
+            "20 × 30 = 600. Each gets 30 stickers and 5 are left.",
+            "20 × 30 = 600，每人得30張，餘5張。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Can the last few stickers give everyone another one?",
+            "餘下的貼紙夠每人再分1張嗎？"
+          ],
           "fields": [
             [
               "Quotient",
@@ -1024,117 +897,98 @@ window.MathQuizP4DivisionData={
               "Remainder (write 0 if none)",
               "餘數（沒有則寫0）"
             ]
-          ],
-          "answer": "20,8",
+          ]
+        },
+        {
+          "id": "p4-quotientzero-normal-3-r2",
+          "lesson": "p4-quotientzero",
+          "objective": "4N2.1",
+          "type": "fields",
           "prompt": [
-            "808 ÷ 40 = ?",
-            "808 ÷ 40 = ？"
+            "Divide 408 m of wire into 40 m lengths. Find the full lengths and metres left.",
+            "把408米電線分成每段40米。可分成多少整段？餘下多少米？"
           ],
-          "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
-          ],
+          "answer": "10,8",
           "feedback": [
-            "808 = 40 × 20 + 8. The remainder 8 is smaller than 40.",
-            "808 = 40 × 20 + 8。餘數8小於40。"
+            "40 × 10 = 400 m. There are 10 full lengths with 8 m left.",
+            "40 × 10 = 400米，可分成10段，餘8米。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Compare the length with a multiple of 40.",
+            "跟40的倍數比較。"
+          ],
+          "fields": [
+            [
+              "Quotient",
+              "商"
+            ],
+            [
+              "Remainder (write 0 if none)",
+              "餘數（沒有則寫0）"
+            ]
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-quotientzero-difficult-1",
+          "id": "p4-quotientzero-difficult-1-r2",
           "lesson": "p4-quotientzero",
           "objective": "4N2.1",
-          "n": 902,
-          "d": 45,
-          "maxAnswer": 999,
-          "type": "fields",
-          "fields": [
-            [
-              "Quotient",
-              "商"
-            ],
-            [
-              "Remainder (write 0 if none)",
-              "餘數（沒有則寫0）"
-            ]
-          ],
-          "answer": "20,2",
+          "type": "number",
           "prompt": [
-            "902 ÷ 45 = ?",
-            "902 ÷ 45 = ？"
+            "For 902 ÷ 45, a pupil gives 2 remainder 2. Find the correct quotient. Explain why checking the remainder alone is not enough.",
+            "有同學計算902 ÷ 45得2餘2。求正確的商，解釋為何只檢查餘數並不足夠。"
           ],
-          "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
-          ],
+          "answer": "20",
           "feedback": [
-            "902 = 45 × 20 + 2. The remainder 2 is smaller than 45.",
-            "902 = 45 × 20 + 2。餘數2小於45。"
+            "45 × 2 + 2 = 92, not 902. Since 45 × 20 + 2 = 902, the quotient needs a zero after the 2.",
+            "45 × 2 + 2 = 92，並非902。45 × 20 + 2 = 902，所以商是20，2後要寫0。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Multiply back and add the remainder.",
+            "把商乘除數，再加餘數。"
           ]
         },
         {
-          "id": "p4-quotientzero-difficult-2",
+          "id": "p4-quotientzero-difficult-2-r2",
           "lesson": "p4-quotientzero",
           "objective": "4N2.1",
-          "n": 24,
-          "d": 36,
-          "maxAnswer": 999,
-          "type": "fields",
-          "fields": [
-            [
-              "Quotient",
-              "商"
-            ],
-            [
-              "Remainder (write 0 if none)",
-              "餘數（沒有則寫0）"
-            ]
-          ],
-          "answer": "0,24",
+          "type": "number",
           "prompt": [
-            "24 ÷ 36 = ?",
-            "24 ÷ 36 = ？"
+            "There are 24 tickets and a full booklet needs 36. How many full booklets can you make? Explain why the remainder can equal the number you started with.",
+            "有24張票，36張才可釘成一整本。可釘多少整本？解釋為何餘數可以等於原來的票數。"
           ],
-          "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
-          ],
+          "answer": "0",
           "feedback": [
-            "24 = 36 × 0 + 24. The remainder 24 is smaller than 36.",
-            "24 = 36 × 0 + 24。餘數24小於36。"
+            "24 is less than 36. There are 0 full booklets and all 24 tickets remain. 36 × 0 + 24 = 24.",
+            "24小於36，整本數是0，24張票全部餘下。36 × 0 + 24 = 24。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Can even one booklet be completed?",
+            "夠不夠釘成一本？"
           ]
         },
         {
-          "id": "p4-quotientzero-difficult-3",
+          "id": "p4-quotientzero-difficult-3-r2",
           "lesson": "p4-quotientzero",
           "objective": "4N2.1",
-          "n": 997,
-          "d": 99,
-          "maxAnswer": 999,
-          "type": "fields",
-          "fields": [
-            [
-              "Quotient",
-              "商"
-            ],
-            [
-              "Remainder (write 0 if none)",
-              "餘數（沒有則寫0）"
-            ]
-          ],
-          "answer": "10,7",
+          "type": "number",
           "prompt": [
-            "997 ÷ 99 = ?",
-            "997 ÷ 99 = ？"
+            "997 ÷ 99 gives 10 remainder 7. How much must be added to 997 to increase the quotient by one with no remainder? Explain.",
+            "997 ÷ 99得10餘7。997要加多少，商才會增加1且沒有餘數？解釋原因。"
           ],
-          "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
-          ],
+          "answer": "92",
           "feedback": [
-            "997 = 99 × 10 + 7. The remainder 7 is smaller than 99.",
-            "997 = 99 × 10 + 7。餘數7小於99。"
+            "One more group needs 99 − 7 = 92. Then 997 + 92 = 1089 = 99 × 11.",
+            "再組成一組需要99 − 7 = 92。997 + 92 = 1089 = 99 × 11。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Use the 7 already left over.",
+            "先用已有的餘數7。"
           ]
         }
       ]
@@ -1352,233 +1206,125 @@ window.MathQuizP4DivisionData={
       ],
       "normal": [
         {
-          "id": "p4-tests2510-normal-1",
+          "id": "p4-tests2510-normal-1-r2",
           "lesson": "p4-tests2510",
           "objective": "4N2.2",
-          "n": 83,
-          "d": 2,
-          "maxAnswer": 999,
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "Can 83 be divided exactly by 2?",
-            "83能被2整除嗎？"
+            "83 pupils form pairs. How many more pupils are needed so nobody is left without a partner?",
+            "83人分成二人一組，最少再加多少人就沒有人落單？"
           ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "能"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不能"
-              ]
-            ]
-          ],
-          "answer": "no",
-          "hint": [
-            "Look at the last digit: 0, 2, 4, 6 or 8.",
-            "看個位：0、2、4、6或8。"
-          ],
+          "answer": "1",
           "feedback": [
-            "Look at the last digit: 0, 2, 4, 6 or 8. 83 = 2 × 41 + 1.",
-            "看個位：0、2、4、6或8。 83 = 2 × 41 + 1。"
+            "83 is odd. One more gives 84, which splits into 42 pairs.",
+            "83是奇數，多1人便有84人，剛好分成42對。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Check the last digit.",
+            "看個位數字。"
           ]
         },
         {
-          "id": "p4-tests2510-normal-2",
+          "id": "p4-tests2510-normal-2-r2",
           "lesson": "p4-tests2510",
           "objective": "4N2.2",
-          "n": 104,
-          "d": 5,
-          "maxAnswer": 999,
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "Can 104 be divided exactly by 5?",
-            "104能被5整除嗎？"
+            "A shop has 104 buttons. What is the smallest total it can reach by adding buttons so they pack exactly into bags of 5?",
+            "商店有104粒鈕扣。最少添至合共多少粒，才可每5粒裝一袋而沒有餘下？"
           ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "能"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不能"
-              ]
-            ]
-          ],
-          "answer": "no",
-          "hint": [
-            "Look at the last digit: 0 or 5.",
-            "看個位：0或5。"
-          ],
+          "answer": "105",
           "feedback": [
-            "Look at the last digit: 0 or 5. 104 = 5 × 20 + 4.",
-            "看個位：0或5。 104 = 5 × 20 + 4。"
+            "Multiples of 5 end in 0 or 5. The next one after 104 is 105.",
+            "5的倍數個位是0或5。104之後第一個是105。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Which last digits work for groups of 5?",
+            "5的倍數可用哪些數字作個位？"
           ]
         },
         {
-          "id": "p4-tests2510-normal-3",
+          "id": "p4-tests2510-normal-3-r2",
           "lesson": "p4-tests2510",
           "objective": "4N2.2",
-          "n": 114,
-          "d": 10,
-          "maxAnswer": 999,
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "Can 114 be divided exactly by 10?",
-            "114能被10整除嗎？"
+            "A baker has 114 buns. What is the fewest to set aside so the rest fill trays of 10 exactly?",
+            "麵包師傅有114個麵包，最少要拿走多少個，餘下的才可每10個放滿一盤？"
           ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "能"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不能"
-              ]
-            ]
-          ],
-          "answer": "no",
-          "hint": [
-            "Look at the last digit: 0.",
-            "看個位：0。"
-          ],
+          "answer": "4",
           "feedback": [
-            "Look at the last digit: 0. 114 = 10 × 11 + 4.",
-            "看個位：0。 114 = 10 × 11 + 4。"
+            "The nearest lower multiple of 10 is 110. Set aside 114 − 110 = 4 buns.",
+            "前一個10的倍數是110，拿走114 − 110 = 4個。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Look for the previous multiple of 10.",
+            "找前一個10的倍數。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-tests2510-difficult-1",
+          "id": "p4-tests2510-difficult-1-r2",
           "lesson": "p4-tests2510",
           "objective": "4N2.2",
-          "n": 0,
-          "d": 2,
-          "maxAnswer": 999,
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "Can 0 be divided exactly by 2?",
-            "0能被2整除嗎？"
+            "The number 73□ is divisible by 5 but not by 2. Find the digit. Explain why the other possibility fails.",
+            "73□可被5整除，但不可被2整除。求□，解釋另一個可能的數字為何不符合。"
           ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "能"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不能"
-              ]
-            ]
-          ],
-          "answer": "yes",
-          "hint": [
-            "Look at the last digit: 0, 2, 4, 6 or 8.",
-            "看個位：0、2、4、6或8。"
-          ],
+          "answer": "5",
           "feedback": [
-            "Look at the last digit: 0, 2, 4, 6 or 8. 0 = 2 × 0 + 0.",
-            "看個位：0、2、4、6或8。 0 = 2 × 0 + 0。"
+            "Only 0 and 5 work for 5. Ending in 0 makes the number even, so the digit is 5.",
+            "可被5整除的數以0或5結尾。以0結尾的是偶數，所以填5。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "List the possible last digits for multiples of 5.",
+            "先列出5的倍數可有的個位數字。"
           ]
         },
         {
-          "id": "p4-tests2510-difficult-2",
+          "id": "p4-tests2510-difficult-2-r2",
           "lesson": "p4-tests2510",
           "objective": "4N2.2",
-          "n": 0,
-          "d": 5,
-          "maxAnswer": 999,
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "Can 0 be divided exactly by 5?",
-            "0能被5整除嗎？"
+            "A number ending in □ is divisible by both 2 and 5. Which digit must be in the box? Explain why the number is also divisible by 10.",
+            "一個數可同時被2和5整除。個位□必須填幾？解釋為何它也可被10整除。"
           ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "能"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不能"
-              ]
-            ]
-          ],
-          "answer": "yes",
-          "hint": [
-            "Look at the last digit: 0 or 5.",
-            "看個位：0或5。"
-          ],
+          "answer": "0",
           "feedback": [
-            "Look at the last digit: 0 or 5. 0 = 5 × 0 + 0.",
-            "看個位：0或5。 0 = 5 × 0 + 0。"
+            "Of 0 and 5, only 0 is even. A number ending in 0 is divisible by 10.",
+            "0和5之中只有0是偶數。個位是0的數可被10整除。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Which possible ending for a multiple of 5 is even?",
+            "5的倍數中，哪個可能的個位數字是偶數？"
           ]
         },
         {
-          "id": "p4-tests2510-difficult-3",
+          "id": "p4-tests2510-difficult-3-r2",
           "lesson": "p4-tests2510",
           "objective": "4N2.2",
-          "n": 0,
-          "d": 10,
-          "maxAnswer": 999,
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "Can 0 be divided exactly by 10?",
-            "0能被10整除嗎？"
+            "May says every even number is divisible by 10. What is the smallest positive even number that proves her wrong? Explain.",
+            "美說所有偶數都可被10整除。能證明她錯的最小正偶數是多少？說明原因。"
           ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "能"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不能"
-              ]
-            ]
-          ],
-          "answer": "yes",
-          "hint": [
-            "Look at the last digit: 0.",
-            "看個位：0。"
-          ],
+          "answer": "2",
           "feedback": [
-            "Look at the last digit: 0. 0 = 10 × 0 + 0.",
-            "看個位：0。 0 = 10 × 0 + 0。"
+            "2 is the first positive even number. It ends in 2, so it is not divisible by 10.",
+            "最小正偶數是2。個位是2，所以不可被10整除。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Start with even numbers above zero.",
+            "從大於0的偶數開始。"
           ]
         }
       ]
@@ -1796,233 +1542,125 @@ window.MathQuizP4DivisionData={
       ],
       "normal": [
         {
-          "id": "p4-testthree-normal-1",
+          "id": "p4-testthree-normal-1-r2",
           "lesson": "p4-testthree",
           "objective": "4N2.2",
-          "n": 102,
-          "d": 3,
-          "maxAnswer": 999,
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "Can 102 be divided exactly by 3?",
-            "102能被3整除嗎？"
+            "A teacher has 102 cards. What is the fewest cards to add so 3 teams can share them equally with none left?",
+            "老師有102張卡，最少要加多少張才可平分給3隊而沒有餘下？"
           ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "能"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不能"
-              ]
-            ]
-          ],
-          "answer": "yes",
-          "hint": [
-            "Add the digits, not just the last digit.",
-            "把各位數字相加，不是只看個位。"
-          ],
+          "answer": "0",
           "feedback": [
-            "The digit sum is 3. 102 = 3 × 34 + 0.",
-            "各位數字的和是3。 102 = 3 × 34 + 0。"
+            "1 + 0 + 2 = 3. The cards already divide exactly by 3, so add 0.",
+            "1 + 0 + 2 = 3。102已可被3整除，所以加0張。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Check the digit sum before adding any cards.",
+            "先把各位數字相加，看看是否需要添卡。"
           ]
         },
         {
-          "id": "p4-testthree-normal-2",
+          "id": "p4-testthree-normal-2-r2",
           "lesson": "p4-testthree",
           "objective": "4N2.2",
-          "n": 103,
-          "d": 3,
-          "maxAnswer": 999,
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "Can 103 be divided exactly by 3?",
-            "103能被3整除嗎？"
+            "103 beads must be shared equally among 3 groups. What is the smallest number of extra beads needed?",
+            "103粒珠子要平分給3組，最少要多加多少粒？"
           ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "能"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不能"
-              ]
-            ]
-          ],
-          "answer": "no",
-          "hint": [
-            "Add the digits, not just the last digit.",
-            "把各位數字相加，不是只看個位。"
-          ],
+          "answer": "2",
           "feedback": [
-            "The digit sum is 4. 103 = 3 × 34 + 1.",
-            "各位數字的和是4。 103 = 3 × 34 + 1。"
+            "The digit sums of 103, 104 and 105 are 4, 5 and 6. The first that works is 105, so add 2.",
+            "103、104和105的各位數字之和分別是4、5和6。最先符合的是105，所以加2粒。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Test nearby totals using their digit sums.",
+            "用各位數字之和檢查附近的總數。"
           ]
         },
         {
-          "id": "p4-testthree-normal-3",
+          "id": "p4-testthree-normal-3-r2",
           "lesson": "p4-testthree",
           "objective": "4N2.2",
-          "n": 203,
-          "d": 3,
-          "maxAnswer": 999,
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "Can 203 be divided exactly by 3?",
-            "203能被3整除嗎？"
+            "A shop packs 203 pens into sets of 3. How many pens are in the complete sets altogether?",
+            "商店把203枝筆每3枝包成一套。所有完整套裝合共有多少枝筆？"
           ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "能"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不能"
-              ]
-            ]
-          ],
-          "answer": "no",
-          "hint": [
-            "Add the digits, not just the last digit.",
-            "把各位數字相加，不是只看個位。"
-          ],
+          "answer": "201",
           "feedback": [
-            "The digit sum is 5. 203 = 3 × 67 + 2.",
-            "各位數字的和是5。 203 = 3 × 67 + 2。"
+            "203 and 202 have digit sums of 5 and 4. For 201 the sum is 3, so 201 pens fit into complete sets.",
+            "203和202的各位數字之和是5和4。201的各位數字之和是3，所以完整套裝共有201枝筆。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Find the largest multiple of 3 no greater than 203.",
+            "找出不超過203的最大3的倍數。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-testthree-difficult-1",
+          "id": "p4-testthree-difficult-1-r2",
           "lesson": "p4-testthree",
           "objective": "4N2.2",
-          "n": 999,
-          "d": 3,
-          "maxAnswer": 999,
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "Can 999 be divided exactly by 3?",
-            "999能被3整除嗎？"
+            "Find the greatest digit that makes 4□3 divisible by 3. Explain why the next higher digit fails.",
+            "要使4□3可被3整除，□最大填幾？解釋再大1為何不行。"
           ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "能"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不能"
-              ]
-            ]
-          ],
-          "answer": "yes",
-          "hint": [
-            "Add the digits, not just the last digit.",
-            "把各位數字相加，不是只看個位。"
-          ],
+          "answer": "8",
           "feedback": [
-            "The digit sum is 27. 999 = 3 × 333 + 0.",
-            "各位數字的和是27。 999 = 3 × 333 + 0。"
+            "4 + 9 + 3 = 16 fails. 4 + 8 + 3 = 15 is divisible by 3, so 8 is greatest.",
+            "4 + 9 + 3 = 16，不符合。4 + 8 + 3 = 15，可被3整除，所以最大填8。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Start testing digits from 9 downwards.",
+            "由9開始往下試。"
           ]
         },
         {
-          "id": "p4-testthree-difficult-2",
+          "id": "p4-testthree-difficult-2-r2",
           "lesson": "p4-testthree",
           "objective": "4N2.2",
-          "n": 1001,
-          "d": 3,
-          "maxAnswer": 999,
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "Can 1001 be divided exactly by 3?",
-            "1001能被3整除嗎？"
+            "Tim thinks a multiple of 3 must end in 3, 6 or 9. Find the smallest two-digit multiple of 3 that proves him wrong. Explain.",
+            "添認為3的倍數的個位一定是3、6或9。找出能證明他錯的最小兩位數，並解釋。"
           ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "能"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不能"
-              ]
-            ]
-          ],
-          "answer": "no",
-          "hint": [
-            "Add the digits, not just the last digit.",
-            "把各位數字相加，不是只看個位。"
-          ],
+          "answer": "12",
           "feedback": [
-            "The digit sum is 2. 1001 = 3 × 333 + 2.",
-            "各位數字的和是2。 1001 = 3 × 333 + 2。"
+            "10 and 11 fail. 1 + 2 = 3, so 12 is divisible by 3 even though it ends in 2.",
+            "10和11都不符合。1 + 2 = 3，所以12可被3整除，個位卻是2。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Check two-digit numbers starting at 10.",
+            "從10開始逐個檢查。"
           ]
         },
         {
-          "id": "p4-testthree-difficult-3",
+          "id": "p4-testthree-difficult-3-r2",
           "lesson": "p4-testthree",
           "objective": "4N2.2",
-          "n": 1002,
-          "d": 3,
-          "maxAnswer": 999,
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "Can 1002 be divided exactly by 3?",
-            "1002能被3整除嗎？"
+            "How many different digits can replace □ in 5□2 to give a multiple of 3? Explain how you know the list is complete.",
+            "5□2要是3的倍數，□有多少個不同的數字可選？解釋為何沒有遺漏。"
           ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "能"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不能"
-              ]
-            ]
-          ],
-          "answer": "yes",
-          "hint": [
-            "Add the digits, not just the last digit.",
-            "把各位數字相加，不是只看個位。"
-          ],
+          "answer": "3",
           "feedback": [
-            "The digit sum is 3. 1002 = 3 × 334 + 0.",
-            "各位數字的和是3。 1002 = 3 × 334 + 0。"
+            "The sum is 7 to 16. Only 9, 12 and 15 work, giving digits 2, 5 and 8. There are 3 choices.",
+            "各位數字之和由7至16。只有9、12和15符合，分別填2、5和8，共3個選擇。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Find the smallest and largest possible digit sums.",
+            "找出各位數字之和的最小和最大值。"
           ]
         }
       ]
@@ -2210,45 +1848,24 @@ window.MathQuizP4DivisionData={
       ],
       "normal": [
         {
-          "id": "p4-fullpacks-normal-1",
+          "id": "p4-fullpacks-normal-1-r2",
           "lesson": "p4-fullpacks",
           "objective": "4N2.3",
-          "n": 173,
-          "d": 16,
-          "maxAnswer": 999,
           "type": "fields",
-          "fields": [
-            [
-              "Full packs",
-              "整包數"
-            ],
-            [
-              "Leftover stickers",
-              "餘下貼紙數"
-            ]
+          "prompt": [
+            "Of 185 stickers, 12 are saved for prizes. Pack the rest in sets of 16. Find the number of full packs and stickers left unpacked, excluding prizes.",
+            "185張貼紙中留起12張作獎品，其餘每16張裝一包。求整包數和未能成包的貼紙數，不計獎品。"
           ],
           "answer": "10,13",
-          "prompt": [
-            "Pack 173 stickers, 16 in each pack. How many full packs and leftover stickers?",
-            "173張貼紙，每16張裝一包，有多少整包及餘下貼紙？"
-          ],
-          "hint": [
-            "A partly filled pack is not a full pack.",
-            "未裝滿的一包不算整包。"
-          ],
           "feedback": [
-            "173 = 16 × 10 + 13. The remainder 13 is smaller than 16.",
-            "173 = 16 × 10 + 13。餘數13小於16。"
-          ]
-        },
-        {
-          "id": "p4-fullpacks-normal-2",
-          "lesson": "p4-fullpacks",
-          "objective": "4N2.3",
-          "n": 192,
-          "d": 16,
+            "185 − 12 = 173. Since 173 = 16 × 10 + 13, there are 10 full packs and 13 stickers left.",
+            "185 − 12 = 173。173 = 16 × 10 + 13，所以有10整包，餘13張。"
+          ],
           "maxAnswer": 999,
-          "type": "fields",
+          "hint": [
+            "Find how many stickers can be packed.",
+            "先求可供包裝的貼紙數。"
+          ],
           "fields": [
             [
               "Full packs",
@@ -2258,29 +1875,27 @@ window.MathQuizP4DivisionData={
               "Leftover stickers",
               "餘下貼紙數"
             ]
+          ]
+        },
+        {
+          "id": "p4-fullpacks-normal-2-r2",
+          "lesson": "p4-fullpacks",
+          "objective": "4N2.3",
+          "type": "fields",
+          "prompt": [
+            "Two classes each donate 96 stickers. Combine them and make packs of 16. How many full packs and stickers left?",
+            "兩班各捐96張貼紙，合起來每16張裝一包。可裝滿多少包？餘下多少張？"
           ],
           "answer": "12,0",
-          "prompt": [
-            "Pack 192 stickers, 16 in each pack. How many full packs and leftover stickers?",
-            "192張貼紙，每16張裝一包，有多少整包及餘下貼紙？"
-          ],
-          "hint": [
-            "A partly filled pack is not a full pack.",
-            "未裝滿的一包不算整包。"
-          ],
           "feedback": [
-            "192 = 16 × 12 + 0. The remainder 0 is smaller than 16.",
-            "192 = 16 × 12 + 0。餘數0小於16。"
-          ]
-        },
-        {
-          "id": "p4-fullpacks-normal-3",
-          "lesson": "p4-fullpacks",
-          "objective": "4N2.3",
-          "n": 245,
-          "d": 18,
+            "96 × 2 = 192 and 16 × 12 = 192. There are 12 full packs and 0 stickers left.",
+            "96 × 2 = 192，16 × 12 = 192，所以有12整包，餘0張。"
+          ],
           "maxAnswer": 999,
-          "type": "fields",
+          "hint": [
+            "Count both classes before packing.",
+            "先合計兩班的貼紙。"
+          ],
           "fields": [
             [
               "Full packs",
@@ -2290,117 +1905,98 @@ window.MathQuizP4DivisionData={
               "Leftover stickers",
               "餘下貼紙數"
             ]
+          ]
+        },
+        {
+          "id": "p4-fullpacks-normal-3-r2",
+          "lesson": "p4-fullpacks",
+          "objective": "4N2.3",
+          "type": "fields",
+          "prompt": [
+            "Five sheets each have 49 stickers. Pack all the stickers in sets of 18. How many full packs and stickers left?",
+            "5版貼紙每版49張，全部每18張裝一包。可裝滿多少包？餘下多少張？"
           ],
           "answer": "13,11",
-          "prompt": [
-            "Pack 245 stickers, 18 in each pack. How many full packs and leftover stickers?",
-            "245張貼紙，每18張裝一包，有多少整包及餘下貼紙？"
-          ],
-          "hint": [
-            "A partly filled pack is not a full pack.",
-            "未裝滿的一包不算整包。"
-          ],
           "feedback": [
-            "245 = 18 × 13 + 11. The remainder 11 is smaller than 18.",
-            "245 = 18 × 13 + 11。餘數11小於18。"
+            "49 × 5 = 245. Since 18 × 13 = 234, there are 13 full packs and 11 stickers left.",
+            "49 × 5 = 245，18 × 13 = 234，所以有13整包，餘11張。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "First count all five sheets.",
+            "先合計5版的貼紙。"
+          ],
+          "fields": [
+            [
+              "Full packs",
+              "整包數"
+            ],
+            [
+              "Leftover stickers",
+              "餘下貼紙數"
+            ]
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-fullpacks-difficult-1",
+          "id": "p4-fullpacks-difficult-1-r2",
           "lesson": "p4-fullpacks",
           "objective": "4N2.3",
-          "n": 476,
-          "d": 23,
-          "maxAnswer": 999,
-          "type": "fields",
-          "fields": [
-            [
-              "Full packs",
-              "整包數"
-            ],
-            [
-              "Leftover stickers",
-              "餘下貼紙數"
-            ]
-          ],
-          "answer": "20,16",
+          "type": "number",
           "prompt": [
-            "Pack 476 stickers, 23 in each pack. How many full packs and leftover stickers?",
-            "476張貼紙，每23張裝一包，有多少整包及餘下貼紙？"
+            "476 stickers are packed in sets of 23. How many more stickers would complete the next pack? Explain why the remainder is not the answer.",
+            "476張貼紙每23張裝一包。還欠多少張才可再裝滿一包？解釋為何答案不是餘數。"
           ],
-          "hint": [
-            "A partly filled pack is not a full pack.",
-            "未裝滿的一包不算整包。"
-          ],
+          "answer": "7",
           "feedback": [
-            "476 = 23 × 20 + 16. The remainder 16 is smaller than 23.",
-            "476 = 23 × 20 + 16。餘數16小於23。"
+            "23 × 20 = 460. The 16 left are already available. Another 23 − 16 = 7 are needed.",
+            "23 × 20 = 460。餘下16張是已有的，還欠23 − 16 = 7張。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "What does the remainder count?",
+            "餘數表示的是甚麼？"
           ]
         },
         {
-          "id": "p4-fullpacks-difficult-2",
+          "id": "p4-fullpacks-difficult-2-r2",
           "lesson": "p4-fullpacks",
           "objective": "4N2.3",
-          "n": 552,
-          "d": 24,
-          "maxAnswer": 999,
-          "type": "fields",
-          "fields": [
-            [
-              "Full packs",
-              "整包數"
-            ],
-            [
-              "Leftover stickers",
-              "餘下貼紙數"
-            ]
-          ],
-          "answer": "23,0",
+          "type": "number",
           "prompt": [
-            "Pack 552 stickers, 24 in each pack. How many full packs and leftover stickers?",
-            "552張貼紙，每24張裝一包，有多少整包及餘下貼紙？"
+            "552 stickers make 23 full packs of 24. One sticker is torn. How many full packs are now possible? Explain why the loss of one sticker matters.",
+            "552張貼紙剛好裝滿23包，每包24張。若有1張破損不能用，現在可裝滿多少包？解釋為何少1張也有影響。"
           ],
-          "hint": [
-            "A partly filled pack is not a full pack.",
-            "未裝滿的一包不算整包。"
-          ],
+          "answer": "22",
           "feedback": [
-            "552 = 24 × 23 + 0. The remainder 0 is smaller than 24.",
-            "552 = 24 × 23 + 0。餘數0小於24。"
+            "There were no spares. 551 = 22 × 24 + 23, so only 22 packs are full.",
+            "原先沒有多餘的貼紙。551 = 22 × 24 + 23，所以只可裝滿22包。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Were any spare stickers available?",
+            "原先有多餘的貼紙嗎？"
           ]
         },
         {
-          "id": "p4-fullpacks-difficult-3",
+          "id": "p4-fullpacks-difficult-3-r2",
           "lesson": "p4-fullpacks",
           "objective": "4N2.3",
-          "n": 673,
-          "d": 31,
-          "maxAnswer": 999,
-          "type": "fields",
-          "fields": [
-            [
-              "Full packs",
-              "整包數"
-            ],
-            [
-              "Leftover stickers",
-              "餘下貼紙數"
-            ]
-          ],
-          "answer": "21,22",
+          "type": "number",
           "prompt": [
-            "Pack 673 stickers, 31 in each pack. How many full packs and leftover stickers?",
-            "673張貼紙，每31張裝一包，有多少整包及餘下貼紙？"
+            "With 673 stickers, how many more full packs can you make at 30 per pack than at 31? Explain how you treated leftovers.",
+            "673張貼紙改為每30張一包，比每31張一包可多裝滿多少包？解釋怎樣處理餘下的貼紙。"
           ],
-          "hint": [
-            "A partly filled pack is not a full pack.",
-            "未裝滿的一包不算整包。"
-          ],
+          "answer": "1",
           "feedback": [
-            "673 = 31 × 21 + 22. The remainder 22 is smaller than 31.",
-            "673 = 31 × 21 + 22。餘數22小於31。"
+            "673 = 30 × 22 + 13 and 673 = 31 × 21 + 22. Neither remainder fills a pack, so the gain is 22 − 21 = 1 pack.",
+            "673 = 30 × 22 + 13，673 = 31 × 21 + 22。兩個餘數都不足一包，所以多22 − 21 = 1包。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Only compare complete packs.",
+            "只比較完整的包數。"
           ]
         }
       ]
@@ -2538,137 +2134,125 @@ window.MathQuizP4DivisionData={
       ],
       "normal": [
         {
-          "id": "p4-capacitydivision-normal-1",
+          "id": "p4-capacitydivision-normal-1-r2",
           "lesson": "p4-capacitydivision",
           "objective": "4N2.3",
-          "n": 193,
-          "d": 32,
-          "maxAnswer": 999,
           "type": "number",
-          "answer": "7",
           "prompt": [
-            "193 people need seats. Each vehicle has 32 seats. What is the fewest vehicles needed?",
-            "193人要乘車，每輛有32個座位，最少要多少輛？"
+            "187 pupils and 6 teachers travel together. Each coach seats 32 passengers. How many coaches are needed at least?",
+            "187名學生和6名老師同行，每輛旅遊巴可載32名乘客。最少要多少輛？"
           ],
-          "hint": [
-            "A leftover person still needs a seat. Add no vehicle when none is left.",
-            "餘下的人也要座位。沒有餘下就不用加車。"
-          ],
+          "answer": "7",
           "feedback": [
-            "6 full vehicles, 1 people left. Use 7 vehicles.",
-            "6輛滿座，餘下1人。要7輛。"
+            "187 + 6 = 193. Six coaches seat 192, so a seventh coach is needed.",
+            "187 + 6 = 193。6輛可載192人，所以最少要7輛。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Count everyone travelling.",
+            "先計所有乘客。"
           ]
         },
         {
-          "id": "p4-capacitydivision-normal-2",
+          "id": "p4-capacitydivision-normal-2-r2",
           "lesson": "p4-capacitydivision",
           "objective": "4N2.3",
-          "n": 192,
-          "d": 32,
-          "maxAnswer": 999,
           "type": "number",
+          "prompt": [
+            "A group of 200 people plans a trip. Eight people cancel. Each coach seats 32 passengers. What is the least number of coaches needed now?",
+            "200人預訂旅遊巴，其中8人取消行程。每輛可載32名乘客，現在最少要多少輛？"
+          ],
           "answer": "6",
-          "prompt": [
-            "192 people need seats. Each vehicle has 32 seats. What is the fewest vehicles needed?",
-            "192人要乘車，每輛有32個座位，最少要多少輛？"
-          ],
-          "hint": [
-            "A leftover person still needs a seat. Add no vehicle when none is left.",
-            "餘下的人也要座位。沒有餘下就不用加車。"
-          ],
           "feedback": [
-            "6 full vehicles, 0 people left. 6 vehicles are enough.",
-            "6輛滿座，餘下0人。6輛已足夠。"
+            "200 − 8 = 192 and 192 ÷ 32 = 6. Six coaches are exactly enough.",
+            "200 − 8 = 192，192 ÷ 32 = 6，6輛剛好足夠。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Only include people making the trip.",
+            "只計會出發的人。"
           ]
         },
         {
-          "id": "p4-capacitydivision-normal-3",
+          "id": "p4-capacitydivision-normal-3-r2",
           "lesson": "p4-capacitydivision",
           "objective": "4N2.3",
-          "n": 250,
-          "d": 40,
-          "maxAnswer": 999,
           "type": "number",
-          "answer": "7",
           "prompt": [
-            "250 people need seats. Each vehicle has 40 seats. What is the fewest vehicles needed?",
-            "250人要乘車，每輛有40個座位，最少要多少輛？"
+            "Seven coaches with 40 passenger seats each carry 250 passengers. How many passenger seats are empty?",
+            "7輛旅遊巴每輛有40個乘客座位，共載250人。有多少個乘客座位空着？"
           ],
-          "hint": [
-            "A leftover person still needs a seat. Add no vehicle when none is left.",
-            "餘下的人也要座位。沒有餘下就不用加車。"
-          ],
+          "answer": "30",
           "feedback": [
-            "6 full vehicles, 10 people left. Use 7 vehicles.",
-            "6輛滿座，餘下10人。要7輛。"
+            "40 × 7 = 280 seats. 280 − 250 = 30 seats are empty.",
+            "40 × 7 = 280個座位，空着280 − 250 = 30個。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Find the total capacity first.",
+            "先求座位總數。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-capacitydivision-difficult-1",
+          "id": "p4-capacitydivision-difficult-1-r2",
           "lesson": "p4-capacitydivision",
           "objective": "4N2.3",
-          "n": 561,
-          "d": 28,
-          "maxAnswer": 999,
           "type": "number",
-          "answer": "21",
           "prompt": [
-            "561 people need seats. Each vehicle has 28 seats. What is the fewest vehicles needed?",
-            "561人要乘車，每輛有28個座位，最少要多少輛？"
+            "561 people travel in coaches with 28 passenger seats each. If the fewest possible coaches are used, how many seats stay empty? Explain why 20 coaches fail.",
+            "561人乘旅遊巴，每輛有28個乘客座位。用最少的車輛後有多少個空位？解釋為何20輛不夠。"
           ],
-          "hint": [
-            "A leftover person still needs a seat. Add no vehicle when none is left.",
-            "餘下的人也要座位。沒有餘下就不用加車。"
-          ],
+          "answer": "27",
           "feedback": [
-            "20 full vehicles, 1 people left. Use 21 vehicles.",
-            "20輛滿座，餘下1人。要21輛。"
+            "20 × 28 = 560 leaves one person standing. One more coach carries that person with 27 seats empty.",
+            "20 × 28 = 560，還有1人沒有座位。多用1輛載這人，便空着27個座位。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Check the capacity of 20 coaches.",
+            "檢查20輛的載客量。"
           ]
         },
         {
-          "id": "p4-capacitydivision-difficult-2",
+          "id": "p4-capacitydivision-difficult-2-r2",
           "lesson": "p4-capacitydivision",
           "objective": "4N2.3",
-          "n": 560,
-          "d": 28,
-          "maxAnswer": 999,
           "type": "number",
-          "answer": "20",
           "prompt": [
-            "560 people need seats. Each vehicle has 28 seats. What is the fewest vehicles needed?",
-            "560人要乘車，每輛有28個座位，最少要多少輛？"
+            "560 people exactly fill 20 coaches of 28 seats. One seat on each coach is unusable. How many extra coaches of 27 usable seats are needed? Explain.",
+            "560人剛好坐滿20輛各有28個座位的旅遊巴。每輛有1個座位不能用。要加多少輛各有27個可用座位的車才足夠？解釋原因。"
           ],
-          "hint": [
-            "A leftover person still needs a seat. Add no vehicle when none is left.",
-            "餘下的人也要座位。沒有餘下就不用加車。"
-          ],
+          "answer": "1",
           "feedback": [
-            "20 full vehicles, 0 people left. 20 vehicles are enough.",
-            "20輛滿座，餘下0人。20輛已足夠。"
+            "20 seats are lost, so 20 passengers need seats. One extra coach with 27 usable seats is enough.",
+            "共少了20個座位，20人要另找座位。加1輛有27個可用座位的車便足夠。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Count all the lost seats together.",
+            "把所有不能用的座位合計。"
           ]
         },
         {
-          "id": "p4-capacitydivision-difficult-3",
+          "id": "p4-capacitydivision-difficult-3-r2",
           "lesson": "p4-capacitydivision",
           "objective": "4N2.3",
-          "n": 907,
-          "d": 45,
-          "maxAnswer": 999,
           "type": "number",
-          "answer": "21",
           "prompt": [
-            "907 people need seats. Each vehicle has 45 seats. What is the fewest vehicles needed?",
-            "907人要乘車，每輛有45個座位，最少要多少輛？"
+            "907 visitors need coaches of 45 seats. How many visitors must change to a later trip so that 20 coaches are enough now? Give the smallest number and justify it.",
+            "907名遊客乘車，每輛有45個座位。最少要多少人改乘下一班，現在用20輛車才足夠？解釋原因。"
           ],
-          "hint": [
-            "A leftover person still needs a seat. Add no vehicle when none is left.",
-            "餘下的人也要座位。沒有餘下就不用加車。"
-          ],
+          "answer": "7",
           "feedback": [
-            "20 full vehicles, 7 people left. Use 21 vehicles.",
-            "20輛滿座，餘下7人。要21輛。"
+            "20 × 45 = 900. Moving 907 − 900 = 7 visitors leaves exactly 900. Moving fewer leaves too many.",
+            "20 × 45 = 900。安排907 − 900 = 7人改乘下一班，便剛好餘下900人。少於7人就不夠座位。"
+          ],
+          "maxAnswer": 999,
+          "hint": [
+            "Find the largest group that can leave now.",
+            "求現在最多能載多少人。"
           ]
         }
       ]
