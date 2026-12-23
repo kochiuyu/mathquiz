@@ -40,6 +40,378 @@ const lessons=[
  {text:P('Plan a short route: from O go two small steps north to A. Stop. Turn and check east with the compass, then go two small steps east to B. Name each leg, not one diagonal direction for the whole route.','計劃短路線：從O向北走兩小步到A，停下，轉身並用指南針確認東，再向東走兩小步到B。逐段說方位，不把整條路說成斜方向。'),visual:{kind:'dirroute'}},
  {text:P('Trace the way back on the map. Go west from B to A. Then go south from A to O.','沿地圖看看回程。由 B 向西到 A，再由 A 向南到 O。'),visual:{kind:'dirroute'}}],practical:P('An adult checks a short route away from roads, stairs, water and vehicles. Measure north/east, walk the two legs, stopping to recheck, then explain the return. If a partner walks from the pupil’s instructions, record reading and walking separately. Keep observed actions and assistance, not a screen score.','成人先查短路線，遠離道路、樓梯、水及車輛。量北／東，分兩段行走，停下重查，再解釋回程。如伙伴代走，讀方位及行走分開記錄。記下觀察動作及協助，不以螢幕分數代替。'),...sets('dt',turnQ,[[0,true],[2,true],[0,false],[1,true],[3,false],[2,false],[3,true],[1,false],[0,true,1],[2,true,2],[1,false,3]])}
 ];
+const directionPractice={
+  "dn-n0": {
+    "answer": "S",
+    "prompt": [
+      "North is marked N. Which letter goes directly opposite N on a compass?",
+      "北方標上 N。指南針上正對 N 的位置要放哪個字母？"
+    ],
+    "hint": [
+      "Think of the north–south pair.",
+      "想想南北這一對方位。"
+    ],
+    "solution": [
+      "South is opposite north, so use S.",
+      "南和北相對，所以用 S。"
+    ]
+  },
+  "dn-n1": {
+    "answer": "W",
+    "prompt": [
+      "The east card is on one side of a table. Which letter belongs on the opposite side?",
+      "桌子的一邊放了東方卡。對面應放哪個字母？"
+    ],
+    "hint": [
+      "Which two directions form a pair across from each other?",
+      "哪兩個方位互相相對？"
+    ],
+    "solution": [
+      "West is opposite east. Its letter is W.",
+      "西和東相對，西的簡寫是 W。"
+    ]
+  },
+  "dn-n2": {
+    "answer": "E",
+    "prompt": [
+      "A compass has cards N, S and W. Which letter is missing?",
+      "方位盤上已有 N、S 和 W。還欠哪個字母？"
+    ],
+    "hint": [
+      "Name each direction already shown.",
+      "先說出已有的三個方位。"
+    ],
+    "solution": [
+      "North, south and west are present. East is missing, so choose E.",
+      "已有北、南、西，欠東方的 E。"
+    ]
+  },
+  "dn-d0": {
+    "answer": "W",
+    "prompt": [
+      "Jo puts S opposite E. Keep E in place. Which letter should replace S? Explain how you know.",
+      "小欣把 S 放在 E 的對面。E 不動，應用哪個字母代替 S？說明理由。"
+    ],
+    "hint": [
+      "Find the partner of E, then check where S belongs.",
+      "先找 E 的對面，再想 S 應放在哪裏。"
+    ],
+    "solution": [
+      "E means east. West is opposite east, so use W. S belongs opposite N.",
+      "E 是東，對面是西，應放 W。S 應放在 N 的對面。"
+    ]
+  },
+  "dn-d1": {
+    "answer": "N",
+    "prompt": [
+      "Four cards are in a circle. Going clockwise they read E, S, W, □. Which letter goes in the gap? Explain how you know.",
+      "四張卡圍成一圈，順時針依次是 E、S、W、□。空位要放哪個字母？說明理由。"
+    ],
+    "hint": [
+      "Which card is opposite the gap?",
+      "空位正對哪張卡？"
+    ],
+    "solution": [
+      "The gap is opposite S. North is opposite south, so N fits.",
+      "空位正對 S。北和南相對，所以填 N。"
+    ]
+  },
+  "dn-d2": {
+    "answer": "E",
+    "prompt": [
+      "A compass card is upside down. N points down the page and W points right. Which letter points left? Explain how you know.",
+      "方位卡倒轉了，N 指向紙的下方，W 指向右方。哪個字母指向左方？說明理由。"
+    ],
+    "hint": [
+      "Turning the paper keeps opposite pairs together.",
+      "紙張轉動後，相對的方位仍然相對。"
+    ],
+    "solution": [
+      "Left is opposite right. E is opposite W, so E points left.",
+      "左和右相對，E 和 W 相對，所以 E 指向左方。"
+    ]
+  },
+  "da-n0": {
+    "answer": "E",
+    "prompt": [
+      "O is a school and P is a park. Which direction is the park from the school?",
+      "O 是學校，P 是公園。公園在學校的哪一方？"
+    ],
+    "hint": [
+      "Find N and turn a quarter turn clockwise to locate east.",
+      "找出 N，順時針轉四分之一圈找東方。"
+    ],
+    "solution": [
+      "N points right, so east points down the page from O to P.",
+      "N 向右，東方便向下，正是從 O 到 P 的方向。"
+    ]
+  },
+  "da-n1": {
+    "answer": "S",
+    "prompt": [
+      "Start at O and look at P. Which direction are you facing?",
+      "站在 O 望向 P，你面向哪一方？"
+    ],
+    "hint": [
+      "Compare your line of sight with the N arrow.",
+      "把視線和 N 箭嘴比較。"
+    ],
+    "solution": [
+      "The N arrow points right. P is left of O on the page, opposite north, so you face south.",
+      "N 向右，P 在紙上 O 的左邊，和北相對，所以面向南。"
+    ]
+  },
+  "da-n2": {
+    "answer": "W",
+    "prompt": [
+      "A train runs from O to P. Which compass direction does it travel?",
+      "列車由 O 駛往 P，朝哪個方位行駛？"
+    ],
+    "hint": [
+      "Use the north arrow as the starting point for the compass.",
+      "依北箭嘴找出其他方位。"
+    ],
+    "solution": [
+      "North points right. A quarter turn left from north points up the page, towards P. That is west.",
+      "北向右，從北向左轉四分之一圈便指向紙的上方，即 P 的方向，這是西方。"
+    ]
+  },
+  "da-d0": {
+    "answer": "N",
+    "prompt": [
+      "Kit says P is south of O because it is lower on the page. Which direction is P from O? Explain how you know.",
+      "小傑說 P 在圖中較低，所以在 O 的南方。P 實際在 O 的哪一方？說明理由。"
+    ],
+    "hint": [
+      "Check what the arrow says about the bottom of the page.",
+      "看看箭嘴指向紙的哪一邊。"
+    ],
+    "solution": [
+      "The N arrow points down, just like the route from O to P. P is north of O.",
+      "N 向下，與 O 到 P 的方向相同，所以 P 在 O 的北方。"
+    ]
+  },
+  "da-d1": {
+    "answer": "W",
+    "prompt": [
+      "Jo walks from P back to O. Which compass direction should she follow? Explain how you know.",
+      "小欣由 P 走回 O，應朝哪一方走？說明理由。"
+    ],
+    "hint": [
+      "Start at P. Check the N arrow before naming the return direction.",
+      "從 P 出發，先看 N 箭嘴再說出回程方向。"
+    ],
+    "solution": [
+      "N points left. East is up the page. The return path points down, so it goes west.",
+      "N 向左，東方便向上。回程向下，所以向西走。"
+    ]
+  },
+  "da-d2": {
+    "answer": "S",
+    "prompt": [
+      "Turn the paper in your mind until N points up. Which direction is P from O after the turn? Explain how you know.",
+      "想像把紙轉至 N 向上。轉動後 P 在 O 的哪一方？說明理由。"
+    ],
+    "hint": [
+      "Turn both points and the arrow together.",
+      "兩點要和箭嘴一起轉動。"
+    ],
+    "solution": [
+      "O to P points right while N points left. They stay opposite, so P is south of O.",
+      "O 到 P 向右，N 向左。轉動後兩者仍相對，所以 P 在 O 的南方。"
+    ]
+  },
+  "dr-n0": {
+    "answer": "S",
+    "prompt": [
+      "The library is at O. The bus stop is at P. Which direction is the library from the bus stop?",
+      "圖書館在 O，巴士站在 P。圖書館在巴士站的哪一方？"
+    ],
+    "hint": [
+      "Begin at the bus stop.",
+      "由巴士站出發。"
+    ],
+    "solution": [
+      "From P to O points left on the page, opposite the N arrow. The library is south.",
+      "P 到 O 向左，與 N 箭嘴相反，圖書館在南方。"
+    ]
+  },
+  "dr-n1": {
+    "answer": "W",
+    "prompt": [
+      "A friend stands at P. Which way should they look to see O?",
+      "朋友站在 P，要望向哪一方才看到 O？"
+    ],
+    "hint": [
+      "Find P first. The arrow shows where north is.",
+      "先找 P，箭嘴指示北方。"
+    ],
+    "solution": [
+      "North points down. From P to O points right on the page, which is west.",
+      "北向下，P 到 O 在紙上向右，即向西。"
+    ]
+  },
+  "dr-n2": {
+    "answer": "S",
+    "prompt": [
+      "You are at O. In which direction would you send a toy car straight to P?",
+      "你在 O，要讓玩具車直駛到 P，應朝哪一方？"
+    ],
+    "hint": [
+      "Use O as the starting point.",
+      "以 O 為起點。"
+    ],
+    "solution": [
+      "From O to P points away from north, so the car goes south.",
+      "O 到 P 的方向與北相反，所以玩具車向南。"
+    ]
+  },
+  "dr-d0": {
+    "answer": "E",
+    "prompt": [
+      "Jo gives the direction from O to P as west. Kit needs the way back from P to O. What direction should Kit use? Explain how you know.",
+      "小欣說由 O 到 P 向西。小傑要從 P 回到 O，應向哪一方？說明理由。"
+    ],
+    "hint": [
+      "Swap the start and finish. What happens to the direction?",
+      "交換起點和終點，方向會怎樣變？"
+    ],
+    "solution": [
+      "The return direction is opposite west. Kit goes east.",
+      "回程方向和西相反，小傑要向東。"
+    ]
+  },
+  "dr-d1": {
+    "answer": "S",
+    "prompt": [
+      "A sign at P should point to O. Kit copies the direction from O to P instead. Which way should the sign point? Explain how you know.",
+      "P 的路牌要指向 O。小傑卻照抄了由 O 到 P 的方向。路牌應指向哪方？說明理由。"
+    ],
+    "hint": [
+      "Put your finger where the sign stands.",
+      "把手指放在路牌所在的位置。"
+    ],
+    "solution": [
+      "O to P follows N. The sign points back from P to O, so it must point south.",
+      "O 到 P 跟 N 同向。路牌要由 P 指回 O，所以指向南。"
+    ]
+  },
+  "dr-d2": {
+    "answer": "N",
+    "prompt": [
+      "O is a shop and P is a home. A child at home says the shop is south because it is lower on the page. Which direction is the shop from home? Explain how you know.",
+      "O 是商店，P 是家。小朋友說商店在圖中較低，所以在家的南方。商店在家的哪一方？說明理由。"
+    ],
+    "hint": [
+      "Compare the route from home to the shop with the arrow.",
+      "把家到商店的方向和箭嘴比較。"
+    ],
+    "solution": [
+      "From P to O points down, just like N. The shop is north of home.",
+      "P 到 O 向下，和 N 同向，所以商店在家的北方。"
+    ]
+  },
+  "dt-n0": {
+    "answer": "N",
+    "prompt": [
+      "Start facing south. Make a half turn. Which way do you face?",
+      "起初面向南，轉半圈後面向哪方？"
+    ],
+    "hint": [
+      "A half turn takes you to the opposite direction.",
+      "轉半圈後會面向相反方向。"
+    ],
+    "solution": [
+      "South and north are opposite. You finish facing north.",
+      "南和北相對，所以最後面向北。"
+    ]
+  },
+  "dt-n1": {
+    "answer": "E",
+    "prompt": [
+      "Face west. Make two quarter turns to the right. Which direction do you face?",
+      "面向西，向右轉四分之一圈兩次，最後面向哪方？"
+    ],
+    "hint": [
+      "Move one compass position at a time.",
+      "每次移到下一個方位。"
+    ],
+    "solution": [
+      "West to north, then north to east. You face east.",
+      "從西轉到北，再從北轉到東，最後面向東。"
+    ]
+  },
+  "dt-n2": {
+    "answer": "E",
+    "prompt": [
+      "Face east. Turn a quarter turn left, then a quarter turn right. Which way do you face?",
+      "面向東，先向左轉四分之一圈，再向右轉四分之一圈，最後面向哪方？"
+    ],
+    "hint": [
+      "Compare the sizes and directions of the turns.",
+      "比較兩次轉動的大小和方向。"
+    ],
+    "solution": [
+      "The left turn takes you north. The right turn brings you back east.",
+      "左轉後面向北，再右轉就回到東方。"
+    ]
+  },
+  "dt-d0": {
+    "answer": "W",
+    "prompt": [
+      "Start facing north. Kit says three quarter turns right give the same result as one quarter turn right. Which way do you face after three? Explain how you know.",
+      "起初面向北。小傑說向右轉四分之一圈三次和一次的結果相同。轉三次後面向哪方？說明理由。"
+    ],
+    "hint": [
+      "Trace three steps clockwise, starting at N.",
+      "由 N 起順時針走三步。"
+    ],
+    "solution": [
+      "North to east to south to west. One turn ends east, but three end west.",
+      "從北轉到東、南、西。轉一次面向東，轉三次面向西。"
+    ]
+  },
+  "dt-d1": {
+    "answer": "E",
+    "prompt": [
+      "You start facing south. After a quarter turn you face west. If you had turned the other way instead, which direction would you face? Explain how you know.",
+      "起初面向南，轉四分之一圈後面向西。如果改向另一邊轉四分之一圈，會面向哪方？說明理由。"
+    ],
+    "hint": [
+      "Start both turns at S.",
+      "兩次都要由 S 開始想。"
+    ],
+    "solution": [
+      "From south, right leads west and left leads east. The other turn ends east.",
+      "面向南時，右轉向西，左轉向東。改向另一邊轉就面向東。"
+    ]
+  },
+  "dt-d2": {
+    "answer": "S",
+    "prompt": [
+      "Face east. Turn a quarter turn left, then half a turn. Jo says you end facing north. Which way do you actually face? Explain how you know.",
+      "面向東，先向左轉四分之一圈，再轉半圈。小欣說最後面向北。實際面向哪方？說明理由。"
+    ],
+    "hint": [
+      "Use the direction after the first turn to start the second.",
+      "從第一次轉身後的方位再轉。"
+    ],
+    "solution": [
+      "The first turn ends north. A half turn from north ends south.",
+      "第一次轉身後面向北，再轉半圈便面向南。"
+    ]
+  }
+};
+for(const lesson of lessons)for(const stage of ['normal','difficult']){
+ lesson.practice[stage]=lesson.practice[stage].map(item=>{
+  const task=directionPractice[item.id];
+  if(!task)return item;
+  const updated={...item,...task,id:item.id+'-r2',options};
+  if(item.id.startsWith('dn-'))updated.options=dirs.map(v=>[v,P(v,v)]);
+  if(item.visual?.kind==='dirmap')updated.visual={...item.visual,reverse:['da-d1','dr-n0','dr-n1','dr-d0','dr-d1','dr-d2'].includes(item.id)};
+  return updated;
+ });
+}
 const check=[name('dk-1',1),name('dk-2',3,true),map('dk-3',0,1),map('dk-4',2,3),map('dk-5',1,2,true),map('dk-6',3,1,true),procedure('dk-7',1),procedure('dk-8',10),turnQ('dk-9',2,true),turnQ('dk-10',1,false,1)];
 const D={version:1,path:'directions',code:'2S3',storageKey:'mathquiz-p2-directions-v1',title:P('Compass directions and positions','指南針方位與位置'),checkTitle:P('Direction sample check','方位抽樣小測'),intro:P('Name the four directions, read north arrows, describe relative positions, then measure and walk with a real compass. Practical observations remain separate from screen answers.','認識四方、讀北箭嘴及說相對位置，再用真指南針量方位及行走。實際觀察與螢幕答案分開。'),activity:'activities/p2-directions-ii.html',levels,lessons,check,checkRevisits:[0,0,1,1,2,2,3,3,4,4]};D.all=[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...check];root.MathQuizP2Directions=D;if(typeof module!=='undefined')module.exports=D;
 })(typeof window!=='undefined'?window:globalThis);
