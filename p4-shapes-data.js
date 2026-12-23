@@ -323,7 +323,7 @@ window.MathQuizP4ShapesData={
       ],
       "normal": [
         {
-          "id": "p4-spotrhombus-normal-1",
+          "id": "p4-spotrhombus-normal-1-g2",
           "lesson": "p4-spotrhombus",
           "objective": "4S1.1",
           "kind": "recognize",
@@ -351,38 +351,45 @@ window.MathQuizP4ShapesData={
               "label": "A"
             }
           ],
-          "answer": "no",
+          "answer": "b",
           "prompt": [
-            "Is this a rhombus?",
-            "這是菱形嗎？"
+            "Keep the two sides of length 10. Which pair of sticks completes a rhombus?",
+            "保留兩條長 10 的邊。用哪兩根棒可砌成菱形？"
           ],
           "feedback": [
-            "Check all four sides. A square also counts.",
-            "檢查四條邊，正方形也是菱形。"
+            "All four sides must be 10. Two pairs of different lengths will not work.",
+            "四邊都要長 10，兩對邊長不同就不符合。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Compare each stick with a side you kept.",
+            "把每根棒與保留的邊比較。"
           ],
           "options": [
             [
-              "yes",
+              "a",
               [
-                "Yes",
-                "是"
+                "12 and 12",
+                "12 和 12"
               ]
             ],
             [
-              "no",
+              "b",
               [
-                "No",
-                "否"
+                "10 and 10",
+                "10 和 10"
+              ]
+            ],
+            [
+              "c",
+              [
+                "10 and 12",
+                "10 和 12"
               ]
             ]
           ]
         },
         {
-          "id": "p4-spotrhombus-normal-2",
+          "id": "p4-spotrhombus-normal-2-g2",
           "lesson": "p4-spotrhombus",
           "objective": "4S1.1",
           "kind": "recognize",
@@ -410,38 +417,45 @@ window.MathQuizP4ShapesData={
               "label": "A"
             }
           ],
-          "answer": "no",
+          "answer": "c",
           "prompt": [
-            "Is this a rhombus?",
-            "這是菱形嗎？"
+            "Keep one stick of each length shown. Can you add two more to make a rhombus?",
+            "圖中兩種長度的棒各保留一根。再加兩根能砌成菱形嗎？"
           ],
           "feedback": [
-            "Check all four sides. A square also counts.",
-            "檢查四條邊，正方形也是菱形。"
+            "The sticks of lengths 26 and 30 already differ. Adding sticks cannot change that.",
+            "長 26 和 30 的棒已經不等長，加棒也不能改變這一點。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Read the two different side labels.",
+            "找出兩個不同的邊長。"
           ],
           "options": [
             [
-              "yes",
+              "a",
               [
-                "Yes",
-                "是"
+                "Yes, add two long ones",
+                "能，加兩根長棒"
               ]
             ],
             [
-              "no",
+              "b",
               [
-                "No",
-                "否"
+                "Yes, add two short ones",
+                "能，加兩根短棒"
+              ]
+            ],
+            [
+              "c",
+              [
+                "No, the kept sticks differ",
+                "不能，保留的棒不等長"
               ]
             ]
           ]
         },
         {
-          "id": "p4-spotrhombus-normal-3",
+          "id": "p4-spotrhombus-normal-3-g2",
           "lesson": "p4-spotrhombus",
           "objective": "4S1.1",
           "kind": "recognize",
@@ -469,32 +483,39 @@ window.MathQuizP4ShapesData={
               "label": "A"
             }
           ],
-          "answer": "no",
+          "answer": "a",
           "prompt": [
-            "Is this a rhombus?",
-            "這是菱形嗎？"
+            "Use the two shortest sides as sticks. How long must each of the other two sticks be to make a rhombus?",
+            "用最短的兩條邊作棒。要砌成菱形，另外兩根棒每根要多長？"
           ],
           "feedback": [
-            "Check all four sides. A square also counts.",
-            "檢查四條邊，正方形也是菱形。"
+            "Both short sides are 6. Two more sticks of length 6 give four equal sides.",
+            "兩條短邊都長 6，再用兩根長 6 的棒，四邊就等長。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Find the length that appears twice.",
+            "找出出現兩次的邊長。"
           ],
           "options": [
             [
-              "yes",
+              "a",
               [
-                "Yes",
-                "是"
+                "6",
+                "6"
               ]
             ],
             [
-              "no",
+              "b",
               [
-                "No",
-                "否"
+                "10",
+                "10"
+              ]
+            ],
+            [
+              "c",
+              [
+                "14",
+                "14"
               ]
             ]
           ]
@@ -502,7 +523,7 @@ window.MathQuizP4ShapesData={
       ],
       "difficult": [
         {
-          "id": "p4-spotrhombus-difficult-1",
+          "id": "p4-spotrhombus-difficult-1-g2",
           "lesson": "p4-spotrhombus",
           "objective": "4S1.1",
           "kind": "recognize",
@@ -530,38 +551,45 @@ window.MathQuizP4ShapesData={
               "label": "A"
             }
           ],
-          "answer": "yes",
+          "answer": "c",
           "prompt": [
-            "Is this a rhombus?",
-            "這是菱形嗎？"
+            "Ming says a square cannot be a rhombus. Which fact proves him wrong?",
+            "小明說正方形不可能是菱形。哪個事實能反駁他？"
           ],
           "feedback": [
-            "Check all four sides. A square also counts.",
-            "檢查四條邊，正方形也是菱形。"
+            "Each side is 4. The right angles also make this rhombus a square.",
+            "每邊都長 4。這個菱形有四個直角，所以也是正方形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Which rule for a rhombus mentions side lengths?",
+            "菱形的邊長有甚麼要求？"
           ],
           "options": [
             [
-              "yes",
+              "a",
               [
-                "Yes",
-                "是"
+                "It has four corners",
+                "它有四個角"
               ]
             ],
             [
-              "no",
+              "b",
               [
-                "No",
-                "否"
+                "It has a flat base",
+                "它的底邊水平"
+              ]
+            ],
+            [
+              "c",
+              [
+                "Its four sides are equal",
+                "它的四邊等長"
               ]
             ]
           ]
         },
         {
-          "id": "p4-spotrhombus-difficult-2",
+          "id": "p4-spotrhombus-difficult-2-g2",
           "lesson": "p4-spotrhombus",
           "objective": "4S1.1",
           "kind": "recognize",
@@ -589,38 +617,45 @@ window.MathQuizP4ShapesData={
               "label": "A"
             }
           ],
-          "answer": "yes",
+          "answer": "a",
           "prompt": [
-            "Is this a rhombus?",
-            "這是菱形嗎？"
+            "Turn the tile until one side is flat. Why will it still be a rhombus?",
+            "轉動地磚，讓一邊水平。為甚麼它仍是菱形？"
           ],
           "feedback": [
-            "Check all four sides. A square also counts.",
-            "檢查四條邊，正方形也是菱形。"
+            "Turning changes direction. Each side stays 5 units long.",
+            "轉動只改變方向，每邊仍長 5 個單位。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Imagine measuring before and after the turn.",
+            "想像在轉動前後量度各邊。"
           ],
           "options": [
             [
-              "yes",
+              "a",
               [
-                "Yes",
-                "是"
+                "All four sides stay equal",
+                "四邊仍然等長"
               ]
             ],
             [
-              "no",
+              "b",
               [
-                "No",
-                "否"
+                "Any flat base works",
+                "底邊水平就行"
+              ]
+            ],
+            [
+              "c",
+              [
+                "It loses two corners",
+                "它少了兩個角"
               ]
             ]
           ]
         },
         {
-          "id": "p4-spotrhombus-difficult-3",
+          "id": "p4-spotrhombus-difficult-3-g2",
           "lesson": "p4-spotrhombus",
           "objective": "4S1.1",
           "kind": "recognize",
@@ -648,32 +683,39 @@ window.MathQuizP4ShapesData={
               "label": "A"
             }
           ],
-          "answer": "yes",
+          "answer": "b",
           "prompt": [
-            "Is this a rhombus?",
-            "這是菱形嗎？"
+            "Lam says every rhombus is a square. How does this drawing settle it?",
+            "小林說所有菱形都是正方形。這幅圖怎樣說明他的說法有誤？"
           ],
           "feedback": [
-            "Check all four sides. A square also counts.",
-            "檢查四條邊，正方形也是菱形。"
+            "The sides are all 5, so it is a rhombus. Its corners are not right angles, so it is not a square.",
+            "四邊都長 5，所以是菱形。各角都不是直角，所以不是正方形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Check the side labels and the corners separately.",
+            "分別檢查邊長和各角。"
           ],
           "options": [
             [
-              "yes",
+              "a",
               [
-                "Yes",
-                "是"
+                "It has unequal sides",
+                "各邊不等長"
               ]
             ],
             [
-              "no",
+              "b",
               [
-                "No",
-                "否"
+                "Equal sides, no right angles",
+                "四邊等長，沒有直角"
+              ]
+            ],
+            [
+              "c",
+              [
+                "It has only three sides",
+                "只有三條邊"
               ]
             ]
           ]

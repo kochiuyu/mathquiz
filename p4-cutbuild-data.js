@@ -3139,14 +3139,14 @@ window.MathQuizP4CutbuildData={
       ],
       "normal": [
         {
-          "id": "p4-jointriangles-normal-1",
+          "id": "p4-jointriangles-normal-1-g2",
           "lesson": "p4-jointriangles",
           "objective": "4S2.2",
           "type": "choice",
           "kind": "formed",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Find the edge of each piece that touches the other piece.",
+            "找出每塊拼板與另一塊接觸的邊。"
           ],
           "source": [
             [
@@ -3196,55 +3196,48 @@ window.MathQuizP4CutbuildData={
               ]
             ]
           ],
-          "answer": "rectangle",
+          "answer": "a",
           "options": [
             [
-              "square",
+              "a",
               [
-                "Square",
-                "正方形"
+                "4",
+                "4"
               ]
             ],
             [
-              "rectangle",
+              "b",
               [
-                "Rectangle (not a square)",
-                "長方形（不是正方形）"
+                "5",
+                "5"
               ]
             ],
             [
-              "triangle",
+              "c",
               [
-                "Triangle",
-                "三角形"
-              ]
-            ],
-            [
-              "parallelogram",
-              [
-                "Parallelogram (not a rectangle)",
-                "平行四邊形（不是長方形）"
+                "6",
+                "6"
               ]
             ]
           ],
           "prompt": [
-            "Name the whole outside shape.",
-            "整個外邊圍成甚麼圖形？"
+            "Each triangle has three edges. How many of the six edges are on the outside after joining?",
+            "每個三角形有三條邊。拼合後，六條邊中有多少條在外面？"
           ],
           "feedback": [
-            "Ignore the inside join. Check the whole outline.",
-            "不計內部接縫，檢查整個外邊。"
+            "One edge from each triangle is hidden inside. That leaves 6 − 2 = 4.",
+            "每個三角形各有一邊藏在裏面，剩下 6 − 2 = 4 條。"
           ]
         },
         {
-          "id": "p4-jointriangles-normal-2",
+          "id": "p4-jointriangles-normal-2-g2",
           "lesson": "p4-jointriangles",
           "objective": "4S2.2",
           "type": "choice",
           "kind": "formed",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Follow that long side. Do you turn at the join?",
+            "沿長邊走，到接縫時要轉彎嗎？"
           ],
           "source": [
             [
@@ -3290,55 +3283,48 @@ window.MathQuizP4CutbuildData={
               ]
             ]
           ],
-          "answer": "triangle",
+          "answer": "c",
           "options": [
             [
-              "square",
+              "a",
               [
-                "Square",
-                "正方形"
+                "2",
+                "2"
               ]
             ],
             [
-              "rectangle",
+              "b",
               [
-                "Rectangle (not a square)",
-                "長方形（不是正方形）"
+                "1",
+                "1"
               ]
             ],
             [
-              "triangle",
+              "c",
               [
-                "Triangle",
-                "三角形"
-              ]
-            ],
-            [
-              "parallelogram",
-              [
-                "Parallelogram (not a rectangle)",
-                "平行四邊形（不是長方形）"
+                "0",
+                "0"
               ]
             ]
           ],
           "prompt": [
-            "Name the whole outside shape.",
-            "整個外邊圍成甚麼圖形？"
+            "At the end of the join on the long straight side, how many new outside corners are made?",
+            "接縫碰到長直邊的位置，多了多少個頂點？"
           ],
           "feedback": [
-            "Ignore the inside join. Check the whole outline.",
-            "不計內部接縫，檢查整個外邊。"
+            "The two short edges line up. You walk straight past the join.",
+            "兩條短邊連成直線，經過接縫時不用轉彎。"
           ]
         },
         {
-          "id": "p4-jointriangles-normal-3",
+          "id": "p4-jointriangles-normal-3-g2",
           "lesson": "p4-jointriangles",
           "objective": "4S2.2",
           "type": "choice",
           "kind": "formed",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Match the upright sides first, then the sloping sides.",
+            "先配對直立的邊，再看斜邊。"
           ],
           "source": [
             [
@@ -3388,57 +3374,50 @@ window.MathQuizP4CutbuildData={
               ]
             ]
           ],
-          "answer": "parallelogram",
+          "answer": "b",
           "options": [
             [
-              "square",
+              "a",
               [
-                "Square",
-                "正方形"
+                "1",
+                "1"
               ]
             ],
             [
-              "rectangle",
+              "b",
               [
-                "Rectangle (not a square)",
-                "長方形（不是正方形）"
+                "2",
+                "2"
               ]
             ],
             [
-              "triangle",
+              "c",
               [
-                "Triangle",
-                "三角形"
-              ]
-            ],
-            [
-              "parallelogram",
-              [
-                "Parallelogram (not a rectangle)",
-                "平行四邊形（不是長方形）"
+                "3",
+                "3"
               ]
             ]
           ],
           "prompt": [
-            "Name the whole outside shape.",
-            "整個外邊圍成甚麼圖形？"
+            "Trace only the outside of the joined shape. How many pairs of parallel sides are there?",
+            "只沿拼成的圖形外圍看，有多少對平行邊？"
           ],
           "feedback": [
-            "Ignore the inside join. Check the whole outline.",
-            "不計內部接縫，檢查整個外邊。"
+            "The two upright sides are parallel. The two sloping sides are also parallel.",
+            "兩條直立的邊互相平行，兩條斜邊也互相平行。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-jointriangles-difficult-1",
+          "id": "p4-jointriangles-difficult-1-g2",
           "lesson": "p4-jointriangles",
           "objective": "4S2.2",
           "type": "choice",
           "kind": "formed",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Look at the corners split by the diagonal.",
+            "看被對角線分開的兩個角。"
           ],
           "source": [
             [
@@ -3488,55 +3467,48 @@ window.MathQuizP4CutbuildData={
               ]
             ]
           ],
-          "answer": "square",
+          "answer": "b",
           "options": [
             [
-              "square",
+              "a",
               [
-                "Square",
-                "正方形"
+                "The join has four ends",
+                "接縫有四個端點"
               ]
             ],
             [
-              "rectangle",
+              "b",
               [
-                "Rectangle (not a square)",
-                "長方形（不是正方形）"
+                "Two small angles meet at each end of the join",
+                "接縫兩端各有兩個小角拼合"
               ]
             ],
             [
-              "triangle",
+              "c",
               [
-                "Triangle",
-                "三角形"
-              ]
-            ],
-            [
-              "parallelogram",
-              [
-                "Parallelogram (not a rectangle)",
-                "平行四邊形（不是長方形）"
+                "Each triangle had two right angles",
+                "每個三角形原有兩個直角"
               ]
             ]
           ],
           "prompt": [
-            "Name the whole outside shape.",
-            "整個外邊圍成甚麼圖形？"
+            "Each triangle has one right angle. Why does the square have four?",
+            "每個三角形有一個直角，為甚麼拼成的正方形有四個直角？"
           ],
           "feedback": [
-            "Ignore the inside join. Check the whole outline.",
-            "不計內部接縫，檢查整個外邊。"
+            "Two right angles remain whole. Two smaller angles combine at each end to form the other two right angles.",
+            "兩個直角保持完整。接縫兩端各有兩個小角合成一個直角。"
           ]
         },
         {
-          "id": "p4-jointriangles-difficult-2",
+          "id": "p4-jointriangles-difficult-2-g2",
           "lesson": "p4-jointriangles",
           "objective": "4S2.2",
           "type": "choice",
           "kind": "formed",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Trace each triangle separately. Which path do you repeat?",
+            "分別沿兩個三角形走，哪一段走了兩次？"
           ],
           "source": [
             [
@@ -3586,55 +3558,48 @@ window.MathQuizP4CutbuildData={
               ]
             ]
           ],
-          "answer": "rectangle",
+          "answer": "c",
           "options": [
             [
-              "square",
+              "a",
               [
-                "Square",
-                "正方形"
+                "A corner was skipped",
+                "漏了一個角"
               ]
             ],
             [
-              "rectangle",
+              "b",
               [
-                "Rectangle (not a square)",
-                "長方形（不是正方形）"
+                "One outside side was missed",
+                "漏了一條外邊"
               ]
             ],
             [
-              "triangle",
+              "c",
               [
-                "Triangle",
-                "三角形"
-              ]
-            ],
-            [
-              "parallelogram",
-              [
-                "Parallelogram (not a rectangle)",
-                "平行四邊形（不是長方形）"
+                "The inside join was counted twice",
+                "內部接縫計了兩次"
               ]
             ]
           ],
           "prompt": [
-            "Name the whole outside shape.",
-            "整個外邊圍成甚麼圖形？"
+            "A pupil adds the two triangle perimeters. Why is the result too long for the outer border?",
+            "同學把兩個三角形的周界相加，為甚麼比外圍長？"
           ],
           "feedback": [
-            "Ignore the inside join. Check the whole outline.",
-            "不計內部接縫，檢查整個外邊。"
+            "Each perimeter includes the join once. The outside border uses it zero times.",
+            "每個周界都包括一次接縫，外圍則完全不包括接縫。"
           ]
         },
         {
-          "id": "p4-jointriangles-difficult-3",
+          "id": "p4-jointriangles-difficult-3-g2",
           "lesson": "p4-jointriangles",
           "objective": "4S2.2",
           "type": "choice",
           "kind": "formed",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Count changes of direction along the outside.",
+            "沿外圍數轉向的次數。"
           ],
           "source": [
             [
@@ -3680,44 +3645,37 @@ window.MathQuizP4CutbuildData={
               ]
             ]
           ],
-          "answer": "triangle",
+          "answer": "a",
           "options": [
             [
-              "square",
+              "a",
               [
-                "Square",
-                "正方形"
+                "Two edges form one straight side",
+                "兩段邊連成一條直邊"
               ]
             ],
             [
-              "rectangle",
+              "b",
               [
-                "Rectangle (not a square)",
-                "長方形（不是正方形）"
+                "The join is another outside side",
+                "接縫也是外邊"
               ]
             ],
             [
-              "triangle",
+              "c",
               [
-                "Triangle",
-                "三角形"
-              ]
-            ],
-            [
-              "parallelogram",
-              [
-                "Parallelogram (not a rectangle)",
-                "平行四邊形（不是長方形）"
+                "Every join makes a corner",
+                "每條接縫都會造出角"
               ]
             ]
           ],
           "prompt": [
-            "Name the whole outside shape.",
-            "整個外邊圍成甚麼圖形？"
+            "A pupil sees four exposed edges and calls the outline a quadrilateral. What did they miss?",
+            "同學看到四段露出的邊，便說外形是四邊形。他忽略了甚麼？"
           ],
           "feedback": [
-            "Ignore the inside join. Check the whole outline.",
-            "不計內部接縫，檢查整個外邊。"
+            "There is no turn where the two short edges meet. The outline has three sides.",
+            "兩段短邊相接處沒有轉向，所以外形只有三條邊。"
           ]
         }
       ]
@@ -4201,14 +4159,14 @@ window.MathQuizP4CutbuildData={
       ],
       "normal": [
         {
-          "id": "p4-jointrapeziums-normal-1",
+          "id": "p4-jointrapeziums-normal-1-g2",
           "lesson": "p4-jointrapeziums",
           "objective": "4S2.2",
           "type": "choice",
           "kind": "seam",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Each piece hides one edge at the join.",
+            "每塊拼板在接縫處藏起一條邊。"
           ],
           "source": [
             [
@@ -4266,41 +4224,48 @@ window.MathQuizP4CutbuildData={
               ]
             ]
           ],
-          "answer": "no",
+          "answer": "c",
           "prompt": [
-            "Is the inside join an outside side?",
-            "內部接縫是外邊嗎？"
+            "Two trapeziums have eight edges altogether. How many edge segments are exposed after joining, before merging straight segments?",
+            "兩個梯形共有八條邊。拼合後，未合併成直線的邊段前，有多少段露在外面？"
           ],
           "feedback": [
-            "The two cut edges meet inside. Trace the outside only.",
-            "兩條剪邊在內部相接，只沿外邊走。"
+            "Each piece exposes three edges. Together that makes six segments.",
+            "每塊露出三條邊，共六段。"
           ],
           "options": [
             [
-              "yes",
+              "a",
               [
-                "Yes",
-                "是"
+                "4",
+                "4"
               ]
             ],
             [
-              "no",
+              "b",
               [
-                "No",
-                "否"
+                "7",
+                "7"
+              ]
+            ],
+            [
+              "c",
+              [
+                "6",
+                "6"
               ]
             ]
           ]
         },
         {
-          "id": "p4-jointrapeziums-normal-2",
+          "id": "p4-jointrapeziums-normal-2-g2",
           "lesson": "p4-jointrapeziums",
           "objective": "4S2.2",
-          "type": "number",
+          "type": "choice",
           "kind": "formedcorners",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Rebuild the long side first. Then compare opposite sides.",
+            "先拼回長邊，再比較對邊。"
           ],
           "source": [
             [
@@ -4358,25 +4323,48 @@ window.MathQuizP4CutbuildData={
               ]
             ]
           ],
-          "answer": "4",
+          "answer": "a",
           "prompt": [
-            "How many right angles are on the outside?",
-            "外邊共有多少個直角？"
+            "The join splits one long side into 3 cm and 5 cm. What is the length of the opposite side of this rectangle?",
+            "接縫把一條長邊分成 3 厘米和 5 厘米。這個長方形的對邊有多長？"
           ],
           "feedback": [
-            "Each piece supplies two outside right angles: four altogether.",
-            "每塊提供兩個外邊直角，共有四個。"
+            "The whole side is 3 + 5 = 8 cm. The opposite side is equally long.",
+            "整條邊長 3 + 5 = 8 厘米，對邊也一樣長。"
+          ],
+          "options": [
+            [
+              "a",
+              [
+                "8 cm",
+                "8 厘米"
+              ]
+            ],
+            [
+              "b",
+              [
+                "5 cm",
+                "5 厘米"
+              ]
+            ],
+            [
+              "c",
+              [
+                "16 cm",
+                "16 厘米"
+              ]
+            ]
           ]
         },
         {
-          "id": "p4-jointrapeziums-normal-3",
+          "id": "p4-jointrapeziums-normal-3-g2",
           "lesson": "p4-jointrapeziums",
           "objective": "4S2.2",
           "type": "choice",
           "kind": "formed",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Follow the two long and two short sides only.",
+            "只沿兩條長邊和兩條短邊走。"
           ],
           "source": [
             [
@@ -4434,42 +4422,35 @@ window.MathQuizP4CutbuildData={
               ]
             ]
           ],
-          "answer": "rectangle",
+          "answer": "b",
           "prompt": [
-            "Name the whole outside shape.",
-            "整個外邊圍成甚麼圖形？"
+            "The finished rectangle is 10 cm by 4 cm. How much ribbon goes once around its outside?",
+            "拼好的長方形長 10 厘米，闊 4 厘米。圍外邊一周要多長的絲帶？"
           ],
           "feedback": [
-            "Four outside right angles make a rectangle. The seam stays inside.",
-            "外邊有四個直角，拼成長方形，接縫留在裡面。"
+            "The ribbon follows 10 + 4 + 10 + 4 = 28 cm. It skips the join.",
+            "絲帶長 10 + 4 + 10 + 4 = 28 厘米，不包括接縫。"
           ],
           "options": [
             [
-              "square",
+              "a",
               [
-                "Square",
-                "正方形"
+                "14 cm",
+                "14 厘米"
               ]
             ],
             [
-              "rectangle",
+              "b",
               [
-                "Rectangle (not a square)",
-                "長方形（不是正方形）"
+                "28 cm",
+                "28 厘米"
               ]
             ],
             [
-              "triangle",
+              "c",
               [
-                "Triangle",
-                "三角形"
-              ]
-            ],
-            [
-              "parallelogram",
-              [
-                "Parallelogram (not a rectangle)",
-                "平行四邊形（不是長方形）"
+                "40 cm",
+                "40 厘米"
               ]
             ]
           ]
@@ -4477,14 +4458,14 @@ window.MathQuizP4CutbuildData={
       ],
       "difficult": [
         {
-          "id": "p4-jointrapeziums-difficult-1",
+          "id": "p4-jointrapeziums-difficult-1-g2",
           "lesson": "p4-jointrapeziums",
           "objective": "4S2.2",
           "type": "choice",
           "kind": "seam",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Look at both ends of the sloping join.",
+            "看斜接縫的兩端。"
           ],
           "source": [
             [
@@ -4542,41 +4523,48 @@ window.MathQuizP4CutbuildData={
               ]
             ]
           ],
-          "answer": "no",
+          "answer": "a",
           "prompt": [
-            "Is the inside join an outside side?",
-            "內部接縫是外邊嗎？"
+            "A pupil counts six outside segments. Why does the outline have only four sides?",
+            "同學數到外面有六段邊，為甚麼外形只有四條邊？"
           ],
           "feedback": [
-            "The two cut edges meet inside. Trace the outside only.",
-            "兩條剪邊在內部相接，只沿外邊走。"
+            "At each end two segments make one straight side. Six segments become four sides.",
+            "接縫兩端各有兩段連成一條直邊，六段便成為四條邊。"
           ],
           "options": [
             [
-              "yes",
+              "a",
               [
-                "Yes",
-                "是"
+                "Two pairs line up into straight sides",
+                "有兩對邊段各連成一條直邊"
               ]
             ],
             [
-              "no",
+              "b",
               [
-                "No",
-                "否"
+                "Two corners are hidden",
+                "有兩個角被遮住"
+              ]
+            ],
+            [
+              "c",
+              [
+                "All short edges disappear",
+                "所有短邊都消失"
               ]
             ]
           ]
         },
         {
-          "id": "p4-jointrapeziums-difficult-2",
+          "id": "p4-jointrapeziums-difficult-2-g2",
           "lesson": "p4-jointrapeziums",
           "objective": "4S2.2",
-          "type": "number",
+          "type": "choice",
           "kind": "formedcorners",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Imagine cutting the same card in two different ways.",
+            "想像用兩種方法剪開同一張卡紙。"
           ],
           "source": [
             [
@@ -4634,25 +4622,48 @@ window.MathQuizP4CutbuildData={
               ]
             ]
           ],
-          "answer": "4",
+          "answer": "c",
           "prompt": [
-            "How many right angles are on the outside?",
-            "外邊共有多少個直角？"
+            "Move the sloping cut so it still joins the same two opposite sides away from the corners. Fit the pieces back exactly. What stays the same?",
+            "移動斜切線，仍然連接原來兩條對邊且不經頂點。把兩塊準確拼回，甚麼一定不變？"
           ],
           "feedback": [
-            "Each piece supplies two outside right angles: four altogether.",
-            "每塊提供兩個外邊直角，共有四個。"
+            "The cut can change each piece. Putting both back fills the original card exactly.",
+            "切法可改變每一塊，拼回後仍剛好填滿原來的卡紙。"
+          ],
+          "options": [
+            [
+              "a",
+              [
+                "The cut length",
+                "切線的長度"
+              ]
+            ],
+            [
+              "b",
+              [
+                "Each piece’s area",
+                "每塊的面積"
+              ]
+            ],
+            [
+              "c",
+              [
+                "The outside rectangle",
+                "外面的長方形"
+              ]
+            ]
           ]
         },
         {
-          "id": "p4-jointrapeziums-difficult-3",
+          "id": "p4-jointrapeziums-difficult-3-g2",
           "lesson": "p4-jointrapeziums",
           "objective": "4S2.2",
           "type": "choice",
           "kind": "formed",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "How many pieces include the join in their perimeter?",
+            "有多少塊的周界包括接縫？"
           ],
           "source": [
             [
@@ -4665,11 +4676,11 @@ window.MathQuizP4CutbuildData={
             ],
             [
               -10,
-              -4
+              -8
             ],
             [
               0,
-              -4
+              -8
             ]
           ],
           "pieces": [
@@ -4679,21 +4690,21 @@ window.MathQuizP4CutbuildData={
                 0
               ],
               [
-                -3,
+                -2,
                 0
               ],
               [
-                -7,
-                -4
+                -8,
+                -8
               ],
               [
                 0,
-                -4
+                -8
               ]
             ],
             [
               [
-                -3,
+                -2,
                 0
               ],
               [
@@ -4702,50 +4713,43 @@ window.MathQuizP4CutbuildData={
               ],
               [
                 -10,
-                -4
+                -8
               ],
               [
-                -7,
-                -4
+                -8,
+                -8
               ]
             ]
           ],
-          "answer": "rectangle",
+          "answer": "b",
           "prompt": [
-            "Name the whole outside shape.",
-            "整個外邊圍成甚麼圖形？"
+            "The two perimeters add to 56 cm. The join is 10 cm long. Which calculation gives the outside perimeter?",
+            "兩塊梯形的周界合共 56 厘米。接縫長 10 厘米。哪條算式求出外圍的周界？"
           ],
           "feedback": [
-            "Four outside right angles make a rectangle. The seam stays inside.",
-            "外邊有四個直角，拼成長方形，接縫留在裡面。"
+            "Both pieces count the join. Remove it twice to get 36 cm.",
+            "兩塊都計入接縫，要減去兩次，得 36 厘米。"
           ],
           "options": [
             [
-              "square",
+              "a",
               [
-                "Square",
-                "正方形"
+                "56 − 10 = 46",
+                "56 − 10 = 46"
               ]
             ],
             [
-              "rectangle",
+              "b",
               [
-                "Rectangle (not a square)",
-                "長方形（不是正方形）"
+                "56 − 10 − 10 = 36",
+                "56 − 10 − 10 = 36"
               ]
             ],
             [
-              "triangle",
+              "c",
               [
-                "Triangle",
-                "三角形"
-              ]
-            ],
-            [
-              "parallelogram",
-              [
-                "Parallelogram (not a rectangle)",
-                "平行四邊形（不是長方形）"
+                "56 + 10 = 66",
+                "56 + 10 = 66"
               ]
             ]
           ]
