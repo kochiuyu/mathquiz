@@ -1232,227 +1232,165 @@ window.MathQuizP4DecimalsData={
       ],
       "normal": [
         {
-          "id": "p4-decimalzeros-normal-1",
-          "lesson": "p4-decimalzeros",
-          "objective": "4N7.2",
-          "type": "decimal",
-          "mode": "integer",
-          "kind": "zeros",
-          "prompt": [
-            "How many decimal places are written?",
-            "這個寫法有多少個小數位？"
-          ],
-          "hint": [
-            "Only end zeros after the decimal point leave the value unchanged.",
-            "只有小數點後末端的零不改變數值。"
-          ],
-          "feedback": [
-            "Count every written digit after the point, including zeros.",
-            "數小數點後所有寫出的數字，包括零。"
-          ],
-          "value": "1.2000",
-          "answer": "4",
-          "decimalSpec": {
-            "mode": "integer",
-            "expected": "4"
-          }
-        },
-        {
-          "id": "p4-decimalzeros-normal-2",
-          "lesson": "p4-decimalzeros",
-          "objective": "4N7.2",
-          "type": "choice",
-          "mode": "value",
-          "kind": "compare",
-          "prompt": [
-            "Choose <, = or >.",
-            "選擇<、=或>。"
-          ],
-          "hint": [
-            "Only end zeros after the decimal point leave the value unchanged.",
-            "只有小數點後末端的零不改變數值。"
-          ],
-          "feedback": [
-            "Compare place values. An inside zero cannot simply disappear.",
-            "比較數位的值，中間的零不能隨意刪去。"
-          ],
-          "value": "5.04",
-          "a": "5.04",
-          "b": "5.0400",
-          "options": [
-            [
-              "<",
-              [
-                "<",
-                "<"
-              ]
-            ],
-            [
-              "=",
-              [
-                "=",
-                "="
-              ]
-            ],
-            [
-              ">",
-              [
-                ">",
-                ">"
-              ]
-            ]
-          ],
-          "answer": "="
-        },
-        {
-          "id": "p4-decimalzeros-normal-3",
+          "id": "p4-decimalzeros-normal-1-r2",
           "lesson": "p4-decimalzeros",
           "objective": "4N7.2",
           "type": "decimal",
           "mode": "places",
           "kind": "zeros",
-          "prompt": [
-            "Write the same value with four decimal places.",
-            "用四個小數位寫出相同數值。"
-          ],
-          "hint": [
-            "Only end zeros after the decimal point leave the value unchanged.",
-            "只有小數點後末端的零不改變數值。"
-          ],
-          "feedback": [
-            "Keep the value. Add zeros at the end to show four decimal places.",
-            "數值不變，在末端加零，寫成四個小數位。"
-          ],
-          "value": "6.5",
-          "places": 4,
-          "answer": "6.5000",
+          "value": "1.200",
+          "answer": "1.2",
           "decimalSpec": {
             "mode": "places",
-            "expected": "6.5000",
+            "expected": "1.2",
+            "places": 1
+          },
+          "prompt": [
+            "A display shows this length in metres. Write the same value using just one decimal place.",
+            "顯示屏以米顯示這個長度。只用一個小數位寫出相同的數值。"
+          ],
+          "hint": [
+            "Check the digits after the tenths place.",
+            "檢查十分位之後的數字。"
+          ],
+          "feedback": [
+            "The two zeros after 2 add nothing. 1.200 = 1.2 m.",
+            "2後的兩個0不改變數值。1.200米等於1.2米。"
+          ]
+        },
+        {
+          "id": "p4-decimalzeros-normal-2-r2",
+          "lesson": "p4-decimalzeros",
+          "objective": "4N7.2",
+          "type": "decimal",
+          "mode": "places",
+          "kind": "zeros",
+          "value": "5.04",
+          "answer": "5.0400",
+          "decimalSpec": {
+            "mode": "places",
+            "expected": "5.0400",
             "places": 4
-          }
+          },
+          "prompt": [
+            "A machine needs four decimal places. Enter the displayed number in that format without changing its value.",
+            "機器要求輸入四個小數位。把顯示的數改寫成指定格式，保持數值不變。"
+          ],
+          "hint": [
+            "Keep 4 in the hundredths place.",
+            "讓4留在百分位。"
+          ],
+          "feedback": [
+            "Append two zeros to 5.04 to get 5.0400. The zero before 4 must stay.",
+            "在5.04末尾補兩個0得5.0400。4前的0要保留。"
+          ]
+        },
+        {
+          "id": "p4-decimalzeros-normal-3-r2",
+          "lesson": "p4-decimalzeros",
+          "objective": "4N7.2",
+          "type": "decimal",
+          "mode": "places",
+          "kind": "zeros",
+          "value": "6.5",
+          "answer": "6.50",
+          "decimalSpec": {
+            "mode": "places",
+            "expected": "6.50",
+            "places": 2
+          },
+          "prompt": [
+            "Write the displayed price in dollars and cents, using two decimal places.",
+            "把所示銀碼以元為單位寫至兩個小數位。"
+          ],
+          "hint": [
+            "A tenth of a dollar is ten cents.",
+            "十分之一元等於10仙。"
+          ],
+          "feedback": [
+            "5 tenths of a dollar is 50 cents. Write 6.50 dollars.",
+            "十分之五元是50仙，寫作6.50元。"
+          ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-decimalzeros-difficult-1",
+          "id": "p4-decimalzeros-difficult-1-r2",
           "lesson": "p4-decimalzeros",
           "objective": "4N7.2",
           "type": "decimal",
           "mode": "integer",
           "kind": "zeros",
-          "prompt": [
-            "How many decimal places are written?",
-            "這個寫法有多少個小數位？"
-          ],
-          "hint": [
-            "Only end zeros after the decimal point leave the value unchanged.",
-            "只有小數點後末端的零不改變數值。"
-          ],
-          "feedback": [
-            "Count every written digit after the point, including zeros.",
-            "數小數點後所有寫出的數字，包括零。"
-          ],
           "value": "0.070",
-          "answer": "3",
+          "answer": "1",
           "decimalSpec": {
             "mode": "integer",
-            "expected": "3"
-          }
-        },
-        {
-          "id": "p4-decimalzeros-difficult-2",
-          "lesson": "p4-decimalzeros",
-          "objective": "4N7.2",
-          "type": "choice",
-          "mode": "value",
-          "kind": "compare",
+            "expected": "1"
+          },
           "prompt": [
-            "Choose <, = or >.",
-            "選擇<、=或>。"
+            "How many zeros after the decimal point can you remove without changing the displayed value? Explain your thinking.",
+            "在不改變圖中數值的情況下，最多可以刪去小數點後多少個0？說明理由。"
           ],
           "hint": [
-            "Only end zeros after the decimal point leave the value unchanged.",
-            "只有小數點後末端的零不改變數值。"
+            "Try removing each zero separately.",
+            "分別試刪每個0。"
           ],
           "feedback": [
-            "Compare place values. An inside zero cannot simply disappear.",
-            "比較數位的值，中間的零不能隨意刪去。"
-          ],
+            "0.070 = 0.07. Removing the zero before 7 would make 0.7. Only 1 zero can go.",
+            "0.070 = 0.07。若刪去7前的0便變成0.7，所以只能刪去1個0。"
+          ]
+        },
+        {
+          "id": "p4-decimalzeros-difficult-2-r2",
+          "lesson": "p4-decimalzeros",
+          "objective": "4N7.2",
+          "type": "decimal",
+          "mode": "value",
+          "kind": "zeros",
           "value": "7.0300",
-          "a": "7.0300",
-          "b": "7.3",
-          "options": [
-            [
-              "<",
-              [
-                "<",
-                "<"
-              ]
-            ],
-            [
-              "=",
-              [
-                "=",
-                "="
-              ]
-            ],
-            [
-              ">",
-              [
-                ">",
-                ">"
-              ]
-            ]
-          ],
-          "answer": "<"
-        },
-        {
-          "id": "p4-decimalzeros-difficult-3",
-          "lesson": "p4-decimalzeros",
-          "objective": "4N7.2",
-          "type": "choice",
-          "mode": "value",
-          "kind": "compare",
+          "answer": "7.03",
+          "decimalSpec": {
+            "mode": "value",
+            "expected": "7.03"
+          },
           "prompt": [
-            "Choose <, = or >.",
-            "選擇<、=或>。"
+            "Jo shortened this record to 7.3. Correct it using the fewest possible decimal places. Explain your thinking.",
+            "小祖把圖中的數簡寫為7.3。用最少的小數位改正。說明理由。"
           ],
           "hint": [
-            "Only end zeros after the decimal point leave the value unchanged.",
-            "只有小數點後末端的零不改變數值。"
+            "Which place gives the digit 3 its original value?",
+            "哪個數位能保持3原有的數值？"
           ],
           "feedback": [
-            "Compare place values. An inside zero cannot simply disappear.",
-            "比較數位的值，中間的零不能隨意刪去。"
-          ],
+            "3 represents hundredths. Remove only the end zeros to get 7.03. In 7.3 the 3 means tenths.",
+            "3在百分位，只刪去末尾的0得7.03。7.3的3在十分位。"
+          ]
+        },
+        {
+          "id": "p4-decimalzeros-difficult-3-r2",
+          "lesson": "p4-decimalzeros",
+          "objective": "4N7.2",
+          "type": "decimal",
+          "mode": "value",
+          "kind": "zeros",
           "value": "9.02",
-          "a": "9.02",
-          "b": "9.2",
-          "options": [
-            [
-              "<",
-              [
-                "<",
-                "<"
-              ]
-            ],
-            [
-              "=",
-              [
-                "=",
-                "="
-              ]
-            ],
-            [
-              ">",
-              [
-                ">",
-                ">"
-              ]
-            ]
+          "answer": "9.002",
+          "decimalSpec": {
+            "mode": "value",
+            "expected": "9.002"
+          },
+          "prompt": [
+            "Insert a single zero somewhere after the decimal point to make the smallest possible number. Keep the other digits in order. Explain your thinking.",
+            "在小數點後某處加插一個0，使數值最小。其他數字的次序不變。說明理由。"
           ],
-          "answer": "<"
+          "hint": [
+            "Compare putting the zero before and after 2.",
+            "比較把0放在2之前和之後的結果。"
+          ],
+          "feedback": [
+            "9.020 is unchanged. Moving 2 to the thousandths place gives 9.002, which is smaller.",
+            "9.020數值不變。把2移到千分位得9.002，數值較小。"
+          ]
         }
       ]
     },
@@ -1709,282 +1647,164 @@ window.MathQuizP4DecimalsData={
       ],
       "normal": [
         {
-          "id": "p4-comparedecimals-normal-1",
+          "id": "p4-comparedecimals-normal-1-r2",
           "lesson": "p4-comparedecimals",
           "objective": "4N7.3",
-          "type": "choice",
-          "mode": "value",
-          "kind": "compare",
+          "type": "decimal",
+          "mode": "integer",
+          "kind": "unit",
+          "answer": "2",
+          "decimalSpec": {
+            "mode": "integer",
+            "expected": "2"
+          },
           "prompt": [
-            "Choose <, = or >.",
-            "選擇<、=或>。"
+            "Two pupils finish 0.35 and 7/20 of the same worksheet. How many of them finish at least 0.35 of it?",
+            "兩位學生分別完成同一份工作紙的0.35和7/20。有多少人完成了最少0.35？"
           ],
           "hint": [
-            "Use equal place values or equal fractions of one whole.",
-            "使用相同數位，或把一個整體分成相同等份。"
+            "Write both amounts in hundredths.",
+            "把兩個數都化成百分之幾。"
           ],
           "feedback": [
-            "Start with the whole-number part. Then compare equal-sized parts.",
-            "先比整數部分，再比較同樣大小的份。"
-          ],
-          "a": "0.35",
-          "b": "7/20",
-          "options": [
-            [
-              "<",
-              [
-                "<",
-                "<"
-              ]
-            ],
-            [
-              "=",
-              [
-                "=",
-                "="
-              ]
-            ],
-            [
-              ">",
-              [
-                ">",
-                ">"
-              ]
-            ]
-          ],
-          "answer": "="
+            "7/20 = 35/100 = 0.35. Both meet the target, so count 2.",
+            "7/20 = 35/100 = 0.35。兩人都達標，共2人。"
+          ]
         },
         {
-          "id": "p4-comparedecimals-normal-2",
+          "id": "p4-comparedecimals-normal-2-r2",
           "lesson": "p4-comparedecimals",
           "objective": "4N7.3",
-          "type": "choice",
+          "type": "decimal",
           "mode": "value",
-          "kind": "compare",
+          "kind": "unit",
+          "answerLabel": [
+            "m",
+            "米"
+          ],
+          "answer": "2.25",
+          "decimalSpec": {
+            "mode": "value",
+            "expected": "2.25"
+          },
           "prompt": [
-            "Choose <, = or >.",
-            "選擇<、=或>。"
+            "Two strips measure 2.15 m and 2¼ m. Write the longer length in metres as a decimal.",
+            "兩條紙帶分別長2.15米和2又1/4米。用小數寫出較長的一條有多少米。"
           ],
           "hint": [
-            "Use equal place values or equal fractions of one whole.",
-            "使用相同數位，或把一個整體分成相同等份。"
+            "Express a quarter in hundredths.",
+            "把四分之一化成百分之幾。"
           ],
           "feedback": [
-            "Start with the whole-number part. Then compare equal-sized parts.",
-            "先比整數部分，再比較同樣大小的份。"
-          ],
-          "a": "2.15",
-          "b": "2 1/4",
-          "options": [
-            [
-              "<",
-              [
-                "<",
-                "<"
-              ]
-            ],
-            [
-              "=",
-              [
-                "=",
-                "="
-              ]
-            ],
-            [
-              ">",
-              [
-                ">",
-                ">"
-              ]
-            ]
-          ],
-          "answer": "<"
+            "2¼ m is 2.25 m. Since 25 hundredths exceeds 15 hundredths, choose 2.25 m.",
+            "2又1/4米是2.25米。百分之二十五大於百分之十五，所以選2.25米。"
+          ]
         },
         {
-          "id": "p4-comparedecimals-normal-3",
+          "id": "p4-comparedecimals-normal-3-r2",
           "lesson": "p4-comparedecimals",
           "objective": "4N7.3",
-          "type": "choice",
+          "type": "decimal",
           "mode": "value",
-          "kind": "compare",
+          "kind": "unit",
+          "answerLabel": [
+            "kg",
+            "公斤"
+          ],
+          "answer": "0.12",
+          "decimalSpec": {
+            "mode": "value",
+            "expected": "0.12"
+          },
           "prompt": [
-            "Choose <, = or >.",
-            "選擇<、=或>。"
+            "A parcel must weigh less than 0.123 kg. Which mass is allowed, 0.125 kg or 0.12 kg? Enter kg.",
+            "包裹須輕於0.123公斤。0.125公斤和0.12公斤中，哪個重量符合？填寫公斤數。"
           ],
           "hint": [
-            "Use equal place values or equal fractions of one whole.",
-            "使用相同數位，或把一個整體分成相同等份。"
+            "Compare thousandths.",
+            "比較千分位。"
           ],
           "feedback": [
-            "Start with the whole-number part. Then compare equal-sized parts.",
-            "先比整數部分，再比較同樣大小的份。"
-          ],
-          "a": "0.125",
-          "b": "0.12",
-          "options": [
-            [
-              "<",
-              [
-                "<",
-                "<"
-              ]
-            ],
-            [
-              "=",
-              [
-                "=",
-                "="
-              ]
-            ],
-            [
-              ">",
-              [
-                ">",
-                ">"
-              ]
-            ]
-          ],
-          "answer": ">"
+            "0.120 < 0.123 < 0.125. Only 0.12 kg is light enough.",
+            "0.120 < 0.123 < 0.125。只有0.12公斤符合。"
+          ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-comparedecimals-difficult-1",
+          "id": "p4-comparedecimals-difficult-1-r2",
           "lesson": "p4-comparedecimals",
           "objective": "4N7.3",
-          "type": "choice",
+          "type": "decimal",
           "mode": "value",
-          "kind": "compare",
+          "kind": "unit",
+          "answer": "3.074",
+          "decimalSpec": {
+            "mode": "value",
+            "expected": "3.074"
+          },
           "prompt": [
-            "Choose <, = or >.",
-            "選擇<、=或>。"
+            "Jo says 3.0704 is larger than 3.074 because it has more digits. Enter the larger number. Explain your thinking.",
+            "小祖說3.0704的數字較多，所以比3.074大。填寫較大的數。說明理由。"
           ],
           "hint": [
-            "Use equal place values or equal fractions of one whole.",
-            "使用相同數位，或把一個整體分成相同等份。"
+            "Line up decimal points and compare from the left.",
+            "對齊小數點，從左比較。"
           ],
           "feedback": [
-            "Start with the whole-number part. Then compare equal-sized parts.",
-            "先比整數部分，再比較同樣大小的份。"
-          ],
-          "a": "3.0704",
-          "b": "3.074",
-          "options": [
-            [
-              "<",
-              [
-                "<",
-                "<"
-              ]
-            ],
-            [
-              "=",
-              [
-                "=",
-                "="
-              ]
-            ],
-            [
-              ">",
-              [
-                ">",
-                ">"
-              ]
-            ]
-          ],
-          "answer": "<"
+            "Write 3.074 as 3.0740. Its thousandths digit is 4 rather than 0, so 3.074 is greater.",
+            "把3.074寫成3.0740。千分位的4大於0，所以3.074較大。"
+          ]
         },
         {
-          "id": "p4-comparedecimals-difficult-2",
+          "id": "p4-comparedecimals-difficult-2-r2",
           "lesson": "p4-comparedecimals",
           "objective": "4N7.3",
-          "type": "choice",
-          "mode": "value",
-          "kind": "compare",
+          "type": "decimal",
+          "mode": "integer",
+          "kind": "unit",
+          "answer": "1",
+          "decimalSpec": {
+            "mode": "integer",
+            "expected": "1"
+          },
           "prompt": [
-            "Choose <, = or >.",
-            "選擇<、=或>。"
+            "A race time must be below 0.8 minutes. Three times are 4/5, 0.79 and 0.800 minutes. How many qualify? Explain your thinking.",
+            "比賽時間須少於0.8分鐘。三個時間分別為4/5、0.79和0.800分鐘。多少個符合要求？說明理由。"
           ],
           "hint": [
-            "Use equal place values or equal fractions of one whole.",
-            "使用相同數位，或把一個整體分成相同等份。"
+            "Check whether matching the limit is enough.",
+            "想想剛好等於上限是否符合。"
           ],
           "feedback": [
-            "Start with the whole-number part. Then compare equal-sized parts.",
-            "先比整數部分，再比較同樣大小的份。"
-          ],
-          "a": "0.8",
-          "b": "4/5",
-          "options": [
-            [
-              "<",
-              [
-                "<",
-                "<"
-              ]
-            ],
-            [
-              "=",
-              [
-                "=",
-                "="
-              ]
-            ],
-            [
-              ">",
-              [
-                ">",
-                ">"
-              ]
-            ]
-          ],
-          "answer": "="
+            "4/5 and 0.800 both equal 0.8. Only 0.79 is below it, so 1 qualifies.",
+            "4/5和0.800都等於0.8。只有0.79較小，所以有1個符合。"
+          ]
         },
         {
-          "id": "p4-comparedecimals-difficult-3",
+          "id": "p4-comparedecimals-difficult-3-r2",
           "lesson": "p4-comparedecimals",
           "objective": "4N7.3",
-          "type": "choice",
-          "mode": "value",
-          "kind": "compare",
+          "type": "decimal",
+          "mode": "integer",
+          "kind": "unit",
+          "answer": "6",
+          "decimalSpec": {
+            "mode": "integer",
+            "expected": "6"
+          },
           "prompt": [
-            "Choose <, = or >.",
-            "選擇<、=或>。"
+            "What is the smallest digit that makes 12.2□ greater than 12¼? Explain your thinking.",
+            "要使12.2□大於12又1/4，方格最小可填哪個數字？說明理由。"
           ],
           "hint": [
-            "Use equal place values or equal fractions of one whole.",
-            "使用相同數位，或把一個整體分成相同等份。"
+            "Convert the mixed number before testing the digit.",
+            "先把帶分數化成小數。"
           ],
           "feedback": [
-            "Start with the whole-number part. Then compare equal-sized parts.",
-            "先比整數部分，再比較同樣大小的份。"
-          ],
-          "a": "12.05",
-          "b": "12 1/4",
-          "options": [
-            [
-              "<",
-              [
-                "<",
-                "<"
-              ]
-            ],
-            [
-              "=",
-              [
-                "=",
-                "="
-              ]
-            ],
-            [
-              ">",
-              [
-                ">",
-                ">"
-              ]
-            ]
-          ],
-          "answer": "<"
+            "12¼ = 12.25. A 5 gives equality. The next hundredth is 12.26, so use 6.",
+            "12又1/4 = 12.25。填5只是相等，下一個百分位數是12.26，所以填6。"
+          ]
         }
       ]
     },
@@ -2176,204 +1996,180 @@ window.MathQuizP4DecimalsData={
       ],
       "normal": [
         {
-          "id": "p4-dailydecimals-normal-1",
+          "id": "p4-dailydecimals-normal-1-r2",
           "lesson": "p4-dailydecimals",
           "objective": "4N7.4",
           "type": "decimal",
           "mode": "value",
           "kind": "unit",
-          "prompt": [
-            "2080 mL = how many L?",
-            "2080毫升等於多少升？"
-          ],
-          "hint": [
-            "1 L = 1000 mL.",
-            "1升=1000毫升。"
-          ],
-          "feedback": [
-            "2080 mL = 2.080 L.",
-            "2080毫升=2.080升。"
-          ],
-          "value": "2080",
-          "fromUnit": "mL",
-          "toUnit": "L",
-          "rate": "0.001",
-          "answer": "2.080",
           "answerLabel": [
             "L",
             "升"
           ],
+          "answer": "2.08",
           "decimalSpec": {
             "mode": "value",
-            "expected": "2.080"
-          }
+            "expected": "2.08"
+          },
+          "prompt": [
+            "A jug holds 2 L and 80 mL of water. Enter the total in litres.",
+            "水壺有2升80毫升水。以升為單位寫出總水量。"
+          ],
+          "hint": [
+            "One litre contains 1000 mL.",
+            "1升等於1000毫升。"
+          ],
+          "feedback": [
+            "80 mL is 0.08 L. Together that is 2.08 L.",
+            "80毫升是0.08升，合共2.08升。"
+          ]
         },
         {
-          "id": "p4-dailydecimals-normal-2",
+          "id": "p4-dailydecimals-normal-2-r2",
           "lesson": "p4-dailydecimals",
           "objective": "4N7.4",
           "type": "decimal",
-          "mode": "value",
+          "mode": "integer",
           "kind": "unit",
-          "prompt": [
-            "0.06 m = how many cm?",
-            "0.06米等於多少厘米？"
-          ],
-          "hint": [
-            "1 m = 100 cm.",
-            "1米=100厘米。"
-          ],
-          "feedback": [
-            "0.06 m = 6.00 cm.",
-            "0.06米=6.00厘米。"
-          ],
-          "value": "0.06",
-          "fromUnit": "m",
-          "toUnit": "cm",
-          "rate": "100",
-          "answer": "6.00",
           "answerLabel": [
             "cm",
             "厘米"
           ],
+          "answer": "6",
           "decimalSpec": {
-            "mode": "value",
-            "expected": "6.00"
-          }
+            "mode": "integer",
+            "expected": "6"
+          },
+          "prompt": [
+            "A ribbon is 0.06 m long. What length in centimetres should you mark on a ruler?",
+            "絲帶長0.06米。用尺量度時應標出多少厘米？"
+          ],
+          "hint": [
+            "Each hundredth of a metre is one centimetre.",
+            "百分之一米是1厘米。"
+          ],
+          "feedback": [
+            "0.06 m is six hundredths of a metre, or 6 cm.",
+            "0.06米是百分之六米，即6厘米。"
+          ]
         },
         {
-          "id": "p4-dailydecimals-normal-3",
+          "id": "p4-dailydecimals-normal-3-r2",
           "lesson": "p4-dailydecimals",
           "objective": "4N7.4",
           "type": "decimal",
           "mode": "value",
           "kind": "unit",
-          "prompt": [
-            "305 cents = how many dollars?",
-            "305仙等於多少元？"
-          ],
-          "hint": [
-            "1 dollar = 100 cents.",
-            "1元=100仙。"
-          ],
-          "feedback": [
-            "305 cents = 3.05 dollars.",
-            "305仙=3.05元。"
-          ],
-          "value": "305",
-          "fromUnit": "cents",
-          "toUnit": "dollars",
-          "rate": "0.01",
-          "answer": "3.05",
           "answerLabel": [
-            "dollars",
+            "Dollars",
             "元"
           ],
+          "answer": "3.05",
           "decimalSpec": {
             "mode": "value",
             "expected": "3.05"
-          }
+          },
+          "prompt": [
+            "A price tag shows 305 cents. Enter the price in dollars.",
+            "價錢牌寫着305仙。以元為單位寫出價錢。"
+          ],
+          "hint": [
+            "Keep the cents in two places after the decimal point.",
+            "用小數點後兩位表示仙。"
+          ],
+          "feedback": [
+            "300 cents makes 3 dollars. Another 5 cents makes 3.05 dollars.",
+            "300仙是3元，另加5仙，合共3.05元。"
+          ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-dailydecimals-difficult-1",
+          "id": "p4-dailydecimals-difficult-1-r2",
           "lesson": "p4-dailydecimals",
           "objective": "4N7.4",
           "type": "decimal",
-          "mode": "value",
+          "mode": "integer",
           "kind": "unit",
-          "prompt": [
-            "4.008 L = how many mL?",
-            "4.008升等於多少毫升？"
-          ],
-          "hint": [
-            "1 L = 1000 mL.",
-            "1升=1000毫升。"
-          ],
-          "feedback": [
-            "4.008 L = 4008.000 mL.",
-            "4.008升=4008.000毫升。"
-          ],
-          "value": "4.008",
-          "fromUnit": "L",
-          "toUnit": "mL",
-          "rate": "1000",
-          "answer": "4008.000",
           "answerLabel": [
             "mL",
             "毫升"
           ],
+          "answer": "72",
           "decimalSpec": {
-            "mode": "value",
-            "expected": "4008.000"
-          }
+            "mode": "integer",
+            "expected": "72"
+          },
+          "prompt": [
+            "Mei writes 4080 mL for 4.008 L. By how many millilitres is her answer too large? Explain your thinking.",
+            "小美把4.008升寫成4080毫升。她多算了多少毫升？說明理由。"
+          ],
+          "hint": [
+            "Find how many millilitres the last digit represents.",
+            "想想最後一個數字代表多少毫升。"
+          ],
+          "feedback": [
+            "4.008 L = 4008 mL. The excess is 4080 − 4008 = 72 mL.",
+            "4.008升等於4008毫升，多算4080 − 4008 = 72毫升。"
+          ]
         },
         {
-          "id": "p4-dailydecimals-difficult-2",
+          "id": "p4-dailydecimals-difficult-2-r2",
           "lesson": "p4-dailydecimals",
           "objective": "4N7.4",
           "type": "decimal",
           "mode": "value",
           "kind": "unit",
-          "prompt": [
-            "702 mL = how many L?",
-            "702毫升等於多少升？"
-          ],
-          "hint": [
-            "1 L = 1000 mL.",
-            "1升=1000毫升。"
-          ],
-          "feedback": [
-            "702 mL = 0.702 L.",
-            "702毫升=0.702升。"
-          ],
-          "value": "702",
-          "fromUnit": "mL",
-          "toUnit": "L",
-          "rate": "0.001",
-          "answer": "0.702",
           "answerLabel": [
             "L",
             "升"
           ],
+          "answer": "0.702",
           "decimalSpec": {
             "mode": "value",
             "expected": "0.702"
-          }
+          },
+          "prompt": [
+            "One bottle holds 702 mL. Another holds 0.72 L. Enter the smaller capacity in litres. Explain your thinking.",
+            "一瓶容量為702毫升，另一瓶為0.72升。以升為單位寫出較小的容量。說明理由。"
+          ],
+          "hint": [
+            "Compare them in millilitres first.",
+            "先用毫升比較。"
+          ],
+          "feedback": [
+            "0.72 L is 720 mL. The smaller capacity is 702 mL, or 0.702 L.",
+            "0.72升等於720毫升。較小的是702毫升，即0.702升。"
+          ]
         },
         {
-          "id": "p4-dailydecimals-difficult-3",
+          "id": "p4-dailydecimals-difficult-3-r2",
           "lesson": "p4-dailydecimals",
           "objective": "4N7.4",
           "type": "decimal",
-          "mode": "value",
+          "mode": "integer",
           "kind": "unit",
-          "prompt": [
-            "3.09 dollars = how many cents?",
-            "3.09元等於多少仙？"
-          ],
-          "hint": [
-            "1 dollar = 100 cents.",
-            "1元=100仙。"
-          ],
-          "feedback": [
-            "3.09 dollars = 309.00 cents.",
-            "3.09元=309.00仙。"
-          ],
-          "value": "3.09",
-          "fromUnit": "dollars",
-          "toUnit": "cents",
-          "rate": "100",
-          "answer": "309.00",
           "answerLabel": [
-            "cents",
+            "Cents",
             "仙"
           ],
+          "answer": "81",
           "decimalSpec": {
-            "mode": "value",
-            "expected": "309.00"
-          }
+            "mode": "integer",
+            "expected": "81"
+          },
+          "prompt": [
+            "A bill for $3.09 was entered as $3.90. How many cents too much was entered? Explain your thinking.",
+            "帳單金額3.09元被輸入為3.90元。多輸入了多少仙？說明理由。"
+          ],
+          "hint": [
+            "The whole dollars match. Compare the cents.",
+            "元的數目相同，比較仙的數目。"
+          ],
+          "feedback": [
+            "90 cents instead of 9 cents adds 90 − 9 = 81 cents.",
+            "把9仙當作90仙，多了90 − 9 = 81仙。"
+          ]
         }
       ]
     }
