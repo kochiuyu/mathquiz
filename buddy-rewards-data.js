@@ -498,6 +498,11 @@ function compose(svg,ids,scope){
  return decorate(svg,'plain',scope,{id:ids.join('_'),hood,art});
 }
 function decorate(svg,id,scope='avatar',custom){
+ const kind=svg.match(/data-classroom="([a-z]+)"/)?.[1];
+ if(kind && root.MathQuizGraphics?.classroomPortrait){
+  const pose=svg.match(/data-buddy-pose="([a-z]+)"/)?.[1];
+  return root.MathQuizGraphics.classroomPortrait(kind,pose,Array.isArray(id)?id:outfit(id),scope);
+ }
  if(Array.isArray(id))return compose(svg,id,scope);
  const look=custom||looks.find(x=>x.id===id)||looks[0];if(look.hood){
  // Keep the original ears inside the hood, leaving the waving body untouched.

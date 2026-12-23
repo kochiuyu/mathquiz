@@ -898,7 +898,7 @@ dialog #world .welcome138 b{display:block;color:#11634c;font-size:14px}
 <nav id=route12 hidden><strong id=location12></strong><button id=out12></button><button id=skip12></button><button id=list12></button></nav><section id=trip hidden><nav><button id=returnMap></button><strong id=tripTitle></strong></nav><iframe id=lessonHost title="MathQuiz"></iframe></section>
 <footer><div id=joy><div id=knob></div></div><button id=action></button></footer>
 <dialog><button id=close aria-label="Close">×</button><h2></h2><section hidden id=world></section><div id=pic></div><canvas id=poses width=640 height=310 style="width:100%;height:auto;background:#e1efd5;border-radius:18px" hidden></canvas><p id=question></p><div id=choices></div><p id=msg aria-live=polite></p><button id=done></button><a id=lesson hidden></a></dialog>
-<script src="shared-progress.js?v=bear512-r1"></script><script src="learner-catalog.js?v=p6-statistics-r1"></script><script src="buddy-rewards-data.js?v=bear512-r1"></script><script src="buddy-rewards-store.js?v=bear512-r1"></script><script>
+<script src="shared-progress.js?v=bear512-r1"></script><script src="learner-catalog.js?v=p6-statistics-r1"></script><script src="learner-graphics.js?v=classroom1"></script><script src="buddy-rewards-data.js?v=bear512-r1"></script><script src="buddy-rewards-store.js?v=bear512-r1"></script><script>
 const $=id=>document.querySelector(id),cv=$('canvas'),view=cv.getContext('2d'),map=document.createElement('canvas'),W=2240,H=1200,pi=Math.PI,TAU=pi*2,clamp=(v,a,b)=>Math.max(a,Math.min(v,b)),hyp=Math.hypot;
 const light19=(navigator.deviceMemory||8)<=4||(navigator.hardwareConcurrency||8)<=4,density19=light19?1:2
 map.width=W*density19;map.height=H*density19;let g=map.getContext('2d');g.scale(density19,density19);g.lineCap=g.lineJoin='round';
@@ -1525,7 +1525,7 @@ function ui(){syncURL();if(trail12)return refresh12();$('#rain11').textContent='
  $('#missions').textContent=task?T('▶ Continue','▶ 繼續'):T('🏫 Lessons','🏫 課堂')
  $('#missions').ariaLabel=task?T('Continue · ','繼續 · ')+task.title:$('#missions').textContent
  $('#town').textContent='🗺️ '+T('Places','地點')
- $('#brand span').textContent=icons[buddy];$('#brand').title=nameOf(buddy);
+ $('#brand span').replaceChildren();if(!profileArt($('#brand span'),buddy,30,32))$('#brand span').textContent=icons[buddy];$('#brand').title=nameOf(buddy);
 $('#home').textContent=T('Home','主頁');$('#home').href=link('index.html')
 $('#year').ariaLabel=T('Year','年級')
 if($('#year').dataset.lang!==String(zh)){
@@ -1880,7 +1880,7 @@ function playground(){
  let box=grid();picker.append(box);box.classList.add('friends')
  for(let i=0;i<10;i++){
  let b=button('',()=>{buddy=i;params.set('learner',i);syncURL();save();ui();paint();playground()},box,0,i===buddy)
- art(b,60,80,()=>at(30,72,.56,()=>bear(0,0,0,1,false,i)));el('span',b,nameOf(i))}
+ if(trailHat(i)||!profileArt(b,i,60,80))art(b,60,80,()=>at(30,72,.56,()=>bear(0,0,0,1,false,i)));el('span',b,nameOf(i))}
  el('p',picker,T('Choose a friend to explore with.','選一位伙伴一起探索。'))
  button(T('Explore with ','和')+nameOf(buddy)+T('','出發'),()=>dlg.close(),picker);back()
 }
@@ -2352,6 +2352,18 @@ function trailHats(){
  hats().forEach(([label,cost],i)=>button(i===0?T('Use regular outfit','使用平日服裝'):label,()=>{
  state.trailOnly??={};state.trailOnly[buddy]=i>0;state.trailHat??={};state.trailHat[buddy]=i;save();idleFrames.clear();dlg.close();paint()
  },box,i===1&&state.growing63?.best>=3?0:cost,trailHat(buddy)===i))
+}
+function profileArt(node,id,w,h){
+ const graphics=window.MathQuizGraphics
+ if(!graphics?.classroomPortrait)return false
+ const kind=['fox','owl','otter','platypus','panda','tortoise','rabbit','kangaroo','koala','bear'][id]
+ const portrait=graphics.classroomPortrait(kind,'wave',layerSet(id),'village')
+ if(!portrait)return false
+ const slot=document.createElement('span')
+ slot.style.cssText='display:inline-block;vertical-align:middle;width:'+w+'px;height:'+h+'px;max-width:100%'
+ slot.innerHTML=portrait.replace('<svg ','<svg style="width:100%;height:100%;display:block" ')
+ node.append(slot)
+ return true
 }
 function trailHat(id){
  if(id!==buddy)return 0
@@ -2840,7 +2852,7 @@ function board(all=false){
  let box=grid();box.classList.add('hosts')
  residents.forEach((r,i)=>{
  let list=jobs[year-1].filter(j=>j.who===i),b=button('',()=>{jumpTo(i);meet(i)},box)
- art(b,76,82,()=>at(38,80,.74,()=>bear(0,0,0,1,false,i)))
+ if(trailHat(i)||!profileArt(b,i,76,82))art(b,76,82,()=>at(38,80,.74,()=>bear(0,0,0,1,false,i)))
  let words=el('span',b,placeName(i));el('small',words,nameOf(i)+' · '+list.filter(finished).length+'/'+list.length)
  })
  el('p',panel,T('Your year sets the maths. All years help build one village on this browser.','題目按年級編排。這個瀏覽器的所有年級一起建設同一條村莊。')).className='mini'
@@ -15359,7 +15371,7 @@ function page64(friends,p=0){
  for(const item of items.slice(p*4,p*4+4)){
  if(friends){
  const i=item,b=button('',()=>{buddy=i;params.set('learner',i);syncURL();save();ui();paint();start63()},list,0,i===buddy)
- art(b,70,78,()=>at(35,72,.64,()=>bear(0,0,0,1,false,i)));el('span',b,(i===buddy?'✓ ':'')+nameOf(i))
+ if(trailHat(i)||!profileArt(b,i,70,78))art(b,70,78,()=>at(35,72,.64,()=>bear(0,0,0,1,false,i)));el('span',b,(i===buddy?'✓ ':'')+nameOf(i))
  }else{
  const [k,icon,t,fn,id]=item,b=button('',()=>fn(),list);el('strong',b,icon);el('span',b,t);cue87(b,id)
  }}
@@ -15442,7 +15454,7 @@ function buddy63(){
  const box=grid();box.classList.add('friends')
  for(let i=0;i<10;i++){
  const b=button('',()=>{buddy=i;params.set('learner',i);syncURL();save();ui();paint();start63()},box,0,i===buddy)
- art(b,60,80,()=>at(30,72,.56,()=>bear(0,0,0,1,false,i)));el('span',b,nameOf(i))}
+ if(trailHat(i)||!profileArt(b,i,60,80))art(b,60,80,()=>at(30,72,.56,()=>bear(0,0,0,1,false,i)));el('span',b,nameOf(i))}
  button(T('Back','返回'),start63)
 }
 function places63(){
@@ -15713,7 +15725,7 @@ $('#lesson').href=link(year===1?'learn.html':'p'+year+'-learn.html',{path:card.p
 $('#lesson').textContent=T('See a worked example ↗','看看例題 ↗')
 $('#lesson').target='_blank';$('#lesson').rel='noopener'
 let tries=card.tries||0
-function finish(){done.hidden=false;$('#choices').replaceChildren();$('#pic').textContent=icons[buddy]+' 🍯';$('#question').textContent=card.work+' = '+card.ans;$('#msg').textContent=won.has(i)?T('You already found this jar.','你已收集了這罐蜂蜜。'):cheer(tries?2:1);if(!won.has(i)){won.add(i);celebrate=1.8;reward();$('#msg').textContent+=' '+milestone();$('#lesson').hidden=true}ui();if(won.size===3){done.textContent=T('Picnic time!','去野餐！');done.onclick=()=>openCard(-2)}else{done.textContent=T('Next puzzle →','下一題 →');done.onclick=()=>{dlg.close();$('#quick').click()}}}
+function finish(){done.hidden=false;$('#choices').replaceChildren();$('#pic').replaceChildren();profileArt($('#pic'),buddy,58,64);$('#pic').append(' 🍯');$('#question').textContent=card.work+' = '+card.ans;$('#msg').textContent=won.has(i)?T('You already found this jar.','你已收集了這罐蜂蜜。'):cheer(tries?2:1);if(!won.has(i)){won.add(i);celebrate=1.8;reward();$('#msg').textContent+=' '+milestone();$('#lesson').hidden=true}ui();if(won.size===3){done.textContent=T('Picnic time!','去野餐！');done.onclick=()=>openCard(-2)}else{done.textContent=T('Next puzzle →','下一題 →');done.onclick=()=>{dlg.close();$('#quick').click()}}}
 if(won.has(i))finish();else{done.hidden=true;for(let v of card.options){let btn=document.createElement('button');btn.textContent=v;btn.onclick=()=>{if(v===card.ans)finish();else{card.tries=++tries;save();$('#lesson').hidden=false;$('#msg').textContent=cheer(0)+' '+card.hint[+zh]}};$('#choices').append(btn)}}}
 if(!dlg.open)dlg.showModal()
 }
