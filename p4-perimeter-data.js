@@ -456,34 +456,11 @@ window.MathQuizP4PerimeterData={
       ],
       "normal": [
         {
-          "type": "choice",
-          "options": [
-            [
-              "once",
-              [
-                "Once",
-                "一次"
-              ]
-            ],
-            [
-              "twice",
-              [
-                "Twice",
-                "兩次"
-              ]
-            ],
-            [
-              "none",
-              [
-                "None",
-                "不用計算"
-              ]
-            ]
-          ],
-          "id": "p4-traceboundary-normal-1",
+          "type": "number",
+          "id": "p4-traceboundary-normal-1-r2",
           "lesson": "p4-traceboundary",
           "objective": "4M1.1",
-          "kind": "concept",
+          "kind": "perimeter",
           "figure": [
             {
               "vertices": [
@@ -517,18 +494,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "once",
+          "answer": "13",
           "prompt": [
-            "How many times do you count each boundary edge?",
-            "每條邊界的邊須計算多少次？"
+            "The thick edge is already taped. How many centimetres of tape cover just the other edges?",
+            "粗線的一邊已貼上膠紙。其餘各邊共需多少厘米膠紙？"
           ],
           "feedback": [
-            "Perimeter goes once around the whole boundary.",
-            "周界是沿整條邊界走一圈的長度。"
+            "The three thin edges total 3 + 7 + 3 = 13 cm.",
+            "三條幼邊共長 3 + 7 + 3 = 13 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Follow the thin edges from one end of the thick line to the other.",
+            "從粗線的一端沿幼線走到另一端。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -536,41 +513,11 @@ window.MathQuizP4PerimeterData={
           ]
         },
         {
-          "type": "choice",
-          "options": [
-            [
-              "whole",
-              [
-                "The whole boundary",
-                "整條邊界"
-              ]
-            ],
-            [
-              "one",
-              [
-                "One edge only",
-                "只有一條邊"
-              ]
-            ],
-            [
-              "inside",
-              [
-                "The inside, not perimeter",
-                "內部，不是周界"
-              ]
-            ],
-            [
-              "open",
-              [
-                "An open path",
-                "未閉合的路徑"
-              ]
-            ]
-          ],
-          "id": "p4-traceboundary-normal-2",
+          "type": "number",
+          "id": "p4-traceboundary-normal-2-r2",
           "lesson": "p4-traceboundary",
           "objective": "4M1.1",
-          "kind": "concept",
+          "kind": "perimeter",
           "figure": [
             {
               "vertices": [
@@ -604,18 +551,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "inside",
+          "answer": "16",
           "prompt": [
-            "Does the X show perimeter?",
-            "X表示周界嗎？"
+            "A label marked X is inside the card. How many centimetres of trim go once around the outside edge?",
+            "卡紙內有一個 X 記號。沿卡紙外邊圍一周要用多少厘米花邊？"
           ],
           "feedback": [
-            "Perimeter goes once around the whole boundary.",
-            "周界是沿整條邊界走一圈的長度。"
+            "X is inside. The border measures 5 + 3 + 5 + 3 = 16 cm.",
+            "X 在圖內，外邊共長 5 + 3 + 5 + 3 = 16 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Trace the border with your finger. Does it pass through X?",
+            "用手指沿外邊走一周，會經過 X 嗎？"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -623,41 +570,11 @@ window.MathQuizP4PerimeterData={
           ]
         },
         {
-          "type": "choice",
-          "options": [
-            [
-              "whole",
-              [
-                "The whole boundary",
-                "整條邊界"
-              ]
-            ],
-            [
-              "one",
-              [
-                "One edge only",
-                "只有一條邊"
-              ]
-            ],
-            [
-              "inside",
-              [
-                "The inside, not perimeter",
-                "內部，不是周界"
-              ]
-            ],
-            [
-              "open",
-              [
-                "An open path",
-                "未閉合的路徑"
-              ]
-            ]
-          ],
-          "id": "p4-traceboundary-normal-3",
+          "type": "number",
+          "id": "p4-traceboundary-normal-3-r2",
           "lesson": "p4-traceboundary",
           "objective": "4M1.1",
-          "kind": "concept",
+          "kind": "perimeter",
           "figure": [
             {
               "vertices": [
@@ -686,23 +603,25 @@ window.MathQuizP4PerimeterData={
               ],
               "label": "A",
               "style": "open",
-              "hidden": []
+              "hidden": [
+                3
+              ]
             }
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "open",
+          "answer": "3",
           "prompt": [
-            "Is this the complete boundary?",
-            "這是完整邊界嗎？"
+            "Three edges of a rectangle have been traced. How many more centimetres must you draw to close it?",
+            "長方形已畫了三條邊。還要畫多少厘米才能把圖形封閉？"
           ],
           "feedback": [
-            "Perimeter goes once around the whole boundary.",
-            "周界是沿整條邊界走一圈的長度。"
+            "The missing left edge is as long as the right edge, 3 cm.",
+            "缺少的左邊和右邊一樣長，是 3 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Compare the gap with the opposite edge.",
+            "比較缺口和對邊的長度。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -712,34 +631,11 @@ window.MathQuizP4PerimeterData={
       ],
       "difficult": [
         {
-          "type": "choice",
-          "options": [
-            [
-              "cm",
-              [
-                "Centimetres (cm)",
-                "厘米（cm）"
-              ]
-            ],
-            [
-              "square",
-              [
-                "Square centimetres (cm²)",
-                "平方厘米（cm²）"
-              ]
-            ],
-            [
-              "count",
-              [
-                "Number of corners",
-                "角的數目"
-              ]
-            ]
-          ],
-          "id": "p4-traceboundary-difficult-1",
+          "type": "number",
+          "id": "p4-traceboundary-difficult-1-r2",
           "lesson": "p4-traceboundary",
           "objective": "4M1.1",
-          "kind": "concept",
+          "kind": "perimeter",
           "figure": [
             {
               "vertices": [
@@ -773,18 +669,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "cm",
+          "answer": "5",
           "prompt": [
-            "Which unit measures perimeter?",
-            "哪個單位用來量度周界？"
+            "Mei moves a toy 25 cm from a corner along the boundary in one direction. How many centimetres has the toy covered twice? Explain your thinking.",
+            "小美把玩具車從一個頂點沿邊界朝同一方向走了 25 厘米。有多少厘米的路段玩具車已走了兩次？說明理由。"
           ],
           "feedback": [
-            "Perimeter goes once around the whole boundary.",
-            "周界是沿整條邊界走一圈的長度。"
+            "One lap is 7 + 3 + 7 + 3 = 20 cm. The next 25 − 20 = 5 cm repeat the first part.",
+            "一周長 7 + 3 + 7 + 3 = 20 厘米，再走的 25 − 20 = 5 厘米是重複的路段。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Find the distance back to the starting point after one lap.",
+            "先求走一周回到起點的路程。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -792,34 +688,11 @@ window.MathQuizP4PerimeterData={
           ]
         },
         {
-          "type": "choice",
-          "options": [
-            [
-              "once",
-              [
-                "Once",
-                "一次"
-              ]
-            ],
-            [
-              "twice",
-              [
-                "Twice",
-                "兩次"
-              ]
-            ],
-            [
-              "none",
-              [
-                "None",
-                "不用計算"
-              ]
-            ]
-          ],
-          "id": "p4-traceboundary-difficult-2",
+          "type": "number",
+          "id": "p4-traceboundary-difficult-2-r2",
           "lesson": "p4-traceboundary",
           "objective": "4M1.1",
-          "kind": "concept",
+          "kind": "perimeter",
           "figure": [
             {
               "vertices": [
@@ -853,18 +726,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "once",
+          "answer": "5",
           "prompt": [
-            "How many times do you count each boundary edge?",
-            "每條邊界的邊須計算多少次？"
+            "Kit counts every edge once, then counts the thick edge again. By how many centimetres is the total too long? Explain your thinking.",
+            "小傑把每條邊計算一次後，又多算了粗線的一邊。結果多了多少厘米？說明理由。"
           ],
           "feedback": [
-            "Perimeter goes once around the whole boundary.",
-            "周界是沿整條邊界走一圈的長度。"
+            "Only the top edge is repeated. Its length is 5 cm, so the total is 5 cm too long.",
+            "只有上邊重複計算。這條邊長 5 厘米，所以多了 5 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Identify the repeated part of the route.",
+            "找出重複計算的路段。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -872,41 +745,11 @@ window.MathQuizP4PerimeterData={
           ]
         },
         {
-          "type": "choice",
-          "options": [
-            [
-              "whole",
-              [
-                "The whole boundary",
-                "整條邊界"
-              ]
-            ],
-            [
-              "one",
-              [
-                "One edge only",
-                "只有一條邊"
-              ]
-            ],
-            [
-              "inside",
-              [
-                "The inside, not perimeter",
-                "內部，不是周界"
-              ]
-            ],
-            [
-              "open",
-              [
-                "An open path",
-                "未閉合的路徑"
-              ]
-            ]
-          ],
-          "id": "p4-traceboundary-difficult-3",
+          "type": "number",
+          "id": "p4-traceboundary-difficult-3-r2",
           "lesson": "p4-traceboundary",
           "objective": "4M1.1",
-          "kind": "concept",
+          "kind": "perimeter",
           "figure": [
             {
               "vertices": [
@@ -940,18 +783,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "inside",
+          "answer": "18",
           "prompt": [
-            "Does the X show perimeter?",
-            "X表示周界嗎？"
+            "Jo traces the whole boundary, then draws a 3 cm line inside through X. The pen travels 21 cm in all. How many centimetres belong to the perimeter? Explain your thinking.",
+            "小欣描完整條邊界後，在圖內畫了一條經過 X、長 3 厘米的線。筆尖共走了 21 厘米，其中多少厘米屬於周界？說明理由。"
           ],
           "feedback": [
-            "Perimeter goes once around the whole boundary.",
-            "周界是沿整條邊界走一圈的長度。"
+            "The inside line contributes nothing to the perimeter. 21 − 3 = 18 cm, matching 6 + 3 + 6 + 3.",
+            "圖內的線不屬於周界。21 − 3 = 18 厘米，與 6 + 3 + 6 + 3 相符。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Separate the inside line from the outside path.",
+            "把圖內的線與外邊界分開。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -1510,10 +1353,10 @@ window.MathQuizP4PerimeterData={
       "normal": [
         {
           "type": "number",
-          "id": "p4-measureboundary-normal-1",
+          "id": "p4-measureboundary-normal-1-r2",
           "lesson": "p4-measureboundary",
           "objective": "4M1.2",
-          "kind": "difference",
+          "kind": "compare",
           "figure": [
             {
               "vertices": [
@@ -1586,18 +1429,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "2",
+          "answer": "50",
           "prompt": [
-            "How much do the perimeters differ? Answer in cm.",
-            "兩個周界相差多少厘米？"
+            "Trace A once and B once. How many centimetres do you trace in all?",
+            "沿 A 和 B 的邊界各描一周，共描多少厘米？"
           ],
           "feedback": [
-            "A: 24 cm. B: 26 cm. Difference: 2 cm.",
-            "A：24厘米，B：26厘米，相差2厘米。"
+            "A measures 24 cm and B measures 26 cm. Together they measure 50 cm.",
+            "A 的周界是 24 厘米，B 的周界是 26 厘米，共 50 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Include the inward corner of B.",
+            "別漏掉 B 凹角的兩條邊。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -1605,31 +1448,8 @@ window.MathQuizP4PerimeterData={
           ]
         },
         {
-          "type": "choice",
-          "options": [
-            [
-              "A",
-              [
-                "A",
-                "A"
-              ]
-            ],
-            [
-              "B",
-              [
-                "B",
-                "B"
-              ]
-            ],
-            [
-              "same",
-              [
-                "Equal",
-                "相等"
-              ]
-            ]
-          ],
-          "id": "p4-measureboundary-normal-2",
+          "type": "number",
+          "id": "p4-measureboundary-normal-2-r2",
           "lesson": "p4-measureboundary",
           "objective": "4M1.2",
           "kind": "compare",
@@ -1705,18 +1525,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "B",
+          "answer": "4",
           "prompt": [
-            "Which shape has the longer perimeter?",
-            "哪個圖形的周界較長？"
+            "A cord fits exactly around A. How many extra centimetres are needed for it to fit around B?",
+            "一條繩剛好圍着 A 一周。要圍 B 一周，繩要加長多少厘米？"
           ],
           "feedback": [
-            "A: 22 cm. B: 26 cm. Difference: 4 cm.",
-            "A：22厘米，B：26厘米，相差4厘米。"
+            "A needs 22 cm and B needs 26 cm. Add 26 − 22 = 4 cm.",
+            "A 要 22 厘米，B 要 26 厘米，要加長 26 − 22 = 4 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Compare the two complete boundaries.",
+            "比較兩個完整的周界。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -1725,10 +1545,10 @@ window.MathQuizP4PerimeterData={
         },
         {
           "type": "number",
-          "id": "p4-measureboundary-normal-3",
+          "id": "p4-measureboundary-normal-3-r2",
           "lesson": "p4-measureboundary",
           "objective": "4M1.2",
-          "kind": "difference",
+          "kind": "compare",
           "figure": [
             {
               "vertices": [
@@ -1801,18 +1621,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "4",
+          "answer": "14",
           "prompt": [
-            "How much do the perimeters differ? Answer in cm.",
-            "兩個周界相差多少厘米？"
+            "A 70 cm ribbon goes around both shapes separately, once each. How many centimetres are unused?",
+            "用一條長 70 厘米的絲帶分別圍兩圖各一周，餘下多少厘米？"
           ],
           "feedback": [
-            "A: 26 cm. B: 30 cm. Difference: 4 cm.",
-            "A：26厘米，B：30厘米，相差4厘米。"
+            "70 − (26 + 30) = 14 cm.",
+            "70 − (26 + 30) = 14 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Find how much both outlines use together.",
+            "先求兩個周界的和。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -1823,10 +1643,10 @@ window.MathQuizP4PerimeterData={
       "difficult": [
         {
           "type": "number",
-          "id": "p4-measureboundary-difficult-1",
+          "id": "p4-measureboundary-difficult-1-r2",
           "lesson": "p4-measureboundary",
           "objective": "4M1.2",
-          "kind": "difference",
+          "kind": "compare",
           "figure": [
             {
               "vertices": [
@@ -1901,16 +1721,16 @@ window.MathQuizP4PerimeterData={
           "extra": 0,
           "answer": "0",
           "prompt": [
-            "How much do the perimeters differ? Answer in cm.",
-            "兩個周界相差多少厘米？"
+            "Kit says B must need more string because it has more sides. How many centimetres apart are the two perimeter measurements? Explain your thinking.",
+            "小傑說 B 邊數較多，必定要用較長的繩。兩圖的周界相差多少厘米？說明理由。"
           ],
           "feedback": [
-            "A: 30 cm. B: 30 cm. Difference: 0 cm.",
-            "A：30厘米，B：30厘米，相差0厘米。"
+            "A measures 30 cm. B measures 12 + 1 + 10 + 2 + 2 + 3 = 30 cm too. The gap is 0 cm.",
+            "A 的周界是 30 厘米，B 的周界也是 12 + 1 + 10 + 2 + 2 + 3 = 30 厘米，相差 0 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Add the edge lengths for each shape.",
+            "把各邊長度相加，再比較總長度。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -1918,31 +1738,8 @@ window.MathQuizP4PerimeterData={
           ]
         },
         {
-          "type": "choice",
-          "options": [
-            [
-              "A",
-              [
-                "A",
-                "A"
-              ]
-            ],
-            [
-              "B",
-              [
-                "B",
-                "B"
-              ]
-            ],
-            [
-              "same",
-              [
-                "Equal",
-                "相等"
-              ]
-            ]
-          ],
-          "id": "p4-measureboundary-difficult-2",
+          "type": "number",
+          "id": "p4-measureboundary-difficult-2-r2",
           "lesson": "p4-measureboundary",
           "objective": "4M1.2",
           "kind": "compare",
@@ -2018,18 +1815,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "same",
+          "answer": "11",
           "prompt": [
-            "Which shape has the longer perimeter?",
-            "哪個圖形的周界較長？"
+            "Jo records 21 cm for B after missing one edge. How many centimetres long is that edge? Explain your thinking.",
+            "小欣漏算 B 的一條邊，得出周界是 21 厘米。漏算的邊長多少厘米？說明理由。"
           ],
           "feedback": [
-            "A: 32 cm. B: 32 cm. Difference: 0 cm.",
-            "A：32厘米，B：32厘米，相差0厘米。"
+            "B measures 32 cm. The missing length is 32 − 21 = 11 cm.",
+            "B 的周界是 32 厘米，漏算了 32 − 21 = 11 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Compare the full perimeter with the recorded one.",
+            "比較完整周界和記錄的數值。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -2038,10 +1835,10 @@ window.MathQuizP4PerimeterData={
         },
         {
           "type": "number",
-          "id": "p4-measureboundary-difficult-3",
+          "id": "p4-measureboundary-difficult-3-r2",
           "lesson": "p4-measureboundary",
           "objective": "4M1.2",
-          "kind": "difference",
+          "kind": "compare",
           "figure": [
             {
               "vertices": [
@@ -2114,18 +1911,18 @@ window.MathQuizP4PerimeterData={
           ],
           "unit": "cm",
           "extra": 0,
-          "answer": "2",
+          "answer": "1",
           "prompt": [
-            "How much do the perimeters differ? Answer in cm.",
-            "兩個周界相差多少厘米？"
+            "A 66 cm cord is cut into equal halves. One half is for A and one for B. How many centimetres must be moved from the longer-than-needed piece to the other? Explain your thinking.",
+            "把 66 厘米長的繩平分兩段，分別圍 A 和 B 各一周。要從有餘的一段移多少厘米到另一段才剛好？說明理由。"
           ],
           "feedback": [
-            "A: 32 cm. B: 34 cm. Difference: 2 cm.",
-            "A：32厘米，B：34厘米，相差2厘米。"
+            "Each half measures 33 cm. A needs 32 cm and B needs 34 cm. Move 1 cm from A to B.",
+            "每段長 33 厘米。A 要 32 厘米，B 要 34 厘米，從 A 移 1 厘米給 B 便剛好。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Compare each half with each perimeter.",
+            "把每段繩長與兩圖的周界比較。"
           ],
           "answerLabel": [
             "Answer (cm)",
