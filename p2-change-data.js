@@ -241,5 +241,226 @@ const D={version:1,path:'change',code:'2N5',storageKey:'mathquiz-p2-change-v1',m
 for(const lesson of lessons)for(const level of ['normal','difficult']){
  lesson.practice[level]=lesson.practice[level].map(q=>applications[q.id]?{...applications[q.id],visual:q.visual}:q);
 }
+const reasoningTasks={
+  "sh-n1": {
+    "id": "sh-n1-r2",
+    "type": "number",
+    "prompt": [
+      "A shop had 432 pencils and sold 187. How many remain?",
+      "店內有432枝鉛筆，售出187枝後還剩多少枝？"
+    ],
+    "answer": "245",
+    "hint": [
+      "After exchanging a ten, check how many tens remain.",
+      "從十位取走一個十後，再看看十位還有多少。"
+    ],
+    "solution": [
+      "Use 3 hundreds, 12 tens and 12 ones. Subtract 187 to leave 245 pencils.",
+      "把432改寫成3個百、12個十和12個一，減去187，餘245枝。"
+    ],
+    "explain": true
+  },
+  "sh-n2": {
+    "id": "sh-n2-r2",
+    "type": "number",
+    "prompt": [
+      "One team scores 654 points and another scores 278. How far ahead is the first team in points?",
+      "甲隊得654分，乙隊得278分。甲隊領先多少分？"
+    ],
+    "answer": "376",
+    "hint": [
+      "Find the difference between the scores.",
+      "求兩個分數的差。"
+    ],
+    "solution": [
+      "654 − 278 = 376 points. Check 278 + 376 = 654.",
+      "654－278＝376，領先376分。驗算：278＋376＝654。"
+    ],
+    "explain": true
+  },
+  "sh-n3": {
+    "id": "sh-n3-r2",
+    "type": "number",
+    "prompt": [
+      "A hall seats 721 people. There are 356 empty seats. How many people are seated?",
+      "禮堂有721個座位，356個空着。已坐了多少人？"
+    ],
+    "answer": "365",
+    "hint": [
+      "Empty and occupied seats together make the total.",
+      "空位和已坐人的座位合起來就是全部座位。"
+    ],
+    "solution": [
+      "721 − 356 = 365 people. Check 365 + 356 = 721.",
+      "721－356＝365，已坐了365人。驗算：365＋356＝721。"
+    ],
+    "explain": true
+  },
+  "sh-d1": {
+    "id": "sh-d1-r2",
+    "type": "number",
+    "prompt": [
+      "For 831 − 467, Ho gets 374. He wrote 11 ones but kept all 3 tens before exchanging a hundred. What is the correct difference? Explain how you know.",
+      "小豪計算831－467得374。他把個位改為11個一，卻在換百之前仍保留3個十。正確的差是多少？ 說明理由。"
+    ],
+    "answer": "364",
+    "hint": [
+      "Where did the ten extra ones come from?",
+      "多出的10個一從哪裏來？"
+    ],
+    "solution": [
+      "One ten became 10 ones, leaving 2 tens. Exchange a hundred to get 12 tens. 831 − 467 = 364.",
+      "用1個十換10個一，餘2個十。再用1個百換10個十，共12個十。831－467＝364。"
+    ],
+    "explain": true
+  },
+  "sh-d2": {
+    "id": "sh-d2-r2",
+    "type": "number",
+    "prompt": [
+      "In 9□2 − 578 = 384, what digit belongs in the box? Explain how you know.",
+      "9□2－578＝384，方格內應填哪個數字？ 說明理由。"
+    ],
+    "answer": "6",
+    "hint": [
+      "Use addition to rebuild the starting number.",
+      "試用加法求回原數。"
+    ],
+    "solution": [
+      "384 + 578 = 962. The tens digit is 6.",
+      "384＋578＝962，十位數字是6。"
+    ],
+    "explain": true
+  },
+  "sh-d3": {
+    "id": "sh-d3-r2",
+    "type": "number",
+    "prompt": [
+      "You know 543 − 286 = 257. What is 553 − 296 without doing the full subtraction again? Explain how you know.",
+      "已知543－286＝257。不重新列直式，求553－296。 說明理由。"
+    ],
+    "answer": "257",
+    "hint": [
+      "Compare both new numbers with the old ones.",
+      "比較兩個數各自的變化。"
+    ],
+    "solution": [
+      "Both numbers increase by 10, so the gap stays at 257.",
+      "兩個數都增加10，差不變，仍是257。"
+    ],
+    "explain": true
+  },
+  "sz-n1": {
+    "id": "sz-n1-r2",
+    "type": "number",
+    "prompt": [
+      "A roll has 700 cm of ribbon. We cut off 356 cm. How many centimetres remain?",
+      "一卷絲帶長700厘米，剪去356厘米，還剩多少厘米？"
+    ],
+    "answer": "344",
+    "hint": [
+      "Exchange a hundred before exchanging a ten.",
+      "先換1個百，再換1個十。"
+    ],
+    "solution": [
+      "700 becomes 6 hundreds, 9 tens and 10 ones. 700 − 356 = 344 cm.",
+      "700可改寫成6個百、9個十和10個一。700－356＝344，餘344厘米。"
+    ],
+    "explain": true
+  },
+  "sz-n2": {
+    "id": "sz-n2-r2",
+    "type": "number",
+    "prompt": [
+      "A book has 604 pages. I read the first 278. How many pages are unread?",
+      "一本書有604頁，已讀了首278頁。還有多少頁未讀？"
+    ],
+    "answer": "326",
+    "hint": [
+      "Keep the original 4 ones when you exchange.",
+      "換位時別忘了原來的4個一。"
+    ],
+    "solution": [
+      "Use 5 hundreds, 9 tens and 14 ones. 604 − 278 = 326 pages.",
+      "把604改寫成5個百、9個十和14個一。604－278＝326，還有326頁。"
+    ],
+    "explain": true
+  },
+  "sz-n3": {
+    "id": "sz-n3-r2",
+    "type": "number",
+    "prompt": [
+      "A class needs 800 stamps and has 467. How many more are needed?",
+      "全班要集齊800枚郵票，已有467枚。還欠多少枚？"
+    ],
+    "answer": "333",
+    "hint": [
+      "Think about the gap up to 800.",
+      "想想距離800還差多少。"
+    ],
+    "solution": [
+      "800 − 467 = 333 stamps. Check 467 + 333 = 800.",
+      "800－467＝333，還欠333枚。驗算：467＋333＝800。"
+    ],
+    "explain": true
+  },
+  "sz-d1": {
+    "id": "sz-d1-r2",
+    "type": "number",
+    "prompt": [
+      "For 900 − 456, Pat rewrites 900 as 8 hundreds, 10 tens and 10 ones. How many tens should there be if the hundreds and ones are correct? Explain how you know.",
+      "小柏算900－456，把900改寫成8個百、10個十和10個一。若百位和個位的數量正確，應有多少個十？ 說明理由。"
+    ],
+    "answer": "9",
+    "hint": [
+      "Check the value of the three parts together.",
+      "把三部分的數值加起來檢查。"
+    ],
+    "solution": [
+      "800 + 100 + 10 gives 910. Use 9 tens instead, since 800 + 90 + 10 = 900.",
+      "800＋100＋10＝910，多了1個十。應有9個十，因為800＋90＋10＝900。"
+    ],
+    "explain": true
+  },
+  "sz-d2": {
+    "id": "sz-d2-r2",
+    "type": "number",
+    "prompt": [
+      "A pupil says 600 − □ = 1 is impossible because 600 ends in two zeros. What number belongs in the box? Explain how you know.",
+      "同學說600的末兩位是0，所以600－□＝1不可能成立。方格內應填甚麼數？ 說明理由。"
+    ],
+    "answer": "599",
+    "hint": [
+      "Which number comes just before 600?",
+      "600的前一個數是多少？"
+    ],
+    "solution": [
+      "600 is 5 hundreds, 9 tens and 10 ones. Remove 599 and one is left.",
+      "600是5個百、9個十和10個一，減去599就剩1。"
+    ],
+    "explain": true
+  },
+  "sz-d3": {
+    "id": "sz-d3-r2",
+    "type": "number",
+    "prompt": [
+      "Kai uses 900 − 456 = 444 to work out 901 − 456. He thinks the new answer is 443. What should it be? Explain how you know.",
+      "小佳用900－456＝444來計算901－456，認為答案是443。正確答案是多少？ 說明理由。"
+    ],
+    "answer": "445",
+    "hint": [
+      "Which amount increased, the starting amount or the amount taken away?",
+      "增加的是原有數量還是取走的數量？"
+    ],
+    "solution": [
+      "Start with one more and take away the same amount. One more remains, so 444 + 1 = 445.",
+      "原來多1，取走的數量不變，便多剩1，所以444＋1＝445。"
+    ],
+    "explain": true
+  }
+};
+for(const lesson of lessons)for(const stage of ['normal','difficult']){
+ lesson.practice[stage]=lesson.practice[stage].map(q=>reasoningTasks[q.id]||q);
+}
 D.all=[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...check];root.MathQuizP2Change=D;if(typeof module!=='undefined')module.exports=D;
 })(typeof window!=='undefined'?window:globalThis);
