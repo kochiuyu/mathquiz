@@ -48,7 +48,147 @@ const lessons=[
  practical:P('Ask an adult for a fresh addition or two-digit subtraction problem. Estimate aloud before writing exact columns. Predict, calculate, compare and explain. Have the adult record whether the prediction truly came first.','請成人提供一道新的加法或兩位數減法題。先口述估計，再列直式準確計算。預測、計算、比較、解釋，請成人記錄是否真的先作預測。'),
  together:[estimate('r-g1',[287,196],'+'),estimate('r-g2',[81,39],'-')],practice:{easy:[estimate('r-e1',[198,104],'+'),estimate('r-e2',[62,29],'-'),estimate('r-e3',[305,192],'+')],normal:[estimate('r-n1',[248,176],'+'),estimate('r-n2',[83,47],'-'),estimate('r-n3',[126,237,148],'+')],difficult:[estimate('r-d1',[399,256,1],'+'),estimate('r-d2',[82,37,18],'-'),estimate('r-d3',[71,28],'-')]}}
 ];
+// Retain old question IDs for saved work, outside the active lessons.
+const priorPractice=[];
+const tasks=[
+ [
+  "Three boxes hold 49, 126 and 51 beads. How many beads are there altogether?",
+  "三盒分別有49、126和51顆珠子。共有多少顆？",
+  "226",
+  "Which two boxes make exactly 100?",
+  "哪兩盒合共有100顆？"
+ ],
+ [
+  "May collected 46 stamps on Monday, 99 on Tuesday and 1 on Wednesday. How many stamps did she collect in all?",
+  "小美星期一收集46枚郵票，星期二99枚，星期三1枚。三天共收集多少枚郵票？",
+  "146",
+  "Look for two days that make a full hundred.",
+  "找出合計剛好100枚郵票的兩天。"
+ ],
+ [
+  "A school collects 125 cans, then 75 more, then 48 more. How many cans did it collect?",
+  "學校先收集125個罐，再收集75個，最後收集48個。共收集多少個？",
+  "248",
+  "How many hundreds are there after the first two collections?",
+  "首兩次合共有幾個百？"
+ ],
+ [
+  "Three teams scored 98, 65 and 37 points. Bo changed 98 to 100 and 37 to 35. What is the total score of the three teams?",
+  "三隊分別得98、65和37分。小寶把98改成100，37改成35。三隊原來的總分是多少？",
+  "200",
+  "One team gains 2 and another loses 2. What happens to the total?",
+  "一隊加2分，另一隊減2分，總分有甚麼變化？"
+ ],
+ [
+  "48 + □ + 52 = 173. Which number is hidden?",
+  "48 + □ + 52 = 173。方格內是甚麼數？",
+  "73",
+  "Add the two visible numbers. What is still missing from 173?",
+  "先把兩個看得見的數相加。還差多少才到173？"
+ ],
+ [
+  "Jo adds 199 + 31 + 1. She writes 200 + 32. By how much is her answer too large?",
+  "小欣計算199 + 31 + 1，寫成200 + 32。她的答案比正確答案多多少？",
+  "1",
+  "If the 1 joins 199, can it join 31 too?",
+  "把1加到199後，還可以把同一個1加到31嗎？"
+ ],
+ [
+  "There are 71 stickers. May gives away 36. How many are left?",
+  "小美有71張貼紙，送出36張，還有多少張？",
+  "35",
+  "Exchange one ten. How many ones do you have now?",
+  "把1個十換成10個一。現在有多少個一？"
+ ],
+ [
+  "One shelf holds 83 books and another holds 47. How many more books are on the first shelf?",
+  "第一層有83本書，第二層有47本。第一層比第二層多多少本？",
+  "36",
+  "Match one book from each shelf at a time. Which shelf has books left?",
+  "把兩層的書一一配對。哪一層有書剩下？"
+ ],
+ [
+  "A puzzle has 90 pieces. Kai has put in 58. How many more does he need?",
+  "拼圖共有90塊。小啟已拼好58塊，還欠多少塊？",
+  "32",
+  "Write 90 as 8 tens and 10 ones.",
+  "把90寫成8個十和10個一。"
+ ],
+ [
+  "For 92 − 67, Bo gets 35. He used 12 ones but kept 9 tens. What is the correct difference?",
+  "小寶計算92 − 67得35。他用了12個一，卻仍保留9個十。正確的差是多少？",
+  "25",
+  "Where did the extra ten ones come from?",
+  "多出的10個一是從哪裏來的？"
+ ],
+ [
+  "A box had 80 pencils. After some were taken out, 46 remained. How many were taken out?",
+  "盒內原有80枝鉛筆，取走一些後還有46枝。取走了多少枝？",
+  "34",
+  "The missing pencils and the 46 left make 80.",
+  "取走的和剩下的46枝合共是80枝。"
+ ],
+ [
+  "I change 63 − 28 to 63 − 30. How much do I add back to get the original answer?",
+  "我把63 − 28改成63 − 30。要加回多少才得到原來的答案？",
+  "2",
+  "Compare the amount removed with the amount you meant to remove.",
+  "比較實際減去的數和原來要減去的數。"
+ ],
+ [
+  "There were 72 oranges. A shop sold 28 in the morning and 19 in the afternoon. How many were left?",
+  "店裏有72個橙，上午賣出28個，下午賣出19個，還有多少個？",
+  "25",
+  "How many were left at noon? Start the afternoon with that many.",
+  "中午剩下多少個？下午從這個數開始。"
+ ],
+ [
+  "A jar holds 80 beads. Take 36 for a necklace and 17 for a bracelet. How many remain in the jar?",
+  "瓶裏有80顆珠子。做頸鏈用去36顆，做手鏈用去17顆。瓶裏還有多少顆？",
+  "27",
+  "Both groups leave the jar. Count each group once.",
+  "兩組珠子都從瓶裏取走，每組只計一次。"
+ ],
+ [
+  "A bus has 93 seats. 47 children and 28 adults sit down. How many seats are empty?",
+  "巴士有93個座位。47名小朋友和28名成人各坐一個座位。還有多少個空位？",
+  "18",
+  "First find the empty seats after the children sit down.",
+  "先找出小朋友坐下後還有多少個空位。"
+ ],
+ [
+  "Of 90 tickets, 46 sold in the morning. After the afternoon sale, 6 were left. How many sold in the afternoon?",
+  "原有90張票，上午售出46張，下午售票後還剩6張。下午售出多少張？",
+  "38",
+  "Find the tickets left at noon. The last 6 were never sold.",
+  "先求中午剩下的票數。最後6張沒有售出。"
+ ],
+ [
+  "There are 64 cards. Jo gives 18 to Lee and 12 to Sam. Bo says 58 cards remain because 18 − 12 = 6. How many really remain?",
+  "小欣有64張卡，送給小李18張和小明12張。小寶說18 − 12 = 6，所以剩58張。實際剩多少張？",
+  "34",
+  "Did the 12 cards leave Jo or come back to her?",
+  "那12張卡是送出的，還是收回的？"
+ ],
+ [
+  "There were 75 balloons. Some burst before lunch and 16 burst after lunch. Then 32 remained. How many burst before lunch?",
+  "原有75個氣球。午飯前有一些爆破，午飯後再有16個爆破，最後剩32個。午飯前有多少個爆破？",
+  "27",
+  "Put back the 16 in your mind. How many were there at lunchtime?",
+  "想像把16個放回去。午飯時有多少個氣球？"
+ ]
+];
+['p2-smartadd','p2-borrow','p2-substeps'].forEach((id,k)=>{
+ const p=lessons.find(l=>l.id===id).practice;
+ ['normal','difficult'].forEach((level,j)=>{
+  priorPractice.push(...p[level]);
+  p[level]=p[level].map((old,i)=>{
+   const [en,zh,answer,h,c]=tasks[6*k+3*j+i];
+   return {id:old.id+'-r2',type:'number',prompt:P(en,zh),answer,hint:P(h,c),explain:j===1};
+  });
+ });
+});
 const check=[calc('ac-1',[357,268]),calc('ac-2',[158,267,196]),smart('ac-3',[299,148,1],0,2),smart('ac-4',[64,136,87],0,1),calc('ac-5',[73,46],'-'),calc('ac-6',[90,67],'-'),chain('ac-7',[84,36,29]),choice('ac-8',P('Start with 15 counters. Remove 6, then 4. Which action matches?','從15個圓片開始，先拿走6個，再拿走4個。哪個動作相符？'),'twice',[['twice',P('Remove 6, then remove another 4','先拿走6個，再拿走4個')],['difference',P('Find 6 − 4 and remove only 2','先算6－4，只拿走2個')]],P('Two removals must both happen.','兩次減去都要進行。')),story('ac-9',[168,237,129],'+',P('Three classes collect 168, 237 and 129 bottles. How many bottles altogether?','三班分別收集168、237和129個瓶，共多少個？')),story('ac-10',[86,39],'-',P('One team has 86 points, another 39. How many more points does the first team have?','一隊有86分，另一隊39分，第一隊多多少分？')),choice('ac-11',P('Why cannot 883 be the result of 289 + 197?','為何289＋197的答案不可能是883？'),'bound',[['bound',P('Both amounts are below 300 and 200, so the sum is below 500','兩數分別小於300和200，總和必小於500')],['last',P('The last digit alone proves it','只看最後一位就能證明')]],P('Use a size bound before recalculating.','先用大小範圍判斷，再重算。')),choice('ac-12',P('What should you record before revealing an exact result?','揭示準確答案前，應先記錄甚麼？'),'reason',[['reason',P('An estimate and why it is sensible','估計及合理的理由')],['copy',P('Copy the exact answer as an estimate','把準確答案抄成估計')]],P('Keep the prediction separate from the check.','把預測與驗證分開。'))];
-const data={version:1,path:'arithmetic',storageKey:'mathquiz-p2-arithmetic-v1',code:'2N2',title:P('Add, subtract and explain','加、減與解釋'),checkTitle:P('Addition and subtraction check','加減法小測'),intro:P('Build on hundreds. Practise exchanges, choose useful methods and explain your calculations. Every lesson is open.','承接百位概念，練習交換、選擇合適方法並解釋計算。各課節均可自由選擇。'),activity:'activities/p2-addition-subtraction-ii.html',checkRevisits:[0,0,1,1,2,2,3,3,4,4,5,5],lessons,check,levels:['easy','normal','difficult'],all:[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...check]};
+const data={version:1,path:'arithmetic',storageKey:'mathquiz-p2-arithmetic-v1',code:'2N2',title:P('Add, subtract and explain','加、減與解釋'),checkTitle:P('Addition and subtraction check','加減法小測'),intro:P('Build on hundreds. Practise exchanges, choose useful methods and explain your calculations. Every lesson is open.','承接百位概念，練習交換、選擇合適方法並解釋計算。各課節均可自由選擇。'),activity:'activities/p2-addition-subtraction-ii.html',checkRevisits:[0,0,1,1,2,2,3,3,4,4,5,5],lessons,check,levels:['easy','normal','difficult'],all:[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...check,...priorPractice]};
 root.MathQuizP2Arithmetic=data;if(typeof module!=='undefined')module.exports=data;
 })(typeof window!=='undefined'?window:globalThis);
