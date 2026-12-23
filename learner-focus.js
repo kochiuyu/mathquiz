@@ -89,6 +89,23 @@ function parentTools(main,more,ui,T,resources){
   more.querySelector('summary').focus();
  };
 }
+function rises(from,to){
+ const q=from.searchParams,p=to.searchParams;
+ if(from.origin!==to.origin||from.pathname!==to.pathname||!p.get('lesson')||
+    q.get('lesson')!==p.get('lesson')||(q.get('learner')||'0')!==(p.get('learner')||'0'))return false;
+ const rank=params=>['easy','normal','difficult'].indexOf(params.get('stage')==='practice'?
+  params.get('level'):params.get('stage'));
+ return rank(q)>=0&&rank(p)>rank(q);
+}
+// P1 changes the URL in place and focuses the page title during its redraw.
+window.addEventListener('click',e=>{
+ if(!e.target.closest?.('a[href]')||e.ctrlKey||e.metaKey||e.shiftKey||e.button!==0)return;
+ const from=new URL(location.href);
+ if(from.searchParams.get('stage')!=='practice')return;
+ setTimeout(()=>{
+  if(!location.hash&&active&&!active.state.all&&rises(from,new URL(location.href)))active.focusQuestion();
+ },0);
+},true);
 function mount(){
  const ui=window.MathQuizLearnerUI,main=document.querySelector('main'),workspace=main?.querySelector(':scope > .mqui-workspace');
  if(!ui||ui.grade>6||ui.bank||!workspace||workspace.dataset.focusReady)return;
@@ -133,7 +150,12 @@ function mount(){
   return [...fields].some(f=>!f.value && !f.matches('textarea:not([required]),[name=help]'));
  });
  const initial=savedIndex>=0?savedIndex:remembered?Math.max(0,firstUnfinished()):0;
- const returning=!views.has(key)&&initial>0&&!location.hash;
+ // Follow a promotion within the same lesson just like Next question.
+ // Leave direct links, reloads, history traversal and deliberate anchors alone.
+ const promoted=kind==='question'&&!ui.review&&!views.has(key)&&!location.hash&&document.referrer&&
+  performance.getEntriesByType('navigation')[0]?.type==='navigate'&&
+  rises(new URL(document.referrer),new URL(location.href));
+ const returning=promoted||!views.has(key)&&initial>0&&!location.hash;
  if(example&&returning)example.open=false;
  const state=views.get(key)||{index:initial,all:false};
  state.index=Math.min(state.index,cards.length-1);views.set(key,state);
@@ -255,9 +277,9 @@ function mount(){
    }
   })
  }
- active={cards,state,paint,key};paint();
+ active={cards,state,paint,key,focusQuestion};paint();
  if(returning)requestAnimationFrame(()=>requestAnimationFrame(()=>{
-  if(cards[state.index].isConnected&&!location.hash&&!state.all)focusQuestion();
+  if(active?.key===key&&!location.hash&&!state.all)active.focusQuestion();
  }));
 }
 // Reveal a whole form before native batch validation, including Enter submission.
