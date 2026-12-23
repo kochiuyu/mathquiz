@@ -100,5 +100,172 @@ for(const lesson of lessons)for(const stage of ['normal','difficult']){
   return {id:old.id+'-r2',type:'number',answer,visual,explain:true,prompt:P(en+(reason?' Explain your thinking.':''),zh+(reason?'說明理由。':'')),hint:P(h,z),solution:P(f,g)};
  });
 }
+const appliedTasks={
+  "body-d1": {
+    "id": "body-d1-r2",
+    "answer": "15",
+    "type": "number",
+    "hint": [
+      "Compare Bo’s estimate with his measurement.",
+      "比較小寶的估計和實量結果。"
+    ],
+    "prompt": [
+      "Yan’s arm span is 90 cm. Bo assumes his own is the same, but a tape shows 105 cm. By how many centimetres did he underestimate his span? Explain why they need separate records.",
+      "欣欣的臂展長90厘米。小寶以為自己的也一樣，實量卻是105厘米。他少估了多少厘米？解釋為何兩人要分開記錄。"
+    ],
+    "solution": [
+      "105 − 90 = 15 cm. Arm spans vary, so each pupil should use their own measured length.",
+      "105－90＝15厘米。各人的臂展可以不同，應用自己實量的長度。"
+    ],
+    "explain": true
+  },
+  "body-d2": {
+    "id": "body-d2-r2",
+    "answer": "10",
+    "type": "number",
+    "hint": [
+      "Check the starting mark and arm position.",
+      "留意起點刻度和手臂姿勢。"
+    ],
+    "prompt": [
+      "Two records of the same arm span say 95 cm and 85 cm. How many centimetres apart are they? Explain why you would measure again before using either value.",
+      "同一人的臂展記錄是95厘米和85厘米。兩次相差多少厘米？解釋為何選用前應再量一次。"
+    ],
+    "solution": [
+      "95 − 85 = 10 cm. The readings disagree. Keep the arms in the same position and start at zero to check.",
+      "95－85＝10厘米。讀數不一致，應保持相同姿勢並由零刻度重新量度。"
+    ],
+    "explain": true
+  },
+  "body-d3": {
+    "id": "body-d3-r2",
+    "answer": "30",
+    "type": "number",
+    "hint": [
+      "Find the extra length for each step.",
+      "想想每步多算了多少。"
+    ],
+    "prompt": [
+      "Kai uses three of his own steps to estimate a path. His step is about 50 cm but he uses his friend’s 60 cm instead. By about how many centimetres is his estimate too long? Explain.",
+      "小佳用自己的3步估計小徑長度。他每步約50厘米，卻用了朋友每步60厘米來算。估計長度多了約多少厘米？說明理由。"
+    ],
+    "solution": [
+      "Each step adds an extra 60 − 50 = 10 cm. Over 3 steps this is about 30 cm too much.",
+      "每步多算60－50＝10厘米，3步共多算約30厘米。"
+    ],
+    "explain": true
+  },
+  "tools-d1": {
+    "id": "tools-d1-r2",
+    "answer": "76",
+    "type": "number",
+    "hint": [
+      "Was the first end at zero?",
+      "起點在零刻度嗎？"
+    ],
+    "prompt": [
+      "The ends of a ribbon line up with 12 cm and 88 cm on a tape. Lee says it is 88 cm long. What is its length in centimetres? Explain.",
+      "絲帶兩端對準捲尺的12厘米和88厘米刻度。小莉說絲帶長88厘米。實際長多少厘米？說明理由。"
+    ],
+    "solution": [
+      "The first 12 cm are outside the ribbon. Its length is 88 − 12 = 76 cm.",
+      "開頭12厘米不屬於絲帶，長度是88－12＝76厘米。"
+    ],
+    "explain": true
+  },
+  "tools-d2": {
+    "id": "tools-d2-r2",
+    "answer": "205",
+    "type": "number",
+    "hint": [
+      "Is the gap part of the line?",
+      "空隙是否直線的一部分？"
+    ],
+    "prompt": [
+      "A pupil lays a metre ruler twice along a line. There is a 5 cm gap between the two positions. How many centimetres does the line cover from the first start to the last end? Explain.",
+      "同學沿直線擺放米尺兩次，兩次擺放的位置之間有5厘米空隙。從第一次的起點到第二次的終點共長多少厘米？說明理由。"
+    ],
+    "solution": [
+      "The two ruler lengths cover 200 cm. Include the unmeasured gap to get 200 + 5 = 205 cm.",
+      "兩次米尺共量了200厘米，還要加上漏量的5厘米，合共205厘米。"
+    ],
+    "explain": true
+  },
+  "tools-d3": {
+    "id": "tools-d3-r2",
+    "answer": "190",
+    "type": "number",
+    "hint": [
+      "How often is the overlap counted if you add the two lengths?",
+      "直接把兩把尺的長度相加，重疊部分算了多少次？"
+    ],
+    "prompt": [
+      "Two metre rulers overlap by 10 cm along a straight line. What length in centimetres do they cover together? Explain.",
+      "兩把米尺沿直線擺放，重疊10厘米。合共覆蓋多少厘米？說明理由。"
+    ],
+    "solution": [
+      "100 + 100 counts the overlap twice. Remove one copy to get 200 − 10 = 190 cm.",
+      "100＋100把重疊部分算了兩次，減去多算的一次，200－10＝190厘米。"
+    ],
+    "explain": true
+  },
+  "est-d1": {
+    "id": "est-d1-r2",
+    "answer": "20",
+    "type": "number",
+    "hint": [
+      "Find the estimate before comparing.",
+      "先求估計長度再比較。"
+    ],
+    "prompt": [
+      "A shelf looks about 3 arm spans long. Each span is about 60 cm. A tape shows 200 cm. By how many centimetres was the estimate too short? Explain.",
+      "架子看來約有3個臂展長，每個臂展約60厘米。用捲尺量得200厘米。估計短了多少厘米？說明理由。"
+    ],
+    "solution": [
+      "3 × 60 = 180 cm. The measurement is 200 − 180 = 20 cm longer.",
+      "估計是3 × 60＝180厘米，實量多了200－180＝20厘米。"
+    ],
+    "explain": true
+  },
+  "est-d2": {
+    "id": "est-d2-r2",
+    "answer": "4",
+    "type": "number",
+    "hint": [
+      "Use the same unit for both lengths.",
+      "兩個長度要用相同單位。"
+    ],
+    "prompt": [
+      "A 75 cm reference is used to estimate a 3 m wall. Mei says three such lengths are enough. How many are actually needed? Explain.",
+      "用75厘米長的物件估計一幅3米長的牆。美美說3個就夠。實際要多少個才剛好？說明理由。"
+    ],
+    "solution": [
+      "3 m is 300 cm. Three lengths reach only 225 cm. One more reaches 300 cm, so 4 are needed.",
+      "3米是300厘米。3個只有225厘米，再加75厘米才有300厘米，所以要4個。"
+    ],
+    "explain": true
+  },
+  "est-d3": {
+    "id": "est-d3-r2",
+    "answer": "5",
+    "type": "number",
+    "hint": [
+      "Check each estimate against the measured length.",
+      "分別比較兩個估計和實量長度。"
+    ],
+    "prompt": [
+      "A table measures 155 cm. Yan estimates 150 cm and Ho estimates 170 cm. How many centimetres off is the closer estimate? Explain.",
+      "桌長實量155厘米。欣欣估計150厘米，小豪估計170厘米。較接近的估計相差多少厘米？說明理由。"
+    ],
+    "solution": [
+      "Yan is 5 cm short and Ho is 15 cm over. The smaller difference is 5 cm.",
+      "欣欣少估5厘米，小豪多估15厘米。較小的差是5厘米。"
+    ],
+    "explain": true
+  }
+};
+for(const lesson of lessons)for(const stage of ['normal','difficult']){
+ lesson.practice[stage]=lesson.practice[stage].map(q=>appliedTasks[q.id]||q);
+}
 const D={path:'metres',storageKey:'mathquiz-p2-metres-v1',code:'2M1',title:P('Metres, lengths and distances','米、長度與距離'),checkTitle:P('Metres ideas sample check','米的概念抽樣小測'),intro:P('Build a real metre, choose tools, measure objects and distances, then calibrate a personal reference and estimate. Screen examples and this check do not certify real measuring skill. Use the separate notebook for actual readings.','製作真正一米、選量具、量物件及距離，再校準個人參考並估計。屏幕例子和小測不證明實際量度技能，實際讀數用獨立筆記記錄。'),activity:'activities/p2-length-distance-iii.html',levels:['easy','normal','difficult'],lessons,check,checkRevisits:[0,0,1,1,2,2,2,3,3,4,4,5],all:[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...check]};root.MathQuizP2Metres=D;if(typeof module!=='undefined')module.exports=D;
 })(typeof window!=='undefined'?window:globalThis);
