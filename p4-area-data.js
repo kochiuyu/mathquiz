@@ -5525,7 +5525,7 @@ window.MathQuizP4AreaData={
       ],
       "normal": [
         {
-          "id": "p4-measurearea-normal-1",
+          "id": "p4-measurearea-normal-1-r2",
           "lesson": "p4-measurearea",
           "objective": "4M2.6",
           "kind": "grid",
@@ -5591,18 +5591,18 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "m",
-          "answer": "20",
+          "answer": "15",
           "prompt": [
-            "Find the covered area.",
-            "求覆蓋部分的面積。"
+            "A garden has the shape shown. Each grid square is 1 m². Flowers cover 5 m² of the garden. How many square metres are left for grass?",
+            "花園形狀如圖，每格是1平方米。花圃佔5平方米，餘下多少平方米可種草？"
           ],
           "feedback": [
-            "Count 20 unit squares: 20 m².",
-            "共有20個單位正方形，面積是20平方米。"
+            "The garden covers 6 × 4 − 2 × 2 = 20 m². Grass covers 20 − 5 = 15 m².",
+            "花園面積是6 × 4 − 2 × 2 = 20平方米，種草的地方佔20 − 5 = 15平方米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Count only the garden before allowing for flowers.",
+            "先數出花園所佔的格數，再扣除花圃。"
           ],
           "answerLabel": [
             "Area (m²)",
@@ -5611,11 +5611,11 @@ window.MathQuizP4AreaData={
           "grid": true
         },
         {
-          "id": "p4-measurearea-normal-2",
+          "id": "p4-measurearea-normal-2-r2",
           "lesson": "p4-measurearea",
           "objective": "4M2.6",
           "kind": "gridcompare",
-          "type": "choice",
+          "type": "number",
           "figure": [
             {
               "vertices": [
@@ -5663,50 +5663,27 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "cm",
-          "answer": "B",
+          "answer": "2",
           "prompt": [
-            "Which shape has more area?",
-            "哪個圖形的面積較大？"
+            "Each grid square represents 1 cm². How much more paper in cm² is needed to cover B than A?",
+            "每格代表1平方厘米。覆蓋B比覆蓋A多用多少平方厘米的紙？"
           ],
           "feedback": [
-            "A: 10 cm². B: 12 cm².",
-            "A：10平方厘米，B：12平方厘米。"
+            "A covers 5 × 2 = 10 cm² and B covers 4 × 3 = 12 cm². The difference is 2 cm².",
+            "A佔5 × 2 = 10平方厘米，B佔4 × 3 = 12平方厘米，相差2平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Compare the numbers of squares, even though the rows differ.",
+            "兩圖的行數不同，要比較總格數。"
           ],
           "answerLabel": [
             "Area (cm²)",
             "面積（平方厘米）"
           ],
-          "grid": true,
-          "options": [
-            [
-              "A",
-              [
-                "A",
-                "A"
-              ]
-            ],
-            [
-              "B",
-              [
-                "B",
-                "B"
-              ]
-            ],
-            [
-              "same",
-              [
-                "Equal",
-                "相等"
-              ]
-            ]
-          ]
+          "grid": true
         },
         {
-          "id": "p4-measurearea-normal-3",
+          "id": "p4-measurearea-normal-3-r2",
           "lesson": "p4-measurearea",
           "objective": "4M2.6",
           "kind": "grid",
@@ -5758,18 +5735,18 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "m",
-          "answer": "18",
+          "answer": "36",
           "prompt": [
-            "Find the covered area.",
-            "求覆蓋部分的面積。"
+            "Two identical floors have the shape shown. Each grid square represents 1 m². How many square metres of carpet cover both floors?",
+            "兩個地板形狀和大小都如圖。每格代表1平方米。鋪滿兩個地板共需多少平方米地毯？"
           ],
           "feedback": [
-            "Count 18 unit squares: 18 m².",
-            "共有18個單位正方形，面積是18平方米。"
+            "One floor covers 7 × 2 + 2 × 2 = 18 m². Both cover 18 × 2 = 36 m².",
+            "一個地板佔7 × 2 + 2 × 2 = 18平方米，兩個共佔18 × 2 = 36平方米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Find one floor’s area from its rows.",
+            "先按行數出一個地板的面積。"
           ],
           "answerLabel": [
             "Area (m²)",
@@ -5780,7 +5757,7 @@ window.MathQuizP4AreaData={
       ],
       "difficult": [
         {
-          "id": "p4-measurearea-difficult-1",
+          "id": "p4-measurearea-difficult-1-r2",
           "lesson": "p4-measurearea",
           "objective": "4M2.6",
           "kind": "grid",
@@ -5846,18 +5823,18 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "cm",
-          "answer": "32",
+          "answer": "4",
           "prompt": [
-            "Find the covered area.",
-            "求覆蓋部分的面積。"
+            "A pupil counts the whole 9 cm by 4 cm rectangle as covered. By how many cm² is the result too large? Explain your reasoning.",
+            "同學把整個9厘米乘4厘米的長方形都算作已覆蓋。結果多算了多少平方厘米？說明理由。"
           ],
           "feedback": [
-            "Count 32 unit squares: 32 cm².",
-            "共有32個單位正方形，面積是32平方厘米。"
+            "The notch is 2 cm by 2 cm, so 4 cm² was counted by mistake. The true area is 36 − 4 = 32 cm².",
+            "凹位長2厘米、闊2厘米，多算了4平方厘米。實際面積是36 − 4 = 32平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Look for squares inside the rectangle but outside the shape.",
+            "找出在長方形內、卻不屬於圖形的方格。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -5866,11 +5843,11 @@ window.MathQuizP4AreaData={
           "grid": true
         },
         {
-          "id": "p4-measurearea-difficult-2",
+          "id": "p4-measurearea-difficult-2-r2",
           "lesson": "p4-measurearea",
           "objective": "4M2.6",
           "kind": "gridcompare",
-          "type": "choice",
+          "type": "number",
           "figure": [
             {
               "vertices": [
@@ -5918,50 +5895,27 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "m",
-          "answer": "A",
+          "answer": "5",
           "prompt": [
-            "Which shape has more area?",
-            "哪個圖形的面積較大？"
+            "A pupil says B must cover more because it has a longer row. Each square is 1 m². How many m² must be added to the smaller shape to match the larger one? Explain your reasoning.",
+            "同學說B每行較長，所以面積一定較大。每格是1平方米。較小的圖形要增加多少平方米才和較大的一樣大？說明理由。"
           ],
           "feedback": [
-            "A: 21 m². B: 16 m².",
-            "A：21平方米，B：16平方米。"
+            "A covers 7 × 3 = 21 m². B covers 8 × 2 = 16 m². Add 21 − 16 = 5 m² to B.",
+            "A佔7 × 3 = 21平方米，B佔8 × 2 = 16平方米。B要增加21 − 16 = 5平方米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Check the number of rows too.",
+            "也要比較行數。"
           ],
           "answerLabel": [
             "Area (m²)",
             "面積（平方米）"
           ],
-          "grid": true,
-          "options": [
-            [
-              "A",
-              [
-                "A",
-                "A"
-              ]
-            ],
-            [
-              "B",
-              [
-                "B",
-                "B"
-              ]
-            ],
-            [
-              "same",
-              [
-                "Equal",
-                "相等"
-              ]
-            ]
-          ]
+          "grid": true
         },
         {
-          "id": "p4-measurearea-difficult-3",
+          "id": "p4-measurearea-difficult-3-r2",
           "lesson": "p4-measurearea",
           "objective": "4M2.6",
           "kind": "grid",
@@ -6013,18 +5967,18 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "cm",
-          "answer": "14",
+          "answer": "6",
           "prompt": [
-            "Find the covered area.",
-            "求覆蓋部分的面積。"
+            "Complete the shape to make the smallest rectangle along the grid lines that contains it. How many cm² must be added if each square is 1 cm²? Explain your reasoning.",
+            "沿格線把圖形補成能包含它的最小長方形。每格是1平方厘米，要補多少平方厘米？說明理由。"
           ],
           "feedback": [
-            "Count 14 unit squares: 14 cm².",
-            "共有14個單位正方形，面積是14平方厘米。"
+            "The rectangle covers 5 × 4 = 20 cm². The shape covers 5 × 2 + 2 × 2 = 14 cm². Add 6 cm².",
+            "長方形佔5 × 4 = 20平方厘米，原圖佔5 × 2 + 2 × 2 = 14平方厘米，需補6平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Use the greatest width and height of the shape.",
+            "找出圖形最闊和最高的位置。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -6309,7 +6263,7 @@ window.MathQuizP4AreaData={
       ],
       "normal": [
         {
-          "id": "p4-rectanglearea-normal-1",
+          "id": "p4-rectanglearea-normal-1-r2",
           "lesson": "p4-rectanglearea",
           "objective": "4M2.7",
           "kind": "formula",
@@ -6340,18 +6294,18 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "cm",
-          "answer": "27",
+          "answer": "54",
           "prompt": [
-            "Find the area.",
-            "求面積。"
+            "Two identical cards like the one shown lie side by side without overlap. How many cm² do they cover together?",
+            "兩張和圖中相同的卡紙並排放好，沒有重疊。合共佔多少平方厘米？"
           ],
           "feedback": [
-            "9 × 3 = 27 cm².",
-            "9 × 3 = 27平方厘米。"
+            "One card covers 9 × 3 = 27 cm². Two cover 27 × 2 = 54 cm².",
+            "一張佔9 × 3 = 27平方厘米，兩張共佔27 × 2 = 54平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Use the dimensions of one card to find its area.",
+            "先按一張卡紙的尺寸求面積。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -6359,7 +6313,7 @@ window.MathQuizP4AreaData={
           ]
         },
         {
-          "id": "p4-rectanglearea-normal-2",
+          "id": "p4-rectanglearea-normal-2-r2",
           "lesson": "p4-rectanglearea",
           "objective": "4M2.7",
           "kind": "formula",
@@ -6390,18 +6344,18 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "cm",
-          "answer": "16",
+          "answer": "12",
           "prompt": [
-            "Find the area.",
-            "求面積。"
+            "A sticker covers 4 cm² of this square card. How many cm² are still visible?",
+            "一張貼紙遮蓋圖中正方形卡紙的4平方厘米。還看得見多少平方厘米的卡紙？"
           ],
           "feedback": [
-            "4 × 4 = 16 cm².",
-            "4 × 4 = 16平方厘米。"
+            "The card covers 4 × 4 = 16 cm². The visible area is 16 − 4 = 12 cm².",
+            "卡紙面積是4 × 4 = 16平方厘米，仍可看見16 − 4 = 12平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Find the area of the square before covering it.",
+            "先求正方形卡紙原來的面積。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -6409,7 +6363,7 @@ window.MathQuizP4AreaData={
           ]
         },
         {
-          "id": "p4-rectanglearea-normal-3",
+          "id": "p4-rectanglearea-normal-3-r2",
           "lesson": "p4-rectanglearea",
           "objective": "4M2.7",
           "kind": "missingside",
@@ -6441,29 +6395,29 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "cm",
-          "answer": "5",
+          "answer": "7",
           "prompt": [
-            "Area: 25 cm². Find the missing width.",
-            "面積是25平方厘米，求未知的闊。"
+            "This card has area 25 cm². Keep its 5 cm side unchanged and increase its width by 2 cm. What is the new width in cm?",
+            "圖中卡紙面積是25平方厘米。保持5厘米的一邊不變，把闊增加2厘米。新的闊是多少厘米？"
           ],
           "feedback": [
-            "25 ÷ 5 = 5 cm.",
-            "25 ÷ 5 = 5厘米。"
+            "25 ÷ 5 = 5 cm was the width. The new width is 5 + 2 = 7 cm.",
+            "原闊25 ÷ 5 = 5厘米，新闊5 + 2 = 7厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Use the known area to recover the original width.",
+            "先用原來的面積求原來的闊。"
           ],
           "answerLabel": [
-            "Width (cm)",
-            "闊（厘米）"
+            "New width (cm)",
+            "新闊（厘米）"
           ],
           "givenArea": 25
         }
       ],
       "difficult": [
         {
-          "id": "p4-rectanglearea-difficult-1",
+          "id": "p4-rectanglearea-difficult-1-r2",
           "lesson": "p4-rectanglearea",
           "objective": "4M2.7",
           "kind": "formula",
@@ -6494,26 +6448,26 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "cm",
-          "answer": "12",
+          "answer": "4",
           "prompt": [
-            "Find the area.",
-            "求面積。"
+            "Double both side lengths of this rectangle. How many copies of the original fit exactly inside the new one without overlap? Explain your reasoning.",
+            "把圖中長方形的長和闊都變成原來的兩倍。新長方形可剛好放下多少個互不重疊的原長方形？說明理由。"
           ],
           "feedback": [
-            "6 × 2 = 12 cm².",
-            "6 × 2 = 12平方厘米。"
+            "The new rectangle is 12 cm by 4 cm. Two fit across and two down, giving 2 × 2 = 4 copies.",
+            "新長方形長12厘米、闊4厘米，每行可放2個，共2行，能放2 × 2 = 4個。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Consider how many fit along each edge.",
+            "想想沿長和闊各放得下多少個。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Number of copies",
+            "長方形數目"
           ]
         },
         {
-          "id": "p4-rectanglearea-difficult-2",
+          "id": "p4-rectanglearea-difficult-2-r2",
           "lesson": "p4-rectanglearea",
           "objective": "4M2.7",
           "kind": "formula",
@@ -6544,18 +6498,18 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "cm",
-          "answer": "49",
+          "answer": "15",
           "prompt": [
-            "Find the area.",
-            "求面積。"
+            "Each side of this square is increased by 1 cm. A pupil expects 1 cm² more area. How many cm² are actually added? Explain your reasoning.",
+            "正方形的邊長增加1厘米。同學估計面積只增加1平方厘米。實際增加多少平方厘米？說明理由。"
           ],
           "feedback": [
-            "7 × 7 = 49 cm².",
-            "7 × 7 = 49平方厘米。"
+            "The old area is 7 × 7 = 49 cm². The new area is 8 × 8 = 64 cm². The increase is 15 cm².",
+            "原面積7 × 7 = 49平方厘米，新面積8 × 8 = 64平方厘米，增加15平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Compare the areas of the old and new squares.",
+            "比較新舊兩個正方形的面積。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -6563,7 +6517,7 @@ window.MathQuizP4AreaData={
           ]
         },
         {
-          "id": "p4-rectanglearea-difficult-3",
+          "id": "p4-rectanglearea-difficult-3-r2",
           "lesson": "p4-rectanglearea",
           "objective": "4M2.7",
           "kind": "formula",
@@ -6594,18 +6548,18 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "cm",
-          "answer": "32",
+          "answer": "2",
           "prompt": [
-            "Find the area.",
-            "求面積。"
+            "Increase the 8 cm side by 2 cm and shorten the 4 cm side by 1 cm. How many cm² of area are lost? Explain your reasoning.",
+            "把8厘米的一邊加長2厘米，4厘米的一邊縮短1厘米。面積減少多少平方厘米？說明理由。"
           ],
           "feedback": [
-            "8 × 4 = 32 cm².",
-            "8 × 4 = 32平方厘米。"
+            "The area falls from 8 × 4 = 32 cm² to 10 × 3 = 30 cm². The loss is 2 cm².",
+            "面積由8 × 4 = 32平方厘米減至10 × 3 = 30平方厘米，減少2平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Calculate both areas before comparing.",
+            "分別計算兩個面積再比較。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -7023,7 +6977,7 @@ window.MathQuizP4AreaData={
       ],
       "normal": [
         {
-          "id": "p4-joinedarea-normal-1",
+          "id": "p4-joinedarea-normal-1-r2",
           "lesson": "p4-joinedarea",
           "objective": "4M2.7",
           "kind": "joined",
@@ -7090,18 +7044,18 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "cm",
-          "answer": "38",
+          "answer": "4",
           "prompt": [
-            "Find the whole area.",
-            "求整個圖形的面積。"
+            "This shape was cut from a 6 cm by 7 cm rectangle. What area in cm² was cut out of the top?",
+            "圖形由一張長方形紙剪成，原紙長7厘米、闊6厘米。頂部剪去了多少平方厘米？"
           ],
           "feedback": [
-            "2 × 7 + 2 × 5 + 2 × 7 = 38 cm².",
-            "2 × 7＋2 × 5＋2 × 7 = 38平方厘米。"
+            "The notch measures 2 cm by 2 cm. Its area is 4 cm², leaving 42 − 4 = 38 cm².",
+            "凹位闊2厘米、深2厘米，面積4平方厘米，餘下42 − 4 = 38平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Look for the width and depth of the notch.",
+            "找出頂部凹位的闊和深。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -7109,7 +7063,7 @@ window.MathQuizP4AreaData={
           ]
         },
         {
-          "id": "p4-joinedarea-normal-2",
+          "id": "p4-joinedarea-normal-2-r2",
           "lesson": "p4-joinedarea",
           "objective": "4M2.7",
           "kind": "joined",
@@ -7162,18 +7116,18 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "cm",
-          "answer": "23",
+          "answer": "46",
           "prompt": [
-            "Find the whole area.",
-            "求整個圖形的面積。"
+            "Two identical L-shaped labels are cut out without overlap. What is their total area in cm²?",
+            "剪出兩張如圖的相同L形標籤，沒有重疊。總面積是多少平方厘米？"
           ],
           "feedback": [
-            "7 × 2 + 3 × 3 = 23 cm².",
-            "7 × 2＋3 × 3 = 23平方厘米。"
+            "One covers 7 × 2 + 3 × 3 = 23 cm². Two cover 46 cm².",
+            "一張面積是7 × 2 + 3 × 3 = 23平方厘米，兩張共46平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Split one label into a top strip and a lower rectangle.",
+            "先把一張分成上面的長條和下面的長方形。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -7181,11 +7135,11 @@ window.MathQuizP4AreaData={
           ]
         },
         {
-          "id": "p4-joinedarea-normal-3",
+          "id": "p4-joinedarea-normal-3-r2",
           "lesson": "p4-joinedarea",
           "objective": "4M2.7",
           "kind": "contrast",
-          "type": "fields",
+          "type": "number",
           "figure": [
             {
               "vertices": [
@@ -7212,42 +7166,32 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "cm",
-          "answer": "15,16",
+          "answer": "9",
           "prompt": [
-            "Find the area and perimeter.",
-            "求面積及周界。"
+            "A 2 cm wide strip is removed along a 3 cm edge of this card. How many cm² remain?",
+            "沿圖中卡紙長3厘米的一邊剪去一條闊2厘米的長條。餘下多少平方厘米？"
           ],
           "feedback": [
-            "Area: 15 cm². Perimeter: 16 cm.",
-            "面積：15平方厘米，周界：16厘米。"
+            "The 5 cm side becomes 3 cm. The remaining area is 3 × 3 = 9 cm².",
+            "5厘米的一邊縮短至3厘米，餘下面積是3 × 3 = 9平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Which of the two side lengths becomes shorter?",
+            "想想哪一邊變短了。"
           ],
           "answerLabel": [
             "Area (cm²)",
             "面積（平方厘米）"
-          ],
-          "fields": [
-            [
-              "Area (cm²)",
-              "面積（平方厘米）"
-            ],
-            [
-              "Perimeter (cm)",
-              "周界（厘米）"
-            ]
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-joinedarea-difficult-1",
+          "id": "p4-joinedarea-difficult-1-r2",
           "lesson": "p4-joinedarea",
           "objective": "4M2.7",
           "kind": "sameboundary",
-          "type": "choice",
+          "type": "number",
           "figure": [
             {
               "vertices": [
@@ -7297,49 +7241,26 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "cm",
-          "answer": "B",
+          "answer": "8",
           "prompt": [
-            "Same perimeter. Which has more area?",
-            "周界相同，哪個面積較大？"
+            "The two frames have equal perimeters. A pupil claims they must enclose equal areas. How many more cm² does B enclose than A? Explain your reasoning.",
+            "兩個框的周界相等。同學認為圍成的面積也一定相等。B比A多圍多少平方厘米？說明理由。"
           ],
           "feedback": [
-            "Both perimeters are 16 cm. Areas: A = 7 cm²; B = 15 cm².",
-            "兩者周界都是16厘米。面積：A＝7平方厘米，B＝15平方厘米。"
+            "A covers 1 × 7 = 7 cm² and B covers 3 × 5 = 15 cm². The difference is 8 cm² despite equal perimeters.",
+            "A佔1 × 7 = 7平方厘米，B佔3 × 5 = 15平方厘米。周界相等，面積仍相差8平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Compare the products of the side lengths.",
+            "比較兩個長方形的長和闊的乘積。"
           ],
           "answerLabel": [
             "Area (cm²)",
             "面積（平方厘米）"
-          ],
-          "options": [
-            [
-              "A",
-              [
-                "A",
-                "A"
-              ]
-            ],
-            [
-              "B",
-              [
-                "B",
-                "B"
-              ]
-            ],
-            [
-              "same",
-              [
-                "Equal",
-                "相等"
-              ]
-            ]
           ]
         },
         {
-          "id": "p4-joinedarea-difficult-2",
+          "id": "p4-joinedarea-difficult-2-r2",
           "lesson": "p4-joinedarea",
           "objective": "4M2.7",
           "kind": "joined",
@@ -7392,18 +7313,18 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "cm",
-          "answer": "29",
+          "answer": "6",
           "prompt": [
-            "Find the whole area.",
-            "求整個圖形的面積。"
+            "A pupil adds a 10 cm by 2 cm strip and a 3 cm by 5 cm strip to find this area. By how many cm² does this overcount? Explain your reasoning.",
+            "同學把10厘米乘2厘米的橫條和3厘米乘5厘米的直條的面積相加。多算了多少平方厘米？說明理由。"
           ],
           "feedback": [
-            "10 × 2 + 3 × 3 = 29 cm².",
-            "10 × 2＋3 × 3 = 29平方厘米。"
+            "The top left 3 cm by 2 cm corner is counted twice. Its area is 6 cm². Subtract it once to get 35 − 6 = 29 cm².",
+            "左上角3厘米乘2厘米的部分重複計算，面積是6平方厘米。扣除一次得35 − 6 = 29平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Which corner belongs to both strips?",
+            "哪個角落同時屬於兩條長條？"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -7411,7 +7332,7 @@ window.MathQuizP4AreaData={
           ]
         },
         {
-          "id": "p4-joinedarea-difficult-3",
+          "id": "p4-joinedarea-difficult-3-r2",
           "lesson": "p4-joinedarea",
           "objective": "4M2.7",
           "kind": "joined",
@@ -7464,18 +7385,18 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "cm",
-          "answer": "24",
+          "answer": "12",
           "prompt": [
-            "Find the whole area.",
-            "求整個圖形的面積。"
+            "Complete the shape to a square with side 6 cm. What area in cm² must be added? Explain your reasoning.",
+            "把圖形補成邊長6厘米的正方形，要加多少平方厘米？說明理由。"
           ],
           "feedback": [
-            "6 × 2 + 3 × 4 = 24 cm².",
-            "6 × 2＋3 × 4 = 24平方厘米。"
+            "The missing width is 6 − 3 = 3 cm and height is 6 − 2 = 4 cm. Add 3 × 4 = 12 cm².",
+            "欠缺部分闊6 − 3 = 3厘米，高6 − 2 = 4厘米，需加3 × 4 = 12平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Find the dimensions of the missing rectangle.",
+            "找出欠缺的長方形的長和闊。"
           ],
           "answerLabel": [
             "Area (cm²)",
