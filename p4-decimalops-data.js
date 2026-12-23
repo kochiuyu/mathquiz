@@ -245,7 +245,7 @@ window.MathQuizP4DecimalOpsData={
       ],
       "normal": [
         {
-          "id": "p4-aligndecimals-normal-1",
+          "id": "p4-aligndecimals-normal-1-r2",
           "lesson": "p4-aligndecimals",
           "objective": "4N8.1",
           "type": "decimal",
@@ -257,16 +257,25 @@ window.MathQuizP4DecimalOpsData={
           "ops": "+",
           "answer": "17.77",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "Join 12.4 m of red cord to 5.37 m of blue cord without overlap. How long is the cord?",
+            "把12.4米紅繩和5.37米藍繩接起來，不重疊。全長多少米？"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Write both lengths in hundredths of a metre.",
+            "把兩個長度都寫至小數點後兩位。"
           ],
           "feedback": [
-            "12.4 + 5.37 = 17.77.",
-            "12.4 + 5.37 = 17.77。"
+            "12.40 + 5.37 = 17.77 m.",
+            "12.40 + 5.37 = 17.77米。"
+          ],
+          "story": [
+            "Join 12.4 m of red cord to 5.37 m of blue cord without overlap. How long is the cord?",
+            "把12.4米紅繩和5.37米藍繩接起來，不重疊。全長多少米？"
+          ],
+          "unit": "m",
+          "answerLabel": [
+            "m",
+            "米"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -274,60 +283,45 @@ window.MathQuizP4DecimalOpsData={
           }
         },
         {
-          "id": "p4-aligndecimals-normal-2",
+          "id": "p4-aligndecimals-normal-2-r2",
           "lesson": "p4-aligndecimals",
           "objective": "4N8.1",
-          "type": "choice",
-          "kind": "alignment",
+          "type": "decimal",
+          "kind": "calculation",
           "operands": [
             "26",
             "0.85"
           ],
           "ops": "+",
-          "answer": "A",
+          "answer": "26.85",
           "prompt": [
-            "Which row lines up equal places?",
-            "哪一行對齊相同數位？"
+            "A crate weighs 26 kg. Its lid adds 0.85 kg. Find the combined mass.",
+            "木箱重26公斤，箱蓋重0.85公斤。連蓋共重多少公斤？"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Which digit is in the ones place of 26?",
+            "26的個位數字是甚麼？"
           ],
           "feedback": [
-            "Keep the value. Add end zeros; align the decimal points.",
-            "數值不變，補上末端零，對齊小數點。"
+            "26.00 + 0.85 = 26.85 kg.",
+            "26.00 + 0.85 = 26.85公斤。"
           ],
-          "options": [
-            [
-              "A",
-              [
-                "A",
-                "A"
-              ]
-            ],
-            [
-              "B",
-              [
-                "B",
-                "B"
-              ]
-            ],
-            [
-              "C",
-              [
-                "C",
-                "C"
-              ]
-            ]
+          "story": [
+            "A crate weighs 26 kg. Its lid adds 0.85 kg. Find the combined mass.",
+            "木箱重26公斤，箱蓋重0.85公斤。連蓋共重多少公斤？"
           ],
-          "alignChoices": [
-            "0.85",
-            "8.50",
-            "0.58"
-          ]
+          "unit": "kg",
+          "answerLabel": [
+            "kg",
+            "公斤"
+          ],
+          "decimalSpec": {
+            "mode": "value",
+            "expected": "26.85"
+          }
         },
         {
-          "id": "p4-aligndecimals-normal-3",
+          "id": "p4-aligndecimals-normal-3-r2",
           "lesson": "p4-aligndecimals",
           "objective": "4N8.1",
           "type": "decimal",
@@ -339,16 +333,25 @@ window.MathQuizP4DecimalOpsData={
           "ops": "+",
           "answer": "8.96",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "Add 0.9 L of water to 8.06 L. How much water is there now?",
+            "在8.06升水中加入0.9升水。現在有多少升水？"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Is 9 in the tenths or hundredths place?",
+            "9在十分位還是百分位？"
           ],
           "feedback": [
-            "8.06 + 0.9 = 8.96.",
-            "8.06 + 0.9 = 8.96。"
+            "8.06 + 0.90 = 8.96 L.",
+            "8.06 + 0.90 = 8.96升。"
+          ],
+          "story": [
+            "Add 0.9 L of water to 8.06 L. How much water is there now?",
+            "在8.06升水中加入0.9升水。現在有多少升水？"
+          ],
+          "unit": "L",
+          "answerLabel": [
+            "L",
+            "升"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -358,114 +361,117 @@ window.MathQuizP4DecimalOpsData={
       ],
       "difficult": [
         {
-          "id": "p4-aligndecimals-difficult-1",
+          "id": "p4-aligndecimals-difficult-1-r2",
           "lesson": "p4-aligndecimals",
           "objective": "4N8.1",
-          "type": "choice",
-          "kind": "alignment",
+          "type": "decimal",
+          "kind": "calculation",
           "operands": [
             "41.5",
             "7.24"
           ],
           "ops": "+",
-          "answer": "B",
+          "answer": "48.74",
           "prompt": [
-            "Which row lines up equal places?",
-            "哪一行對齊相同數位？"
+            "Mei writes 41.5 m as 41.05 m before adding 7.24 m. What should the total be? Explain your reasoning.",
+            "小美把41.5米寫成41.05米才加7.24米。正確總長是多少米？說明理由。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Keep the value of the digit 5 unchanged.",
+            "保持數字5的數值不變。"
           ],
           "feedback": [
-            "Keep the value. Add end zeros; align the decimal points.",
-            "數值不變，補上末端零，對齊小數點。"
+            "41.5 = 41.50 ≠ 41.05. 41.50 + 7.24 = 48.74 m.",
+            "41.5 = 41.50 ≠ 41.05。 41.50 + 7.24 = 48.74米。"
           ],
-          "options": [
-            [
-              "A",
-              [
-                "A",
-                "A"
-              ]
-            ],
-            [
-              "B",
-              [
-                "B",
-                "B"
-              ]
-            ],
-            [
-              "C",
-              [
-                "C",
-                "C"
-              ]
-            ]
+          "story": [
+            "Mei writes 41.5 m as 41.05 m before adding 7.24 m. What should the total be? Explain your reasoning.",
+            "小美把41.5米寫成41.05米才加7.24米。正確總長是多少米？說明理由。"
           ],
-          "alignChoices": [
-            "7.42",
-            "7.24",
-            "72.40"
-          ]
-        },
-        {
-          "id": "p4-aligndecimals-difficult-2",
-          "lesson": "p4-aligndecimals",
-          "objective": "4N8.1",
-          "type": "decimal",
-          "kind": "calculation",
-          "operands": [
-            "125.6",
-            "3.2"
-          ],
-          "ops": "+",
-          "answer": "128.8",
-          "prompt": [
-            "Calculate.",
-            "計算。"
-          ],
-          "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
-          ],
-          "feedback": [
-            "125.6 + 3.2 = 128.8.",
-            "125.6 + 3.2 = 128.8。"
+          "unit": "m",
+          "answerLabel": [
+            "m",
+            "米"
           ],
           "decimalSpec": {
             "mode": "value",
-            "expected": "128.8"
+            "expected": "48.74"
           }
         },
         {
-          "id": "p4-aligndecimals-difficult-3",
+          "id": "p4-aligndecimals-difficult-2-r2",
           "lesson": "p4-aligndecimals",
           "objective": "4N8.1",
           "type": "decimal",
           "kind": "calculation",
           "operands": [
-            "2",
-            "0.08"
+            "3.2",
+            "0.32"
           ],
-          "ops": "+",
-          "answer": "2.08",
+          "ops": "-",
+          "answer": "2.88",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "A scale operator adds 0.32 kg instead of 3.2 kg to a load of 125.6 kg. How much too light is the load? Explain your reasoning.",
+            "工人把0.32公斤而非3.2公斤的貨物加到125.6公斤的貨物上。少加了多少公斤？說明理由。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "The starting load is the same in both cases.",
+            "兩次比較的起始重量相同。"
           ],
           "feedback": [
-            "2 + 0.08 = 2.08.",
-            "2 + 0.08 = 2.08。"
+            "125.60 + 3.20 = 128.80 kg. 125.60 + 0.32 = 125.92 kg. 128.80 − 125.92 = 2.88 kg.",
+            "125.60 + 3.20 = 128.80公斤。 125.60 + 0.32 = 125.92公斤。 128.80 − 125.92 = 2.88公斤。"
+          ],
+          "story": [
+            "A scale operator adds 0.32 kg instead of 3.2 kg to a load of 125.6 kg. How much too light is the load? Explain your reasoning.",
+            "工人把0.32公斤而非3.2公斤的貨物加到125.6公斤的貨物上。少加了多少公斤？說明理由。"
+          ],
+          "unit": "kg",
+          "answerLabel": [
+            "kg",
+            "公斤"
           ],
           "decimalSpec": {
             "mode": "value",
-            "expected": "2.08"
+            "expected": "2.88"
+          }
+        },
+        {
+          "id": "p4-aligndecimals-difficult-3-r2",
+          "lesson": "p4-aligndecimals",
+          "objective": "4N8.1",
+          "type": "decimal",
+          "kind": "calculation",
+          "operands": [
+            "2.8",
+            "2.08"
+          ],
+          "ops": "-",
+          "answer": "0.72",
+          "prompt": [
+            "A bottle contains 2 L. After adding 0.08 L, Tim records 2.8 L. By how many litres is his record too high? Explain your reasoning.",
+            "瓶內有2升水。加入0.08升後，小天記錄為2.8升。記錄多了多少升？說明理由。"
+          ],
+          "hint": [
+            "Write the record and the true amount with two decimal places.",
+            "把記錄和實際水量都寫成兩位小數。"
+          ],
+          "feedback": [
+            "2.00 + 0.08 = 2.08 L. 2.80 − 2.08 = 0.72 L.",
+            "2.00 + 0.08 = 2.08升。 2.80 − 2.08 = 0.72升。"
+          ],
+          "story": [
+            "A bottle contains 2 L. After adding 0.08 L, Tim records 2.8 L. By how many litres is his record too high? Explain your reasoning.",
+            "瓶內有2升水。加入0.08升後，小天記錄為2.8升。記錄多了多少升？說明理由。"
+          ],
+          "unit": "L",
+          "answerLabel": [
+            "L",
+            "升"
+          ],
+          "decimalSpec": {
+            "mode": "value",
+            "expected": "0.72"
           }
         }
       ]
@@ -638,7 +644,7 @@ window.MathQuizP4DecimalOpsData={
       ],
       "normal": [
         {
-          "id": "p4-adddecimals-normal-1",
+          "id": "p4-adddecimals-normal-1-r2",
           "lesson": "p4-adddecimals",
           "objective": "4N8.1",
           "type": "decimal",
@@ -650,16 +656,25 @@ window.MathQuizP4DecimalOpsData={
           "ops": "+",
           "answer": "13.25",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "A bus travels 8.67 km before a stop and 4.58 km after it. Find the total distance.",
+            "巴士停站前行駛8.67公里，之後再行駛4.58公里。全程多少公里？"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Watch for carrying in the decimal places.",
+            "留意小數部分的進位。"
           ],
           "feedback": [
-            "8.67 + 4.58 = 13.25.",
-            "8.67 + 4.58 = 13.25。"
+            "8 + 4 = 12 km. 0.67 + 0.58 = 1.25 km. 12 + 1.25 = 13.25 km.",
+            "8 + 4 = 12公里。 0.67 + 0.58 = 1.25公里。 12 + 1.25 = 13.25公里。"
+          ],
+          "story": [
+            "A bus travels 8.67 km before a stop and 4.58 km after it. Find the total distance.",
+            "巴士停站前行駛8.67公里，之後再行駛4.58公里。全程多少公里？"
+          ],
+          "unit": "km",
+          "answerLabel": [
+            "km",
+            "公里"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -667,7 +682,7 @@ window.MathQuizP4DecimalOpsData={
           }
         },
         {
-          "id": "p4-adddecimals-normal-2",
+          "id": "p4-adddecimals-normal-2-r2",
           "lesson": "p4-adddecimals",
           "objective": "4N8.1",
           "type": "decimal",
@@ -679,16 +694,25 @@ window.MathQuizP4DecimalOpsData={
           "ops": "+",
           "answer": "33.26",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "A cart weighs 25.9 kg empty. A parcel weighs 7.36 kg. What is their total mass?",
+            "空手推車重25.9公斤，包裹重7.36公斤。合共重多少公斤？"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Match tenths before adding.",
+            "相加前先對齊十分位。"
           ],
           "feedback": [
-            "25.9 + 7.36 = 33.26.",
-            "25.9 + 7.36 = 33.26。"
+            "25.90 + 7.36 = 33.26 kg.",
+            "25.90 + 7.36 = 33.26公斤。"
+          ],
+          "story": [
+            "A cart weighs 25.9 kg empty. A parcel weighs 7.36 kg. What is their total mass?",
+            "空手推車重25.9公斤，包裹重7.36公斤。合共重多少公斤？"
+          ],
+          "unit": "kg",
+          "answerLabel": [
+            "kg",
+            "公斤"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -696,7 +720,7 @@ window.MathQuizP4DecimalOpsData={
           }
         },
         {
-          "id": "p4-adddecimals-normal-3",
+          "id": "p4-adddecimals-normal-3-r2",
           "lesson": "p4-adddecimals",
           "objective": "4N8.1",
           "type": "decimal",
@@ -706,111 +730,150 @@ window.MathQuizP4DecimalOpsData={
             "5.92"
           ],
           "ops": "+",
-          "answer": "20.00",
+          "answer": "20",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "A tank holds 14.08 L. It needs another 5.92 L to fill it. Find its capacity.",
+            "水箱裏有14.08升水，再加5.92升便滿。容量是多少升？"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Check if the decimal parts make a whole litre.",
+            "看看兩個小數部分能否湊成1升。"
           ],
           "feedback": [
-            "14.08 + 5.92 = 20.00.",
-            "14.08 + 5.92 = 20.00。"
+            "0.08 + 0.92 = 1 L. 14 + 5 + 1 = 20 L.",
+            "0.08 + 0.92 = 1升。 14 + 5 + 1 = 20升。"
+          ],
+          "story": [
+            "A tank holds 14.08 L. It needs another 5.92 L to fill it. Find its capacity.",
+            "水箱裏有14.08升水，再加5.92升便滿。容量是多少升？"
+          ],
+          "unit": "L",
+          "answerLabel": [
+            "L",
+            "升"
           ],
           "decimalSpec": {
             "mode": "value",
-            "expected": "20.00"
+            "expected": "20"
           }
         }
       ],
       "difficult": [
         {
-          "id": "p4-adddecimals-difficult-1",
+          "id": "p4-adddecimals-difficult-1-r2",
           "lesson": "p4-adddecimals",
           "objective": "4N8.1",
           "type": "decimal",
           "kind": "calculation",
           "operands": [
             "56.78",
-            "31.49"
+            "31.49",
+            "87.27"
           ],
-          "ops": "+",
-          "answer": "88.27",
+          "ops": "+-",
+          "answer": "1",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "Jo says 56.78 m and 31.49 m total 87.27 m. How much length did Jo miss? Explain your reasoning.",
+            "小祖說56.78米加31.49米共87.27米。他少算了多少米？說明理由。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Check the carry from the tenths column.",
+            "檢查十分位向個位的進位。"
           ],
           "feedback": [
-            "56.78 + 31.49 = 88.27.",
-            "56.78 + 31.49 = 88.27。"
+            "0.78 + 0.49 = 1.27 m. 88.27 − 87.27 = 1 m.",
+            "0.78 + 0.49 = 1.27米。 88.27 − 87.27 = 1米。"
+          ],
+          "story": [
+            "Jo says 56.78 m and 31.49 m total 87.27 m. How much length did Jo miss? Explain your reasoning.",
+            "小祖說56.78米加31.49米共87.27米。他少算了多少米？說明理由。"
+          ],
+          "unit": "m",
+          "answerLabel": [
+            "m",
+            "米"
           ],
           "decimalSpec": {
             "mode": "value",
-            "expected": "88.27"
+            "expected": "1"
           }
         },
         {
-          "id": "p4-adddecimals-difficult-2",
+          "id": "p4-adddecimals-difficult-2-r2",
           "lesson": "p4-adddecimals",
           "objective": "4N8.1",
           "type": "decimal",
           "kind": "calculation",
           "operands": [
             "147.6",
-            "28.9"
+            "28.9",
+            "175"
           ],
-          "ops": "+",
-          "answer": "176.5",
+          "ops": "+-",
+          "answer": "1.5",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "A lift can carry 175 kg. Two loads weigh 147.6 kg and 28.9 kg. What is the least mass to remove so they fit the limit? Explain your reasoning.",
+            "升降機限載175公斤。兩批貨物分別重147.6和28.9公斤。最少要移走多少公斤才不超重？說明理由。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Compare the combined mass with the limit.",
+            "把總重量和限重比較。"
           ],
           "feedback": [
-            "147.6 + 28.9 = 176.5.",
-            "147.6 + 28.9 = 176.5。"
+            "147.6 + 28.9 = 176.5 kg. 176.5 − 175 = 1.5 kg.",
+            "147.6 + 28.9 = 176.5公斤。 176.5 − 175 = 1.5公斤。"
+          ],
+          "story": [
+            "A lift can carry 175 kg. Two loads weigh 147.6 kg and 28.9 kg. What is the least mass to remove so they fit the limit? Explain your reasoning.",
+            "升降機限載175公斤。兩批貨物分別重147.6和28.9公斤。最少要移走多少公斤才不超重？說明理由。"
+          ],
+          "unit": "kg",
+          "answerLabel": [
+            "kg",
+            "公斤"
           ],
           "decimalSpec": {
             "mode": "value",
-            "expected": "176.5"
+            "expected": "1.5"
           }
         },
         {
-          "id": "p4-adddecimals-difficult-3",
+          "id": "p4-adddecimals-difficult-3-r2",
           "lesson": "p4-adddecimals",
           "objective": "4N8.1",
           "type": "decimal",
           "kind": "calculation",
           "operands": [
+            "1",
             "0.99",
             "0.01"
           ],
-          "ops": "+",
-          "answer": "1.00",
+          "ops": "-+",
+          "answer": "0.02",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "Two bottles each hold 1 L. The first contains 0.99 L. The second contains 0.01 L less than the first. How much must you add to fill the second? Explain your reasoning.",
+            "兩個瓶的容量各是1升。第一瓶有0.99升水，第二瓶比第一瓶少0.01升。第二瓶還要加多少升才滿？說明理由。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Find what is in the second bottle before finding the gap.",
+            "先求第二瓶的水量，再求欠多少。"
           ],
           "feedback": [
-            "0.99 + 0.01 = 1.00.",
-            "0.99 + 0.01 = 1.00。"
+            "0.99 − 0.01 = 0.98 L. 1.00 − 0.98 = 0.02 L.",
+            "0.99 − 0.01 = 0.98升。 1.00 − 0.98 = 0.02升。"
+          ],
+          "story": [
+            "Two bottles each hold 1 L. The first contains 0.99 L. The second contains 0.01 L less than the first. How much must you add to fill the second? Explain your reasoning.",
+            "兩個瓶的容量各是1升。第一瓶有0.99升水，第二瓶比第一瓶少0.01升。第二瓶還要加多少升才滿？說明理由。"
+          ],
+          "unit": "L",
+          "answerLabel": [
+            "L",
+            "升"
           ],
           "decimalSpec": {
             "mode": "value",
-            "expected": "1.00"
+            "expected": "0.02"
           }
         }
       ]
@@ -983,7 +1046,7 @@ window.MathQuizP4DecimalOpsData={
       ],
       "normal": [
         {
-          "id": "p4-subtractdecimals-normal-1",
+          "id": "p4-subtractdecimals-normal-1-r2",
           "lesson": "p4-subtractdecimals",
           "objective": "4N8.1",
           "type": "decimal",
@@ -995,16 +1058,25 @@ window.MathQuizP4DecimalOpsData={
           "ops": "-",
           "answer": "4.36",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "Cut 2.68 m from a 7.04 m roll. How much remains?",
+            "從7.04米長的布卷剪去2.68米。還餘多少米？"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Exchange one whole for ten tenths.",
+            "把1個一換成10個十分之一。"
           ],
           "feedback": [
-            "7.04 − 2.68 = 4.36.",
-            "7.04 − 2.68 = 4.36。"
+            "7.04 − 2 = 5.04 m. 5.04 − 0.68 = 4.36 m.",
+            "7.04 − 2 = 5.04米。 5.04 − 0.68 = 4.36米。"
+          ],
+          "story": [
+            "Cut 2.68 m from a 7.04 m roll. How much remains?",
+            "從7.04米長的布卷剪去2.68米。還餘多少米？"
+          ],
+          "unit": "m",
+          "answerLabel": [
+            "m",
+            "米"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -1012,7 +1084,7 @@ window.MathQuizP4DecimalOpsData={
           }
         },
         {
-          "id": "p4-subtractdecimals-normal-2",
+          "id": "p4-subtractdecimals-normal-2-r2",
           "lesson": "p4-subtractdecimals",
           "objective": "4N8.1",
           "type": "decimal",
@@ -1024,16 +1096,25 @@ window.MathQuizP4DecimalOpsData={
           "ops": "-",
           "answer": "13.25",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "A full 20 L tank loses 6.75 L. How much is left?",
+            "一個盛滿水的20升水箱漏去6.75升。還有多少升？"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Try counting up from the amount lost to 20.",
+            "試從漏去的水量向上數至20。"
           ],
           "feedback": [
-            "20 − 6.75 = 13.25.",
-            "20 − 6.75 = 13.25。"
+            "6.75 + 0.25 = 7 L. 0.25 + 13 = 13.25 L.",
+            "6.75 + 0.25 = 7升。 0.25 + 13 = 13.25升。"
+          ],
+          "story": [
+            "A full 20 L tank loses 6.75 L. How much is left?",
+            "一個盛滿水的20升水箱漏去6.75升。還有多少升？"
+          ],
+          "unit": "L",
+          "answerLabel": [
+            "L",
+            "升"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -1041,7 +1122,7 @@ window.MathQuizP4DecimalOpsData={
           }
         },
         {
-          "id": "p4-subtractdecimals-normal-3",
+          "id": "p4-subtractdecimals-normal-3-r2",
           "lesson": "p4-subtractdecimals",
           "objective": "4N8.1",
           "type": "decimal",
@@ -1051,28 +1132,37 @@ window.MathQuizP4DecimalOpsData={
             "8.5"
           ],
           "ops": "-",
-          "answer": "0.00",
+          "answer": "0",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "Two scales show 8.50 kg and 8.5 kg. What is the difference in kg?",
+            "兩個磅分別顯示8.50公斤和8.5公斤。相差多少公斤？"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Compare the value of each digit.",
+            "比較每個數字的數值。"
           ],
           "feedback": [
-            "8.50 − 8.5 = 0.00.",
-            "8.50 − 8.5 = 0.00。"
+            "8.5 = 8.50. 8.50 − 8.50 = 0 kg.",
+            "8.5 = 8.50。 8.50 − 8.50 = 0公斤。"
+          ],
+          "story": [
+            "Two scales show 8.50 kg and 8.5 kg. What is the difference in kg?",
+            "兩個磅分別顯示8.50公斤和8.5公斤。相差多少公斤？"
+          ],
+          "unit": "kg",
+          "answerLabel": [
+            "kg",
+            "公斤"
           ],
           "decimalSpec": {
             "mode": "value",
-            "expected": "0.00"
+            "expected": "0"
           }
         }
       ],
       "difficult": [
         {
-          "id": "p4-subtractdecimals-difficult-1",
+          "id": "p4-subtractdecimals-difficult-1-r2",
           "lesson": "p4-subtractdecimals",
           "objective": "4N8.1",
           "type": "decimal",
@@ -1084,16 +1174,25 @@ window.MathQuizP4DecimalOpsData={
           "ops": "-",
           "answer": "35.34",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "A route is 63.02 km. After 27.68 km, a rider says 36.66 km remain. What is the correct distance left? Explain your reasoning.",
+            "路線全長63.02公里。騎了27.68公里後，車手說餘下36.66公里。正確餘下多少公里？說明理由。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Check by adding the proposed distance to the distance travelled.",
+            "把建議答案加上已走的路程核對。"
           ],
           "feedback": [
-            "63.02 − 27.68 = 35.34.",
-            "63.02 − 27.68 = 35.34。"
+            "27.68 + 36.66 = 64.34 km ≠ 63.02 km. 27.68 + 35.34 = 63.02 km.",
+            "27.68 + 36.66 = 64.34公里 ≠ 63.02公里。 27.68 + 35.34 = 63.02公里。"
+          ],
+          "story": [
+            "A route is 63.02 km. After 27.68 km, a rider says 36.66 km remain. What is the correct distance left? Explain your reasoning.",
+            "路線全長63.02公里。騎了27.68公里後，車手說餘下36.66公里。正確餘下多少公里？說明理由。"
+          ],
+          "unit": "km",
+          "answerLabel": [
+            "km",
+            "公里"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -1101,61 +1200,81 @@ window.MathQuizP4DecimalOpsData={
           }
         },
         {
-          "id": "p4-subtractdecimals-difficult-2",
+          "id": "p4-subtractdecimals-difficult-2-r2",
           "lesson": "p4-subtractdecimals",
           "objective": "4N8.1",
           "type": "decimal",
           "kind": "calculation",
           "operands": [
             "340",
-            "27.6"
+            "27.6",
+            "2.4"
           ],
-          "ops": "-",
-          "answer": "312.4",
+          "ops": "-+",
+          "answer": "314.8",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "A delivery note says 27.6 kg left a 340 kg store. In fact 2.4 kg of that delivery stayed behind. What mass remains? Explain your reasoning.",
+            "貨倉原有340公斤貨物。送貨單寫運走27.6公斤，但其中2.4公斤仍在倉內。現存多少公斤？說明理由。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Find the actual mass delivered.",
+            "先求實際運走的重量。"
           ],
           "feedback": [
-            "340 − 27.6 = 312.4.",
-            "340 − 27.6 = 312.4。"
+            "27.6 − 2.4 = 25.2 kg. 340 − 25.2 = 314.8 kg.",
+            "27.6 − 2.4 = 25.2公斤。 340 − 25.2 = 314.8公斤。"
+          ],
+          "story": [
+            "A delivery note says 27.6 kg left a 340 kg store. In fact 2.4 kg of that delivery stayed behind. What mass remains? Explain your reasoning.",
+            "貨倉原有340公斤貨物。送貨單寫運走27.6公斤，但其中2.4公斤仍在倉內。現存多少公斤？說明理由。"
+          ],
+          "unit": "kg",
+          "answerLabel": [
+            "kg",
+            "公斤"
           ],
           "decimalSpec": {
             "mode": "value",
-            "expected": "312.4"
+            "expected": "314.8"
           }
         },
         {
-          "id": "p4-subtractdecimals-difficult-3",
+          "id": "p4-subtractdecimals-difficult-3-r2",
           "lesson": "p4-subtractdecimals",
           "objective": "4N8.1",
           "type": "decimal",
           "kind": "calculation",
           "operands": [
             "9.01",
-            "0.92"
+            "0.92",
+            "8"
           ],
-          "ops": "-",
-          "answer": "8.09",
+          "ops": "--",
+          "answer": "0.09",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "A rope is 9.01 m long. Cut off 0.92 m. How much more can you cut while keeping at least 8 m? Explain your reasoning.",
+            "繩長9.01米。剪去0.92米後，最少要保留8米。最多還能剪去多少米？說明理由。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Set aside the length that must remain.",
+            "先預留必須保留的長度。"
           ],
           "feedback": [
-            "9.01 − 0.92 = 8.09.",
-            "9.01 − 0.92 = 8.09。"
+            "9.01 − 0.92 = 8.09 m. 8.09 − 8 = 0.09 m.",
+            "9.01 − 0.92 = 8.09米。 8.09 − 8 = 0.09米。"
+          ],
+          "story": [
+            "A rope is 9.01 m long. Cut off 0.92 m. How much more can you cut while keeping at least 8 m? Explain your reasoning.",
+            "繩長9.01米。剪去0.92米後，最少要保留8米。最多還能剪去多少米？說明理由。"
+          ],
+          "unit": "m",
+          "answerLabel": [
+            "m",
+            "米"
           ],
           "decimalSpec": {
             "mode": "value",
-            "expected": "8.09"
+            "expected": "0.09"
           }
         }
       ]
@@ -1371,7 +1490,7 @@ window.MathQuizP4DecimalOpsData={
       ],
       "normal": [
         {
-          "id": "p4-groupdecimaladd-normal-1",
+          "id": "p4-groupdecimaladd-normal-1-r2",
           "lesson": "p4-groupdecimaladd",
           "objective": "4N8.1",
           "type": "decimal",
@@ -1384,16 +1503,25 @@ window.MathQuizP4DecimalOpsData={
           "ops": "++",
           "answer": "13.48",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "A walk has three parts of 8.75 km, 3.48 km and 1.25 km. Find the total by making a whole number first.",
+            "步行路線分三段，長8.75、3.48和1.25公里。先湊成整數，再求全長。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Look for decimal parts that make one.",
+            "找出能湊成1的小數部分。"
           ],
           "feedback": [
-            "8.75 + 3.48 + 1.25 = 13.48.",
-            "8.75 + 3.48 + 1.25 = 13.48。"
+            "8.75 + 1.25 = 10 km. 10 + 3.48 = 13.48 km.",
+            "8.75 + 1.25 = 10公里。 10 + 3.48 = 13.48公里。"
+          ],
+          "story": [
+            "A walk has three parts of 8.75 km, 3.48 km and 1.25 km. Find the total by making a whole number first.",
+            "步行路線分三段，長8.75、3.48和1.25公里。先湊成整數，再求全長。"
+          ],
+          "unit": "km",
+          "answerLabel": [
+            "km",
+            "公里"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -1401,56 +1529,46 @@ window.MathQuizP4DecimalOpsData={
           }
         },
         {
-          "id": "p4-groupdecimaladd-normal-2",
+          "id": "p4-groupdecimaladd-normal-2-r2",
           "lesson": "p4-groupdecimaladd",
           "objective": "4N8.1",
-          "type": "choice",
-          "kind": "property",
+          "type": "decimal",
+          "kind": "calculation",
           "operands": [
             "12.6",
             "7.85",
             "0.4"
           ],
           "ops": "++",
-          "answer": "B",
+          "answer": "20.85",
           "prompt": [
-            "Which keeps the same sum?",
-            "哪一式總和不變？"
+            "Three boxes weigh 12.6 kg, 7.85 kg and 0.4 kg. Group a convenient pair to find the total.",
+            "三箱貨物分別重12.6、7.85和0.4公斤。把方便計算的兩箱先相加，求總重量。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Which two masses both have only tenths after the point?",
+            "哪兩個重量都只寫至十分位？"
           ],
           "feedback": [
-            "Addition can change order and grouping. Each amount stays positive.",
-            "加法可交換次序及改變組合，每個數仍然相加。"
+            "12.6 + 0.4 = 13 kg. 13 + 7.85 = 20.85 kg.",
+            "12.6 + 0.4 = 13公斤。 13 + 7.85 = 20.85公斤。"
           ],
-          "options": [
-            [
-              "A",
-              [
-                "12.6 + (7.85 − 0.4)",
-                "12.6 + (7.85 − 0.4)"
-              ]
-            ],
-            [
-              "B",
-              [
-                "(12.6 + 0.4) + 7.85",
-                "(12.6 + 0.4) + 7.85"
-              ]
-            ],
-            [
-              "C",
-              [
-                "12.6 − (7.85 + 0.4)",
-                "12.6 − (7.85 + 0.4)"
-              ]
-            ]
-          ]
+          "story": [
+            "Three boxes weigh 12.6 kg, 7.85 kg and 0.4 kg. Group a convenient pair to find the total.",
+            "三箱貨物分別重12.6、7.85和0.4公斤。把方便計算的兩箱先相加，求總重量。"
+          ],
+          "unit": "kg",
+          "answerLabel": [
+            "kg",
+            "公斤"
+          ],
+          "decimalSpec": {
+            "mode": "value",
+            "expected": "20.85"
+          }
         },
         {
-          "id": "p4-groupdecimaladd-normal-3",
+          "id": "p4-groupdecimaladd-normal-3-r2",
           "lesson": "p4-groupdecimaladd",
           "objective": "4N8.1",
           "type": "decimal",
@@ -1461,28 +1579,37 @@ window.MathQuizP4DecimalOpsData={
             "0.75"
           ],
           "ops": "++",
-          "answer": "2.00",
+          "answer": "2",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "Pour 0.68 L, 0.57 L and 0.75 L into an empty jug. Find the total using a pair that makes 1.25 L.",
+            "把0.68、0.57和0.75升水倒入空壺。先找出合共1.25升的兩份，再求總水量。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Check the hundredths digits of each pair.",
+            "看看每對數的百分位數字。"
           ],
           "feedback": [
-            "0.68 + 0.57 + 0.75 = 2.00.",
-            "0.68 + 0.57 + 0.75 = 2.00。"
+            "0.68 + 0.57 = 1.25 L. 1.25 + 0.75 = 2 L.",
+            "0.68 + 0.57 = 1.25升。 1.25 + 0.75 = 2升。"
+          ],
+          "story": [
+            "Pour 0.68 L, 0.57 L and 0.75 L into an empty jug. Find the total using a pair that makes 1.25 L.",
+            "把0.68、0.57和0.75升水倒入空壺。先找出合共1.25升的兩份，再求總水量。"
+          ],
+          "unit": "L",
+          "answerLabel": [
+            "L",
+            "升"
           ],
           "decimalSpec": {
             "mode": "value",
-            "expected": "2.00"
+            "expected": "2"
           }
         }
       ],
       "difficult": [
         {
-          "id": "p4-groupdecimaladd-difficult-1",
+          "id": "p4-groupdecimaladd-difficult-1-r2",
           "lesson": "p4-groupdecimaladd",
           "objective": "4N8.1",
           "type": "decimal",
@@ -1490,78 +1617,78 @@ window.MathQuizP4DecimalOpsData={
           "operands": [
             "28.75",
             "16.9",
-            "1.25"
+            "1.25",
+            "45"
           ],
-          "ops": "++",
-          "answer": "46.90",
+          "ops": "++-",
+          "answer": "1.9",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "A builder needs 45 m of trim. The pieces measure 28.75 m, 16.9 m and 1.25 m. With no waste at the joins, how much can be trimmed off? Explain your reasoning.",
+            "工人需要45米飾邊。三段分別長28.75、16.9和1.25米。接駁沒有損耗，最多可剪去多少米？說明理由。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "First pair lengths that sum to a multiple of ten.",
+            "先找出合共是整十數的兩段。"
           ],
           "feedback": [
-            "28.75 + 16.9 + 1.25 = 46.90.",
-            "28.75 + 16.9 + 1.25 = 46.90。"
+            "28.75 + 1.25 = 30 m. 30 + 16.9 − 45 = 1.9 m.",
+            "28.75 + 1.25 = 30米。 30 + 16.9 − 45 = 1.9米。"
+          ],
+          "story": [
+            "A builder needs 45 m of trim. The pieces measure 28.75 m, 16.9 m and 1.25 m. With no waste at the joins, how much can be trimmed off? Explain your reasoning.",
+            "工人需要45米飾邊。三段分別長28.75、16.9和1.25米。接駁沒有損耗，最多可剪去多少米？說明理由。"
+          ],
+          "unit": "m",
+          "answerLabel": [
+            "m",
+            "米"
           ],
           "decimalSpec": {
             "mode": "value",
-            "expected": "46.90"
+            "expected": "1.9"
           }
         },
         {
-          "id": "p4-groupdecimaladd-difficult-2",
+          "id": "p4-groupdecimaladd-difficult-2-r2",
           "lesson": "p4-groupdecimaladd",
           "objective": "4N8.1",
-          "type": "choice",
-          "kind": "property",
+          "type": "decimal",
+          "kind": "calculation",
           "operands": [
+            "160",
             "124.5",
-            "35",
             "0.5"
           ],
-          "ops": "++",
-          "answer": "B",
+          "ops": "--",
+          "answer": "35",
           "prompt": [
-            "Which keeps the same sum?",
-            "哪一式總和不變？"
+            "A load of 124.5 kg and a 0.5 kg cover are on a trolley. A third item brings the total to 160 kg. What does it weigh? Explain your reasoning.",
+            "手推車上有124.5公斤貨物和0.5公斤的罩。加上第三件物品後共重160公斤。第三件重多少公斤？說明理由。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Group the two known masses before working backwards.",
+            "先合併兩個已知重量，再倒推。"
           ],
           "feedback": [
-            "Addition can change order and grouping. Each amount stays positive.",
-            "加法可交換次序及改變組合，每個數仍然相加。"
+            "124.5 + 0.5 = 125 kg. 160 − 125 = 35 kg.",
+            "124.5 + 0.5 = 125公斤。 160 − 125 = 35公斤。"
           ],
-          "options": [
-            [
-              "A",
-              [
-                "124.5 + (35 − 0.5)",
-                "124.5 + (35 − 0.5)"
-              ]
-            ],
-            [
-              "B",
-              [
-                "(124.5 + 0.5) + 35",
-                "(124.5 + 0.5) + 35"
-              ]
-            ],
-            [
-              "C",
-              [
-                "124.5 − (35 + 0.5)",
-                "124.5 − (35 + 0.5)"
-              ]
-            ]
-          ]
+          "story": [
+            "A load of 124.5 kg and a 0.5 kg cover are on a trolley. A third item brings the total to 160 kg. What does it weigh? Explain your reasoning.",
+            "手推車上有124.5公斤貨物和0.5公斤的罩。加上第三件物品後共重160公斤。第三件重多少公斤？說明理由。"
+          ],
+          "unit": "kg",
+          "answerLabel": [
+            "kg",
+            "公斤"
+          ],
+          "decimalSpec": {
+            "mode": "value",
+            "expected": "35"
+          }
         },
         {
-          "id": "p4-groupdecimaladd-difficult-3",
+          "id": "p4-groupdecimaladd-difficult-3-r2",
           "lesson": "p4-groupdecimaladd",
           "objective": "4N8.1",
           "type": "decimal",
@@ -1569,25 +1696,35 @@ window.MathQuizP4DecimalOpsData={
           "operands": [
             "9.99",
             "0.01",
-            "3.28"
+            "3.28",
+            "12.28"
           ],
-          "ops": "++",
-          "answer": "13.28",
+          "ops": "++-",
+          "answer": "1",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "A pupil groups 9.99 L and 0.01 L as 9 L, then adds 3.28 L to get 12.28 L. How far below the true total is this? Explain your reasoning.",
+            "同學把9.99升和0.01升合計為9升，再加3.28升得12.28升。比正確總量少多少升？說明理由。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Count one hundredth on from 9.99.",
+            "從9.99起再加百分之一。"
           ],
           "feedback": [
-            "9.99 + 0.01 + 3.28 = 13.28.",
-            "9.99 + 0.01 + 3.28 = 13.28。"
+            "9.99 + 0.01 = 10 L. 13.28 − 12.28 = 1 L.",
+            "9.99 + 0.01 = 10升。 13.28 − 12.28 = 1升。"
+          ],
+          "story": [
+            "A pupil groups 9.99 L and 0.01 L as 9 L, then adds 3.28 L to get 12.28 L. How far below the true total is this? Explain your reasoning.",
+            "同學把9.99升和0.01升合計為9升，再加3.28升得12.28升。比正確總量少多少升？說明理由。"
+          ],
+          "unit": "L",
+          "answerLabel": [
+            "L",
+            "升"
           ],
           "decimalSpec": {
             "mode": "value",
-            "expected": "13.28"
+            "expected": "1"
           }
         }
       ]
@@ -1765,7 +1902,7 @@ window.MathQuizP4DecimalOpsData={
       ],
       "normal": [
         {
-          "id": "p4-mixeddecimalsteps-normal-1",
+          "id": "p4-mixeddecimalsteps-normal-1-r2",
           "lesson": "p4-mixeddecimalsteps",
           "objective": "4N8.2",
           "type": "decimal",
@@ -1778,16 +1915,25 @@ window.MathQuizP4DecimalOpsData={
           "ops": "+-",
           "answer": "14.85",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "A tank contains 12 L. Add 3.65 L and drain 0.8 L. How much remains?",
+            "水箱有12升水，加入3.65升後排走0.8升。餘下多少升？"
           ],
           "hint": [
-            "Use the first two amounts, then the third.",
-            "先算前兩個數，再與第三個數計算。"
+            "Which action reduces the amount?",
+            "哪個動作令水量減少？"
           ],
           "feedback": [
-            "12 + 3.65 − 0.8 = 14.85.",
-            "12 + 3.65 − 0.8 = 14.85。"
+            "12 + 3.65 = 15.65 L. 15.65 − 0.80 = 14.85 L.",
+            "12 + 3.65 = 15.65升。 15.65 − 0.80 = 14.85升。"
+          ],
+          "story": [
+            "A tank contains 12 L. Add 3.65 L and drain 0.8 L. How much remains?",
+            "水箱有12升水，加入3.65升後排走0.8升。餘下多少升？"
+          ],
+          "unit": "L",
+          "answerLabel": [
+            "L",
+            "升"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -1795,7 +1941,7 @@ window.MathQuizP4DecimalOpsData={
           }
         },
         {
-          "id": "p4-mixeddecimalsteps-normal-2",
+          "id": "p4-mixeddecimalsteps-normal-2-r2",
           "lesson": "p4-mixeddecimalsteps",
           "objective": "4N8.2",
           "type": "decimal",
@@ -1806,26 +1952,35 @@ window.MathQuizP4DecimalOpsData={
             "1.35"
           ],
           "ops": "-+",
-          "answer": "7.50",
+          "answer": "7.5",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "Start with 8.75 m of cord. Use 2.6 m and buy 1.35 m more. What length is now available?",
+            "原有8.75米繩，用去2.6米，再買入1.35米。現有多少米？"
           ],
           "hint": [
-            "Use the first two amounts, then the third.",
-            "先算前兩個數，再與第三個數計算。"
+            "Find the length left before buying more.",
+            "先求購買前餘下的繩長。"
           ],
           "feedback": [
-            "8.75 − 2.6 + 1.35 = 7.50.",
-            "8.75 − 2.6 + 1.35 = 7.50。"
+            "8.75 − 2.60 = 6.15 m. 6.15 + 1.35 = 7.5 m.",
+            "8.75 − 2.60 = 6.15米。 6.15 + 1.35 = 7.5米。"
+          ],
+          "story": [
+            "Start with 8.75 m of cord. Use 2.6 m and buy 1.35 m more. What length is now available?",
+            "原有8.75米繩，用去2.6米，再買入1.35米。現有多少米？"
+          ],
+          "unit": "m",
+          "answerLabel": [
+            "m",
+            "米"
           ],
           "decimalSpec": {
             "mode": "value",
-            "expected": "7.50"
+            "expected": "7.5"
           }
         },
         {
-          "id": "p4-mixeddecimalsteps-normal-3",
+          "id": "p4-mixeddecimalsteps-normal-3-r2",
           "lesson": "p4-mixeddecimalsteps",
           "objective": "4N8.1",
           "type": "decimal",
@@ -1836,28 +1991,37 @@ window.MathQuizP4DecimalOpsData={
             "5.75"
           ],
           "ops": "--",
-          "answer": "0.00",
+          "answer": "0",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "A sack contains 10 kg of rice. Two families take 4.25 kg and 5.75 kg. What mass remains?",
+            "一袋米重10公斤。兩家人分別取去4.25和5.75公斤。還餘多少公斤？"
           ],
           "hint": [
-            "Use the first two amounts, then the third.",
-            "先算前兩個數，再與第三個數計算。"
+            "Combine both amounts taken.",
+            "合計兩家人取去的米。"
           ],
           "feedback": [
-            "10 − 4.25 − 5.75 = 0.00.",
-            "10 − 4.25 − 5.75 = 0.00。"
+            "4.25 + 5.75 = 10 kg. 10 − 10 = 0 kg.",
+            "4.25 + 5.75 = 10公斤。 10 − 10 = 0公斤。"
+          ],
+          "story": [
+            "A sack contains 10 kg of rice. Two families take 4.25 kg and 5.75 kg. What mass remains?",
+            "一袋米重10公斤。兩家人分別取去4.25和5.75公斤。還餘多少公斤？"
+          ],
+          "unit": "kg",
+          "answerLabel": [
+            "kg",
+            "公斤"
           ],
           "decimalSpec": {
             "mode": "value",
-            "expected": "0.00"
+            "expected": "0"
           }
         }
       ],
       "difficult": [
         {
-          "id": "p4-mixeddecimalsteps-difficult-1",
+          "id": "p4-mixeddecimalsteps-difficult-1-r2",
           "lesson": "p4-mixeddecimalsteps",
           "objective": "4N8.2",
           "type": "decimal",
@@ -1870,16 +2034,25 @@ window.MathQuizP4DecimalOpsData={
           "ops": "-+",
           "answer": "24.65",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "A tank held 36.8 L. After 14.75 L was drained, 2.6 L was put back. A pupil subtracts both amounts. What should be in the tank? Explain your reasoning.",
+            "水箱原有36.8升水，排去14.75升後倒回2.6升。同學把兩個數都減去。正確水量是多少升？說明理由。"
           ],
           "hint": [
-            "Use the first two amounts, then the third.",
-            "先算前兩個數，再與第三個數計算。"
+            "Decide whether putting water back increases or decreases the amount.",
+            "想想倒回水後水量會增加還是減少。"
           ],
           "feedback": [
-            "36.8 − 14.75 + 2.6 = 24.65.",
-            "36.8 − 14.75 + 2.6 = 24.65。"
+            "36.80 − 14.75 = 22.05 L. 22.05 + 2.60 = 24.65 L.",
+            "36.80 − 14.75 = 22.05升。 22.05 + 2.60 = 24.65升。"
+          ],
+          "story": [
+            "A tank held 36.8 L. After 14.75 L was drained, 2.6 L was put back. A pupil subtracts both amounts. What should be in the tank? Explain your reasoning.",
+            "水箱原有36.8升水，排去14.75升後倒回2.6升。同學把兩個數都減去。正確水量是多少升？說明理由。"
+          ],
+          "unit": "L",
+          "answerLabel": [
+            "L",
+            "升"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -1887,7 +2060,7 @@ window.MathQuizP4DecimalOpsData={
           }
         },
         {
-          "id": "p4-mixeddecimalsteps-difficult-2",
+          "id": "p4-mixeddecimalsteps-difficult-2-r2",
           "lesson": "p4-mixeddecimalsteps",
           "objective": "4N8.2",
           "type": "decimal",
@@ -1900,16 +2073,25 @@ window.MathQuizP4DecimalOpsData={
           "ops": "+-",
           "answer": "216.1",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "A planned route of 204.5 km includes a 7 km road. A detour of 18.6 km replaces that road. Find the new distance. Explain your reasoning.",
+            "原定204.5公里的路線包括一段7公里的路。現在改行18.6公里的路代替這一段。新路線全長多少公里？說明理由。"
           ],
           "hint": [
-            "Use the first two amounts, then the third.",
-            "先算前兩個數，再與第三個數計算。"
+            "The old section is no longer travelled.",
+            "原有的那一段不用再走。"
           ],
           "feedback": [
-            "204.5 + 18.6 − 7 = 216.1.",
-            "204.5 + 18.6 − 7 = 216.1。"
+            "204.5 − 7 = 197.5 km. 197.5 + 18.6 = 216.1 km.",
+            "204.5 − 7 = 197.5公里。 197.5 + 18.6 = 216.1公里。"
+          ],
+          "story": [
+            "A planned route of 204.5 km includes a 7 km road. A detour of 18.6 km replaces that road. Find the new distance. Explain your reasoning.",
+            "原定204.5公里的路線包括一段7公里的路。現在改行18.6公里的路代替這一段。新路線全長多少公里？說明理由。"
+          ],
+          "unit": "km",
+          "answerLabel": [
+            "km",
+            "公里"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -1917,7 +2099,7 @@ window.MathQuizP4DecimalOpsData={
           }
         },
         {
-          "id": "p4-mixeddecimalsteps-difficult-3",
+          "id": "p4-mixeddecimalsteps-difficult-3-r2",
           "lesson": "p4-mixeddecimalsteps",
           "objective": "4N8.2",
           "type": "decimal",
@@ -1930,16 +2112,25 @@ window.MathQuizP4DecimalOpsData={
           "ops": "-+",
           "answer": "13.17",
           "prompt": [
-            "Calculate.",
-            "計算。"
+            "After receiving 8.76 kg of fruit and selling 1.9 kg, a stall has 20.03 kg. How much was there at first? Explain your reasoning.",
+            "水果檔補貨8.76公斤，再售出1.9公斤後，餘下20.03公斤。原有多少公斤？說明理由。"
           ],
           "hint": [
-            "Use the first two amounts, then the third.",
-            "先算前兩個數，再與第三個數計算。"
+            "Undo the sale before undoing the delivery.",
+            "先還原售出前的重量，再還原補貨前的重量。"
           ],
           "feedback": [
-            "20.03 − 8.76 + 1.9 = 13.17.",
-            "20.03 − 8.76 + 1.9 = 13.17。"
+            "20.03 + 1.90 = 21.93 kg. 21.93 − 8.76 = 13.17 kg.",
+            "20.03 + 1.90 = 21.93公斤。 21.93 − 8.76 = 13.17公斤。"
+          ],
+          "story": [
+            "After receiving 8.76 kg of fruit and selling 1.9 kg, a stall has 20.03 kg. How much was there at first? Explain your reasoning.",
+            "水果檔補貨8.76公斤，再售出1.9公斤後，餘下20.03公斤。原有多少公斤？說明理由。"
+          ],
+          "unit": "kg",
+          "answerLabel": [
+            "kg",
+            "公斤"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -2200,45 +2391,46 @@ window.MathQuizP4DecimalOpsData={
       ],
       "normal": [
         {
-          "id": "p4-decimalstories-normal-1",
+          "id": "p4-decimalstories-normal-1-r2",
           "lesson": "p4-decimalstories",
           "objective": "4N8.3",
           "type": "decimal",
           "kind": "calculation",
           "operands": [
-            "12.45",
+            "30",
+            "12.5",
             "6.8"
           ],
-          "ops": "+",
-          "answer": "19.25",
+          "ops": "--",
+          "answer": "10.7",
           "prompt": [
-            "Buy two items: $12.45 and $6.8. Total cost?",
-            "買兩件物品，價錢是12.45元及6.8元，共多少元？"
+            "Pay $30 for a book costing $12.50 and a pen costing $6.80. How much change should you get?",
+            "買一本12.50元的書和一枝6.80元的筆，付30元。應找回多少元？"
           ],
           "hint": [
-            "Choose add or subtract. Keep the same unit.",
-            "選擇加或減，保持相同單位。"
+            "Work out the cost of both items.",
+            "先求兩件物品的總價。"
           ],
           "feedback": [
-            "12.45 + 6.8 = 19.25 dollars.",
-            "12.45 + 6.8 = 19.25元。"
+            "$12.50 + $6.80 = $19.30. $30 − $19.30 = $10.70.",
+            "12.50元 + 6.80元 = 19.30元。 30元 − 19.30元 = 10.70元。"
           ],
           "story": [
-            "Buy two items: $12.45 and $6.8. Total cost?",
-            "買兩件物品，價錢是12.45元及6.8元，共多少元？"
+            "Pay $30 for a book costing $12.50 and a pen costing $6.80. How much change should you get?",
+            "買一本12.50元的書和一枝6.80元的筆，付30元。應找回多少元？"
           ],
           "unit": "dollars",
           "answerLabel": [
-            "dollars",
+            "Dollars",
             "元"
           ],
           "decimalSpec": {
             "mode": "value",
-            "expected": "19.25"
+            "expected": "10.7"
           }
         },
         {
-          "id": "p4-decimalstories-normal-2",
+          "id": "p4-decimalstories-normal-2-r2",
           "lesson": "p4-decimalstories",
           "objective": "4N8.3",
           "type": "decimal",
@@ -2251,20 +2443,20 @@ window.MathQuizP4DecimalOpsData={
           "ops": "-+",
           "answer": "6.95",
           "prompt": [
-            "Water: 8.5 L. Use 2.75 L, then add 1.2 L. How much now?",
-            "有8.5升水，用去2.75升，再加入1.2升，現有多少升？"
+            "A jug held 8.5 L of juice. Pour out 2.75 L and add 1.2 L. How much juice is in the jug now?",
+            "壺中有8.5升果汁，倒出2.75升，再加入1.2升。現在有多少升果汁？"
           ],
           "hint": [
-            "Choose add or subtract. Keep the same unit.",
-            "選擇加或減，保持相同單位。"
+            "Track what goes out and what comes in.",
+            "分清倒出和加入的分量。"
           ],
           "feedback": [
-            "8.5 − 2.75 + 1.2 = 6.95 L.",
-            "8.5 − 2.75 + 1.2 = 6.95升。"
+            "8.50 − 2.75 = 5.75 L. 5.75 + 1.20 = 6.95 L.",
+            "8.50 − 2.75 = 5.75升。 5.75 + 1.20 = 6.95升。"
           ],
           "story": [
-            "Water: 8.5 L. Use 2.75 L, then add 1.2 L. How much now?",
-            "有8.5升水，用去2.75升，再加入1.2升，現有多少升？"
+            "A jug held 8.5 L of juice. Pour out 2.75 L and add 1.2 L. How much juice is in the jug now?",
+            "壺中有8.5升果汁，倒出2.75升，再加入1.2升。現在有多少升果汁？"
           ],
           "unit": "L",
           "answerLabel": [
@@ -2277,105 +2469,88 @@ window.MathQuizP4DecimalOpsData={
           }
         },
         {
-          "id": "p4-decimalstories-normal-3",
+          "id": "p4-decimalstories-normal-3-r2",
           "lesson": "p4-decimalstories",
           "objective": "4N8.3",
           "type": "decimal",
           "kind": "calculation",
           "operands": [
             "25",
-            "7.65",
-            "8.35"
+            "7.6",
+            "8.4"
           ],
           "ops": "--",
-          "answer": "9.00",
+          "answer": "9",
           "prompt": [
-            "Pay $25; spend $7.65 and $8.35. Change?",
-            "付25元，花去7.65元及8.35元，找回多少元？"
+            "You have $25. After buying snacks for $7.60 and a drink for $8.40, how much can you still spend?",
+            "你有25元，買了7.60元的小食和8.40元的飲品。還可花多少元？"
           ],
           "hint": [
-            "Choose add or subtract. Keep the same unit.",
-            "選擇加或減，保持相同單位。"
+            "Combine the two prices first.",
+            "先合計兩個價錢。"
           ],
           "feedback": [
-            "25 − 7.65 − 8.35 = 9.00 dollars.",
-            "25 − 7.65 − 8.35 = 9.00元。"
+            "$7.60 + $8.40 = $16. $25 − $16 = $9.",
+            "7.60元 + 8.40元 = 16元。 25元 − 16元 = 9元。"
           ],
           "story": [
-            "Pay $25; spend $7.65 and $8.35. Change?",
-            "付25元，花去7.65元及8.35元，找回多少元？"
+            "You have $25. After buying snacks for $7.60 and a drink for $8.40, how much can you still spend?",
+            "你有25元，買了7.60元的小食和8.40元的飲品。還可花多少元？"
           ],
           "unit": "dollars",
           "answerLabel": [
-            "dollars",
+            "Dollars",
             "元"
           ],
           "decimalSpec": {
             "mode": "value",
-            "expected": "9.00"
+            "expected": "9"
           }
         }
       ],
       "difficult": [
         {
-          "id": "p4-decimalstories-difficult-1",
+          "id": "p4-decimalstories-difficult-1-r2",
           "lesson": "p4-decimalstories",
           "objective": "4N8.3",
-          "type": "choice",
-          "kind": "story-operation",
+          "type": "decimal",
+          "kind": "calculation",
           "operands": [
-            "36.4",
-            "18.75"
+            "50",
+            "18.7",
+            "21.3",
+            "8"
           ],
-          "ops": "-",
-          "answer": "0",
+          "ops": "---",
+          "answer": "2",
           "prompt": [
-            "Pay $36.4; spend $18.75. Change? Choose the calculation.",
-            "付36.4元，花去18.75元，找回多少元？選出算式。"
+            "A cashier gives $8 change from $50 for goods costing $18.70 and $21.30. How much more change is due? Explain your reasoning.",
+            "兩件貨品分別售18.70元和21.30元。付50元後店員找回8元，應再找回多少元？說明理由。"
           ],
           "hint": [
-            "Choose add or subtract. Keep the same unit.",
-            "選擇加或減，保持相同單位。"
+            "Compare the correct change with what was returned.",
+            "比較應找回和實際找回的金額。"
           ],
           "feedback": [
-            "36.4 − 18.75 = 17.65 dollars.",
-            "36.4 − 18.75 = 17.65元。"
+            "$18.70 + $21.30 = $40. $50 − $40 = $10. $10 − $8 = $2.",
+            "18.70元 + 21.30元 = 40元。 50元 − 40元 = 10元。 10元 − 8元 = 2元。"
           ],
           "story": [
-            "Pay $36.4; spend $18.75. Change?",
-            "付36.4元，花去18.75元，找回多少元？"
+            "A cashier gives $8 change from $50 for goods costing $18.70 and $21.30. How much more change is due? Explain your reasoning.",
+            "兩件貨品分別售18.70元和21.30元。付50元後店員找回8元，應再找回多少元？說明理由。"
           ],
           "unit": "dollars",
           "answerLabel": [
-            "dollars",
+            "Dollars",
             "元"
           ],
-          "options": [
-            [
-              "0",
-              [
-                "36.4 − 18.75",
-                "36.4 − 18.75"
-              ]
-            ],
-            [
-              "1",
-              [
-                "36.4 + 18.75",
-                "36.4 + 18.75"
-              ]
-            ],
-            [
-              "2",
-              [
-                "18.75 − 36.4",
-                "18.75 − 36.4"
-              ]
-            ]
-          ]
+          "decimalSpec": {
+            "mode": "value",
+            "expected": "2"
+          }
         },
         {
-          "id": "p4-decimalstories-difficult-2",
+          "id": "p4-decimalstories-difficult-2-r2",
           "lesson": "p4-decimalstories",
           "objective": "4N8.3",
           "type": "decimal",
@@ -2385,23 +2560,23 @@ window.MathQuizP4DecimalOpsData={
             "4.68",
             "2.5"
           ],
-          "ops": "-+",
-          "answer": "12.82",
+          "ops": "+-",
+          "answer": "17.18",
           "prompt": [
-            "Water: 15 L. Use 4.68 L, then add 2.5 L. How much now?",
-            "有15升水，用去4.68升，再加入2.5升，現有多少升？"
+            "After 4.68 L was used and 2.5 L was added, a tank held 15 L. How much did it hold at the start? Explain your reasoning.",
+            "用去4.68升水，再補充2.5升後，水箱裏有15升水。起初有多少升？說明理由。"
           ],
           "hint": [
-            "Choose add or subtract. Keep the same unit.",
-            "選擇加或減，保持相同單位。"
+            "Work backwards, undoing the refill first.",
+            "倒推時先還原補充前的水量。"
           ],
           "feedback": [
-            "15 − 4.68 + 2.5 = 12.82 L.",
-            "15 − 4.68 + 2.5 = 12.82升。"
+            "15 − 2.50 = 12.50 L. 12.50 + 4.68 = 17.18 L.",
+            "15 − 2.50 = 12.50升。 12.50 + 4.68 = 17.18升。"
           ],
           "story": [
-            "Water: 15 L. Use 4.68 L, then add 2.5 L. How much now?",
-            "有15升水，用去4.68升，再加入2.5升，現有多少升？"
+            "After 4.68 L was used and 2.5 L was added, a tank held 15 L. How much did it hold at the start? Explain your reasoning.",
+            "用去4.68升水，再補充2.5升後，水箱裏有15升水。起初有多少升？說明理由。"
           ],
           "unit": "L",
           "answerLabel": [
@@ -2410,36 +2585,38 @@ window.MathQuizP4DecimalOpsData={
           ],
           "decimalSpec": {
             "mode": "value",
-            "expected": "12.82"
+            "expected": "17.18"
           }
         },
         {
-          "id": "p4-decimalstories-difficult-3",
+          "id": "p4-decimalstories-difficult-3-r2",
           "lesson": "p4-decimalstories",
           "objective": "4N8.3",
           "type": "decimal",
           "kind": "calculation",
           "operands": [
             "9.8",
+            "3.25",
+            "3.25",
             "3.25"
           ],
-          "ops": "-",
-          "answer": "6.55",
+          "ops": "---",
+          "answer": "0.05",
           "prompt": [
-            "Ribbon: 9.8 m. Cut off 3.25 m. Length left?",
-            "絲帶長9.8米，剪去3.25米，餘下多少米？"
+            "A 9.8 m ribbon is cut into three pieces of 3.25 m each and a short offcut. How long is the offcut? Explain your reasoning.",
+            "一條9.8米長的絲帶剪出3段，每段長3.25米，還餘一小段。餘下的一段長多少米？說明理由。"
           ],
           "hint": [
-            "Choose add or subtract. Keep the same unit.",
-            "選擇加或減，保持相同單位。"
+            "Compare the combined length of all three pieces with the original.",
+            "把三段的總長與原長比較。"
           ],
           "feedback": [
-            "9.8 − 3.25 = 6.55 m.",
-            "9.8 − 3.25 = 6.55米。"
+            "3.25 + 3.25 + 3.25 = 9.75 m. 9.80 − 9.75 = 0.05 m.",
+            "3.25 + 3.25 + 3.25 = 9.75米。 9.80 − 9.75 = 0.05米。"
           ],
           "story": [
-            "Ribbon: 9.8 m. Cut off 3.25 m. Length left?",
-            "絲帶長9.8米，剪去3.25米，餘下多少米？"
+            "A 9.8 m ribbon is cut into three pieces of 3.25 m each and a short offcut. How long is the offcut? Explain your reasoning.",
+            "一條9.8米長的絲帶剪出3段，每段長3.25米，還餘一小段。餘下的一段長多少米？說明理由。"
           ],
           "unit": "m",
           "answerLabel": [
@@ -2448,7 +2625,7 @@ window.MathQuizP4DecimalOpsData={
           ],
           "decimalSpec": {
             "mode": "value",
-            "expected": "6.55"
+            "expected": "0.05"
           }
         }
       ]
