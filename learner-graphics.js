@@ -462,7 +462,42 @@ if(k===1)el('paw').insertAdjacentHTML('beforeend','<path class="detail" d="M147 
 
  el('baseScarf').style.display=coat==='plain'&&item!=='scarf'?'':'none';
 
- function mount(index,target,transform,before=null){
+ // Measurements in classroom coordinates. Crown width, brim height,
+// shoulder half-width, hem, lens spacing, lens height, neck width.
+const [cap,brim,shoulder,hem,lens,eyeY,neck]=[
+ [1.00,47,61,216,2.27,89,1.00], // fox
+ [1.04,44,68,211,2.36,90,1.07], // owl
+ [.96,49,59,214,2.27,90,.97], // otter
+ [1.02,48,65,217,2.29,86,1.04], // platypus
+ [.94,45,69,219,2.32,90,1.09], // panda
+ [1.01,42,56,210,2.25,90,.93], // tortoise
+ [.81,47,57,214,2.26,89,.94], // rabbit
+ [.85,44,62,205,2.28,89,1.01], // kangaroo
+ [.88,47,65,215,2.35,86,1.06], // koala
+ [.95,48,70,219,2.31,90,1.10] // bear
+][who];
+const pivot=(x,y,sx,sy,cx,cy)=>'translate('+x+' '+y+') scale('+sx+' '+sy+') translate('+(-cx)+' '+(-cy)+')';
+const fit=(i,name)=>{
+ if(i===0){
+  if(hood)return pivot(96,83,2.23*([1.02,1.05,1,1.03,1.04,.99,.97,1.01,1.04,1.03][who]),who===3?2.18:2.06,48,51);
+  if(name==='space')return pivot(96,82,2.19,2.22,48,44);
+  if(wide)return pivot(96,84,who===8?2.38:2.27,2.05,48,48);
+  const y=['bee','butterfly'].includes(name)?23:['frog','carrot','panda','cherry-blossom','crab','dumpling','paper-crane'].includes(name)?29:34;
+  return pivot(96,brim,2*cap,1.95,48,y);
+ }
+ if(i===1){
+  if(['bee','butterfly','dragon','party'].includes(name))return pivot(96,208,2,2.24,48,94);
+  const width=({hero:72,space:66,raincoat:66,chef:48,detective:53,pirate:50,wizard:62,gardener:52,dinosaur:64,music:58,sailor:64,pyjamas:56,robot:58,winter:50,sports:62,scientist:58,penguin:64,frog:44,carrot:38,'paper-crane':44,lifeguard:40,acrobat:42,'cherry-blossom':44,'roller-skater':44,dumpling:38,crab:44,builder:42})[name]||60;
+  return pivot(96,hem,Math.min(2.75,2*shoulder/width),(hem-161)/(name==='space'?13:name==='hero'?21:16),48,94);
+ }
+ if(name==='scarf')return pivot(96,173,2*neck,2,48,81);
+ if(name==='glasses'||name==='scientist')return pivot(96,eyeY,lens,who===3||who===8?1.69:1.94,48,name==='glasses'?48:47);
+ if(name==='hero')return pivot(96,eyeY,2.48,who===3?2:2.33,48,46);
+ return pivot(96,181,2*neck,2.1,48,87);
+};
+
+
+function mount(index,target,before=null){
 
    let name=outfit[index],key=closet.layers[index],art=closet.pieces.get(name)?.[key];
 
@@ -472,9 +507,17 @@ if(k===1)el('paw').insertAdjacentHTML('beforeend','<path class="detail" d="M147 
 
    g.setAttribute('class','clothing');g.setAttribute('data-piece',key+'-'+name);
 
-   g.setAttribute('transform',transform);g.setAttribute('stroke','none');g.setAttribute('stroke-width','2');g.setAttribute('fill','black');
+   g.setAttribute('transform',fit(index,name));g.setAttribute('stroke','none');g.setAttribute('stroke-width','2');g.setAttribute('fill','black');
 
    g.innerHTML=art;
+   if(index===0 && hood && (who===6||who===7)){
+    // Stretch just the costume ears, keeping the face opening aligned.
+    const shell=g.querySelector('[fill-rule="evenodd"]');
+    for(let ear=shell?.previousElementSibling;ear;ear=ear.previousElementSibling){
+     const lift=who===6?1.55:1.32;
+     ear.setAttribute('transform',pivot(48,27,1,lift,48,27)+' '+(ear.getAttribute('transform')||''));
+    }
+   }
 
    if(name==='hero' && key==='extra'){
 
@@ -482,7 +525,7 @@ if(k===1)el('paw').insertAdjacentHTML('beforeend','<path class="detail" d="M147 
 
     g.firstElementChild.setAttribute('fill-opacity','.32');
 
-    g.setAttribute('transform','translate(-23 -17) scale(2.48 2.45)');
+    
 
    }
 
@@ -504,19 +547,30 @@ if(k===1)el('paw').insertAdjacentHTML('beforeend','<path class="detail" d="M147 
 
  const wide=['raincoat','dinosaur','music','robot','penguin','jellyfish'].includes(hat);
 
- mount(0,head,hood?'translate(-12 -20) scale(2.25 2)':hat==='space'?'translate(-7 -14) scale(2.15 2.2)':wide?'translate(-13 -14) scale(2.27 2.05)':'translate(0 -14) scale(2)');
-
- mount(1,body,'translate(0 -5) scale(2 2.28)',head);
-
- if(item==='scarf')mount(2,body,'translate(0 9) scale(2 2.05)',head);
-
- else if(['glasses','hero','scientist'].includes(item))mount(2,head,'translate(-13 -10) scale(2.27 2.08)');
-
- else mount(2,body,'translate(0 -3) scale(2 2.1)');
-
- 
+ mount(0,head);
+ mount(1,body,head);
+ if(item==='scarf')mount(2,body,head);
+ else if(['glasses','hero','scientist'].includes(item))mount(2,head);
+ else mount(2,body);
+ if(coat!=='plain'){
+ const fabric=body.querySelector('[data-piece="body-'+coat+'"]');
+ if(fabric){
+  const tone=fabric.querySelector('[fill^="#"]')?.getAttribute('fill')||'#58b2af';
+  const side=who===1?14:who===5?2:7;
+  const left=96-shoulder,right=96+shoulder;
+  fabric.insertAdjacentHTML('beforebegin','<g class="tailored" stroke="#583a32" stroke-width="3" stroke-linejoin="round"><path fill="'+tone+'" d="M53 151 Q'+(left-side)+' 153 '+left+' '+(hem-6)+' Q96 '+(hem+16)+' '+right+' '+(hem-6)+' Q'+(right+side)+' 153 139 151Z"/></g>');
+  fabric.insertAdjacentHTML('afterend','<g class="seams" stroke-linecap="round" fill="none"><path d="M'+(left+6)+' '+(hem-7)+' Q96 '+(hem+12)+' '+(right-6)+' '+(hem-7)+'" stroke="#452638" opacity=".22" stroke-width="6"/><path d="M'+(left+12)+' '+(hem-11)+' q-3 -11 6 -21" stroke="#fff" opacity=".54" stroke-width="4"/><path d="M'+(right-15)+' '+(hem-23)+' l5 13" stroke="#48223c" opacity=".22" stroke-width="5"/></g>');
+  if(who===7)fabric.insertAdjacentHTML('afterend','<path class="pouch" d="M67 204Q96 217 125 204Q122 238 96 239Q70 238 67 204Z" fill="url(#cream)" stroke="#794628" stroke-width="3"/>');
  }
- pet.querySelector('.happy').remove();
+}
+if(hat!=='plain'){
+ const high=who===6?-53:who===7?-34:-30;
+ pet.setAttribute('viewBox','-14 '+high+' 234 '+(220-high));
+}
+
+
+}
+pet.querySelector('.happy').remove();
  pet.querySelector('.spark').remove();
  pet.querySelector('.eyes').setAttribute('class','mq-lids buddy-eyes');
  body.setAttribute('data-buddy-body',kind);
@@ -526,7 +580,7 @@ if(k===1)el('paw').insertAdjacentHTML('beforeend','<path class="detail" d="M147 
  const prefix='mq-bc-'+key+'-';
  for(const n of pet.querySelectorAll('[id]'))n.removeAttribute('id');
  for(const n of defs.querySelectorAll('[id]'))n.id=prefix+n.id;
- const view=full?'-11 '+(top*.45-4)+' 114 '+(118-top*.45):'-3 '+(top*.45-3)+' 98 '+(118-top*.45);
+ const view=outfit.some(v=>v!=='plain')?'-8 '+(top*.45-4)+' 107 '+(120-top*.45):full?'-11 '+(top*.45-4)+' 114 '+(118-top*.45):'-3 '+(top*.45-3)+' 98 '+(118-top*.45);
  const art='<svg width="512" height="512" data-studio="512" data-classroom="'+kind+'" data-graphic="'+kind+'" class="mq-illustration" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" stroke-linejoin="round" stroke-linecap="round" viewBox="'+view+'"'+(full?' data-buddy-pose="'+pose+'"':'')+' data-buddy-look="'+outfit.join('_')+'">'+defs.outerHTML+'<g class="pal-pose"><g transform="scale(.45)" data-buddy-accessory="'+outfit.join('_')+'">'+pet.innerHTML+'</g></g></svg>';
  const result=art.replace(/url\(#(fur|iris|cream|scarf)\)/g,'url(#'+prefix+'$1)').replaceAll('href="#eye"','href="#'+prefix+'eye"');
  if(portraits.size>=180)portraits.clear();
