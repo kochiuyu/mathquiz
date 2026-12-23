@@ -38,5 +38,208 @@ const lessons=[
 {text:P('Write an estimate and your reason before revealing the exact result. A sensible estimate need not be exact or use a fixed rounding rule. Compare afterward and explain any large mismatch.', '揭示準確結果前，先寫估計及理由。合理估計不必完全準確，也不用固定取整規則。之後比較，若差距很大便解釋及檢查。')}],practical:P('Ask an adult for a fresh three-digit or mixed calculation. Predict with nearby numbers, calculate on paper, then compare. Ask the adult to note whether the prediction truly came first. Estimates are not automatically graded.', '請成人提供新的三位數或混合運算，先用附近數預測，再在紙上計算及比較，請成人記錄是否真的先作預測。估計不自動評分。'),...sets(estimate,[[[798,296],'-'],[[602,198,97],'-+'],[[398,201],'-'],[[501,198],'-'],[[198,203,102],'+-'],[[702,398],'-'],[[602,198,97],'-+'],[[197,204,98],'++'],[[899,298,201],'--'],[[498,203,297],'+-'],[[901,497,198],'-+']],'es')}
 ];
 const check=[sub('cq-1',764,289),sub('cq-2',532,176),sub('cq-3',700,468),sub('cq-4',801,397),mixed('cq-5',[342,258,176],'+-'),mixed('cq-6',[800,367,149],'-+'),story('cq-7',[468,257,186],'+-'),story('cq-8',[735,268,146],'-+'),change('cq-9',1000,380),change('cq-10',2000,670,450),choice('cq-11',P('Which is a useful estimate for 698 − 302?','哪個適合估算698－302？'),'near',[['near',P('700 − 300, about 400','700－300，約400')],['add',P('700 + 300, about 1000','700＋300，約1000')]],P('Keep the subtraction while choosing nearby numbers.','選附近數，同時保留減法。')),choice('cq-12',P('Your estimate and exact result differ greatly. What helps?','估計與準確結果差距很大，怎樣做有幫助？'),'check',[['check',P('Check the chosen nearby numbers, signs and each calculation step','檢查所選附近數、運算符號及每步計算')],['copy',P('Replace the first estimate with the exact answer','把首次估計改成準確答案')]],P('Keep the first prediction so you can learn from the comparison.','保留首次預測，從比較中學習。'))];
-const D={version:1,path:'change',code:'2N5',storageKey:'mathquiz-p2-change-v1',maxAnswer:999,title:P('Three-digit subtraction and change','三位數減法與找贖'),checkTitle:P('Subtraction and change sample check','減法與找贖抽樣小測'),intro:P('Build on addition/subtraction and Money II. Exchange across zeros, follow two changes, give money change and estimate. Every lesson is open.','承接加減法及金錢（二），學習跨零交換、兩次變化、找贖及估算。所有課節自由開放。'),activity:'activities/p2-addition-subtraction-iii.html',levels,lessons,check,checkRevisits:[0,0,1,1,2,2,3,3,4,4,5,5]};D.all=[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...check];root.MathQuizP2Change=D;if(typeof module!=='undefined')module.exports=D;
+const D={version:1,path:'change',code:'2N5',storageKey:'mathquiz-p2-change-v1',maxAnswer:999,title:P('Three-digit subtraction and change','三位數減法與找贖'),checkTitle:P('Subtraction and change sample check','減法與找贖抽樣小測'),intro:P('Build on addition/subtraction and Money II. Exchange across zeros, follow two changes, give money change and estimate. Every lesson is open.','承接加減法及金錢（二），學習跨零交換、兩次變化、找贖及估算。所有課節自由開放。'),activity:'activities/p2-addition-subtraction-iii.html',levels,lessons,check,checkRevisits:[0,0,1,1,2,2,3,3,4,4,5,5]};const applications={
+ "ch-n1": {
+  "id": "ch-n1-r2",
+  "type": "parts",
+  "answer": "31,30",
+  "prompt": [
+   "You pay $100 for a $68.70 game. How much change should you get?",
+   "你付100元購買68元70分的遊戲，應找回多少？"
+  ],
+  "hint": [
+   "Count up to the next dollar, then to $100.",
+   "先數到下一個整元，再數到100元。"
+  ],
+  "solution": [
+   "30 cents takes $68.70 to $69. Another $31 makes $100. Change is $31.30.",
+   "68元70分加30分是69元，再加31元便是100元。找回31元30分。"
+  ],
+  "explain": true,
+  "moneyAmount": true,
+  "limits": [
+   999,
+   99
+  ],
+  "labels": [
+   [
+    "Dollars",
+    "元"
+   ],
+   [
+    "Cents",
+    "分"
+   ]
+  ]
+ },
+ "ch-n2": {
+  "id": "ch-n2-r2",
+  "type": "parts",
+  "answer": "20,10",
+  "prompt": [
+   "You pay $50 for a $19.90 book. You put $10 of the change in a money box. How much change is still in your hand?",
+   "付50元買19元90分的書，從找贖中取10元放進錢箱。手上還有多少找贖？"
+  ],
+  "hint": [
+   "Find the change before putting money away.",
+   "先算放錢進錢箱前找回多少。"
+  ],
+  "solution": [
+   "$50 − $19.90 = $30.10. After saving $10 you hold $20.10.",
+   "50元減19元90分得30元10分，再存起10元，手上有20元10分。"
+  ],
+  "explain": true,
+  "moneyAmount": true,
+  "limits": [
+   999,
+   99
+  ],
+  "labels": [
+   [
+    "Dollars",
+    "元"
+   ],
+   [
+    "Cents",
+    "分"
+   ]
+  ]
+ },
+ "ch-n3": {
+  "id": "ch-n3-r2",
+  "type": "parts",
+  "answer": "4,40",
+  "prompt": [
+   "You pay $200 for shoes costing $125.60. How much more than $70 is the change?",
+   "付200元買125元60分的鞋。找贖比70元多多少？"
+  ],
+  "hint": [
+   "Compare the actual change with $70.",
+   "先找出實際找贖，再與70元比較。"
+  ],
+  "solution": [
+   "$200 − $125.60 = $74.40. That is $4.40 more than $70.",
+   "200元減125元60分得74元40分，比70元多4元40分。"
+  ],
+  "explain": true,
+  "moneyAmount": true,
+  "limits": [
+   999,
+   99
+  ],
+  "labels": [
+   [
+    "Dollars",
+    "元"
+   ],
+   [
+    "Cents",
+    "分"
+   ]
+  ]
+ },
+ "ch-d1": {
+  "id": "ch-d1-r2",
+  "type": "parts",
+  "answer": "1,0",
+  "prompt": [
+   "You pay $20 for snacks costing $6.70 and $4.50. You get $7.80 back. How much is missing? Explain.",
+   "付20元買6元70分和4元50分的兩份小食，只找回7元80分。少找了多少？解釋原因。"
+  ],
+  "hint": [
+   "Check whether the cost and the change add up to the payment.",
+   "檢查總價加找贖是否等於付款。"
+  ],
+  "solution": [
+   "The snacks cost $11.20. With $7.80 back that accounts for $19, so $1 is missing.",
+   "總價11元20分，加找回的7元80分只有19元，所以少找1元。"
+  ],
+  "explain": true,
+  "moneyAmount": true,
+  "limits": [
+   999,
+   99
+  ],
+  "labels": [
+   [
+    "Dollars",
+    "元"
+   ],
+   [
+    "Cents",
+    "分"
+   ]
+  ]
+ },
+ "ch-d2": {
+  "id": "ch-d2-r2",
+  "type": "parts",
+  "answer": "3,0",
+  "prompt": [
+   "You pay $100 for two gifts costing $28.60 and $37.40. A friend expects $37 change. By how much is that too high? Explain.",
+   "付100元買28元60分和37元40分的兩份禮物。朋友估計可找回37元。這比正確找贖多多少？解釋原因。"
+  ],
+  "hint": [
+   "Combine the cents as well as the dollars.",
+   "把兩個價錢的元和分分別相加，留意進位。"
+  ],
+  "solution": [
+   "60 cents and 40 cents make $1. The total is $66, so change is $34. The estimate is $37 − $34 = $3 too high.",
+   "60分加40分是1元，總價66元，找回34元。37元比34元多3元。"
+  ],
+  "explain": true,
+  "moneyAmount": true,
+  "limits": [
+   999,
+   99
+  ],
+  "labels": [
+   [
+    "Dollars",
+    "元"
+   ],
+   [
+    "Cents",
+    "分"
+   ]
+  ]
+ },
+ "ch-d3": {
+  "id": "ch-d3-r2",
+  "type": "parts",
+  "answer": "0,80",
+  "prompt": [
+   "You pay $500 for a $278.90 bag. The cashier gives you $221.90. How much must you return? Explain.",
+   "付500元買278元90分的袋，店員找回221元90分。你應退回多少給店員？解釋原因。"
+  ],
+  "hint": [
+   "Add the price and the money you got back.",
+   "把售價和收到的找贖相加。"
+  ],
+  "solution": [
+   "$278.90 + $221.90 = $500.80. That is 80 cents above $500, so return 80 cents.",
+   "278元90分加221元90分是500元80分，比付款多80分，應退回80分。"
+  ],
+  "explain": true,
+  "moneyAmount": true,
+  "limits": [
+   999,
+   99
+  ],
+  "labels": [
+   [
+    "Dollars",
+    "元"
+   ],
+   [
+    "Cents",
+    "分"
+   ]
+  ]
+ }
+};
+for(const lesson of lessons)for(const level of ['normal','difficult']){
+ lesson.practice[level]=lesson.practice[level].map(q=>applications[q.id]?{...applications[q.id],visual:q.visual}:q);
+}
+D.all=[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...check];root.MathQuizP2Change=D;if(typeof module!=='undefined')module.exports=D;
 })(typeof window!=='undefined'?window:globalThis);

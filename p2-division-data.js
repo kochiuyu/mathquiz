@@ -34,5 +34,334 @@ const lessons=[
 {text:P('Seat all 17 children at tables for at most 5 each. Three tables seat only 15; the remaining 2 children need another table. We need 4 tables. The division result is still 3 remainder 2, but the story asks a different quantity.', '17名兒童全部要入座，每桌最多5人。3桌只能坐15人，餘下2人需多一桌，所以要4桌。除法仍得3餘2，但題目問的是另一個數量。'),visual:{kind:'divseats',n:17,d:5}}],practical:P('Act out all three 17 ÷ 5 stories with objects. Say what the quotient and remainder count, then explain why 3 full packs and 4 tables are both appropriate in their own stories. Record operations, units and help separately.', '用實物演出三個17÷5故事，說明商與餘數各代表甚麼，解釋為何3個完整包裝和4桌在各自情境都適合。另記算式、單位及協助。'),...sets(context,[[17,5,'share'],[17,5,'tables'],[12,3,'share'],[20,5,'pack'],[20,5,'tables'],[23,4,'pack'],[23,4,'share'],[23,4,'tables'],[3,5,'pack'],[3,5,'tables'],[46,5,'tables']],'dt')}
 ];
 const sample=[qr('dq-1',14,3,'share'),qr('dq-2',17,5,'share'),qr('dq-3',14,3,'group'),qr('dq-4',23,4,'group'),qr('dq-5',3,5),option('dq-6',P('Why is 14 ÷ 3 = 3 remainder 5 unfinished?','為何14÷3＝3餘5未完成？'),'another',[['another',P('The 5 leftovers can make another full group of 3','餘下5個仍能多組一個3個組')],['larger',P('A remainder must be larger than the divisor','餘數必須比除數大')]],P('Try building another full group.','試再組一個完整組。')),inverse('dq-7',6,7,1),check('dq-8',29,4,true),zero('dq-9',0,9),zero('dq-10',9,1),context('dq-11',17,5,'pack'),context('dq-12',17,5,'tables')];
-const D={version:1,path:'division',code:'2N6',storageKey:'mathquiz-p2-division-v1',title:P('Share, group and divide','平均分配、分組與除法'),checkTitle:P('Division sample check','除法抽樣小測'),intro:P('Start with sharing and grouping, then use multiplication facts to divide and check. Explain what leftovers mean. Every lesson is open.','先平均分配及分組，再用乘法算式計算及驗算除法，解釋餘數意思。所有課節自由開放。'),activity:'activities/p2-basic-division.html',levels,lessons,check:sample,checkRevisits:[0,0,1,1,2,2,3,3,4,4,5,5]};D.all=[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...sample];root.MathQuizP2Division=D;if(typeof module!=='undefined')module.exports=D;
+const D={version:1,path:'division',code:'2N6',storageKey:'mathquiz-p2-division-v1',title:P('Share, group and divide','平均分配、分組與除法'),checkTitle:P('Division sample check','除法抽樣小測'),intro:P('Start with sharing and grouping, then use multiplication facts to divide and check. Explain what leftovers mean. Every lesson is open.','先平均分配及分組，再用乘法算式計算及驗算除法，解釋餘數意思。所有課節自由開放。'),activity:'activities/p2-basic-division.html',levels,lessons,check:sample,checkRevisits:[0,0,1,1,2,2,3,3,4,4,5,5]};const applications={
+ "ds-n1": {
+  "id": "ds-n1-r2",
+  "type": "number",
+  "answer": "3",
+  "prompt": [
+   "Share the 13 counters fairly among 4 trays. Give out as many as possible. How many counters go in each tray?",
+   "13個圓片平分到4個盤，每盤盡量多放相同數量。每盤有多少個？"
+  ],
+  "hint": [
+   "Give each tray one counter in each round.",
+   "每一輪每盤放1個。"
+  ],
+  "solution": [
+   "4 × 3 = 12. Each tray gets 3. The last counter cannot start a full round.",
+   "4 × 3 = 12，每盤3個。餘下1個不夠再分一輪。"
+  ],
+  "explain": true
+ },
+ "ds-n2": {
+  "id": "ds-n2-r2",
+  "type": "number",
+  "answer": "2",
+  "prompt": [
+   "Share 17 counters equally among 5 trays. How many stay outside after all possible rounds?",
+   "把17個圓片平均分到5盤。分完所有完整輪次後，盤外剩多少個？"
+  ],
+  "hint": [
+   "Count those that cannot go into another full round.",
+   "數一數不夠再分一輪的圓片。"
+  ],
+  "solution": [
+   "5 × 3 = 15. The 5 trays use 15 counters, leaving 17 − 15 = 2.",
+   "5 × 3 = 15，5盤共用了15個，餘下17 − 15 = 2個。"
+  ],
+  "explain": true
+ },
+ "ds-n3": {
+  "id": "ds-n3-r2",
+  "type": "number",
+  "answer": "20",
+  "prompt": [
+   "Share 22 counters equally among 4 trays. Use as many as possible. How many counters are on the trays altogether?",
+   "22個圓片平分到4盤，每盤盡量多放相同數量。盤內合共有多少個圓片？"
+  ],
+  "hint": [
+   "Do not include loose counters.",
+   "不計盤外剩下的圓片。"
+  ],
+  "solution": [
+   "Each tray gets 5. There are 4 × 5 = 20 counters on the trays and 2 outside.",
+   "每盤5個，盤內共有4 × 5 = 20個，盤外剩2個。"
+  ],
+  "explain": true
+ },
+ "ds-d1": {
+  "id": "ds-d1-r2",
+  "type": "number",
+  "answer": "2",
+  "prompt": [
+   "Three counters cannot give each of 5 trays one. How many more are needed for the first full round? Explain.",
+   "3個圓片不夠每盤放1個，共有5盤。還要多少個才夠分第一輪？解釋原因。"
+  ],
+  "hint": [
+   "How many trays need a counter?",
+   "多少個盤各需要1個？"
+  ],
+  "solution": [
+   "A round needs 5 counters. You already have 3, so add 5 − 3 = 2.",
+   "一輪要5個，已有3個，還欠5 − 3 = 2個。"
+  ],
+  "explain": true
+ },
+ "ds-d2": {
+  "id": "ds-d2-r2",
+  "type": "number",
+  "answer": "1",
+  "prompt": [
+   "Yan says 29 counters can give 5 to each of 6 trays. How many counters is she short? Explain.",
+   "欣說29個圓片可讓6盤各得5個。她還欠多少個？解釋原因。"
+  ],
+  "hint": [
+   "Rebuild the total she needs.",
+   "求出她需要的總數。"
+  ],
+  "solution": [
+   "6 × 5 = 30, one more than 29. She is short by 1 counter.",
+   "6 × 5 = 30，比29多1。她還欠1個。"
+  ],
+  "explain": true
+ },
+ "ds-d3": {
+  "id": "ds-d3-r2",
+  "type": "number",
+  "answer": "5",
+  "prompt": [
+   "Lok gives 4 counters to each of 7 trays and stops with 13 left. What is the most each can get equally? Explain why he stopped too soon.",
+   "樂把41個圓片分到7盤，每盤4個，餘13個便停下。每盤最多可平分得多少個？解釋為何他停得太早。"
+  ],
+  "hint": [
+   "Can the leftovers fill another round?",
+   "餘下的圓片夠再分一輪嗎？"
+  ],
+  "solution": [
+   "13 can give one more to each tray, leaving 6. Each gets 5 because 7 × 5 + 6 = 41.",
+   "13個夠每盤再加1個，餘6個。每盤有5個，7 × 5 + 6 = 41。"
+  ],
+  "explain": true
+ },
+ "dg-n1": {
+  "id": "dg-n1-r2",
+  "type": "number",
+  "answer": "3",
+  "prompt": [
+   "Pack 17 counters into bags of 5. How many full bags can you make?",
+   "17個圓片每5個裝一袋。最多可裝滿多少袋？"
+  ],
+  "hint": [
+   "Count only complete groups of five.",
+   "只數完整的5個一組。"
+  ],
+  "solution": [
+   "5 × 3 = 15. That fills 3 bags with 2 counters left.",
+   "5 × 3 = 15，可裝滿3袋，餘2個。"
+  ],
+  "explain": true
+ },
+ "dg-n2": {
+  "id": "dg-n2-r2",
+  "type": "number",
+  "answer": "3",
+  "prompt": [
+   "Make teams of 4 counters from 23. How many counters cannot join a full team?",
+   "23個圓片每4個一隊，盡量分隊後剩多少個未能成隊？"
+  ],
+  "hint": [
+   "Find the greatest multiple of 4 below 23.",
+   "每次數4個，數到再加4便超過23為止。"
+  ],
+  "solution": [
+   "4 × 5 = 20. After 5 teams, 23 − 20 = 3 counters remain.",
+   "4 × 5 = 20，分成5隊後餘下23 − 20 = 3個。"
+  ],
+  "explain": true
+ },
+ "dg-n3": {
+  "id": "dg-n3-r2",
+  "type": "number",
+  "answer": "30",
+  "prompt": [
+   "Group 31 counters in sixes. How many counters are in all the full groups together?",
+   "31個圓片每6個一組。所有完整的組別共有多少個圓片？"
+  ],
+  "hint": [
+   "Count by sixes without going past 31.",
+   "每次數6個，不超過31。"
+  ],
+  "solution": [
+   "6 × 5 = 30. Five groups use 30 counters and 1 is left.",
+   "6 × 5 = 30，5組共用30個，餘1個。"
+  ],
+  "explain": true
+ },
+ "dg-d1": {
+  "id": "dg-d1-r2",
+  "type": "number",
+  "answer": "0",
+  "prompt": [
+   "Three counters go into bags of 5. A pupil counts one partly filled bag as full. How many full bags are there? Explain.",
+   "只有3個圓片，每袋要裝5個。有同學把未滿的一袋也算作滿袋。實際裝滿多少袋？解釋原因。"
+  ],
+  "hint": [
+   "Check the number needed for one full bag.",
+   "檢查裝滿一袋要多少個。"
+  ],
+  "solution": [
+   "3 is less than 5. There are 0 full bags. All 3 counters remain outside full groups.",
+   "3小於5，所以滿袋有0袋，3個圓片都未能成整組。"
+  ],
+  "explain": true
+ },
+ "dg-d2": {
+  "id": "dg-d2-r2",
+  "type": "number",
+  "answer": "1",
+  "prompt": [
+   "There are 47 counters in groups of 8 with some loose. How many more make another complete group? Explain why the loose count is different.",
+   "47個圓片每8個一組。還要加多少個才可再成一組？解釋為何答案與餘數不同。"
+  ],
+  "hint": [
+   "Count the loose counters first.",
+   "先數未成組的圓片。"
+  ],
+  "solution": [
+   "8 × 5 = 40 leaves 7. Those 7 need just 1 more to make 8.",
+   "8 × 5 = 40，餘7個。已有7個，只欠1個便有8個。"
+  ],
+  "explain": true
+ },
+ "dg-d3": {
+  "id": "dg-d3-r2",
+  "type": "number",
+  "answer": "4",
+  "prompt": [
+   "A pupil says 59 counters make 6 groups of 9 with 5 left. How many more are needed for 7 full groups? Explain.",
+   "有同學說59個圓片每9個一組，可分6組餘5個。還要加多少個才有7整組？說明原因。"
+  ],
+  "hint": [
+   "Compare 59 with the total for 7 groups.",
+   "比較59與7組的總數。"
+  ],
+  "solution": [
+   "9 × 7 = 63. To reach 63 from 59, add 4. The 5 loose counters and 4 more make 9.",
+   "9 × 7 = 63。59加4得63。餘下5個再加4個便有9個。"
+  ],
+  "explain": true
+ },
+ "dr-n1": {
+  "id": "dr-n1-r2",
+  "type": "number",
+  "answer": "2",
+  "prompt": [
+   "17 pencils are packed 5 per box. In 17 ÷ 5, how many pencils does the remainder represent?",
+   "17枝鉛筆每5枝裝一盒。在17 ÷ 5中，餘數表示多少枝鉛筆？"
+  ],
+  "hint": [
+   "Find how many go into full boxes.",
+   "先算整盒共裝了多少枝。"
+  ],
+  "solution": [
+   "5 × 3 = 15, leaving 17 − 15 = 2 pencils.",
+   "5 × 3 = 15，餘下17 − 15 = 2枝鉛筆。"
+  ],
+  "explain": true
+ },
+ "dr-n2": {
+  "id": "dr-n2-r2",
+  "type": "number",
+  "answer": "7",
+  "prompt": [
+   "Cut a 29 cm strip into lengths of 4 cm. What is the quotient, the number of complete lengths?",
+   "把29厘米長的紙條剪成每段4厘米。商是多少，即可剪出多少完整的段？"
+  ],
+  "hint": [
+   "Count in fours until the next cut would be too long.",
+   "每次數4厘米，直到不夠再剪一段。"
+  ],
+  "solution": [
+   "4 × 7 = 28 cm. The quotient is 7 and 1 cm remains.",
+   "4 × 7 = 28厘米，商是7，餘下1厘米。"
+  ],
+  "explain": true
+ },
+ "dr-n3": {
+  "id": "dr-n3-r2",
+  "type": "number",
+  "answer": "36",
+  "prompt": [
+   "38 beads are grouped in sixes. How many beads are in the full groups altogether?",
+   "38粒珠子每6粒一組。把商乘6，算出完整組內合共有多少粒？"
+  ],
+  "hint": [
+   "Leave out the remainder.",
+   "不要計餘數。"
+  ],
+  "solution": [
+   "38 ÷ 6 gives 6 remainder 2. The 6 full groups contain 6 × 6 = 36 beads.",
+   "38 ÷ 6得6餘2，6整組共有6 × 6 = 36粒。"
+  ],
+  "explain": true
+ },
+ "dr-d1": {
+  "id": "dr-d1-r2",
+  "type": "number",
+  "answer": "3",
+  "prompt": [
+   "A pupil writes 3 ÷ 5 = 0 with nothing left. What is the correct remainder? Explain.",
+   "有同學寫3 ÷ 5得0，沒有餘數。正確餘數是多少？解釋原因。"
+  ],
+  "hint": [
+   "How many objects were used in full groups?",
+   "完整的組用了多少個物件？"
+  ],
+  "solution": [
+   "There are no full groups, so all 3 remain. 5 × 0 + 3 = 3.",
+   "不能組成完整的一組，所以3個都剩下。5 × 0 + 3 = 3。"
+  ],
+  "explain": true
+ },
+ "dr-d2": {
+  "id": "dr-d2-r2",
+  "type": "number",
+  "answer": "7",
+  "prompt": [
+   "For 63 ÷ 8, Lok gets 6 remainder 15. Find the correct quotient and explain what to do with the 15.",
+   "樂計算63 ÷ 8得6餘15。求正確的商，說明怎樣處理餘下的15。"
+  ],
+  "hint": [
+   "Compare 15 with 8.",
+   "比較15和8。"
+  ],
+  "solution": [
+   "15 contains another 8 and leaves 7. Increase the quotient from 6 to 7. Check 8 × 7 + 7 = 63.",
+   "15還可分出一組8，餘7。商由6變成7。驗算8 × 7 + 7 = 63。"
+  ],
+  "explain": true
+ },
+ "dr-d3": {
+  "id": "dr-d3-r2",
+  "type": "number",
+  "answer": "9",
+  "prompt": [
+   "99 ÷ 10 gives the largest possible remainder when dividing by 10. What is it? Explain why it cannot be larger.",
+   "99 ÷ 10的餘數是除以10時最大的餘數。它是多少？解釋為何不能更大。"
+  ],
+  "hint": [
+   "What happens once 10 are left?",
+   "若餘下10個，可以怎樣做？"
+  ],
+  "solution": [
+   "10 × 9 = 90 leaves 9. If 10 were left, they would form another group.",
+   "10 × 9 = 90，餘9。若餘10，便可再分出一組。"
+  ],
+  "explain": true
+ }
+};
+for(const lesson of lessons)for(const level of ['normal','difficult']){
+ lesson.practice[level]=lesson.practice[level].map(q=>applications[q.id]?{...applications[q.id],visual:q.visual}:q);
+}
+D.all=[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...sample];root.MathQuizP2Division=D;if(typeof module!=='undefined')module.exports=D;
 })(typeof window!=='undefined'?window:globalThis);
