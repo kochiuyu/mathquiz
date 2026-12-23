@@ -61,7 +61,7 @@ function bind(){if(D.path==='directions')window.MathQuizP2DirectionsVisuals.bind
   delete feedback[q.id];
   form.parentElement.querySelector('.p2-feedback[role=status]')?.replaceChildren();
  }
- const a=read();save(s=>{s.answers[q.id]=a;if(stage==='check')s.checkSubmitted=false;});});form.addEventListener('submit',e=>{e.preventDefault();const a=read();save(s=>{s.answers[q.id]=a;});feedback[q.id]=!valid(q,a)?T('Enter a valid answer first.','請先輸入有效答案。'):correct(q,a)?T('Correct. How do you know?','答對了。你怎樣知道？'):T('Try again: ','再試一次：')+(stage!=='check'&&window.MathQuizWorkedModels?.retry(lesson.id,q,a,lang==='zh')||L(q.hint));render();
+ const a=read();save(s=>{s.answers[q.id]=a;if(stage==='check')s.checkSubmitted=false;});});form.addEventListener('submit',e=>{e.preventDefault();const a=read();save(s=>{s.answers[q.id]=a;});feedback[q.id]=!valid(q,a)?T('Enter a valid answer first.','請先輸入有效答案。'):q.solution?(correct(q,a)?T('Correct! ','答對了！')+L(q.solution):T('Try again. ','再試一次。')+L(q.hint)):correct(q,a)?T('Correct. How do you know?','答對了。你怎樣知道？'):T('Try again: ','再試一次：')+(stage!=='check'&&window.MathQuizWorkedModels?.retry(lesson.id,q,a,lang==='zh')||L(q.hint));render();
 const result=document.querySelector('form[data-answer="'+CSS.escape(q.id)+'"]')?.parentElement.querySelector('.p2-feedback[role=status]');
 if(valid(q,a))window.MathQuizBuddyLearning?.react?.(result,correct(q,a));
 window.MathQuizLearnerFocus?.showResult(result);});});
