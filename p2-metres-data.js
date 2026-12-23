@@ -101,6 +101,251 @@ for(const lesson of lessons)for(const stage of ['normal','difficult']){
  });
 }
 const appliedTasks={
+  "tools-n1": {
+    "id": "tools-n1-r2",
+    "type": "choice",
+    "answer": "b",
+    "prompt": [
+      "You need to measure once around a round tin. Which tool can follow its edge in one go?",
+      "要沿圓罐外圍量一圈，哪種量具能貼着罐身一次量完？"
+    ],
+    "hint": [
+      "Think about the shape the tool must follow.",
+      "想想量具要沿着甚麼形狀量度。"
+    ],
+    "solution": [
+      "A flexible tape bends round the tin. Start at zero and read where the tape meets its start.",
+      "軟尺能貼着罐身彎曲。由零刻度開始，繞一圈後讀出與起點重合的刻度。"
+    ],
+    "options": [
+      [
+        "a",
+        [
+          "Metre stick",
+          "米尺"
+        ]
+      ],
+      [
+        "b",
+        [
+          "Flexible tape",
+          "軟尺"
+        ]
+      ],
+      [
+        "c",
+        [
+          "Set square",
+          "三角尺"
+        ]
+      ]
+    ]
+  },
+  "tools-n2": {
+    "id": "tools-n2-r2",
+    "type": "number",
+    "answer": "35",
+    "prompt": [
+      "A book starts at the zero mark on a tape. Its other end is halfway between 30 cm and 40 cm. How long is it in centimetres?",
+      "書本一端對準捲尺的零刻度，另一端在30厘米和40厘米的正中間。書本長多少厘米？"
+    ],
+    "hint": [
+      "How many centimetres separate the two marks?",
+      "兩個刻度相距多少厘米？"
+    ],
+    "solution": [
+      "The marks are 10 cm apart. Half of 10 is 5, so the length is 30 + 5 = 35 cm.",
+      "兩個刻度相距10厘米，一半是5厘米，所以書長30＋5＝35厘米。"
+    ]
+  },
+  "tools-n3": {
+    "id": "tools-n3-r2",
+    "type": "choice",
+    "answer": "c",
+    "prompt": [
+      "A measuring wheel reads 8 m before you start. You want the final reading to show just the length of the path. What should you do at the start line?",
+      "測距輪在出發前顯示8米。要讓終點的讀數剛好是小路的長度，在起點應怎樣做？"
+    ],
+    "hint": [
+      "How far have you travelled along this path at the start?",
+      "在起點時，你已沿這條小路走了多遠？"
+    ],
+    "solution": [
+      "Reset to zero. Otherwise the wheel will include the earlier 8 m in the reading.",
+      "先歸零，否則讀數會包括之前的8米。"
+    ],
+    "options": [
+      [
+        "a",
+        [
+          "Keep the 8 m",
+          "保留8米"
+        ]
+      ],
+      [
+        "b",
+        [
+          "Set it to 1 m",
+          "調至1米"
+        ]
+      ],
+      [
+        "c",
+        [
+          "Reset to 0 m",
+          "調至0米"
+        ]
+      ]
+    ]
+  },
+  "body-n1": {
+    "id": "body-n1-r2",
+    "type": "number",
+    "answer": "20",
+    "prompt": [
+      "Yan places her hand span 3 times end to end with no gaps or overlaps. Together the spans measure 60 cm. Each span is the same. How many centimetres is one span?",
+      "小欣張開手掌，從拇指尖到尾指尖的距離算一拃。相同的3拃首尾相接，共60厘米。每拃長多少厘米？"
+    ],
+    "hint": [
+      "Split the total into three equal lengths.",
+      "把總長度分成相等的三段。"
+    ],
+    "solution": [
+      "20 + 20 + 20 = 60, so each hand span measures 20 cm.",
+      "20＋20＋20＝60，所以每拃長20厘米。"
+    ]
+  },
+  "body-n2": {
+    "id": "body-n2-r2",
+    "type": "choice",
+    "answer": "a",
+    "prompt": [
+      "Bo measures his arm span twice with his arms stretched out. He gets 119 cm and 121 cm. Which length is closest to both readings?",
+      "小寶張開雙臂量了兩次臂展，分別是119厘米和121厘米。哪個長度最接近這兩個讀數？"
+    ],
+    "hint": [
+      "Compare each choice with both readings.",
+      "把每個選項和兩個讀數比較。"
+    ],
+    "solution": [
+      "120 cm is just 1 cm away from each reading. Bo can use about 120 cm as a guide.",
+      "120厘米和兩個讀數都只相差1厘米。小寶可以用約120厘米作參考。"
+    ],
+    "options": [
+      [
+        "a",
+        [
+          "120 cm",
+          "120厘米"
+        ]
+      ],
+      [
+        "b",
+        [
+          "110 cm",
+          "110厘米"
+        ]
+      ],
+      [
+        "c",
+        [
+          "130 cm",
+          "130厘米"
+        ]
+      ]
+    ]
+  },
+  "body-n3": {
+    "id": "body-n3-r2",
+    "type": "number",
+    "answer": "10",
+    "prompt": [
+      "Mei walks 4 equal steps over 200 cm. Ho walks 4 equal steps over 240 cm. How many centimetres longer is one of Ho’s steps than one of Mei’s?",
+      "小美走4步共200厘米，小豪走4步共240厘米。每人的步幅各自保持不變。小豪每步比小美長多少厘米？"
+    ],
+    "hint": [
+      "Find the extra distance over four steps.",
+      "先找出走4步的距離相差多少。"
+    ],
+    "solution": [
+      "The extra 40 cm is spread over 4 steps. 10 + 10 + 10 + 10 = 40, so each step is 10 cm longer.",
+      "4步共相差40厘米。10＋10＋10＋10＝40，所以每步長10厘米。"
+    ]
+  },
+  "est-n1": {
+    "id": "est-n1-r2",
+    "type": "number",
+    "answer": "150",
+    "prompt": [
+      "A bench looks about as long as 3 of Kai’s steps. He uses 50 cm for each step. What is his estimate in centimetres?",
+      "長椅看來約有小佳的3步長。他用每步50厘米來估計。估計長椅長多少厘米？"
+    ],
+    "hint": [
+      "Use the same length for each step.",
+      "每步都用相同的長度來估計。"
+    ],
+    "solution": [
+      "50 + 50 + 50 = 150. His estimate is 150 cm. A tape can check the actual length.",
+      "50＋50＋50＝150。估計長150厘米，可用捲尺量度實際長度。"
+    ]
+  },
+  "est-n2": {
+    "id": "est-n2-r2",
+    "type": "number",
+    "answer": "15",
+    "prompt": [
+      "A shelf was estimated to be 1 m long. It measures 85 cm. By how many centimetres was the estimate too long?",
+      "估計書架長1米，實際量得85厘米。估計比實際長多少厘米？"
+    ],
+    "hint": [
+      "Express both lengths in centimetres.",
+      "把兩個長度都用厘米表示。"
+    ],
+    "solution": [
+      "1 m is 100 cm. The estimate was 100 − 85 = 15 cm too long.",
+      "1米＝100厘米，估計比實際長100－85＝15厘米。"
+    ]
+  },
+  "est-n3": {
+    "id": "est-n3-r2",
+    "type": "choice",
+    "answer": "b",
+    "prompt": [
+      "A mat looks a little longer than two 1 m rulers laid end to end, but shorter than three. Which estimate fits?",
+      "地墊看來比兩把首尾相接的米尺長一點，但比三把短。哪個估計合理？"
+    ],
+    "hint": [
+      "Find the shortest and longest limits in centimetres.",
+      "用厘米找出兩把和三把米尺的總長度。"
+    ],
+    "solution": [
+      "Two rulers cover 200 cm and three cover 300 cm. Only 215 cm lies between them.",
+      "兩把米尺共長200厘米，三把共長300厘米。只有215厘米在兩者之間。"
+    ],
+    "options": [
+      [
+        "a",
+        [
+          "185 cm",
+          "185厘米"
+        ]
+      ],
+      [
+        "b",
+        [
+          "215 cm",
+          "215厘米"
+        ]
+      ],
+      [
+        "c",
+        [
+          "315 cm",
+          "315厘米"
+        ]
+      ]
+    ]
+  },
   "body-d1": {
     "id": "body-d1-r2",
     "answer": "15",
