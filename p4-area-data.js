@@ -440,7 +440,7 @@ window.MathQuizP4AreaData={
       ],
       "normal": [
         {
-          "id": "p4-coversurface-normal-1",
+          "id": "p4-coversurface-normal-1-r2",
           "lesson": "p4-coversurface",
           "objective": "4M2.2",
           "kind": "visualcompare",
@@ -492,49 +492,49 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "",
-          "answer": "B",
+          "answer": "b",
           "prompt": [
-            "Which surface has more area?",
-            "哪個表面的面積較大？"
+            "A and B are mats. Which needs more paint for one coat over its top?",
+            "A和B是地墊。哪一塊的整個上表面塗一層油漆需用較多油漆？"
           ],
           "feedback": [
-            "B covers more surface. The pictures use the same scale.",
-            "B覆蓋較大表面，兩圖比例相同。"
+            "B is both wider and taller in the same scale drawing. More surface needs paint.",
+            "兩圖比例相同，B較闊又較高，要塗的面積較大。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Compare the parts the brush touches.",
+            "比較掃子要塗的部分。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "options": [
             [
-              "A",
+              "a",
               [
                 "A",
                 "A"
               ]
             ],
             [
-              "B",
+              "b",
               [
                 "B",
                 "B"
               ]
             ],
             [
-              "same",
+              "c",
               [
-                "Equal",
-                "相等"
+                "Same",
+                "一樣多"
               ]
             ]
           ]
         },
         {
-          "id": "p4-coversurface-normal-2",
+          "id": "p4-coversurface-normal-2-r2",
           "lesson": "p4-coversurface",
           "objective": "4M2.1",
           "kind": "surface",
@@ -564,42 +564,49 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "",
-          "answer": "area",
+          "answer": "b",
           "prompt": [
-            "What does the highlighted part show?",
-            "標示的部分表示甚麼？"
+            "Which job measures the shaded part of this card?",
+            "哪項工作量度這張卡紙的着色部分？"
           ],
           "feedback": [
-            "Area covers the inside. Perimeter goes around the edge.",
-            "面積是覆蓋的表面，周界是邊界長度。"
+            "Stickers fill the face. A ribbon along the edge measures only the boundary.",
+            "貼紙蓋滿整個表面。沿邊貼絲帶只量度周界。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Think about where the material goes.",
+            "想想材料放在哪裏。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "options": [
             [
-              "area",
+              "a",
               [
-                "Area",
-                "面積"
+                "Wrap the edge",
+                "沿邊貼絲帶"
               ]
             ],
             [
-              "perimeter",
+              "b",
               [
-                "Perimeter",
-                "周界"
+                "Tile the face",
+                "用小方貼紙鋪滿表面"
+              ]
+            ],
+            [
+              "c",
+              [
+                "Measure one side",
+                "量一條邊"
               ]
             ]
           ]
         },
         {
-          "id": "p4-coversurface-normal-3",
+          "id": "p4-coversurface-normal-3-r2",
           "lesson": "p4-coversurface",
           "objective": "4M2.2",
           "kind": "visualcompare",
@@ -651,43 +658,43 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "",
-          "answer": "B",
+          "answer": "c",
           "prompt": [
-            "Which surface has more area?",
-            "哪個表面的面積較大？"
+            "Cut a patch the size of A from the corner of B. Which expression gives the remaining area? A and B stand for the two areas.",
+            "從B的一角剪去一塊與A一樣大的布。用A和B代表兩塊布的面積，哪條算式表示餘下面積？"
           ],
           "feedback": [
-            "B covers more surface. The pictures use the same scale.",
-            "B覆蓋較大表面，兩圖比例相同。"
+            "The patch and the rest together make B. Subtract the area of A from that of B.",
+            "剪出的布和餘下的布合成B，所以用B的面積減去A的面積。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Imagine placing the patch back.",
+            "想像把剪出的布放回原處。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "options": [
             [
-              "A",
+              "a",
               [
-                "A",
-                "A"
+                "A + B",
+                "A + B"
               ]
             ],
             [
-              "B",
+              "b",
               [
-                "B",
-                "B"
+                "A − B",
+                "A − B"
               ]
             ],
             [
-              "same",
+              "c",
               [
-                "Equal",
-                "相等"
+                "B − A",
+                "B − A"
               ]
             ]
           ]
@@ -695,7 +702,7 @@ window.MathQuizP4AreaData={
       ],
       "difficult": [
         {
-          "id": "p4-coversurface-difficult-1",
+          "id": "p4-coversurface-difficult-1-r2",
           "lesson": "p4-coversurface",
           "objective": "4M2.2",
           "kind": "visualcompare",
@@ -747,49 +754,49 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "",
-          "answer": "A",
+          "answer": "b",
           "prompt": [
-            "Which surface has more area?",
-            "哪個表面的面積較大？"
+            "Cut A into 4 pieces and rearrange them without overlap. B stays whole. Which now covers more surface? Explain your reasoning.",
+            "把A剪成4塊，重新排列，互不重疊。B保持原狀。現在誰覆蓋的面積較大？說明理由。"
           ],
           "feedback": [
-            "A covers more surface. The pictures use the same scale.",
-            "A覆蓋較大表面，兩圖比例相同。"
+            "Every part of A still counts once. Its total area stays larger than B’s.",
+            "A的每部分仍只計一次，總面積不變，仍比B大。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Was any paper lost or added?",
+            "有沒有減少或增加紙張？"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "options": [
             [
-              "A",
-              [
-                "A",
-                "A"
-              ]
-            ],
-            [
-              "B",
+              "a",
               [
                 "B",
                 "B"
               ]
             ],
             [
-              "same",
+              "b",
               [
-                "Equal",
-                "相等"
+                "A",
+                "A"
+              ]
+            ],
+            [
+              "c",
+              [
+                "Same",
+                "一樣大"
               ]
             ]
           ]
         },
         {
-          "id": "p4-coversurface-difficult-2",
+          "id": "p4-coversurface-difficult-2-r2",
           "lesson": "p4-coversurface",
           "objective": "4M2.1",
           "kind": "surface",
@@ -819,42 +826,49 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "",
-          "answer": "perimeter",
+          "answer": "b",
           "prompt": [
-            "What does the highlighted part show?",
-            "標示的部分表示甚麼？"
+            "The marked edge is 16 cm long. A pupil says the inside must be 16 cm². Which pair of rectangles disproves this? Explain your reasoning.",
+            "圖中標出的周界長16厘米。同學說面積一定是16平方厘米。哪一對長方形可反駁這說法？說明理由。"
           ],
           "feedback": [
-            "Area covers the inside. Perimeter goes around the edge.",
-            "面積是覆蓋的表面，周界是邊界長度。"
+            "5 + 3 and 6 + 2 both give 8. Both perimeters are 16 cm, but the areas are 15 and 12 cm².",
+            "5加3和6加2都得8，周界都是16厘米，面積卻分別是15和12平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Find two rectangles with perimeter 16 cm but different areas. Sides are in cm.",
+            "找出周界都是16厘米但面積不同的兩個長方形。邊長以厘米計。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "options": [
             [
-              "area",
+              "a",
               [
-                "Area",
-                "面積"
+                "5 × 3, 4 × 3",
+                "5 × 3, 4 × 3"
               ]
             ],
             [
-              "perimeter",
+              "b",
               [
-                "Perimeter",
-                "周界"
+                "5 × 3, 6 × 2",
+                "5 × 3, 6 × 2"
+              ]
+            ],
+            [
+              "c",
+              [
+                "6 × 2, 8 × 2",
+                "6 × 2, 8 × 2"
               ]
             ]
           ]
         },
         {
-          "id": "p4-coversurface-difficult-3",
+          "id": "p4-coversurface-difficult-3-r2",
           "lesson": "p4-coversurface",
           "objective": "4M2.2",
           "kind": "visualcompare",
@@ -906,43 +920,43 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "",
-          "answer": "A",
+          "answer": "a",
           "prompt": [
-            "Which surface has more area?",
-            "哪個表面的面積較大？"
+            "A is 6 cm by 4 cm. B is 2 cm by 1 cm. How many copies of B cover A exactly without overlaps? Explain your reasoning.",
+            "A長6厘米、闊4厘米。B長2厘米、闊1厘米。多少張B可剛好鋪滿A而不重疊？說明理由。"
           ],
           "feedback": [
-            "A covers more surface. The pictures use the same scale.",
-            "A覆蓋較大表面，兩圖比例相同。"
+            "Three patches fit along 6 cm. Four rows fit across 4 cm. That makes 3 × 4 = 12 patches.",
+            "沿6厘米的一邊每行放3張，闊4厘米可放4行，共3 × 4 = 12張。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Plan rows of patches, then count the rows.",
+            "先想每行放多少張，再數行數。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "options": [
             [
-              "A",
+              "a",
               [
-                "A",
-                "A"
+                "12",
+                "12"
               ]
             ],
             [
-              "B",
+              "b",
               [
-                "B",
-                "B"
+                "10",
+                "10"
               ]
             ],
             [
-              "same",
+              "c",
               [
-                "Equal",
-                "相等"
+                "24",
+                "24"
               ]
             ]
           ]
@@ -1482,7 +1496,7 @@ window.MathQuizP4AreaData={
       ],
       "normal": [
         {
-          "id": "p4-overlapareas-normal-1",
+          "id": "p4-overlapareas-normal-1-r2",
           "lesson": "p4-overlapareas",
           "objective": "4M2.3",
           "kind": "overlay",
@@ -1534,57 +1548,50 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "",
-          "answer": "B",
+          "answer": "c",
           "prompt": [
-            "Which covering statement is true?",
-            "哪個覆蓋說法正確？"
+            "A is a sticker on card B. Which part of B can you still see?",
+            "把貼紙A貼在卡紙B上。仍可看到B的哪部分？"
           ],
           "feedback": [
-            "B covers the other shape completely, with some surface left.",
-            "B完全覆蓋另一圖形，仍有餘下表面。"
+            "A lies inside B. The part between their edges is still visible.",
+            "A在B內，兩條邊界之間的部分仍看得見。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Trace the solid line inside the dashed one.",
+            "沿虛線內的實線看一圈。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "overlay": true,
           "options": [
             [
-              "A",
+              "a",
               [
-                "A fully covers B, with area left over",
-                "A完全覆蓋B，仍有餘下面積"
+                "Nothing",
+                "完全看不到"
               ]
             ],
             [
-              "B",
+              "b",
               [
-                "B fully covers A, with area left over",
-                "B完全覆蓋A，仍有餘下面積"
+                "All of B",
+                "整個B"
               ]
             ],
             [
-              "same",
+              "c",
               [
-                "They match exactly",
-                "兩者完全重合"
-              ]
-            ],
-            [
-              "neither",
-              [
-                "Neither fully covers the other",
-                "兩者都不能完全覆蓋對方"
+                "A border",
+                "四周一圈"
               ]
             ]
           ]
         },
         {
-          "id": "p4-overlapareas-normal-2",
+          "id": "p4-overlapareas-normal-2-r2",
           "lesson": "p4-overlapareas",
           "objective": "4M2.3",
           "kind": "overlay",
@@ -1636,57 +1643,50 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "",
-          "answer": "same",
+          "answer": "b",
           "prompt": [
-            "Which covering statement is true?",
-            "哪個覆蓋說法正確？"
+            "These cards match exactly. Each has area 12 cm². What area of the table do they cover together as shown?",
+            "兩張卡紙完全重合，每張面積是12平方厘米。如圖疊放，共蓋着桌面多少平方厘米？"
           ],
           "feedback": [
-            "Exact coverage means equal area.",
-            "完全重合表示面積相等。"
+            "Both cards cover the same 12 cm². The second adds no new covered surface.",
+            "兩張卡紙蓋着同一個12平方厘米的部分，第二張沒有多蓋桌面。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Count each covered spot once.",
+            "桌面每個位置只計一次。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "overlay": true,
           "options": [
             [
-              "A",
+              "a",
               [
-                "A fully covers B, with area left over",
-                "A完全覆蓋B，仍有餘下面積"
+                "24 cm²",
+                "24 cm²"
               ]
             ],
             [
-              "B",
+              "b",
               [
-                "B fully covers A, with area left over",
-                "B完全覆蓋A，仍有餘下面積"
+                "12 cm²",
+                "12 cm²"
               ]
             ],
             [
-              "same",
+              "c",
               [
-                "They match exactly",
-                "兩者完全重合"
-              ]
-            ],
-            [
-              "neither",
-              [
-                "Neither fully covers the other",
-                "兩者都不能完全覆蓋對方"
+                "0 cm²",
+                "0 cm²"
               ]
             ]
           ]
         },
         {
-          "id": "p4-overlapareas-normal-3",
+          "id": "p4-overlapareas-normal-3-r2",
           "lesson": "p4-overlapareas",
           "objective": "4M2.3",
           "kind": "overlay",
@@ -1738,51 +1738,44 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "",
-          "answer": "neither",
+          "answer": "a",
           "prompt": [
-            "Which covering statement is true?",
-            "哪個覆蓋說法正確？"
+            "Both strips are 7 cm by 2 cm. How can you check that they have equal area without cutting?",
+            "兩張紙條都是長7厘米、闊2厘米。不剪開紙條，怎樣驗證它們的面積相等？"
           ],
           "feedback": [
-            "Partial overlap alone does not decide which area is larger.",
-            "單憑局部重疊，不能判斷哪個面積較大。"
+            "A quarter turn aligns the long sides. Slide the strips together and all four corners match.",
+            "把其中一張轉四分之一圈，再移動紙條使長邊對齊，四角就會重合。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Try matching the long sides.",
+            "試把長邊對齊。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "overlay": true,
           "options": [
             [
-              "A",
+              "a",
               [
-                "A fully covers B, with area left over",
-                "A完全覆蓋B，仍有餘下面積"
+                "Turn and align",
+                "轉動後對齊"
               ]
             ],
             [
-              "B",
+              "b",
               [
-                "B fully covers A, with area left over",
-                "B完全覆蓋A，仍有餘下面積"
+                "Stretch B",
+                "拉長B"
               ]
             ],
             [
-              "same",
+              "c",
               [
-                "They match exactly",
-                "兩者完全重合"
-              ]
-            ],
-            [
-              "neither",
-              [
-                "Neither fully covers the other",
-                "兩者都不能完全覆蓋對方"
+                "Compare widths only",
+                "只比較闊度"
               ]
             ]
           ]
@@ -1790,7 +1783,7 @@ window.MathQuizP4AreaData={
       ],
       "difficult": [
         {
-          "id": "p4-overlapareas-difficult-1",
+          "id": "p4-overlapareas-difficult-1-r2",
           "lesson": "p4-overlapareas",
           "objective": "4M2.3",
           "kind": "overlay",
@@ -1842,57 +1835,50 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "",
-          "answer": "A",
+          "answer": "b",
           "prompt": [
-            "Which covering statement is true?",
-            "哪個覆蓋說法正確？"
+            "A covers 56 cm² and B covers 10 cm². A pupil counts 66 cm² of table under the cards as shown. How much was counted twice? Explain your reasoning.",
+            "A的面積是56平方厘米，B是10平方厘米。同學說圖中兩張卡紙共蓋着66平方厘米的桌面。重複計了多少平方厘米？說明理由。"
           ],
           "feedback": [
-            "A covers the other shape completely, with some surface left.",
-            "A完全覆蓋另一圖形，仍有餘下表面。"
+            "All 10 cm² of B lie inside A. Adding 10 to 56 counts those 10 cm² twice.",
+            "B的10平方厘米全在A內，把10加在56上便重複計了這10平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Which card lies completely within the other?",
+            "哪張卡紙完全在另一張之內？"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "overlay": true,
           "options": [
             [
-              "A",
+              "a",
               [
-                "A fully covers B, with area left over",
-                "A完全覆蓋B，仍有餘下面積"
+                "46 cm²",
+                "46 cm²"
               ]
             ],
             [
-              "B",
+              "b",
               [
-                "B fully covers A, with area left over",
-                "B完全覆蓋A，仍有餘下面積"
+                "10 cm²",
+                "10 cm²"
               ]
             ],
             [
-              "same",
+              "c",
               [
-                "They match exactly",
-                "兩者完全重合"
-              ]
-            ],
-            [
-              "neither",
-              [
-                "Neither fully covers the other",
-                "兩者都不能完全覆蓋對方"
+                "56 cm²",
+                "56 cm²"
               ]
             ]
           ]
         },
         {
-          "id": "p4-overlapareas-difficult-2",
+          "id": "p4-overlapareas-difficult-2-r2",
           "lesson": "p4-overlapareas",
           "objective": "4M2.3",
           "kind": "overlay",
@@ -1944,57 +1930,50 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "",
-          "answer": "B",
+          "answer": "c",
           "prompt": [
-            "Which covering statement is true?",
-            "哪個覆蓋說法正確？"
+            "A has area 12 cm² and B has area 72 cm². Slide A until half of A lies outside B. How much table is now covered? Explain your reasoning.",
+            "A的面積是12平方厘米，B是72平方厘米。把A移至一半在B外。現在共蓋着多少桌面？說明理由。"
           ],
           "feedback": [
-            "B covers the other shape completely, with some surface left.",
-            "B完全覆蓋另一圖形，仍有餘下表面。"
+            "Half of 12 is 6. B covers 72 cm² and the extra part covers 6 cm², making 78 cm².",
+            "12的一半是6。B蓋着72平方厘米，伸出的部分多蓋6平方厘米，共78平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Only the part sticking out adds coverage.",
+            "只有伸出的部分才多蓋了桌面。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "overlay": true,
           "options": [
             [
-              "A",
+              "a",
               [
-                "A fully covers B, with area left over",
-                "A完全覆蓋B，仍有餘下面積"
+                "84 cm²",
+                "84 cm²"
               ]
             ],
             [
-              "B",
+              "b",
               [
-                "B fully covers A, with area left over",
-                "B完全覆蓋A，仍有餘下面積"
+                "66 cm²",
+                "66 cm²"
               ]
             ],
             [
-              "same",
+              "c",
               [
-                "They match exactly",
-                "兩者完全重合"
-              ]
-            ],
-            [
-              "neither",
-              [
-                "Neither fully covers the other",
-                "兩者都不能完全覆蓋對方"
+                "78 cm²",
+                "78 cm²"
               ]
             ]
           ]
         },
         {
-          "id": "p4-overlapareas-difficult-3",
+          "id": "p4-overlapareas-difficult-3-r2",
           "lesson": "p4-overlapareas",
           "objective": "4M2.3",
           "kind": "overlay",
@@ -2046,51 +2025,44 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "",
-          "answer": "same",
+          "answer": "a",
           "prompt": [
-            "Which covering statement is true?",
-            "哪個覆蓋說法正確？"
+            "These two squares match exactly. Each covers 9 cm². After sliding one, they cover 15 cm² together. How much still overlaps? Explain your reasoning.",
+            "兩個正方形原本完全重合，每個面積是9平方厘米。移動其中一個後，共覆蓋15平方厘米。重疊面積還有多少？說明理由。"
           ],
           "feedback": [
-            "Exact coverage means equal area.",
-            "完全重合表示面積相等。"
+            "Without overlap they cover 18 cm². The difference of 18 − 15 = 3 cm² is the shared part.",
+            "不重疊時共覆蓋18平方厘米。相差的18 − 15 = 3平方厘米就是重疊部分。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Compare with placing them side by side.",
+            "想想並排而不重疊時的總面積。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "overlay": true,
           "options": [
             [
-              "A",
+              "a",
               [
-                "A fully covers B, with area left over",
-                "A完全覆蓋B，仍有餘下面積"
+                "3 cm²",
+                "3 cm²"
               ]
             ],
             [
-              "B",
+              "b",
               [
-                "B fully covers A, with area left over",
-                "B完全覆蓋A，仍有餘下面積"
+                "6 cm²",
+                "6 cm²"
               ]
             ],
             [
-              "same",
+              "c",
               [
-                "They match exactly",
-                "兩者完全重合"
-              ]
-            ],
-            [
-              "neither",
-              [
-                "Neither fully covers the other",
-                "兩者都不能完全覆蓋對方"
+                "9 cm²",
+                "9 cm²"
               ]
             ]
           ]
@@ -2770,7 +2742,7 @@ window.MathQuizP4AreaData={
       ],
       "normal": [
         {
-          "id": "p4-equaltilearea-normal-1",
+          "id": "p4-equaltilearea-normal-1-r2",
           "lesson": "p4-equaltilearea",
           "objective": "4M2.4",
           "kind": "tiles",
@@ -2892,57 +2864,50 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "",
-          "answer": "fair",
+          "answer": "b",
           "prompt": [
-            "Is this a fair covering?",
-            "這種覆蓋方法合適嗎？"
+            "Each tile covers 2 cm². What area do the tiles cover altogether?",
+            "每塊紙片的面積是2平方厘米。圖中紙片共覆蓋多少面積？"
           ],
           "feedback": [
-            "Use equal-sized tiles, fitted without gaps or overlaps.",
-            "用相同大小的紙片，不留空隙，也不重疊。"
+            "There are 3 × 5 = 15 tiles. Together they cover 15 × 2 = 30 cm².",
+            "共有3 × 5 = 15塊，覆蓋面積是15 × 2 = 30平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Count equal rows before using the area of one tile.",
+            "先數每行有多少塊和共有多少行，再用每塊的面積計算。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "tiling": "fair",
           "options": [
             [
-              "fair",
+              "a",
               [
-                "Yes: equal tiles, no gaps or overlaps",
-                "合適：紙片相同，沒有空隙或重疊"
+                "15 cm²",
+                "15 cm²"
               ]
             ],
             [
-              "gap",
+              "b",
               [
-                "No: there is a gap",
-                "不合適：有空隙"
+                "30 cm²",
+                "30 cm²"
               ]
             ],
             [
-              "overlap",
+              "c",
               [
-                "No: tiles overlap",
-                "不合適：紙片重疊"
-              ]
-            ],
-            [
-              "unequal",
-              [
-                "No: tile sizes differ",
-                "不合適：紙片大小不同"
+                "10 cm²",
+                "10 cm²"
               ]
             ]
           ]
         },
         {
-          "id": "p4-equaltilearea-normal-2",
+          "id": "p4-equaltilearea-normal-2-r2",
           "lesson": "p4-equaltilearea",
           "objective": "4M2.4",
           "kind": "tiles",
@@ -3004,57 +2969,50 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "",
-          "answer": "gap",
+          "answer": "a",
           "prompt": [
-            "Is this a fair covering?",
-            "這種覆蓋方法合適嗎？"
+            "Each tile covers 4 cm². How much of the board is still bare?",
+            "每塊紙片覆蓋4平方厘米。板上還有多少面積未鋪上紙片？"
           ],
           "feedback": [
-            "Use equal-sized tiles, fitted without gaps or overlaps.",
-            "用相同大小的紙片，不留空隙，也不重疊。"
+            "One row has 3 tiles and the other has 2. One tile is missing, leaving 4 cm² bare.",
+            "一行有3塊，另一行有2塊。欠1塊，未鋪的面積是4平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Compare the two rows.",
+            "比較兩行的紙片數目。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "tiling": "gap",
           "options": [
             [
-              "fair",
+              "a",
               [
-                "Yes: equal tiles, no gaps or overlaps",
-                "合適：紙片相同，沒有空隙或重疊"
+                "4 cm²",
+                "4 cm²"
               ]
             ],
             [
-              "gap",
+              "b",
               [
-                "No: there is a gap",
-                "不合適：有空隙"
+                "20 cm²",
+                "20 cm²"
               ]
             ],
             [
-              "overlap",
+              "c",
               [
-                "No: tiles overlap",
-                "不合適：紙片重疊"
-              ]
-            ],
-            [
-              "unequal",
-              [
-                "No: tile sizes differ",
-                "不合適：紙片大小不同"
+                "24 cm²",
+                "24 cm²"
               ]
             ]
           ]
         },
         {
-          "id": "p4-equaltilearea-normal-3",
+          "id": "p4-equaltilearea-normal-3-r2",
           "lesson": "p4-equaltilearea",
           "objective": "4M2.4",
           "kind": "tiles",
@@ -3164,51 +3122,44 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "",
-          "answer": "overlap",
+          "answer": "c",
           "prompt": [
-            "Is this a fair covering?",
-            "這種覆蓋方法合適嗎？"
+            "One extra tile lies on top. How many tiles are needed for just one complete layer?",
+            "有一塊紙片疊在上面。只鋪滿一層需要多少塊？"
           ],
           "feedback": [
-            "Use equal-sized tiles, fitted without gaps or overlaps.",
-            "用相同大小的紙片，不留空隙，也不重疊。"
+            "Each of 3 rows needs 4 tiles. The extra tile covers no new space, so 12 are enough.",
+            "每行4塊，共3行。疊上的一塊沒有增加覆蓋面積，12塊就足夠。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Look for rows that reach both edges.",
+            "找出由一邊鋪到另一邊的完整橫行。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "tiling": "overlap",
           "options": [
             [
-              "fair",
+              "a",
               [
-                "Yes: equal tiles, no gaps or overlaps",
-                "合適：紙片相同，沒有空隙或重疊"
+                "13",
+                "13"
               ]
             ],
             [
-              "gap",
+              "b",
               [
-                "No: there is a gap",
-                "不合適：有空隙"
+                "11",
+                "11"
               ]
             ],
             [
-              "overlap",
+              "c",
               [
-                "No: tiles overlap",
-                "不合適：紙片重疊"
-              ]
-            ],
-            [
-              "unequal",
-              [
-                "No: tile sizes differ",
-                "不合適：紙片大小不同"
+                "12",
+                "12"
               ]
             ]
           ]
@@ -3216,7 +3167,7 @@ window.MathQuizP4AreaData={
       ],
       "difficult": [
         {
-          "id": "p4-equaltilearea-difficult-1",
+          "id": "p4-equaltilearea-difficult-1-r2",
           "lesson": "p4-equaltilearea",
           "objective": "4M2.4",
           "kind": "tiles",
@@ -3308,61 +3259,54 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "",
-          "answer": "unequal",
+          "answer": "b",
           "prompt": [
-            "Is this a fair covering?",
-            "這種覆蓋方法合適嗎？"
+            "The narrow piece is half a square and the wide one is one and a half squares. A pupil counts 10 pieces as 10 square units. How should you judge this? Explain your reasoning.",
+            "窄紙片佔半格，闊紙片佔一格半。同學數出10塊，說面積是10平方單位。你怎樣評價？說明理由。"
           ],
           "feedback": [
-            "Use equal-sized tiles, fitted without gaps or overlaps.",
-            "用相同大小的紙片，不留空隙，也不重疊。"
+            "The two pieces make 2 squares. With 8 more, the total is 10. The number is right by chance. Unequal pieces cannot each count as one square.",
+            "兩塊合共佔2格，加上其餘8格共10格。答案碰巧正確，但大小不一的紙片不能每塊都當作一格。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Combine the two unusual pieces before counting.",
+            "把兩塊大小特別的紙片合起來看。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "tiling": "unequal",
           "options": [
             [
-              "fair",
+              "a",
               [
-                "Yes: equal tiles, no gaps or overlaps",
-                "合適：紙片相同，沒有空隙或重疊"
+                "Right method and total",
+                "方法和總數都正確"
               ]
             ],
             [
-              "gap",
+              "b",
               [
-                "No: there is a gap",
-                "不合適：有空隙"
+                "Right total only",
+                "只有總數正確"
               ]
             ],
             [
-              "overlap",
+              "c",
               [
-                "No: tiles overlap",
-                "不合適：紙片重疊"
-              ]
-            ],
-            [
-              "unequal",
-              [
-                "No: tile sizes differ",
-                "不合適：紙片大小不同"
+                "Wrong total",
+                "總數錯誤"
               ]
             ]
           ]
         },
         {
-          "id": "p4-equaltilearea-difficult-2",
+          "id": "p4-equaltilearea-difficult-2-r2",
           "lesson": "p4-equaltilearea",
           "objective": "4M2.4",
           "kind": "tilecount",
-          "type": "number",
+          "type": "choice",
           "figure": [
             {
               "vertices": [
@@ -3444,27 +3388,50 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "",
-          "answer": "9",
+          "answer": "a",
           "prompt": [
-            "How many equal tiles cover this surface?",
-            "多少塊相同紙片覆蓋這個表面？"
+            "Cut each of the four corner tiles into two equal parts and keep every piece in place. How many pieces are there now, and what area do they cover in original tile units? Explain your reasoning.",
+            "把四角的紙片各剪成相等的兩份，全部留在原位。現在有多少塊？以原來一塊為一個面積單位，總面積是多少？說明理由。"
           ],
           "feedback": [
-            "3 tiles in each of 3 rows: 9 tiles.",
-            "3行，每行3塊，共9塊。"
+            "Four corners become 8 halves. Five uncut tiles remain. There are 13 pieces but they still cover 9 tile units.",
+            "四角變成8塊半片，另有5塊完整紙片，共13塊。覆蓋的面積仍是9個單位。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Separate the number of pieces from the space covered.",
+            "分開考慮塊數和覆蓋的面積。"
           ],
           "answerLabel": [
-            "Tiles",
-            "紙片數"
+            "Answer",
+            "答案"
           ],
-          "tiling": "fair"
+          "tiling": "fair",
+          "options": [
+            [
+              "a",
+              [
+                "13 pieces, 9 units",
+                "13塊，9單位"
+              ]
+            ],
+            [
+              "b",
+              [
+                "13 pieces, 13 units",
+                "13塊，13單位"
+              ]
+            ],
+            [
+              "c",
+              [
+                "9 pieces, 9 units",
+                "9塊，9單位"
+              ]
+            ]
+          ]
         },
         {
-          "id": "p4-equaltilearea-difficult-3",
+          "id": "p4-equaltilearea-difficult-3-r2",
           "lesson": "p4-equaltilearea",
           "objective": "4M2.4",
           "kind": "tiles",
@@ -3544,51 +3511,44 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "",
-          "answer": "fair",
+          "answer": "c",
           "prompt": [
-            "Is this a fair covering?",
-            "這種覆蓋方法合適嗎？"
+            "A second board takes 6 larger tiles. Each larger tile covers as much as two shown here. How much bigger is the second board in small tile units? Explain your reasoning.",
+            "另一塊板剛好鋪滿6塊大紙片，每塊等於圖中兩塊小紙片的面積。另一塊板比圖中的板大多少個小紙片單位？說明理由。"
           ],
           "feedback": [
-            "Use equal-sized tiles, fitted without gaps or overlaps.",
-            "用相同大小的紙片，不留空隙，也不重疊。"
+            "The second board covers 6 × 2 = 12 small tiles. The first covers 8. The difference is 4.",
+            "另一塊板相當於6 × 2 = 12塊小紙片，圖中的板相當於8塊，相差4塊。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Measure both boards using small tiles.",
+            "把兩塊板的面積都換成小紙片的數量。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "tiling": "fair",
           "options": [
             [
-              "fair",
+              "a",
               [
-                "Yes: equal tiles, no gaps or overlaps",
-                "合適：紙片相同，沒有空隙或重疊"
+                "2",
+                "2"
               ]
             ],
             [
-              "gap",
+              "b",
               [
-                "No: there is a gap",
-                "不合適：有空隙"
+                "12",
+                "12"
               ]
             ],
             [
-              "overlap",
+              "c",
               [
-                "No: tiles overlap",
-                "不合適：紙片重疊"
-              ]
-            ],
-            [
-              "unequal",
-              [
-                "No: tile sizes differ",
-                "不合適：紙片大小不同"
+                "4",
+                "4"
               ]
             ]
           ]
@@ -3978,29 +3938,29 @@ window.MathQuizP4AreaData={
       ],
       "normal": [
         {
-          "id": "p4-comparethroughthird-normal-1",
+          "id": "p4-comparethroughthird-normal-1-r2",
           "lesson": "p4-comparethroughthird",
           "objective": "4M2.4",
           "kind": "indirect",
           "type": "choice",
           "figure": [],
           "unit": "",
-          "answer": "unknown",
+          "answer": "b",
           "prompt": [
-            "Compare A’s area with B’s area.",
-            "把A的面積與B比較。"
+            "C has area 20 cm². Which area is possible for B?",
+            "C的面積是20平方厘米。B的面積可能是多少？"
           ],
           "feedback": [
-            "Keep only conclusions that every clue supports.",
-            "只選所有線索都支持的結論。"
+            "B covers less than 20 cm². Only 18 cm² fits. A can also be smaller than C.",
+            "B的面積小於20平方厘米，只有18平方厘米符合。A也可以比C小。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Find the clue about B and C.",
+            "找出有關B和C的線索。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "clues": [
             [
@@ -4020,59 +3980,52 @@ window.MathQuizP4AreaData={
           ],
           "options": [
             [
-              "less",
+              "a",
               [
-                "Smaller",
-                "較小"
+                "22 cm²",
+                "22 cm²"
               ]
             ],
             [
-              "greater",
+              "b",
               [
-                "Larger",
-                "較大"
+                "18 cm²",
+                "18 cm²"
               ]
             ],
             [
-              "equal",
+              "c",
               [
-                "Equal",
-                "相等"
-              ]
-            ],
-            [
-              "unknown",
-              [
-                "Not enough information",
-                "資料不足"
+                "20 cm²",
+                "20 cm²"
               ]
             ]
           ]
         },
         {
-          "id": "p4-comparethroughthird-normal-2",
+          "id": "p4-comparethroughthird-normal-2-r2",
           "lesson": "p4-comparethroughthird",
           "objective": "4M2.4",
           "kind": "indirect",
           "type": "choice",
           "figure": [],
           "unit": "",
-          "answer": "less",
+          "answer": "a",
           "prompt": [
-            "Compare A’s area with C’s area.",
-            "把A的面積與C比較。"
+            "B covers 15 cm². C covers 4 cm² more than B. How much more does C cover than A?",
+            "B的面積是15平方厘米，C比B大4平方厘米。C比A大多少平方厘米？"
           ],
           "feedback": [
-            "Keep only conclusions that every clue supports.",
-            "只選所有線索都支持的結論。"
+            "A and B both cover 15 cm². C covers 19 cm², so C exceeds A by 4 cm².",
+            "A和B的面積都是15平方厘米。C的面積是19平方厘米，比A大4平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Which two shapes can replace one another in this comparison?",
+            "哪兩個圖形在比較時可以互相替代？"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "clues": [
             [
@@ -4092,59 +4045,52 @@ window.MathQuizP4AreaData={
           ],
           "options": [
             [
-              "less",
+              "a",
               [
-                "Smaller",
-                "較小"
+                "4 cm²",
+                "4 cm²"
               ]
             ],
             [
-              "greater",
+              "b",
               [
-                "Larger",
-                "較大"
+                "15 cm²",
+                "15 cm²"
               ]
             ],
             [
-              "equal",
+              "c",
               [
-                "Equal",
-                "相等"
-              ]
-            ],
-            [
-              "unknown",
-              [
-                "Not enough information",
-                "資料不足"
+                "19 cm²",
+                "19 cm²"
               ]
             ]
           ]
         },
         {
-          "id": "p4-comparethroughthird-normal-3",
+          "id": "p4-comparethroughthird-normal-3-r2",
           "lesson": "p4-comparethroughthird",
           "objective": "4M2.4",
           "kind": "indirect",
           "type": "choice",
           "figure": [],
           "unit": "",
-          "answer": "greater",
+          "answer": "c",
           "prompt": [
-            "Compare A’s area with C’s area.",
-            "把A的面積與C比較。"
+            "A covers 18 cm² and C covers 12 cm². Which area could B have?",
+            "A和C的面積分別是18和12平方厘米。B的面積可能是多少？"
           ],
           "feedback": [
-            "Keep only conclusions that every clue supports.",
-            "只選所有線索都支持的結論。"
+            "B must be above 12 and below 18. Only 16 cm² passes both tests.",
+            "B的面積要大於12又小於18平方厘米，只有16平方厘米符合。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Use both comparisons to set limits.",
+            "用兩條線索找出上下限。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "clues": [
             [
@@ -4164,31 +4110,24 @@ window.MathQuizP4AreaData={
           ],
           "options": [
             [
-              "less",
+              "a",
               [
-                "Smaller",
-                "較小"
+                "12 cm²",
+                "12 cm²"
               ]
             ],
             [
-              "greater",
+              "b",
               [
-                "Larger",
-                "較大"
+                "19 cm²",
+                "19 cm²"
               ]
             ],
             [
-              "equal",
+              "c",
               [
-                "Equal",
-                "相等"
-              ]
-            ],
-            [
-              "unknown",
-              [
-                "Not enough information",
-                "資料不足"
+                "16 cm²",
+                "16 cm²"
               ]
             ]
           ]
@@ -4196,29 +4135,29 @@ window.MathQuizP4AreaData={
       ],
       "difficult": [
         {
-          "id": "p4-comparethroughthird-difficult-1",
+          "id": "p4-comparethroughthird-difficult-1-r2",
           "lesson": "p4-comparethroughthird",
           "objective": "4M2.4",
           "kind": "indirect",
           "type": "choice",
           "figure": [],
           "unit": "",
-          "answer": "unknown",
+          "answer": "b",
           "prompt": [
-            "Compare B’s area with C’s area.",
-            "把B的面積與C比較。"
+            "A covers 8 cm². A pupil claims B must be larger than C. Which example follows both clues but proves the pupil wrong? All areas are in cm². Explain your reasoning.",
+            "A的面積是8平方厘米。同學說B一定比C大。哪組數符合兩條線索，又能反駁他？面積以平方厘米計。說明理由。"
           ],
           "feedback": [
-            "Keep only conclusions that every clue supports.",
-            "只選所有線索都支持的結論。"
+            "9 and 12 both exceed 8, but 9 is less than 12. Being larger than A does not settle the order.",
+            "9和12都大於8，但9小於12。兩者都比A大，不能確定哪個較大。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Test each pair against A first, then compare B with C.",
+            "先把每組數與A比較，再比較B和C。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "clues": [
             [
@@ -4238,59 +4177,52 @@ window.MathQuizP4AreaData={
           ],
           "options": [
             [
-              "less",
+              "a",
               [
-                "Smaller",
-                "較小"
+                "B 7, C 12",
+                "B 7, C 12"
               ]
             ],
             [
-              "greater",
+              "b",
               [
-                "Larger",
-                "較大"
+                "B 9, C 12",
+                "B 9, C 12"
               ]
             ],
             [
-              "equal",
+              "c",
               [
-                "Equal",
-                "相等"
-              ]
-            ],
-            [
-              "unknown",
-              [
-                "Not enough information",
-                "資料不足"
+                "B 12, C 9",
+                "B 12, C 9"
               ]
             ]
           ]
         },
         {
-          "id": "p4-comparethroughthird-difficult-2",
+          "id": "p4-comparethroughthird-difficult-2-r2",
           "lesson": "p4-comparethroughthird",
           "objective": "4M2.4",
           "kind": "indirect",
           "type": "choice",
           "figure": [],
           "unit": "",
-          "answer": "equal",
+          "answer": "c",
           "prompt": [
-            "Compare A’s area with C’s area.",
-            "把A的面積與C比較。"
+            "A, B and C cover 36 cm² in total without overlap. Cut 3 cm² off A. How much do A and C now cover together without overlap? Explain your reasoning.",
+            "A、B、C互不重疊，共覆蓋36平方厘米。從A剪去3平方厘米。現在A和C互不重疊，共覆蓋多少面積？說明理由。"
           ],
           "feedback": [
-            "Keep only conclusions that every clue supports.",
-            "只選所有線索都支持的結論。"
+            "Each covers 36 ÷ 3 = 12 cm². A now covers 9 cm² and C still covers 12 cm². Together they cover 21 cm².",
+            "每個面積是36 ÷ 3 = 12平方厘米。A餘下9平方厘米，C仍有12平方厘米，合共21平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Use the clues to divide the original total fairly.",
+            "根據線索把原來的總面積平分。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "clues": [
             [
@@ -4310,59 +4242,52 @@ window.MathQuizP4AreaData={
           ],
           "options": [
             [
-              "less",
+              "a",
               [
-                "Smaller",
-                "較小"
+                "24 cm²",
+                "24 cm²"
               ]
             ],
             [
-              "greater",
+              "b",
               [
-                "Larger",
-                "較大"
+                "33 cm²",
+                "33 cm²"
               ]
             ],
             [
-              "equal",
+              "c",
               [
-                "Equal",
-                "相等"
-              ]
-            ],
-            [
-              "unknown",
-              [
-                "Not enough information",
-                "資料不足"
+                "21 cm²",
+                "21 cm²"
               ]
             ]
           ]
         },
         {
-          "id": "p4-comparethroughthird-difficult-3",
+          "id": "p4-comparethroughthird-difficult-3-r2",
           "lesson": "p4-comparethroughthird",
           "objective": "4M2.4",
           "kind": "indirect",
           "type": "choice",
           "figure": [],
           "unit": "",
-          "answer": "less",
+          "answer": "a",
           "prompt": [
-            "Compare B’s area with C’s area.",
-            "把B的面積與C比較。"
+            "A is 6 cm² larger than B. Cut a piece from C and add it to B without overlap. What area must you move to make B and C equal? Explain your reasoning.",
+            "A比B大6平方厘米。從C剪下一塊，不重疊地拼到B上。要令B和C的面積相等，應移多少面積？說明理由。"
           ],
           "feedback": [
-            "Keep only conclusions that every clue supports.",
-            "只選所有線索都支持的結論。"
+            "C equals A, so C exceeds B by 6 cm². Moving 3 cm² reduces C by 3 and increases B by 3, closing the gap.",
+            "C與A面積相等，所以C比B大6平方厘米。移3平方厘米，C減3，B加3，差距剛好消失。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Each unit moved changes both areas.",
+            "每移一個單位，兩個面積都會改變。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "clues": [
             [
@@ -4382,31 +4307,24 @@ window.MathQuizP4AreaData={
           ],
           "options": [
             [
-              "less",
+              "a",
               [
-                "Smaller",
-                "較小"
+                "3 cm²",
+                "3 cm²"
               ]
             ],
             [
-              "greater",
+              "b",
               [
-                "Larger",
-                "較大"
+                "6 cm²",
+                "6 cm²"
               ]
             ],
             [
-              "equal",
+              "c",
               [
-                "Equal",
-                "相等"
-              ]
-            ],
-            [
-              "unknown",
-              [
-                "Not enough information",
-                "資料不足"
+                "12 cm²",
+                "12 cm²"
               ]
             ]
           ]
@@ -4755,7 +4673,7 @@ window.MathQuizP4AreaData={
       ],
       "normal": [
         {
-          "id": "p4-squareunits-normal-1",
+          "id": "p4-squareunits-normal-1-r2",
           "lesson": "p4-squareunits",
           "objective": "4M2.5",
           "kind": "unit",
@@ -4786,143 +4704,143 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "m",
-          "answer": "square",
+          "answer": "b",
           "prompt": [
-            "What is this square’s area?",
-            "這個正方形的面積是多少？"
+            "Lay 3 rows of 4 mats like this one with no gaps or overlaps. What floor area is covered?",
+            "把圖中的地墊鋪成3行，每行4塊，不留空隙也不重疊。共覆蓋多少地面？"
           ],
           "feedback": [
-            "Each side is 1 m. The surface is 1 m².",
-            "每邊長1米，面積是1平方米。"
+            "Each mat covers 1 m². With 3 × 4 = 12 mats the area is 12 m².",
+            "每塊地墊覆蓋1平方米。3 × 4 = 12塊，共覆蓋12平方米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Find the surface covered by one mat.",
+            "先求一塊地墊的面積。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "options": [
             [
-              "square",
+              "a",
               [
-                "1 m²",
-                "1平方米"
+                "12 m",
+                "12 m"
               ]
             ],
             [
-              "length",
+              "b",
               [
-                "1 m",
-                "1米"
+                "12 m²",
+                "12 m²"
               ]
             ],
             [
-              "boundary",
+              "c",
               [
-                "4 m²",
-                "4平方米"
+                "12 cm²",
+                "12 cm²"
               ]
             ]
           ]
         },
         {
-          "id": "p4-squareunits-normal-2",
+          "id": "p4-squareunits-normal-2-r2",
           "lesson": "p4-squareunits",
           "objective": "4M2.5",
           "kind": "unit",
           "type": "choice",
           "figure": [],
           "unit": "",
-          "answer": "cm2",
+          "answer": "a",
           "prompt": [
-            "More convenient area unit for a small card?",
-            "量度小卡紙面積，用哪個單位較方便？"
+            "A card is 8 cm long and 5 cm wide. Which entry belongs in the area column?",
+            "卡紙長8厘米，闊5厘米。面積一欄應填甚麼？"
           ],
           "feedback": [
-            "Use square units. Choose a size suited to the surface.",
-            "用平方單位，選擇適合表面大小的單位。"
+            "Five rows of 8 centimetre squares give 40 cm². The unit must describe a surface.",
+            "每行8個1平方厘米的小正方形，共5行，面積是40平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Picture rows of centimetre squares.",
+            "想像逐行鋪上邊長1厘米的正方形。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "context": "a small card",
           "options": [
             [
-              "cm2",
+              "a",
               [
-                "cm²",
-                "平方厘米"
+                "40 cm²",
+                "40 cm²"
               ]
             ],
             [
-              "m2",
+              "b",
               [
-                "m²",
-                "平方米"
+                "40 cm",
+                "40 cm"
               ]
             ],
             [
-              "cm",
+              "c",
               [
-                "cm",
-                "厘米"
+                "26 cm",
+                "26 cm"
               ]
             ]
           ]
         },
         {
-          "id": "p4-squareunits-normal-3",
+          "id": "p4-squareunits-normal-3-r2",
           "lesson": "p4-squareunits",
           "objective": "4M2.5",
           "kind": "unit",
           "type": "choice",
           "figure": [],
           "unit": "",
-          "answer": "m2",
+          "answer": "c",
           "prompt": [
-            "More convenient area unit for a classroom floor?",
-            "量度課室地面面積，用哪個單位較方便？"
+            "A classroom floor measures 7 m by 6 m. Each pack covers 6 m². How many packs cover the whole floor with no waste?",
+            "課室地面長7米、闊6米。每包材料可鋪6平方米。沒有損耗，鋪滿地面要多少包？"
           ],
           "feedback": [
-            "Use square units. Choose a size suited to the surface.",
-            "用平方單位，選擇適合表面大小的單位。"
+            "The floor covers 7 × 6 = 42 m². Each pack covers 6 m², so 42 ÷ 6 = 7 packs.",
+            "地面面積是7 × 6 = 42平方米。每包可鋪6平方米，所以要42 ÷ 6 = 7包。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Compare the floor area with the area one pack covers.",
+            "把地面面積和每包可鋪的面積比較。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "context": "a classroom floor",
           "options": [
             [
-              "cm2",
+              "a",
               [
-                "cm²",
-                "平方厘米"
+                "6",
+                "6"
               ]
             ],
             [
-              "m2",
+              "b",
               [
-                "m²",
-                "平方米"
+                "42",
+                "42"
               ]
             ],
             [
-              "cm",
+              "c",
               [
-                "cm",
-                "厘米"
+                "7",
+                "7"
               ]
             ]
           ]
@@ -4930,7 +4848,7 @@ window.MathQuizP4AreaData={
       ],
       "difficult": [
         {
-          "id": "p4-squareunits-difficult-1",
+          "id": "p4-squareunits-difficult-1-r2",
           "lesson": "p4-squareunits",
           "objective": "4M2.5",
           "kind": "unit",
@@ -4961,49 +4879,49 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "cm",
-          "answer": "square",
+          "answer": "b",
           "prompt": [
-            "What is this square’s area?",
-            "這個正方形的面積是多少？"
+            "Four copies of this square make one larger square. A pupil writes 8 cm² after counting the outer edges. Which pair gives the area and perimeter, in that order? Explain your reasoning.",
+            "把4個圖中的正方形拼成一個大正方形。同學數了外邊後寫下8平方厘米。面積和周界依次是多少？說明理由。"
           ],
           "feedback": [
-            "Each side is 1 cm. The surface is 1 cm².",
-            "每邊長1厘米，面積是1平方厘米。"
+            "Four unit squares cover 4 cm². Each side is 2 cm, so the perimeter is 8 cm.",
+            "4格共佔4平方厘米。每邊長2厘米，周界是8厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Distinguish the number of tiles from the length around them.",
+            "分清方格數和外圍長度。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "options": [
             [
-              "square",
+              "a",
               [
-                "1 cm²",
-                "1平方厘米"
+                "8 cm², 4 cm",
+                "8 cm², 4 cm"
               ]
             ],
             [
-              "length",
+              "b",
               [
-                "1 cm",
-                "1厘米"
+                "4 cm², 8 cm",
+                "4 cm², 8 cm"
               ]
             ],
             [
-              "boundary",
+              "c",
               [
-                "4 cm²",
-                "4平方厘米"
+                "4 cm², 4 cm",
+                "4 cm², 4 cm"
               ]
             ]
           ]
         },
         {
-          "id": "p4-squareunits-difficult-2",
+          "id": "p4-squareunits-difficult-2-r2",
           "lesson": "p4-squareunits",
           "objective": "4M2.5",
           "kind": "unit",
@@ -5034,93 +4952,93 @@ window.MathQuizP4AreaData={
             }
           ],
           "unit": "m",
-          "answer": "square",
+          "answer": "a",
           "prompt": [
-            "What is this square’s area?",
-            "這個正方形的面積是多少？"
+            "A pupil says 100 squares of side 1 cm can cover this whole square. How many such squares are still missing after using 100? Explain your reasoning.",
+            "同學說100個邊長1厘米的小正方形足以鋪滿圖中的正方形。用了100個後還欠多少個？說明理由。"
           ],
           "feedback": [
-            "Each side is 1 m. The surface is 1 m².",
-            "每邊長1米，面積是1平方米。"
+            "One metre is 100 cm. There are 100 rows of 100 squares. Of the 10 000 needed, 10 000 − 100 = 9 900 are missing.",
+            "1米等於100厘米。每行100個，共100行。需要10 000個，還欠10 000 − 100 = 9 900個。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Convert each side to centimetres and count rows.",
+            "把每條邊換算成厘米，再數行數。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "options": [
             [
-              "square",
+              "a",
               [
-                "1 m²",
-                "1平方米"
+                "9 900",
+                "9 900"
               ]
             ],
             [
-              "length",
+              "b",
               [
-                "1 m",
-                "1米"
+                "900",
+                "900"
               ]
             ],
             [
-              "boundary",
+              "c",
               [
-                "4 m²",
-                "4平方米"
+                "0",
+                "0"
               ]
             ]
           ]
         },
         {
-          "id": "p4-squareunits-difficult-3",
+          "id": "p4-squareunits-difficult-3-r2",
           "lesson": "p4-squareunits",
           "objective": "4M2.5",
           "kind": "unit",
           "type": "choice",
           "figure": [],
           "unit": "",
-          "answer": "cm2",
+          "answer": "c",
           "prompt": [
-            "More convenient area unit for a small card?",
-            "量度小卡紙面積，用哪個單位較方便？"
+            "A card measures 10 cm by 6 cm. A label says its area is 60 m². How many cards of the measured size would cover the stated area without overlap? Explain your reasoning.",
+            "一張卡紙長10厘米、闊6厘米，標籤卻寫面積是60平方米。要不重疊地鋪滿標籤所寫的面積，實際需要多少張這樣的卡紙？說明理由。"
           ],
           "feedback": [
-            "Use square units. Choose a size suited to the surface.",
-            "用平方單位，選擇適合表面大小的單位。"
+            "The card covers 60 cm². Each square metre holds 100 × 100 centimetre squares. So 60 m² is 10 000 times the area of this card.",
+            "卡紙面積是60平方厘米。每平方米有100 × 100個1平方厘米的小正方形，所以60平方米是卡紙面積的10 000倍。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Compare one square metre with one square centimetre.",
+            "比較1平方米和1平方厘米。"
           ],
           "answerLabel": [
-            "Area (cm²)",
-            "面積（平方厘米）"
+            "Answer",
+            "答案"
           ],
           "context": "a small card",
           "options": [
             [
-              "cm2",
+              "a",
               [
-                "cm²",
-                "平方厘米"
+                "100",
+                "100"
               ]
             ],
             [
-              "m2",
+              "b",
               [
-                "m²",
-                "平方米"
+                "1 000",
+                "1 000"
               ]
             ],
             [
-              "cm",
+              "c",
               [
-                "cm",
-                "厘米"
+                "10 000",
+                "10 000"
               ]
             ]
           ]
