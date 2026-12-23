@@ -498,7 +498,7 @@ window.MathQuizP4DirectionsData={
       ],
       "normal": [
         {
-          "id": "p4-eightpoints-normal-1",
+          "id": "p4-eightpoints-normal-1-r2",
           "lesson": "p4-eightpoints",
           "objective": "4S3.1",
           "type": "choice",
@@ -577,22 +577,22 @@ window.MathQuizP4DirectionsData={
           },
           "reference": "O",
           "target": "A",
-          "answer": "N",
+          "answer": "E",
           "prompt": [
-            "Which direction is A?",
-            "A是哪一方？"
+            "Face A from O. Turn a quarter turn clockwise. Which way do you face?",
+            "在O面向A，順時針轉四分之一圈。現在面向哪一方？"
           ],
           "feedback": [
-            "N means north.",
-            "N表示北。"
+            "A is north. A quarter turn clockwise passes northeast and ends at east.",
+            "A在北方。順時針轉四分之一圈，經過東北，到達東方。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Find your starting direction before turning.",
+            "先找出轉動前的方向。"
           ]
         },
         {
-          "id": "p4-eightpoints-normal-2",
+          "id": "p4-eightpoints-normal-2-r2",
           "lesson": "p4-eightpoints",
           "objective": "4S3.1",
           "type": "choice",
@@ -671,22 +671,22 @@ window.MathQuizP4DirectionsData={
           },
           "reference": "O",
           "target": "A",
-          "answer": "E",
+          "answer": "NE",
           "prompt": [
-            "Which direction is A?",
-            "A是哪一方？"
+            "A flag is halfway in direction between north and the ray from O to A, on the shorter arc. Which direction is it from O?",
+            "從O看，旗子的方向在北和OA方向之間較小角的正中。旗子在O的哪一方？"
           ],
           "feedback": [
-            "E means east.",
-            "E表示東。"
+            "OA points east. Halfway from north to east is northeast.",
+            "OA指向東。北和東的正中是東北。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Look for the diagonal that splits the angle equally.",
+            "找出平分這個角的斜線。"
           ]
         },
         {
-          "id": "p4-eightpoints-normal-3",
+          "id": "p4-eightpoints-normal-3-r2",
           "lesson": "p4-eightpoints",
           "objective": "4S3.1",
           "type": "choice",
@@ -760,196 +760,6 @@ window.MathQuizP4DirectionsData={
             ],
             "A": [
               0,
-              2
-            ]
-          },
-          "reference": "O",
-          "target": "A",
-          "answer": "S",
-          "prompt": [
-            "Which direction is A?",
-            "A是哪一方？"
-          ],
-          "feedback": [
-            "S means south.",
-            "S表示南。"
-          ],
-          "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
-          ]
-        }
-      ],
-      "difficult": [
-        {
-          "id": "p4-eightpoints-difficult-1",
-          "lesson": "p4-eightpoints",
-          "objective": "4S3.1",
-          "type": "choice",
-          "options": [
-            [
-              "N",
-              [
-                "N · North",
-                "北（N）"
-              ]
-            ],
-            [
-              "NE",
-              [
-                "NE · Northeast",
-                "東北（NE）"
-              ]
-            ],
-            [
-              "E",
-              [
-                "E · East",
-                "東（E）"
-              ]
-            ],
-            [
-              "SE",
-              [
-                "SE · Southeast",
-                "東南（SE）"
-              ]
-            ],
-            [
-              "S",
-              [
-                "S · South",
-                "南（S）"
-              ]
-            ],
-            [
-              "SW",
-              [
-                "SW · Southwest",
-                "西南（SW）"
-              ]
-            ],
-            [
-              "W",
-              [
-                "W · West",
-                "西（W）"
-              ]
-            ],
-            [
-              "NW",
-              [
-                "NW · Northwest",
-                "西北（NW）"
-              ]
-            ]
-          ],
-          "kind": "rose",
-          "north": [
-            0,
-            -1
-          ],
-          "points": {
-            "O": [
-              0,
-              0
-            ],
-            "A": [
-              -2,
-              0
-            ]
-          },
-          "reference": "O",
-          "target": "A",
-          "answer": "W",
-          "prompt": [
-            "Which direction is A?",
-            "A是哪一方？"
-          ],
-          "feedback": [
-            "W means west.",
-            "W表示西。"
-          ],
-          "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
-          ]
-        },
-        {
-          "id": "p4-eightpoints-difficult-2",
-          "lesson": "p4-eightpoints",
-          "objective": "4S3.1",
-          "type": "choice",
-          "options": [
-            [
-              "N",
-              [
-                "N · North",
-                "北（N）"
-              ]
-            ],
-            [
-              "NE",
-              [
-                "NE · Northeast",
-                "東北（NE）"
-              ]
-            ],
-            [
-              "E",
-              [
-                "E · East",
-                "東（E）"
-              ]
-            ],
-            [
-              "SE",
-              [
-                "SE · Southeast",
-                "東南（SE）"
-              ]
-            ],
-            [
-              "S",
-              [
-                "S · South",
-                "南（S）"
-              ]
-            ],
-            [
-              "SW",
-              [
-                "SW · Southwest",
-                "西南（SW）"
-              ]
-            ],
-            [
-              "W",
-              [
-                "W · West",
-                "西（W）"
-              ]
-            ],
-            [
-              "NW",
-              [
-                "NW · Northwest",
-                "西北（NW）"
-              ]
-            ]
-          ],
-          "kind": "rose",
-          "north": [
-            0,
-            -1
-          ],
-          "points": {
-            "O": [
-              0,
-              0
-            ],
-            "A": [
-              -2,
               2
             ]
           },
@@ -957,20 +767,210 @@ window.MathQuizP4DirectionsData={
           "target": "A",
           "answer": "SW",
           "prompt": [
-            "Which direction is A?",
-            "A是哪一方？"
+            "From O, face A. Turn right by one of the eight equal steps. Which way do you face?",
+            "在O面向A。把一圈分成八等份，向右轉一份。現在面向哪一方？"
           ],
           "feedback": [
-            "SW means southwest.",
-            "SW表示西南。"
+            "Facing south, your right is west. One step towards west takes you to southwest.",
+            "面向南時，右方是西。向西轉一份便面向西南。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Use your own right as you face A.",
+            "想像自己面向A，找出自己的右方。"
+          ]
+        }
+      ],
+      "difficult": [
+        {
+          "id": "p4-eightpoints-difficult-1-r2",
+          "lesson": "p4-eightpoints",
+          "objective": "4S3.1",
+          "type": "choice",
+          "options": [
+            [
+              "N",
+              [
+                "N · North",
+                "北（N）"
+              ]
+            ],
+            [
+              "NE",
+              [
+                "NE · Northeast",
+                "東北（NE）"
+              ]
+            ],
+            [
+              "E",
+              [
+                "E · East",
+                "東（E）"
+              ]
+            ],
+            [
+              "SE",
+              [
+                "SE · Southeast",
+                "東南（SE）"
+              ]
+            ],
+            [
+              "S",
+              [
+                "S · South",
+                "南（S）"
+              ]
+            ],
+            [
+              "SW",
+              [
+                "SW · Southwest",
+                "西南（SW）"
+              ]
+            ],
+            [
+              "W",
+              [
+                "W · West",
+                "西（W）"
+              ]
+            ],
+            [
+              "NW",
+              [
+                "NW · Northwest",
+                "西北（NW）"
+              ]
+            ]
+          ],
+          "kind": "rose",
+          "north": [
+            0,
+            -1
+          ],
+          "points": {
+            "O": [
+              0,
+              0
+            ],
+            "A": [
+              -2,
+              0
+            ]
+          },
+          "reference": "O",
+          "target": "A",
+          "answer": "SE",
+          "prompt": [
+            "Face A from O. Lin says three eighths of a turn to the left ends at northeast. Where do you actually face? Explain your reasoning.",
+            "在O面向A。小蓮說向左轉八分之三圈便面向東北。實際面向哪一方？解釋原因。"
+          ],
+          "feedback": [
+            "Start west. Turning left gives southwest, south, then southeast. Lin turned right.",
+            "由西開始，左轉依次到西南、南、東南。小蓮轉了右。"
+          ],
+          "hint": [
+            "List each direction reached, leaving out the starting direction.",
+            "依次列出每步到達的方向，不計起點。"
           ]
         },
         {
-          "id": "p4-eightpoints-difficult-3",
+          "id": "p4-eightpoints-difficult-2-r2",
+          "lesson": "p4-eightpoints",
+          "objective": "4S3.1",
+          "type": "choice",
+          "options": [
+            [
+              "N",
+              [
+                "N · North",
+                "北（N）"
+              ]
+            ],
+            [
+              "NE",
+              [
+                "NE · Northeast",
+                "東北（NE）"
+              ]
+            ],
+            [
+              "E",
+              [
+                "E · East",
+                "東（E）"
+              ]
+            ],
+            [
+              "SE",
+              [
+                "SE · Southeast",
+                "東南（SE）"
+              ]
+            ],
+            [
+              "S",
+              [
+                "S · South",
+                "南（S）"
+              ]
+            ],
+            [
+              "SW",
+              [
+                "SW · Southwest",
+                "西南（SW）"
+              ]
+            ],
+            [
+              "W",
+              [
+                "W · West",
+                "西（W）"
+              ]
+            ],
+            [
+              "NW",
+              [
+                "NW · Northwest",
+                "西北（NW）"
+              ]
+            ]
+          ],
+          "kind": "rose",
+          "north": [
+            0,
+            -1
+          ],
+          "points": {
+            "O": [
+              0,
+              0
+            ],
+            "A": [
+              -2,
+              2
+            ]
+          },
+          "reference": "O",
+          "target": "A",
+          "answer": "NW",
+          "prompt": [
+            "You face A from O and turn right twice by one eighth of a turn each time. Ho says two turns mean a half turn. Where do you face? Explain your reasoning.",
+            "在O面向A，向右轉兩次，每次轉八分之一圈。小豪說兩次就是半圈。現在面向哪一方？解釋原因。"
+          ],
+          "feedback": [
+            "From southwest, go clockwise to west, then northwest. Two eighths make a quarter turn. A half turn needs four.",
+            "從西南順時針轉到西，再到西北。兩個八分之一圈是四分之一圈，半圈需要四個。"
+          ],
+          "hint": [
+            "How many eighths make half a turn?",
+            "半圈包含多少個八分之一圈？"
+          ]
+        },
+        {
+          "id": "p4-eightpoints-difficult-3-r2",
           "lesson": "p4-eightpoints",
           "objective": "4S3.1",
           "type": "choice",
@@ -1049,18 +1049,18 @@ window.MathQuizP4DirectionsData={
           },
           "reference": "O",
           "target": "A",
-          "answer": "NW",
+          "answer": "E",
           "prompt": [
-            "Which direction is A?",
-            "A是哪一方？"
+            "After facing A from O, you turn three eighths clockwise, then one eighth anticlockwise, then one eighth clockwise. What is your final direction? Explain your reasoning.",
+            "在O面向A，順時針轉八分之三圈，再逆時針轉八分之一圈，最後順時針轉八分之一圈。現在面向哪一方？解釋原因。"
           ],
           "feedback": [
-            "NW means northwest.",
-            "NW表示西北。"
+            "The last two turns cancel. From northwest take three clockwise steps through north and northeast to east.",
+            "最後兩次轉動互相抵消。由西北順時針轉三份，經北、東北，到東。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Which two turns cancel?",
+            "哪兩次轉動互相抵消？"
           ]
         }
       ]
@@ -1578,7 +1578,7 @@ window.MathQuizP4DirectionsData={
       ],
       "normal": [
         {
-          "id": "p4-fromaplace-normal-1",
+          "id": "p4-fromaplace-normal-1-r2",
           "lesson": "p4-fromaplace",
           "objective": "4S3.1",
           "type": "choice",
@@ -1660,23 +1660,23 @@ window.MathQuizP4DirectionsData={
             ]
           },
           "reference": "A",
-          "target": "B",
-          "answer": "N",
+          "target": "C",
+          "answer": "S",
           "prompt": [
-            "B is which direction from A?",
-            "B在A的哪一方？"
+            "A is a school and C is a shop. Which way do you walk straight from school to shop?",
+            "A是學校，C是商店。由學校直走到商店，應向哪一方走？"
           ],
           "feedback": [
-            "Start at A, then use the north arrow to look towards B.",
-            "由A出發，根據北方箭咀望向B。"
+            "North points up. C is directly below A, so walk south.",
+            "北指向上。C在A正下方，所以向南走。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Use A as your starting point.",
+            "以A為起點。"
           ]
         },
         {
-          "id": "p4-fromaplace-normal-2",
+          "id": "p4-fromaplace-normal-2-r2",
           "lesson": "p4-fromaplace",
           "objective": "4S3.1",
           "type": "choice",
@@ -1757,24 +1757,24 @@ window.MathQuizP4DirectionsData={
               -2
             ]
           },
-          "reference": "A",
+          "reference": "C",
           "target": "B",
           "answer": "SE",
           "prompt": [
-            "B is which direction from A?",
-            "B在A的哪一方？"
+            "A bus runs straight from C through A to B. What is its direction of travel?",
+            "巴士從C經A直駛至B。巴士向哪一方行駛？"
           ],
           "feedback": [
-            "Start at A, then use the north arrow to look towards B.",
-            "由A出發，根據北方箭咀望向B。"
+            "Both parts go down and right. With north up, this means southeast.",
+            "兩段都向右下方。北在上方，所以是東南。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Trace the line starting at C.",
+            "由C沿直線移動。"
           ]
         },
         {
-          "id": "p4-fromaplace-normal-3",
+          "id": "p4-fromaplace-normal-3-r2",
           "lesson": "p4-fromaplace",
           "objective": "4S3.1",
           "type": "choice",
@@ -1855,26 +1855,26 @@ window.MathQuizP4DirectionsData={
               0
             ]
           },
-          "reference": "A",
-          "target": "B",
-          "answer": "W",
+          "reference": "B",
+          "target": "C",
+          "answer": "E",
           "prompt": [
-            "B is which direction from A?",
-            "B在A的哪一方？"
+            "You start at B and pass A without turning. Which direction takes you to C?",
+            "從B出發，經過A時不轉彎。向哪一方走會到達C？"
           ],
           "feedback": [
-            "Start at A, then use the north arrow to look towards B.",
-            "由A出發，根據北方箭咀望向B。"
+            "C lies to the right of B along the same row. North is up, so this is east.",
+            "C在B的正右方。北在上方，所以這是東。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Check the position of C relative to B.",
+            "看看C相對B的位置。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-fromaplace-difficult-1",
+          "id": "p4-fromaplace-difficult-1-r2",
           "lesson": "p4-fromaplace",
           "objective": "4S3.1",
           "type": "choice",
@@ -1956,23 +1956,23 @@ window.MathQuizP4DirectionsData={
             ]
           },
           "reference": "A",
-          "target": "B",
-          "answer": "NE",
+          "target": "C",
+          "answer": "SW",
           "prompt": [
-            "B is which direction from A?",
-            "B在A的哪一方？"
+            "Ming says C is northeast of A because he traced C to A. Which direction is C from A? Explain your reasoning.",
+            "小明沿C走到A，便說C在A的東北方。從A看，C在哪一方？解釋原因。"
           ],
           "feedback": [
-            "Start at A, then use the north arrow to look towards B.",
-            "由A出發，根據北方箭咀望向B。"
+            "Start at A and move down and left to C. That is southwest. Ming described the reverse trip.",
+            "由A向左下方到C，是西南。小明說的是回程方向。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "In the phrase “C from A”, which place is the starting point?",
+            "要找C相對A的方向，應從哪裏出發？"
           ]
         },
         {
-          "id": "p4-fromaplace-difficult-2",
+          "id": "p4-fromaplace-difficult-2-r2",
           "lesson": "p4-fromaplace",
           "objective": "4S3.1",
           "type": "choice",
@@ -2053,24 +2053,24 @@ window.MathQuizP4DirectionsData={
               -2
             ]
           },
-          "reference": "A",
-          "target": "B",
-          "answer": "S",
+          "reference": "B",
+          "target": "A",
+          "answer": "N",
           "prompt": [
-            "B is which direction from A?",
-            "B在A的哪一方？"
+            "A new stop lies halfway between B and A. Ho says it must be south of B because B is south of A. Where is the stop from B? Explain your reasoning.",
+            "新站在B和A的中點。小豪說B在A以南，所以新站在B以南。從B看，新站在哪一方？解釋原因。"
           ],
           "feedback": [
-            "Start at A, then use the north arrow to look towards B.",
-            "由A出發，根據北方箭咀望向B。"
+            "B is below A. To reach the midpoint from B, go up towards A, which is north.",
+            "B在A下方。從B到中點要向上走近A，即向北走。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Place a finger at B before marking the midpoint.",
+            "先把手指放在B，再找中點。"
           ]
         },
         {
-          "id": "p4-fromaplace-difficult-3",
+          "id": "p4-fromaplace-difficult-3-r2",
           "lesson": "p4-fromaplace",
           "objective": "4S3.1",
           "type": "choice",
@@ -2152,19 +2152,19 @@ window.MathQuizP4DirectionsData={
             ]
           },
           "reference": "A",
-          "target": "B",
-          "answer": "NW",
+          "target": "C",
+          "answer": "SE",
           "prompt": [
-            "B is which direction from A?",
-            "B在A的哪一方？"
+            "A runner travels from B to A. A friend says to turn around at A to reach C. What direction should the runner take from A to C? Explain your reasoning.",
+            "跑手由B到A。朋友說要在A掉頭才會到C。由A到C應向哪一方跑？解釋原因。"
           ],
           "feedback": [
-            "Start at A, then use the north arrow to look towards B.",
-            "由A出發，根據北方箭咀望向B。"
+            "B to A and A to C both go southeast. Turning around would lead back to B.",
+            "由B到A和由A到C都是向東南。掉頭會返回B。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Compare the direction of each part of the route.",
+            "比較前後兩段路的方向。"
           ]
         }
       ]
@@ -2682,7 +2682,7 @@ window.MathQuizP4DirectionsData={
       ],
       "normal": [
         {
-          "id": "p4-reversedirection-normal-1",
+          "id": "p4-reversedirection-normal-1-r2",
           "lesson": "p4-reversedirection",
           "objective": "4S3.1",
           "type": "choice",
@@ -2767,20 +2767,20 @@ window.MathQuizP4DirectionsData={
           "target": "A",
           "answer": "SW",
           "prompt": [
-            "From B, which direction is A?",
-            "由B望向A，是哪一方？"
+            "A cyclist rides from A to B and returns along the same path. Which way is the return trip?",
+            "單車手由A騎到B，再原路折返。回程向哪一方？"
           ],
           "feedback": [
-            "The return direction is opposite. Northeast reverses to southwest.",
-            "返回方向相反，例如東北的相反方向是西南。"
+            "The outward trip goes northeast. Reverse both parts of the direction to get southwest.",
+            "去程向東北，把東和北都反轉，回程便向西南。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Start the return trip at B.",
+            "回程以B為起點。"
           ]
         },
         {
-          "id": "p4-reversedirection-normal-2",
+          "id": "p4-reversedirection-normal-2-r2",
           "lesson": "p4-reversedirection",
           "objective": "4S3.1",
           "type": "choice",
@@ -2861,24 +2861,24 @@ window.MathQuizP4DirectionsData={
               -2
             ]
           },
-          "reference": "B",
-          "target": "A",
-          "answer": "N",
+          "reference": "C",
+          "target": "B",
+          "answer": "S",
           "prompt": [
-            "From B, which direction is A?",
-            "由B望向A，是哪一方？"
+            "A parcel goes from B to C. A reply comes back along the same line. Which way does the reply travel?",
+            "包裹由B送到C。回信沿原路送回，向哪一方走？"
           ],
           "feedback": [
-            "The return direction is opposite. Northeast reverses to southwest.",
-            "返回方向相反，例如東北的相反方向是西南。"
+            "The reply goes from C past A to B, directly south.",
+            "回信由C經A到B，向正南走。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Where does the reply start?",
+            "回信從哪裏出發？"
           ]
         },
         {
-          "id": "p4-reversedirection-normal-3",
+          "id": "p4-reversedirection-normal-3-r2",
           "lesson": "p4-reversedirection",
           "objective": "4S3.1",
           "type": "choice",
@@ -2959,26 +2959,26 @@ window.MathQuizP4DirectionsData={
               2
             ]
           },
-          "reference": "B",
-          "target": "A",
+          "reference": "A",
+          "target": "B",
           "answer": "SE",
           "prompt": [
-            "From B, which direction is A?",
-            "由B望向A，是哪一方？"
+            "You look from A towards B, then turn halfway round. Which direction are you facing now?",
+            "你在A望向B，然後轉半圈。現在面向哪一方？"
           ],
           "feedback": [
-            "The return direction is opposite. Northeast reverses to southwest.",
-            "返回方向相反，例如東北的相反方向是西南。"
+            "B is northwest of A. A half turn exchanges north with south and west with east, giving southeast.",
+            "B在A的西北方。轉半圈後，北變南，西變東，所以面向東南。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Find the direction opposite the outward view.",
+            "找出與原來視線相反的方向。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-reversedirection-difficult-1",
+          "id": "p4-reversedirection-difficult-1-r2",
           "lesson": "p4-reversedirection",
           "objective": "4S3.1",
           "type": "choice",
@@ -3063,20 +3063,20 @@ window.MathQuizP4DirectionsData={
           "target": "A",
           "answer": "W",
           "prompt": [
-            "From B, which direction is A?",
-            "由B望向A，是哪一方？"
+            "A sign at B points east and says “To A”. Lee says it is correct because B is east of A. Which way should the sign point? Explain your reasoning.",
+            "B處的「往A」路牌指向東。小李說B在A以東，所以路牌正確。路牌應指向哪一方？解釋原因。"
           ],
           "feedback": [
-            "The return direction is opposite. Northeast reverses to southwest.",
-            "返回方向相反，例如東北的相反方向是西南。"
+            "B is east of A, so A is west of B. The sign must show the return direction.",
+            "B在A以東，A便在B以西。路牌應指出回程方向。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Stand at the sign in your imagination.",
+            "想像自己站在路牌旁。"
           ]
         },
         {
-          "id": "p4-reversedirection-difficult-2",
+          "id": "p4-reversedirection-difficult-2-r2",
           "lesson": "p4-reversedirection",
           "objective": "4S3.1",
           "type": "choice",
@@ -3161,20 +3161,20 @@ window.MathQuizP4DirectionsData={
           "target": "A",
           "answer": "NE",
           "prompt": [
-            "From B, which direction is A?",
-            "由B望向A，是哪一方？"
+            "Yan reverses the trip from A to B by changing only south to north. What is the correct direction from B to A? Explain your reasoning.",
+            "欣欣把A到B的方向只由南改為北，想找出回程方向。由B回A的正確方向是甚麼？解釋原因。"
           ],
           "feedback": [
-            "The return direction is opposite. Northeast reverses to southwest.",
-            "返回方向相反，例如東北的相反方向是西南。"
+            "The outward trip goes southwest. Change south to north and west to east. The return trip goes northeast.",
+            "去程向西南。南改為北，西也要改為東。回程向東北。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Check both parts of a diagonal direction.",
+            "斜向的兩個方向分量都要核對。"
           ]
         },
         {
-          "id": "p4-reversedirection-difficult-3",
+          "id": "p4-reversedirection-difficult-3-r2",
           "lesson": "p4-reversedirection",
           "objective": "4S3.1",
           "type": "choice",
@@ -3259,16 +3259,16 @@ window.MathQuizP4DirectionsData={
           "target": "A",
           "answer": "S",
           "prompt": [
-            "From B, which direction is A?",
-            "由B望向A，是哪一方？"
+            "A walker goes from C to B. She turns around at B and stops at A. Is her return direction different because she stops early? Choose the return direction. Explain your reasoning.",
+            "由C走到B，在B掉頭，只走到A便停下。提早停下會改變回程方向嗎？選出回程方向。解釋原因。"
           ],
           "feedback": [
-            "The return direction is opposite. Northeast reverses to southwest.",
-            "返回方向相反，例如東北的相反方向是西南。"
+            "Both A and C are south of B. Stopping at A shortens the return trip without changing direction.",
+            "A和C都在B以南。走到A停下只縮短路程，方向不變。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Compare the rays from B to A and from B to C.",
+            "比較由B望向A和由B望向C的方向。"
           ]
         }
       ]
@@ -3786,7 +3786,7 @@ window.MathQuizP4DirectionsData={
       ],
       "normal": [
         {
-          "id": "p4-turnthemap-normal-1",
+          "id": "p4-turnthemap-normal-1-r2",
           "lesson": "p4-turnthemap",
           "objective": "4S3.1",
           "type": "choice",
@@ -3871,20 +3871,20 @@ window.MathQuizP4DirectionsData={
           "target": "B",
           "answer": "E",
           "prompt": [
-            "B is which direction from A?",
-            "B在A的哪一方？"
+            "The map is turned. Follow the north arrow, then find the direction from A to B.",
+            "地圖已轉動。先看北箭嘴，再找出由A到B的方向。"
           ],
           "feedback": [
-            "The paper turned. Use its north arrow, not the top of the screen.",
-            "紙張轉了，根據北方箭咀，不要把螢幕上方當北方。"
+            "North points right. Turning clockwise to face down gives east. B is below A.",
+            "北指向右。順時針轉至下方是東，B在A下方。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "East is a quarter turn clockwise from north.",
+            "由北順時針轉四分之一圈是東。"
           ]
         },
         {
-          "id": "p4-turnthemap-normal-2",
+          "id": "p4-turnthemap-normal-2-r2",
           "lesson": "p4-turnthemap",
           "objective": "4S3.1",
           "type": "choice",
@@ -3966,23 +3966,23 @@ window.MathQuizP4DirectionsData={
             ]
           },
           "reference": "A",
-          "target": "B",
-          "answer": "SW",
+          "target": "C",
+          "answer": "NE",
           "prompt": [
-            "B is which direction from A?",
-            "B在A的哪一方？"
+            "The north arrow points down. A delivery goes from A to C. In which direction does it travel?",
+            "北箭嘴向下。貨物從A送到C，向哪一方運送？"
           ],
           "feedback": [
-            "The paper turned. Use its north arrow, not the top of the screen.",
-            "紙張轉了，根據北方箭咀，不要把螢幕上方當北方。"
+            "Down is north and left is east. C is down and left of A, so the delivery goes northeast.",
+            "下方是北，左方是東。C在A左下方，所以向東北運送。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Locate east before naming the diagonal.",
+            "先找東方，再判斷斜向。"
           ]
         },
         {
-          "id": "p4-turnthemap-normal-3",
+          "id": "p4-turnthemap-normal-3-r2",
           "lesson": "p4-turnthemap",
           "objective": "4S3.1",
           "type": "choice",
@@ -4063,26 +4063,26 @@ window.MathQuizP4DirectionsData={
               0
             ]
           },
-          "reference": "A",
-          "target": "B",
-          "answer": "N",
+          "reference": "B",
+          "target": "C",
+          "answer": "S",
           "prompt": [
-            "B is which direction from A?",
-            "B在A的哪一方？"
+            "Use the map to give the direction from B through A to C.",
+            "根據地圖，找出由B經A到C的方向。"
           ],
           "feedback": [
-            "The paper turned. Use its north arrow, not the top of the screen.",
-            "紙張轉了，根據北方箭咀，不要把螢幕上方當北方。"
+            "The route points right while north points left. Opposite north is south.",
+            "路線向右，北箭嘴向左。北的相反方向是南。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Compare your travel with the north arrow.",
+            "把行走方向與北箭嘴比較。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-turnthemap-difficult-1",
+          "id": "p4-turnthemap-difficult-1-r2",
           "lesson": "p4-turnthemap",
           "objective": "4S3.1",
           "type": "choice",
@@ -4167,20 +4167,20 @@ window.MathQuizP4DirectionsData={
           "target": "B",
           "answer": "SE",
           "prompt": [
-            "B is which direction from A?",
-            "B在A的哪一方？"
+            "If you turn the whole map upside down, a friend says B will be northwest of A. What compass direction will B be from A? Explain your reasoning.",
+            "把整張地圖倒轉，朋友說B會在A的西北方。轉動後B在A的哪個指南針方向？解釋原因。"
           ],
           "feedback": [
-            "The paper turned. Use its north arrow, not the top of the screen.",
-            "紙張轉了，根據北方箭咀，不要把螢幕上方當北方。"
+            "B starts southeast of A. The arrow and the route turn together, so B is still southeast of A.",
+            "B原在A的東南方。北箭嘴和路線一起轉動，B仍在A的東南方。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "What happens to the north arrow when the map turns?",
+            "轉動地圖時，北箭嘴會怎樣？"
           ]
         },
         {
-          "id": "p4-turnthemap-difficult-2",
+          "id": "p4-turnthemap-difficult-2-r2",
           "lesson": "p4-turnthemap",
           "objective": "4S3.1",
           "type": "choice",
@@ -4265,20 +4265,20 @@ window.MathQuizP4DirectionsData={
           "target": "B",
           "answer": "W",
           "prompt": [
-            "B is which direction from A?",
-            "B在A的哪一方？"
+            "A pupil says B is north of A because B is higher on the page. What direction is B from A? Explain your reasoning.",
+            "同學說B在紙上較高，所以在A以北。B實際在A的哪一方？解釋原因。"
           ],
           "feedback": [
-            "The paper turned. Use its north arrow, not the top of the screen.",
-            "紙張轉了，根據北方箭咀，不要把螢幕上方當北方。"
+            "North points right. Turning anticlockwise from right to up gives west, so B is west of A.",
+            "北指向右。由右逆時針轉到上方是西，所以B在A以西。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Trace a quarter turn from the north arrow towards B.",
+            "從北箭嘴的方向向着B轉四分之一圈。"
           ]
         },
         {
-          "id": "p4-turnthemap-difficult-3",
+          "id": "p4-turnthemap-difficult-3-r2",
           "lesson": "p4-turnthemap",
           "objective": "4S3.1",
           "type": "choice",
@@ -4359,20 +4359,20 @@ window.MathQuizP4DirectionsData={
               -2
             ]
           },
-          "reference": "A",
-          "target": "B",
-          "answer": "NE",
+          "reference": "B",
+          "target": "A",
+          "answer": "SW",
           "prompt": [
-            "B is which direction from A?",
-            "B在A的哪一方？"
+            "Yan calls the trip from A to B southwest by looking only at the page. What is the true direction from B back to A? Explain why her label fits one trip. Explain your reasoning.",
+            "欣欣只看紙面，說A到B是西南。由B回A的實際方向是甚麼？解釋為甚麼她說的方向適用於其中一程。解釋原因。"
           ],
           "feedback": [
-            "The paper turned. Use its north arrow, not the top of the screen.",
-            "紙張轉了，根據北方箭咀，不要把螢幕上方當北方。"
+            "Down is north and left is east. A to B is northeast. The reverse is southwest, so her label fits the return only.",
+            "下方是北，左方是東。A到B向東北，回程向西南，所以她說的是回程方向。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "First use the arrow, then reverse the trip.",
+            "先用北箭嘴定方向，再把路程反轉。"
           ]
         }
       ]
@@ -4791,7 +4791,7 @@ window.MathQuizP4DirectionsData={
       ],
       "normal": [
         {
-          "id": "p4-usecompass-normal-1",
+          "id": "p4-usecompass-normal-1-r2",
           "lesson": "p4-usecompass",
           "objective": "4S3.2",
           "type": "choice",
@@ -4863,16 +4863,16 @@ window.MathQuizP4DirectionsData={
           "target": null,
           "answer": "SE",
           "prompt": [
-            "Which direction is the dashed sighting line?",
-            "虛線所指是哪一方？"
+            "The dashed line points towards a jetty. Which direction would you record for the jetty from here?",
+            "虛線指向碼頭。從這裏望向碼頭，應記錄哪一方？"
           ],
           "feedback": [
-            "Align N with the labelled north-seeking end, then read the sighting line.",
-            "把N對準標示的指北端，再讀虛線所指方向。"
+            "North points right, so east is down and south is left. The line lies between east and south, at southeast.",
+            "北向右，所以東向下，南向左。虛線在東和南之間，即東南。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Use the north-seeking end to locate east and south.",
+            "先看指北端，再找東和南。"
           ],
           "look": [
             -1,
@@ -4880,7 +4880,7 @@ window.MathQuizP4DirectionsData={
           ]
         },
         {
-          "id": "p4-usecompass-normal-2",
+          "id": "p4-usecompass-normal-2-r2",
           "lesson": "p4-usecompass",
           "objective": "4S3.2",
           "type": "choice",
@@ -4950,18 +4950,18 @@ window.MathQuizP4DirectionsData={
           "points": {},
           "reference": null,
           "target": null,
-          "answer": "W",
+          "answer": "E",
           "prompt": [
-            "Which direction is the dashed sighting line?",
-            "虛線所指是哪一方？"
+            "The dashed line points from camp to a bridge. Which way would you travel straight back from the bridge?",
+            "虛線由營地指向橋。從橋原路直返營地，應向哪一方走？"
           ],
           "feedback": [
-            "Align N with the labelled north-seeking end, then read the sighting line.",
-            "把N對準標示的指北端，再讀虛線所指方向。"
+            "North points down. The line points right, which is west. The way back is east.",
+            "北向下。虛線向右，即向西。回程向東。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Find the outward direction before reversing it.",
+            "先找去程方向，再反轉。"
           ],
           "look": [
             1,
@@ -4969,7 +4969,7 @@ window.MathQuizP4DirectionsData={
           ]
         },
         {
-          "id": "p4-usecompass-normal-3",
+          "id": "p4-usecompass-normal-3-r2",
           "lesson": "p4-usecompass",
           "objective": "4S3.2",
           "type": "choice",
@@ -5013,16 +5013,16 @@ window.MathQuizP4DirectionsData={
           "target": null,
           "answer": "move",
           "prompt": [
-            "What should you do next?",
-            "下一步應怎樣做？"
+            "A pupil records the same reading twice with the magnet shown. What should the pupil do before trusting the result?",
+            "同學在圖示的磁鐵旁兩次讀到相同方向。要核實讀數，應先怎樣做？"
           ],
           "feedback": [
-            "Read only when level, settled and away from interference. Needle colours vary: follow the tool instructions.",
-            "保持水平、穩定及遠離干擾才讀數。指針顏色各異，要按儀器指示。"
+            "A magnet may pull the needle the same way twice. Move away, keep the compass level and check again when the needle settles.",
+            "磁鐵可能兩次都令指針偏向同一方。遠離磁鐵，放平指南針，待指針穩定後再核對。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Could the same object affect both readings?",
+            "同一件物件會否影響兩次讀數？"
           ],
           "look": [
             -1,
@@ -5033,7 +5033,7 @@ window.MathQuizP4DirectionsData={
       ],
       "difficult": [
         {
-          "id": "p4-usecompass-difficult-1",
+          "id": "p4-usecompass-difficult-1-r2",
           "lesson": "p4-usecompass",
           "objective": "4S3.2",
           "type": "choice",
@@ -5103,18 +5103,18 @@ window.MathQuizP4DirectionsData={
           "points": {},
           "reference": null,
           "target": null,
-          "answer": "S",
+          "answer": "W",
           "prompt": [
-            "Which direction is the dashed sighting line?",
-            "虛線所指是哪一方？"
+            "A walker faces along the dashed line and turns right by one right angle. May says a right turn always means east. Which way is the walker facing now? Explain your reasoning.",
+            "沿虛線方向站立，再右轉一個直角。小美說右轉一定向東。現在面向哪一方？解釋原因。"
           ],
           "feedback": [
-            "Align N with the labelled north-seeking end, then read the sighting line.",
-            "把N對準標示的指北端，再讀虛線所指方向。"
+            "The dashed line points south. When facing south, a right turn takes you west. May assumed a northward start.",
+            "虛線指向南。面向南時右轉便面向西。小美誤以為起初面向北。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Imagine facing along the dashed line before turning.",
+            "想像自己先面向虛線所指方向。"
           ],
           "look": [
             0,
@@ -5122,7 +5122,7 @@ window.MathQuizP4DirectionsData={
           ]
         },
         {
-          "id": "p4-usecompass-difficult-2",
+          "id": "p4-usecompass-difficult-2-r2",
           "lesson": "p4-usecompass",
           "objective": "4S3.2",
           "type": "choice",
@@ -5192,18 +5192,18 @@ window.MathQuizP4DirectionsData={
           "points": {},
           "reference": null,
           "target": null,
-          "answer": "NW",
+          "answer": "SE",
           "prompt": [
-            "Which direction is the dashed sighting line?",
-            "虛線所指是哪一方？"
+            "Ho says the dashed line goes northeast because it points up and right on the page. What is the actual direction for the return trip along this line? Explain your reasoning.",
+            "小豪說虛線向右上，所以是東北。沿這條線原路折返的實際方向是甚麼？解釋原因。"
           ],
           "feedback": [
-            "Align N with the labelled north-seeking end, then read the sighting line.",
-            "把N對準標示的指北端，再讀虛線所指方向。"
+            "Right is north and up is west. The outward direction is northwest, so the return is southeast.",
+            "右方是北，上方是西。去程是西北，回程便是東南。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Use the needle to name the outward direction, then take its opposite.",
+            "根據指針找出去程方向，再找相反方向。"
           ],
           "look": [
             1,
@@ -5211,7 +5211,7 @@ window.MathQuizP4DirectionsData={
           ]
         },
         {
-          "id": "p4-usecompass-difficult-3",
+          "id": "p4-usecompass-difficult-3-r2",
           "lesson": "p4-usecompass",
           "objective": "4S3.2",
           "type": "choice",
@@ -5255,16 +5255,16 @@ window.MathQuizP4DirectionsData={
           "target": null,
           "answer": "read",
           "prompt": [
-            "What should you do next?",
-            "下一步應怎樣做？"
+            "Yan wants to wait until the needle points to the top of the page. With the conditions shown, what should she do now? Explain your reasoning.",
+            "欣欣想等到指針指向紙面上方。根據圖示情況，現在應怎樣做？解釋原因。"
           ],
           "feedback": [
-            "Read only when level, settled and away from interference. Needle colours vary: follow the tool instructions.",
-            "保持水平、穩定及遠離干擾才讀數。指針顏色各異，要按儀器指示。"
+            "The compass is level, the needle is steady and there is no interference. Read using the north-seeking end. The page can face any direction.",
+            "指南針已放平，指針穩定，沒有干擾。可以按指北端讀取方向。紙面上方不一定是北。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Does the top of the page have to be north?",
+            "紙面上方一定是北嗎？"
           ],
           "look": [
             -1,
@@ -5822,7 +5822,7 @@ window.MathQuizP4DirectionsData={
       ],
       "normal": [
         {
-          "id": "p4-followdirectionroute-normal-1",
+          "id": "p4-followdirectionroute-normal-1-r2",
           "lesson": "p4-followdirectionroute",
           "objective": "4S3.2",
           "type": "choice",
@@ -5887,16 +5887,16 @@ window.MathQuizP4DirectionsData={
           "target": null,
           "answer": "D",
           "prompt": [
-            "Where do you finish?",
-            "最後到達哪裡？"
+            "A courier follows the instructions. At which place should a friend wait to collect the parcel?",
+            "送貨員按指示走。朋友應在哪個地點等候收件？"
           ],
           "feedback": [
-            "Your turn is from the direction you face at B, not from north.",
-            "在B按當時面向的方向轉，不是由北方開始轉。"
+            "A to B goes left on the page. Turning left from that heading takes you down the page to D.",
+            "由A到B向紙面左方走。面向左方再左轉，便向紙面下方走到D。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Trace A to B with your finger before making the turn.",
+            "用手指從A移到B，才按指示轉彎。"
           ],
           "turn": -1,
           "facing": [
@@ -5937,7 +5937,7 @@ window.MathQuizP4DirectionsData={
           ]
         },
         {
-          "id": "p4-followdirectionroute-normal-2",
+          "id": "p4-followdirectionroute-normal-2-r2",
           "lesson": "p4-followdirectionroute",
           "objective": "4S3.2",
           "type": "choice",
@@ -6000,20 +6000,20 @@ window.MathQuizP4DirectionsData={
           },
           "reference": "A",
           "target": null,
-          "answer": "A",
+          "answer": "C",
           "prompt": [
-            "Where do you finish?",
-            "最後到達哪裡？"
+            "A pupil follows the route to the next junction or endpoint after B. Which letter marks that place?",
+            "同學按指示走，經B後到達下一個路口或終點。那裏標有哪個字母？"
           ],
           "feedback": [
-            "Your turn is from the direction you face at B, not from north.",
-            "在B按當時面向的方向轉，不是由北方開始轉。"
+            "You arrive moving down and right. A right turn of one right angle points down and left, towards C.",
+            "到達B時面向右下方。右轉一個直角便面向左下方，走向C。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Keep facing along the diagonal as you arrive at B.",
+            "到達B時，保持面向剛才的斜向。"
           ],
-          "turn": 2,
+          "turn": 1,
           "facing": [
             1,
             1
@@ -6042,8 +6042,8 @@ window.MathQuizP4DirectionsData={
               "由A走到B。"
             ],
             [
-              "At B, turn right through two right angles.",
-              "在B向右轉兩個直角。"
+              "At B, turn right through one right angle.",
+              "在B向右轉一個直角。"
             ],
             [
               "Follow that road to the next place.",
@@ -6052,7 +6052,7 @@ window.MathQuizP4DirectionsData={
           ]
         },
         {
-          "id": "p4-followdirectionroute-normal-3",
+          "id": "p4-followdirectionroute-normal-3-r2",
           "lesson": "p4-followdirectionroute",
           "objective": "4S3.2",
           "type": "choice",
@@ -6117,16 +6117,16 @@ window.MathQuizP4DirectionsData={
           "target": null,
           "answer": "A",
           "prompt": [
-            "Where do you finish?",
-            "最後到達哪裡？"
+            "A patrol follows the instructions. Which place does it reach after the turn and one more road section?",
+            "巡邏隊按指示走，轉彎後再走一段路，會到達哪裏？"
           ],
           "feedback": [
-            "Your turn is from the direction you face at B, not from north.",
-            "在B按當時面向的方向轉，不是由北方開始轉。"
+            "Two right angles make a half turn. The patrol faces back along BA and returns to A.",
+            "兩個直角合成半圈。巡邏隊轉身面向A，沿BA返回A。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Combine the two right angles before choosing a road.",
+            "把兩個直角合起來，再選路。"
           ],
           "turn": -2,
           "facing": [
@@ -6169,7 +6169,7 @@ window.MathQuizP4DirectionsData={
       ],
       "difficult": [
         {
-          "id": "p4-followdirectionroute-difficult-1",
+          "id": "p4-followdirectionroute-difficult-1-r2",
           "lesson": "p4-followdirectionroute",
           "objective": "4S3.2",
           "type": "choice",
@@ -6234,16 +6234,16 @@ window.MathQuizP4DirectionsData={
           "target": null,
           "answer": "C",
           "prompt": [
-            "Where do you finish?",
-            "最後到達哪裡？"
+            "Lee follows the route but reaches D. He says he turned right at B. Where should he have arrived? Explain your reasoning.",
+            "小李按路線走，卻到達D。他說在B右轉了。正確應到哪裏？解釋原因。"
           ],
           "feedback": [
-            "Your turn is from the direction you face at B, not from north.",
-            "在B按當時面向的方向轉，不是由北方開始轉。"
+            "You face southwest on arrival. A right turn points northwest towards C. D is reached by a left turn.",
+            "到達時面向西南。右轉後面向西北，走到C。左轉才會到D。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Compare the turns from the incoming road towards C and D.",
+            "從到達B時的方向，比較轉往C和D的轉向。"
           ],
           "turn": 1,
           "facing": [
@@ -6284,7 +6284,7 @@ window.MathQuizP4DirectionsData={
           ]
         },
         {
-          "id": "p4-followdirectionroute-difficult-2",
+          "id": "p4-followdirectionroute-difficult-2-r2",
           "lesson": "p4-followdirectionroute",
           "objective": "4S3.2",
           "type": "choice",
@@ -6349,16 +6349,16 @@ window.MathQuizP4DirectionsData={
           "target": null,
           "answer": "D",
           "prompt": [
-            "Where do you finish?",
-            "最後到達哪裡？"
+            "Yan says a left turn must lead to a point on the left of B on the page. Follow the route. Which point is correct? Explain your reasoning.",
+            "欣欣說左轉一定走到紙面上B左方的地點。按路線走，正確應到哪一點？解釋原因。"
           ],
           "feedback": [
-            "Your turn is from the direction you face at B, not from north.",
-            "在B按當時面向的方向轉，不是由北方開始轉。"
+            "The first road points right on the page, which is north. Turning left points up the page towards D, west of B.",
+            "第一段路向紙面右方，即向北。左轉後向紙面上方走到D，在B以西。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Compare the direction of travel with the north arrow.",
+            "比較行走方向和北箭嘴。"
           ],
           "turn": -1,
           "facing": [
@@ -6399,7 +6399,7 @@ window.MathQuizP4DirectionsData={
           ]
         },
         {
-          "id": "p4-followdirectionroute-difficult-3",
+          "id": "p4-followdirectionroute-difficult-3-r2",
           "lesson": "p4-followdirectionroute",
           "objective": "4S3.2",
           "type": "choice",
@@ -6464,16 +6464,16 @@ window.MathQuizP4DirectionsData={
           "target": null,
           "answer": "A",
           "prompt": [
-            "Where do you finish?",
-            "最後到達哪裡？"
+            "Ho says changing “right” to “left” in the instructions would change the finish. If you make that change, where do you finish? Explain your reasoning.",
+            "小豪說把指示中的「右」改為「左」會改變終點。改動後會到達哪裏？解釋原因。"
           ],
           "feedback": [
-            "Your turn is from the direction you face at B, not from north.",
-            "在B按當時面向的方向轉，不是由北方開始轉。"
+            "Two right angles make a half turn either way. Both turns point back along BA, so both end at A.",
+            "無論左右，轉兩個直角都是轉半圈。兩種轉法都沿BA返回A。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Compare the size of each turn with half a circle.",
+            "比較兩種轉法各轉了多少圈。"
           ],
           "turn": 2,
           "facing": [
