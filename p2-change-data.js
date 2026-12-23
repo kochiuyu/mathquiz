@@ -242,6 +242,342 @@ for(const lesson of lessons)for(const level of ['normal','difficult']){
  lesson.practice[level]=lesson.practice[level].map(q=>applications[q.id]?{...applications[q.id],visual:q.visual}:q);
 }
 const reasoningTasks={
+  "mx-n1": {
+    "id": "mx-n1-r2",
+    "type": "parts",
+    "labels": [
+      [
+        "First result",
+        "第一次結果"
+      ],
+      [
+        "Final result",
+        "最後結果"
+      ]
+    ],
+    "answer": "335,482",
+    "prompt": [
+      "Start at 600 on a number line. Jump back 265, then forward 147. Where do you land after each jump?",
+      "在數線上由600出發，先向後跳265，再向前跳147。每次跳到哪個數？"
+    ],
+    "hint": [
+      "Back takes you to a smaller number.",
+      "向後跳會到達較小的數。"
+    ],
+    "solution": [
+      "600 − 265 = 335. Move right from there, 335 + 147 = 482.",
+      "600－265＝335。再由335向右跳，335＋147＝482。"
+    ],
+    "explain": true
+  },
+  "mx-n2": {
+    "id": "mx-n2-r2",
+    "type": "parts",
+    "labels": [
+      [
+        "First result",
+        "第一次結果"
+      ],
+      [
+        "Final result",
+        "最後結果"
+      ]
+    ],
+    "answer": "363,678",
+    "prompt": [
+      "The first two entries on a score sheet are 148 and 215. A third entry adds 315 points. Find the running total after the second and third entries.",
+      "記分表首兩次得分是148分和215分，第三次再得315分。分別求第二次和第三次得分後的累計分數。"
+    ],
+    "hint": [
+      "Include every earlier score in the running total.",
+      "累計分數要包括之前的所有得分。"
+    ],
+    "solution": [
+      "148 + 215 = 363 points. Then 363 + 315 = 678 points.",
+      "148＋215＝363分，再算363＋315＝678分。"
+    ],
+    "explain": true
+  },
+  "mx-n3": {
+    "id": "mx-n3-r2",
+    "type": "parts",
+    "labels": [
+      [
+        "First result",
+        "第一次結果"
+      ],
+      [
+        "Final result",
+        "最後結果"
+      ]
+    ],
+    "answer": "574,389",
+    "prompt": [
+      "A tank holds 800 litres of water. We use 226 litres, then 185 litres. How many litres remain after each use?",
+      "水箱有800升水，先用去226升，再用去185升。每次用水後還剩多少升？"
+    ],
+    "hint": [
+      "Start the second step with what remains.",
+      "第二步要由第一次餘下的水量算起。"
+    ],
+    "solution": [
+      "800 − 226 = 574 litres. Then 574 − 185 = 389 litres.",
+      "800－226＝574升，再算574－185＝389升。"
+    ],
+    "explain": true
+  },
+  "mx-d1": {
+    "id": "mx-d1-r2",
+    "type": "parts",
+    "labels": [
+      [
+        "First result",
+        "第一次結果"
+      ],
+      [
+        "Final result",
+        "最後結果"
+      ]
+    ],
+    "answer": "897,465",
+    "prompt": [
+      "For 678 + 219 − 432, Bo gets 897 then 246. He used 678 again for the subtraction. Give both correct results and explain his mistake.",
+      "小寶計算678＋219－432，先得897，再得246。他做減法時又用了678。寫出兩步的正確結果，並解釋錯處。"
+    ],
+    "hint": [
+      "Which number already includes the 219?",
+      "哪個數已包括加上的219？"
+    ],
+    "solution": [
+      "678 + 219 = 897. Starting again at 678 loses the increase. Use 897 − 432 = 465.",
+      "678＋219＝897。再由678起算便漏了加上的219。應算897－432＝465。"
+    ],
+    "explain": true
+  },
+  "mx-d2": {
+    "id": "mx-d2-r2",
+    "type": "parts",
+    "labels": [
+      [
+        "First result",
+        "第一次結果"
+      ],
+      [
+        "Final result",
+        "最後結果"
+      ]
+    ],
+    "answer": "424,739",
+    "prompt": [
+      "902 − 478 + 315. Mei says the result will exceed 902 because the last sign is plus. Give both results and explain whether she is right.",
+      "902－478＋315。美美說最後一步是加法，答案便會大於902。寫出兩步的結果並解釋她是否正確。"
+    ],
+    "hint": [
+      "Compare what you take away with what you put back.",
+      "比較減去和加回的數。"
+    ],
+    "solution": [
+      "902 − 478 = 424. Then 424 + 315 = 739. Adding back less than 478 leaves less than 902.",
+      "902－478＝424，再算424＋315＝739。加回的比減去的少，所以結果小於902。"
+    ],
+    "explain": true
+  },
+  "mx-d3": {
+    "id": "mx-d3-r2",
+    "type": "parts",
+    "labels": [
+      [
+        "First result",
+        "第一次結果"
+      ],
+      [
+        "Final result",
+        "最後結果"
+      ]
+    ],
+    "answer": "512,0",
+    "prompt": [
+      "For 999 − 487 − 512, Wai thinks the second subtraction is impossible because 512 is greater than 487. Give both results and explain.",
+      "小偉認為999－487－512的第二步不能算，因為512大於487。寫出兩步的結果並說明理由。"
+    ],
+    "hint": [
+      "What should you compare 512 with?",
+      "應把512跟哪個數比較？"
+    ],
+    "solution": [
+      "999 − 487 = 512. Compare 512 with the amount left. Exactly enough remains, so 512 − 512 = 0.",
+      "999－487＝512。應跟餘下的數比較。剛好夠減，512－512＝0。"
+    ],
+    "explain": true
+  },
+  "ev-n1": {
+    "id": "ev-n1-r2",
+    "type": "parts",
+    "labels": [
+      [
+        "First result",
+        "第一次結果"
+      ],
+      [
+        "Final result",
+        "最後結果"
+      ]
+    ],
+    "answer": "452,295",
+    "prompt": [
+      "There are 720 tickets. On Monday 268 are sold and on Tuesday 157 are sold. How many remain at the end of each day?",
+      "共有720張門票，星期一售出268張，星期二售出157張。每天結束時各剩多少張？"
+    ],
+    "hint": [
+      "Are the tickets sold on Tuesday still available?",
+      "星期二售出的門票還可以出售嗎？"
+    ],
+    "solution": [
+      "Monday leaves 720 − 268 = 452 tickets. Tuesday leaves 452 − 157 = 295 tickets.",
+      "星期一餘720－268＝452張，星期二餘452－157＝295張。"
+    ],
+    "explain": true
+  },
+  "ev-n2": {
+    "id": "ev-n2-r2",
+    "type": "parts",
+    "labels": [
+      [
+        "First result",
+        "第一次結果"
+      ],
+      [
+        "Final result",
+        "最後結果"
+      ]
+    ],
+    "answer": "326,495",
+    "prompt": [
+      "A library has 604 books on its shelves. Pupils borrow 278 books. Later 169 books are returned. How many are on the shelves after each change?",
+      "圖書館架上有604本書。同學借走278本，後來有人歸還169本。每次變動後架上有多少本書？"
+    ],
+    "hint": [
+      "Think about which way the books move.",
+      "想想書本是離開還是回到書架。"
+    ],
+    "solution": [
+      "Borrowing leaves 604 − 278 = 326 books. Returns bring the count to 326 + 169 = 495 books.",
+      "借走後餘604－278＝326本，歸還後有326＋169＝495本。"
+    ],
+    "explain": true
+  },
+  "ev-n3": {
+    "id": "ev-n3-r2",
+    "type": "parts",
+    "labels": [
+      [
+        "First result",
+        "第一次結果"
+      ],
+      [
+        "Final result",
+        "最後結果"
+      ]
+    ],
+    "answer": "604,425",
+    "prompt": [
+      "A shop has 348 buns. A baker delivers 256 more. The shop then sells 179. How many buns are there after delivery and after sales?",
+      "店內有348個麵包。師傅送來256個，然後店舖售出179個。收貨後和售出後各有多少個麵包？"
+    ],
+    "hint": [
+      "Which event makes the stock grow?",
+      "哪件事令存貨增加？"
+    ],
+    "solution": [
+      "After delivery there are 348 + 256 = 604 buns. After sales there are 604 − 179 = 425 buns.",
+      "收貨後有348＋256＝604個，售出後有604－179＝425個。"
+    ],
+    "explain": true
+  },
+  "ev-d1": {
+    "id": "ev-d1-r2",
+    "type": "parts",
+    "labels": [
+      [
+        "Before arrivals",
+        "進場前"
+      ],
+      [
+        "At the start",
+        "最初"
+      ]
+    ],
+    "answer": "435,900",
+    "prompt": [
+      "A hall has 713 people at the end. Just before that, 278 came in. Earlier, 465 had left. Find the number before the arrivals, then the number at the start. Explain.",
+      "禮堂最後有713人。之前有278人進場，更早有465人離場。先求進場前的人數，再求最初的人數。說明理由。"
+    ],
+    "hint": [
+      "Undo the most recent change first.",
+      "由最後一次變動開始倒推。"
+    ],
+    "solution": [
+      "Undo arrivals with 713 − 278 = 435 people. Restore those who left with 435 + 465 = 900 people.",
+      "扣除進場的人，713－278＝435人。再加回離場的人，435＋465＝900人。"
+    ],
+    "explain": true
+  },
+  "ev-d2": {
+    "id": "ev-d2-r2",
+    "type": "parts",
+    "labels": [
+      [
+        "First result",
+        "第一次結果"
+      ],
+      [
+        "Final result",
+        "最後結果"
+      ]
+    ],
+    "answer": "734,345",
+    "prompt": [
+      "A club had 456 cards. It received 278 and gave away 389. Yan says 67 remain. Give the total after each event and explain what Yan left out.",
+      "學會原有456張卡，收到278張，再送出389張。欣欣說剩下67張。寫出每次變動後的數量，解釋她漏算了甚麼。"
+    ],
+    "hint": [
+      "Which two numbers give 67 when subtracted?",
+      "哪兩個數相減得67？"
+    ],
+    "solution": [
+      "456 + 278 = 734 cards. Then 734 − 389 = 345 cards. Yan used 456 − 389 and missed the delivery.",
+      "456＋278＝734張，再算734－389＝345張。欣欣只算456－389，漏了收到的278張。"
+    ],
+    "explain": true
+  },
+  "ev-d3": {
+    "id": "ev-d3-r2",
+    "type": "parts",
+    "labels": [
+      [
+        "First result",
+        "第一次結果"
+      ],
+      [
+        "Final result",
+        "最後結果"
+      ]
+    ],
+    "answer": "427,0",
+    "prompt": [
+      "A shop has 805 masks. It sends out 378. A school orders 427. Is there enough? Give the stock after the first delivery and after filling the order. Explain.",
+      "店內有805個口罩，先送出378個。學校再訂427個。夠用嗎？寫出第一次送貨後和完成訂單後的存貨量，並說明理由。"
+    ],
+    "hint": [
+      "Compare the order with the stock after delivery.",
+      "把訂購量跟第一次送貨後的存貨量比較。"
+    ],
+    "solution": [
+      "805 − 378 = 427 masks, exactly the order size. 427 − 427 = 0 masks remain. The order can be filled.",
+      "805－378＝427個，剛好等於訂購量。427－427＝0個，足夠交貨。"
+    ],
+    "explain": true
+  },
   "sh-n1": {
     "id": "sh-n1-r2",
     "type": "number",
