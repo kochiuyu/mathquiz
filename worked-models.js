@@ -179,9 +179,9 @@ const fresh = {
   ['Join the ends with no gaps. Two strips make 25 + 25 = 50 cm.', '把紙帶首尾相接，不留空隙。兩條長 25 + 25 = 50 厘米。'],
   ['Two pairs make 50 + 50 = 100 cm.', '兩對合共 50 + 50 = 100 厘米。'],()=>box('25 | 25 | 25 | 25')],
  'p2-measuretools':[
-  ['How could you measure around a round tin?', '怎樣量度圓罐一圈的長度？'],['Use a flexible tape measure.','用軟尺。'],
-  ['A straight ruler cannot bend around the tin. Wrap a tape measure around it once.', '直尺不能貼着罐身彎曲。用軟尺沿着罐身圍一圈。'],
-  ['Start at zero. Read the mark where the tape meets the start.', '從 0 刻度開始，在軟尺與起點相遇的地方讀數。']],
+  ['A shelf is 24 cm longer than a metre ruler. How long is it in centimetres?', '用米尺量層板的長度，量了一整米後還有24厘米。層板長多少厘米？'],['124 cm', '124厘米'],
+  ['Line up zero with one end. Mark where the 100 cm line reaches. Move zero to that mark, leaving no gap or overlap.', '把零刻度對準層板一端，在100厘米處做記號。把零刻度移到記號上，不留空隙，也不重疊。'],
+  ['One full metre is 100 cm. The shelf is 100 + 24 = 124 cm long.', '1米等於100厘米。層板長100＋24＝124厘米。']],
  'p2-bodyruler':[
   ['My usual step is 50 cm. About how far are 4 steps?', '我平常一步約長 50 厘米。走 4 步大約有多遠？'],['About 2 m','約 2 米'],
   ['Two steps are about 50 + 50 = 100 cm, or 1 m.', '兩步約長 50 + 50 = 100 厘米，即 1 米。'],
