@@ -50,6 +50,209 @@ const lessons=[
   practice:{easy:[estimate('e-e1',112,50),estimate('e-e2',156,50),estimate('e-e3',208,100)],normal:[estimate('e-n1',235,100),estimate('e-n2',318,100),estimate('e-n3',182,50)],difficult:[estimate('e-d1',427,100),estimate('e-d2',365,100),estimate('e-d3',548,100)]}}
 ];
 const check=[model('check-1',706),digit('check-2',582,100),seq('check-3',[598,599,'?',601],600),seq('check-4',[701,700,'?',698],699),parity('check-5',803),compare('check-6',450,405),compare('check-7',812,812),order('check-8',[619,691,609]),groups('check-9',25,5),choice('check-10',pair('Which is a useful estimation method?','哪個估計方法較有幫助？'),'reference',[['reference',pair('Compare with a counted reference, record, then check','與已點算的參考比較，記錄後再驗證')],['space',pair('Count only the space the objects cover','只看物件佔的空間')],['copy',pair('See the total first and copy it','先看總數，再抄寫')]],pair('Explain how you used a known amount before revealing the count.','在揭示總數前，解釋如何運用已知數量。'))];
+const numberPractice={
+  "h-n1": {
+    "answer": "517",
+    "prompt": [
+      "Add one ten to the blocks shown. What number do you have now?",
+      "圖中的積木再加一個十，現在表示甚麼數？"
+    ],
+    "hint": [
+      "Which place changes when you add a ten?",
+      "加一個十會改變哪個數位？"
+    ],
+    "solution": [
+      "507 has no tens. One ten gives 507 + 10 = 517.",
+      "507 的十位是 0，加一個十得 517。"
+    ],
+    "explain": true
+  },
+  "h-n2": {
+    "answer": "406",
+    "prompt": [
+      "A box holds 4 hundreds, 2 tens and 6 ones. Take out both tens. What number is left?",
+      "盒內有 4 個百、2 個十和 6 個一。取去兩個十，餘下甚麼數？"
+    ],
+    "hint": [
+      "Keep the hundreds and ones in place.",
+      "百位和個位不變。"
+    ],
+    "solution": [
+      "426 − 20 = 406. The tens digit is now zero.",
+      "426 − 20 = 406，十位變成 0。"
+    ],
+    "explain": true
+  },
+  "h-n3": {
+    "answer": "608",
+    "prompt": [
+      "Write the number with 6 hundreds, no tens and 8 ones.",
+      "寫出由 6 個百、0 個十和 8 個一組成的數。"
+    ],
+    "hint": [
+      "Which digit holds the empty place?",
+      "沒有十，十位要寫甚麼數字？"
+    ],
+    "solution": [
+      "600 + 8 = 608. Zero keeps the 8 in the ones place.",
+      "600 + 8 = 608，十位寫 0，8 在個位。"
+    ],
+    "explain": true
+  },
+  "h-d1": {
+    "answer": "899",
+    "prompt": [
+      "Remove just one block to make the smallest possible number. What number is left? Explain how you know.",
+      "只取走一塊積木，使餘下的數最小。餘下甚麼數？說明理由。"
+    ],
+    "hint": [
+      "Which single block is worth the most?",
+      "哪一塊積木代表的數值最大？"
+    ],
+    "solution": [
+      "Remove a hundred. 999 − 100 = 899, less than removing a ten or a one would leave.",
+      "取去一個百，999 − 100 = 899，比取去一個十或一個一餘下的數更小。"
+    ],
+    "explain": true
+  },
+  "h-d2": {
+    "answer": "90",
+    "prompt": [
+      "Jo says the two 9s in 909 have the same value. How many tens is the left 9 worth? Explain how you know.",
+      "小欣說 909 的兩個 9 的數值相同。左邊的 9 相等於多少個十？說明理由。"
+    ],
+    "hint": [
+      "How many tens make one hundred?",
+      "一個百等於多少個十？"
+    ],
+    "solution": [
+      "The left 9 is 9 hundreds, or 90 tens. The right 9 is 9 ones.",
+      "左邊的 9 是 9 個百，即 90 個十。右邊的 9 是 9 個一。"
+    ],
+    "explain": true
+  },
+  "h-d3": {
+    "answer": "860",
+    "prompt": [
+      "Kit puts the six ones in the tens column by mistake. Each now counts as a ten. What number does Kit get? Explain how you know.",
+      "小傑誤把圖中的六個一放在十位，每個都當作十。他會得出甚麼數？說明理由。"
+    ],
+    "hint": [
+      "Compare the value of six ones with six tens.",
+      "比較 6 個一和 6 個十的數值。"
+    ],
+    "solution": [
+      "The picture shows 806. Replacing 6 ones with 6 tens gives 800 + 60 = 860.",
+      "原圖是 806。把 6 個一改成 6 個十，便是 800 + 60 = 860。"
+    ],
+    "explain": true
+  },
+  "g-n1": {
+    "answer": "200",
+    "prompt": [
+      "Each tray holds 50 dots. Cover one tray. How many dots can you still see?",
+      "每盤有 50 點。遮去一盤，還看見多少點？"
+    ],
+    "hint": [
+      "Count only the uncovered trays.",
+      "只數未遮去的盤。"
+    ],
+    "solution": [
+      "Four trays remain. Count 50, 100, 150, 200.",
+      "餘下四盤，順數 50、100、150、200。"
+    ],
+    "explain": true
+  },
+  "g-n2": {
+    "answer": "175",
+    "prompt": [
+      "There are 25 dots per tray. Add one more full tray. How many dots are there now?",
+      "每盤有 25 點。再加一整盤，現有多少點？"
+    ],
+    "hint": [
+      "Count on by 25 once more after the last tray.",
+      "數完圖中的盤後，再多數一次 25。"
+    ],
+    "solution": [
+      "Six trays make 150. One more gives 150 + 25 = 175.",
+      "六盤有 150 點，再加一盤有 150 + 25 = 175 點。"
+    ],
+    "explain": true
+  },
+  "g-n3": {
+    "answer": "60",
+    "prompt": [
+      "Each tray holds 20 dots. Share the trays equally between two children. How many dots does each child get?",
+      "每盤有 20 點。把各盤平分給兩個小朋友，每人分得多少點？"
+    ],
+    "hint": [
+      "Share the whole trays first.",
+      "先把整盤平分。"
+    ],
+    "solution": [
+      "Each child gets 3 trays. 20 + 20 + 20 = 60.",
+      "每人分得三盤，20 + 20 + 20 = 60 點。"
+    ],
+    "explain": true
+  },
+  "g-d1": {
+    "answer": "100",
+    "prompt": [
+      "Each tray holds 100 dots. Kit counts 800 dots. By how many dots is the count short? Explain how you know.",
+      "每盤有 100 點。小傑數得 800 點，他少數了多少點？說明理由。"
+    ],
+    "hint": [
+      "Match each hundred to a tray.",
+      "每數一個百就指着一盤。"
+    ],
+    "solution": [
+      "Nine trays make 900. Kit missed 900 − 800 = 100 dots.",
+      "九盤共 900 點，少數了 900 − 800 = 100 點。"
+    ],
+    "explain": true
+  },
+  "g-d2": {
+    "answer": "1",
+    "prompt": [
+      "Each tray holds 25 dots. How many more full trays make exactly 200 dots in all? Explain how you know.",
+      "每盤有 25 點。再加多少整盤才剛好共有 200 點？說明理由。"
+    ],
+    "hint": [
+      "Group trays to make hundreds.",
+      "試把幾盤合成一百點。"
+    ],
+    "solution": [
+      "Four trays make 100, so 8 make 200. There are 7, so add 1.",
+      "四盤有 100 點，八盤有 200 點。圖中有七盤，還要一盤。"
+    ],
+    "explain": true
+  },
+  "g-d3": {
+    "answer": "3",
+    "prompt": [
+      "Each tray holds 50 dots. Add the fewest full trays so there are more than 450 dots. How many trays must you add? Explain how you know.",
+      "每盤有 50 點。最少要再加多少整盤，總點數才超過 450？說明理由。"
+    ],
+    "hint": [
+      "Check whether reaching 450 is enough.",
+      "想想剛好 450 點是否足夠。"
+    ],
+    "solution": [
+      "Start at 350. Count 400, 450, 500. Only the third extra tray takes the total past 450.",
+      "由 350 起數，400、450、500。加到第三盤才超過 450。"
+    ],
+    "explain": true
+  }
+};
+for(const lesson of lessons)for(const stage of ['normal','difficult']){
+ lesson.practice[stage]=lesson.practice[stage].map(item=>{
+  const task=numberPractice[item.id];
+  if(!task)return item;
+  const updated={...item,...task,id:item.id+'-r2'};
+  if(item.id==='h-n3')delete updated.visual;
+  return updated;
+ });
+}
 const data={version:1,lessons,check,levels:['easy','normal','difficult'],all:[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...check]};
 root.MathQuizP2Data=data;if(typeof module!=='undefined')module.exports=data;
 })(typeof window!=='undefined'?window:globalThis);
