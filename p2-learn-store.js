@@ -1,6 +1,8 @@
 /* Separate versioned records: an old P1 tab cannot erase P2 work. */
 ((root)=>{
 'use strict';const D=root.MathQuizP2Data||(typeof require==='function'?require('./p2-learn-data.js'):null),ids=new Set(D.all.map(q=>q.id)),lessonIds=D.lessons.map(l=>l.id),stages=['learn','together','easy','normal','difficult','check','map'];
+// Retain earlier responses without applying them to the replacement tasks.
+for(const id of [...ids])if(/^(?:ar|ap|qq)-[nd][123]-g2$/.test(id))ids.add(id.slice(0,-3));
 const KEY=D.storageKey||'mathquiz-p2-learning-v1',MAX=4096+D.all.length*4096;
 const text=(s,n=800)=>typeof s==='string'?s.replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g,'').slice(0,n):'';
 const empty=()=>({version:1,cursor:{lesson:lessonIds[0],stage:'learn'},answers:{},explanations:{},estimates:{},notes:{},done:{},hints:{},checkSubmitted:false});
