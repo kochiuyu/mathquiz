@@ -163,168 +163,176 @@ window.MathQuizP4DecimalsData={
       ],
       "normal": [
         {
-          "id": "p4-tenths-normal-1",
+          "id": "p4-tenths-normal-1-r2",
           "lesson": "p4-tenths",
           "objective": "4N7.1",
           "type": "decimal",
           "mode": "value",
           "kind": "grid",
-          "prompt": [
-            "Write the decimal.",
-            "寫出小數。"
-          ],
-          "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
-          ],
-          "feedback": [
-            "13/10 = 1.3. Each full frame is one whole.",
-            "13/10 = 1.3，每個完整框是一個整體。"
-          ],
           "n": 13,
           "den": 10,
-          "answer": "1.3",
+          "answerLabel": [
+            "L",
+            "升"
+          ],
+          "answer": "0.7",
           "decimalSpec": {
             "mode": "value",
-            "expected": "1.3"
-          }
+            "expected": "0.7"
+          },
+          "prompt": [
+            "Each full frame holds one litre. How many more litres would fill the partly shaded frame?",
+            "每個完整框代表1升。還差多少升才可填滿未塗滿的框？"
+          ],
+          "hint": [
+            "Count only the empty parts of the last frame.",
+            "只數最後一框的空格。"
+          ],
+          "feedback": [
+            "7 of 10 equal parts are empty. That is 0.7 L.",
+            "10等份中還差7份，即0.7升。"
+          ]
         },
         {
-          "id": "p4-tenths-normal-2",
+          "id": "p4-tenths-normal-2-r2",
           "lesson": "p4-tenths",
           "objective": "4N7.1",
           "type": "decimal",
           "mode": "value",
           "kind": "grid",
-          "prompt": [
-            "Write the decimal.",
-            "寫出小數。"
-          ],
-          "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
-          ],
-          "feedback": [
-            "26/10 = 2.6. Each full frame is one whole.",
-            "26/10 = 2.6，每個完整框是一個整體。"
-          ],
           "n": 26,
           "den": 10,
-          "answer": "2.6",
+          "answerLabel": [
+            "m",
+            "米"
+          ],
+          "answer": "1.6",
           "decimalSpec": {
             "mode": "value",
-            "expected": "2.6"
-          }
+            "expected": "1.6"
+          },
+          "prompt": [
+            "Each frame represents one metre of tape. Use one whole metre of the shaded tape. How many metres of shaded tape remain?",
+            "每框代表1米膠紙。用去已塗色部分中的1整米後，還剩多少米已塗色的膠紙？"
+          ],
+          "hint": [
+            "Ignore one full shaded frame.",
+            "略去一整框已塗色的部分。"
+          ],
+          "feedback": [
+            "26 tenths less 10 tenths leaves 16 tenths, or 1.6 m.",
+            "26個十分之一減去10個十分之一，餘16個十分之一，即1.6米。"
+          ]
         },
         {
-          "id": "p4-tenths-normal-3",
+          "id": "p4-tenths-normal-3-r2",
           "lesson": "p4-tenths",
           "objective": "4N7.1",
           "type": "decimal",
           "mode": "value",
           "kind": "grid",
-          "prompt": [
-            "Write the decimal.",
-            "寫出小數。"
-          ],
-          "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
-          ],
-          "feedback": [
-            "18/10 = 1.8. Each full frame is one whole.",
-            "18/10 = 1.8，每個完整框是一個整體。"
-          ],
           "n": 18,
           "den": 10,
-          "answer": "1.8",
+          "answer": "0.8",
           "decimalSpec": {
             "mode": "value",
-            "expected": "1.8"
-          }
+            "expected": "0.8"
+          },
+          "prompt": [
+            "How much of the shaded amount lies beyond the first whole? Write a decimal.",
+            "塗色部分超過一個整體多少？用小數表示。"
+          ],
+          "hint": [
+            "Look at the second frame only.",
+            "只看第二框。"
+          ],
+          "feedback": [
+            "The second frame has 8 tenths shaded, or 0.8.",
+            "第二框有8個十分之一塗了色，即0.8。"
+          ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-tenths-difficult-1",
+          "id": "p4-tenths-difficult-1-r2",
           "lesson": "p4-tenths",
           "objective": "4N7.1",
           "type": "decimal",
           "mode": "value",
           "kind": "fraction",
-          "prompt": [
-            "Write this fraction as a decimal.",
-            "把這個分數寫成小數。"
-          ],
-          "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
-          ],
-          "feedback": [
-            "24/10 = 2.4. Each full frame is one whole.",
-            "24/10 = 2.4，每個完整框是一個整體。"
-          ],
           "n": 24,
           "den": 10,
-          "answer": "2.4",
+          "answer": "0.4",
           "decimalSpec": {
             "mode": "value",
-            "expected": "2.4"
-          }
+            "expected": "0.4"
+          },
+          "prompt": [
+            "Jo writes the fraction shown as 2.04. How much of the fraction remains after removing two wholes? Write a decimal. Explain your thinking.",
+            "小祖把圖中的分數寫成2.04。減去兩個整體後，原分數餘下多少？用小數表示。說明理由。"
+          ],
+          "hint": [
+            "Find the number of tenths in two wholes.",
+            "想想兩個整體有多少個十分之一。"
+          ],
+          "feedback": [
+            "24 tenths minus 20 tenths leaves 4 tenths, or 0.4. The original value is 2.4.",
+            "24個十分之一減去20個，還有4個，即0.4。原值是2.4。"
+          ]
         },
         {
-          "id": "p4-tenths-difficult-2",
+          "id": "p4-tenths-difficult-2-r2",
           "lesson": "p4-tenths",
           "objective": "4N7.1",
           "type": "decimal",
           "mode": "value",
           "kind": "grid",
-          "prompt": [
-            "Write the decimal.",
-            "寫出小數。"
-          ],
-          "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
-          ],
-          "feedback": [
-            "5/10 = 0.5. Each full frame is one whole.",
-            "5/10 = 0.5，每個完整框是一個整體。"
-          ],
           "n": 5,
           "den": 10,
           "answer": "0.5",
           "decimalSpec": {
             "mode": "value",
             "expected": "0.5"
-          }
+          },
+          "prompt": [
+            "Mei calls the shaded part 0.05 because five pieces are shaded. Correct her decimal. Explain your thinking.",
+            "小美因有5份塗色而寫成0.05。改正她的小數。說明理由。"
+          ],
+          "hint": [
+            "How many equal pieces make one whole here?",
+            "這裏一個整體分成多少等份？"
+          ],
+          "feedback": [
+            "5 out of 10 means 0.5. The number 0.05 means 5 out of 100.",
+            "10份中的5份是0.5。0.05表示100份中的5份。"
+          ]
         },
         {
-          "id": "p4-tenths-difficult-3",
+          "id": "p4-tenths-difficult-3-r2",
           "lesson": "p4-tenths",
           "objective": "4N7.1",
           "type": "decimal",
           "mode": "value",
           "kind": "fraction",
-          "prompt": [
-            "Write this fraction as a decimal.",
-            "把這個分數寫成小數。"
-          ],
-          "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
-          ],
-          "feedback": [
-            "21/10 = 2.1. Each full frame is one whole.",
-            "21/10 = 2.1，每個完整框是一個整體。"
-          ],
           "n": 21,
           "den": 10,
-          "answer": "2.1",
+          "answer": "0.9",
           "decimalSpec": {
             "mode": "value",
-            "expected": "2.1"
-          }
+            "expected": "0.9"
+          },
+          "prompt": [
+            "What decimal must be added to the fraction shown to reach the next whole number? Explain your thinking.",
+            "圖中的分數要加上哪個小數，才剛好到達下一個整數？說明理由。"
+          ],
+          "hint": [
+            "Express the next whole number in tenths.",
+            "用十分之一作單位表示下一個整數。"
+          ],
+          "feedback": [
+            "The next whole is 3, or 30 tenths. 30 − 21 = 9 tenths, or 0.9.",
+            "下一個整數是3，即30個十分之一。30 − 21 = 9，還差0.9。"
+          ]
         }
       ]
     },
@@ -486,208 +494,178 @@ window.MathQuizP4DecimalsData={
       ],
       "normal": [
         {
-          "id": "p4-hundredths-normal-1",
+          "id": "p4-hundredths-normal-1-r2",
           "lesson": "p4-hundredths",
           "objective": "4N7.1",
           "type": "decimal",
           "mode": "value",
           "kind": "grid",
-          "prompt": [
-            "Write the decimal.",
-            "寫出小數。"
-          ],
-          "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
-          ],
-          "feedback": [
-            "108/100 = 1.08. Each full frame is one whole.",
-            "108/100 = 1.08，每個完整框是一個整體。"
-          ],
           "n": 108,
           "den": 100,
-          "answer": "1.08",
+          "answerLabel": [
+            "Dollars",
+            "元"
+          ],
+          "answer": "0.08",
           "decimalSpec": {
             "mode": "value",
-            "expected": "1.08"
-          }
+            "expected": "0.08"
+          },
+          "prompt": [
+            "Each full grid represents one dollar. By how many dollars does the shaded value exceed one dollar?",
+            "每個完整方格圖代表1元。塗色部分比1元多多少元？"
+          ],
+          "hint": [
+            "Count the extra squares after the first grid.",
+            "數出第一個方格圖以外的塗色小格。"
+          ],
+          "feedback": [
+            "8 hundredths of a dollar is 0.08 dollars.",
+            "多了8個百分之一元，即0.08元。"
+          ]
         },
         {
-          "id": "p4-hundredths-normal-2",
+          "id": "p4-hundredths-normal-2-r2",
           "lesson": "p4-hundredths",
           "objective": "4N7.1",
           "type": "decimal",
           "mode": "value",
           "kind": "grid",
-          "prompt": [
-            "Write the decimal.",
-            "寫出小數。"
-          ],
-          "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
-          ],
-          "feedback": [
-            "135/100 = 1.35. Each full frame is one whole.",
-            "135/100 = 1.35，每個完整框是一個整體。"
-          ],
           "n": 135,
           "den": 100,
-          "answer": "1.35",
+          "answerLabel": [
+            "L",
+            "升"
+          ],
+          "answer": "0.65",
           "decimalSpec": {
             "mode": "value",
-            "expected": "1.35"
-          }
-        },
-        {
-          "id": "p4-hundredths-normal-3",
-          "lesson": "p4-hundredths",
-          "objective": "4N7.1",
-          "type": "choice",
-          "mode": "value",
-          "kind": "reading",
+            "expected": "0.65"
+          },
           "prompt": [
-            "Choose the correct reading.",
-            "選出正確讀法。"
+            "Each grid holds one litre. How many more litres would fill the two grids?",
+            "每個方格圖可盛1升。要填滿兩個方格圖還差多少升？"
           ],
           "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
+            "Find the unshaded part of the second grid.",
+            "求第二個方格圖未塗色的部分。"
           ],
           "feedback": [
-            "Read the decimal digits one by one, including zeros.",
-            "逐一讀出小數數字，包括零。"
-          ],
+            "200 − 135 = 65 squares, or 0.65 L.",
+            "200 − 135 = 65格，即0.65升。"
+          ]
+        },
+        {
+          "id": "p4-hundredths-normal-3-r2",
+          "lesson": "p4-hundredths",
+          "objective": "4N7.1",
+          "type": "decimal",
+          "mode": "value",
+          "kind": "grid",
           "n": 164,
           "den": 100,
-          "answer": "B",
           "value": "1.04",
-          "options": [
-            [
-              "A",
-              [
-                "one point four zero",
-                "一點四零"
-              ]
-            ],
-            [
-              "B",
-              [
-                "one point zero four",
-                "一點零四"
-              ]
-            ],
-            [
-              "C",
-              [
-                "one hundred zero four",
-                "一百零四"
-              ]
-            ]
+          "answer": "0.64",
+          "decimalSpec": {
+            "mode": "value",
+            "expected": "0.64"
+          },
+          "prompt": [
+            "One full grid of stickers is removed from the shaded amount. What decimal part of a grid remains shaded?",
+            "從塗色部分拿走一整版貼紙，餘下的塗色部分佔一版的多少？用小數表示。"
+          ],
+          "hint": [
+            "A full grid has 100 squares.",
+            "一整版有100格。"
+          ],
+          "feedback": [
+            "164 − 100 = 64 squares. That is 0.64 of a grid.",
+            "164 − 100 = 64格，是一版的0.64。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-hundredths-difficult-1",
+          "id": "p4-hundredths-difficult-1-r2",
           "lesson": "p4-hundredths",
           "objective": "4N7.1",
           "type": "decimal",
           "mode": "value",
           "kind": "fraction",
-          "prompt": [
-            "Write this fraction as a decimal.",
-            "把這個分數寫成小數。"
-          ],
-          "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
-          ],
-          "feedback": [
-            "57/100 = 0.57. Each full frame is one whole.",
-            "57/100 = 0.57，每個完整框是一個整體。"
-          ],
           "n": 57,
           "den": 100,
-          "answer": "0.57",
+          "answer": "0.07",
           "decimalSpec": {
             "mode": "value",
-            "expected": "0.57"
-          }
-        },
-        {
-          "id": "p4-hundredths-difficult-2",
-          "lesson": "p4-hundredths",
-          "objective": "4N7.1",
-          "type": "choice",
-          "mode": "value",
-          "kind": "reading",
+            "expected": "0.07"
+          },
           "prompt": [
-            "Choose the correct reading.",
-            "選出正確讀法。"
+            "Jo says the fraction shown is exactly five tenths. By how much is the fraction greater? Write a decimal. Explain your thinking.",
+            "小祖說圖中的分數剛好是十分之五。原分數比十分之五大多少？用小數表示。說明理由。"
           ],
           "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
+            "Change tenths to hundredths.",
+            "把十分之幾化為百分之幾。"
           ],
           "feedback": [
-            "Read the decimal digits one by one, including zeros.",
-            "逐一讀出小數數字，包括零。"
-          ],
-          "n": 91,
-          "den": 100,
-          "answer": "B",
-          "value": "2.08",
-          "options": [
-            [
-              "A",
-              [
-                "two point eight zero",
-                "二點八零"
-              ]
-            ],
-            [
-              "B",
-              [
-                "two point zero eight",
-                "二點零八"
-              ]
-            ],
-            [
-              "C",
-              [
-                "two hundred zero eight",
-                "二百零八"
-              ]
-            ]
+            "5 tenths equals 50 hundredths. The extra 7 hundredths equal 0.07.",
+            "十分之五是百分之五十，多了百分之七，即0.07。"
           ]
         },
         {
-          "id": "p4-hundredths-difficult-3",
+          "id": "p4-hundredths-difficult-2-r2",
+          "lesson": "p4-hundredths",
+          "objective": "4N7.1",
+          "type": "decimal",
+          "mode": "value",
+          "kind": "grid",
+          "n": 91,
+          "den": 100,
+          "value": "2.08",
+          "answer": "0.09",
+          "decimalSpec": {
+            "mode": "value",
+            "expected": "0.09"
+          },
+          "prompt": [
+            "Kit says the unshaded part is 0.9 because nine squares are empty. Enter its correct decimal value. Explain your thinking.",
+            "小傑看見9格空白，便說未塗色部分是0.9。填寫正確小數。說明理由。"
+          ],
+          "hint": [
+            "What is the value of one small square?",
+            "一小格代表多少？"
+          ],
+          "feedback": [
+            "9 out of 100 is 0.09. A value of 0.9 would need 90 empty squares.",
+            "100格中的9格是0.09。若是0.9，應有90格空白。"
+          ]
+        },
+        {
+          "id": "p4-hundredths-difficult-3-r2",
           "lesson": "p4-hundredths",
           "objective": "4N7.1",
           "type": "decimal",
           "mode": "value",
           "kind": "fraction",
-          "prompt": [
-            "Write this fraction as a decimal.",
-            "把這個分數寫成小數。"
-          ],
-          "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
-          ],
-          "feedback": [
-            "4/100 = 0.04. Each full frame is one whole.",
-            "4/100 = 0.04，每個完整框是一個整體。"
-          ],
           "n": 4,
           "den": 100,
-          "answer": "0.04",
+          "answer": "0.36",
           "decimalSpec": {
             "mode": "value",
-            "expected": "0.04"
-          }
+            "expected": "0.36"
+          },
+          "prompt": [
+            "A pupil writes the displayed fraction as 0.4. By how much is that too large? Explain your thinking.",
+            "同學把圖中的分數寫成0.4。比原值大多少？說明理由。"
+          ],
+          "hint": [
+            "Express both amounts in hundredths.",
+            "用百分之一為單位比較。"
+          ],
+          "feedback": [
+            "0.4 is 40 hundredths. 40 − 4 = 36 hundredths, or 0.36.",
+            "0.4是40個百分之一。40 − 4 = 36，相差0.36。"
+          ]
         }
       ]
     },
@@ -849,187 +827,168 @@ window.MathQuizP4DecimalsData={
       ],
       "normal": [
         {
-          "id": "p4-fourdecimalplaces-normal-1",
+          "id": "p4-fourdecimalplaces-normal-1-r2",
           "lesson": "p4-fourdecimalplaces",
           "objective": "4N7.2",
           "type": "decimal",
           "mode": "value",
           "kind": "place",
-          "prompt": [
-            "What is the value of the thousandths digit?",
-            "千分位數字的數值是多少？"
-          ],
-          "hint": [
-            "Count places from the decimal point. Keep the zero places.",
-            "由小數點起數位，保留零的數位。"
-          ],
-          "feedback": [
-            "The thousandths digit is 2; its value is 0.002.",
-            "千分位數字是2，數值是0.002。"
-          ],
           "value": "6.5024",
           "place": 3,
           "answer": "0.002",
           "decimalSpec": {
             "mode": "value",
             "expected": "0.002"
-          }
-        },
-        {
-          "id": "p4-fourdecimalplaces-normal-2",
-          "lesson": "p4-fourdecimalplaces",
-          "objective": "4N7.2",
-          "type": "decimal",
-          "mode": "integer",
-          "kind": "place",
+          },
           "prompt": [
-            "What is the ten-thousandths digit?",
-            "萬分位的數字是甚麼？"
+            "A meter shows the number below. What amount does the digit 2 contribute?",
+            "儀表顯示下方的數，數字2代表多少？"
           ],
           "hint": [
-            "Count places from the decimal point. Keep the zero places.",
-            "由小數點起數位，保留零的數位。"
+            "Count the places to the right of the point.",
+            "從小數點向右數數位。"
           ],
           "feedback": [
-            "The ten-thousandths digit is 7; its value is 0.0007.",
-            "萬分位數字是7，數值是0.0007。"
-          ],
-          "value": "9.0647",
-          "place": 4,
-          "answer": "7",
-          "decimalSpec": {
-            "mode": "integer",
-            "expected": "7"
-          }
+            "2 is in the third place after the point. It means 2 thousandths, or 0.002.",
+            "2在小數點後第三位，代表千分之二，即0.002。"
+          ]
         },
         {
-          "id": "p4-fourdecimalplaces-normal-3",
+          "id": "p4-fourdecimalplaces-normal-2-r2",
           "lesson": "p4-fourdecimalplaces",
           "objective": "4N7.2",
           "type": "decimal",
           "mode": "value",
           "kind": "place",
-          "prompt": [
-            "What is the value of the hundredths digit?",
-            "百分位數字的數值是多少？"
-          ],
-          "hint": [
-            "Count places from the decimal point. Keep the zero places.",
-            "由小數點起數位，保留零的數位。"
-          ],
-          "feedback": [
-            "The hundredths digit is 0; its value is 0.",
-            "百分位數字是0，數值是0。"
-          ],
-          "value": "7.1036",
-          "place": 2,
-          "answer": "0",
+          "value": "9.0647",
+          "place": 4,
+          "answer": "9.064",
           "decimalSpec": {
             "mode": "value",
-            "expected": "0"
-          }
+            "expected": "9.064"
+          },
+          "prompt": [
+            "Change only the ten-thousandths digit to zero. Enter the new number.",
+            "只把萬分位數字改成0，寫出新數。"
+          ],
+          "hint": [
+            "Keep the first three decimal digits.",
+            "保留小數點後首三位。"
+          ],
+          "feedback": [
+            "The 7 becomes 0. The new value is 9.0640, equal to 9.064.",
+            "7變成0，得9.0640，即9.064。"
+          ]
+        },
+        {
+          "id": "p4-fourdecimalplaces-normal-3-r2",
+          "lesson": "p4-fourdecimalplaces",
+          "objective": "4N7.2",
+          "type": "decimal",
+          "mode": "value",
+          "kind": "place",
+          "value": "7.1036",
+          "place": 2,
+          "answer": "7.1536",
+          "decimalSpec": {
+            "mode": "value",
+            "expected": "7.1536"
+          },
+          "prompt": [
+            "Replace the hundredths digit with 5. What is the new number?",
+            "把百分位數字改成5，新數是多少？"
+          ],
+          "hint": [
+            "The zero holds a place between two digits.",
+            "0在兩個數字之間佔一個數位。"
+          ],
+          "feedback": [
+            "Replace 0 between 1 and 3. The result is 7.1536.",
+            "把1和3之間的0改為5，得7.1536。"
+          ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-fourdecimalplaces-difficult-1",
-          "lesson": "p4-fourdecimalplaces",
-          "objective": "4N7.2",
-          "type": "choice",
-          "mode": "integer",
-          "kind": "reading",
-          "prompt": [
-            "Read all four decimal digits.",
-            "讀出四個小數數字。"
-          ],
-          "hint": [
-            "Count places from the decimal point. Keep the zero places.",
-            "由小數點起數位，保留零的數位。"
-          ],
-          "feedback": [
-            "Read every decimal digit in order. A zero is spoken too.",
-            "順序讀每個小數數字，零也要讀出。"
-          ],
-          "value": "5.2804",
-          "place": 1,
-          "answer": "A",
-          "options": [
-            [
-              "A",
-              [
-                "five point two eight zero four",
-                "五點二八零四"
-              ]
-            ],
-            [
-              "B",
-              [
-                "five point four zero eight two",
-                "五點四零八二"
-              ]
-            ],
-            [
-              "C",
-              [
-                "five point two eight four",
-                "五點二八四"
-              ]
-            ]
-          ]
-        },
-        {
-          "id": "p4-fourdecimalplaces-difficult-2",
+          "id": "p4-fourdecimalplaces-difficult-1-r2",
           "lesson": "p4-fourdecimalplaces",
           "objective": "4N7.2",
           "type": "decimal",
           "mode": "value",
           "kind": "place",
-          "prompt": [
-            "What is the value of the ten-thousandths digit?",
-            "萬分位數字的數值是多少？"
-          ],
-          "hint": [
-            "Count places from the decimal point. Keep the zero places.",
-            "由小數點起數位，保留零的數位。"
-          ],
-          "feedback": [
-            "The ten-thousandths digit is 9; its value is 0.0009.",
-            "萬分位數字是9，數值是0.0009。"
-          ],
-          "value": "1.6029",
-          "place": 4,
-          "answer": "0.0009",
+          "value": "5.2804",
+          "place": 1,
+          "answer": "0.0792",
           "decimalSpec": {
             "mode": "value",
-            "expected": "0.0009"
-          }
+            "expected": "0.0792"
+          },
+          "prompt": [
+            "Jo says the 8 in this number is worth 0.0008. By how much is its actual value greater? Explain your thinking.",
+            "小祖說這個數中的8代表0.0008。實際代表的數值比他說的大多少？說明理由。"
+          ],
+          "hint": [
+            "Write both values in ten-thousandths.",
+            "用萬分之一為單位表示兩個數值。"
+          ],
+          "feedback": [
+            "8 hundredths is 800 ten-thousandths. 800 − 8 = 792 ten-thousandths, or 0.0792.",
+            "百分之八等於萬分之八百。800 − 8 = 792，差是0.0792。"
+          ]
         },
         {
-          "id": "p4-fourdecimalplaces-difficult-3",
+          "id": "p4-fourdecimalplaces-difficult-2-r2",
           "lesson": "p4-fourdecimalplaces",
           "objective": "4N7.2",
           "type": "decimal",
-          "mode": "integer",
+          "mode": "value",
           "kind": "place",
+          "value": "1.6029",
+          "place": 4,
+          "answer": "1.9026",
+          "decimalSpec": {
+            "mode": "value",
+            "expected": "1.9026"
+          },
           "prompt": [
-            "What is the thousandths digit?",
-            "千分位的數字是甚麼？"
+            "Swap two digits after the point to make the greatest possible number. Enter the result. Explain your thinking.",
+            "只交換小數點後兩個數字一次，使數值最大。填寫結果。說明理由。"
           ],
           "hint": [
-            "Count places from the decimal point. Keep the zero places.",
-            "由小數點起數位，保留零的數位。"
+            "Improve the earliest possible place first.",
+            "先令最左邊可以增大的數位盡量大。"
           ],
           "feedback": [
-            "The thousandths digit is 0; its value is 0.",
-            "千分位數字是0，數值是0。"
-          ],
+            "Swap 6 and 9 to put 9 in the tenths place. The other digits stay fixed, giving 1.9026.",
+            "交換6和9，讓9在十分位，其餘數字不變，得1.9026。"
+          ]
+        },
+        {
+          "id": "p4-fourdecimalplaces-difficult-3-r2",
+          "lesson": "p4-fourdecimalplaces",
+          "objective": "4N7.2",
+          "type": "decimal",
+          "mode": "value",
+          "kind": "place",
           "value": "12.0408",
           "place": 3,
-          "answer": "0",
+          "answer": "12.0048",
           "decimalSpec": {
-            "mode": "integer",
-            "expected": "0"
-          }
+            "mode": "value",
+            "expected": "12.0048"
+          },
+          "prompt": [
+            "Swap the 4 with a zero after the decimal point to make the number smaller. Enter the new number. Explain your thinking.",
+            "把4和小數點後某個0交換，使數值變小。寫出新數。說明理由。"
+          ],
+          "hint": [
+            "Which direction reduces the value of 4?",
+            "把4移向哪一邊才會使它的數值變小？"
+          ],
+          "feedback": [
+            "Moving 4 to the tenths place makes it larger. Move it to the thousandths place to get 12.0048.",
+            "把4移至十分位會變大，移至千分位才會變小，得12.0048。"
+          ]
         }
       ]
     },
