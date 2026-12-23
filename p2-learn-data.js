@@ -474,6 +474,102 @@ const reasoningTasks={
 for(const lesson of lessons)for(const stage of ['normal','difficult']){
  lesson.practice[stage]=lesson.practice[stage].map(q=>reasoningTasks[q.id]||q);
 }
+const estimateTasks={
+  "e-n1": {
+    "id": "e-n1-r2",
+    "prompt": [
+      "About how many dots are on the large card? Use the 100-dot card to explain.",
+      "大卡上約有多少點？用100點的小卡解釋。"
+    ],
+    "hint": [
+      "Imagine placing copies of the small card side by side.",
+      "想像把幾張小卡並排。"
+    ],
+    "solution": [
+      "Two groups of 100 leave 35 dots. A little over 200 fits.",
+      "分成兩組100點後餘下35點，所以比200點多一些。"
+    ]
+  },
+  "e-n2": {
+    "id": "e-n2-r2",
+    "prompt": [
+      "A printer makes dot stickers in sheets of 100. Estimate the number of dots shown. About how many sheets would that fill?",
+      "每張貼紙有100個圓點。估計圖中有多少點，約可貼滿多少張？"
+    ],
+    "hint": [
+      "Compare the space covered at the same spacing.",
+      "圓點間距相同，試比較所佔的空間。"
+    ],
+    "solution": [
+      "300 dots fill 3 sheets. There are 18 more dots, so about 3 sheets is sensible.",
+      "300點貼滿3張，還多18點，估計約3張是合理的。"
+    ]
+  },
+  "e-n3": {
+    "id": "e-n3-r2",
+    "prompt": [
+      "Estimate the dots on the large card. Explain using groups of 50.",
+      "估計大卡上的點數。用每組50點來解釋。"
+    ],
+    "hint": [
+      "Try combining two reference groups as a larger guide.",
+      "試把兩組參考圓點合起來作比較。"
+    ],
+    "solution": [
+      "Two groups make 100. Four make 200, just 18 more than the card has.",
+      "兩組有100點，四組有200點，只比大卡多18點。"
+    ]
+  },
+  "e-d1": {
+    "id": "e-d1-r2",
+    "prompt": [
+      "Estimate the dots. Yan thinks 3 packs of 100 stickers can cover them all, one sticker per dot. Do you agree? Explain.",
+      "估計點數。欣欣認為3包貼紙，每包100張，足夠每點貼一張。你同意嗎？解釋原因。"
+    ],
+    "hint": [
+      "Picture the area covered by three reference groups.",
+      "想像三組參考圓點佔多少位置。"
+    ],
+    "solution": [
+      "3 packs give 300, short by 127. Even 4 packs leave 27 dots uncovered.",
+      "3包有300張，還欠127張。即使用4包，仍有27點未貼。"
+    ]
+  },
+  "e-d2": {
+    "id": "e-d2-r2",
+    "prompt": [
+      "Estimate the dots. Ho says the number is closer to 300 than to 400. How could you check his claim?",
+      "估計點數。小豪說點數較接近300而非400。怎樣核對？"
+    ],
+    "hint": [
+      "Imagine half a reference group beyond 300.",
+      "想像在300點以外再加半組參考圓點。"
+    ],
+    "solution": [
+      "365 is 65 above 300 and only 35 below 400. It is closer to 400.",
+      "365比300多65，比400少35，所以較接近400。"
+    ]
+  },
+  "e-d3": {
+    "id": "e-d3-r2",
+    "prompt": [
+      "Estimate the dots. One pupil sees about 5 groups of 100. Another sees about 6. Which estimate looks closer? Explain how to decide.",
+      "估計點數。一人估計約有5組100點，另一人估計約有6組。哪個估計較接近？解釋怎樣判斷。"
+    ],
+    "hint": [
+      "Look at what is left after five groups. Is it more or less than half a group?",
+      "看看五組以外的圓點，比半組多還是少？"
+    ],
+    "solution": [
+      "548 is 48 above 500 and 52 below 600. Both are reasonable, but 500 is closer by 4.",
+      "548比500多48，比600少52。兩者都合理，但500的誤差少4。"
+    ]
+  }
+};
+for(const level of ['normal','difficult']){
+ const practice=lessons.find(l=>l.id==='p2-estimate').practice;
+ practice[level]=practice[level].map(q=>estimateTasks[q.id]?{...q,...estimateTasks[q.id]}:q);
+}
 const data={version:1,lessons,check,levels:['easy','normal','difficult'],all:[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...check]};
 root.MathQuizP2Data=data;if(typeof module!=='undefined')module.exports=data;
 })(typeof window!=='undefined'?window:globalThis);

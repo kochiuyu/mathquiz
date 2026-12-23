@@ -410,6 +410,102 @@ const reasoningTasks={
 for(const lesson of lessons)for(const stage of ['normal','difficult']){
  lesson.practice[stage]=lesson.practice[stage].map(q=>reasoningTasks[q.id]||q);
 }
+const estimateTasks={
+  "r-n1": {
+    "id": "r-n1-r2",
+    "prompt": [
+      "A library has 248 storybooks and 176 comics. About how many books altogether?",
+      "圖書館有248本故事書和176本漫畫書。合共約有多少本書？"
+    ],
+    "hint": [
+      "Choose nearby numbers that are easy to add.",
+      "選兩個接近原數又容易相加的數。"
+    ],
+    "solution": [
+      "250 + 180 = 430. Both numbers went up, by 2 and 4. Take off 6 to get 424.",
+      "250 + 180 = 430。兩數分別多了2和4，減去6得424。"
+    ]
+  },
+  "r-n2": {
+    "id": "r-n2-r2",
+    "prompt": [
+      "A bus has 83 seats. There are 47 seated passengers. About how many seats are empty?",
+      "巴士有83個座位，47人已坐下。約有多少個空位？"
+    ],
+    "hint": [
+      "Think about the gap between two nearby tens.",
+      "想想兩個相近的整十數相差多少。"
+    ],
+    "solution": [
+      "80 − 50 = 30. There are 3 more seats and 3 fewer passengers, so 30 + 6 = 36.",
+      "80 − 50 = 30。座位多3個，乘客少3人，所以空位有30 + 6 = 36個。"
+    ]
+  },
+  "r-n3": {
+    "id": "r-n3-r2",
+    "prompt": [
+      "Three teams collect 126, 237 and 148 cans. Estimate the total number of cans.",
+      "三隊分別收集126、237和148個罐。估計合共收集多少個罐。"
+    ],
+    "hint": [
+      "Look for two easy amounts to combine first.",
+      "找兩個容易先合併的數。"
+    ],
+    "solution": [
+      "130 + 150 + 240 = 520. The increases are 4, 2 and 3. Subtract 9 to get 511.",
+      "130 + 150 + 240 = 520。分別多算4、2和3，減去9得511。"
+    ]
+  },
+  "r-d1": {
+    "id": "r-d1-r2",
+    "prompt": [
+      "Estimate 399 + 256 + 1. May replaces 399 with 400 and still adds 1. How does that affect the total? Explain.",
+      "估計399 + 256 + 1。小美把399改為400，仍加上1。總和會有甚麼變化？解釋原因。"
+    ],
+    "hint": [
+      "Where could the extra 1 come from?",
+      "多出來的1可以從哪裏取得？"
+    ],
+    "solution": [
+      "400 + 260 gives about 660. Pairing 399 with 1 gives exactly 400. Adding 1 again gives 657 instead of 656.",
+      "400 + 260約為660。399和1合成400，正確總和是656。再加1便得657，多算了1。"
+    ]
+  },
+  "r-d2": {
+    "id": "r-d2-r2",
+    "prompt": [
+      "Estimate how many of 82 tickets remain after selling 37 and then 18. Bo gets 63 using 82 − 37 + 18. Explain his mistake.",
+      "82張票先賣出37張，再賣出18張。估計餘下多少張。小寶用82 − 37 + 18得63。解釋錯處。"
+    ],
+    "hint": [
+      "Should the second sale increase the number left?",
+      "第二次賣票後，餘票會增多嗎？"
+    ],
+    "solution": [
+      "80 − 40 − 20 gives about 20. Both sales reduce the stock. 82 − 37 = 45 and 45 − 18 = 27.",
+      "80 − 40 − 20約為20。兩次賣票都令餘票減少。82 − 37 = 45，45 − 18 = 27。"
+    ]
+  },
+  "r-d3": {
+    "id": "r-d3-r2",
+    "prompt": [
+      "Estimate 71 − 28. Lin says 70 − 30 must be too high because 30 is bigger than 28. Is that right? Explain.",
+      "估計71 − 28。小蓮說30比28大，所以70 − 30的估計一定偏高。對嗎？解釋原因。"
+    ],
+    "hint": [
+      "What happens when you take away more?",
+      "減去的數大了，差會怎樣變？"
+    ],
+    "solution": [
+      "70 − 30 = 40. Starting with 1 less and taking away 2 more makes this 3 too low. The difference is 43.",
+      "70 − 30 = 40。開始時少了1，又多減2，結果少了3。正確的差是43。"
+    ]
+  }
+};
+for(const level of ['normal','difficult']){
+ const practice=lessons.find(l=>l.id==='p2-roughcheck').practice;
+ practice[level]=practice[level].map(q=>estimateTasks[q.id]?{...q,...estimateTasks[q.id]}:q);
+}
 const data={version:1,path:'arithmetic',storageKey:'mathquiz-p2-arithmetic-v1',code:'2N2',title:P('Add, subtract and explain','加、減與解釋'),checkTitle:P('Addition and subtraction check','加減法小測'),intro:P('Build on hundreds. Practise exchanges, choose useful methods and explain your calculations. Every lesson is open.','承接百位概念，練習交換、選擇合適方法並解釋計算。各課節均可自由選擇。'),activity:'activities/p2-addition-subtraction-ii.html',checkRevisits:[0,0,1,1,2,2,3,3,4,4,5,5],lessons,check,levels:['easy','normal','difficult'],all:[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...check,...priorPractice]};
 root.MathQuizP2Arithmetic=data;if(typeof module!=='undefined')module.exports=data;
 })(typeof window!=='undefined'?window:globalThis);

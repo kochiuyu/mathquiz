@@ -798,5 +798,101 @@ const reasoningTasks={
 for(const lesson of lessons)for(const stage of ['normal','difficult']){
  lesson.practice[stage]=lesson.practice[stage].map(q=>reasoningTasks[q.id]||q);
 }
+const estimateTasks={
+  "es-n1": {
+    "id": "es-n1-r2",
+    "prompt": [
+      "A shop has 702 pencils and sells 398. About how many are left?",
+      "文具店有702枝鉛筆，售出398枝。約餘多少枝？"
+    ],
+    "hint": [
+      "Use nearby hundreds to find a quick difference.",
+      "用接近的整百數估計差。"
+    ],
+    "solution": [
+      "700 − 400 = 300. Start with 2 more and sell 2 fewer to get 304.",
+      "700 − 400 = 300。原有的多2枝，售出的少2枝，餘下304枝。"
+    ]
+  },
+  "es-n2": {
+    "id": "es-n2-r2",
+    "prompt": [
+      "A hall has 602 chairs. Workers remove 198 and bring in 97. Estimate the final number.",
+      "禮堂有602張椅子。工人搬走198張，再搬入97張。估計最後有多少張。"
+    ],
+    "hint": [
+      "Decide which change reduces the number.",
+      "看看哪一次搬動令數量減少。"
+    ],
+    "solution": [
+      "600 − 200 + 100 = 500. Exactly, 602 − 198 = 404 and 404 + 97 = 501.",
+      "600 − 200 + 100 = 500。準確計算得602 − 198 = 404，404 + 97 = 501。"
+    ]
+  },
+  "es-n3": {
+    "id": "es-n3-r2",
+    "prompt": [
+      "Three classes collect 197, 204 and 98 stamps. Estimate their total.",
+      "三班分別收集197、204和98枚郵票。估計總數。"
+    ],
+    "hint": [
+      "Try a nearby hundred for each class.",
+      "把各班數量看作接近的整百數。"
+    ],
+    "solution": [
+      "200 + 200 + 100 = 500. The first two classes have 401. Add 98 to get 499.",
+      "200 + 200 + 100 = 500。首兩班共有401枚，加98得499枚。"
+    ]
+  },
+  "es-d1": {
+    "id": "es-d1-r2",
+    "prompt": [
+      "Estimate 899 − 298 − 201. Can an estimate using hundreds be exactly right here? Explain why.",
+      "估計899 − 298 − 201。用整百數估算，這次有可能剛好準確嗎？解釋原因。"
+    ],
+    "hint": [
+      "Compare the starting amount and the combined amount taken away.",
+      "比較起始數和兩次合共減去的數。"
+    ],
+    "solution": [
+      "900 − 500 = 400. The actual start is 1 less and the amount removed is also 1 less, since 298 + 201 = 499. The difference stays 400.",
+      "900 − 500 = 400。原數少1，減去的總數也少1，因為298 + 201 = 499，所以差仍是400。"
+    ]
+  },
+  "es-d2": {
+    "id": "es-d2-r2",
+    "prompt": [
+      "Estimate 498 + 203 − 297. Yan gets 998. Which sign might she have changed? Explain.",
+      "估計498 + 203 − 297。欣欣算得998。她可能改了哪個運算符號？解釋原因。"
+    ],
+    "hint": [
+      "Compare the answer with the sum of the first two numbers.",
+      "把結果和首兩數的和比較。"
+    ],
+    "solution": [
+      "500 + 200 − 300 = 400. The sum is 701. Adding 297 gives 998, but subtracting it gives 404.",
+      "500 + 200 − 300 = 400。首兩數的和是701。加297得998，減297才得404。"
+    ]
+  },
+  "es-d3": {
+    "id": "es-d3-r2",
+    "prompt": [
+      "A shop starts with 901 bags, sells 497 and receives 198. Estimate the number left. Ho says fewer than 300 remain. What might he have done?",
+      "商店原有901個袋，售出497個，再收到198個。估計最後有多少個。小豪說餘下不足300個。他可能怎樣算錯？"
+    ],
+    "hint": [
+      "Compare the stock just before and after delivery.",
+      "比較收貨前後的存貨量。"
+    ],
+    "solution": [
+      "900 − 500 + 200 = 600. After sales 404 remain. Subtracting 198 gives 206, but delivery adds bags, giving 602.",
+      "900 − 500 + 200 = 600。售後餘404個。錯減198得206，收貨應加198，得602。"
+    ]
+  }
+};
+for(const level of ['normal','difficult']){
+ const practice=lessons.find(l=>l.id==='p2-estimatechanges').practice;
+ practice[level]=practice[level].map(q=>estimateTasks[q.id]?{...q,...estimateTasks[q.id]}:q);
+}
 D.all=[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...check];root.MathQuizP2Change=D;if(typeof module!=='undefined')module.exports=D;
 })(typeof window!=='undefined'?window:globalThis);

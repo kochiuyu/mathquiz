@@ -85,5 +85,112 @@ for(const lesson of lessons)for(const stage of ['normal','difficult']){
   return {id:old.id+'-r2',type:'number',answer,visual,explain:true,prompt:P(en+(reason?' Explain your thinking.':''),zh+(reason?'說明理由。':'')),hint:P(h,z),solution:P(f,g)};
  });
 }
-const D={version:1,path:'calendar',code:'2M2 · 5–10',storageKey:'mathquiz-p2-calendar-v1',title:P('Times of day and calendars','時段與月曆'),checkTitle:P('Times and calendars sample check','時段與月曆抽樣小測'),intro:P('Complete the Time II guided sequence: connect morning, noon and midnight, explore month lengths and common/leap years, then use calendars to find event dates and day counts. Real explanations and calendar use need separate observation.','完成時間（二）導學：連結上午、中午及午夜，探索月份日數與平年／閏年，再用月曆找活動日期及日數。實際解說與月曆使用須另行觀察。'),activity:'activities/p2-time-ii.html',levels,lessons,check,checkRevisits:[0,0,1,1,2,2,3,3,4,4,5,5]};D.all=[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...check];root.MathQuizP2Calendar=D;if(typeof module!=='undefined')module.exports=D;
+const D={version:1,path:'calendar',code:'2M2 · 5–10',storageKey:'mathquiz-p2-calendar-v1',title:P('Times of day and calendars','時段與月曆'),checkTitle:P('Times and calendars sample check','時段與月曆抽樣小測'),intro:P('Complete the Time II guided sequence: connect morning, noon and midnight, explore month lengths and common/leap years, then use calendars to find event dates and day counts. Real explanations and calendar use need separate observation.','完成時間（二）導學：連結上午、中午及午夜，探索月份日數與平年／閏年，再用月曆找活動日期及日數。實際解說與月曆使用須另行觀察。'),activity:'activities/p2-time-ii.html',levels,lessons,check,checkRevisits:[0,0,1,1,2,2,3,3,4,4,5,5]};const calendarReasoning={
+  "ce-d0": {
+    "id": "ce-d0-r2",
+    "answer": "6",
+    "prompt": [
+      "A fair opens every day from 29 July to 3 August 2027, including both dates. Lin counts 5 nights and says it opens for 5 days. How many days is it open? Explain.",
+      "市集由2027年7月29日至8月3日每天開放，包括首尾兩天。小蓮數到5晚，便說開放5天。實際開放多少天？解釋原因。"
+    ],
+    "hint": [
+      "Mark each opening date, not the spaces between dates.",
+      "逐一標出開放日期，留意日期之間的間隔。"
+    ],
+    "solution": [
+      "July has 29, 30 and 31. August has 1, 2 and 3. That makes 6 days with 5 nights between them.",
+      "7月有29、30、31日，8月有1、2、3日。共6天，中間有5晚。"
+    ],
+    "explain": true
+  },
+  "ce-d1": {
+    "id": "ce-d1-r2",
+    "answer": "4",
+    "prompt": [
+      "An exhibition opens daily from 29 November to 2 December 2027 inclusive. Ho counts 29, 30, 31, 1, 2. How many days should he count? Explain the mistake.",
+      "展覽由2027年11月29日至12月2日每天開放，首尾兩天都計。小豪數了29、30、31、1、2。應有多少天？解釋錯處。"
+    ],
+    "hint": [
+      "Check the last date in November.",
+      "看看11月最後一天是哪一天。"
+    ],
+    "solution": [
+      "November ends on the 30th. Count 29 and 30 November, then 1 and 2 December. That gives 4 days.",
+      "11月只有30天。數11月29、30日和12月1、2日，共4天。"
+    ],
+    "explain": true
+  },
+  "ce-d2": {
+    "id": "ce-d2-r2",
+    "answer": "5",
+    "prompt": [
+      "A club meets daily from 27 February to 2 March 2028 inclusive. In 2027 those dates gave 4 meetings. How many meetings are there in 2028? Explain the difference.",
+      "學會在2028年2月27日至3月2日每天聚會，首尾兩天都計。2027年同一段日期聚會4次。2028年有多少次？解釋差別。"
+    ],
+    "hint": [
+      "Compare the last date of February in the two years.",
+      "比較兩年2月的最後一天。"
+    ],
+    "solution": [
+      "In 2028 count 27, 28 and 29 February, then 1 and 2 March. The extra leap day makes 5 meetings.",
+      "2028年有2月27、28、29日和3月1、2日。閏年多了2月29日，共5次。"
+    ],
+    "explain": true
+  },
+  "cf-d0": {
+    "id": "cf-d0-r2",
+    "answer": "3,2",
+    "prompt": [
+      "A four-day camp starts on 28 February 2028. Yan says it ends on 3 March. What is the correct last date? Explain with the calendar.",
+      "為期4天的營會在2028年2月28日開始。欣欣說3月3日結束。正確的最後一天是何月何日？用月曆解釋。"
+    ],
+    "hint": [
+      "Check whether February has another day after the 28th.",
+      "看看2月28日之後是否還有一天才到3月。"
+    ],
+    "solution": [
+      "Day 1 is 28 February. Day 2 is 29 February. Days 3 and 4 are 1 and 2 March. The last date is 2 March.",
+      "第1天是2月28日，第2天是2月29日，第3、4天是3月1、2日。最後一天是3月2日。"
+    ],
+    "explain": true
+  },
+  "cf-d1": {
+    "id": "cf-d1-r2",
+    "answer": "4,29",
+    "prompt": [
+      "A show runs for five consecutive days, ending on 3 May 2028. Bo counts back five jumps and gets 28 April. What was the first date? Explain.",
+      "表演連續5天，最後一天是2028年5月3日。小寶倒退5格，得到4月28日。第一天是何月何日？解釋原因。"
+    ],
+    "hint": [
+      "Which day of the show is 3 May?",
+      "5月3日是表演的第幾天？"
+    ],
+    "solution": [
+      "Count 3, 2 and 1 May, then 30 and 29 April. Five dates need only four jumps. The first day is 29 April.",
+      "倒數5月3、2、1日，再數4月30、29日。5個日期只需倒退4格。第一天是4月29日。"
+    ],
+    "explain": true
+  },
+  "cf-d2": {
+    "id": "cf-d2-r2",
+    "answer": "12,2",
+    "prompt": [
+      "A four-day sale starts on 29 November 2027. The shop advertises 1 December as the last day. What should the last date be? Explain how many days the advert covers.",
+      "為期4天的減價活動於2027年11月29日開始。廣告說12月1日是最後一天。正確的最後一天是何月何日？解釋廣告所列的日期共幾天。"
+    ],
+    "hint": [
+      "Number the dates starting with day 1.",
+      "從第1天起逐日編號。"
+    ],
+    "solution": [
+      "29 and 30 November are days 1 and 2. The advert stops on day 3, 1 December. Day 4 is 2 December.",
+      "11月29、30日是第1、2天。廣告只列到第3天，即12月1日。第4天是12月2日。"
+    ],
+    "explain": true
+  }
+};
+for(const l of lessons){
+ l.practice.difficult=l.practice.difficult.map(q=>calendarReasoning[q.id]?{...(q.id==="cf-d1"?event(q.id,2028,4,29,5,"start"):q),...calendarReasoning[q.id]}:q);
+}
+D.all=[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...check];root.MathQuizP2Calendar=D;if(typeof module!=='undefined')module.exports=D;
 })(typeof window!=='undefined'?window:globalThis);
