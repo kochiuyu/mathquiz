@@ -253,26 +253,54 @@ window.MathQuizP4BarsData={
       ],
       "normal": [
         {
-          "id": "p4-largerscales-normal-1",
+          "id": "p4-largerscales-normal-1-r2",
           "lesson": "p4-largerscales",
           "objective": "4D1.1",
           "kind": "scale",
           "type": "choice",
+          "options": [
+            [
+              "10",
+              [
+                "10",
+                "10"
+              ]
+            ],
+            [
+              "50",
+              [
+                "50",
+                "50"
+              ]
+            ],
+            [
+              "100",
+              [
+                "100",
+                "100"
+              ]
+            ]
+          ],
           "answer": "100",
           "prompt": [
-            "Largest count: 580. Six intervals. Smallest scale that fits?",
-            "最多580。格紙有六格，哪個最小刻度放得下？"
+            "A book fair sells 280 books on Monday and 340 on Tuesday. Choose the smallest scale per interval that fits both bars on six intervals from zero.",
+            "書展星期一售出 280 本書，星期二售出 340 本。由零起有六格，每格最少應代表多少本才可畫出兩條棒？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Check the larger day against each scale.",
+            "用較多的一天測試各刻度。"
           ],
           "feedback": [
-            "6 × 100 = 600; enough for 580.",
-            "6 × 100 = 600，放得下580。"
-          ],
-          "maximum": 580,
-          "intervals": 6,
+            "Six intervals of 50 reach only 300. Six of 100 reach 600.",
+            "每格 50 本只可表示至 300 本，每格 100 本可表示至 600 本。"
+          ]
+        },
+        {
+          "id": "p4-largerscales-normal-2-r2",
+          "lesson": "p4-largerscales",
+          "objective": "4D1.1",
+          "kind": "scale",
+          "type": "choice",
           "options": [
             [
               "10",
@@ -295,74 +323,27 @@ window.MathQuizP4BarsData={
                 "100"
               ]
             ]
-          ]
-        },
-        {
-          "id": "p4-largerscales-normal-2",
-          "lesson": "p4-largerscales",
-          "objective": "4D1.1",
-          "kind": "scale",
-          "type": "choice",
+          ],
           "answer": "10",
           "prompt": [
-            "Largest count: 30. Six intervals. Smallest scale that fits?",
-            "最多30。格紙有六格，哪個最小刻度放得下？"
+            "Three teams score 20, 40 and 60 points. What scale per interval makes the longest bar exactly six intervals from zero?",
+            "三隊得 20、40 和 60 分。由零起最長的棒剛好佔六格，每格代表多少分？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Use the top score, not the total.",
+            "用最高分來計算。"
           ],
           "feedback": [
-            "6 × 10 = 60; enough for 30.",
-            "6 × 10 = 60，放得下30。"
-          ],
-          "maximum": 30,
-          "intervals": 6,
-          "options": [
-            [
-              "10",
-              [
-                "10",
-                "10"
-              ]
-            ],
-            [
-              "50",
-              [
-                "50",
-                "50"
-              ]
-            ],
-            [
-              "100",
-              [
-                "100",
-                "100"
-              ]
-            ]
+            "60 ÷ 6 = 10 points per interval.",
+            "60 ÷ 6 = 10，每格代表 10 分。"
           ]
         },
         {
-          "id": "p4-largerscales-normal-3",
+          "id": "p4-largerscales-normal-3-r2",
           "lesson": "p4-largerscales",
           "objective": "4D1.1",
           "kind": "scale",
           "type": "choice",
-          "answer": "50",
-          "prompt": [
-            "Largest count: 290. Six intervals. Smallest scale that fits?",
-            "最多290。格紙有六格，哪個最小刻度放得下？"
-          ],
-          "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
-          ],
-          "feedback": [
-            "6 × 50 = 300; enough for 290.",
-            "6 × 50 = 300，放得下290。"
-          ],
-          "maximum": 290,
-          "intervals": 6,
           "options": [
             [
               "10",
@@ -385,31 +366,72 @@ window.MathQuizP4BarsData={
                 "100"
               ]
             ]
+          ],
+          "answer": "50",
+          "prompt": [
+            "A chart starts at zero. Its fourth grid line above zero means 200 tickets. How many tickets does one interval show?",
+            "棒形圖由零起，零以上第四條格線表示 200 張票。每格表示多少張票？"
+          ],
+          "hint": [
+            "Share the count across equal intervals.",
+            "把票數平均分配到各格。"
+          ],
+          "feedback": [
+            "200 ÷ 4 = 50 tickets.",
+            "200 ÷ 4 = 50 張票。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-largerscales-difficult-1",
+          "id": "p4-largerscales-difficult-1-r2",
           "lesson": "p4-largerscales",
           "objective": "4D1.1",
           "kind": "scale",
           "type": "choice",
+          "options": [
+            [
+              "10",
+              [
+                "10",
+                "10"
+              ]
+            ],
+            [
+              "50",
+              [
+                "50",
+                "50"
+              ]
+            ],
+            [
+              "100",
+              [
+                "100",
+                "100"
+              ]
+            ]
+          ],
           "answer": "100",
           "prompt": [
-            "Largest count: 360. Six intervals. Smallest scale that fits?",
-            "最多360。格紙有六格，哪個最小刻度放得下？"
+            "Six intervals from zero just fit 300 votes at 50 per interval. Another 10 votes go to that bar. Which is now the smallest scale per interval that fits? Explain your thinking.",
+            "由零起六格，每格 50 票，剛好可表示 300 票。該項再得 10 票，每格最少要代表多少票才足夠？說明理由。"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Compare the new count with the old limit.",
+            "把新票數與原來的上限比較。"
           ],
           "feedback": [
-            "6 × 100 = 600; enough for 360.",
-            "6 × 100 = 600，放得下360。"
-          ],
-          "maximum": 360,
-          "intervals": 6,
+            "310 exceeds 300. The next choice, 100, allows 600 votes.",
+            "310 超過 300，下一個選擇是每格 100 票，可表示至 600 票。"
+          ]
+        },
+        {
+          "id": "p4-largerscales-difficult-2-r2",
+          "lesson": "p4-largerscales",
+          "objective": "4D1.1",
+          "kind": "scale",
+          "type": "choice",
           "options": [
             [
               "10",
@@ -432,74 +454,27 @@ window.MathQuizP4BarsData={
                 "100"
               ]
             ]
-          ]
-        },
-        {
-          "id": "p4-largerscales-difficult-2",
-          "lesson": "p4-largerscales",
-          "objective": "4D1.1",
-          "kind": "scale",
-          "type": "choice",
-          "answer": "10",
-          "prompt": [
-            "Largest count: 50. Six intervals. Smallest scale that fits?",
-            "最多50。格紙有六格，哪個最小刻度放得下？"
           ],
-          "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
-          ],
-          "feedback": [
-            "6 × 10 = 60; enough for 50.",
-            "6 × 10 = 60，放得下50。"
-          ],
-          "maximum": 50,
-          "intervals": 6,
-          "options": [
-            [
-              "10",
-              [
-                "10",
-                "10"
-              ]
-            ],
-            [
-              "50",
-              [
-                "50",
-                "50"
-              ]
-            ],
-            [
-              "100",
-              [
-                "100",
-                "100"
-              ]
-            ]
-          ]
-        },
-        {
-          "id": "p4-largerscales-difficult-3",
-          "lesson": "p4-largerscales",
-          "objective": "4D1.1",
-          "kind": "scale",
-          "type": "choice",
           "answer": "50",
           "prompt": [
-            "Largest count: 200. Six intervals. Smallest scale that fits?",
-            "最多200。格紙有六格，哪個最小刻度放得下？"
+            "A chart has six intervals from zero. A count of 200 must fit and fill at least four intervals. Which scale per interval works? Explain your thinking.",
+            "棒形圖由零起有六格。要表示 200，棒須佔至少四格而且不可超出六格。每格應代表多少？說明理由。"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Test both the minimum and maximum bar lengths.",
+            "同時檢查最短和最長的限制。"
           ],
           "feedback": [
-            "6 × 50 = 300; enough for 200.",
-            "6 × 50 = 300，放得下200。"
-          ],
-          "maximum": 200,
-          "intervals": 6,
+            "10 needs 20 intervals, 100 needs only 2. At 50 the bar fills 4.",
+            "每格 10 要用 20 格，每格 100 只用 2 格。每格 50 剛好用 4 格。"
+          ]
+        },
+        {
+          "id": "p4-largerscales-difficult-3-r2",
+          "lesson": "p4-largerscales",
+          "objective": "4D1.1",
+          "kind": "scale",
+          "type": "choice",
           "options": [
             [
               "10",
@@ -522,6 +497,19 @@ window.MathQuizP4BarsData={
                 "100"
               ]
             ]
+          ],
+          "answer": "10",
+          "prompt": [
+            "Counts of 30 and 50 must end on grid lines on a six-interval chart starting at zero. Which scale per interval works for both? Explain your thinking.",
+            "由零起有六格，表示 30 和 50 的兩條棒都要剛好到達格線。每格應代表多少？說明理由。"
+          ],
+          "hint": [
+            "Both counts must be multiples of the scale.",
+            "兩個數都要是每格數值的倍數。"
+          ],
+          "feedback": [
+            "At 10 the bars use 3 and 5 intervals. Neither 50 nor 100 divides 30 exactly.",
+            "每格 10 時分別用 3 格和 5 格。30 不能被 50 或 100 整除。"
           ]
         }
       ]
@@ -809,24 +797,11 @@ window.MathQuizP4BarsData={
       ],
       "normal": [
         {
-          "id": "p4-readlargebars-normal-1",
+          "id": "p4-readlargebars-normal-1-r2",
           "lesson": "p4-readlargebars",
           "objective": "4D1.2",
           "kind": "read",
           "type": "number",
-          "answer": "500",
-          "prompt": [
-            "How many chose Sport?",
-            "多少人選體育？"
-          ],
-          "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
-          ],
-          "feedback": [
-            "5 intervals × 100 = 500 pupils.",
-            "5格 × 100 = 500人。"
-          ],
           "chart": {
             "scale": 100,
             "values": [
@@ -858,27 +833,26 @@ window.MathQuizP4BarsData={
               "人"
             ]
           },
-          "target": 2
+          "answer": "400",
+          "prompt": [
+            "Of the pupils who chose Sport, 100 have signed in. How many still need to sign in?",
+            "選體育的學生中有 100 人已簽到，還有多少人未簽到？"
+          ],
+          "hint": [
+            "Read the Sport bar before subtracting.",
+            "先讀體育的棒，再扣除已簽到的人數。"
+          ],
+          "feedback": [
+            "Sport shows 5 × 100 = 500 pupils. 500 − 100 = 400 pupils.",
+            "體育有 5 × 100 = 500 人，還有 500 − 100 = 400 人。"
+          ]
         },
         {
-          "id": "p4-readlargebars-normal-2",
+          "id": "p4-readlargebars-normal-2-r2",
           "lesson": "p4-readlargebars",
           "objective": "4D1.2",
           "kind": "read",
           "type": "number",
-          "answer": "30",
-          "prompt": [
-            "How many chose Art?",
-            "多少人選美術？"
-          ],
-          "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
-          ],
-          "feedback": [
-            "3 intervals × 10 = 30 pupils.",
-            "3格 × 10 = 30人。"
-          ],
           "chart": {
             "scale": 10,
             "values": [
@@ -910,27 +884,26 @@ window.MathQuizP4BarsData={
               "人"
             ]
           },
-          "target": 0
+          "answer": "20",
+          "prompt": [
+            "Music has 70 seats. How many seats remain after seating all pupils who chose Music?",
+            "音樂組有 70 個座位。選音樂的學生全部就座後，還有多少個空位？"
+          ],
+          "hint": [
+            "Find the number who need seats.",
+            "找出需要座位的人數。"
+          ],
+          "feedback": [
+            "Music has 5 × 10 = 50 pupils. 70 − 50 = 20 seats.",
+            "音樂有 5 × 10 = 50 人，餘下 70 − 50 = 20 個座位。"
+          ]
         },
         {
-          "id": "p4-readlargebars-normal-3",
+          "id": "p4-readlargebars-normal-3-r2",
           "lesson": "p4-readlargebars",
           "objective": "4D1.2",
           "kind": "read",
           "type": "number",
-          "answer": "150",
-          "prompt": [
-            "How many chose Music?",
-            "多少人選音樂？"
-          ],
-          "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
-          ],
-          "feedback": [
-            "3 intervals × 50 = 150 pupils.",
-            "3格 × 50 = 150人。"
-          ],
           "chart": {
             "scale": 50,
             "values": [
@@ -962,29 +935,28 @@ window.MathQuizP4BarsData={
               "人"
             ]
           },
-          "target": 1
+          "answer": "5",
+          "prompt": [
+            "Art pupils form groups of 50. How many full groups are there?",
+            "選美術的學生每 50 人一組，共可分成多少組？"
+          ],
+          "hint": [
+            "Compare the group size with the scale.",
+            "比較每組人數和每格代表的人數。"
+          ],
+          "feedback": [
+            "Art shows 250 pupils. 250 ÷ 50 = 5 groups.",
+            "美術有 250 人，250 ÷ 50 = 5 組。"
+          ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-readlargebars-difficult-1",
+          "id": "p4-readlargebars-difficult-1-r2",
           "lesson": "p4-readlargebars",
           "objective": "4D1.2",
           "kind": "read",
           "type": "number",
-          "answer": "500",
-          "prompt": [
-            "How many chose Sport?",
-            "多少人選體育？"
-          ],
-          "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
-          ],
-          "feedback": [
-            "5 intervals × 100 = 500 pupils.",
-            "5格 × 100 = 500人。"
-          ],
           "chart": {
             "scale": 100,
             "values": [
@@ -1016,27 +988,26 @@ window.MathQuizP4BarsData={
               "人"
             ]
           },
-          "target": 2
+          "answer": "100",
+          "prompt": [
+            "Kit reads Sport as 400 pupils. By how many pupils is the reading off? Explain your thinking.",
+            "小傑把體育的人數讀作 400 人。相差多少人？說明理由。"
+          ],
+          "hint": [
+            "Count spaces from zero, not grid lines.",
+            "從零起數格數，留意格線之間的空間。"
+          ],
+          "feedback": [
+            "Five intervals mean 500 pupils. The reading is short by 500 − 400 = 100 pupils.",
+            "五格是 500 人，少讀了 500 − 400 = 100 人。"
+          ]
         },
         {
-          "id": "p4-readlargebars-difficult-2",
+          "id": "p4-readlargebars-difficult-2-r2",
           "lesson": "p4-readlargebars",
           "objective": "4D1.2",
           "kind": "read",
           "type": "number",
-          "answer": "40",
-          "prompt": [
-            "How many chose Art?",
-            "多少人選美術？"
-          ],
-          "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
-          ],
-          "feedback": [
-            "4 intervals × 10 = 40 pupils.",
-            "4格 × 10 = 40人。"
-          ],
           "chart": {
             "scale": 10,
             "values": [
@@ -1068,27 +1039,26 @@ window.MathQuizP4BarsData={
               "人"
             ]
           },
-          "target": 0
+          "answer": "2",
+          "prompt": [
+            "Jo says only one club has exactly four intervals. How many clubs actually have 40 pupils? Explain your thinking.",
+            "小欣說只有一個組別的棒剛好佔四格。實際有多少個組別有 40 人？說明理由。"
+          ],
+          "hint": [
+            "Check every bar at the same grid line.",
+            "逐一查看各棒是否到達同一格線。"
+          ],
+          "feedback": [
+            "Art and Music both reach 40. Sport reaches 30. Two clubs qualify.",
+            "美術和音樂各有 40 人，體育有 30 人，符合的有 2 個組別。"
+          ]
         },
         {
-          "id": "p4-readlargebars-difficult-3",
+          "id": "p4-readlargebars-difficult-3-r2",
           "lesson": "p4-readlargebars",
           "objective": "4D1.2",
           "kind": "read",
           "type": "number",
-          "answer": "100",
-          "prompt": [
-            "How many chose Music?",
-            "多少人選音樂？"
-          ],
-          "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
-          ],
-          "feedback": [
-            "2 intervals × 50 = 100 pupils.",
-            "2格 × 50 = 100人。"
-          ],
           "chart": {
             "scale": 50,
             "values": [
@@ -1120,7 +1090,19 @@ window.MathQuizP4BarsData={
               "人"
             ]
           },
-          "target": 1
+          "answer": "4",
+          "prompt": [
+            "Redraw Music at 25 pupils per interval from zero. How many intervals will its bar fill? Explain your thinking.",
+            "改用每格代表 25 人，由零起重畫音樂的棒。這條棒佔多少格？說明理由。"
+          ],
+          "hint": [
+            "The number of pupils stays the same.",
+            "人數不會因轉換刻度而改變。"
+          ],
+          "feedback": [
+            "The original 2 intervals mean 100 pupils. 100 ÷ 25 = 4 intervals.",
+            "原圖兩格表示 100 人，100 ÷ 25 = 4 格。"
+          ]
         }
       ]
     },
@@ -1427,24 +1409,11 @@ window.MathQuizP4BarsData={
       ],
       "normal": [
         {
-          "id": "p4-comparelargebars-normal-1",
+          "id": "p4-comparelargebars-normal-1-r2",
           "lesson": "p4-comparelargebars",
           "objective": "4D1.2",
           "kind": "compare",
           "type": "number",
-          "answer": "600",
-          "prompt": [
-            "Sport and Art: total pupils?",
-            "體育與美術：共多少人？"
-          ],
-          "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
-          ],
-          "feedback": [
-            "500 and 100: 600 pupils.",
-            "500和100：600人。"
-          ],
           "chart": {
             "scale": 100,
             "values": [
@@ -1476,31 +1445,26 @@ window.MathQuizP4BarsData={
               "人"
             ]
           },
-          "pair": [
-            2,
-            0
+          "answer": "200",
+          "prompt": [
+            "How many more pupils chose Sport than Art and Music combined? Each pupil chose one club.",
+            "每人只選一組。選體育的人數比選美術和音樂的總人數多多少？"
           ],
-          "operation": "sum"
+          "hint": [
+            "Combine the two smaller counts first.",
+            "先合計兩個較小的數。"
+          ],
+          "feedback": [
+            "500 − (100 + 200) = 200 pupils.",
+            "500 − (100 + 200) = 200 人。"
+          ]
         },
         {
-          "id": "p4-comparelargebars-normal-2",
+          "id": "p4-comparelargebars-normal-2-r2",
           "lesson": "p4-comparelargebars",
           "objective": "4D1.2",
           "kind": "compare",
           "type": "number",
-          "answer": "20",
-          "prompt": [
-            "Art and Music: difference in pupils?",
-            "美術與音樂：相差多少人？"
-          ],
-          "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
-          ],
-          "feedback": [
-            "30 and 50: 20 pupils.",
-            "30和50：20人。"
-          ],
           "chart": {
             "scale": 10,
             "values": [
@@ -1532,31 +1496,26 @@ window.MathQuizP4BarsData={
               "人"
             ]
           },
-          "pair": [
-            0,
-            1
+          "answer": "10",
+          "prompt": [
+            "Each pupil chose one club. How many more chose Art or Sport altogether than Music?",
+            "每人只選一組。選美術和體育的總人數比選音樂的多多少？"
           ],
-          "operation": "difference"
+          "hint": [
+            "Look for two matching bars.",
+            "找出兩條一樣長的棒。"
+          ],
+          "feedback": [
+            "30 + 30 − 50 = 10 pupils.",
+            "30 + 30 − 50 = 10 人。"
+          ]
         },
         {
-          "id": "p4-comparelargebars-normal-3",
+          "id": "p4-comparelargebars-normal-3-r2",
           "lesson": "p4-comparelargebars",
           "objective": "4D1.2",
           "kind": "compare",
           "type": "number",
-          "answer": "200",
-          "prompt": [
-            "Music and Sport: total pupils?",
-            "音樂與體育：共多少人？"
-          ],
-          "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
-          ],
-          "feedback": [
-            "150 and 50: 200 pupils.",
-            "150和50：200人。"
-          ],
           "chart": {
             "scale": 50,
             "values": [
@@ -1588,33 +1547,28 @@ window.MathQuizP4BarsData={
               "人"
             ]
           },
-          "pair": [
-            1,
-            2
+          "answer": "200",
+          "prompt": [
+            "Find the gap in pupils between the most and least popular clubs.",
+            "最多人選和最少人選的組別相差多少人？"
           ],
-          "operation": "sum"
+          "hint": [
+            "Compare the longest and shortest bars.",
+            "比較最長和最短的棒。"
+          ],
+          "feedback": [
+            "Art has 250 and Sport has 50. The gap is 200 pupils.",
+            "美術有 250 人，體育有 50 人，相差 200 人。"
+          ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-comparelargebars-difficult-1",
+          "id": "p4-comparelargebars-difficult-1-r2",
           "lesson": "p4-comparelargebars",
           "objective": "4D1.2",
           "kind": "compare",
           "type": "number",
-          "answer": "300",
-          "prompt": [
-            "Sport and Art: difference in pupils?",
-            "體育與美術：相差多少人？"
-          ],
-          "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
-          ],
-          "feedback": [
-            "500 and 200: 300 pupils.",
-            "500和200：300人。"
-          ],
           "chart": {
             "scale": 100,
             "values": [
@@ -1646,31 +1600,26 @@ window.MathQuizP4BarsData={
               "人"
             ]
           },
-          "pair": [
-            2,
-            0
+          "answer": "50",
+          "prompt": [
+            "Each pupil chose one club. How many must switch from Music to Sport to make their counts equal? Explain your thinking.",
+            "每人只選一組。要有多少人由音樂轉到體育，兩組人數才會相同？說明理由。"
           ],
-          "operation": "difference"
+          "hint": [
+            "Each switch changes both counts.",
+            "每轉一人，兩個組別的人數都會改變。"
+          ],
+          "feedback": [
+            "The gap is 600 − 500 = 100. Each switch closes it by 2, so 50 switches give 550 each.",
+            "相差 600 − 500 = 100 人，每轉一人相差便少 2 人。轉 50 人後各有 550 人。"
+          ]
         },
         {
-          "id": "p4-comparelargebars-difficult-2",
+          "id": "p4-comparelargebars-difficult-2-r2",
           "lesson": "p4-comparelargebars",
           "objective": "4D1.2",
           "kind": "compare",
           "type": "number",
-          "answer": "80",
-          "prompt": [
-            "Art and Music: total pupils?",
-            "美術與音樂：共多少人？"
-          ],
-          "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
-          ],
-          "feedback": [
-            "40 and 40: 80 pupils.",
-            "40和40：80人。"
-          ],
           "chart": {
             "scale": 10,
             "values": [
@@ -1702,31 +1651,26 @@ window.MathQuizP4BarsData={
               "人"
             ]
           },
-          "pair": [
-            0,
-            1
+          "answer": "20",
+          "prompt": [
+            "Jo says Art and Music together have twice as many pupils as Sport. Each pupil chose one club. By how many pupils does the combined count exceed twice the Sport count? Explain your thinking.",
+            "每人只選一組。小欣說美術和音樂的總人數是體育的兩倍。實際總人數比體育的兩倍多多少人？說明理由。"
           ],
-          "operation": "sum"
+          "hint": [
+            "Compare the sum with two copies of the Sport bar.",
+            "把總和跟兩條體育棒的數值比較。"
+          ],
+          "feedback": [
+            "40 + 40 = 80, but 2 × 30 = 60. The excess is 20 pupils.",
+            "40 + 40 = 80，2 × 30 = 60，多了 20 人。"
+          ]
         },
         {
-          "id": "p4-comparelargebars-difficult-3",
+          "id": "p4-comparelargebars-difficult-3-r2",
           "lesson": "p4-comparelargebars",
           "objective": "4D1.2",
           "kind": "compare",
           "type": "number",
-          "answer": "50",
-          "prompt": [
-            "Music and Sport: difference in pupils?",
-            "音樂與體育：相差多少人？"
-          ],
-          "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
-          ],
-          "feedback": [
-            "100 and 50: 50 pupils.",
-            "100和50：50人。"
-          ],
           "chart": {
             "scale": 50,
             "values": [
@@ -1758,11 +1702,19 @@ window.MathQuizP4BarsData={
               "人"
             ]
           },
-          "pair": [
-            1,
-            2
+          "answer": "25",
+          "prompt": [
+            "Each pupil chose one club. Half the Art pupils switch to Sport. How many more pupils are now in Music than Sport? Explain your thinking.",
+            "每人只選一組。美術組有一半人轉到體育組。現在音樂組比體育組多多少人？說明理由。"
           ],
-          "operation": "difference"
+          "hint": [
+            "Update Sport before comparing.",
+            "先更新體育組人數再比較。"
+          ],
+          "feedback": [
+            "Sport rises to 50 + 25 = 75. Music still has 100, so the gap is 25 pupils.",
+            "體育增至 50 + 25 = 75 人，音樂仍有 100 人，相差 25 人。"
+          ]
         }
       ]
     },
@@ -1899,138 +1851,126 @@ window.MathQuizP4BarsData={
       ],
       "normal": [
         {
-          "id": "p4-roundcounts-normal-1",
+          "id": "p4-roundcounts-normal-1-r2",
           "lesson": "p4-roundcounts",
           "objective": "4D1.3",
           "kind": "round",
           "type": "number",
-          "answer": "300",
+          "answer": "400",
           "prompt": [
-            "349 items. Round to the nearest hundred.",
-            "349件，取百位近似值。"
+            "A library has 349 loans and records 2 more. Round the new total to the nearest hundred.",
+            "圖書館錄得 349 次借閱，再增加 2 次。把新總數四捨五入至百位。"
           ],
           "hint": [
-            "Choose the nearer multiple. Halfway goes up.",
-            "選較接近的倍數，剛好在中間便向上取。"
+            "Update the total before rounding.",
+            "先更新總數再取近似值。"
           ],
           "feedback": [
-            "Exact 349; about 300. Keep both values.",
-            "準確349，約300。兩個數都保留。"
-          ],
-          "raw": 349,
-          "place": 100
+            "351 is closer to 400 than 300.",
+            "351 較接近 400，約為 400 次。"
+          ]
         },
         {
-          "id": "p4-roundcounts-normal-2",
+          "id": "p4-roundcounts-normal-2-r2",
           "lesson": "p4-roundcounts",
           "objective": "4D1.3",
           "kind": "round",
           "type": "number",
-          "answer": "500",
+          "answer": "450",
           "prompt": [
-            "450 items. Round to the nearest hundred.",
-            "450件，取百位近似值。"
+            "A stall counts 227 red and 218 blue badges. Round the combined count to the nearest ten.",
+            "攤檔有 227 個紅章和 218 個藍章。把總數四捨五入至十位。"
           ],
           "hint": [
-            "Choose the nearer multiple. Halfway goes up.",
-            "選較接近的倍數，剛好在中間便向上取。"
+            "Round only once, after adding.",
+            "相加後才四捨五入一次。"
           ],
           "feedback": [
-            "Exact 450; about 500. Keep both values.",
-            "準確450，約500。兩個數都保留。"
-          ],
-          "raw": 450,
-          "place": 100
+            "227 + 218 = 445. The ones digit is 5, so round up to 450.",
+            "227 + 218 = 445，個位是 5，進一得 450 個。"
+          ]
         },
         {
-          "id": "p4-roundcounts-normal-3",
+          "id": "p4-roundcounts-normal-3-r2",
           "lesson": "p4-roundcounts",
           "objective": "4D1.3",
           "kind": "round",
           "type": "number",
           "answer": "1000",
           "prompt": [
-            "995 items. Round to the nearest ten.",
-            "995件，取十位近似值。"
+            "There are 1 012 tickets. After 16 are sold, round the number left to the nearest ten.",
+            "原有 1012 張票，售出 16 張。把餘下的票數四捨五入至十位。"
           ],
           "hint": [
-            "Choose the nearer multiple. Halfway goes up.",
-            "選較接近的倍數，剛好在中間便向上取。"
+            "Find the exact remainder first.",
+            "先求準確餘數。"
           ],
           "feedback": [
-            "Exact 995; about 1000. Keep both values.",
-            "準確995，約1000。兩個數都保留。"
-          ],
-          "raw": 995,
-          "place": 10
+            "1012 − 16 = 996, which rounds up to 1000.",
+            "1012 − 16 = 996，四捨五入至十位得 1000 張。"
+          ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-roundcounts-difficult-1",
+          "id": "p4-roundcounts-difficult-1-r2",
           "lesson": "p4-roundcounts",
           "objective": "4D1.3",
           "kind": "round",
           "type": "number",
-          "answer": "10",
+          "answer": "349",
           "prompt": [
-            "5 items. Round to the nearest ten.",
-            "5件，取十位近似值。"
+            "A whole number of visitors rounds to 300 to the nearest hundred. What is the greatest possible count? Explain your thinking.",
+            "到訪人數四捨五入至百位是 300。實際最多有多少人？說明理由。"
           ],
           "hint": [
-            "Choose the nearer multiple. Halfway goes up.",
-            "選較接近的倍數，剛好在中間便向上取。"
+            "Find the first count that rounds up to 400.",
+            "找出最小會進至 400 的人數。"
           ],
           "feedback": [
-            "Exact 5; about 10. Keep both values.",
-            "準確5，約10。兩個數都保留。"
-          ],
-          "raw": 5,
-          "place": 10
+            "350 rounds to 400, but 349 still rounds to 300.",
+            "350 會進至 400，349 仍約為 300，所以最多有 349 人。"
+          ]
         },
         {
-          "id": "p4-roundcounts-difficult-2",
+          "id": "p4-roundcounts-difficult-2-r2",
           "lesson": "p4-roundcounts",
           "objective": "4D1.3",
           "kind": "round",
           "type": "number",
-          "answer": "0",
+          "answer": "5",
           "prompt": [
-            "49 items. Round to the nearest hundred.",
-            "49件，取百位近似值。"
+            "Kit rounds 345 to the nearest hundred and writes 300. How many more votes must be added to 345 for the rounded count to reach 400 for the first time? Explain your thinking.",
+            "小傑把 345 票四捨五入至百位，得 300 票。最少再加多少票，近似值才變成 400 票？說明理由。"
           ],
           "hint": [
-            "Choose the nearer multiple. Halfway goes up.",
-            "選較接近的倍數，剛好在中間便向上取。"
+            "Locate the halfway point.",
+            "找出兩個整百數的中點。"
           ],
           "feedback": [
-            "Exact 49; about 0. Keep both values.",
-            "準確49，約0。兩個數都保留。"
-          ],
-          "raw": 49,
-          "place": 100
+            "The first count is 350, so add 350 − 345 = 5 votes.",
+            "最少要有 350 票，須加 350 − 345 = 5 票。"
+          ]
         },
         {
-          "id": "p4-roundcounts-difficult-3",
+          "id": "p4-roundcounts-difficult-3-r2",
           "lesson": "p4-roundcounts",
           "objective": "4D1.3",
           "kind": "round",
           "type": "number",
-          "answer": "1000",
+          "answer": "100",
           "prompt": [
-            "999 items. Round to the nearest hundred.",
-            "999件，取百位近似值。"
+            "Jo rounds both 149 and 149 to the nearest hundred before adding. By how much is this result below the result of rounding their exact sum to the nearest hundred? Explain your thinking.",
+            "小欣把兩個 149 分別四捨五入至百位後相加。這比先相加再四捨五入至百位的結果少多少？說明理由。"
           ],
           "hint": [
-            "Choose the nearer multiple. Halfway goes up.",
-            "選較接近的倍數，剛好在中間便向上取。"
+            "Calculate both ways and compare.",
+            "分別用兩種方法計算，再比較。"
           ],
           "feedback": [
-            "Exact 999; about 1000. Keep both values.",
-            "準確999，約1000。兩個數都保留。"
-          ],
-          "raw": 999,
-          "place": 100
+            "100 + 100 = 200, but 298 rounds to 300. The gap is 100.",
+            "100 + 100 = 200，但 298 約為 300，相差 100。"
+          ]
         }
       ]
     },
@@ -2287,24 +2227,11 @@ window.MathQuizP4BarsData={
       ],
       "normal": [
         {
-          "id": "p4-classifycounts-normal-1",
+          "id": "p4-classifycounts-normal-1-r2",
           "lesson": "p4-classifycounts",
           "objective": "4D1.4",
           "kind": "classify",
           "type": "number",
-          "answer": "10",
-          "prompt": [
-            "Each packet has 10 counters. How many green counters?",
-            "每包10粒籌碼，共有多少粒綠色籌碼？"
-          ],
-          "hint": [
-            "Count matching packets, then multiply by ten.",
-            "先數相同顏色的包數，再乘10。"
-          ],
-          "feedback": [
-            "1 packets × 10 = 10 counters.",
-            "1包 × 10 = 10粒籌碼。"
-          ],
           "tokens": [
             0,
             1,
@@ -2314,8 +2241,6 @@ window.MathQuizP4BarsData={
             1,
             1
           ],
-          "groupSize": 10,
-          "target": 2,
           "categories": [
             [
               "Red",
@@ -2329,88 +2254,39 @@ window.MathQuizP4BarsData={
               "Green",
               "綠"
             ]
-          ]
-        },
-        {
-          "id": "p4-classifycounts-normal-2",
-          "lesson": "p4-classifycounts",
-          "objective": "4D1.4",
-          "kind": "classify",
-          "type": "number",
+          ],
+          "groupSize": 10,
           "answer": "30",
           "prompt": [
-            "Each packet has 10 counters. How many red counters?",
-            "每包10粒籌碼，共有多少粒紅色籌碼？"
+            "Each packet holds 10 counters. How many counters are red or green altogether?",
+            "每包有 10 粒籌碼。紅色和綠色籌碼共有多少粒？"
           ],
           "hint": [
-            "Count matching packets, then multiply by ten.",
-            "先數相同顏色的包數，再乘10。"
+            "Group the packets by colour.",
+            "按顏色把各包分類。"
           ],
           "feedback": [
-            "3 packets × 10 = 30 counters.",
-            "3包 × 10 = 30粒籌碼。"
-          ],
-          "tokens": [
-            0,
-            0,
-            1,
-            2,
-            2,
-            0,
-            1,
-            2,
-            2
-          ],
-          "groupSize": 10,
-          "target": 0,
-          "categories": [
-            [
-              "Red",
-              "紅"
-            ],
-            [
-              "Blue",
-              "藍"
-            ],
-            [
-              "Green",
-              "綠"
-            ]
+            "Two red packets and one green packet give 3 × 10 = 30 counters.",
+            "兩包紅色和一包綠色，共 3 × 10 = 30 粒。"
           ]
         },
         {
-          "id": "p4-classifycounts-normal-3",
+          "id": "p4-classifycounts-normal-2-r2",
           "lesson": "p4-classifycounts",
           "objective": "4D1.4",
           "kind": "classify",
           "type": "number",
-          "answer": "40",
-          "prompt": [
-            "Each packet has 10 counters. How many blue counters?",
-            "每包10粒籌碼，共有多少粒藍色籌碼？"
-          ],
-          "hint": [
-            "Count matching packets, then multiply by ten.",
-            "先數相同顏色的包數，再乘10。"
-          ],
-          "feedback": [
-            "4 packets × 10 = 40 counters.",
-            "4包 × 10 = 40粒籌碼。"
-          ],
           "tokens": [
             0,
             0,
             1,
-            1,
+            2,
             2,
             0,
-            0,
             1,
-            1,
+            2,
             2
           ],
-          "groupSize": 10,
-          "target": 1,
           "categories": [
             [
               "Red",
@@ -2424,75 +2300,122 @@ window.MathQuizP4BarsData={
               "Green",
               "綠"
             ]
+          ],
+          "groupSize": 10,
+          "answer": "20",
+          "prompt": [
+            "Each packet holds 10 counters. How many more green counters than blue counters are shown?",
+            "每包有 10 粒籌碼。綠色籌碼比藍色籌碼多多少粒？"
+          ],
+          "hint": [
+            "Compare packet counts before converting to counters.",
+            "先比較包數，再換算粒數。"
+          ],
+          "feedback": [
+            "Green has 4 packets, blue has 2. The extra 2 packets hold 20 counters.",
+            "綠色有 4 包，藍色有 2 包，多出的 2 包有 20 粒。"
+          ]
+        },
+        {
+          "id": "p4-classifycounts-normal-3-r2",
+          "lesson": "p4-classifycounts",
+          "objective": "4D1.4",
+          "kind": "classify",
+          "type": "number",
+          "tokens": [
+            0,
+            0,
+            1,
+            1,
+            2,
+            0,
+            0,
+            1,
+            1,
+            2
+          ],
+          "categories": [
+            [
+              "Red",
+              "紅"
+            ],
+            [
+              "Blue",
+              "藍"
+            ],
+            [
+              "Green",
+              "綠"
+            ]
+          ],
+          "groupSize": 10,
+          "answer": "80",
+          "prompt": [
+            "Each packet holds 10 counters. How many counters are not green?",
+            "每包有 10 粒籌碼。不是綠色的籌碼共多少粒？"
+          ],
+          "hint": [
+            "Which colours should you include?",
+            "要計算哪幾種顏色？"
+          ],
+          "feedback": [
+            "4 red and 4 blue packets give 8 × 10 = 80 counters.",
+            "紅、藍各 4 包，共 8 × 10 = 80 粒。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-classifycounts-difficult-1",
+          "id": "p4-classifycounts-difficult-1-r2",
           "lesson": "p4-classifycounts",
           "objective": "4D1.4",
           "kind": "classify",
           "type": "number",
+          "tokens": [
+            0,
+            1,
+            2,
+            2,
+            1,
+            2,
+            2,
+            2
+          ],
+          "categories": [
+            [
+              "Red",
+              "紅"
+            ],
+            [
+              "Blue",
+              "藍"
+            ],
+            [
+              "Green",
+              "綠"
+            ]
+          ],
+          "groupSize": 10,
           "answer": "50",
           "prompt": [
-            "Each packet has 10 counters. How many green counters?",
-            "每包10粒籌碼，共有多少粒綠色籌碼？"
+            "Each packet holds 10 counters. Kit counts the green packets twice and every other packet once. By how many counters does his total exceed the true total? Explain your thinking.",
+            "每包有 10 粒籌碼。小傑把每包綠色籌碼重複數了一次，其餘每包只數一次。他的總數比實際多多少粒？說明理由。"
           ],
           "hint": [
-            "Count matching packets, then multiply by ten.",
-            "先數相同顏色的包數，再乘10。"
+            "Only the repeated packets cause the error.",
+            "只需找出重複計算的包。"
           ],
           "feedback": [
-            "5 packets × 10 = 50 counters.",
-            "5包 × 10 = 50粒籌碼。"
-          ],
-          "tokens": [
-            0,
-            1,
-            2,
-            2,
-            1,
-            2,
-            2,
-            2
-          ],
-          "groupSize": 10,
-          "target": 2,
-          "categories": [
-            [
-              "Red",
-              "紅"
-            ],
-            [
-              "Blue",
-              "藍"
-            ],
-            [
-              "Green",
-              "綠"
-            ]
+            "The 5 green packets were counted once too often. The excess is 5 × 10 = 50 counters.",
+            "多計了 5 包綠色籌碼，共 5 × 10 = 50 粒。"
           ]
         },
         {
-          "id": "p4-classifycounts-difficult-2",
+          "id": "p4-classifycounts-difficult-2-r2",
           "lesson": "p4-classifycounts",
           "objective": "4D1.4",
           "kind": "classify",
           "type": "number",
-          "answer": "20",
-          "prompt": [
-            "Each packet has 10 counters. How many red counters?",
-            "每包10粒籌碼，共有多少粒紅色籌碼？"
-          ],
-          "hint": [
-            "Count matching packets, then multiply by ten.",
-            "先數相同顏色的包數，再乘10。"
-          ],
-          "feedback": [
-            "2 packets × 10 = 20 counters.",
-            "2包 × 10 = 20粒籌碼。"
-          ],
           "tokens": [
             0,
             1,
@@ -2504,8 +2427,6 @@ window.MathQuizP4BarsData={
             1,
             2
           ],
-          "groupSize": 10,
-          "target": 0,
           "categories": [
             [
               "Red",
@@ -2519,27 +2440,28 @@ window.MathQuizP4BarsData={
               "Green",
               "綠"
             ]
+          ],
+          "groupSize": 10,
+          "answer": "0",
+          "prompt": [
+            "Each packet holds 10 counters. One blue packet should have been labelled red. After fixing the label, how many colours have more than 30 counters? Explain your thinking.",
+            "每包有 10 粒籌碼。有一包藍色籌碼的標籤應為紅色。更正後有多少種顏色的籌碼超過 30 粒？說明理由。"
+          ],
+          "hint": [
+            "Decrease blue and increase red. Check the strict limit.",
+            "藍色減一包，紅色加一包，留意「超過」。"
+          ],
+          "feedback": [
+            "Each colour now has 3 packets, exactly 30 counters. None exceeds 30.",
+            "三色各有 3 包，剛好各 30 粒，沒有一種超過 30 粒。"
           ]
         },
         {
-          "id": "p4-classifycounts-difficult-3",
+          "id": "p4-classifycounts-difficult-3-r2",
           "lesson": "p4-classifycounts",
           "objective": "4D1.4",
           "kind": "classify",
           "type": "number",
-          "answer": "20",
-          "prompt": [
-            "Each packet has 10 counters. How many blue counters?",
-            "每包10粒籌碼，共有多少粒藍色籌碼？"
-          ],
-          "hint": [
-            "Count matching packets, then multiply by ten.",
-            "先數相同顏色的包數，再乘10。"
-          ],
-          "feedback": [
-            "2 packets × 10 = 20 counters.",
-            "2包 × 10 = 20粒籌碼。"
-          ],
           "tokens": [
             0,
             0,
@@ -2548,8 +2470,6 @@ window.MathQuizP4BarsData={
             1,
             2
           ],
-          "groupSize": 10,
-          "target": 1,
           "categories": [
             [
               "Red",
@@ -2563,6 +2483,20 @@ window.MathQuizP4BarsData={
               "Green",
               "綠"
             ]
+          ],
+          "groupSize": 10,
+          "answer": "10",
+          "prompt": [
+            "Each packet holds 10 counters. How many individual red counters must be replaced by green ones to make the red and green counts equal? Explain your thinking.",
+            "每包有 10 粒籌碼。要把多少粒紅色籌碼換成綠色籌碼，紅、綠兩色的粒數才相等？說明理由。"
+          ],
+          "hint": [
+            "Each replacement changes both counts.",
+            "每換一粒，兩色的數量都會改變。"
+          ],
+          "feedback": [
+            "Red has 30 and green has 10. Replacing 10 leaves 20 of each.",
+            "紅色有 30 粒，綠色有 10 粒。換 10 粒後各有 20 粒。"
           ]
         }
       ]
@@ -2700,138 +2634,126 @@ window.MathQuizP4BarsData={
       ],
       "normal": [
         {
-          "id": "p4-buildlargecharts-normal-1",
-          "lesson": "p4-buildlargecharts",
-          "objective": "4D1.4",
-          "kind": "construct",
-          "type": "number",
-          "answer": "1",
-          "prompt": [
-            "100 books; each interval is 100. How many intervals for the bar?",
-            "100本書，每格100本，棒長多少格？"
-          ],
-          "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
-          ],
-          "feedback": [
-            "100 ÷ 100 = 1 intervals from zero.",
-            "100 ÷ 100 = 1格，由零開始。"
-          ],
-          "scale": 100,
-          "count": 100
-        },
-        {
-          "id": "p4-buildlargecharts-normal-2",
-          "lesson": "p4-buildlargecharts",
-          "objective": "4D1.4",
-          "kind": "construct",
-          "type": "number",
-          "answer": "4",
-          "prompt": [
-            "40 books; each interval is 10. How many intervals for the bar?",
-            "40本書，每格10本，棒長多少格？"
-          ],
-          "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
-          ],
-          "feedback": [
-            "40 ÷ 10 = 4 intervals from zero.",
-            "40 ÷ 10 = 4格，由零開始。"
-          ],
-          "scale": 10,
-          "count": 40
-        },
-        {
-          "id": "p4-buildlargecharts-normal-3",
-          "lesson": "p4-buildlargecharts",
-          "objective": "4D1.4",
-          "kind": "construct",
-          "type": "number",
-          "answer": "2",
-          "prompt": [
-            "100 books; each interval is 50. How many intervals for the bar?",
-            "100本書，每格50本，棒長多少格？"
-          ],
-          "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
-          ],
-          "feedback": [
-            "100 ÷ 50 = 2 intervals from zero.",
-            "100 ÷ 50 = 2格，由零開始。"
-          ],
-          "scale": 50,
-          "count": 100
-        }
-      ],
-      "difficult": [
-        {
-          "id": "p4-buildlargecharts-difficult-1",
-          "lesson": "p4-buildlargecharts",
-          "objective": "4D1.4",
-          "kind": "construct",
-          "type": "number",
-          "answer": "6",
-          "prompt": [
-            "600 books; each interval is 100. How many intervals for the bar?",
-            "600本書，每格100本，棒長多少格？"
-          ],
-          "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
-          ],
-          "feedback": [
-            "600 ÷ 100 = 6 intervals from zero.",
-            "600 ÷ 100 = 6格，由零開始。"
-          ],
-          "scale": 100,
-          "count": 600
-        },
-        {
-          "id": "p4-buildlargecharts-difficult-2",
-          "lesson": "p4-buildlargecharts",
-          "objective": "4D1.4",
-          "kind": "construct",
-          "type": "number",
-          "answer": "5",
-          "prompt": [
-            "50 books; each interval is 10. How many intervals for the bar?",
-            "50本書，每格10本，棒長多少格？"
-          ],
-          "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
-          ],
-          "feedback": [
-            "50 ÷ 10 = 5 intervals from zero.",
-            "50 ÷ 10 = 5格，由零開始。"
-          ],
-          "scale": 10,
-          "count": 50
-        },
-        {
-          "id": "p4-buildlargecharts-difficult-3",
+          "id": "p4-buildlargecharts-normal-1-r2",
           "lesson": "p4-buildlargecharts",
           "objective": "4D1.4",
           "kind": "construct",
           "type": "number",
           "answer": "3",
           "prompt": [
-            "150 books; each interval is 50. How many intervals for the bar?",
-            "150本書，每格50本，棒長多少格？"
+            "The library adds 50 books to 100 books. At 50 books per interval, how many intervals should the new bar fill from zero?",
+            "圖書館原有 100 本書，新增 50 本。每格代表 50 本，由零起新棒佔多少格？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Find the new total.",
+            "先求新總數。"
           ],
           "feedback": [
-            "150 ÷ 50 = 3 intervals from zero.",
-            "150 ÷ 50 = 3格，由零開始。"
+            "150 ÷ 50 = 3 intervals.",
+            "150 ÷ 50 = 3 格。"
+          ]
+        },
+        {
+          "id": "p4-buildlargecharts-normal-2-r2",
+          "lesson": "p4-buildlargecharts",
+          "objective": "4D1.4",
+          "kind": "construct",
+          "type": "number",
+          "answer": "5",
+          "prompt": [
+            "A bar fills 4 intervals at 50 pupils each. Another 50 pupils join. How many intervals should the updated bar fill?",
+            "每格代表 50 人，原來的棒佔 4 格。再有 50 人加入，更新後的棒佔多少格？"
           ],
-          "scale": 50,
-          "count": 150
+          "hint": [
+            "Compare the increase with one interval.",
+            "把增加的人數與一格代表的人數比較。"
+          ],
+          "feedback": [
+            "50 more pupils need 1 more interval, giving 4 + 1 = 5.",
+            "多 50 人要多一格，合共 4 + 1 = 5 格。"
+          ]
+        },
+        {
+          "id": "p4-buildlargecharts-normal-3-r2",
+          "lesson": "p4-buildlargecharts",
+          "objective": "4D1.4",
+          "kind": "construct",
+          "type": "number",
+          "answer": "100",
+          "prompt": [
+            "A bar for 400 books fills 4 intervals from zero. How many books does each interval represent?",
+            "表示 400 本書的棒由零起佔 4 格。每格代表多少本書？"
+          ],
+          "hint": [
+            "All intervals represent equal amounts.",
+            "每格代表相同數量。"
+          ],
+          "feedback": [
+            "400 ÷ 4 = 100 books per interval.",
+            "400 ÷ 4 = 100，每格代表 100 本。"
+          ]
+        }
+      ],
+      "difficult": [
+        {
+          "id": "p4-buildlargecharts-difficult-1-r2",
+          "lesson": "p4-buildlargecharts",
+          "objective": "4D1.4",
+          "kind": "construct",
+          "type": "number",
+          "answer": "3",
+          "prompt": [
+            "A pupil draws 6 intervals for 300 books at 50 per interval. The scale changes to 100 per interval. How many intervals must be removed to keep the count correct? Explain your thinking.",
+            "每格 50 本時，300 本書的棒佔 6 格。改為每格 100 本，要縮短多少格才仍表示相同數量？說明理由。"
+          ],
+          "hint": [
+            "Find the new length, then compare it with the old one.",
+            "先求新棒長，再與原來比較。"
+          ],
+          "feedback": [
+            "300 ÷ 100 = 3 intervals. Remove 6 − 3 = 3 intervals.",
+            "300 ÷ 100 = 3 格，要縮短 6 − 3 = 3 格。"
+          ]
+        },
+        {
+          "id": "p4-buildlargecharts-difficult-2-r2",
+          "lesson": "p4-buildlargecharts",
+          "objective": "4D1.4",
+          "kind": "construct",
+          "type": "number",
+          "answer": "50",
+          "prompt": [
+            "A chart starts at zero. Bars for 150 and 250 books differ by two intervals. How many books does each interval represent? Explain your thinking.",
+            "棒形圖由零起，表示 150 本和 250 本的兩條棒相差兩格。每格代表多少本？說明理由。"
+          ],
+          "hint": [
+            "Match the difference in counts to the gap.",
+            "把相差的數量和格數配對。"
+          ],
+          "feedback": [
+            "The gap is 250 − 150 = 100 books, so each interval means 100 ÷ 2 = 50 books.",
+            "相差 250 − 150 = 100 本，每格代表 100 ÷ 2 = 50 本。"
+          ]
+        },
+        {
+          "id": "p4-buildlargecharts-difficult-3-r2",
+          "lesson": "p4-buildlargecharts",
+          "objective": "4D1.4",
+          "kind": "construct",
+          "type": "number",
+          "answer": "150",
+          "prompt": [
+            "A bar starts at zero and fills 3 intervals. Kit uses 100 per interval instead of 50. By how many books is the reading too high? Explain your thinking.",
+            "一條棒由零起佔 3 格。小傑把每格 50 本誤讀為 100 本。他多讀了多少本？說明理由。"
+          ],
+          "hint": [
+            "Apply both scales to the same bar.",
+            "用兩個刻度分別讀同一條棒。"
+          ],
+          "feedback": [
+            "Kit reads 300 instead of 150. The excess is 150 books.",
+            "小傑讀成 300 本，實際是 150 本，多讀了 150 本。"
+          ]
         }
       ]
     }
