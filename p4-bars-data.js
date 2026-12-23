@@ -548,7 +548,7 @@ window.MathQuizP4BarsData={
             "先讀刻度及單位。"
           ],
           "feedback": [
-            "1 intervals × 10 = 10 pupils.",
+            "1 interval × 10 = 10 pupils.",
             "1格 × 10 = 10人。"
           ],
           "chart": {
