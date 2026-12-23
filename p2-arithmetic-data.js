@@ -189,6 +189,227 @@ const tasks=[
  });
 });
 const check=[calc('ac-1',[357,268]),calc('ac-2',[158,267,196]),smart('ac-3',[299,148,1],0,2),smart('ac-4',[64,136,87],0,1),calc('ac-5',[73,46],'-'),calc('ac-6',[90,67],'-'),chain('ac-7',[84,36,29]),choice('ac-8',P('Start with 15 counters. Remove 6, then 4. Which action matches?','從15個圓片開始，先拿走6個，再拿走4個。哪個動作相符？'),'twice',[['twice',P('Remove 6, then remove another 4','先拿走6個，再拿走4個')],['difference',P('Find 6 − 4 and remove only 2','先算6－4，只拿走2個')]],P('Two removals must both happen.','兩次減去都要進行。')),story('ac-9',[168,237,129],'+',P('Three classes collect 168, 237 and 129 bottles. How many bottles altogether?','三班分別收集168、237和129個瓶，共多少個？')),story('ac-10',[86,39],'-',P('One team has 86 points, another 39. How many more points does the first team have?','一隊有86分，另一隊39分，第一隊多多少分？')),choice('ac-11',P('Why cannot 883 be the result of 289 + 197?','為何289＋197的答案不可能是883？'),'bound',[['bound',P('Both amounts are below 300 and 200, so the sum is below 500','兩數分別小於300和200，總和必小於500')],['last',P('The last digit alone proves it','只看最後一位就能證明')]],P('Use a size bound before recalculating.','先用大小範圍判斷，再重算。')),choice('ac-12',P('What should you record before revealing an exact result?','揭示準確答案前，應先記錄甚麼？'),'reason',[['reason',P('An estimate and why it is sensible','估計及合理的理由')],['copy',P('Copy the exact answer as an estimate','把準確答案抄成估計')]],P('Keep the prediction separate from the check.','把預測與驗證分開。'))];
+const reasoningTasks={
+  "a-n1": {
+    "id": "a-n1-r2",
+    "type": "number",
+    "prompt": [
+      "A library has 278 books and gets 145 more. How many books now?",
+      "圖書館原有278本書，再添145本。現在有多少本書？"
+    ],
+    "answer": "423",
+    "hint": [
+      "Check both columns for exchanges.",
+      "檢查個位和十位是否都要進位。"
+    ],
+    "solution": [
+      "8 + 5 gives 13 ones. Then 7 + 4 + 1 gives 12 tens. The total is 423 books.",
+      "8加5得13個一，十位7加4再加進位的1，得12個十。共有423本書。"
+    ],
+    "explain": true
+  },
+  "a-n2": {
+    "id": "a-n2-r2",
+    "type": "number",
+    "prompt": [
+      "Three teams score 146, 237 and 128 points. What is their total score?",
+      "三隊分別得146、237和128分。三隊合共得多少分？"
+    ],
+    "answer": "511",
+    "hint": [
+      "Can the ones make more than one ten?",
+      "個位相加可換成多於一個十嗎？"
+    ],
+    "solution": [
+      "6 + 7 + 8 = 21. Carry 2 tens. The tens give 4 + 3 + 2 + 2 = 11. The total is 511 points.",
+      "個位6＋7＋8＝21，進2個十。十位4＋3＋2＋2＝11，再進1個百，共511分。"
+    ],
+    "explain": true
+  },
+  "a-n3": {
+    "id": "a-n3-r2",
+    "type": "number",
+    "prompt": [
+      "398 children and 247 adults enter a park. How many people enter?",
+      "398名兒童和247名成人進入公園。共有多少人入園？"
+    ],
+    "answer": "645",
+    "hint": [
+      "Try making 398 into a round hundred.",
+      "試把398湊成整百。"
+    ],
+    "solution": [
+      "Move 2 from 247 to 398. Now 400 + 245 = 645 people.",
+      "從247取出2加到398，得400＋245＝645，共645人。"
+    ],
+    "explain": true
+  },
+  "a-d1": {
+    "id": "a-d1-r2",
+    "type": "number",
+    "prompt": [
+      "Kit says 486 + 257 = 733. What is the correct sum? Explain the missing exchange.",
+      "阿傑說486＋257＝733。正確的和是多少？解釋他漏了哪次進位。"
+    ],
+    "answer": "743",
+    "hint": [
+      "What happens to the ten made by the ones?",
+      "個位湊成的十去了哪裏？"
+    ],
+    "solution": [
+      "6 + 7 = 13. Kit missed the extra ten. 8 + 5 + 1 = 14 tens, so the sum is 743.",
+      "6＋7＝13，漏了進位的1個十。十位8＋5＋1＝14，所以和是743。"
+    ],
+    "explain": true
+  },
+  "a-d2": {
+    "id": "a-d2-r2",
+    "type": "number",
+    "prompt": [
+      "In 2□7 + 156 = 443, what digit is hidden? Explain how you know.",
+      "2□7＋156＝443，方格內是哪個數字？ 說明理由。"
+    ],
+    "answer": "8",
+    "hint": [
+      "Include the carry from 7 + 6.",
+      "記得計入7加6的進位。"
+    ],
+    "solution": [
+      "Carry 1 ten. We need 14 tens, so the missing digit is 14 − 5 − 1 = 8. Check 287 + 156 = 443.",
+      "個位進1個十。十位共需14個十，所以填14－5－1＝8。驗算：287＋156＝443。"
+    ],
+    "explain": true
+  },
+  "a-d3": {
+    "id": "a-d3-r2",
+    "type": "number",
+    "prompt": [
+      "Add 267, 358 and 149. How many tens must you carry from the ones column? Explain how you know.",
+      "把267、358和149相加。由個位要進多少個十？ 說明理由。"
+    ],
+    "answer": "2",
+    "hint": [
+      "Group all the ones into tens and spare ones.",
+      "把所有一分成整十和餘下的個位。"
+    ],
+    "solution": [
+      "7 + 8 + 9 = 24. Write 4 ones and carry 2 tens.",
+      "7＋8＋9＝24，寫下4，進2個十。"
+    ],
+    "explain": true
+  },
+  "w-n1": {
+    "id": "w-n1-r2",
+    "type": "number",
+    "prompt": [
+      "A school receives 118 books on Monday, 237 on Tuesday and 145 on Friday. How many books arrive in all?",
+      "學校星期一收到118本書，星期二收到237本，星期五收到145本。共收到多少本書？"
+    ],
+    "answer": "500",
+    "hint": [
+      "What does each delivery do to the total?",
+      "每次收書後，總數怎樣改變？"
+    ],
+    "solution": [
+      "118 + 237 = 355 books. Add the last delivery to get 355 + 145 = 500 books.",
+      "首兩次共118＋237＝355本，再加最後一次，355＋145＝500本。"
+    ],
+    "explain": true
+  },
+  "w-n2": {
+    "id": "w-n2-r2",
+    "type": "number",
+    "prompt": [
+      "Of 82 stickers, 27 go to one class and 18 to another. How many are left?",
+      "有82張貼紙，分給一班27張，另一班18張。還剩多少張？"
+    ],
+    "answer": "37",
+    "hint": [
+      "Find how many left the pile altogether.",
+      "先想想共分出了多少張。"
+    ],
+    "solution": [
+      "27 + 18 = 45 stickers given out. 82 − 45 = 37 left.",
+      "共分出27＋18＝45張，剩下82－45＝37張。"
+    ],
+    "explain": true
+  },
+  "w-n3": {
+    "id": "w-n3-r2",
+    "type": "number",
+    "prompt": [
+      "One shelf holds 73 books and another holds 48. How many books must be added to the second shelf to match the first?",
+      "第一層有73本書，第二層有48本。第二層要加多少本才和第一層一樣多？"
+    ],
+    "answer": "25",
+    "hint": [
+      "Find the gap between the two counts.",
+      "找出兩層書本數量的差。"
+    ],
+    "solution": [
+      "73 − 48 = 25 books. Check 48 + 25 = 73.",
+      "73－48＝25本。驗算：48＋25＝73。"
+    ],
+    "explain": true
+  },
+  "w-d1": {
+    "id": "w-d1-r2",
+    "type": "number",
+    "prompt": [
+      "After giving away 28 cards and then getting 17 cards, I have 52. How many did I start with? Explain how you know.",
+      "我送出28張卡，再收到17張，現在有52張。原有多少張？ 說明理由。"
+    ],
+    "answer": "63",
+    "hint": [
+      "Undo the last event first.",
+      "先倒推最後發生的事。"
+    ],
+    "solution": [
+      "Before getting 17, I had 52 − 17 = 35. Before giving cards away, I had 35 + 28 = 63.",
+      "收到17張前有52－17＝35張。送出前有35＋28＝63張。"
+    ],
+    "explain": true
+  },
+  "w-d2": {
+    "id": "w-d2-r2",
+    "type": "number",
+    "prompt": [
+      "A box has 80 red and 56 blue counters. How many red counters must I swap for the same number of blue ones to make the counts equal? Explain how you know.",
+      "盒內有80個紅色和56個藍色圓片。要用多少個紅色圓片換取同樣數量的藍色圓片，兩色才一樣多？ 說明理由。"
+    ],
+    "answer": "12",
+    "hint": [
+      "How does one swap change the gap?",
+      "每換一個，兩色相差的數量怎樣改變？"
+    ],
+    "solution": [
+      "The gap is 24. Each swap closes it by 2. With 12 swaps, 80 − 12 and 56 + 12 both give 68.",
+      "原本相差24個，每換一個，差距縮小2個。換12個後，80－12和56＋12都等於68。"
+    ],
+    "explain": true
+  },
+  "w-d3": {
+    "id": "w-d3-r2",
+    "type": "number",
+    "prompt": [
+      "There are 90 beads. Two models use 37 and 28 beads. We need 44 beads for a third. How many more beads must we get? Explain how you know.",
+      "有90粒珠子，兩個模型分別用了37粒和28粒。第三個模型要44粒。還欠多少粒？ 說明理由。"
+    ],
+    "answer": "19",
+    "hint": [
+      "Is the number left the same as the number needed from elsewhere?",
+      "餘下的數量就是還欠的數量嗎？"
+    ],
+    "solution": [
+      "90 − 37 − 28 = 25 beads left. The shortfall is 44 − 25 = 19 beads.",
+      "剩下90－37－28＝25粒，所以還欠44－25＝19粒。"
+    ],
+    "explain": true
+  }
+};
+for(const lesson of lessons)for(const stage of ['normal','difficult']){
+ lesson.practice[stage]=lesson.practice[stage].map(q=>reasoningTasks[q.id]||q);
+}
 const data={version:1,path:'arithmetic',storageKey:'mathquiz-p2-arithmetic-v1',code:'2N2',title:P('Add, subtract and explain','加、減與解釋'),checkTitle:P('Addition and subtraction check','加減法小測'),intro:P('Build on hundreds. Practise exchanges, choose useful methods and explain your calculations. Every lesson is open.','承接百位概念，練習交換、選擇合適方法並解釋計算。各課節均可自由選擇。'),activity:'activities/p2-addition-subtraction-ii.html',checkRevisits:[0,0,1,1,2,2,3,3,4,4,5,5],lessons,check,levels:['easy','normal','difficult'],all:[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...check,...priorPractice]};
 root.MathQuizP2Arithmetic=data;if(typeof module!=='undefined')module.exports=data;
 })(typeof window!=='undefined'?window:globalThis);

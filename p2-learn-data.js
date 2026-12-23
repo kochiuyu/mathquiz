@@ -253,6 +253,227 @@ for(const lesson of lessons)for(const stage of ['normal','difficult']){
   return updated;
  });
 }
+const reasoningTasks={
+  "s-n1": {
+    "id": "s-n1-r2",
+    "type": "number",
+    "prompt": [
+      "The first ticket is 299. Tickets are numbered in ones. What is the fourth number?",
+      "第一張票的號碼是299，之後每張加1。第四張是幾號？"
+    ],
+    "answer": "302",
+    "hint": [
+      "Include the first ticket.",
+      "第一張也要計算。"
+    ],
+    "solution": [
+      "299, 300, 301, 302. Four tickets need three jumps.",
+      "299、300、301、302。四張票只需跳三次。"
+    ],
+    "explain": true
+  },
+  "s-n2": {
+    "id": "s-n2-r2",
+    "type": "number",
+    "prompt": [
+      "You stand on 401 and take 3 steps back, one number at a time. Where do you land?",
+      "你站在401，每次倒數1，退3步後到哪個數？"
+    ],
+    "answer": "398",
+    "hint": [
+      "Count the moves from 401.",
+      "由401開始數退了多少步。"
+    ],
+    "solution": [
+      "The steps land on 400, 399 and 398.",
+      "三步依次到400、399和398。"
+    ],
+    "explain": true
+  },
+  "s-n3": {
+    "id": "s-n3-r2",
+    "type": "number",
+    "prompt": [
+      "Even house numbers increase by 2. Which number comes just after 504?",
+      "雙數門牌號碼逐次加2。504之後的下一個門牌號碼是甚麼？"
+    ],
+    "answer": "506",
+    "hint": [
+      "Skip the odd number.",
+      "跳過單數。"
+    ],
+    "solution": [
+      "505 is odd. The next even number is 506.",
+      "505是單數，下一個雙數是506。"
+    ],
+    "explain": true
+  },
+  "s-d1": {
+    "id": "s-d1-r2",
+    "type": "number",
+    "prompt": [
+      "I count up in ones. The fifth number I say is 601. What was the first? Explain how you know.",
+      "我逐一順數，第五個數是601。第一個數是甚麼？ 說明理由。"
+    ],
+    "answer": "597",
+    "hint": [
+      "How many gaps are there between five numbers?",
+      "五個數之間有多少個間隔？"
+    ],
+    "solution": [
+      "Go back four steps from 601 to 597. Check 597, 598, 599, 600, 601.",
+      "由601退四步到597。驗算：597、598、599、600、601。"
+    ],
+    "explain": true
+  },
+  "s-d2": {
+    "id": "s-d2-r2",
+    "type": "number",
+    "prompt": [
+      "Tim counts back in ones and says 702, 701, 699, 698. Which number did he miss? Explain how you know.",
+      "小添逐一倒數，讀出702、701、699、698。他漏了哪個數？ 說明理由。"
+    ],
+    "answer": "700",
+    "hint": [
+      "Find a jump that is too big.",
+      "找出跳得太遠的一步。"
+    ],
+    "solution": [
+      "701 to 699 is two steps. He missed 700.",
+      "從701到699退了兩步，中間漏了700。"
+    ],
+    "explain": true
+  },
+  "s-d3": {
+    "id": "s-d3-r2",
+    "type": "number",
+    "prompt": [
+      "Three consecutive odd numbers have 799 as the smallest. May says the largest is 801. What is the largest? Explain how you know.",
+      "三個連續單數中，最小的是799。美美說最大的是801。最大的是多少？ 說明理由。"
+    ],
+    "answer": "803",
+    "hint": [
+      "Check the position of 801.",
+      "看看801排第幾。"
+    ],
+    "solution": [
+      "799, 801, 803. Each jump is 2, so 801 is only the middle number.",
+      "799、801、803。每次加2，所以801只是中間的數。"
+    ],
+    "explain": true
+  },
+  "c-n1": {
+    "id": "c-n1-r2",
+    "type": "number",
+    "prompt": [
+      "A team scores 503 points and another scores 530. What is the winning score?",
+      "一隊得503分，另一隊得530分。勝出的隊伍得多少分？"
+    ],
+    "answer": "530",
+    "hint": [
+      "Compare the tens after the hundreds.",
+      "比較百位後，再比較十位。"
+    ],
+    "solution": [
+      "Both have 5 hundreds. 3 tens beat 0 tens, so 530 wins.",
+      "兩數都有5個百。3個十大於0個十，所以530分勝出。"
+    ],
+    "explain": true
+  },
+  "c-n2": {
+    "id": "c-n2-r2",
+    "type": "number",
+    "prompt": [
+      "Three buses carry 298, 289 and 302 passengers in a day. How many passengers did the least busy bus carry?",
+      "三輛巴士一天分別載客298、289和302人次。最少的是多少人次？"
+    ],
+    "answer": "289",
+    "hint": [
+      "Compare the hundreds first.",
+      "先比較百位。"
+    ],
+    "solution": [
+      "302 has 3 hundreds. Of the other two, 289 has fewer tens.",
+      "302有3個百。其餘兩數中，289的十位數字較小。"
+    ],
+    "explain": true
+  },
+  "c-n3": {
+    "id": "c-n3-r2",
+    "type": "number",
+    "prompt": [
+      "Sort 460, 399 and 406 from smallest to largest. Which goes in the middle?",
+      "把460、399和406由小至大排列。哪個數排在中間？"
+    ],
+    "answer": "406",
+    "hint": [
+      "Find the smallest and largest first.",
+      "先找出最小和最大的數。"
+    ],
+    "solution": [
+      "399 < 406 < 460. The middle number is 406.",
+      "399 < 406 < 460。中間的數是406。"
+    ],
+    "explain": true
+  },
+  "c-d1": {
+    "id": "c-d1-r2",
+    "type": "number",
+    "prompt": [
+      "The number 4□2 is greater than 462. What is the smallest digit that fits the box? Explain how you know.",
+      "4□2大於462。方格內最小可填哪個數字？ 說明理由。"
+    ],
+    "answer": "7",
+    "hint": [
+      "Would a 6 give a greater number?",
+      "填6會得到較大的數嗎？"
+    ],
+    "solution": [
+      "6 gives equality. 7 gives 472, the first possible number above 462 with this pattern.",
+      "填6只會相等。填7得472，是符合條件的最小數。"
+    ],
+    "explain": true
+  },
+  "c-d2": {
+    "id": "c-d2-r2",
+    "type": "number",
+    "prompt": [
+      "Use 0, 5 and 8 once each to make the smallest three-digit number. What is it? Explain how you know.",
+      "把0、5和8各用一次，組成最小的三位數。這個數是多少？ 說明理由。"
+    ],
+    "answer": "508",
+    "hint": [
+      "Which digits can go in the hundreds place?",
+      "哪些數字可以放在百位？"
+    ],
+    "solution": [
+      "0 cannot come first. Start with 5 and put 0 in the tens place to get 508.",
+      "百位不能是0。百位選5，十位選0，得508。"
+    ],
+    "explain": true
+  },
+  "c-d3": {
+    "id": "c-d3-r2",
+    "type": "number",
+    "prompt": [
+      "Yan says 89□ can be greater than 900. Which digit gives the largest possible value in 89□? Explain whether Yan is right.",
+      "欣欣說89□可以大於900。填哪個數字可令89□最大？解釋欣欣說得對不對。"
+    ],
+    "answer": "9",
+    "hint": [
+      "Compare the hundreds even after choosing the largest ones digit.",
+      "選了最大的個位數字後，再比較百位。"
+    ],
+    "solution": [
+      "9 gives 899. Even this has only 8 hundreds, so Yan is wrong.",
+      "填9得899，仍然只有8個百，所以欣欣說錯了。"
+    ],
+    "explain": true
+  }
+};
+for(const lesson of lessons)for(const stage of ['normal','difficult']){
+ lesson.practice[stage]=lesson.practice[stage].map(q=>reasoningTasks[q.id]||q);
+}
 const data={version:1,lessons,check,levels:['easy','normal','difficult'],all:[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...check]};
 root.MathQuizP2Data=data;if(typeof module!=='undefined')module.exports=data;
 })(typeof window!=='undefined'?window:globalThis);
