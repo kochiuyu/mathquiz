@@ -413,5 +413,257 @@ for(const lesson of lessons)for(const stage of ['normal','difficult']){
  });
 }
 const check=[name('dk-1',1),name('dk-2',3,true),map('dk-3',0,1),map('dk-4',2,3),map('dk-5',1,2,true),map('dk-6',3,1,true),procedure('dk-7',1),procedure('dk-8',10),turnQ('dk-9',2,true),turnQ('dk-10',1,false,1)];
-const D={version:1,path:'directions',code:'2S3',storageKey:'mathquiz-p2-directions-v1',title:P('Compass directions and positions','指南針方位與位置'),checkTitle:P('Direction sample check','方位抽樣小測'),intro:P('Name the four directions, read north arrows, describe relative positions, then measure and walk with a real compass. Practical observations remain separate from screen answers.','認識四方、讀北箭嘴及說相對位置，再用真指南針量方位及行走。實際觀察與螢幕答案分開。'),activity:'activities/p2-directions-ii.html',levels,lessons,check,checkRevisits:[0,0,1,1,2,2,3,3,4,4]};D.all=[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...check];root.MathQuizP2Directions=D;if(typeof module!=='undefined')module.exports=D;
+const D={version:1,path:'directions',code:'2S3',storageKey:'mathquiz-p2-directions-v1',title:P('Compass directions and positions','指南針方位與位置'),checkTitle:P('Direction sample check','方位抽樣小測'),intro:P('Name the four directions, read north arrows, describe relative positions, then measure and walk with a real compass. Practical observations remain separate from screen answers.','認識四方、讀北箭嘴及說相對位置，再用真指南針量方位及行走。實際觀察與螢幕答案分開。'),activity:'activities/p2-directions-ii.html',levels,lessons,check,checkRevisits:[0,0,1,1,2,2,3,3,4,4]};const compassPractice={
+  "dc-n0": {
+    "id": "dc-n0-r2",
+    "type": "choice",
+    "answer": "B",
+    "prompt": [
+      "A compass shows that the gate is north of you. You turn to face south. Where is the gate now?",
+      "指南針顯示大門在你的北面。你轉身面向南。大門現在在哪裏？"
+    ],
+    "options": [
+      [
+        "A",
+        [
+          "Ahead",
+          "前方"
+        ]
+      ],
+      [
+        "B",
+        [
+          "Behind",
+          "後方"
+        ]
+      ],
+      [
+        "C",
+        [
+          "On your left",
+          "左方"
+        ]
+      ]
+    ],
+    "hint": [
+      "Which direction is opposite south?",
+      "南的相反方向是哪一方？"
+    ],
+    "solution": [
+      "The gate stays north. When you face south, north is behind you.",
+      "大門仍在北面。面向南時，北在後方。"
+    ],
+    "explain": true
+  },
+  "dc-n1": {
+    "id": "dc-n1-r2",
+    "type": "choice",
+    "answer": "C",
+    "prompt": [
+      "You face the north card. A friend puts the east card on your left. Where should it go?",
+      "你面向北字卡。同學把東字卡放在你左方。應放在哪裏？"
+    ],
+    "options": [
+      [
+        "A",
+        [
+          "Behind you",
+          "後方"
+        ]
+      ],
+      [
+        "B",
+        [
+          "On your left",
+          "左方"
+        ]
+      ],
+      [
+        "C",
+        [
+          "On your right",
+          "右方"
+        ]
+      ]
+    ],
+    "hint": [
+      "Picture the four directions in clockwise order.",
+      "想想四個方向的順時針次序。"
+    ],
+    "solution": [
+      "One clockwise quarter turn from north points east. That is your right.",
+      "從北順時針轉四分之一圈便是東，即你的右方。"
+    ],
+    "explain": true
+  },
+  "dc-n2": {
+    "id": "dc-n2-r2",
+    "type": "choice",
+    "answer": "A",
+    "prompt": [
+      "Your compass needle points in different directions beside a metal cabinet. What should you do before marking north?",
+      "在金屬櫃旁，指南針的指針指向不定。標出北方前應怎樣做？"
+    ],
+    "options": [
+      [
+        "A",
+        [
+          "Move away and check again",
+          "離開金屬櫃再量度"
+        ]
+      ],
+      [
+        "B",
+        [
+          "Use the first reading",
+          "用第一次讀數"
+        ]
+      ],
+      [
+        "C",
+        [
+          "Choose the middle direction",
+          "選中間的方向"
+        ]
+      ]
+    ],
+    "hint": [
+      "What nearby object might affect the needle?",
+      "附近甚麼物件可能影響指針？"
+    ],
+    "solution": [
+      "Metal can affect the reading. Move away, hold the compass level and let the needle settle before checking again.",
+      "金屬可能影響讀數。遠離金屬櫃，平放指南針，待指針靜止後再核對。"
+    ],
+    "explain": true
+  },
+  "dc-d0": {
+    "id": "dc-d0-r2",
+    "type": "choice",
+    "answer": "C",
+    "prompt": [
+      "A compass points north towards the door. Ho faces the door and puts east on his right. Yan faces Ho and says east must now be on her right. Where is east for Yan? Explain.",
+      "指南針顯示門在北面。小豪面向門，把東字卡放在右方。欣欣面向小豪，說東也在她右方。東在欣欣哪一方？解釋原因。"
+    ],
+    "options": [
+      [
+        "A",
+        [
+          "Ahead",
+          "前方"
+        ]
+      ],
+      [
+        "B",
+        [
+          "Right",
+          "右方"
+        ]
+      ],
+      [
+        "C",
+        [
+          "Left",
+          "左方"
+        ]
+      ]
+    ],
+    "hint": [
+      "Which way is Yan facing? Does turning move the card?",
+      "欣欣面向哪一方？轉身會移動字卡嗎？"
+    ],
+    "solution": [
+      "Yan faces south. Her left is Ho’s right. The east card stays in the same place.",
+      "欣欣面向南。她的左方就是小豪的右方，東字卡的位置沒有改變。"
+    ],
+    "explain": true
+  },
+  "dc-d1": {
+    "id": "dc-d1-r2",
+    "type": "choice",
+    "answer": "A",
+    "prompt": [
+      "The compass confirms that the board is north of you. You face west. A friend says to turn left to face the board. Which turn works? Explain the error.",
+      "指南針確認黑板在你的北面。你面向西。朋友叫你左轉面向黑板。應怎樣轉？解釋錯處。"
+    ],
+    "options": [
+      [
+        "A",
+        [
+          "Quarter turn right",
+          "右轉四分之一圈"
+        ]
+      ],
+      [
+        "B",
+        [
+          "Quarter turn left",
+          "左轉四分之一圈"
+        ]
+      ],
+      [
+        "C",
+        [
+          "Half turn",
+          "轉半圈"
+        ]
+      ]
+    ],
+    "hint": [
+      "Trace the directions around the compass starting at west.",
+      "由西開始，沿指南針找出相鄰的方向。"
+    ],
+    "solution": [
+      "From west a left turn points south. North is one quarter turn clockwise, to your right.",
+      "面向西時左轉四分之一圈便向南。順時針右轉四分之一圈才向北。"
+    ],
+    "explain": true
+  },
+  "dc-d2": {
+    "id": "dc-d2-r2",
+    "type": "choice",
+    "answer": "B",
+    "prompt": [
+      "A group marks north by a window. Their compass points elsewhere beside a steel shelf. Which check would help them decide? Explain why.",
+      "一組同學在窗邊標出北方。在鋼架旁，指南針卻指向另一方。哪種核對方法較有用？解釋原因。"
+    ],
+    "options": [
+      [
+        "A",
+        [
+          "Vote on the two readings",
+          "投票選一個讀數"
+        ]
+      ],
+      [
+        "B",
+        [
+          "Repeat away from metal",
+          "遠離金屬再量幾次"
+        ]
+      ],
+      [
+        "C",
+        [
+          "Always trust the latest reading",
+          "只相信最後的讀數"
+        ]
+      ]
+    ],
+    "hint": [
+      "What changed between the two readings?",
+      "兩次量度的環境有甚麼不同？"
+    ],
+    "solution": [
+      "Steel may disturb the needle. Compare several steady readings away from metal before accepting a direction. A vote cannot test the compass.",
+      "鋼架可能影響指針。遠離金屬，比較幾次穩定讀數才判斷方向。投票不能核對指南針。"
+    ],
+    "explain": true
+  }
+};
+for(const level of ['normal','difficult']){
+ const practice=lessons.find(l=>l.id==='p2-realcompass').practice;
+ practice[level]=practice[level].map(q=>compassPractice[q.id]||q);
+}
+D.all=[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...check];root.MathQuizP2Directions=D;if(typeof module!=='undefined')module.exports=D;
 })(typeof window!=='undefined'?window:globalThis);
