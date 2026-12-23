@@ -1022,263 +1022,161 @@ window.MathQuizP4FractionOpsData={
       ],
       "normal": [
         {
-          "id": "p4-regroupwholeparts-normal-1",
+          "id": "p4-regroupwholeparts-normal-1-r2",
           "lesson": "p4-regroupwholeparts",
           "objective": "4N6.5",
-          "type": "fraction",
           "kind": "regroup",
-          "denominator": 5,
-          "parts": [
-            11,
-            4
-          ],
-          "ops": "-",
-          "forms": "mf",
-          "shown": [
-            "2 1/5",
-            "4/5"
-          ],
-          "expression": "2 1/5 − 4/5",
-          "intermediates": [
-            11,
-            7
-          ],
+          "type": "fraction",
           "fracSpec": {
             "n": 7,
             "d": 5,
-            "mode": "general",
-            "lowest": true
+            "lowest": true,
+            "mode": "general"
           },
-          "answer": "7/5",
+          "answer": "1 2/5",
           "prompt": [
-            "2 1/5 − 4/5 = ? Reduce your answer.",
-            "2 1/5 − 4/5 = ？答案須約成最簡分數。"
+            "A roll holds 2 1/5 m of tape. Use 4/5 m. How many metres remain? Give your answer in simplest form.",
+            "一卷膠紙長 2 1/5 米，用去 4/5 米後還剩多少米？答案須化為最簡形式。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Trade one metre for fifths.",
+            "把一米換成若干個五分之一米。"
           ],
           "feedback": [
-            "2 1/5 − 4/5 = 7/5 = 7/5.",
-            "2 1/5 − 4/5 = 7/5 = 7/5。"
+            "2 1/5 = 1 + 6/5. Removing 4 fifths leaves 1 2/5 m.",
+            "2 1/5 米是 1 米加 6/5 米，減去 4/5 米後餘下 1 2/5 米。"
           ]
         },
         {
-          "id": "p4-regroupwholeparts-normal-2",
+          "id": "p4-regroupwholeparts-normal-2-r2",
           "lesson": "p4-regroupwholeparts",
           "objective": "4N6.5",
-          "type": "fraction",
           "kind": "regroup",
-          "denominator": 8,
-          "parts": [
-            17,
-            7
-          ],
-          "ops": "-",
-          "forms": "mf",
-          "shown": [
-            "2 1/8",
-            "7/8"
-          ],
-          "expression": "2 1/8 − 7/8",
-          "intermediates": [
-            17,
-            10
-          ],
+          "type": "fraction",
           "fracSpec": {
-            "n": 10,
-            "d": 8,
-            "mode": "general",
-            "lowest": true
+            "n": 5,
+            "d": 4,
+            "lowest": true,
+            "mode": "general"
           },
-          "answer": "5/4",
+          "answer": "1 1/4",
           "prompt": [
-            "2 1/8 − 7/8 = ? Reduce your answer.",
-            "2 1/8 − 7/8 = ？答案須約成最簡分數。"
+            "A full 2 L jug serves 6/8 L of tea. How many litres remain? Give your answer in simplest form.",
+            "一壺茶有 2 升，倒出 6/8 升後還餘多少升？答案須化為最簡形式。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Split one litre into eighths.",
+            "把一升分成八等份。"
           ],
           "feedback": [
-            "2 1/8 − 7/8 = 10/8 = 5/4.",
-            "2 1/8 − 7/8 = 10/8 = 5/4。"
+            "One litre stays intact and 8/8 − 6/8 = 2/8. That leaves 1 1/4 L.",
+            "保留 1 升，另 1 升餘下 8/8 − 6/8 = 2/8 升，共餘 1 1/4 升。"
           ]
         },
         {
-          "id": "p4-regroupwholeparts-normal-3",
+          "id": "p4-regroupwholeparts-normal-3-r2",
           "lesson": "p4-regroupwholeparts",
           "objective": "4N6.5",
-          "type": "fraction",
           "kind": "regroup",
-          "denominator": 6,
-          "parts": [
-            19,
-            11
-          ],
-          "ops": "-",
-          "forms": "mm",
-          "shown": [
-            "3 1/6",
-            "1 5/6"
-          ],
-          "expression": "3 1/6 − 1 5/6",
-          "intermediates": [
-            19,
-            8
-          ],
+          "type": "fraction",
           "fracSpec": {
-            "n": 8,
-            "d": 6,
-            "mode": "general",
-            "lowest": true
+            "n": 4,
+            "d": 3,
+            "lowest": true,
+            "mode": "general"
           },
-          "answer": "4/3",
+          "answer": "1 1/3",
           "prompt": [
-            "3 1/6 − 1 5/6 = ? Reduce your answer.",
-            "3 1/6 − 1 5/6 = ？答案須約成最簡分數。"
+            "One trail is 3 1/6 km and another is 1 5/6 km. What is the difference in km? Give your answer in simplest form.",
+            "兩條小徑分別長 3 1/6 公里和 1 5/6 公里，相差多少公里？答案須化為最簡形式。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Express both lengths in sixths.",
+            "把兩段長度都化成以 6 為分母的分數。"
           ],
           "feedback": [
-            "3 1/6 − 1 5/6 = 8/6 = 4/3.",
-            "3 1/6 − 1 5/6 = 8/6 = 4/3。"
+            "19/6 − 11/6 = 8/6 = 1 1/3 km.",
+            "19/6 − 11/6 = 8/6 = 1 1/3 公里。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-regroupwholeparts-difficult-1",
+          "id": "p4-regroupwholeparts-difficult-1-r2",
           "lesson": "p4-regroupwholeparts",
           "objective": "4N6.5",
-          "type": "fraction",
           "kind": "regroup",
-          "denominator": 5,
-          "parts": [
-            21,
-            13
-          ],
-          "ops": "-",
-          "forms": "mm",
-          "shown": [
-            "4 1/5",
-            "2 3/5"
-          ],
-          "expression": "4 1/5 − 2 3/5",
-          "intermediates": [
-            21,
-            8
-          ],
+          "type": "fraction",
           "fracSpec": {
             "n": 8,
             "d": 5,
-            "mode": "general",
-            "lowest": true
+            "lowest": true,
+            "mode": "general"
           },
-          "answer": "8/5",
+          "answer": "1 3/5",
           "prompt": [
-            "4 1/5 − 2 3/5 = ? Reduce your answer.",
-            "4 1/5 − 2 3/5 = ？答案須約成最簡分數。"
+            "Kit calculates 4 1/5 − 2 3/5 as 2 2/5 by taking the smaller part from the larger in each column. What is the correct difference? Give your answer in simplest form. Explain your thinking.",
+            "小傑每欄都以大數減小數，算出 4 1/5 − 2 3/5 = 2 2/5。正確的差是多少？答案須化為最簡形式。說明理由。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Can you swap the order in just one column?",
+            "可以只把分數部分的相減次序倒轉嗎？"
           ],
           "feedback": [
-            "4 1/5 − 2 3/5 = 8/5 = 8/5.",
-            "4 1/5 − 2 3/5 = 8/5 = 8/5。"
+            "Keep the order. Trade 1 whole for 5 fifths. Then 3 − 2 = 1 and 6/5 − 3/5 = 3/5, giving 1 3/5.",
+            "次序不能調換。把 1 化成 5/5，整數部分算 3 − 2 = 1，分數部分算 6/5 − 3/5 = 3/5，得 1 3/5。"
           ]
         },
         {
-          "id": "p4-regroupwholeparts-difficult-2",
+          "id": "p4-regroupwholeparts-difficult-2-r2",
           "lesson": "p4-regroupwholeparts",
           "objective": "4N6.5",
-          "type": "fraction",
           "kind": "regroup",
-          "denominator": 8,
-          "parts": [
-            24,
-            11,
-            3
-          ],
-          "ops": "--",
-          "forms": "wmf",
-          "shown": [
-            "3",
-            "1 3/8",
-            "3/8"
-          ],
-          "expression": "3 − 1 3/8 − 3/8",
-          "intermediates": [
-            24,
-            13,
-            10
-          ],
-          "fracSpec": {
-            "n": 10,
-            "d": 8,
-            "mode": "general",
-            "lowest": true
-          },
-          "answer": "5/4",
-          "prompt": [
-            "3 − 1 3/8 − 3/8 = ? Reduce your answer.",
-            "3 − 1 3/8 − 3/8 = ？答案須約成最簡分數。"
-          ],
-          "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
-          ],
-          "feedback": [
-            "3 − 1 3/8 − 3/8 = 10/8 = 5/4.",
-            "3 − 1 3/8 − 3/8 = 10/8 = 5/4。"
-          ]
-        },
-        {
-          "id": "p4-regroupwholeparts-difficult-3",
-          "lesson": "p4-regroupwholeparts",
-          "objective": "4N6.5",
           "type": "fraction",
-          "kind": "regroup",
-          "denominator": 4,
-          "parts": [
-            16,
-            7,
-            5
-          ],
-          "ops": "--",
-          "forms": "wmm",
-          "shown": [
-            "4",
-            "1 3/4",
-            "1 1/4"
-          ],
-          "expression": "4 − 1 3/4 − 1 1/4",
-          "intermediates": [
-            16,
-            9,
-            4
-          ],
           "fracSpec": {
-            "n": 4,
+            "n": 5,
             "d": 4,
-            "mode": "general",
-            "lowest": true
+            "lowest": true,
+            "mode": "general"
           },
-          "answer": "1",
+          "answer": "1 1/4",
           "prompt": [
-            "4 − 1 3/4 − 1 1/4 = ? Reduce your answer.",
-            "4 − 1 3/4 − 1 1/4 = ？答案須約成最簡分數。"
+            "A 3 m board is cut into three pieces. Two measure 1 3/8 m and 3/8 m. Ignoring waste, how long is the third in metres? Give your answer in simplest form. Explain your thinking.",
+            "一塊長 3 米的木板切成三段，其中兩段長 1 3/8 米和 3/8 米。不計損耗，第三段長多少米？答案須化為最簡形式。說明理由。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Combine the two known pieces first.",
+            "先合計兩段已知的長度。"
           ],
           "feedback": [
-            "4 − 1 3/4 − 1 1/4 = 4/4 = 1.",
-            "4 − 1 3/4 − 1 1/4 = 4/4 = 1。"
+            "The two pieces total 1 6/8 m. The rest is (24 − 14)/8 = 10/8 = 1 1/4 m.",
+            "兩段共長 1 6/8 米。餘下 24/8 − 14/8 = 10/8 = 1 1/4 米。"
+          ]
+        },
+        {
+          "id": "p4-regroupwholeparts-difficult-3-r2",
+          "lesson": "p4-regroupwholeparts",
+          "objective": "4N6.5",
+          "kind": "regroup",
+          "type": "fraction",
+          "fracSpec": {
+            "n": 3,
+            "d": 4,
+            "lowest": true,
+            "mode": "general"
+          },
+          "answer": "3/4",
+          "prompt": [
+            "A 4 kg parcel includes 1 3/4 kg of books and 1 2/4 kg of toys. The rest is packaging. Jo thinks the packaging weighs 1 kg. What is its mass in kg? Give your answer in simplest form. Explain your thinking.",
+            "一件重 4 公斤的包裹內有 1 3/4 公斤的書和 1 2/4 公斤的玩具，其餘是包裝材料。小欣認為包裝材料重 1 公斤。實際重多少公斤？答案須化為最簡形式。說明理由。"
+          ],
+          "hint": [
+            "Count how many quarters the contents take up.",
+            "先算書和玩具共重多少個四分之一公斤。"
+          ],
+          "feedback": [
+            "The contents weigh 13/4 kg. Packaging weighs 16/4 − 13/4 = 3/4 kg, less than 1 kg.",
+            "書和玩具共重 13/4 公斤。包裝材料重 16/4 − 13/4 = 3/4 公斤，不足 1 公斤。"
           ]
         }
       ]
@@ -1531,275 +1429,161 @@ window.MathQuizP4FractionOpsData={
       ],
       "normal": [
         {
-          "id": "p4-mixfractionsteps-normal-1",
+          "id": "p4-mixfractionsteps-normal-1-r2",
           "lesson": "p4-mixfractionsteps",
           "objective": "4N6.6",
-          "type": "fraction",
           "kind": "mixed",
-          "denominator": 5,
-          "parts": [
-            8,
-            4,
-            2
-          ],
-          "ops": "+-",
-          "forms": "mff",
-          "shown": [
-            "1 3/5",
-            "4/5",
-            "2/5"
-          ],
-          "expression": "1 3/5 + 4/5 − 2/5",
-          "intermediates": [
-            8,
-            12,
-            10
-          ],
+          "type": "fraction",
           "fracSpec": {
-            "n": 10,
-            "d": 5,
-            "mode": "general",
-            "lowest": true
+            "n": 2,
+            "d": 1,
+            "lowest": true,
+            "mode": "general"
           },
           "answer": "2",
           "prompt": [
-            "1 3/5 + 4/5 − 2/5 = ? Reduce your answer.",
-            "1 3/5 + 4/5 − 2/5 = ？答案須約成最簡分數。"
+            "A jug holds 1 3/5 L. Add 4/5 L and pour out 2/5 L. How many litres remain? Give your answer in simplest form.",
+            "壺內有 1 3/5 升水，加入 4/5 升，再倒出 2/5 升。還剩多少升？答案須化為最簡形式。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Find the change in fifths.",
+            "先算水量增減了多少個五分之一升。"
           ],
           "feedback": [
-            "1 3/5 + 4/5 − 2/5 = 10/5 = 2.",
-            "1 3/5 + 4/5 − 2/5 = 10/5 = 2。"
+            "8/5 + 4/5 − 2/5 = 10/5 = 2 L.",
+            "8/5 + 4/5 − 2/5 = 10/5 = 2 升。"
           ]
         },
         {
-          "id": "p4-mixfractionsteps-normal-2",
+          "id": "p4-mixfractionsteps-normal-2-r2",
           "lesson": "p4-mixfractionsteps",
           "objective": "4N6.6",
-          "type": "fraction",
           "kind": "mixed",
-          "denominator": 4,
-          "parts": [
-            12,
-            5,
-            3
-          ],
-          "ops": "-+",
-          "forms": "wmf",
-          "shown": [
-            "3",
-            "1 1/4",
-            "3/4"
-          ],
-          "expression": "3 − 1 1/4 + 3/4",
-          "intermediates": [
-            12,
-            7,
-            10
-          ],
+          "type": "fraction",
           "fracSpec": {
-            "n": 10,
-            "d": 4,
-            "mode": "general",
-            "lowest": true
+            "n": 5,
+            "d": 2,
+            "lowest": true,
+            "mode": "general"
           },
-          "answer": "5/2",
+          "answer": "2 1/2",
           "prompt": [
-            "3 − 1 1/4 + 3/4 = ? Reduce your answer.",
-            "3 − 1 1/4 + 3/4 = ？答案須約成最簡分數。"
+            "A shop has 3 kg of rice. It sells 1 1/4 kg and receives 3/4 kg. How many kilograms are in stock now? Give your answer in simplest form.",
+            "店內有 3 公斤米，售出 1 1/4 公斤後再運來 3/4 公斤。現有多少公斤米？答案須化為最簡形式。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Which action reduces the stock?",
+            "哪一步使存貨減少？"
           ],
           "feedback": [
-            "3 − 1 1/4 + 3/4 = 10/4 = 5/2.",
-            "3 − 1 1/4 + 3/4 = 10/4 = 5/2。"
+            "12/4 − 5/4 + 3/4 = 10/4 = 2 1/2 kg.",
+            "12/4 − 5/4 + 3/4 = 10/4 = 2 1/2 公斤。"
           ]
         },
         {
-          "id": "p4-mixfractionsteps-normal-3",
+          "id": "p4-mixfractionsteps-normal-3-r2",
           "lesson": "p4-mixfractionsteps",
           "objective": "4N6.6",
-          "type": "fraction",
           "kind": "mixed",
-          "denominator": 6,
-          "parts": [
-            11,
-            1,
-            6
-          ],
-          "ops": "+-",
-          "forms": "mfw",
-          "shown": [
-            "1 5/6",
-            "1/6",
-            "1"
-          ],
-          "expression": "1 5/6 + 1/6 − 1",
-          "intermediates": [
-            11,
-            12,
-            6
-          ],
+          "type": "fraction",
           "fracSpec": {
-            "n": 6,
-            "d": 6,
-            "mode": "general",
-            "lowest": true
+            "n": 1,
+            "d": 1,
+            "lowest": true,
+            "mode": "general"
           },
           "answer": "1",
           "prompt": [
-            "1 5/6 + 1/6 − 1 = ? Reduce your answer.",
-            "1 5/6 + 1/6 − 1 = ？答案須約成最簡分數。"
+            "Two lengths of string measure 1 5/6 m and 1/6 m. Use 1 m in all. How many metres remain altogether? Give your answer in simplest form.",
+            "兩條繩分別長 1 5/6 米和 1/6 米，共用去 1 米後，合共餘下多少米？答案須化為最簡形式。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Look for a whole in the fractional parts.",
+            "看看分數部分可否湊成一整米。"
           ],
           "feedback": [
-            "1 5/6 + 1/6 − 1 = 6/6 = 1.",
-            "1 5/6 + 1/6 − 1 = 6/6 = 1。"
+            "5/6 + 1/6 = 1, so there were 2 m. That leaves 2 − 1 = 1 m.",
+            "5/6 + 1/6 = 1，原有 2 米，餘下 2 − 1 = 1 米。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-mixfractionsteps-difficult-1",
+          "id": "p4-mixfractionsteps-difficult-1-r2",
           "lesson": "p4-mixfractionsteps",
           "objective": "4N6.6",
-          "type": "fraction",
           "kind": "mixed",
-          "denominator": 8,
-          "parts": [
-            17,
-            9,
-            4
-          ],
-          "ops": "-+",
-          "forms": "mmf",
-          "shown": [
-            "2 1/8",
-            "1 1/8",
-            "4/8"
-          ],
-          "expression": "2 1/8 − 1 1/8 + 4/8",
-          "intermediates": [
-            17,
-            8,
-            12
-          ],
+          "type": "fraction",
           "fracSpec": {
-            "n": 12,
+            "n": 7,
             "d": 8,
-            "mode": "general",
-            "lowest": true
+            "lowest": true,
+            "mode": "general"
           },
-          "answer": "3/2",
+          "answer": "7/8",
           "prompt": [
-            "2 1/8 − 1 1/8 + 4/8 = ? Reduce your answer.",
-            "2 1/8 − 1 1/8 + 4/8 = ？答案須約成最簡分數。"
+            "After adding 4/8 L of water and then using 3/8 L, exactly 1 L remains. How many litres were there at first? Give your answer in simplest form. Explain your thinking.",
+            "加入 4/8 升水後用去 3/8 升，剛好剩下 1 升。原有多少升水？答案須化為最簡形式。說明理由。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Undo the last step first.",
+            "先倒推最後一步。"
           ],
           "feedback": [
-            "2 1/8 − 1 1/8 + 4/8 = 12/8 = 3/2.",
-            "2 1/8 − 1 1/8 + 4/8 = 12/8 = 3/2。"
+            "Before use there were 11/8 L. Before adding there were 11/8 − 4/8 = 7/8 L.",
+            "用水前有 11/8 升，加入前有 11/8 − 4/8 = 7/8 升。"
           ]
         },
         {
-          "id": "p4-mixfractionsteps-difficult-2",
+          "id": "p4-mixfractionsteps-difficult-2-r2",
           "lesson": "p4-mixfractionsteps",
           "objective": "4N6.6",
-          "type": "fraction",
           "kind": "mixed",
-          "denominator": 5,
-          "parts": [
-            14,
-            6,
-            3
-          ],
-          "ops": "-+",
-          "forms": "mmf",
-          "shown": [
-            "2 4/5",
-            "1 1/5",
-            "3/5"
-          ],
-          "expression": "2 4/5 − 1 1/5 + 3/5",
-          "intermediates": [
-            14,
-            8,
-            11
-          ],
+          "type": "fraction",
           "fracSpec": {
             "n": 11,
             "d": 5,
-            "mode": "general",
-            "lowest": true
+            "lowest": true,
+            "mode": "general"
           },
-          "answer": "11/5",
+          "answer": "2 1/5",
           "prompt": [
-            "2 4/5 − 1 1/5 + 3/5 = ? Reduce your answer.",
-            "2 4/5 − 1 1/5 + 3/5 = ？答案須約成最簡分數。"
+            "Kit subtracts both fractions in 2 4/5 − 1 1/5 + 3/5 and gets 1. What is the correct result? Give your answer in simplest form. Explain your thinking.",
+            "小傑把 2 4/5 − 1 1/5 + 3/5 的後兩項都減去，得 1。正確結果是多少？答案須化為最簡形式。說明理由。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Check the sign before the last term.",
+            "留意最後一項前面的符號。"
           ],
           "feedback": [
-            "2 4/5 − 1 1/5 + 3/5 = 11/5 = 11/5.",
-            "2 4/5 − 1 1/5 + 3/5 = 11/5 = 11/5。"
+            "Add the last 3 fifths. 14/5 − 6/5 + 3/5 = 11/5 = 2 1/5.",
+            "最後要加上 3/5。14/5 − 6/5 + 3/5 = 11/5 = 2 1/5。"
           ]
         },
         {
-          "id": "p4-mixfractionsteps-difficult-3",
+          "id": "p4-mixfractionsteps-difficult-3-r2",
           "lesson": "p4-mixfractionsteps",
           "objective": "4N6.6",
-          "type": "fraction",
           "kind": "mixed",
-          "denominator": 6,
-          "parts": [
-            6,
-            7,
-            13
-          ],
-          "ops": "+-",
-          "forms": "wmm",
-          "shown": [
-            "1",
-            "1 1/6",
-            "2 1/6"
-          ],
-          "expression": "1 + 1 1/6 − 2 1/6",
-          "intermediates": [
-            6,
-            13,
-            0
-          ],
+          "type": "fraction",
           "fracSpec": {
-            "n": 0,
-            "d": 6,
-            "mode": "general",
-            "lowest": true
+            "n": 1,
+            "d": 3,
+            "lowest": true,
+            "mode": "general"
           },
-          "answer": "0",
+          "answer": "1/3",
           "prompt": [
-            "1 + 1 1/6 − 2 1/6 = ? Reduce your answer.",
-            "1 + 1 1/6 − 2 1/6 = ？答案須約成最簡分數。"
+            "A bottle held 1 L. Jo added some water and poured out 5/6 L. Now 3/6 L remains. How many litres did Jo add? Give your answer in simplest form. Explain your thinking.",
+            "瓶內原有 1 升水。小欣加了一些水，再倒出 5/6 升，現餘 3/6 升。她加了多少升水？答案須化為最簡形式。說明理由。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "How much was in the bottle just before pouring?",
+            "倒水前瓶內有多少水？"
           ],
           "feedback": [
-            "1 + 1 1/6 − 2 1/6 = 0/6 = 0.",
-            "1 + 1 1/6 − 2 1/6 = 0/6 = 0。"
+            "There were 3/6 + 5/6 = 8/6 L before pouring. The added amount was 8/6 − 6/6 = 1/3 L.",
+            "倒水前有 3/6 + 5/6 = 8/6 升，加入了 8/6 − 6/6 = 1/3 升。"
           ]
         }
       ]
@@ -2067,294 +1851,162 @@ window.MathQuizP4FractionOpsData={
       ],
       "normal": [
         {
-          "id": "p4-fractiononestory-normal-1",
+          "id": "p4-fractiononestory-normal-1-r2",
           "lesson": "p4-fractiononestory",
           "objective": "4N6.7",
-          "type": "fraction",
           "kind": "story",
-          "denominator": 6,
-          "parts": [
-            10,
-            4
-          ],
-          "ops": "-",
-          "forms": "mf",
-          "shown": [
-            "1 4/6",
-            "4/6"
-          ],
-          "expression": "1 4/6 − 4/6",
-          "intermediates": [
-            10,
-            6
-          ],
-          "fracSpec": {
-            "n": 6,
-            "d": 6,
-            "mode": "general",
-            "lowest": true
-          },
-          "answer": "1",
-          "prompt": [
-            "Ribbon: 1 4/6 m. Cut off 4/6 m. Metres left?",
-            "絲帶長1 4/6米，剪去4/6米，餘下多少米？"
-          ],
-          "hint": [
-            "Join: add. Left or difference: subtract.",
-            "合共用加法，餘下或相差用減法。"
-          ],
-          "feedback": [
-            "1 4/6 − 4/6 = 1 m.",
-            "1 4/6 − 4/6 = 1米。"
-          ],
-          "storyRole": "left",
-          "answerLabel": [
-            "Metres (lowest terms)",
-            "米數（最簡分數）"
-          ],
-          "unit": "m"
-        },
-        {
-          "id": "p4-fractiononestory-normal-2",
-          "lesson": "p4-fractiononestory",
-          "objective": "4N6.7",
           "type": "fraction",
-          "kind": "story",
-          "denominator": 5,
-          "parts": [
-            8,
-            4
-          ],
-          "ops": "+",
-          "forms": "mf",
-          "shown": [
-            "1 3/5",
-            "4/5"
-          ],
-          "expression": "1 3/5 + 4/5",
-          "intermediates": [
-            8,
-            12
-          ],
           "fracSpec": {
-            "n": 12,
-            "d": 5,
-            "mode": "general",
-            "lowest": true
-          },
-          "answer": "12/5",
-          "prompt": [
-            "Ribbon: 1 3/5 m and 4/5 m. Metres altogether?",
-            "兩段絲帶長1 3/5米和4/5米，合共多少米？"
-          ],
-          "hint": [
-            "Join: add. Left or difference: subtract.",
-            "合共用加法，餘下或相差用減法。"
-          ],
-          "feedback": [
-            "1 3/5 + 4/5 = 12/5 m.",
-            "1 3/5 + 4/5 = 12/5米。"
-          ],
-          "storyRole": "join",
-          "answerLabel": [
-            "Metres (lowest terms)",
-            "米數（最簡分數）"
-          ],
-          "unit": "m"
-        },
-        {
-          "id": "p4-fractiononestory-normal-3",
-          "lesson": "p4-fractiononestory",
-          "objective": "4N6.7",
-          "type": "fraction",
-          "kind": "story",
-          "denominator": 4,
-          "parts": [
-            12,
-            5
-          ],
-          "ops": "-",
-          "forms": "wm",
-          "shown": [
-            "3",
-            "1 1/4"
-          ],
-          "expression": "3 − 1 1/4",
-          "intermediates": [
-            12,
-            7
-          ],
-          "fracSpec": {
-            "n": 7,
+            "n": 9,
             "d": 4,
-            "mode": "general",
-            "lowest": true
+            "lowest": true,
+            "mode": "general"
           },
-          "answer": "7/4",
+          "answer": "2 1/4",
           "prompt": [
-            "Ribbon: 3 m. Cut off 1 1/4 m. Metres left?",
-            "絲帶長3米，剪去1 1/4米，餘下多少米？"
+            "A hiker walks 1 3/8 km before lunch and 7/8 km afterwards. How far does she walk in all, in km? Give your answer in simplest form.",
+            "姐姐午飯前步行 1 3/8 公里，午飯後再走 7/8 公里。她共走了多少公里？答案須化為最簡形式。"
           ],
           "hint": [
-            "Join: add. Left or difference: subtract.",
-            "合共用加法，餘下或相差用減法。"
+            "Count both parts of the walk in eighths.",
+            "用八分之一公里為單位，把兩段路程合起來。"
           ],
           "feedback": [
-            "3 − 1 1/4 = 7/4 m.",
-            "3 − 1 1/4 = 7/4米。"
+            "11/8 + 7/8 = 18/8 = 2 1/4 km.",
+            "11/8 + 7/8 = 18/8 = 2 1/4 公里。"
+          ]
+        },
+        {
+          "id": "p4-fractiononestory-normal-2-r2",
+          "lesson": "p4-fractiononestory",
+          "objective": "4N6.7",
+          "kind": "story",
+          "type": "fraction",
+          "fracSpec": {
+            "n": 3,
+            "d": 5,
+            "lowest": true,
+            "mode": "general"
+          },
+          "answer": "3/5",
+          "prompt": [
+            "A flask holds 2 L when full. It contains 1 2/5 L. How many more litres will fill it? Give your answer in simplest form.",
+            "水壺的容量是 2 升，現有水 1 2/5 升。還要加多少升水才滿？答案須化為最簡形式。"
           ],
-          "storyRole": "left",
-          "answerLabel": [
-            "Metres (lowest terms)",
-            "米數（最簡分數）"
+          "hint": [
+            "Compare the full capacity with the water already inside.",
+            "比較水壺的容量和已有的水量。"
           ],
-          "unit": "m"
+          "feedback": [
+            "The empty space holds 10/5 − 7/5 = 3/5 L.",
+            "還可盛水 10/5 − 7/5 = 3/5 升。"
+          ]
+        },
+        {
+          "id": "p4-fractiononestory-normal-3-r2",
+          "lesson": "p4-fractiononestory",
+          "objective": "4N6.7",
+          "kind": "story",
+          "type": "fraction",
+          "fracSpec": {
+            "n": 3,
+            "d": 2,
+            "lowest": true,
+            "mode": "general"
+          },
+          "answer": "1 1/2",
+          "prompt": [
+            "A pumpkin weighs 2 1/6 kg. A melon weighs 4/6 kg. How much heavier is the pumpkin, in kg? Give your answer in simplest form.",
+            "南瓜重 2 1/6 公斤，蜜瓜重 4/6 公斤。南瓜比蜜瓜重多少公斤？答案須化為最簡形式。"
+          ],
+          "hint": [
+            "Find the gap between the two masses.",
+            "求兩者重量的差。"
+          ],
+          "feedback": [
+            "The difference is 13/6 − 4/6 = 9/6 = 1 1/2 kg.",
+            "相差 13/6 − 4/6 = 9/6 = 1 1/2 公斤。"
+          ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-fractiononestory-difficult-1",
+          "id": "p4-fractiononestory-difficult-1-r2",
           "lesson": "p4-fractiononestory",
           "objective": "4N6.7",
-          "type": "fraction",
           "kind": "story",
-          "denominator": 8,
-          "parts": [
-            13,
-            7
-          ],
-          "ops": "+",
-          "forms": "mf",
-          "shown": [
-            "1 5/8",
-            "7/8"
-          ],
-          "expression": "1 5/8 + 7/8",
-          "intermediates": [
-            13,
-            20
-          ],
+          "type": "fraction",
           "fracSpec": {
-            "n": 20,
-            "d": 8,
-            "mode": "general",
-            "lowest": true
+            "n": 9,
+            "d": 4,
+            "lowest": true,
+            "mode": "general"
           },
-          "answer": "5/2",
+          "answer": "2 1/4",
           "prompt": [
-            "Ribbon: 1 5/8 m and 7/8 m. Metres altogether?",
-            "兩段絲帶長1 5/8米和7/8米，合共多少米？"
+            "A red scarf is 1 3/4 m long. It is 2/4 m shorter than a blue scarf. Jo subtracts to find the blue length. How long is the blue scarf in metres? Give your answer in simplest form. Explain your thinking.",
+            "紅頸巾長 1 3/4 米，比藍頸巾短 2/4 米。小欣用減法求藍頸巾的長度。藍頸巾長多少米？答案須化為最簡形式。說明理由。"
           ],
           "hint": [
-            "Join: add. Left or difference: subtract.",
-            "合共用加法，餘下或相差用減法。"
+            "Which scarf must be longer?",
+            "哪條頸巾較長？"
           ],
           "feedback": [
-            "1 5/8 + 7/8 = 5/2 m.",
-            "1 5/8 + 7/8 = 5/2米。"
-          ],
-          "storyRole": "join",
-          "answerLabel": [
-            "Metres (lowest terms)",
-            "米數（最簡分數）"
-          ],
-          "unit": "m"
+            "The blue scarf is longer. Add the difference to get 7/4 + 2/4 = 9/4 = 2 1/4 m.",
+            "藍頸巾較長，應加上相差的長度，得 7/4 + 2/4 = 9/4 = 2 1/4 米。"
+          ]
         },
         {
-          "id": "p4-fractiononestory-difficult-2",
+          "id": "p4-fractiononestory-difficult-2-r2",
           "lesson": "p4-fractiononestory",
           "objective": "4N6.7",
-          "type": "fraction",
           "kind": "story",
-          "denominator": 5,
-          "parts": [
-            17,
-            9
-          ],
-          "ops": "-",
-          "forms": "mm",
-          "shown": [
-            "3 2/5",
-            "1 4/5"
-          ],
-          "expression": "3 2/5 − 1 4/5",
-          "intermediates": [
-            17,
-            8
-          ],
-          "fracSpec": {
-            "n": 8,
-            "d": 5,
-            "mode": "general",
-            "lowest": true
-          },
-          "answer": "8/5",
-          "prompt": [
-            "Ribbon: 3 2/5 m. Cut off 1 4/5 m. Metres left?",
-            "絲帶長3 2/5米，剪去1 4/5米，餘下多少米？"
-          ],
-          "hint": [
-            "Join: add. Left or difference: subtract.",
-            "合共用加法，餘下或相差用減法。"
-          ],
-          "feedback": [
-            "3 2/5 − 1 4/5 = 8/5 m.",
-            "3 2/5 − 1 4/5 = 8/5米。"
-          ],
-          "storyRole": "left",
-          "answerLabel": [
-            "Metres (lowest terms)",
-            "米數（最簡分數）"
-          ],
-          "unit": "m"
-        },
-        {
-          "id": "p4-fractiononestory-difficult-3",
-          "lesson": "p4-fractiononestory",
-          "objective": "4N6.7",
           "type": "fraction",
-          "kind": "story",
-          "denominator": 6,
-          "parts": [
-            11,
-            11
-          ],
-          "ops": "-",
-          "forms": "mm",
-          "shown": [
-            "1 5/6",
-            "1 5/6"
-          ],
-          "expression": "1 5/6 − 1 5/6",
-          "intermediates": [
-            11,
-            0
-          ],
           "fracSpec": {
-            "n": 0,
+            "n": 19,
             "d": 6,
-            "mode": "general",
-            "lowest": true
+            "lowest": true,
+            "mode": "general"
           },
-          "answer": "0",
+          "answer": "3 1/6",
           "prompt": [
-            "Ribbons: 1 5/6 m and 1 5/6 m. Difference in metres?",
-            "兩段絲帶長1 5/6米和1 5/6米，相差多少米？"
+            "After 5/6 kg of flour was used, 2 2/6 kg remained. Kit says there was less than 3 kg at first. How many kilograms were there at first? Give your answer in simplest form. Explain your thinking.",
+            "用去 5/6 公斤麪粉後，還剩 2 2/6 公斤。小傑說原有的麪粉不足 3 公斤。原有多少公斤麪粉？答案須化為最簡形式。說明理由。"
           ],
           "hint": [
-            "Join: add. Left or difference: subtract.",
-            "合共用加法，餘下或相差用減法。"
+            "Imagine putting the used flour back.",
+            "想像把用去的麪粉放回去。"
           ],
           "feedback": [
-            "1 5/6 − 1 5/6 = 0 m.",
-            "1 5/6 − 1 5/6 = 0米。"
+            "The original mass was 14/6 + 5/6 = 19/6 = 3 1/6 kg, more than 3 kg.",
+            "原有 14/6 + 5/6 = 19/6 = 3 1/6 公斤，比 3 公斤多。"
+          ]
+        },
+        {
+          "id": "p4-fractiononestory-difficult-3-r2",
+          "lesson": "p4-fractiononestory",
+          "objective": "4N6.7",
+          "kind": "story",
+          "type": "fraction",
+          "fracSpec": {
+            "n": 13,
+            "d": 8,
+            "lowest": true,
+            "mode": "general"
+          },
+          "answer": "1 5/8",
+          "prompt": [
+            "A 3 m strip is cut into two pieces. The shorter piece is 1 3/8 m. Kit thinks the other piece is 1 7/8 m. How long is it in metres? Give your answer in simplest form. Explain your thinking.",
+            "把一條長 3 米的紙帶剪成兩段，較短的一段長 1 3/8 米。小傑認為另一段長 1 7/8 米。另一段實際長多少米？答案須化為最簡形式。說明理由。"
           ],
-          "storyRole": "difference",
-          "answerLabel": [
-            "Metres (lowest terms)",
-            "米數（最簡分數）"
+          "hint": [
+            "The two lengths must add up to the original length.",
+            "兩段長度的和必須等於原長。"
           ],
-          "unit": "m"
+          "feedback": [
+            "24/8 − 11/8 = 13/8 = 1 5/8 m. This is longer than 1 3/8 m.",
+            "24/8 − 11/8 = 13/8 = 1 5/8 米，確比 1 3/8 米長。"
+          ]
         }
       ]
     },
@@ -2631,305 +2283,161 @@ window.MathQuizP4FractionOpsData={
       ],
       "normal": [
         {
-          "id": "p4-fractiontwostory-normal-1",
+          "id": "p4-fractiontwostory-normal-1-r2",
           "lesson": "p4-fractiontwostory",
           "objective": "4N6.7",
-          "type": "fraction",
           "kind": "twostory",
-          "denominator": 5,
-          "parts": [
-            11,
-            4,
-            3
-          ],
-          "ops": "-+",
-          "forms": "mff",
-          "shown": [
-            "2 1/5",
-            "4/5",
-            "3/5"
-          ],
-          "expression": "2 1/5 − 4/5 + 3/5",
-          "intermediates": [
-            11,
-            7,
-            10
-          ],
+          "type": "fraction",
           "fracSpec": {
-            "n": 10,
+            "n": 8,
             "d": 5,
-            "mode": "general",
-            "lowest": true
+            "lowest": true,
+            "mode": "general"
           },
-          "answer": "2",
+          "answer": "1 3/5",
           "prompt": [
-            "Water: 2 1/5 L. Use 4/5 L; add 3/5 L. Litres now?",
-            "有2 1/5升水，用去4/5升，再加入3/5升，現有多少升？"
+            "A stall starts with 3 kg of beans and sells 4/5 kg in the morning and 3/5 kg later. How many kilograms are left? Give your answer in simplest form.",
+            "攤檔原有 3 公斤豆，上午售出 4/5 公斤，稍後再售出 3/5 公斤。還剩多少公斤？答案須化為最簡形式。"
           ],
           "hint": [
-            "Write the starting amount, then each change in order.",
-            "寫出原有的量，再依次寫出每次變化。"
+            "Combine both sales before finding the amount left.",
+            "先合計兩次售出的重量。"
           ],
           "feedback": [
-            "2 1/5 − 4/5 + 3/5 = 2 L.",
-            "2 1/5 − 4/5 + 3/5 = 2升。"
-          ],
-          "unit": "L",
-          "answerLabel": [
-            "Litres (lowest terms)",
-            "升數（最簡分數）"
+            "The stall sold 7/5 kg. It has 15/5 − 7/5 = 8/5 = 1 3/5 kg left.",
+            "共售出 7/5 公斤，餘下 15/5 − 7/5 = 8/5 = 1 3/5 公斤。"
           ]
         },
         {
-          "id": "p4-fractiontwostory-normal-2",
+          "id": "p4-fractiontwostory-normal-2-r2",
           "lesson": "p4-fractiontwostory",
           "objective": "4N6.7",
-          "type": "fraction",
           "kind": "twostory",
-          "denominator": 6,
-          "parts": [
-            13,
-            5,
-            4
-          ],
-          "ops": "-+",
-          "forms": "mff",
-          "shown": [
-            "2 1/6",
-            "5/6",
-            "4/6"
-          ],
-          "expression": "2 1/6 − 5/6 + 4/6",
-          "intermediates": [
-            13,
-            8,
-            12
-          ],
-          "fracSpec": {
-            "n": 12,
-            "d": 6,
-            "mode": "general",
-            "lowest": true
-          },
-          "answer": "2",
-          "prompt": [
-            "Water: 2 1/6 L. Use 5/6 L; add 4/6 L. Litres now?",
-            "有2 1/6升水，用去5/6升，再加入4/6升，現有多少升？"
-          ],
-          "hint": [
-            "Write the starting amount, then each change in order.",
-            "寫出原有的量，再依次寫出每次變化。"
-          ],
-          "feedback": [
-            "2 1/6 − 5/6 + 4/6 = 2 L.",
-            "2 1/6 − 5/6 + 4/6 = 2升。"
-          ],
-          "unit": "L",
-          "answerLabel": [
-            "Litres (lowest terms)",
-            "升數（最簡分數）"
-          ]
-        },
-        {
-          "id": "p4-fractiontwostory-normal-3",
-          "lesson": "p4-fractiontwostory",
-          "objective": "4N6.7",
           "type": "fraction",
-          "kind": "twostory",
-          "denominator": 4,
-          "parts": [
-            11,
-            5,
-            2
-          ],
-          "ops": "--",
-          "forms": "mmf",
-          "shown": [
-            "2 3/4",
-            "1 1/4",
-            "2/4"
-          ],
-          "expression": "2 3/4 − 1 1/4 − 2/4",
-          "intermediates": [
-            11,
-            6,
-            4
-          ],
           "fracSpec": {
-            "n": 4,
+            "n": 3,
             "d": 4,
-            "mode": "general",
-            "lowest": true
+            "lowest": true,
+            "mode": "general"
           },
-          "answer": "1",
+          "answer": "3/4",
           "prompt": [
-            "Ribbon: 2 3/4 m. Cut 1 1/4 m, then 2/4 m. Metres left?",
-            "絲帶長2 3/4米，先剪去1 1/4米，再剪去2/4米，餘下多少米？"
+            "A 3 L jug contains 1 2/4 L of water. Add 3/4 L. How many more litres can fit? Give your answer in simplest form.",
+            "一個容量為 3 升的壺內有 1 2/4 升水，再加入 3/4 升水。還可加多少升水？答案須化為最簡形式。"
           ],
           "hint": [
-            "Write the starting amount, then each change in order.",
-            "寫出原有的量，再依次寫出每次變化。"
+            "Find the new water level before finding the empty space.",
+            "先求加水後的水量，再求剩餘的空間。"
           ],
           "feedback": [
-            "2 3/4 − 1 1/4 − 2/4 = 1 m.",
-            "2 3/4 − 1 1/4 − 2/4 = 1米。"
+            "The jug now holds 9/4 L. Space left is 12/4 − 9/4 = 3/4 L.",
+            "現有 6/4 + 3/4 = 9/4 升水，還可加 12/4 − 9/4 = 3/4 升。"
+          ]
+        },
+        {
+          "id": "p4-fractiontwostory-normal-3-r2",
+          "lesson": "p4-fractiontwostory",
+          "objective": "4N6.7",
+          "kind": "twostory",
+          "type": "fraction",
+          "fracSpec": {
+            "n": 3,
+            "d": 2,
+            "lowest": true,
+            "mode": "general"
+          },
+          "answer": "1 1/2",
+          "prompt": [
+            "Mei walks 5/6 km then 4/6 km along a 3 km route. How many kilometres are left? Give your answer in simplest form.",
+            "小美沿着全長 3 公里的路線先走 5/6 公里，再走 4/6 公里。還要走多少公里？答案須化為最簡形式。"
           ],
-          "unit": "m",
-          "answerLabel": [
-            "Metres (lowest terms)",
-            "米數（最簡分數）"
+          "hint": [
+            "Mark both completed sections on one line.",
+            "在同一條線上標出已走的兩段。"
+          ],
+          "feedback": [
+            "She walked 9/6 km. The rest is 18/6 − 9/6 = 9/6 = 1 1/2 km.",
+            "已走 9/6 公里，餘下 18/6 − 9/6 = 9/6 = 1 1/2 公里。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p4-fractiontwostory-difficult-1",
+          "id": "p4-fractiontwostory-difficult-1-r2",
           "lesson": "p4-fractiontwostory",
           "objective": "4N6.7",
-          "type": "fraction",
           "kind": "twostory",
-          "denominator": 8,
-          "parts": [
-            19,
-            7,
-            4
-          ],
-          "ops": "-+",
-          "forms": "mff",
-          "shown": [
-            "2 3/8",
-            "7/8",
-            "4/8"
-          ],
-          "expression": "2 3/8 − 7/8 + 4/8",
-          "intermediates": [
-            19,
-            12,
-            16
-          ],
+          "type": "fraction",
           "fracSpec": {
-            "n": 16,
-            "d": 8,
-            "mode": "general",
-            "lowest": true
+            "n": 9,
+            "d": 4,
+            "lowest": true,
+            "mode": "general"
           },
-          "answer": "2",
+          "answer": "2 1/4",
           "prompt": [
-            "Water: 2 3/8 L. Use 7/8 L; add 4/8 L. Litres now?",
-            "有2 3/8升水，用去7/8升，再加入4/8升，現有多少升？"
+            "After selling 7/8 kg of grapes and receiving 3/8 kg more, a shop has 1 6/8 kg. How many kilograms did it have before both changes? Give your answer in simplest form. Explain your thinking.",
+            "水果店售出 7/8 公斤提子，再補貨 3/8 公斤後，有 1 6/8 公斤提子。售出前原有多少公斤提子？答案須化為最簡形式。說明理由。"
           ],
           "hint": [
-            "Write the starting amount, then each change in order.",
-            "寫出原有的量，再依次寫出每次變化。"
+            "Undo the delivery before undoing the sale.",
+            "先倒推補貨前的重量，再倒推售出前的重量。"
           ],
           "feedback": [
-            "2 3/8 − 7/8 + 4/8 = 2 L.",
-            "2 3/8 − 7/8 + 4/8 = 2升。"
-          ],
-          "unit": "L",
-          "answerLabel": [
-            "Litres (lowest terms)",
-            "升數（最簡分數）"
+            "Before delivery there were 11/8 kg. Before the sale there were 11/8 + 7/8 = 18/8 = 2 1/4 kg.",
+            "補貨前有 14/8 − 3/8 = 11/8 公斤，售出前有 11/8 + 7/8 = 18/8 = 2 1/4 公斤。"
           ]
         },
         {
-          "id": "p4-fractiontwostory-difficult-2",
+          "id": "p4-fractiontwostory-difficult-2-r2",
           "lesson": "p4-fractiontwostory",
           "objective": "4N6.7",
-          "type": "fraction",
           "kind": "twostory",
-          "denominator": 5,
-          "parts": [
-            21,
-            8,
-            3
-          ],
-          "ops": "--",
-          "forms": "mmf",
-          "shown": [
-            "4 1/5",
-            "1 3/5",
-            "3/5"
-          ],
-          "expression": "4 1/5 − 1 3/5 − 3/5",
-          "intermediates": [
-            21,
-            13,
-            10
-          ],
+          "type": "fraction",
           "fracSpec": {
-            "n": 10,
-            "d": 5,
-            "mode": "general",
-            "lowest": true
+            "n": 1,
+            "d": 3,
+            "lowest": true,
+            "mode": "general"
           },
-          "answer": "2",
+          "answer": "1/3",
           "prompt": [
-            "Ribbon: 4 1/5 m. Cut 1 3/5 m, then 3/5 m. Metres left?",
-            "絲帶長4 1/5米，先剪去1 3/5米，再剪去3/5米，餘下多少米？"
+            "A full 2 L jug supplies 5/6 L for soup and 3/6 L for tea. Kit says there is still 1 L of water left. How many litres short is the jug? Give your answer in simplest form. Explain your thinking.",
+            "一壺水有 2 升，煮湯用了 5/6 升，泡茶用了 3/6 升。小傑說餘下的水足夠再用 1 升。實際還欠多少升？答案須化為最簡形式。說明理由。"
           ],
           "hint": [
-            "Write the starting amount, then each change in order.",
-            "寫出原有的量，再依次寫出每次變化。"
+            "Compare what remains with one litre.",
+            "把餘下的水量與一升比較。"
           ],
           "feedback": [
-            "4 1/5 − 1 3/5 − 3/5 = 2 m.",
-            "4 1/5 − 1 3/5 − 3/5 = 2米。"
-          ],
-          "unit": "m",
-          "answerLabel": [
-            "Metres (lowest terms)",
-            "米數（最簡分數）"
+            "12/6 − 8/6 = 4/6 L remains. The shortage is 6/6 − 4/6 = 2/6 = 1/3 L.",
+            "餘下 12/6 − 8/6 = 4/6 升，還欠 6/6 − 4/6 = 2/6 = 1/3 升。"
           ]
         },
         {
-          "id": "p4-fractiontwostory-difficult-3",
+          "id": "p4-fractiontwostory-difficult-3-r2",
           "lesson": "p4-fractiontwostory",
           "objective": "4N6.7",
-          "type": "fraction",
           "kind": "twostory",
-          "denominator": 6,
-          "parts": [
-            6,
-            5,
-            11
-          ],
-          "ops": "+-",
-          "forms": "wfm",
-          "shown": [
-            "1",
-            "5/6",
-            "1 5/6"
-          ],
-          "expression": "1 + 5/6 − 1 5/6",
-          "intermediates": [
-            6,
-            11,
-            0
-          ],
+          "type": "fraction",
           "fracSpec": {
-            "n": 0,
-            "d": 6,
-            "mode": "general",
-            "lowest": true
+            "n": 1,
+            "d": 2,
+            "lowest": true,
+            "mode": "general"
           },
-          "answer": "0",
+          "answer": "1/2",
           "prompt": [
-            "Water: 1 L. Add 5/6 L; use 1 5/6 L. Litres left?",
-            "有1升水，加入5/6升，再用去1 5/6升，餘下多少升？"
+            "Two teams have 1 4/5 m and 4/5 m of ribbon. How many metres must the first team give the second so both have equal lengths? Give your answer in simplest form. Explain your thinking.",
+            "甲隊有 1 4/5 米絲帶，乙隊有 4/5 米。甲隊要給乙隊多少米絲帶，兩隊的絲帶才一樣長？答案須化為最簡形式。說明理由。"
           ],
           "hint": [
-            "Write the starting amount, then each change in order.",
-            "寫出原有的量，再依次寫出每次變化。"
+            "Each piece given away makes one length shorter and the other longer.",
+            "每轉交一段絲帶，一隊的絲帶變短，另一隊的變長。"
           ],
           "feedback": [
-            "1 + 5/6 − 1 5/6 = 0 L.",
-            "1 + 5/6 − 1 5/6 = 0升。"
-          ],
-          "unit": "L",
-          "answerLabel": [
-            "Litres (lowest terms)",
-            "升數（最簡分數）"
+            "The gap is 9/5 − 4/5 = 1 m. Moving half the gap closes it because both lengths change by 1/2 m.",
+            "兩隊相差 9/5 − 4/5 = 1 米。甲隊減少 1/2 米，乙隊增加 1/2 米，剛好消除相差的 1 米。"
           ]
         }
       ]
