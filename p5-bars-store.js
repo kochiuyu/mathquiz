@@ -12,7 +12,7 @@ const chartFields=v=>({...fields(v,['title','unit','source','date','help']),orie
 const canonical=(q,raw)=>q.type==='choice'?(q.options.some(o=>o[0]===raw)?raw:null):q.type==='fraction'?(fraction(raw)?.text??null):q.type==='length'?length(raw):number(raw);
 const same=(q,raw)=>{const a=fraction(raw),b=fraction(q.answer);return !!a&&!!b&&a.n*b.d===b.n*a.d;};
 const correct=(q,raw)=>q.type==='fraction'?same(q,raw)&&fraction(raw).reduced:canonical(q,raw)!==null&&canonical(q,raw)===q.answer;
-const taskID=k=>/^p5-bcheck-([1-9]|10)$/.test(k)||ids.some(id=>new RegExp('^'+id+'-(together-[12]|(easy|normal|difficult)-[123])$').test(k));
+const taskID=k=>/^p5-bcheck-([1-9]|10)$/.test(k)||ids.some(id=>new RegExp('^'+id+'-(together-[12]|easy-[123]|(normal|difficult)-[123](-r2)?)$').test(k));
 const response=v=>fields(v,['answer','reason','help']),obs=v=>fields(v,['status','date','task','words','help']);
 const observed=v=>obj(v)&&statuses.includes(v.status)&&(v.status==='unobserved'||date(v.date)&&full(v,['task','words','help']));
 const empty=()=>({version:1,revision:0,cursor:{lesson:ids[0],stage:'learn'},seen:{},attempts:{},notes:{},inquiry:{},sample:{},collection:{},estimates:{},work:{},charts:{}});

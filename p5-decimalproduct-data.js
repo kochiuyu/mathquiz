@@ -465,156 +465,144 @@
       ],
       "normal": [
         {
+          "id": "p5-decscaledown-normal-1-r2",
+          "lesson": "p5-decscaledown",
+          "objective": "5N4.2",
           "type": "decimal",
           "prompt": [
-            "5.2 × 0.1 = ?",
-            "5.2 × 0.1 = ？"
+            "A model train is 0.1 times the length of a 5.2 m train. How long is the model in metres?",
+            "模型火車的長度是真車的0.1倍。真車長5.2米，模型長多少米？"
           ],
           "answer": "0.52",
-          "product": [
-            "5.2",
-            "0.1"
-          ],
-          "exact": "0.52",
-          "feedback": [
-            "5.2 × 0.1 = 0.52. Use place values to check the size.",
-            "5.2 × 0.1 = 0.52。用數位檢查大小。"
-          ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Track the value of one digit as the amount changes.",
+            "留意數量改變時，同一數字的數值怎樣改變。"
           ],
-          "scaling": true,
-          "id": "p5-decscaledown-normal-1",
-          "lesson": "p5-decscaledown",
-          "objective": "5N4.2"
+          "feedback": [
+            "One tenth of 5.2 m is 0.52 m.",
+            "5.2米的十分之一是0.52米。"
+          ],
+          "requiredReason": false,
+          "exact": "0.52"
         },
         {
+          "id": "p5-decscaledown-normal-2-r2",
+          "lesson": "p5-decscaledown",
+          "objective": "5N4.2",
           "type": "decimal",
           "prompt": [
-            "0.6 × 0.01 = ?",
-            "0.6 × 0.01 = ？"
+            "A sample weighs 0.01 times as much as a 0.6 kg bag. How many kilograms does it weigh?",
+            "樣本的重量是一袋重0.6公斤物品的0.01倍。樣本重多少公斤？"
           ],
           "answer": "0.006",
-          "product": [
-            "0.6",
-            "0.01"
-          ],
-          "exact": "0.006",
-          "feedback": [
-            "0.6 × 0.01 = 0.006. Use place values to check the size.",
-            "0.6 × 0.01 = 0.006。用數位檢查大小。"
-          ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Track the value of one digit as the amount changes.",
+            "留意數量改變時，同一數字的數值怎樣改變。"
           ],
-          "scaling": true,
-          "id": "p5-decscaledown-normal-2",
-          "lesson": "p5-decscaledown",
-          "objective": "5N4.2"
+          "feedback": [
+            "Six tenths become six thousandths when multiplied by 0.01.",
+            "6個十分之一乘0.01得6個千分之一，即0.006。"
+          ],
+          "requiredReason": false,
+          "exact": "0.006"
         },
         {
+          "id": "p5-decscaledown-normal-3-r2",
+          "lesson": "p5-decscaledown",
+          "objective": "5N4.2",
           "type": "decimal",
           "prompt": [
-            "204 × 0.001 = ?",
-            "204 × 0.001 = ？"
+            "One bead weighs 0.001 kg. How many kilograms do 204 beads weigh?",
+            "每顆珠重0.001公斤。204顆共重多少公斤？"
           ],
           "answer": "0.204",
-          "product": [
-            "204",
-            "0.001"
-          ],
-          "exact": "0.204",
-          "feedback": [
-            "204 × 0.001 = 0.204. Use place values to check the size.",
-            "204 × 0.001 = 0.204。用數位檢查大小。"
-          ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Track the value of one digit as the amount changes.",
+            "留意數量改變時，同一數字的數值怎樣改變。"
           ],
-          "scaling": true,
-          "id": "p5-decscaledown-normal-3",
-          "lesson": "p5-decscaledown",
-          "objective": "5N4.2"
+          "feedback": [
+            "204 thousandths make 0.204 kg.",
+            "204個千分之一是0.204公斤。"
+          ],
+          "requiredReason": false,
+          "exact": "0.204"
         }
       ],
       "difficult": [
         {
+          "id": "p5-decscaledown-difficult-1-r2",
+          "lesson": "p5-decscaledown",
+          "objective": "5N4.2",
           "type": "decimal",
           "prompt": [
-            "0.004 × 0.01 = ?",
-            "0.004 × 0.01 = ？"
+            "Kai writes 0.004 × 0.01 = 0.0004. What is the correct product?",
+            "小啟寫了0.004 × 0.01 = 0.0004。正確的積是多少？"
           ],
           "answer": "0.00004",
-          "product": [
-            "0.004",
-            "0.01"
-          ],
-          "exact": "0.00004",
-          "feedback": [
-            "0.004 × 0.01 = 0.00004. Use place values to check the size.",
-            "0.004 × 0.01 = 0.00004。用數位檢查大小。"
-          ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Track the value of one digit as the amount changes.",
+            "留意數量改變時，同一數字的數值怎樣改變。"
           ],
-          "scaling": true,
-          "id": "p5-decscaledown-difficult-1",
-          "lesson": "p5-decscaledown",
-          "objective": "5N4.2"
+          "feedback": [
+            "Kai found one tenth. Take one tenth again to get one hundredth of 0.004.",
+            "小啟只求了十分之一。再取十分之一，才是0.004的百分之一，即0.00004。"
+          ],
+          "requiredReason": true,
+          "exact": "0.00004",
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         },
         {
+          "id": "p5-decscaledown-difficult-2-r2",
+          "lesson": "p5-decscaledown",
+          "objective": "5N4.2",
           "type": "decimal",
           "prompt": [
-            "18.25 × 0.001 = ?",
-            "18.25 × 0.001 = ？"
+            "An 18.25 m length is scaled by 0.1 and then by 0.01. What is the final length in metres?",
+            "一段長18.25米的線先縮至原長的0.1倍，再縮至新長度的0.01倍。最後長多少米？"
           ],
           "answer": "0.01825",
-          "product": [
-            "18.25",
-            "0.001"
-          ],
-          "exact": "0.01825",
-          "feedback": [
-            "18.25 × 0.001 = 0.01825. Use place values to check the size.",
-            "18.25 × 0.001 = 0.01825。用數位檢查大小。"
-          ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Track the value of one digit as the amount changes.",
+            "留意數量改變時，同一數字的數值怎樣改變。"
           ],
-          "scaling": true,
-          "id": "p5-decscaledown-difficult-2",
-          "lesson": "p5-decscaledown",
-          "objective": "5N4.2"
+          "feedback": [
+            "The combined factor is 0.1 × 0.01 = 0.001. One thousandth of 18.25 is 0.01825.",
+            "兩次合共縮至原長的0.1 × 0.01 = 0.001倍，長0.01825米。"
+          ],
+          "requiredReason": true,
+          "exact": "0.01825",
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         },
         {
+          "id": "p5-decscaledown-difficult-3-r2",
+          "lesson": "p5-decscaledown",
+          "objective": "5N4.2",
           "type": "decimal",
           "prompt": [
-            "0 × 0.001 = ?",
-            "0 × 0.001 = ？"
+            "Which factor makes 36 × □ equal to 3.6 × 0.1? Give the missing decimal.",
+            "36 × □ 和3.6 × 0.1相等。方格內應填哪個小數？"
           ],
-          "answer": "0",
-          "product": [
-            "0",
-            "0.001"
-          ],
-          "exact": "0",
-          "feedback": [
-            "0 × 0.001 = 0. Use place values to check the size.",
-            "0 × 0.001 = 0。用數位檢查大小。"
-          ],
+          "answer": "0.01",
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Track the value of one digit as the amount changes.",
+            "留意數量改變時，同一數字的數值怎樣改變。"
           ],
-          "scaling": true,
-          "id": "p5-decscaledown-difficult-3",
-          "lesson": "p5-decscaledown",
-          "objective": "5N4.2"
+          "feedback": [
+            "The target is 0.36. It is one hundredth of 36, so the factor is 0.01.",
+            "右方的積是0.36，是36的百分之一，所以填0.01。"
+          ],
+          "requiredReason": true,
+          "exact": "0.01",
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         }
       ]
     },
@@ -761,150 +749,144 @@
       ],
       "normal": [
         {
+          "id": "p5-decwhole-normal-1-r2",
+          "lesson": "p5-decwhole",
+          "objective": "5N4.3",
           "type": "decimal",
           "prompt": [
-            "6.25 × 8 = ?",
-            "6.25 × 8 = ？"
+            "Each notebook costs $6.25. How many dollars do 8 cost?",
+            "每本筆記簿售6.25元。8本共售多少元？"
           ],
           "answer": "50",
-          "product": [
-            "6.25",
-            "8"
-          ],
-          "exact": "50",
-          "feedback": [
-            "6.25 × 8 = 50. Use place values to check the size.",
-            "6.25 × 8 = 50。用數位檢查大小。"
-          ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Which groups count towards the amount you need?",
+            "哪些組別要計入所求的數量？"
           ],
-          "id": "p5-decwhole-normal-1",
-          "lesson": "p5-decwhole",
-          "objective": "5N4.3"
+          "feedback": [
+            "Eight lots of $6 make $48. Eight lots of $0.25 add $2.",
+            "8份6元共48元，另加8份0.25元，共50元。"
+          ],
+          "requiredReason": false,
+          "exact": "50"
         },
         {
+          "id": "p5-decwhole-normal-2-r2",
+          "lesson": "p5-decwhole",
+          "objective": "5N4.3",
           "type": "decimal",
           "prompt": [
-            "7 × 2.08 = ?",
-            "7 × 2.08 = ？"
+            "One lap is 2.08 km. How many kilometres are 7 laps?",
+            "每圈長2.08公里。7圈共長多少公里？"
           ],
           "answer": "14.56",
-          "product": [
-            "7",
-            "2.08"
-          ],
-          "exact": "14.56",
-          "feedback": [
-            "7 × 2.08 = 14.56. Use place values to check the size.",
-            "7 × 2.08 = 14.56。用數位檢查大小。"
-          ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Which groups count towards the amount you need?",
+            "哪些組別要計入所求的數量？"
           ],
-          "id": "p5-decwhole-normal-2",
-          "lesson": "p5-decwhole",
-          "objective": "5N4.3"
+          "feedback": [
+            "7 × 2 = 14 and 7 × 0.08 = 0.56. Add to get 14.56 km.",
+            "7 × 2 = 14，7 × 0.08 = 0.56，合共14.56公里。"
+          ],
+          "requiredReason": false,
+          "exact": "14.56"
         },
         {
+          "id": "p5-decwhole-normal-3-r2",
+          "lesson": "p5-decwhole",
+          "objective": "5N4.3",
           "type": "decimal",
           "prompt": [
-            "12.6 × 14 = ?",
-            "12.6 × 14 = ？"
+            "A shop packs 14 boxes of rice, each weighing 12.6 kg. Find the total mass in kilograms.",
+            "每箱米重12.6公斤。14箱共重多少公斤？"
           ],
           "answer": "176.4",
-          "product": [
-            "12.6",
-            "14"
-          ],
-          "exact": "176.4",
-          "feedback": [
-            "12.6 × 14 = 176.4. Use place values to check the size.",
-            "12.6 × 14 = 176.4。用數位檢查大小。"
-          ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Which groups count towards the amount you need?",
+            "哪些組別要計入所求的數量？"
           ],
-          "id": "p5-decwhole-normal-3",
-          "lesson": "p5-decwhole",
-          "objective": "5N4.3"
+          "feedback": [
+            "Ten boxes weigh 126 kg and four weigh 50.4 kg. Together they weigh 176.4 kg.",
+            "10箱重126公斤，4箱重50.4公斤，共重176.4公斤。"
+          ],
+          "requiredReason": false,
+          "exact": "176.4"
         }
       ],
       "difficult": [
         {
+          "id": "p5-decwhole-difficult-1-r2",
+          "lesson": "p5-decwhole",
+          "objective": "5N4.3",
           "type": "decimal",
           "prompt": [
-            "0 × 9.8 = ?",
-            "0 × 9.8 = ？"
+            "A team orders 10 ropes of 9.8 m each. One is missing. How many metres arrive?",
+            "球隊訂了10條長9.8米的繩，送貨時少了一條。共收到多少米繩？"
           ],
-          "answer": "0",
-          "product": [
-            "0",
-            "9.8"
-          ],
-          "exact": "0",
-          "feedback": [
-            "0 × 9.8 = 0. Use place values to check the size.",
-            "0 × 9.8 = 0。用數位檢查大小。"
-          ],
+          "answer": "88.2",
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Which groups count towards the amount you need?",
+            "哪些組別要計入所求的數量？"
           ],
-          "id": "p5-decwhole-difficult-1",
-          "lesson": "p5-decwhole",
-          "objective": "5N4.3"
+          "feedback": [
+            "Ten ropes would give 98 m. Subtract one length of 9.8 m to get 88.2 m.",
+            "10條長98米。少了一條，餘下98 − 9.8 = 88.2米。"
+          ],
+          "requiredReason": true,
+          "exact": "88.2",
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         },
         {
+          "id": "p5-decwhole-difficult-2-r2",
+          "lesson": "p5-decwhole",
+          "objective": "5N4.3",
           "type": "decimal",
           "prompt": [
-            "2.75 × 24 = ?",
-            "2.75 × 24 = ？"
+            "A ticket costs $2.75. Bo budgets $60 for 24 tickets. How many more dollars does he need?",
+            "每張票售2.75元。小寶預備了60元買24張票，還欠多少元？"
           ],
-          "answer": "66",
-          "product": [
-            "2.75",
-            "24"
-          ],
-          "exact": "66",
-          "feedback": [
-            "2.75 × 24 = 66. Use place values to check the size.",
-            "2.75 × 24 = 66。用數位檢查大小。"
-          ],
+          "answer": "6",
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Which groups count towards the amount you need?",
+            "哪些組別要計入所求的數量？"
           ],
-          "id": "p5-decwhole-difficult-2",
-          "lesson": "p5-decwhole",
-          "objective": "5N4.3"
+          "feedback": [
+            "Four tickets cost $11. Six groups of four cost $66, which is $6 over budget.",
+            "4張票售11元，6組4張共售66元，比預算多6元。"
+          ],
+          "requiredReason": true,
+          "exact": "6",
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         },
         {
+          "id": "p5-decwhole-difficult-3-r2",
+          "lesson": "p5-decwhole",
+          "objective": "5N4.3",
           "type": "decimal",
           "prompt": [
-            "36 × 1.24 = ?",
-            "36 × 1.24 = ？"
+            "Each bottle contains 1.24 L. How many more litres are in 36 bottles than in 26 bottles?",
+            "每瓶有1.24公升水。36瓶比26瓶多多少公升水？"
           ],
-          "answer": "44.64",
-          "product": [
-            "36",
-            "1.24"
-          ],
-          "exact": "44.64",
-          "feedback": [
-            "36 × 1.24 = 44.64. Use place values to check the size.",
-            "36 × 1.24 = 44.64。用數位檢查大小。"
-          ],
+          "answer": "12.4",
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Which groups count towards the amount you need?",
+            "哪些組別要計入所求的數量？"
           ],
-          "id": "p5-decwhole-difficult-3",
-          "lesson": "p5-decwhole",
-          "objective": "5N4.3"
+          "feedback": [
+            "The extra 10 bottles hold 10 × 1.24 = 12.4 L. There is no need to find both totals.",
+            "相差10瓶，水量相差10 × 1.24 = 12.4公升，毋須分別求總量。"
+          ],
+          "requiredReason": true,
+          "exact": "12.4",
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         }
       ]
     },

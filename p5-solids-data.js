@@ -257,299 +257,174 @@
       ],
       "normal": [
         {
-          "type": "choice",
-          "prompt": [
-            "Cut inside this prism, parallel to its base. Compare the cut face with the base.",
-            "在柱體內切開，切面與底面平行。切面與底面相比怎樣？"
-          ],
-          "options": [
-            [
-              "0",
-              [
-                "Same shape and size",
-                "形狀及大小相同"
-              ]
-            ],
-            [
-              "1",
-              [
-                "Same shape, smaller size",
-                "形狀相同，較小"
-              ]
-            ],
-            [
-              "2",
-              [
-                "Different shape",
-                "形狀不同"
-              ]
-            ]
-          ],
-          "answer": "0",
-          "feedback": [
-            "Prisms and cylinders keep the base size; pyramids and cones narrow towards the tip.",
-            "柱體和圓柱體保持底面大小，錐體和圓錐體向頂部收窄。"
-          ],
-          "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
-          ],
-          "rule": "sectionSize",
-          "requiredReason": false,
           "figure": {
             "kind": "section",
             "solid": "prism",
             "n": 6,
             "t": 0.6
           },
-          "id": "p5-prismcuts-normal-1",
+          "id": "p5-prismcuts-normal-1-r2",
           "lesson": "p5-prismcuts",
-          "objective": "5S2.1"
+          "objective": "5S2.1",
+          "type": "number",
+          "prompt": [
+            "Cut this hexagonal prism parallel to its base. How many sides does one cut face have?",
+            "沿平行於底面的方向切開這個六角柱。一個切面有多少條邊？"
+          ],
+          "answer": "6",
+          "hint": [
+            "Trace the outline of the base and compare it with the cut.",
+            "沿底面描邊，再與切面比較。"
+          ],
+          "feedback": [
+            "The cut follows the hexagonal base, so it has six sides.",
+            "切面與六邊形底面形狀相同，有6條邊。"
+          ],
+          "requiredReason": false
         },
         {
-          "type": "choice",
-          "prompt": [
-            "Cut inside this prism, parallel to its base. Compare the cut face with the base.",
-            "在柱體內切開，切面與底面平行。切面與底面相比怎樣？"
-          ],
-          "options": [
-            [
-              "0",
-              [
-                "Same shape and size",
-                "形狀及大小相同"
-              ]
-            ],
-            [
-              "1",
-              [
-                "Same shape, smaller size",
-                "形狀相同，較小"
-              ]
-            ],
-            [
-              "2",
-              [
-                "Different shape",
-                "形狀不同"
-              ]
-            ]
-          ],
-          "answer": "0",
-          "feedback": [
-            "Prisms and cylinders keep the base size; pyramids and cones narrow towards the tip.",
-            "柱體和圓柱體保持底面大小，錐體和圓錐體向頂部收窄。"
-          ],
-          "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
-          ],
-          "rule": "sectionSize",
-          "requiredReason": false,
           "figure": {
             "kind": "section",
             "solid": "prism",
             "n": 3,
             "t": 0.75
           },
-          "id": "p5-prismcuts-normal-2",
+          "id": "p5-prismcuts-normal-2-r2",
           "lesson": "p5-prismcuts",
-          "objective": "5S2.1"
+          "objective": "5S2.1",
+          "type": "number",
+          "prompt": [
+            "A triangular prism has base sides of 5, 5 and 5 cm. Find the perimeter in cm of a section parallel to the base.",
+            "三角柱的底面三邊長5、5和5厘米。平行於底面的切面周界是多少厘米？"
+          ],
+          "answer": "15",
+          "hint": [
+            "Trace the outline of the base and compare it with the cut.",
+            "沿底面描邊，再與切面比較。"
+          ],
+          "feedback": [
+            "The three lengths stay the same. Add 5 + 5 + 5 = 15 cm.",
+            "三邊長度不變。周界是5 + 5 + 5 = 15厘米。"
+          ],
+          "requiredReason": false
         },
         {
-          "type": "choice",
-          "prompt": [
-            "Cut inside this cylinder, parallel to its base. Compare the cut face with the base.",
-            "在圓柱體內切開，切面與底面平行。切面與底面相比怎樣？"
-          ],
-          "options": [
-            [
-              "0",
-              [
-                "Same shape and size",
-                "形狀及大小相同"
-              ]
-            ],
-            [
-              "1",
-              [
-                "Same shape, smaller size",
-                "形狀相同，較小"
-              ]
-            ],
-            [
-              "2",
-              [
-                "Different shape",
-                "形狀不同"
-              ]
-            ]
-          ],
-          "answer": "0",
-          "feedback": [
-            "Prisms and cylinders keep the base size; pyramids and cones narrow towards the tip.",
-            "柱體和圓柱體保持底面大小，錐體和圓錐體向頂部收窄。"
-          ],
-          "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
-          ],
-          "rule": "sectionSize",
-          "requiredReason": false,
           "figure": {
             "kind": "section",
             "solid": "cylinder",
             "n": 0,
             "t": 0.3
           },
-          "id": "p5-prismcuts-normal-3",
+          "id": "p5-prismcuts-normal-3-r2",
           "lesson": "p5-prismcuts",
-          "objective": "5S2.1"
+          "objective": "5S2.1",
+          "type": "number",
+          "prompt": [
+            "A cylinder has a base diameter of 8 cm. Find the radius in cm of a section parallel to the base.",
+            "圓柱體的底面直徑是8厘米。平行於底面的切面的半徑是多少厘米？"
+          ],
+          "answer": "4",
+          "hint": [
+            "Trace the outline of the base and compare it with the cut.",
+            "沿底面描邊，再與切面比較。"
+          ],
+          "feedback": [
+            "The diameter stays 8 cm. The radius is half of 8 cm.",
+            "切面的直徑仍是8厘米。半徑是直徑的一半，即4厘米。"
+          ],
+          "requiredReason": false
         }
       ],
       "difficult": [
         {
-          "type": "choice",
-          "prompt": [
-            "Cut inside this prism, parallel to its base. Compare the cut face with the base.",
-            "在柱體內切開，切面與底面平行。切面與底面相比怎樣？"
-          ],
-          "options": [
-            [
-              "0",
-              [
-                "Same shape and size",
-                "形狀及大小相同"
-              ]
-            ],
-            [
-              "1",
-              [
-                "Same shape, smaller size",
-                "形狀相同，較小"
-              ]
-            ],
-            [
-              "2",
-              [
-                "Different shape",
-                "形狀不同"
-              ]
-            ]
-          ],
-          "answer": "0",
-          "feedback": [
-            "Prisms and cylinders keep the base size; pyramids and cones narrow towards the tip.",
-            "柱體和圓柱體保持底面大小，錐體和圓錐體向頂部收窄。"
-          ],
-          "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
-          ],
-          "rule": "sectionSize",
-          "requiredReason": true,
           "figure": {
             "kind": "section",
             "solid": "prism",
             "n": 5,
             "t": 0.8
           },
-          "id": "p5-prismcuts-difficult-1",
+          "id": "p5-prismcuts-difficult-1-r2",
           "lesson": "p5-prismcuts",
-          "objective": "5S2.1"
+          "objective": "5S2.1",
+          "type": "number",
+          "prompt": [
+            "Two cuts parallel to the base divide this pentagonal prism into three pieces. How many new pentagonal faces are there across all the pieces?",
+            "沿平行於底面的方向切兩刀，把五角柱分成三件。三件合共有多少個新增的五邊形面？"
+          ],
+          "answer": "4",
+          "hint": [
+            "Trace the outline of the base and compare it with the cut.",
+            "沿底面描邊，再與切面比較。"
+          ],
+          "feedback": [
+            "Each cut exposes a pentagon on each side. Two cuts give four new faces. Exclude the original ends.",
+            "每刀在兩邊各露出一個五邊形面。兩刀共新增4個面，原來的兩個底面不計。"
+          ],
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         },
         {
-          "type": "choice",
-          "prompt": [
-            "This cut is parallel to the base of the prism. What shape is the cut face?",
-            "切面與柱體底面平行，切面是甚麼形狀？"
-          ],
-          "options": [
-            [
-              "0",
-              [
-                "square",
-                "正方形"
-              ]
-            ],
-            [
-              "1",
-              [
-                "A different shape",
-                "不同形狀"
-              ]
-            ]
-          ],
-          "answer": "0",
-          "feedback": [
-            "A cut parallel to the base keeps the base shape.",
-            "與底面平行的切面，形狀與底面相同。"
-          ],
-          "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
-          ],
-          "rule": "sectionShape",
-          "requiredReason": true,
           "figure": {
             "kind": "section",
             "solid": "prism",
             "n": 4,
             "t": 0.65
           },
-          "id": "p5-prismcuts-difficult-2",
+          "id": "p5-prismcuts-difficult-2-r2",
           "lesson": "p5-prismcuts",
-          "objective": "5S2.1"
+          "objective": "5S2.1",
+          "type": "number",
+          "prompt": [
+            "The base of this prism is a square of side 5 cm. Kai says a parallel cut halfway up gives half the base area. What is the actual cut area in cm²?",
+            "這個柱體的底面是邊長5厘米的正方形。小啟說在高度一半處平行底面切開，切面面積會減半。實際面積是多少平方厘米？"
+          ],
+          "answer": "25",
+          "hint": [
+            "Trace the outline of the base and compare it with the cut.",
+            "沿底面描邊，再與切面比較。"
+          ],
+          "feedback": [
+            "Only the height halves. The section still measures 5 cm by 5 cm, so its area is 25 cm².",
+            "減半的是高度。切面仍是邊長5厘米的正方形，面積是25平方厘米。"
+          ],
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         },
         {
-          "type": "choice",
-          "prompt": [
-            "Cut inside this cylinder, parallel to its base. Compare the cut face with the base.",
-            "在圓柱體內切開，切面與底面平行。切面與底面相比怎樣？"
-          ],
-          "options": [
-            [
-              "0",
-              [
-                "Same shape and size",
-                "形狀及大小相同"
-              ]
-            ],
-            [
-              "1",
-              [
-                "Same shape, smaller size",
-                "形狀相同，較小"
-              ]
-            ],
-            [
-              "2",
-              [
-                "Different shape",
-                "形狀不同"
-              ]
-            ]
-          ],
-          "answer": "0",
-          "feedback": [
-            "Prisms and cylinders keep the base size; pyramids and cones narrow towards the tip.",
-            "柱體和圓柱體保持底面大小，錐體和圓錐體向頂部收窄。"
-          ],
-          "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
-          ],
-          "rule": "sectionSize",
-          "requiredReason": true,
           "figure": {
             "kind": "section",
             "solid": "cylinder",
             "n": 0,
             "t": 0.85
           },
-          "id": "p5-prismcuts-difficult-3",
+          "id": "p5-prismcuts-difficult-3-r2",
           "lesson": "p5-prismcuts",
-          "objective": "5S2.1"
+          "objective": "5S2.1",
+          "type": "number",
+          "prompt": [
+            "A cylinder is cut parallel to its base at two different heights. One cut face has diameter 10 cm. What is the difference in cm between the two diameters?",
+            "在圓柱體兩個不同高度平行底面切開。其中一個切面的直徑是10厘米。兩個切面的直徑相差多少厘米？"
+          ],
+          "answer": "0",
+          "hint": [
+            "Trace the outline of the base and compare it with the cut.",
+            "沿底面描邊，再與切面比較。"
+          ],
+          "feedback": [
+            "Both sections match the base, so the diameters are 10 cm and 10 cm. Height makes no difference.",
+            "兩個切面都與底面相同，直徑同是10厘米，相差0厘米。"
+          ],
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         }
       ]
     },
@@ -2267,38 +2142,6 @@
       ],
       "normal": [
         {
-          "type": "choice",
-          "prompt": [
-            "Can these six faces fold into the stated solid, without overlap or gaps?",
-            "這六個面能否摺成指定立體，沒有重疊或空隙？"
-          ],
-          "options": [
-            [
-              "0",
-              [
-                "Yes",
-                "能"
-              ]
-            ],
-            [
-              "1",
-              [
-                "No",
-                "不能"
-              ]
-            ]
-          ],
-          "answer": "0",
-          "feedback": [
-            "The faces must meet along matching edges and cover six different sides.",
-            "各面須沿相配的棱連接，覆蓋六個不同方向的面。"
-          ],
-          "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
-          ],
-          "rule": "net",
-          "requiredReason": false,
           "figure": {
             "kind": "net",
             "dims": [
@@ -2346,43 +2189,49 @@
             ],
             "tag": "6"
           },
-          "id": "p5-makenets-normal-1",
+          "id": "p5-makenets-normal-1-r2",
           "lesson": "p5-makenets",
-          "objective": "5S2.4"
-        },
-        {
+          "objective": "5S2.4",
           "type": "choice",
           "prompt": [
-            "Can these six faces fold into the stated solid, without overlap or gaps?",
-            "這六個面能否摺成指定立體，沒有重疊或空隙？"
+            "Fold the net. Which face lies opposite the central 3 × 5 face?",
+            "摺起展開圖後，哪個面與中央的3 × 5面相對？"
           ],
+          "answer": "2",
+          "hint": [
+            "Choose a base. Fold the neighbouring faces up in your mind.",
+            "選定一個底面，想像把相鄰的面向上摺。"
+          ],
+          "feedback": [
+            "The two narrow faces fold up as walls. The far right face folds over the centre.",
+            "兩個窄面摺起成為側面。最右方的面再摺過去，與中央的面相對。"
+          ],
+          "requiredReason": false,
           "options": [
             [
               "0",
               [
-                "Yes",
-                "能"
+                "Top 3 × 2",
+                "最上方的3 × 2"
               ]
             ],
             [
               "1",
               [
-                "No",
-                "不能"
+                "Left 2 × 5",
+                "左方的2 × 5"
+              ]
+            ],
+            [
+              "2",
+              [
+                "Far right 3 × 5",
+                "最右方的3 × 5"
               ]
             ]
-          ],
-          "answer": "1",
-          "feedback": [
-            "The faces must meet along matching edges and cover six different sides.",
-            "各面須沿相配的棱連接，覆蓋六個不同方向的面。"
-          ],
-          "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
-          ],
-          "rule": "net",
-          "requiredReason": false,
+          ]
+        },
+        {
           "figure": {
             "kind": "net",
             "dims": [
@@ -2430,43 +2279,49 @@
             ],
             "tag": "7"
           },
-          "id": "p5-makenets-normal-2",
+          "id": "p5-makenets-normal-2-r2",
           "lesson": "p5-makenets",
-          "objective": "5S2.4"
-        },
-        {
+          "objective": "5S2.4",
           "type": "choice",
           "prompt": [
-            "Can these six faces fold into the stated solid, without overlap or gaps?",
-            "這六個面能否摺成指定立體，沒有重疊或空隙？"
+            "Which face has the wrong dimensions for the target cuboid?",
+            "哪個面的尺寸不符合指定的長方體？"
           ],
+          "answer": "0",
+          "hint": [
+            "Choose a base. Fold the neighbouring faces up in your mind.",
+            "選定一個底面，想像把相鄰的面向上摺。"
+          ],
+          "feedback": [
+            "A 4 × 3 × 2 cuboid needs two 4 × 3 faces. The bottom face is one centimetre too wide.",
+            "4 × 3 × 2的長方體需要兩個4 × 3的面。最下方的面闊了1厘米。"
+          ],
+          "requiredReason": false,
           "options": [
             [
               "0",
               [
-                "Yes",
-                "能"
+                "Bottom 5 × 3",
+                "最下方的5 × 3"
               ]
             ],
             [
               "1",
               [
-                "No",
-                "不能"
+                "Central 4 × 3",
+                "中央的4 × 3"
+              ]
+            ],
+            [
+              "2",
+              [
+                "Left 2 × 3",
+                "左方的2 × 3"
               ]
             ]
-          ],
-          "answer": "0",
-          "feedback": [
-            "The faces must meet along matching edges and cover six different sides.",
-            "各面須沿相配的棱連接，覆蓋六個不同方向的面。"
-          ],
-          "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
-          ],
-          "rule": "net",
-          "requiredReason": false,
+          ]
+        },
+        {
           "figure": {
             "kind": "net",
             "dims": [
@@ -2514,45 +2369,28 @@
             ],
             "tag": "8"
           },
-          "id": "p5-makenets-normal-3",
+          "id": "p5-makenets-normal-3-r2",
           "lesson": "p5-makenets",
-          "objective": "5S2.4"
+          "objective": "5S2.4",
+          "type": "number",
+          "prompt": [
+            "Imagine folding the cube. How many faces share an edge with the central square after folding?",
+            "想像把展開圖摺成正方體。摺好後，有多少個面與中央的正方形共用一條棱？"
+          ],
+          "answer": "4",
+          "hint": [
+            "Choose a base. Fold the neighbouring faces up in your mind.",
+            "選定一個底面，想像把相鄰的面向上摺。"
+          ],
+          "feedback": [
+            "Each of the four edges meets one neighbour. The sixth face is opposite.",
+            "中央正方形的4條邊各接一個面。第6個面與它相對。"
+          ],
+          "requiredReason": false
         }
       ],
       "difficult": [
         {
-          "type": "choice",
-          "prompt": [
-            "Can these six faces fold into the stated solid, without overlap or gaps?",
-            "這六個面能否摺成指定立體，沒有重疊或空隙？"
-          ],
-          "options": [
-            [
-              "0",
-              [
-                "Yes",
-                "能"
-              ]
-            ],
-            [
-              "1",
-              [
-                "No",
-                "不能"
-              ]
-            ]
-          ],
-          "answer": "1",
-          "feedback": [
-            "The faces must meet along matching edges and cover six different sides.",
-            "各面須沿相配的棱連接，覆蓋六個不同方向的面。"
-          ],
-          "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
-          ],
-          "rule": "net",
-          "requiredReason": true,
           "figure": {
             "kind": "net",
             "dims": [
@@ -2600,43 +2438,53 @@
             ],
             "tag": "9"
           },
-          "id": "p5-makenets-difficult-1",
+          "id": "p5-makenets-difficult-1-r2",
           "lesson": "p5-makenets",
-          "objective": "5S2.4"
-        },
-        {
+          "objective": "5S2.4",
           "type": "choice",
           "prompt": [
-            "Can these six faces fold into the stated solid, without overlap or gaps?",
-            "這六個面能否摺成指定立體，沒有重疊或空隙？"
+            "All six faces have the right sizes. How can you repair the bottom face without resizing it?",
+            "六個面的尺寸都正確。不改變大小，怎樣移動最下方的面才能修好展開圖？"
           ],
+          "answer": "1",
+          "hint": [
+            "Choose a base. Fold the neighbouring faces up in your mind.",
+            "選定一個底面，想像把相鄰的面向上摺。"
+          ],
+          "feedback": [
+            "Its left edge starts 1 cm too far right. Align both ends of the shared 4 cm edge.",
+            "它的左邊向右偏了1厘米。把共用的4厘米長邊的兩端對齊。"
+          ],
+          "requiredReason": true,
           "options": [
             [
               "0",
               [
-                "Yes",
-                "能"
+                "Slide right 1 cm",
+                "向右移1厘米"
               ]
             ],
             [
               "1",
               [
-                "No",
-                "不能"
+                "Slide left 1 cm",
+                "向左移1厘米"
+              ]
+            ],
+            [
+              "2",
+              [
+                "Leave it in place",
+                "保持原位"
               ]
             ]
           ],
-          "answer": "0",
-          "feedback": [
-            "The faces must meet along matching edges and cover six different sides.",
-            "各面須沿相配的棱連接，覆蓋六個不同方向的面。"
-          ],
-          "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
-          ],
-          "rule": "net",
-          "requiredReason": true,
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
+        },
+        {
           "figure": {
             "kind": "net",
             "dims": [
@@ -2684,43 +2532,53 @@
             ],
             "tag": "10"
           },
-          "id": "p5-makenets-difficult-2",
+          "id": "p5-makenets-difficult-2-r2",
           "lesson": "p5-makenets",
-          "objective": "5S2.4"
-        },
-        {
+          "objective": "5S2.4",
           "type": "choice",
           "prompt": [
-            "Can these six faces fold into the stated solid, without overlap or gaps?",
-            "這六個面能否摺成指定立體，沒有重疊或空隙？"
+            "Remove the bottom 6 × 4 face. Where can it go so the box still closes without overlap?",
+            "移走最下方的6 × 4面。把它接在哪裏，仍可摺成沒有重疊的盒子？"
           ],
+          "answer": "2",
+          "hint": [
+            "Choose a base. Fold the neighbouring faces up in your mind.",
+            "選定一個底面，想像把相鄰的面向上摺。"
+          ],
+          "feedback": [
+            "The top flap folds up as a wall. Its outer 6 cm edge can carry the lid opposite the centre.",
+            "上方的面摺起成為側面。沿它外側的6厘米長邊接上盒蓋，便與中央的面相對。"
+          ],
+          "requiredReason": true,
           "options": [
             [
               "0",
               [
-                "Yes",
-                "能"
+                "Over the centre",
+                "疊在中央的面上"
               ]
             ],
             [
               "1",
               [
-                "No",
-                "不能"
+                "On a 2 cm edge",
+                "只接在一條2厘米的邊上"
+              ]
+            ],
+            [
+              "2",
+              [
+                "On the top outer 6 cm edge",
+                "接在最上方外側的6厘米邊"
               ]
             ]
           ],
-          "answer": "0",
-          "feedback": [
-            "The faces must meet along matching edges and cover six different sides.",
-            "各面須沿相配的棱連接，覆蓋六個不同方向的面。"
-          ],
-          "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
-          ],
-          "rule": "net",
-          "requiredReason": true,
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
+        },
+        {
           "figure": {
             "kind": "net",
             "dims": [
@@ -2768,9 +2626,51 @@
             ],
             "tag": "11"
           },
-          "id": "p5-makenets-difficult-3",
+          "id": "p5-makenets-difficult-3-r2",
           "lesson": "p5-makenets",
-          "objective": "5S2.4"
+          "objective": "5S2.4",
+          "type": "choice",
+          "prompt": [
+            "A pupil moves the far right 4 × 5 face directly onto the central 4 × 5 face. Which problem will folding reveal?",
+            "同學把最右方的4 × 5面移到中央的4 × 5面上，兩面完全重疊。摺起後會有甚麼問題？"
+          ],
+          "answer": "0",
+          "hint": [
+            "Choose a base. Fold the neighbouring faces up in your mind.",
+            "選定一個底面，想像把相鄰的面向上摺。"
+          ],
+          "feedback": [
+            "The two rectangles now cover the same side. No face remains to close the opposite side.",
+            "兩個長方形蓋住同一面，沒有面可以封住相對的一面。"
+          ],
+          "requiredReason": true,
+          "options": [
+            [
+              "0",
+              [
+                "One side is open",
+                "有一面空着"
+              ]
+            ],
+            [
+              "1",
+              [
+                "The box is taller",
+                "盒子變高"
+              ]
+            ],
+            [
+              "2",
+              [
+                "All six sides close",
+                "六面都封好"
+              ]
+            ]
+          ],
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         }
       ]
     },

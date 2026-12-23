@@ -7,7 +7,7 @@ const number=x=>{const v=normalize(x);return /^\d{1,5}$/.test(v)&&+v<=10000?Stri
 const canonical=(q,raw)=>q.type==='choice'?(q.options.some(o=>o[0]===raw)?raw:null):q.type==='decimal'?(decimal(raw)?.text??null):number(raw);
 const same=(q,raw)=>{const a=decimal(raw),b=decimal(q.answer);return !!a&&!!b&&a.n*b.d===b.n*a.d;};
 const correct=(q,raw)=>q.type==='decimal'?same(q,raw)&&(q.writtenPlaces===undefined||decimal(raw).places===q.writtenPlaces):canonical(q,raw)!==null&&canonical(q,raw)===q.answer;
-const taskID=k=>/^p5-dpcheck-([1-9]|1[012])$/.test(k)||ids.some(id=>new RegExp('^'+id+'-(together-[12]|(easy|normal|difficult)-[123])$').test(k));
+const taskID=k=>/^p5-dpcheck-([1-9]|1[012])$/.test(k)||ids.some(id=>new RegExp('^'+id+'-(together-[12]|easy-[123]|(normal|difficult)-[123](-r2)?)$').test(k));
 const response=v=>fields(v,['answer','reason','help']),obs=v=>fields(v,['status','date','task','words','help']);
 const observed=v=>obj(v)&&statuses.includes(v.status)&&(v.status==='unobserved'||date(v.date)&&full(v,['task','words','help']));
 const empty=()=>({version:1,revision:0,cursor:{lesson:ids[0],stage:'learn'},seen:{},attempts:{},notes:{},inquiry:{},sample:{},collection:{},estimates:{},work:{}});

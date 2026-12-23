@@ -1504,12 +1504,6 @@
       ],
       "normal": [
         {
-          "type": "number",
-          "prompt": [
-            "How many 2024 visits were at East?",
-            "東館在2024年有多少入場人次？"
-          ],
-          "answer": "400000",
           "figure": {
             "kind": "chart",
             "title": [
@@ -1562,31 +1556,26 @@
             "orientation": "v",
             "intervals": 10
           },
-          "rule": "value",
-          "meta": {
-            "category": 1,
-            "series": 0
-          },
-          "requiredReason": false,
-          "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
-          ],
-          "feedback": [
-            "The result is 400,000. Check which group the question asks for.",
-            "答案是400,000，核對題目問哪一組。"
-          ],
-          "id": "p5-readpaired-normal-1",
+          "id": "p5-readpaired-normal-1-r2",
           "lesson": "p5-readpaired",
-          "objective": "5D1.2"
-        },
-        {
+          "objective": "5D1.2",
           "type": "number",
           "prompt": [
-            "How many 2025 visits were at West?",
-            "西館在2025年有多少入場人次？"
+            "How many more visits did East receive in 2025 than in 2024?",
+            "東館在2025年比2024年多了多少入場人次？"
           ],
-          "answer": "4000",
+          "answer": "400000",
+          "hint": [
+            "Check the year in the key before comparing the bars.",
+            "比較棒形前，先按圖例核對年份。"
+          ],
+          "feedback": [
+            "East rose from 400,000 to 800,000. The difference is 400,000.",
+            "東館由400,000增至800,000，相差400,000人次。"
+          ],
+          "requiredReason": false
+        },
+        {
           "figure": {
             "kind": "chart",
             "title": [
@@ -1639,31 +1628,26 @@
             "orientation": "h",
             "intervals": 10
           },
-          "rule": "value",
-          "meta": {
-            "category": 2,
-            "series": 1
-          },
-          "requiredReason": false,
-          "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
-          ],
-          "feedback": [
-            "The result is 4,000. Check which group the question asks for.",
-            "答案是4,000，核對題目問哪一組。"
-          ],
-          "id": "p5-readpaired-normal-2",
+          "id": "p5-readpaired-normal-2-r2",
           "lesson": "p5-readpaired",
-          "objective": "5D1.2"
-        },
-        {
+          "objective": "5D1.2",
           "type": "number",
           "prompt": [
-            "How many intervals long is the 2024 bar at North?",
-            "北館在2024年的棒長是多少格？"
+            "How many visits did North and West receive together in 2025?",
+            "2025年北館和西館合共有多少入場人次？"
           ],
-          "answer": "5",
+          "answer": "13000",
+          "hint": [
+            "Check the year in the key before comparing the bars.",
+            "比較棒形前，先按圖例核對年份。"
+          ],
+          "feedback": [
+            "Read the two 2025 bars. 9,000 + 4,000 = 13,000.",
+            "看兩條代表2025年的棒形。9,000 + 4,000 = 13,000人次。"
+          ],
+          "requiredReason": false
+        },
+        {
           "figure": {
             "kind": "chart",
             "title": [
@@ -1716,33 +1700,28 @@
             "orientation": "v",
             "intervals": 10
           },
-          "rule": "intervals",
-          "meta": {
-            "category": 0,
-            "series": 0
-          },
-          "requiredReason": false,
+          "id": "p5-readpaired-normal-3-r2",
+          "lesson": "p5-readpaired",
+          "objective": "5D1.2",
+          "type": "number",
+          "prompt": [
+            "How many visits did East receive across both years?",
+            "東館兩年的入場人次合共是多少？"
+          ],
+          "answer": "130000",
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Check the year in the key before comparing the bars.",
+            "比較棒形前，先按圖例核對年份。"
           ],
           "feedback": [
-            "The result is 5. Check which group the question asks for.",
-            "答案是5，核對題目問哪一組。"
+            "Each interval represents 10,000. East has 8 + 5 = 13 intervals in total.",
+            "每格代表10,000人次。東館兩年共有8 + 5 = 13格，即130,000人次。"
           ],
-          "id": "p5-readpaired-normal-3",
-          "lesson": "p5-readpaired",
-          "objective": "5D1.2"
+          "requiredReason": false
         }
       ],
       "difficult": [
         {
-          "type": "number",
-          "prompt": [
-            "How many 2025 visits were at East?",
-            "東館在2025年有多少入場人次？"
-          ],
-          "answer": "800000",
           "figure": {
             "kind": "chart",
             "title": [
@@ -1795,31 +1774,30 @@
             "orientation": "h",
             "intervals": 10
           },
-          "rule": "value",
-          "meta": {
-            "category": 1,
-            "series": 1
-          },
-          "requiredReason": true,
-          "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
-          ],
-          "feedback": [
-            "The result is 800,000. Check which group the question asks for.",
-            "答案是800,000，核對題目問哪一組。"
-          ],
-          "id": "p5-readpaired-difficult-1",
+          "id": "p5-readpaired-difficult-1-r2",
           "lesson": "p5-readpaired",
-          "objective": "5D1.2"
-        },
-        {
+          "objective": "5D1.2",
           "type": "number",
           "prompt": [
-            "How many 2024 visits were at West?",
-            "西館在2024年有多少入場人次？"
+            "North and West both fell. By how many visits did the total across all three museums increase?",
+            "北館和西館的入場人次都下跌。三館合計的入場人次增加了多少？"
           ],
-          "answer": "7000",
+          "answer": "300000",
+          "hint": [
+            "Check the year in the key before comparing the bars.",
+            "比較棒形前，先按圖例核對年份。"
+          ],
+          "feedback": [
+            "East gained 800,000. North lost 100,000 and West lost 400,000. The net gain is 300,000.",
+            "東館增加800,000，北館減少100,000，西館減少400,000，合共增加300,000人次。"
+          ],
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
+        },
+        {
           "figure": {
             "kind": "chart",
             "title": [
@@ -1872,31 +1850,30 @@
             "orientation": "v",
             "intervals": 10
           },
-          "rule": "value",
-          "meta": {
-            "category": 2,
-            "series": 0
-          },
-          "requiredReason": true,
-          "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
-          ],
-          "feedback": [
-            "The result is 7,000. Check which group the question asks for.",
-            "答案是7,000，核對題目問哪一組。"
-          ],
-          "id": "p5-readpaired-difficult-2",
+          "id": "p5-readpaired-difficult-2-r2",
           "lesson": "p5-readpaired",
-          "objective": "5D1.2"
-        },
-        {
+          "objective": "5D1.2",
           "type": "number",
           "prompt": [
-            "How many intervals long is the 2025 bar at North?",
-            "北館在2025年的棒長是多少格？"
+            "North gained visits. By how many visits did its gain exceed the combined losses at East and West?",
+            "北館增加的入場人次比東館和西館合共減少的人次多多少？"
           ],
-          "answer": "3",
+          "answer": "3000",
+          "hint": [
+            "Check the year in the key before comparing the bars.",
+            "比較棒形前，先按圖例核對年份。"
+          ],
+          "feedback": [
+            "North gained 8,000. The losses were 2,000 and 3,000. Subtract 5,000 from 8,000.",
+            "北館增加8,000，東館和西館分別減少2,000和3,000。8,000 − 5,000 = 3,000人次。"
+          ],
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
+        },
+        {
           "figure": {
             "kind": "chart",
             "title": [
@@ -1949,23 +1926,28 @@
             "orientation": "h",
             "intervals": 10
           },
-          "rule": "intervals",
-          "meta": {
-            "category": 0,
-            "series": 1
-          },
-          "requiredReason": true,
+          "id": "p5-readpaired-difficult-3-r2",
+          "lesson": "p5-readpaired",
+          "objective": "5D1.2",
+          "type": "number",
+          "prompt": [
+            "Suppose West had stayed at its 2024 figure. Keeping the other 2025 bars unchanged, how many fewer visits would the three museums have had in 2025 than in 2024?",
+            "假設西館維持2024年的人次，另外兩館的2025年數字不變。三館在2025年會比2024年少多少入場人次？"
+          ],
+          "answer": "10000",
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Check the year in the key before comparing the bars.",
+            "比較棒形前，先按圖例核對年份。"
           ],
           "feedback": [
-            "The result is 3. Check which group the question asks for.",
-            "答案是3，核對題目問哪一組。"
+            "North stayed level. With West unchanged too, only the drop at East from 60,000 to 50,000 counts.",
+            "北館不變。假如西館也不變，就只計東館由60,000跌至50,000的差額，即10,000人次。"
           ],
-          "id": "p5-readpaired-difficult-3",
-          "lesson": "p5-readpaired",
-          "objective": "5D1.2"
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         }
       ]
     },
@@ -4280,28 +4262,6 @@
       ],
       "normal": [
         {
-          "type": "choice",
-          "prompt": [
-            "After rounding for the chart, which counts should you keep?",
-            "為圖表取近似值後，應保留哪些數量？"
-          ],
-          "options": [
-            [
-              "0",
-              [
-                "Only rounded counts",
-                "只保留近似值"
-              ]
-            ],
-            [
-              "1",
-              [
-                "Exact and plotted counts separately",
-                "分開保留準確數量及圖示數量"
-              ]
-            ]
-          ],
-          "answer": "1",
           "figure": {
             "kind": "chart",
             "title": [
@@ -4354,28 +4314,26 @@
             "orientation": "h",
             "intervals": 10
           },
-          "rule": "record",
-          "meta": {},
-          "requiredReason": false,
-          "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
-          ],
-          "feedback": [
-            "Rounded bars are approximate. Keep the exact source data too.",
-            "近似值棒形只表示約數，也須保留準確來源資料。"
-          ],
-          "id": "p5-buildpaired-normal-1",
+          "id": "p5-buildpaired-normal-1-r2",
           "lesson": "p5-buildpaired",
-          "objective": "5D1.3"
-        },
-        {
+          "objective": "5D1.3",
           "type": "number",
           "prompt": [
-            "How many intervals long is the 2024 bar at East?",
-            "東館在2024年的棒長是多少格？"
+            "Redraw the 2025 West bar using 50,000 visits per interval. How many intervals should it span?",
+            "改用每格代表50,000人次重畫西館2025年的棒形。應畫多少格？"
           ],
-          "answer": "8",
+          "answer": "14",
+          "hint": [
+            "Compare the number of intervals with the value each represents.",
+            "對照格數和每格代表的數值。"
+          ],
+          "feedback": [
+            "West has 700,000 visits. Divide by the new scale of 50,000 to get 14 intervals.",
+            "西館有700,000人次。700,000 ÷ 50,000 = 14格。"
+          ],
+          "requiredReason": false
+        },
+        {
           "figure": {
             "kind": "chart",
             "title": [
@@ -4428,54 +4386,26 @@
             "orientation": "v",
             "intervals": 10
           },
-          "rule": "intervals",
-          "meta": {
-            "category": 1,
-            "series": 0
-          },
-          "requiredReason": false,
+          "id": "p5-buildpaired-normal-2-r2",
+          "lesson": "p5-buildpaired",
+          "objective": "5D1.3",
+          "type": "number",
+          "prompt": [
+            "On a new chart each interval represents 2,000 visits. How many intervals long should each East bar be?",
+            "新圖每格代表2,000人次。東館的兩條棒形各應佔多少格？"
+          ],
+          "answer": "4",
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Compare the number of intervals with the value each represents.",
+            "對照格數和每格代表的數值。"
           ],
           "feedback": [
-            "The result is 8. Check which group the question asks for.",
-            "答案是8，核對題目問哪一組。"
+            "Both East bars represent 8,000. Each spans 8,000 ÷ 2,000 = 4 intervals.",
+            "東館兩年都是8,000人次。每條佔8,000 ÷ 2,000 = 4格。"
           ],
-          "id": "p5-buildpaired-normal-2",
-          "lesson": "p5-buildpaired",
-          "objective": "5D1.3"
+          "requiredReason": false
         },
         {
-          "type": "choice",
-          "prompt": [
-            "You turn this chart sideways. What must stay the same?",
-            "把圖改成橫向，甚麼必須保持不變？"
-          ],
-          "options": [
-            [
-              "0",
-              [
-                "Category, series and represented values",
-                "類別、組別及所表示的數量"
-              ]
-            ],
-            [
-              "1",
-              [
-                "Swap the two years",
-                "交換兩年資料"
-              ]
-            ],
-            [
-              "2",
-              [
-                "Double every value",
-                "所有數量加倍"
-              ]
-            ]
-          ],
-          "answer": "0",
           "figure": {
             "kind": "chart",
             "title": [
@@ -4528,46 +4458,51 @@
             "orientation": "h",
             "intervals": 10
           },
-          "rule": "orientation",
-          "meta": {},
-          "requiredReason": false,
-          "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
-          ],
-          "feedback": [
-            "Use the same zero and scale to compare the two series.",
-            "兩組資料由同一個零點起，用相同刻度比較。"
-          ],
-          "id": "p5-buildpaired-normal-3",
+          "id": "p5-buildpaired-normal-3-r2",
           "lesson": "p5-buildpaired",
-          "objective": "5D1.3"
-        }
-      ],
-      "difficult": [
-        {
+          "objective": "5D1.3",
           "type": "choice",
           "prompt": [
-            "After rounding for the chart, which counts should you keep?",
-            "為圖表取近似值後，應保留哪些數量？"
+            "You redraw this chart sideways. What should appear at East for 2024?",
+            "把這幅圖改畫成橫向棒形圖。東館2024年的資料應怎樣表示？"
           ],
+          "answer": "1",
+          "hint": [
+            "Compare the number of intervals with the value each represents.",
+            "對照格數和每格代表的數值。"
+          ],
+          "feedback": [
+            "The value is zero. Keep the year and museum identifiable so zero is distinct from missing data.",
+            "數值是零。保留年份和館別的標示，讓人分辨零和缺漏資料。"
+          ],
+          "requiredReason": false,
           "options": [
             [
               "0",
               [
-                "Only rounded counts",
-                "只保留近似值"
+                "Remove East entirely",
+                "刪去整個東館"
               ]
             ],
             [
               "1",
               [
-                "Exact and plotted counts separately",
-                "分開保留準確數量及圖示數量"
+                "Keep its labelled place at zero",
+                "保留標示，棒長為零"
+              ]
+            ],
+            [
+              "2",
+              [
+                "Draw one interval",
+                "畫一格"
               ]
             ]
-          ],
-          "answer": "1",
+          ]
+        }
+      ],
+      "difficult": [
+        {
           "figure": {
             "kind": "chart",
             "title": [
@@ -4620,28 +4555,53 @@
             "orientation": "v",
             "intervals": 10
           },
-          "rule": "record",
-          "meta": {},
-          "requiredReason": true,
+          "id": "p5-buildpaired-difficult-1-r2",
+          "lesson": "p5-buildpaired",
+          "objective": "5D1.3",
+          "type": "choice",
+          "prompt": [
+            "West has two equal bars. If both figures were rounded to the nearest 100,000, which exact pair could produce them?",
+            "西館的兩條棒形一樣長。假如兩個數字都取近似值至十萬位，哪一組原數可能得出這個結果？"
+          ],
+          "answer": "2",
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Compare the number of intervals with the value each represents.",
+            "對照格數和每格代表的數值。"
           ],
           "feedback": [
-            "Rounded bars are approximate. Keep the exact source data too.",
-            "近似值棒形只表示約數，也須保留準確來源資料。"
+            "Both 681,000 and 729,000 round to 700,000. Equal rounded bars can hide a difference.",
+            "681,000和729,000都約為700,000。取近似值後棒長相同，原數仍可能不同。"
           ],
-          "id": "p5-buildpaired-difficult-1",
-          "lesson": "p5-buildpaired",
-          "objective": "5D1.3"
+          "requiredReason": true,
+          "options": [
+            [
+              "0",
+              [
+                "640,000 and 720,000",
+                "640,000和720,000"
+              ]
+            ],
+            [
+              "1",
+              [
+                "690,000 and 760,000",
+                "690,000和760,000"
+              ]
+            ],
+            [
+              "2",
+              [
+                "681,000 and 729,000",
+                "681,000和729,000"
+              ]
+            ]
+          ],
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         },
         {
-          "type": "number",
-          "prompt": [
-            "How many intervals long is the 2025 bar at East?",
-            "東館在2025年的棒長是多少格？"
-          ],
-          "answer": "8",
           "figure": {
             "kind": "chart",
             "title": [
@@ -4694,54 +4654,53 @@
             "orientation": "h",
             "intervals": 10
           },
-          "rule": "intervals",
-          "meta": {
-            "category": 1,
-            "series": 1
-          },
-          "requiredReason": true,
-          "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
-          ],
-          "feedback": [
-            "The result is 8. Check which group the question asks for.",
-            "答案是8，核對題目問哪一組。"
-          ],
-          "id": "p5-buildpaired-difficult-2",
+          "id": "p5-buildpaired-difficult-2-r2",
           "lesson": "p5-buildpaired",
-          "objective": "5D1.3"
-        },
-        {
+          "objective": "5D1.3",
           "type": "choice",
           "prompt": [
-            "You turn this chart sideways. What must stay the same?",
-            "把圖改成橫向，甚麼必須保持不變？"
+            "A new chart has only five intervals from zero. Which scale fits every bar and uses the most space without going past the end?",
+            "新圖從零起只有5格。哪個每格代表的人次能容納所有棒形，並最充分利用空間？"
           ],
+          "answer": "0",
+          "hint": [
+            "Compare the number of intervals with the value each represents.",
+            "對照格數和每格代表的數值。"
+          ],
+          "feedback": [
+            "The largest value is 8,000. At 1,000 it needs eight intervals. At 2,000 it needs four, compared with two at 4,000.",
+            "最大值是8,000。每格1,000要8格，放不下。每格2,000用4格，比每格4,000只用2格更充分利用空間。"
+          ],
+          "requiredReason": true,
           "options": [
             [
               "0",
               [
-                "Category, series and represented values",
-                "類別、組別及所表示的數量"
+                "2,000",
+                "2,000"
               ]
             ],
             [
               "1",
               [
-                "Swap the two years",
-                "交換兩年資料"
+                "1,000",
+                "1,000"
               ]
             ],
             [
               "2",
               [
-                "Double every value",
-                "所有數量加倍"
+                "4,000",
+                "4,000"
               ]
             ]
           ],
-          "answer": "0",
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
+        },
+        {
           "figure": {
             "kind": "chart",
             "title": [
@@ -4794,20 +4753,28 @@
             "orientation": "v",
             "intervals": 10
           },
-          "rule": "orientation",
-          "meta": {},
-          "requiredReason": true,
+          "id": "p5-buildpaired-difficult-3-r2",
+          "lesson": "p5-buildpaired",
+          "objective": "5D1.3",
+          "type": "number",
+          "prompt": [
+            "On a copy, someone changes only the scale label to 5,000 visits per interval. How many visits would the unchanged North 2025 bar now appear to show?",
+            "有人在副本上只把刻度標示改為每格5,000人次。北館2025年的棒長不變，現在看來有多少人次？"
+          ],
+          "answer": "45000",
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Compare the number of intervals with the value each represents.",
+            "對照格數和每格代表的數值。"
           ],
           "feedback": [
-            "Use the same zero and scale to compare the two series.",
-            "兩組資料由同一個零點起，用相同刻度比較。"
+            "The bar spans nine intervals. The wrong label implies 9 × 5,000 = 45,000 instead of 90,000.",
+            "棒形佔9格。錯誤標示會使人讀成9 × 5,000 = 45,000人次，原數是90,000。"
           ],
-          "id": "p5-buildpaired-difficult-3",
-          "lesson": "p5-buildpaired",
-          "objective": "5D1.3"
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         }
       ]
     }

@@ -430,144 +430,138 @@
       ],
       "normal": [
         {
+          "id": "p5-fractionof-normal-1-r2",
+          "lesson": "p5-fractionof",
+          "objective": "5N3.1",
           "type": "fraction",
           "prompt": [
-            "Find 5/6 of 3/5.",
-            "找3/5的5/6。"
+            "A jug holds 3/5 L of juice. May pours out 5/6 of it. How many litres does she pour?",
+            "壺內有3/5公升果汁。小美倒出其中的5/6，倒出了多少公升？"
           ],
           "answer": "1/2",
-          "product": [
-            "5/6",
-            "3/5"
+          "hint": [
+            "Which amount is the whole for this fraction?",
+            "這個分數以哪個數量為整體？"
           ],
           "feedback": [
-            "5/6 × 3/5 = 1/2. Convert mixed numbers, multiply, then reduce.",
-            "5/6 × 3/5 = 1/2。帶分數先化假分數，相乘後約至最簡。"
+            "Split 3/5 L into six equal parts. Five parts give 5/6 × 3/5 = 1/2 L.",
+            "把3/5公升平分成6份。取5份就是5/6 × 3/5 = 1/2公升。"
           ],
-          "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
-          ],
-          "id": "p5-fractionof-normal-1",
-          "lesson": "p5-fractionof",
-          "objective": "5N3.1"
+          "requiredReason": false
         },
         {
+          "id": "p5-fractionof-normal-2-r2",
+          "lesson": "p5-fractionof",
+          "objective": "5N3.1",
           "type": "fraction",
           "prompt": [
-            "Find 2/3 of 7/8.",
-            "找7/8的2/3。"
+            "A garden covers 7/8 of a plot. Herbs cover 2/3 of the garden. What fraction of the plot grows herbs?",
+            "花園佔整幅地的7/8，香草佔花園的2/3。香草佔整幅地的幾分之幾？"
           ],
           "answer": "7/12",
-          "product": [
-            "2/3",
-            "7/8"
+          "hint": [
+            "Which amount is the whole for this fraction?",
+            "這個分數以哪個數量為整體？"
           ],
           "feedback": [
-            "2/3 × 7/8 = 7/12. Convert mixed numbers, multiply, then reduce.",
-            "2/3 × 7/8 = 7/12。帶分數先化假分數，相乘後約至最簡。"
+            "The whole is the plot. Herbs cover 2/3 × 7/8 = 14/24 = 7/12 of it.",
+            "以整幅地為整體。香草佔2/3 × 7/8 = 14/24 = 7/12。"
           ],
-          "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
-          ],
-          "id": "p5-fractionof-normal-2",
-          "lesson": "p5-fractionof",
-          "objective": "5N3.1"
+          "requiredReason": false
         },
         {
+          "id": "p5-fractionof-normal-3-r2",
+          "lesson": "p5-fractionof",
+          "objective": "5N3.1",
           "type": "fraction",
           "prompt": [
-            "Find 4/7 of 3/5.",
-            "找3/5的4/7。"
+            "A ribbon is 3/5 m long. Cut it into 7 equal pieces. How many metres do 4 pieces measure together?",
+            "把長3/5米的絲帶平分成7段。4段共長多少米？"
           ],
           "answer": "12/35",
-          "product": [
-            "4/7",
-            "3/5"
+          "hint": [
+            "Which amount is the whole for this fraction?",
+            "這個分數以哪個數量為整體？"
           ],
           "feedback": [
-            "4/7 × 3/5 = 12/35. Convert mixed numbers, multiply, then reduce.",
-            "4/7 × 3/5 = 12/35。帶分數先化假分數，相乘後約至最簡。"
+            "Four of seven equal pieces make 4/7 of the length. 4/7 × 3/5 = 12/35 m.",
+            "7段中取4段，就是全長的4/7。4/7 × 3/5 = 12/35米。"
           ],
-          "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
-          ],
-          "id": "p5-fractionof-normal-3",
-          "lesson": "p5-fractionof",
-          "objective": "5N3.1"
+          "requiredReason": false
         }
       ],
       "difficult": [
         {
+          "id": "p5-fractionof-difficult-1-r2",
+          "lesson": "p5-fractionof",
+          "objective": "5N3.1",
           "type": "fraction",
           "prompt": [
-            "Find 7/8 of 4/9.",
-            "找4/9的7/8。"
+            "A tank is 4/9 full. After watering, 7/8 of that water remains. What fraction of the tank is now empty?",
+            "水缸原有的水佔容量的4/9。澆花後剩下原有水量的7/8。現在空出的部分佔水缸容量的幾分之幾？"
           ],
-          "answer": "7/18",
-          "product": [
-            "7/8",
-            "4/9"
+          "answer": "11/18",
+          "hint": [
+            "Which amount is the whole for this fraction?",
+            "這個分數以哪個數量為整體？"
           ],
           "feedback": [
-            "7/8 × 4/9 = 7/18. Convert mixed numbers, multiply, then reduce.",
-            "7/8 × 4/9 = 7/18。帶分數先化假分數，相乘後約至最簡。"
+            "Water fills 7/8 × 4/9 = 7/18 of the tank. The empty part is 1 − 7/18.",
+            "水佔容量的7/8 × 4/9 = 7/18。空出的部分佔1 − 7/18 = 11/18。"
           ],
-          "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
-          ],
-          "id": "p5-fractionof-difficult-1",
-          "lesson": "p5-fractionof",
-          "objective": "5N3.1"
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         },
         {
+          "id": "p5-fractionof-difficult-2-r2",
+          "lesson": "p5-fractionof",
+          "objective": "5N3.1",
           "type": "fraction",
           "prompt": [
-            "Find 5/9 of 3/10.",
-            "找3/10的5/9。"
+            "Bo has 3/10 kg of flour. He uses 5/9 of it and says he used 5/9 kg. How many kilograms did he actually use?",
+            "小寶有3/10公斤麵粉，用去其中的5/9。他說用了5/9公斤，實際用了多少公斤？"
           ],
           "answer": "1/6",
-          "product": [
-            "5/9",
-            "3/10"
+          "hint": [
+            "Which amount is the whole for this fraction?",
+            "這個分數以哪個數量為整體？"
           ],
           "feedback": [
-            "5/9 × 3/10 = 1/6. Convert mixed numbers, multiply, then reduce.",
-            "5/9 × 3/10 = 1/6。帶分數先化假分數，相乘後約至最簡。"
+            "The fraction refers to 3/10 kg. He used 5/9 × 3/10 = 1/6 kg, less than he had.",
+            "5/9是指3/10公斤的5/9。用了5/9 × 3/10 = 1/6公斤，比原有的少。"
           ],
-          "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
-          ],
-          "id": "p5-fractionof-difficult-2",
-          "lesson": "p5-fractionof",
-          "objective": "5N3.1"
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         },
         {
+          "id": "p5-fractionof-difficult-3-r2",
+          "lesson": "p5-fractionof",
+          "objective": "5N3.1",
           "type": "fraction",
           "prompt": [
-            "Find 3/7 of 7/11.",
-            "找7/11的3/7。"
+            "A class painted 7/11 of a wall. Of the painted part, 3/7 is blue and the rest is yellow. What fraction of the whole wall is yellow?",
+            "同學髹了整面牆的7/11。已髹部分的3/7是藍色，其餘是黃色。黃色佔整面牆的幾分之幾？"
           ],
-          "answer": "3/11",
-          "product": [
-            "3/7",
-            "7/11"
+          "answer": "4/11",
+          "hint": [
+            "Which amount is the whole for this fraction?",
+            "這個分數以哪個數量為整體？"
           ],
           "feedback": [
-            "3/7 × 7/11 = 3/11. Convert mixed numbers, multiply, then reduce.",
-            "3/7 × 7/11 = 3/11。帶分數先化假分數，相乘後約至最簡。"
+            "Yellow covers 4/7 of the painted part. Multiply by 7/11 to get 4/11 of the wall.",
+            "黃色佔已髹部分的4/7，所以佔整面牆的4/7 × 7/11 = 4/11。"
           ],
-          "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
-          ],
-          "id": "p5-fractionof-difficult-3",
-          "lesson": "p5-fractionof",
-          "objective": "5N3.1"
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         }
       ]
     },
