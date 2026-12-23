@@ -978,42 +978,19 @@
       ],
       "normal": [
         {
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "Which filled solid has the greater volume?",
-            "哪個實心立體的體積較大？"
-          ],
-          "options": [
-            [
-              "0",
-              [
-                "A",
-                "A"
-              ]
-            ],
-            [
-              "1",
-              [
-                "B",
-                "B"
-              ]
-            ],
-            [
-              "2",
-              [
-                "Same volume",
-                "體積相同"
-              ]
-            ]
+            "How many more unit cubes does B contain than A?",
+            "B比A多多少個單位方塊？"
           ],
           "answer": "1",
           "feedback": [
-            "A uses 5 equal cubes; B uses 6. Include hidden cubes.",
-            "A有5個相同的小方塊，B有6個。包括看不見的方塊。"
+            "6 − 5 = 1. The taller solid has fewer cubes.",
+            "6 − 5 = 1。較高的立體反而有較少方塊。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Count each solid in layers. Track what changes.",
+            "分層數出每個立體的方塊，再看看有甚麼改變。"
           ],
           "requiredReason": false,
           "figure": {
@@ -1040,48 +1017,25 @@
             },
             "unit": "cm"
           },
-          "rule": "compare",
-          "id": "p5-comparevolume-normal-1",
+          "id": "p5-comparevolume-normal-1-v2",
           "lesson": "p5-comparevolume",
-          "objective": "5M2.2"
+          "objective": "5M2.2",
+          "estimate": false
         },
         {
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "Which filled solid has the greater volume?",
-            "哪個實心立體的體積較大？"
+            "How many cubes must you add to B to match A in volume?",
+            "B要加多少個單位方塊，體積才和A相同？"
           ],
-          "options": [
-            [
-              "0",
-              [
-                "A",
-                "A"
-              ]
-            ],
-            [
-              "1",
-              [
-                "B",
-                "B"
-              ]
-            ],
-            [
-              "2",
-              [
-                "Same volume",
-                "體積相同"
-              ]
-            ]
-          ],
-          "answer": "0",
+          "answer": "4",
           "feedback": [
-            "A uses 16 equal cubes; B uses 12. Include hidden cubes.",
-            "A有16個相同的小方塊，B有12個。包括看不見的方塊。"
+            "A has 16 cubes and B has 12. The gap is 4.",
+            "A有16個，B有12個，相差4個。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Count each solid in layers. Track what changes.",
+            "分層數出每個立體的方塊，再看看有甚麼改變。"
           ],
           "requiredReason": false,
           "figure": {
@@ -1108,48 +1062,25 @@
             },
             "unit": "cm"
           },
-          "rule": "compare",
-          "id": "p5-comparevolume-normal-2",
+          "id": "p5-comparevolume-normal-2-v2",
           "lesson": "p5-comparevolume",
-          "objective": "5M2.2"
+          "objective": "5M2.2",
+          "estimate": false
         },
         {
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "Which filled solid has the greater volume?",
-            "哪個實心立體的體積較大？"
+            "Build both solids at once. How many cubes do you need in all?",
+            "同時砌出兩個立體，共需要多少個單位方塊？"
           ],
-          "options": [
-            [
-              "0",
-              [
-                "A",
-                "A"
-              ]
-            ],
-            [
-              "1",
-              [
-                "B",
-                "B"
-              ]
-            ],
-            [
-              "2",
-              [
-                "Same volume",
-                "體積相同"
-              ]
-            ]
-          ],
-          "answer": "2",
+          "answer": "18",
           "feedback": [
-            "A uses 9 equal cubes; B uses 9. Include hidden cubes.",
-            "A有9個相同的小方塊，B有9個。包括看不見的方塊。"
+            "A has 9 cubes in one layer. B has 3 layers of 3. Together they need 18.",
+            "A有一層9個，B有3層，每層3個，共需18個。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Count each solid in layers. Track what changes.",
+            "分層數出每個立體的方塊，再看看有甚麼改變。"
           ],
           "requiredReason": false,
           "figure": {
@@ -1176,50 +1107,27 @@
             },
             "unit": "cm"
           },
-          "rule": "compare",
-          "id": "p5-comparevolume-normal-3",
+          "id": "p5-comparevolume-normal-3-v2",
           "lesson": "p5-comparevolume",
-          "objective": "5M2.2"
+          "objective": "5M2.2",
+          "estimate": false
         }
       ],
       "difficult": [
         {
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "Which filled solid has the greater volume?",
-            "哪個實心立體的體積較大？"
+            "A is taller. Move cubes from B to A until their volumes match. How many cubes must move?",
+            "A較高。從B移多少個單位方塊到A，兩者體積才相等？"
           ],
-          "options": [
-            [
-              "0",
-              [
-                "A",
-                "A"
-              ]
-            ],
-            [
-              "1",
-              [
-                "B",
-                "B"
-              ]
-            ],
-            [
-              "2",
-              [
-                "Same volume",
-                "體積相同"
-              ]
-            ]
-          ],
-          "answer": "1",
+          "answer": "2",
           "feedback": [
-            "A uses 8 equal cubes; B uses 12. Include hidden cubes.",
-            "A有8個相同的小方塊，B有12個。包括看不見的方塊。"
+            "A has 8 and B has 12. Moving 2 gives 10 each. Each move closes the gap by 2.",
+            "A有8個，B有12個。每移1個，相差便少2個。移2個後各有10個。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Count each solid in layers. Track what changes.",
+            "分層數出每個立體的方塊，再看看有甚麼改變。"
           ],
           "requiredReason": true,
           "figure": {
@@ -1246,48 +1154,29 @@
             },
             "unit": "cm"
           },
-          "rule": "compare",
-          "id": "p5-comparevolume-difficult-1",
+          "id": "p5-comparevolume-difficult-1-v2",
           "lesson": "p5-comparevolume",
-          "objective": "5M2.2"
+          "objective": "5M2.2",
+          "estimate": false,
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         },
         {
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "Which filled solid has the greater volume?",
-            "哪個實心立體的體積較大？"
+            "Add a full layer to B on its 4 × 2 base. By how many cubes will B then exceed A?",
+            "在B的4 × 2底面上方加滿一層。這時B比A多多少個單位方塊？"
           ],
-          "options": [
-            [
-              "0",
-              [
-                "A",
-                "A"
-              ]
-            ],
-            [
-              "1",
-              [
-                "B",
-                "B"
-              ]
-            ],
-            [
-              "2",
-              [
-                "Same volume",
-                "體積相同"
-              ]
-            ]
-          ],
-          "answer": "0",
+          "answer": "6",
           "feedback": [
-            "A uses 18 equal cubes; B uses 16. Include hidden cubes.",
-            "A有18個相同的小方塊，B有16個。包括看不見的方塊。"
+            "B grows from 16 to 24. A has 18, so the difference is 6.",
+            "B由16個增至24個。A有18個，相差6個。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Count each solid in layers. Track what changes.",
+            "分層數出每個立體的方塊，再看看有甚麼改變。"
           ],
           "requiredReason": true,
           "figure": {
@@ -1314,48 +1203,29 @@
             },
             "unit": "cm"
           },
-          "rule": "compare",
-          "id": "p5-comparevolume-difficult-2",
+          "id": "p5-comparevolume-difficult-2-v2",
           "lesson": "p5-comparevolume",
-          "objective": "5M2.2"
+          "objective": "5M2.2",
+          "estimate": false,
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         },
         {
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "Which filled solid has the greater volume?",
-            "哪個實心立體的體積較大？"
+            "Kai thinks building B needs extra cubes because its base is larger. Rebuild A as B. How many extra cubes are needed?",
+            "小啟說B的底面較大，要多用方塊。把A改砌成B，要額外加多少個單位方塊？"
           ],
-          "options": [
-            [
-              "0",
-              [
-                "A",
-                "A"
-              ]
-            ],
-            [
-              "1",
-              [
-                "B",
-                "B"
-              ]
-            ],
-            [
-              "2",
-              [
-                "Same volume",
-                "體積相同"
-              ]
-            ]
-          ],
-          "answer": "2",
+          "answer": "0",
           "feedback": [
-            "A uses 24 equal cubes; B uses 24. Include hidden cubes.",
-            "A有24個相同的小方塊，B有24個。包括看不見的方塊。"
+            "A has 4 layers of 6. B has 2 layers of 12. Both use 24 cubes.",
+            "A有4層，每層6個。B有2層，每層12個。兩者各用24個。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Count each solid in layers. Track what changes.",
+            "分層數出每個立體的方塊，再看看有甚麼改變。"
           ],
           "requiredReason": true,
           "figure": {
@@ -1382,10 +1252,14 @@
             },
             "unit": "cm"
           },
-          "rule": "compare",
-          "id": "p5-comparevolume-difficult-3",
+          "id": "p5-comparevolume-difficult-3-v2",
           "lesson": "p5-comparevolume",
-          "objective": "5M2.2"
+          "objective": "5M2.2",
+          "estimate": false,
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         }
       ]
     },
@@ -2987,11 +2861,10 @@
         {
           "type": "number",
           "prompt": [
-            "A filled solid is 6 × 3 × 4 cm. Find its volume (cm³).",
-            "實心立體長、闊、高是6、3、4厘米，求體積（cm³）。"
+            "How many 1 cm³ cubes fill one layer on the 6 cm by 3 cm base?",
+            "長6厘米、闊3厘米的底面上鋪滿一層，要多少個1立方厘米的方塊？"
           ],
-          "answer": "72",
-          "unit": "cm³",
+          "answer": "18",
           "figure": {
             "kind": "block",
             "size": [
@@ -3003,27 +2876,26 @@
             "grid": false
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 72 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：72 cm³。"
+            "One layer has 3 rows of 6 cubes. The height counts layers.",
+            "一層有3行，每行6個。高度表示層數。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Sketch one layer. How many layers do you need?",
+            "畫出一層，想想需要多少層。"
           ],
           "requiredReason": false,
           "estimate": false,
-          "id": "p5-volumerule-normal-1",
+          "id": "p5-volumerule-normal-1-v2",
           "lesson": "p5-volumerule",
           "objective": "5M2.6"
         },
         {
           "type": "number",
           "prompt": [
-            "A filled solid is 7 × 5 × 2 cm. Find its volume (cm³).",
-            "實心立體長、闊、高是7、5、2厘米，求體積（cm³）。"
+            "Two identical blocks are joined face to face. What is their total volume in cm³?",
+            "兩個相同的長方體以一個面貼合，總體積是多少立方厘米？"
           ],
-          "answer": "70",
-          "unit": "cm³",
+          "answer": "140",
           "figure": {
             "kind": "block",
             "size": [
@@ -3035,27 +2907,27 @@
             "grid": false
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 70 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：70 cm³。"
+            "Each block occupies 7 × 5 × 2 = 70 cm³. The blocks do not overlap.",
+            "每個長方體的體積是7 × 5 × 2 = 70立方厘米。兩個沒有重疊，共140立方厘米。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Sketch one layer. How many layers do you need?",
+            "畫出一層，想想需要多少層。"
           ],
           "requiredReason": false,
           "estimate": false,
-          "id": "p5-volumerule-normal-2",
+          "id": "p5-volumerule-normal-2-v2",
           "lesson": "p5-volumerule",
-          "objective": "5M2.6"
+          "objective": "5M2.6",
+          "unit": "cm³"
         },
         {
           "type": "number",
           "prompt": [
-            "A filled solid is 5 × 5 × 5 cm. Find its volume (cm³).",
-            "實心立體長、闊、高是5、5、5厘米，求體積（cm³）。"
+            "Remove one whole layer 1 cm thick from the top. How many cm³ remain?",
+            "從頂部取走厚1厘米的一整層。餘下多少立方厘米？"
           ],
-          "answer": "125",
-          "unit": "cm³",
+          "answer": "100",
           "figure": {
             "kind": "block",
             "size": [
@@ -3067,29 +2939,29 @@
             "grid": false
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 125 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：125 cm³。"
+            "Four layers of 25 cm³ remain. 5 × 5 × 4 = 100.",
+            "餘下4層，每層25立方厘米。5 × 5 × 4 = 100。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Sketch one layer. How many layers do you need?",
+            "畫出一層，想想需要多少層。"
           ],
           "requiredReason": false,
           "estimate": false,
-          "id": "p5-volumerule-normal-3",
+          "id": "p5-volumerule-normal-3-v2",
           "lesson": "p5-volumerule",
-          "objective": "5M2.6"
+          "objective": "5M2.6",
+          "unit": "cm³"
         }
       ],
       "difficult": [
         {
           "type": "number",
           "prompt": [
-            "A filled solid is 8 × 6 × 4 cm. Find its volume (cm³).",
-            "實心立體長、闊、高是8、6、4厘米，求體積（cm³）。"
+            "Rebuild the block with an 8 cm by 4 cm base and the same volume. What height in cm is needed?",
+            "把長方體改砌成底面長8厘米、闊4厘米的長方體，體積不變。高多少厘米？"
           ],
-          "answer": "192",
-          "unit": "cm³",
+          "answer": "6",
           "figure": {
             "kind": "block",
             "size": [
@@ -3101,27 +2973,31 @@
             "grid": false
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 192 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：192 cm³。"
+            "The volume is 8 × 6 × 4 = 192 cm³. Each new layer holds 32 cubes, so 192 ÷ 32 = 6 layers.",
+            "體積是8 × 6 × 4 = 192立方厘米。每層有32個方塊，192 ÷ 32 = 6層，所以高6厘米。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Sketch one layer. How many layers do you need?",
+            "畫出一層，想想需要多少層。"
           ],
           "requiredReason": true,
           "estimate": false,
-          "id": "p5-volumerule-difficult-1",
+          "id": "p5-volumerule-difficult-1-v2",
           "lesson": "p5-volumerule",
-          "objective": "5M2.6"
+          "objective": "5M2.6",
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ],
+          "unit": "cm"
         },
         {
           "type": "number",
           "prompt": [
-            "A filled solid is 9 × 4 × 3 cm. Find its volume (cm³).",
-            "實心立體長、闊、高是9、4、3厘米，求體積（cm³）。"
+            "Double the 9 cm length and halve the 4 cm width. Keep the height. What is the new volume in cm³?",
+            "把9厘米的長加倍，4厘米的闊減半，高不變。新體積是多少立方厘米？"
           ],
           "answer": "108",
-          "unit": "cm³",
           "figure": {
             "kind": "block",
             "size": [
@@ -3133,27 +3009,31 @@
             "grid": false
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 108 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：108 cm³。"
+            "18 × 2 × 3 = 108. The base area stays the same because the two changes cancel.",
+            "18 × 2 × 3 = 108。長加倍而闊減半，底面面積不變。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Sketch one layer. How many layers do you need?",
+            "畫出一層，想想需要多少層。"
           ],
           "requiredReason": true,
           "estimate": false,
-          "id": "p5-volumerule-difficult-2",
+          "id": "p5-volumerule-difficult-2-v2",
           "lesson": "p5-volumerule",
-          "objective": "5M2.6"
+          "objective": "5M2.6",
+          "unit": "cm³",
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         },
         {
           "type": "number",
           "prompt": [
-            "A filled solid is 6 × 6 × 6 cm. Find its volume (cm³).",
-            "實心立體長、闊、高是6、6、6厘米，求體積（cm³）。"
+            "A pupil says doubling every edge doubles the volume. How many times the original volume will the new cube have?",
+            "有人說正方體每條棱的長度加倍，體積也加倍。新體積是原來的多少倍？"
           ],
-          "answer": "216",
-          "unit": "cm³",
+          "answer": "8",
           "figure": {
             "kind": "block",
             "size": [
@@ -3165,18 +3045,22 @@
             "grid": false
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 216 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：216 cm³。"
+            "Each layer holds 4 times as many cubes and there are twice as many layers. 4 × 2 = 8.",
+            "每層的方塊數變成4倍，層數變成2倍。4 × 2 = 8。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Sketch one layer. How many layers do you need?",
+            "畫出一層，想想需要多少層。"
           ],
           "requiredReason": true,
           "estimate": false,
-          "id": "p5-volumerule-difficult-3",
+          "id": "p5-volumerule-difficult-3-v2",
           "lesson": "p5-volumerule",
-          "objective": "5M2.6"
+          "objective": "5M2.6",
+          "reasonLabel": [
+            "Explain how you know",
+            "解釋你怎樣得出答案"
+          ]
         }
       ]
     },

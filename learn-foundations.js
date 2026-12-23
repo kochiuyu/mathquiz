@@ -36,10 +36,110 @@ else if(lesson==='swapjoin'){const a=[3,5,2,6,4,1,7,2,5,3,4,6][k],b=[2,3,4,2,5,6
 else{const n=[4,6,3,7,8,2,5,9,1,6,4,8][k],op=k%4,expression=[`0 + ${n}`,`${n} + 0`,`${n} − 0`,`${n} − ${n}`][op];answer=op===3?0:n;prompt=P(`${expression} = ? Think about the action.`,`${expression} = ？想想實際動作。`);why=P(op===3?`Take all ${n} away: none remain, so zero.`:`There are ${n} afterwards. Adding or taking away nothing does not change a group.`,op===3?`${n}個全拿走，一個也沒有，所以是零。`:`最後有${n}個。加零個或拿走零個，不改變原有數量。`);visual=op>1?{kind:'remove',a:op===3?n:0,b:op===3?0:n}:{kind:'counters',a:op===0?0:n,b:op===0?n:0};math={type:'zero',n,op};}
 if((math.type==='parts'&&mode===0)||(math.type==='swap'&&mode!==2))visual.hideWhole=true;
 return {id:lesson+'-'+index+'-'+seed,lesson,prompt,answer,why,visual,math};}
-function practice(lesson,level){const start={easy:0,normal:3,difficult:6}[level]??0;return [0,1,2].map(i=>{const q=question(lesson,start+i);if(level==='normal'&&!['countsteps','order20'].includes(lesson))q.visual=null;if(level==='difficult'){
+const reasoning={
+  "countsteps": [
+    [
+      "Start at 12. Go back 3 steps, then forward 1. Where are you?",
+      "由12開始，退3步，再前進1步。停在哪個數？",
+      10,
+      "Back to 11, 10, 9. One step forward lands on 10.",
+      "倒數到11、10、9。再前進一步到10。"
+    ],
+    [
+      "I took 2 steps forward and landed on 15. Where did I start?",
+      "我前進2步到15。起點是哪個數？",
+      13,
+      "Go back two steps from 15, to 14 and then 13.",
+      "由15退兩步，先到14，再到13。"
+    ],
+    [
+      "I count back from 18 to 14. How many steps do I take?",
+      "由18倒數到14，要退多少步？",
+      4,
+      "18 is the start. Each landing counts once, at 17, 16, 15 and 14.",
+      "18是起點。每退一步數一次，依次到17、16、15、14。"
+    ]
+  ],
+  "order20": [
+    [
+      "I am 4th in a line. Two children join in front of me. What place am I now?",
+      "我排第4，兩人加入排在我前面。我現在排第幾？",
+      6,
+      "Three were ahead. Now five are ahead, so I am sixth.",
+      "原有3人在前面，現在有5人，所以我排第6。"
+    ],
+    [
+      "There are 9 children in a line. May is 3rd from the front. What place is she from the back?",
+      "9人排隊。小美從前面數排第3，從後面數排第幾？",
+      7,
+      "Six are behind May. Count those six and then May.",
+      "小美後面有6人。從後面數，再數小美就是第7。"
+    ],
+    [
+      "A red bead is 5th from the left and 4th from the right. How many beads are in the row?",
+      "紅珠從左數第5，從右數第4。這行共有多少顆珠？",
+      8,
+      "Four on the left, the red bead and three on the right make 8.",
+      "左邊4顆，紅珠1顆，右邊3顆，共8顆。"
+    ]
+  ],
+  "split18": [
+    [
+      "Split 14 beads between two cups. Both get the same number. How many in each?",
+      "把14顆珠分放在兩隻杯裏，每杯一樣多。每杯有多少顆？",
+      7,
+      "Give each cup one bead at a time. 7 + 7 = 14.",
+      "每次每杯放一顆。7 + 7 = 14。"
+    ],
+    [
+      "There are 16 beads in two cups. One cup has 9. Move 2 from it to the other cup. How many are in the other cup now?",
+      "兩杯共有16顆珠。一杯有9顆，從這杯移2顆到另一杯。另一杯現在有多少顆？",
+      9,
+      "The other cup had 7 because 9 + 7 = 16. Now it has 7 + 2.",
+      "9 + 7 = 16，另一杯原有7顆，現在有7 + 2 = 9顆。"
+    ],
+    [
+      "Two bags hold 12 marbles in all. One has 2 more than the other. How many are in the smaller group?",
+      "兩袋共有12顆波子。一袋比另一袋多2顆。較少的那袋有多少顆？",
+      5,
+      "Set the extra two aside. The ten left split into 5 and 5. Check with 5 + 7 = 12.",
+      "先放下多出的2顆。餘下10顆分成5顆和5顆。驗算 5 + 7 = 12。"
+    ]
+  ],
+  "zeromoves": [
+    [
+      "I had 8 shells. After sharing time I still had 8. I got no new shells. How many did I give away?",
+      "我有8個貝殼，沒有收到新的貝殼，最後仍有8個。我送出了多少個？",
+      0,
+      "The number stayed the same. 8 − 0 = 8.",
+      "數量沒有改變。8 − 0 = 8。"
+    ],
+    [
+      "I took 6 balls out of a box. Now it is empty. How many balls were in it at first?",
+      "我從盒中取出6個球，現在盒子空了。原有多少個球？",
+      6,
+      "Put the six back. 0 + 6 = 6.",
+      "把6個球放回去。0 + 6 = 6。"
+    ],
+    [
+      "Which number makes both sides equal? 9 − 9 = □ + 0",
+      "填甚麼數才會相等？9 − 9 = □ + 0",
+      0,
+      "Taking all nine leaves zero. Only 0 + 0 gives zero here.",
+      "全拿走後剩0個。要使兩邊相等，右邊是0 + 0。"
+    ]
+  ]
+};
+function practice(lesson,level){
+ if(level==='difficult' && reasoning[lesson]){
+   return reasoning[lesson].map(([en,zh,answer,whyEn,whyZh],i)=>({
+     id:lesson+'-reason-'+i,lesson,prompt:P(en,zh),answer,why:P(whyEn,whyZh),visual:null
+   }));
+ }
+ const start={easy:0,normal:3,difficult:6}[level]??0;return [0,1,2].map(i=>{const q=question(lesson,start+i);if(level==='normal'&&!['countsteps','order20'].includes(lesson))q.visual=null;if(level==='difficult'){
  if(lesson==='pair20'){const n=q.math.n;q.answer=(n+1)%2;q.prompt=P(`Pair ${n} counters, then add one. How many will be alone AFTER pairing again: 0 or 1?`,`把${n}個圓片配對，再加一個。重新配對後單獨剩多少個：0或1？`);q.why=P(`${n+1} counters leave ${q.answer} alone. Adding one changes odd to even or even to odd.`,`${n+1}個配對後單獨剩${q.answer}個。加一個使單數變雙數，或雙數變單數。`);q.math={type:'pairchange',n};}
  else if(lesson==='swapjoin'){const a=Math.max(q.math.a,q.math.b),b=Math.min(q.math.a,q.math.b);q.answer=0;q.prompt=P(`Start with ${a}, take ${b} away. Can you swap this to start with only ${b} and take ${a} away? Enter 1 for yes, 0 for no.`,`原有${a}個，拿走${b}個。可否交換成只有${b}個，卻拿走${a}個？可輸入1，不可輸入0。`);q.why=P(`No. Only ${b} counters cannot supply ${a}. Swapping addends works; swapping a taking-away action does not.`,`不可以。只有${b}個，不夠拿走${a}個。加數可交換，拿走的動作不能這樣交換。`);q.visual={kind:'remove',a:b,b:a-b};q.math={type:'swapcontrast',a,b};}
- else q.prompt=P('Someone gives '+(q.answer+1)+'. Check and give the correct answer. '+q.prompt[0],'有人答'+(q.answer+1)+'。核對並給出正確答案。'+q.prompt[1]);
+
  }return q;});}
 const data={lessons,question,practice};root.MathQuizFoundations=data;if(typeof module!=='undefined')module.exports=data;
 })(typeof window!=='undefined'?window:globalThis);

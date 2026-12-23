@@ -8,6 +8,13 @@ const cleanNote=v=>typeof v==='string'?v.replace(/\r\n?/g,'\n').slice(0,240).rep
 function cleanProfile(raw){const p=empty();if(!raw||typeof raw!=='object')return p;
  for(const id of ids){const x=raw.lessons?.[id];if(!x||typeof x!=='object')continue;p.lessons[id]={learn:x.learn===true,together:x.together===true,practice:x.practice===true,step:Number.isInteger(x.step)&&x.step>=0&&x.step<=2?x.step:0};for(const stage of ['together','practice']){const a=x[stage+'Answers'];p.lessons[id][stage+'Answers']=Array.isArray(a)?a.slice(0,stage==='together'?2:3).map(v=>typeof v==='string'?v.slice(0,3):''):[];}
  const l=p.lessons[id];l.levels={};for(const level of levels){const v=x.levels?.[level];l.levels[level]={done:v?.done===true,answers:Array.isArray(v?.answers)?v.answers.slice(0,3).map(a=>typeof a==='string'?a.slice(0,3):''):[]};}
+ if(['countsteps','order20','split18','zeromoves'].includes(id)){
+   const current=l.levels.difficult,old=x.levels?.difficult;
+   const previous=old?.reasoningV2 ? old.previousAnswers : current.answers;
+   if(Array.isArray(previous))current.previousAnswers=previous.slice(0,3).map(a=>typeof a==='string'?a.slice(0,3):'');
+   if(!old?.reasoningV2)current.answers=[];
+   current.reasoningV2=true;
+ }
  // Upgrade the previous single practice set to Easy without discarding work.
  if(!x.levels){l.levels.easy={done:x.practice===true,answers:l.practiceAnswers};}l.practice=levels.every(level=>l.levels[level].done);}
  if(ids.includes(raw.cursor?.lesson)&&stages.includes(raw.cursor?.stage))p.cursor={lesson:raw.cursor.lesson,stage:raw.cursor.stage,level:levels.includes(raw.cursor.level)?raw.cursor.level:'easy'};
