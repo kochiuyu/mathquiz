@@ -107,6 +107,335 @@ for(const lesson of lessons)for(const stage of ['normal','difficult']){
   return {id:old.id+'-r2',type:'number',answer,explain:true,prompt:P(en+(reason?' Explain your thinking.':''),zh+(reason?'說明理由。':'')),hint:P(h,z),solution:P(f,g)};
  });
 }
+const reasoningTasks={
+  "one-n1": {
+    "id": "one-n1-r2",
+    "type": "number",
+    "prompt": [
+      "Eight runners each wear one badge. How many badges do they wear altogether?",
+      "8名跑手每人佩戴1個襟章，共戴了多少個襟章？"
+    ],
+    "answer": "8",
+    "hint": [
+      "Count one badge per runner.",
+      "每名跑手算一個襟章。"
+    ],
+    "solution": [
+      "8 × 1 = 8 badges. Each runner adds one badge.",
+      "8 × 1＝8，每多一名跑手就多一個襟章，共8個。"
+    ],
+    "explain": true
+  },
+  "one-n2": {
+    "id": "one-n2-r2",
+    "type": "number",
+    "prompt": [
+      "A pack holds 9 cards. You buy just one pack. How many cards do you buy?",
+      "每包有9張卡，你只買1包。共買了多少張卡？"
+    ],
+    "answer": "9",
+    "hint": [
+      "How many groups of 9 do you have?",
+      "有多少組9？"
+    ],
+    "solution": [
+      "1 × 9 = 9 cards. One pack gives one group of 9.",
+      "1 × 9＝9，一包就是一組9張。"
+    ],
+    "explain": true
+  },
+  "one-n3": {
+    "id": "one-n3-r2",
+    "type": "number",
+    "prompt": [
+      "Each hook holds one hat. All the hooks are in use and there are 6 hats on them. How many hooks are there?",
+      "每個掛鈎掛1頂帽，所有掛鈎都用上了，共掛了6頂帽。有多少個掛鈎？"
+    ],
+    "answer": "6",
+    "hint": [
+      "Match each hat with a hook.",
+      "把每頂帽配上一個掛鈎。"
+    ],
+    "solution": [
+      "6 × 1 = 6 hats, so there are 6 hooks.",
+      "6 × 1＝6，每個掛鈎掛1頂帽，便需要6個掛鈎。"
+    ],
+    "explain": true
+  },
+  "one-d1": {
+    "id": "one-d1-r2",
+    "type": "number",
+    "prompt": [
+      "Yan says 7 × 1 is 8 because she added 1. What is the correct product? Explain how you know.",
+      "欣欣說7 × 1得8，因為她加了1。正確的積是多少？ 說明理由。"
+    ],
+    "answer": "7",
+    "hint": [
+      "Draw seven boxes with one dot each.",
+      "畫七個方格，每格一點。"
+    ],
+    "solution": [
+      "Seven single dots make 7. Adding 1 to 7 would make a new eighth dot.",
+      "七格各一點，共7點。7加1才會多出第八點。"
+    ],
+    "explain": true
+  },
+  "one-d2": {
+    "id": "one-d2-r2",
+    "type": "number",
+    "prompt": [
+      "Six trays hold one bun each. Put all the buns on the first tray. How many trays are now empty? Explain how you know.",
+      "6個盤子各放1個麵包。把麵包全部放到第一個盤子上。現在有多少個空盤？ 說明理由。"
+    ],
+    "answer": "5",
+    "hint": [
+      "What changed, the number of buns or the number of trays in use?",
+      "改變的是麵包數量，還是用來放麵包的盤數？"
+    ],
+    "solution": [
+      "6 × 1 and 1 × 6 both give 6 buns. Only one tray is in use, so 6 − 1 = 5 are empty.",
+      "6 × 1和1 × 6都是6個麵包。現在只用1個盤，空盤有6－1＝5個。"
+    ],
+    "explain": true
+  },
+  "one-d3": {
+    "id": "one-d3-r2",
+    "type": "number",
+    "prompt": [
+      "The same digit fits both boxes. 9 × □ = 9 and □ × 4 = 4. What is it? Explain how you know.",
+      "兩格填同一個數字。9 × □＝9，□ × 4＝4。應填甚麼？ 說明理由。"
+    ],
+    "answer": "1",
+    "hint": [
+      "Look for a factor that keeps both totals unchanged.",
+      "找一個令兩個數相乘後各自不變的因數。"
+    ],
+    "solution": [
+      "9 groups of 1 give 9. One group of 4 gives 4. Both boxes need 1.",
+      "9組各1個得9個，1組4個得4個。兩格都填1。"
+    ],
+    "explain": true
+  },
+  "zero-n1": {
+    "id": "zero-n1-r2",
+    "type": "number",
+    "prompt": [
+      "Six empty trays sit on a shelf. How many cakes are on the trays?",
+      "架上有6個空盤。盤上共有多少件蛋糕？"
+    ],
+    "answer": "0",
+    "hint": [
+      "Count cakes, not trays.",
+      "要數的是蛋糕。"
+    ],
+    "solution": [
+      "6 × 0 = 0 cakes. Every tray is empty.",
+      "6 × 0＝0，每盤都是空的，共有0件蛋糕。"
+    ],
+    "explain": true
+  },
+  "zero-n2": {
+    "id": "zero-n2-r2",
+    "type": "number",
+    "prompt": [
+      "A box holds 8 crayons. No boxes are delivered today. How many crayons arrive in boxes today?",
+      "每盒8枝蠟筆，今天沒有送來任何盒裝蠟筆。今天送來多少枝盒裝蠟筆？"
+    ],
+    "answer": "0",
+    "hint": [
+      "How many groups of 8 arrived?",
+      "送來了多少組8？"
+    ],
+    "solution": [
+      "0 × 8 = 0 crayons because no boxes arrived.",
+      "0 × 8＝0，沒有送來盒子，所以有0枝。"
+    ],
+    "explain": true
+  },
+  "zero-n3": {
+    "id": "zero-n3-r2",
+    "type": "number",
+    "prompt": [
+      "Three bags are empty. Four marbles lie beside them. How many marbles are there in all?",
+      "3個袋都是空的，旁邊有4粒彈珠。共有多少粒彈珠？"
+    ],
+    "answer": "4",
+    "hint": [
+      "Count inside and outside separately.",
+      "分開數袋內和袋外的彈珠。"
+    ],
+    "solution": [
+      "3 × 0 = 0 inside. Add the 4 outside to get 4 marbles.",
+      "袋內有3 × 0＝0粒，加上袋外4粒，共4粒。"
+    ],
+    "explain": true
+  },
+  "zero-d1": {
+    "id": "zero-d1-r2",
+    "type": "number",
+    "prompt": [
+      "Kit writes 6 × 0 = 6 + 0. By how much is the larger answer greater? Explain how you know.",
+      "阿傑寫6 × 0＝6＋0。兩個算式的答案相差多少？ 說明理由。"
+    ],
+    "answer": "6",
+    "hint": [
+      "Compare six empty groups with six objects left alone.",
+      "比較六個空組和六件沒有增加的物件。"
+    ],
+    "solution": [
+      "6 × 0 = 0 but 6 + 0 = 6. The difference is 6.",
+      "6 × 0＝0，6＋0＝6，相差6。"
+    ],
+    "explain": true
+  },
+  "zero-d2": {
+    "id": "zero-d2-r2",
+    "type": "number",
+    "prompt": [
+      "Three identical bags contain no beads at all. Put one bead into each bag. How many more beads are there now than before? Explain how you know.",
+      "3個袋原本都沒有珠子。現在每袋放入1粒。珠子比原來多了多少粒？ 說明理由。"
+    ],
+    "answer": "3",
+    "hint": [
+      "Compare three groups of zero with three groups of one.",
+      "比較3組0和3組1。"
+    ],
+    "solution": [
+      "3 × 0 = 0 and 3 × 1 = 3. The increase is 3 beads.",
+      "3 × 0＝0，3 × 1＝3，所以多了3粒。"
+    ],
+    "explain": true
+  },
+  "zero-d3": {
+    "id": "zero-d3-r2",
+    "type": "number",
+    "prompt": [
+      "In □ × 0 = 0, how many different digits from 0 to 9 can go in the box? Explain how you know.",
+      "在□ × 0＝0中，0至9共有多少個不同的數字可以填入方格？ 說明理由。"
+    ],
+    "answer": "10",
+    "hint": [
+      "Remember to test 0 itself.",
+      "別忘了試填0。"
+    ],
+    "solution": [
+      "Every digit works because any number of empty groups gives 0. Including 0, there are 10 digits.",
+      "多少個空組都合共得0，連0也可以填，所以共有10個數字。"
+    ],
+    "explain": true
+  },
+  "use-n1": {
+    "id": "use-n1-r2",
+    "type": "number",
+    "prompt": [
+      "There are 8 rows of 7 chairs. How many chairs are there? Write the multiplication in your notes.",
+      "有8排椅子，每排7張，共多少張？在解釋欄寫出乘法算式。"
+    ],
+    "answer": "56",
+    "hint": [
+      "Try doubling the total for four rows.",
+      "試把4排的椅子數量加倍。"
+    ],
+    "solution": [
+      "4 × 7 = 28, so 8 × 7 = 28 + 28 = 56 chairs.",
+      "4 × 7＝28，所以8 × 7＝28＋28＝56張。"
+    ],
+    "explain": true
+  },
+  "use-n2": {
+    "id": "use-n2-r2",
+    "type": "number",
+    "prompt": [
+      "Each of 9 tables needs 4 cups. How many cups are needed? Write the multiplication in your notes.",
+      "9張桌子每張要4隻杯，共需多少隻？在解釋欄寫出乘法算式。"
+    ],
+    "answer": "36",
+    "hint": [
+      "Think about ten tables first.",
+      "先想想10張桌子要多少隻杯。"
+    ],
+    "solution": [
+      "9 × 4 = 40 − 4 = 36 cups. Remove one table of 4 from ten tables.",
+      "9 × 4＝40－4＝36隻。從10桌的杯數減去1桌的4隻。"
+    ],
+    "explain": true
+  },
+  "use-n3": {
+    "id": "use-n3-r2",
+    "type": "number",
+    "prompt": [
+      "Packets each hold 6 seeds. How many full packets hold exactly 42 seeds? Write the multiplication in your notes.",
+      "每包有6粒種子。剛好42粒種子可裝滿多少包？在解釋欄寫出乘法算式。"
+    ],
+    "answer": "7",
+    "hint": [
+      "Count in sixes until you reach 42.",
+      "每次加6，直至42。"
+    ],
+    "solution": [
+      "6 × 6 = 36. One more group gives 7 × 6 = 42, so 7 packets.",
+      "6 × 6＝36，再多一組便是7 × 6＝42，所以有7包。"
+    ],
+    "explain": true
+  },
+  "use-d1": {
+    "id": "use-d1-r2",
+    "type": "number",
+    "prompt": [
+      "Mei says 8 × 9 is one less than 9 × 9. What is 8 × 9? Explain what she should subtract.",
+      "美美說8 × 9比9 × 9少1。8 × 9是多少？解釋她應減去多少。"
+    ],
+    "answer": "72",
+    "hint": [
+      "Remove a whole row.",
+      "移走整整一排。"
+    ],
+    "solution": [
+      "One fewer group means 9 fewer objects. 81 − 9 = 72.",
+      "少一組就少9個，81－9＝72。"
+    ],
+    "explain": true
+  },
+  "use-d2": {
+    "id": "use-d2-r2",
+    "type": "number",
+    "prompt": [
+      "Six boxes of 7 pencils or five boxes of 8 pencils. How many more pencils does the larger collection have? Explain how you know.",
+      "甲有6盒鉛筆，每盒7枝。乙有5盒，每盒8枝。較多的一方多多少枝？ 說明理由。"
+    ],
+    "answer": "2",
+    "hint": [
+      "Compare the two products.",
+      "比較兩個積。"
+    ],
+    "solution": [
+      "6 × 7 = 42 and 5 × 8 = 40. The first collection has 2 more pencils.",
+      "6 × 7＝42，5 × 8＝40，甲多42－40＝2枝。"
+    ],
+    "explain": true
+  },
+  "use-d3": {
+    "id": "use-d3-r2",
+    "type": "number",
+    "prompt": [
+      "A hall has 4 rows of 9 seats. The same seats are rearranged in rows of 6. How many extra rows are there now? Explain how you know.",
+      "禮堂有4排座位，每排9個。把這些座位改排成每排6個。現在多了多少排？ 說明理由。"
+    ],
+    "answer": "2",
+    "hint": [
+      "The total number of seats stays the same.",
+      "座位總數不變。"
+    ],
+    "solution": [
+      "4 × 9 = 36 and 6 × 6 = 36. There are 6 − 4 = 2 extra rows.",
+      "4 × 9＝36，6 × 6＝36，多了6－4＝2排。"
+    ],
+    "explain": true
+  }
+};
+for(const lesson of lessons)for(const stage of ['normal','difficult']){
+ lesson.practice[stage]=lesson.practice[stage].map(q=>reasoningTasks[q.id]||q);
+}
 const D={path:'facts',storageKey:'mathquiz-p2-facts-v1',code:'2N3',title:P('Build and use multiplication facts','建立及運用乘法算式'),checkTitle:P('Multiplication facts sample check','乘法算式抽樣小測'),intro:P('Continue after equal groups and arrays. Build the remaining facts across short sessions, construct the 2–10 table, then investigate ×1 and ×0. The full workshop has 121 ordered facts; a completed table and this small check do not certify unaided recall.','在等量分組與排列之後，分短課節建立其餘算式及2至10乘法表，再研究乘1與乘0。完整工作坊有121條有次序算式；填完整表與這份抽樣小測都不證明能獨立默記。'),activity:'activities/p2-basic-multiplication.html',levels:['easy','normal','difficult'],lessons,check,tableFacts,checkRevisits:[0,0,1,1,2,2,3,4,5,5,6,5],all:[...lessons.flatMap(l=>[...l.together,...Object.values(l.practice).flat()]),...check,...tableFacts]};
 root.MathQuizP2Facts=D;if(typeof module!=='undefined')module.exports=D;
 })(typeof window!=='undefined'?window:globalThis);
