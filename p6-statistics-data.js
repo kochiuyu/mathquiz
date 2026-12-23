@@ -538,7 +538,7 @@ window.MathQuizP6StatisticsData={
       ],
       "normal": [
         {
-          "id": "p6-chartpurpose-normal-1",
+          "id": "p6-chartpurpose-normal-1-s2",
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
@@ -593,44 +593,44 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "purpose-whole",
+          "operation": "interpret",
           "prompt": [
-            "Show each choice as a share of this group. Which plan is suitable?",
-            "要顯示各選項佔這組的比例，哪個方案合適？"
+            "Which label belongs on the Music sector of a pie chart?",
+            "圓形圖的音樂部分應標示甚麼？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "b",
           "options": [
             [
-              "y",
+              "a",
               [
-                "Change the values to make a nicer shape",
-                "改變數值，讓形狀更好看"
+                "14%",
+                "14%"
               ]
             ],
             [
-              "yes",
+              "b",
               [
-                "A pie labelled with the whole and shares",
-                "標明整體及比例的圓形圖"
+                "28%",
+                "28%"
               ]
             ],
             [
-              "x",
+              "c",
               [
-                "A chart without labels",
-                "沒有標籤的圖"
+                "40%",
+                "40%"
               ]
             ]
           ],
           "sourceOnly": true,
           "feedback": [
-            "Choose a display that answers the stated question and keeps the data. Other justified choices may also work.",
-            "選能回答問題並保留數據的圖；有理據的其他選擇也可能合適。"
+            "There are 50 pupils. Music takes 14 out of 50, or 28%.",
+            "共有 50 人，音樂佔 50 人中的 14 人，即 28%。"
           ]
         },
         {
-          "id": "p6-chartpurpose-normal-2",
+          "id": "p6-chartpurpose-normal-2-s2",
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
@@ -685,44 +685,44 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "purpose-category",
+          "operation": "interpret",
           "prompt": [
-            "Show how many pupils chose each option. Which plan is suitable?",
-            "要顯示各選項的人數，哪個方案合適？"
+            "Which bar scale shows every count exactly on a tick and includes zero?",
+            "哪個棒形圖刻度從零開始，並讓每個人數都落在刻度上？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "a",
           "options": [
             [
-              "yes",
+              "a",
               [
-                "Bars with a pupil-number axis",
-                "有標示人數軸的棒形圖"
+                "0–24, step 2",
+                "0 至 24，每格 2"
               ]
             ],
             [
-              "x",
+              "b",
               [
-                "A chart without labels",
-                "沒有標籤的圖"
+                "0–20, step 2",
+                "0 至 20，每格 2"
               ]
             ],
             [
-              "y",
+              "c",
               [
-                "Change the values to make a nicer shape",
-                "改變數值，讓形狀更好看"
+                "0–25, step 5",
+                "0 至 25，每格 5"
               ]
             ]
           ],
           "sourceOnly": true,
           "feedback": [
-            "Choose a display that answers the stated question and keeps the data. Other justified choices may also work.",
-            "選能回答問題並保留數據的圖；有理據的其他選擇也可能合適。"
+            "16, 18 and 22 are even. The scale must reach 22.",
+            "16、18 和 22 都是雙數，刻度須達到 22。"
           ]
         },
         {
-          "id": "p6-chartpurpose-normal-3",
+          "id": "p6-chartpurpose-normal-3-s2",
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
@@ -788,46 +788,46 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "purpose-time",
+          "operation": "interpret",
           "prompt": [
-            "Show how temperature changes over time. Which plan is suitable?",
-            "要顯示溫度隨時間的變化，哪個方案合適？"
+            "On a time axis, 1 cm means 1 minute. How far apart should the last two points be horizontally?",
+            "橫軸每厘米代表 1 分鐘。最後兩點的水平距離應是多少？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "c",
           "options": [
             [
-              "x",
+              "a",
               [
-                "A chart without labels",
-                "沒有標籤的圖"
+                "2 cm",
+                "2 厘米"
               ]
             ],
             [
-              "y",
+              "b",
               [
-                "Change the values to make a nicer shape",
-                "改變數值，讓形狀更好看"
+                "5 cm",
+                "5 厘米"
               ]
             ],
             [
-              "yes",
+              "c",
               [
-                "A line graph with correctly spaced times",
-                "時間間距正確的折線圖"
+                "3 cm",
+                "3 厘米"
               ]
             ]
           ],
           "sourceOnly": true,
           "feedback": [
-            "Choose a display that answers the stated question and keeps the data. Other justified choices may also work.",
-            "選能回答問題並保留數據的圖；有理據的其他選擇也可能合適。"
+            "The last readings are at 5 and 8 minutes. Their gap is 3 minutes.",
+            "最後兩次在第 5 和第 8 分鐘，相隔 3 分鐘。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-chartpurpose-difficult-1",
+          "id": "p6-chartpurpose-difficult-1-s2",
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
@@ -882,44 +882,44 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "purpose-whole",
+          "operation": "interpret",
           "prompt": [
-            "Show each choice as a share of this group. Which plan is suitable?",
-            "要顯示各選項佔這組的比例，哪個方案合適？"
+            "A pie chart leaves out Other. What must change if it is to show the whole group?",
+            "圓形圖漏了「其他」。要表示全組，應怎樣修正？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "b",
           "options": [
             [
-              "y",
+              "a",
               [
-                "Change the values to make a nicer shape",
-                "改變數值，讓形狀更好看"
+                "Use 42 as the whole",
+                "以 42 人為整體"
               ]
             ],
             [
-              "yes",
+              "b",
               [
-                "A pie labelled with the whole and shares",
-                "標明整體及比例的圓形圖"
+                "Include all 68 pupils",
+                "包括全部 68 人"
               ]
             ],
             [
-              "x",
+              "c",
               [
-                "A chart without labels",
-                "沒有標籤的圖"
+                "Split Other equally",
+                "平分「其他」"
               ]
             ]
           ],
           "sourceOnly": true,
           "feedback": [
-            "Choose a display that answers the stated question and keeps the data. Other justified choices may also work.",
-            "選能回答問題並保留數據的圖；有理據的其他選擇也可能合適。"
+            "20 + 22 counts just two choices. The other 26 pupils belong in the whole too.",
+            "20 加 22 只計兩項，還要包括選「其他」的 26 人。"
           ]
         },
         {
-          "id": "p6-chartpurpose-difficult-2",
+          "id": "p6-chartpurpose-difficult-2-s2",
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
@@ -974,44 +974,44 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "purpose-category",
+          "operation": "interpret",
           "prompt": [
-            "Show how many pupils chose each option. Which plan is suitable?",
-            "要顯示各選項的人數，哪個方案合適？"
+            "We want to compare Cats with Dogs. Why prefer bars to joining the three counts with a line?",
+            "要比較貓和狗的人數，為甚麼用棒形圖比把三個人數連線更合適？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "a",
           "options": [
             [
-              "yes",
+              "a",
               [
-                "Bars with a pupil-number axis",
-                "有標示人數軸的棒形圖"
+                "The choices are separate groups",
+                "各選項是獨立類別"
               ]
             ],
             [
-              "x",
+              "b",
               [
-                "A chart without labels",
-                "沒有標籤的圖"
+                "The counts are even",
+                "人數都是雙數"
               ]
             ],
             [
-              "y",
+              "c",
               [
-                "Change the values to make a nicer shape",
-                "改變數值，讓形狀更好看"
+                "The total is above 50",
+                "總數超過 50"
               ]
             ]
           ],
           "sourceOnly": true,
           "feedback": [
-            "Choose a display that answers the stated question and keeps the data. Other justified choices may also work.",
-            "選能回答問題並保留數據的圖；有理據的其他選擇也可能合適。"
+            "Bar heights compare 22 and 24 directly. The choices are not successive times.",
+            "棒高可直接比較 22 和 24。各選項並非先後的時間。"
           ]
         },
         {
-          "id": "p6-chartpurpose-difficult-3",
+          "id": "p6-chartpurpose-difficult-3-s2",
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
@@ -1077,40 +1077,40 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "purpose-time",
+          "operation": "interpret",
           "prompt": [
-            "Show how temperature changes over time. Which plan is suitable?",
-            "要顯示溫度隨時間的變化，哪個方案合適？"
+            "The four readings are drawn at equal horizontal gaps. Which part of the time axis needs fixing?",
+            "四次讀數在橫軸上等距排列。時間軸應怎樣修正？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "c",
           "options": [
             [
-              "x",
+              "a",
               [
-                "A chart without labels",
-                "沒有標籤的圖"
+                "Make the last gap shortest",
+                "最後一段最短"
               ]
             ],
             [
-              "y",
+              "b",
               [
-                "Change the values to make a nicer shape",
-                "改變數值，讓形狀更好看"
+                "Keep all gaps equal",
+                "全部保持等距"
               ]
             ],
             [
-              "yes",
+              "c",
               [
-                "A line graph with correctly spaced times",
-                "時間間距正確的折線圖"
+                "Make the first gap shortest",
+                "第一段最短"
               ]
             ]
           ],
           "sourceOnly": true,
           "feedback": [
-            "Choose a display that answers the stated question and keeps the data. Other justified choices may also work.",
-            "選能回答問題並保留數據的圖；有理據的其他選擇也可能合適。"
+            "The gaps are 2, 3 and 3 minutes. Equal spacing misrepresents elapsed time.",
+            "間距為 2、3、3 分鐘。等距會歪曲所經時間。"
           ]
         }
       ]
@@ -1615,7 +1615,7 @@ window.MathQuizP6StatisticsData={
       ],
       "normal": [
         {
-          "id": "p6-chartalternatives-normal-1",
+          "id": "p6-chartalternatives-normal-1-s2",
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
@@ -1670,43 +1670,43 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "alternative",
+          "operation": "interpret",
           "prompt": [
-            "Which explanation supports another valid display?",
-            "哪個解釋支持另一個合適的呈現方法？"
+            "Redraw the pie as a pictogram. Each symbol means two pupils. How many symbols show Art?",
+            "把圓形圖改畫成象形圖，每個符號代表兩人。美術要畫多少個符號？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "a",
           "options": [
             [
-              "y",
+              "a",
               [
-                "A different chart must use different data.",
-                "換圖就必須換數據。"
+                "8",
+                "8"
               ]
             ],
             [
-              "yes",
+              "b",
               [
-                "Bars can also compare the counts behind these shares.",
-                "棒形圖也可比較這些比例所代表的人數。"
+                "16",
+                "16"
               ]
             ],
             [
-              "x",
+              "c",
               [
-                "Only one chart type is ever correct.",
-                "任何情況都只有一種圖正確。"
+                "10",
+                "10"
               ]
             ]
           ],
           "feedback": [
-            "A chart choice needs a purpose and clear labels. Explain the advantage of each valid choice.",
-            "選圖要配合目的並有清楚標籤，說明各合適選擇的優點。"
+            "Art has 16 pupils. Each pair needs one symbol.",
+            "美術有 16 人，每兩人用一個符號。"
           ]
         },
         {
-          "id": "p6-chartalternatives-normal-2",
+          "id": "p6-chartalternatives-normal-2-s2",
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
@@ -1761,43 +1761,43 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "alternative",
+          "operation": "interpret",
           "prompt": [
-            "Which explanation supports another valid display?",
-            "哪個解釋支持另一個合適的呈現方法？"
+            "Redraw these bars as a pie. Which fraction is Blue?",
+            "把棒形圖改為圓形圖。藍色佔整體幾分之幾？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "c",
           "options": [
             [
-              "yes",
+              "a",
               [
-                "A pictogram can compare these counts if its key is clear.",
-                "圖例清楚的象形圖也可以比較這些數量。"
+                "18/100",
+                "18/100"
               ]
             ],
             [
-              "x",
+              "b",
               [
-                "Only one chart type is ever correct.",
-                "任何情況都只有一種圖正確。"
+                "18/38",
+                "18/38"
               ]
             ],
             [
-              "y",
+              "c",
               [
-                "A different chart must use different data.",
-                "換圖就必須換數據。"
+                "18/56",
+                "18/56"
               ]
             ]
           ],
           "feedback": [
-            "A chart choice needs a purpose and clear labels. Explain the advantage of each valid choice.",
-            "選圖要配合目的並有清楚標籤，說明各合適選擇的優點。"
+            "The whole is 16 + 18 + 22 = 56. Blue accounts for 18.",
+            "整體為 16 + 18 + 22 = 56 人，其中 18 人選藍色。"
           ]
         },
         {
-          "id": "p6-chartalternatives-normal-3",
+          "id": "p6-chartalternatives-normal-3-s2",
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
@@ -1863,45 +1863,45 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "alternative",
+          "operation": "interpret",
           "prompt": [
-            "Which explanation supports another valid display?",
-            "哪個解釋支持另一個合適的呈現方法？"
+            "Copy the line graph into a table. Which entry belongs at 5 minutes?",
+            "把折線圖抄成表格。第 5 分鐘應填甚麼？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "b",
           "options": [
             [
-              "x",
+              "a",
               [
-                "Only one chart type is ever correct.",
-                "任何情況都只有一種圖正確。"
+                "19°C",
+                "19°C"
               ]
             ],
             [
-              "y",
+              "b",
               [
-                "A different chart must use different data.",
-                "換圖就必須換數據。"
+                "18°C",
+                "18°C"
               ]
             ],
             [
-              "yes",
+              "c",
               [
-                "Bars can compare the observed temperatures; a line makes the time pattern easier to follow.",
-                "棒形圖可比較觀測到的溫度，折線圖則較易看出時間變化。"
+                "21°C",
+                "21°C"
               ]
             ]
           ],
           "feedback": [
-            "A chart choice needs a purpose and clear labels. Explain the advantage of each valid choice.",
-            "選圖要配合目的並有清楚標籤，說明各合適選擇的優點。"
+            "The third reading is 18°C. The third time is 5 minutes.",
+            "第三次讀數是 18°C，時間為第 5 分鐘。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-chartalternatives-difficult-1",
+          "id": "p6-chartalternatives-difficult-1-s2",
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
@@ -1956,43 +1956,43 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "alternative",
+          "operation": "interpret",
           "prompt": [
-            "Which explanation supports another valid display?",
-            "哪個解釋支持另一個合適的呈現方法？"
+            "A poster replaces the pie with 10 Park symbols, 11 Museum symbols and 13 Other symbols. Which key preserves the data?",
+            "海報改用 10 個公園符號、11 個博物館符號和 13 個其他符號。哪個圖例能保留原數據？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "b",
           "options": [
             [
-              "y",
+              "a",
               [
-                "A different chart must use different data.",
-                "換圖就必須換數據。"
+                "1 pupil",
+                "1 人"
               ]
             ],
             [
-              "yes",
+              "b",
               [
-                "Bars can also compare the counts behind these shares.",
-                "棒形圖也可比較這些比例所代表的人數。"
+                "2 pupils",
+                "2 人"
               ]
             ],
             [
-              "x",
+              "c",
               [
-                "Only one chart type is ever correct.",
-                "任何情況都只有一種圖正確。"
+                "4 pupils",
+                "4 人"
               ]
             ]
           ],
           "feedback": [
-            "A chart choice needs a purpose and clear labels. Explain the advantage of each valid choice.",
-            "選圖要配合目的並有清楚標籤，說明各合適選擇的優點。"
+            "20 divided by 10 gives 2. The same key also gives 22 and 26.",
+            "20 除以 10 得 2，同一圖例也得出 22 和 26。"
           ]
         },
         {
-          "id": "p6-chartalternatives-difficult-2",
+          "id": "p6-chartalternatives-difficult-2-s2",
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
@@ -2047,43 +2047,43 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "alternative",
+          "operation": "interpret",
           "prompt": [
-            "Which explanation supports another valid display?",
-            "哪個解釋支持另一個合適的呈現方法？"
+            "Can a pictogram use one symbol per four pupils with whole symbols only?",
+            "每個符號代表 4 人，只用完整符號能準確畫圖嗎？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "c",
           "options": [
             [
-              "yes",
+              "a",
               [
-                "A pictogram can compare these counts if its key is clear.",
-                "圖例清楚的象形圖也可以比較這些數量。"
+                "Yes, all counts are even",
+                "能，人數都是雙數"
               ]
             ],
             [
-              "x",
+              "b",
               [
-                "Only one chart type is ever correct.",
-                "任何情況都只有一種圖正確。"
+                "Yes, round Cats to 24",
+                "能，把貓改為 24 人"
               ]
             ],
             [
-              "y",
+              "c",
               [
-                "A different chart must use different data.",
-                "換圖就必須換數據。"
+                "No, Cats needs half a symbol too",
+                "不能，貓還需要半個符號"
               ]
             ]
           ],
           "feedback": [
-            "A chart choice needs a purpose and clear labels. Explain the advantage of each valid choice.",
-            "選圖要配合目的並有清楚標籤，說明各合適選擇的優點。"
+            "22 pupils need five and a half symbols. Rounding would change the data.",
+            "22 人要用五個半符號，湊整會改變數據。"
           ]
         },
         {
-          "id": "p6-chartalternatives-difficult-3",
+          "id": "p6-chartalternatives-difficult-3-s2",
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
@@ -2149,39 +2149,39 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "alternative",
+          "operation": "interpret",
           "prompt": [
-            "Which explanation supports another valid display?",
-            "哪個解釋支持另一個合適的呈現方法？"
+            "A table keeps only the first and last readings. What can the full graph show that this table cannot?",
+            "表格只保留首次和最後讀數。完整折線圖還能顯示甚麼？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "a",
           "options": [
             [
-              "x",
+              "a",
               [
-                "Only one chart type is ever correct.",
-                "任何情況都只有一種圖正確。"
+                "A dip between readings",
+                "中途曾有讀數下降"
               ]
             ],
             [
-              "y",
+              "b",
               [
-                "A different chart must use different data.",
-                "換圖就必須換數據。"
+                "The final temperature",
+                "最後溫度"
               ]
             ],
             [
-              "yes",
+              "c",
               [
-                "Bars can compare the observed temperatures; a line makes the time pattern easier to follow.",
-                "棒形圖可比較觀測到的溫度，折線圖則較易看出時間變化。"
+                "The total time",
+                "總時間"
               ]
             ]
           ],
           "feedback": [
-            "A chart choice needs a purpose and clear labels. Explain the advantage of each valid choice.",
-            "選圖要配合目的並有清楚標籤，說明各合適選擇的優點。"
+            "The reading drops from 22°C to 21°C before rising to 24°C. The endpoints hide this.",
+            "讀數由 22°C 降至 21°C，再升至 24°C。只看首尾會漏掉這一點。"
           ]
         }
       ]
@@ -2922,7 +2922,7 @@ window.MathQuizP6StatisticsData={
       ],
       "normal": [
         {
-          "id": "p6-chartscales-normal-1",
+          "id": "p6-chartscales-normal-1-s2",
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
@@ -3040,43 +3040,43 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "same-data",
+          "operation": "interpret",
           "prompt": [
-            "Does the second scale change the recorded values?",
-            "第二個刻度會改變記錄的數值嗎？"
+            "Which graph lets you count a 1°C drop as one vertical grid interval?",
+            "哪幅圖上，下降 1°C 剛好是縱軸一格？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "b",
           "options": [
             [
-              "y",
+              "a",
               [
-                "Yes. There are more observations now.",
-                "會，現在觀測次數較多。"
+                "First",
+                "第一幅"
               ]
             ],
             [
-              "yes",
+              "b",
               [
-                "No. Read the labels: the observations are unchanged.",
-                "不會。讀清標籤，觀測數值不變。"
+                "Second",
+                "第二幅"
               ]
             ],
             [
-              "x",
+              "c",
               [
-                "Yes. The temperature really rose faster.",
-                "會，溫度真的上升得較快。"
+                "Both",
+                "兩幅都是"
               ]
             ]
           ],
           "feedback": [
-            "Both show the same observations. A narrower vertical range makes the change look steeper; read the actual difference.",
-            "兩圖的觀測相同，較窄的縱軸範圍令變化看來較陡，要讀實際差值。"
+            "The first grid uses 10°C intervals. The second uses 1°C intervals.",
+            "第一幅每格 10°C，第二幅每格 1°C。"
           ]
         },
         {
-          "id": "p6-chartscales-normal-2",
+          "id": "p6-chartscales-normal-2-s2",
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
@@ -3194,24 +3194,43 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "change",
-          "type": "value",
-          "answer": "4",
-          "unitLabel": [
-            "°C",
-            "°C"
-          ],
+          "operation": "interpret",
+          "type": "choice",
+          "answer": "a",
           "prompt": [
-            "What is the temperature rise from the first to last observation?",
-            "由首次至最後一次觀測，溫度上升多少？"
+            "From minute 2 to minute 5, how far does the temperature fall?",
+            "由第 2 至第 5 分鐘，溫度下降多少？"
           ],
           "feedback": [
-            "Both show the same observations. A narrower vertical range makes the change look steeper; read the actual difference.",
-            "兩圖的觀測相同，較窄的縱軸範圍令變化看來較陡，要讀實際差值。"
+            "The readings are 18°C and 17°C. The time gap is 3 minutes, not the temperature drop.",
+            "讀數為 18°C 和 17°C。3 分鐘是時間差。"
+          ],
+          "options": [
+            [
+              "a",
+              [
+                "1°C",
+                "1°C"
+              ]
+            ],
+            [
+              "b",
+              [
+                "3°C",
+                "3°C"
+              ]
+            ],
+            [
+              "c",
+              [
+                "4°C",
+                "4°C"
+              ]
+            ]
           ]
         },
         {
-          "id": "p6-chartscales-normal-3",
+          "id": "p6-chartscales-normal-3-s2",
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
@@ -3329,45 +3348,45 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "same-data",
+          "operation": "interpret",
           "prompt": [
-            "Does the second scale change the recorded values?",
-            "第二個刻度會改變記錄的數值嗎？"
+            "How many vertical grid intervals separate the first and last readings on the second graph?",
+            "第二幅圖的首次和最後讀數在縱軸相差多少格？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "c",
           "options": [
             [
-              "x",
+              "a",
               [
-                "Yes. The temperature really rose faster.",
-                "會，溫度真的上升得較快。"
+                "2",
+                "2"
               ]
             ],
             [
-              "y",
+              "b",
               [
-                "Yes. There are more observations now.",
-                "會，現在觀測次數較多。"
+                "8",
+                "8"
               ]
             ],
             [
-              "yes",
+              "c",
               [
-                "No. Read the labels: the observations are unchanged.",
-                "不會。讀清標籤，觀測數值不變。"
+                "4",
+                "4"
               ]
             ]
           ],
           "feedback": [
-            "Both show the same observations. A narrower vertical range makes the change look steeper; read the actual difference.",
-            "兩圖的觀測相同，較窄的縱軸範圍令變化看來較陡，要讀實際差值。"
+            "21 minus 17 gives 4°C. Each interval represents 1°C.",
+            "21 減 17 得 4°C，每格代表 1°C。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-chartscales-difficult-1",
+          "id": "p6-chartscales-difficult-1-s2",
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
@@ -3485,24 +3504,43 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "change",
-          "type": "value",
-          "answer": "4",
-          "unitLabel": [
-            "°C",
-            "°C"
-          ],
+          "operation": "interpret",
+          "type": "choice",
+          "answer": "c",
           "prompt": [
-            "What is the temperature rise from the first to last observation?",
-            "由首次至最後一次觀測，溫度上升多少？"
+            "The second graph looks steeper. Which comparison tests whether the water warmed more overall?",
+            "第二幅圖看來更陡。怎樣比較兩圖的整體升溫幅度？"
           ],
           "feedback": [
-            "Both show the same observations. A narrower vertical range makes the change look steeper; read the actual difference.",
-            "兩圖的觀測相同，較窄的縱軸範圍令變化看來較陡，要讀實際差值。"
+            "Both rise from 18°C to 22°C. Changing the axis changes the appearance only.",
+            "兩圖都由 18°C 升至 22°C。改變刻度只改變外觀。"
+          ],
+          "options": [
+            [
+              "a",
+              [
+                "Compare line lengths",
+                "比較線段長度"
+              ]
+            ],
+            [
+              "b",
+              [
+                "Compare the number of grid lines",
+                "比較格線數目"
+              ]
+            ],
+            [
+              "c",
+              [
+                "Subtract start from end in °C",
+                "用末溫減初溫"
+              ]
+            ]
           ]
         },
         {
-          "id": "p6-chartscales-difficult-2",
+          "id": "p6-chartscales-difficult-2-s2",
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
@@ -3620,43 +3658,43 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "same-data",
+          "operation": "interpret",
           "prompt": [
-            "Does the second scale change the recorded values?",
-            "第二個刻度會改變記錄的數值嗎？"
+            "Someone calls the first reading zero because it sits on the bottom of the second plot. What does that edge mean?",
+            "有人說第二幅圖首點在底部，所以初溫為零。底線其實代表甚麼？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "a",
           "options": [
             [
-              "yes",
+              "a",
               [
-                "No. Read the labels: the observations are unchanged.",
-                "不會。讀清標籤，觀測數值不變。"
+                "19°C, the axis minimum",
+                "19°C，縱軸起點"
               ]
             ],
             [
-              "x",
+              "b",
               [
-                "Yes. The temperature really rose faster.",
-                "會，溫度真的上升得較快。"
+                "0°C, as on every graph",
+                "每幅圖都是 0°C"
               ]
             ],
             [
-              "y",
+              "c",
               [
-                "Yes. There are more observations now.",
-                "會，現在觀測次數較多。"
+                "24°C, the axis maximum",
+                "24°C，縱軸上限"
               ]
             ]
           ],
           "feedback": [
-            "Both show the same observations. A narrower vertical range makes the change look steeper; read the actual difference.",
-            "兩圖的觀測相同，較窄的縱軸範圍令變化看來較陡，要讀實際差值。"
+            "The lower label is 19°C. The first graph confirms the same reading.",
+            "底線標示 19°C，第一幅圖也顯示相同讀數。"
           ]
         },
         {
-          "id": "p6-chartscales-difficult-3",
+          "id": "p6-chartscales-difficult-3-s2",
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
@@ -3774,20 +3812,39 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "change",
-          "type": "value",
-          "answer": "4",
-          "unitLabel": [
-            "°C",
-            "°C"
-          ],
+          "operation": "interpret",
+          "type": "choice",
+          "answer": "b",
           "prompt": [
-            "What is the temperature rise from the first to last observation?",
-            "由首次至最後一次觀測，溫度上升多少？"
+            "Which two intervals have the same average rise per minute despite different total rises?",
+            "哪兩段時間的總升幅不同，但每分鐘平均升幅相同？"
           ],
           "feedback": [
-            "Both show the same observations. A narrower vertical range makes the change look steeper; read the actual difference.",
-            "兩圖的觀測相同，較窄的縱軸範圍令變化看來較陡，要讀實際差值。"
+            "The first rise is 2°C in 2 minutes. The last is 3°C in 3 minutes. Both average 1°C per minute.",
+            "首段 2 分鐘升 2°C，末段 3 分鐘升 3°C，平均每分鐘都升 1°C。"
+          ],
+          "options": [
+            [
+              "a",
+              [
+                "0–2 and 2–5",
+                "0 至 2 和 2 至 5"
+              ]
+            ],
+            [
+              "b",
+              [
+                "0–2 and 5–8",
+                "0 至 2 和 5 至 8"
+              ]
+            ],
+            [
+              "c",
+              [
+                "2–5 and 5–8",
+                "2 至 5 和 5 至 8"
+              ]
+            ]
           ]
         }
       ]
@@ -4273,7 +4330,7 @@ window.MathQuizP6StatisticsData={
       ],
       "normal": [
         {
-          "id": "p6-chartrepair-normal-1",
+          "id": "p6-chartrepair-normal-1-s2",
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
@@ -4329,43 +4386,43 @@ window.MathQuizP6StatisticsData={
               "missing": "key"
             }
           ],
-          "operation": "repair-key",
+          "operation": "interpret",
           "prompt": [
-            "Which repair keeps the data and makes the display clearer?",
-            "哪項修正能保留數據，並令圖表較清楚？"
+            "Use the Music row to restore the missing key. How many pupils does one symbol represent?",
+            "用音樂一行補回圖例。每個符號代表多少人？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "b",
           "options": [
             [
-              "y",
+              "a",
               [
-                "Hide the source table.",
-                "隱藏原始表格。"
+                "1",
+                "1"
               ]
             ],
             [
-              "yes",
+              "b",
               [
-                "Add the key: each symbol means 2 pupils.",
-                "加上圖例：每個符號代表2人。"
+                "2",
+                "2"
               ]
             ],
             [
-              "x",
+              "c",
               [
-                "Change the smaller value to zero.",
-                "把較小數值改為零。"
+                "7",
+                "7"
               ]
             ]
           ],
           "feedback": [
-            "The same-size symbol needs one clear value. The source and display use 2 pupils per symbol.",
-            "相同大小的符號須有清楚數值，原表和此圖每符號代表2人。"
+            "Seven symbols represent 14 pupils. Divide 14 by 7.",
+            "7 個符號代表 14 人，計算 14 除以 7。"
           ]
         },
         {
-          "id": "p6-chartrepair-normal-2",
+          "id": "p6-chartrepair-normal-2-s2",
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
@@ -4420,43 +4477,43 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "repair-baseline",
+          "operation": "interpret",
           "prompt": [
-            "Which repair keeps the data and makes the display clearer?",
-            "哪項修正能保留數據，並令圖表較清楚？"
+            "Redraw the bars from zero. How much taller should Blue be than Red in pupils?",
+            "棒形圖改由零開始。藍色比紅色多多少人？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "a",
           "options": [
             [
-              "yes",
+              "a",
               [
-                "Start the bar-length axis at zero; keep the values.",
-                "棒長軸由零開始，數值不變。"
+                "2",
+                "2"
               ]
             ],
             [
-              "x",
+              "b",
               [
-                "Change the smaller value to zero.",
-                "把較小數值改為零。"
+                "4",
+                "4"
               ]
             ],
             [
-              "y",
+              "c",
               [
-                "Hide the source table.",
-                "隱藏原始表格。"
+                "18",
+                "18"
               ]
             ]
           ],
           "feedback": [
-            "A cut-off bar axis exaggerates the relative lengths. Restore zero without changing the values.",
-            "棒軸截短會誇大棒長比例，恢復零起點，數值不變。"
+            "The counts stay 18 and 16. Subtract them.",
+            "人數仍為 18 和 16，兩者相減。"
           ]
         },
         {
-          "id": "p6-chartrepair-normal-3",
+          "id": "p6-chartrepair-normal-3-s2",
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
@@ -4512,45 +4569,45 @@ window.MathQuizP6StatisticsData={
               "missing": "unit"
             }
           ],
-          "operation": "repair-unit",
+          "operation": "interpret",
           "prompt": [
-            "Which repair keeps the data and makes the display clearer?",
-            "哪項修正能保留數據，並令圖表較清楚？"
+            "Which label replaces the question mark on the vertical axis?",
+            "縱軸的問號應換成哪個標籤？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "c",
           "options": [
             [
-              "x",
+              "a",
               [
-                "Change the smaller value to zero.",
-                "把較小數值改為零。"
+                "Food choices",
+                "食物選項"
               ]
             ],
             [
-              "y",
+              "b",
               [
-                "Hide the source table.",
-                "隱藏原始表格。"
+                "Percent",
+                "百分比"
               ]
             ],
             [
-              "yes",
+              "c",
               [
-                "Add the number-of-pupils label.",
-                "加上人數標籤。"
+                "Number of pupils",
+                "人數"
               ]
             ]
           ],
           "feedback": [
-            "Readers need the measured quantity and unit. The source says pupils.",
-            "讀者要知道數量及單位，原始資料是人數。"
+            "The table counts pupils choosing each food. The categories belong on the horizontal axis.",
+            "表格記錄各食物的選擇人數。類別在橫軸。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-chartrepair-difficult-1",
+          "id": "p6-chartrepair-difficult-1-s2",
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
@@ -4606,43 +4663,43 @@ window.MathQuizP6StatisticsData={
               "missing": "key"
             }
           ],
-          "operation": "repair-key",
+          "operation": "interpret",
           "prompt": [
-            "Which repair keeps the data and makes the display clearer?",
-            "哪項修正能保留數據，並令圖表較清楚？"
+            "A new key says one symbol means four pupils. What happens to the Park count if the symbols stay as drawn?",
+            "新圖例說每個符號代表 4 人。若符號不變，公園的人數會怎樣？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "c",
           "options": [
             [
-              "y",
+              "a",
               [
-                "Hide the source table.",
-                "隱藏原始表格。"
+                "It stays at 20",
+                "仍是 20 人"
               ]
             ],
             [
-              "yes",
+              "b",
               [
-                "Add the key: each symbol means 2 pupils.",
-                "加上圖例：每個符號代表2人。"
+                "It falls to 10",
+                "變成 10 人"
               ]
             ],
             [
-              "x",
+              "c",
               [
-                "Change the smaller value to zero.",
-                "把較小數值改為零。"
+                "It doubles to 40",
+                "倍增至 40 人"
               ]
             ]
           ],
           "feedback": [
-            "The same-size symbol needs one clear value. The source and display use 2 pupils per symbol.",
-            "相同大小的符號須有清楚數值，原表和此圖每符號代表2人。"
+            "Ten symbols times four give 40, but the source says 20. Keep two pupils per symbol.",
+            "10 個符號乘 4 得 40，原表只有 20 人。每個符號應代表兩人。"
           ]
         },
         {
-          "id": "p6-chartrepair-difficult-2",
+          "id": "p6-chartrepair-difficult-2-s2",
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
@@ -4697,43 +4754,43 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "repair-baseline",
+          "operation": "interpret",
           "prompt": [
-            "Which repair keeps the data and makes the display clearer?",
-            "哪項修正能保留數據，並令圖表較清楚？"
+            "The Dogs bar looks twice as tall as Cats. What makes that misleading?",
+            "狗的棒看來是貓的兩倍高。為甚麼會誤導？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "a",
           "options": [
             [
-              "yes",
+              "a",
               [
-                "Start the bar-length axis at zero; keep the values.",
-                "棒長軸由零開始，數值不變。"
+                "The axis starts at 20",
+                "縱軸由 20 開始"
               ]
             ],
             [
-              "x",
+              "b",
               [
-                "Change the smaller value to zero.",
-                "把較小數值改為零。"
+                "The two counts are equal",
+                "兩項人數相同"
               ]
             ],
             [
-              "y",
+              "c",
               [
-                "Hide the source table.",
-                "隱藏原始表格。"
+                "The labels are reversed",
+                "標籤對調了"
               ]
             ]
           ],
           "feedback": [
-            "A cut-off bar axis exaggerates the relative lengths. Restore zero without changing the values.",
-            "棒軸截短會誇大棒長比例，恢復零起點，數值不變。"
+            "The visible heights are 4 and 2 above 20. The actual counts are 24 and 22.",
+            "由 20 起計，棒高為 4 和 2，實際人數是 24 和 22。"
           ]
         },
         {
-          "id": "p6-chartrepair-difficult-3",
+          "id": "p6-chartrepair-difficult-3-s2",
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
@@ -4789,39 +4846,39 @@ window.MathQuizP6StatisticsData={
               "missing": "unit"
             }
           ],
-          "operation": "repair-unit",
+          "operation": "interpret",
           "prompt": [
-            "Which repair keeps the data and makes the display clearer?",
-            "哪項修正能保留數據，並令圖表較清楚？"
+            "A pupil adds a percent sign to every count. What should a percentage chart show for Science?",
+            "同學在每個人數後加上百分號。百分比圖的科學一項應是多少？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "b",
           "options": [
             [
-              "x",
+              "a",
               [
-                "Change the smaller value to zero.",
-                "把較小數值改為零。"
+                "24%",
+                "24%"
               ]
             ],
             [
-              "y",
+              "b",
               [
-                "Hide the source table.",
-                "隱藏原始表格。"
+                "30%",
+                "30%"
               ]
             ],
             [
-              "yes",
+              "c",
               [
-                "Add the number-of-pupils label.",
-                "加上人數標籤。"
+                "80%",
+                "80%"
               ]
             ]
           ],
           "feedback": [
-            "Readers need the measured quantity and unit. The source says pupils.",
-            "讀者要知道數量及單位，原始資料是人數。"
+            "The total is 80. Science has 24 out of 80, which is 30%.",
+            "總數為 80，科學佔 80 人中的 24 人，即 30%。"
           ]
         }
       ]
@@ -5326,7 +5383,7 @@ window.MathQuizP6StatisticsData={
       ],
       "normal": [
         {
-          "id": "p6-chartclaims-normal-1",
+          "id": "p6-chartclaims-normal-1-s2",
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
@@ -5381,43 +5438,43 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "claim",
+          "operation": "interpret",
           "prompt": [
-            "Which conclusion is supported by these data?",
-            "這些數據支持哪個結論？"
+            "Which statement matches this group?",
+            "哪句符合這組數據？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "a",
           "options": [
             [
-              "y",
+              "a",
               [
-                "The source and method never matter.",
-                "來源和方法永遠不重要。"
+                "Art has two more than Music",
+                "美術比音樂多兩人"
               ]
             ],
             [
-              "yes",
+              "b",
               [
-                "In this group, Other has the most choices.",
-                "在這組中，其他獲選人數最多。"
+                "Music leads by two",
+                "音樂多兩人"
               ]
             ],
             [
-              "x",
+              "c",
               [
-                "Every pupil in Hong Kong prefers this option.",
-                "全港每名學生都較喜歡這項。"
+                "Half chose Other",
+                "一半選了其他"
               ]
             ]
           ],
           "feedback": [
-            "Describe the recorded group or times only. A chart alone does not prove a cause or represent everyone.",
-            "只描述已記錄的組別或時間，單憑圖表不能證明原因或代表所有人。"
+            "Art has 16 and Music has 14. Half of 50 would be 25.",
+            "美術有 16 人，音樂有 14 人。50 的一半是 25。"
           ]
         },
         {
-          "id": "p6-chartclaims-normal-2",
+          "id": "p6-chartclaims-normal-2-s2",
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
@@ -5472,43 +5529,43 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "claim",
+          "operation": "interpret",
           "prompt": [
-            "Which conclusion is supported by these data?",
-            "這些數據支持哪個結論？"
+            "How many pupils in this group did not choose Blue?",
+            "這組有多少人沒有選藍色？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "c",
           "options": [
             [
-              "yes",
+              "a",
               [
-                "In this group, Other has the most choices.",
-                "在這組中，其他獲選人數最多。"
+                "22",
+                "22"
               ]
             ],
             [
-              "x",
+              "b",
               [
-                "Every pupil in Hong Kong prefers this option.",
-                "全港每名學生都較喜歡這項。"
+                "18",
+                "18"
               ]
             ],
             [
-              "y",
+              "c",
               [
-                "The source and method never matter.",
-                "來源和方法永遠不重要。"
+                "38",
+                "38"
               ]
             ]
           ],
           "feedback": [
-            "Describe the recorded group or times only. A chart alone does not prove a cause or represent everyone.",
-            "只描述已記錄的組別或時間，單憑圖表不能證明原因或代表所有人。"
+            "Add Red and Other. Each pupil chose once.",
+            "把紅色和其他相加，每人只選一項。"
           ]
         },
         {
-          "id": "p6-chartclaims-normal-3",
+          "id": "p6-chartclaims-normal-3-s2",
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
@@ -5574,45 +5631,45 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "claim",
+          "operation": "interpret",
           "prompt": [
-            "Which conclusion is supported by these data?",
-            "這些數據支持哪個結論？"
+            "When did consecutive readings go down?",
+            "哪兩次相鄰讀數顯示溫度下降？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "b",
           "options": [
             [
-              "x",
+              "a",
               [
-                "The chart proves what caused the temperature change.",
-                "此圖證明了溫度改變的原因。"
+                "0–2 min",
+                "第 0 至 2 分鐘"
               ]
             ],
             [
-              "y",
+              "b",
               [
-                "The source and method never matter.",
-                "來源和方法永遠不重要。"
+                "2–5 min",
+                "第 2 至 5 分鐘"
               ]
             ],
             [
-              "yes",
+              "c",
               [
-                "The last recorded temperature is 21°C.",
-                "最後記錄的溫度是21°C。"
+                "5–8 min",
+                "第 5 至 8 分鐘"
               ]
             ]
           ],
           "feedback": [
-            "Describe the recorded group or times only. A chart alone does not prove a cause or represent everyone.",
-            "只描述已記錄的組別或時間，單憑圖表不能證明原因或代表所有人。"
+            "The reading falls from 19°C to 18°C between minutes 2 and 5.",
+            "第 2 至第 5 分鐘由 19°C 降至 18°C。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-chartclaims-difficult-1",
+          "id": "p6-chartclaims-difficult-1-s2",
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
@@ -5667,43 +5724,43 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "claim",
+          "operation": "interpret",
           "prompt": [
-            "Which conclusion is supported by these data?",
-            "這些數據支持哪個結論？"
+            "Other is the largest category. Did more than half the group choose it?",
+            "其他的人數最多。選它的人是否超過全組一半？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "b",
           "options": [
             [
-              "y",
+              "a",
               [
-                "The source and method never matter.",
-                "來源和方法永遠不重要。"
+                "Yes, it ranks first",
+                "是，因為排第一"
               ]
             ],
             [
-              "yes",
+              "b",
               [
-                "In this group, Other has the most choices.",
-                "在這組中，其他獲選人數最多。"
+                "No, 26 is below 34",
+                "否，26 少於 34"
               ]
             ],
             [
-              "x",
+              "c",
               [
-                "Every pupil in Hong Kong prefers this option.",
-                "全港每名學生都較喜歡這項。"
+                "Exactly half",
+                "剛好一半"
               ]
             ]
           ],
           "feedback": [
-            "Describe the recorded group or times only. A chart alone does not prove a cause or represent everyone.",
-            "只描述已記錄的組別或時間，單憑圖表不能證明原因或代表所有人。"
+            "There are 68 pupils. A majority needs more than 34. Being largest is not enough.",
+            "全組有 68 人，過半數須多於 34 人。人數最多也未必過半。"
           ]
         },
         {
-          "id": "p6-chartclaims-difficult-2",
+          "id": "p6-chartclaims-difficult-2-s2",
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
@@ -5758,43 +5815,43 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "claim",
+          "operation": "interpret",
           "prompt": [
-            "Which conclusion is supported by these data?",
-            "這些數據支持哪個結論？"
+            "Dogs beat Cats by two. Which conclusion can you defend?",
+            "狗比貓多兩票。哪個結論有數據支持？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "c",
           "options": [
             [
-              "yes",
+              "a",
               [
-                "In this group, Other has the most choices.",
-                "在這組中，其他獲選人數最多。"
+                "Every class prefers dogs",
+                "每班都較喜歡狗"
               ]
             ],
             [
-              "x",
+              "b",
               [
-                "Every pupil in Hong Kong prefers this option.",
-                "全港每名學生都較喜歡這項。"
+                "Dogs will win next year",
+                "明年狗會勝出"
               ]
             ],
             [
-              "y",
+              "c",
               [
-                "The source and method never matter.",
-                "來源和方法永遠不重要。"
+                "This group gave Dogs two more votes",
+                "這組選狗的多兩人"
               ]
             ]
           ],
           "feedback": [
-            "Describe the recorded group or times only. A chart alone does not prove a cause or represent everyone.",
-            "只描述已記錄的組別或時間，單憑圖表不能證明原因或代表所有人。"
+            "24 minus 22 describes this group. There are no results for other classes or next year.",
+            "24 減 22 只說明這組的情況，沒有其他班或明年的資料。"
           ]
         },
         {
-          "id": "p6-chartclaims-difficult-3",
+          "id": "p6-chartclaims-difficult-3-s2",
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
@@ -5860,39 +5917,39 @@ window.MathQuizP6StatisticsData={
               "key": 2
             }
           ],
-          "operation": "claim",
+          "operation": "interpret",
           "prompt": [
-            "Which conclusion is supported by these data?",
-            "這些數據支持哪個結論？"
+            "A lamp was switched on at minute 5. What can the graph alone show?",
+            "第 5 分鐘開了燈。單憑圖表能知道甚麼？"
           ],
           "type": "choice",
-          "answer": "yes",
+          "answer": "a",
           "options": [
             [
-              "x",
+              "a",
               [
-                "The chart proves what caused the temperature change.",
-                "此圖證明了溫度改變的原因。"
+                "The next reading rose by 3°C",
+                "下次讀數升了 3°C"
               ]
             ],
             [
-              "y",
+              "b",
               [
-                "The source and method never matter.",
-                "來源和方法永遠不重要。"
+                "The lamp caused all the rise",
+                "升溫全由燈造成"
               ]
             ],
             [
-              "yes",
+              "c",
               [
-                "The last recorded temperature is 24°C.",
-                "最後記錄的溫度是24°C。"
+                "Every later minute was warmer",
+                "之後每分鐘都更熱"
               ]
             ]
           ],
           "feedback": [
-            "Describe the recorded group or times only. A chart alone does not prove a cause or represent everyone.",
-            "只描述已記錄的組別或時間，單憑圖表不能證明原因或代表所有人。"
+            "The readings are 21°C and 24°C. There are no readings in between or a comparison without the lamp.",
+            "讀數是 21°C 和 24°C。中間沒有讀數，也沒有不開燈的對照。"
           ]
         }
       ]
