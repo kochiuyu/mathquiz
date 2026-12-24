@@ -480,19 +480,28 @@ window.MathQuizP6PieChartsData={
       ],
       "normal": [
         {
-          "id": "p6-piewhole-normal-1",
+          "id": "p6-piewhole-normal-1-r2",
           "lesson": "p6-piewhole",
           "objective": "6D3.1",
-          "hint": [
-            "A pie shows parts of one whole. All its parts make 100%.",
-            "圓形圖顯示同一整體的各部分，合共100%。"
-          ],
+          "type": "value",
           "requiredReason": false,
           "reasonLabel": [
             "Why?",
             "理由"
           ],
-          "focus": 0,
+          "prompt": [
+            "Each pupil chose one activity. How many name badges are needed for everyone who chose Music?",
+            "每人選一項活動。為所有選音樂的學生製作名牌，需要多少個？"
+          ],
+          "hint": [
+            "Match the Music sector to its share of all the pupils.",
+            "找出音樂部分佔全組人數的百分比。"
+          ],
+          "feedback": [
+            "Music accounts for 35% of 80 pupils. 80 × 35 ÷ 100 = 28 pupils, so 28 badges are needed.",
+            "選音樂的佔80人的35%，共有80×35÷100＝28人，所以需要28個名牌。"
+          ],
+          "answer": "28",
           "pieFigure": [
             {
               "title": [
@@ -503,7 +512,149 @@ window.MathQuizP6PieChartsData={
                 "All pupils in example group A",
                 "例子A組全部學生"
               ],
-              "total": 140,
+              "total": 80,
+              "unit": [
+                "pupils",
+                "人"
+              ],
+              "mode": "percent",
+              "parts": [
+                {
+                  "name": [
+                    "Music",
+                    "音樂"
+                  ],
+                  "value": 35
+                },
+                {
+                  "name": [
+                    "Art",
+                    "美術"
+                  ],
+                  "value": 40
+                },
+                {
+                  "name": [
+                    "Other",
+                    "其他"
+                  ],
+                  "value": 25
+                }
+              ]
+            }
+          ],
+          "operation": "part",
+          "focus": 0,
+          "unitLabel": [
+            "badges",
+            "個"
+          ]
+        },
+        {
+          "id": "p6-piewhole-normal-2-r2",
+          "lesson": "p6-piewhole",
+          "objective": "6D3.1",
+          "type": "value",
+          "requiredReason": false,
+          "reasonLabel": [
+            "Why?",
+            "理由"
+          ],
+          "prompt": [
+            "Pupils who chose Music or Art will meet in the hall. How many seats do they need altogether?",
+            "選音樂或美術的學生到禮堂集合。他們共需要多少個座位？"
+          ],
+          "hint": [
+            "Which sector can you leave out? Each pupil is counted once.",
+            "可以剔除哪一部分？每名學生只計一次。"
+          ],
+          "feedback": [
+            "Music and Art cover 25% + 45% = 70% of the group. 120 × 70 ÷ 100 = 84 seats.",
+            "音樂和美術合佔25%＋45%＝70%，需要120×70÷100＝84個座位。"
+          ],
+          "answer": "84",
+          "pieFigure": [
+            {
+              "title": [
+                "Example group A: one choice per pupil",
+                "例子A組：每人選一項"
+              ],
+              "whole": [
+                "All pupils in example group A",
+                "例子A組全部學生"
+              ],
+              "total": 120,
+              "unit": [
+                "pupils",
+                "人"
+              ],
+              "mode": "percent",
+              "parts": [
+                {
+                  "name": [
+                    "Music",
+                    "音樂"
+                  ],
+                  "value": 25
+                },
+                {
+                  "name": [
+                    "Art",
+                    "美術"
+                  ],
+                  "value": 45
+                },
+                {
+                  "name": [
+                    "Other",
+                    "其他"
+                  ],
+                  "value": 30
+                }
+              ]
+            }
+          ],
+          "operation": "rest",
+          "focus": 2,
+          "unitLabel": [
+            "seats",
+            "個"
+          ]
+        },
+        {
+          "id": "p6-piewhole-normal-3-r2",
+          "lesson": "p6-piewhole",
+          "objective": "6D3.1",
+          "type": "value",
+          "requiredReason": false,
+          "reasonLabel": [
+            "Why?",
+            "理由"
+          ],
+          "prompt": [
+            "How many more pupils chose Art than Music?",
+            "選美術的比選音樂的多多少人？"
+          ],
+          "hint": [
+            "Both percentages refer to the same group. What share is the gap?",
+            "兩個百分比以同一組人為整體，相差的部分佔全組多少？"
+          ],
+          "feedback": [
+            "The gap is 50% − 30% = 20% of the group. That means 60 × 20 ÷ 100 = 12 pupils, not 20 pupils.",
+            "相差的部分佔全組50%－30%＝20%，即60×20÷100＝12人。20是百分數的數值，並非相差的人數。"
+          ],
+          "answer": "12",
+          "pieFigure": [
+            {
+              "title": [
+                "Example group A: one choice per pupil",
+                "例子A組：每人選一項"
+              ],
+              "whole": [
+                "All pupils in example group A",
+                "例子A組全部學生"
+              ],
+              "total": 60,
               "unit": [
                 "pupils",
                 "人"
@@ -534,226 +685,38 @@ window.MathQuizP6PieChartsData={
               ]
             }
           ],
-          "type": "choice",
+          "operation": "difference",
+          "focus": 0,
           "unitLabel": [
             "pupils",
             "人"
-          ],
-          "operation": "largest",
-          "answer": "B",
-          "options": [
-            [
-              "C",
-              [
-                "Other",
-                "其他"
-              ]
-            ],
-            [
-              "A",
-              [
-                "Music",
-                "音樂"
-              ]
-            ],
-            [
-              "B",
-              [
-                "Art",
-                "美術"
-              ]
-            ]
-          ],
-          "prompt": [
-            "Which choice has the largest share?",
-            "哪一項所佔比例最大？"
-          ],
-          "feedback": [
-            "Compare the labelled percentages of this same whole.",
-            "比較同一整體各項標示的百分數。"
-          ]
-        },
-        {
-          "id": "p6-piewhole-normal-2",
-          "lesson": "p6-piewhole",
-          "objective": "6D3.1",
-          "hint": [
-            "A pie shows parts of one whole. All its parts make 100%.",
-            "圓形圖顯示同一整體的各部分，合共100%。"
-          ],
-          "requiredReason": false,
-          "reasonLabel": [
-            "Why?",
-            "理由"
-          ],
-          "focus": 0,
-          "pieFigure": [
-            {
-              "title": [
-                "Example group A: one choice per pupil",
-                "例子A組：每人選一項"
-              ],
-              "whole": [
-                "All pupils in example group A",
-                "例子A組全部學生"
-              ],
-              "total": 160,
-              "unit": [
-                "pupils",
-                "人"
-              ],
-              "mode": "percent",
-              "parts": [
-                {
-                  "name": [
-                    "Chess",
-                    "棋類"
-                  ],
-                  "value": 15
-                },
-                {
-                  "name": [
-                    "Puzzles",
-                    "砌圖"
-                  ],
-                  "value": 45
-                },
-                {
-                  "name": [
-                    "Other",
-                    "其他"
-                  ],
-                  "value": 40
-                }
-              ]
-            }
-          ],
-          "type": "choice",
-          "unitLabel": [
-            "pupils",
-            "人"
-          ],
-          "operation": "whole",
-          "answer": "whole",
-          "options": [
-            [
-              "whole",
-              [
-                "All pupils in example group A",
-                "例子A組全部學生"
-              ]
-            ],
-            [
-              "part",
-              [
-                "Only pupils choosing Chess",
-                "只選棋類的學生"
-              ]
-            ],
-            [
-              "all",
-              [
-                "All pupils in every school",
-                "所有學校的全部學生"
-              ]
-            ]
-          ],
-          "prompt": [
-            "What does the whole circle represent?",
-            "整個圓代表甚麼？"
-          ],
-          "feedback": [
-            "The whole is named below the chart title. Each pupil belongs to one part.",
-            "圖題下已說明整體，每名學生屬於一個部分。"
-          ]
-        },
-        {
-          "id": "p6-piewhole-normal-3",
-          "lesson": "p6-piewhole",
-          "objective": "6D3.1",
-          "hint": [
-            "A pie shows parts of one whole. All its parts make 100%.",
-            "圓形圖顯示同一整體的各部分，合共100%。"
-          ],
-          "requiredReason": false,
-          "reasonLabel": [
-            "Why?",
-            "理由"
-          ],
-          "focus": 0,
-          "pieFigure": [
-            {
-              "title": [
-                "Example group A: one choice per pupil",
-                "例子A組：每人選一項"
-              ],
-              "whole": [
-                "All pupils in example group A",
-                "例子A組全部學生"
-              ],
-              "total": 180,
-              "unit": [
-                "pupils",
-                "人"
-              ],
-              "mode": "percent",
-              "parts": [
-                {
-                  "name": [
-                    "Rice",
-                    "飯"
-                  ],
-                  "value": 45
-                },
-                {
-                  "name": [
-                    "Noodles",
-                    "麵"
-                  ],
-                  "value": 20
-                },
-                {
-                  "name": [
-                    "Other",
-                    "其他"
-                  ],
-                  "value": 35
-                }
-              ]
-            }
-          ],
-          "type": "value",
-          "unitLabel": [
-            "%",
-            "%"
-          ],
-          "operation": "wholepercent",
-          "answer": "100",
-          "prompt": [
-            "What percentage do all parts make together?",
-            "所有部分合共佔百分之幾？"
-          ],
-          "feedback": [
-            "All parts together make one whole: 100%.",
-            "所有部分合成一個整體，即100%。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-piewhole-difficult-1",
+          "id": "p6-piewhole-difficult-1-r2",
           "lesson": "p6-piewhole",
           "objective": "6D3.1",
-          "hint": [
-            "A pie shows parts of one whole. All its parts make 100%.",
-            "圓形圖顯示同一整體的各部分，合共100%。"
-          ],
+          "type": "value",
           "requiredReason": true,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
-          "focus": 0,
+          "prompt": [
+            "The total is missing. There are 24 pupils in Music. How many pupils are in the whole group? Explain how you scaled up.",
+            "圖中欠缺總人數。選音樂的有24人，全組有多少人？說明怎樣由部分求整體。"
+          ],
+          "hint": [
+            "Find how many pupils represent 10% before building the whole.",
+            "先找出10%代表多少人，再求整體。"
+          ],
+          "feedback": [
+            "30% represents 24 pupils. So 10% represents 24 ÷ 3 = 8 pupils. All ten such parts give 8 × 10 = 80 pupils.",
+            "30%代表24人，所以10%代表24÷3＝8人。全組有10個這樣的部分，共8×10＝80人。"
+          ],
+          "answer": "80",
           "pieFigure": [
             {
               "title": [
@@ -764,7 +727,7 @@ window.MathQuizP6PieChartsData={
                 "All pupils in example group A",
                 "例子A組全部學生"
               ],
-              "total": 200,
+              "total": null,
               "unit": [
                 "pupils",
                 "人"
@@ -773,17 +736,89 @@ window.MathQuizP6PieChartsData={
               "parts": [
                 {
                   "name": [
-                    "Park",
-                    "公園"
+                    "Music",
+                    "音樂"
                   ],
-                  "value": 35
+                  "value": 30
                 },
                 {
                   "name": [
-                    "Museum",
-                    "博物館"
+                    "Art",
+                    "美術"
+                  ],
+                  "value": 45
+                },
+                {
+                  "name": [
+                    "Other",
+                    "其他"
                   ],
                   "value": 25
+                }
+              ]
+            }
+          ],
+          "operation": "recoverTotal",
+          "focus": 0,
+          "unitLabel": [
+            "pupils",
+            "人"
+          ],
+          "knownPart": 24
+        },
+        {
+          "id": "p6-piewhole-difficult-2-r2",
+          "lesson": "p6-piewhole",
+          "objective": "6D3.1",
+          "type": "value",
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "說明理由"
+          ],
+          "prompt": [
+            "Some pupils switch from Art to Music. Nobody joins or leaves the group. How many must switch so that Art and Music have equal numbers? Explain why moving the full gap fails.",
+            "部分學生由美術改選音樂，全組人數不變。要使兩項人數相同，須有多少人改選？說明為甚麼不能把相差的人數全部調走。"
+          ],
+          "hint": [
+            "Track both groups when one pupil switches.",
+            "一人改選時，兩項的人數各有甚麼變化？"
+          ],
+          "feedback": [
+            "Art has 40 pupils and Music has 20. Each switch closes the gap by 2, so 20 ÷ 2 = 10 switch. Both then have 30. Moving 20 would just reverse the counts.",
+            "美術有40人，音樂有20人。每人改選令差距縮小2人，所以須有20÷2＝10人改選，兩項各有30人。若調走20人，只會令兩項人數對調。"
+          ],
+          "answer": "10",
+          "pieFigure": [
+            {
+              "title": [
+                "Example group A: one choice per pupil",
+                "例子A組：每人選一項"
+              ],
+              "whole": [
+                "All pupils in example group A",
+                "例子A組全部學生"
+              ],
+              "total": 100,
+              "unit": [
+                "pupils",
+                "人"
+              ],
+              "mode": "percent",
+              "parts": [
+                {
+                  "name": [
+                    "Music",
+                    "音樂"
+                  ],
+                  "value": 20
+                },
+                {
+                  "name": [
+                    "Art",
+                    "美術"
+                  ],
+                  "value": 40
                 },
                 {
                   "name": [
@@ -795,59 +830,36 @@ window.MathQuizP6PieChartsData={
               ]
             }
           ],
-          "type": "choice",
+          "operation": "transfer",
+          "focus": 0,
           "unitLabel": [
             "pupils",
             "人"
-          ],
-          "operation": "largest",
-          "answer": "C",
-          "options": [
-            [
-              "C",
-              [
-                "Other",
-                "其他"
-              ]
-            ],
-            [
-              "A",
-              [
-                "Park",
-                "公園"
-              ]
-            ],
-            [
-              "B",
-              [
-                "Museum",
-                "博物館"
-              ]
-            ]
-          ],
-          "prompt": [
-            "Which choice has the largest share?",
-            "哪一項所佔比例最大？"
-          ],
-          "feedback": [
-            "Compare the labelled percentages of this same whole.",
-            "比較同一整體各項標示的百分數。"
           ]
         },
         {
-          "id": "p6-piewhole-difficult-2",
+          "id": "p6-piewhole-difficult-3-r2",
           "lesson": "p6-piewhole",
           "objective": "6D3.1",
-          "hint": [
-            "A pie shows parts of one whole. All its parts make 100%.",
-            "圓形圖顯示同一整體的各部分，合共100%。"
-          ],
+          "type": "value",
           "requiredReason": true,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
-          "focus": 0,
+          "prompt": [
+            "Only new pupils join Music. Nobody else changes activity. How many new pupils are needed for Music to make up half of the enlarged group? Explain why the original total cannot be used throughout.",
+            "新加入的學生全部選音樂，原有學生的選擇不變。要使音樂人數佔新總人數的一半，須加入多少人？說明為甚麼不能一直用原來的總人數。"
+          ],
+          "hint": [
+            "Which two sets of pupils must be equal when Music is half? Which set stays fixed?",
+            "音樂佔一半時，哪兩組人數相等？哪一組的人數不變？"
+          ],
+          "feedback": [
+            "Music has 80 × 25% = 20 pupils. The other 60 stay outside Music. Music must also reach 60, so 60 − 20 = 40 join. The new total is 120 and 60 is half.",
+            "音樂有80×25%＝20人，其餘60人的選擇不變。音樂也要有60人，須加入60－20＝40人。新總數是120人，60人剛好佔一半。"
+          ],
+          "answer": "40",
           "pieFigure": [
             {
               "title": [
@@ -858,7 +870,7 @@ window.MathQuizP6PieChartsData={
                 "All pupils in example group A",
                 "例子A組全部學生"
               ],
-              "total": 220,
+              "total": 80,
               "unit": [
                 "pupils",
                 "人"
@@ -867,136 +879,33 @@ window.MathQuizP6PieChartsData={
               "parts": [
                 {
                   "name": [
-                    "Cats",
-                    "貓"
-                  ],
-                  "value": 10
-                },
-                {
-                  "name": [
-                    "Dogs",
-                    "狗"
-                  ],
-                  "value": 55
-                },
-                {
-                  "name": [
-                    "Other",
-                    "其他"
-                  ],
-                  "value": 35
-                }
-              ]
-            }
-          ],
-          "type": "choice",
-          "unitLabel": [
-            "pupils",
-            "人"
-          ],
-          "operation": "whole",
-          "answer": "whole",
-          "options": [
-            [
-              "whole",
-              [
-                "All pupils in example group A",
-                "例子A組全部學生"
-              ]
-            ],
-            [
-              "part",
-              [
-                "Only pupils choosing Cats",
-                "只選貓的學生"
-              ]
-            ],
-            [
-              "all",
-              [
-                "All pupils in every school",
-                "所有學校的全部學生"
-              ]
-            ]
-          ],
-          "prompt": [
-            "What does the whole circle represent?",
-            "整個圓代表甚麼？"
-          ],
-          "feedback": [
-            "The whole is named below the chart title. Each pupil belongs to one part.",
-            "圖題下已說明整體，每名學生屬於一個部分。"
-          ]
-        },
-        {
-          "id": "p6-piewhole-difficult-3",
-          "lesson": "p6-piewhole",
-          "objective": "6D3.1",
-          "hint": [
-            "A pie shows parts of one whole. All its parts make 100%.",
-            "圓形圖顯示同一整體的各部分，合共100%。"
-          ],
-          "requiredReason": true,
-          "reasonLabel": [
-            "Why?",
-            "理由"
-          ],
-          "focus": 0,
-          "pieFigure": [
-            {
-              "title": [
-                "Example group A: one choice per pupil",
-                "例子A組：每人選一項"
-              ],
-              "whole": [
-                "All pupils in example group A",
-                "例子A組全部學生"
-              ],
-              "total": 240,
-              "unit": [
-                "pupils",
-                "人"
-              ],
-              "mode": "percent",
-              "parts": [
-                {
-                  "name": [
-                    "Science",
-                    "科學"
-                  ],
-                  "value": 55
-                },
-                {
-                  "name": [
-                    "History",
-                    "歷史"
-                  ],
-                  "value": 20
-                },
-                {
-                  "name": [
-                    "Other",
-                    "其他"
+                    "Music",
+                    "音樂"
                   ],
                   "value": 25
+                },
+                {
+                  "name": [
+                    "Art",
+                    "美術"
+                  ],
+                  "value": 45
+                },
+                {
+                  "name": [
+                    "Other",
+                    "其他"
+                  ],
+                  "value": 30
                 }
               ]
             }
           ],
-          "type": "value",
+          "operation": "joinMusic",
+          "focus": 0,
           "unitLabel": [
-            "%",
-            "%"
-          ],
-          "operation": "wholepercent",
-          "answer": "100",
-          "prompt": [
-            "What percentage do all parts make together?",
-            "所有部分合共佔百分之幾？"
-          ],
-          "feedback": [
-            "All parts together make one whole: 100%.",
-            "所有部分合成一個整體，即100%。"
+            "pupils",
+            "人"
           ]
         }
       ]

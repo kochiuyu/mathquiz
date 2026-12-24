@@ -12,7 +12,7 @@ const scalarCorrect=(q,raw)=>q.type==='fraction'?same(q,raw)&&fraction(raw).redu
 const canonical=(q,raw)=>q.type==='fields'?(Array.isArray(raw)&&raw.length===2&&number(raw[0])!==null&&decimal(raw[1])?[number(raw[0]),decimal(raw[1]).text].join(','):null):basic(q,raw);
 const correct=(q,raw)=>q.type==='fields'?(()=>{const v=String(raw).split(','),a=q.answer.split(',');return v.length===2&&number(v[0])===a[0]&&same({answer:a[1]},v[1]);})():scalarCorrect(q,raw);
 const tasks=()=>{const d=root.MathQuizP6AveragesData;return d?[...d.lessons.flatMap(l=>['together','easy','normal','difficult'].flatMap(k=>l[k])),...d.checks]:[];};
-const taskID=k=>/^p6-avcheck-([1-9]|10)$/.test(k)||ids.some(id=>new RegExp('^'+id+'-(together-[12]|(easy|normal|difficult)-[123])$').test(k));
+const taskID=k=>/^p6-avcheck-([1-9]|10)$/.test(k)||ids.some(id=>new RegExp('^'+id+'-(together-[12]|(easy|normal|difficult)-[123]'+((id==='p6-averagebars'||id==='p6-totalcount'||id==='p6-missingdatum')?'|(?:normal|difficult)-[123]-r2':'')+')$').test(k));
 const response=v=>fields(v,['answer','reason','help']),obs=v=>fields(v,['status','date','task','words','help']);
 const observed=v=>obj(v)&&statuses.includes(v.status)&&(v.status==='unobserved'||date(v.date)&&full(v,['task','words','help']));
 const empty=()=>({version:1,revision:0,cursor:{lesson:ids[0],stage:'learn'},seen:{},attempts:{},notes:{},inquiry:{},estimates:{},work:{}});

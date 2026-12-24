@@ -1,6 +1,16 @@
 ((root)=>{'use strict';
 const R=root.MathQuizP6Conversion,rat=R.rational,add=(a,b)=>({n:a.n*b.d+b.n*a.d,d:a.d*b.d}),sub=(a,b)=>({n:a.n*b.d-b.n*a.d,d:a.d*b.d}),mul=(a,b)=>({n:a.n*b.n,d:a.d*b.d}),div=(a,b)=>({n:a.n*b.d,d:a.d*b.n}),fmt=x=>{const d=R.digits(x,6);if(!d.exact)throw Error('precision');return d.text;},sum=v=>v.map(x=>rat(String(x))).reduce(add,rat('0'));
-function calculate(q){if(q.operation==='total')return fmt(mul(rat(q.mean),rat(String(q.count))));if(q.operation==='missing')return fmt(sub(mul(rat(q.mean),rat(String(q.count))),sum(q.known)));if(!q.values?.length)throw Error('empty data');return fmt(div(sum(q.values),rat(String(q.values.length))));}
+function calculate(q){
+if(q.operation==='correctMean')return fmt(sub(rat(q.mean),div(rat(q.excess),rat(String(q.count)))));
+if(q.operation==='unequalPair')return fmt(div(sub(sub(mul(rat(q.mean),rat(String(q.count))),sum(q.known)),rat(q.extra)),rat('2')));
+if(q.operation==='withoutD')return calculate({operation:'mean',values:q.values.slice(0,3)});
+if(q.operation==='moves'){
+ const mean=Number(calculate({operation:'mean',values:q.values}));
+ return String(q.values.reduce((n,x)=>n+Math.max(0,mean-Number(x)),0));
+}
+if(q.operation==='misread')return String((q.readAs-Number(q.values[0]))/q.values.length);
+if(q.operation==='fifth')return fmt(sub(rat(String(5*q.target)),sum(q.values)));
+if(q.operation==='total')return fmt(mul(rat(q.mean),rat(String(q.count))));if(q.operation==='missing')return fmt(sub(mul(rat(q.mean),rat(String(q.count))),sum(q.known)));if(!q.values?.length)throw Error('empty data');return fmt(div(sum(q.values),rat(String(q.values.length))));}
 function transfer(values,from,to){if(!Number.isInteger(from)||!Number.isInteger(to)||from===to||from<0||to<0||from>=values.length||to>=values.length||values.some(x=>!Number.isInteger(x)||x<0)||values[from]<1)return null;const v=values.slice();v[from]--;v[to]++;return v;}
 function balance(values,line){const r=rat(String(line));let above=rat('0'),below=rat('0');for(const value of values){const d=sub(rat(String(value)),r);if(d.n>0n)above=add(above,d);else below=sub(below,d);}return {above:fmt(above),below:fmt(below),equal:above.n*below.d===below.n*above.d};}
 function chart(q,{T,E}){const v=q.values.map(Number);if(!v.length||v.some(x=>!Number.isFinite(x)||x<0))throw Error('chart values');const line=q.line===undefined?null:Number(q.line);if(line!==null&&(!Number.isFinite(line)||line<0))throw Error('chart line');const max=Math.max(1,...v,line??0),tick=max<=10?2:max<=25?5:max<=60?10:20,top=Math.ceil(max/tick)*tick,H=180,Y=220,X=44,W=290,gap=W/v.length,bw=Math.min(36,gap*.65),unit=q.unit?T(...q.unit):T('Counters','棋子數');let grid='',bars='';

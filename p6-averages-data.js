@@ -767,44 +767,239 @@ window.MathQuizP6AveragesData={
       ],
       "normal": [
         {
-          "id": "p6-averagebars-normal-1",
+          "id": "p6-averagebars-normal-1-r2",
           "lesson": "p6-averagebars",
           "objective": "6D1.1",
           "type": "decimal",
-          "hint": [
-            "Estimate a level. Move the parts above it into the gaps below.",
-            "估一個水平，把線上多出的部分填到線下空位。"
-          ],
           "requiredReason": false,
           "reasonLabel": [
             "How did you check?",
             "你怎樣核對？"
           ],
+          "prompt": [
+            "The bars show counters on four trays. Share all the counters equally. How many will each tray hold?",
+            "棒形圖顯示四個盤子的棋子數量。把所有棋子平均分配，每盤有多少粒？"
+          ],
+          "hint": [
+            "Imagine a level where the extra counters fill the gaps.",
+            "想像一條水平線，線上多出的棋子剛好填滿線下的空位。"
+          ],
+          "feedback": [
+            "There are 4 + 7 + 9 + 12 = 32 counters. Each tray gets 32 ÷ 4 = 8. Check by moving 4 from D to A and 1 from C to B.",
+            "共有4＋7＋9＋12＝32粒，每盤有32÷4＝8粒。把D盤的4粒移到A盤，再把C盤的1粒移到B盤，便可驗算。"
+          ],
+          "answer": "8",
           "values": [
-            "2",
-            "6",
-            "8",
+            "4",
+            "7",
+            "9",
             "12"
           ],
+          "estimate": true,
           "operation": "mean",
-          "answer": "7",
           "unitLabel": [
             "counters",
             "粒"
           ],
-          "feedback": [
-            "2 + 6 + 8 + 12 = 28; 28 ÷ 4 = 7.",
-            "2 + 6 + 8 + 12 = 28；28 ÷ 4 = 7。"
+          "meanFigure": {
+            "values": [
+              "4",
+              "7",
+              "9",
+              "12"
+            ],
+            "unit": [
+              "Counters",
+              "棋子數"
+            ]
+          }
+        },
+        {
+          "id": "p6-averagebars-normal-2-r2",
+          "lesson": "p6-averagebars",
+          "objective": "6D1.1",
+          "type": "decimal",
+          "requiredReason": false,
+          "reasonLabel": [
+            "How did you check?",
+            "你怎樣核對？"
           ],
           "prompt": [
-            "Estimate from the bars. Then calculate the average.",
-            "先看棒形圖估計，再計算平均數。"
+            "Tray A is empty. The teacher shares the counters among all four trays, including A. How many go on each?",
+            "A盤是空的。老師把棋子平均分到包括A盤在內的四個盤子，每盤有多少粒？"
+          ],
+          "hint": [
+            "Does an empty tray still get a share?",
+            "空盤也要分到棋子嗎？"
+          ],
+          "feedback": [
+            "The total is 0 + 6 + 10 + 12 = 28. A contributes zero but receives a share. Divide by 4 to get 7 counters per tray.",
+            "共有0＋6＋10＋12＝28粒。A盤原有0粒，但也要分得一份，所以每盤有28÷4＝7粒。"
+          ],
+          "answer": "7",
+          "values": [
+            "0",
+            "6",
+            "10",
+            "12"
+          ],
+          "estimate": true,
+          "operation": "mean",
+          "unitLabel": [
+            "counters",
+            "粒"
           ],
           "meanFigure": {
             "values": [
-              "2",
+              "0",
               "6",
+              "10",
+              "12"
+            ],
+            "unit": [
+              "Counters",
+              "棋子數"
+            ]
+          }
+        },
+        {
+          "id": "p6-averagebars-normal-3-r2",
+          "lesson": "p6-averagebars",
+          "objective": "6D1.1",
+          "type": "decimal",
+          "requiredReason": false,
+          "reasonLabel": [
+            "How did you check?",
+            "你怎樣核對？"
+          ],
+          "prompt": [
+            "Tray D and its counters are put away. What is the average number of counters on the remaining trays?",
+            "把D盤連同盤中的棋子收起。餘下的盤子平均每盤有多少粒棋子？"
+          ],
+          "hint": [
+            "Which bars still count towards both the total and the number of trays?",
+            "哪些棒仍須計入棋子總數和盤子數目？"
+          ],
+          "feedback": [
+            "Only A, B and C remain. They hold 5 + 9 + 10 = 24 counters. The new average is 24 ÷ 3 = 8 counters per tray.",
+            "只剩A、B和C盤，共有5＋9＋10＝24粒。新的平均數是每盤24÷3＝8粒。"
+          ],
+          "answer": "8",
+          "values": [
+            "5",
+            "9",
+            "10",
+            "12"
+          ],
+          "estimate": true,
+          "operation": "withoutD",
+          "unitLabel": [
+            "counters",
+            "粒"
+          ],
+          "meanFigure": {
+            "values": [
+              "5",
+              "9",
+              "10",
+              "12"
+            ],
+            "unit": [
+              "Counters",
+              "棋子數"
+            ]
+          }
+        }
+      ],
+      "difficult": [
+        {
+          "id": "p6-averagebars-difficult-1-r2",
+          "lesson": "p6-averagebars",
+          "objective": "6D1.1",
+          "type": "decimal",
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "說明理由"
+          ],
+          "prompt": [
+            "Make all four trays equal. What is the fewest counters you must move? Explain why fewer cannot work.",
+            "使四盤的棋子數目相同，最少要移動多少粒棋子？說明為甚麼不能更少。"
+          ],
+          "hint": [
+            "After finding the equal share, count what the low trays need. A transfer fills one gap and reduces one surplus.",
+            "先求每盤應有的數量，再看不足的盤子共欠多少粒。移動一粒可以同時補足一粒和減少一粒。"
+          ],
+          "feedback": [
+            "32 ÷ 4 = 8 per tray. A needs 4 and B needs 2, so at least 6 must move. Move 4 from D to A and 2 from C to B. Six is enough.",
+            "每盤應有32÷4＝8粒。A欠4粒，B欠2粒，至少要移動6粒。從D移4粒到A，從C移2粒到B，剛好移6粒。"
+          ],
+          "answer": "6",
+          "values": [
+            "4",
+            "6",
+            "10",
+            "12"
+          ],
+          "estimate": true,
+          "operation": "moves",
+          "unitLabel": [
+            "counters",
+            "粒"
+          ],
+          "meanFigure": {
+            "values": [
+              "4",
+              "6",
+              "10",
+              "12"
+            ],
+            "unit": [
+              "Counters",
+              "棋子數"
+            ]
+          }
+        },
+        {
+          "id": "p6-averagebars-difficult-2-r2",
+          "lesson": "p6-averagebars",
+          "objective": "6D1.1",
+          "type": "decimal",
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "說明理由"
+          ],
+          "prompt": [
+            "The bars are correct. Ming reads A as 7 and uses the other bars correctly. By how many counters is his average too high?",
+            "圖中數據正確。小明把A盤看成7粒，其餘讀數正確。他算出的平均數比正確的多多少粒？"
+          ],
+          "hint": [
+            "How much did his total change? How many trays share that change?",
+            "總數多了多少粒？這個差額由多少個盤子分攤？"
+          ],
+          "feedback": [
+            "Ming adds 7 − 3 = 4 extra counters to the total. Across four trays the average increases by 4 ÷ 4 = 1 counter, from 8 to 9.",
+            "小明把總數多算了7－3＝4粒。分攤到四盤，平均每盤多了4÷4＝1粒，即由8粒變成9粒。"
+          ],
+          "answer": "1",
+          "values": [
+            "3",
+            "8",
+            "9",
+            "12"
+          ],
+          "estimate": true,
+          "operation": "misread",
+          "unitLabel": [
+            "counters",
+            "粒"
+          ],
+          "meanFigure": {
+            "values": [
+              "3",
               "8",
+              "9",
               "12"
             ],
             "unit": [
@@ -812,265 +1007,56 @@ window.MathQuizP6AveragesData={
               "棋子數"
             ]
           },
-          "estimate": true
+          "readAs": 7
         },
         {
-          "id": "p6-averagebars-normal-2",
+          "id": "p6-averagebars-difficult-3-r2",
           "lesson": "p6-averagebars",
           "objective": "6D1.1",
           "type": "decimal",
-          "hint": [
-            "Estimate a level. Move the parts above it into the gaps below.",
-            "估一個水平，把線上多出的部分填到線下空位。"
-          ],
-          "requiredReason": false,
-          "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
-          ],
-          "values": [
-            "0",
-            "6",
-            "12",
-            "18"
-          ],
-          "operation": "mean",
-          "answer": "9",
-          "unitLabel": [
-            "counters",
-            "粒"
-          ],
-          "feedback": [
-            "0 + 6 + 12 + 18 = 36; 36 ÷ 4 = 9.",
-            "0 + 6 + 12 + 18 = 36；36 ÷ 4 = 9。"
-          ],
-          "prompt": [
-            "Estimate from the bars. Then calculate the average.",
-            "先看棒形圖估計，再計算平均數。"
-          ],
-          "meanFigure": {
-            "values": [
-              "0",
-              "6",
-              "12",
-              "18"
-            ],
-            "unit": [
-              "Counters",
-              "棋子數"
-            ]
-          },
-          "estimate": true
-        },
-        {
-          "id": "p6-averagebars-normal-3",
-          "lesson": "p6-averagebars",
-          "objective": "6D1.1",
-          "type": "decimal",
-          "hint": [
-            "Estimate a level. Move the parts above it into the gaps below.",
-            "估一個水平，把線上多出的部分填到線下空位。"
-          ],
-          "requiredReason": false,
-          "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
-          ],
-          "values": [
-            "4",
-            "5",
-            "6",
-            "8",
-            "9",
-            "10"
-          ],
-          "operation": "mean",
-          "answer": "7",
-          "unitLabel": [
-            "counters",
-            "粒"
-          ],
-          "feedback": [
-            "4 + 5 + 6 + 8 + 9 + 10 = 42; 42 ÷ 6 = 7.",
-            "4 + 5 + 6 + 8 + 9 + 10 = 42；42 ÷ 6 = 7。"
-          ],
-          "prompt": [
-            "Estimate from the bars. Then calculate the average.",
-            "先看棒形圖估計，再計算平均數。"
-          ],
-          "meanFigure": {
-            "values": [
-              "4",
-              "5",
-              "6",
-              "8",
-              "9",
-              "10"
-            ],
-            "unit": [
-              "Counters",
-              "棋子數"
-            ]
-          },
-          "estimate": true
-        }
-      ],
-      "difficult": [
-        {
-          "id": "p6-averagebars-difficult-1",
-          "lesson": "p6-averagebars",
-          "objective": "6D1.1",
-          "type": "decimal",
-          "hint": [
-            "Estimate a level. Move the parts above it into the gaps below.",
-            "估一個水平，把線上多出的部分填到線下空位。"
-          ],
           "requiredReason": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
-          ],
-          "values": [
-            "1",
-            "3",
-            "5",
-            "7",
-            "9",
-            "11"
-          ],
-          "operation": "mean",
-          "answer": "6",
-          "unitLabel": [
-            "counters",
-            "粒"
-          ],
-          "feedback": [
-            "1 + 3 + 5 + 7 + 9 + 11 = 36; 36 ÷ 6 = 6.",
-            "1 + 3 + 5 + 7 + 9 + 11 = 36；36 ÷ 6 = 6。"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "prompt": [
-            "Estimate from the bars. Then calculate the average.",
-            "先看棒形圖估計，再計算平均數。"
+            "A fifth tray is added. The average rises to 9 counters per tray. How many counters are on the new tray? Explain why it needs more than 9.",
+            "加入第五盤後，平均每盤的棋子數目上升至9粒。新盤有多少粒？說明為甚麼要多於9粒。"
           ],
-          "meanFigure": {
-            "values": [
-              "1",
-              "3",
-              "5",
-              "7",
-              "9",
-              "11"
-            ],
-            "unit": [
-              "Counters",
-              "棋子數"
-            ]
-          },
-          "estimate": true
-        },
-        {
-          "id": "p6-averagebars-difficult-2",
-          "lesson": "p6-averagebars",
-          "objective": "6D1.1",
-          "type": "decimal",
           "hint": [
-            "Estimate a level. Move the parts above it into the gaps below.",
-            "估一個水平，把線上多出的部分填到線下空位。"
-          ],
-          "requiredReason": true,
-          "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
-          ],
-          "values": [
-            "0",
-            "4",
-            "6",
-            "8",
-            "12",
-            "18"
-          ],
-          "operation": "mean",
-          "answer": "8",
-          "unitLabel": [
-            "counters",
-            "粒"
+            "Compare the total needed for five trays with the total shown.",
+            "比較五盤所需的總數和圖中四盤的總數。"
           ],
           "feedback": [
-            "0 + 4 + 6 + 8 + 12 + 18 = 48; 48 ÷ 6 = 8.",
-            "0 + 4 + 6 + 8 + 12 + 18 = 48；48 ÷ 6 = 8。"
+            "Five trays need 5 × 9 = 45 counters. The four hold 6 + 8 + 9 + 12 = 35, one short of 36. The new tray supplies 45 − 35 = 10, covering that shortfall.",
+            "五盤需5×9＝45粒。原有四盤共6＋8＋9＋12＝35粒，比36粒少1粒。新盤要有45－35＝10粒，才可補回不足的1粒。"
           ],
-          "prompt": [
-            "Estimate from the bars. Then calculate the average.",
-            "先看棒形圖估計，再計算平均數。"
-          ],
-          "meanFigure": {
-            "values": [
-              "0",
-              "4",
-              "6",
-              "8",
-              "12",
-              "18"
-            ],
-            "unit": [
-              "Counters",
-              "棋子數"
-            ]
-          },
-          "estimate": true
-        },
-        {
-          "id": "p6-averagebars-difficult-3",
-          "lesson": "p6-averagebars",
-          "objective": "6D1.1",
-          "type": "decimal",
-          "hint": [
-            "Estimate a level. Move the parts above it into the gaps below.",
-            "估一個水平，把線上多出的部分填到線下空位。"
-          ],
-          "requiredReason": true,
-          "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
-          ],
-          "values": [
-            "5",
-            "7",
-            "9",
-            "11",
-            "13",
-            "15"
-          ],
-          "operation": "mean",
           "answer": "10",
+          "values": [
+            "6",
+            "8",
+            "9",
+            "12"
+          ],
+          "estimate": true,
+          "operation": "fifth",
           "unitLabel": [
             "counters",
             "粒"
           ],
-          "feedback": [
-            "5 + 7 + 9 + 11 + 13 + 15 = 60; 60 ÷ 6 = 10.",
-            "5 + 7 + 9 + 11 + 13 + 15 = 60；60 ÷ 6 = 10。"
-          ],
-          "prompt": [
-            "Estimate from the bars. Then calculate the average.",
-            "先看棒形圖估計，再計算平均數。"
-          ],
           "meanFigure": {
             "values": [
-              "5",
-              "7",
+              "6",
+              "8",
               "9",
-              "11",
-              "13",
-              "15"
+              "12"
             ],
             "unit": [
               "Counters",
               "棋子數"
             ]
           },
-          "estimate": true
+          "target": 9
         }
       ]
     },
@@ -1269,227 +1255,219 @@ window.MathQuizP6AveragesData={
       ],
       "normal": [
         {
-          "id": "p6-totalcount-normal-1",
+          "id": "p6-totalcount-normal-1-r2",
           "lesson": "p6-totalcount",
           "objective": "6D1.2",
           "type": "decimal",
-          "hint": [
-            "Average = total ÷ number of values. Count any zero.",
-            "平均數 = 總數 ÷ 數據個數，零也要計入個數。"
-          ],
           "requiredReason": false,
           "reasonLabel": [
             "How did you check?",
             "你怎樣核對？"
           ],
+          "prompt": [
+            "Over four mornings, Wai walks to school in 10, 15, 11 and 14 minutes. What is the average time per walk?",
+            "小偉連續四天早上步行上學，分別用了10、15、11和14分鐘。平均每次用多少分鐘？"
+          ],
+          "hint": [
+            "Pair short walks with long walks to find the total.",
+            "把較短和較長的時間配對，先求總時間。"
+          ],
+          "feedback": [
+            "10 + 15 and 11 + 14 both make 25 minutes. The four walks take 50 minutes, so the average is 50 ÷ 4 = 12.5 minutes.",
+            "10＋15和11＋14都是25分鐘。四次共用50分鐘，平均每次50÷4＝12.5分鐘。"
+          ],
+          "answer": "12.5",
           "values": [
-            "3",
-            "5",
-            "8",
+            "10",
+            "15",
+            "11",
+            "14"
+          ],
+          "estimate": true,
+          "operation": "mean",
+          "unitLabel": [
+            "minutes",
+            "分鐘"
+          ]
+        },
+        {
+          "id": "p6-totalcount-normal-2-r2",
+          "lesson": "p6-totalcount",
+          "objective": "6D1.2",
+          "type": "decimal",
+          "requiredReason": false,
+          "reasonLabel": [
+            "How did you check?",
+            "你怎樣核對？"
+          ],
+          "prompt": [
+            "Rainfall was 12 mm on Monday, none on Tuesday, 6 mm on Wednesday and 10 mm on Thursday. Find the daily average over these four days.",
+            "星期一至四的雨量依次為12毫米、沒有下雨、6毫米和10毫米。這四天平均每天的雨量是多少毫米？"
+          ],
+          "hint": [
+            "A dry day is a recorded day. What number represents it?",
+            "沒有下雨也是一天的紀錄，應用甚麼數表示？"
+          ],
+          "feedback": [
+            "The total is 12 + 0 + 6 + 10 = 28 mm. All four days count, so the daily average is 28 ÷ 4 = 7 mm.",
+            "總雨量是12＋0＋6＋10＝28毫米。沒有下雨的一天也算在內，平均每天28÷4＝7毫米。"
+          ],
+          "answer": "7",
+          "values": [
+            "12",
+            "0",
+            "6",
             "10"
           ],
+          "estimate": true,
           "operation": "mean",
-          "answer": "6.5",
           "unitLabel": [
-            "counters",
-            "粒"
-          ],
-          "feedback": [
-            "3 + 5 + 8 + 10 = 26; 26 ÷ 4 = 6.5.",
-            "3 + 5 + 8 + 10 = 26；26 ÷ 4 = 6.5。"
-          ],
-          "prompt": [
-            "Counts: 3, 5, 8, 10. Find the average.",
-            "數量：3、5、8、10，求平均數。"
-          ],
-          "estimate": true
+            "mm",
+            "毫米"
+          ]
         },
         {
-          "id": "p6-totalcount-normal-2",
+          "id": "p6-totalcount-normal-3-r2",
           "lesson": "p6-totalcount",
           "objective": "6D1.2",
           "type": "decimal",
-          "hint": [
-            "Average = total ÷ number of values. Count any zero.",
-            "平均數 = 總數 ÷ 數據個數，零也要計入個數。"
-          ],
           "requiredReason": false,
           "reasonLabel": [
             "How did you check?",
             "你怎樣核對？"
           ],
+          "prompt": [
+            "Lam ran 2.5 km twice, 4 km once and 5 km once. What was the average distance per run?",
+            "小林跑了兩次2.5公里、一次4公里和一次5公里。平均每次跑多少公里？"
+          ],
+          "hint": [
+            "List one distance for every run, even when distances repeat.",
+            "每次跑步都列出一次距離，包括重複的距離。"
+          ],
+          "feedback": [
+            "The two shorter runs total 5 km. The four runs total 5 + 4 + 5 = 14 km. Divide by four runs to get 3.5 km.",
+            "兩次較短的路程共5公里。四次共跑5＋4＋5＝14公里，平均每次14÷4＝3.5公里。"
+          ],
+          "answer": "3.5",
           "values": [
-            "0",
+            "2.5",
+            "2.5",
             "4",
-            "6",
-            "8",
-            "12",
-            "18"
+            "5"
           ],
+          "estimate": true,
           "operation": "mean",
-          "answer": "8",
           "unitLabel": [
-            "counters",
-            "粒"
-          ],
-          "feedback": [
-            "0 + 4 + 6 + 8 + 12 + 18 = 48; 48 ÷ 6 = 8.",
-            "0 + 4 + 6 + 8 + 12 + 18 = 48；48 ÷ 6 = 8。"
-          ],
-          "prompt": [
-            "Counts: 0, 4, 6, 8, 12, 18. Find the average.",
-            "數量：0、4、6、8、12、18，求平均數。"
-          ],
-          "estimate": true
-        },
-        {
-          "id": "p6-totalcount-normal-3",
-          "lesson": "p6-totalcount",
-          "objective": "6D1.2",
-          "type": "decimal",
-          "hint": [
-            "Average = total ÷ number of values. Count any zero.",
-            "平均數 = 總數 ÷ 數據個數，零也要計入個數。"
-          ],
-          "requiredReason": false,
-          "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
-          ],
-          "values": [
-            "1.2",
-            "2.4",
-            "3.6"
-          ],
-          "operation": "mean",
-          "answer": "2.4",
-          "unitLabel": [
-            "cm",
-            "厘米"
-          ],
-          "feedback": [
-            "1.2 + 2.4 + 3.6 = 7.2; 7.2 ÷ 3 = 2.4.",
-            "1.2 + 2.4 + 3.6 = 7.2；7.2 ÷ 3 = 2.4。"
-          ],
-          "prompt": [
-            "Lengths (cm): 1.2, 2.4, 3.6. Find the average.",
-            "長度（厘米）：1.2、2.4、3.6，求平均數。"
-          ],
-          "estimate": true
+            "km",
+            "公里"
+          ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-totalcount-difficult-1",
+          "id": "p6-totalcount-difficult-1-r2",
           "lesson": "p6-totalcount",
           "objective": "6D1.2",
           "type": "decimal",
-          "hint": [
-            "Average = total ÷ number of values. Count any zero.",
-            "平均數 = 總數 ÷ 數據個數，零也要計入個數。"
-          ],
           "requiredReason": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
-          ],
-          "values": [
-            "1",
-            "2",
-            "3",
-            "4",
-            "5",
-            "6"
-          ],
-          "operation": "mean",
-          "answer": "3.5",
-          "unitLabel": [
-            "counters",
-            "粒"
-          ],
-          "feedback": [
-            "1 + 2 + 3 + 4 + 5 + 6 = 21; 21 ÷ 6 = 3.5.",
-            "1 + 2 + 3 + 4 + 5 + 6 = 21；21 ÷ 6 = 3.5。"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "prompt": [
-            "Counts: 1, 2, 3, 4, 5, 6. Find the average.",
-            "數量：1、2、3、4、5、6，求平均數。"
+            "Two classes each read 8 books. Three other classes each read 12. Jo averages 8 and 12 to get 10. Find the true average per class and explain the error.",
+            "兩班各讀了8本書，另外三班各讀了12本。阿祖把8和12相加再除以2，得10。求每班真正的平均數，並說明錯處。"
           ],
-          "estimate": true
-        },
-        {
-          "id": "p6-totalcount-difficult-2",
-          "lesson": "p6-totalcount",
-          "objective": "6D1.2",
-          "type": "decimal",
           "hint": [
-            "Average = total ÷ number of values. Count any zero.",
-            "平均數 = 總數 ÷ 數據個數，零也要計入個數。"
-          ],
-          "requiredReason": true,
-          "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
-          ],
-          "values": [
-            "2.5",
-            "3.5",
-            "4.5",
-            "5.5"
-          ],
-          "operation": "mean",
-          "answer": "4",
-          "unitLabel": [
-            "cm",
-            "厘米"
+            "Do the two numbers represent equal numbers of classes?",
+            "兩個數值所代表的班數相同嗎？"
           ],
           "feedback": [
-            "2.5 + 3.5 + 4.5 + 5.5 = 16; 16 ÷ 4 = 4.",
-            "2.5 + 3.5 + 4.5 + 5.5 = 16；16 ÷ 4 = 4。"
+            "Jo counts both sets equally. There are more classes reading 12. The total is 2 × 8 + 3 × 12 = 52 books. The average is 52 ÷ 5 = 10.4 books.",
+            "阿祖把兩組視為班數相同，但讀12本的班較多。總數是2×8＋3×12＝52本，平均每班52÷5＝10.4本。"
           ],
-          "prompt": [
-            "Lengths (cm): 2.5, 3.5, 4.5, 5.5. Find the average.",
-            "長度（厘米）：2.5、3.5、4.5、5.5，求平均數。"
-          ],
-          "estimate": true
-        },
-        {
-          "id": "p6-totalcount-difficult-3",
-          "lesson": "p6-totalcount",
-          "objective": "6D1.2",
-          "type": "decimal",
-          "hint": [
-            "Average = total ÷ number of values. Count any zero.",
-            "平均數 = 總數 ÷ 數據個數，零也要計入個數。"
-          ],
-          "requiredReason": true,
-          "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
-          ],
+          "answer": "10.4",
           "values": [
-            "0",
-            "0",
-            "4",
+            "8",
             "8",
             "12",
-            "18"
+            "12",
+            "12"
           ],
+          "estimate": true,
           "operation": "mean",
-          "answer": "7",
           "unitLabel": [
-            "counters",
-            "粒"
-          ],
-          "feedback": [
-            "0 + 0 + 4 + 8 + 12 + 18 = 42; 42 ÷ 6 = 7.",
-            "0 + 0 + 4 + 8 + 12 + 18 = 42；42 ÷ 6 = 7。"
+            "books",
+            "本"
+          ]
+        },
+        {
+          "id": "p6-totalcount-difficult-2-r2",
+          "lesson": "p6-totalcount",
+          "objective": "6D1.2",
+          "type": "decimal",
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "說明理由"
           ],
           "prompt": [
-            "Counts: 0, 0, 4, 8, 12, 18. Find the average.",
-            "數量：0、0、4、8、12、18，求平均數。"
+            "Four journeys averaged 10 minutes. One time was entered as 16 instead of 12 minutes. Find the corrected average and explain why it changes by less than 4 minutes.",
+            "四次行程平均用10分鐘，其中一次把12分鐘誤記為16分鐘。改正後平均用多少分鐘？為甚麼平均數的變化少於4分鐘？"
           ],
-          "estimate": true
+          "hint": [
+            "Correct the total before sharing the change across the journeys.",
+            "先改正總時間，再把差額分攤到各次行程。"
+          ],
+          "feedback": [
+            "The recorded total is 4 × 10 = 40 minutes. Remove 4 minutes to get 36. The average is 36 ÷ 4 = 9 minutes. A 4-minute error changes the average by only 1 minute.",
+            "原記錄共4×10＝40分鐘，減去多記的4分鐘後是36分鐘。平均36÷4＝9分鐘。4分鐘的誤差分攤到四次，平均數只相差1分鐘。"
+          ],
+          "answer": "9",
+          "estimate": true,
+          "operation": "correctMean",
+          "unitLabel": [
+            "minutes",
+            "分鐘"
+          ],
+          "count": 4,
+          "mean": "10",
+          "excess": "4"
+        },
+        {
+          "id": "p6-totalcount-difficult-3-r2",
+          "lesson": "p6-totalcount",
+          "objective": "6D1.2",
+          "type": "decimal",
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "說明理由"
+          ],
+          "prompt": [
+            "A club met on three days with 15, 18 and 21 pupils. A fourth meeting was cancelled. Ben divides by 4. Find the average attendance per meeting held and explain your divisor.",
+            "學會舉行了三次聚會，分別有15、18和21人出席。第四次取消了。小斌用4作除數。求每次已舉行的聚會的平均出席人數，並說明所用的除數。"
+          ],
+          "hint": [
+            "Is a cancelled meeting the same as a meeting that nobody attended?",
+            "取消聚會和舉行了聚會但無人出席有分別嗎？"
+          ],
+          "feedback": [
+            "Only three meetings took place. The cancelled one is outside the set. Divide 15 + 18 + 21 = 54 by 3 to get 18 pupils per meeting.",
+            "只舉行了三次聚會，取消的一次不計算在內。總出席人次為15＋18＋21＝54，平均每次54÷3＝18人。"
+          ],
+          "answer": "18",
+          "values": [
+            "15",
+            "18",
+            "21"
+          ],
+          "estimate": true,
+          "operation": "mean",
+          "unitLabel": [
+            "pupils",
+            "人"
+          ]
         }
       ]
     },
@@ -1718,273 +1696,219 @@ window.MathQuizP6AveragesData={
       ],
       "normal": [
         {
-          "id": "p6-missingdatum-normal-1",
+          "id": "p6-missingdatum-normal-1-r2",
           "lesson": "p6-missingdatum",
           "objective": "6D1.3",
           "type": "decimal",
-          "hint": [
-            "Find the total: average × count. Subtract the known values.",
-            "先用平均數乘個數求總數，再減去已知數據。"
-          ],
           "requiredReason": false,
           "reasonLabel": [
             "How did you check?",
             "你怎樣核對？"
           ],
-          "values": [
-            "2",
-            "4",
-            "8",
-            "10"
+          "prompt": [
+            "A pupil returned an average of 18 books per month over four months. The first three counts were 15, 18 and 21. How many were returned in month four?",
+            "一名學生四個月平均每月歸還18本書。首三個月分別還了15、18和21本，第四個月還了多少本？"
           ],
+          "hint": [
+            "How many books were returned in all four months?",
+            "四個月合共還了多少本書？"
+          ],
+          "feedback": [
+            "The total is 4 × 18 = 72 books. The first three months account for 54. That leaves 72 − 54 = 18 books.",
+            "四個月共還了4×18＝72本，首三個月共還了54本，第四個月還了72－54＝18本。"
+          ],
+          "answer": "18",
           "operation": "missing",
+          "count": 4,
+          "mean": "18",
+          "known": [
+            "15",
+            "18",
+            "21"
+          ],
+          "unitLabel": [
+            "books",
+            "本"
+          ]
+        },
+        {
+          "id": "p6-missingdatum-normal-2-r2",
+          "lesson": "p6-missingdatum",
+          "objective": "6D1.3",
+          "type": "decimal",
+          "requiredReason": false,
+          "reasonLabel": [
+            "How did you check?",
+            "你怎樣核對？"
+          ],
+          "prompt": [
+            "Three walks averaged 3.5 km. The first was 2.5 km and the last was 4 km. How long was the middle walk?",
+            "三次步行平均每次走3.5公里。第一次走2.5公里，最後一次走4公里。第二次走了多少公里？"
+          ],
+          "hint": [
+            "Work out the total distance, then remove both known distances.",
+            "先求總路程，再減去兩段已知的路程。"
+          ],
+          "feedback": [
+            "Together the walks covered 3 × 3.5 = 10.5 km. The known walks covered 6.5 km. The middle one was 10.5 − 6.5 = 4 km.",
+            "三次共走3×3.5＝10.5公里。已知兩次共走6.5公里，第二次走了10.5－6.5＝4公里。"
+          ],
           "answer": "4",
-          "unitLabel": [
-            "counters",
-            "粒"
-          ],
-          "feedback": [
-            "6 × 4 − (2 + 8 + 10) = 4. Substitute to check.",
-            "6 × 4 −（2 + 8 + 10）= 4，代回核對。"
-          ],
+          "operation": "missing",
+          "count": 3,
+          "mean": "3.5",
           "known": [
-            "2",
-            "8",
-            "10"
+            "2.5",
+            "4"
           ],
-          "count": 4,
-          "mean": "6",
-          "prompt": [
-            "2, ?, 8, 10. Average 6. Find ?.",
-            "2、?、8、10，平均數是6，求？。"
+          "unitLabel": [
+            "km",
+            "公里"
           ]
         },
         {
-          "id": "p6-missingdatum-normal-2",
+          "id": "p6-missingdatum-normal-3-r2",
           "lesson": "p6-missingdatum",
           "objective": "6D1.3",
           "type": "decimal",
-          "hint": [
-            "Find the total: average × count. Subtract the known values.",
-            "先用平均數乘個數求總數，再減去已知數據。"
-          ],
           "requiredReason": false,
           "reasonLabel": [
             "How did you check?",
             "你怎樣核對？"
           ],
-          "values": [
+          "prompt": [
+            "Over five days the average daily rainfall was 7 mm. One day was dry. Three other days had 6, 8 and 12 mm. How much rain fell on the remaining day?",
+            "五天平均每天的雨量是7毫米。一天沒有下雨，另三天的雨量分別是6、8和12毫米。餘下一天的雨量是多少毫米？"
+          ],
+          "hint": [
+            "Include the dry day when finding the total for the period.",
+            "求這段期間的總雨量時，記得包括沒有下雨的一天。"
+          ],
+          "feedback": [
+            "Five days give 5 × 7 = 35 mm. The four known readings total 0 + 6 + 8 + 12 = 26 mm. The missing reading is 9 mm.",
+            "五天共5×7＝35毫米。已知四天共0＋6＋8＋12＝26毫米，餘下一天有35－26＝9毫米。"
+          ],
+          "answer": "9",
+          "operation": "missing",
+          "count": 5,
+          "mean": "7",
+          "known": [
             "0",
-            "4",
             "6",
             "8",
-            "12",
-            "18"
+            "12"
           ],
-          "operation": "missing",
-          "answer": "0",
           "unitLabel": [
-            "counters",
-            "粒"
-          ],
-          "feedback": [
-            "8 × 6 − (4 + 6 + 8 + 12 + 18) = 0. Substitute to check.",
-            "8 × 6 −（4 + 6 + 8 + 12 + 18）= 0，代回核對。"
-          ],
-          "known": [
-            "4",
-            "6",
-            "8",
-            "12",
-            "18"
-          ],
-          "count": 6,
-          "mean": "8",
-          "prompt": [
-            "?, 4, 6, 8, 12, 18. Average 8. Find ?.",
-            "?、4、6、8、12、18，平均數是8，求？。"
-          ]
-        },
-        {
-          "id": "p6-missingdatum-normal-3",
-          "lesson": "p6-missingdatum",
-          "objective": "6D1.3",
-          "type": "decimal",
-          "hint": [
-            "Find the total: average × count. Subtract the known values.",
-            "先用平均數乘個數求總數，再減去已知數據。"
-          ],
-          "requiredReason": false,
-          "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
-          ],
-          "values": [
-            "1.5",
-            "2.5",
-            "3.5",
-            "4.5"
-          ],
-          "operation": "missing",
-          "answer": "4.5",
-          "unitLabel": [
-            "cm",
-            "厘米"
-          ],
-          "feedback": [
-            "3 × 4 − (1.5 + 2.5 + 3.5) = 4.5. Substitute to check.",
-            "3 × 4 −（1.5 + 2.5 + 3.5）= 4.5，代回核對。"
-          ],
-          "known": [
-            "1.5",
-            "2.5",
-            "3.5"
-          ],
-          "count": 4,
-          "mean": "3",
-          "prompt": [
-            "Lengths (cm): 1.5, 2.5, 3.5, ?. Average 3. Find ?.",
-            "長度（厘米）：1.5、2.5、3.5、?，平均數是3，求？。"
+            "mm",
+            "毫米"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-missingdatum-difficult-1",
+          "id": "p6-missingdatum-difficult-1-r2",
           "lesson": "p6-missingdatum",
           "objective": "6D1.3",
           "type": "decimal",
-          "hint": [
-            "Find the total: average × count. Subtract the known values.",
-            "先用平均數乘個數求總數，再減去已知數據。"
-          ],
           "requiredReason": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
+            "Explain your reasoning",
+            "說明理由"
           ],
-          "values": [
-            "2",
-            "4",
-            "6",
-            "8",
-            "10",
-            "12"
+          "prompt": [
+            "After three rounds the average score was 12 points. After round four it was 14. Mei says she scored 2 in round four. Find her score and explain the mistake.",
+            "三輪後平均每輪得12分，第四輪後平均每輪得14分。小美說第四輪得了2分。求她第四輪的得分，並說明錯處。"
           ],
-          "operation": "missing",
-          "answer": "6",
-          "unitLabel": [
-            "counters",
-            "粒"
+          "hint": [
+            "The two averages cover different numbers of rounds. Rebuild each total.",
+            "兩個平均數所涵蓋的輪數不同。分別求出兩個總分。"
           ],
           "feedback": [
-            "7 × 6 − (2 + 4 + 8 + 10 + 12) = 6. Substitute to check.",
-            "7 × 6 −（2 + 4 + 8 + 10 + 12）= 6，代回核對。"
+            "The first total is 3 × 12 = 36 points. The new total is 4 × 14 = 56. Round four added 56 − 36 = 20 points. The 2 points are the rise in the average.",
+            "首三輪共3×12＝36分，四輪共4×14＝56分。第四輪得56－36＝20分。2分只是平均數的升幅。"
           ],
+          "answer": "20",
+          "operation": "missing",
+          "count": 4,
+          "mean": "14",
           "known": [
-            "2",
-            "4",
-            "8",
-            "10",
-            "12"
+            "36"
           ],
-          "count": 6,
-          "mean": "7",
-          "prompt": [
-            "2, 4, ?, 8, 10, 12. Average 7. Find ?.",
-            "2、4、?、8、10、12，平均數是7，求？。"
+          "unitLabel": [
+            "points",
+            "分"
           ]
         },
         {
-          "id": "p6-missingdatum-difficult-2",
+          "id": "p6-missingdatum-difficult-2-r2",
           "lesson": "p6-missingdatum",
           "objective": "6D1.3",
           "type": "decimal",
-          "hint": [
-            "Find the total: average × count. Subtract the known values.",
-            "先用平均數乘個數求總數，再減去已知數據。"
-          ],
           "requiredReason": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
+            "Explain your reasoning",
+            "說明理由"
           ],
-          "values": [
-            "0",
-            "3",
-            "6",
-            "9",
-            "12",
-            "18"
+          "prompt": [
+            "Four bags average 13 beads each. A has 8 and B has 12. D has 4 more than C. How many are in C? Explain why splitting the remainder equally is not enough.",
+            "四袋珠子平均每袋13粒。A袋有8粒，B袋有12粒，D袋比C袋多4粒。C袋有多少粒？為甚麼不能把餘數直接平分？"
           ],
-          "operation": "missing",
-          "answer": "9",
-          "unitLabel": [
-            "counters",
-            "粒"
+          "hint": [
+            "Set aside the extra beads in D before making two equal shares.",
+            "先取出D袋多出的珠子，再分成相等的兩份。"
           ],
           "feedback": [
-            "8 × 6 − (0 + 3 + 6 + 12 + 18) = 9. Substitute to check.",
-            "8 × 6 −（0 + 3 + 6 + 12 + 18）= 9，代回核對。"
+            "C and D together have 4 × 13 − 8 − 12 = 32 beads. Remove the extra 4. C has (32 − 4) ÷ 2 = 14 and D has 18. Equal bags would break the condition.",
+            "C和D共4×13－8－12＝32粒。先扣除多出的4粒，C有（32－4）÷2＝14粒，D有18粒。直接平分便不符合相差4粒的條件。"
           ],
+          "answer": "14",
+          "operation": "unequalPair",
+          "count": 4,
+          "mean": "13",
           "known": [
-            "0",
-            "3",
-            "6",
-            "12",
-            "18"
+            "8",
+            "12"
           ],
-          "count": 6,
-          "mean": "8",
-          "prompt": [
-            "0, 3, 6, ?, 12, 18. Average 8. Find ?.",
-            "0、3、6、?、12、18，平均數是8，求？。"
-          ]
+          "unitLabel": [
+            "beads",
+            "粒"
+          ],
+          "extra": "4"
         },
         {
-          "id": "p6-missingdatum-difficult-3",
+          "id": "p6-missingdatum-difficult-3-r2",
           "lesson": "p6-missingdatum",
           "objective": "6D1.3",
           "type": "decimal",
-          "hint": [
-            "Find the total: average × count. Subtract the known values.",
-            "先用平均數乘個數求總數，再減去已知數據。"
-          ],
           "requiredReason": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
+            "Explain your reasoning",
+            "說明理由"
           ],
-          "values": [
-            "5",
-            "7",
-            "9",
-            "11",
-            "13",
-            "15"
+          "prompt": [
+            "Four practice sessions must average at least 20 minutes. The first three lasted 15, 18 and 23 minutes. What is the shortest possible fourth session? Show why one minute less fails.",
+            "四次練習平均每次最少要有20分鐘。首三次分別用了15、18和23分鐘。第四次最少要練習多少分鐘？說明少1分鐘為何不行。"
           ],
-          "operation": "missing",
-          "answer": "13",
-          "unitLabel": [
-            "counters",
-            "粒"
+          "hint": [
+            "What is the smallest total time that meets the target?",
+            "達到目標所需的最短總時間是多少？"
           ],
           "feedback": [
-            "10 × 6 − (5 + 7 + 9 + 11 + 15) = 13. Substitute to check.",
-            "10 × 6 −（5 + 7 + 9 + 11 + 15）= 13，代回核對。"
+            "At least 4 × 20 = 80 minutes are needed. The first three total 56, so the minimum is 80 − 56 = 24 minutes. With 23 the total is only 79.",
+            "最少需要4×20＝80分鐘。首三次共56分鐘，第四次最少要80－56＝24分鐘。若只練習23分鐘，合共只有79分鐘。"
           ],
+          "answer": "24",
+          "operation": "missing",
+          "count": 4,
+          "mean": "20",
           "known": [
-            "5",
-            "7",
-            "9",
-            "11",
-            "15"
+            "15",
+            "18",
+            "23"
           ],
-          "count": 6,
-          "mean": "10",
-          "prompt": [
-            "5, 7, 9, 11, ?, 15. Average 10. Find ?.",
-            "5、7、9、11、?、15，平均數是10，求？。"
+          "unitLabel": [
+            "minutes",
+            "分鐘"
           ]
         }
       ]
