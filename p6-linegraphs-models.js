@@ -6,7 +6,31 @@ function chart(q,c,opts={}){const {T,E}=c,cs=coords(q),col=['#155e75','#9a3412']
 cs.forEach((pts,s)=>{pts.forEach((p,i)=>{if(!p)return;if(opts.bars){marks+=`<rect x="${p.x-8}" y="${p.y}" width="16" height="${230-p.y}" fill="#a7d2d2" stroke="${col[s]}"/>`;}else marks+=s?`<rect data-point="${s}:${i}" x="${p.x-4}" y="${p.y-4}" width="8" height="8" fill="white" stroke="${col[s]}" stroke-width="2"/>`:`<circle data-point="${s}:${i}" cx="${p.x}" cy="${p.y}" r="4" fill="${col[s]}"/>`;if(i&&pts[i-1]&&!opts.bars&&opts.join!==false){const b=pts[i-1];lines+=`<line data-segment="${s}:${i}" x1="${b.x}" y1="${b.y}" x2="${p.x}" y2="${p.y}" stroke="${col[s]}" stroke-width="2" ${s?'stroke-dasharray="6 3"':''}/>`;}});});
 const desc=q.series.map(s=>T(...s.name)+': '+s.values.map((v,i)=>q.times[i]+' → '+(v===null?'?':v)).join(', ')).join('; '),title=T(...q.title),xlab=T(...q.xLabel),ylab=T(...q.yLabel);return `<figure class="lg-chart"><figcaption>${E(title)} · ${T('Example data','例子數據')}</figcaption><svg viewBox="0 0 370 292" role="img" aria-label="${E(title+'. '+xlab+'. '+ylab+'. '+desc)}"><text x="50" y="18" font-size="12">${E(ylab.slice(0,32))}</text>${q.series.map((s,i)=>`<text x="${50+i*140}" y="43" fill="${col[i]}" font-size="12">${i?'□ - -':'● ━'} ${E(T(...s.name).slice(0,12))}</text>`).join('')}${grid}${lines}${marks}<text x="190" y="275" text-anchor="middle" font-size="12">${E(xlab.slice(0,32))}</text></svg>${q.min?`<figcaption>${T('Vertical axis begins at','縱軸由')} ${q.min}.</figcaption>`:''}</figure>`;
 }
-function calculate(q){const g=q.sourceFigure||q.lineFigure,v=g.series[q.series||0].values;if(q.operation==='read'||q.operation==='repair')return String(v[q.index]);if(q.operation==='difference')return String(Math.abs(v[q.last]-v[q.first]));if(q.operation==='gap')return String(Math.abs(g.series[0].values[q.index]-g.series[1].values[q.index]));if(q.operation==='higher')return g.series[0].values[q.index]>g.series[1].values[q.index]?'A':'B';throw Error('not a calculation');}
+function calculate(q){const g=q.sourceFigure||q.lineFigure,v=g.series[q.series||0].values;
+const b=g.series[1]?.values,p=q.lineFigure?.series[0].values;
+const rises=a=>a.slice(1).reduce((total,x,i)=>total+Math.max(0,x-a[i]),0);
+const largestFall=a=>Math.max(0,...a.slice(1).map((x,i)=>a[i]-x));
+switch(q.operation){
+case 'riseSum':return String(rises(v));
+case 'range':return String(Math.max(...v)-Math.min(...v));
+case 'target':return String(v[1]-v[2]);
+case 'over':return String(rises(v)-(v[3]-v[0]));
+case 'corrected':return String(v[3]+5-v[0]);
+case 'equal':return String((v[0]+v[3])/2);
+case 'maxGap':return String(Math.max(...v.map((x,i)=>Math.abs(x-b[i]))));
+case 'count':return String(v.filter((x,i)=>x>b[i]).length);
+case 'bChange':return String(b[3]-b[2]);
+case 'more':return String(Math.abs((v[3]-v[0])-(b[3]-b[0])));
+case 'offset':return String(b[3]-5-v[3]);
+case 'swap':return String(b[1]-v[0]);
+case 'errorSize':return String(p[1]-v[1]);
+case 'wrongTime':return String(g.times[v.findIndex((x,i)=>x!==p[i])]);
+case 'wrongCount':return String(v.filter((x,i)=>x!==p[i]).length);
+case 'links':return String(v.slice(1).filter((x,i)=>x!==p[i+1]||v[i]!==p[i]).length);
+case 'netError':return String(Math.abs((p[3]-p[0])-(v[3]-v[0])));
+case 'falls':return String(largestFall(p)-largestFall(v));
+}
+if(q.operation==='read'||q.operation==='repair')return String(v[q.index]);if(q.operation==='difference')return String(Math.abs(v[q.last]-v[q.first]));if(q.operation==='gap')return String(Math.abs(g.series[0].values[q.index]-g.series[1].values[q.index]));if(q.operation==='higher')return g.series[0].values[q.index]>g.series[1].values[q.index]?'A':'B';throw Error('not a calculation');}
 const presets=[
 {times:[0,1,2,3],series:[{name:['A','A'],values:[12,18,15,21]}],title:['Water temperature','水溫'],xLabel:['Time (min)','時間（分鐘）'],yLabel:['Temperature (°C)','溫度（°C）'],min:0,max:30,tick:5},
 {times:[0,1,3,6],series:[{name:['A','A'],values:[20,25,30,25]},{name:['B','B'],values:[25,20,25,30]}],title:['Two water samples','兩份水樣本'],xLabel:['Time (min)','時間（分鐘）'],yLabel:['Temperature (°C)','溫度（°C）'],min:0,max:40,tick:5},

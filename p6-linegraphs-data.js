@@ -253,14 +253,10 @@ window.MathQuizP6LineGraphsData={
       ],
       "normal": [
         {
-          "id": "p6-barslines-normal-1",
+          "id": "p6-barslines-normal-1-r2",
           "lesson": "p6-barslines",
           "objective": "6D2.1",
           "type": "choice",
-          "hint": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
-          ],
           "requiredReason": false,
           "reasonLabel": [
             "How did you check?",
@@ -268,40 +264,47 @@ window.MathQuizP6LineGraphsData={
           ],
           "operation": "reasoning",
           "prompt": [
-            "Which order belongs on a time axis?",
-            "時間軸應用哪個次序？"
+            "A library records visitors each Friday for six weeks. Which graph best shows how the weekly count changes?",
+            "圖書館連續六星期記錄每個星期五的入館人次。哪種圖最適合顯示每星期的變化？"
           ],
-          "answer": "yes",
           "options": [
             [
-              "no",
+              "a",
               [
-                "Largest value first",
-                "最大數值在先"
+                "Bars for book types",
+                "按圖書種類繪棒形圖"
               ]
             ],
             [
-              "yes",
+              "b",
               [
-                "Day 1, Day 2, Day 3",
-                "第1、2、3天"
+                "A line in week order",
+                "按星期順序繪折線圖"
+              ]
+            ],
+            [
+              "c",
+              [
+                "A line in order of visitor count",
+                "按人次多少繪折線圖"
               ]
             ]
           ],
+          "answer": "b",
+          "hint": [
+            "What should go along the bottom axis?",
+            "橫軸應表示甚麼？"
+          ],
           "feedback": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
+            "Each point represents one Friday. Joining them in time order shows rises and falls. Sorting by count hides them.",
+            "每點代表一個星期五，按時間順序連線才看得到升跌。按人次排列會掩蓋變化。"
           ]
         },
         {
-          "id": "p6-barslines-normal-2",
+          "id": "p6-barslines-normal-2-r2",
           "lesson": "p6-barslines",
           "objective": "6D2.1",
           "type": "choice",
-          "hint": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
-          ],
           "requiredReason": false,
           "reasonLabel": [
             "How did you check?",
@@ -309,40 +312,47 @@ window.MathQuizP6LineGraphsData={
           ],
           "operation": "reasoning",
           "prompt": [
-            "A line falls between two observations. What happened?",
-            "兩次觀測之間的線向下，表示甚麼？"
+            "At lunch, 12 pupils chose rice, 18 chose noodles and 9 chose bread. How should you compare the counts?",
+            "午膳時，12人選飯，18人選麵，9人選麵包。應怎樣比較人數？"
           ],
-          "answer": "yes",
           "options": [
             [
-              "yes",
+              "a",
               [
-                "The later value is smaller",
-                "後來的數值較小"
+                "Separate bars from zero",
+                "從零開始畫獨立的棒"
               ]
             ],
             [
-              "no",
+              "b",
               [
-                "The later value is negative",
-                "後來的數值是負數"
+                "Join the three counts in menu order",
+                "按餐牌次序連線"
+              ]
+            ],
+            [
+              "c",
+              [
+                "Join from smallest to largest",
+                "從小至大連線"
               ]
             ]
           ],
+          "answer": "a",
+          "hint": [
+            "Does the menu give a sequence of times?",
+            "餐牌上的次序代表時間嗎？"
+          ],
           "feedback": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
+            "The foods are categories. Bar lengths show 12, 18 and 9 pupils. Changing the menu order should not suggest a new trend.",
+            "食物是不同類別。棒長分別表示12、18和9人。調換餐牌次序不應令趨勢看來不同。"
           ]
         },
         {
-          "id": "p6-barslines-normal-3",
+          "id": "p6-barslines-normal-3-r2",
           "lesson": "p6-barslines",
           "objective": "6D2.1",
           "type": "choice",
-          "hint": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
-          ],
           "requiredReason": false,
           "reasonLabel": [
             "How did you check?",
@@ -350,154 +360,186 @@ window.MathQuizP6LineGraphsData={
           ],
           "operation": "reasoning",
           "prompt": [
-            "Why keep a source table?",
-            "為甚麼保留原始表格？"
+            "At 9, 10 and 11 a.m. a tank held 30, 20 and 25 L. Which line matches the record?",
+            "上午9時、10時和11時，水箱分別有30、20和25升水。哪條折線符合紀錄？"
           ],
-          "answer": "yes",
           "options": [
             [
-              "no",
+              "a",
               [
-                "To change inconvenient values",
-                "改掉不方便的數值"
+                "Up 5 L, then up 5 L",
+                "先升5升，再升5升"
               ]
             ],
             [
-              "yes",
+              "b",
               [
-                "To check the plotted observations",
-                "核對標出的觀測點"
+                "Down 5 L, then down 5 L",
+                "先降5升，再降5升"
+              ]
+            ],
+            [
+              "c",
+              [
+                "Down 10 L, then up 5 L",
+                "先降10升，再升5升"
               ]
             ]
           ],
+          "answer": "c",
+          "hint": [
+            "Compare each reading with the one just before it.",
+            "把每次讀數與上一次比較。"
+          ],
           "feedback": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
+            "30 to 20 is a fall of 10 L. From 20 to 25 the amount rises by 5 L. The overall fall of 5 L hides this turn.",
+            "30升減至20升，少了10升。20升增至25升，多了5升。只看總共減少5升，便忽略了中途的轉折。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-barslines-difficult-1",
+          "id": "p6-barslines-difficult-1-r2",
           "lesson": "p6-barslines",
           "objective": "6D2.1",
           "type": "choice",
-          "hint": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
-          ],
           "requiredReason": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "operation": "reasoning",
           "prompt": [
-            "No measurement was made at noon. Can a joining line prove the exact noon value?",
-            "中午沒有量度，連線能證明中午的確實數值嗎？"
+            "At 10 a.m. there were 8 buses at a terminus. At noon there were 16. A straight segment joins the points. What can you say about 11 a.m.?",
+            "上午10時總站有8輛巴士，正午有16輛。兩點以直線連接。上午11時的情況如何？"
           ],
-          "answer": "yes",
           "options": [
             [
-              "yes",
+              "a",
               [
-                "No: it is not a recorded observation",
-                "不能，那不是已記錄的觀測"
+                "Exactly 12 buses were there",
+                "一定有12輛"
               ]
             ],
             [
-              "no",
+              "b",
               [
-                "Yes: every point was measured",
-                "能，線上每點都量過"
+                "The line suggests 12, but the count is unknown",
+                "折線估計有12輛，實數未知"
+              ]
+            ],
+            [
+              "c",
+              [
+                "At least 12 buses were there",
+                "最少有12輛"
               ]
             ]
           ],
+          "answer": "b",
+          "hint": [
+            "Which times were actually observed?",
+            "實際在哪些時間點算過？"
+          ],
           "feedback": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
+            "Halfway along the segment gives 8 + 4 = 12. Buses could arrive or leave at any time, so this is only an estimate.",
+            "線段中點表示8＋4＝12輛。巴士可隨時到站或離站，所以這只是估計。"
           ]
         },
         {
-          "id": "p6-barslines-difficult-2",
+          "id": "p6-barslines-difficult-2-r2",
           "lesson": "p6-barslines",
           "objective": "6D2.1",
           "type": "choice",
-          "hint": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
-          ],
           "requiredReason": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "operation": "reasoning",
           "prompt": [
-            "Can changing the vertical scale change the recorded measurements?",
-            "改變縱軸刻度會改變原有量度數據嗎？"
+            "A shop sold 15, 25 and 20 umbrellas on Monday, Tuesday and Wednesday. A pupil joins 15, 20, 25 and claims sales rose every day. Which correction tests the claim?",
+            "商店星期一至三依次售出15、25和20把雨傘。同學把15、20、25依次連線，說銷量每天上升。怎樣改正才能檢驗說法？"
           ],
-          "answer": "yes",
           "options": [
             [
-              "no",
+              "a",
               [
-                "Yes: every measurement changes",
-                "會，每個數據都改變"
+                "Use a taller graph",
+                "把圖畫高一點"
               ]
             ],
             [
-              "yes",
+              "b",
               [
-                "No: only the appearance changes",
-                "不會，只改變外觀"
+                "Use bars in increasing order",
+                "按數量遞增畫棒形圖"
+              ]
+            ],
+            [
+              "c",
+              [
+                "Restore day order and check Tuesday to Wednesday",
+                "按日期排列，再比較星期二和三"
               ]
             ]
           ],
+          "answer": "c",
+          "hint": [
+            "Keep each count paired with its day.",
+            "保留每個數量所屬的日期。"
+          ],
           "feedback": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
+            "In day order sales rise by 10 and then fall by 5. Sorting the counts created a false steady rise.",
+            "按日期排列，銷量先增加10把再減少5把。按數量排序造成持續上升的假象。"
           ]
         },
         {
-          "id": "p6-barslines-difficult-3",
+          "id": "p6-barslines-difficult-3-r2",
           "lesson": "p6-barslines",
           "objective": "6D2.1",
           "type": "choice",
-          "hint": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
-          ],
           "requiredReason": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "operation": "reasoning",
           "prompt": [
-            "The points show one child’s height at ages 7, 8 and 9. Which connection is useful?",
-            "點表示一名兒童7、8、9歲的身高，怎樣連線有用？"
+            "Class A measured a plant on days 1 and 5. Class B measured another on days 1 and 3. Both grew 4 cm. Which comparison is fair?",
+            "甲班在第1和第5天量度一株植物，乙班在第1和第3天量度另一株。兩株都長高4厘米。哪個比較合理？"
           ],
-          "answer": "yes",
           "options": [
             [
-              "yes",
+              "a",
               [
-                "Join in age order",
-                "依年齡次序連接"
+                "B grew twice as much per day on average",
+                "乙的平均每日增長量是甲的兩倍"
               ]
             ],
             [
-              "no",
+              "b",
               [
-                "Join by alphabetical order",
-                "依字母次序連接"
+                "Their daily averages are equal",
+                "兩株平均每日增長量相同"
+              ]
+            ],
+            [
+              "c",
+              [
+                "A grew faster because its line spans more days",
+                "甲的折線跨越較多天，所以長得較快"
               ]
             ]
           ],
+          "answer": "a",
+          "hint": [
+            "Count the gaps between days, then compare growth per day.",
+            "數清相隔多少天，再比較平均每日增長量。"
+          ],
           "feedback": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
+            "A gained 4 ÷ 4 = 1 cm per day on average. B gained 4 ÷ 2 = 2 cm per day. Equal total growth took different times.",
+            "甲平均每天長高4÷4＝1厘米，乙平均每天長高4÷2＝2厘米。總增長量相同，所需時間不同。"
           ]
         }
       ]
@@ -868,14 +910,142 @@ window.MathQuizP6LineGraphsData={
       ],
       "normal": [
         {
-          "id": "p6-readchange-normal-1",
+          "id": "p6-readchange-normal-1-r2",
           "lesson": "p6-readchange",
           "objective": "6D2.2",
           "type": "decimal",
-          "hint": [
-            "Read the axes and units before the points.",
-            "先看坐標軸及單位，再讀數據點。"
+          "requiredReason": false,
+          "reasonLabel": [
+            "How did you check?",
+            "你怎樣核對？"
           ],
+          "lineFigure": {
+            "times": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "series": [
+              {
+                "name": [
+                  "A",
+                  "A"
+                ],
+                "values": [
+                  10,
+                  20,
+                  15,
+                  30
+                ]
+              }
+            ],
+            "title": [
+              "Example: water temperature",
+              "例子：水溫"
+            ],
+            "xLabel": [
+              "Time (min)",
+              "時間（分鐘）"
+            ],
+            "yLabel": [
+              "Temperature (°C)",
+              "溫度（°C）"
+            ],
+            "min": 0,
+            "max": 40,
+            "tick": 5
+          },
+          "operation": "riseSum",
+          "answer": "25",
+          "prompt": [
+            "Count only the rises between neighbouring readings. How many °C do they add up to?",
+            "只計相鄰兩次讀數之間的升幅。升幅合共多少°C？"
+          ],
+          "hint": [
+            "Mark each upward segment first.",
+            "先找出每段向上的線段。"
+          ],
+          "feedback": [
+            "10 to 20 adds 10°C and 15 to 30 adds 15°C. The rises total 25°C. Leave out the fall.",
+            "10升至20，升幅為10°C。15升至30，升幅為15°C。合共上升25°C，不計跌幅。"
+          ],
+          "unitLabel": [
+            "°C",
+            "°C"
+          ]
+        },
+        {
+          "id": "p6-readchange-normal-2-r2",
+          "lesson": "p6-readchange",
+          "objective": "6D2.2",
+          "type": "decimal",
+          "requiredReason": false,
+          "reasonLabel": [
+            "How did you check?",
+            "你怎樣核對？"
+          ],
+          "lineFigure": {
+            "times": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "series": [
+              {
+                "name": [
+                  "A",
+                  "A"
+                ],
+                "values": [
+                  25,
+                  15,
+                  30,
+                  20
+                ]
+              }
+            ],
+            "title": [
+              "Example: water temperature",
+              "例子：水溫"
+            ],
+            "xLabel": [
+              "Time (min)",
+              "時間（分鐘）"
+            ],
+            "yLabel": [
+              "Temperature (°C)",
+              "溫度（°C）"
+            ],
+            "min": 0,
+            "max": 40,
+            "tick": 5
+          },
+          "operation": "range",
+          "answer": "15",
+          "prompt": [
+            "What is the difference between the warmest and coolest readings?",
+            "最高和最低水溫讀數相差多少°C？"
+          ],
+          "hint": [
+            "The extreme readings need not be at the ends.",
+            "最高和最低點未必在兩端。"
+          ],
+          "feedback": [
+            "At 2 min it was 30°C and at 1 min it was 15°C. The range is 30 − 15 = 15°C.",
+            "第2分鐘最高為30°C，第1分鐘最低為15°C。相差30－15＝15°C。"
+          ],
+          "unitLabel": [
+            "°C",
+            "°C"
+          ]
+        },
+        {
+          "id": "p6-readchange-normal-3-r2",
+          "lesson": "p6-readchange",
+          "objective": "6D2.2",
+          "type": "decimal",
           "requiredReason": false,
           "reasonLabel": [
             "How did you check?",
@@ -896,78 +1066,9 @@ window.MathQuizP6LineGraphsData={
                 ],
                 "values": [
                   15,
-                  19,
-                  17,
-                  23
-                ]
-              }
-            ],
-            "title": [
-              "Example: water temperature",
-              "例子：水溫"
-            ],
-            "xLabel": [
-              "Time (min)",
-              "時間（分鐘）"
-            ],
-            "yLabel": [
-              "Temperature (°C)",
-              "溫度（°C）"
-            ],
-            "min": 0,
-            "max": 40,
-            "tick": 5
-          },
-          "unitLabel": [
-            "°C",
-            "°C"
-          ],
-          "operation": "difference",
-          "series": 0,
-          "first": 1,
-          "last": 2,
-          "answer": "2",
-          "prompt": [
-            "From 1 to 2 min, how much did the temperature fall?",
-            "第1至2分鐘，溫度下降多少？"
-          ],
-          "feedback": [
-            "19 − 17 = 2 °C.",
-            "19 − 17 = 2°C。"
-          ]
-        },
-        {
-          "id": "p6-readchange-normal-2",
-          "lesson": "p6-readchange",
-          "objective": "6D2.2",
-          "type": "decimal",
-          "hint": [
-            "Read the axes and units before the points.",
-            "先看坐標軸及單位，再讀數據點。"
-          ],
-          "requiredReason": false,
-          "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
-          ],
-          "lineFigure": {
-            "times": [
-              0,
-              1,
-              2,
-              3
-            ],
-            "series": [
-              {
-                "name": [
-                  "A",
-                  "A"
-                ],
-                "values": [
-                  16,
+                  25,
                   20,
-                  18,
-                  24
+                  30
                 ]
               }
             ],
@@ -987,36 +1088,36 @@ window.MathQuizP6LineGraphsData={
             "max": 40,
             "tick": 5
           },
+          "operation": "target",
+          "answer": "5",
+          "prompt": [
+            "At 2 min, how many more °C would the water need to reach the 1 min reading again?",
+            "第2分鐘時，水溫還要上升多少°C才回到第1分鐘的讀數？"
+          ],
+          "hint": [
+            "Find the earlier target and the current reading.",
+            "先找出之前的目標水溫和當時的水溫。"
+          ],
+          "feedback": [
+            "The target is 25°C. At 2 min it is 20°C, so it needs 25 − 20 = 5°C more.",
+            "目標是25°C。第2分鐘為20°C，還要上升25－20＝5°C。"
+          ],
           "unitLabel": [
             "°C",
             "°C"
-          ],
-          "operation": "read",
-          "series": 0,
-          "index": 2,
-          "answer": "18",
-          "prompt": [
-            "Read the temperature at 2 min.",
-            "讀第2分鐘的溫度。"
-          ],
-          "feedback": [
-            "2 min: 18 °C.",
-            "第2分鐘：18°C。"
           ]
-        },
+        }
+      ],
+      "difficult": [
         {
-          "id": "p6-readchange-normal-3",
+          "id": "p6-readchange-difficult-1-r2",
           "lesson": "p6-readchange",
           "objective": "6D2.2",
           "type": "decimal",
-          "hint": [
-            "Read the axes and units before the points.",
-            "先看坐標軸及單位，再讀數據點。"
-          ],
-          "requiredReason": false,
+          "requiredReason": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "lineFigure": {
             "times": [
@@ -1032,9 +1133,75 @@ window.MathQuizP6LineGraphsData={
                   "A"
                 ],
                 "values": [
-                  17,
-                  21,
-                  19,
+                  10,
+                  25,
+                  15,
+                  30
+                ]
+              }
+            ],
+            "title": [
+              "Example: water temperature",
+              "例子：水溫"
+            ],
+            "xLabel": [
+              "Time (min)",
+              "時間（分鐘）"
+            ],
+            "yLabel": [
+              "Temperature (°C)",
+              "溫度（°C）"
+            ],
+            "min": 0,
+            "max": 40,
+            "tick": 5
+          },
+          "operation": "over",
+          "answer": "10",
+          "prompt": [
+            "Yan adds only the rises and reports this as the overall rise. By how many °C is her answer too high?",
+            "欣欣只把各段升幅相加，當作整段時間的淨升幅。她的答案多了多少°C？"
+          ],
+          "hint": [
+            "Compare her total with the change from start to finish.",
+            "把她的總和與起點至終點的變化比較。"
+          ],
+          "feedback": [
+            "Yan gets 15 + 15 = 30°C. The net rise is 30 − 10 = 20°C. She ignored the 10°C fall and counted 10°C too much.",
+            "欣欣算得15＋15＝30°C，淨升幅是30－10＝20°C。她忽略了10°C的跌幅，多算了10°C。"
+          ],
+          "unitLabel": [
+            "°C",
+            "°C"
+          ]
+        },
+        {
+          "id": "p6-readchange-difficult-2-r2",
+          "lesson": "p6-readchange",
+          "objective": "6D2.2",
+          "type": "decimal",
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "說明理由"
+          ],
+          "lineFigure": {
+            "times": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "series": [
+              {
+                "name": [
+                  "A",
+                  "A"
+                ],
+                "values": [
+                  15,
+                  20,
+                  35,
                   25
                 ]
               }
@@ -1055,108 +1222,34 @@ window.MathQuizP6LineGraphsData={
             "max": 40,
             "tick": 5
           },
-          "unitLabel": [
-            "°C",
-            "°C"
-          ],
-          "operation": "difference",
-          "series": 0,
-          "first": 0,
-          "last": 3,
-          "answer": "8",
+          "operation": "corrected",
+          "answer": "15",
           "prompt": [
-            "From 0 to 3 min, how much did the temperature rise?",
-            "第0至3分鐘，溫度上升多少？"
+            "The last reading was recorded 5°C too low. After correcting it, what is the net rise from the start?",
+            "最後一次讀數記低了5°C。改正後，水溫比開始時高多少°C？"
           ],
-          "feedback": [
-            "25 − 17 = 8 °C.",
-            "25 − 17 = 8°C。"
-          ]
-        }
-      ],
-      "difficult": [
-        {
-          "id": "p6-readchange-difficult-1",
-          "lesson": "p6-readchange",
-          "objective": "6D2.2",
-          "type": "decimal",
           "hint": [
-            "Read the axes and units before the points.",
-            "先看坐標軸及單位，再讀數據點。"
+            "Which point must move, and in which direction?",
+            "哪一點要移動？應往哪個方向移？"
           ],
-          "requiredReason": true,
-          "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
+          "feedback": [
+            "Raise the last point from 25 to 30°C. The starting point stays at 15°C. The net rise is 30 − 15 = 15°C.",
+            "把末點由25°C上移至30°C。起點仍是15°C。淨升幅是30－15＝15°C。"
           ],
-          "lineFigure": {
-            "times": [
-              0,
-              1,
-              2,
-              3
-            ],
-            "series": [
-              {
-                "name": [
-                  "A",
-                  "A"
-                ],
-                "values": [
-                  18,
-                  22,
-                  20,
-                  26
-                ]
-              }
-            ],
-            "title": [
-              "Example: water temperature",
-              "例子：水溫"
-            ],
-            "xLabel": [
-              "Time (min)",
-              "時間（分鐘）"
-            ],
-            "yLabel": [
-              "Temperature (°C)",
-              "溫度（°C）"
-            ],
-            "min": 0,
-            "max": 40,
-            "tick": 5
-          },
           "unitLabel": [
             "°C",
             "°C"
-          ],
-          "operation": "difference",
-          "series": 0,
-          "first": 1,
-          "last": 2,
-          "answer": "2",
-          "prompt": [
-            "From 1 to 2 min, how much did the temperature fall?",
-            "第1至2分鐘，溫度下降多少？"
-          ],
-          "feedback": [
-            "22 − 20 = 2 °C.",
-            "22 − 20 = 2°C。"
           ]
         },
         {
-          "id": "p6-readchange-difficult-2",
+          "id": "p6-readchange-difficult-3-r2",
           "lesson": "p6-readchange",
           "objective": "6D2.2",
           "type": "decimal",
-          "hint": [
-            "Read the axes and units before the points.",
-            "先看坐標軸及單位，再讀數據點。"
-          ],
           "requiredReason": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "lineFigure": {
             "times": [
@@ -1172,10 +1265,10 @@ window.MathQuizP6LineGraphsData={
                   "A"
                 ],
                 "values": [
-                  19,
-                  23,
-                  21,
-                  27
+                  10,
+                  15,
+                  25,
+                  35
                 ]
               }
             ],
@@ -1195,90 +1288,23 @@ window.MathQuizP6LineGraphsData={
             "max": 40,
             "tick": 5
           },
-          "unitLabel": [
-            "°C",
-            "°C"
-          ],
-          "operation": "read",
-          "series": 0,
-          "index": 1,
-          "answer": "23",
+          "operation": "equal",
+          "answer": "22.5",
           "prompt": [
-            "Read the temperature at 1 min.",
-            "讀第1分鐘的溫度。"
+            "Keep the first and last readings. What must the 2 min reading be for the rise from 0 to 2 min to equal the rise from 2 to 3 min? Give the temperature in °C.",
+            "保留首尾讀數。若第0至2分鐘的升幅與第2至3分鐘的升幅相等，第2分鐘應為多少°C？"
           ],
-          "feedback": [
-            "1 min: 23 °C.",
-            "第1分鐘：23°C。"
-          ]
-        },
-        {
-          "id": "p6-readchange-difficult-3",
-          "lesson": "p6-readchange",
-          "objective": "6D2.2",
-          "type": "decimal",
           "hint": [
-            "Read the axes and units before the points.",
-            "先看坐標軸及單位，再讀數據點。"
+            "Split the overall rise into two equal amounts, regardless of time.",
+            "把總升幅分成相等的兩份，毋須平分時間。"
           ],
-          "requiredReason": true,
-          "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
+          "feedback": [
+            "The total rise is 35 − 10 = 25°C. Half is 12.5°C. Add this to 10°C to get 22.5°C. The plotted 25°C would give unequal rises of 15 and 10°C.",
+            "總升幅為35－10＝25°C，一半是12.5°C。加上起點10°C，得22.5°C。圖中的25°C會令兩段升幅分別為15°C和10°C。"
           ],
-          "lineFigure": {
-            "times": [
-              0,
-              1,
-              2,
-              3
-            ],
-            "series": [
-              {
-                "name": [
-                  "A",
-                  "A"
-                ],
-                "values": [
-                  20,
-                  24,
-                  22,
-                  28
-                ]
-              }
-            ],
-            "title": [
-              "Example: water temperature",
-              "例子：水溫"
-            ],
-            "xLabel": [
-              "Time (min)",
-              "時間（分鐘）"
-            ],
-            "yLabel": [
-              "Temperature (°C)",
-              "溫度（°C）"
-            ],
-            "min": 0,
-            "max": 40,
-            "tick": 5
-          },
           "unitLabel": [
             "°C",
             "°C"
-          ],
-          "operation": "difference",
-          "series": 0,
-          "first": 0,
-          "last": 3,
-          "answer": "8",
-          "prompt": [
-            "From 0 to 3 min, how much did the temperature rise?",
-            "第0至3分鐘，溫度上升多少？"
-          ],
-          "feedback": [
-            "28 − 20 = 8 °C.",
-            "28 − 20 = 8°C。"
           ]
         }
       ]
@@ -1725,14 +1751,88 @@ window.MathQuizP6LineGraphsData={
       ],
       "normal": [
         {
-          "id": "p6-twolines-normal-1",
+          "id": "p6-twolines-normal-1-r2",
           "lesson": "p6-twolines",
           "objective": "6D2.2",
           "type": "decimal",
-          "hint": [
-            "Use the key. Compare the same time.",
-            "先看圖例，比較同一時間。"
+          "requiredReason": false,
+          "reasonLabel": [
+            "How did you check?",
+            "你怎樣核對？"
           ],
+          "lineFigure": {
+            "times": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "series": [
+              {
+                "name": [
+                  "A",
+                  "A"
+                ],
+                "values": [
+                  10,
+                  25,
+                  20,
+                  35
+                ]
+              },
+              {
+                "name": [
+                  "B",
+                  "B"
+                ],
+                "values": [
+                  20,
+                  15,
+                  25,
+                  30
+                ]
+              }
+            ],
+            "title": [
+              "Example: water temperature",
+              "例子：水溫"
+            ],
+            "xLabel": [
+              "Time (min)",
+              "時間（分鐘）"
+            ],
+            "yLabel": [
+              "Temperature (°C)",
+              "溫度（°C）"
+            ],
+            "min": 0,
+            "max": 40,
+            "tick": 5
+          },
+          "operation": "maxGap",
+          "answer": "10",
+          "prompt": [
+            "What is the largest temperature gap at any of the four recorded times?",
+            "四次記錄中，兩杯水的最大溫差是多少°C？"
+          ],
+          "hint": [
+            "Compare both points above each time mark.",
+            "比較每個時間刻度上方的兩點。"
+          ],
+          "feedback": [
+            "The gaps in time order are 10, 10, 5 and 5°C. The largest is 10°C, even though the warmer cup changes.",
+            "各次溫差依次為10、10、5和5°C。較熱的杯子會改變，但最大溫差是10°C。"
+          ],
+          "unitLabel": [
+            "°C",
+            "°C"
+          ]
+        },
+        {
+          "id": "p6-twolines-normal-2-r2",
+          "lesson": "p6-twolines",
+          "objective": "6D2.2",
+          "type": "decimal",
           "requiredReason": false,
           "reasonLabel": [
             "How did you check?",
@@ -1753,88 +1853,9 @@ window.MathQuizP6LineGraphsData={
                 ],
                 "values": [
                   15,
-                  19,
-                  17,
-                  23
-                ]
-              },
-              {
-                "name": [
-                  "B",
-                  "B"
-                ],
-                "values": [
-                  17,
-                  16,
-                  21,
-                  20
-                ]
-              }
-            ],
-            "title": [
-              "Example: water temperature",
-              "例子：水溫"
-            ],
-            "xLabel": [
-              "Time (min)",
-              "時間（分鐘）"
-            ],
-            "yLabel": [
-              "Temperature (°C)",
-              "溫度（°C）"
-            ],
-            "min": 0,
-            "max": 40,
-            "tick": 5
-          },
-          "operation": "gap",
-          "index": 1,
-          "answer": "3",
-          "unitLabel": [
-            "°C",
-            "°C"
-          ],
-          "prompt": [
-            "At 1 min, find the temperature difference between A and B.",
-            "第1分鐘，A及B的溫差是多少？"
-          ],
-          "feedback": [
-            "19 − 16 = 3 °C.",
-            "19 − 16 = 3°C。"
-          ]
-        },
-        {
-          "id": "p6-twolines-normal-2",
-          "lesson": "p6-twolines",
-          "objective": "6D2.2",
-          "type": "choice",
-          "hint": [
-            "Use the key. Compare the same time.",
-            "先看圖例，比較同一時間。"
-          ],
-          "requiredReason": false,
-          "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
-          ],
-          "lineFigure": {
-            "times": [
-              0,
-              1,
-              2,
-              3
-            ],
-            "series": [
-              {
-                "name": [
-                  "A",
-                  "A"
-                ],
-                "values": [
-                  16,
+                  25,
                   20,
-                  18,
-                  24
+                  30
                 ]
               },
               {
@@ -1843,10 +1864,10 @@ window.MathQuizP6LineGraphsData={
                   "B"
                 ],
                 "values": [
-                  18,
-                  17,
-                  22,
-                  21
+                  25,
+                  20,
+                  30,
+                  35
                 ]
               }
             ],
@@ -1866,43 +1887,26 @@ window.MathQuizP6LineGraphsData={
             "max": 40,
             "tick": 5
           },
-          "operation": "higher",
-          "index": 2,
-          "answer": "B",
-          "options": [
-            [
-              "A",
-              [
-                "A",
-                "A"
-              ]
-            ],
-            [
-              "B",
-              [
-                "B",
-                "B"
-              ]
-            ]
-          ],
+          "operation": "count",
+          "answer": "1",
           "prompt": [
-            "At 2 min, which has the higher temperature?",
-            "第2分鐘，哪組溫度較高？"
+            "At how many recorded times was A warmer than B?",
+            "在多少個記錄時刻，甲杯（A）比乙杯（B）熱？"
+          ],
+          "hint": [
+            "Follow the same series across all four times.",
+            "沿着同一組數據逐次比較。"
           ],
           "feedback": [
-            "A: 18 °C; B: 22 °C.",
-            "A：18°C；B：22°C。"
+            "Only at 1 min is A higher, at 25°C against 20°C. B is warmer at 0, 2 and 3 min.",
+            "只有第1分鐘A較高，為25°C，B為20°C。第0、2和3分鐘都是B較熱。"
           ]
         },
         {
-          "id": "p6-twolines-normal-3",
+          "id": "p6-twolines-normal-3-r2",
           "lesson": "p6-twolines",
           "objective": "6D2.2",
           "type": "decimal",
-          "hint": [
-            "Use the key. Compare the same time.",
-            "先看圖例，比較同一時間。"
-          ],
           "requiredReason": false,
           "reasonLabel": [
             "How did you check?",
@@ -1922,10 +1926,10 @@ window.MathQuizP6LineGraphsData={
                   "A"
                 ],
                 "values": [
-                  17,
-                  21,
-                  19,
-                  25
+                  10,
+                  20,
+                  25,
+                  30
                 ]
               },
               {
@@ -1934,10 +1938,10 @@ window.MathQuizP6LineGraphsData={
                   "B"
                 ],
                 "values": [
-                  19,
-                  18,
-                  23,
-                  22
+                  15,
+                  25,
+                  20,
+                  35
                 ]
               }
             ],
@@ -1957,37 +1961,36 @@ window.MathQuizP6LineGraphsData={
             "max": 40,
             "tick": 5
           },
-          "operation": "gap",
-          "index": 3,
-          "answer": "3",
+          "operation": "bChange",
+          "answer": "15",
+          "prompt": [
+            "Find the rise in B from 2 to 3 min. Give it in °C.",
+            "第2至3分鐘，B的水溫上升多少°C？"
+          ],
+          "hint": [
+            "Use the key to follow B through the crossing.",
+            "按圖例追蹤B，留意交叉位置。"
+          ],
+          "feedback": [
+            "B goes from 20°C to 35°C. Its rise is 35 − 20 = 15°C. Comparing A with B at 3 min would give the gap instead.",
+            "B由20°C升至35°C，升幅是35－20＝15°C。若比較第3分鐘的A和B，所得的是兩杯的溫差。"
+          ],
           "unitLabel": [
             "°C",
             "°C"
-          ],
-          "prompt": [
-            "At 3 min, find the temperature difference between A and B.",
-            "第3分鐘，A及B的溫差是多少？"
-          ],
-          "feedback": [
-            "25 − 22 = 3 °C.",
-            "25 − 22 = 3°C。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-twolines-difficult-1",
+          "id": "p6-twolines-difficult-1-r2",
           "lesson": "p6-twolines",
           "objective": "6D2.2",
           "type": "decimal",
-          "hint": [
-            "Use the key. Compare the same time.",
-            "先看圖例，比較同一時間。"
-          ],
           "requiredReason": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "lineFigure": {
             "times": [
@@ -2003,101 +2006,22 @@ window.MathQuizP6LineGraphsData={
                   "A"
                 ],
                 "values": [
-                  18,
-                  22,
-                  20,
-                  26
-                ]
-              },
-              {
-                "name": [
-                  "B",
-                  "B"
-                ],
-                "values": [
-                  20,
-                  19,
-                  24,
-                  23
-                ]
-              }
-            ],
-            "title": [
-              "Example: water temperature",
-              "例子：水溫"
-            ],
-            "xLabel": [
-              "Time (min)",
-              "時間（分鐘）"
-            ],
-            "yLabel": [
-              "Temperature (°C)",
-              "溫度（°C）"
-            ],
-            "min": 0,
-            "max": 40,
-            "tick": 5
-          },
-          "operation": "gap",
-          "index": 0,
-          "answer": "2",
-          "unitLabel": [
-            "°C",
-            "°C"
-          ],
-          "prompt": [
-            "At 0 min, find the temperature difference between A and B.",
-            "第0分鐘，A及B的溫差是多少？"
-          ],
-          "feedback": [
-            "20 − 18 = 2 °C.",
-            "20 − 18 = 2°C。"
-          ]
-        },
-        {
-          "id": "p6-twolines-difficult-2",
-          "lesson": "p6-twolines",
-          "objective": "6D2.2",
-          "type": "choice",
-          "hint": [
-            "Use the key. Compare the same time.",
-            "先看圖例，比較同一時間。"
-          ],
-          "requiredReason": true,
-          "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
-          ],
-          "lineFigure": {
-            "times": [
-              0,
-              1,
-              2,
-              3
-            ],
-            "series": [
-              {
-                "name": [
-                  "A",
-                  "A"
-                ],
-                "values": [
-                  19,
-                  23,
-                  21,
-                  27
-                ]
-              },
-              {
-                "name": [
-                  "B",
-                  "B"
-                ],
-                "values": [
-                  21,
+                  10,
                   20,
                   25,
-                  24
+                  30
+                ]
+              },
+              {
+                "name": [
+                  "B",
+                  "B"
+                ],
+                "values": [
+                  25,
+                  30,
+                  20,
+                  35
                 ]
               }
             ],
@@ -2117,47 +2041,34 @@ window.MathQuizP6LineGraphsData={
             "max": 40,
             "tick": 5
           },
-          "operation": "higher",
-          "index": 1,
-          "answer": "A",
-          "options": [
-            [
-              "B",
-              [
-                "B",
-                "B"
-              ]
-            ],
-            [
-              "A",
-              [
-                "A",
-                "A"
-              ]
-            ]
-          ],
+          "operation": "more",
+          "answer": "10",
           "prompt": [
-            "At 1 min, which has the higher temperature?",
-            "第1分鐘，哪組溫度較高？"
+            "B ends warmer, so Kit says B warmed more overall. By how many °C did the larger net rise exceed the smaller one? Explain who is right.",
+            "B最後較熱，阿傑便說B的淨升幅較大。兩杯的淨升幅相差多少°C？說明阿傑的判斷是否正確。"
+          ],
+          "hint": [
+            "Check both starting temperatures as well as the last readings.",
+            "除了末次讀數，也要比較兩個起點。"
           ],
           "feedback": [
-            "A: 23 °C; B: 20 °C.",
-            "A：23°C；B：20°C。"
+            "A rose by 30 − 10 = 20°C. B rose by 35 − 25 = 10°C. A rose 10°C more, so Kit is mistaken.",
+            "A升了30－10＝20°C，B升了35－25＝10°C。A多升10°C，所以阿傑錯了。"
+          ],
+          "unitLabel": [
+            "°C",
+            "°C"
           ]
         },
         {
-          "id": "p6-twolines-difficult-3",
+          "id": "p6-twolines-difficult-2-r2",
           "lesson": "p6-twolines",
           "objective": "6D2.2",
           "type": "decimal",
-          "hint": [
-            "Use the key. Compare the same time.",
-            "先看圖例，比較同一時間。"
-          ],
           "requiredReason": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "lineFigure": {
             "times": [
@@ -2173,10 +2084,10 @@ window.MathQuizP6LineGraphsData={
                   "A"
                 ],
                 "values": [
+                  15,
                   20,
-                  24,
-                  22,
-                  28
+                  30,
+                  25
                 ]
               },
               {
@@ -2185,10 +2096,10 @@ window.MathQuizP6LineGraphsData={
                   "B"
                 ],
                 "values": [
-                  22,
-                  21,
-                  26,
-                  25
+                  25,
+                  15,
+                  20,
+                  35
                 ]
               }
             ],
@@ -2208,20 +2119,101 @@ window.MathQuizP6LineGraphsData={
             "max": 40,
             "tick": 5
           },
-          "operation": "gap",
-          "index": 2,
-          "answer": "4",
+          "operation": "offset",
+          "answer": "5",
+          "prompt": [
+            "Every B reading is 5°C too high. After correction, how much warmer is B than A at 3 min?",
+            "B的每次讀數都偏高5°C。改正後，第3分鐘B比A高多少°C？"
+          ],
+          "hint": [
+            "Decide whether one or both lines should move.",
+            "想想要移動一條還是兩條折線。"
+          ],
+          "feedback": [
+            "Correct B to 35 − 5 = 30°C. A stays at 25°C. The gap is 30 − 25 = 5°C.",
+            "B改為35－5＝30°C。A仍為25°C，溫差是30－25＝5°C。"
+          ],
           "unitLabel": [
             "°C",
             "°C"
+          ]
+        },
+        {
+          "id": "p6-twolines-difficult-3-r2",
+          "lesson": "p6-twolines",
+          "objective": "6D2.2",
+          "type": "decimal",
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "說明理由"
           ],
+          "lineFigure": {
+            "times": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "series": [
+              {
+                "name": [
+                  "A",
+                  "A"
+                ],
+                "values": [
+                  10,
+                  25,
+                  30,
+                  20
+                ]
+              },
+              {
+                "name": [
+                  "B",
+                  "B"
+                ],
+                "values": [
+                  20,
+                  15,
+                  25,
+                  35
+                ]
+              }
+            ],
+            "title": [
+              "Example: water temperature",
+              "例子：水溫"
+            ],
+            "xLabel": [
+              "Time (min)",
+              "時間（分鐘）"
+            ],
+            "yLabel": [
+              "Temperature (°C)",
+              "溫度（°C）"
+            ],
+            "min": 0,
+            "max": 40,
+            "tick": 5
+          },
+          "operation": "swap",
+          "answer": "5",
           "prompt": [
-            "At 2 min, find the temperature difference between A and B.",
-            "第2分鐘，A及B的溫差是多少？"
+            "At 1 min only, the labels A and B were swapped. After fixing this, how much did A warm from 0 to 1 min?",
+            "只有第1分鐘的A和B標籤對調了。改正後，第0至1分鐘A升溫多少°C？"
+          ],
+          "hint": [
+            "Exchange just one pair of readings.",
+            "只交換同一時刻的一對讀數。"
           ],
           "feedback": [
-            "26 − 22 = 4 °C.",
-            "26 − 22 = 4°C。"
+            "At 1 min A should read 15°C, the value shown for B. A started at 10°C, so the rise is 15 − 10 = 5°C.",
+            "第1分鐘A應取圖中B的15°C。A由10°C開始，升幅是15－10＝5°C。"
+          ],
+          "unitLabel": [
+            "°C",
+            "°C"
           ]
         }
       ]
@@ -2454,14 +2446,10 @@ window.MathQuizP6LineGraphsData={
       ],
       "normal": [
         {
-          "id": "p6-plotpoints-normal-1",
+          "id": "p6-plotpoints-normal-1-r2",
           "lesson": "p6-plotpoints",
           "objective": "6D2.3",
           "type": "choice",
-          "hint": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
-          ],
           "requiredReason": false,
           "reasonLabel": [
             "How did you check?",
@@ -2469,40 +2457,47 @@ window.MathQuizP6LineGraphsData={
           ],
           "operation": "reasoning",
           "prompt": [
-            "Why keep the measurement unit?",
-            "為甚麼保留量度單位？"
+            "A vertical axis starts at 0 and has six equal spaces. The largest reading is 28 L. Which step fits all readings and wastes the least space?",
+            "縱軸由0開始，共有6個相等的格。最大讀數為28升。每格表示多少升既容得下全部讀數，又剩下最少空間？"
           ],
-          "answer": "yes",
           "options": [
             [
-              "no",
+              "a",
               [
-                "Units change the data",
-                "單位會改變數據"
+                "4 L",
+                "4升"
               ]
             ],
             [
-              "yes",
+              "b",
               [
-                "A value needs its meaning",
-                "數值需要清楚意思"
+                "5 L",
+                "5升"
+              ]
+            ],
+            [
+              "c",
+              [
+                "10 L",
+                "10升"
               ]
             ]
           ],
+          "answer": "b",
+          "hint": [
+            "Find the top label for each possible step.",
+            "算出各種刻度的最高值。"
+          ],
           "feedback": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
+            "Six steps reach 24, 30 or 60 L. Only 30 and 60 cover 28 L, and 30 leaves just 2 L above it.",
+            "6格分別到24、30或60升。只有30和60升足夠，而30升只多出2升。"
           ]
         },
         {
-          "id": "p6-plotpoints-normal-2",
+          "id": "p6-plotpoints-normal-2-r2",
           "lesson": "p6-plotpoints",
           "objective": "6D2.3",
           "type": "choice",
-          "hint": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
-          ],
           "requiredReason": false,
           "reasonLabel": [
             "How did you check?",
@@ -2510,40 +2505,47 @@ window.MathQuizP6LineGraphsData={
           ],
           "operation": "reasoning",
           "prompt": [
-            "Data are 12, 17 and 22. Which top value fits?",
-            "數據是12、17、22，哪個縱軸上限足夠？"
+            "On a time axis, 2 min is 3 cm from zero. Where should the 6 min mark go?",
+            "時間軸上，2分鐘的刻度距離零點3厘米。6分鐘的刻度應在甚麼位置？"
           ],
-          "answer": "yes",
           "options": [
             [
-              "yes",
+              "a",
               [
-                "25",
-                "25"
+                "6 cm from zero",
+                "距零點6厘米"
               ]
             ],
             [
-              "no",
+              "b",
               [
-                "20",
-                "20"
+                "12 cm from zero",
+                "距零點12厘米"
+              ]
+            ],
+            [
+              "c",
+              [
+                "9 cm from zero",
+                "距零點9厘米"
               ]
             ]
           ],
+          "answer": "c",
+          "hint": [
+            "Count how many 2 min gaps you need.",
+            "數一數有多少段2分鐘。"
+          ],
           "feedback": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
+            "There are 6 ÷ 2 = 3 gaps. Each measures 3 cm, so the mark is 3 × 3 = 9 cm from zero.",
+            "6÷2＝3段，每段長3厘米，所以距零點3×3＝9厘米。"
           ]
         },
         {
-          "id": "p6-plotpoints-normal-3",
+          "id": "p6-plotpoints-normal-3-r2",
           "lesson": "p6-plotpoints",
           "objective": "6D2.3",
           "type": "choice",
-          "hint": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
-          ],
           "requiredReason": false,
           "reasonLabel": [
             "How did you check?",
@@ -2551,154 +2553,186 @@ window.MathQuizP6LineGraphsData={
           ],
           "operation": "reasoning",
           "prompt": [
-            "Times are 0, 1 and 3 minutes. How should the gaps compare?",
-            "時間是0、1、3分鐘，橫軸間距應怎樣？"
+            "There are four equal spaces from 10°C to 30°C. Where does 25°C go?",
+            "10°C與30°C之間有4個相等的格。25°C應標在哪裏？"
           ],
-          "answer": "yes",
           "options": [
             [
-              "no",
+              "a",
               [
-                "Both gaps must be equal",
-                "兩段必須相等"
+                "One space below 30°C",
+                "30°C下方一格"
               ]
             ],
             [
-              "yes",
+              "b",
               [
-                "The second gap is twice the first",
-                "第二段間距是第一段的兩倍"
+                "Two spaces above 10°C",
+                "10°C上方兩格"
+              ]
+            ],
+            [
+              "c",
+              [
+                "Half a space below 30°C",
+                "30°C下方半格"
               ]
             ]
           ],
+          "answer": "a",
+          "hint": [
+            "Find the value of one space before counting.",
+            "先算出每格代表的數值。"
+          ],
           "feedback": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
+            "Each space is (30 − 10) ÷ 4 = 5°C. Go down one space from 30°C to reach 25°C.",
+            "每格代表（30－10）÷4＝5°C。由30°C向下數一格便是25°C。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-plotpoints-difficult-1",
+          "id": "p6-plotpoints-difficult-1-r2",
           "lesson": "p6-plotpoints",
           "objective": "6D2.3",
           "type": "choice",
-          "hint": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
-          ],
           "requiredReason": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "operation": "reasoning",
           "prompt": [
-            "A value lies halfway between 10 and 20. What is it?",
-            "一點在10與20正中間，是多少？"
+            "A pupil puts 0, 2, 5 and 7 min at equal distances. The first gap is 4 cm. How can you repair the axis without moving the first two marks?",
+            "同學把0、2、5、7分鐘的刻度等距排列，第一段長4厘米。保留首兩個刻度，怎樣修正時間軸？"
           ],
-          "answer": "yes",
           "options": [
             [
-              "yes",
+              "a",
               [
-                "15",
-                "15"
+                "Keep every gap at 4 cm",
+                "每段維持4厘米"
               ]
             ],
             [
-              "no",
+              "b",
               [
-                "12",
-                "12"
+                "Use gaps of 4, 6 and 4 cm",
+                "各段長4、6、4厘米"
+              ]
+            ],
+            [
+              "c",
+              [
+                "Use gaps of 4, 10 and 14 cm",
+                "各段長4、10、14厘米"
               ]
             ]
           ],
+          "answer": "b",
+          "hint": [
+            "Distinguish the time at a mark from time since the previous mark.",
+            "分清刻度上的時間和相鄰刻度之間的時間。"
+          ],
           "feedback": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
+            "Two minutes take 4 cm, so one minute takes 2 cm. The intervals are 2, 3 and 2 min. Their lengths must be 4, 6 and 4 cm.",
+            "2分鐘佔4厘米，即每分鐘佔2厘米。三段分別相隔2、3、2分鐘，所以長4、6、4厘米。"
           ]
         },
         {
-          "id": "p6-plotpoints-difficult-2",
+          "id": "p6-plotpoints-difficult-2-r2",
           "lesson": "p6-plotpoints",
           "objective": "6D2.3",
           "type": "choice",
-          "hint": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
-          ],
           "requiredReason": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "operation": "reasoning",
           "prompt": [
-            "The axis begins at 20. What must the graph show?",
-            "縱軸由20開始，圖上必須清楚顯示甚麼？"
+            "Five equally spaced marks are labelled 0, 4, 8, 16, 20 L. Keep both end labels and make the scale uniform. Which labels must change?",
+            "5個等距刻度標為0、4、8、16、20升。保留兩端數值，使刻度均勻。哪些數值須改動？"
           ],
-          "answer": "yes",
           "options": [
             [
-              "no",
+              "a",
               [
-                "A starting label of 0",
-                "起點標成0"
+                "Only 8",
+                "只改8"
               ]
             ],
             [
-              "yes",
+              "b",
               [
-                "The starting value 20",
-                "起點數值20"
+                "Only 16",
+                "只改16"
+              ]
+            ],
+            [
+              "c",
+              [
+                "All three middle labels",
+                "中間三個都要改"
               ]
             ]
           ],
+          "answer": "c",
+          "hint": [
+            "Count the spaces, not the marks.",
+            "數格數，留意格數與刻度數的分別。"
+          ],
           "feedback": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
+            "Four spaces cover 20 L. Each represents 5 L. The middle labels must be 5, 10 and 15 L.",
+            "4格共代表20升，每格5升。中間三個數值應是5、10和15升。"
           ]
         },
         {
-          "id": "p6-plotpoints-difficult-3",
+          "id": "p6-plotpoints-difficult-3-r2",
           "lesson": "p6-plotpoints",
           "objective": "6D2.3",
           "type": "choice",
-          "hint": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
-          ],
           "requiredReason": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "operation": "reasoning",
           "prompt": [
-            "Two graphs use the same data but different vertical ranges. What stays the same?",
-            "同一數據畫成兩圖，縱軸範圍不同，甚麼不變？"
+            "On graph X each vertical square represents 2°C. On graph Y it represents 5°C. Both use one square per minute. In one minute X rises 4 squares and Y rises 2. Which temperature rose more?",
+            "甲圖縱軸每格代表2°C，乙圖每格代表5°C。兩圖橫軸每格都代表1分鐘。1分鐘內甲升4格，乙升2格。哪個實際升幅較大？"
           ],
-          "answer": "yes",
           "options": [
             [
-              "yes",
+              "a",
               [
-                "Each recorded value",
-                "各個記錄數值"
+                "Y by 2°C",
+                "乙多2°C"
               ]
             ],
             [
-              "no",
+              "b",
               [
-                "The line’s visible steepness",
-                "線看來的斜度"
+                "X by 2°C",
+                "甲多2°C"
+              ]
+            ],
+            [
+              "c",
+              [
+                "Both rose equally",
+                "兩者相同"
               ]
             ]
           ],
+          "answer": "a",
+          "hint": [
+            "Convert each vertical distance to degrees first.",
+            "先把兩圖的格數換算成溫度變化。"
+          ],
           "feedback": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
+            "X rises 4 × 2 = 8°C. Y rises 2 × 5 = 10°C. Y rises 2°C more despite the shorter vertical distance.",
+            "甲升4×2＝8°C，乙升2×5＝10°C。雖然乙上升的格數較少，實際卻多升2°C。"
           ]
         }
       ]
@@ -3057,14 +3091,113 @@ window.MathQuizP6LineGraphsData={
       ],
       "normal": [
         {
-          "id": "p6-checklines-normal-1",
+          "id": "p6-checklines-normal-1-r2",
           "lesson": "p6-checklines",
           "objective": "6D2.3",
           "type": "decimal",
-          "hint": [
-            "Join each series in time order. Check every point against the table.",
-            "每組數據依時間連線，逐點與表格核對。"
+          "requiredReason": false,
+          "reasonLabel": [
+            "How did you check?",
+            "你怎樣核對？"
           ],
+          "lineFigure": {
+            "times": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "series": [
+              {
+                "name": [
+                  "A",
+                  "A"
+                ],
+                "values": [
+                  10,
+                  25,
+                  15,
+                  30
+                ]
+              }
+            ],
+            "title": [
+              "Example: water temperature",
+              "例子：水溫"
+            ],
+            "xLabel": [
+              "Time (min)",
+              "時間（分鐘）"
+            ],
+            "yLabel": [
+              "Temperature (°C)",
+              "溫度（°C）"
+            ],
+            "min": 0,
+            "max": 40,
+            "tick": 5
+          },
+          "operation": "errorSize",
+          "answer": "5",
+          "prompt": [
+            "By how many °C is the point at 1 min too high compared with the table?",
+            "與表格比較，第1分鐘的點高了多少°C？"
+          ],
+          "hint": [
+            "Read the same time in both records.",
+            "在兩份紀錄中找同一時刻。"
+          ],
+          "feedback": [
+            "The graph shows 25°C and the table gives 20°C. Move the point down by 25 − 20 = 5°C.",
+            "圖中為25°C，表中為20°C。應下移25－20＝5°C。"
+          ],
+          "sourceFigure": {
+            "times": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "series": [
+              {
+                "name": [
+                  "A",
+                  "A"
+                ],
+                "values": [
+                  10,
+                  20,
+                  15,
+                  30
+                ]
+              }
+            ],
+            "title": [
+              "Example: water temperature",
+              "例子：水溫"
+            ],
+            "xLabel": [
+              "Time (min)",
+              "時間（分鐘）"
+            ],
+            "yLabel": [
+              "Temperature (°C)",
+              "溫度（°C）"
+            ],
+            "min": 0,
+            "max": 40,
+            "tick": 5
+          },
+          "unitLabel": [
+            "°C",
+            "°C"
+          ]
+        },
+        {
+          "id": "p6-checklines-normal-2-r2",
+          "lesson": "p6-checklines",
+          "objective": "6D2.3",
+          "type": "decimal",
           "requiredReason": false,
           "reasonLabel": [
             "How did you check?",
@@ -3085,9 +3218,9 @@ window.MathQuizP6LineGraphsData={
                 ],
                 "values": [
                   15,
-                  21,
-                  17,
-                  23
+                  20,
+                  10,
+                  30
                 ]
               }
             ],
@@ -3107,6 +3240,20 @@ window.MathQuizP6LineGraphsData={
             "max": 40,
             "tick": 5
           },
+          "operation": "wrongTime",
+          "answer": "2",
+          "prompt": [
+            "At which minute does the graph first disagree with the table?",
+            "折線圖從第幾分鐘首次與表格不符？"
+          ],
+          "hint": [
+            "Check the pairs from left to right.",
+            "由左至右逐對核對。"
+          ],
+          "feedback": [
+            "At 0 and 1 min both records show 15 and 20°C. At 2 min the graph shows 10°C but the table says 25°C.",
+            "第0和1分鐘的讀數都是15和20°C。第2分鐘圖中為10°C，表中卻是25°C。"
+          ],
           "sourceFigure": {
             "times": [
               0,
@@ -3122,9 +3269,9 @@ window.MathQuizP6LineGraphsData={
                 ],
                 "values": [
                   15,
-                  19,
-                  17,
-                  23
+                  20,
+                  25,
+                  30
                 ]
               }
             ],
@@ -3144,119 +3291,121 @@ window.MathQuizP6LineGraphsData={
             "max": 40,
             "tick": 5
           },
-          "operation": "repair",
-          "index": 1,
-          "answer": "19",
           "unitLabel": [
-            "°C",
-            "°C"
-          ],
-          "prompt": [
-            "Check the table. Correct the plotted value at 1 min.",
-            "核對表格，改正第1分鐘標出的數值。"
-          ],
-          "feedback": [
-            "The table records 19 °C, not 21 °C.",
-            "表格記錄19°C，不是21°C。"
+            "min",
+            "分鐘"
           ]
         },
         {
-          "id": "p6-checklines-normal-2",
+          "id": "p6-checklines-normal-3-r2",
           "lesson": "p6-checklines",
           "objective": "6D2.3",
-          "type": "choice",
-          "hint": [
-            "Join each series in time order. Check every point against the table.",
-            "每組數據依時間連線，逐點與表格核對。"
-          ],
+          "type": "decimal",
           "requiredReason": false,
           "reasonLabel": [
             "How did you check?",
             "你怎樣核對？"
           ],
-          "operation": "reasoning",
-          "prompt": [
-            "A point does not match the table. What should you change?",
-            "一點與原始表格不符，應改甚麼？"
-          ],
-          "answer": "yes",
-          "options": [
-            [
-              "yes",
-              [
-                "Correct the point from the table",
-                "按表格改正標點"
-              ]
+          "lineFigure": {
+            "times": [
+              0,
+              1,
+              2,
+              3
             ],
-            [
-              "no",
-              [
-                "Change the original table to fit",
-                "改表格來配合圖"
-              ]
-            ]
+            "series": [
+              {
+                "name": [
+                  "A",
+                  "A"
+                ],
+                "values": [
+                  20,
+                  10,
+                  30,
+                  15
+                ]
+              }
+            ],
+            "title": [
+              "Example: water temperature",
+              "例子：水溫"
+            ],
+            "xLabel": [
+              "Time (min)",
+              "時間（分鐘）"
+            ],
+            "yLabel": [
+              "Temperature (°C)",
+              "溫度（°C）"
+            ],
+            "min": 0,
+            "max": 40,
+            "tick": 5
+          },
+          "operation": "wrongCount",
+          "answer": "2",
+          "prompt": [
+            "How many plotted points must move to match the table?",
+            "要移動多少個點才能與表格相符？"
           ],
-          "feedback": [
-            "Join each series in time order. Check every point against the table.",
-            "每組數據依時間連線，逐點與表格核對。"
-          ]
-        },
-        {
-          "id": "p6-checklines-normal-3",
-          "lesson": "p6-checklines",
-          "objective": "6D2.3",
-          "type": "choice",
           "hint": [
-            "Join each series in time order. Check every point against the table.",
-            "每組數據依時間連線，逐點與表格核對。"
-          ],
-          "requiredReason": false,
-          "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
-          ],
-          "operation": "reasoning",
-          "prompt": [
-            "A and B are drawn with similar colours. What helps?",
-            "A、B顏色相似，甚麼能幫助分辨？"
-          ],
-          "answer": "yes",
-          "options": [
-            [
-              "no",
-              [
-                "Remove the labels",
-                "刪去標籤"
-              ]
-            ],
-            [
-              "yes",
-              [
-                "Different markers and a key",
-                "不同標記及圖例"
-              ]
-            ]
+            "Count mismatched points, not the lines touching them.",
+            "數出不符的點，別數連着它們的線段。"
           ],
           "feedback": [
-            "Join each series in time order. Check every point against the table.",
-            "每組數據依時間連線，逐點與表格核對。"
-          ]
+            "At 1 min change 10 to 15°C. At 3 min change 15 to 25°C. The other two points already match.",
+            "第1分鐘由10改為15°C，第3分鐘由15改為25°C。其餘兩點正確。"
+          ],
+          "sourceFigure": {
+            "times": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "series": [
+              {
+                "name": [
+                  "A",
+                  "A"
+                ],
+                "values": [
+                  20,
+                  15,
+                  30,
+                  25
+                ]
+              }
+            ],
+            "title": [
+              "Example: water temperature",
+              "例子：水溫"
+            ],
+            "xLabel": [
+              "Time (min)",
+              "時間（分鐘）"
+            ],
+            "yLabel": [
+              "Temperature (°C)",
+              "溫度（°C）"
+            ],
+            "min": 0,
+            "max": 40,
+            "tick": 5
+          }
         }
       ],
       "difficult": [
         {
-          "id": "p6-checklines-difficult-1",
+          "id": "p6-checklines-difficult-1-r2",
           "lesson": "p6-checklines",
           "objective": "6D2.3",
           "type": "decimal",
-          "hint": [
-            "Join each series in time order. Check every point against the table.",
-            "每組數據依時間連線，逐點與表格核對。"
-          ],
           "requiredReason": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "lineFigure": {
             "times": [
@@ -3272,10 +3421,10 @@ window.MathQuizP6LineGraphsData={
                   "A"
                 ],
                 "values": [
+                  10,
+                  30,
                   20,
-                  22,
-                  20,
-                  26
+                  35
                 ]
               }
             ],
@@ -3295,6 +3444,20 @@ window.MathQuizP6LineGraphsData={
             "max": 40,
             "tick": 5
           },
+          "operation": "links",
+          "answer": "2",
+          "prompt": [
+            "A pupil says that fixing one wrong point means redrawing only one segment. How many segments must actually be redrawn here?",
+            "同學說改正一個錯點只需重畫一條線段。這幅圖實際要重畫多少條線段？"
+          ],
+          "hint": [
+            "Look at which segments touch the incorrect point.",
+            "找出連着錯點的線段。"
+          ],
+          "feedback": [
+            "At 1 min the point moves from 30 to 15°C. Both the 0–1 and 1–2 min segments touch it. The 2–3 min segment stays.",
+            "第1分鐘的點由30改為15°C。第0至1和第1至2分鐘的兩段都連着它。第2至3分鐘的一段不變。"
+          ],
           "sourceFigure": {
             "times": [
               0,
@@ -3309,10 +3472,58 @@ window.MathQuizP6LineGraphsData={
                   "A"
                 ],
                 "values": [
-                  18,
-                  22,
+                  10,
+                  15,
                   20,
-                  26
+                  35
+                ]
+              }
+            ],
+            "title": [
+              "Example: water temperature",
+              "例子：水溫"
+            ],
+            "xLabel": [
+              "Time (min)",
+              "時間（分鐘）"
+            ],
+            "yLabel": [
+              "Temperature (°C)",
+              "溫度（°C）"
+            ],
+            "min": 0,
+            "max": 40,
+            "tick": 5
+          }
+        },
+        {
+          "id": "p6-checklines-difficult-2-r2",
+          "lesson": "p6-checklines",
+          "objective": "6D2.3",
+          "type": "decimal",
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "說明理由"
+          ],
+          "lineFigure": {
+            "times": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "series": [
+              {
+                "name": [
+                  "A",
+                  "A"
+                ],
+                "values": [
+                  15,
+                  25,
+                  20,
+                  35
                 ]
               }
             ],
@@ -3332,102 +3543,163 @@ window.MathQuizP6LineGraphsData={
             "max": 40,
             "tick": 5
           },
-          "operation": "repair",
-          "index": 0,
-          "answer": "18",
+          "operation": "netError",
+          "answer": "0",
+          "prompt": [
+            "Both end points are wrong. By how many °C does the net rise on the graph differ from the net rise in the table?",
+            "首尾兩點都錯了。圖中的淨升幅與表中的淨升幅相差多少°C？"
+          ],
+          "hint": [
+            "Calculate the net rise twice before comparing.",
+            "分別算出兩個淨升幅再比較。"
+          ],
+          "feedback": [
+            "Graph: 35 − 15 = 20°C. Table: 30 − 10 = 20°C. Both ends are 5°C too high, so the rises differ by 0°C.",
+            "圖中35－15＝20°C，表中30－10＝20°C。首尾都高了5°C，所以淨升幅相差0°C。"
+          ],
+          "sourceFigure": {
+            "times": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "series": [
+              {
+                "name": [
+                  "A",
+                  "A"
+                ],
+                "values": [
+                  10,
+                  25,
+                  20,
+                  30
+                ]
+              }
+            ],
+            "title": [
+              "Example: water temperature",
+              "例子：水溫"
+            ],
+            "xLabel": [
+              "Time (min)",
+              "時間（分鐘）"
+            ],
+            "yLabel": [
+              "Temperature (°C)",
+              "溫度（°C）"
+            ],
+            "min": 0,
+            "max": 40,
+            "tick": 5
+          },
           "unitLabel": [
             "°C",
             "°C"
-          ],
-          "prompt": [
-            "Check the table. Correct the plotted value at 0 min.",
-            "核對表格，改正第0分鐘標出的數值。"
-          ],
-          "feedback": [
-            "The table records 18 °C, not 20 °C.",
-            "表格記錄18°C，不是20°C。"
           ]
         },
         {
-          "id": "p6-checklines-difficult-2",
+          "id": "p6-checklines-difficult-3-r2",
           "lesson": "p6-checklines",
           "objective": "6D2.3",
-          "type": "choice",
-          "hint": [
-            "Join each series in time order. Check every point against the table.",
-            "每組數據依時間連線，逐點與表格核對。"
-          ],
+          "type": "decimal",
           "requiredReason": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
+            "Explain your reasoning",
+            "說明理由"
           ],
-          "operation": "reasoning",
-          "prompt": [
-            "A new graph looks steeper after changing its scale. Were the original data changed?",
-            "改刻度後線看來更斜，原始數據改了嗎？"
-          ],
-          "answer": "yes",
-          "options": [
-            [
-              "no",
-              [
-                "Yes",
-                "改了"
-              ]
+          "lineFigure": {
+            "times": [
+              0,
+              1,
+              2,
+              3
             ],
-            [
-              "yes",
-              [
-                "No",
-                "沒有"
-              ]
-            ]
+            "series": [
+              {
+                "name": [
+                  "A",
+                  "A"
+                ],
+                "values": [
+                  10,
+                  30,
+                  15,
+                  25
+                ]
+              }
+            ],
+            "title": [
+              "Example: water temperature",
+              "例子：水溫"
+            ],
+            "xLabel": [
+              "Time (min)",
+              "時間（分鐘）"
+            ],
+            "yLabel": [
+              "Temperature (°C)",
+              "溫度（°C）"
+            ],
+            "min": 0,
+            "max": 40,
+            "tick": 5
+          },
+          "operation": "falls",
+          "answer": "10",
+          "prompt": [
+            "Two points were swapped. By how many °C does the graph overstate the largest fall between consecutive readings?",
+            "兩點的位置對調了。圖中相鄰兩次讀數的最大跌幅比表中多了多少°C？"
           ],
-          "feedback": [
-            "Join each series in time order. Check every point against the table.",
-            "每組數據依時間連線，逐點與表格核對。"
-          ]
-        },
-        {
-          "id": "p6-checklines-difficult-3",
-          "lesson": "p6-checklines",
-          "objective": "6D2.3",
-          "type": "choice",
           "hint": [
-            "Join each series in time order. Check every point against the table.",
-            "每組數據依時間連線，逐點與表格核對。"
-          ],
-          "requiredReason": true,
-          "reasonLabel": [
-            "How did you check?",
-            "你怎樣核對？"
-          ],
-          "operation": "reasoning",
-          "prompt": [
-            "What belongs with your finished graph?",
-            "完成圖後應保留甚麼？"
-          ],
-          "answer": "yes",
-          "options": [
-            [
-              "yes",
-              [
-                "Its source table and units",
-                "原始表格及單位"
-              ]
-            ],
-            [
-              "no",
-              [
-                "Only its highest value",
-                "只有最高數值"
-              ]
-            ]
+            "Find the biggest downward step in each record separately.",
+            "分別找出兩份紀錄中最大的跌幅。"
           ],
           "feedback": [
-            "Join each series in time order. Check every point against the table.",
-            "每組數據依時間連線，逐點與表格核對。"
+            "The graph falls from 30 to 15°C, a drop of 15°C. The table falls from 30 to 25°C, a drop of 5°C. The excess is 15 − 5 = 10°C.",
+            "圖中由30降至15°C，跌15°C。表中由30降至25°C，跌5°C。圖中多了15－5＝10°C。"
+          ],
+          "sourceFigure": {
+            "times": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "series": [
+              {
+                "name": [
+                  "A",
+                  "A"
+                ],
+                "values": [
+                  10,
+                  15,
+                  30,
+                  25
+                ]
+              }
+            ],
+            "title": [
+              "Example: water temperature",
+              "例子：水溫"
+            ],
+            "xLabel": [
+              "Time (min)",
+              "時間（分鐘）"
+            ],
+            "yLabel": [
+              "Temperature (°C)",
+              "溫度（°C）"
+            ],
+            "min": 0,
+            "max": 40,
+            "tick": 5
+          },
+          "unitLabel": [
+            "°C",
+            "°C"
           ]
         }
       ]

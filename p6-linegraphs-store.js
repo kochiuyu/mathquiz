@@ -12,7 +12,7 @@ const scalarCorrect=(q,raw)=>q.type==='fraction'?same(q,raw)&&fraction(raw).redu
 const canonical=(q,raw)=>q.type==='fields'?(Array.isArray(raw)&&raw.length===2&&number(raw[0])!==null&&decimal(raw[1])?[number(raw[0]),decimal(raw[1]).text].join(','):null):basic(q,raw);
 const correct=(q,raw)=>q.type==='fields'?(()=>{const v=String(raw).split(','),a=q.answer.split(',');return v.length===2&&number(v[0])===a[0]&&same({answer:a[1]},v[1]);})():scalarCorrect(q,raw);
 const tasks=()=>{const d=root.MathQuizP6LineGraphsData;return d?[...d.lessons.flatMap(l=>['together','easy','normal','difficult'].flatMap(k=>l[k])),...d.checks]:[];};
-const taskID=k=>/^p6-lgcheck-([1-9]|10)$/.test(k)||ids.some(id=>new RegExp('^'+id+'-(together-[12]|(easy|normal|difficult)-[123])$').test(k));
+const taskID=k=>/^p6-lgcheck-([1-9]|10)$/.test(k)||ids.some(id=>new RegExp('^'+id+'-(together-[12]|easy-[123]|(normal|difficult)-[123](-r2)?)$').test(k));
 const response=v=>fields(v,['answer','reason','help']),obs=v=>fields(v,['status','date','task','words','help']);
 const observed=v=>obj(v)&&statuses.includes(v.status)&&(v.status==='unobserved'||date(v.date)&&full(v,['task','words','help']));
 const drawing=v=>{if(!obj(v)||![0,1,2].includes(v.example)||!['title','xLabel','yLabel','reason'].every(k=>typeof v[k]==='string'&&v[k].trim()&&v[k].length<=(k==='reason'?500:30))||v.joined!==true||!Array.isArray(v.points)||v.points.length!==(v.example===1?2:1)||v.points.some(a=>!Array.isArray(a)||a.length!==4||a.some(x=>typeof x!=='string'||!decimal(x)))||!['min','max','tick'].every(k=>decimal(v[k])))return false;const lo=+v.min,hi=+v.max,t=+v.tick,n=(hi-lo)/t;return hi>lo&&hi<=1000&&t>0&&n<=20&&Math.abs(n-Math.round(n))<1e-8&&v.points.flat().every(x=>+x>=lo&&+x<=hi);};
