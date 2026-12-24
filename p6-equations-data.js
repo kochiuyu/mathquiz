@@ -1176,20 +1176,20 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "3/4",
-          "id": "p6-liketerms-normal-1",
+          "id": "p6-liketerms-normal-1-r2",
           "lesson": "p6-liketerms",
           "objective": "6A1.1",
           "hint": [
-            "Combine the x terms on one side. Then divide both sides.",
-            "把同一邊的x項合併，再把兩邊同除。"
+            "How many equal amounts make up 6 L?",
+            "6升水分成多少等份？"
           ],
           "prompt": [
-            "Solve 3 × x+5 × x=6. Find x.",
-            "解3 × x+5 × x=6，求x。"
+            "Three bottles and five more bottles contain 6 L altogether. Each contains x L. Find x.",
+            "3個小瓶和另外5個同樣的小瓶共盛6升水，每瓶都盛x升水。求x。"
           ],
           "feedback": [
-            "x = 3/4. In 3*x+5*x=6, substitution gives 6 = 6.",
-            "x = 3/4。代入3*x+5*x=6，得6 = 6。"
+            "3x + 5x = 8x = 6. Each bottle contains 6 ÷ 8 = 3/4 L.",
+            "3x + 5x = 8x = 6。每瓶盛6 ÷ 8 = 3/4升水。"
           ]
         },
         {
@@ -1202,20 +1202,20 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "7/5",
-          "id": "p6-liketerms-normal-2",
+          "id": "p6-liketerms-normal-2-r2",
           "lesson": "p6-liketerms",
           "objective": "6A1.1",
           "hint": [
-            "Combine the x terms on one side. Then divide both sides.",
-            "把同一邊的x項合併，再把兩邊同除。"
+            "Count the parcels still on the scale.",
+            "先數還有多少件包裹。"
           ],
           "prompt": [
-            "Solve 8 × x-3 × x=7. Find x.",
-            "解8 × x-3 × x=7，求x。"
+            "Eight identical parcels each weigh x kg. Three are removed and the remaining parcels weigh 7 kg. Find x.",
+            "8件相同的包裹每件重x公斤。取走3件後，餘下的共重7公斤。求x。"
           ],
           "feedback": [
-            "x = 7/5. In 8*x-3*x=7, substitution gives 7 = 7.",
-            "x = 7/5。代入8*x-3*x=7，得7 = 7。"
+            "8x − 3x = 5x = 7. Each parcel weighs 7 ÷ 5 = 1.4 kg.",
+            "8x − 3x = 5x = 7。每件重7 ÷ 5 = 1.4公斤。"
           ]
         },
         {
@@ -1228,20 +1228,20 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "5/6",
-          "id": "p6-liketerms-normal-3",
+          "id": "p6-liketerms-normal-3-r2",
           "lesson": "p6-liketerms",
           "objective": "6A1.1",
           "hint": [
-            "Combine the x terms on one side. Then divide both sides.",
-            "把同一邊的x項合併，再把兩邊同除。"
+            "Write each row length in terms of x.",
+            "用含x的式子表示每排的長度。"
           ],
           "prompt": [
-            "Solve 4 × x+5 × x=15/2. Find x.",
-            "解4 × x+5 × x=15/2，求x。"
+            "Two rows of tiles are 4 and 5 tiles long. Their lengths add to 7.5 m. Every tile is x m long and there are no gaps. Find x.",
+            "兩排地磚分別有4塊和5塊，兩排長度之和是7.5米。每塊長x米，磚與磚之間沒有空隙。求x。"
           ],
           "feedback": [
-            "x = 5/6. In 4*x+5*x=15/2, substitution gives 15/2 = 15/2.",
-            "x = 5/6。代入4*x+5*x=15/2，得15/2 = 15/2。"
+            "4x + 5x = 9x = 7.5. Divide by 9 to get x = 15/18 = 5/6.",
+            "4x + 5x = 9x = 7.5。兩邊同除以9，得x = 15/18 = 5/6。"
           ]
         }
       ],
@@ -1256,25 +1256,25 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "5/4",
-          "id": "p6-liketerms-difficult-1",
+          "id": "p6-liketerms-difficult-1-r2",
           "lesson": "p6-liketerms",
           "objective": "6A1.1",
           "hint": [
-            "Combine the x terms on one side. Then divide both sides.",
-            "把同一邊的x項合併，再把兩邊同除。"
+            "Think of nine equal bags with four taken away.",
+            "想像從9袋相同的物品中取走4袋。"
           ],
           "prompt": [
-            "Solve 9 × x-4 × x=25/4. Find x.",
-            "解9 × x-4 × x=25/4，求x。"
+            "For 9x − 4x = 6.25, Jo writes 5 = 6.25 because the two x symbols cancel. Find x and explain what remains after subtraction.",
+            "解9x − 4x = 6.25時，小祖說兩個x抵消，得5 = 6.25。求x並解釋相減後還餘下甚麼。"
           ],
           "feedback": [
-            "x = 5/4. In 9*x-4*x=25/4, substitution gives 25/4 = 25/4.",
-            "x = 5/4。代入9*x-4*x=25/4，得25/4 = 25/4。"
+            "Removing four copies of x leaves five copies, so 5x = 6.25. Divide by 5 to get x = 1.25.",
+            "9個x減去4個x，餘下5個x，所以5x = 6.25。兩邊同除以5得x = 1.25。"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Show the same operation on both sides and check x.",
-            "寫出兩邊相同的運算，並檢查x。"
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         },
         {
@@ -1287,25 +1287,25 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "3/5",
-          "id": "p6-liketerms-difficult-2",
+          "id": "p6-liketerms-difficult-2-r2",
           "lesson": "p6-liketerms",
           "objective": "6A1.1",
           "hint": [
-            "Combine the x terms on one side. Then divide both sides.",
-            "把同一邊的x項合併，再把兩邊同除。"
+            "Are the two groups the same size?",
+            "兩組的次數相同嗎？"
           ],
           "prompt": [
-            "Solve 6 × x+7 × x=39/5. Find x.",
-            "解6 × x+7 × x=39/5，求x。"
+            "Six short runs of x km and seven more of the same distance total 7.8 km. May divides 7.8 by 2 because there are two groups. Find x and explain what her answer measures.",
+            "先跑6次，再跑7次，每次都是x公里，合共7.8公里。小美因為有兩組而把7.8除以2。求x並解釋她算出的是甚麼。"
           ],
           "feedback": [
-            "x = 3/5. In 6*x+7*x=39/5, substitution gives 39/5 = 39/5.",
-            "x = 3/5。代入6*x+7*x=39/5，得39/5 = 39/5。"
+            "7.8 ÷ 2 = 3.9 km is the average distance per group. There are 13 runs, so 13x = 7.8 and each run is 0.6 km.",
+            "7.8 ÷ 2 = 3.9公里是每組的平均路程。共有13次，所以13x = 7.8，每次跑0.6公里。"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Show the same operation on both sides and check x.",
-            "寫出兩邊相同的運算，並檢查x。"
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         },
         {
@@ -1318,25 +1318,25 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "7/8",
-          "id": "p6-liketerms-difficult-3",
+          "id": "p6-liketerms-difficult-3-r2",
           "lesson": "p6-liketerms",
           "objective": "6A1.1",
           "hint": [
-            "Combine the x terms on one side. Then divide both sides.",
-            "把同一邊的x項合併，再把兩邊同除。"
+            "Match one strip from each roll until the shorter roll is used up.",
+            "把兩卷布的布段逐一配對，直至較短的一卷全部配完。"
           ],
           "prompt": [
-            "Solve 11 × x-7 × x=7/2. Find x.",
-            "解11 × x-7 × x=7/2，求x。"
+            "Two rolls consist of 11 and 7 strips of equal length respectively. The longer roll is 3.5 m longer. Each strip is x m long. Find x and explain why the total number of strips is not the divisor.",
+            "兩卷布分別有11段和7段，每段都長x米。較長的一卷比另一卷長3.5米。求x並解釋為甚麼不能用總段數作除數。"
           ],
           "feedback": [
-            "x = 7/8. In 11*x-7*x=7/2, substitution gives 7/2 = 7/2.",
-            "x = 7/8。代入11*x-7*x=7/2，得7/2 = 7/2。"
+            "The 3.5 m is the difference, so only the 11 − 7 = 4 extra strips count. 4x = 3.5 gives x = 7/8.",
+            "3.5米是長度的差，只計多出的11 − 7 = 4段。由4x = 3.5得x = 7/8。"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Show the same operation on both sides and check x.",
-            "寫出兩邊相同的運算，並檢查x。"
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         }
       ]
@@ -1579,20 +1579,20 @@ window.MathQuizP6EquationsData={
           "type": "fields",
           "variable": "x",
           "answer": "2/3*x+0=18,27",
-          "id": "p6-originalamount-normal-1",
+          "id": "p6-originalamount-normal-1-r2",
           "lesson": "p6-originalamount",
           "objective": "6A1.2",
           "hint": [
-            "Let x be the original amount. Write the given relationship.",
-            "設原數為x，按題意列方程。"
+            "Which fraction has been walked?",
+            "已走了全程的幾分之幾？"
           ],
           "prompt": [
-            "2/3 of a ribbon is 18 m. Let x be its whole length in metres. Write an equation and find x.",
-            "絲帶的2/3長18米。設全長為x米，列方程及求x。"
+            "A walker has covered 18 m of a path and has one third left. The path is x m long. Write an equation and find x.",
+            "小明已走了18米，還餘全程的三分之一。全程長x米。?????x?"
           ],
           "feedback": [
-            "x = 27 m. In 2/3*x+0=18, substitution gives 18 = 18.",
-            "x = 27 m。代入2/3*x+0=18，得18 = 18。"
+            "Two thirds have been walked. (2/3)x = 18, so one third is 9 m and the path is 27 m.",
+            "已走了全程的三分之二。(2/3)x = 18，所以三分之一長9米，全程長27米。"
           ],
           "fields": [
             [
@@ -1620,20 +1620,20 @@ window.MathQuizP6EquationsData={
           "type": "fields",
           "variable": "x",
           "answer": "12.5%*x+0=13/2,52",
-          "id": "p6-originalamount-normal-2",
+          "id": "p6-originalamount-normal-2-r2",
           "lesson": "p6-originalamount",
           "objective": "6A1.2",
           "hint": [
-            "Let x be the original amount. Write the given relationship.",
-            "設原數為x，按題意列方程。"
+            "How many lots of 12.5% make a whole?",
+            "多少個12.5%合成100%？"
           ],
           "prompt": [
-            "12.5% of a ribbon is 13/2 m. Let x be its whole length in metres. Write an equation and find x.",
-            "絲帶的12.5%長13/2米。設全長為x米，列方程及求x。"
+            "A cable is x m long. A 6.5 m offcut is 12.5% of it. Write an equation and find x.",
+            "一條電線長x米，剪下的6.5米佔全長的12.5%。?????x?"
           ],
           "feedback": [
-            "x = 52 m. In 12.5%*x+0=13/2, substitution gives 13/2 = 13/2.",
-            "x = 52 m。代入12.5%*x+0=13/2，得13/2 = 13/2。"
+            "0.125x = 6.5. There are eight equal parts, so x = 8 × 6.5 = 52 m.",
+            "0.125x = 6.5。全長有8等份，所以x = 8 × 6.5 = 52米。"
           ],
           "fields": [
             [
@@ -1661,20 +1661,20 @@ window.MathQuizP6EquationsData={
           "type": "fields",
           "variable": "x",
           "answer": "0.35*x+0=28/5,16",
-          "id": "p6-originalamount-normal-3",
+          "id": "p6-originalamount-normal-3-r2",
           "lesson": "p6-originalamount",
           "objective": "6A1.2",
           "hint": [
-            "Let x be the original amount. Write the given relationship.",
-            "設原數為x，按題意列方程。"
+            "Which distance represents the full 35%?",
+            "哪一段總長度代表35%？"
           ],
           "prompt": [
-            "0.35 of a ribbon is 28/5 m. Let x be its whole length in metres. Write an equation and find x.",
-            "絲帶的0.35長28/5米。設全長為x米，列方程及求x。"
+            "A mural is x m wide. Two sections, 2 m and 3.6 m wide, together cover 35% of its width. Write an equation and find x.",
+            "壁畫闊x米。兩部分分別闊2米和3.6米，合共佔全闊的35%。?????x?"
           ],
           "feedback": [
-            "x = 16 m. In 0.35*x+0=28/5, substitution gives 28/5 = 28/5.",
-            "x = 16 m。代入0.35*x+0=28/5，得28/5 = 28/5。"
+            "0.35x = 5.6 (2 + 3.6). Divide by 0.35 to get 16 m.",
+            "0.35x = 2 + 3.6 = 5.6。兩邊同除以0.35，得16米。"
           ],
           "fields": [
             [
@@ -1704,20 +1704,20 @@ window.MathQuizP6EquationsData={
           "type": "fields",
           "variable": "x",
           "answer": "5/8*x+0=35/2,28",
-          "id": "p6-originalamount-difficult-1",
+          "id": "p6-originalamount-difficult-1-r2",
           "lesson": "p6-originalamount",
           "objective": "6A1.2",
           "hint": [
-            "Let x be the original amount. Write the given relationship.",
-            "設原數為x，按題意列方程。"
+            "Does 17.5 m describe the part removed or kept?",
+            "17.5米是剪去的還是餘下的部分？"
           ],
           "prompt": [
-            "5/8 of a ribbon is 35/2 m. Let x be its whole length in metres. Write an equation and find x.",
-            "絲帶的5/8長35/2米。設全長為x米，列方程及求x。"
+            "After 3/8 of a rope is cut off, 17.5 m remains. Yan says (3/8)x = 17.5 for the original length x m. Explain the error. Write an equation and find x.",
+            "剪去繩子全長的3/8後，餘下17.5米。小欣設原長為x米，列出(3/8)x = 17.5。解釋錯處。?????x?"
           ],
           "feedback": [
-            "x = 28 m. In 5/8*x+0=35/2, substitution gives 35/2 = 35/2.",
-            "x = 28 m。代入5/8*x+0=35/2，得35/2 = 35/2。"
+            "The 17.5 m is the remaining 5/8. (5/8)x = 17.5, so x = 17.5 ÷ 5 × 8 = 28 m.",
+            "17.5米佔餘下的5份，即全長的5/8。(5/8)x = 17.5，所以x = 17.5 ÷ 5 × 8 = 28米。"
           ],
           "fields": [
             [
@@ -1735,8 +1735,8 @@ window.MathQuizP6EquationsData={
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Show your steps and substitution check. Include the unit.",
-            "寫步驟及代入檢查，註明單位。"
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         },
         {
@@ -1750,20 +1750,20 @@ window.MathQuizP6EquationsData={
           "type": "fields",
           "variable": "x",
           "answer": "30%*x+0=27/2,45",
-          "id": "p6-originalamount-difficult-2",
+          "id": "p6-originalamount-difficult-2-r2",
           "lesson": "p6-originalamount",
           "objective": "6A1.2",
           "hint": [
-            "Let x be the original amount. Write the given relationship.",
-            "設原數為x，按題意列方程。"
+            "What percentage is still bare?",
+            "還有百分之幾未髹？"
           ],
           "prompt": [
-            "30% of a ribbon is 27/2 m. Let x be its whole length in metres. Write an equation and find x.",
-            "絲帶的30%長27/2米。設全長為x米，列方程及求x。"
+            "A team paints 40% of a fence on Monday and another 30% of the whole on Tuesday. The unpainted part is 13.5 m. Explain how to find the full length x m. Write an equation and find x.",
+            "工程隊星期一髹了圍欄全長的40%，星期二再髹全長的30%，還餘13.5米未髹。說明怎樣求全長x米。?????x?"
           ],
           "feedback": [
-            "x = 45 m. In 30%*x+0=27/2, substitution gives 27/2 = 27/2.",
-            "x = 45 m。代入30%*x+0=27/2，得27/2 = 27/2。"
+            "100% − 40% − 30% = 30%. Thus 0.3x = 13.5 and x = 45 m. Both days use the same whole.",
+            "100% − 40% − 30% = 30%。兩天都以全長為基準，所以0.3x = 13.5，得x = 45米。"
           ],
           "fields": [
             [
@@ -1781,8 +1781,8 @@ window.MathQuizP6EquationsData={
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Show your steps and substitution check. Include the unit.",
-            "寫步驟及代入檢查，註明單位。"
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         },
         {
@@ -1796,20 +1796,20 @@ window.MathQuizP6EquationsData={
           "type": "fields",
           "variable": "x",
           "answer": "7/10*x+0=77/2,55",
-          "id": "p6-originalamount-difficult-3",
+          "id": "p6-originalamount-difficult-3-r2",
           "lesson": "p6-originalamount",
           "objective": "6A1.2",
           "hint": [
-            "Let x be the original amount. Write the given relationship.",
-            "設原數為x，按題意列方程。"
+            "Which length is the base for the 30% removed?",
+            "切去的30%以哪個長度為基準？"
           ],
           "prompt": [
-            "7/10 of a ribbon is 77/2 m. Let x be its whole length in metres. Write an equation and find x.",
-            "絲帶的7/10長77/2米。設全長為x米，列方程及求x。"
+            "A pipe is x m long. After 30% is removed, the rest is cut into 20 m and 18.5 m lengths. Explain why adding 30% to their sum fails. Write an equation and find x.",
+            "水管原長x米。切去30%後，餘下的分成20米和18.5米兩段。解釋為甚麼把兩段的總長增加30%不能求出原長。?????x?"
           ],
           "feedback": [
-            "x = 55 m. In 7/10*x+0=77/2, substitution gives 77/2 = 77/2.",
-            "x = 55 m。代入7/10*x+0=77/2，得77/2 = 77/2。"
+            "0.7x = 38.5, so x = 38.5 ÷ 0.7 = 55 m. Adding 30% of 38.5 uses the smaller remaining length as the base.",
+            "0.7x = 38.5，所以x = 38.5 ÷ 0.7 = 55米。把38.5增加30%是以較短的餘長為基準，原來切去的是全長的30%。"
           ],
           "fields": [
             [
@@ -1827,8 +1827,8 @@ window.MathQuizP6EquationsData={
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Show your steps and substitution check. Include the unit.",
-            "寫步驟及代入檢查，註明單位。"
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         }
       ]
@@ -2089,20 +2089,20 @@ window.MathQuizP6EquationsData={
           "type": "fields",
           "variable": "x",
           "answer": "9/4*(x+2.5)=135/8,5",
-          "id": "p6-shapeequation-normal-1",
+          "id": "p6-shapeequation-normal-1-r2",
           "lesson": "p6-shapeequation",
           "objective": "6A1.2",
           "hint": [
-            "Name the unknown length x. Use the perimeter or area rule.",
-            "設未知長度為x，用周界或面積公式列方程。"
+            "Which distance is the perpendicular height?",
+            "哪個距離是梯形的高？"
           ],
           "prompt": [
-            "A trapezium has parallel sides x cm and 2.5 cm, height 4.5 cm and area 135/8 cm². Write an equation and find x.",
-            "梯形兩條平行邊長x厘米及2.5厘米，高4.5厘米，面積135/8平方厘米。列方程及求x。"
+            "A trapezium tile has area 16.875 cm². Its parallel sides are x cm and 2.5 cm, 4.5 cm apart. Write an equation and find x.",
+            "梯形地磚面積是16.875平方厘米。兩條平行邊長x厘米和2.5厘米，相距4.5厘米。?????x?"
           ],
           "feedback": [
-            "x = 5 cm. In 9/4*(x+2.5)=135/8, substitution gives 135/8 = 135/8.",
-            "x = 5 cm。代入9/4*(x+2.5)=135/8，得135/8 = 135/8。"
+            "4.5(x + 2.5) ÷ 2 = 16.875. The parallel sides total 7.5 cm, so x = 7.5 − 2.5 = 5 cm.",
+            "4.5(x + 2.5) ÷ 2 = 16.875。兩底之和是7.5厘米，所以x = 7.5 − 2.5 = 5厘米。"
           ],
           "fields": [
             [
@@ -2133,20 +2133,20 @@ window.MathQuizP6EquationsData={
           "type": "fields",
           "variable": "x",
           "answer": "2*(x+2.5)=16,11/2",
-          "id": "p6-shapeequation-normal-2",
+          "id": "p6-shapeequation-normal-2-r2",
           "lesson": "p6-shapeequation",
           "objective": "6A1.2",
           "hint": [
-            "Name the unknown length x. Use the perimeter or area rule.",
-            "設未知長度為x，用周界或面積公式列方程。"
+            "What does half the wire go around?",
+            "一半鐵線可圍成哪兩條相鄰的邊？"
           ],
           "prompt": [
-            "A rectangle has width 2.5 cm and perimeter 16 cm. Its length is x cm. Write an equation and find x.",
-            "長方形闊2.5厘米，周界16厘米，長x厘米。列方程及求x。"
+            "A 16 cm wire forms a rectangle with no overlap. Its width is 2.5 cm and its length is x cm. Write an equation and find x.",
+            "用16厘米長的鐵線圍成長方形，沒有重疊。長方形闊2.5厘米，長x厘米。?????x?"
           ],
           "feedback": [
-            "x = 11/2 cm. In 2*(x+2.5)=16, substitution gives 16 = 16.",
-            "x = 11/2 cm。代入2*(x+2.5)=16，得16 = 16。"
+            "2(x + 2.5) = 16. Half the perimeter is 8 cm, so x = 8 − 2.5 = 5.5 cm.",
+            "2(x + 2.5) = 16。周界的一半是8厘米，所以x = 8 − 2.5 = 5.5厘米。"
           ],
           "fields": [
             [
@@ -2177,20 +2177,20 @@ window.MathQuizP6EquationsData={
           "type": "fields",
           "variable": "x",
           "answer": "1.5*x+0=9,6",
-          "id": "p6-shapeequation-normal-3",
+          "id": "p6-shapeequation-normal-3-r2",
           "lesson": "p6-shapeequation",
           "objective": "6A1.2",
           "hint": [
-            "Name the unknown length x. Use the perimeter or area rule.",
-            "設未知長度為x，用周界或面積公式列方程。"
+            "Find the area of one label first.",
+            "先求一張標籤的面積。"
           ],
           "prompt": [
-            "A rectangle has width 1.5 cm and area 9 cm². Its length is x cm. Write an equation and find x.",
-            "長方形闊1.5厘米，面積9平方厘米，長x厘米。列方程及求x。"
+            "Two identical rectangular labels cover 18 cm² in total without overlap. Each is 1.5 cm wide and x cm long. Write an equation and find x.",
+            "兩張相同的長方形標籤沒有重疊，共覆蓋18平方厘米。每張闊1.5厘米，長x厘米。?????x?"
           ],
           "feedback": [
-            "x = 6 cm. In 1.5*x+0=9, substitution gives 9 = 9.",
-            "x = 6 cm。代入1.5*x+0=9，得9 = 9。"
+            "Each covers 18 ÷ 2 = 9 cm². Thus 1.5x = 9, so x = 6 cm.",
+            "每張面積是18 ÷ 2 = 9平方厘米。1.5x = 9，所以x = 6厘米。"
           ],
           "fields": [
             [
@@ -2223,20 +2223,20 @@ window.MathQuizP6EquationsData={
           "type": "fields",
           "variable": "x",
           "answer": "7/4*x+0=91/8,13/2",
-          "id": "p6-shapeequation-difficult-1",
+          "id": "p6-shapeequation-difficult-1-r2",
           "lesson": "p6-shapeequation",
           "objective": "6A1.2",
           "hint": [
-            "Name the unknown length x. Use the perimeter or area rule.",
-            "設未知長度為x，用周界或面積公式列方程。"
+            "What can two copies of the triangle form?",
+            "兩個相同的三角形可以拼成甚麼四邊形？"
           ],
           "prompt": [
-            "A triangle has base 3.5 cm and area 91/8 cm². Its perpendicular height is x cm. Write an equation and find x.",
-            "三角形底3.5厘米，面積91/8平方厘米，垂直高x厘米。列方程及求x。"
+            "A triangle has area 11.375 cm², base 3.5 cm and corresponding height x cm. Lee writes 3.5x = 11.375. Explain the error. Write an equation and find x.",
+            "三角形面積是11.375平方厘米，底長3.5厘米，高x厘米。小李列出3.5x = 11.375。解釋錯處。?????x?"
           ],
           "feedback": [
-            "x = 13/2 cm. In 7/4*x+0=91/8, substitution gives 91/8 = 91/8.",
-            "x = 13/2 cm。代入7/4*x+0=91/8，得91/8 = 91/8。"
+            "3.5x is the area of two copies. 3.5x ÷ 2 = 11.375, so x = 22.75 ÷ 3.5 = 6.5 cm.",
+            "3.5x是兩個相同三角形的總面積。3.5x ÷ 2 = 11.375，所以x = 22.75 ÷ 3.5 = 6.5厘米。"
           ],
           "fields": [
             [
@@ -2254,8 +2254,8 @@ window.MathQuizP6EquationsData={
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Show your steps and substitution check. Include the unit.",
-            "寫步驟及代入檢查，註明單位。"
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         },
         {
@@ -2272,20 +2272,20 @@ window.MathQuizP6EquationsData={
           "type": "fields",
           "variable": "x",
           "answer": "9/4*(x+2.5)=171/8,7",
-          "id": "p6-shapeequation-difficult-2",
+          "id": "p6-shapeequation-difficult-2-r2",
           "lesson": "p6-shapeequation",
           "objective": "6A1.2",
           "hint": [
-            "Name the unknown length x. Use the perimeter or area rule.",
-            "設未知長度為x，用周界或面積公式列方程。"
+            "Compare area divided by height with the trapezium formula.",
+            "把面積除以高，對照梯形面積公式。"
           ],
           "prompt": [
-            "A trapezium has parallel sides x cm and 2.5 cm, height 4.5 cm and area 171/8 cm². Write an equation and find x.",
-            "梯形兩條平行邊長x厘米及2.5厘米，高4.5厘米，面積171/8平方厘米。列方程及求x。"
+            "A trapezium has area 21.375 cm², height 4.5 cm and parallel sides x cm and 2.5 cm. What does 21.375 ÷ 4.5 measure? Explain. Write an equation and find x.",
+            "梯形面積是21.375平方厘米，高4.5厘米，兩底長x厘米和2.5厘米。解釋21.375 ÷ 4.5表示甚麼。?????x?"
           ],
           "feedback": [
-            "x = 7 cm. In 9/4*(x+2.5)=171/8, substitution gives 171/8 = 171/8.",
-            "x = 7 cm。代入9/4*(x+2.5)=171/8，得171/8 = 171/8。"
+            "4.5(x + 2.5) ÷ 2 = 21.375. The quotient 4.75 cm is the mean of the two bases. Hence x = 2 × 4.75 − 2.5 = 7 cm.",
+            "4.5(x + 2.5) ÷ 2 = 21.375。商4.75厘米是兩底的平均長度，所以x = 2 × 4.75 − 2.5 = 7厘米。"
           ],
           "fields": [
             [
@@ -2303,8 +2303,8 @@ window.MathQuizP6EquationsData={
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Show your steps and substitution check. Include the unit.",
-            "寫步驟及代入檢查，註明單位。"
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         },
         {
@@ -2321,20 +2321,20 @@ window.MathQuizP6EquationsData={
           "type": "fields",
           "variable": "x",
           "answer": "2*(x+2.5)=20,15/2",
-          "id": "p6-shapeequation-difficult-3",
+          "id": "p6-shapeequation-difficult-3-r2",
           "lesson": "p6-shapeequation",
           "objective": "6A1.2",
           "hint": [
-            "Name the unknown length x. Use the perimeter or area rule.",
-            "設未知長度為x，用周界或面積公式列方程。"
+            "Compare the products of adjacent side lengths after finding x.",
+            "求出x後，比較兩個圖形相鄰兩邊長度的積。"
           ],
           "prompt": [
-            "A rectangle has width 2.5 cm and perimeter 20 cm. Its length is x cm. Write an equation and find x.",
-            "長方形闊2.5厘米，周界20厘米，長x厘米。列方程及求x。"
+            "A rectangle is x cm long and 2.5 cm wide. Its perimeter equals that of a square of side 5 cm. Explain whether the areas are also equal. Write an equation and find x.",
+            "長方形長x厘米，闊2.5厘米，周界與邊長5厘米的正方形相同。說明兩者的面積是否也相等。?????x?"
           ],
           "feedback": [
-            "x = 15/2 cm. In 2*(x+2.5)=20, substitution gives 20 = 20.",
-            "x = 15/2 cm。代入2*(x+2.5)=20，得20 = 20。"
+            "2(x + 2.5) = 4 × 5 = 20, so x = 7.5 cm. The areas differ because 7.5 × 2.5 = 18.75 cm² while 5 × 5 = 25 cm².",
+            "2(x + 2.5) = 4 × 5 = 20，得x = 7.5厘米。面積不同，長方形面積是7.5 × 2.5 = 18.75平方厘米，正方形面積是5 × 5 = 25平方厘米。"
           ],
           "fields": [
             [
@@ -2352,8 +2352,8 @@ window.MathQuizP6EquationsData={
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Show your steps and substitution check. Include the unit.",
-            "寫步驟及代入檢查，註明單位。"
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         }
       ]
@@ -2630,20 +2630,20 @@ window.MathQuizP6EquationsData={
           "type": "fields",
           "variable": "x",
           "answer": "9/4*(x+2.5)=279/16,21/4",
-          "id": "p6-substitute-normal-1",
+          "id": "p6-substitute-normal-1-r2",
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Substitute into the original equation. Check both sides and units.",
-            "代入原方程，核對兩邊及單位。"
+            "Compare the area using 5 with the stated area.",
+            "把5代入，將所得面積與題目比較。"
           ],
           "prompt": [
-            "A trapezium has parallel sides x cm and 2.5 cm, height 4.5 cm and area 279/16 cm². Write an equation and find x.",
-            "梯形兩條平行邊長x厘米及2.5厘米，高4.5厘米，面積279/16平方厘米。列方程及求x。"
+            "A trapezium has area 279/16 cm², height 4.5 cm and bases x cm and 2.5 cm. Check whether x = 5 works. Write an equation and find x.",
+            "梯形面積是279/16平方厘米，高4.5厘米，兩底長x厘米和2.5厘米。檢查x = 5是否正確。?????x?"
           ],
           "feedback": [
-            "x = 21/4 cm. In 9/4*(x+2.5)=279/16, substitution gives 279/16 = 279/16.",
-            "x = 21/4 cm。代入9/4*(x+2.5)=279/16，得279/16 = 279/16。"
+            "2.25(x + 2.5) = 279/16. Using 5 gives 270/16. Divide by 2.25 then subtract 2.5 to get 5.25 cm. Check 2.25 × 7.75 = 279/16 cm².",
+            "2.25(x + 2.5) = 279/16。代入5只得270/16。兩邊同除以2.25再減2.5，得5.25厘米。驗算得2.25 × 7.75 = 279/16平方厘米。"
           ],
           "fields": [
             [
@@ -2676,20 +2676,20 @@ window.MathQuizP6EquationsData={
           "type": "fields",
           "variable": "x",
           "answer": "12.5%*x+0=111/16,111/2",
-          "id": "p6-substitute-normal-2",
+          "id": "p6-substitute-normal-2-r2",
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Substitute into the original equation. Check both sides and units.",
-            "代入原方程，核對兩邊及單位。"
+            "Which length should be divided by eight in the check?",
+            "驗算時應把哪個長度除以8？"
           ],
           "prompt": [
-            "12.5% of a ribbon is 111/16 m. Let x be its whole length in metres. Write an equation and find x.",
-            "絲帶的12.5%長111/16米。設全長為x米，列方程及求x。"
+            "A ribbon is x m long. A 12.5% sample measures 111/16 m. Check the length by finding one eighth of it. Write an equation and find x.",
+            "絲帶全長x米，取出全長的12.5%作樣本，樣本長111/16米。用全長的八分之一驗算。?????x?"
           ],
           "feedback": [
-            "x = 111/2 m. In 12.5%*x+0=111/16, substitution gives 111/16 = 111/16.",
-            "x = 111/2 m。代入12.5%*x+0=111/16，得111/16 = 111/16。"
+            "0.125x = 111/16. Multiply by 8 to get 55.5 m. Check 55.5 ÷ 8 = 6.9375 = 111/16 m.",
+            "0.125x = 111/16。兩邊同乘8得55.5米。驗算得55.5 ÷ 8 = 6.9375 = 111/16米。"
           ],
           "fields": [
             [
@@ -2725,20 +2725,20 @@ window.MathQuizP6EquationsData={
           "type": "fields",
           "variable": "x",
           "answer": "1.5*x+0=75/8,25/4",
-          "id": "p6-substitute-normal-3",
+          "id": "p6-substitute-normal-3-r2",
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Substitute into the original equation. Check both sides and units.",
-            "代入原方程，核對兩邊及單位。"
+            "Try each length with the same width.",
+            "分別把兩個長度乘相同的闊度。"
           ],
           "prompt": [
-            "A rectangle has width 1.5 cm and area 75/8 cm². Its length is x cm. Write an equation and find x.",
-            "長方形闊1.5厘米，面積75/8平方厘米，長x厘米。列方程及求x。"
+            "A rectangle is 1.5 cm wide and x cm long. Its area is 75/8 cm². Check which length fits, 6.25 cm or 6.5 cm. Write an equation and find x.",
+            "長方形闊1.5厘米，長x厘米，面積是75/8平方厘米。驗算長度是6.25厘米還是6.5厘米。?????x?"
           ],
           "feedback": [
-            "x = 25/4 cm. In 1.5*x+0=75/8, substitution gives 75/8 = 75/8.",
-            "x = 25/4 cm。代入1.5*x+0=75/8，得75/8 = 75/8。"
+            "1.5x = 75/8. Since 1.5 × 6.25 = 9.375 = 75/8 cm² and 1.5 × 6.5 = 9.75 cm², x = 6.25 cm.",
+            "1.5x = 75/8。由於1.5 × 6.25 = 9.375 = 75/8平方厘米，而1.5 × 6.5 = 9.75平方厘米，所以x = 6.25厘米。"
           ],
           "fields": [
             [
@@ -2773,20 +2773,20 @@ window.MathQuizP6EquationsData={
           "type": "fields",
           "variable": "x",
           "answer": "5/8*x+0=315/16,63/2",
-          "id": "p6-substitute-difficult-1",
+          "id": "p6-substitute-difficult-1-r2",
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Substitute into the original equation. Check both sides and units.",
-            "代入原方程，核對兩邊及單位。"
+            "Which fraction represents the length still on the roll?",
+            "哪個分數表示餘下的部分？"
           ],
           "prompt": [
-            "5/8 of a ribbon is 315/16 m. Let x be its whole length in metres. Write an equation and find x.",
-            "絲帶的5/8長315/16米。設全長為x米，列方程及求x。"
+            "After 3/8 of a ribbon is used, 315/16 m remains. Its original length is x m. Sam checks by taking 3/8 of x and comparing it with the remainder. Correct the check. Write an equation and find x.",
+            "絲帶原長x米，用去3/8後餘下315/16米。小森把x的3/8與餘長比較來驗算。改正他的驗算方法。?????x?"
           ],
           "feedback": [
-            "x = 63/2 m. In 5/8*x+0=315/16, substitution gives 315/16 = 315/16.",
-            "x = 63/2 m。代入5/8*x+0=315/16，得315/16 = 315/16。"
+            "3/8 is used. (5/8)x = 315/16 gives x = 315/16 × 8/5 = 31.5 m. Check 31.5 × 5/8 = 315/16 m.",
+            "3/8是已用的部分。(5/8)x = 315/16，得x = 315/16 × 8/5 = 31.5米。驗算得31.5 × 5/8 = 315/16米。"
           ],
           "fields": [
             [
@@ -2822,20 +2822,20 @@ window.MathQuizP6EquationsData={
           "type": "fields",
           "variable": "x",
           "answer": "9/4*(x+2.5)=351/16,29/4",
-          "id": "p6-substitute-difficult-2",
+          "id": "p6-substitute-difficult-2-r2",
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Substitute into the original equation. Check both sides and units.",
-            "代入原方程，核對兩邊及單位。"
+            "What does twice the area divided by height represent?",
+            "面積的兩倍除以高代表甚麼？"
           ],
           "prompt": [
-            "A trapezium has parallel sides x cm and 2.5 cm, height 4.5 cm and area 351/16 cm². Write an equation and find x.",
-            "梯形兩條平行邊長x厘米及2.5厘米，高4.5厘米，面積351/16平方厘米。列方程及求x。"
+            "A trapezium has bases x cm and 2.5 cm, height 4.5 cm and area 351/16 cm². A pupil doubles the area and divides by the height, then stops. Explain what is missing and check x. Write an equation and find x.",
+            "梯形兩底長x厘米和2.5厘米，高4.5厘米，面積是351/16平方厘米。同學把面積乘2再除以高就停下來。說明欠缺的步驟並驗算x。?????x?"
           ],
           "feedback": [
-            "x = 29/4 cm. In 9/4*(x+2.5)=351/16, substitution gives 351/16 = 351/16.",
-            "x = 29/4 cm。代入9/4*(x+2.5)=351/16，得351/16 = 351/16。"
+            "2.25(x + 2.5) = 351/16. The pupil found the sum of the bases, 9.75 cm. Subtract 2.5 to get 7.25 cm. Check 2.25 × (7.25 + 2.5) = 351/16 cm².",
+            "2.25(x + 2.5) = 351/16。同學求得兩底之和9.75厘米，還要減2.5才得7.25厘米。驗算得2.25 × (7.25 + 2.5) = 351/16平方厘米。"
           ],
           "fields": [
             [
@@ -2868,20 +2868,20 @@ window.MathQuizP6EquationsData={
           "type": "fields",
           "variable": "x",
           "answer": "7/10*x+0=819/20,117/2",
-          "id": "p6-substitute-difficult-3",
+          "id": "p6-substitute-difficult-3-r2",
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Substitute into the original equation. Check both sides and units.",
-            "代入原方程，核對兩邊及單位。"
+            "Compare the unrounded remainder with 70% of the proposed length.",
+            "把未取近似值的餘長與所說原長的70%比較。"
           ],
           "prompt": [
-            "7/10 of a ribbon is 819/20 m. Let x be its whole length in metres. Write an equation and find x.",
-            "絲帶的7/10長819/20米。設全長為x米，列方程及求x。"
+            "A rope is x m long. After 30% is cut off, 819/20 m remains. Ming rounds the remainder to 41 m and claims the rope was exactly 59 m. Test the claim and check the exact length. Write an equation and find x.",
+            "繩子原長x米，剪去30%後餘下819/20米。小明把餘長取近似值為41米，便說原長恰好是59米。判斷他的說法並驗算準確的原長。?????x?"
           ],
           "feedback": [
-            "x = 117/2 m. In 7/10*x+0=819/20, substitution gives 819/20 = 819/20.",
-            "x = 117/2 m。代入7/10*x+0=819/20，得819/20 = 819/20。"
+            "0.7x = 40.95. But 0.7 × 59 = 41.3 m. Divide 40.95 by 0.7 to get 58.5 m. Check 0.7 × 58.5 = 40.95 m.",
+            "0.7x = 40.95，但0.7 × 59 = 41.3米。40.95除以0.7得58.5米。驗算得0.7 × 58.5 = 40.95米。"
           ],
           "fields": [
             [
