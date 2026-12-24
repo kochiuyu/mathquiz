@@ -26,33 +26,36 @@ function question(lesson,index,seed=0){const k=(index+seed)%12;
 }
 const tasks={
  readcm:{normal:[
-  ['Read the endpoint. How long is the strip in cm?','讀取終點刻度，紙條長多少厘米？',8,'The strip starts at 0 and ends at 8: 8 cm.','紙條由0至8，長8厘米。',pic([8])],
-  ['Do not count the 0 mark as one centimetre. How long is the strip? Write the number of cm.','不要把0刻度當作一厘米。紙條長多少厘米？',10,'The ten spaces from 0 to 10 give 10 cm, not eleven.','0至10共有十個間隔，是10厘米，不是11厘米。',pic([10])],
-  ['How far is the point from S in cm? Read the straight distance.','這點距離S多少厘米？讀取直線距離。',5,'S is at 0 and the point at 5. The straight distance is 5 cm.','S對準0，另一點對準5，直線距離是5厘米。',pic([5],{gap:true})]
- ],difficult:[
-  ['Which setup starts the strip at the ZERO mark? Write 1 or 2.','哪個擺法把紙條起點對準零刻度？寫1或2。',2,'Setup 1 uses the edge before zero. Setup 2 correctly starts at the zero mark.','擺法1由尺邊開始，不是零刻度；擺法2正確對準零刻度。',pic([5,5],{starts:[-1,0]})],
-  ['A pupil counts eight marks from 0 to 7 and says 8 cm. What is the correct length in cm?','有學生數0至7的八條刻度線，說長8厘米。正確長度是多少厘米？',7,'There are seven spaces between eight marks. The strip is 7 cm long.','八條刻度線之間有七個間隔，紙條長7厘米。',pic([7])],
-  ['This drawing is enlarged. Read its scale, not its size on your screen. How long is the strip in cm?','圖放大了。讀刻度，不是量螢幕上的大小。紙條長多少厘米？',6,'The labelled scale still runs from 0 to 6 at the strip ends: 6 cm.','紙條兩端仍對着0和6，表示長6厘米。',pic([6],{zoom:true})]
+  ["A strip must be 10 cm long. How many more cm does this strip need?", "要做一條10厘米長的紙條。圖中的紙條還欠多少厘米？", 3, "The strip reaches 7 cm. Count on from 7 to 10. The 3 empty spaces show that it needs 3 cm more.", "紙條長7厘米。由7數到10，還有3個空的間隔，所以還欠3厘米。",pic([7]),["Look at the part of the ruler beyond the strip.", "看看紙條右端至10之間的刻度。"]],
+  ["How far apart are the two ends of the strip in cm?", "紙條兩端相距多少厘米？", 6, "The strip runs from 1 to 7. Count the 6 spaces between them. The length is 6 cm.", "紙條由1到7，中間有6個間隔，長6厘米。",pic([6],{starts:[1]}),["Start counting spaces at the left end of the strip.", "從紙條左端開始數間隔。"]],
+  ["A beetle walks straight from S to the other dot. How far does it walk in cm?", "甲蟲由S沿直線走到另一點，走了多少厘米？", 8, "S is at 2 and the other dot is at 10. There are 8 spaces, so the beetle walks 8 cm.", "S在2，另一點在10。中間有8個間隔，所以甲蟲走了8厘米。",pic([8],{gap:true,starts:[2]}),["Count the spaces from S.", "由S開始數間隔。"]]
+ ],
+ difficult:[
+  ["Bo reads the right end and says 9 cm. How long is the strip really, in cm?", "小寶看右端便說長9厘米。紙條實際長多少厘米？", 5, "The first 4 cm are empty. The strip covers only the spaces from 4 to 9. That is 9 − 4 = 5 cm.", "前4厘米沒有紙條。紙條只佔4至9之間的間隔，9減4得5厘米。",pic([5],{starts:[4]}),["Does the strip start at zero?", "紙條是從零開始嗎？"]],
+  ["Slide this strip left until it starts at 0. Which mark will its right end reach?", "把紙條向左移至左端對準0。右端會對準哪個刻度？", 7, "Both ends move left by 3 cm. The right end moves from 10 to 7. The strip stays 7 cm long.", "兩端都向左移3厘米。右端由10移到7，紙條仍長7厘米。",pic([7],{starts:[3]}),["Move both ends the same way by the same distance.", "兩端要向同一方向移動相同距離。"]],
+  ["The strips end at the same mark. How many cm longer is strip 1 than strip 2?", "兩條紙條的右端對準同一刻度。紙條1比紙條2長多少厘米？", 3, "Strip 1 runs from 2 to 8, so it is 6 cm long. Strip 2 runs from 5 to 8, so it is 3 cm long. The difference is 3 cm.", "紙條1由2至8，長6厘米。紙條2由5至8，長3厘米。兩條相差3厘米。",pic([6,3],{starts:[2,5]}),["Look at the space between the two starting marks.", "看看兩個起點之間相距多少。"]]
  ]},
  comparecm:{normal:[
-  ['Which strip is shorter? Write 1 or 2.','哪條紙條較短？寫1或2。',1,'4 cm is shorter than 9 cm. Choose strip 1.','4厘米比9厘米短，選紙條1。',pic([4,9])],
-  ['Which point is farther from S? Write 1 or 2.','哪一點距離S較遠？寫1或2。',2,'The distances are 3 cm and 8 cm. Point 2 is farther.','兩個距離是3厘米和8厘米，點2較遠。',pic([3,8],{gap:true})],
-  ['Write 0 if the lengths are equal; otherwise write the longer strip number.','長度相同寫0，否則寫較長紙條的號碼。',0,'Both readings are 6 cm, so the strips are equally long.','兩者都讀6厘米，表示一樣長。',pic([6,6])]
- ],difficult:[
-  ['For a 40 cm straight gap, which tool covers it in ONE placement? Write 1 or 2.','量40厘米直線距離，哪件工具可一次量到？寫1或2。',2,'Tool 2 is a 60 cm tape. Tool 1 is a 15 cm ruler and needs moving.','工具2是60厘米捲尺，可一次量到；工具1是15厘米尺，需要移動。',{kind:'ruler',mode:'tools'}],
-  ['The drawings have different zoom sizes. Read the cm labels. Which strip is longer? Write 1 or 2.','兩幅圖的放大比例不同。讀厘米刻度，哪條紙條較長？寫1或2。',2,'Strip 1 reads 4 cm; strip 2 reads 7 cm. Screen size does not change those readings.','紙條1讀4厘米，紙條2讀7厘米。螢幕上的大小不改變讀數。',pic([4,7],{differentZoom:true})],
-  ['A pupil says point 1 is nearer. Check the cm scales. Which point is really nearer to S? Write 1 or 2.','有學生說點1較近。檢查厘米刻度，哪一點真正距離S較近？寫1或2。',2,'The straight distances are 9 cm and 5 cm. Point 2 is nearer.','直線距離分別是9厘米和5厘米，點2較近。',pic([9,5],{gap:true})]
+  ["How many cm must you cut off strip 2 to make it as long as strip 1?", "要從紙條2剪去多少厘米，才會和紙條1一樣長？", 4, "Strip 2 is 9 cm long. Keep 5 cm to match strip 1. Cut off 9 − 5 = 4 cm.", "紙條2長9厘米。留下5厘米便和紙條1一樣長，所以要剪去9減5，即4厘米。",pic([5,9]),["Find the part that sticks out.", "找出多出來的部分。"]],
+  ["A toy can move up to 6 cm from S. Which dot can it reach? Write 1 or 2.", "玩具由S起最多可走6厘米。它能到達哪一點？寫1或2。", 1, "Dot 1 is 5 cm away. Dot 2 is 8 cm away. Only dot 1 is within 6 cm.", "點1距離S有5厘米，點2則有8厘米。只有點1在6厘米以內。",pic([5,8],{gap:true}),["Look for the dot at or before the limit.", "看看哪一點沒有超出玩具能走的距離。"]],
+  ["Strip 1 grows by 2 cm. How many cm longer is strip 2 now? Write 0 if equal.", "紙條1加長2厘米。現在紙條2比紙條1長多少厘米？一樣長就寫0。", 0, "Strip 1 becomes 4 + 2 = 6 cm long. Strip 2 is also 6 cm long. The difference is 0 cm.", "紙條1變成4加2，即6厘米。紙條2也長6厘米，相差0厘米。",pic([4,6]),["Move the right end of strip 1 before comparing.", "先移動紙條1的右端，再比較。"]]
+ ],
+ difficult:[
+  ["Mei says strip 1 is longer because it ends at a bigger number. How many cm longer is the longer strip?", "小美說紙條1右端的數字較大，所以較長。較長的紙條比另一條長多少厘米？", 2, "Strip 1 runs from 5 to 9, so it is 4 cm long. Strip 2 runs from 1 to 7, so it is 6 cm long. Strip 2 is longer by 2 cm.", "紙條1由5至9，長4厘米。紙條2由1至7，長6厘米。紙條2比紙條1長2厘米。",pic([4,6],{starts:[5,1]}),["Check both starting marks.", "看看兩條紙條各從哪個刻度開始。"]],
+  ["Strip 1 looks longer in the enlarged drawing. How many cm should you add to the shorter strip to make them equal?", "圖1放大了，紙條1看來較長。要把較短的紙條加長多少厘米，兩條才一樣長？", 3, "Read each ruler. Strip 1 is 4 cm long and strip 2 is 7 cm long. Add 3 cm to strip 1 because 4 + 3 = 7.", "分別讀兩把尺。紙條1長4厘米，紙條2長7厘米。4加3得7，所以紙條1要加長3厘米。",pic([4,7],{differentZoom:true}),["Compare the numbers on the rulers. The drawings use different scales.", "兩圖放大的程度不同，要比較尺上的讀數。"]],
+  ["One snail follows line 1 from S and back. Another follows line 2 from S to dot 2. How many cm farther does the second snail walk?", "一隻蝸牛沿直線由S走到點1，再原路返回。另一隻由S沿直線走到點2便停下。第二隻比第一隻多走多少厘米？", 3, "The first snail walks 3 + 3 = 6 cm. The second walks 9 cm. It walks 9 − 6 = 3 cm farther.", "第一隻走了3加3，即6厘米。第二隻走了9厘米，多走9減6，即3厘米。",pic([3,9],{gap:true}),["Trace the first trip both ways.", "沿着第一隻蝸牛的路線走一來一回。"]]
  ]},
  estimatecm:{normal:[
-  ['A measured reference is 5 cm. Which is a better estimate for the target: 15 or 45 cm?','參考長度量得5厘米。目標估計15厘米還是45厘米較合理？',15,'About three reference lengths: 5 + 5 + 5 gives about 15 cm. Check by measuring afterwards.','約三個參考長度：5 + 5 + 5，估計約15厘米，之後再量度核對。',ref(5,3,{offset:.15})],
-  ['This pupil measured their hand span as about 10 cm. Choose a reasonable estimate: 20 or 60 cm.','這位學生量得自己的手掌跨度約10厘米。合理估計是20還是60厘米？',20,'The target looks about two spans: about 20 cm. Other pupils may have different spans.','目標看來約兩個跨度，估計約20厘米。其他人的跨度可能不同。',ref(10,2,{offset:-.15})],
-  ['Use the measured 2 cm reference. Is 8 or 24 cm the better estimate?','使用已量得的2厘米參考長度。估計8還是24厘米較合理？',8,'About four reference lengths: 2 + 2 + 2 + 2 gives about 8 cm.','約四個參考長度：2 + 2 + 2 + 2，估計約8厘米。',ref(2,4,{offset:.15})]
- ],difficult:[
-  ['Before using the ruler on the target, choose: 1 record an estimate; 2 copy a measured answer. Write 1 or 2.','用尺量目標前，應先：1記下估計；2抄下量度答案。寫1或2。',1,'Record an estimate first. Then measure and compare; a copied measurement is not a prior estimate.','先記下估計，再量度比較。抄量度答案不算事前估計。',ref(5,2,{offset:.15})],
-  ['A 2 cm reference fits about three times. A pupil says about 18 cm. Choose a better estimate: 6 or 18 cm.','2厘米參考長度看來約放三次。有學生估計約18厘米。較合理是6還是18厘米？',6,'Think 2 + 2 + 2: about 6 cm. An estimate uses the measured reference; then check it.','想想2 + 2 + 2，估計約6厘米。用量過的參考長度估計，再核對。',ref(2,3,{offset:-.15})],
-  ['Which reference should YOU use? 1 your own measured span; 2 assume everyone has a 10 cm span. Write 1 or 2.','你應用哪個參考？1自己量過的跨度；2假定人人跨度都是10厘米。寫1或2。',1,'Measure your own reference and keep its position consistent. Different hands can have different spans.','先量自己的參考長度，保持姿勢一致。每個人的手掌跨度可能不同。',ref(10,2,{offset:.15})]
+  ["About how long is the target strip, 5 cm or 15 cm?", "目標紙條約長5厘米還是15厘米？", 15, "About three 5 cm lengths fit. Count 5, 10, 15. About 15 cm fits better.", "大約可放3段5厘米。數5、10、15，估計約15厘米較合理。",ref(5,3,{offset:.12}),["Imagine laying the short strip end to end.", "想像把短紙條首尾相接地排放。"]],
+  ["Which estimate is closer for the target, 8 cm or 16 cm?", "哪個估計較接近目標的長度，8厘米還是16厘米？", 8, "About four 2 cm lengths fit. Count 2, 4, 6, 8. The target is about 8 cm long.", "大約可放4段2厘米。數2、4、6、8，目標約長8厘米。",ref(2,4,{offset:-.1}),["How many copies of the reference would fit?", "大約可以放下多少段參考長度？"]],
+  ["The reference is 10 cm long. Which is closer to the target length, 40 cm or 20 cm?", "參考長度是10厘米。40厘米和20厘米，哪個較接近目標的長度？", 20, "The reference fits about twice. Two lengths of 10 cm give about 20 cm.", "大約可放兩段參考長度。兩段10厘米合共約20厘米。",ref(10,2,{offset:.08}),["Picture the reference strip sliding along the target.", "想像把參考紙條沿着目標移動。"]]
+ ],
+ difficult:[
+  ["Kai says the target is 4 cm long because about four reference strips fit. Which is closer, 10 cm or 20 cm?", "小佳說目標約長4厘米，因為大約可放4段參考紙條。10厘米和20厘米，哪個較接近？", 20, "Each strip is 5 cm, not 1 cm. Count 5, 10, 15, 20. The target is about 20 cm long.", "每段長5厘米。數5、10、15、20，目標約長20厘米。",ref(5,4),["What does one reference strip measure?", "一段參考紙條長多少厘米？"]],
+  ["Join two target strips end to end. Which total is closer, 12 cm or 6 cm?", "把兩條目標紙條首尾相接。總長較接近12厘米還是6厘米？", 12, "One target is about three 2 cm lengths, or 6 cm. Two targets give about 6 + 6 = 12 cm.", "一條目標紙條約有3段2厘米，約長6厘米。兩條約長6加6，即12厘米。",ref(2,3,{offset:.1}),["Estimate one target before joining the two.", "先估計一條的長度，再想兩條合起來有多長。"]],
+  ["Cut 10 cm off the target. About how much is left, 30 cm or 20 cm?", "從目標紙條剪去10厘米。約剩30厘米還是20厘米？", 20, "The target is about three 10 cm lengths. Remove one and about two remain, or 20 cm.", "目標約有3段10厘米。剪去一段，約剩兩段，即20厘米。",ref(10,3,{offset:-.08}),["Imagine covering the part that is cut off.", "想像遮住剪去的部分。"]]
  ]}
 };
-function practice(lesson,level){return ['normal','difficult'].includes(level)?tasks[lesson][level].map((x,i)=>item(lesson+'-'+level+'-'+i,lesson,...x)):[2,3,4].map(i=>question(lesson,i));}
+function practice(lesson,level){return ['normal','difficult'].includes(level)?tasks[lesson][level].map((x,i)=>x[6]?{...item(lesson+'-'+level+'-'+i+'-r2',lesson,...x),hint:x[6]}:item(lesson+'-'+level+'-'+i,lesson,...x)):[2,3,4].map(i=>question(lesson,i));}
 root.MathQuizLearnRuler={lessons,question,practice};if(typeof module!=='undefined')module.exports=root.MathQuizLearnRuler;
 })(typeof window!=='undefined'?window:globalThis);

@@ -15,7 +15,7 @@ function cleanProfile(raw){const p=empty();if(!raw||typeof raw!=='object')return
    if(!old?.reasoningV2)current.answers=[];
    current.reasoningV2=true;
  }
- if(['calendays','coinequal','bundles','compare','order','parity','fives','estimate','twos','difference'].includes(id))for(const level of ['normal','difficult']){
+ if(['calendays','coinequal','bundles','compare','order','parity','fives','estimate','twos','difference','readcm','estimatecm','equalunits','comparecm','straightgap'].includes(id))for(const level of ['normal','difficult']){
    const v=l.levels[level],old=x.levels?.[level];
    const prior=old?.calendarV2?old.previousAnswers:v.answers;
    if(Array.isArray(prior))v.previousAnswers=prior.slice(0,3).map(a=>typeof a==='string'?a.slice(0,3):'');
