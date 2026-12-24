@@ -50,16 +50,12 @@ const tasks={
   ['Five coins do not mean five dollars. Which is their total? Write 1 or 2.','五枚硬幣不一定是五元。總值是哪個？寫1或2。',2,'The dollar coins make six dollars; the cent coins make eighty cents. Total: six dollars and eighty cents.','元幣共六元，分幣共八十分，合共六元八十分。',pic([500,100,50,20,10],{choices:[words(500),words(680)]})],
   ['The coins are spread out. Count each once. Which reading matches the total? Write 1 or 2.','硬幣分散擺放。每枚只數一次，哪個總值正確？寫1或2。',1,'Fifty cents, twenty cents, twenty cents and ten cents make one hundred cents: one dollar.','五十分、二十分、二十分及十分，共一百分，即一元。',pic([50,20,20,10],{choices:[words(100),words(90)]})]
  ]},
- coinequal:{normal:[
-  ['How many 20¢ coins equal $1?','多少枚二毫等於一元？',5,'Count twenty, forty, sixty, eighty, one hundred cents: five coins.','二十、四十、六十、八十、一百分，共五枚。',pic([100],{unit:20})],
-  ['How many $2 coins equal $10?','多少枚二元等於十元？',5,'Two, four, six, eight, ten dollars: five coins.','二、四、六、八、十元，共五枚。',pic([1000],{unit:200})],
-  ['One $5 coin and two $2 coins total nine dollars. How many $1 coins finish an exchange for $10?','一枚五元和兩枚二元共九元。再要多少枚一元，才能換成十元？',1,'Nine dollars and one dollar make ten dollars.','九元加一元是十元。',pic([500,200,200],{target:1000,unit:100})]
- ],difficult:[
-  ['A pupil offers four 20¢ coins for $1. How many 20¢ coins should there be altogether?','有學生用四枚二毫換一元。正確應共有多少枚二毫？',5,'Four coins are eighty cents; five coins are one hundred cents.','四枚是八十分，五枚才是一百分，即一元。',pic([20,20,20,20],{target:100})],
-  ['Exchange $5 using two $2 coins and some $1 coins. How many $1 coins are needed?','把五元換成兩枚二元及一些一元，需要多少枚一元？',1,'Two two-dollar coins make four dollars. One one-dollar coin makes five.','兩枚二元共四元，再加一枚一元便是五元。',pic([200,200],{target:500,unit:100})],
-  ['After exchanging one $5 coin for five $1 coins, which stays the same? 1 total value; 2 number of coins. Write 1 or 2.','一枚五元換成五枚一元，哪項不變？1總值；2枚數。寫1或2。',1,'Both groups are worth five dollars. There is one coin before and five after.','兩邊總值都是五元，枚數則由一枚變成五枚。',pic([100,100,100,100,100],{target:500})]
- ]}
+ coinequal:{normal:[["A pencil costs $1. You have 60¢. How many more 20¢ coins do you need?", "鉛筆售1元。你有6毫，還要多少枚2毫？", 2, "Count on from 60¢. 80¢, then 100¢. That takes two coins.", "從6毫起數，8毫、10毫。10毫是1元，要加兩枚。",pic([50,10],{target:100,unit:20})],
+["You need $10. You have $4. How many more $2 coins do you need?", "你要湊足10元。已有4元，還要多少枚2元？", 3, "Start at $4. Three more coins take you to $6, $8 and $10.", "從4元起數，6元、8元、10元，共加了三枚。",pic([200,200],{target:1000,unit:200})],
+["Use the coins shown. How many $1 coins must you add to make $10?", "用圖中的硬幣，還要加多少枚1元才有10元？", 3, "The coins make $5 + $2 = $7. Add three $1 coins to reach $10.", "5元加2元是7元。再加三枚1元，便有10元。",pic([500,200],{target:1000,unit:100})]],difficult:[["Make $1 with a 50¢ coin, a 10¢ coin and some 20¢ coins. How many coins in all?", "用一枚5毫、一枚1毫和一些2毫湊成1元。共用多少枚硬幣？", 4, "60¢ needs two more 20¢ coins. Count the first two as well. That makes four coins.", "6毫還欠4毫，要加兩枚2毫。連最初的兩枚，共四枚。",pic([50,10],{target:100,unit:20})],
+["Swap one of these $2 coins for $1 coins. How many coins will you have in all?", "把圖中一枚2元換成1元硬幣。換後共有多少枚硬幣？", 3, "Keep one $2 coin. The other becomes two $1 coins. You now have three coins worth $4.", "留下一枚2元，另一枚換成兩枚1元。共三枚，總值仍是4元。",pic([200,200])],
+["Make $5 with exactly three coins. Use only $1 and $2 coins. How many $2 coins do you need?", "只用1元和2元硬幣，剛好用三枚湊成5元。要多少枚2元？", 2, "Three $1 coins make $3. Swap two for $2 coins to get $2 + $2 + $1 = $5.", "三枚1元共3元。把其中兩枚改為2元，便有2元加2元加1元，共5元。",pic([],{target:500})]]}
 };
-function practice(lesson,level){return ['normal','difficult'].includes(level)?tasks[lesson][level].map((x,i)=>item(lesson+'-'+level+'-'+i,lesson,...x)):[2,3,4].map(i=>question(lesson,i));}
+function practice(lesson,level){return ['normal','difficult'].includes(level)?tasks[lesson][level].map((x,i)=>item(lesson+'-'+level+'-'+i+(lesson==='coinequal'?'-r2':''),lesson,...x)):[2,3,4].map(i=>question(lesson,i));}
 root.MathQuizLearnMoney={lessons,question,practice,label,words,price};if(typeof module!=='undefined')module.exports=root.MathQuizLearnMoney;
 })(typeof window!=='undefined'?window:globalThis);
