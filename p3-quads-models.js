@@ -3,7 +3,13 @@ const cross=(a,b)=>a[0]*b[1]-a[1]*b[0],vec=(a,b)=>[b[0]-a[0],b[1]-a[1]],dot=(a,b
 function geometry(p){if(p.length!==4)return null;const v=p.map((a,i)=>vec(a,p[(i+1)%4])),turns=v.map((a,i)=>cross(a,v[(i+1)%4]));const convex=turns.every(x=>x>0)||turns.every(x=>x<0),pairs=[0,1].filter(i=>cross(v[i],v[i+2])===0);return {convex,pairs,right:v.filter((a,i)=>dot(a,v[(i+1)%4])===0).length,lengths:v.map(a=>dot(a,a))};}
 function rotated(p,t){for(let i=0;i<t%4;i++)p=p.map(([x,y])=>[-y,x]);return p;}
 function svg(p,body,label,{E},box='0 0 360 260'){return `<svg class="quad-svg" viewBox="${box}" role="img" aria-label="${E(label)}">${body}</svg>`;}
-function visual(v,h){const{T,E}=h;if(v.kind==='gridLines'){
+function visual(v,h){const{T,E}=h;if(v.kind==='tracks'){
+ const {start:a,end:b}=v,y=n=>180-20*n;
+ const label=T('Height above the horizontal track in centimetres. Start '+a+', end '+b+'.','距離水平路軌的高度，單位是厘米。起點 '+a+'，終點 '+b+'。');
+ return svg(null,`<path d="M20 180H300 M70 ${y(a)}L250 ${y(b)}" stroke="#244b37" stroke-width="4" fill="none"/>
+ ${[a,b].map((n,i)=>{const x=i?250:70;return `<line x1="${x}" x2="${x}" y1="${y(n)}" y2="180" stroke="#975700" stroke-width="2" stroke-dasharray="5 4"/><circle cx="${x}" cy="${y(n)}" r="5" fill="#244b37"/><g font-size="18" text-anchor="middle" fill="#243a33"><text x="${x}" y="${y(n)-14}">${i?T('End','終點'):T('Start','起點')}</text><text x="${i?282:38}" y="${187-10*n}">${n} cm</text></g>`}).join('')}`,label,h,'0 0 320 200');
+}
+if(v.kind==='gridLines'){
  const paths=v.steps.map((d,i)=>{
   const y=42+i*56;
   return '<text x="16" y="'+(y+6)+'" font-size="18">'+'ABCD'[i]+'</text><line x1="44" y1="'+y+'" x2="128" y2="'+(y+d*14)+'" stroke="#244b37" stroke-width="4"/>';
