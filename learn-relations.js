@@ -36,15 +36,25 @@ const tasks={
   ordinal('position-d1',9,4,'left',pair('The star was third from the left. One token joined at the left end. This is the new row. What position is the star now?','星星原是左起第三個。左端加了一個圖案，圖中是新的一行。現在星星排第幾？')),
   ordinal('position-d2',20,20,'right',pair('There are twenty tokens. The star is last from the left. What is its position from the RIGHT?','共有二十個圖案，星星由左邊數排最後。由右邊數排第幾？'))
  ]},
- parity:{normal:()=>[oddEven('parity-n0',0,1),oddEven('parity-n1',31,42,'odd'),oddEven('parity-n2',53,64)],difficult:()=>[
-  oddEven('parity-d0',23,32,'even',pair('Kai looks at the tens and says 32 is odd. Look at the ONES. Which is even: 23 or 32?','小佳看十位，說32是單數。要看個位！23或32，哪個是雙數？')),
-  oddEven('parity-d1',70,71,'odd',pair('Both numbers have seven tens. Which has one counter left alone after pairing: 70 or 71?','兩個數都有七個十。70或71，哪個配對後會剩一個單獨的？')),
-  item('parity-d2','parity',pair('Nine counters leave one alone. Add ONE counter to complete that pair. What even total do you have now?','九個圓片配對後剩一個。再加一個完成那一對，現在共有多少個（雙數）？'),10,pair('The single counter gains a partner. There are ten and none left alone.','單獨的一個有了伙伴，現在十個全部配成對。'),parity(9))
+ parity:{normal:()=>[
+  {"id": "parity-n0-r2", "lesson": "parity", "prompt": ["Two classes have 24 and 27 pupils. Which class can form pairs with nobody left over? Write its size.", "兩班分別有24人和27人。哪一班剛好可以兩人一組？寫出那班的人數。"], "answer": 24, "why": ["Two tens form pairs. The 4 ones make two more pairs. With 27, one pupil is left.", "兩個十都能配對，4個一再配成兩對。27人則會剩下一人。"], "hint": ["Try pairing the ones in each class.", "試把每班人數的個位數配對。"],visual:parity(24,27)},
+  {"id": "parity-n1-r2", "lesson": "parity", "prompt": ["There are 13 gloves. How many complete pairs can you make?", "有13隻手套，每兩隻一對。最多可以配成多少對？"], "answer": 6, "why": ["12 gloves make 6 pairs. The last glove needs a partner.", "12隻配成6對，餘下的一隻還欠一隻才成對。"], "hint": ["Count pairs, not single gloves.", "只數配成的對數。"],visual:parity(13)},
+  {"id": "parity-n2-r2", "lesson": "parity", "prompt": ["Which box has an odd number of buttons, 40 or 39?", "兩盒鈕扣分別有40粒和39粒。哪盒的數量是單數？寫出粒數。"], "answer": 39, "why": ["The 9 ones in 39 make four pairs with one left. All 40 can be paired.", "39的9個一配成四對，剩一個。40則剛好配完。"], "hint": ["A full ten makes complete pairs. Look at what is left.", "一個十剛好可以配對。看看餘下的。"],visual:parity(40,39)}
+ ],
+ difficult:()=>[
+  {"id": "parity-d0-r2", "lesson": "parity", "prompt": ["The jars have 16 and 17 beads. Add one bead to each jar. Which jar will then have an even number? Write its new total.", "兩瓶分別有16粒和17粒珠子。每瓶加一粒。哪瓶會有雙數粒珠子？寫出加後的粒數。"], "answer": 18, "why": ["16 becomes 17, leaving one alone. The spare bead in 17 gains a partner, making 18.", "16變成17，剩一粒。17原本單獨的一粒有了伴，變成18。"], "hint": ["Think about what one extra bead does to a pair.", "想一想，多一粒會怎樣改變配對？"],visual:parity(16,17)},
+  {"id": "parity-d1-r2", "lesson": "parity", "prompt": ["Yan says 32 is odd because 3 is odd. Remove one pair. How many counters are left in complete pairs?", "小欣說32的3是單數，所以32是單數。取走一對後，還有多少個圓片可以配對？"], "answer": 30, "why": ["32 has three tens and a pair. Take the pair away. All 30 counters still have partners.", "32有三個十和一對。取走這一對，餘下的30個仍可全部配對。"], "hint": ["Can you pair up a full ten? Try taking away two counters.", "一個十能剛好配對嗎？試取走兩個圓片。"],visual:parity(32)},
+  {"id": "parity-d2-r2", "lesson": "parity", "prompt": ["Two trays have 7 and 9 buttons. Pair them all together. How many buttons have no partner?", "兩盤分別有7粒和9粒鈕扣。合起來再配對，最後有多少粒沒有伴？"], "answer": 0, "why": ["Each tray leaves one. Those two form a pair, so 0 are left.", "每盤各剩一粒。這兩粒剛好配成一對，所以剩下0粒。"], "hint": ["Can the spare buttons from different trays meet?", "兩盤剩下的鈕扣能互相配對嗎？"],visual:parity(7,9)}
  ]},
- difference:{normal:()=>[compare('difference-n0',5,12,'fewer'),compare('difference-n1',9,18),compare('difference-n2',7,7)],difficult:()=>[
-  compare('difference-d0',8,5,'more',pair('Bo counts all eight in A and says A has eight more. Match the rows. How many MORE does A really have?','小寶把A行八個全數了，說A多八個。先配對，A實際比B多多少？')),
-  compare('difference-d1',4,11,'fewer',pair('A has fewer counters than B. Kai answers 4, the total in A. How many FEWER does A have?','A比B少。小佳答4，那是A的總數。A比B少多少個？')),
-  compare('difference-d2',6,14,'more',pair('How many counters must be added to A so both rows have the SAME number?','A行要加多少個圓片，兩行才會一樣多？'))
+ difference:{normal:()=>[
+  {"id": "difference-n0-r2", "lesson": "difference", "prompt": ["Row A shows cups. Row B shows lids. Give each cup one lid. How many lids are left?", "A行代表杯子，B行代表杯蓋。每個杯配一個蓋，還剩多少個蓋？"], "answer": 4, "why": ["The 5 cups use 5 lids. From 9 lids, 4 are left.", "5個杯用去5個蓋，9個蓋剩下4個。"], "hint": ["Match a lid to each cup.", "每個杯配上一個蓋。"],visual:rows(5,9)},
+  {"id": "difference-n1-r2", "lesson": "difference", "prompt": ["Each child in A needs a chair from B. How many more chairs are needed?", "A行每個小朋友需要B行一張椅子。還欠多少張椅子？"], "answer": 3, "why": ["7 chairs seat 7 of the 10 children. Another 3 need chairs.", "7張椅子可坐7人。10人中還有3人要椅子。"], "hint": ["Look for children without chairs.", "找找哪些小朋友沒有椅子。"],visual:rows(10,7)},
+  {"id": "difference-n2-r2", "lesson": "difference", "prompt": ["Both teams get one more point. How many more points does A have than B now?", "兩隊各多得1分。現在A隊比B隊多多少分？"], "answer": 0, "why": ["Both start at 6 and reach 7 together. The difference is 0.", "兩隊原本各有6分，一起加到7分，相差0分。"], "hint": ["Draw one new dot at the end of each row.", "在兩行末端各畫一點。"],visual:rows(6,6)}
+ ],
+ difficult:()=>[
+  {"id": "difference-d0-r2", "lesson": "difference", "prompt": ["Move one counter from A to B. How many more does A have now?", "從A行移一個圓片到B行。現在A行比B行多多少個？"], "answer": 2, "why": ["A drops from 9 to 8. B rises from 5 to 6. The new gap is 8 − 6 = 2.", "A行由9減至8，B行由5增至6。現在相差8減6，得2。"], "hint": ["A move changes both rows.", "移動一個圓片，兩行都會改變。"],visual:rows(9,5)},
+  {"id": "difference-d1-r2", "lesson": "difference", "prompt": ["Bo wants equal rows. He adds 4 counters to each row. How many more does B still have?", "小寶想兩行一樣多，便在每行各加4個圓片。B行仍比A行多多少個？"], "answer": 4, "why": ["A becomes 7 and B becomes 11. The 4 new pairs leave the old gap of 4.", "A行變成7個，B行變成11個。多了4對，仍相差4個。"], "hint": ["Match the new counters with each other.", "把新加的圓片互相配對。"],visual:rows(3,7)},
+  {"id": "difference-d2-r2", "lesson": "difference", "prompt": ["Move counters from B to A until the rows are equal. How many counters must move?", "從B行移一些圓片到A行，使兩行一樣多。要移多少個？"], "answer": 3, "why": ["Start at 4 and 10. After each move the rows have 5 and 9, then 6 and 8, then 7 and 7. That takes 3 moves.", "從4和10開始，每次移一個，變成5和9、6和8、7和7。共移了3個。"], "hint": ["Try moving just one. Check both rows again.", "先移一個，再看看兩行各有多少個。"],visual:rows(4,10)}
  ]}
 };
 function practice(lesson,level){return level==='easy'?[2,3,4].map(i=>question(lesson,i)):tasks[lesson][level]();}
