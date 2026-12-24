@@ -1004,19 +1004,19 @@ window.MathQuizP6PercentData={
           "answer": "28",
           "unit": "%",
           "prompt": [
-            "Write 0.28 as a percentage.",
-            "把0.28化為百分數。"
+            "A tank held 0.72 of its capacity. It was then filled to the top. What percentage of its capacity was added?",
+            "水箱原來的水量是容量的0.72，後來加水至滿。加入的水佔容量的百分之幾？"
           ],
           "feedback": [
-            "0.28 = 28%. Multiply the fraction or decimal by 100 to find the percent number.",
-            "0.28 = 28%。把分數或小數乘100，求出百分數的數值。"
+            "The empty part was 1 − 0.72 = 0.28. That is 28 hundredths, so 28% was added.",
+            "原來空着的部分佔1 − 0.72 = 0.28，即百分之二十八，所以加入的水佔28%。"
           ],
-          "id": "p6-percentdecimal-normal-1",
+          "id": "p6-percentdecimal-normal-1-r2",
           "lesson": "p6-percentdecimal",
           "objective": "6N3.2",
           "hint": [
-            "Percent means out of 100: 1% = 0.01.",
-            "百分數表示每100份中的份數：1% = 0.01。"
+            "Treat a full tank as 1. Which part was empty?",
+            "以滿箱為1，原來空着的部分佔多少？"
           ],
           "requiredReason": false
         },
@@ -1027,19 +1027,19 @@ window.MathQuizP6PercentData={
           "answer": "1.35",
           "unit": null,
           "prompt": [
-            "Write 135% as a decimal.",
-            "把135%化為小數。"
+            "A school collected 35% more books than its target. Write the actual total as a decimal multiple of the target.",
+            "學校收集的書本數量比目標多35%。實際數量是目標的多少倍？用小數表示。"
           ],
           "feedback": [
-            "135% = 1.35. Percent means divide by 100.",
-            "135% = 1.35。百分數表示除以100。"
+            "The target is 100%. The total is 100% + 35% = 135%, or 135 ÷ 100 = 1.35 times the target.",
+            "目標是100%。實際數量佔100% + 35% = 135%，即目標的135 ÷ 100 = 1.35倍。"
           ],
-          "id": "p6-percentdecimal-normal-2",
+          "id": "p6-percentdecimal-normal-2-r2",
           "lesson": "p6-percentdecimal",
           "objective": "6N3.2",
           "hint": [
-            "Percent means out of 100: 1% = 0.01.",
-            "百分數表示每100份中的份數：1% = 0.01。"
+            "Include the target itself as well as the extra books.",
+            "除了多收集的書，也要計入原來的目標數量。"
           ],
           "requiredReason": false
         },
@@ -1050,19 +1050,19 @@ window.MathQuizP6PercentData={
           "answer": "0.6",
           "unit": "%",
           "prompt": [
-            "Write 0.006 as a percentage.",
-            "把0.006化為百分數。"
+            "Of 1,000 tiles, 6 are chipped. What percentage of the tiles are chipped?",
+            "1,000塊瓷磚中有6塊破損。破損的佔百分之幾？"
           ],
           "feedback": [
-            "0.006 = 0.6%. Multiply the fraction or decimal by 100 to find the percent number.",
-            "0.006 = 0.6%。把分數或小數乘100，求出百分數的數值。"
+            "6 ÷ 1,000 = 0.006. Multiplying by 100 gives 0.6, so 0.6% are chipped.",
+            "6 ÷ 1,000 = 0.006。把0.006乘100得0.6，所以破損的佔0.6%。"
           ],
-          "id": "p6-percentdecimal-normal-3",
+          "id": "p6-percentdecimal-normal-3-r2",
           "lesson": "p6-percentdecimal",
           "objective": "6N3.2",
           "hint": [
-            "Percent means out of 100: 1% = 0.01.",
-            "百分數表示每100份中的份數：1% = 0.01。"
+            "Compare 6 out of 1,000 with 6 out of 100.",
+            "比較每1,000塊中有6塊和每100塊中有6塊。"
           ],
           "requiredReason": false
         }
@@ -1075,19 +1075,19 @@ window.MathQuizP6PercentData={
           "answer": "0.45",
           "unit": "%",
           "prompt": [
-            "Write 0.0045 as a percentage. Explain.",
-            "把0.0045化為百分數。請解釋。"
+            "A sensor was offline for 0.0045 of a day. Yan reports 4.5%. Give the correct percentage and explain how to spot the error using 1%.",
+            "感應器離線的時間佔一天的0.0045。小欣說是4.5%。求正確的百分數，並解釋如何用1%判斷她有錯。"
           ],
           "feedback": [
-            "0.0045 = 0.45%. Multiply the fraction or decimal by 100 to find the percent number.",
-            "0.0045 = 0.45%。把分數或小數乘100，求出百分數的數值。"
+            "0.0045 is below 0.01, so it must be below 1%. Since 0.0045 × 100 = 0.45, it is 0.45%. Yan gave ten times the correct value.",
+            "0.0045比0.01小，所以必定少於1%。0.0045 × 100 = 0.45，故答案是0.45%。小欣的答案是正確值的10倍。"
           ],
-          "id": "p6-percentdecimal-difficult-1",
+          "id": "p6-percentdecimal-difficult-1-r2",
           "lesson": "p6-percentdecimal",
           "objective": "6N3.2",
           "hint": [
-            "Percent means out of 100: 1% = 0.01.",
-            "百分數表示每100份中的份數：1% = 0.01。"
+            "Compare the recorded decimal with one hundredth.",
+            "把記錄的小數與百分之一比較。"
           ],
           "requiredReason": true
         },
@@ -1098,19 +1098,19 @@ window.MathQuizP6PercentData={
           "answer": "2.08",
           "unit": null,
           "prompt": [
-            "Write 208% as a decimal. Explain.",
-            "把208%化為小數。請解釋。"
+            "A banner is 108% longer than the original. Ho says its length is 1.08 times the original. Give the correct decimal multiple and explain his mistake.",
+            "新橫額比原來的長108%。小豪說新長度是原來的1.08倍。求正確的倍數，用小數表示，並解釋他的錯誤。"
           ],
           "feedback": [
-            "208% = 2.08. Percent means divide by 100.",
-            "208% = 2.08。百分數表示除以100。"
+            "1.08 times the original is just the increase. The new length is 100% + 108% = 208% of the original, or 2.08 times as long.",
+            "增加的長度才是原來的1.08倍。新長度是原來的100% + 108% = 208%，即2.08倍。"
           ],
-          "id": "p6-percentdecimal-difficult-2",
+          "id": "p6-percentdecimal-difficult-2-r2",
           "lesson": "p6-percentdecimal",
           "objective": "6N3.2",
           "hint": [
-            "Percent means out of 100: 1% = 0.01.",
-            "百分數表示每100份中的份數：1% = 0.01。"
+            "Does 108% describe the extra length or the entire new length?",
+            "108%指增加的長度還是新橫額的全長？"
           ],
           "requiredReason": true
         },
@@ -1121,19 +1121,19 @@ window.MathQuizP6PercentData={
           "answer": "107",
           "unit": "%",
           "prompt": [
-            "Write 1.07 as a percentage. Explain.",
-            "把1.07化為百分數。請解釋。"
+            "A club raised 1.07 times its target. The poster says “7% of target reached”. What percentage should it show? Explain what the 7% measures.",
+            "籌款額是目標的1.07倍。海報寫着「已達目標的7%」。應改為百分之幾？解釋7%代表甚麼。"
           ],
           "feedback": [
-            "1.07 = 107%. Multiply the fraction or decimal by 100 to find the percent number.",
-            "1.07 = 107%。把分數或小數乘100，求出百分數的數值。"
+            "1.07 = 1 + 0.07. The club reached 100% + 7% = 107% of its target. Only the extra amount is 7% of the target.",
+            "1.07 = 1 + 0.07。籌款額是目標的100% + 7% = 107%。超出目標的部分才是目標的7%。"
           ],
-          "id": "p6-percentdecimal-difficult-3",
+          "id": "p6-percentdecimal-difficult-3-r2",
           "lesson": "p6-percentdecimal",
           "objective": "6N3.2",
           "hint": [
-            "Percent means out of 100: 1% = 0.01.",
-            "百分數表示每100份中的份數：1% = 0.01。"
+            "Split 1.07 into a whole and a decimal part.",
+            "把1.07分成整數部分和小數部分。"
           ],
           "requiredReason": true
         }
@@ -1283,19 +1283,19 @@ window.MathQuizP6PercentData={
           "answer": "18/25",
           "unit": null,
           "prompt": [
-            "Write 72% as a fraction in lowest terms.",
-            "把72%化為最簡分數。"
+            "A library has lent out 28% of its books. What fraction remains in the library? Give your answer in lowest terms.",
+            "圖書館借出了藏書的28%。餘下的書佔全部藏書的幾分之幾？用最簡分數表示。"
           ],
           "feedback": [
-            "72% = 18/25. Percent means divide by 100.",
-            "72% = 18/25。百分數表示除以100。"
+            "100% − 28% = 72%. Divide both parts of 72/100 by 4 to get 18/25.",
+            "100% − 28% = 72%。把72/100的分子和分母同除以4，得18/25。"
           ],
-          "id": "p6-percentfraction-normal-1",
+          "id": "p6-percentfraction-normal-1-r2",
           "lesson": "p6-percentfraction",
           "objective": "6N3.3",
           "hint": [
-            "Write the percent number over 100. Reduce the fraction.",
-            "把百分數的數值放在分子，分母是100，再約分。"
+            "First find the percentage still on the shelves.",
+            "先求餘下的書佔百分之幾。"
           ],
           "requiredReason": false
         },
@@ -1306,19 +1306,19 @@ window.MathQuizP6PercentData={
           "answer": "35",
           "unit": "%",
           "prompt": [
-            "Write 7/20 as a percentage.",
-            "把7/20化為百分數。"
+            "Of 20 pupils, 13 walked to school. What percentage did not walk?",
+            "20名學生中有13人步行上學。沒有步行上學的佔百分之幾？"
           ],
           "feedback": [
-            "7/20 = 35%. Multiply the fraction or decimal by 100 to find the percent number.",
-            "7/20 = 35%。把分數或小數乘100，求出百分數的數值。"
+            "20 − 13 = 7 pupils did not walk. 7/20 = 35/100, so 35% did not walk.",
+            "20 − 13 = 7人沒有步行上學。7/20 = 35/100，所以佔35%。"
           ],
-          "id": "p6-percentfraction-normal-2",
+          "id": "p6-percentfraction-normal-2-r2",
           "lesson": "p6-percentfraction",
           "objective": "6N3.3",
           "hint": [
-            "Write the percent number over 100. Reduce the fraction.",
-            "把百分數的數值放在分子，分母是100，再約分。"
+            "Which pupils belong in the numerator?",
+            "分子應是哪一組學生的人數？"
           ],
           "requiredReason": false
         },
@@ -1329,19 +1329,19 @@ window.MathQuizP6PercentData={
           "answer": "1/40",
           "unit": null,
           "prompt": [
-            "Write 2.5% as a fraction in lowest terms.",
-            "把2.5%化為最簡分數。"
+            "A label says 2.5% of a mixture is salt by mass. What fraction of the total mass is salt? Give your answer in lowest terms.",
+            "標籤顯示鹽佔混合物總質量的2.5%。鹽佔總質量的幾分之幾？用最簡分數表示。"
           ],
           "feedback": [
-            "2.5% = 1/40. Percent means divide by 100.",
-            "2.5% = 1/40。百分數表示除以100。"
+            "2.5% = 2.5/100 = 25/1,000. Divide both parts by 25 to get 1/40.",
+            "2.5% = 2.5/100 = 25/1,000。分子和分母同除以25，得1/40。"
           ],
-          "id": "p6-percentfraction-normal-3",
+          "id": "p6-percentfraction-normal-3-r2",
           "lesson": "p6-percentfraction",
           "objective": "6N3.3",
           "hint": [
-            "Write the percent number over 100. Reduce the fraction.",
-            "把百分數的數值放在分子，分母是100，再約分。"
+            "Clear the decimal by scaling both parts of the fraction.",
+            "把分子和分母同乘一個數，使分子變成整數。"
           ],
           "requiredReason": false
         }
@@ -1354,19 +1354,19 @@ window.MathQuizP6PercentData={
           "answer": "62.5",
           "unit": "%",
           "prompt": [
-            "Write 5/8 as a percentage. Explain.",
-            "把5/8化為百分數。請解釋。"
+            "Five of eight equal panels are blue. May rounds the blue share to 63%. Give the exact percentage and explain why 63% is too high.",
+            "8塊面積相等的板中有5塊是藍色的。小美把藍色部分的百分數取近似值為63%。求準確的百分數，並解釋為甚麼63%偏大。"
           ],
           "feedback": [
-            "5/8 = 62.5%. Multiply the fraction or decimal by 100 to find the percent number.",
-            "5/8 = 62.5%。把分數或小數乘100，求出百分數的數值。"
+            "Each panel is 100% ÷ 8 = 12.5%. Five cover 62.5%. Rounding up adds 0.5 percentage points.",
+            "每塊佔100% ÷ 8 = 12.5%。5塊佔62.5%，向上取近似值後多了0.5個百分點。"
           ],
-          "id": "p6-percentfraction-difficult-1",
+          "id": "p6-percentfraction-difficult-1-r2",
           "lesson": "p6-percentfraction",
           "objective": "6N3.3",
           "hint": [
-            "Write the percent number over 100. Reduce the fraction.",
-            "把百分數的數值放在分子，分母是100，再約分。"
+            "How much of 100% does one panel represent?",
+            "每塊板佔100%中的多少？"
           ],
           "requiredReason": true
         },
@@ -1377,19 +1377,19 @@ window.MathQuizP6PercentData={
           "answer": "3/500",
           "unit": null,
           "prompt": [
-            "Write (3/5)% as a fraction in lowest terms. Explain.",
-            "把(3/5)%化為最簡分數。請解釋。"
+            "Kai says (3/5)% of a roll is more than half of it. Write the share as a fraction in lowest terms and explain what he overlooked.",
+            "小佳說一卷紙的(3/5)%比半卷多。用最簡分數表示這個比例，並解釋他忽略了甚麼。"
           ],
           "feedback": [
-            "(3/5)% = 3/500. Percent means divide by 100.",
-            "(3/5)% = 3/500。百分數表示除以100。"
+            "The percent sign means divide by 100. (3/5) ÷ 100 = 3/500, far less than 250/500. Kai compared 3/5 with half instead.",
+            "百分號表示除以100。(3/5) ÷ 100 = 3/500，遠小於250/500。小佳卻直接把3/5和一半比較。"
           ],
-          "id": "p6-percentfraction-difficult-2",
+          "id": "p6-percentfraction-difficult-2-r2",
           "lesson": "p6-percentfraction",
           "objective": "6N3.3",
           "hint": [
-            "Write the percent number over 100. Reduce the fraction.",
-            "把百分數的數值放在分子，分母是100，再約分。"
+            "What does the percent sign do to the fraction?",
+            "百分號對前面的分數有甚麼作用？"
           ],
           "requiredReason": true
         },
@@ -1400,19 +1400,19 @@ window.MathQuizP6PercentData={
           "answer": "28/25",
           "unit": null,
           "prompt": [
-            "Write 112% as a fraction in lowest terms. Explain.",
-            "把112%化為最簡分數。請解釋。"
+            "Output is 12% above plan. A pupil gives 3/25 as the fraction of planned output achieved. Give the correct fraction in lowest terms and explain the difference.",
+            "產量比計劃多12%。同學說實際產量是計劃產量的3/25。用最簡分數寫出正確的比例，並解釋兩者的分別。"
           ],
           "feedback": [
-            "112% = 28/25. Percent means divide by 100.",
-            "112% = 28/25。百分數表示除以100。"
+            "3/25 is just the extra 12%. Including the plan gives 25/25 + 3/25 = 28/25, equal to 112%.",
+            "3/25只是多出的12%。計入原定產量後，得25/25 + 3/25 = 28/25，即112%。"
           ],
-          "id": "p6-percentfraction-difficult-3",
+          "id": "p6-percentfraction-difficult-3-r2",
           "lesson": "p6-percentfraction",
           "objective": "6N3.3",
           "hint": [
-            "Write the percent number over 100. Reduce the fraction.",
-            "把百分數的數值放在分子，分母是100，再約分。"
+            "Which fraction represents the plan itself?",
+            "原定的產量相當於多少個整體？"
           ],
           "requiredReason": true
         }
@@ -1562,19 +1562,19 @@ window.MathQuizP6PercentData={
           "answer": "1/80",
           "unit": null,
           "prompt": [
-            "Write 1.25% as a fraction in lowest terms.",
-            "把1.25%化為最簡分數。"
+            "A shop sets aside 1.25% of its stock for display. What fraction of the stock is this? Give your answer in lowest terms.",
+            "商店預留存貨的1.25%作展示。這佔存貨的幾分之幾？用最簡分數表示。"
           ],
           "feedback": [
-            "1.25% = 1/80. Percent means divide by 100.",
-            "1.25% = 1/80。百分數表示除以100。"
+            "1.25% = 125/10,000. Dividing the numerator and denominator by 125 gives 1/80.",
+            "1.25% = 125/10,000。分子和分母同除以125，得1/80。"
           ],
-          "id": "p6-percentbeyond-normal-1",
+          "id": "p6-percentbeyond-normal-1-r2",
           "lesson": "p6-percentbeyond",
           "objective": "6N3.3",
           "hint": [
-            "Keep the same whole. More than one whole can exceed 100%.",
-            "保持同一整體。多於一個整體可超過100%。"
+            "Write the percentage as a fraction with a whole-number numerator.",
+            "把百分數化為分子是整數的分數。"
           ],
           "requiredReason": false
         },
@@ -1585,19 +1585,19 @@ window.MathQuizP6PercentData={
           "answer": "1/125",
           "unit": null,
           "prompt": [
-            "Write (4/5)% as a fraction in lowest terms.",
-            "把(4/5)%化為最簡分數。"
+            "A machine rejects (4/5)% of its output. What fraction of its output is rejected? Give your answer in lowest terms.",
+            "機器把製成品的(4/5)%剔除。被剔除的佔製成品的幾分之幾？用最簡分數表示。"
           ],
           "feedback": [
-            "(4/5)% = 1/125. Percent means divide by 100.",
-            "(4/5)% = 1/125。百分數表示除以100。"
+            "(4/5)% = (4/5) ÷ 100 = 4/500 = 1/125.",
+            "百分號表示除以100，所以(4/5)% = (4/5) ÷ 100 = 4/500 = 1/125。"
           ],
-          "id": "p6-percentbeyond-normal-2",
+          "id": "p6-percentbeyond-normal-2-r2",
           "lesson": "p6-percentbeyond",
           "objective": "6N3.3",
           "hint": [
-            "Keep the same whole. More than one whole can exceed 100%.",
-            "保持同一整體。多於一個整體可超過100%。"
+            "The rejected share is less than one percent.",
+            "被剔除的比例少於百分之一。"
           ],
           "requiredReason": false
         },
@@ -1608,19 +1608,19 @@ window.MathQuizP6PercentData={
           "answer": "225",
           "unit": "%",
           "prompt": [
-            "Write 2 1/4 as a percentage.",
-            "把2 1/4化為百分數。"
+            "A walk covers two full laps and another quarter lap. What percentage of one lap is that?",
+            "小明走了兩整圈，再走了四分之一圈。全程是一圈的百分之幾？"
           ],
           "feedback": [
-            "2 1/4 = 225%. Multiply the fraction or decimal by 100 to find the percent number.",
-            "2 1/4 = 225%。把分數或小數乘100，求出百分數的數值。"
+            "Two laps make 200% of one lap. A quarter adds 25%, giving 225%.",
+            "兩圈是一圈的200%，四分之一圈再加25%，合共225%。"
           ],
-          "id": "p6-percentbeyond-normal-3",
+          "id": "p6-percentbeyond-normal-3-r2",
           "lesson": "p6-percentbeyond",
           "objective": "6N3.3",
           "hint": [
-            "Keep the same whole. More than one whole can exceed 100%.",
-            "保持同一整體。多於一個整體可超過100%。"
+            "Use one lap as the whole.",
+            "以一圈為一個整體。"
           ],
           "requiredReason": false
         }
@@ -1633,19 +1633,19 @@ window.MathQuizP6PercentData={
           "answer": "3/400",
           "unit": null,
           "prompt": [
-            "Write (3/4)% as a fraction in lowest terms. Explain.",
-            "把(3/4)%化為最簡分數。請解釋。"
+            "One label says 0.75% and another says 3/4. A pupil claims they are equal. Express 0.75% as a fraction in lowest terms and explain how many times as large 3/4 is.",
+            "一個標籤寫着0.75%，另一個寫着3/4。同學說兩者相等。把0.75%化為最簡分數，並解釋3/4是0.75%的多少倍。"
           ],
           "feedback": [
-            "(3/4)% = 3/400. Percent means divide by 100.",
-            "(3/4)% = 3/400。百分數表示除以100。"
+            "0.75 = 3/4, but 0.75% = (3/4) ÷ 100 = 3/400. The fraction 3/4 is 100 times as large.",
+            "0.75 = 3/4，但0.75% = (3/4) ÷ 100 = 3/400。3/4是3/400的100倍。"
           ],
-          "id": "p6-percentbeyond-difficult-1",
+          "id": "p6-percentbeyond-difficult-1-r2",
           "lesson": "p6-percentbeyond",
           "objective": "6N3.3",
           "hint": [
-            "Keep the same whole. More than one whole can exceed 100%.",
-            "保持同一整體。多於一個整體可超過100%。"
+            "Convert 0.75 first, then account for the percent sign.",
+            "先把0.75化為分數，再處理百分號。"
           ],
           "requiredReason": true
         },
@@ -1656,19 +1656,19 @@ window.MathQuizP6PercentData={
           "answer": "11/4",
           "unit": null,
           "prompt": [
-            "Write 275% as a fraction in lowest terms. Explain.",
-            "把275%化為最簡分數。請解釋。"
+            "Two full jars and three quarters of an identical jar are poured into a tub. A pupil says this cannot be 275% because percentages stop at 100. Express the total as a fraction of one jar in lowest terms and explain.",
+            "把兩滿瓶和另外四分之三瓶的水倒進盆中，瓶子大小相同。同學說百分數不會超過100%，所以不可能是275%。用最簡分數表示總水量是一瓶容量的多少倍，並解釋。"
           ],
           "feedback": [
-            "275% = 11/4. Percent means divide by 100.",
-            "275% = 11/4。百分數表示除以100。"
+            "One jar is 100%. Two jars and three quarters make 200% + 75% = 275%. In quarters that is 8/4 + 3/4 = 11/4 jars.",
+            "一瓶容量是100%。兩瓶加四分之三瓶是200% + 75% = 275%，即8/4 + 3/4 = 11/4瓶。"
           ],
-          "id": "p6-percentbeyond-difficult-2",
+          "id": "p6-percentbeyond-difficult-2-r2",
           "lesson": "p6-percentbeyond",
           "objective": "6N3.3",
           "hint": [
-            "Keep the same whole. More than one whole can exceed 100%.",
-            "保持同一整體。多於一個整體可超過100%。"
+            "Which container defines 100%?",
+            "哪一個容器的容量代表100%？"
           ],
           "requiredReason": true
         },
@@ -1679,19 +1679,19 @@ window.MathQuizP6PercentData={
           "answer": "1/2500",
           "unit": null,
           "prompt": [
-            "Write 0.04% as a fraction in lowest terms. Explain.",
-            "把0.04%化為最簡分數。請解釋。"
+            "A sample has 4 faulty items out of 10,000. Ho reports 0.04 as a decimal. Give the faulty share as a fraction in lowest terms and explain the missing symbol.",
+            "10,000件樣本中有4件不合格。小豪把不合格的比例寫成小數0.04。用最簡分數表示正確的比例，並解釋他漏寫了哪個符號。"
           ],
           "feedback": [
-            "0.04% = 1/2500. Percent means divide by 100.",
-            "0.04% = 1/2500。百分數表示除以100。"
+            "4/10000 = 1/2500 in lowest terms. The decimal is 0.0004, equal to 0.04%. Ho left out the percent sign.",
+            "4/10000約分後是1/2500。小數是0.0004，即0.04%。小豪漏寫了百分號。"
           ],
-          "id": "p6-percentbeyond-difficult-3",
+          "id": "p6-percentbeyond-difficult-3-r2",
           "lesson": "p6-percentbeyond",
           "objective": "6N3.3",
           "hint": [
-            "Keep the same whole. More than one whole can exceed 100%.",
-            "保持同一整體。多於一個整體可超過100%。"
+            "Compare 4 out of 100 with 4 out of 10,000.",
+            "比較每100件有4件和每10,000件有4件。"
           ],
           "requiredReason": true
         }
