@@ -464,22 +464,22 @@ window.MathQuizP5Data={
       ],
       "normal": [
         {
-          "id": "p5-readzeros-normal-1",
+          "id": "p5-readzeros-normal-1-r2",
           "lesson": "p5-readzeros",
           "objective": "5N1.1",
           "type": "number",
           "prompt": [
-            "Write in digits: thirty million, forty thousand and two.",
-            "用數字寫：三千零四萬零二。"
+            "A counter shows thirty million. Add forty thousand and then two. Write the result in digits.",
+            "計數器顯示三千萬。先加四萬，再加二。用數字寫出結果。"
           ],
           "answer": "30040002",
           "feedback": [
-            "thirty million, forty thousand and two: 30,040,002.",
-            "三千零四萬零二：30,040,002。"
+            "30,000,000 + 40,000 + 2 = 30,040,002. The 4 belongs in the ten thousands place.",
+            "30,000,000 + 40,000 + 2 = 30,040,002。4在萬位。"
           ],
           "hint": [
-            "Zeros keep the empty places. Read in groups.",
-            "零保留空的數位。分組讀數。"
+            "Which places stay empty between the non-zero digits?",
+            "非零數字之間有哪些數位要留空並填零？"
           ],
           "maxAnswer": 1000000000,
           "named": [
@@ -488,22 +488,22 @@ window.MathQuizP5Data={
           ]
         },
         {
-          "id": "p5-readzeros-normal-2",
+          "id": "p5-readzeros-normal-2-r2",
           "lesson": "p5-readzeros",
           "objective": "5N1.1",
           "type": "number",
           "prompt": [
-            "Write in digits: four hundred million and nine hundred.",
-            "用數字寫：四億零九百。"
+            "A label reads four hundred million, nine thousand. The last part should be nine hundred instead. Write the corrected number in digits.",
+            "標籤上寫着四億零九千，末尾的九千應改為九百。用數字寫出正確的數。"
           ],
           "answer": "400000900",
           "feedback": [
-            "four hundred million and nine hundred: 400,000,900.",
-            "四億零九百：400,000,900。"
+            "Keep 400,000,000 and add 900. The middle group is 000, giving 400,000,900.",
+            "保留四億，再加九百。9在百位，千位至十萬位都是0，得400,000,900。"
           ],
           "hint": [
-            "Zeros keep the empty places. Read in groups.",
-            "零保留空的數位。分組讀數。"
+            "Which place should hold the 9?",
+            "9應在哪個數位？"
           ],
           "maxAnswer": 1000000000,
           "named": [
@@ -512,22 +512,22 @@ window.MathQuizP5Data={
           ]
         },
         {
-          "id": "p5-readzeros-normal-3",
+          "id": "p5-readzeros-normal-3-r2",
           "lesson": "p5-readzeros",
           "objective": "5N1.1",
           "type": "number",
           "prompt": [
-            "Write in digits: eight hundred and twenty million, thirty thousand and four.",
-            "用數字寫：八億二千零三萬零四。"
+            "A display has 8 hundred millions, 2 ten millions, 3 ten thousands and 4 ones. Every other place is empty. Write the number in digits.",
+            "數位表上有8個一億、2個一千萬、3個一萬和4個一，其他數位都是空的。用數字寫出這個數。"
           ],
           "answer": "820030004",
           "feedback": [
-            "eight hundred and twenty million, thirty thousand and four: 820,030,004.",
-            "八億二千零三萬零四：820,030,004。"
+            "820,000,000 + 30,000 + 4 = 820,030,004. There are three zeros between 3 and 4.",
+            "820,000,000 + 30,000 + 4 = 820,030,004。3和4之間有三個0。"
           ],
           "hint": [
-            "Zeros keep the empty places. Read in groups.",
-            "零保留空的數位。分組讀數。"
+            "Place the 3 before filling in the zeros.",
+            "先確定3的位置，再填零。"
           ],
           "maxAnswer": 1000000000,
           "named": [
@@ -538,75 +538,90 @@ window.MathQuizP5Data={
       ],
       "difficult": [
         {
-          "id": "p5-readzeros-difficult-1",
+          "id": "p5-readzeros-difficult-1-r2",
           "lesson": "p5-readzeros",
           "objective": "5N1.1",
           "type": "number",
           "prompt": [
-            "Write in digits: nine hundred and nine million, nine thousand and ninety.",
-            "用數字寫：九億零九百萬九千零九十。"
+            "A pupil writes 909,090,009 for nine hundred and nine million, nine thousand and ninety. Correct the number. Explain which two digits after the millions are misplaced.",
+            "同學把九億零九百萬九千零九十寫成909,090,009。寫出正確的數，並解釋百萬位右方哪兩個數字放錯了位置。"
           ],
           "answer": "909009090",
           "feedback": [
-            "nine hundred and nine million, nine thousand and ninety: 909,009,090.",
-            "九億零九百萬九千零九十：909,009,090。"
+            "The last two nines belong in the thousands and tens places. They were in the ten thousands and ones places. The correct number is 909,009,090.",
+            "最後兩個9應在千位和十位，卻寫在萬位和個位。正確的數是909,009,090。"
           ],
           "hint": [
-            "Zeros keep the empty places. Read in groups.",
-            "零保留空的數位。分組讀數。"
+            "Check the places occupied by the last two nines.",
+            "檢查最後兩個9的數位。"
           ],
           "maxAnswer": 1000000000,
           "named": [
             "nine hundred and nine million, nine thousand and ninety",
             "九億零九百萬九千零九十"
+          ],
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         },
         {
-          "id": "p5-readzeros-difficult-2",
+          "id": "p5-readzeros-difficult-2-r2",
           "lesson": "p5-readzeros",
           "objective": "5N1.1",
           "type": "number",
           "prompt": [
-            "Write in digits: one hundred million and one.",
-            "用數字寫：一億零一。"
+            "A nine-digit number reads the same forwards and backwards. It has exactly two ones and seven zeros. Find it and explain why there is only one possibility.",
+            "一個九位數順讀和倒讀都一樣，只由兩個1和七個0組成。求這個數，並解釋為甚麼只有一個答案。"
           ],
           "answer": "100000001",
           "feedback": [
-            "one hundred million and one: 100,000,001.",
-            "一億零一：100,000,001。"
+            "The first digit must be 1, so the last is also 1. Only zeros remain for the seven middle places, giving 100,000,001.",
+            "首位必須是1，所以末位也是1。中間七位只剩下0可填，得100,000,001。"
           ],
           "hint": [
-            "Zeros keep the empty places. Read in groups.",
-            "零保留空的數位。分組讀數。"
+            "Can the first digit be zero? What does that tell you about the last digit?",
+            "首位可以是0嗎？由此可知末位是甚麼？"
           ],
           "maxAnswer": 1000000000,
           "named": [
             "one hundred million and one",
             "一億零一"
+          ],
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         },
         {
-          "id": "p5-readzeros-difficult-3",
+          "id": "p5-readzeros-difficult-3-r2",
           "lesson": "p5-readzeros",
           "objective": "5N1.1",
           "type": "number",
           "prompt": [
-            "Write in digits: seven hundred and eight million, twenty thousand and sixty.",
-            "用數字寫：七億零八百零二萬零六十。"
+            "In 708,002,060 one non-zero digit is one place too far right. The number should read seven hundred and eight million, twenty thousand and sixty. Write it correctly and explain the change in value.",
+            "708,002,060中有一個非零數字向右錯放了一位。這個數應讀作七億零八百零二萬零六十。用數字寫出正確的數，並解釋數值的變化。"
           ],
           "answer": "708020060",
           "feedback": [
-            "seven hundred and eight million, twenty thousand and sixty: 708,020,060.",
-            "七億零八百零二萬零六十：708,020,060。"
+            "Move 2 from thousands to ten thousands. Its value rises from 2,000 to 20,000, so the number increases by 18,000 to 708,020,060.",
+            "把2從千位移到萬位，數值由2,000變為20,000。原數增加18,000，得708,020,060。"
           ],
           "hint": [
-            "Zeros keep the empty places. Read in groups.",
-            "零保留空的數位。分組讀數。"
+            "Which digit represents the thousands in the written number?",
+            "原來寫出的數中，哪個數字在千位？"
           ],
           "maxAnswer": 1000000000,
           "named": [
             "seven hundred and eight million, twenty thousand and sixty",
             "七億零八百零二萬零六十"
+          ],
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         }
       ]
@@ -797,239 +812,170 @@ window.MathQuizP5Data={
       ],
       "normal": [
         {
-          "id": "p5-countcompare-normal-1",
+          "id": "p5-countcompare-normal-1-r2",
           "lesson": "p5-countcompare",
           "objective": "5N1.2",
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "40,000,500 □ 40,005,000. Choose a sign.",
-            "40,000,500 □ 40,005,000，選符號。"
+            "Two counters show 40,000,500 and 40,005,000. Write the greater number.",
+            "兩個計數器分別顯示40,000,500和40,005,000。寫出較大的數。"
           ],
-          "answer": "<",
+          "answer": "40005000",
           "feedback": [
-            "40,000,500 < 40,005,000. Compare the highest differing place.",
-            "40,000,500 < 40,005,000。比較最高的不同數位。"
+            "Both show 40 million. The extra 5,000 is greater than 500, so 40,005,000 is greater.",
+            "兩數都有四千萬。5,000比500大，所以40,005,000較大。"
           ],
           "hint": [
-            "Compare from the highest place. The ones digit tells odd or even.",
-            "從最高位比較。個位數可判斷奇偶。"
+            "Compare the first place from the left where the digits differ.",
+            "從左邊起，找出第一個數字不同的數位。"
           ],
           "maxAnswer": 1000000000,
-          "options": [
-            [
-              "<",
-              [
-                "<",
-                "<"
-              ]
-            ],
-            [
-              "=",
-              [
-                "=",
-                "="
-              ]
-            ],
-            [
-              ">",
-              [
-                ">",
-                ">"
-              ]
-            ]
-          ],
           "calc": [
-            "compare",
-            40000500,
-            40005000
+            "sum",
+            40000000,
+            5000
           ]
         },
         {
-          "id": "p5-countcompare-normal-2",
+          "id": "p5-countcompare-normal-2-r2",
           "lesson": "p5-countcompare",
           "objective": "5N1.1",
           "type": "number",
           "prompt": [
-            "From 100,000,000, count back by 1,000,000. What comes next?",
-            "從100,000,000倒數1,000,000，下一個數是甚麼？"
+            "A counter shows 100,000,000. Each press takes away one million. What does it show after three presses?",
+            "計數器顯示100,000,000。每按一次便減少一百萬。按三次後顯示甚麼數？"
           ],
-          "answer": "99000000",
+          "answer": "97000000",
           "feedback": [
-            "100,000,000 − 1,000,000 = 99,000,000.",
-            "100,000,000 − 1,000,000 = 99,000,000。"
+            "Count back in millions from 100 to 99, 98 and 97. The display shows 97,000,000.",
+            "每次減去1,000,000，依次得到99,000,000、98,000,000和97,000,000。"
           ],
           "hint": [
-            "Compare from the highest place. The ones digit tells odd or even.",
-            "從最高位比較。個位數可判斷奇偶。"
+            "Count backwards once for each press.",
+            "每按一次，便倒數一步。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
             "sum",
             100000000,
-            -1000000
+            -3000000
           ]
         },
         {
-          "id": "p5-countcompare-normal-3",
+          "id": "p5-countcompare-normal-3-r2",
           "lesson": "p5-countcompare",
           "objective": "5N1.2",
-          "type": "choice",
+          "type": "number",
           "prompt": [
-            "220,040,000 □ 220,040,000. Choose a sign.",
-            "220,040,000 □ 220,040,000，選符號。"
+            "The last ticket number printed was 220,039,999. Numbers go up by one. What is the second ticket number printed after that?",
+            "剛印出的票號是220,039,999。票號每次加一。接着印出的第二張票的號碼是多少？"
           ],
-          "answer": "=",
+          "answer": "220040001",
           "feedback": [
-            "220,040,000 = 220,040,000. Compare the highest differing place.",
-            "220,040,000 = 220,040,000。比較最高的不同數位。"
+            "The next number is 220,040,000. One more gives 220,040,001.",
+            "下一張是220,040,000，再加一是220,040,001。"
           ],
           "hint": [
-            "Compare from the highest place. The ones digit tells odd or even.",
-            "從最高位比較。個位數可判斷奇偶。"
+            "Write down the very next ticket number first.",
+            "先寫出下一張票的號碼。"
           ],
           "maxAnswer": 1000000000,
-          "options": [
-            [
-              "<",
-              [
-                "<",
-                "<"
-              ]
-            ],
-            [
-              "=",
-              [
-                "=",
-                "="
-              ]
-            ],
-            [
-              ">",
-              [
-                ">",
-                ">"
-              ]
-            ]
-          ],
           "calc": [
-            "compare",
-            220040000,
-            220040000
+            "sum",
+            220039999,
+            2
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p5-countcompare-difficult-1",
-          "lesson": "p5-countcompare",
-          "objective": "5N1.1",
-          "type": "choice",
-          "prompt": [
-            "Is 600,000,001 odd or even?",
-            "600,000,001是奇數還是偶數？"
-          ],
-          "answer": "odd",
-          "feedback": [
-            "The ones digit is 1. The number is odd.",
-            "個位是1，所以是奇數。"
-          ],
-          "hint": [
-            "Compare from the highest place. The ones digit tells odd or even.",
-            "從最高位比較。個位數可判斷奇偶。"
-          ],
-          "maxAnswer": 1000000000,
-          "options": [
-            [
-              "odd",
-              [
-                "Odd",
-                "奇數"
-              ]
-            ],
-            [
-              "even",
-              [
-                "Even",
-                "偶數"
-              ]
-            ]
-          ],
-          "calc": [
-            "parity",
-            600000001
-          ]
-        },
-        {
-          "id": "p5-countcompare-difficult-2",
+          "id": "p5-countcompare-difficult-1-r2",
           "lesson": "p5-countcompare",
           "objective": "5N1.1",
           "type": "number",
           "prompt": [
-            "From 99,900,000, count forward by 100,000. What comes next?",
-            "從99,900,000順數100,000，下一個數是甚麼？"
+            "Start at 600,000,001 and count up in twos. What is the first number you reach above 600,000,010? Explain why you skip 600,000,010.",
+            "從600,000,001起，每次加二。第一個大於600,000,010的數是多少？解釋為甚麼不會數到600,000,010。"
           ],
-          "answer": "100000000",
+          "answer": "600000011",
           "feedback": [
-            "99,900,000 + 100,000 = 100,000,000.",
-            "99,900,000 + 100,000 = 100,000,000。"
+            "Every term is odd. After 600,000,009 comes 600,000,011. The even number between them is skipped.",
+            "每個數都是奇數。600,000,009之後是600,000,011，中間的偶數不會出現。"
           ],
           "hint": [
-            "Compare from the highest place. The ones digit tells odd or even.",
-            "從最高位比較。個位數可判斷奇偶。"
+            "What happens when you add two to an odd number?",
+            "奇數加二後是奇數還是偶數？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
             "sum",
-            99900000,
-            100000
+            600000009,
+            2
+          ],
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         },
         {
-          "id": "p5-countcompare-difficult-3",
+          "id": "p5-countcompare-difficult-2-r2",
           "lesson": "p5-countcompare",
-          "objective": "5N1.2",
-          "type": "choice",
+          "objective": "5N1.1",
+          "type": "number",
           "prompt": [
-            "908,070,060 □ 908,007,600. Choose a sign.",
-            "908,070,060 □ 908,007,600，選符號。"
+            "A display starts at 99,900,000 and adds 100,000 per press. How many presses are needed to go above 100,100,000 for the first time? Explain why one fewer is not enough.",
+            "顯示器由99,900,000開始，每按一次便增加100,000。最少按多少次才會超過100,100,000？解釋為甚麼少按一次便不夠。"
           ],
-          "answer": ">",
+          "answer": "3",
           "feedback": [
-            "908,070,060 > 908,007,600. Compare the highest differing place.",
-            "908,070,060 > 908,007,600。比較最高的不同數位。"
+            "After two presses the number is exactly 100,100,000. The third gives 100,200,000, the first number above the target.",
+            "按兩次後剛好是100,100,000。第三次才達到100,200,000，首次超過目標。"
           ],
           "hint": [
-            "Compare from the highest place. The ones digit tells odd or even.",
-            "從最高位比較。個位數可判斷奇偶。"
+            "Does reaching the target count as going above it?",
+            "剛好等於目標算不算超過？"
           ],
           "maxAnswer": 1000000000,
-          "options": [
-            [
-              "<",
-              [
-                "<",
-                "<"
-              ]
-            ],
-            [
-              "=",
-              [
-                "=",
-                "="
-              ]
-            ],
-            [
-              ">",
-              [
-                ">",
-                ">"
-              ]
-            ]
-          ],
           "calc": [
-            "compare",
-            908070060,
-            908007600
+            "sum",
+            2,
+            1
+          ],
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
+          ]
+        },
+        {
+          "id": "p5-countcompare-difficult-3-r2",
+          "lesson": "p5-countcompare",
+          "objective": "5N1.2",
+          "type": "number",
+          "prompt": [
+            "What is the smallest whole number to add to 908,007,600 to make it greater than 908,070,060? Explain why adding just the difference fails.",
+            "908,007,600最少要加上哪個整數才會大於908,070,060？解釋為甚麼只加兩數之差並不足夠。"
+          ],
+          "answer": "62461",
+          "feedback": [
+            "The difference is 70,060 − 7,600 = 62,460. That makes the numbers equal. Add one more, so the smallest increase is 62,461.",
+            "兩數相差70,060 − 7,600 = 62,460。加上這個差只會使兩數相等，要再加一，所以最少要加62,461。"
+          ],
+          "hint": [
+            "What total would make the two numbers equal?",
+            "要令兩數相等，總和應是多少？"
+          ],
+          "maxAnswer": 1000000000,
+          "calc": [
+            "sum",
+            908070061,
+            -908007600
+          ],
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         }
       ]
