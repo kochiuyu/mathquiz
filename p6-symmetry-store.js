@@ -15,7 +15,7 @@ const scalarCorrect=(q,raw)=>q.type==='value'?same(q,raw):q.type==='fraction'?sa
 const canonical=(q,raw)=>q.type==='fields'?parts(raw):basic(q,raw);
 const correct=(q,raw)=>q.type==='fields'?parts(String(raw).split(','))===q.answer:scalarCorrect(q,raw);
 const tasks=()=>{const d=root.MathQuizP6SymmetryData;return d?[...d.lessons.flatMap(l=>['together','easy','normal','difficult'].flatMap(k=>l[k])),...d.checks]:[];};
-const taskID=k=>/^p6-sycheck-([1-9]|10)$/.test(k)||ids.some(id=>new RegExp('^'+id+'-(together-[12]|(easy|normal|difficult)-[123])$').test(k));
+const taskID=k=>/^p6-sycheck-([1-9]|10)$/.test(k)||ids.some(id=>new RegExp('^'+id+'-(together-[12]|easy-[123]|(normal|difficult)-[123](-r2)?)$').test(k));
 const response=v=>fields(v,['answer','reason','help']),obs=v=>fields(v,['status','date','task','words','help']);
 const observed=v=>obj(v)&&statuses.includes(v.status)&&(v.status==='unobserved'||date(v.date)&&full(v,['task','words','help']));
 const point=p=>Array.isArray(p)&&p.length===2&&p.every(n=>Number.isInteger(n)&&n>=0&&n<=6),drawing=v=>obj(v)&&[0,1,2].includes(v.example)&&['complete','design'].includes(v.mode)&&Array.isArray(v.points)&&v.points.length>=(v.mode==='complete'?2:3)&&v.points.length<=(v.mode==='complete'?2:12)&&v.points.every(point)&&new Set(v.points.map(p=>p.join(','))).size===v.points.length&&full(v,['reason']),drawfields=v=>({example:v.example,mode:v.mode,points:v.points.map(p=>[...p]),...fields(v,['reason','help'])});
