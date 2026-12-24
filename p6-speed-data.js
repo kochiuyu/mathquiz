@@ -246,120 +246,72 @@ window.MathQuizP6SpeedData={
       ],
       "normal": [
         {
-          "id": "p6-speedmeaning-normal-1",
+          "id": "p6-speedmeaning-normal-1-r2",
           "lesson": "p6-speedmeaning",
           "objective": "6M4.3",
           "hint": [
-            "Speed tells how far something travels in a unit of time.",
-            "速率表示每單位時間走多遠。"
+            "Share the distance equally among the seconds.",
+            "把路程平均分配到每一秒。"
           ],
           "requiredReason": false,
           "reasonLabel": [
             "Why?",
             "理由"
           ],
-          "operation": "meaning-choice",
-          "value": "12",
-          "type": "choice",
-          "answer": "speed",
+          "operation": "meaning",
+          "value": "3",
+          "type": "value",
+          "answer": "3",
           "unitLabel": [
             "metres each second",
             "每秒的米數"
           ],
           "prompt": [
-            "A runner’s speed is shown. What does it tell us?",
-            "跑手的速率表示甚麼？"
+            "A toy rolls 12 m in 4 s at a steady speed. How many metres does it roll each second?",
+            "玩具以穩定速率在4秒內滾動12米。每秒滾動多少米？"
           ],
           "feedback": [
-            "Speed describes distance per unit of time.",
-            "速率描述每單位時間的距離。"
-          ],
-          "options": [
-            [
-              "time",
-              [
-                "Only the time taken",
-                "只有所需時間"
-              ]
-            ],
-            [
-              "speed",
-              [
-                "Distance travelled in each unit of time",
-                "每單位時間走的距離"
-              ]
-            ],
-            [
-              "distance",
-              [
-                "Only the total distance",
-                "只有總距離"
-              ]
-            ]
-          ],
-          "meaningKey": "speed"
+            "Each of the 4 seconds accounts for 12 ÷ 4 = 3 m.",
+            "4秒共滾動12米，每秒滾動12 ÷ 4 = 3米。"
+          ]
         },
         {
-          "id": "p6-speedmeaning-normal-2",
+          "id": "p6-speedmeaning-normal-2-r2",
           "lesson": "p6-speedmeaning",
           "objective": "6M4.3",
           "hint": [
-            "Speed tells how far something travels in a unit of time.",
-            "速率表示每單位時間走多遠。"
+            "Find the rise in one second.",
+            "求一秒內上升的距離。"
           ],
           "requiredReason": false,
           "reasonLabel": [
             "Why?",
             "理由"
           ],
-          "operation": "meaning-choice",
-          "value": "6",
-          "type": "choice",
-          "answer": "speed",
+          "operation": "meaning",
+          "value": "5",
+          "type": "value",
+          "answer": "5",
           "unitLabel": [
             "metres each second",
             "每秒的米數"
           ],
           "prompt": [
-            "What does “how fast” describe?",
-            "「有多快」描述甚麼？"
+            "A lift rises 15 m in 3 s at a steady speed. What is its speed in m/s?",
+            "升降機以穩定速率在3秒內上升15米。速率是每秒多少米？"
           ],
           "feedback": [
-            "Speed describes distance per unit of time.",
-            "速率描述每單位時間的距離。"
-          ],
-          "options": [
-            [
-              "speed",
-              [
-                "Distance travelled in each unit of time",
-                "每單位時間走的距離"
-              ]
-            ],
-            [
-              "distance",
-              [
-                "Only the total distance",
-                "只有總距離"
-              ]
-            ],
-            [
-              "time",
-              [
-                "Only the time taken",
-                "只有所需時間"
-              ]
-            ]
-          ],
-          "meaningKey": "speed"
+            "15 ÷ 3 = 5. The lift rises 5 m each second.",
+            "15 ÷ 3 = 5，升降機每秒上升5米。"
+          ]
         },
         {
-          "id": "p6-speedmeaning-normal-3",
+          "id": "p6-speedmeaning-normal-3-r2",
           "lesson": "p6-speedmeaning",
           "objective": "6M4.3",
           "hint": [
-            "Speed tells how far something travels in a unit of time.",
-            "速率表示每單位時間走多遠。"
+            "The answer need not be a whole number.",
+            "答案可以是小數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -375,77 +327,53 @@ window.MathQuizP6SpeedData={
             "每秒的米數"
           ],
           "prompt": [
-            "A toy moves 2.5 metres each second. How many metres in one second?",
-            "玩具每秒走2.5米，一秒走多少米？"
+            "A moving walkway carries you 10 m in 4 s at a steady speed. How many metres does it carry you each second?",
+            "自動行人道以穩定速率在4秒內把你送前10米。每秒把你送前多少米？"
           ],
           "feedback": [
-            "Its speed is 2.5 metres per second.",
-            "速率是每秒2.5米。"
+            "10 ÷ 4 = 2.5 m each second. Check that 2.5 × 4 = 10 m.",
+            "每秒移動10 ÷ 4 = 2.5米。驗算得2.5 × 4 = 10米。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-speedmeaning-difficult-1",
+          "id": "p6-speedmeaning-difficult-1-r2",
           "lesson": "p6-speedmeaning",
           "objective": "6M4.3",
           "hint": [
-            "Speed tells how far something travels in a unit of time.",
-            "速率表示每單位時間走多遠。"
+            "Which seconds does the question ask about?",
+            "題目問的是哪幾秒？"
           ],
           "requiredReason": true,
           "reasonLabel": [
             "Why?",
             "理由"
           ],
-          "operation": "meaning-choice",
+          "operation": "meaning",
           "value": "0",
-          "type": "choice",
-          "answer": "speed",
+          "type": "value",
+          "answer": "0",
           "unitLabel": [
             "metres each second",
             "每秒的米數"
           ],
           "prompt": [
-            "A toy stays still. Which statement describes its speed?",
-            "玩具停着不動，哪句描述它的速率？"
+            "A toy rolls 8 m in 2 s, then waits for 3 s. What is its speed in m/s during the wait? Explain why its earlier movement does or does not matter.",
+            "玩具在2秒內滾動8米，然後停留3秒。停留期間的速率是每秒多少米？解釋之前的移動會否影響答案。"
           ],
           "feedback": [
-            "Speed describes distance per unit of time.",
-            "速率描述每單位時間的距離。"
-          ],
-          "options": [
-            [
-              "time",
-              [
-                "No time passes",
-                "沒有時間經過"
-              ]
-            ],
-            [
-              "speed",
-              [
-                "It travels zero distance in each second",
-                "每秒走的距離是零"
-              ]
-            ],
-            [
-              "distance",
-              [
-                "Its total journey must be zero",
-                "整段行程一定是零"
-              ]
-            ]
-          ],
-          "meaningKey": "speed"
+            "During the wait it covers 0 m in 3 s, so its speed is 0 ÷ 3 = 0 m/s. The 8 m came before the wait.",
+            "停留的3秒內走了0米，速率是每秒0 ÷ 3 = 0米。8米是停留前走的路程。"
+          ]
         },
         {
-          "id": "p6-speedmeaning-difficult-2",
+          "id": "p6-speedmeaning-difficult-2-r2",
           "lesson": "p6-speedmeaning",
           "objective": "6M4.3",
           "hint": [
-            "Speed tells how far something travels in a unit of time.",
-            "速率表示每單位時間走多遠。"
+            "Does the recorded distance cover just one second?",
+            "記錄的路程是否只用了一秒？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -461,67 +389,43 @@ window.MathQuizP6SpeedData={
             "每秒的米數"
           ],
           "prompt": [
-            "A toy moves 9 metres each second. How many metres in one second?",
-            "玩具每秒走9米，一秒走多少米？"
+            "A runner covers 18 m in 2 s at a steady speed. Pat writes 18 m/s. Correct the speed in m/s and explain the mistake.",
+            "跑手以穩定速率在2秒內跑了18米。小柏寫成每秒18米。求正確速率，並解釋錯處。"
           ],
           "feedback": [
-            "Its speed is 9 metres per second.",
-            "速率是每秒9米。"
+            "18 m is the distance in two seconds. Each second accounts for 18 ÷ 2 = 9 m, so the speed is 9 m/s.",
+            "18米是兩秒的路程。每秒跑18 ÷ 2 = 9米，速率是每秒9米。"
           ]
         },
         {
-          "id": "p6-speedmeaning-difficult-3",
+          "id": "p6-speedmeaning-difficult-3-r2",
           "lesson": "p6-speedmeaning",
           "objective": "6M4.3",
           "hint": [
-            "Speed tells how far something travels in a unit of time.",
-            "速率表示每單位時間走多遠。"
+            "Compare the changes in both readings.",
+            "比較路程和時間兩項讀數的變化。"
           ],
           "requiredReason": true,
           "reasonLabel": [
             "Why?",
             "理由"
           ],
-          "operation": "meaning-choice",
-          "value": "1.5",
-          "type": "choice",
-          "answer": "speed",
+          "operation": "meaning",
+          "value": "4",
+          "type": "value",
+          "answer": "4",
           "unitLabel": [
             "metres each second",
             "每秒的米數"
           ],
           "prompt": [
-            "A bicycle’s speed is shown. What quantity is being described?",
-            "單車的速率描述哪個量？"
+            "A toy is at the 6 m mark after 2 s and at the 18 m mark after 5 s. It moves steadily forwards between them. Find its speed in m/s and explain why the final reading alone is insufficient.",
+            "玩具在第2秒時到達6米標記，第5秒時到達18米標記，期間以穩定速率前進。求這段的速率，並解釋為何不能只看最後的讀數。"
           ],
           "feedback": [
-            "Speed describes distance per unit of time.",
-            "速率描述每單位時間的距離。"
-          ],
-          "options": [
-            [
-              "distance",
-              [
-                "Only the total distance",
-                "只有總距離"
-              ]
-            ],
-            [
-              "time",
-              [
-                "Only the time taken",
-                "只有所需時間"
-              ]
-            ],
-            [
-              "speed",
-              [
-                "Distance travelled in each unit of time",
-                "每單位時間走的距離"
-              ]
-            ]
-          ],
-          "meaningKey": "speed"
+            "The last mark includes earlier movement. The toy covers 18 − 6 = 12 m in 5 − 2 = 3 s, so its speed is 12 ÷ 3 = 4 m/s.",
+            "最後的標記包括之前的路程。玩具在5 − 2 = 3秒內走了18 − 6 = 12米，速率是每秒12 ÷ 3 = 4米。"
+          ]
         }
       ]
     },

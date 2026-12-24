@@ -1852,12 +1852,12 @@ window.MathQuizP6TravelData={
       ],
       "normal": [
         {
-          "id": "p6-findspeed-normal-1",
+          "id": "p6-findspeed-normal-1-r2",
           "lesson": "p6-findspeed",
           "objective": "6M4.9",
           "hint": [
-            "Speed = distance ÷ time. Match the time unit first.",
-            "速率＝距離÷時間，先統一時間單位。"
+            "Express the riding time in hours.",
+            "先把騎車時間換算成小時。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1879,21 +1879,21 @@ window.MathQuizP6TravelData={
             "km/h"
           ],
           "prompt": [
-            "A vehicle travels steadily for 90 min, covering 15 km. Find its speed in km/h.",
-            "車輛穩定地走了90分鐘，共15公里，速率是多少km/h？"
+            "A cyclist rides 15 km from 09:20 to 10:50 without stopping. Find the average speed in km/h.",
+            "單車手從09:20騎至10:50，途中沒有停留，共騎了15公里。求平均速率（公里／小時）。"
           ],
           "feedback": [
-            "90 min = 3/2 h. 15 ÷ 3/2 = 10 km/h.",
-            "90分鐘＝3/2小時。15÷3/2＝10 km/h。"
+            "09:20 to 10:50 is 90 min, or 1.5 h. The average speed is 15 ÷ 1.5 = 10 km/h.",
+            "09:20至10:50共90分鐘，即1.5小時。平均速率是15 ÷ 1.5 = 10公里／小時。"
           ]
         },
         {
-          "id": "p6-findspeed-normal-2",
+          "id": "p6-findspeed-normal-2-r2",
           "lesson": "p6-findspeed",
           "objective": "6M4.9",
           "hint": [
-            "Speed = distance ÷ time. Match the time unit first.",
-            "速率＝距離÷時間，先統一時間單位。"
+            "Where was the toy when timing began?",
+            "開始計時時，玩具車在哪裏？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1915,21 +1915,21 @@ window.MathQuizP6TravelData={
             "m/s"
           ],
           "prompt": [
-            "A vehicle travels steadily for 4 s, covering 18 m. Find its speed in m/s.",
-            "車輛穩定地走了4秒，共18米，速率是多少m/s？"
+            "A toy passes the 7 m mark and reaches the 25 m mark 4 s later. Find its average speed in m/s along this straight path without turning back.",
+            "玩具車沿直路前進，經過7米標記後，4秒後到達25米標記。求這段路的平均速率（米／秒）。"
           ],
           "feedback": [
-            "18 ÷ 4 = 9/2 m/s.",
-            "18÷4＝9/2 m/s。"
+            "It travels 25 − 7 = 18 m. In 4 s this gives 18 ÷ 4 = 4.5 m/s.",
+            "玩具車走了25 − 7 = 18米。平均速率是18 ÷ 4 = 4.5米／秒。"
           ]
         },
         {
-          "id": "p6-findspeed-normal-3",
+          "id": "p6-findspeed-normal-3-r2",
           "lesson": "p6-findspeed",
           "objective": "6M4.9",
           "hint": [
-            "Speed = distance ÷ time. Match the time unit first.",
-            "速率＝距離÷時間，先統一時間單位。"
+            "Which distances belong to the 5 hours?",
+            "這5小時包括哪兩段路程？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1951,23 +1951,23 @@ window.MathQuizP6TravelData={
             "km/h"
           ],
           "prompt": [
-            "A vehicle travels steadily for 5 h, covering 60 km. Find its speed in km/h.",
-            "車輛穩定地走了5小時，共60公里，速率是多少km/h？"
+            "A boat sails 24 km before lunch and 36 km afterwards. It spends 5 h sailing. What is its average speed in km/h while sailing?",
+            "小船午飯前航行24公里，午飯後航行36公里，航行時間共5小時。求航行期間的平均速率（公里／小時）。"
           ],
           "feedback": [
-            "60 ÷ 5 = 12 km/h.",
-            "60÷5＝12 km/h。"
+            "The boat sails 24 + 36 = 60 km. Its average speed is 60 ÷ 5 = 12 km/h.",
+            "總路程是24 + 36 = 60公里，平均速率是60 ÷ 5 = 12公里／小時。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-findspeed-difficult-1",
+          "id": "p6-findspeed-difficult-1-r2",
           "lesson": "p6-findspeed",
           "objective": "6M4.9",
           "hint": [
-            "Speed = distance ÷ time. Match the time unit first.",
-            "速率＝距離÷時間，先統一時間單位。"
+            "Check where and when this interval begins.",
+            "留意這一段的起點和開始時刻。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1989,22 +1989,22 @@ window.MathQuizP6TravelData={
             "m/s"
           ],
           "prompt": [
-            "A vehicle travels steadily for 2 s, covering 11 m. Find its speed in m/s.",
-            "車輛穩定地走了2秒，共11米，速率是多少m/s？"
+            "A sensor shows a runner at 3 m when the timer reads 1 s and at 14 m when it reads 3 s. The runner goes straight ahead. Kit divides 14 by 3. Find the average speed between the readings in m/s and explain the mistake.",
+            "計時器顯示1秒時，跑手在3米處，到3秒時已直跑至14米處。小傑用14除以3。求兩次讀數之間的平均速率（米／秒），並解釋錯處。"
           ],
           "feedback": [
-            "11 ÷ 2 = 11/2 m/s.",
-            "11÷2＝11/2 m/s。"
+            "Kit used the final readings alone. The runner covers 14 − 3 = 11 m in 3 − 1 = 2 s. The average speed is 11 ÷ 2 = 5.5 m/s.",
+            "小傑只用了最後的讀數。跑手在3 − 1 = 2秒內跑了14 − 3 = 11米，平均速率是11 ÷ 2 = 5.5米／秒。"
           ],
           "estimate": true
         },
         {
-          "id": "p6-findspeed-difficult-2",
+          "id": "p6-findspeed-difficult-2-r2",
           "lesson": "p6-findspeed",
           "objective": "6M4.9",
           "hint": [
-            "Speed = distance ÷ time. Match the time unit first.",
-            "速率＝距離÷時間，先統一時間單位。"
+            "Does the full time on the clock count as cycling time?",
+            "整段時間都在騎車嗎？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2026,21 +2026,21 @@ window.MathQuizP6TravelData={
             "km/h"
           ],
           "prompt": [
-            "A vehicle travels steadily for 90 min, covering 21 km. Find its speed in km/h.",
-            "車輛穩定地走了90分鐘，共21公里，速率是多少km/h？"
+            "A cyclist covers 21 km between 08:40 and 10:25, including a 15 min rest. Find the average speed while cycling in km/h. Explain which time to use.",
+            "單車手由08:40至10:25共騎了21公里，期間休息了15分鐘。求騎車期間的平均速率（公里／小時），並解釋應用哪段時間。"
           ],
           "feedback": [
-            "90 min = 3/2 h. 21 ÷ 3/2 = 14 km/h.",
-            "90分鐘＝3/2小時。21÷3/2＝14 km/h。"
+            "The trip takes 105 min. Cycling takes 105 − 15 = 90 min = 1.5 h. Excluding the rest gives 21 ÷ 1.5 = 14 km/h.",
+            "全程105分鐘，扣除休息時間，騎車用了105 − 15 = 90分鐘，即1.5小時。平均速率是21 ÷ 1.5 = 14公里／小時。"
           ]
         },
         {
-          "id": "p6-findspeed-difficult-3",
+          "id": "p6-findspeed-difficult-3-r2",
           "lesson": "p6-findspeed",
           "objective": "6M4.9",
           "hint": [
-            "Speed = distance ÷ time. Match the time unit first.",
-            "速率＝距離÷時間，先統一時間單位。"
+            "Did the car spend equal times at the two speeds?",
+            "賽車以兩種速率行駛的時間相同嗎？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2062,12 +2062,12 @@ window.MathQuizP6TravelData={
             "m/s"
           ],
           "prompt": [
-            "A vehicle travels steadily for 4 s, covering 60 m. Find its speed in m/s.",
-            "車輛穩定地走了4秒，共60米，速率是多少m/s？"
+            "A racing car covers 30 m in 1 s and the next 30 m in 3 s. Ming averages the two speeds and gets 20 m/s. Find the average speed for the whole trip in m/s. Why is Ming wrong?",
+            "賽車用1秒走了30米，再用3秒走了30米。小明把兩段的速率相加再除以2，得到每秒20米。求全程的平均速率（米／秒），並解釋小明為何算錯。"
           ],
           "feedback": [
-            "60 ÷ 4 = 15 m/s.",
-            "60÷4＝15 m/s。"
+            "The car spends longer at the lower speed, so giving both speeds equal weight is wrong. It covers 60 m in 4 s, giving 60 ÷ 4 = 15 m/s.",
+            "賽車以較低速率行駛的時間較長，不能把兩段速率相加再除以2。全程60米，共用4秒，平均速率是60 ÷ 4 = 15米／秒。"
           ]
         }
       ]
@@ -2275,12 +2275,12 @@ window.MathQuizP6TravelData={
       ],
       "normal": [
         {
-          "id": "p6-finddistance-normal-1",
+          "id": "p6-finddistance-normal-1-r2",
           "lesson": "p6-finddistance",
           "objective": "6M4.9",
           "hint": [
-            "At a steady speed, distance = speed × time.",
-            "速率穩定時，距離＝速率×時間。"
+            "What fraction of an hour passes?",
+            "這段時間佔一小時的幾分之幾？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2289,34 +2289,34 @@ window.MathQuizP6TravelData={
           ],
           "type": "value",
           "operation": "distance",
-          "speed": "10",
-          "time": "3/2",
-          "distance": "15",
+          "speed": "16",
+          "time": "3/4",
+          "distance": "12",
           "unit": "km/h",
-          "givenTime": "90",
+          "givenTime": "45",
           "givenTimeUnit": "min",
           "convertTime": true,
-          "answer": "15",
+          "answer": "12",
           "unitLabel": [
             "km",
             "公里"
           ],
           "prompt": [
-            "A vehicle travels steadily at 10 km/h for 90 min. How far does it travel?",
-            "車輛以穩定速率10 km/h走了90分鐘，走了多少公里？"
+            "A boat travels at 16 km/h from 10:20 to 11:05. How far does it go in km?",
+            "小船從10:20至11:05以每小時16公里的速率航行。共航行了多少公里？"
           ],
           "feedback": [
-            "90 min = 3/2 h. 10 × 3/2 = 15 km.",
-            "90分鐘＝3/2小時。10×3/2＝15公里。"
+            "45 min is 3/4 h. The boat travels 16 × 3/4 = 12 km.",
+            "45分鐘是3/4小時。小船航行了16 × 3/4 = 12公里。"
           ]
         },
         {
-          "id": "p6-finddistance-normal-2",
+          "id": "p6-finddistance-normal-2-r2",
           "lesson": "p6-finddistance",
           "objective": "6M4.9",
           "hint": [
-            "At a steady speed, distance = speed × time.",
-            "速率穩定時，距離＝速率×時間。"
+            "When does the measured interval begin?",
+            "這段時間從第幾秒開始？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2325,34 +2325,34 @@ window.MathQuizP6TravelData={
           ],
           "type": "value",
           "operation": "distance",
-          "speed": "9/2",
-          "time": "4",
-          "distance": "18",
+          "speed": "7/2",
+          "time": "6",
+          "distance": "21",
           "unit": "m/s",
-          "givenTime": "4",
+          "givenTime": "6",
           "givenTimeUnit": "s",
           "convertTime": false,
-          "answer": "18",
+          "answer": "21",
           "unitLabel": [
             "m",
             "米"
           ],
           "prompt": [
-            "A vehicle travels steadily at 9/2 m/s for 4 s. How far does it travel?",
-            "車輛以穩定速率9/2 m/s走了4秒，走了多少米？"
+            "A toy car travels at 3.5 m/s. How far does it go between the 2 s and 8 s readings, in metres?",
+            "玩具車以每秒3.5米的速率行駛。從計時器顯示2秒至8秒，走了多少米？"
           ],
           "feedback": [
-            "9/2 × 4 = 18 m.",
-            "9/2×4＝18米。"
+            "The car travels for 8 − 2 = 6 s in this interval. It covers 3.5 × 6 = 21 m.",
+            "這段時間長8 − 2 = 6秒，路程是3.5 × 6 = 21米。"
           ]
         },
         {
-          "id": "p6-finddistance-normal-3",
+          "id": "p6-finddistance-normal-3-r2",
           "lesson": "p6-finddistance",
           "objective": "6M4.9",
           "hint": [
-            "At a steady speed, distance = speed × time.",
-            "速率穩定時，距離＝速率×時間。"
+            "Which times are spent riding?",
+            "哪些時段在騎車？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2362,35 +2362,35 @@ window.MathQuizP6TravelData={
           "type": "value",
           "operation": "distance",
           "speed": "12",
-          "time": "5",
-          "distance": "60",
+          "time": "3",
+          "distance": "36",
           "unit": "km/h",
-          "givenTime": "5",
+          "givenTime": "3",
           "givenTimeUnit": "h",
           "convertTime": false,
-          "answer": "60",
+          "answer": "36",
           "unitLabel": [
             "km",
             "公里"
           ],
           "prompt": [
-            "A vehicle travels steadily at 12 km/h for 5 h. How far does it travel?",
-            "車輛以穩定速率12 km/h走了5小時，走了多少公里？"
+            "A cyclist rides for 2 h before lunch and 1 h afterwards, always at 12 km/h. Find the total distance in km.",
+            "單車手午飯前騎了2小時，午飯後再騎1小時，速率一直是每小時12公里。共騎了多少公里？"
           ],
           "feedback": [
-            "12 × 5 = 60 km.",
-            "12×5＝60公里。"
+            "The cyclist rides for 2 + 1 = 3 h and covers 12 × 3 = 36 km.",
+            "騎車時間共2 + 1 = 3小時，路程是12 × 3 = 36公里。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-finddistance-difficult-1",
+          "id": "p6-finddistance-difficult-1-r2",
           "lesson": "p6-finddistance",
           "objective": "6M4.9",
           "hint": [
-            "At a steady speed, distance = speed × time.",
-            "速率穩定時，距離＝速率×時間。"
+            "Does moving backwards erase the path already travelled?",
+            "向後走會抵銷已走的路程嗎？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2399,35 +2399,35 @@ window.MathQuizP6TravelData={
           ],
           "type": "value",
           "operation": "distance",
-          "speed": "11/2",
-          "time": "2",
-          "distance": "11",
+          "speed": "4",
+          "time": "7",
+          "distance": "28",
           "unit": "m/s",
-          "givenTime": "2",
+          "givenTime": "7",
           "givenTimeUnit": "s",
           "convertTime": false,
-          "answer": "11",
+          "answer": "28",
           "unitLabel": [
             "m",
             "米"
           ],
           "prompt": [
-            "A vehicle travels steadily at 11/2 m/s for 2 s. How far does it travel?",
-            "車輛以穩定速率11/2 m/s走了2秒，走了多少米？"
+            "A robot moves at 4 m/s for 5 s, then reverses at the same speed for 2 s. Jo says it travelled 12 m. Find the total distance and explain what 12 m represents.",
+            "機械人以每秒4米的速率前進5秒，再以相同速率後退2秒。小祖說機械人共走了12米。求總路程，並解釋12米代表甚麼。"
           ],
           "feedback": [
-            "11/2 × 2 = 11 m.",
-            "11/2×2＝11米。"
+            "It goes 20 m forwards and 8 m back. It ends 20 − 8 = 12 m from the start, but travels 20 + 8 = 28 m in total.",
+            "前進20米，後退8米，終點距起點20 − 8 = 12米，總路程卻是20 + 8 = 28米。"
           ],
           "estimate": true
         },
         {
-          "id": "p6-finddistance-difficult-2",
+          "id": "p6-finddistance-difficult-2-r2",
           "lesson": "p6-finddistance",
           "objective": "6M4.9",
           "hint": [
-            "At a steady speed, distance = speed × time.",
-            "速率穩定時，距離＝速率×時間。"
+            "Does the given speed include stops?",
+            "題中的平均速率有沒有計及停留時間？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2436,34 +2436,34 @@ window.MathQuizP6TravelData={
           ],
           "type": "value",
           "operation": "distance",
-          "speed": "14",
-          "time": "3/2",
-          "distance": "21",
+          "speed": "36",
+          "time": "5/6",
+          "distance": "30",
           "unit": "km/h",
-          "givenTime": "90",
+          "givenTime": "50",
           "givenTimeUnit": "min",
           "convertTime": true,
-          "answer": "21",
+          "answer": "30",
           "unitLabel": [
             "km",
             "公里"
           ],
           "prompt": [
-            "A vehicle travels steadily at 14 km/h for 90 min. How far does it travel?",
-            "車輛以穩定速率14 km/h走了90分鐘，走了多少公里？"
+            "A bus leaves at 08:35 and arrives at 09:40. It stops for 15 min in total. Its average speed while moving is 36 km/h. Find the distance in km and explain which time to use.",
+            "巴士08:35開出，09:40到達，途中共停留15分鐘。行駛期間的平均速率是每小時36公里。求路程（公里），並解釋應用哪段時間。"
           ],
           "feedback": [
-            "90 min = 3/2 h. 14 × 3/2 = 21 km.",
-            "90分鐘＝3/2小時。14×3/2＝21公里。"
+            "The trip lasts 65 min. The bus moves for 65 − 15 = 50 min, or 5/6 h. It covers 36 × 5/6 = 30 km.",
+            "全程65分鐘，行駛時間是65 − 15 = 50分鐘，即5/6小時。路程是36 × 5/6 = 30公里。"
           ]
         },
         {
-          "id": "p6-finddistance-difficult-3",
+          "id": "p6-finddistance-difficult-3-r2",
           "lesson": "p6-finddistance",
           "objective": "6M4.9",
           "hint": [
-            "At a steady speed, distance = speed × time.",
-            "速率穩定時，距離＝速率×時間。"
+            "Where is the starting point in relation to the runners?",
+            "起點在兩人之間，還是在兩人的同一邊？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2472,25 +2472,25 @@ window.MathQuizP6TravelData={
           ],
           "type": "value",
           "operation": "distance",
-          "speed": "15",
-          "time": "4",
-          "distance": "60",
+          "speed": "7",
+          "time": "6",
+          "distance": "42",
           "unit": "m/s",
-          "givenTime": "4",
+          "givenTime": "6",
           "givenTimeUnit": "s",
           "convertTime": false,
-          "answer": "60",
+          "answer": "42",
           "unitLabel": [
             "m",
             "米"
           ],
           "prompt": [
-            "A vehicle travels steadily at 15 m/s for 4 s. How far does it travel?",
-            "車輛以穩定速率15 m/s走了4秒，走了多少米？"
+            "Two runners start together from the same point in opposite directions along a straight path at 4 m/s and 3 m/s. How far apart are they after 6 s? Explain.",
+            "兩名跑手同時從同一地點沿直路向相反方向跑，速率分別是每秒4米和每秒3米。6秒後兩人相距多少米？解釋原因。"
           ],
           "feedback": [
-            "15 × 4 = 60 m.",
-            "15×4＝60米。"
+            "The start lies between them. One covers 4 × 6 = 24 m and the other 3 × 6 = 18 m. The gap is 24 + 18 = 42 m.",
+            "起點在兩人之間。兩人分別跑了4 × 6 = 24米和3 × 6 = 18米，相距24 + 18 = 42米。"
           ]
         }
       ]
@@ -2703,12 +2703,12 @@ window.MathQuizP6TravelData={
       ],
       "normal": [
         {
-          "id": "p6-findtime-normal-1",
+          "id": "p6-findtime-normal-1-r2",
           "lesson": "p6-findtime",
           "objective": "6M4.9",
           "hint": [
-            "Time = distance ÷ speed. State the time unit.",
-            "時間＝距離÷速率，寫清時間單位。"
+            "Which unit of time goes with km/h?",
+            "每小時公里數採用甚麼時間單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2717,35 +2717,35 @@ window.MathQuizP6TravelData={
           ],
           "type": "value",
           "operation": "time",
-          "speed": "10",
-          "time": "3/2",
-          "distance": "15",
+          "speed": "24",
+          "time": "3/4",
+          "distance": "18",
           "unit": "km/h",
-          "givenTime": "90",
+          "givenTime": "45",
           "givenTimeUnit": "min",
           "convertTime": true,
-          "answer": "90",
+          "answer": "45",
           "answerTimeUnit": "min",
           "unitLabel": [
             "min",
             "分鐘"
           ],
           "prompt": [
-            "A vehicle travels 15 km at a steady 10 km/h. How many minutes does it take?",
-            "車輛以穩定速率10 km/h走15公里，需多少分鐘？"
+            "A ferry sails 18 km at 24 km/h. How many minutes does the crossing take?",
+            "渡輪以每小時24公里的速率航行18公里，需時多少分鐘？"
           ],
           "feedback": [
-            "15 ÷ 10 = 3/2 h = 90 min.",
-            "15÷10＝3/2小時＝90分鐘。"
+            "18 ÷ 24 = 3/4 h. Convert to minutes by multiplying by 60 to get 45 min.",
+            "18 ÷ 24 = 3/4小時，換算成分鐘是3/4 × 60 = 45分鐘。"
           ]
         },
         {
-          "id": "p6-findtime-normal-2",
+          "id": "p6-findtime-normal-2-r2",
           "lesson": "p6-findtime",
           "objective": "6M4.9",
           "hint": [
-            "Time = distance ÷ speed. State the time unit.",
-            "時間＝距離÷速率，寫清時間單位。"
+            "How far apart are the two marks?",
+            "兩個標記相距多少米？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2754,35 +2754,35 @@ window.MathQuizP6TravelData={
           ],
           "type": "value",
           "operation": "time",
-          "speed": "9/2",
-          "time": "4",
-          "distance": "18",
+          "speed": "5",
+          "time": "8",
+          "distance": "40",
           "unit": "m/s",
-          "givenTime": "4",
+          "givenTime": "8",
           "givenTimeUnit": "s",
           "convertTime": false,
-          "answer": "4",
+          "answer": "8",
           "answerTimeUnit": "s",
           "unitLabel": [
             "s",
             "秒"
           ],
           "prompt": [
-            "A vehicle travels 18 m at a steady 9/2 m/s. How many seconds does it take?",
-            "車輛以穩定速率9/2 m/s走18米，需多少秒？"
+            "A runner passes the 15 m mark and runs straight to the 55 m mark at 5 m/s. How many seconds pass between the marks?",
+            "跑手以每秒5米的速率由15米標記直跑至55米標記。需時多少秒？"
           ],
           "feedback": [
-            "18 ÷ 9/2 = 4 s.",
-            "18÷9/2＝4秒。"
+            "The gap is 55 − 15 = 40 m. At 5 m/s the runner takes 40 ÷ 5 = 8 s.",
+            "兩個標記相距55 − 15 = 40米，所需時間是40 ÷ 5 = 8秒。"
           ]
         },
         {
-          "id": "p6-findtime-normal-3",
+          "id": "p6-findtime-normal-3-r2",
           "lesson": "p6-findtime",
           "objective": "6M4.9",
           "hint": [
-            "Time = distance ÷ speed. State the time unit.",
-            "時間＝距離÷速率，寫清時間單位。"
+            "Which parts of the route count?",
+            "要計算哪幾段航程？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2792,36 +2792,36 @@ window.MathQuizP6TravelData={
           "type": "value",
           "operation": "time",
           "speed": "12",
-          "time": "5",
-          "distance": "60",
+          "time": "3",
+          "distance": "36",
           "unit": "km/h",
-          "givenTime": "5",
+          "givenTime": "3",
           "givenTimeUnit": "h",
           "convertTime": false,
-          "answer": "5",
+          "answer": "3",
           "answerTimeUnit": "h",
           "unitLabel": [
             "h",
             "小時"
           ],
           "prompt": [
-            "A vehicle travels 60 km at a steady 12 km/h. How many hours does it take?",
-            "車輛以穩定速率12 km/h走60公里，需多少小時？"
+            "A boat travels 20 km to an island and 16 km on to a pier. It sails at 12 km/h throughout. How many hours does it spend sailing?",
+            "小船先航行20公里到小島，再航行16公里到碼頭，全程速率為每小時12公里。共航行了多少小時？"
           ],
           "feedback": [
-            "60 ÷ 12 = 5 h.",
-            "60÷12＝5小時。"
+            "The whole route is 20 + 16 = 36 km. Sailing time is 36 ÷ 12 = 3 h.",
+            "全程20 + 16 = 36公里，航行時間是36 ÷ 12 = 3小時。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-findtime-difficult-1",
+          "id": "p6-findtime-difficult-1-r2",
           "lesson": "p6-findtime",
           "objective": "6M4.9",
           "hint": [
-            "Time = distance ÷ speed. State the time unit.",
-            "時間＝距離÷速率，寫清時間單位。"
+            "Where is the front when the back reaches the far end?",
+            "車尾到達橋的另一端時，車頭在哪裏？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2830,36 +2830,36 @@ window.MathQuizP6TravelData={
           ],
           "type": "value",
           "operation": "time",
-          "speed": "11/2",
-          "time": "2",
-          "distance": "11",
+          "speed": "10",
+          "time": "6",
+          "distance": "60",
           "unit": "m/s",
-          "givenTime": "2",
+          "givenTime": "6",
           "givenTimeUnit": "s",
           "convertTime": false,
-          "answer": "2",
+          "answer": "6",
           "answerTimeUnit": "s",
           "unitLabel": [
             "s",
             "秒"
           ],
           "prompt": [
-            "A vehicle travels 11 m at a steady 11/2 m/s. How many seconds does it take?",
-            "車輛以穩定速率11/2 m/s走11米，需多少秒？"
+            "A 12 m long train crosses a 48 m bridge at 10 m/s. From the moment its front reaches the bridge, how many seconds until its back clears the bridge? Explain.",
+            "一列長12米的火車以每秒10米的速率駛過長48米的橋。由車頭剛到橋頭至車尾完全離開橋，需時多少秒？解釋原因。"
           ],
           "feedback": [
-            "11 ÷ 11/2 = 2 s.",
-            "11÷11/2＝2秒。"
+            "The front must go one train length beyond the bridge. It travels 48 + 12 = 60 m, taking 60 ÷ 10 = 6 s.",
+            "車頭要駛過橋後再前進一個車身的長度，共走48 + 12 = 60米，需時60 ÷ 10 = 6秒。"
           ],
           "estimate": true
         },
         {
-          "id": "p6-findtime-difficult-2",
+          "id": "p6-findtime-difficult-2-r2",
           "lesson": "p6-findtime",
           "objective": "6M4.9",
           "hint": [
-            "Time = distance ÷ speed. State the time unit.",
-            "時間＝距離÷速率，寫清時間單位。"
+            "What fraction of an hour is 0.25 h?",
+            "0.25小時佔一小時的幾分之幾？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2868,35 +2868,35 @@ window.MathQuizP6TravelData={
           ],
           "type": "value",
           "operation": "time",
-          "speed": "14",
-          "time": "3/2",
-          "distance": "21",
+          "speed": "20",
+          "time": "5/4",
+          "distance": "25",
           "unit": "km/h",
-          "givenTime": "90",
+          "givenTime": "75",
           "givenTimeUnit": "min",
           "convertTime": true,
-          "answer": "90",
+          "answer": "75",
           "answerTimeUnit": "min",
           "unitLabel": [
             "min",
             "分鐘"
           ],
           "prompt": [
-            "A vehicle travels 21 km at a steady 14 km/h. How many minutes does it take?",
-            "車輛以穩定速率14 km/h走21公里，需多少分鐘？"
+            "A cyclist has 25 km left and rides at 20 km/h. Lee says 1.25 h means 1 h 25 min. Find the time in minutes and explain the error.",
+            "單車手還有25公里要走，速率是每小時20公里。小莉說1.25小時就是1小時25分鐘。求所需分鐘數，並解釋錯處。"
           ],
           "feedback": [
-            "21 ÷ 14 = 3/2 h = 90 min.",
-            "21÷14＝3/2小時＝90分鐘。"
+            "25 ÷ 20 = 1.25 h. A quarter of 60 min is 15 min, so the time is 60 + 15 = 75 min.",
+            "25 ÷ 20 = 1.25小時。0.25小時是60分鐘的四分之一，即15分鐘，合共60 + 15 = 75分鐘。"
           ]
         },
         {
-          "id": "p6-findtime-difficult-3",
+          "id": "p6-findtime-difficult-3-r2",
           "lesson": "p6-findtime",
           "objective": "6M4.9",
           "hint": [
-            "Time = distance ÷ speed. State the time unit.",
-            "時間＝距離÷速率，寫清時間單位。"
+            "How much smaller is the gap after one second?",
+            "每過一秒，兩車的距離縮短多少米？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2905,26 +2905,26 @@ window.MathQuizP6TravelData={
           ],
           "type": "value",
           "operation": "time",
-          "speed": "15",
-          "time": "4",
-          "distance": "60",
+          "speed": "3",
+          "time": "9",
+          "distance": "27",
           "unit": "m/s",
-          "givenTime": "4",
+          "givenTime": "9",
           "givenTimeUnit": "s",
           "convertTime": false,
-          "answer": "4",
+          "answer": "9",
           "answerTimeUnit": "s",
           "unitLabel": [
             "s",
             "秒"
           ],
           "prompt": [
-            "A vehicle travels 60 m at a steady 15 m/s. How many seconds does it take?",
-            "車輛以穩定速率15 m/s走60米，需多少秒？"
+            "A toy car is 27 m behind a slower car. Both move in the same direction at 7 m/s and 4 m/s respectively. How many seconds until the faster car catches up? Explain.",
+            "一輛快玩具車落後慢車27米，兩車同向行駛，快車每秒走7米，慢車每秒走4米。多少秒後快車追上慢車？解釋原因。"
           ],
           "feedback": [
-            "60 ÷ 15 = 4 s.",
-            "60÷15＝4秒。"
+            "The slower car keeps moving. The gap closes by 7 − 4 = 3 m each second, so it takes 27 ÷ 3 = 9 s.",
+            "慢車也在前進，兩車的距離每秒縮短7 − 4 = 3米，所以需時27 ÷ 3 = 9秒。"
           ]
         }
       ]

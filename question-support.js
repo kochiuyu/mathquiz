@@ -53,6 +53,7 @@ function answer(q,zh=false){
  const labels=q.fields||q.labels;
  if(labels)return a.split(',').map((v,i)=>pick(labels[i]||'',zh)+': '+v).join(zh?'；':'; ');
  if(q.type==='order')return a.split(',').join(' → ');
+ if(['p6-finddistance','p6-findtime'].includes(q.lesson)&&q.unitLabel)return a+' '+pick(q.unitLabel,zh);
  return a+(q.unit?' '+q.unit:'');
 }
 const extra={
