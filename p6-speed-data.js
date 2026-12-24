@@ -818,329 +818,223 @@ window.MathQuizP6SpeedData={
       ],
       "normal": [
         {
-          "id": "p6-watchspeed-normal-1",
+          "id": "p6-watchspeed-normal-1-r2",
           "lesson": "p6-watchspeed",
           "objective": "6M4.4",
           "hint": [
-            "Watch both objects over the same time.",
-            "觀察兩物體在相同時間內的移動。"
+            "Pause both at the same time and compare positions.",
+            "在同一時刻暫停，比較兩者的位置。"
           ],
           "requiredReason": false,
           "reasonLabel": [
             "Why?",
             "理由"
           ],
-          "operation": "motion",
+          "operation": "gap",
           "motion": {
             "a": 1,
             "b": 5,
             "duration": 4,
             "unit": "model"
           },
-          "answer": "B",
-          "type": "choice",
-          "options": [
-            [
-              "same",
-              [
-                "Same speed",
-                "速率相同"
-              ]
-            ],
-            [
-              "A",
-              [
-                "A",
-                "A"
-              ]
-            ],
-            [
-              "B",
-              [
-                "B",
-                "B"
-              ]
-            ]
-          ],
+          "answer": "8",
+          "type": "value",
           "prompt": [
-            "Play or step through the model. Which is faster?",
-            "播放或逐步看模型，哪個較快？"
+            "After 2 s, how many model units is B ahead of A?",
+            "2秒後，B比A領先多少模型格？"
           ],
           "feedback": [
-            "Over the same time, A travels 1 units per second and B 5.",
-            "相同時間內，A每秒走1格，B每秒走5格。"
+            "At 2 s, B has moved 10 units and A has moved 2. The gap is 10 − 2 = 8 model units.",
+            "2秒後，B走了10格，A走了2格，相差10 − 2 = 8個模型格。"
+          ],
+          "seconds": 2,
+          "unitLabel": [
+            "model units",
+            "模型格"
           ]
         },
         {
-          "id": "p6-watchspeed-normal-2",
+          "id": "p6-watchspeed-normal-2-r2",
           "lesson": "p6-watchspeed",
           "objective": "6M4.4",
           "hint": [
-            "Watch both objects over the same time.",
-            "觀察兩物體在相同時間內的移動。"
+            "Each object contributes its own distance.",
+            "兩者各自走過的路程都要計算。"
           ],
           "requiredReason": false,
           "reasonLabel": [
             "Why?",
             "理由"
           ],
-          "operation": "motion",
+          "operation": "combined",
           "motion": {
             "a": 9,
             "b": 3,
             "duration": 4,
             "unit": "model"
           },
-          "answer": "A",
-          "type": "choice",
-          "options": [
-            [
-              "A",
-              [
-                "A",
-                "A"
-              ]
-            ],
-            [
-              "B",
-              [
-                "B",
-                "B"
-              ]
-            ],
-            [
-              "same",
-              [
-                "Same speed",
-                "速率相同"
-              ]
-            ]
-          ],
+          "answer": "36",
+          "type": "value",
           "prompt": [
-            "Play or step through the model. Which is faster?",
-            "播放或逐步看模型，哪個較快？"
+            "After 3 s, how many model units have A and B travelled in total? Count both journeys.",
+            "3秒後，A和B合共走了多少模型格？"
           ],
           "feedback": [
-            "Over the same time, A travels 9 units per second and B 3.",
-            "相同時間內，A每秒走9格，B每秒走3格。"
+            "At 3 s, A has travelled 27 units and B has travelled 9. Together they cover 27 + 9 = 36 model units.",
+            "3秒後，A走了27格，B走了9格，合共27 + 9 = 36個模型格。"
+          ],
+          "seconds": 3,
+          "unitLabel": [
+            "model units",
+            "模型格"
           ]
         },
         {
-          "id": "p6-watchspeed-normal-3",
+          "id": "p6-watchspeed-normal-3-r2",
           "lesson": "p6-watchspeed",
           "objective": "6M4.4",
           "hint": [
-            "Watch both objects over the same time.",
-            "觀察兩物體在相同時間內的移動。"
+            "Can two objects stay level throughout?",
+            "兩者能否一直並排前進？"
           ],
           "requiredReason": false,
           "reasonLabel": [
             "Why?",
             "理由"
           ],
-          "operation": "motion",
+          "operation": "gap",
           "motion": {
             "a": 4,
             "b": 4,
             "duration": 4,
             "unit": "model"
           },
-          "answer": "same",
-          "type": "choice",
-          "options": [
-            [
-              "B",
-              [
-                "B",
-                "B"
-              ]
-            ],
-            [
-              "same",
-              [
-                "Same speed",
-                "速率相同"
-              ]
-            ],
-            [
-              "A",
-              [
-                "A",
-                "A"
-              ]
-            ]
-          ],
+          "answer": "0",
+          "type": "value",
           "prompt": [
-            "Play or step through the model. Which is faster?",
-            "播放或逐步看模型，哪個較快？"
+            "Watch 4 s of motion. How many more model units has A travelled than B by then?",
+            "觀察4秒。到這時，A比B多走了多少模型格？"
           ],
           "feedback": [
-            "Over the same time, A travels 4 units per second and B 4.",
-            "相同時間內，A每秒走4格，B每秒走4格。"
+            "Both move 4 units each second. After 4 s both have moved 16 units, so the difference is 16 − 16 = 0 model units.",
+            "兩者每秒都走4格，4秒後各走了16格，相差16 − 16 = 0個模型格。"
+          ],
+          "seconds": 4,
+          "unitLabel": [
+            "model units",
+            "模型格"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-watchspeed-difficult-1",
+          "id": "p6-watchspeed-difficult-1-r2",
           "lesson": "p6-watchspeed",
           "objective": "6M4.4",
           "hint": [
-            "Watch both objects over the same time.",
-            "觀察兩物體在相同時間內的移動。"
+            "Make a separate timeline for each object.",
+            "分別畫出A和B的時間線。"
           ],
           "requiredReason": true,
           "reasonLabel": [
             "Why?",
             "理由"
           ],
-          "operation": "motion",
+          "operation": "lateStart",
           "motion": {
             "a": 10,
             "b": 2,
             "duration": 4,
             "unit": "model"
           },
-          "answer": "A",
-          "type": "choice",
-          "options": [
-            [
-              "same",
-              [
-                "Same speed",
-                "速率相同"
-              ]
-            ],
-            [
-              "A",
-              [
-                "A",
-                "A"
-              ]
-            ],
-            [
-              "B",
-              [
-                "B",
-                "B"
-              ]
-            ]
-          ],
+          "answer": "14",
+          "type": "value",
           "prompt": [
-            "Play or step through the model. Which is faster?",
-            "播放或逐步看模型，哪個較快？"
+            "Use the speeds shown. Suppose B starts 1 s before A from the same point. How far ahead is A when B has moved for 3 s? Explain.",
+            "按模型中的速率，假設B比A早1秒從同一起點出發。當B走了3秒時，A領先多少模型格？解釋原因。"
           ],
           "feedback": [
-            "Over the same time, A travels 10 units per second and B 2.",
-            "相同時間內，A每秒走10格，B每秒走2格。"
+            "A moves for only 2 s, covering 10 × 2 = 20 units. B covers 2 × 3 = 6 units. A leads by 20 − 6 = 14 model units.",
+            "A只走了2秒，走了10 × 2 = 20格。B走了2 × 3 = 6格。A領先20 − 6 = 14個模型格。"
+          ],
+          "seconds": 3,
+          "delay": 1,
+          "unitLabel": [
+            "model units",
+            "模型格"
           ]
         },
         {
-          "id": "p6-watchspeed-difficult-2",
+          "id": "p6-watchspeed-difficult-2-r2",
           "lesson": "p6-watchspeed",
           "objective": "6M4.4",
           "hint": [
-            "Watch both objects over the same time.",
-            "觀察兩物體在相同時間內的移動。"
+            "Is A standing still while B moves?",
+            "B前進時，A是否停着不動？"
           ],
           "requiredReason": true,
           "reasonLabel": [
             "Why?",
             "理由"
           ],
-          "operation": "motion",
+          "operation": "gap",
           "motion": {
             "a": 2,
             "b": 8,
             "duration": 4,
             "unit": "model"
           },
-          "answer": "B",
-          "type": "choice",
-          "options": [
-            [
-              "A",
-              [
-                "A",
-                "A"
-              ]
-            ],
-            [
-              "B",
-              [
-                "B",
-                "B"
-              ]
-            ],
-            [
-              "same",
-              [
-                "Same speed",
-                "速率相同"
-              ]
-            ]
-          ],
+          "answer": "18",
+          "type": "value",
           "prompt": [
-            "Play or step through the model. Which is faster?",
-            "播放或逐步看模型，哪個較快？"
+            "Kit says B gains 8 units on A each second. Find the actual lead after 3 s and explain his mistake.",
+            "小傑說B每秒都把領先距離增加8格。3秒後B實際領先多少模型格？解釋他的錯處。"
           ],
           "feedback": [
-            "Over the same time, A travels 2 units per second and B 8.",
-            "相同時間內，A每秒走2格，B每秒走8格。"
+            "B moves 8 units per second but A moves 2. The lead grows by 8 − 2 = 6 each second. After 3 s it is 6 × 3 = 18 model units.",
+            "B每秒走8格，A也走2格，所以每秒只多走8 − 2 = 6格。3秒後領先6 × 3 = 18個模型格。"
+          ],
+          "seconds": 3,
+          "unitLabel": [
+            "model units",
+            "模型格"
           ]
         },
         {
-          "id": "p6-watchspeed-difficult-3",
+          "id": "p6-watchspeed-difficult-3-r2",
           "lesson": "p6-watchspeed",
           "objective": "6M4.4",
           "hint": [
-            "Watch both objects over the same time.",
-            "觀察兩物體在相同時間內的移動。"
+            "Separate moving time from waiting time.",
+            "把移動和停留的時間分開。"
           ],
           "requiredReason": true,
           "reasonLabel": [
             "Why?",
             "理由"
           ],
-          "operation": "motion",
+          "operation": "pauseGap",
           "motion": {
             "a": 0,
             "b": 3,
             "duration": 4,
             "unit": "model"
           },
-          "answer": "B",
-          "type": "choice",
-          "options": [
-            [
-              "B",
-              [
-                "B",
-                "B"
-              ]
-            ],
-            [
-              "same",
-              [
-                "Same speed",
-                "速率相同"
-              ]
-            ],
-            [
-              "A",
-              [
-                "A",
-                "A"
-              ]
-            ]
-          ],
+          "answer": "6",
+          "type": "value",
           "prompt": [
-            "Play or step through the model. Which is faster?",
-            "播放或逐步看模型，哪個較快？"
+            "Keep A as shown. Suppose B stops for 2 of the 4 seconds and moves at its usual speed for the rest. How far apart are they at 4 s? Explain.",
+            "A如模型所示。假設B在4秒中停了2秒，其餘時間照原速前進。4秒後兩者相距多少模型格？解釋原因。"
           ],
           "feedback": [
-            "Over the same time, A travels 0 units per second and B 3.",
-            "相同時間內，A每秒走0格，B每秒走3格。"
+            "A stays at 0. B moves for 4 − 2 = 2 s at 3 units per second, so the gap is 3 × 2 = 6 model units.",
+            "A一直留在起點。B以每秒3格的速率走了4 − 2 = 2秒，所以相距3 × 2 = 6個模型格。"
+          ],
+          "seconds": 4,
+          "pause": 2,
+          "unitLabel": [
+            "model units",
+            "模型格"
           ]
         }
       ]

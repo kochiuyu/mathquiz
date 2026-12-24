@@ -407,12 +407,12 @@ window.MathQuizP6TravelData={
       ],
       "normal": [
         {
-          "id": "p6-travelread-normal-1",
+          "id": "p6-travelread-normal-1-r2",
           "lesson": "p6-travelread",
           "objective": "6M4.8",
           "hint": [
-            "Read the time, then the labelled distance.",
-            "先讀時間，再讀標示的距離。"
+            "Which part of the journey will the counter ignore?",
+            "路程計不會計入哪一段路程？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -459,29 +459,29 @@ window.MathQuizP6TravelData={
             "kind": "total"
           },
           "operation": "segmentdistance",
-          "first": 2,
-          "last": 3,
           "answer": "24",
           "unitLabel": [
             "m",
             "米"
           ],
           "prompt": [
-            "How far is travelled from 5 s to 7 s?",
-            "從5秒至7秒走了多少米？"
+            "The counter is reset to zero at 5 s. How many metres will it show at 7 s?",
+            "在第5秒時把路程計重設為零。到第7秒時會顯示多少米？"
           ],
           "feedback": [
-            "40 − 16 = 24 m.",
-            "40−16＝24米。"
-          ]
+            "The graph includes 16 m before the reset. The new reading is 40 − 16 = 24 m.",
+            "重設前已走了16米，重設後的讀數是40 − 16 = 24米。"
+          ],
+          "first": 2,
+          "last": 3
         },
         {
-          "id": "p6-travelread-normal-2",
+          "id": "p6-travelread-normal-2-r2",
           "lesson": "p6-travelread",
           "objective": "6M4.8",
           "hint": [
-            "Read the time, then the labelled distance.",
-            "先讀時間，再讀標示的距離。"
+            "Use the total distance at the end of the graph.",
+            "找出圖中最後一點的總路程。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -527,29 +527,29 @@ window.MathQuizP6TravelData={
             "tick": 5,
             "kind": "total"
           },
-          "operation": "read",
-          "index": 3,
-          "answer": "45",
+          "operation": "shortfall",
+          "answer": "5",
           "unitLabel": [
             "m",
             "米"
           ],
           "prompt": [
-            "At 7 s, what is the total distance travelled?",
-            "在7秒時，總共走了多少米？"
+            "The target is 50 m. How many more metres are needed at 7 s?",
+            "目標是走50米。到第7秒時還差多少米？"
           ],
           "feedback": [
-            "The point at 7 s is 45 m.",
-            "7秒的點表示45米。"
-          ]
+            "The last point shows 45 m. The shortfall is 50 − 45 = 5 m.",
+            "最後一點顯示已走45米，距離目標還差50 − 45 = 5米。"
+          ],
+          "target": 50
         },
         {
-          "id": "p6-travelread-normal-3",
+          "id": "p6-travelread-normal-3-r2",
           "lesson": "p6-travelread",
           "objective": "6M4.8",
           "hint": [
-            "Read the time, then the labelled distance.",
-            "先讀時間，再讀標示的距離。"
+            "Look for intervals when total distance increases.",
+            "找出總路程正在增加的時段。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -595,32 +595,30 @@ window.MathQuizP6TravelData={
             "tick": 5,
             "kind": "total"
           },
-          "operation": "rest",
-          "first": 1,
-          "last": 2,
-          "answer": "3",
+          "operation": "movingTime",
+          "answer": "4",
           "unitLabel": [
             "s",
             "秒"
           ],
           "prompt": [
-            "The distance stays at 20 m. How long is the stop?",
-            "路程維持20米，停留了多少秒？"
+            "During the 7 s shown, how many seconds were spent moving?",
+            "圖中7秒內，實際移動了多少秒？"
           ],
           "feedback": [
-            "5 − 2 = 3 s.",
-            "5−2＝3秒。"
+            "The graph rises from 0 to 2 s and from 5 to 7 s. Moving time is 2 + 2 = 4 s.",
+            "圖線在0至2秒和5至7秒上升，移動時間是2 + 2 = 4秒。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-travelread-difficult-1",
+          "id": "p6-travelread-difficult-1-r2",
           "lesson": "p6-travelread",
           "objective": "6M4.8",
           "hint": [
-            "Read the time, then the labelled distance.",
-            "先讀時間，再讀標示的距離。"
+            "Compare the rises, not just the widths.",
+            "除了比較橫向的長度，還要比較上升的幅度。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -666,30 +664,28 @@ window.MathQuizP6TravelData={
             "tick": 10,
             "kind": "total"
           },
-          "operation": "segmentdistance",
-          "first": 2,
-          "last": 3,
-          "answer": "33",
+          "operation": "extraDistance",
+          "answer": "11",
           "unitLabel": [
             "m",
             "米"
           ],
           "prompt": [
-            "How far is travelled from 5 s to 7 s?",
-            "從5秒至7秒走了多少米？"
+            "Yan says the two moving parts cover equal distances because they take equally long. How many more metres are covered in the second part? Explain.",
+            "小欣說兩段移動所用的時間相同，所以路程相同。第二段比第一段多走多少米？解釋原因。"
           ],
           "feedback": [
-            "55 − 22 = 33 m.",
-            "55−22＝33米。"
+            "The first rise is 22 m. The second is 55 − 22 = 33 m. Both take 2 s but the second covers 33 − 22 = 11 m more.",
+            "第一段走22米，第二段走55 − 22 = 33米。兩段各用2秒，但第二段多走33 − 22 = 11米。"
           ]
         },
         {
-          "id": "p6-travelread-difficult-2",
+          "id": "p6-travelread-difficult-2-r2",
           "lesson": "p6-travelread",
           "objective": "6M4.8",
           "hint": [
-            "Read the time, then the labelled distance.",
-            "先讀時間，再讀標示的距離。"
+            "Which part of the time axis represents a stop?",
+            "時間軸上哪一段表示停留？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -735,29 +731,28 @@ window.MathQuizP6TravelData={
             "tick": 10,
             "kind": "total"
           },
-          "operation": "read",
-          "index": 3,
-          "answer": "60",
+          "operation": "movingAverage",
+          "answer": "15",
           "unitLabel": [
-            "m",
-            "米"
+            "m/s",
+            "米／秒"
           ],
           "prompt": [
-            "At 7 s, what is the total distance travelled?",
-            "在7秒時，總共走了多少米？"
+            "A coach wants the average speed while moving, excluding the stop. What is it in m/s? Explain which seconds count.",
+            "教練只想知道移動期間的平均速率，不計停留時間。每秒平均走多少米？解釋要計算哪些時段。"
           ],
           "feedback": [
-            "The point at 7 s is 60 m.",
-            "7秒的點表示60米。"
+            "From 2 to 5 s the distance stays at 24 m. Moving time is 7 − 3 = 4 s. The average while moving is 60 ÷ 4 = 15 m/s.",
+            "由第2秒至第5秒，總路程維持在24米。移動時間是7 − 3 = 4秒。移動期間的平均速率是60 ÷ 4 = 15米／秒。"
           ]
         },
         {
-          "id": "p6-travelread-difficult-3",
+          "id": "p6-travelread-difficult-3-r2",
           "lesson": "p6-travelread",
           "objective": "6M4.8",
           "hint": [
-            "Read the time, then the labelled distance.",
-            "先讀時間，再讀標示的距離。"
+            "Which interval changes and which two keep their lengths?",
+            "哪一段時間改變了？哪兩段時間不變？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -803,22 +798,21 @@ window.MathQuizP6TravelData={
             "tick": 10,
             "kind": "total"
           },
-          "operation": "rest",
-          "first": 1,
-          "last": 2,
-          "answer": "3",
+          "operation": "newStop",
+          "answer": "5",
           "unitLabel": [
             "s",
             "秒"
           ],
           "prompt": [
-            "The distance stays at 26 m. How long is the stop?",
-            "路程維持26米，停留了多少秒？"
+            "Suppose the stop lasts only 1 s. Both moving parts stay the same. How many seconds will the whole trip take? Explain.",
+            "假設只停留1秒，兩段移動的路程和速率不變。全程需時多少秒？解釋原因。"
           ],
           "feedback": [
-            "5 − 2 = 3 s.",
-            "5−2＝3秒。"
-          ]
+            "The original stop lasted 5 − 2 = 3 s. A 1 s stop saves 2 s, so the trip now takes 7 − 2 = 5 s.",
+            "原本停了5 − 2 = 3秒。改為停1秒，節省了2秒，全程需時7 − 2 = 5秒。"
+          ],
+          "stopSeconds": 1
         }
       ]
     },
