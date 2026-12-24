@@ -9,7 +9,7 @@ const equation=(q,raw)=>{if(typeof raw!=='string')return null;const v=raw.normal
 const canonical=(q,raw)=>q.type==='choice'?(q.options.some(o=>o[0]===raw)?raw:null):q.type==='equation'?equation(q,raw):q.type==='expression'?expression(q,raw):q.type==='fraction'?(fraction(raw)?.text??null):number(raw);
 const same=(q,raw)=>{const a=fraction(raw),b=fraction(q.answer);return !!a&&!!b&&a.n*b.d===b.n*a.d;};
 const correct=(q,raw)=>q.type==='equation'?canonical(q,raw)!==null&&root.scoreAlgebra5(canonical(q,raw),{mode:'equation',variable:q.variable,expected:q.answer}):q.type==='expression'?canonical(q,raw)!==null&&root.scoreAlgebra5(canonical(q,raw),{mode:'expression',variable:q.variable,expected:q.answer}):q.type==='fraction'?same(q,raw)&&fraction(raw).reduced:canonical(q,raw)!==null&&canonical(q,raw)===q.answer;
-const taskID=k=>/^p5-(undoadd|undomultiply)-(normal|difficult)-[123]-r2$/.test(k)||/^p5-echeck-([1-9]|1[0-2])$/.test(k)||ids.some(id=>new RegExp('^'+id+'-(together-[12]|(easy|normal|difficult)-[123])$').test(k));
+const taskID=k=>/^p5-(undoadd|undomultiply|twostep)-(normal|difficult)-[123]-r2$/.test(k)||/^p5-echeck-([1-9]|1[0-2])$/.test(k)||ids.some(id=>new RegExp('^'+id+'-(together-[12]|(easy|normal|difficult)-[123])$').test(k));
 const response=v=>fields(v,['answer','reason','help']),obs=v=>fields(v,['status','date','task','words','help']);
 const observed=v=>obj(v)&&statuses.includes(v.status)&&(v.status==='unobserved'||date(v.date)&&full(v,['task','words','help']));
 const empty=()=>({version:1,revision:0,cursor:{lesson:ids[0],stage:'learn'},seen:{},attempts:{},notes:{},inquiry:{},sample:{},collection:{},estimates:{},work:{}});

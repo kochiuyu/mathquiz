@@ -1367,17 +1367,17 @@
         {
           "type": "fraction",
           "prompt": [
-            "Solve n/4-3=5. Write the value of n.",
-            "解n/4-3=5，寫出n的值。"
+            "Four teams share n badges equally. Each team gives away 3 and has 5 left. Find n.",
+            "4隊平分n枚襟章。每隊送出3枚後還有5枚。求n。"
           ],
           "answer": "32",
           "feedback": [
-            "Add 3, then multiply by 4 on both sides. n = 32. Substitute into the original equation to check.",
-            "兩邊同時加3，再乘4。n = 32。代入原方程檢查。"
+            "n ÷ 4 − 3 = 5. Each team had 5 + 3 = 8 badges. Four teams had 4 × 8 = 32.",
+            "n ÷ 4 − 3 = 5。每隊原有5 + 3 = 8枚，4隊共有4 × 8 = 32枚。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Rebuild one team's share first.",
+            "先求一隊原來分得多少枚。"
           ],
           "equation": "n/4-3=5",
           "params": [
@@ -1388,24 +1388,24 @@
           ],
           "variable": "n",
           "requiredReason": false,
-          "id": "p5-twostep-normal-1",
+          "id": "p5-twostep-normal-1-r2",
           "lesson": "p5-twostep",
           "objective": "5A2.2"
         },
         {
           "type": "fraction",
           "prompt": [
-            "Solve 4k+3=13. Write the value of k.",
-            "解4k+3=13，寫出k的值。"
+            "Four notebooks at k dollars each and a $3 pen cost $13 altogether. Find k as a fraction.",
+            "4本每本售k元的筆記簿和一枝售3元的筆共售13元。用分數表示k。"
           ],
           "answer": "5/2",
           "feedback": [
-            "Subtract 3, then divide by 4 on both sides. k = 5/2. Substitute into the original equation to check.",
-            "兩邊同時減3，再除以4。k = 5/2。代入原方程檢查。"
+            "4k + 3 = 13. The notebooks cost $10 together. Each costs 10/4 = 5/2 dollars.",
+            "4k + 3 = 13。4本筆記簿共售10元，每本售10/4 = 5/2元。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Which cost occurs only once?",
+            "哪一項費用只計一次？"
           ],
           "equation": "4k+3=13",
           "params": [
@@ -1416,24 +1416,24 @@
           ],
           "variable": "k",
           "requiredReason": false,
-          "id": "p5-twostep-normal-2",
+          "id": "p5-twostep-normal-2-r2",
           "lesson": "p5-twostep",
           "objective": "5A2.2"
         },
         {
           "type": "fraction",
           "prompt": [
-            "Solve 3x-2=8. Write the value of x.",
-            "解3x-2=8，寫出x的值。"
+            "Three bottles each contain x L of water. After 2 L is used in total, 8 L remains. Find x as a fraction.",
+            "3瓶水每瓶有x升。合共用去2升後餘下8升。用分數表示x。"
           ],
           "answer": "10/3",
           "feedback": [
-            "Add 2, then divide by 3 on both sides. x = 10/3. Substitute into the original equation to check.",
-            "兩邊同時加2，再除以3。x = 10/3。代入原方程檢查。"
+            "3x − 2 = 8. The three bottles held 8 + 2 = 10 L, so each held 10/3 L.",
+            "3x − 2 = 8。3瓶原有8 + 2 = 10升，所以每瓶有10/3升。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Was 2 L used from each bottle or from the total?",
+            "每瓶用去2升，還是合共用去2升？"
           ],
           "equation": "3x-2=8",
           "params": [
@@ -1444,7 +1444,7 @@
           ],
           "variable": "x",
           "requiredReason": false,
-          "id": "p5-twostep-normal-3",
+          "id": "p5-twostep-normal-3-r2",
           "lesson": "p5-twostep",
           "objective": "5A2.2"
         }
@@ -1453,17 +1453,17 @@
         {
           "type": "fraction",
           "prompt": [
-            "Solve n/5+6=15. Write the value of n.",
-            "解n/5+6=15，寫出n的值。"
+            "For n ÷ 5 + 6 = 15, Kai writes n = 15 × 5 − 6. Find n and explain what must be undone first.",
+            "解n ÷ 5 + 6 = 15時，小佳寫成n = 15 × 5 − 6。求n並解釋應先還原哪一步。"
           ],
           "answer": "45",
           "feedback": [
-            "Subtract 6, then multiply by 5 on both sides. n = 45. Substitute into the original equation to check.",
-            "兩邊同時減6，再乘5。n = 45。代入原方程檢查。"
+            "The 6 was added after division. Subtract it first to get n ÷ 5 = 9. Then n = 45. Kai's 69 gives 69 ÷ 5 + 6, which exceeds 15.",
+            "除後才加6，所以先減6，得n ÷ 5 = 9，再得n = 45。小佳算出69，代入後左邊大於15。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "What was the last operation on the left?",
+            "左邊最後做的是哪個運算？"
           ],
           "equation": "n/5+6=15",
           "params": [
@@ -1473,25 +1473,29 @@
             15
           ],
           "variable": "n",
-          "requiredReason": false,
-          "id": "p5-twostep-difficult-1",
+          "requiredReason": true,
+          "id": "p5-twostep-difficult-1-r2",
           "lesson": "p5-twostep",
-          "objective": "5A2.2"
+          "objective": "5A2.2",
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
+          ]
         },
         {
           "type": "fraction",
           "prompt": [
-            "Solve k/6-4=7. Write the value of k.",
-            "解k/6-4=7，寫出k的值。"
+            "Six children share k stickers equally. Each gives away 4 and keeps 7. Ho adds 4 to 6 × 7. Find k and explain what Ho missed.",
+            "6人平分k張貼紙，每人送出4張後留下7張。小豪把6 × 7再加4。求k並解釋他漏算了甚麼。"
           ],
           "answer": "66",
           "feedback": [
-            "Add 4, then multiply by 6 on both sides. k = 66. Substitute into the original equation to check.",
-            "兩邊同時加4，再乘6。k = 66。代入原方程檢查。"
+            "k ÷ 6 − 4 = 7. Each started with 11, so k = 66. Ho counted one gift of 4 instead of six and missed 20 stickers.",
+            "k ÷ 6 − 4 = 7。每人原有11張，所以k = 66。小豪只計了1人送出的4張，漏了另外5人的20張。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "How many children gave stickers away?",
+            "有多少人送出貼紙？"
           ],
           "equation": "k/6-4=7",
           "params": [
@@ -1501,25 +1505,29 @@
             7
           ],
           "variable": "k",
-          "requiredReason": false,
-          "id": "p5-twostep-difficult-2",
+          "requiredReason": true,
+          "id": "p5-twostep-difficult-2-r2",
           "lesson": "p5-twostep",
-          "objective": "5A2.2"
+          "objective": "5A2.2",
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
+          ]
         },
         {
           "type": "fraction",
           "prompt": [
-            "Solve 6x+5=16. Write the value of x.",
-            "解6x+5=16，寫出x的值。"
+            "A 16 m rope leaves 5 m after six equal pieces of x m are cut off. A pupil says each piece must exceed 2 m because 16 exceeds 12. Find x as a fraction and explain the mistake.",
+            "一條16米長的繩剪出6段各長x米後餘下5米。同學說16大於12，所以每段必定長於2米。用分數表示x並解釋錯處。"
           ],
           "answer": "11/6",
           "feedback": [
-            "Subtract 5, then divide by 6 on both sides. x = 11/6. Substitute into the original equation to check.",
-            "兩邊同時減5，再除以6。x = 11/6。代入原方程檢查。"
+            "6x + 5 = 16. Only 16 − 5 = 11 m was cut into pieces. Thus x = 11/6, below 2 because 11 is less than 12.",
+            "6x + 5 = 16。剪出的6段共長16 − 5 = 11米，所以x = 11/6。11小於12，故每段短於2米。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Which part of the rope is shared among the six pieces?",
+            "哪部分的繩才是6段的總長？"
           ],
           "equation": "6x+5=16",
           "params": [
@@ -1529,10 +1537,14 @@
             16
           ],
           "variable": "x",
-          "requiredReason": false,
-          "id": "p5-twostep-difficult-3",
+          "requiredReason": true,
+          "id": "p5-twostep-difficult-3-r2",
           "lesson": "p5-twostep",
-          "objective": "5A2.2"
+          "objective": "5A2.2",
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
+          ]
         }
       ]
     },
