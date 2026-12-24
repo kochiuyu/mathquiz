@@ -675,17 +675,17 @@
         {
           "type": "fraction",
           "prompt": [
-            "Solve n-7=9. Write the value of n.",
-            "解n-7=9，寫出n的值。"
+            "A box held n pens. After 7 were sold, 9 remained. Find n.",
+            "盒內原有n枝筆，售出7枝後餘下9枝。求n。"
           ],
           "answer": "16",
           "feedback": [
-            "Add 7 on both sides. n = 16. Substitute into the original equation to check.",
-            "兩邊同時加7。n = 16。代入原方程檢查。"
+            "n − 7 = 9. Add 7 to both sides. There were 9 + 7 = 16 pens.",
+            "n − 7 = 9。兩邊同加7，原有9 + 7 = 16枝筆。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Put the sold pens back in your mind.",
+            "想像把售出的筆放回盒內。"
           ],
           "equation": "n-7=9",
           "params": [
@@ -696,24 +696,24 @@
           ],
           "variable": "n",
           "requiredReason": false,
-          "id": "p5-undoadd-normal-1",
+          "id": "p5-undoadd-normal-1-r2",
           "lesson": "p5-undoadd",
           "objective": "5A2.2"
         },
         {
           "type": "fraction",
           "prompt": [
-            "Solve k+8=21. Write the value of k.",
-            "解k+8=21，寫出k的值。"
+            "A tower of k blocks grows by 8 blocks to reach 21 blocks. Find k.",
+            "積木塔原有k塊積木，加上8塊後共有21塊。求k。"
           ],
           "answer": "13",
           "feedback": [
-            "Subtract 8 on both sides. k = 13. Substitute into the original equation to check.",
-            "兩邊同時減8。k = 13。代入原方程檢查。"
+            "k + 8 = 21. Remove the new blocks. k = 21 − 8 = 13.",
+            "k + 8 = 21。移走新加的積木，k = 21 − 8 = 13。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Which blocks were already there?",
+            "哪些積木本來就在塔上？"
           ],
           "equation": "k+8=21",
           "params": [
@@ -724,24 +724,24 @@
           ],
           "variable": "k",
           "requiredReason": false,
-          "id": "p5-undoadd-normal-2",
+          "id": "p5-undoadd-normal-2-r2",
           "lesson": "p5-undoadd",
           "objective": "5A2.2"
         },
         {
           "type": "fraction",
           "prompt": [
-            "Solve x-9=12. Write the value of x.",
-            "解x-9=12，寫出x的值。"
+            "A ribbon was x cm long. Cutting off 9 cm left 12 cm. Find x.",
+            "絲帶原長x厘米，剪去9厘米後餘下12厘米。求x。"
           ],
           "answer": "21",
           "feedback": [
-            "Add 9 on both sides. x = 21. Substitute into the original equation to check.",
-            "兩邊同時加9。x = 21。代入原方程檢查。"
+            "x − 9 = 12. Join the lengths to get x = 12 + 9 = 21 cm.",
+            "x − 9 = 12。合起兩段的長度，原長為12 + 9 = 21厘米。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Is the original longer or shorter than the piece left?",
+            "原來的絲帶比餘下的長還是短？"
           ],
           "equation": "x-9=12",
           "params": [
@@ -752,7 +752,7 @@
           ],
           "variable": "x",
           "requiredReason": false,
-          "id": "p5-undoadd-normal-3",
+          "id": "p5-undoadd-normal-3-r2",
           "lesson": "p5-undoadd",
           "objective": "5A2.2"
         }
@@ -761,17 +761,17 @@
         {
           "type": "fraction",
           "prompt": [
-            "Solve n+15=38. Write the value of n.",
-            "解n+15=38，寫出n的值。"
+            "For n + 15 = 38, Ho adds 15 to 38. Find n and explain why his method fails.",
+            "解n + 15 = 38時，小豪把38加上15。求n並解釋他的錯誤。"
           ],
           "answer": "23",
           "feedback": [
-            "Subtract 15 on both sides. n = 23. Substitute into the original equation to check.",
-            "兩邊同時減15。n = 23。代入原方程檢查。"
+            "Adding 15 twice does not undo the first addition. Subtract 15 from both sides. n = 23 and 23 + 15 = 38.",
+            "再加15不能抵消原來的加法。兩邊同減15，得n = 23。驗算：23 + 15 = 38。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Should n be greater or less than 38?",
+            "n應比38大還是小？"
           ],
           "equation": "n+15=38",
           "params": [
@@ -781,25 +781,29 @@
             38
           ],
           "variable": "n",
-          "requiredReason": false,
-          "id": "p5-undoadd-difficult-1",
+          "requiredReason": true,
+          "id": "p5-undoadd-difficult-1-r2",
           "lesson": "p5-undoadd",
-          "objective": "5A2.2"
+          "objective": "5A2.2",
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
+          ]
         },
         {
           "type": "fraction",
           "prompt": [
-            "Solve k-16=25. Write the value of k.",
-            "解k-16=25，寫出k的值。"
+            "A score fell by 16 to 25. Yan writes 16 − k = 25 for the original score k. Find k and explain the order of subtraction.",
+            "分數下降16分後變成25分。小欣把原來的分數設為k，列出16 − k = 25。求k並解釋減法的次序。"
           ],
           "answer": "41",
           "feedback": [
-            "Add 16 on both sides. k = 41. Substitute into the original equation to check.",
-            "兩邊同時加16。k = 41。代入原方程檢查。"
+            "The loss comes off the original score, so k − 16 = 25. Restore the 16 points to get k = 41.",
+            "從原來的分數減去失去的分數，所以k − 16 = 25。加回16分，得k = 41。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Which quantity did the player start with?",
+            "最初的分數是哪一個量？"
           ],
           "equation": "k-16=25",
           "params": [
@@ -809,25 +813,29 @@
             25
           ],
           "variable": "k",
-          "requiredReason": false,
-          "id": "p5-undoadd-difficult-2",
+          "requiredReason": true,
+          "id": "p5-undoadd-difficult-2-r2",
           "lesson": "p5-undoadd",
-          "objective": "5A2.2"
+          "objective": "5A2.2",
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
+          ]
         },
         {
           "type": "fraction",
           "prompt": [
-            "Solve x+24=61. Write the value of x.",
-            "解x+24=61，寫出x的值。"
+            "In x + 24 = 61, the 24 was misprinted as 20. Solve the correct equation. Explain how the misprint changes the answer.",
+            "原式是x + 24 = 61，卻把24錯印成20。求原式的x，並解釋錯印對答案的影響。"
           ],
           "answer": "37",
           "feedback": [
-            "Subtract 24 on both sides. x = 37. Substitute into the original equation to check.",
-            "兩邊同時減24。x = 37。代入原方程檢查。"
+            "x = 61 − 24 = 37. The misprint gives 61 − 20 = 41. Adding 4 less makes the missing number 4 greater.",
+            "x = 61 − 24 = 37。錯印後得61 − 20 = 41。已知的加數少4，未知的加數便多4。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Keep the total fixed and compare the two addends.",
+            "總和不變，比較兩個加數的變化。"
           ],
           "equation": "x+24=61",
           "params": [
@@ -837,10 +845,14 @@
             61
           ],
           "variable": "x",
-          "requiredReason": false,
-          "id": "p5-undoadd-difficult-3",
+          "requiredReason": true,
+          "id": "p5-undoadd-difficult-3-r2",
           "lesson": "p5-undoadd",
-          "objective": "5A2.2"
+          "objective": "5A2.2",
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
+          ]
         }
       ]
     },
@@ -1009,17 +1021,17 @@
         {
           "type": "fraction",
           "prompt": [
-            "Solve 4n=18. Write the value of n.",
-            "解4n=18，寫出n的值。"
+            "Four equal strips are 18 m long altogether. Each is n m long. Find n as a fraction.",
+            "4條等長的布條共長18米，每條長n米。用分數表示n。"
           ],
           "answer": "9/2",
           "feedback": [
-            "Divide by 4 on both sides. n = 9/2. Substitute into the original equation to check.",
-            "兩邊同時除以4。n = 9/2。代入原方程檢查。"
+            "4n = 18. Divide both sides by 4. Each strip measures 18/4 = 9/2 m.",
+            "4n = 18。兩邊同除以4，每條長18/4 = 9/2米。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "How many equal parts share the length?",
+            "總長平均分成多少份？"
           ],
           "equation": "4n=18",
           "params": [
@@ -1030,24 +1042,24 @@
           ],
           "variable": "n",
           "requiredReason": false,
-          "id": "p5-undomultiply-normal-1",
+          "id": "p5-undomultiply-normal-1-r2",
           "lesson": "p5-undomultiply",
           "objective": "5A2.2"
         },
         {
           "type": "fraction",
           "prompt": [
-            "Solve k/6=7. Write the value of k.",
-            "解k/6=7，寫出k的值。"
+            "A teacher shares k cards equally among 6 pupils. Each gets 7 cards. Find k.",
+            "老師把k張卡平均分給6名學生，每人分得7張。求k。"
           ],
           "answer": "42",
           "feedback": [
-            "Multiply by 6 on both sides. k = 42. Substitute into the original equation to check.",
-            "兩邊同時乘6。k = 42。代入原方程檢查。"
+            "k ÷ 6 = 7. Multiply both sides by 6. There are 7 × 6 = 42 cards.",
+            "k ÷ 6 = 7。兩邊同乘6，共有7 × 6 = 42張卡。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Rebuild the total from equal groups.",
+            "把各組的卡合起來。"
           ],
           "equation": "k/6=7",
           "params": [
@@ -1058,24 +1070,24 @@
           ],
           "variable": "k",
           "requiredReason": false,
-          "id": "p5-undomultiply-normal-2",
+          "id": "p5-undomultiply-normal-2-r2",
           "lesson": "p5-undomultiply",
           "objective": "5A2.2"
         },
         {
           "type": "fraction",
           "prompt": [
-            "Solve 3x=8. Write the value of x.",
-            "解3x=8，寫出x的值。"
+            "Three jugs each hold x L of juice. Together they hold 8 L. Find x as a fraction.",
+            "3個水壺各盛有x升果汁，合共8升。用分數表示x。"
           ],
           "answer": "8/3",
           "feedback": [
-            "Divide by 3 on both sides. x = 8/3. Substitute into the original equation to check.",
-            "兩邊同時除以3。x = 8/3。代入原方程檢查。"
+            "3x = 8, so x = 8/3. Three lots of 8/3 L make 8 L.",
+            "3x = 8，所以x = 8/3。3份8/3升合共8升。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Should one jug hold more or less than 3 L?",
+            "每壺應多於還是少於3升？"
           ],
           "equation": "3x=8",
           "params": [
@@ -1086,7 +1098,7 @@
           ],
           "variable": "x",
           "requiredReason": false,
-          "id": "p5-undomultiply-normal-3",
+          "id": "p5-undomultiply-normal-3-r2",
           "lesson": "p5-undomultiply",
           "objective": "5A2.2"
         }
@@ -1095,17 +1107,17 @@
         {
           "type": "fraction",
           "prompt": [
-            "Solve n/8=9. Write the value of n.",
-            "解n/8=9，寫出n的值。"
+            "For n ÷ 8 = 9, Lee divides 9 by 8. Find n and explain how to check it using equal groups.",
+            "解n ÷ 8 = 9時，小李用9除以8。求n，並用分組的方法解釋如何驗算。"
           ],
           "answer": "72",
           "feedback": [
-            "Multiply by 8 on both sides. n = 72. Substitute into the original equation to check.",
-            "兩邊同時乘8。n = 72。代入原方程檢查。"
+            "There are 8 groups of 9, so n = 8 × 9 = 72. Dividing 72 by 8 gives 9, while dividing 9 again makes it smaller.",
+            "每組有9，共8組，所以n = 8 × 9 = 72。72除以8得9，把9再除以8只會使數值變小。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Does 9 represent one group or the whole?",
+            "9代表一組還是全部？"
           ],
           "equation": "n/8=9",
           "params": [
@@ -1115,25 +1127,29 @@
             9
           ],
           "variable": "n",
-          "requiredReason": false,
-          "id": "p5-undomultiply-difficult-1",
+          "requiredReason": true,
+          "id": "p5-undomultiply-difficult-1-r2",
           "lesson": "p5-undomultiply",
-          "objective": "5A2.2"
+          "objective": "5A2.2",
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
+          ]
         },
         {
           "type": "fraction",
           "prompt": [
-            "Solve 6k=15. Write the value of k.",
-            "解6k=15，寫出k的值。"
+            "Six identical parcels weigh 15 kg in total. Pat rounds each mass k up to 3 kg. Find k exactly as a fraction and explain the error in the total.",
+            "6件相同的包裹共重15公斤。小柏把每件的重量k公斤向上取整為3公斤。用分數表示k的準確值，並解釋總重量的誤差。"
           ],
           "answer": "5/2",
           "feedback": [
-            "Divide by 6 on both sides. k = 5/2. Substitute into the original equation to check.",
-            "兩邊同時除以6。k = 5/2。代入原方程檢查。"
+            "6k = 15 gives k = 15/6 = 5/2. Using 3 kg gives 18 kg, which is 3 kg too much.",
+            "6k = 15，得k = 15/6 = 5/2。每件按3公斤計算，合共18公斤，多了3公斤。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Compare the total of the rounded masses with 15 kg.",
+            "把取整後的總重量與15公斤比較。"
           ],
           "equation": "6k=15",
           "params": [
@@ -1143,38 +1159,46 @@
             15
           ],
           "variable": "k",
-          "requiredReason": false,
-          "id": "p5-undomultiply-difficult-2",
+          "requiredReason": true,
+          "id": "p5-undomultiply-difficult-2-r2",
           "lesson": "p5-undomultiply",
-          "objective": "5A2.2"
+          "objective": "5A2.2",
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
+          ]
         },
         {
           "type": "fraction",
           "prompt": [
-            "Solve 4x=7. Write the value of x.",
-            "解4x=7，寫出x的值。"
+            "An 11 m rope is cut into four equal pieces of x m each. Ming says x = 4/11 because there are four pieces. Find x and disprove his answer by multiplication.",
+            "把11米長的繩平均剪成4段，每段長x米。小明說有4段，所以x = 4/11。求x，並用乘法證明他的答案有誤。"
           ],
-          "answer": "7/4",
+          "answer": "11/4",
           "feedback": [
-            "Divide by 4 on both sides. x = 7/4. Substitute into the original equation to check.",
-            "兩邊同時除以4。x = 7/4。代入原方程檢查。"
+            "4 × 4/11 = 16/11, which is less than 11. Divide the length by the number of pieces. x = 11/4 and 4 × 11/4 = 11.",
+            "4 × 4/11 = 16/11，小於11。總長除以段數，得x = 11/4。驗算：4 × 11/4 = 11。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "What should four pieces measure together?",
+            "4段合起來應有多長？"
           ],
-          "equation": "4x=7",
+          "equation": "4x=11",
           "params": [
             2,
             4,
             0,
-            7
+            11
           ],
           "variable": "x",
-          "requiredReason": false,
-          "id": "p5-undomultiply-difficult-3",
+          "requiredReason": true,
+          "id": "p5-undomultiply-difficult-3-r2",
           "lesson": "p5-undomultiply",
-          "objective": "5A2.2"
+          "objective": "5A2.2",
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
+          ]
         }
       ]
     },
