@@ -35,34 +35,151 @@ function question(lesson,index,seed=0){const k=(index+seed)%12;
  return item('order-'+k+'-gap',lesson,pair(`Count ${index%2?'backwards':'forwards'} by one: ${seq[0]}, □, ${seq[2]}. What is missing?`,`每次數一個，${index%2?'倒數':'順數'}：${seq[0]}、□、${seq[2]}。欠缺哪個數？`),seq[1],pair(`The sequence is ${seq.join(', ')}. Cross the ten carefully.`,`次序是${seq.join('、')}，小心跨過整十。`),{kind:'track',values:[seq[0],'□',seq[2]]});
 }
 const tasks={
- bundles:{normal:[
-  ['What number is 6 tens and 2 ones?','6個十和2個一是甚麼數？',62,'Six tens is 60. With two ones it is 62.','六個十是60，加兩個一是62。'],
-  ['What number is 8 tens and no ones?','8個十，沒有單個的一，是甚麼數？',80,'Eight tens is 80. Keep the zero in the ones place.','八個十是80，個位要寫零。'],
-  ['What number is ten full bundles of ten?','十束，每束十枝棒，是甚麼數？',100,'Count by tens to ten bundles: 100.','每十個數一次，十束數到100。']
- ],difficult:[
-  ['Lin has 5 tens and 3 ones but writes 35. What number should Lin write?','小琳有5個十和3個一，卻寫35。應寫甚麼數？',53,'The five tens stand for fifty, so the number is 53.','五個十是五十，所以是53。'],
-  ['In 74, how much is the 7 worth?','74中的7代表多少？',70,'The 7 is in the tens place: seven tens is 70.','7在十位，七個十是70。'],
-  ['There are 4 bundles of ten and 10 loose sticks. Bundle those loose sticks into one ten. What is the total number of sticks?','有4束十枝棒和10枝散棒。把散棒紮成一束十枝，現在共有多少枝棒？',50,'The extra bundle makes five tens: 50. Regrouping changes no sticks.','多一束後有五個十，即50枝。重新分組沒有改變總數。']
- ]},
- compare:{normal:[
-  ['Which is larger: 68 or 86?','68和86，哪個較大？',86,'Eight tens is more than six tens.','八個十比六個十多。'],
-  ['Which is smaller: 72 or 79?','72和79，哪個較小？',72,'Both have seven tens. Two ones is fewer than nine ones.','兩數都有七個十，兩個一比九個一少。'],
-  ['Which is larger: 99 or 100?','99和100，哪個較大？',100,'100 comes after 99: ten tens is larger than nine tens and nine ones.','100在99之後，十個十比九個十和九個一多。']
- ],difficult:[
-  ['Kai says 39 is larger than 41 because 9 is larger than 1. Which number is really larger?','小佳說39比41大，因為9比1大。其實哪個數較大？',41,'Compare tens first. Four tens is more than three tens, so choose 41.','先比十，四個十比三個十多，所以選41。'],
-  ['One card shows 6 tens and 4 ones. Another shows 46. Write the larger number.','一張卡表示6個十和4個一，另一張寫46。寫出較大的數。',64,'Six tens and four ones make 64. Six tens is more than four tens.','六個十和四個一是64，六個十比四個十多。'],
-  ['A whole number is larger than 57 and smaller than 59. What is it?','一個整數比57大，比59小。它是多少？',58,'Count 57, 58, 59. Only 58 is between them.','數57、58、59，中間只有58。']
- ]},
- order:{normal:[
-  ['Count forwards by one: 69, □, 71. What is missing?','每次數一個，順數：69、□、71。欠缺哪個數？',70,'After 69 comes 70, then 71.','69之後是70，再到71。'],
-  ['Count backwards by one: 90, □, 88. What is missing?','每次數一個，倒數：90、□、88。欠缺哪個數？',89,'Backwards: 90, 89, 88.','倒數是90、89、88。'],
-  ['Order 54, 45, 50 from smallest to largest. What is the middle number?','把54、45、50由小至大排列，中間是哪個數？',50,'The order is 45, 50, 54.','次序是45、50、54。']
- ],difficult:[
-  ['Bo orders 62, 26, 60 from smallest to largest as 26, 62, 60. Which number should be in the middle?','小寶把62、26、60由小至大排成26、62、60。中間應是哪個數？',60,'The six tens match, so compare ones. The correct order is 26, 60, 62.','兩數的六個十相同，再比個位，正確次序是26、60、62。'],
-  ['Count backwards by one: 100, 99, □, 97. What is missing?','每次數一個，倒數：100、99、□、97。欠缺哪個數？',98,'Backwards from 100: 100, 99, 98, 97.','由100倒數：100、99、98、97。'],
-  ['Order 81, 18, 80 from largest to smallest. Which number comes LAST?','把81、18、80由大至小排列，最後是哪個數？',18,'The order is 81, 80, 18. The smallest comes last when counting down.','次序是81、80、18，由大至小時，最小的放最後。']
- ]}
+  "bundles": {
+    "normal": [
+      [
+        "Each bag holds 10 beads. There are 4 bags and 6 loose beads. How many beads?",
+        "每袋有10粒珠子。有4袋和另外6粒，共有多少粒？",
+        46,
+        "Four bags hold 40. Add 6 to get 46.",
+        "4袋有40粒，再加6粒，共46粒。"
+      ],
+      [
+        "Pack 70 pencils in tens. How many full packs?",
+        "把70枝鉛筆每10枝包成一包。可包成多少包？",
+        7,
+        "Count 10, 20, 30, 40, 50, 60, 70. That is 7 packs.",
+        "10、20、30、40、50、60、70，共7包。"
+      ],
+      [
+        "There are 38 sticks. Tie as many bundles of 10 as you can. How many sticks stay loose?",
+        "把38枝棒每10枝紮成一束。盡量多紮，還剩多少枝散棒？",
+        8,
+        "Three tens use 30 sticks. The other 8 cannot make a ten.",
+        "3束用了30枝，餘下8枝不足一束。"
+      ]
+    ],
+    "difficult": [
+      [
+        "Ben writes 26 for 6 tens and 2 ones. What should he write?",
+        "小斌把6個十和2個一寫成26。應寫甚麼數？",
+        62,
+        "The 6 goes in the tens place. 60 and 2 make 62.",
+        "6要寫在十位。60和2合成62。"
+      ],
+      [
+        "You have 5 tens and 13 ones. Make another ten. How many tens do you have now?",
+        "你有5個十和13個一。再湊成一個十，現在有多少個十？",
+        6,
+        "13 ones make 1 ten and 3 ones. You now have 6 tens and 3 ones.",
+        "13個一是1個十和3個一。現在有6個十和3個一。"
+      ],
+      [
+        "You have 8 bundles of 10 sticks and 4 loose sticks. Untie one bundle. How many loose sticks now?",
+        "有8束棒，每束10枝，另有4枝散棒。拆開一束後，有多少枝散棒？",
+        14,
+        "The open bundle adds 10 loose sticks to the 4. There are 14 loose sticks.",
+        "拆開一束，多了10枝散棒。加上原來的4枝，共14枝。"
+      ]
+    ]
+  },
+  "compare": {
+    "normal": [
+      [
+        "One box has 48 cards. Another has 5 packs of 10 cards. How many are in the fuller box?",
+        "一盒有48張卡，另一盒有5包卡，每包10張。較多的一盒有多少張？",
+        50,
+        "5 tens make 50. That is more than 4 tens and 8 ones.",
+        "5個十是50，比4個十和8個一多。"
+      ],
+      [
+        "A shelf fits 65 books. Which set fits, 69 books or 63 books? Write the number of books.",
+        "書架最多放65本書。69本和63本，哪一組放得下？寫本數。",
+        63,
+        "All have 6 tens. 3 ones is less than 5 ones, but 9 ones is more.",
+        "都是6個十。3個一比5個一少，9個一卻較多。"
+      ],
+      [
+        "Which is nearer to 100, 96 or 99?",
+        "96和99，哪個數較接近100？",
+        99,
+        "Count up. From 99 it takes one step. From 96 it takes four.",
+        "向上數，99只差一步，96差四步。"
+      ]
+    ],
+    "difficult": [
+      [
+        "Yan says 59 is bigger than 61 because 9 beats 1. Which number is bigger?",
+        "小欣說9比1大，所以59比61大。哪個數才較大？",
+        61,
+        "Compare tens first. 6 tens beat 5 tens even with 9 ones.",
+        "先比十位。即使有9個一，5個十和9個一仍比6個十少。"
+      ],
+      [
+        "Use 3 and 7 once each. Make a number smaller than 50. What is it?",
+        "用3和7各一次，組成一個小於50的兩位數。是甚麼數？",
+        37,
+        "73 has 7 tens, too many. Put 3 in the tens place to make 37.",
+        "73有7個十，太大了。把3放在十位，便是37。"
+      ],
+      [
+        "My number has 8 tens. It is less than 84. What is the biggest it can be?",
+        "我的數有8個十，比84小。最大可以是多少？",
+        83,
+        "84 is too big. Step back one to 83. It still has 8 tens.",
+        "84不合要求。倒數一步是83，仍有8個十。"
+      ]
+    ]
+  },
+  "order": {
+    "normal": [
+      [
+        "Pages go up by one. Which page comes just before 80?",
+        "頁碼逐一增加。80頁的前一頁是第幾頁？",
+        79,
+        "Count back one from 80 to 79.",
+        "從80倒數一步是79。"
+      ],
+      [
+        "A lift goes down one floor at a time. It starts at 41. Which floor after two steps down?",
+        "升降機從41樓開始，每次下降一層。下降兩次後到幾樓？",
+        39,
+        "The first stop is 40, then 39.",
+        "第一次到40樓，第二次到39樓。"
+      ],
+      [
+        "Put 72, 27 and 70 in order from small to large. Which goes in the middle?",
+        "把72、27和70由小至大排列。中間是哪個數？",
+        70,
+        "27 comes first. 70 has fewer ones than 72, so the order is 27, 70, 72.",
+        "27最小。70的個位比72小，次序是27、70、72。"
+      ]
+    ],
+    "difficult": [
+      [
+        "Bo writes 46, 64, 60 from small to large. Fix the order. Which number goes last?",
+        "小寶由小至大排成46、64、60。改正後，最後是哪個數？",
+        64,
+        "60 and 64 have 6 tens. 64 has more ones. Put 46, 60, 64.",
+        "60和64都有6個十，64的個位較大。應排成46、60、64。"
+      ],
+      [
+        "I counted back three steps and reached 87. Where did I start?",
+        "我倒數三步到87。起點是甚麼數？",
+        90,
+        "Go the other way from 87. Count 88, 89, 90.",
+        "從87反過來順數三步，數到88、89、90。"
+      ],
+      [
+        "Put 35, 53 and 50 in order from large to small. Cover the middle card. Which number is hidden?",
+        "把35、53和50由大至小排列，蓋住中間的數卡。蓋住了甚麼數？",
+        50,
+        "53 comes before 50. Both come before 35. The middle card is 50.",
+        "53排在50前面，兩個數都比35大。中間是50。"
+      ]
+    ]
+  }
 };
-function practice(lesson,level){return level==='easy'?[2,3,4].map(i=>question(lesson,i)):tasks[lesson][level].map((x,i)=>item(lesson+'-'+level+'-'+i,lesson,pair(x[0],x[1]),x[2],pair(x[3],x[4])));}
+function practice(lesson,level){return level==='easy'?[2,3,4].map(i=>question(lesson,i)):tasks[lesson][level].map((x,i)=>item(lesson+'-'+level+'-'+i+'-r2',lesson,pair(x[0],x[1]),x[2],pair(x[3],x[4])));}
 root.MathQuizLearnHundred={lessons,question,practice};if(typeof module!=='undefined')module.exports=root.MathQuizLearnHundred;
 })(typeof window!=='undefined'?window:globalThis);
