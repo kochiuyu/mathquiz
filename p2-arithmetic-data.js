@@ -51,140 +51,176 @@ const lessons=[
 // Retain old question IDs for saved work, outside the active lessons.
 const priorPractice=[];
 const tasks=[
- [
-  "Three boxes hold 49, 126 and 51 beads. How many beads are there altogether?",
-  "三盒分別有49、126和51顆珠子。共有多少顆？",
-  "226",
-  "Which two boxes make exactly 100?",
-  "哪兩盒合共有100顆？"
- ],
- [
-  "May collected 46 stamps on Monday, 99 on Tuesday and 1 on Wednesday. How many stamps did she collect in all?",
-  "小美星期一收集46枚郵票，星期二99枚，星期三1枚。三天共收集多少枚郵票？",
-  "146",
-  "Look for two days that make a full hundred.",
-  "找出合計剛好100枚郵票的兩天。"
- ],
- [
-  "A school collects 125 cans, then 75 more, then 48 more. How many cans did it collect?",
-  "學校先收集125個罐，再收集75個，最後收集48個。共收集多少個？",
-  "248",
-  "How many hundreds are there after the first two collections?",
-  "首兩次合共有幾個百？"
- ],
- [
-  "Three teams scored 98, 65 and 37 points. Bo changed 98 to 100 and 37 to 35. What is the total score of the three teams?",
-  "三隊分別得98、65和37分。小寶把98改成100，37改成35。三隊原來的總分是多少？",
-  "200",
-  "One team gains 2 and another loses 2. What happens to the total?",
-  "一隊加2分，另一隊減2分，總分有甚麼變化？"
- ],
- [
-  "48 + □ + 52 = 173. Which number is hidden?",
-  "48 + □ + 52 = 173。方格內是甚麼數？",
-  "73",
-  "Add the two visible numbers. What is still missing from 173?",
-  "先把兩個看得見的數相加。還差多少才到173？"
- ],
- [
-  "Jo adds 199 + 31 + 1. She writes 200 + 32. By how much is her answer too large?",
-  "小欣計算199 + 31 + 1，寫成200 + 32。她的答案比正確答案多多少？",
-  "1",
-  "If the 1 joins 199, can it join 31 too?",
-  "把1加到199後，還可以把同一個1加到31嗎？"
- ],
- [
-  "There are 71 stickers. May gives away 36. How many are left?",
-  "小美有71張貼紙，送出36張，還有多少張？",
-  "35",
-  "Exchange one ten. How many ones do you have now?",
-  "把1個十換成10個一。現在有多少個一？"
- ],
- [
-  "One shelf holds 83 books and another holds 47. How many more books are on the first shelf?",
-  "第一層有83本書，第二層有47本。第一層比第二層多多少本？",
-  "36",
-  "Match one book from each shelf at a time. Which shelf has books left?",
-  "把兩層的書一一配對。哪一層有書剩下？"
- ],
- [
-  "A puzzle has 90 pieces. Kai has put in 58. How many more does he need?",
-  "拼圖共有90塊。小啟已拼好58塊，還欠多少塊？",
-  "32",
-  "Write 90 as 8 tens and 10 ones.",
-  "把90寫成8個十和10個一。"
- ],
- [
-  "For 92 − 67, Bo gets 35. He used 12 ones but kept 9 tens. What is the correct difference?",
-  "小寶計算92 − 67得35。他用了12個一，卻仍保留9個十。正確的差是多少？",
-  "25",
-  "Where did the extra ten ones come from?",
-  "多出的10個一是從哪裏來的？"
- ],
- [
-  "A box had 80 pencils. After some were taken out, 46 remained. How many were taken out?",
-  "盒內原有80枝鉛筆，取走一些後還有46枝。取走了多少枝？",
-  "34",
-  "The missing pencils and the 46 left make 80.",
-  "取走的和剩下的46枝合共是80枝。"
- ],
- [
-  "I change 63 − 28 to 63 − 30. How much do I add back to get the original answer?",
-  "我把63 − 28改成63 − 30。要加回多少才得到原來的答案？",
-  "2",
-  "Compare the amount removed with the amount you meant to remove.",
-  "比較實際減去的數和原來要減去的數。"
- ],
- [
-  "There were 72 oranges. A shop sold 28 in the morning and 19 in the afternoon. How many were left?",
-  "店裏有72個橙，上午賣出28個，下午賣出19個，還有多少個？",
-  "25",
-  "How many were left at noon? Start the afternoon with that many.",
-  "中午剩下多少個？下午從這個數開始。"
- ],
- [
-  "A jar holds 80 beads. Take 36 for a necklace and 17 for a bracelet. How many remain in the jar?",
-  "瓶裏有80顆珠子。做頸鏈用去36顆，做手鏈用去17顆。瓶裏還有多少顆？",
-  "27",
-  "Both groups leave the jar. Count each group once.",
-  "兩組珠子都從瓶裏取走，每組只計一次。"
- ],
- [
-  "A bus has 93 seats. 47 children and 28 adults sit down. How many seats are empty?",
-  "巴士有93個座位。47名小朋友和28名成人各坐一個座位。還有多少個空位？",
-  "18",
-  "First find the empty seats after the children sit down.",
-  "先找出小朋友坐下後還有多少個空位。"
- ],
- [
-  "Of 90 tickets, 46 sold in the morning. After the afternoon sale, 6 were left. How many sold in the afternoon?",
-  "原有90張票，上午售出46張，下午售票後還剩6張。下午售出多少張？",
-  "38",
-  "Find the tickets left at noon. The last 6 were never sold.",
-  "先求中午剩下的票數。最後6張沒有售出。"
- ],
- [
-  "There are 64 cards. Jo gives 18 to Lee and 12 to Sam. Bo says 58 cards remain because 18 − 12 = 6. How many really remain?",
-  "小欣有64張卡，送給小李18張和小明12張。小寶說18 − 12 = 6，所以剩58張。實際剩多少張？",
-  "34",
-  "Did the 12 cards leave Jo or come back to her?",
-  "那12張卡是送出的，還是收回的？"
- ],
- [
-  "There were 75 balloons. Some burst before lunch and 16 burst after lunch. Then 32 remained. How many burst before lunch?",
-  "原有75個氣球。午飯前有一些爆破，午飯後再有16個爆破，最後剩32個。午飯前有多少個爆破？",
-  "27",
-  "Put back the 16 in your mind. How many were there at lunchtime?",
-  "想像把16個放回去。午飯時有多少個氣球？"
- ]
+  [
+    "Three boxes hold 49, 126 and 51 beads. How many beads are there altogether?",
+    "三盒分別有49、126和51顆珠子。共有多少顆？",
+    "226",
+    "Which two boxes make exactly 100?",
+    "哪兩盒合共有100顆？",
+    "Pair 49 with 51 to make 100. Add 126 to get 226 beads.",
+    "49和51湊成100，再加126，共226顆。"
+  ],
+  [
+    "May collected 46 stamps on Monday, 99 on Tuesday and 1 on Wednesday. How many stamps did she collect in all?",
+    "小美星期一收集46枚郵票，星期二99枚，星期三1枚。三天共收集多少枚郵票？",
+    "146",
+    "Look for two days that make a full hundred.",
+    "找出合計剛好100枚郵票的兩天。",
+    "99 + 1 = 100. Add Monday’s 46 to get 146 stamps.",
+    "99 + 1 = 100，再加星期一的46枚，共146枚郵票。"
+  ],
+  [
+    "A school collects 125 cans, then 75 more, then 48 more. How many cans did it collect?",
+    "學校先收集125個罐，再收集75個，最後收集48個。共收集多少個？",
+    "248",
+    "How many hundreds are there after the first two collections?",
+    "首兩次合共有幾個百？",
+    "125 + 75 = 200. The last 48 bring the total to 248 cans.",
+    "125 + 75 = 200，再加最後的48個，共248個罐。"
+  ],
+  [
+    "Three teams scored 98, 65 and 37 points. Bo changed 98 to 100 and 37 to 35. What is the total score of the three teams?",
+    "三隊分別得98、65和37分。小寶把98改成100，37改成35。三隊原來的總分是多少？",
+    "200",
+    "One team gains 2 and another loses 2. What happens to the total?",
+    "一隊加2分，另一隊減2分，總分有甚麼變化？",
+    "Moving 2 points from 37 to 98 keeps the total. Now 100 + 65 + 35 = 200.",
+    "從37分移2分給98分，總分不變。100 + 65 + 35 = 200分。"
+  ],
+  [
+    "48 + □ + 52 = 173. Which number is hidden?",
+    "48 + □ + 52 = 173。方格內是甚麼數？",
+    "73",
+    "Add the two visible numbers. What is still missing from 173?",
+    "先把兩個看得見的數相加。還差多少才到173？",
+    "48 + 52 = 100. The missing number is 173 − 100 = 73.",
+    "48 + 52 = 100，所以方格內是173 − 100 = 73。"
+  ],
+  [
+    "Jo adds 199 + 31 + 1. She writes 200 + 32. By how much is her answer too large?",
+    "小欣計算199 + 31 + 1，寫成200 + 32。她的答案比正確答案多多少？",
+    "1",
+    "If the 1 joins 199, can it join 31 too?",
+    "把1加到199後，還可以把同一個1加到31嗎？",
+    "199 + 1 = 200, leaving 31. Jo counted the 1 twice, so 232 is 1 more than 231.",
+    "199 + 1 = 200，餘下31。小欣把1加了兩次，232比231多1。"
+  ],
+  [
+    "There are 71 stickers. May gives away 36. How many are left?",
+    "小美有71張貼紙，送出36張，還有多少張？",
+    "35",
+    "Exchange one ten. How many ones do you have now?",
+    "把1個十換成10個一。現在有多少個一？",
+    "Write 71 as 6 tens and 11 ones. 11 − 6 = 5 ones and 6 − 3 = 3 tens. That leaves 35 stickers.",
+    "71是6個十和11個一。個位11 − 6 = 5，十位6 − 3 = 3，剩35張貼紙。"
+  ],
+  [
+    "One shelf holds 83 books and another holds 47. How many more books are on the first shelf?",
+    "第一層有83本書，第二層有47本。第一層比第二層多多少本？",
+    "36",
+    "Match one book from each shelf at a time. Which shelf has books left?",
+    "把兩層的書一一配對。哪一層有書剩下？",
+    "83 is 7 tens and 13 ones. Take away 4 tens and 7 ones. The extra 3 tens and 6 ones make 36 books.",
+    "83是7個十和13個一。減去4個十和7個一，餘下3個十和6個一，即多36本。"
+  ],
+  [
+    "A puzzle has 90 pieces. Kai has put in 58. How many more does he need?",
+    "拼圖共有90塊。小啟已拼好58塊，還欠多少塊？",
+    "32",
+    "Write 90 as 8 tens and 10 ones.",
+    "把90寫成8個十和10個一。",
+    "90 is 8 tens and 10 ones. Subtract 5 tens and 8 ones. That leaves 3 tens and 2 ones, or 32 pieces.",
+    "90是8個十和10個一。減去5個十和8個一，剩3個十和2個一，即32塊。"
+  ],
+  [
+    "For 92 − 67, Bo gets 35. He used 12 ones but kept 9 tens. What is the correct difference?",
+    "小寶計算92 − 67得35。他用了12個一，卻仍保留9個十。正確的差是多少？",
+    "25",
+    "Where did the extra ten ones come from?",
+    "多出的10個一是從哪裏來的？",
+    "Exchanging one ten leaves 8 tens, so 92 is 8 tens and 12 ones. 12 − 7 = 5 and 8 − 6 = 2. The difference is 25.",
+    "退位後只剩8個十。92是8個十和12個一。個位12 − 7 = 5，十位8 − 6 = 2，差是25。"
+  ],
+  [
+    "A box had 80 pencils. After some were taken out, 46 remained. How many were taken out?",
+    "盒內原有80枝鉛筆，取走一些後還有46枝。取走了多少枝？",
+    "34",
+    "The missing pencils and the 46 left make 80.",
+    "取走的和剩下的46枝合共是80枝。",
+    "80 − 46 = 34 pencils taken out. Check by putting them back. 46 + 34 = 80.",
+    "取走了80 − 46 = 34枝鉛筆。把它們放回去驗算，46 + 34 = 80。"
+  ],
+  [
+    "I change 63 − 28 to 63 − 30. How much do I add back to get the original answer?",
+    "我把63 − 28改成63 − 30。要加回多少才得到原來的答案？",
+    "2",
+    "Compare the amount removed with the amount you meant to remove.",
+    "比較實際減去的數和原來要減去的數。",
+    "30 − 28 = 2, so you took away 2 too many. Add 2 back to 33 to get 35.",
+    "30 − 28 = 2，即多減了2。把2加回去，33 + 2 = 35。"
+  ],
+  [
+    "There were 72 oranges. A shop sold 28 in the morning and 19 in the afternoon. How many were left?",
+    "店裏有72個橙，上午賣出28個，下午賣出19個，還有多少個？",
+    "25",
+    "How many were left at noon? Start the afternoon with that many.",
+    "中午剩下多少個？下午從這個數開始。",
+    "At noon 72 − 28 = 44 oranges remained. After the afternoon sale, 44 − 19 = 25 remained.",
+    "中午剩72 − 28 = 44個橙。下午賣出19個後，剩44 − 19 = 25個。"
+  ],
+  [
+    "A jar holds 80 beads. Take 36 for a necklace and 17 for a bracelet. How many remain in the jar?",
+    "瓶裏有80顆珠子。做頸鏈用去36顆，做手鏈用去17顆。瓶裏還有多少顆？",
+    "27",
+    "Both groups leave the jar. Count each group once.",
+    "兩組珠子都從瓶裏取走，每組只計一次。",
+    "After the necklace, 80 − 36 = 44 beads remain. The bracelet leaves 44 − 17 = 27.",
+    "做完頸鏈剩80 − 36 = 44顆珠子。做完手鏈剩44 − 17 = 27顆。"
+  ],
+  [
+    "A bus has 93 seats. 47 children and 28 adults sit down. How many seats are empty?",
+    "巴士有93個座位。47名小朋友和28名成人各坐一個座位。還有多少個空位？",
+    "18",
+    "First find the empty seats after the children sit down.",
+    "先找出小朋友坐下後還有多少個空位。",
+    "After the children sit down, 93 − 47 = 46 seats are empty. Then 46 − 28 = 18 seats stay empty.",
+    "小朋友坐下後有93 − 47 = 46個空位。成人坐下後還有46 − 28 = 18個空位。"
+  ],
+  [
+    "Of 90 tickets, 46 sold in the morning. After the afternoon sale, 6 were left. How many sold in the afternoon?",
+    "原有90張票，上午售出46張，下午售票後還剩6張。下午售出多少張？",
+    "38",
+    "Find the tickets left at noon. The last 6 were never sold.",
+    "先求中午剩下的票數。最後6張沒有售出。",
+    "At noon 90 − 46 = 44 tickets remained. Six were left unsold, so 44 − 6 = 38 sold in the afternoon.",
+    "中午剩90 − 46 = 44張票。最後有6張沒賣出，所以下午售出44 − 6 = 38張。"
+  ],
+  [
+    "There are 64 cards. Jo gives 18 to Lee and 12 to Sam. Bo says 58 cards remain because 18 − 12 = 6. How many really remain?",
+    "小欣有64張卡，送給小李18張和小明12張。小寶說18 − 12 = 6，所以剩58張。實際剩多少張？",
+    "34",
+    "Did the 12 cards leave Jo or come back to her?",
+    "那12張卡是送出的，還是收回的？",
+    "Both groups left Jo. She gave away 18 + 12 = 30 cards, leaving 64 − 30 = 34.",
+    "兩次都是送出卡片，共送出18 + 12 = 30張，剩64 − 30 = 34張。"
+  ],
+  [
+    "There were 75 balloons. Some burst before lunch and 16 burst after lunch. Then 32 remained. How many burst before lunch?",
+    "原有75個氣球。午飯前有一些爆破，午飯後再有16個爆破，最後剩32個。午飯前有多少個爆破？",
+    "27",
+    "Put back the 16 in your mind. How many were there at lunchtime?",
+    "想像把16個放回去。午飯時有多少個氣球？",
+    "At lunch there were 32 + 16 = 48 balloons. Before lunch 75 − 48 = 27 had burst.",
+    "午飯時有32 + 16 = 48個氣球，所以午飯前有75 − 48 = 27個氣球爆破。"
+  ]
 ];
 ['p2-smartadd','p2-borrow','p2-substeps'].forEach((id,k)=>{
  const p=lessons.find(l=>l.id===id).practice;
  ['normal','difficult'].forEach((level,j)=>{
   priorPractice.push(...p[level]);
   p[level]=p[level].map((old,i)=>{
-   const [en,zh,answer,h,c]=tasks[6*k+3*j+i];
-   return {id:old.id+'-r2',type:'number',prompt:P(en,zh),answer,hint:P(h,c),explain:j===1};
+   const [en,zh,answer,h,c,why,whyZh]=tasks[6*k+3*j+i];
+   return {id:old.id+'-r2',type:'number',prompt:P(en,zh),answer,hint:P(h,c),solution:P(why,whyZh),explain:j===1};
   });
  });
 });
