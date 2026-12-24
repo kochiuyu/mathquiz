@@ -195,20 +195,20 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "11/4",
-          "id": "p6-keepequal-normal-1",
+          "id": "p6-keepequal-normal-1-r2",
           "lesson": "p6-keepequal",
           "objective": "6A1.1",
           "hint": [
-            "Do the same operation on both sides. Keep the equality.",
-            "兩邊做相同運算，保持相等。"
+            "What must be removed from both sides of x + 1.25 = 4?",
+            "在x + 1.25 = 4的兩邊應同時減去甚麼？"
           ],
           "prompt": [
-            "Solve 1 × x+1.25=4. Find x.",
-            "解1 × x+1.25=4，求x。"
+            "A parcel weighs 4 kg including its 1.25 kg box. The contents weigh x kg. Find x.",
+            "一件包裹連盒重4公斤，盒重1.25公斤，盒內物品重x公斤。求x。"
           ],
           "feedback": [
-            "x = 11/4. In 1*x+1.25=4, substitution gives 4 = 4.",
-            "x = 11/4。代入1*x+1.25=4，得4 = 4。"
+            "Subtract the box mass from each side. x = 4 − 1.25 = 2.75. The contents weigh 2.75 kg.",
+            "兩邊同減盒的質量，x = 4 − 1.25 = 2.75。物品重2.75公斤。"
           ]
         },
         {
@@ -221,20 +221,20 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "13/5",
-          "id": "p6-keepequal-normal-2",
+          "id": "p6-keepequal-normal-2-r2",
           "lesson": "p6-keepequal",
           "objective": "6A1.1",
           "hint": [
-            "Do the same operation on both sides. Keep the equality.",
-            "兩邊做相同運算，保持相等。"
+            "How can you undo pouring water out?",
+            "怎樣還原倒水前的水量？"
           ],
           "prompt": [
-            "Solve 1 × x-0.8=9/5. Find x.",
-            "解1 × x-0.8=9/5，求x。"
+            "A jug held x L. After 0.8 L was poured out, 9/5 L remained. Find x.",
+            "壺裏原有x升水，倒出0.8升後餘下9/5升。求x。"
           ],
           "feedback": [
-            "x = 13/5. In 1*x-0.8=9/5, substitution gives 9/5 = 9/5.",
-            "x = 13/5。代入1*x-0.8=9/5，得9/5 = 9/5。"
+            "Add 0.8 to both sides of x − 0.8 = 9/5. The original amount was 1.8 + 0.8 = 2.6 L.",
+            "在x − 0.8 = 9/5的兩邊同加0.8。原有1.8 + 0.8 = 2.6升水。"
           ]
         },
         {
@@ -247,20 +247,20 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "7/5",
-          "id": "p6-keepequal-normal-3",
+          "id": "p6-keepequal-normal-3-r2",
           "lesson": "p6-keepequal",
           "objective": "6A1.1",
           "hint": [
-            "Do the same operation on both sides. Keep the equality.",
-            "兩邊做相同運算，保持相等。"
+            "Express the total length in fifths.",
+            "把總長化為分母是5的分數。"
           ],
           "prompt": [
-            "Solve 1 × x+3/5=2. Find x.",
-            "解1 × x+3/5=2，求x。"
+            "A red strip is x m long. A blue strip is 3/5 m long. End to end they measure 2 m. Find x.",
+            "紅紙條長x米，藍紙條長3/5米。兩條首尾相接共長2米。求x。"
           ],
           "feedback": [
-            "x = 7/5. In 1*x+3/5=2, substitution gives 2 = 2.",
-            "x = 7/5。代入1*x+3/5=2，得2 = 2。"
+            "Subtract 3/5 from both sides of x + 3/5 = 2. The red strip measures 10/5 − 3/5 = 7/5 m.",
+            "在x + 3/5 = 2的兩邊同減3/5。紅紙條長10/5 − 3/5 = 7/5米。"
           ]
         }
       ],
@@ -275,25 +275,25 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "17/4",
-          "id": "p6-keepequal-difficult-1",
+          "id": "p6-keepequal-difficult-1-r2",
           "lesson": "p6-keepequal",
           "objective": "6A1.1",
           "hint": [
-            "Do the same operation on both sides. Keep the equality.",
-            "兩邊做相同運算，保持相等。"
+            "Which is larger, the starting number or the amount left?",
+            "原數和減去一部分後的餘數，哪個較大？"
           ],
           "prompt": [
-            "Solve 1 × x-1.75=5/2. Find x.",
-            "解1 × x-1.75=5/2，求x。"
+            "For x − 1.75 = 5/2, Jo subtracts 1.75 from the right and writes x = 0.75. Find x and explain why it must exceed 5/2.",
+            "解x − 1.75 = 5/2時，小祖把右邊減去1.75，寫成x = 0.75。求x並解釋為甚麼x必大於5/2。"
           ],
           "feedback": [
-            "x = 17/4. In 1*x-1.75=5/2, substitution gives 5/2 = 5/2.",
-            "x = 17/4。代入1*x-1.75=5/2，得5/2 = 5/2。"
+            "Subtracting a positive amount leaves less than x. Add 1.75 to both sides to cancel the subtraction. x = 2.5 + 1.75 = 4.25.",
+            "減去正數後所得的數比x小。兩邊同加1.75來抵消減法，x = 2.5 + 1.75 = 4.25。"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Show the same operation on both sides and check x.",
-            "寫出兩邊相同的運算，並檢查x。"
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         },
         {
@@ -306,25 +306,25 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "3/10",
-          "id": "p6-keepequal-difficult-2",
+          "id": "p6-keepequal-difficult-2-r2",
           "lesson": "p6-keepequal",
           "objective": "6A1.1",
           "hint": [
-            "Do the same operation on both sides. Keep the equality.",
-            "兩邊做相同運算，保持相等。"
+            "Are fifths and tenths equal-sized parts?",
+            "五分之一和十分之一的大小相同嗎？"
           ],
           "prompt": [
-            "Solve 1 × x+2/5=7/10. Find x.",
-            "解1 × x+2/5=7/10，求x。"
+            "For x + 2/5 = 7/10, Sam subtracts the numerators and denominators separately. Find x and explain why Sam's method fails.",
+            "解x + 2/5 = 7/10時，小森把分子和分母分別相減。求x並解釋這方法為甚麼不對。"
           ],
           "feedback": [
-            "x = 3/10. In 1*x+2/5=7/10, substitution gives 7/10 = 7/10.",
-            "x = 3/10。代入1*x+2/5=7/10，得7/10 = 7/10。"
+            "Use equal-sized parts. 2/5 = 4/10, so x = 7/10 − 4/10 = 3/10. Subtracting denominators would change the size of the parts.",
+            "每份的大小要相同。2/5 = 4/10，所以x = 7/10 − 4/10 = 3/10。分母相減會改變每份的大小。"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Show the same operation on both sides and check x.",
-            "寫出兩邊相同的運算，並檢查x。"
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         },
         {
@@ -337,25 +337,25 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "7/8",
-          "id": "p6-keepequal-difficult-3",
+          "id": "p6-keepequal-difficult-3-r2",
           "lesson": "p6-keepequal",
           "objective": "6A1.1",
           "hint": [
-            "Do the same operation on both sides. Keep the equality.",
-            "兩邊做相同運算，保持相等。"
+            "If one side increases, how can the two sides stay equal?",
+            "一邊增加了，怎樣保持兩邊相等？"
           ],
           "prompt": [
-            "Solve 1 × x-0.125=3/4. Find x.",
-            "解1 × x-0.125=3/4，求x。"
+            "In x − 0.125 = 3/4, Kit adds 0.125 only on the left and gets x = 3/4. Find x and explain what happens to the balance.",
+            "解x − 0.125 = 3/4時，小傑只在左邊加0.125，得x = 3/4。求x並解釋等式兩邊的變化。"
           ],
           "feedback": [
-            "x = 7/8. In 1*x-0.125=3/4, substitution gives 3/4 = 3/4.",
-            "x = 7/8。代入1*x-0.125=3/4，得3/4 = 3/4。"
+            "Adding only on the left makes it larger than the right by 0.125. Add to both sides. x = 3/4 + 1/8 = 7/8.",
+            "只在左邊加0.125，左邊便比右邊大0.125。兩邊要同加0.125，得x = 3/4 + 1/8 = 7/8。"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Show the same operation on both sides and check x.",
-            "寫出兩邊相同的運算，並檢查x。"
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         }
       ]
@@ -522,20 +522,20 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "6",
-          "id": "p6-coefficients-normal-1",
+          "id": "p6-coefficients-normal-1-r2",
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo + or − first. Then divide both sides by the coefficient.",
-            "先處理加減，再把兩邊除以係數。"
+            "Find the length of three quarters of the roll first.",
+            "先求整卷的四分之三有多長。"
           ],
           "prompt": [
-            "Solve 3/4 × x+1/2=5. Find x.",
-            "解3/4 × x+1/2=5，求x。"
+            "Three quarters of a roll of ribbon plus another 1/2 m measures 5 m. A full roll measures x m. Find x.",
+            "一卷絲帶的四分之三加上另外半米，共長5米。整卷長x米。求x。"
           ],
           "feedback": [
-            "x = 6. In 3/4*x+1/2=5, substitution gives 5 = 5.",
-            "x = 6。代入3/4*x+1/2=5，得5 = 5。"
+            "Three quarters measures 5 − 0.5 = 4.5 m. Divide by 3/4 to get x = 4.5 × 4/3 = 6.",
+            "整卷的四分之三長5 − 0.5 = 4.5米。除以3/4，得x = 4.5 × 4/3 = 6。"
           ]
         },
         {
@@ -548,20 +548,20 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "7",
-          "id": "p6-coefficients-normal-2",
+          "id": "p6-coefficients-normal-2-r2",
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo + or − first. Then divide both sides by the coefficient.",
-            "先處理加減，再把兩邊除以係數。"
+            "Restore the water used before finding the capacity.",
+            "先加回用去的水量，再求容量。"
           ],
           "prompt": [
-            "Solve 0.8 × x-1.2=22/5. Find x.",
-            "解0.8 × x-1.2=22/5，求x。"
+            "A tank holds x L when full. It was 80% full. After 1.2 L was used, 4.4 L remained. Find x.",
+            "水箱容量是x升，原有水量佔容量的80%。用去1.2升後餘下4.4升。求x。"
           ],
           "feedback": [
-            "x = 7. In 0.8*x-1.2=22/5, substitution gives 22/5 = 22/5.",
-            "x = 7。代入0.8*x-1.2=22/5，得22/5 = 22/5。"
+            "0.8x − 1.2 = 4.4. Add 1.2 to obtain 0.8x = 5.6. The capacity is 5.6 ÷ 0.8 = 7 L.",
+            "0.8x − 1.2 = 4.4。兩邊同加1.2得0.8x = 5.6。容量是5.6 ÷ 0.8 = 7升。"
           ]
         },
         {
@@ -574,20 +574,20 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "8",
-          "id": "p6-coefficients-normal-3",
+          "id": "p6-coefficients-normal-3-r2",
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo + or − first. Then divide both sides by the coefficient.",
-            "先處理加減，再把兩邊除以係數。"
+            "Does the bag count as part of the rice?",
+            "袋的重量算在米的重量內嗎？"
           ],
           "prompt": [
-            "Solve 25% × x+0.3=23/10. Find x.",
-            "解25% × x+0.3=23/10，求x。"
+            "A bag weighs 0.3 kg empty. With 25% of a batch of rice it weighs 2.3 kg. The whole batch weighs x kg. Find x.",
+            "空袋重0.3公斤。裝入一批米的25%後連袋重2.3公斤。整批米重x公斤。求x。"
           ],
           "feedback": [
-            "x = 8. In 25%*x+0.3=23/10, substitution gives 23/10 = 23/10.",
-            "x = 8。代入25%*x+0.3=23/10，得23/10 = 23/10。"
+            "25% of the rice weighs 2.3 − 0.3 = 2 kg. Four quarters weigh 4 × 2 = 8 kg.",
+            "整批米的25%重2.3 − 0.3 = 2公斤。整批有4個四分之一，共重4 × 2 = 8公斤。"
           ]
         }
       ],
@@ -602,25 +602,25 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "12/5",
-          "id": "p6-coefficients-difficult-1",
+          "id": "p6-coefficients-difficult-1-r2",
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo + or − first. Then divide both sides by the coefficient.",
-            "先處理加減，再把兩邊除以係數。"
+            "What happened after multiplication by 1.25?",
+            "乘1.25後做了甚麼運算？"
           ],
           "prompt": [
-            "Solve 1.25 × x-0.75=9/4. Find x.",
-            "解1.25 × x-0.75=9/4，求x。"
+            "For 1.25x − 0.75 = 9/4, Yan writes x = 2.25 ÷ 1.25 + 0.75. Find x and explain which step she must undo first.",
+            "解1.25x − 0.75 = 9/4時，小欣寫成x = 2.25 ÷ 1.25 + 0.75。求x並解釋她應先還原哪一步。"
           ],
           "feedback": [
-            "x = 12/5. In 1.25*x-0.75=9/4, substitution gives 9/4 = 9/4.",
-            "x = 12/5。代入1.25*x-0.75=9/4，得9/4 = 9/4。"
+            "The subtraction came last. Add 0.75 to both sides first. Then 1.25x = 3, so x = 3 ÷ 1.25 = 2.4.",
+            "最後一步是減法。兩邊先同加0.75，得1.25x = 3，所以x = 3 ÷ 1.25 = 2.4。"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Show the same operation on both sides and check x.",
-            "寫出兩邊相同的運算，並檢查x。"
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         },
         {
@@ -633,25 +633,25 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "3/4",
-          "id": "p6-coefficients-difficult-2",
+          "id": "p6-coefficients-difficult-2-r2",
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo + or − first. Then divide both sides by the coefficient.",
-            "先處理加減，再把兩邊除以係數。"
+            "What would happen to the left side if x were 1?",
+            "若x是1，左邊的值是多少？"
           ],
           "prompt": [
-            "Solve 2/5 × x+0.1=2/5. Find x.",
-            "解2/5 × x+0.1=2/5，求x。"
+            "In (2/5)x + 0.1 = 2/5, Ho sees 2/5 twice and says x = 1. Find x and explain why it must be below 1.",
+            "在(2/5)x + 0.1 = 2/5中，小豪看到兩個2/5便說x = 1。求x並解釋為甚麼x必小於1。"
           ],
           "feedback": [
-            "x = 3/4. In 2/5*x+0.1=2/5, substitution gives 2/5 = 2/5.",
-            "x = 3/4。代入2/5*x+0.1=2/5，得2/5 = 2/5。"
+            "At x = 1 the left side is 0.5, above 0.4. The product must be smaller. 0.4x = 0.4 − 0.1 = 0.3, so x = 0.75.",
+            "當x = 1，左邊是0.5，大於0.4，所以乘積要減小。0.4x = 0.4 − 0.1 = 0.3，得x = 0.75。"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Show the same operation on both sides and check x.",
-            "寫出兩邊相同的運算，並檢查x。"
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         },
         {
@@ -664,25 +664,25 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "1/2",
-          "id": "p6-coefficients-difficult-3",
+          "id": "p6-coefficients-difficult-3-r2",
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo + or − first. Then divide both sides by the coefficient.",
-            "先處理加減，再把兩邊除以係數。"
+            "Which term is independent of x?",
+            "哪一項的值不隨x改變？"
           ],
           "prompt": [
-            "Solve 40% × x+20%=2/5. Find x.",
-            "解40% × x+20%=2/5，求x。"
+            "In 40% × x + 20% = 2/5, Pat combines the percentages into 60% × x. Find x and explain why this changes the equation.",
+            "解40% × x + 20% = 2/5時，小柏把左邊合併成60% × x。求x並解釋這樣為甚麼會改變原式。"
           ],
           "feedback": [
-            "x = 1/2. In 40%*x+20%=2/5, substitution gives 2/5 = 2/5.",
-            "x = 1/2。代入40%*x+20%=2/5，得2/5 = 2/5。"
+            "20% is a fixed 0.2, not 0.2x. So 0.4x + 0.2 = 0.4 gives 0.4x = 0.2 and x = 0.5.",
+            "20%是固定的0.2，並非0.2x。由0.4x + 0.2 = 0.4得0.4x = 0.2，所以x = 0.5。"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Show the same operation on both sides and check x.",
-            "寫出兩邊相同的運算，並檢查x。"
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         }
       ]
@@ -849,20 +849,20 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "16/5",
-          "id": "p6-brackets-normal-1",
+          "id": "p6-brackets-normal-1-r2",
           "lesson": "p6-brackets",
           "objective": "6A1.1",
           "hint": [
-            "Divide both sides by the number outside the brackets first.",
-            "先把兩邊除以括號外的數。"
+            "Find the full length before removing the extra part.",
+            "先求全長，再減去多出的部分。"
           ],
           "prompt": [
-            "Solve 1.5 × (x+0.8)=6. Find x.",
-            "解1.5 × (x+0.8)=6，求x。"
+            "A rectangle is 1.5 m wide. Its length is x m plus 0.8 m. Its area is 6 square metres. Find x.",
+            "長方形闊1.5米，長是x米加0.8米，面積是6平方米。求x。"
           ],
           "feedback": [
-            "x = 16/5. In 1.5*(x+0.8)=6, substitution gives 6 = 6.",
-            "x = 16/5。代入1.5*(x+0.8)=6，得6 = 6。"
+            "1.5 × (x + 0.8) = 6. The length is 6 ÷ 1.5 = 4 m. Hence x = 4 − 0.8 = 3.2.",
+            "1.5 × (x + 0.8) = 6。長是6 ÷ 1.5 = 4米，所以x = 4 − 0.8 = 3.2。"
           ]
         },
         {
@@ -875,20 +875,20 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "11/2",
-          "id": "p6-brackets-normal-2",
+          "id": "p6-brackets-normal-2-r2",
           "lesson": "p6-brackets",
           "objective": "6A1.1",
           "hint": [
-            "Divide both sides by the number outside the brackets first.",
-            "先把兩邊除以括號外的數。"
+            "Which length represents 100% at this stage?",
+            "這時哪一段長度代表100%？"
           ],
           "prompt": [
-            "Solve 0.4 × (x-1.5)=8/5. Find x.",
-            "解0.4 × (x-1.5)=8/5，求x。"
+            "A roll was x m long. After 1.5 m was cut off, 40% of the remaining length measured 1.6 m. Find x.",
+            "一卷布原長x米。剪去1.5米後，餘下長度的40%是1.6米。求x。"
           ],
           "feedback": [
-            "x = 11/2. In 0.4*(x-1.5)=8/5, substitution gives 8/5 = 8/5.",
-            "x = 11/2。代入0.4*(x-1.5)=8/5，得8/5 = 8/5。"
+            "0.4 × (x − 1.5) = 1.6. The remaining length is 1.6 ÷ 0.4 = 4 m. Add back 1.5 m to get x = 5.5.",
+            "0.4 × (x − 1.5) = 1.6。餘下1.6 ÷ 0.4 = 4米，加回1.5米得x = 5.5。"
           ]
         },
         {
@@ -901,20 +901,20 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "5/2",
-          "id": "p6-brackets-normal-3",
+          "id": "p6-brackets-normal-3-r2",
           "lesson": "p6-brackets",
           "objective": "6A1.1",
           "hint": [
-            "Divide both sides by the number outside the brackets first.",
-            "先把兩邊除以括號外的數。"
+            "What amount was in the jug just after adding water?",
+            "加水後壺裏共有多少水？"
           ],
           "prompt": [
-            "Solve 2/3 × (x+1/2)=2. Find x.",
-            "解2/3 × (x+1/2)=2，求x。"
+            "A jug held x L. After adding half a litre, two thirds of the new amount filled a 2 L bottle exactly. Find x.",
+            "壺裏原有x升水。加入半升後，總水量的三分之二剛好裝滿一個2升的瓶。求x。"
           ],
           "feedback": [
-            "x = 5/2. In 2/3*(x+1/2)=2, substitution gives 2 = 2.",
-            "x = 5/2。代入2/3*(x+1/2)=2，得2 = 2。"
+            "Two thirds of (x + 1/2) is 2. The new amount is 2 ÷ (2/3) = 3 L. The original amount was 3 − 0.5 = 2.5 L.",
+            "(x + 1/2)的三分之二是2。加水後有2 ÷ (2/3) = 3升，原有3 − 0.5 = 2.5升。"
           ]
         }
       ],
@@ -929,25 +929,25 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "19/5",
-          "id": "p6-brackets-difficult-1",
+          "id": "p6-brackets-difficult-1-r2",
           "lesson": "p6-brackets",
           "objective": "6A1.1",
           "hint": [
-            "Divide both sides by the number outside the brackets first.",
-            "先把兩邊除以括號外的數。"
+            "Which terms are inside the brackets?",
+            "括號內有哪些項？"
           ],
           "prompt": [
-            "Solve 1.25 × (x-0.6)=4. Find x.",
-            "解1.25 × (x-0.6)=4，求x。"
+            "Jo rewrites 1.25 × (x − 0.6) = 4 as 1.25x − 0.6 = 4. Find x and explain the missing multiplication.",
+            "小祖把1.25 × (x − 0.6) = 4改寫成1.25x − 0.6 = 4。求x並解釋他漏了哪一步乘法。"
           ],
           "feedback": [
-            "x = 19/5. In 1.25*(x-0.6)=4, substitution gives 4 = 4.",
-            "x = 19/5。代入1.25*(x-0.6)=4，得4 = 4。"
+            "Both terms are multiplied by 1.25, so the amount subtracted is 1.25 × 0.6 = 0.75. Dividing the original equation by 1.25 gives x − 0.6 = 3.2, so x = 3.8.",
+            "括號內兩項都要乘1.25，所以應減去1.25 × 0.6 = 0.75。原式兩邊同除以1.25，得x − 0.6 = 3.2，所以x = 3.8。"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Show the same operation on both sides and check x.",
-            "寫出兩邊相同的運算，並檢查x。"
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         },
         {
@@ -960,25 +960,25 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "7/4",
-          "id": "p6-brackets-difficult-2",
+          "id": "p6-brackets-difficult-2-r2",
           "lesson": "p6-brackets",
           "objective": "6A1.1",
           "hint": [
-            "Divide both sides by the number outside the brackets first.",
-            "先把兩邊除以括號外的數。"
+            "Treat the entire bracket as one number.",
+            "把整個括號當作一個數。"
           ],
           "prompt": [
-            "Solve 40% × (x+1/4)=4/5. Find x.",
-            "解40% × (x+1/4)=4/5，求x。"
+            "In 40% × (x + 1/4) = 4/5, Kit subtracts 1/4 from 4/5 before dividing by 40%. Find x and explain the order you use.",
+            "解40% × (x + 1/4) = 4/5時，小傑先從4/5減去1/4，再除以40%。求x並解釋你的運算次序。"
           ],
           "feedback": [
-            "x = 7/4. In 40%*(x+1/4)=4/5, substitution gives 4/5 = 4/5.",
-            "x = 7/4。代入40%*(x+1/4)=4/5，得4/5 = 4/5。"
+            "The last operation was multiplying the sum by 0.4. Undo it first. x + 1/4 = 0.8 ÷ 0.4 = 2, so x = 7/4.",
+            "最後一步是把和乘0.4，所以先除以0.4。x + 1/4 = 0.8 ÷ 0.4 = 2，得x = 7/4。"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Show the same operation on both sides and check x.",
-            "寫出兩邊相同的運算，並檢查x。"
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         },
         {
@@ -991,25 +991,25 @@ window.MathQuizP6EquationsData={
           "type": "value",
           "variable": "x",
           "answer": "17/3",
-          "id": "p6-brackets-difficult-3",
+          "id": "p6-brackets-difficult-3-r2",
           "lesson": "p6-brackets",
           "objective": "6A1.1",
           "hint": [
-            "Divide both sides by the number outside the brackets first.",
-            "先把兩邊除以括號外的數。"
+            "Which expression is multiplied by three fifths?",
+            "哪個式子乘以五分之三？"
           ],
           "prompt": [
-            "Solve 3/5 × (x-2/3)=3. Find x.",
-            "解3/5 × (x-2/3)=3，求x。"
+            "For (3/5) × (x − 2/3) = 3, May says x = 5 because three fifths of 5 is 3. Explain what 5 represents and find x.",
+            "解(3/5) × (x − 2/3) = 3時，小美說5的五分之三是3，所以x = 5。解釋5代表甚麼，並求x。"
           ],
           "feedback": [
-            "x = 17/3. In 3/5*(x-2/3)=3, substitution gives 3 = 3.",
-            "x = 17/3。代入3/5*(x-2/3)=3，得3 = 3。"
+            "The bracket equals 3 ÷ (3/5) = 5. Thus x − 2/3 = 5. Add back 2/3 to get x = 17/3.",
+            "括號內的值是3 ÷ (3/5) = 5，即x − 2/3 = 5。兩邊同加2/3，得x = 17/3。"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Show the same operation on both sides and check x.",
-            "寫出兩邊相同的運算，並檢查x。"
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         }
       ]
