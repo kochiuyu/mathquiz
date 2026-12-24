@@ -153,47 +153,47 @@ window.MathQuizP5Data={
       ],
       "normal": [
         {
-          "id": "p5-nextplace-normal-1",
+          "id": "p5-nextplace-normal-1-r2",
           "lesson": "p5-nextplace",
           "objective": "5N1.1",
           "type": "number",
           "prompt": [
-            "4 × 1,000,000 = ?",
-            "4 × 1,000,000 = ？"
+            "A museum has 40 boxes of 100,000 stamps each. How many groups of one million stamps is that?",
+            "博物館有40箱郵票，每箱有十萬枚。以百萬枚為單位，郵票總數是多少？"
           ],
-          "answer": "4000000",
+          "answer": "4",
           "feedback": [
-            "4 groups of 1,000,000 make 4,000,000.",
-            "4組1,000,000是4,000,000。"
+            "10 boxes make 1,000,000 stamps. So 40 ÷ 10 = 4 groups of one million.",
+            "10箱共有一百萬枚郵票，所以40 ÷ 10 = 4，即四百萬枚。"
           ],
           "hint": [
-            "Ten of one place make one of the next.",
-            "十個同一數位的單位可換成下一數位的一個單位。"
+            "How many boxes make one million?",
+            "多少箱合共有一百萬枚？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
             "product",
             4,
-            1000000
+            1
           ]
         },
         {
-          "id": "p5-nextplace-normal-2",
+          "id": "p5-nextplace-normal-2-r2",
           "lesson": "p5-nextplace",
           "objective": "5N1.1",
           "type": "number",
           "prompt": [
-            "8 × 10,000,000 = ?",
-            "8 × 10,000,000 = ？"
+            "A counter starts at 30,000,000. Each press adds ten million. What does it show after five presses?",
+            "計數器開始時顯示30,000,000，每按一次便增加一千萬。按五次後顯示甚麼數？"
           ],
           "answer": "80000000",
           "feedback": [
-            "8 groups of 10,000,000 make 80,000,000.",
-            "8組10,000,000是80,000,000。"
+            "There are 3 tens of millions at first. Another 5 make 8 tens of millions, or 80,000,000.",
+            "原有3個一千萬，再加5個就是8個一千萬，即80,000,000。"
           ],
           "hint": [
-            "Ten of one place make one of the next.",
-            "十個同一數位的單位可換成下一數位的一個單位。"
+            "How many tens of millions are there at the start?",
+            "開始時有多少個一千萬？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -203,22 +203,22 @@ window.MathQuizP5Data={
           ]
         },
         {
-          "id": "p5-nextplace-normal-3",
+          "id": "p5-nextplace-normal-3-r2",
           "lesson": "p5-nextplace",
           "objective": "5N1.1",
           "type": "number",
           "prompt": [
-            "3 × 100,000,000 = ?",
-            "3 × 100,000,000 = ？"
+            "On a place-value chart, 30 counters are in the ten millions column. What number do they represent altogether?",
+            "數位表的千萬位上有30粒算珠。它們合共代表甚麼數？"
           ],
           "answer": "300000000",
           "feedback": [
-            "3 groups of 100,000,000 make 300,000,000.",
-            "3組100,000,000是300,000,000。"
+            "Every 10 ten millions make 100,000,000. Three groups make 300,000,000.",
+            "每10個一千萬合成一億。30個一千萬是三億，即300,000,000。"
           ],
           "hint": [
-            "Ten of one place make one of the next.",
-            "十個同一數位的單位可換成下一數位的一個單位。"
+            "Exchange ten counters at a time for a counter one place to the left.",
+            "每次把10粒算珠換成左邊相鄰數位的1粒。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -230,78 +230,93 @@ window.MathQuizP5Data={
       ],
       "difficult": [
         {
-          "id": "p5-nextplace-difficult-1",
+          "id": "p5-nextplace-difficult-1-r2",
           "lesson": "p5-nextplace",
           "objective": "5N1.1",
           "type": "number",
           "prompt": [
-            "7 × 100,000,000 = ?",
-            "7 × 100,000,000 = ？"
+            "Yan exchanges 70 ten-million counters for 7 counters and writes 70,000,000. What number should she write? Explain where the 7 belongs.",
+            "小欣把70粒代表一千萬的算珠換成7粒算珠，寫成70,000,000。她應寫甚麼數？解釋7應放在哪一位。"
           ],
           "answer": "700000000",
           "feedback": [
-            "7 groups of 100,000,000 make 700,000,000.",
-            "7組100,000,000是700,000,000。"
+            "Ten ten millions make one hundred million. The 7 belongs in the hundred millions place, so the value is 700,000,000. Yan left the 7 one place too far right.",
+            "10個一千萬是一億。7應在億位，正確的數是700,000,000。小欣把7寫在右邊相鄰的千萬位了。"
           ],
           "hint": [
-            "Ten of one place make one of the next.",
-            "十個同一數位的單位可換成下一數位的一個單位。"
+            "After the exchange, what is each new counter worth?",
+            "換算後，每粒新算珠代表多少？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
             "product",
             7,
             100000000
+          ],
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         },
         {
-          "id": "p5-nextplace-difficult-2",
+          "id": "p5-nextplace-difficult-2-r2",
           "lesson": "p5-nextplace",
           "objective": "5N1.1",
           "type": "number",
           "prompt": [
-            "9 × 1,000,000 = ?",
-            "9 × 1,000,000 = ？"
+            "A pupil moves one counter from the millions column to the ten millions column. By how much does the number increase? Explain.",
+            "同學把一粒算珠從百萬位移到千萬位。原數增加了多少？解釋原因。"
           ],
           "answer": "9000000",
           "feedback": [
-            "9 groups of 1,000,000 make 9,000,000.",
-            "9組1,000,000是9,000,000。"
+            "The move adds 10,000,000 but removes 1,000,000. The increase is 10,000,000 − 1,000,000 = 9,000,000.",
+            "千萬位增加一千萬，百萬位同時減少一百萬。原數增加10,000,000 − 1,000,000 = 9,000,000。"
           ],
           "hint": [
-            "Ten of one place make one of the next.",
-            "十個同一數位的單位可換成下一數位的一個單位。"
+            "What value disappears when the counter moves?",
+            "算珠移走後，原來的數位少了多少？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
             "product",
             9,
             1000000
+          ],
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         },
         {
-          "id": "p5-nextplace-difficult-3",
+          "id": "p5-nextplace-difficult-3-r2",
           "lesson": "p5-nextplace",
           "objective": "5N1.1",
           "type": "number",
           "prompt": [
-            "5 × 10,000,000 = ?",
-            "5 × 10,000,000 = ？"
+            "14 counters show 41,000,000 using only the millions and ten millions columns. One counter moves one place left, from millions to ten millions. What is the new number? Explain how you found the starting arrangement.",
+            "14粒算珠只放在百萬位和千萬位，表示41,000,000。把其中一粒從百萬位移到千萬位。新數是多少？解釋原來兩個數位各有多少粒算珠。"
           ],
           "answer": "50000000",
           "feedback": [
-            "5 groups of 10,000,000 make 50,000,000.",
-            "5組10,000,000是50,000,000。"
+            "Exchange one ten million for 10 millions. Now 3 + 11 = 14 counters show 41,000,000. After the move, 4 ten millions and 10 millions make 50,000,000.",
+            "把1個一千萬換成10個一百萬，千萬位有3粒，百萬位有11粒，共14粒。移動後有4個一千萬和10個一百萬，合共50,000,000。"
           ],
           "hint": [
-            "Ten of one place make one of the next.",
-            "十個同一數位的單位可換成下一數位的一個單位。"
+            "Start with 4 tens of millions and 1 million. How can you show the same number with more counters?",
+            "先用4粒千萬位算珠和1粒百萬位算珠。怎樣用更多算珠表示同一個數？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
             "product",
             5,
             10000000
+          ],
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         }
       ]
@@ -1167,22 +1182,22 @@ window.MathQuizP5Data={
       ],
       "normal": [
         {
-          "id": "p5-roundlarge-normal-1",
+          "id": "p5-roundlarge-normal-1-r2",
           "lesson": "p5-roundlarge",
           "objective": "5N1.3",
           "type": "number",
           "prompt": [
-            "Round 4,750,000 to the nearest hundred thousand.",
-            "把4,750,000四捨五入至最接近的十萬位。"
+            "A library holds 4,749,000 books and receives 1,000 more. Round the new total to the nearest hundred thousand.",
+            "圖書館原有4,749,000本書，再收到1,000本。把新總數四捨五入至十萬位。"
           ],
           "answer": "4800000",
           "feedback": [
-            "Neighbours: 4,700,000, 4,800,000. 4,750,000 ≈ 4,800,000.",
-            "相鄰倍數：4,700,000、4,800,000。4,750,000 ≈ 4,800,000。"
+            "4,749,000 + 1,000 = 4,750,000. This is halfway between 4,700,000 and 4,800,000, so round up to 4,800,000.",
+            "4,749,000 + 1,000 = 4,750,000，剛好在4,700,000和4,800,000的正中間，進位得4,800,000。"
           ],
           "hint": [
-            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
-            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
+            "Find the exact total before rounding.",
+            "先求準確總數，再取近似值。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1192,130 +1207,145 @@ window.MathQuizP5Data={
           ]
         },
         {
-          "id": "p5-roundlarge-normal-2",
+          "id": "p5-roundlarge-normal-2-r2",
           "lesson": "p5-roundlarge",
           "objective": "5N1.3",
           "type": "number",
           "prompt": [
-            "Round 81,500,000 to the nearest million.",
-            "把81,500,000四捨五入至最接近的百萬位。"
+            "A city records 12,508,000 visits. It removes 9,000 duplicate entries. Round the corrected count to the nearest million.",
+            "某市錄得12,508,000人次，刪去9,000項重複記錄後，把修正後的人次四捨五入至百萬位。"
           ],
-          "answer": "82000000",
+          "answer": "12000000",
           "feedback": [
-            "Neighbours: 81,000,000, 82,000,000. 81,500,000 ≈ 82,000,000.",
-            "相鄰倍數：81,000,000、82,000,000。81,500,000 ≈ 82,000,000。"
+            "12,508,000 − 9,000 = 12,499,000. This is below 12,500,000, so it rounds to 12,000,000.",
+            "12,508,000 − 9,000 = 12,499,000，比12,500,000小，所以取12,000,000。"
           ],
           "hint": [
-            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
-            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
+            "Compare the corrected number with the halfway point.",
+            "比較修正後的數和中間值。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
             "round",
-            81500000,
+            12499000,
             1000000
           ]
         },
         {
-          "id": "p5-roundlarge-normal-3",
+          "id": "p5-roundlarge-normal-3-r2",
           "lesson": "p5-roundlarge",
           "objective": "5N1.3",
           "type": "number",
           "prompt": [
-            "Round 234,999,999 to the nearest ten million.",
-            "把234,999,999四捨五入至最接近的千萬位。"
+            "Two games have 47,300,000 and 51,900,000 downloads. Round the combined total to the nearest ten million.",
+            "兩款遊戲分別有47,300,000次和51,900,000次下載。把總下載次數四捨五入至千萬位。"
           ],
-          "answer": "230000000",
+          "answer": "100000000",
           "feedback": [
-            "Neighbours: 230,000,000, 240,000,000. 234,999,999 ≈ 230,000,000.",
-            "相鄰倍數：230,000,000、240,000,000。234,999,999 ≈ 230,000,000。"
+            "The total is 99,200,000. It is only 800,000 below 100,000,000, so it rounds to 100,000,000.",
+            "總和是99,200,000，只比100,000,000少800,000，所以取100,000,000。"
           ],
           "hint": [
-            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
-            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
+            "Which two multiples of ten million surround the sum?",
+            "總和在哪兩個相鄰的一千萬的倍數之間？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
             "round",
-            234999999,
+            99200000,
             10000000
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p5-roundlarge-difficult-1",
+          "id": "p5-roundlarge-difficult-1-r2",
           "lesson": "p5-roundlarge",
           "objective": "5N1.3",
           "type": "number",
           "prompt": [
-            "Round 350,000,000 to the nearest hundred million.",
-            "把350,000,000四捨五入至最接近的億位。"
+            "Kai rounds 349,900,000 to 350,000,000 and then to 400,000,000. Round the original number directly to the nearest hundred million. Explain the difference.",
+            "小佳先把349,900,000取近似值為350,000,000，再取近似值為400,000,000。把原數直接四捨五入至億位，並解釋結果為何不同。"
           ],
-          "answer": "400000000",
+          "answer": "300000000",
           "feedback": [
-            "Neighbours: 300,000,000, 400,000,000. 350,000,000 ≈ 400,000,000.",
-            "相鄰倍數：300,000,000、400,000,000。350,000,000 ≈ 400,000,000。"
+            "The original is below 350,000,000, so it rounds to 300,000,000. The first rounding raised it to the midpoint and changed the result.",
+            "原數小於350,000,000，應取300,000,000。小佳第一次取近似值時把數提高至中間值，令結果改變了。"
           ],
           "hint": [
-            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
-            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
+            "Which number should you compare with the midpoint?",
+            "應該用哪個數與中間值比較？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
             "round",
-            350000000,
+            349900000,
             100000000
+          ],
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         },
         {
-          "id": "p5-roundlarge-difficult-2",
+          "id": "p5-roundlarge-difficult-2-r2",
           "lesson": "p5-roundlarge",
           "objective": "5N1.3",
           "type": "number",
           "prompt": [
-            "Round 400,000,000 to the nearest hundred million.",
-            "把400,000,000四捨五入至最接近的億位。"
+            "Two halls each record 249,000,000 visits over many years. Lin rounds each to the nearest hundred million before adding. Find the combined total rounded once to the nearest hundred million. Explain why Lin gets less.",
+            "兩個展館多年來各錄得249,000,000人次。小蓮先把兩個數各自四捨五入至億位，再相加。先求總和才四捨五入至億位，結果是多少？解釋小蓮的結果為何較小。"
           ],
-          "answer": "400000000",
+          "answer": "500000000",
           "feedback": [
-            "Neighbours: 400,000,000, 500,000,000. 400,000,000 ≈ 400,000,000.",
-            "相鄰倍數：400,000,000、500,000,000。400,000,000 ≈ 400,000,000。"
+            "249,000,000 × 2 = 498,000,000 rounds to 500,000,000. Lin drops 49,000,000 twice and gets only 400,000,000.",
+            "249,000,000 × 2 = 498,000,000，取近似值為500,000,000。小蓮兩次各捨去49,000,000，只得400,000,000。"
           ],
           "hint": [
-            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
-            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
+            "How much does Lin leave out for each hall?",
+            "小蓮每個展館少計了多少人次？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
             "round",
-            400000000,
+            498000000,
             100000000
+          ],
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         },
         {
-          "id": "p5-roundlarge-difficult-3",
+          "id": "p5-roundlarge-difficult-3-r2",
           "lesson": "p5-roundlarge",
           "objective": "5N1.3",
           "type": "number",
           "prompt": [
-            "Round 999,999,999 to the nearest hundred million.",
-            "把999,999,999四捨五入至最接近的億位。"
+            "A website has 949,999,999 views. One more view arrives. Round the new count to the nearest hundred million. Explain why the rounded count changes by far more than one.",
+            "網站有949,999,999次瀏覽，再增加一次。把新次數四捨五入至億位，並解釋為何近似值的增幅遠超過一。"
           ],
           "answer": "1000000000",
           "feedback": [
-            "Neighbours: 900,000,000, 1,000,000,000. 999,999,999 ≈ 1,000,000,000.",
-            "相鄰倍數：900,000,000、1,000,000,000。999,999,999 ≈ 1,000,000,000。"
+            "The original rounds to 900,000,000. Adding one reaches 950,000,000, exactly halfway, so the rounded count jumps to 1,000,000,000.",
+            "原數取近似值為900,000,000。加一後剛好達到中間值950,000,000，要進位至1,000,000,000。"
           ],
           "hint": [
-            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
-            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
+            "Where is the boundary between the two rounded counts?",
+            "兩個近似值的分界在哪裏？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
             "round",
-            999999999,
+            950000000,
             100000000
+          ],
+          "requiredReason": true,
+          "reasonLabel": [
+            "Explain your reasoning",
+            "解釋你的想法"
           ]
         }
       ]

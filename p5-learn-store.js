@@ -3,7 +3,7 @@ const ids=['p5-nextplace','p5-readzeros','p5-countcompare','p5-roundlarge','p5-e
 const text=x=>typeof x==='string'?x.replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g,'').slice(0,1200):'',obj=x=>x&&typeof x==='object'&&!Array.isArray(x),fields=(v,keys)=>Object.fromEntries(keys.map(k=>[k,text(v?.[k])])),full=(v,keys)=>obj(v)&&keys.every(k=>text(v[k]).trim()),date=x=>/^\d{4}-\d{2}-\d{2}$/.test(x)&&+x.slice(0,4)>=1900&&+x.slice(0,4)<2200&&!isNaN(Date.parse(x))&&new Date(x).toISOString().slice(0,10)===x;
 const normalize=x=>String(x??'').normalize('NFKC').trim(),number=x=>{const v=normalize(x);if(!/^(?:\d{1,10}|\d{1,3}(?:,\d{3}){1,3})$/.test(v))return null;const n=Number(v.replace(/,/g,''));return Number.isSafeInteger(n)&&n<=1000000000?String(n):null;};
 const canonical=(q,raw)=>q.type==='choice'?(q.options.some(o=>o[0]===raw)?raw:null):number(raw),correct=(q,raw)=>canonical(q,raw)!==null&&canonical(q,raw)===q.answer;
-const taskID=k=>/^p5-ncheck-([1-9]|1[012])$/.test(k)||ids.some(id=>new RegExp('^'+id+'-(together-[12]|(easy|normal|difficult)-[123])$').test(k));
+const taskID=k=>/^p5-roundlarge-(normal|difficult)-[123]-r2$/.test(k)||/^p5-nextplace-(normal|difficult)-[123]-r2$/.test(k)||/^p5-ncheck-([1-9]|1[012])$/.test(k)||ids.some(id=>new RegExp('^'+id+'-(together-[12]|(easy|normal|difficult)-[123])$').test(k));
 const response=v=>fields(v,['answer','reason','help']),obs=v=>fields(v,['status','date','task','words','help']);
 const observed=v=>obj(v)&&statuses.includes(v.status)&&(v.status==='unobserved'||date(v.date)&&full(v,['task','words','help']));
 const empty=()=>({version:1,revision:0,cursor:{lesson:ids[0],stage:'learn'},seen:{},attempts:{},notes:{},inquiry:{},sample:{},collection:{}});
