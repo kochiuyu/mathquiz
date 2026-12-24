@@ -86,23 +86,27 @@ window.MathQuizP6AnglesData={
       ],
       "easy": [
         {
-          "id": "p6-degree-easy-1",
+          "id": "p6-degree-easy-1-r2",
           "lesson": "p6-degree",
           "objective": "6M1.1",
           "type": "number",
           "hint": [
-            "One full turn is 360°. A right angle is 90°.",
-            "一周是360°，直角是90°。"
+            "How many right angles make a half turn?",
+            "半周有多少個直角？"
           ],
           "requiredReason": false,
           "prompt": [
-            "How many degrees is a full turn? One full turn is 360°. A right angle is 90°.",
-            "一周是多少度？一周是360°，直角是90°。"
+            "A wheel makes half a turn. How many degrees does it turn?",
+            "車輪轉了半周，即是多少度？"
           ],
-          "answer": "360",
+          "answer": "180",
           "feedback": [
-            "A full turn = 360°. Use 360° for one full turn.",
-            "一周 = 360°，一周是360°。"
+            "Half a turn makes a straight angle. Two right angles give 2 × 90° = 180°.",
+            "半周形成一個平角，等於兩個直角，即2 × 90°＝180°。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         },
         {
@@ -148,137 +152,161 @@ window.MathQuizP6AnglesData={
       ],
       "normal": [
         {
-          "id": "p6-degree-normal-1",
+          "id": "p6-degree-normal-1-r2",
           "lesson": "p6-degree",
           "objective": "6M1.1",
           "type": "number",
           "hint": [
-            "One full turn is 360°. A right angle is 90°.",
-            "一周是360°，直角是90°。"
+            "Share one full turn equally.",
+            "把一周等分。"
           ],
           "requiredReason": false,
           "prompt": [
-            "How many degrees is a right angle?",
-            "直角是多少度？"
+            "Three equal turns take a pointer once round a dial. How many degrees is each turn?",
+            "指針每次轉動相同的角度，轉三次剛好一周。每次轉多少度？"
           ],
-          "answer": "90",
+          "answer": "120",
           "feedback": [
-            "A right angle = 90°. Use 360° for one full turn.",
-            "直角 = 90°，一周是360°。"
+            "One full turn is 360°. Each turn is 360° ÷ 3 = 120°.",
+            "一周是360°，每次轉360° ÷ 3＝120°。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         },
         {
-          "id": "p6-degree-normal-2",
+          "id": "p6-degree-normal-2-r2",
           "lesson": "p6-degree",
           "objective": "6M1.1",
           "type": "number",
           "hint": [
-            "One full turn is 360°. A right angle is 90°.",
-            "一周是360°，直角是90°。"
+            "Count spaces between numbers on the clock face.",
+            "數一數鐘面上兩個數字之間相隔多少大格。"
           ],
           "requiredReason": false,
           "prompt": [
-            "How many degrees is a straight angle?",
-            "平角是多少度？"
+            "The minute hand moves from 2 to 7 in 25 minutes. How many degrees does it turn?",
+            "分針用25分鐘從2走到7，轉了多少度？"
           ],
-          "answer": "180",
+          "answer": "150",
           "feedback": [
-            "A straight angle = 180°. Use 360° for one full turn.",
-            "平角 = 180°，一周是360°。"
+            "Each space is 360° ÷ 12 = 30°. From 2 to 7 there are five spaces, so the turn is 5 × 30° = 150°.",
+            "每大格是360° ÷ 12＝30°。從2到7相隔五大格，分針轉了5 × 30°＝150°。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         },
         {
-          "id": "p6-degree-normal-3",
+          "id": "p6-degree-normal-3-r2",
           "lesson": "p6-degree",
           "objective": "6M1.1",
           "type": "number",
           "hint": [
-            "One full turn is 360°. A right angle is 90°.",
-            "一周是360°，直角是90°。"
+            "Express both turns in degrees.",
+            "把兩次轉動都換算成度數。"
           ],
           "requiredReason": false,
           "prompt": [
-            "How many degrees is a round angle?",
-            "周角是多少度？"
+            "A dancer turns clockwise through half a turn and then another eighth of a turn. How many degrees does she turn altogether?",
+            "舞蹈員順時針轉半周，再沿同一方向轉八分之一周。她共轉了多少度？"
           ],
-          "answer": "360",
+          "answer": "225",
           "feedback": [
-            "A round angle = 360°. Use 360° for one full turn.",
-            "周角 = 360°，一周是360°。"
+            "Half a turn is 180°. One eighth is 360° ÷ 8 = 45°. The total is 180° + 45° = 225°.",
+            "半周是180°，八分之一周是360° ÷ 8＝45°。共轉180°＋45°＝225°。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-degree-difficult-1",
+          "id": "p6-degree-difficult-1-r2",
           "lesson": "p6-degree",
           "objective": "6M1.1",
           "type": "number",
           "hint": [
-            "One full turn is 360°. A right angle is 90°.",
-            "一周是360°，直角是90°。"
+            "Which part of the turn is shared equally?",
+            "哪部分需要平均分成四份？"
           ],
           "requiredReason": true,
           "prompt": [
-            "How many degrees is half a right angle?",
-            "直角的一半是多少度？"
+            "A robot makes four equal clockwise turns and then one more turn of 60° clockwise. That makes exactly one full turn. How many degrees was each equal turn? Explain.",
+            "機械人順時針轉了四次，每次角度相同，再順時針轉60°，剛好轉了一周。之前每次轉多少度？說明理由。"
           ],
-          "answer": "45",
+          "answer": "75",
           "feedback": [
-            "Half a right angle = 45°. Use 360° for one full turn.",
-            "直角的一半 = 45°，一周是360°。"
+            "Remove the final 60° first. The four equal turns cover 360° − 60° = 300°, so each is 300° ÷ 4 = 75°.",
+            "先扣除最後的60°，四次共轉360°－60°＝300°。每次轉300° ÷ 4＝75°。"
           ],
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣檢查？"
+            "Explain your reasoning.",
+            "說明理由。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         },
         {
-          "id": "p6-degree-difficult-2",
+          "id": "p6-degree-difficult-2-r2",
           "lesson": "p6-degree",
           "objective": "6M1.1",
           "type": "number",
           "hint": [
-            "One full turn is 360°. A right angle is 90°.",
-            "一周是360°，直角是90°。"
+            "Trace both turns with a pencil pointing forwards.",
+            "用筆尖指向前方，模擬兩次轉動。"
           ],
           "requiredReason": true,
           "prompt": [
-            "How many degrees is one and a half right angles?",
-            "一個半直角是多少度？"
+            "A toy car turns right through 135°, then left through 45°. Kai adds the angles and says it now faces backwards. How many degrees to the right of its starting direction does it face? Explain.",
+            "玩具車先右轉135°，再左轉45°。小佳把兩角相加，說車頭現在朝向原來的反方向。車頭實際比原來的方向向右偏了多少度？解釋原因。"
           ],
-          "answer": "135",
+          "answer": "90",
           "feedback": [
-            "One and a half right angles = 135°. Use 360° for one full turn.",
-            "一個半直角 = 135°，一周是360°。"
+            "The left turn cancels part of the right turn. The change in direction is 135° − 45° = 90° to the right. The sum counts all movement.",
+            "左轉抵消了部分右轉。方向向右改變了135°－45°＝90°。相加只算出兩次共轉了多少度。"
           ],
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣檢查？"
+            "Explain your reasoning.",
+            "說明理由。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         },
         {
-          "id": "p6-degree-difficult-3",
+          "id": "p6-degree-difficult-3-r2",
           "lesson": "p6-degree",
           "objective": "6M1.1",
           "type": "number",
           "hint": [
-            "One full turn is 360°. A right angle is 90°.",
-            "一周是360°，直角是90°。"
+            "Describe both positions using the same direction from the start.",
+            "從起點沿同一方向描述兩個位置。"
           ],
           "requiredReason": true,
           "prompt": [
-            "How many degrees is three right angles?",
-            "三個直角是多少度？"
+            "A pointer turns clockwise by three quarters of a turn. It may now turn either way to face a mark 60° anticlockwise from its original direction. How many degrees is the shortest turn? Explain.",
+            "指針順時針轉了四分之三周。目標在原來方向逆時針60°的位置。現在可向任一方向轉動，最少要轉多少度才能指向目標？說明理由。"
           ],
-          "answer": "270",
+          "answer": "30",
           "feedback": [
-            "Three right angles = 270°. Use 360° for one full turn.",
-            "三個直角 = 270°，一周是360°。"
+            "Three quarters clockwise ends 90° anticlockwise from the start. The target is 60° anticlockwise from the start. Turning clockwise by 90° − 60° = 30° reaches it. The other route is 330°.",
+            "順時針轉四分之三周，終點相當於由起點逆時針轉90°。目標在逆時針60°處，只須順時針轉90°－60°＝30°。另一方向要轉330°。"
           ],
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣檢查？"
+            "Explain your reasoning.",
+            "說明理由。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         }
       ]
@@ -441,13 +469,13 @@ window.MathQuizP6AnglesData={
       ],
       "normal": [
         {
-          "id": "p6-protractor-normal-1",
+          "id": "p6-protractor-normal-1-r2",
           "lesson": "p6-protractor",
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Put the centre on the vertex. Start from the baseline’s 0.",
-            "中心對準頂點，由底邊的0起讀。"
+            "Read from the zero on OA.",
+            "從OA所在的0刻度讀起。"
           ],
           "requiredReason": false,
           "angle": {
@@ -458,23 +486,27 @@ window.MathQuizP6AnglesData={
             "protractor": true
           },
           "prompt": [
-            "Read the marked angle in degrees.",
-            "讀出弧線所示的角是多少度。"
+            "A door opens through the marked angle. How many more degrees will make a right angle?",
+            "門打開了圖示的角度。還要打開多少度才成直角？"
           ],
-          "answer": "55",
+          "answer": "35",
           "feedback": [
-            "The marked angle is 55°. Read from the baseline’s zero.",
-            "所示的角是55°。由底邊的0起讀。"
+            "The opening is 55°. It needs another 90° − 55° = 35°.",
+            "門打開了55°，還差90°－55°＝35°。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         },
         {
-          "id": "p6-protractor-normal-2",
+          "id": "p6-protractor-normal-2-r2",
           "lesson": "p6-protractor",
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Put the centre on the vertex. Start from the baseline’s 0.",
-            "中心對準頂點，由底邊的0起讀。"
+            "Check which scale gives an obtuse angle.",
+            "看看哪一圈刻度讀出鈍角。"
           ],
           "requiredReason": false,
           "angle": {
@@ -485,23 +517,27 @@ window.MathQuizP6AnglesData={
             "protractor": true
           },
           "prompt": [
-            "Read the marked angle in degrees.",
-            "讀出弧線所示的角是多少度。"
+            "A hinge should open to 90°. By how many degrees has it opened too far?",
+            "鉸位應張開90°。圖中多張開了多少度？"
           ],
-          "answer": "105",
+          "answer": "15",
           "feedback": [
-            "The marked angle is 105°. Read from the baseline’s zero.",
-            "所示的角是105°。由底邊的0起讀。"
+            "From OA the reading is 105°. The excess is 105° − 90° = 15°.",
+            "由OA讀得105°，多了105°－90°＝15°。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         },
         {
-          "id": "p6-protractor-normal-3",
+          "id": "p6-protractor-normal-3-r2",
           "lesson": "p6-protractor",
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Put the centre on the vertex. Start from the baseline’s 0.",
-            "中心對準頂點，由底邊的0起讀。"
+            "The two angles form a straight angle.",
+            "兩角合成一個平角。"
           ],
           "requiredReason": false,
           "angle": {
@@ -512,25 +548,29 @@ window.MathQuizP6AnglesData={
             "protractor": true
           },
           "prompt": [
-            "Read the marked angle in degrees.",
-            "讀出弧線所示的角是多少度。"
+            "Extend AO past O. How many degrees are between the extension and OB on the shorter arc?",
+            "把AO延長至越過O。延長線與OB所成的較小角是多少度？"
           ],
-          "answer": "155",
+          "answer": "25",
           "feedback": [
-            "The marked angle is 155°. Read from the baseline’s zero.",
-            "所示的角是155°。由底邊的0起讀。"
+            "The marked angle measures 155°. The remaining angle is 180° − 155° = 25°.",
+            "所示的角是155°，餘下的角是180°－155°＝25°。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-protractor-difficult-1",
+          "id": "p6-protractor-difficult-1-r2",
           "lesson": "p6-protractor",
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Put the centre on the vertex. Start from the baseline’s 0.",
-            "中心對準頂點，由底邊的0起讀。"
+            "Compare the two zeros and check the shape of the angle.",
+            "比較兩個0刻度，再觀察角的形狀。"
           ],
           "requiredReason": true,
           "angle": {
@@ -541,27 +581,31 @@ window.MathQuizP6AnglesData={
             "protractor": true
           },
           "prompt": [
-            "Read the marked angle in degrees.",
-            "讀出弧線所示的角是多少度。"
+            "Kit reads 115°. By how many degrees is his reading wrong? Explain why.",
+            "小傑讀得115°。他的讀數相差多少度？說明原因。"
           ],
-          "answer": "65",
+          "answer": "50",
           "feedback": [
-            "The marked angle is 65°. Read from the baseline’s zero.",
-            "所示的角是65°。由底邊的0起讀。"
+            "The angle is acute. Starting at OA gives 65°. Kit used the other scale, so his reading is too large by 115° − 65° = 50°.",
+            "這是銳角。從OA讀得65°。小傑看錯了刻度，多讀了115°－65°＝50°。"
           ],
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣檢查？"
+            "Explain your reasoning.",
+            "說明理由。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         },
         {
-          "id": "p6-protractor-difficult-2",
+          "id": "p6-protractor-difficult-2-r2",
           "lesson": "p6-protractor",
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Put the centre on the vertex. Start from the baseline’s 0.",
-            "中心對準頂點，由底邊的0起讀。"
+            "Compare the unused part of a turn with one copy.",
+            "把一周餘下的角與原來的角比較。"
           ],
           "requiredReason": true,
           "angle": {
@@ -572,27 +616,31 @@ window.MathQuizP6AnglesData={
             "protractor": true
           },
           "prompt": [
-            "Read the marked angle in degrees.",
-            "讀出弧線所示的角是多少度。"
+            "Three copies fit around O without overlapping. How many degrees remain uncovered? Explain why a fourth copy cannot fit.",
+            "把三個相同的角圍着O排列，互不重疊。還餘下多少度？為甚麼放不下第四個？"
           ],
-          "answer": "115",
+          "answer": "15",
           "feedback": [
-            "The marked angle is 115°. Read from the baseline’s zero.",
-            "所示的角是115°。由底邊的0起讀。"
+            "Each measures 115°. Three cover 345°, leaving 360° − 345° = 15°. Another 115° cannot fit.",
+            "每個角是115°，三個共345°，餘下360°－345°＝15°，不足以放下另一個115°的角。"
           ],
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣檢查？"
+            "Explain your reasoning.",
+            "說明理由。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         },
         {
-          "id": "p6-protractor-difficult-3",
+          "id": "p6-protractor-difficult-3-r2",
           "lesson": "p6-protractor",
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Put the centre on the vertex. Start from the baseline’s 0.",
-            "中心對準頂點，由底邊的0起讀。"
+            "Try multiples of the reading on the scale starting at OA.",
+            "從OA讀出角度，再試算它的倍數。"
           ],
           "requiredReason": true,
           "angle": {
@@ -603,17 +651,21 @@ window.MathQuizP6AnglesData={
             "protractor": true
           },
           "prompt": [
-            "Read the marked angle in degrees.",
-            "讀出弧線所示的角是多少度。"
+            "How many whole copies of the marked angle fit side by side inside a straight angle without overlap? Explain why one more will not fit.",
+            "在一個平角內並排放置圖示的角，互不重疊，最多可放多少個完整的角？說明為甚麼不能多放一個。"
           ],
-          "answer": "25",
+          "answer": "7",
           "feedback": [
-            "The marked angle is 25°. Read from the baseline’s zero.",
-            "所示的角是25°。由底邊的0起讀。"
+            "Each is 25°. Seven cover 175°, leaving 5°. Eight would need 200°, more than 180°.",
+            "每個角是25°。七個共175°，餘下5°。八個須佔200°，超過180°。"
           ],
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣檢查？"
+            "Explain your reasoning.",
+            "說明理由。"
+          ],
+          "unitLabel": [
+            "copies",
+            "個"
           ]
         }
       ]
@@ -776,13 +828,13 @@ window.MathQuizP6AnglesData={
       ],
       "normal": [
         {
-          "id": "p6-anglescale-normal-1",
+          "id": "p6-anglescale-normal-1-r2",
           "lesson": "p6-anglescale",
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Follow the scale that starts at 0 on your baseline.",
-            "選底邊由0起的刻度。"
+            "Find the scale with its zero on OA before doubling.",
+            "先找出0刻度在OA上的一圈，再把讀數加倍。"
           ],
           "requiredReason": false,
           "angle": {
@@ -793,23 +845,27 @@ window.MathQuizP6AnglesData={
             "protractor": true
           },
           "prompt": [
-            "Read the marked angle in degrees.",
-            "讀出弧線所示的角是多少度。"
+            "A fan opens twice as wide as the marked angle. How many degrees does it open?",
+            "摺扇張開的角度是圖中所示角度的兩倍。摺扇張開多少度？"
           ],
-          "answer": "35",
+          "answer": "70",
           "feedback": [
-            "The marked angle is 35°. Read from the baseline’s zero.",
-            "所示的角是35°。由底邊的0起讀。"
+            "The outer scale starts at OA and reads 35° at OB. Twice this is 2 × 35° = 70°.",
+            "外圈從OA的0刻度開始，OB指向35°。兩倍就是2 × 35°＝70°。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         },
         {
-          "id": "p6-anglescale-normal-2",
+          "id": "p6-anglescale-normal-2-r2",
           "lesson": "p6-anglescale",
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Follow the scale that starts at 0 on your baseline.",
-            "選底邊由0起的刻度。"
+            "Start at OA. Check whether OB goes past the right-angle mark.",
+            "從OA開始，看看OB有沒有越過直角的刻度。"
           ],
           "requiredReason": false,
           "angle": {
@@ -820,23 +876,27 @@ window.MathQuizP6AnglesData={
             "protractor": true
           },
           "prompt": [
-            "Read the marked angle in degrees.",
-            "讀出弧線所示的角是多少度。"
+            "A shelf bracket should form a right angle. By how many degrees must this angle be reduced?",
+            "層架托架應成直角。圖中的角要減少多少度？"
           ],
-          "answer": "95",
+          "answer": "5",
           "feedback": [
-            "The marked angle is 95°. Read from the baseline’s zero.",
-            "所示的角是95°。由底邊的0起讀。"
+            "The inner scale reads 95°. Reduce the angle by 95° − 90° = 5°.",
+            "內圈讀得95°。要減少95°－90°＝5°。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         },
         {
-          "id": "p6-anglescale-normal-3",
+          "id": "p6-anglescale-normal-3-r2",
           "lesson": "p6-anglescale",
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Follow the scale that starts at 0 on your baseline.",
-            "選底邊由0起的刻度。"
+            "Check whether the marked angle is acute or obtuse.",
+            "觀察所示的角是銳角還是鈍角。"
           ],
           "requiredReason": false,
           "angle": {
@@ -847,25 +907,29 @@ window.MathQuizP6AnglesData={
             "protractor": true
           },
           "prompt": [
-            "Read the marked angle in degrees.",
-            "讀出弧線所示的角是多少度。"
+            "A pupil records the smaller of the two numbers at OB. How many degrees too small is this reading?",
+            "同學記下OB所指的兩個讀數中較小的一個。這個讀數比正確角度小多少度？"
           ],
-          "answer": "165",
+          "answer": "150",
           "feedback": [
-            "The marked angle is 165°. Read from the baseline’s zero.",
-            "所示的角是165°。由底邊的0起讀。"
+            "The angle is obtuse. The outer scale gives 165°, the inner gives 15°. The difference is 165° − 15° = 150°.",
+            "這是鈍角。外圈讀得165°，內圈讀得15°。相差165°－15°＝150°。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-anglescale-difficult-1",
+          "id": "p6-anglescale-difficult-1-r2",
           "lesson": "p6-anglescale",
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Follow the scale that starts at 0 on your baseline.",
-            "選底邊由0起的刻度。"
+            "Do both scales start at the same end of the baseline?",
+            "兩圈刻度是否從底邊的同一端開始？"
           ],
           "requiredReason": true,
           "angle": {
@@ -876,27 +940,31 @@ window.MathQuizP6AnglesData={
             "protractor": true
           },
           "prompt": [
-            "Read the marked angle in degrees.",
-            "讀出弧線所示的角是多少度。"
+            "Yan adds both readings at OB and claims that two copies of this angle make a straight angle. How many degrees do two copies actually cover? Explain her mistake.",
+            "小欣把OB所指的兩個讀數相加，說兩個這樣的角合成平角。兩個這樣的角實際合共多少度？解釋她的錯誤。"
           ],
-          "answer": "45",
+          "answer": "90",
           "feedback": [
-            "The marked angle is 45°. Read from the baseline’s zero.",
-            "所示的角是45°。由底邊的0起讀。"
+            "Only the inner zero lies on OA. Two copies give 45° + 45° = 90°. The 135° reading starts from the opposite end.",
+            "只有內圈的0刻度在OA上。兩角合共45°＋45°＝90°。135°是從另一端量起的讀數。"
           ],
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣檢查？"
+            "Explain your reasoning.",
+            "說明理由。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         },
         {
-          "id": "p6-anglescale-difficult-2",
+          "id": "p6-anglescale-difficult-2-r2",
           "lesson": "p6-anglescale",
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Follow the scale that starts at 0 on your baseline.",
-            "選底邊由0起的刻度。"
+            "Find the zero on OA and keep track of all three turns.",
+            "找出OA上的0刻度，記下三次轉動的角度。"
           ],
           "requiredReason": true,
           "angle": {
@@ -907,27 +975,31 @@ window.MathQuizP6AnglesData={
             "protractor": true
           },
           "prompt": [
-            "Read the marked angle in degrees.",
-            "讀出弧線所示的角是多少度。"
+            "Wai turns through the marked angle twice, then turns 95° more in the same direction. How many degrees short of one full turn is he? Explain which scale you used.",
+            "小偉沿同一方向按圖示角度轉了兩次，再轉95°。還差多少度才轉一周？說明你選用哪一圈刻度。"
           ],
-          "answer": "125",
+          "answer": "15",
           "feedback": [
-            "The marked angle is 125°. Read from the baseline’s zero.",
-            "所示的角是125°。由底邊的0起讀。"
+            "OA starts at the outer zero. Two turns of 125° and another 95° make 345°. He needs 360° − 345° = 15° more.",
+            "OA在外圈的0刻度上。轉兩次125°再轉95°，合共345°。還差360°－345°＝15°。"
           ],
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣檢查？"
+            "Explain your reasoning.",
+            "說明理由。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         },
         {
-          "id": "p6-anglescale-difficult-3",
+          "id": "p6-anglescale-difficult-3-r2",
           "lesson": "p6-anglescale",
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Follow the scale that starts at 0 on your baseline.",
-            "選底邊由0起的刻度。"
+            "Compare the readings at OB before multiplying.",
+            "先比較OB所指的兩個讀數，再考慮乘4的影響。"
           ],
           "requiredReason": true,
           "angle": {
@@ -938,17 +1010,21 @@ window.MathQuizP6AnglesData={
             "protractor": true
           },
           "prompt": [
-            "Read the marked angle in degrees.",
-            "讀出弧線所示的角是多少度。"
+            "One pupil uses the correct scale. Another uses the other scale. Each multiplies their reading by four. By how many degrees do the two totals differ? Explain.",
+            "一人選對刻度，另一人選錯了圈。兩人各把自己的讀數乘4。兩個結果相差多少度？說明理由。"
           ],
-          "answer": "75",
+          "answer": "120",
           "feedback": [
-            "The marked angle is 75°. Read from the baseline’s zero.",
-            "所示的角是75°。由底邊的0起讀。"
+            "From OA the inner reading is 75°. The outer reading is 105°. The gap of 30° is repeated four times, giving 4 × 30° = 120°.",
+            "從OA起讀內圈是75°，外圈是105°。每次相差30°，四次共相差4 × 30°＝120°。"
           ],
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣檢查？"
+            "Explain your reasoning.",
+            "說明理由。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         }
       ]
@@ -1111,13 +1187,13 @@ window.MathQuizP6AnglesData={
       ],
       "normal": [
         {
-          "id": "p6-reflex-normal-1",
+          "id": "p6-reflex-normal-1-r2",
           "lesson": "p6-reflex",
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Measure the smaller angle. Subtract it from 360°.",
-            "量度較小的角，再用360°減去它。"
+            "Use the small angle to find the long turn first.",
+            "先利用小角求出沿長弧線轉動的角度。"
           ],
           "requiredReason": false,
           "angle": {
@@ -1128,24 +1204,28 @@ window.MathQuizP6AnglesData={
             "protractor": true
           },
           "prompt": [
-            "Read the marked angle in degrees.",
-            "讀出弧線所示的角是多少度。"
+            "A pointer turns along the long arc. How many degrees does it travel beyond a half turn?",
+            "指針沿長弧線轉動，比半周多轉了多少度？"
           ],
-          "answer": "235",
+          "answer": "55",
           "feedback": [
-            "The marked angle is 235°. 360° − 125° = 235°.",
-            "所示的角是235°。360° − 125° = 235°。"
+            "The gap is 125°. The long turn is 360° − 125° = 235°. That is 235° − 180° = 55° beyond half a turn.",
+            "小角是125°，長弧線表示360°－125°＝235°，比半周多235°－180°＝55°。"
           ],
-          "estimate": true
+          "estimate": true,
+          "unitLabel": [
+            "°",
+            "°"
+          ]
         },
         {
-          "id": "p6-reflex-normal-2",
+          "id": "p6-reflex-normal-2-r2",
           "lesson": "p6-reflex",
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Measure the smaller angle. Subtract it from 360°.",
-            "量度較小的角，再用360°減去它。"
+            "A turn back undoes part of the first turn.",
+            "反向轉動會抵消部分原來的轉動。"
           ],
           "requiredReason": false,
           "angle": {
@@ -1156,24 +1236,28 @@ window.MathQuizP6AnglesData={
             "protractor": true
           },
           "prompt": [
-            "Read the marked angle in degrees.",
-            "讀出弧線所示的角是多少度。"
+            "A robot follows the long arc, then turns back 180° along the same route. How many degrees has it turned overall from the start?",
+            "機械人沿長弧線轉動，再沿原路反向轉180°。與起點相比，機械人最終轉了多少度？"
           ],
-          "answer": "285",
+          "answer": "105",
           "feedback": [
-            "The marked angle is 285°. 360° − 75° = 285°.",
-            "所示的角是285°。360° − 75° = 285°。"
+            "The small angle is 75°, so the robot turns 360° − 75° = 285°. Turning back leaves 285° − 180° = 105°.",
+            "小角是75°，所以先轉360°－75°＝285°。再反向轉動後，剩下285°－180°＝105°。"
           ],
-          "estimate": true
+          "estimate": true,
+          "unitLabel": [
+            "°",
+            "°"
+          ]
         },
         {
-          "id": "p6-reflex-normal-3",
+          "id": "p6-reflex-normal-3-r2",
           "lesson": "p6-reflex",
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Measure the smaller angle. Subtract it from 360°.",
-            "量度較小的角，再用360°減去它。"
+            "Compare both routes between the same two arms.",
+            "比較同一對角邊之間的兩條路線。"
           ],
           "requiredReason": false,
           "angle": {
@@ -1184,26 +1268,30 @@ window.MathQuizP6AnglesData={
             "protractor": true
           },
           "prompt": [
-            "Read the marked angle in degrees.",
-            "讀出弧線所示的角是多少度。"
+            "A camera can turn from OA to OB along either arc. How many degrees does it save by taking the shorter route?",
+            "攝影機可沿兩條弧線中的任何一條從OA轉至OB。選較短的路線可少轉多少度？"
           ],
-          "answer": "335",
+          "answer": "310",
           "feedback": [
-            "The marked angle is 335°. 360° − 25° = 335°.",
-            "所示的角是335°。360° − 25° = 335°。"
+            "The short route is 25°. The long one is 360° − 25° = 335°. The saving is 335° − 25° = 310°.",
+            "短路線是25°，長路線是360°－25°＝335°。可少轉335°－25°＝310°。"
           ],
-          "estimate": true
+          "estimate": true,
+          "unitLabel": [
+            "°",
+            "°"
+          ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-reflex-difficult-1",
+          "id": "p6-reflex-difficult-1-r2",
           "lesson": "p6-reflex",
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Measure the smaller angle. Subtract it from 360°.",
-            "量度較小的角，再用360°減去它。"
+            "Check which zero lies on OA. Compare what each subtraction leaves.",
+            "找出OA上的0刻度，比較兩次相減的結果。"
           ],
           "requiredReason": true,
           "angle": {
@@ -1214,28 +1302,32 @@ window.MathQuizP6AnglesData={
             "protractor": true
           },
           "prompt": [
-            "Read the marked angle in degrees.",
-            "讀出弧線所示的角是多少度。"
+            "Lok subtracts the wrong scale reading from 360° to find the long angle. By how many degrees is his answer too large? Explain.",
+            "小樂選錯了圈，把360°減去錯誤的讀數來求優角。他的答案大了多少度？解釋原因。"
           ],
-          "answer": "205",
+          "answer": "130",
           "feedback": [
-            "The marked angle is 205°. 360° − 155° = 205°.",
-            "所示的角是205°。360° − 155° = 205°。"
+            "The short angle is 155°, giving 205° for the long angle. Using 25° gives 335°. The error is 335° − 205° = 130°.",
+            "小角是155°，所以優角是205°。誤用25°會得335°，多了335°－205°＝130°。"
           ],
           "estimate": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣檢查？"
+            "Explain your reasoning.",
+            "說明理由。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         },
         {
-          "id": "p6-reflex-difficult-2",
+          "id": "p6-reflex-difficult-2-r2",
           "lesson": "p6-reflex",
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Measure the smaller angle. Subtract it from 360°.",
-            "量度較小的角，再用360°減去它。"
+            "What stays the same when the two arms move apart?",
+            "兩邊張開時，兩角的和有甚麼變化？"
           ],
           "requiredReason": true,
           "angle": {
@@ -1246,28 +1338,32 @@ window.MathQuizP6AnglesData={
             "protractor": true
           },
           "prompt": [
-            "Read the marked angle in degrees.",
-            "讀出弧線所示的角是多少度。"
+            "The small gap doubles. Ming says the long angle also doubles. What is the new long angle in degrees? Explain why.",
+            "小角增至原來的兩倍。小明說優角也會加倍。新的優角是多少度？說明理由。"
           ],
-          "answer": "275",
+          "answer": "190",
           "feedback": [
-            "The marked angle is 275°. 360° − 85° = 275°.",
-            "所示的角是275°。360° − 85° = 275°。"
+            "The small gap grows from 85° to 170°. Both angles still total 360°, so the long angle shrinks to 360° − 170° = 190°.",
+            "小角從85°增至170°。兩角的和仍是360°，所以優角減至360°－170°＝190°。"
           ],
           "estimate": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣檢查？"
+            "Explain your reasoning.",
+            "說明理由。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         },
         {
-          "id": "p6-reflex-difficult-3",
+          "id": "p6-reflex-difficult-3-r2",
           "lesson": "p6-reflex",
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Measure the smaller angle. Subtract it from 360°.",
-            "量度較小的角，再用360°減去它。"
+            "Compare the two turns together with two complete turns.",
+            "把兩次轉動的總角度與兩整周比較。"
           ],
           "requiredReason": true,
           "angle": {
@@ -1278,18 +1374,22 @@ window.MathQuizP6AnglesData={
             "protractor": true
           },
           "prompt": [
-            "Read the marked angle in degrees.",
-            "讀出弧線所示的角是多少度。"
+            "A wheel makes two turns of the marked size in the same direction. After removing one full turn, how many degrees remain? Explain using the small gap.",
+            "車輪沿同一方向按長弧線所示的角度轉了兩次。扣除一周後，還餘多少度？利用小角解釋。"
           ],
-          "answer": "345",
+          "answer": "330",
           "feedback": [
-            "The marked angle is 345°. 360° − 15° = 345°.",
-            "所示的角是345°。360° − 15° = 345°。"
+            "Each turn falls 15° short of a full turn. Together they fall 30° short of two full turns. Removing one full turn leaves 360° − 30° = 330°.",
+            "每次比一周少15°，兩次合共比兩周少30°。扣除一周後餘下360°－30°＝330°。"
           ],
           "estimate": true,
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣檢查？"
+            "Explain your reasoning.",
+            "說明理由。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         }
       ]
@@ -1604,13 +1704,13 @@ window.MathQuizP6AnglesData={
       ],
       "normal": [
         {
-          "id": "p6-anglename-normal-1",
+          "id": "p6-anglename-normal-1-r2",
           "lesson": "p6-anglename",
           "objective": "6M1.2",
-          "type": "choice",
+          "type": "number",
           "hint": [
-            "Put the vertex in the middle. Compare openings, not arm lengths.",
-            "頂點字母放中間，比較張開大小，不是邊長。"
+            "Use the middle letter to find each vertex. Read both scales from zero.",
+            "按中間的字母找出各頂點，從各自的0刻度讀起。"
           ],
           "requiredReason": false,
           "angle": {
@@ -1625,37 +1725,14 @@ window.MathQuizP6AnglesData={
               "C"
             ]
           },
-          "options": [
-            [
-              "same",
-              [
-                "Same size",
-                "大小相同"
-              ]
-            ],
-            [
-              "larger",
-              [
-                "Larger",
-                "更大"
-              ]
-            ],
-            [
-              "smaller",
-              [
-                "Smaller",
-                "更小"
-              ]
-            ]
-          ],
-          "answer": "smaller",
+          "answer": "20",
           "prompt": [
-            "Compare the first marked angle with the second.",
-            "比較第一個所示的角和第二個角。"
+            "By how many degrees is ∠XOZ larger than ∠AYC?",
+            "∠XOZ比∠AYC大多少度？"
           ],
           "feedback": [
-            "The first is 35°; the second is 55°. Compare degrees, not arm lengths.",
-            "第一個是35°，第二個是55°。比較度數，不是邊長。"
+            "At O the opening is 55°. At Y it is 35°. The difference is 55° − 35° = 20°.",
+            "頂點O的角是55°，頂點Y的角是35°。相差55°－35°＝20°。"
           ],
           "secondAngle": {
             "size": 55,
@@ -1668,16 +1745,20 @@ window.MathQuizP6AnglesData={
               "O",
               "Z"
             ]
-          }
+          },
+          "unitLabel": [
+            "°",
+            "°"
+          ]
         },
         {
-          "id": "p6-anglename-normal-2",
+          "id": "p6-anglename-normal-2-r2",
           "lesson": "p6-anglename",
           "objective": "6M1.2",
           "type": "choice",
           "hint": [
-            "Put the vertex in the middle. Compare openings, not arm lengths.",
-            "頂點字母放中間，比較張開大小，不是邊長。"
+            "Where do the two arms meet?",
+            "兩條角邊在哪一點相交？"
           ],
           "requiredReason": false,
           "angle": {
@@ -1694,45 +1775,45 @@ window.MathQuizP6AnglesData={
           },
           "options": [
             [
-              "middle",
+              "a",
               [
-                "∠ADC",
-                "∠ADC"
+                "∠CAD",
+                "∠CAD"
               ]
             ],
             [
-              "first",
+              "b",
               [
-                "∠DAC",
-                "∠DAC"
+                "∠CDA",
+                "∠CDA"
               ]
             ],
             [
-              "last",
+              "c",
               [
-                "∠ACD",
-                "∠ACD"
+                "∠DCA",
+                "∠DCA"
               ]
             ]
           ],
-          "answer": "middle",
+          "answer": "b",
           "prompt": [
-            "Which name has the vertex in the middle?",
-            "哪個名稱把頂點字母放在中間？"
+            "Start the name of the marked angle with C. Which name is correct?",
+            "用C作第一個字母，所示的角應怎樣命名？"
           ],
           "feedback": [
-            "∠ADC or ∠CDA. The vertex is D.",
-            "∠ADC或∠CDA，頂點是D。"
+            "DC and DA meet at D. Keep D in the middle. Starting with C gives ∠CDA.",
+            "DC和DA交於D，所以D放在中間。以C開始，便是∠CDA。"
           ]
         },
         {
-          "id": "p6-anglename-normal-3",
+          "id": "p6-anglename-normal-3-r2",
           "lesson": "p6-anglename",
           "objective": "6M1.2",
-          "type": "choice",
+          "type": "number",
           "hint": [
-            "Put the vertex in the middle. Compare openings, not arm lengths.",
-            "頂點字母放中間，比較張開大小，不是邊長。"
+            "Use the marked arcs to decide what to measure.",
+            "沿弧線找出要量度的角。"
           ],
           "requiredReason": false,
           "angle": {
@@ -1747,37 +1828,14 @@ window.MathQuizP6AnglesData={
               "C"
             ]
           },
-          "options": [
-            [
-              "same",
-              [
-                "Same size",
-                "大小相同"
-              ]
-            ],
-            [
-              "larger",
-              [
-                "Larger",
-                "更大"
-              ]
-            ],
-            [
-              "smaller",
-              [
-                "Smaller",
-                "更小"
-              ]
-            ]
-          ],
-          "answer": "larger",
+          "answer": "25",
           "prompt": [
-            "Compare the first marked angle with the second.",
-            "比較第一個所示的角和第二個角。"
+            "The arms of ∠AHC look shorter. By how many degrees does its opening exceed that of ∠ZOX?",
+            "∠AHC的兩邊看來較短。它比∠ZOX大多少度？"
           ],
           "feedback": [
-            "The first is 75°; the second is 50°. Compare degrees, not arm lengths.",
-            "第一個是75°，第二個是50°。比較度數，不是邊長。"
+            "At H the reading is 75°. At O it is 50°. The shorter arms enclose the larger angle by 75° − 50° = 25°.",
+            "頂點H的角是75°，頂點O的角是50°。兩邊較短的角反而大75°－50°＝25°。"
           ],
           "secondAngle": {
             "size": 50,
@@ -1790,18 +1848,22 @@ window.MathQuizP6AnglesData={
               "O",
               "Z"
             ]
-          }
+          },
+          "unitLabel": [
+            "°",
+            "°"
+          ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-anglename-difficult-1",
+          "id": "p6-anglename-difficult-1-r2",
           "lesson": "p6-anglename",
           "objective": "6M1.2",
           "type": "choice",
           "hint": [
-            "Put the vertex in the middle. Compare openings, not arm lengths.",
-            "頂點字母放中間，比較張開大小，不是邊長。"
+            "Check which letter must stay between the other two in the corrected name.",
+            "改正後，哪個字母必須放在其餘兩個字母之間？"
           ],
           "requiredReason": true,
           "angle": {
@@ -1818,49 +1880,49 @@ window.MathQuizP6AnglesData={
           },
           "options": [
             [
-              "middle",
+              "a",
               [
-                "∠ARC",
-                "∠ARC"
+                "A ↔ C",
+                "A ↔ C"
               ]
             ],
             [
-              "first",
+              "b",
               [
-                "∠RAC",
-                "∠RAC"
+                "R ↔ C",
+                "R ↔ C"
               ]
             ],
             [
-              "last",
+              "c",
               [
-                "∠ACR",
-                "∠ACR"
+                "R ↔ A",
+                "R ↔ A"
               ]
             ]
           ],
-          "answer": "middle",
+          "answer": "c",
           "prompt": [
-            "Which name has the vertex in the middle?",
-            "哪個名稱把頂點字母放在中間？"
+            "Mei labels the angle ∠RAC. She may swap just two letters. Which swap fixes the name? Explain.",
+            "小美把圖中的角寫成∠RAC。只可對調兩個字母，應對調哪兩個？說明理由。"
           ],
           "feedback": [
-            "∠ARC or ∠CRA. The vertex is R.",
-            "∠ARC或∠CRA，頂點是R。"
+            "The arms meet at R. Swapping R and A gives ∠ARC. Swapping the other pairs leaves A or C in the middle.",
+            "兩邊交於R。對調R和A便得到∠ARC。其餘兩種對調會令A或C在中間。"
           ],
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣檢查？"
+            "Explain your reasoning.",
+            "說明理由。"
           ]
         },
         {
-          "id": "p6-anglename-difficult-2",
+          "id": "p6-anglename-difficult-2-r2",
           "lesson": "p6-anglename",
           "objective": "6M1.2",
-          "type": "choice",
+          "type": "number",
           "hint": [
-            "Put the vertex in the middle. Compare openings, not arm lengths.",
-            "頂點字母放中間，比較張開大小，不是邊長。"
+            "Use the vertices to identify which reading to double.",
+            "根據頂點找出要加倍的角。"
           ],
           "requiredReason": true,
           "angle": {
@@ -1875,41 +1937,18 @@ window.MathQuizP6AnglesData={
               "C"
             ]
           },
-          "options": [
-            [
-              "same",
-              [
-                "Same size",
-                "大小相同"
-              ]
-            ],
-            [
-              "larger",
-              [
-                "Larger",
-                "更大"
-              ]
-            ],
-            [
-              "smaller",
-              [
-                "Smaller",
-                "更小"
-              ]
-            ]
-          ],
-          "answer": "smaller",
+          "answer": "5",
           "prompt": [
-            "Compare the first marked angle with the second.",
-            "比較第一個所示的角和第二個角。"
+            "Double ∠ATC and put it beside ∠XOZ with no overlap. By how many degrees does their sum exceed a straight angle? Explain.",
+            "把∠ATC加倍，再與∠XOZ並排，兩角不重疊。總和比平角大多少度？說明理由。"
           ],
           "feedback": [
-            "The first is 55°; the second is 75°. Compare degrees, not arm lengths.",
-            "第一個是55°，第二個是75°。比較度數，不是邊長。"
+            "At T the angle is 55°, so two copies make 110°. At O it is 75°. Together they make 185°, which is 5° more than 180°.",
+            "頂點T的角是55°，兩個合共110°。頂點O的角是75°，合共185°，比180°多5°。"
           ],
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣檢查？"
+            "Explain your reasoning.",
+            "說明理由。"
           ],
           "secondAngle": {
             "size": 75,
@@ -1922,16 +1961,20 @@ window.MathQuizP6AnglesData={
               "O",
               "Z"
             ]
-          }
+          },
+          "unitLabel": [
+            "°",
+            "°"
+          ]
         },
         {
-          "id": "p6-anglename-difficult-3",
+          "id": "p6-anglename-difficult-3-r2",
           "lesson": "p6-anglename",
           "objective": "6M1.2",
           "type": "choice",
           "hint": [
-            "Put the vertex in the middle. Compare openings, not arm lengths.",
-            "頂點字母放中間，比較張開大小，不是邊長。"
+            "Trace the directions from J towards the two new points.",
+            "從J出發，沿兩個新點的方向觀察。"
           ],
           "requiredReason": true,
           "angle": {
@@ -1948,39 +1991,39 @@ window.MathQuizP6AnglesData={
           },
           "options": [
             [
-              "middle",
+              "a",
               [
-                "∠AJC",
-                "∠AJC"
+                "∠PJQ",
+                "∠PJQ"
               ]
             ],
             [
-              "first",
+              "b",
               [
-                "∠JAC",
-                "∠JAC"
+                "∠JPQ",
+                "∠JPQ"
               ]
             ],
             [
-              "last",
+              "c",
               [
-                "∠ACJ",
-                "∠ACJ"
+                "∠JQP",
+                "∠JQP"
               ]
             ]
           ],
-          "answer": "middle",
+          "answer": "a",
           "prompt": [
-            "Which name has the vertex in the middle?",
-            "哪個名稱把頂點字母放在中間？"
+            "P lies between J and A. Q lies between J and C. Which name still describes the marked angle? Explain why the shorter arms do not change it.",
+            "P在J和A之間，Q在J和C之間。哪個名稱仍表示圖中的角？解釋為甚麼縮短兩邊不會改變角的大小。"
           ],
           "feedback": [
-            "∠AJC or ∠CJA. The vertex is J.",
-            "∠AJC或∠CJA，頂點是J。"
+            "JP points along JA and JQ points along JC. The vertex and both directions stay fixed, so ∠PJQ equals ∠AJC.",
+            "JP和JA同方向，JQ和JC同方向。頂點及兩邊的方向不變，所以∠PJQ等於∠AJC。"
           ],
           "reasonLabel": [
-            "How did you check?",
-            "你怎樣檢查？"
+            "Explain your reasoning.",
+            "說明理由。"
           ]
         }
       ]

@@ -12,7 +12,7 @@ const scalarCorrect=(q,raw)=>q.type==='fraction'?same(q,raw)&&fraction(raw).redu
 const canonical=(q,raw)=>q.type==='fields'?(Array.isArray(raw)&&raw.length===2&&number(raw[0])!==null&&decimal(raw[1])?[number(raw[0]),decimal(raw[1]).text].join(','):null):basic(q,raw);
 const correct=(q,raw)=>q.type==='fields'?(()=>{const v=String(raw).split(','),a=q.answer.split(',');return v.length===2&&number(v[0])===a[0]&&same({answer:a[1]},v[1]);})():scalarCorrect(q,raw);
 const tasks=()=>{const d=root.MathQuizP6AnglesData;return d?[...d.lessons.flatMap(l=>['together','easy','normal','difficult'].flatMap(k=>l[k])),...d.checks]:[];};
-const taskID=k=>/^p6-agcheck-([1-9]|1[0-2])$/.test(k)||ids.some(id=>new RegExp('^'+id+'-(together-[12]|(easy|normal|difficult)-[123]'+(id==='p6-drawangle'?'|(?:normal|difficult)-[123]-r2':'')+')$').test(k));
+const taskID=k=>/^p6-agcheck-([1-9]|1[0-2])$/.test(k)||ids.some(id=>new RegExp('^'+id+'-(together-[12]|(easy|normal|difficult)-[123]'+'|(?:normal|difficult)-[123]-r2'+(id==='p6-degree'?'|easy-1-r2':'')+')$').test(k));
 const response=v=>fields(v,['answer','reason','help']),obs=v=>fields(v,['status','date','task','words','help']);
 const observed=v=>obj(v)&&statuses.includes(v.status)&&(v.status==='unobserved'||date(v.date)&&full(v,['task','words','help']));
 const drawing=v=>obj(v)&&['target','mark'].every(k=>/^\d{1,3}$/.test(v[k])&&+v[k]>0&&+v[k]<360)&&/^-?\d{1,3}$/.test(v.rotation)&&Math.abs(+v.rotation)<=180&&['right','left'].includes(v.side)&&full(v,['guess','reason']);
