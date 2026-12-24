@@ -2228,13 +2228,13 @@ window.MathQuizP6AnglesData={
       ],
       "normal": [
         {
-          "id": "p6-drawangle-normal-1",
+          "id": "p6-drawangle-normal-1-r2",
           "lesson": "p6-drawangle",
           "objective": "6M1.3",
-          "type": "choice",
+          "type": "number",
           "hint": [
-            "Draw a baseline. Centre, align, mark, then join.",
-            "先畫底邊，對準中心及0刻度，標點，再連線。"
+            "Follow the scale starting at zero on OA. Find the gap to a right angle.",
+            "沿OA的0刻度開始讀，看看距離直角還差多少度。"
           ],
           "requiredReason": false,
           "angle": {
@@ -2244,41 +2244,29 @@ window.MathQuizP6AnglesData={
             "length": 140,
             "protractor": true
           },
-          "target": 35,
+          "target": 90,
           "prompt": [
-            "Target: 35°. Does the marked drawing match?",
-            "目標：35°。所示的角符合嗎？"
+            "Keep OA fixed. By how many degrees must you widen the marked angle to draw a right angle?",
+            "保持OA不動。要畫出直角，須把所示的角增大多少度？"
           ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "符合"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不符合"
-              ]
-            ]
-          ],
-          "answer": "yes",
+          "answer": "55",
           "feedback": [
-            "The marked angle is 35°. It matches.",
-            "所示的角是35°。符合目標。"
+            "The scale beginning at OA reads 35°. A right angle is 90°, so turn OB out by 90° − 35° = 55°.",
+            "從OA的0刻度讀得35°。直角是90°，所以須把OB向外轉90°－35°＝55°。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         },
         {
-          "id": "p6-drawangle-normal-2",
+          "id": "p6-drawangle-normal-2-r2",
           "lesson": "p6-drawangle",
           "objective": "6M1.3",
-          "type": "choice",
+          "type": "number",
           "hint": [
-            "Draw a baseline. Centre, align, mark, then join.",
-            "先畫底邊，對準中心及0刻度，標點，再連線。"
+            "Check whether the drawing is acute or obtuse before choosing the scale.",
+            "先看圖中的是銳角還是鈍角，再選擇刻度。"
           ],
           "requiredReason": false,
           "angle": {
@@ -2290,39 +2278,27 @@ window.MathQuizP6AnglesData={
           },
           "target": 155,
           "prompt": [
-            "Target: 155°. Does the marked drawing match?",
-            "目標：155°。所示的角符合嗎？"
+            "The target is 155°. Keep OA fixed and widen the marked angle. How many degrees must OB turn?",
+            "目標是155°。保持OA不動，把所示的角增大。OB須轉多少度？"
           ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "符合"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不符合"
-              ]
-            ]
-          ],
-          "answer": "no",
+          "answer": "130",
           "feedback": [
-            "The marked angle is 25°. The target is 155°.",
-            "所示的角是25°。目標是155°。"
+            "The drawing is acute. Reading from OA gives 25°, not the 155° on the opposite scale. The increase is 155° − 25° = 130°.",
+            "圖中的是銳角。從OA讀得25°，另一圈的155°並非所示的角。須增大155°－25°＝130°。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         },
         {
-          "id": "p6-drawangle-normal-3",
+          "id": "p6-drawangle-normal-3-r2",
           "lesson": "p6-drawangle",
           "objective": "6M1.3",
-          "type": "choice",
+          "type": "number",
           "hint": [
-            "Draw a baseline. Centre, align, mark, then join.",
-            "先畫底邊，對準中心及0刻度，標點，再連線。"
+            "Measure the small gap left in a full turn. Compare it with the gap left by a three-quarter turn.",
+            "量出轉一圈還差的小角，再與轉四分之三圈後餘下的角比較。"
           ],
           "requiredReason": false,
           "angle": {
@@ -2332,43 +2308,31 @@ window.MathQuizP6AnglesData={
             "length": 140,
             "protractor": true
           },
-          "target": 295,
+          "target": 270,
           "prompt": [
-            "Target: 295°. Does the marked drawing match?",
-            "目標：295°。所示的角符合嗎？"
+            "A pupil wanted a three-quarter turn. By how many degrees does the long arc exceed that target?",
+            "同學想畫出四分之三圈的角。圖中長弧線所示的角比目標大多少度？"
           ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "符合"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不符合"
-              ]
-            ]
-          ],
-          "answer": "yes",
+          "answer": "25",
           "feedback": [
-            "The marked angle is 295°. It matches.",
-            "所示的角是295°。符合目標。"
+            "The small gap is 65°, so the long arc marks 360° − 65° = 295°. Three quarters of 360° is 270°. The excess is 295° − 270° = 25°.",
+            "小角是65°，長弧線所示的角是360°－65°＝295°。一圈的四分之三是270°，多了295°－270°＝25°。"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-drawangle-difficult-1",
+          "id": "p6-drawangle-difficult-1-r2",
           "lesson": "p6-drawangle",
           "objective": "6M1.3",
-          "type": "choice",
+          "type": "number",
           "hint": [
-            "Draw a baseline. Centre, align, mark, then join.",
-            "先畫底邊，對準中心及0刻度，標點，再連線。"
+            "Which of the two zeros lies on OA? Would rotating the paper change the angle?",
+            "哪一圈的0刻度在OA上？轉動紙張會改變角的大小嗎？"
           ],
           "requiredReason": true,
           "angle": {
@@ -2378,45 +2342,33 @@ window.MathQuizP6AnglesData={
             "length": 140,
             "protractor": true
           },
-          "target": 65,
+          "target": 115,
           "prompt": [
-            "Target: 65°. Does the marked drawing match?",
-            "目標：65°。所示的角符合嗎？"
+            "Lin wants 115° and says the drawing is complete because OB passes the 115 mark. By how many degrees must the marked angle increase? Explain the error.",
+            "小蓮要畫115°，見OB經過115的刻度就說完成了。圖中的角還要增大多少度？說明錯處。"
           ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "符合"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不符合"
-              ]
-            ]
-          ],
-          "answer": "yes",
+          "answer": "50",
           "feedback": [
-            "The marked angle is 65°. It matches.",
-            "所示的角是65°。符合目標。"
+            "OA starts at the outer zero. OB reads 65° there. The inner 115 belongs to the scale starting at the opposite end. Increase the angle by 115° − 65° = 50°.",
+            "OA從外圈的0刻度開始，OB在外圈指向65°。內圈的115從另一端起計。須增大115°－65°＝50°。"
           ],
           "reasonLabel": [
             "How did you check?",
             "你怎樣檢查？"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         },
         {
-          "id": "p6-drawangle-difficult-2",
+          "id": "p6-drawangle-difficult-2-r2",
           "lesson": "p6-drawangle",
           "objective": "6M1.3",
-          "type": "choice",
+          "type": "number",
           "hint": [
-            "Draw a baseline. Centre, align, mark, then join.",
-            "先畫底邊，對準中心及0刻度，標點，再連線。"
+            "Consider both angles formed by the same pair of arms.",
+            "想想同一對角邊所形成的兩個角。"
           ],
           "requiredReason": true,
           "angle": {
@@ -2428,43 +2380,31 @@ window.MathQuizP6AnglesData={
           },
           "target": 225,
           "prompt": [
-            "Target: 225°. Does the marked drawing match?",
-            "目標：225°。所示的角符合嗎？"
+            "The target is a reflex angle of 225°. You may erase and redraw the arc. What is the smallest turn of OB needed, in degrees? Explain how to fix the drawing.",
+            "要畫225°的優角，可以擦去弧線再畫。OB最少須轉多少度？說明如何修正圖畫。"
           ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "符合"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不符合"
-              ]
-            ]
-          ],
-          "answer": "no",
+          "answer": "0",
           "feedback": [
-            "The marked angle is 135°. The target is 225°.",
-            "所示的角是135°。目標是225°。"
+            "The short arc marks 135°. The other angle is 360° − 135° = 225°. Leave both arms in place and mark the long arc instead. OB turns 0°.",
+            "短弧線所示的角是135°，另一個角是360°－135°＝225°。兩邊保持不動，改畫長弧線即可。OB須轉0°。"
           ],
           "reasonLabel": [
             "How did you check?",
             "你怎樣檢查？"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         },
         {
-          "id": "p6-drawangle-difficult-3",
+          "id": "p6-drawangle-difficult-3-r2",
           "lesson": "p6-drawangle",
           "objective": "6M1.3",
-          "type": "choice",
+          "type": "number",
           "hint": [
-            "Draw a baseline. Centre, align, mark, then join.",
-            "先畫底邊，對準中心及0刻度，標點，再連線。"
+            "Compare the current and required gaps from a full turn.",
+            "比較現在和目標各相差多少度才滿一圈。"
           ],
           "requiredReason": true,
           "angle": {
@@ -2474,35 +2414,23 @@ window.MathQuizP6AnglesData={
             "length": 140,
             "protractor": true
           },
-          "target": 315,
+          "target": 300,
           "prompt": [
-            "Target: 315°. Does the marked drawing match?",
-            "目標：315°。所示的角符合嗎？"
+            "A pupil wants a 300° reflex angle and suggests making the small gap narrower. Keep OA fixed. How many degrees must OB turn by the shortest route? Explain whether to widen or narrow the gap.",
+            "同學想畫300°的優角，提議縮小兩邊之間的小角。保持OA不動，沿最短方向轉動OB，要轉多少度？說明應增大還是縮小小角。"
           ],
-          "options": [
-            [
-              "yes",
-              [
-                "Yes",
-                "符合"
-              ]
-            ],
-            [
-              "no",
-              [
-                "No",
-                "不符合"
-              ]
-            ]
-          ],
-          "answer": "yes",
+          "answer": "15",
           "feedback": [
-            "The marked angle is 315°. It matches.",
-            "所示的角是315°。符合目標。"
+            "The small gap now measures 45°. The target needs 360° − 300° = 60°. Widen the gap by 60° − 45° = 15°. Narrowing it would increase the reflex angle.",
+            "現在的小角是45°，目標所需的小角是360°－300°＝60°。小角須增大60°－45°＝15°。若縮小小角，優角反而會增大。"
           ],
           "reasonLabel": [
             "How did you check?",
             "你怎樣檢查？"
+          ],
+          "unitLabel": [
+            "°",
+            "°"
           ]
         }
       ]
