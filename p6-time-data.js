@@ -1002,12 +1002,12 @@ window.MathQuizP6TimeData={
       ],
       "normal": [
         {
-          "id": "p6-elapsedtime-normal-1",
+          "id": "p6-elapsedtime-normal-1-r2",
           "lesson": "p6-elapsedtime",
           "objective": "6M4.2",
           "hint": [
-            "Count forward from the start to the finish.",
-            "從開始時刻向前數到結束時刻。"
+            "Jump by whole hours first.",
+            "先逐小時向前數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1031,21 +1031,21 @@ window.MathQuizP6TimeData={
           ],
           "answer": "2,15",
           "prompt": [
-            "Day 1 13:05 → Day 1 15:20. How long?",
-            "第1天 13:05 → 第1天 15:20，經過多久？"
+            "A ferry leaves at 13:05 and docks at 15:20. How long is the crossing?",
+            "渡輪在13:05開出，15:20靠岸。航程用了多少時間？"
           ],
           "feedback": [
-            "Day 1 13:05 + 2 h 15 min = Day 1 15:20.",
-            "第1天 13:05 + 2小時15分鐘 = 第1天 15:20。"
+            "From 13:05 to 15:05 is 2 h. Another 15 min takes us to 15:20, so the crossing lasts 2 h 15 min.",
+            "從13:05到15:05是2小時，再過15分鐘便到15:20，航程共2小時15分鐘。"
           ]
         },
         {
-          "id": "p6-elapsedtime-normal-2",
+          "id": "p6-elapsedtime-normal-2-r2",
           "lesson": "p6-elapsedtime",
           "objective": "6M4.2",
           "hint": [
-            "Count forward from the start to the finish.",
-            "從開始時刻向前數到結束時刻。"
+            "Use midnight as a stopping point.",
+            "以午夜為分界。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1069,21 +1069,21 @@ window.MathQuizP6TimeData={
           ],
           "answer": "2,0",
           "prompt": [
-            "Day 1 23:00 → Day 2 01:00. How long?",
-            "第1天 23:00 → 第2天 01:00，經過多久？"
+            "The telescope records the sky from 23:00 to 01:00 the next day. How long does it record?",
+            "望遠鏡從23:00到翌日01:00拍攝星空，共拍攝了多久？"
           ],
           "feedback": [
-            "Day 1 23:00 + 2 h 0 min = Day 2 01:00.",
-            "第1天 23:00 + 2小時0分鐘 = 第2天 01:00。"
+            "23:00 to midnight is 1 h. Midnight to 01:00 adds 1 h, giving 2 h 0 min.",
+            "從23:00到午夜是1小時，從午夜到01:00也是1小時，合共2小時0分鐘。"
           ]
         },
         {
-          "id": "p6-elapsedtime-normal-3",
+          "id": "p6-elapsedtime-normal-3-r2",
           "lesson": "p6-elapsedtime",
           "objective": "6M4.2",
           "hint": [
-            "Count forward from the start to the finish.",
-            "從開始時刻向前數到結束時刻。"
+            "Compare with a start at 10:00.",
+            "試想如果10:00開始，時間會相差多少。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1107,23 +1107,23 @@ window.MathQuizP6TimeData={
           ],
           "answer": "2,55",
           "prompt": [
-            "Day 1 10:05 → Day 1 13:00. How long?",
-            "第1天 10:05 → 第1天 13:00，經過多久？"
+            "A workshop starts at 10:05 and ends at 13:00. How long does it last?",
+            "工作坊在10:05開始，13:00結束，歷時多久？"
           ],
           "feedback": [
-            "Day 1 10:05 + 2 h 55 min = Day 1 13:00.",
-            "第1天 10:05 + 2小時55分鐘 = 第1天 13:00。"
+            "10:00 to 13:00 is 3 h. Starting 5 min later leaves 180 − 5 = 175 min, or 2 h 55 min.",
+            "10:00至13:00是3小時。遲5分鐘開始，歷時180 − 5 = 175分鐘，即2小時55分鐘。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-elapsedtime-difficult-1",
+          "id": "p6-elapsedtime-difficult-1-r2",
           "lesson": "p6-elapsedtime",
           "objective": "6M4.2",
           "hint": [
-            "Count forward from the start to the finish.",
-            "從開始時刻向前數到結束時刻。"
+            "Which arrival time ends the actual trip?",
+            "實際車程應以哪個到達時刻為終點？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1147,21 +1147,21 @@ window.MathQuizP6TimeData={
           ],
           "answer": "1,35",
           "prompt": [
-            "Day 1 23:10 → Day 2 00:45. How long?",
-            "第1天 23:10 → 第2天 00:45，經過多久？"
+            "A bus leaves at 23:10. Its scheduled arrival is 00:30 the next day. It arrives 15 min late. How long was the actual trip? Explain.",
+            "巴士23:10開出，原定翌日00:30到達，結果遲了15分鐘到達。實際車程有多長？解釋你的算法。"
           ],
           "feedback": [
-            "Day 1 23:10 + 1 h 35 min = Day 2 00:45.",
-            "第1天 23:10 + 1小時35分鐘 = 第2天 00:45。"
+            "The bus arrives at 00:45. There are 50 min before midnight and 45 min after it. That makes 95 min, or 1 h 35 min.",
+            "實際到達時刻是00:45。午夜前有50分鐘，午夜後有45分鐘，共95分鐘，即1小時35分鐘。"
           ]
         },
         {
-          "id": "p6-elapsedtime-difficult-2",
+          "id": "p6-elapsedtime-difficult-2-r2",
           "lesson": "p6-elapsedtime",
           "objective": "6M4.2",
           "hint": [
-            "Count forward from the start to the finish.",
-            "從開始時刻向前數到結束時刻。"
+            "When must the group stop using the hall?",
+            "小組最遲要在甚麼時刻停止使用禮堂？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1185,21 +1185,21 @@ window.MathQuizP6TimeData={
           ],
           "answer": "3,20",
           "prompt": [
-            "Day 1 14:10 → Day 1 17:30. How long?",
-            "第1天 14:10 → 第1天 17:30，經過多久？"
+            "A hall is booked from 14:10 until 17:50. The last 20 min are for cleaning. Ming says the group has 3 h 40 min before cleaning. Find the time available and explain his mistake.",
+            "禮堂的租用時段是14:10至17:50，最後20分鐘用來清潔。小明說清潔前有3小時40分鐘可用。求實際可用時間，並解釋他錯在哪裏。"
           ],
           "feedback": [
-            "Day 1 14:10 + 3 h 20 min = Day 1 17:30.",
-            "第1天 14:10 + 3小時20分鐘 = 第1天 17:30。"
+            "Ming counted cleaning time. Cleaning starts at 17:30. From 14:10 to 17:10 is 3 h, then 20 min remain, giving 3 h 20 min.",
+            "小明把清潔時間也算進去了。17:30開始清潔。14:10至17:10是3小時，再加20分鐘，共3小時20分鐘。"
           ]
         },
         {
-          "id": "p6-elapsedtime-difficult-3",
+          "id": "p6-elapsedtime-difficult-3-r2",
           "lesson": "p6-elapsedtime",
           "objective": "6M4.2",
           "hint": [
-            "Count forward from the start to the finish.",
-            "從開始時刻向前數到結束時刻。"
+            "Does a fast clock show a later or an earlier time than the real time?",
+            "快了的鐘所顯示的時刻比實際時刻早還是遲？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1223,12 +1223,12 @@ window.MathQuizP6TimeData={
           ],
           "answer": "1,25",
           "prompt": [
-            "Day 1 07:10 → Day 1 08:35. How long?",
-            "第1天 07:10 → 第1天 08:35，經過多久？"
+            "A runner starts at 07:10. The finish clock shows 08:40 but is 5 min fast. Find the running time. Explain which way you adjusted the clock.",
+            "跑手在07:10起跑。到達終點時，終點的鐘顯示08:40，但這個鐘快了5分鐘。求跑步時間，並解釋怎樣校正時刻。"
           ],
           "feedback": [
-            "Day 1 07:10 + 1 h 25 min = Day 1 08:35.",
-            "第1天 07:10 + 1小時25分鐘 = 第1天 08:35。"
+            "The clock is ahead, so subtract 5 min to get 08:35. From 07:10 to 08:10 is 1 h, then another 25 min gives 1 h 25 min.",
+            "鐘快了，要減去5分鐘，實際到達時刻是08:35。07:10至08:10是1小時，再過25分鐘到達，共1小時25分鐘。"
           ]
         }
       ]
@@ -1401,12 +1401,12 @@ window.MathQuizP6TimeData={
       ],
       "normal": [
         {
-          "id": "p6-finishtime-normal-1",
+          "id": "p6-finishtime-normal-1-r2",
           "lesson": "p6-finishtime",
           "objective": "6M4.2",
           "hint": [
-            "Add the time taken to the start.",
-            "開始時刻加上經過時間。"
+            "Group the minutes into whole hours and leftover minutes.",
+            "把分鐘換算成整小時和餘下的分鐘。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1421,21 +1421,21 @@ window.MathQuizP6TimeData={
           "answer": "15:32",
           "answerDay": 1,
           "prompt": [
-            "Start Day 1 13:12. Lasts 2 h 20 min. Finish on Day 1?",
-            "第1天 13:12開始，經過2小時20分鐘，第1天何時結束？"
+            "A film starts at 13:12 and runs for 140 min. When does it end?",
+            "電影在13:12開始，片長140分鐘。電影在甚麼時刻結束？"
           ],
           "feedback": [
-            "Day 1 13:12 + 2 h 20 min = Day 1 15:32.",
-            "第1天 13:12 + 2小時20分鐘 = 第1天 15:32。"
+            "140 min is 2 h 20 min. From 13:12 add 2 h to reach 15:12, then 20 min to reach 15:32.",
+            "140分鐘是2小時20分鐘。13:12加2小時是15:12，再加20分鐘是15:32。"
           ]
         },
         {
-          "id": "p6-finishtime-normal-2",
+          "id": "p6-finishtime-normal-2-r2",
           "lesson": "p6-finishtime",
           "objective": "6M4.2",
           "hint": [
-            "Add the time taken to the start.",
-            "開始時刻加上經過時間。"
+            "Include both parts of the cycle.",
+            "運行和冷卻兩段時間都要計算。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1450,21 +1450,21 @@ window.MathQuizP6TimeData={
           "answer": "00:00",
           "answerDay": 2,
           "prompt": [
-            "Start Day 1 23:00. Lasts 1 h 0 min. Finish on Day 2?",
-            "第1天 23:00開始，經過1小時0分鐘，第2天何時結束？"
+            "A machine starts at 23:00. It runs for 45 min and then cools for 15 min. When does cooling end? Use the 24-hour clock.",
+            "機器在23:00啟動，運行45分鐘後冷卻15分鐘。用24小時制寫出冷卻結束的時刻。"
           ],
           "feedback": [
-            "Day 1 23:00 + 1 h 0 min = Day 2 00:00.",
-            "第1天 23:00 + 1小時0分鐘 = 第2天 00:00。"
+            "45 + 15 = 60 min. One hour after 23:00 is midnight, written as 00:00 on the next day.",
+            "45 + 15 = 60分鐘。23:00後1小時是午夜，記作翌日00:00。"
           ]
         },
         {
-          "id": "p6-finishtime-normal-3",
+          "id": "p6-finishtime-normal-3-r2",
           "lesson": "p6-finishtime",
           "objective": "6M4.2",
           "hint": [
-            "Add the time taken to the start.",
-            "開始時刻加上經過時間。"
+            "Look for minutes that make a whole hour.",
+            "看看哪些分鐘數可以湊成1小時。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1479,23 +1479,23 @@ window.MathQuizP6TimeData={
           "answer": "13:12",
           "answerDay": 1,
           "prompt": [
-            "Start Day 1 10:12. Lasts 3 h 0 min. Finish on Day 1?",
-            "第1天 10:12開始，經過3小時0分鐘，第1天何時結束？"
+            "A hike starts at 10:12. The group walks for 2 h 35 min and rests for 25 min in total. When does the hike end?",
+            "小組10:12出發遠足，全程步行2小時35分鐘，另休息共25分鐘。遠足在甚麼時刻結束？"
           ],
           "feedback": [
-            "Day 1 10:12 + 3 h 0 min = Day 1 13:12.",
-            "第1天 10:12 + 3小時0分鐘 = 第1天 13:12。"
+            "35 + 25 = 60 min. The hike takes 2 h + 1 h = 3 h, so it ends at 13:12.",
+            "35 + 25 = 60分鐘。遠足共用2 + 1 = 3小時，在13:12結束。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-finishtime-difficult-1",
+          "id": "p6-finishtime-difficult-1-r2",
           "lesson": "p6-finishtime",
           "objective": "6M4.2",
           "hint": [
-            "Add the time taken to the start.",
-            "開始時刻加上經過時間。"
+            "Which change affects departure and which affects the journey length?",
+            "哪項改變影響開車時刻？哪項影響車程？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1510,21 +1510,21 @@ window.MathQuizP6TimeData={
           "answer": "00:57",
           "answerDay": 2,
           "prompt": [
-            "Start Day 1 23:17. Lasts 1 h 40 min. Finish on Day 2?",
-            "第1天 23:17開始，經過1小時40分鐘，第2天何時結束？"
+            "A train due to leave at 23:05 departs 12 min late. Its usual 1 h 50 min journey takes 10 min less tonight. When does it arrive? Explain both changes.",
+            "列車原定23:05開出，結果遲了12分鐘開出。平日車程1小時50分鐘，今晚少用10分鐘。列車何時到達？解釋兩項調整。"
           ],
           "feedback": [
-            "Day 1 23:17 + 1 h 40 min = Day 2 00:57.",
-            "第1天 23:17 + 1小時40分鐘 = 第2天 00:57。"
+            "Departure is 23:17. The journey takes 100 min. It takes 43 min to reach midnight, leaving 57 min, so arrival is at 00:57 the next day.",
+            "列車23:17開出，車程是110 − 10 = 100分鐘。到午夜用了43分鐘，餘下57分鐘，所以翌日00:57到達。"
           ]
         },
         {
-          "id": "p6-finishtime-difficult-2",
+          "id": "p6-finishtime-difficult-2-r2",
           "lesson": "p6-finishtime",
           "objective": "6M4.2",
           "hint": [
-            "Add the time taken to the start.",
-            "開始時刻加上經過時間。"
+            "Sketch one box per match and mark the gaps.",
+            "每場比賽畫一個方格，標出方格之間的空隙。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1539,21 +1539,21 @@ window.MathQuizP6TimeData={
           "answer": "17:42",
           "answerDay": 1,
           "prompt": [
-            "Start Day 1 14:17. Lasts 3 h 25 min. Finish on Day 1?",
-            "第1天 14:17開始，經過3小時25分鐘，第1天何時結束？"
+            "Three matches start with the first at 14:17. Each lasts 55 min. There is a 20 min break between matches. When does the last match end? Explain the number of breaks.",
+            "第一場比賽在14:17開始，共有三場，每場55分鐘，相鄰兩場之間休息20分鐘。最後一場何時結束？解釋休息次數。"
           ],
           "feedback": [
-            "Day 1 14:17 + 3 h 25 min = Day 1 17:42.",
-            "第1天 14:17 + 3小時25分鐘 = 第1天 17:42。"
+            "Three matches have two gaps. 3 × 55 + 2 × 20 = 205 min = 3 h 25 min. Adding this to 14:17 gives 17:42.",
+            "三場比賽之間只有兩次休息。3 × 55 + 2 × 20 = 205分鐘，即3小時25分鐘。14:17加3小時25分鐘是17:42。"
           ]
         },
         {
-          "id": "p6-finishtime-difficult-3",
+          "id": "p6-finishtime-difficult-3-r2",
           "lesson": "p6-finishtime",
           "objective": "6M4.2",
           "hint": [
-            "Add the time taken to the start.",
-            "開始時刻加上經過時間。"
+            "Do the two ovens run one after the other?",
+            "兩個焗爐是否先後運作？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1568,12 +1568,12 @@ window.MathQuizP6TimeData={
           "answer": "08:47",
           "answerDay": 1,
           "prompt": [
-            "Start Day 1 07:17. Lasts 1 h 30 min. Finish on Day 1?",
-            "第1天 07:17開始，經過1小時30分鐘，第1天何時結束？"
+            "A baker starts two ovens at 07:17. One takes 40 min and the other 75 min. Packing takes 15 min and starts when both are done. When does packing end? Explain.",
+            "麵包師在07:17同時啟動兩個焗爐，一個需時40分鐘，另一個需時75分鐘。兩爐都完成後才開始包裝，包裝需時15分鐘。何時完成包裝？解釋原因。"
           ],
           "feedback": [
-            "Day 1 07:17 + 1 h 30 min = Day 1 08:47.",
-            "第1天 07:17 + 1小時30分鐘 = 第1天 08:47。"
+            "The ovens run together, so the longer time decides when packing starts. 75 + 15 = 90 min. Add 1 h 30 min to 07:17 to get 08:47.",
+            "兩爐同時運作，要等較慢的一爐完成才包裝。75 + 15 = 90分鐘。07:17加1小時30分鐘是08:47。"
           ]
         }
       ]
@@ -1746,12 +1746,12 @@ window.MathQuizP6TimeData={
       ],
       "normal": [
         {
-          "id": "p6-starttime-normal-1",
+          "id": "p6-starttime-normal-1-r2",
           "lesson": "p6-starttime",
           "objective": "6M4.2",
           "hint": [
-            "Count back from the finish.",
-            "從結束時刻倒數。"
+            "Count back in hours and then minutes.",
+            "先倒數整小時，再倒數餘下的分鐘。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1766,21 +1766,21 @@ window.MathQuizP6TimeData={
           "answer": "13:19",
           "answerDay": 1,
           "prompt": [
-            "Finish Day 1 15:44. Lasts 2 h 25 min. Start on Day 1?",
-            "第1天 15:44結束，經過2小時25分鐘，第1天何時開始？"
+            "A rehearsal ends at 15:44 after 145 min. When did it start?",
+            "排練歷時145分鐘，在15:44結束。排練何時開始？"
           ],
           "feedback": [
-            "Day 1 15:44 − 2 h 25 min = Day 1 13:19. Check forward.",
-            "第1天 15:44 − 2小時25分鐘 = 第1天 13:19，再向前核對。"
+            "145 min is 2 h 25 min. Count back 2 h to 13:44 and 25 min more to 13:19.",
+            "145分鐘是2小時25分鐘。從15:44倒數2小時到13:44，再倒數25分鐘到13:19。"
           ]
         },
         {
-          "id": "p6-starttime-normal-2",
+          "id": "p6-starttime-normal-2-r2",
           "lesson": "p6-starttime",
           "objective": "6M4.2",
           "hint": [
-            "Count back from the finish.",
-            "從結束時刻倒數。"
+            "Count back to midnight and check how much time remains.",
+            "先倒數至午夜，看看還要倒數多久。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1795,21 +1795,21 @@ window.MathQuizP6TimeData={
           "answer": "23:14",
           "answerDay": 1,
           "prompt": [
-            "Finish Day 2 01:24. Lasts 2 h 10 min. Start on Day 1?",
-            "第2天 01:24結束，經過2小時10分鐘，第1天何時開始？"
+            "A night ferry docks at 01:24 after a crossing of 2 h 10 min. When did it leave the previous evening?",
+            "夜航渡輪航行2小時10分鐘後在01:24靠岸。渡輪前一晚何時開出？"
           ],
           "feedback": [
-            "Day 2 01:24 − 2 h 10 min = Day 1 23:14. Check forward.",
-            "第2天 01:24 − 2小時10分鐘 = 第1天 23:14，再向前核對。"
+            "Midnight to 01:24 accounts for 84 of 130 min. Go back 46 min from midnight to 23:14 the previous day.",
+            "午夜至01:24佔了130分鐘中的84分鐘。由午夜再倒數46分鐘，就是前一天的23:14。"
           ]
         },
         {
-          "id": "p6-starttime-normal-3",
+          "id": "p6-starttime-normal-3-r2",
           "lesson": "p6-starttime",
           "objective": "6M4.2",
           "hint": [
-            "Count back from the finish.",
-            "從結束時刻倒數。"
+            "Find the whole length of the visit first.",
+            "先求整個活動所需的時間。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1824,23 +1824,23 @@ window.MathQuizP6TimeData={
           "answer": "10:19",
           "answerDay": 1,
           "prompt": [
-            "Finish Day 1 13:24. Lasts 3 h 5 min. Start on Day 1?",
-            "第1天 13:24結束，經過3小時5分鐘，第1天何時開始？"
+            "A visit ends at 13:24. It includes a 2 h 45 min tour and a separate 20 min break. When did the visit begin?",
+            "參觀活動在13:24結束，包括2小時45分鐘導賞和另外20分鐘休息。活動何時開始？"
           ],
           "feedback": [
-            "Day 1 13:24 − 3 h 5 min = Day 1 10:19. Check forward.",
-            "第1天 13:24 − 3小時5分鐘 = 第1天 10:19，再向前核對。"
+            "45 + 20 = 65 min, so the visit took 3 h 5 min. Count back from 13:24 to 10:24, then to 10:19.",
+            "45 + 20 = 65分鐘，活動共用3小時5分鐘。由13:24倒數3小時到10:24，再倒數5分鐘到10:19。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-starttime-difficult-1",
+          "id": "p6-starttime-difficult-1-r2",
           "lesson": "p6-starttime",
           "objective": "6M4.2",
           "hint": [
-            "Count back from the finish.",
-            "從結束時刻倒數。"
+            "What happened between the two parts?",
+            "兩段錄音之間發生了甚麼事？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1855,21 +1855,21 @@ window.MathQuizP6TimeData={
           "answer": "23:25",
           "answerDay": 1,
           "prompt": [
-            "Finish Day 2 01:00. Lasts 1 h 35 min. Start on Day 1?",
-            "第2天 01:00結束，經過1小時35分鐘，第1天何時開始？"
+            "A recording ends at 01:00. It has two 45 min parts with a 5 min pause between them. Yan says it started at 23:30. Find the start time and explain the error.",
+            "錄音在01:00結束，分兩段，每段45分鐘，中間暫停5分鐘。小欣說錄音在23:30開始。求開始時刻，並解釋錯處。"
           ],
           "feedback": [
-            "Day 2 01:00 − 1 h 35 min = Day 1 23:25. Check forward.",
-            "第2天 01:00 − 1小時35分鐘 = 第1天 23:25，再向前核對。"
+            "Yan left out the pause. 45 + 5 + 45 = 95 min. Count back 60 min to midnight and 35 min more to 23:25 the previous day.",
+            "小欣漏計了暫停時間。45 + 5 + 45 = 95分鐘。倒數60分鐘至午夜，再倒數35分鐘至前一天23:25。"
           ]
         },
         {
-          "id": "p6-starttime-difficult-2",
+          "id": "p6-starttime-difficult-2-r2",
           "lesson": "p6-starttime",
           "objective": "6M4.2",
           "hint": [
-            "Count back from the finish.",
-            "從結束時刻倒數。"
+            "Count only the gaps between acts.",
+            "只計算兩幕之間的休息次數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1884,21 +1884,21 @@ window.MathQuizP6TimeData={
           "answer": "14:24",
           "answerDay": 1,
           "prompt": [
-            "Finish Day 1 17:54. Lasts 3 h 30 min. Start on Day 1?",
-            "第1天 17:54結束，經過3小時30分鐘，第1天何時開始？"
+            "A show must finish by 17:54. It has four 45 min acts with a 10 min interval between acts. What is the latest start time? Explain.",
+            "表演最遲須在17:54結束。全場共四幕，每幕45分鐘，相鄰兩幕之間休息10分鐘。最遲要何時開始？解釋原因。"
           ],
           "feedback": [
-            "Day 1 17:54 − 3 h 30 min = Day 1 14:24. Check forward.",
-            "第1天 17:54 − 3小時30分鐘 = 第1天 14:24，再向前核對。"
+            "There are three intervals. 4 × 45 + 3 × 10 = 210 min = 3 h 30 min. Count back from 17:54 to 14:24. Any later start misses the deadline.",
+            "共有三次休息。4 × 45 + 3 × 10 = 210分鐘，即3小時30分鐘。由17:54倒數至14:24，再遲開始就不能準時結束。"
           ]
         },
         {
-          "id": "p6-starttime-difficult-3",
+          "id": "p6-starttime-difficult-3-r2",
           "lesson": "p6-starttime",
           "objective": "6M4.2",
           "hint": [
-            "Count back from the finish.",
-            "從結束時刻倒數。"
+            "Which deadline should you count back from?",
+            "應該由哪個限期開始倒數？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1913,12 +1913,12 @@ window.MathQuizP6TimeData={
           "answer": "07:24",
           "answerDay": 1,
           "prompt": [
-            "Finish Day 1 08:59. Lasts 1 h 35 min. Start on Day 1?",
-            "第1天 08:59結束，經過1小時35分鐘，第1天何時開始？"
+            "A team must be ready 10 min before a race at 09:09. The journey takes 65 min and warming up afterwards takes half an hour. When must they leave at the latest? Explain.",
+            "比賽在09:09開始，隊員須提早10分鐘準備就緒。車程65分鐘，到達後要熱身半小時。最遲要何時出發？解釋原因。"
           ],
           "feedback": [
-            "Day 1 08:59 − 1 h 35 min = Day 1 07:24. Check forward.",
-            "第1天 08:59 − 1小時35分鐘 = 第1天 07:24，再向前核對。"
+            "They must be ready by 08:59. Travel and warm-up take 65 + 30 = 95 min. Count back 1 h to 07:59 and 35 min to 07:24.",
+            "隊員須在08:59前或正好在08:59準備就緒。車程和熱身共需65 + 30 = 95分鐘。倒數1小時至07:59，再倒數35分鐘至07:24。"
           ]
         }
       ]
