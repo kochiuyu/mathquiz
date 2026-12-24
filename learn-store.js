@@ -15,6 +15,13 @@ function cleanProfile(raw){const p=empty();if(!raw||typeof raw!=='object')return
    if(!old?.reasoningV2)current.answers=[];
    current.reasoningV2=true;
  }
+ if(id==='calendays')for(const level of ['normal','difficult']){
+   const v=l.levels[level],old=x.levels?.[level];
+   const prior=old?.calendarV2?old.previousAnswers:v.answers;
+   if(Array.isArray(prior))v.previousAnswers=prior.slice(0,3).map(a=>typeof a==='string'?a.slice(0,3):'');
+   if(!old?.calendarV2)v.answers=[];
+   v.calendarV2=true;
+ }
  // Upgrade the previous single practice set to Easy without discarding work.
  if(!x.levels){l.levels.easy={done:x.practice===true,answers:l.practiceAnswers};}l.practice=levels.every(level=>l.levels[level].done);}
  if(ids.includes(raw.cursor?.lesson)&&stages.includes(raw.cursor?.stage))p.cursor={lesson:raw.cursor.lesson,stage:raw.cursor.stage,level:levels.includes(raw.cursor.level)?raw.cursor.level:'easy'};

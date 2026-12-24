@@ -51,15 +51,15 @@ const tasks={
   ['Start at 5 o’clock. After 12 whole hours, what hour number does the clock show?','五時開始，12整小時後，鐘面顯示幾時？寫時數。',5,'Twelve whole-hour steps return to 5 o’clock. Time has passed even though the hands show the same positions.','順數十二個整小時，又回到五時；雖然指針位置相同，時間已經過去。',pic('interval',{start:5,minute:0,duration:12})]
  ]},
  calendays:{normal:[
-  ['How many days make one week?','一星期有多少天？',7,'There are seven days before the weekday names repeat.','七天後，星期名稱再重複。',pic('week')],
-  ['How many months make one year?','一年有多少個月？',12,'January through December are twelve months.','一月至十二月，共十二個月。',pic('months')],
-  ['In this sample November, what date is the first Friday? Write the day number.','在這個11月示例中，第一個星期五是幾日？寫日期的數字。',6,'Read the Friday column: the first date is 6.','看星期五那一欄，第一個日期是6。',cal()]
+  ['Art class is on 4 November. What date is one week later?','11月4日上美術課。一星期後是11月幾日？',11,'Find 4. Move down one row in the same column to 11.','找出4，在同一欄向下移一行，便是11日。',cal()],
+  ['The fair starts on 15 November. What date is the day before?','嘉年華在11月15日開始。前一天是11月幾日？',14,'Go back one day from Sunday the 15th to Saturday the 14th.','從星期日15日退一天，就是星期六14日。',cal({sundayFirst:true})],
+  ['What date is the second Friday in November?','11月第二個星期五是幾日？',13,'Find Friday. The first Friday is the 6th and the next is the 13th.','找出星期五那一欄。第一個是6日，下一個是13日。',cal()]
  ],difficult:[
-  ['Sunday is first here. What date is the last Monday?','這個月曆把星期日放首欄。這個11月最後一個星期一是幾日？',30,'Read the Monday heading, not the first column. Its last date is 30.','看星期一的欄頂，不是首欄；該欄最後的日期是30。',cal({sundayFirst:true})],
-  ['Which month follows December? Write its month number.','十二月之後是哪個月份？寫月份數字。',1,'After December, January begins the next year.','十二月之後是下一年的一月。',pic('months')],
-  ['A month has ABOUT how many weeks: 4 or 7? Write your choice.','一個月大約有多少星期：4還是7？寫所選的數字。',4,'About four weeks. This November has 30 days, so it is not exactly four weeks.','大約四星期。這個11月有30天，不是剛好四星期。',cal()]
+  ['A book is due on 23 November. You took it out two weeks earlier. What date was that?','11月23日要還書。你在兩星期前借書，是11月幾日？',9,'Go up the Monday column twice. From 23 go to 16, then 9.','沿星期一那一欄向上移兩行。從23日到16日，再到9日。',cal({sundayFirst:true})],
+  ['A show lasts 3 days. The last day is 24 November. What date is the first day?','表演連續三天，最後一天是11月24日。第一天是11月幾日？',22,'Count the 24th too. The three days are 22, 23 and 24 November.','24日也算一天。這三天是11月22、23、24日。',cal()],
+  ['We play every Saturday in November except the first. How many times do we play?','11月逢星期六都有球賽，第一個星期六除外。共有多少場球賽？',3,'The Saturdays are 7, 14, 21 and 28. Skip the 7th and three remain.','星期六有7、14、21和28日。除去7日，餘下三場。',cal({sundayFirst:true})]
  ]}
 };
-function practice(lesson,level){return ['normal','difficult'].includes(level)?tasks[lesson][level].map((x,i)=>item(lesson+'-'+level+'-'+i,lesson,...x)):[2,3,4].map(i=>question(lesson,i));}
+function practice(lesson,level){return ['normal','difficult'].includes(level)?tasks[lesson][level].map((x,i)=>item(lesson+'-'+level+'-'+i+(lesson==='calendays'?'-r2':''),lesson,...x)):[2,3,4].map(i=>question(lesson,i));}
 root.MathQuizLearnTime={lessons,question,practice,reading,days,months};if(typeof module!=='undefined')module.exports=root.MathQuizLearnTime;
 })(typeof window!=='undefined'?window:globalThis);
