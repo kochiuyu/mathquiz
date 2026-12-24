@@ -1288,17 +1288,17 @@ window.MathQuizP6PieChartsData={
       ],
       "normal": [
         {
-          "id": "p6-piepercent-normal-1",
+          "id": "p6-piepercent-normal-1-r2",
           "lesson": "p6-piepercent",
           "objective": "6D3.2",
           "hint": [
-            "Find the whole, then calculate the part.",
-            "先認清整體，再計算部分。"
+            "Find the share left after the two labelled sectors.",
+            "先求扣除兩個已標示部分後餘下的百分比。"
           ],
           "requiredReason": false,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -1347,32 +1347,32 @@ window.MathQuizP6PieChartsData={
           ],
           "type": "value",
           "unitLabel": [
-            "%",
-            "%"
+            "pupils",
+            "人"
           ],
-          "operation": "missing",
-          "answer": "30",
+          "operation": "part",
+          "answer": "42",
           "prompt": [
-            "Find the missing percentage, marked ?.",
-            "求標示「？」的百分數。"
+            "The Music label is missing. How many pupils chose Music?",
+            "音樂部分的百分比欠缺了。選音樂的有多少人？"
           ],
           "feedback": [
-            "Answer: 30. Use the labelled share of 140 pupils, or subtract from 100%.",
-            "答案：30。用140人的標示比例計算，或由100%減去已知部分。"
+            "Music takes 100% − 50% − 20% = 30%. Of 140 pupils, 140 × 30% = 42 chose Music.",
+            "音樂佔100%－50%－20%＝30%。選音樂的有140×30%＝42人。"
           ]
         },
         {
-          "id": "p6-piepercent-normal-2",
+          "id": "p6-piepercent-normal-2-r2",
           "lesson": "p6-piepercent",
           "objective": "6D3.2",
           "hint": [
-            "Find the whole, then calculate the part.",
-            "先認清整體，再計算部分。"
+            "Both percentages refer to the same group. What share separates them?",
+            "兩個百分比都以同一組為整體，兩者相差的部分佔全組多少？"
           ],
           "requiredReason": false,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -1421,31 +1421,31 @@ window.MathQuizP6PieChartsData={
             "pupils",
             "人"
           ],
-          "operation": "rest",
-          "answer": "136",
+          "operation": "difference",
+          "answer": "48",
           "prompt": [
-            "How many pupils did not choose Chess?",
-            "多少名學生沒有選棋類？"
+            "How many more pupils chose Puzzles than Chess?",
+            "選砌圖的比選棋類的多多少人？"
           ],
           "feedback": [
-            "Answer: 136. Use the labelled share of 160 pupils, or subtract from 100%.",
-            "答案：136。用160人的標示比例計算，或由100%減去已知部分。"
+            "The difference represents 45% − 15% = 30% of the group. That is 160 × 30% = 48 pupils.",
+            "相差的部分佔全組45%－15%＝30%，即160×30%＝48人。"
           ]
         },
         {
-          "id": "p6-piepercent-normal-3",
+          "id": "p6-piepercent-normal-3-r2",
           "lesson": "p6-piepercent",
           "objective": "6D3.2",
           "hint": [
-            "Find the whole, then calculate the part.",
-            "先認清整體，再計算部分。"
+            "Which sector is left out of the dining room count?",
+            "哪一部分不用計入大飯堂的人數？"
           ],
           "requiredReason": false,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
-          "focus": 0,
+          "focus": 2,
           "pieFigure": [
             {
               "title": [
@@ -1492,31 +1492,31 @@ window.MathQuizP6PieChartsData={
             "pupils",
             "人"
           ],
-          "operation": "part",
-          "answer": "81",
+          "operation": "rest",
+          "answer": "117",
           "prompt": [
-            "How many pupils chose Rice?",
-            "多少名學生選飯？"
+            "Only pupils choosing Rice or Noodles use the main dining room. How many pupils use it?",
+            "只有選飯或麵的學生在大飯堂用膳。共有多少人在大飯堂用膳？"
           ],
           "feedback": [
-            "Answer: 81. Use the labelled share of 180 pupils, or subtract from 100%.",
-            "答案：81。用180人的標示比例計算，或由100%減去已知部分。"
+            "Rice and Noodles together make 45% + 20% = 65%. There are 180 × 65% = 117 pupils in the main room.",
+            "飯和麵合佔45%＋20%＝65%，在大飯堂用膳的有180×65%＝117人。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-piepercent-difficult-1",
+          "id": "p6-piepercent-difficult-1-r2",
           "lesson": "p6-piepercent",
           "objective": "6D3.2",
           "hint": [
-            "Find the whole, then calculate the part.",
-            "先認清整體，再計算部分。"
+            "Track what happens to both counts after one switch.",
+            "想想每有一人改選，兩項的人數各有甚麼變化。"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -1565,29 +1565,29 @@ window.MathQuizP6PieChartsData={
             "pupils",
             "人"
           ],
-          "operation": "difference",
-          "answer": "20",
+          "operation": "balanceAB",
+          "answer": "10",
           "prompt": [
-            "How many pupils is the difference between Park and Museum?",
-            "公園和博物館的人數相差多少？"
+            "Some pupils switch from Park to Museum until the two counts match. How many switch? Explain why moving the full difference would fail.",
+            "部分學生由公園改選博物館，直至兩項人數相等。多少人改選？為甚麼不能把相差的人數全部調走？"
           ],
           "feedback": [
-            "Answer: 20. Use the labelled share of 200 pupils, or subtract from 100%.",
-            "答案：20。用200人的標示比例計算，或由100%減去已知部分。"
+            "Park has 200 × 35% = 70 pupils and Museum has 50. Each switch closes the gap by 2. Moving 20 ÷ 2 = 10 gives 60 each. Moving 20 would swap the counts.",
+            "公園有200×35%＝70人，博物館有50人。每人改選使差距縮小2人。改選的有20÷2＝10人，兩項各有60人。若調走20人，兩項人數只會對調。"
           ]
         },
         {
-          "id": "p6-piepercent-difficult-2",
+          "id": "p6-piepercent-difficult-2-r2",
           "lesson": "p6-piepercent",
           "objective": "6D3.2",
           "hint": [
-            "Find the whole, then calculate the part.",
-            "先認清整體，再計算部分。"
+            "Which total would make one pupil equal to 1%?",
+            "總人數是多少時，每人剛好佔1%？"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -1636,29 +1636,30 @@ window.MathQuizP6PieChartsData={
             "pupils",
             "人"
           ],
-          "operation": "rest",
-          "answer": "198",
+          "operation": "fixCount",
+          "answer": "12",
+          "misread": 10,
           "prompt": [
-            "How many pupils did not choose Cats?",
-            "多少名學生沒有選貓？"
+            "Yan reads the Cats label as a count of 10 pupils. By how many pupils is this too low? Explain when the label 10% would mean 10 pupils.",
+            "欣欣把貓的標示看成10人。她少算了多少人？說明在甚麼情況下10%才代表10人。"
           ],
           "feedback": [
-            "Answer: 198. Use the labelled share of 220 pupils, or subtract from 100%.",
-            "答案：198。用220人的標示比例計算，或由100%減去已知部分。"
+            "Cats accounts for 220 × 10% = 22 pupils, so the error is 22 − 10 = 12 pupils. For 10% to be 10 pupils, the whole must be 100 pupils.",
+            "選貓的有220×10%＝22人，少算了22－10＝12人。全組有100人時，10%才是10人。"
           ]
         },
         {
-          "id": "p6-piepercent-difficult-3",
+          "id": "p6-piepercent-difficult-3-r2",
           "lesson": "p6-piepercent",
           "objective": "6D3.2",
           "hint": [
-            "Find the whole, then calculate the part.",
-            "先認清整體，再計算部分。"
+            "Which two choices remain? Did the original percentages use the smaller group?",
+            "剩下哪兩項？圖中的百分比是按人數減少後計算的嗎？"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -1707,15 +1708,15 @@ window.MathQuizP6PieChartsData={
             "pupils",
             "人"
           ],
-          "operation": "part",
-          "answer": "132",
+          "operation": "excludeC",
+          "answer": "84",
           "prompt": [
-            "How many pupils chose Science?",
-            "多少名學生選科學？"
+            "The pupils in Other leave. By how many pupils does Science now exceed all the remaining non-Science pupils? Explain which total you used with the chart percentages.",
+            "選其他的學生離開後，選科學的比餘下沒有選科學的多多少人？說明用圖中百分比計算時應採用哪個總人數。"
           ],
           "feedback": [
-            "Answer: 132. Use the labelled share of 240 pupils, or subtract from 100%.",
-            "答案：132。用240人的標示比例計算，或由100%減去已知部分。"
+            "Only Science and History remain. Their shares refer to the original 240 pupils. The difference is 240 × (55% − 20%) = 84 pupils. Using the smaller total would shrink both counts incorrectly.",
+            "只剩科學和歷史。圖中百分比以原來的240人為整體，相差240×（55%－20%）＝84人。若用離開後的總人數，兩項的人數都會算少了。"
           ]
         }
       ]
@@ -2098,17 +2099,17 @@ window.MathQuizP6PieChartsData={
       ],
       "normal": [
         {
-          "id": "p6-pieangle-normal-1",
+          "id": "p6-pieangle-normal-1-r2",
           "lesson": "p6-pieangle",
           "objective": "6D3.2",
           "hint": [
-            "Use the labelled angle out of 360°. Do not measure it.",
-            "用標示角度除以360°，不用量角。"
+            "How many degrees remain after Art and Other?",
+            "扣除美術和其他後，還餘下多少度？"
           ],
           "requiredReason": false,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -2157,34 +2158,34 @@ window.MathQuizP6PieChartsData={
           ],
           "type": "value",
           "unitLabel": [
-            "degrees",
-            "度"
+            "pupils",
+            "人"
           ],
-          "operation": "angle",
-          "answer": "150",
+          "operation": "part",
+          "answer": "70",
           "prompt": [
-            "Find the missing labelled angle, marked ?.",
-            "求標示「？」的角度。"
+            "The Music angle is missing. How many pupils chose Music? Use the labels without measuring.",
+            "音樂部分的角度欠缺了。不用量角，求選音樂的人數。"
           ],
           "feedback": [
-            "Answer: 150. The whole circle is 360°; use the labelled angle, not a measurement.",
-            "答案：150。整個圓為360°，用標示角度計算，不用量角。"
+            "The missing angle is 360° − 120° − 90° = 150°. Music has 168 × 150 ÷ 360 = 70 pupils.",
+            "欠缺的角是360°－120°－90°＝150°。選音樂的有168×150÷360＝70人。"
           ]
         },
         {
-          "id": "p6-pieangle-normal-2",
+          "id": "p6-pieangle-normal-2-r2",
           "lesson": "p6-pieangle",
           "objective": "6D3.2",
           "hint": [
-            "Use the labelled angle out of 360°. Do not measure it.",
-            "用標示角度除以360°，不用量角。"
+            "Find the angle for everyone outside Puzzles.",
+            "求出砌圖以外各部分的角度總和。"
           ],
           "requiredReason": false,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
-          "focus": 0,
+          "focus": 1,
           "pieFigure": [
             {
               "title": [
@@ -2231,29 +2232,29 @@ window.MathQuizP6PieChartsData={
             "pupils",
             "人"
           ],
-          "operation": "part",
-          "answer": "72",
+          "operation": "rest",
+          "answer": "144",
           "prompt": [
-            "How many pupils chose Chess? Use its labelled angle.",
-            "多少名學生選棋類？用標示角度計算。"
+            "Chess and Other share a venue. How many pupils will use it?",
+            "選棋類和其他的學生共用一個場地。共有多少人使用這場地？"
           ],
           "feedback": [
-            "Answer: 72. The whole circle is 360°; use the labelled angle, not a measurement.",
-            "答案：72。整個圓為360°，用標示角度計算，不用量角。"
+            "The two sectors span 135° + 135° = 270°, three quarters of the circle. That gives 192 × 3 ÷ 4 = 144 pupils.",
+            "兩部分共135°＋135°＝270°，佔全圓的四分之三，共有192×3÷4＝144人。"
           ]
         },
         {
-          "id": "p6-pieangle-normal-3",
+          "id": "p6-pieangle-normal-3-r2",
           "lesson": "p6-pieangle",
           "objective": "6D3.2",
           "hint": [
-            "Use the labelled angle out of 360°. Do not measure it.",
-            "用標示角度除以360°，不用量角。"
+            "Convert the difference in angles into a fraction of a turn.",
+            "把角度的差化為全圓的幾分之幾。"
           ],
           "requiredReason": false,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -2302,31 +2303,31 @@ window.MathQuizP6PieChartsData={
             "pupils",
             "人"
           ],
-          "operation": "part",
-          "answer": "18",
+          "operation": "difference",
+          "answer": "72",
           "prompt": [
-            "How many pupils chose Rice? Use its labelled angle.",
-            "多少名學生選飯？用標示角度計算。"
+            "How many more pupils chose Noodles than Rice?",
+            "選麵的比選飯的多多少人？"
           ],
           "feedback": [
-            "Answer: 18. The whole circle is 360°; use the labelled angle, not a measurement.",
-            "答案：18。整個圓為360°，用標示角度計算，不用量角。"
+            "The gap is 150° − 30° = 120°, one third of 360°. The difference is 216 ÷ 3 = 72 pupils.",
+            "相差150°－30°＝120°，是360°的三分之一。人數相差216÷3＝72人。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-pieangle-difficult-1",
+          "id": "p6-pieangle-difficult-1-r2",
           "lesson": "p6-pieangle",
           "objective": "6D3.2",
           "hint": [
-            "Use the labelled angle out of 360°. Do not measure it.",
-            "用標示角度除以360°，不用量角。"
+            "What part of the old circle becomes the whole new circle?",
+            "舊圖的哪一部分變成新圖的整個圓？"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -2372,32 +2373,32 @@ window.MathQuizP6PieChartsData={
           ],
           "type": "value",
           "unitLabel": [
-            "of the whole",
-            "佔整體"
+            "°",
+            "°"
           ],
-          "operation": "fraction",
-          "answer": "1/4",
+          "operation": "redraw",
+          "answer": "120",
           "prompt": [
-            "What fraction chose Park?",
-            "選公園的佔整體幾分之幾？"
+            "Only Park and Other are shown in a new pie chart. Museum is excluded. What is the new Park angle in degrees? Explain why the angle changes.",
+            "新圓形圖只包括公園和其他，不包括博物館。公園在新圖中佔多少度？解釋角度改變的原因。"
           ],
           "feedback": [
-            "Answer: 1/4. The whole circle is 360°; use the labelled angle, not a measurement.",
-            "答案：1/4。整個圓為360°，用標示角度計算，不用量角。"
+            "The remaining sectors total 90° + 180° = 270°. Park takes 90 ÷ 270 = 1/3 of that group. Its new angle is 360° ÷ 3 = 120°. The same pupils now form a larger share.",
+            "餘下兩部分共90°＋180°＝270°。公園佔餘下人數的90÷270＝三分之一，新角度是360°÷3＝120°。人數不變，但所佔比例變大了。"
           ]
         },
         {
-          "id": "p6-pieangle-difficult-2",
+          "id": "p6-pieangle-difficult-2-r2",
           "lesson": "p6-pieangle",
           "objective": "6D3.2",
           "hint": [
-            "Use the labelled angle out of 360°. Do not measure it.",
-            "用標示角度除以360°，不用量角。"
+            "What fraction of the whole group switched?",
+            "改選的人佔全組的幾分之幾？"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -2443,32 +2444,33 @@ window.MathQuizP6PieChartsData={
           ],
           "type": "value",
           "unitLabel": [
-            "pupils",
-            "人"
+            "°",
+            "°"
           ],
-          "operation": "part",
-          "answer": "132",
+          "operation": "shiftAngle",
+          "answer": "30",
+          "moved": 22,
           "prompt": [
-            "How many pupils chose Cats? Use its labelled angle.",
-            "多少名學生選貓？用標示角度計算。"
+            "22 pupils switch from Cats to Dogs. Nobody leaves. By how many degrees does the Dogs sector increase? Explain why the increase is not 22°.",
+            "22人由貓改選狗，沒有人離開。狗的部分增加了多少度？解釋為甚麼並非增加22°。"
           ],
           "feedback": [
-            "Answer: 132. The whole circle is 360°; use the labelled angle, not a measurement.",
-            "答案：132。整個圓為360°，用標示角度計算，不用量角。"
+            "22 out of 264 is 1/12 of the group. The increase is 360° ÷ 12 = 30°, taking Dogs from 120° to 150°. The whole circle represents 264 people, not 360 people.",
+            "22人佔264人的十二分之一，增加360°÷12＝30°，由120°變成150°。整個圓代表264人，並非360人。"
           ]
         },
         {
-          "id": "p6-pieangle-difficult-3",
+          "id": "p6-pieangle-difficult-3-r2",
           "lesson": "p6-pieangle",
           "objective": "6D3.2",
           "hint": [
-            "Use the labelled angle out of 360°. Do not measure it.",
-            "用標示角度除以360°，不用量角。"
+            "Update both the Science count and the whole group before converting to degrees.",
+            "先更新科學人數和全組人數，再換算角度。"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -2514,18 +2516,19 @@ window.MathQuizP6PieChartsData={
           ],
           "type": "value",
           "unitLabel": [
-            "pupils",
-            "人"
+            "°",
+            "°"
           ],
-          "operation": "part",
-          "answer": "96",
+          "operation": "newAngle",
+          "answer": "144",
+          "joined": 32,
           "prompt": [
-            "How many pupils chose Science? Use its labelled angle.",
-            "多少名學生選科學？用標示角度計算。"
+            "32 new pupils all choose Science. Nobody else changes choice. Find the new Science angle in degrees. Explain why adding 32° to the old angle is incorrect.",
+            "新增32人全選科學，原有學生的選擇不變。求科學的新角度，並說明為甚麼不能把原來的角度加32°。"
           ],
           "feedback": [
-            "Answer: 96. The whole circle is 360°; use the labelled angle, not a measurement.",
-            "答案：96。整個圓為360°，用標示角度計算，不用量角。"
+            "Science had 288 ÷ 3 = 96 pupils. Now 128 of 320 pupils choose Science. That gives 360° × 128 ÷ 320 = 144°. The 32 counts pupils, and the whole has changed too.",
+            "原有288÷3＝96人選科學，現在320人中有128人選科學。新角度是360°×128÷320＝144°。32是人數，整體也改變了。"
           ]
         }
       ]
@@ -3148,17 +3151,17 @@ window.MathQuizP6PieChartsData={
       ],
       "normal": [
         {
-          "id": "p6-piecompare-normal-1",
+          "id": "p6-piecompare-normal-1-r2",
           "lesson": "p6-piecompare",
           "objective": "6D3.2",
           "hint": [
-            "Compare the numbers of pupils, using each group’s own total.",
-            "用各組自己的總數，計算並比較人數。"
+            "Read each percentage with its own group size.",
+            "把各組的百分比配對該組的總人數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -3227,57 +3230,34 @@ window.MathQuizP6PieChartsData={
               ]
             }
           ],
-          "type": "choice",
+          "type": "value",
           "unitLabel": [
             "pupils",
             "人"
           ],
-          "operation": "compare",
-          "answer": "a",
-          "options": [
-            [
-              "same",
-              [
-                "Same number",
-                "人數相同"
-              ]
-            ],
-            [
-              "a",
-              [
-                "Group A",
-                "A組"
-              ]
-            ],
-            [
-              "b",
-              [
-                "Group B",
-                "B組"
-              ]
-            ]
-          ],
+          "operation": "combined",
+          "answer": "80",
           "prompt": [
-            "Which group has more pupils choosing Music?",
-            "哪組選音樂的人數較多？"
+            "The two groups attend the same Music workshop. How many pupils chose Music altogether?",
+            "兩組選音樂的學生一起參加工作坊。合共有多少人選音樂？"
           ],
           "feedback": [
-            "A: 60 pupils. B: 20 pupils. Use each total.",
-            "A組：60人；B組：20人。分別用各組總數計算。"
+            "Group A sends 200 × 30% = 60 pupils. Group B sends 100 × 20% = 20. Together they send 80 pupils.",
+            "A組有200×30%＝60人，B組有100×20%＝20人，合共80人。"
           ]
         },
         {
-          "id": "p6-piecompare-normal-2",
+          "id": "p6-piecompare-normal-2-r2",
           "lesson": "p6-piecompare",
           "objective": "6D3.2",
           "hint": [
-            "Compare the numbers of pupils, using each group’s own total.",
-            "用各組自己的總數，計算並比較人數。"
+            "Find two counts before taking a difference.",
+            "先求兩組各有多少人選棋類，再求差。"
           ],
           "requiredReason": false,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -3346,57 +3326,34 @@ window.MathQuizP6PieChartsData={
               ]
             }
           ],
-          "type": "choice",
+          "type": "value",
           "unitLabel": [
             "pupils",
             "人"
           ],
-          "operation": "compare",
-          "answer": "b",
-          "options": [
-            [
-              "a",
-              [
-                "Group A",
-                "A組"
-              ]
-            ],
-            [
-              "b",
-              [
-                "Group B",
-                "B組"
-              ]
-            ],
-            [
-              "same",
-              [
-                "Same number",
-                "人數相同"
-              ]
-            ]
-          ],
+          "operation": "gap",
+          "answer": "10",
           "prompt": [
-            "Which group has more pupils choosing Chess?",
-            "哪組選棋類的人數較多？"
+            "How many more pupils chose Chess in group B than in group A?",
+            "B組選棋類的比A組多多少人？"
           ],
           "feedback": [
-            "A: 30 pupils. B: 40 pupils. Use each total.",
-            "A組：30人；B組：40人。分別用各組總數計算。"
+            "Group B has 100 × 40% = 40 players and group A has 300 × 10% = 30. The difference is 10 pupils.",
+            "B組有100×40%＝40人，A組有300×10%＝30人，相差10人。"
           ]
         },
         {
-          "id": "p6-piecompare-normal-3",
+          "id": "p6-piecompare-normal-3-r2",
           "lesson": "p6-piecompare",
           "objective": "6D3.2",
           "hint": [
-            "Compare the numbers of pupils, using each group’s own total.",
-            "用各組自己的總數，計算並比較人數。"
+            "Use the other sector in each chart.",
+            "找出兩圖中另一選項的部分。"
           ],
           "requiredReason": false,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -3465,59 +3422,36 @@ window.MathQuizP6PieChartsData={
               ]
             }
           ],
-          "type": "choice",
+          "type": "value",
           "unitLabel": [
-            "pupils",
-            "人"
+            "meals",
+            "份"
           ],
-          "operation": "compare",
-          "answer": "a",
-          "options": [
-            [
-              "b",
-              [
-                "Group B",
-                "B組"
-              ]
-            ],
-            [
-              "same",
-              [
-                "Same number",
-                "人數相同"
-              ]
-            ],
-            [
-              "a",
-              [
-                "Group A",
-                "A組"
-              ]
-            ]
-          ],
+          "operation": "otherCombined",
+          "answer": "110",
           "prompt": [
-            "Which group has more pupils choosing Rice?",
-            "哪組選飯的人數較多？"
+            "One meal is ordered for each pupil. Across both groups, how many meals are needed for pupils who did not choose Rice?",
+            "每名學生訂一份餐。兩組沒有選飯的學生合共需要多少份餐？"
           ],
           "feedback": [
-            "A: 60 pupils. B: 30 pupils. Use each total.",
-            "A組：60人；B組：30人。分別用各組總數計算。"
+            "Group A needs 80 × 25% = 20 such meals. Group B needs 120 × 75% = 90. Together they need 110 meals.",
+            "A組需要80×25%＝20份，B組需要120×75%＝90份，共需110份。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-piecompare-difficult-1",
+          "id": "p6-piecompare-difficult-1-r2",
           "lesson": "p6-piecompare",
           "objective": "6D3.2",
           "hint": [
-            "Compare the numbers of pupils, using each group’s own total.",
-            "用各組自己的總數，計算並比較人數。"
+            "Find the target number of pupils first. Which share of B must equal that number?",
+            "先求目標人數。B組的哪個百分比要代表這人數？"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -3586,57 +3520,34 @@ window.MathQuizP6PieChartsData={
               ]
             }
           ],
-          "type": "choice",
+          "type": "value",
           "unitLabel": [
             "pupils",
             "人"
           ],
-          "operation": "compare",
-          "answer": "a",
-          "options": [
-            [
-              "same",
-              [
-                "Same number",
-                "人數相同"
-              ]
-            ],
-            [
-              "a",
-              [
-                "Group A",
-                "A組"
-              ]
-            ],
-            [
-              "b",
-              [
-                "Group B",
-                "B組"
-              ]
-            ]
-          ],
+          "operation": "match",
+          "answer": "100",
           "prompt": [
-            "Which group has more pupils choosing Park?",
-            "哪組選公園的人數較多？"
+            "Group B keeps the same percentage choosing Park. How many pupils in total would B need to match the number choosing Park in group A? Explain why B can be smaller.",
+            "B組選公園的百分比不變。若要兩組選公園的人數相同，B組共須有多少人？說明為甚麼B組可以較小。"
           ],
           "feedback": [
-            "A: 70 pupils. B: 35 pupils. Use each total.",
-            "A組：70人；B組：35人。分別用各組總數計算。"
+            "Group A has 200 × 35% = 70 choosing Park. For B, 70% of 100 is 70. B needs only half as many pupils because its share is twice as large.",
+            "A組有200×35%＝70人選公園。B組要有70÷70%＝100人。B組所佔百分比是A組的兩倍，所以只需一半總人數。"
           ]
         },
         {
-          "id": "p6-piecompare-difficult-2",
+          "id": "p6-piecompare-difficult-2-r2",
           "lesson": "p6-piecompare",
           "objective": "6D3.2",
           "hint": [
-            "Compare the numbers of pupils, using each group’s own total.",
-            "用各組自己的總數，計算並比較人數。"
+            "Would both groups have equal influence if one has more pupils?",
+            "兩組的人數不同，對結果的影響相同嗎？"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -3705,57 +3616,34 @@ window.MathQuizP6PieChartsData={
               ]
             }
           ],
-          "type": "choice",
+          "type": "value",
           "unitLabel": [
-            "pupils",
-            "人"
+            "%",
+            "%"
           ],
-          "operation": "compare",
-          "answer": "same",
-          "options": [
-            [
-              "a",
-              [
-                "Group A",
-                "A組"
-              ]
-            ],
-            [
-              "b",
-              [
-                "Group B",
-                "B組"
-              ]
-            ],
-            [
-              "same",
-              [
-                "Same number",
-                "人數相同"
-              ]
-            ]
-          ],
+          "operation": "pooled",
+          "answer": "36",
           "prompt": [
-            "Which group has more pupils choosing Cats?",
-            "哪組選貓的人數較多？"
+            "Kit averages the two Cats percentages and gets 37.5%. What percentage of all the pupils chose Cats? Explain the error.",
+            "阿傑把兩組選貓的百分比取平均，得37.5%。兩組合計，選貓的佔總人數百分之幾？說明錯處。"
           ],
           "feedback": [
-            "A: 90 pupils. B: 90 pupils. Use each total.",
-            "A組：90人；B組：90人。分別用各組總數計算。"
+            "A has 200 × 45% = 90 and B has 300 × 30% = 90. Together 180 out of 500 chose Cats, or 36%. Averaging the percentages gives the smaller group too much weight.",
+            "A組有200×45%＝90人，B組有300×30%＝90人。合共500人中有180人選貓，佔36%。直接把百分比平均會高估較小組別的影響。"
           ]
         },
         {
-          "id": "p6-piecompare-difficult-3",
+          "id": "p6-piecompare-difficult-3-r2",
           "lesson": "p6-piecompare",
           "objective": "6D3.2",
           "hint": [
-            "Compare the numbers of pupils, using each group’s own total.",
-            "用各組自己的總數，計算並比較人數。"
+            "Compare the group sizes as well as the shares.",
+            "除了比例，也要比較兩組的總人數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -3824,43 +3712,20 @@ window.MathQuizP6PieChartsData={
               ]
             }
           ],
-          "type": "choice",
+          "type": "value",
           "unitLabel": [
             "pupils",
             "人"
           ],
-          "operation": "compare",
-          "answer": "b",
-          "options": [
-            [
-              "b",
-              [
-                "Group B",
-                "B組"
-              ]
-            ],
-            [
-              "same",
-              [
-                "Same number",
-                "人數相同"
-              ]
-            ],
-            [
-              "a",
-              [
-                "Group A",
-                "A組"
-              ]
-            ]
-          ],
+          "operation": "catchUp",
+          "answer": "20",
           "prompt": [
-            "Which group has more pupils choosing Science?",
-            "哪組選科學的人數較多？"
+            "Group A has the larger Science percentage. How many new Science pupils must join A to match B’s current Science count? Explain why A is behind.",
+            "A組選科學的百分比較大。要追上B組現時選科學的人數，A組須增加多少名選科學的學生？說明為甚麼A組原本較少人選科學。"
           ],
           "feedback": [
-            "A: 40 pupils. B: 60 pupils. Use each total.",
-            "A組：40人；B組：60人。分別用各組總數計算。"
+            "A has 50 × 80% = 40 pupils. B has 300 × 20% = 60 because its group is six times as large. A needs 60 − 40 = 20 more pupils.",
+            "A組有50×80%＝40人。B組的總人數是A組的6倍，所以有300×20%＝60人選科學。A組須增加60－40＝20人。"
           ]
         }
       ]
@@ -4497,17 +4362,17 @@ window.MathQuizP6PieChartsData={
       ],
       "normal": [
         {
-          "id": "p6-pielimits-normal-1",
+          "id": "p6-pielimits-normal-1-r2",
           "lesson": "p6-pielimits",
           "objective": "6D3.2",
           "hint": [
-            "A larger percentage need not mean more pupils. Check the totals.",
-            "百分比較大，不一定人數較多，要看總數。"
+            "Decide whether this question asks about a share or a number of pupils.",
+            "想想題目要比較的是比例還是人數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -4581,52 +4446,59 @@ window.MathQuizP6PieChartsData={
             "pupils",
             "人"
           ],
-          "operation": "needed",
-          "answer": "totals",
+          "operation": "sharecompare",
+          "answer": "a",
           "options": [
             [
-              "size",
+              "b",
               [
-                "The printed circle sizes",
-                "印出的圓的大小"
+                "Group B",
+                "B組"
               ]
             ],
             [
-              "totals",
+              "same",
               [
-                "The total number of pupils in each group",
-                "各組學生總數"
+                "Equal shares",
+                "比例相同"
               ]
             ],
             [
-              "colour",
+              "a",
               [
-                "The sector colours",
-                "扇形的顏色"
+                "Group A",
+                "A組"
+              ]
+            ],
+            [
+              "unknown",
+              [
+                "Cannot tell",
+                "不能判斷"
               ]
             ]
           ],
           "prompt": [
-            "What else is needed to find how many pupils chose Music in each group?",
-            "要計算各組選音樂的人數，還需要甚麼資料？"
+            "The group sizes are missing. Which group has a higher proportion choosing Music?",
+            "圖中沒有列出各組的總人數。哪一組選音樂的比例較高？"
           ],
           "feedback": [
-            "The percentages describe shares. Counts require each group’s total.",
-            "百分數說明比例，要計算人數，需知道各組總數。"
+            "A has 45% and B has 30%. A has the larger share. Without totals we cannot tell which has more Music pupils.",
+            "A組佔45%，B組佔30%，所以A組的比例較高。欠缺總人數，仍不能判斷哪一組選音樂的人數較多。"
           ]
         },
         {
-          "id": "p6-pielimits-normal-2",
+          "id": "p6-pielimits-normal-2-r2",
           "lesson": "p6-pielimits",
           "objective": "6D3.2",
           "hint": [
-            "A larger percentage need not mean more pupils. Check the totals.",
-            "百分比較大，不一定人數較多，要看總數。"
+            "Could the group with the smaller share have many more pupils overall?",
+            "比例較小的一組，總人數會否多得多？"
           ],
           "requiredReason": false,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -4733,26 +4605,26 @@ window.MathQuizP6PieChartsData={
             ]
           ],
           "prompt": [
-            "Which group has more pupils choosing Chess?",
-            "哪組選棋類的人數較多？"
+            "A coach has one Chess kit per player. Which group needs more kits, based only on the charts?",
+            "教練為每名選棋類的學生預備一套棋具。單憑圖表，哪組需要較多棋具？"
           ],
           "feedback": [
-            "The percentages describe shares. Counts require each group’s total.",
-            "百分數說明比例，要計算人數，需知道各組總數。"
+            "With 100 in each group, A needs 80 kits and B needs 20. With 100 in A and 500 in B, B needs 100 kits and A still needs 80. Either group could need more.",
+            "若各有100人，A組需80套，B組需20套。若A組有100人而B組有500人，B組需100套，A組仍需80套。兩組都有可能需要較多棋具。"
           ]
         },
         {
-          "id": "p6-pielimits-normal-3",
+          "id": "p6-pielimits-normal-3-r2",
           "lesson": "p6-pielimits",
           "objective": "6D3.2",
           "hint": [
-            "A larger percentage need not mean more pupils. Check the totals.",
-            "百分比較大，不一定人數較多，要看總數。"
+            "Does the extra information make the two wholes equal?",
+            "補充資料能否確定兩組的總人數相同？"
           ],
           "requiredReason": false,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -4821,59 +4693,40 @@ window.MathQuizP6PieChartsData={
               ]
             }
           ],
-          "type": "choice",
+          "type": "value",
           "unitLabel": [
             "pupils",
             "人"
           ],
-          "operation": "sharecompare",
-          "answer": "a",
-          "options": [
-            [
-              "b",
-              [
-                "Group B",
-                "B組"
-              ]
-            ],
-            [
-              "same",
-              [
-                "Same percentage",
-                "百分比相同"
-              ]
-            ],
-            [
-              "a",
-              [
-                "Group A",
-                "A組"
-              ]
-            ]
+          "operation": "givenGap",
+          "answer": "15",
+          "sizes": [
+            60,
+            60
           ],
           "prompt": [
-            "Which group has a greater percentage choosing Rice?",
-            "哪組選飯的百分比較大？"
+            "Suppose each group has 60 pupils. How many more pupils chose Rice in A than in B?",
+            "假設每組各有60人。A組選飯的比B組多多少人？"
           ],
           "feedback": [
-            "The percentages describe shares. Counts require each group’s total.",
-            "百分數說明比例，要計算人數，需知道各組總數。"
+            "A has 60 × 65% = 39 pupils choosing Rice. B has 60 × 40% = 24. A has 39 − 24 = 15 more.",
+            "A組有60×65%＝39人選飯，B組有60×40%＝24人，相差39－24＝15人。"
           ]
         }
       ],
       "difficult": [
         {
-          "id": "p6-pielimits-difficult-1",
+          "id": "p6-pielimits-difficult-1-r2",
           "lesson": "p6-pielimits",
           "objective": "6D3.2",
           "hint": [
-            "A larger percentage need not mean more pupils. Check the totals.",
-            "百分比較大，不一定人數較多，要看總數。"
+            "Find how many chose Park in B. What percentage of A does this represent?",
+            "先求B組選公園的人數。這人數佔A組的百分之幾？"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -4942,57 +4795,35 @@ window.MathQuizP6PieChartsData={
               ]
             }
           ],
-          "type": "choice",
+          "type": "value",
           "unitLabel": [
             "pupils",
             "人"
           ],
-          "operation": "needed",
-          "answer": "totals",
-          "options": [
-            [
-              "size",
-              [
-                "The printed circle sizes",
-                "印出的圓的大小"
-              ]
-            ],
-            [
-              "totals",
-              [
-                "The total number of pupils in each group",
-                "各組學生總數"
-              ]
-            ],
-            [
-              "colour",
-              [
-                "The sector colours",
-                "扇形的顏色"
-              ]
-            ]
-          ],
+          "operation": "equalCount",
+          "answer": "200",
+          "sizeB": 50,
           "prompt": [
-            "What else is needed to find how many pupils chose Park in each group?",
-            "要計算各組選公園的人數，還需要甚麼資料？"
+            "Group B has 50 pupils. Both groups send the same number to the Park. How many pupils are in A? Explain how the smaller sector can represent the same count.",
+            "B組有50人，兩組選公園的人數相同。A組共有多少人？解釋較小的扇形為何能代表相同人數。"
           ],
           "feedback": [
-            "The percentages describe shares. Counts require each group’s total.",
-            "百分數說明比例，要計算人數，需知道各組總數。"
+            "B sends 50 × 60% = 30 pupils. Those 30 are 15% of A, so A has 30 ÷ 15% = 200 pupils. A is four times as large, so a quarter of the percentage is enough.",
+            "B組有50×60%＝30人選公園。這30人佔A組的15%，所以A組有30÷15%＝200人。A組總人數是B組的4倍，所需百分比只是B組的四分之一。"
           ]
         },
         {
-          "id": "p6-pielimits-difficult-2",
+          "id": "p6-pielimits-difficult-2-r2",
           "lesson": "p6-pielimits",
           "objective": "6D3.2",
           "hint": [
-            "A larger percentage need not mean more pupils. Check the totals.",
-            "百分比較大，不一定人數較多，要看總數。"
+            "Express both counts as shares of B’s total.",
+            "試把兩組選貓的人數都表示為B組總人數的百分比。"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -5066,16 +4897,9 @@ window.MathQuizP6PieChartsData={
             "pupils",
             "人"
           ],
-          "operation": "compare",
-          "answer": "unknown",
+          "operation": "doubleGroup",
+          "answer": "a",
           "options": [
-            [
-              "b",
-              [
-                "Group B",
-                "B組"
-              ]
-            ],
             [
               "same",
               [
@@ -5096,29 +4920,36 @@ window.MathQuizP6PieChartsData={
                 "Group A",
                 "A組"
               ]
+            ],
+            [
+              "b",
+              [
+                "Group B",
+                "B組"
+              ]
             ]
           ],
           "prompt": [
-            "Which group has more pupils choosing Cats?",
-            "哪組選貓的人數較多？"
+            "Group A has twice as many pupils as B. Which group has more pupils choosing Cats? Justify your answer without assuming equal group sizes.",
+            "A組總人數是B組的兩倍。哪組選貓的人數較多？利用兩組的人數關係解釋。"
           ],
           "feedback": [
-            "The percentages describe shares. Counts require each group’s total.",
-            "百分數說明比例，要計算人數，需知道各組總數。"
+            "A’s 40% of twice B’s size equals 80% of B’s total. B’s own Cats count is 60% of that total. So A has more, whatever the actual totals.",
+            "A組選貓的人數是B組總人數的2×40%＝80%，B組選貓的人數是B組總人數的60%。因此即使不知道實際總人數，也知道A組較多。"
           ]
         },
         {
-          "id": "p6-pielimits-difficult-3",
+          "id": "p6-pielimits-difficult-3-r2",
           "lesson": "p6-pielimits",
           "objective": "6D3.2",
           "hint": [
-            "A larger percentage need not mean more pupils. Check the totals.",
-            "百分比較大，不一定人數較多，要看總數。"
+            "Apply each share to its own total, then compare the order of the counts with the order of the percentages.",
+            "按各組總人數計算，再比較人數和百分比的大小次序。"
           ],
           "requiredReason": true,
           "reasonLabel": [
-            "Why?",
-            "理由"
+            "Explain your reasoning",
+            "說明理由"
           ],
           "focus": 0,
           "pieFigure": [
@@ -5187,43 +5018,24 @@ window.MathQuizP6PieChartsData={
               ]
             }
           ],
-          "type": "choice",
+          "type": "value",
           "unitLabel": [
             "pupils",
             "人"
           ],
-          "operation": "sharecompare",
-          "answer": "b",
-          "options": [
-            [
-              "b",
-              [
-                "Group B",
-                "B組"
-              ]
-            ],
-            [
-              "same",
-              [
-                "Same percentage",
-                "百分比相同"
-              ]
-            ],
-            [
-              "a",
-              [
-                "Group A",
-                "A組"
-              ]
-            ]
+          "operation": "givenGap",
+          "answer": "10",
+          "sizes": [
+            120,
+            40
           ],
           "prompt": [
-            "Which group has a greater percentage choosing Science?",
-            "哪組選科學的百分比較大？"
+            "Ming says the larger Science percentage always means more Science pupils. Suppose A has 120 pupils and B has 40. How many more chose Science in A than in B? Explain what this proves.",
+            "小明說選科學的百分比較大，人數就一定較多。假設A組有120人，B組有40人。A組選科學的比B組多多少人？這例子證明了甚麼？"
           ],
           "feedback": [
-            "The percentages describe shares. Counts require each group’s total.",
-            "百分數說明比例，要計算人數，需知道各組總數。"
+            "A has 120 × 25% = 30 and B has 40 × 50% = 20. A has 10 more despite the smaller percentage. This one example disproves Ming’s claim.",
+            "A組有120×25%＝30人，B組有40×50%＝20人。A組百分比較小，卻多10人選科學。這個反例足以推翻小明的說法。"
           ]
         }
       ]
