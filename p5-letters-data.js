@@ -411,12 +411,12 @@
           ],
           "answer": "x+3",
           "feedback": [
-            "An expression is x+3. It uses x for the stated number.",
-            "可用x+3表示，x代表題目指定的數。"
+            "Keep the original x counters and count 3 more. The new count is x+3. If the bag was empty, 0 + 3 gives 3 counters.",
+            "原有的x粒珠仍在袋中，再加3粒，共有x+3粒。假如原本是空袋，便有0 + 3 = 3粒。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "The bag starts with x counters. Do the 3 new counters go in or out?",
+            "袋中原有x粒珠。這3粒珠是放入還是取出？"
           ],
           "relation": [
             "add",
@@ -435,12 +435,12 @@
           ],
           "answer": "n-2",
           "feedback": [
-            "An expression is n-2. It uses n for the stated number.",
-            "可用n-2表示，n代表題目指定的數。"
+            "Take 2 from the starting count n, leaving n-2 counters. Try starting with 5. Removing 2 leaves 3, and 3 + 2 restores 5.",
+            "原有n粒，取走2粒，餘下n-2粒。試用5粒驗算，取走2粒後剩3粒，放回去便有3 + 2 = 5粒。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Start with n. Which quantity gets smaller when 2 counters leave the bag?",
+            "由原有的n粒開始想。取走2粒後，哪個數量會減少？"
           ],
           "relation": [
             "remove",
@@ -461,12 +461,12 @@
           ],
           "answer": "x+5",
           "feedback": [
-            "An expression is x+5. It uses x for the stated number.",
-            "可用x+5表示，x代表題目指定的數。"
+            "Keep the original x counters and count 5 more. The new count is x+5. If the bag was empty, 0 + 5 gives 5 counters.",
+            "原有的x粒珠仍在袋中，再加5粒，共有x+5粒。假如原本是空袋，便有0 + 5 = 5粒。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "The bag starts with x counters. Do the 5 new counters go in or out?",
+            "袋中原有x粒珠。這5粒珠是放入還是取出？"
           ],
           "relation": [
             "add",
@@ -485,12 +485,12 @@
           ],
           "answer": "k-4",
           "feedback": [
-            "An expression is k-4. It uses k for the stated number.",
-            "可用k-4表示，k代表題目指定的數。"
+            "Take 4 from the starting count k, leaving k-4 counters. Try starting with 7. Removing 4 leaves 3, and 3 + 4 restores 7.",
+            "原有k粒，取走4粒，餘下k-4粒。試用7粒驗算，取走4粒後剩3粒，放回去便有3 + 4 = 7粒。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Start with k. Which quantity gets smaller when 4 counters leave the bag?",
+            "由原有的k粒開始想。取走4粒後，哪個數量會減少？"
           ],
           "relation": [
             "remove",
@@ -509,12 +509,12 @@
           ],
           "answer": "n+8",
           "feedback": [
-            "An expression is n+8. It uses n for the stated number.",
-            "可用n+8表示，n代表題目指定的數。"
+            "Keep the original n counters and count 8 more. The new count is n+8. If the bag was empty, 0 + 8 gives 8 counters.",
+            "原有的n粒珠仍在袋中，再加8粒，共有n+8粒。假如原本是空袋，便有0 + 8 = 8粒。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "The bag starts with n counters. Do the 8 new counters go in or out?",
+            "袋中原有n粒珠。這8粒珠是放入還是取出？"
           ],
           "relation": [
             "add",
@@ -535,12 +535,12 @@
           ],
           "answer": "20-x",
           "feedback": [
-            "An expression is 20-x. It uses x for the stated number.",
-            "可用20-x表示，x代表題目指定的數。"
+            "Of the 20 places, x are taken. That leaves 20-x empty spaces. A full box gives 20 − 20 = 0 empty spaces.",
+            "共有20個位置，已佔了x個，所以有20-x個空位。放滿時有20 − 20 = 0個空位。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Imagine filling every space. The x pencils and the empty spaces together account for how many places?",
+            "想像把盒子放滿。已有的x枝鉛筆和空位合共有多少個位置？"
           ],
           "relation": [
             "capacity",
@@ -559,12 +559,12 @@
           ],
           "answer": "n-7",
           "feedback": [
-            "An expression is n-7. It uses n for the stated number.",
-            "可用n-7表示，n代表題目指定的數。"
+            "Take 7 from the starting count n, leaving n-7 counters. Try starting with 10. Removing 7 leaves 3, and 3 + 7 restores 10.",
+            "原有n粒，取走7粒，餘下n-7粒。試用10粒驗算，取走7粒後剩3粒，放回去便有3 + 7 = 10粒。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Start with n. Which quantity gets smaller when 7 counters leave the bag?",
+            "由原有的n粒開始想。取走7粒後，哪個數量會減少？"
           ],
           "relation": [
             "remove",
@@ -583,12 +583,12 @@
           ],
           "answer": "k+6",
           "feedback": [
-            "An expression is k+6. It uses k for the stated number.",
-            "可用k+6表示，k代表題目指定的數。"
+            "Keep the original k counters and count 6 more. The new count is k+6. If the bag was empty, 0 + 6 gives 6 counters.",
+            "原有的k粒珠仍在袋中，再加6粒，共有k+6粒。假如原本是空袋，便有0 + 6 = 6粒。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "The bag starts with k counters. Do the 6 new counters go in or out?",
+            "袋中原有k粒珠。這6粒珠是放入還是取出？"
           ],
           "relation": [
             "add",
@@ -609,12 +609,12 @@
           ],
           "answer": "30-n",
           "feedback": [
-            "An expression is 30-n. It uses n for the stated number.",
-            "可用30-n表示，n代表題目指定的數。"
+            "Of the 30 places, n are taken. That leaves 30-n empty spaces. A full box gives 30 − 30 = 0 empty spaces.",
+            "共有30個位置，已佔了n個，所以有30-n個空位。放滿時有30 − 30 = 0個空位。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Imagine filling every space. The n pencils and the empty spaces together account for how many places?",
+            "想像把盒子放滿。已有的n枝鉛筆和空位合共有多少個位置？"
           ],
           "relation": [
             "capacity",
@@ -633,12 +633,12 @@
           ],
           "answer": "k-11",
           "feedback": [
-            "An expression is k-11. It uses k for the stated number.",
-            "可用k-11表示，k代表題目指定的數。"
+            "Take 11 from the starting count k, leaving k-11 counters. Try starting with 14. Removing 11 leaves 3, and 3 + 11 restores 14.",
+            "原有k粒，取走11粒，餘下k-11粒。試用14粒驗算，取走11粒後剩3粒，放回去便有3 + 11 = 14粒。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Start with k. Which quantity gets smaller when 11 counters leave the bag?",
+            "由原有的k粒開始想。取走11粒後，哪個數量會減少？"
           ],
           "relation": [
             "remove",
@@ -657,12 +657,12 @@
           ],
           "answer": "x+9",
           "feedback": [
-            "An expression is x+9. It uses x for the stated number.",
-            "可用x+9表示，x代表題目指定的數。"
+            "Keep the original x counters and count 9 more. The new count is x+9. If the bag was empty, 0 + 9 gives 9 counters.",
+            "原有的x粒珠仍在袋中，再加9粒，共有x+9粒。假如原本是空袋，便有0 + 9 = 9粒。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "The bag starts with x counters. Do the 9 new counters go in or out?",
+            "袋中原有x粒珠。這9粒珠是放入還是取出？"
           ],
           "relation": [
             "add",
@@ -701,12 +701,12 @@
           ],
           "answer": "3x",
           "feedback": [
-            "3x = 3 × x = x × 3 = x + x + x. Add the same count for each bag.",
-            "3x = 3 × x = x × 3 = x + x + x。每袋的數目相同，把各袋數目相加。"
+            "3x = 3 × x = x × 3 = x + x + x. Add the same count for each bag. With 2 counters per bag, that gives 3 × 2 = 6 counters.",
+            "3x = 3 × x = x × 3 = x + x + x。每袋的數目相同，把各袋數目相加。若每袋有2粒，合共有3 × 2 = 6粒。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Draw 3 bags. Write x inside each one. How many copies of x do you need?",
+            "畫出3個袋，每個袋內寫上x。要把多少個x相加？"
           ],
           "relation": [
             "times",
@@ -725,12 +725,12 @@
           ],
           "answer": "x/3",
           "feedback": [
-            "x/3 = x ÷ 3 = (1/3) × x. Divide the whole amount by 3.",
-            "x/3 = x ÷ 3 = (1/3) × x，把總量除以3。"
+            "Each person gets one of 3 equal parts, or x/3 metres. If the ribbon is 9 m long, each gets 3 m. Joining all 3 pieces gives 9 m again.",
+            "每人分得3等份中的一份，即x/3米。若全長9米，每人得3米。把3段合起來，正好是9米。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Label the whole strip x m. Split it into 3 equal parts. Which part belongs to one person?",
+            "把整條絲帶標為x米，平均分成3份。一人可分得多少份？"
           ],
           "relation": [
             "divide",
@@ -751,12 +751,12 @@
           ],
           "answer": "2n",
           "feedback": [
-            "2n = 2 × n = n × 2 = n + n. Add the same count for each bag.",
-            "2n = 2 × n = n × 2 = n + n。每袋的數目相同，把各袋數目相加。"
+            "2n = 2 × n = n × 2 = n + n. Add the same count for each bag. With 2 counters per bag, that gives 2 × 2 = 4 counters.",
+            "2n = 2 × n = n × 2 = n + n。每袋的數目相同，把各袋數目相加。若每袋有2粒，合共有2 × 2 = 4粒。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Draw 2 bags. Write n inside each one. How many copies of n do you need?",
+            "畫出2個袋，每個袋內寫上n。要把多少個n相加？"
           ],
           "relation": [
             "times",
@@ -775,12 +775,12 @@
           ],
           "answer": "4k",
           "feedback": [
-            "4k = 4 × k = k × 4 = k + k + k + k. Add the same count for each bag.",
-            "4k = 4 × k = k × 4 = k + k + k + k。每袋的數目相同，把各袋數目相加。"
+            "4k = 4 × k = k × 4 = k + k + k + k. Add the same count for each bag. With 2 counters per bag, that gives 4 × 2 = 8 counters.",
+            "4k = 4 × k = k × 4 = k + k + k + k。每袋的數目相同，把各袋數目相加。若每袋有2粒，合共有4 × 2 = 8粒。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Draw 4 bags. Write k inside each one. How many copies of k do you need?",
+            "畫出4個袋，每個袋內寫上k。要把多少個k相加？"
           ],
           "relation": [
             "times",
@@ -799,12 +799,12 @@
           ],
           "answer": "n/2",
           "feedback": [
-            "n/2 = n ÷ 2 = (1/2) × n. Divide the whole amount by 2.",
-            "n/2 = n ÷ 2 = (1/2) × n，把總量除以2。"
+            "Each person gets one of 2 equal parts, or n/2 metres. If the ribbon is 6 m long, each gets 3 m. Joining all 2 pieces gives 6 m again.",
+            "每人分得2等份中的一份，即n/2米。若全長6米，每人得3米。把2段合起來，正好是6米。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Label the whole strip n m. Split it into 2 equal parts. Which part belongs to one person?",
+            "把整條絲帶標為n米，平均分成2份。一人可分得多少份？"
           ],
           "relation": [
             "divide",
@@ -825,12 +825,12 @@
           ],
           "answer": "5x",
           "feedback": [
-            "5x = 5 × x = x × 5 = x + x + x + x + x. Add the same count for each bag.",
-            "5x = 5 × x = x × 5 = x + x + x + x + x。每袋的數目相同，把各袋數目相加。"
+            "5x = 5 × x = x × 5 = x + x + x + x + x. Add the same count for each bag. With 2 counters per bag, that gives 5 × 2 = 10 counters.",
+            "5x = 5 × x = x × 5 = x + x + x + x + x。每袋的數目相同，把各袋數目相加。若每袋有2粒，合共有5 × 2 = 10粒。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Draw 5 bags. Write x inside each one. How many copies of x do you need?",
+            "畫出5個袋，每個袋內寫上x。要把多少個x相加？"
           ],
           "relation": [
             "times",
@@ -849,12 +849,12 @@
           ],
           "answer": "k/4",
           "feedback": [
-            "k/4 = k ÷ 4 = (1/4) × k. Divide the whole amount by 4.",
-            "k/4 = k ÷ 4 = (1/4) × k，把總量除以4。"
+            "Each person gets one of 4 equal parts, or k/4 metres. If the ribbon is 12 m long, each gets 3 m. Joining all 4 pieces gives 12 m again.",
+            "每人分得4等份中的一份，即k/4米。若全長12米，每人得3米。把4段合起來，正好是12米。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Label the whole strip k m. Split it into 4 equal parts. Which part belongs to one person?",
+            "把整條絲帶標為k米，平均分成4份。一人可分得多少份？"
           ],
           "relation": [
             "divide",
@@ -873,12 +873,12 @@
           ],
           "answer": "3n",
           "feedback": [
-            "3n = 3 × n = n × 3 = n + n + n. Add the same count for each bag.",
-            "3n = 3 × n = n × 3 = n + n + n。每袋的數目相同，把各袋數目相加。"
+            "3n = 3 × n = n × 3 = n + n + n. Add the same count for each bag. With 2 counters per bag, that gives 3 × 2 = 6 counters.",
+            "3n = 3 × n = n × 3 = n + n + n。每袋的數目相同，把各袋數目相加。若每袋有2粒，合共有3 × 2 = 6粒。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Draw 3 bags. Write n inside each one. How many copies of n do you need?",
+            "畫出3個袋，每個袋內寫上n。要把多少個n相加？"
           ],
           "relation": [
             "times",
@@ -899,12 +899,12 @@
           ],
           "answer": "x/6",
           "feedback": [
-            "x/6 = x ÷ 6 = (1/6) × x. Divide the whole amount by 6.",
-            "x/6 = x ÷ 6 = (1/6) × x，把總量除以6。"
+            "Each person gets one of 6 equal parts, or x/6 metres. If the ribbon is 18 m long, each gets 3 m. Joining all 6 pieces gives 18 m again.",
+            "每人分得6等份中的一份，即x/6米。若全長18米，每人得3米。把6段合起來，正好是18米。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Label the whole strip x m. Split it into 6 equal parts. Which part belongs to one person?",
+            "把整條絲帶標為x米，平均分成6份。一人可分得多少份？"
           ],
           "relation": [
             "divide",
@@ -923,12 +923,12 @@
           ],
           "answer": "6k",
           "feedback": [
-            "6k = 6 × k = k × 6 = k + k + k + k + k + k. Add the same count for each bag.",
-            "6k = 6 × k = k × 6 = k + k + k + k + k + k。每袋的數目相同，把各袋數目相加。"
+            "6k = 6 × k = k × 6 = k + k + k + k + k + k. Add the same count for each bag. With 2 counters per bag, that gives 6 × 2 = 12 counters.",
+            "6k = 6 × k = k × 6 = k + k + k + k + k + k。每袋的數目相同，把各袋數目相加。若每袋有2粒，合共有6 × 2 = 12粒。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Draw 6 bags. Write k inside each one. How many copies of k do you need?",
+            "畫出6個袋，每個袋內寫上k。要把多少個k相加？"
           ],
           "relation": [
             "times",
@@ -947,12 +947,12 @@
           ],
           "answer": "n/5",
           "feedback": [
-            "n/5 = n ÷ 5 = (1/5) × n. Divide the whole amount by 5.",
-            "n/5 = n ÷ 5 = (1/5) × n，把總量除以5。"
+            "Each person gets one of 5 equal parts, or n/5 metres. If the ribbon is 15 m long, each gets 3 m. Joining all 5 pieces gives 15 m again.",
+            "每人分得5等份中的一份，即n/5米。若全長15米，每人得3米。把5段合起來，正好是15米。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Label the whole strip n m. Split it into 5 equal parts. Which part belongs to one person?",
+            "把整條絲帶標為n米，平均分成5份。一人可分得多少份？"
           ],
           "relation": [
             "divide",
@@ -991,12 +991,12 @@
           ],
           "answer": "3x+2",
           "feedback": [
-            "An expression is 3x+2. It uses x for the stated number.",
-            "可用3x+2表示，x代表題目指定的數。"
+            "The notebooks cost $3x altogether. Add delivery once to get $3x + $2, or 3x+2 dollars. At $4 each, the total is 3 × 4 + 2 = $14.",
+            "3本共3x元，只加一次2元運費，共3x+2元。若每本4元，總費用是3 × 4 + 2 = 14元。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Which cost repeats for each of the 3 notebooks? How many times do you pay the $2 delivery fee?",
+            "買3本筆記簿，哪項費用要逐本計算？2元運費要付多少次？"
           ],
           "relation": [
             "cost",
@@ -1011,17 +1011,17 @@
           "type": "expression",
           "variable": "n",
           "prompt": [
-            "Share n metres of ribbon equally among 3 people. Each gets 2 more metres. Write the metres each has.",
+            "Share n metres of ribbon equally among 3 people. Then give each person an extra 2 m. Write the length each person now has in metres.",
             "n米絲帶平均分給3人，每人再獲2米。用代數式表示每人共有的米數。"
           ],
           "answer": "n/3+2",
           "feedback": [
-            "An expression is n/3+2. It uses n for the stated number.",
-            "可用n/3+2表示，n代表題目指定的數。"
+            "Each share is n/3 metres. Each person then adds the full 2 m, giving n/3+2 metres. With 9 m to share, each ends up with 3 + 2 = 5 m.",
+            "平分後每人得n/3米，再各自加上2米，每人共有n/3+2米。若原有9米，每人最後有3 + 2 = 5米。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "What length is shared among 3 people? Does each person get the extra 2 m before or after sharing?",
+            "3人平分的是哪一段絲帶？每人額外的2米是在平分前還是平分後才取得？"
           ],
           "relation": [
             "shareadd",
@@ -1043,12 +1043,12 @@
           ],
           "answer": "2k+3",
           "feedback": [
-            "An expression is 2k+3. It uses k for the stated number.",
-            "可用2k+3表示，k代表題目指定的數。"
+            "The notebooks cost $2k altogether. Add delivery once to get $2k + $3, or 2k+3 dollars. At $4 each, the total is 2 × 4 + 3 = $11.",
+            "2本共2k元，只加一次3元運費，共2k+3元。若每本4元，總費用是2 × 4 + 3 = 11元。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Which cost repeats for each of the 2 notebooks? How many times do you pay the $3 delivery fee?",
+            "買2本筆記簿，哪項費用要逐本計算？3元運費要付多少次？"
           ],
           "relation": [
             "cost",
@@ -1068,12 +1068,12 @@
           ],
           "answer": "4n+1",
           "feedback": [
-            "An expression is 4n+1. It uses n for the stated number.",
-            "可用4n+1表示，n代表題目指定的數。"
+            "The notebooks cost $4n altogether. Add delivery once to get $4n + $1, or 4n+1 dollars. At $4 each, the total is 4 × 4 + 1 = $17.",
+            "4本共4n元，只加一次1元運費，共4n+1元。若每本4元，總費用是4 × 4 + 1 = 17元。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Which cost repeats for each of the 4 notebooks? How many times do you pay the $1 delivery fee?",
+            "買4本筆記簿，哪項費用要逐本計算？1元運費要付多少次？"
           ],
           "relation": [
             "cost",
@@ -1088,17 +1088,17 @@
           "type": "expression",
           "variable": "x",
           "prompt": [
-            "Share x metres of ribbon equally among 2 people. Each gets 1 more metres. Write the metres each has.",
+            "Share x metres of ribbon equally among 2 people. Then give each person an extra 1 m. Write the length each person now has in metres.",
             "x米絲帶平均分給2人，每人再獲1米。用代數式表示每人共有的米數。"
           ],
           "answer": "x/2+1",
           "feedback": [
-            "An expression is x/2+1. It uses x for the stated number.",
-            "可用x/2+1表示，x代表題目指定的數。"
+            "Each share is x/2 metres. Each person then adds the full 1 m, giving x/2+1 metres. With 6 m to share, each ends up with 3 + 1 = 4 m.",
+            "平分後每人得x/2米，再各自加上1米，每人共有x/2+1米。若原有6米，每人最後有3 + 1 = 4米。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "What length is shared among 2 people? Does each person get the extra 1 m before or after sharing?",
+            "2人平分的是哪一段絲帶？每人額外的1米是在平分前還是平分後才取得？"
           ],
           "relation": [
             "shareadd",
@@ -1115,17 +1115,17 @@
           "type": "expression",
           "variable": "k",
           "prompt": [
-            "Share k metres of ribbon equally among 3 people. Each gets 4 more metres. Write the metres each has.",
+            "Share k metres of ribbon equally among 3 people. Then give each person an extra 4 m. Write the length each person now has in metres.",
             "k米絲帶平均分給3人，每人再獲4米。用代數式表示每人共有的米數。"
           ],
           "answer": "k/3+4",
           "feedback": [
-            "An expression is k/3+4. It uses k for the stated number.",
-            "可用k/3+4表示，k代表題目指定的數。"
+            "Each share is k/3 metres. Each person then adds the full 4 m, giving k/3+4 metres. With 9 m to share, each ends up with 3 + 4 = 7 m.",
+            "平分後每人得k/3米，再各自加上4米，每人共有k/3+4米。若原有9米，每人最後有3 + 4 = 7米。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "What length is shared among 3 people? Does each person get the extra 4 m before or after sharing?",
+            "3人平分的是哪一段絲帶？每人額外的4米是在平分前還是平分後才取得？"
           ],
           "relation": [
             "shareadd",
@@ -1145,12 +1145,12 @@
           ],
           "answer": "2x+6",
           "feedback": [
-            "Two lengths and two widths: x + 3 + x + 3. An equivalent expression is 2x+6.",
-            "兩條長及兩條闊：x + 3 + x + 3，也可寫作2x+6。"
+            "Opposite sides match. The two lengths total 2x cm and the widths total 3 + 3 = 6 cm. The perimeter is (2x+6) cm. For a length of 8 cm, the walk is 8 + 3 + 8 + 3 = 22 cm.",
+            "對邊相等。兩條長共2x厘米，兩條闊共3 + 3 = 6厘米，所以周界是（2x+6）厘米。若長8厘米，走一圈便是8 + 3 + 8 + 3 = 22厘米。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Trace all four edges. How often do you pass a side of length x cm? What about 3 cm?",
+            "沿四條邊走一圈，經過多少條長x厘米的邊？長3厘米的呢？"
           ],
           "relation": [
             "perimeter",
@@ -1170,12 +1170,12 @@
           ],
           "answer": "5n+2",
           "feedback": [
-            "An expression is 5n+2. It uses n for the stated number.",
-            "可用5n+2表示，n代表題目指定的數。"
+            "The notebooks cost $5n altogether. Add delivery once to get $5n + $2, or 5n+2 dollars. At $4 each, the total is 5 × 4 + 2 = $22.",
+            "5本共5n元，只加一次2元運費，共5n+2元。若每本4元，總費用是5 × 4 + 2 = 22元。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Which cost repeats for each of the 5 notebooks? How many times do you pay the $2 delivery fee?",
+            "買5本筆記簿，哪項費用要逐本計算？2元運費要付多少次？"
           ],
           "relation": [
             "cost",
@@ -1197,12 +1197,12 @@
           ],
           "answer": "2k+10",
           "feedback": [
-            "Two lengths and two widths: k + 5 + k + 5. An equivalent expression is 2k+10.",
-            "兩條長及兩條闊：k + 5 + k + 5，也可寫作2k+10。"
+            "Opposite sides match. The two lengths total 2k cm and the widths total 5 + 5 = 10 cm. The perimeter is (2k+10) cm. For a length of 8 cm, the walk is 8 + 5 + 8 + 5 = 26 cm.",
+            "對邊相等。兩條長共2k厘米，兩條闊共5 + 5 = 10厘米，所以周界是（2k+10）厘米。若長8厘米，走一圈便是8 + 5 + 8 + 5 = 26厘米。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Trace all four edges. How often do you pass a side of length k cm? What about 5 cm?",
+            "沿四條邊走一圈，經過多少條長k厘米的邊？長5厘米的呢？"
           ],
           "relation": [
             "perimeter",
@@ -1217,17 +1217,17 @@
           "type": "expression",
           "variable": "x",
           "prompt": [
-            "Share x metres of ribbon equally among 4 people. Each gets 3 more metres. Write the metres each has.",
+            "Share x metres of ribbon equally among 4 people. Then give each person an extra 3 m. Write the length each person now has in metres.",
             "x米絲帶平均分給4人，每人再獲3米。用代數式表示每人共有的米數。"
           ],
           "answer": "x/4+3",
           "feedback": [
-            "An expression is x/4+3. It uses x for the stated number.",
-            "可用x/4+3表示，x代表題目指定的數。"
+            "Each share is x/4 metres. Each person then adds the full 3 m, giving x/4+3 metres. With 12 m to share, each ends up with 3 + 3 = 6 m.",
+            "平分後每人得x/4米，再各自加上3米，每人共有x/4+3米。若原有12米，每人最後有3 + 3 = 6米。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "What length is shared among 4 people? Does each person get the extra 3 m before or after sharing?",
+            "4人平分的是哪一段絲帶？每人額外的3米是在平分前還是平分後才取得？"
           ],
           "relation": [
             "shareadd",
@@ -1247,12 +1247,12 @@
           ],
           "answer": "6n+5",
           "feedback": [
-            "An expression is 6n+5. It uses n for the stated number.",
-            "可用6n+5表示，n代表題目指定的數。"
+            "The notebooks cost $6n altogether. Add delivery once to get $6n + $5, or 6n+5 dollars. At $4 each, the total is 6 × 4 + 5 = $29.",
+            "6本共6n元，只加一次5元運費，共6n+5元。若每本4元，總費用是6 × 4 + 5 = 29元。"
           ],
           "hint": [
-            "Keep the unknown as a letter. Check the operation and its order.",
-            "保留字母，檢查運算及次序。"
+            "Which cost repeats for each of the 6 notebooks? How many times do you pay the $5 delivery fee?",
+            "買6本筆記簿，哪項費用要逐本計算？5元運費要付多少次？"
           ],
           "relation": [
             "cost",
@@ -1341,12 +1341,12 @@
       ],
       "answer": "k+13",
       "feedback": [
-        "An expression is k+13. It uses k for the stated number.",
-        "可用k+13表示，k代表題目指定的數。"
+        "Keep the original k counters and count 13 more. The new count is k+13. If the bag was empty, 0 + 13 gives 13 counters.",
+        "原有的k粒珠仍在袋中，再加13粒，共有k+13粒。假如原本是空袋，便有0 + 13 = 13粒。"
       ],
       "hint": [
-        "Keep the unknown as a letter. Check the operation and its order.",
-        "保留字母，檢查運算及次序。"
+        "The bag starts with k counters. Do the 13 new counters go in or out?",
+        "袋中原有k粒珠。這13粒珠是放入還是取出？"
       ],
       "relation": [
         "add",
@@ -1365,12 +1365,12 @@
       ],
       "answer": "24-n",
       "feedback": [
-        "An expression is 24-n. It uses n for the stated number.",
-        "可用24-n表示，n代表題目指定的數。"
+        "Of the 24 places, n are taken. That leaves 24-n empty spaces. A full box gives 24 − 24 = 0 empty spaces.",
+        "共有24個位置，已佔了n個，所以有24-n個空位。放滿時有24 − 24 = 0個空位。"
       ],
       "hint": [
-        "Keep the unknown as a letter. Check the operation and its order.",
-        "保留字母，檢查運算及次序。"
+        "Imagine filling every space. The n pencils and the empty spaces together account for how many places?",
+        "想像把盒子放滿。已有的n枝鉛筆和空位合共有多少個位置？"
       ],
       "relation": [
         "capacity",
@@ -1389,12 +1389,12 @@
       ],
       "answer": "7x",
       "feedback": [
-        "7x = 7 × x = x × 7 = x + x + x + x + x + x + x. Add the same count for each bag.",
-        "7x = 7 × x = x × 7 = x + x + x + x + x + x + x。每袋的數目相同，把各袋數目相加。"
+        "7x = 7 × x = x × 7 = x + x + x + x + x + x + x. Add the same count for each bag. With 2 counters per bag, that gives 7 × 2 = 14 counters.",
+        "7x = 7 × x = x × 7 = x + x + x + x + x + x + x。每袋的數目相同，把各袋數目相加。若每袋有2粒，合共有7 × 2 = 14粒。"
       ],
       "hint": [
-        "Keep the unknown as a letter. Check the operation and its order.",
-        "保留字母，檢查運算及次序。"
+        "Draw 7 bags. Write x inside each one. How many copies of x do you need?",
+        "畫出7個袋，每個袋內寫上x。要把多少個x相加？"
       ],
       "relation": [
         "times",
@@ -1413,12 +1413,12 @@
       ],
       "answer": "k/8",
       "feedback": [
-        "k/8 = k ÷ 8 = (1/8) × k. Divide the whole amount by 8.",
-        "k/8 = k ÷ 8 = (1/8) × k，把總量除以8。"
+        "Each person gets one of 8 equal parts, or k/8 metres. If the ribbon is 24 m long, each gets 3 m. Joining all 8 pieces gives 24 m again.",
+        "每人分得8等份中的一份，即k/8米。若全長24米，每人得3米。把8段合起來，正好是24米。"
       ],
       "hint": [
-        "Keep the unknown as a letter. Check the operation and its order.",
-        "保留字母，檢查運算及次序。"
+        "Label the whole strip k m. Split it into 8 equal parts. Which part belongs to one person?",
+        "把整條絲帶標為k米，平均分成8份。一人可分得多少份？"
       ],
       "relation": [
         "divide",
@@ -1437,12 +1437,12 @@
       ],
       "answer": "7n+3",
       "feedback": [
-        "An expression is 7n+3. It uses n for the stated number.",
-        "可用7n+3表示，n代表題目指定的數。"
+        "The notebooks cost $7n altogether. Add delivery once to get $7n + $3, or 7n+3 dollars. At $4 each, the total is 7 × 4 + 3 = $31.",
+        "7本共7n元，只加一次3元運費，共7n+3元。若每本4元，總費用是7 × 4 + 3 = 31元。"
       ],
       "hint": [
-        "Keep the unknown as a letter. Check the operation and its order.",
-        "保留字母，檢查運算及次序。"
+        "Which cost repeats for each of the 7 notebooks? How many times do you pay the $3 delivery fee?",
+        "買7本筆記簿，哪項費用要逐本計算？3元運費要付多少次？"
       ],
       "relation": [
         "cost",
@@ -1457,17 +1457,17 @@
       "type": "expression",
       "variable": "x",
       "prompt": [
-        "Share x metres of ribbon equally among 5 people. Each gets 4 more metres. Write the metres each has.",
+        "Share x metres of ribbon equally among 5 people. Then give each person an extra 4 m. Write the length each person now has in metres.",
         "x米絲帶平均分給5人，每人再獲4米。用代數式表示每人共有的米數。"
       ],
       "answer": "x/5+4",
       "feedback": [
-        "An expression is x/5+4. It uses x for the stated number.",
-        "可用x/5+4表示，x代表題目指定的數。"
+        "Each share is x/5 metres. Each person then adds the full 4 m, giving x/5+4 metres. With 15 m to share, each ends up with 3 + 4 = 7 m.",
+        "平分後每人得x/5米，再各自加上4米，每人共有x/5+4米。若原有15米，每人最後有3 + 4 = 7米。"
       ],
       "hint": [
-        "Keep the unknown as a letter. Check the operation and its order.",
-        "保留字母，檢查運算及次序。"
+        "What length is shared among 5 people? Does each person get the extra 4 m before or after sharing?",
+        "5人平分的是哪一段絲帶？每人額外的4米是在平分前還是平分後才取得？"
       ],
       "relation": [
         "shareadd",
