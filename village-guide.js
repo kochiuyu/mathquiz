@@ -159,7 +159,7 @@ window.VillagePause=window.VillageGuide&&(()=>{
     const target=VillageAtlas.aim()
     const to=route[route.length-1]
     if(!valid(x,y)||(!target&&!to&&hyp(x-800,y-674)<14))return drop()
-    const value={x,y,d,id:target?.id||'',to:to?.slice(0,2),round:roundName()}
+    const value={x,y,d,id:target?.id||'',festival:!!target?.festival,to:to?.slice(0,2),round:roundName()}
     try{sessionStorage.setItem(name(),JSON.stringify(value))}catch{}
   }
   function load(){
@@ -190,7 +190,7 @@ window.VillagePause=window.VillageGuide&&(()=>{
     stop()
     Object.assign(P,{x:a.x,y:a.y,d:a.d})
     snap19=true
-    if(a.id)VillageAtlas.walk(a.id)
+    if(a.id)VillageAtlas.walk(a.id,a.festival===true)
     else if(a.to)go(...a.to)
     ui();paint()
   }

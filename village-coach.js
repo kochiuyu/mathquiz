@@ -136,6 +136,7 @@ window.VillageCoach=window.VillageTrail&&(()=>{
 
   function playPuzzle(spec){
     const {card,model,completed,commit,after,miss}=spec
+    const label=model.label||String
     const heading=$('#villageTitle'),msg=$('#msg'),pic=$('#pic'),q=$('#question'),answers=$('#choices')
     const done=$('#done'),lesson=$('#lesson')
     discard();stop();exit79()
@@ -208,9 +209,9 @@ window.VillageCoach=window.VillageTrail&&(()=>{
       const detail=model.correct(n,phase)||hints[phase-1]
       showBuddy(msg,react(0),detail)
       for(const b of answers.children){
-        const picked=Number(b.textContent)===n
+        const picked=Number(b.dataset.value)===n
         b.classList.toggle('tryAgain',picked)
-        if(picked)b.ariaLabel=n+T(' · Try again',' · 再試試')
+        if(picked)b.ariaLabel=label(n)+T(' · Try again',' · 再試試')
         else b.removeAttribute('aria-label')
       }
       lesson.hidden=!spec.lesson
@@ -238,14 +239,15 @@ window.VillageCoach=window.VillageTrail&&(()=>{
     if(completed)finish(true)
     else{
       for(let n of card.options){
-        const b=button(String(n),()=>{
+        const b=button(label(n),()=>{
           if(finished||!dlg.open||!b.isConnected)return
           if(n===card.ans)finish(false)
           else wrongChoice(n)
         },answers)
+        b.dataset.value=String(n)
         if(wrong===n){
           b.classList.add('tryAgain')
-          b.ariaLabel=n+T(' · Try again',' · 再試試')
+          b.ariaLabel=label(n)+T(' · Try again',' · 再試試')
         }
       }
       hintLabel()

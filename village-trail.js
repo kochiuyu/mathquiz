@@ -127,6 +127,7 @@ window.VillageTrail=(()=>{
       next=button('🧺 '+T('Picnic time!','去野餐！'),()=>openCard(-2),card)
       next.className='trailFeast'
     }
+    window.VillageNight?.link(card)
     primary(saved?panel.querySelector('.go'):next)
   }
   return {welcome,directory,icons:{honey,apple,books},postcard,goalText,preserveSeed}

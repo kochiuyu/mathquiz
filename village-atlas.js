@@ -9,7 +9,7 @@ window.VillageAtlas=window.VillageCraft&&window.VillageMap&&(()=>{
   const districtNames=[['Woods','樹林'],['Riverside','河畔'],['Seaside','海邊']]
   const points=[[85,78],[315,78],[200,166],[85,254],[315,254]]
   const ink='#55392c'
-  let target=null, atDoor=false, selected=''
+  let target=null, atDoor=false, selected='', festival=false
   function destination(id){
     const i=['honey','school','apple'].indexOf(id)
     if(i>=0){
@@ -36,15 +36,16 @@ window.VillageAtlas=window.VillageCraft&&window.VillageMap&&(()=>{
   }
   function clear(refresh=true){
     if(!target)return
-    target=null;atDoor=false
+    target=null;atDoor=false;festival=false
     if(refresh&&!trail12)ui()
   }
   function aim(){
     if(!target||trail12)return null
     const s=destination(target)
-    return s&&{...s,arrived:atDoor}
+    return s&&{...s,arrived:atDoor,festival}
   }
   function caption(s){
+    if(s.festival)return T('Lanterns','花燈')
     return s.stop!=null?(won.has(s.stop)?T('Review','重溫'):T('Play','挑戰')):T('Enter','進入')
   }
   function follow(){
@@ -54,12 +55,13 @@ window.VillageAtlas=window.VillageCraft&&window.VillageMap&&(()=>{
       atDoor=next;ui()
     }
   }
-  function walk(id){
+  function walk(id,night=false){
     const s=destination(id)
     if(!s)return
     if(dlg.open)dlg.close()
     stop();go(...s.door)
     target=s.id
+    festival=!!(night&&window.VillageNight?.has(s.id))
     atDoor=distance(s)<36
     ui()
     $('#goal').focus({preventScroll:true})
@@ -67,24 +69,27 @@ window.VillageAtlas=window.VillageCraft&&window.VillageMap&&(()=>{
   function enter(id){
     const s=destination(id)
     if(!s)return
+    const night=target===id&&festival&&window.VillageNight?.has(id)
     hideHint();stop()
     const [x,y]=s.door
     if(distance(s)>36)Object.assign(P,{x,y,d:0})
     snap19=true
-    ui();paint();s.open()
+    ui();paint()
+    if(night)VillageNight.play(id)
+    else s.open()
   }
   function tapGoal(){
     const s=aim()
     if(!s)return false
     if(s.arrived)enter(s.id)
-    else walk(s.id)
+    else walk(s.id,s.festival)
     return true
   }
   function customHUD(){
     const s=aim()
     if(!s)return
     const where=$('#goal'),quick=$('#quick')
-    const verb=s.arrived?caption(s):T('Walking to','前往')
+    const verb=s.festival?T('Lantern Night','花燈之夜'):s.arrived?caption(s):T('Walking to','前往')
     const name=s.name[+zh]
     where.dataset.to=s.id
     where.querySelector('small').textContent=verb
@@ -283,6 +288,7 @@ window.VillageAtlas=window.VillageCraft&&window.VillageMap&&(()=>{
       jump.textContent=(s.stop!=null&&won.has(s.stop)?T('Review','重溫'):T('Play now','立即挑戰'))+' ›'
       jump.ariaLabel=jump.textContent+' '+s.name[+zh]
       routeButton.ariaLabel=routeButton.textContent+' · '+s.name[+zh]
+      window.VillageNight?.atlas(info,s.id)
     }
     function zone(i,sid){
       z=i
