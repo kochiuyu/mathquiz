@@ -1304,8 +1304,12 @@ window.MathQuizP5Data={
       ],
       "teach": [
         [
-          "Count a sample. Use it to estimate the whole.",
-          "數一個樣本，用它估計全部。"
+          "Sample several different groups. Multiply the average per group by the number of groups.",
+          "從不同位置抽取幾組，用每組的平均數乘以總組數。"
+        ],
+        [
+          "For example, 3 trays hold 57 counters. That is 19 per tray. For 8 similar trays, expect about 8 × 19 = 152 counters.",
+          "例如，3 盤共有 57 粒棋子，平均每盤有 19 粒。估計 8 盤同類棋子共有約 8 × 19 = 152 粒。"
         ]
       ],
       "practical": [
@@ -1320,17 +1324,17 @@ window.MathQuizP5Data={
           "objective": "5N1.4",
           "type": "number",
           "prompt": [
-            "Example: 60 pages. A representative sample suggests about 180 items per page. Estimate the total.",
-            "例子：共有60頁，具代表性的樣本顯示每頁約180件，估計總數。"
+            "There are 60 pages. A sample suggests about 180 items per page. Estimate the total number of items.",
+            "共有 60 頁。抽樣結果顯示，每頁約有 180 件物品。估計共有多少件物品？"
           ],
           "answer": "10800",
           "feedback": [
-            "60 × 180 ≈ 10,800 items. This assumes similar groups; the exact total is unknown.",
-            "60 × 180 ≈ 10,800件。假設各組相近，實際總數仍未知。"
+            "30 × 180 = 5,400 and 30 × 180 = 5,400. 60 × 180 = 10,800. Expect about 10,800 items because the count per page can vary.",
+            "30 × 180 = 5,400，30 × 180 = 5,400。60 × 180 = 10,800。每頁的數量可能不同，所以估計共有約 10,800 件。"
           ],
           "hint": [
-            "Count a sample. Use it to estimate the whole.",
-            "數一個樣本，用它估計全部。"
+            "How many groups of about 180 items are there? Try splitting 60 into 30 + 30.",
+            "每組約有 180 件，共有多少組？可把 60 拆成 30 + 30 來計算。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1345,17 +1349,17 @@ window.MathQuizP5Data={
           "objective": "5N1.4",
           "type": "number",
           "prompt": [
-            "Example: 24 trays. A representative sample suggests about 75 items per tray. Estimate the total.",
-            "例子：共有24盤，具代表性的樣本顯示每盤約75件，估計總數。"
+            "There are 24 trays. A sample suggests about 75 items per tray. Estimate the total number of items.",
+            "共有 24 盤。抽樣結果顯示，每盤約有 75 件物品。估計共有多少件物品？"
           ],
           "answer": "1800",
           "feedback": [
-            "24 × 75 ≈ 1,800 items. This assumes similar groups; the exact total is unknown.",
-            "24 × 75 ≈ 1,800件。假設各組相近，實際總數仍未知。"
+            "10 × 75 = 750 and 14 × 75 = 1,050. 24 × 75 = 1,800. Expect about 1,800 items because the count per tray can vary.",
+            "10 × 75 = 750，14 × 75 = 1,050。24 × 75 = 1,800。每盤的數量可能不同，所以估計共有約 1,800 件。"
           ],
           "hint": [
-            "Count a sample. Use it to estimate the whole.",
-            "數一個樣本，用它估計全部。"
+            "How many groups of about 75 items are there? Try splitting 24 into 10 + 14.",
+            "每組約有 75 件，共有多少組？可把 24 拆成 10 + 14 來計算。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1372,17 +1376,17 @@ window.MathQuizP5Data={
           "objective": "5N1.4",
           "type": "number",
           "prompt": [
-            "Example: 30 pages. A representative sample suggests about 120 items per page. Estimate the total.",
-            "例子：共有30頁，具代表性的樣本顯示每頁約120件，估計總數。"
+            "There are 30 pages. A sample suggests about 120 items per page. Estimate the total number of items.",
+            "共有 30 頁。抽樣結果顯示，每頁約有 120 件物品。估計共有多少件物品？"
           ],
           "answer": "3600",
           "feedback": [
-            "30 × 120 ≈ 3,600 items. This assumes similar groups; the exact total is unknown.",
-            "30 × 120 ≈ 3,600件。假設各組相近，實際總數仍未知。"
+            "10 × 120 = 1,200 and 20 × 120 = 2,400. 30 × 120 = 3,600. Expect about 3,600 items because the count per page can vary.",
+            "10 × 120 = 1,200，20 × 120 = 2,400。30 × 120 = 3,600。每頁的數量可能不同，所以估計共有約 3,600 件。"
           ],
           "hint": [
-            "Count a sample. Use it to estimate the whole.",
-            "數一個樣本，用它估計全部。"
+            "How many groups of about 120 items are there? Try splitting 30 into 10 + 20.",
+            "每組約有 120 件，共有多少組？可把 30 拆成 10 + 20 來計算。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1397,17 +1401,17 @@ window.MathQuizP5Data={
           "objective": "5N1.4",
           "type": "number",
           "prompt": [
-            "Example: 40 boxes. A representative sample suggests about 80 items per boxe. Estimate the total.",
-            "例子：共有40箱，具代表性的樣本顯示每箱約80件，估計總數。"
+            "There are 40 boxes. A sample suggests about 80 items per box. Estimate the total number of items.",
+            "共有 40 箱。抽樣結果顯示，每箱約有 80 件物品。估計共有多少件物品？"
           ],
           "answer": "3200",
           "feedback": [
-            "40 × 80 ≈ 3,200 items. This assumes similar groups; the exact total is unknown.",
-            "40 × 80 ≈ 3,200件。假設各組相近，實際總數仍未知。"
+            "20 × 80 = 1,600 and 20 × 80 = 1,600. 40 × 80 = 3,200. Expect about 3,200 items because the count per box can vary.",
+            "20 × 80 = 1,600，20 × 80 = 1,600。40 × 80 = 3,200。每箱的數量可能不同，所以估計共有約 3,200 件。"
           ],
           "hint": [
-            "Count a sample. Use it to estimate the whole.",
-            "數一個樣本，用它估計全部。"
+            "How many groups of about 80 items are there? Try splitting 40 into 20 + 20.",
+            "每組約有 80 件，共有多少組？可把 40 拆成 20 + 20 來計算。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1422,17 +1426,17 @@ window.MathQuizP5Data={
           "objective": "5N1.4",
           "type": "number",
           "prompt": [
-            "Example: 50 pages. A representative sample suggests about 150 items per page. Estimate the total.",
-            "例子：共有50頁，具代表性的樣本顯示每頁約150件，估計總數。"
+            "There are 50 pages. A sample suggests about 150 items per page. Estimate the total number of items.",
+            "共有 50 頁。抽樣結果顯示，每頁約有 150 件物品。估計共有多少件物品？"
           ],
           "answer": "7500",
           "feedback": [
-            "50 × 150 ≈ 7,500 items. This assumes similar groups; the exact total is unknown.",
-            "50 × 150 ≈ 7,500件。假設各組相近，實際總數仍未知。"
+            "20 × 150 = 3,000 and 30 × 150 = 4,500. 50 × 150 = 7,500. Expect about 7,500 items because the count per page can vary.",
+            "20 × 150 = 3,000，30 × 150 = 4,500。50 × 150 = 7,500。每頁的數量可能不同，所以估計共有約 7,500 件。"
           ],
           "hint": [
-            "Count a sample. Use it to estimate the whole.",
-            "數一個樣本，用它估計全部。"
+            "How many groups of about 150 items are there? Try splitting 50 into 20 + 30.",
+            "每組約有 150 件，共有多少組？可把 50 拆成 20 + 30 來計算。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1449,17 +1453,17 @@ window.MathQuizP5Data={
           "objective": "5N1.4",
           "type": "number",
           "prompt": [
-            "Example: 72 shelves. A representative sample suggests about 90 items per shelf. Estimate the total.",
-            "例子：共有72層書架，具代表性的樣本顯示每層書架約90件，估計總數。"
+            "There are 72 shelves. A sample suggests about 90 items per shelf. Estimate the total number of items.",
+            "共有 72 層書架。抽樣結果顯示，每層書架約有 90 件物品。估計共有多少件物品？"
           ],
           "answer": "6480",
           "feedback": [
-            "72 × 90 ≈ 6,480 items. This assumes similar groups; the exact total is unknown.",
-            "72 × 90 ≈ 6,480件。假設各組相近，實際總數仍未知。"
+            "30 × 90 = 2,700 and 42 × 90 = 3,780. 72 × 90 = 6,480. Expect about 6,480 items because the count per shelf can vary.",
+            "30 × 90 = 2,700，42 × 90 = 3,780。72 × 90 = 6,480。每層書架的數量可能不同，所以估計共有約 6,480 件。"
           ],
           "hint": [
-            "Count a sample. Use it to estimate the whole.",
-            "數一個樣本，用它估計全部。"
+            "How many groups of about 90 items are there? Try splitting 72 into 30 + 42.",
+            "每組約有 90 件，共有多少組？可把 72 拆成 30 + 42 來計算。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1474,17 +1478,17 @@ window.MathQuizP5Data={
           "objective": "5N1.4",
           "type": "number",
           "prompt": [
-            "Example: 80 pages. A representative sample suggests about 220 items per page. Estimate the total.",
-            "例子：共有80頁，具代表性的樣本顯示每頁約220件，估計總數。"
+            "There are 80 pages. A sample suggests about 220 items per page. Estimate the total number of items.",
+            "共有 80 頁。抽樣結果顯示，每頁約有 220 件物品。估計共有多少件物品？"
           ],
           "answer": "17600",
           "feedback": [
-            "80 × 220 ≈ 17,600 items. This assumes similar groups; the exact total is unknown.",
-            "80 × 220 ≈ 17,600件。假設各組相近，實際總數仍未知。"
+            "40 × 220 = 8,800 and 40 × 220 = 8,800. 80 × 220 = 17,600. Expect about 17,600 items because the count per page can vary.",
+            "40 × 220 = 8,800，40 × 220 = 8,800。80 × 220 = 17,600。每頁的數量可能不同，所以估計共有約 17,600 件。"
           ],
           "hint": [
-            "Count a sample. Use it to estimate the whole.",
-            "數一個樣本，用它估計全部。"
+            "How many groups of about 220 items are there? Try splitting 80 into 40 + 40.",
+            "每組約有 220 件，共有多少組？可把 80 拆成 40 + 40 來計算。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1499,17 +1503,17 @@ window.MathQuizP5Data={
           "objective": "5N1.4",
           "type": "number",
           "prompt": [
-            "Example: 36 sections. A representative sample suggests about 140 items per section. Estimate the total.",
-            "例子：共有36區，具代表性的樣本顯示每區約140件，估計總數。"
+            "There are 36 sections. A sample suggests about 140 items per section. Estimate the total number of items.",
+            "共有 36 區。抽樣結果顯示，每區約有 140 件物品。估計共有多少件物品？"
           ],
           "answer": "5040",
           "feedback": [
-            "36 × 140 ≈ 5,040 items. This assumes similar groups; the exact total is unknown.",
-            "36 × 140 ≈ 5,040件。假設各組相近，實際總數仍未知。"
+            "10 × 140 = 1,400 and 26 × 140 = 3,640. 36 × 140 = 5,040. Expect about 5,040 items because the count per section can vary.",
+            "10 × 140 = 1,400，26 × 140 = 3,640。36 × 140 = 5,040。每區的數量可能不同，所以估計共有約 5,040 件。"
           ],
           "hint": [
-            "Count a sample. Use it to estimate the whole.",
-            "數一個樣本，用它估計全部。"
+            "How many groups of about 140 items are there? Try splitting 36 into 10 + 26.",
+            "每組約有 140 件，共有多少組？可把 36 拆成 10 + 26 來計算。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1526,17 +1530,17 @@ window.MathQuizP5Data={
           "objective": "5N1.4",
           "type": "number",
           "prompt": [
-            "Example: 120 pages. A representative sample suggests about 210 items per page. Estimate the total.",
-            "例子：共有120頁，具代表性的樣本顯示每頁約210件，估計總數。"
+            "Of 120 pages, 6 sampled across the collection hold 1,260 items altogether. Use their average to estimate the total for all 120 pages.",
+            "共有 120 頁，從不同位置抽出 6 頁，合共有 1,260 件物品。按樣本的平均數，估計全部 120 頁 共有多少件物品？"
           ],
           "answer": "25200",
           "feedback": [
-            "120 × 210 ≈ 25,200 items. This assumes similar groups; the exact total is unknown.",
-            "120 × 210 ≈ 25,200件。假設各組相近，實際總數仍未知。"
+            "1,260 ÷ 6 = 210 items per page. 120 × 210 = 25,200. Expect about 25,200 items because the count per page can vary.",
+            "1,260 ÷ 6 = 210，即平均每頁有 210 件。120 × 210 = 25,200。每頁的數量可能不同，所以估計共有約 25,200 件。"
           ],
           "hint": [
-            "Count a sample. Use it to estimate the whole.",
-            "數一個樣本，用它估計全部。"
+            "The sample count covers 6 pages. How many items per page on average? Include the sample in the 120 pages.",
+            "1,260 件是 6 頁的總數。先求平均每頁有多少件。全部 120 頁已包括樣本。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1551,17 +1555,17 @@ window.MathQuizP5Data={
           "objective": "5N1.4",
           "type": "number",
           "prompt": [
-            "Example: 64 sections. A representative sample suggests about 250 items per section. Estimate the total.",
-            "例子：共有64區，具代表性的樣本顯示每區約250件，估計總數。"
+            "Of 64 sections, 4 sampled across the collection hold 1,000 items altogether. Use their average to estimate the total for all 64 sections.",
+            "共有 64 區，從不同位置抽出 4 區，合共有 1,000 件物品。按樣本的平均數，估計全部 64 區 共有多少件物品？"
           ],
           "answer": "16000",
           "feedback": [
-            "64 × 250 ≈ 16,000 items. This assumes similar groups; the exact total is unknown.",
-            "64 × 250 ≈ 16,000件。假設各組相近，實際總數仍未知。"
+            "1,000 ÷ 4 = 250 items per section. 64 × 250 = 16,000. Expect about 16,000 items because the count per section can vary.",
+            "1,000 ÷ 4 = 250，即平均每區有 250 件。64 × 250 = 16,000。每區的數量可能不同，所以估計共有約 16,000 件。"
           ],
           "hint": [
-            "Count a sample. Use it to estimate the whole.",
-            "數一個樣本，用它估計全部。"
+            "The sample count covers 4 sections. How many items per section on average? Include the sample in the 64 sections.",
+            "1,000 件是 4 區的總數。先求平均每區有多少件。全部 64 區已包括樣本。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1576,17 +1580,17 @@ window.MathQuizP5Data={
           "objective": "5N1.4",
           "type": "number",
           "prompt": [
-            "Example: 150 pages. A representative sample suggests about 160 items per page. Estimate the total.",
-            "例子：共有150頁，具代表性的樣本顯示每頁約160件，估計總數。"
+            "Of 150 pages, 5 sampled across the collection hold 800 items altogether. Use their average to estimate the total for all 150 pages.",
+            "共有 150 頁，從不同位置抽出 5 頁，合共有 800 件物品。按樣本的平均數，估計全部 150 頁 共有多少件物品？"
           ],
           "answer": "24000",
           "feedback": [
-            "150 × 160 ≈ 24,000 items. This assumes similar groups; the exact total is unknown.",
-            "150 × 160 ≈ 24,000件。假設各組相近，實際總數仍未知。"
+            "800 ÷ 5 = 160 items per page. 150 × 160 = 24,000. Expect about 24,000 items because the count per page can vary.",
+            "800 ÷ 5 = 160，即平均每頁有 160 件。150 × 160 = 24,000。每頁的數量可能不同，所以估計共有約 24,000 件。"
           ],
           "hint": [
-            "Count a sample. Use it to estimate the whole.",
-            "數一個樣本，用它估計全部。"
+            "The sample count covers 5 pages. How many items per page on average? Include the sample in the 150 pages.",
+            "800 件是 5 頁的總數。先求平均每頁有多少件。全部 150 頁已包括樣本。"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1605,8 +1609,8 @@ window.MathQuizP5Data={
       ],
       "teach": [
         [
-          "Check how the sample was chosen. Keep both estimates.",
-          "檢查怎樣選樣本，保留兩次估計。"
+          "Find the gap by subtracting the smaller count from the larger. To judge accuracy, compare each estimate with the actual count.",
+          "用較大的數減去較小的數，求出差距。要判斷哪個估計較準確，可比較各估計與實際數量的差距。"
         ]
       ],
       "practical": [
@@ -1630,8 +1634,8 @@ window.MathQuizP5Data={
             "不同部分的頁數可反映更多差異，也要留意空白頁和圖片頁。"
           ],
           "hint": [
-            "Check how the sample was chosen. Keep both estimates.",
-            "檢查怎樣選樣本，保留兩次估計。"
+            "Would a page of pictures have as many words as a page of text?",
+            "插圖頁和純文字頁的字數會一樣嗎？"
           ],
           "maxAnswer": 1000000000,
           "options": [
@@ -1667,8 +1671,8 @@ window.MathQuizP5Data={
             "需要可靠的數算或其他證據。兩次估計的差不等於實際誤差。"
           ],
           "hint": [
-            "Check how the sample was chosen. Keep both estimates.",
-            "檢查怎樣選樣本，保留兩次估計。"
+            "Imagine the total was 18,100. Now try 19,100. Would you pick the same estimate?",
+            "假設總數是 18,100，再試 19,100。兩次會選同一個估計嗎？"
           ],
           "maxAnswer": 1000000000,
           "options": [
@@ -1709,12 +1713,12 @@ window.MathQuizP5Data={
           ],
           "answer": "250",
           "feedback": [
-            "The difference is 250. The actual count is supplied.",
-            "相差250。已提供實際數算。"
+            "10,400 − 10,150 = 250 items. Check by adding back 10,150 + 250 = 10,400. The estimate is too high.",
+            "相差 10,400 − 10,150 = 250 件。驗算：10,150 + 250 = 10,400。估計偏高。"
           ],
           "hint": [
-            "Check how the sample was chosen. Keep both estimates.",
-            "檢查怎樣選樣本，保留兩次估計。"
+            "Start at 10,150. What must you add to reach 10,400?",
+            "由 10,150 起，要加多少才到 10,400？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1734,12 +1738,12 @@ window.MathQuizP5Data={
           ],
           "answer": "480",
           "feedback": [
-            "The difference is 480. The actual count is supplied.",
-            "相差480。已提供實際數算。"
+            "18,480 − 18,000 = 480 items. Check by adding back 18,000 + 480 = 18,480. The estimate is too low.",
+            "相差 18,480 − 18,000 = 480 件。驗算：18,000 + 480 = 18,480。估計偏低。"
           ],
           "hint": [
-            "Check how the sample was chosen. Keep both estimates.",
-            "檢查怎樣選樣本，保留兩次估計。"
+            "Start at 18,000. What must you add to reach 18,480?",
+            "由 18,000 起，要加多少才到 18,480？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1763,8 +1767,8 @@ window.MathQuizP5Data={
             "包括兩種區域，並考慮它們的大小。"
           ],
           "hint": [
-            "Check how the sample was chosen. Keep both estimates.",
-            "檢查怎樣選樣本，保留兩次估計。"
+            "If you stood only by the stage, which seats might you miss?",
+            "如果只站在台前觀察，可能忽略了哪些座位？"
           ],
           "maxAnswer": 1000000000,
           "options": [
@@ -1798,12 +1802,12 @@ window.MathQuizP5Data={
           ],
           "answer": "1300",
           "feedback": [
-            "The difference is 1,300. This is not a measured error; the actual total is unknown.",
-            "相差1,300。實際總數未知，這不是實際誤差。"
+            "25,600 − 24,300 = 1,300 items. Check by adding back 24,300 + 1,300 = 25,600. This gap alone cannot tell which estimate is closer.",
+            "相差 25,600 − 24,300 = 1,300 件。驗算：24,300 + 1,300 = 25,600。單憑這差距無法判斷哪個估計較準確。"
           ],
           "hint": [
-            "Check how the sample was chosen. Keep both estimates.",
-            "檢查怎樣選樣本，保留兩次估計。"
+            "Start at 24,300. What must you add to reach 25,600?",
+            "由 24,300 起，要加多少才到 25,600？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1827,8 +1831,8 @@ window.MathQuizP5Data={
             "未抽到的頁可能不同，樣本範圍不是全書每頁的保證範圍。"
           ],
           "hint": [
-            "Check how the sample was chosen. Keep both estimates.",
-            "檢查怎樣選樣本，保留兩次估計。"
+            "Could a chapter title page have fewer words than the sampled pages?",
+            "章節的標題頁會否比抽到的三頁字數少？"
           ],
           "maxAnswer": 1000000000,
           "options": [
@@ -1860,12 +1864,12 @@ window.MathQuizP5Data={
           ],
           "answer": "480",
           "feedback": [
-            "The difference is 480. The actual count is supplied.",
-            "相差480。已提供實際數算。"
+            "32,000 − 31,520 = 480 items. Check by adding back 31,520 + 480 = 32,000. The estimate is too high.",
+            "相差 32,000 − 31,520 = 480 件。驗算：31,520 + 480 = 32,000。估計偏高。"
           ],
           "hint": [
-            "Check how the sample was chosen. Keep both estimates.",
-            "檢查怎樣選樣本，保留兩次估計。"
+            "Start at 31,520. What must you add to reach 32,000?",
+            "由 31,520 起，要加多少才到 32,000？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1887,12 +1891,12 @@ window.MathQuizP5Data={
           ],
           "answer": "2400",
           "feedback": [
-            "The difference is 2,400. This is not a measured error; the actual total is unknown.",
-            "相差2,400。實際總數未知，這不是實際誤差。"
+            "42,000 − 39,600 = 2,400 items. Check by adding back 39,600 + 2,400 = 42,000. This gap alone cannot tell which estimate is closer.",
+            "相差 42,000 − 39,600 = 2,400 件。驗算：39,600 + 2,400 = 42,000。單憑這差距無法判斷哪個估計較準確。"
           ],
           "hint": [
-            "Check how the sample was chosen. Keep both estimates.",
-            "檢查怎樣選樣本，保留兩次估計。"
+            "Start at 39,600. What must you add to reach 42,000?",
+            "由 39,600 起，要加多少才到 42,000？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1916,8 +1920,8 @@ window.MathQuizP5Data={
             "只看大小並不足夠，選法及差異也重要，要用證據核對估計。"
           ],
           "hint": [
-            "Check how the sample was chosen. Keep both estimates.",
-            "檢查怎樣選樣本，保留兩次估計。"
+            "What could a large sample miss? Could a small sample miss something too?",
+            "大樣本可能遺漏甚麼？小樣本又可能遺漏甚麼？"
           ],
           "maxAnswer": 1000000000,
           "options": [
@@ -1960,8 +1964,8 @@ window.MathQuizP5Data={
             "四捨五入從已知數開始；抽樣是蒐集證據估計未知數量。"
           ],
           "hint": [
-            "Check how the sample was chosen. Keep both estimates.",
-            "檢查怎樣選樣本，保留兩次估計。"
+            "Think about what you know before you round. What do you know before sampling?",
+            "四捨五入前，你已知道甚麼？抽樣前又知道甚麼？"
           ],
           "maxAnswer": 1000000000,
           "options": [
@@ -2213,17 +2217,17 @@ window.MathQuizP5Data={
       "objective": "5N1.4",
       "type": "number",
       "prompt": [
-        "Example: 90 pages. A representative sample suggests about 230 items per page. Estimate the total.",
-        "例子：共有90頁，具代表性的樣本顯示每頁約230件，估計總數。"
+        "There are 90 pages. A sample suggests about 230 items per page. Estimate the total number of items.",
+        "共有 90 頁。抽樣結果顯示，每頁約有 230 件物品。估計共有多少件物品？"
       ],
       "answer": "20700",
       "feedback": [
-        "90 × 230 ≈ 20,700 items. This assumes similar groups; the exact total is unknown.",
-        "90 × 230 ≈ 20,700件。假設各組相近，實際總數仍未知。"
+        "40 × 230 = 9,200 and 50 × 230 = 11,500. 90 × 230 = 20,700. Expect about 20,700 items because the count per page can vary.",
+        "40 × 230 = 9,200，50 × 230 = 11,500。90 × 230 = 20,700。每頁的數量可能不同，所以估計共有約 20,700 件。"
       ],
       "hint": [
-        "Count a sample. Use it to estimate the whole.",
-        "數一個樣本，用它估計全部。"
+        "How many groups of about 230 items are there? Try splitting 90 into 40 + 50.",
+        "每組約有 230 件，共有多少組？可把 90 拆成 40 + 50 來計算。"
       ],
       "maxAnswer": 1000000000,
       "calc": [
@@ -2238,17 +2242,17 @@ window.MathQuizP5Data={
       "objective": "5N1.4",
       "type": "number",
       "prompt": [
-        "Example: 48 sections. A representative sample suggests about 130 items per section. Estimate the total.",
-        "例子：共有48區，具代表性的樣本顯示每區約130件，估計總數。"
+        "Of 48 sections, 3 sampled across the collection hold 390 items altogether. Use their average to estimate the total for all 48 sections.",
+        "共有 48 區，從不同位置抽出 3 區，合共有 390 件物品。按樣本的平均數，估計全部 48 區 共有多少件物品？"
       ],
       "answer": "6240",
       "feedback": [
-        "48 × 130 ≈ 6,240 items. This assumes similar groups; the exact total is unknown.",
-        "48 × 130 ≈ 6,240件。假設各組相近，實際總數仍未知。"
+        "390 ÷ 3 = 130 items per section. 48 × 130 = 6,240. Expect about 6,240 items because the count per section can vary.",
+        "390 ÷ 3 = 130，即平均每區有 130 件。48 × 130 = 6,240。每區的數量可能不同，所以估計共有約 6,240 件。"
       ],
       "hint": [
-        "Count a sample. Use it to estimate the whole.",
-        "數一個樣本，用它估計全部。"
+        "The sample count covers 3 sections. How many items per section on average? Include the sample in the 48 sections.",
+        "390 件是 3 區的總數。先求平均每區有多少件。全部 48 區已包括樣本。"
       ],
       "maxAnswer": 1000000000,
       "calc": [
@@ -2268,12 +2272,12 @@ window.MathQuizP5Data={
       ],
       "answer": "660",
       "feedback": [
-        "The difference is 660. The actual count is supplied.",
-        "相差660。已提供實際數算。"
+        "27,500 − 26,840 = 660 items. Check by adding back 26,840 + 660 = 27,500. The estimate is too high.",
+        "相差 27,500 − 26,840 = 660 件。驗算：26,840 + 660 = 27,500。估計偏高。"
       ],
       "hint": [
-        "Check how the sample was chosen. Keep both estimates.",
-        "檢查怎樣選樣本，保留兩次估計。"
+        "Start at 26,840. What must you add to reach 27,500?",
+        "由 26,840 起，要加多少才到 27,500？"
       ],
       "maxAnswer": 1000000000,
       "calc": [
@@ -2297,8 +2301,8 @@ window.MathQuizP5Data={
         "應抽樣不同時段，並考慮時段長短。繁忙一小時可能高估清閒時段。"
       ],
       "hint": [
-        "Check how the sample was chosen. Keep both estimates.",
-        "檢查怎樣選樣本，保留兩次估計。"
+        "Compare the queue at lunchtime with the queue just before closing.",
+        "想想午飯時和快要關門時，排隊的人數有甚麼分別。"
       ],
       "maxAnswer": 1000000000,
       "options": [
