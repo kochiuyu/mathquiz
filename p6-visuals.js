@@ -955,3 +955,79 @@ window.p6Review=(q,T,answer,S)=>{
  return '<figure style="margin:10px 0;text-align:center;background:white;color:#15364e"><b>'+title+'</b><svg role="img" aria-label="'+title+' '+eq+'" viewBox="0 0 300 150" style="display:block;width:100%;max-width:340px;margin:auto">'+b+'</svg><figcaption>'+eq+'</figcaption></figure>';
  };
 })();
+
+(()=>{
+ const ids=['p6-speedmeaning','p6-watchspeed','p6-fairspeed','p6-informalspeed','p6-speedunits'],why=window.p6Why,demo=window.p6SeparateExample;
+ window.p6Why=(q,T)=>{
+  if(!ids.includes(q.lesson))return why(q,T);
+  const o=q.operation,v=q.value,ans=q.answer;
+  let title,tip,body='',desc=[];
+  const line=(y,s,x=150,size=16)=>{desc.push(s);return '<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="#143852" text-anchor="middle">'+s+'</text>'};
+  const box=(x,y,w,h,i)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+(i%2?'#ffe6ac':'#c7ebef')+'" stroke="#143852" stroke-width="1.4"/>';
+  const cards=(a,b)=>box(10,42,280,37,0)+line(66,a)+box(10,91,280,37,1)+line(115,b);
+  if(q.motion||o==='compare'){
+   const m=q.motion,s=m?q.seconds||m.duration:q.common,dist=!m&&q.mode==='distance';
+   const ta=s-(q.delay||0),tb=s-(q.pause||0),a=m?m.a*ta:q.a,b=m?m.b*tb:q.b;
+   const unit=m?T(' units',' 格'):dist?' s':' m';
+   title=dist?T('Same distance','相同距離')+' · '+s+' m':T('Time window','觀察時間')+' · '+s+' s';
+   [a,b].forEach((n,i)=>{
+    const t=i?tb:ta,y=50+52*i;
+    body+=line(y,(i?'B':'A')+'   '+(m?(i?m.b:m.a)+' × '+t+' = ':'')+n+unit);
+    body+=n?box(16,y+7,268*n/Math.max(a,b),20,i):'<circle cx="16" cy="'+(y+17)+'" r="4" fill="#143852"/>';
+   });
+   tip=o==='combined'?a+' + '+b+' = '+ans+unit:
+    ['gap','pauseGap','lateStart'].includes(o)?Math.max(a,b)+' − '+Math.min(a,b)+' = '+ans+unit:
+    a===b?T('Matching bars mean equal speeds here.','兩條長條一樣長，這裏表示速率相同。'):
+    dist?T('The shorter bar means less time for the same distance.','短條表示走同一段路所需的時間較少。'):
+    T('The longer bar means more distance in the same time.','長條表示在相同時間內走得較遠。');
+  }else if(o==='fair'||o==='mixed-units'){
+   const k=q.condition||o;
+   title=T('What can we compare?','可以比較甚麼？');
+   if(k==='tile-size'||k==='beat-length'){
+    const tile=k==='tile-size';
+    [46,26].forEach((w,i)=>{
+     body+=line(68+i*48,i?'B':'A',28);
+     for(let j=0;j<4;j++)body+=box(50+j*w,46+48*i,w,28,j);
+    });
+    tip=tile?T('Example: four tiles each, but different lengths.','例子中各有四格，總長度卻不同。'):T('Example: four beats each, but different durations.','例子中各有四拍，所用時間卻不同。');
+   }else if(k==='mixed-units'){
+    body=cards('A    1 s → 4 m','B    1 h → 10 km');
+    tip=T('Both the time and distance units differ.','時間和距離的單位都不同。');
+   }else if(k==='unknown-unit-size'){
+    body=cards(T('A    5 strips ÷ 1 beat','A    5 條 ÷ 1 拍'),T('B    7 strips ÷ 1 beat','B    7 條 ÷ 1 拍'));
+    tip=T('Check strip length and beat duration first.','先核對每條的長度和每拍的時間。');
+   }else{
+    body=cards(T('A    farther · longer time','A    較遠 · 較久'),T('B    shorter trip · less time','B    較近 · 較短時間'));
+    tip=T('Compare distances at the same instant after starting together.','同時起步，在同一刻比較走過的距離。');
+   }
+  }else if(o==='unit'){
+   const [d,t]=q.unit.split('/');
+   title=v+' '+q.unit;
+   body=cards(T('Time','時間')+'   1 '+t,T('Distance','距離')+'   '+v+' '+d);
+   tip=T('Read the unit after the slash as one unit of time.','斜線後是時間單位，表示每一個這樣的時間單位。');
+  }else if(o==='meaning-choice'){
+   title=T('Example at steady speed','等速例子');
+   body=cards('1 s → '+v+' m','2 s → '+2*v+' m');
+   tip=T('Speed links distance with time.','速率表示距離和時間的關係。');
+  }else{
+   const tile=o==='informal',n=tile?q.time:({'p6-speedmeaning-normal-1-r2':4,'p6-speedmeaning-normal-2-r2':3,'p6-speedmeaning-normal-3-r2':4,'p6-speedmeaning-difficult-1-r2':3,'p6-speedmeaning-difficult-2-r2':2,'p6-speedmeaning-difficult-3-r2':3}[q.id]||1);
+   const total=tile?q.distance:n*Number(v),u=tile?T(' tiles',' 格'):' m',t=tile?T(' beats',' 拍'):' s';
+   title=total+u+' ÷ '+n+t;
+   for(let i=0;i<n;i++)body+=box(14+i*272/n,49,272/n,32,i);
+   body+=line(113,(tile?T('1 beat','1 拍'):'1 s')+' → '+ans+u);
+   tip=tile?T('Each box represents one equal beat.','每格長條代表相同的一拍。'):v==='0'?T('During the wait each second adds zero metres.','等候時每秒走零米。'):T('Each box represents one second of this interval.','每格代表這段時間內的一秒。');
+  }
+  return '<figure style="margin:9px 0;color:#143852;background:white;text-align:center"><svg role="img" aria-label="'+[title,...desc,tip].join(' · ')+'" viewBox="0 0 300 144" style="width:100%;display:block;max-width:340px;margin:auto">'+line(23,title,150,17)+body+'</svg><figcaption>'+tip+'</figcaption></figure>';
+ };
+ window.p6SeparateExample=q=>{
+  const i=ids.indexOf(q.lesson);if(i<0)return demo(q);
+  const [prompt,feedback,answer,props]=[
+   [['A car goes 6 m each second. What does 6 m/s describe?','汽車每秒走6米。6 m/s 表示甚麼？'],['It describes speed. In two seconds it covers 12 m at this rate.','這是速率。照這速率，兩秒走12米。'],'speed',{value:'6'}],
+   [['Compare the distances after 2 s. Which is faster?','比較兩秒後走過的距離，哪個較快？'],['A moves 10 units and B moves 6 in 2 s. A is faster.','兩秒內 A 走10格，B 走6格，所以 A 較快。'],'A',{motion:{a:5,b:3,duration:4,unit:'model'}}],
+   [['A goes 8 m and B goes 12 m in 4 s. Which is faster?','4秒內 A 走8米，B 走12米。哪個較快？'],['B travels farther in 4 s, so B is faster.','同樣用4秒，B 走得較遠，所以 B 較快。'],'B',{mode:'time',common:4,a:8,b:12}],
+   [['How many tiles per beat for 24 equal tiles in 3 equal beats at steady speed?','等速走3拍，共走24格。每拍走多少格？'],['24 ÷ 3 = 8 tiles per beat.','24 ÷ 3 ＝ 8，每拍走8格。'],'8',{distance:24,time:3}],
+   [['What does 5 m/s mean?','5 m/s 代表甚麼？'],['It means 5 metres every second.','表示每秒走5米。'],'right',{value:'5',unit:'m/s',options:[['right',['5 metres each second','每秒5米']],['inverse',['5 seconds per metre','每米5秒']]]}]
+  ][i];
+  return {id:'demo-'+q.lesson,lesson:q.lesson,type:q.type,operation:q.operation,options:q.options,unitLabel:q.unitLabel,prompt,feedback,answer,...props};
+ };
+})();

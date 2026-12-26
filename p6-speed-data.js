@@ -48,8 +48,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-speedmeaning",
           "objective": "6M4.3",
           "hint": [
-            "Speed tells how far something travels in a unit of time.",
-            "速率表示每單位時間走多遠。"
+            "Two toys travel equally far. What else would help you decide which is faster?",
+            "兩件玩具走得一樣遠。還要知道甚麼才可比較快慢？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -102,8 +102,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-speedmeaning",
           "objective": "6M4.3",
           "hint": [
-            "Speed tells how far something travels in a unit of time.",
-            "速率表示每單位時間走多遠。"
+            "Read “each second” together with “7 metres”. What does the pair tell you?",
+            "把「每秒」和「7 米」連起來讀。兩者合起來表示甚麼？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -158,8 +158,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-speedmeaning",
           "objective": "6M4.3",
           "hint": [
-            "Speed tells how far something travels in a unit of time.",
-            "速率表示每單位時間走多遠。"
+            "Picture a one-second step. Where does the toy land if it starts at 0 m and moves 3 m?",
+            "玩具由 0 米起步，一秒走 3 米。想想一秒後它到達哪個刻度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -179,8 +179,8 @@ window.MathQuizP6SpeedData={
             "玩具每秒走3米，一秒走多少米？"
           ],
           "feedback": [
-            "Its speed is 3 metres per second.",
-            "速率是每秒3米。"
+            "In one second the toy moves 3 m. In two seconds at this speed it would move 6 m. Use the first step for metres per second.",
+            "玩具一秒走 3 米，照這速率兩秒會走 6 米。求每秒走多少米，只看第一步。"
           ]
         },
         {
@@ -188,8 +188,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-speedmeaning",
           "objective": "6M4.3",
           "hint": [
-            "Speed tells how far something travels in a unit of time.",
-            "速率表示每單位時間走多遠。"
+            "Picture a one-second step. Where does the toy land if it starts at 0 m and moves 8 m?",
+            "玩具由 0 米起步，一秒走 8 米。想想一秒後它到達哪個刻度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -209,8 +209,8 @@ window.MathQuizP6SpeedData={
             "玩具每秒走8米，一秒走多少米？"
           ],
           "feedback": [
-            "Its speed is 8 metres per second.",
-            "速率是每秒8米。"
+            "In one second the toy moves 8 m. In two seconds at this speed it would move 16 m. Use the first step for metres per second.",
+            "玩具一秒走 8 米，照這速率兩秒會走 16 米。求每秒走多少米，只看第一步。"
           ]
         },
         {
@@ -218,8 +218,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-speedmeaning",
           "objective": "6M4.3",
           "hint": [
-            "Speed tells how far something travels in a unit of time.",
-            "速率表示每單位時間走多遠。"
+            "Picture a one-second step. Where does the toy land if it starts at 0 m and moves 5 m?",
+            "玩具由 0 米起步，一秒走 5 米。想想一秒後它到達哪個刻度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -239,8 +239,8 @@ window.MathQuizP6SpeedData={
             "玩具每秒走5米，一秒走多少米？"
           ],
           "feedback": [
-            "Its speed is 5 metres per second.",
-            "速率是每秒5米。"
+            "In one second the toy moves 5 m. In two seconds at this speed it would move 10 m. Use the first step for metres per second.",
+            "玩具一秒走 5 米，照這速率兩秒會走 10 米。求每秒走多少米，只看第一步。"
           ]
         }
       ],
@@ -452,8 +452,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-watchspeed",
           "objective": "6M4.4",
           "hint": [
-            "Watch both objects over the same time.",
-            "觀察兩物體在相同時間內的移動。"
+            "Pause at 1 s. Compare the two distances from the start.",
+            "在第 1 秒暫停，比較兩者離起點的距離。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -497,8 +497,8 @@ window.MathQuizP6SpeedData={
             "播放或逐步看模型，哪個較快？"
           ],
           "feedback": [
-            "Over the same time, A travels 1 units per second and B 4.",
-            "相同時間內，A每秒走1格，B每秒走4格。"
+            "In 4 s, A covers 4 model units and B covers 16. B goes farther in the same time, so it is faster.",
+            "4 秒內，A 走了 4 格，B 走了 16 格。B 在相同時間內走得較遠，所以較快。"
           ]
         },
         {
@@ -506,8 +506,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-watchspeed",
           "objective": "6M4.4",
           "hint": [
-            "Watch both objects over the same time.",
-            "觀察兩物體在相同時間內的移動。"
+            "Step to 2 s. Read both positions at that same instant.",
+            "逐步走到第 2 秒，比較同一刻兩者的位置。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -551,8 +551,8 @@ window.MathQuizP6SpeedData={
             "播放或逐步看模型，哪個較快？"
           ],
           "feedback": [
-            "Over the same time, A travels 6 units per second and B 2.",
-            "相同時間內，A每秒走6格，B每秒走2格。"
+            "In 4 s, A covers 24 model units and B covers 8. A goes farther in the same time, so it is faster.",
+            "4 秒內，A 走了 24 格，B 走了 8 格。A 在相同時間內走得較遠，所以較快。"
           ]
         }
       ],
@@ -562,8 +562,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-watchspeed",
           "objective": "6M4.4",
           "hint": [
-            "Watch both objects over the same time.",
-            "觀察兩物體在相同時間內的移動。"
+            "Stop at 3 s. Count spaces from the start for both objects.",
+            "在第 3 秒停下，分別數兩者離起點多少格。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -607,8 +607,8 @@ window.MathQuizP6SpeedData={
             "播放或逐步看模型，哪個較快？"
           ],
           "feedback": [
-            "Over the same time, A travels 2 units per second and B 7.",
-            "相同時間內，A每秒走2格，B每秒走7格。"
+            "In 4 s, A covers 8 model units and B covers 28. B goes farther in the same time, so it is faster.",
+            "4 秒內，A 走了 8 格，B 走了 28 格。B 在相同時間內走得較遠，所以較快。"
           ]
         },
         {
@@ -616,8 +616,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-watchspeed",
           "objective": "6M4.4",
           "hint": [
-            "Watch both objects over the same time.",
-            "觀察兩物體在相同時間內的移動。"
+            "Run for 4 s. Compare how far each object travelled in that time.",
+            "播放 4 秒，比較兩者在這段時間走了多遠。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -661,8 +661,8 @@ window.MathQuizP6SpeedData={
             "播放或逐步看模型，哪個較快？"
           ],
           "feedback": [
-            "Over the same time, A travels 8 units per second and B 2.",
-            "相同時間內，A每秒走8格，B每秒走2格。"
+            "In 4 s, A covers 32 model units and B covers 8. A goes farther in the same time, so it is faster.",
+            "4 秒內，A 走了 32 格，B 走了 8 格。A 在相同時間內走得較遠，所以較快。"
           ]
         },
         {
@@ -670,8 +670,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-watchspeed",
           "objective": "6M4.4",
           "hint": [
-            "Watch both objects over the same time.",
-            "觀察兩物體在相同時間內的移動。"
+            "Advance twice. Check for a gap or a tie after each step.",
+            "前進兩步，每次留意兩者是相距一段距離還是並排。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -715,8 +715,8 @@ window.MathQuizP6SpeedData={
             "播放或逐步看模型，哪個較快？"
           ],
           "feedback": [
-            "Over the same time, A travels 3 units per second and B 3.",
-            "相同時間內，A每秒走3格，B每秒走3格。"
+            "In 4 s, A covers 12 model units and B covers 12. They are equally fast.",
+            "4 秒內，A 走了 12 格，B 走了 12 格。兩者一樣快。"
           ]
         }
       ],
@@ -966,8 +966,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-fairspeed",
           "objective": "6M4.5",
           "hint": [
-            "Use the same time or the same distance.",
-            "用相同時間或相同距離比較。"
+            "Both clocks stop at 4 s. Compare the distances from the same start.",
+            "兩者都走了 4 秒。由同一起點量度，比較走過的距離。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1009,8 +1009,8 @@ window.MathQuizP6SpeedData={
             "兩者穩定移動4秒，A走10米，B走6米，哪個較快？"
           ],
           "feedback": [
-            "Same time: farther is faster. Same distance: less time is faster.",
-            "相同時間：走較遠的較快。相同距離：用較少時間的較快。"
+            "A travels farther in 4 seconds, so it is faster.",
+            "同樣用 4 秒，A 走得較遠，所以較快。"
           ]
         },
         {
@@ -1018,8 +1018,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-fairspeed",
           "objective": "6M4.5",
           "hint": [
-            "Use the same time or the same distance.",
-            "用相同時間或相同距離比較。"
+            "Both finish the same 24 m course. Which clock shows less time, or do they tie?",
+            "兩者都走完 24 米。哪個計時器顯示較短時間，還是一樣？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1061,8 +1061,8 @@ window.MathQuizP6SpeedData={
             "兩者穩定地走相同24米，A用4秒，B用8秒，哪個較快？"
           ],
           "feedback": [
-            "Same time: farther is faster. Same distance: less time is faster.",
-            "相同時間：走較遠的較快。相同距離：用較少時間的較快。"
+            "A takes less time for 24 m, so it is faster.",
+            "同樣走 24 米，A 所用時間較短，所以較快。"
           ]
         }
       ],
@@ -1072,8 +1072,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-fairspeed",
           "objective": "6M4.5",
           "hint": [
-            "Use the same time or the same distance.",
-            "用相同時間或相同距離比較。"
+            "Both clocks stop at 6 s. Compare the distances from the same start.",
+            "兩者都走了 6 秒。由同一起點量度，比較走過的距離。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1115,8 +1115,8 @@ window.MathQuizP6SpeedData={
             "兩者穩定移動6秒，A走15米，B走9米，哪個較快？"
           ],
           "feedback": [
-            "Same time: farther is faster. Same distance: less time is faster.",
-            "相同時間：走較遠的較快。相同距離：用較少時間的較快。"
+            "A travels farther in 6 seconds, so it is faster.",
+            "同樣用 6 秒，A 走得較遠，所以較快。"
           ]
         },
         {
@@ -1124,8 +1124,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-fairspeed",
           "objective": "6M4.5",
           "hint": [
-            "Use the same time or the same distance.",
-            "用相同時間或相同距離比較。"
+            "Both finish the same 30 m course. Which clock shows less time, or do they tie?",
+            "兩者都走完 30 米。哪個計時器顯示較短時間，還是一樣？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1167,8 +1167,8 @@ window.MathQuizP6SpeedData={
             "兩者穩定地走相同30米，A用10秒，B用5秒，哪個較快？"
           ],
           "feedback": [
-            "Same time: farther is faster. Same distance: less time is faster.",
-            "相同時間：走較遠的較快。相同距離：用較少時間的較快。"
+            "B takes less time for 30 m, so it is faster.",
+            "同樣走 30 米，B 所用時間較短，所以較快。"
           ]
         },
         {
@@ -1176,8 +1176,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-fairspeed",
           "objective": "6M4.5",
           "hint": [
-            "Use the same time or the same distance.",
-            "用相同時間或相同距離比較。"
+            "Both clocks stop at 5 s. Compare the distances from the same start.",
+            "兩者都走了 5 秒。由同一起點量度，比較走過的距離。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1219,8 +1219,8 @@ window.MathQuizP6SpeedData={
             "兩者穩定移動5秒，A走12米，B走12米，哪個較快？"
           ],
           "feedback": [
-            "Same time: farther is faster. Same distance: less time is faster.",
-            "相同時間：走較遠的較快。相同距離：用較少時間的較快。"
+            "Equal distances in equal times mean equal speeds.",
+            "時間和距離都相同，所以速率相同。"
           ]
         }
       ],
@@ -1230,8 +1230,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-fairspeed",
           "objective": "6M4.5",
           "hint": [
-            "Use the same time or the same distance.",
-            "用相同時間或相同距離比較。"
+            "Both finish the same 18 m course. Which clock shows less time, or do they tie?",
+            "兩者都走完 18 米。哪個計時器顯示較短時間，還是一樣？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1273,8 +1273,8 @@ window.MathQuizP6SpeedData={
             "兩者穩定地走相同18米，A用6秒，B用9秒，哪個較快？"
           ],
           "feedback": [
-            "Same time: farther is faster. Same distance: less time is faster.",
-            "相同時間：走較遠的較快。相同距離：用較少時間的較快。"
+            "A takes less time for 18 m, so it is faster.",
+            "同樣走 18 米，A 所用時間較短，所以較快。"
           ]
         },
         {
@@ -1282,8 +1282,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-fairspeed",
           "objective": "6M4.5",
           "hint": [
-            "Use the same time or the same distance.",
-            "用相同時間或相同距離比較。"
+            "Both clocks stop at 3 s. Compare the distances from the same start.",
+            "兩者都走了 3 秒。由同一起點量度，比較走過的距離。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1325,8 +1325,8 @@ window.MathQuizP6SpeedData={
             "兩者穩定移動3秒，A走9米，B走21米，哪個較快？"
           ],
           "feedback": [
-            "Same time: farther is faster. Same distance: less time is faster.",
-            "相同時間：走較遠的較快。相同距離：用較少時間的較快。"
+            "B travels farther in 3 seconds, so it is faster.",
+            "同樣用 3 秒，B 走得較遠，所以較快。"
           ]
         },
         {
@@ -1334,8 +1334,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-fairspeed",
           "objective": "6M4.5",
           "hint": [
-            "Use the same time or the same distance.",
-            "用相同時間或相同距離比較。"
+            "Both finish the same 40 m course. Which clock shows less time, or do they tie?",
+            "兩者都走完 40 米。哪個計時器顯示較短時間，還是一樣？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1377,8 +1377,8 @@ window.MathQuizP6SpeedData={
             "兩者穩定地走相同40米，A用8秒，B用8秒，哪個較快？"
           ],
           "feedback": [
-            "Same time: farther is faster. Same distance: less time is faster.",
-            "相同時間：走較遠的較快。相同距離：用較少時間的較快。"
+            "Equal distances in equal times mean equal speeds.",
+            "時間和距離都相同，所以速率相同。"
           ]
         }
       ],
@@ -1388,8 +1388,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-fairspeed",
           "objective": "6M4.5",
           "hint": [
-            "Use the same time or the same distance.",
-            "用相同時間或相同距離比較。"
+            "Both clocks stop at 7 s. Compare the distances from the same start.",
+            "兩者都走了 7 秒。由同一起點量度，比較走過的距離。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1431,8 +1431,8 @@ window.MathQuizP6SpeedData={
             "兩者穩定移動7秒，A走14米，B走35米，哪個較快？"
           ],
           "feedback": [
-            "Same time: farther is faster. Same distance: less time is faster.",
-            "相同時間：走較遠的較快。相同距離：用較少時間的較快。"
+            "B travels farther in 7 seconds, so it is faster.",
+            "同樣用 7 秒，B 走得較遠，所以較快。"
           ]
         },
         {
@@ -1440,8 +1440,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-fairspeed",
           "objective": "6M4.5",
           "hint": [
-            "Use the same time or the same distance.",
-            "用相同時間或相同距離比較。"
+            "Both finish the same 36 m course. Which clock shows less time, or do they tie?",
+            "兩者都走完 36 米。哪個計時器顯示較短時間，還是一樣？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1483,8 +1483,8 @@ window.MathQuizP6SpeedData={
             "兩者穩定地走相同36米，A用6秒，B用12秒，哪個較快？"
           ],
           "feedback": [
-            "Same time: farther is faster. Same distance: less time is faster.",
-            "相同時間：走較遠的較快。相同距離：用較少時間的較快。"
+            "A takes less time for 36 m, so it is faster.",
+            "同樣走 36 米，A 所用時間較短，所以較快。"
           ]
         },
         {
@@ -1492,8 +1492,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-fairspeed",
           "objective": "6M4.5",
           "hint": [
-            "Use the same time or the same distance.",
-            "用相同時間或相同距離比較。"
+            "Imagine stopping both runners when B finishes. What would you measure then?",
+            "想像 B 到終點時兩人一起停下來。這時你會量度甚麼？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1566,8 +1566,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-informalspeed",
           "objective": "6M4.6",
           "hint": [
-            "Use equal tiles and equally spaced beats for both trials.",
-            "兩次試驗用相同方格及等長節拍。"
+            "Share 12 tiles equally across 4 beats. A beat can end partway through a tile.",
+            "把 12 格平均分給 4 拍。一拍結束時可以只走了某格的一部分。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1588,8 +1588,8 @@ window.MathQuizP6SpeedData={
             "玩具在4個等長節拍走12個相同方格，每拍走多少格？"
           ],
           "feedback": [
-            "12 ÷ 4 = 3 tiles per beat.",
-            "12÷4=3格／拍。"
+            "12 ÷ 4 = 3 tiles per beat. Check by multiplying 3 by 4 to recover 12 tiles.",
+            "12 ÷ 4 ＝ 3 格／拍。驗算時，把 3 乘以 4，便得到原來的 12 格。"
           ]
         },
         {
@@ -1597,8 +1597,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-informalspeed",
           "objective": "6M4.6",
           "hint": [
-            "Use equal tiles and equally spaced beats for both trials.",
-            "兩次試驗用相同方格及等長節拍。"
+            "Share 15 tiles equally across 5 beats. A beat can end partway through a tile.",
+            "把 15 格平均分給 5 拍。一拍結束時可以只走了某格的一部分。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1619,8 +1619,8 @@ window.MathQuizP6SpeedData={
             "玩具在5個等長節拍走15個相同方格，每拍走多少格？"
           ],
           "feedback": [
-            "15 ÷ 5 = 3 tiles per beat.",
-            "15÷5=3格／拍。"
+            "15 ÷ 5 = 3 tiles per beat. Check by multiplying 3 by 5 to recover 15 tiles.",
+            "15 ÷ 5 ＝ 3 格／拍。驗算時，把 3 乘以 5，便得到原來的 15 格。"
           ]
         }
       ],
@@ -1630,8 +1630,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-informalspeed",
           "objective": "6M4.6",
           "hint": [
-            "Use equal tiles and equally spaced beats for both trials.",
-            "兩次試驗用相同方格及等長節拍。"
+            "Share 8 tiles equally across 4 beats. A beat can end partway through a tile.",
+            "把 8 格平均分給 4 拍。一拍結束時可以只走了某格的一部分。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1652,8 +1652,8 @@ window.MathQuizP6SpeedData={
             "玩具在4個等長節拍走8個相同方格，每拍走多少格？"
           ],
           "feedback": [
-            "8 ÷ 4 = 2 tiles per beat.",
-            "8÷4=2格／拍。"
+            "8 ÷ 4 = 2 tiles per beat. Check by multiplying 2 by 4 to recover 8 tiles.",
+            "8 ÷ 4 ＝ 2 格／拍。驗算時，把 2 乘以 4，便得到原來的 8 格。"
           ]
         },
         {
@@ -1661,8 +1661,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-informalspeed",
           "objective": "6M4.6",
           "hint": [
-            "Use equal tiles and equally spaced beats for both trials.",
-            "兩次試驗用相同方格及等長節拍。"
+            "Share 20 tiles equally across 5 beats. A beat can end partway through a tile.",
+            "把 20 格平均分給 5 拍。一拍結束時可以只走了某格的一部分。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1683,8 +1683,8 @@ window.MathQuizP6SpeedData={
             "玩具在5個等長節拍走20個相同方格，每拍走多少格？"
           ],
           "feedback": [
-            "20 ÷ 5 = 4 tiles per beat.",
-            "20÷5=4格／拍。"
+            "20 ÷ 5 = 4 tiles per beat. Check by multiplying 4 by 5 to recover 20 tiles.",
+            "20 ÷ 5 ＝ 4 格／拍。驗算時，把 4 乘以 5，便得到原來的 20 格。"
           ]
         },
         {
@@ -1692,8 +1692,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-informalspeed",
           "objective": "6M4.6",
           "hint": [
-            "Use equal tiles and equally spaced beats for both trials.",
-            "兩次試驗用相同方格及等長節拍。"
+            "Share 18 tiles equally across 3 beats. A beat can end partway through a tile.",
+            "把 18 格平均分給 3 拍。一拍結束時可以只走了某格的一部分。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1714,8 +1714,8 @@ window.MathQuizP6SpeedData={
             "玩具在3個等長節拍走18個相同方格，每拍走多少格？"
           ],
           "feedback": [
-            "18 ÷ 3 = 6 tiles per beat.",
-            "18÷3=6格／拍。"
+            "18 ÷ 3 = 6 tiles per beat. Check by multiplying 6 by 3 to recover 18 tiles.",
+            "18 ÷ 3 ＝ 6 格／拍。驗算時，把 6 乘以 3，便得到原來的 18 格。"
           ]
         }
       ],
@@ -1725,8 +1725,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-informalspeed",
           "objective": "6M4.6",
           "hint": [
-            "Use equal tiles and equally spaced beats for both trials.",
-            "兩次試驗用相同方格及等長節拍。"
+            "Share 10 tiles equally across 4 beats. A beat can end partway through a tile.",
+            "把 10 格平均分給 4 拍。一拍結束時可以只走了某格的一部分。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1747,8 +1747,8 @@ window.MathQuizP6SpeedData={
             "玩具在4個等長節拍走10個相同方格，每拍走多少格？"
           ],
           "feedback": [
-            "10 ÷ 4 = 5/2 tiles per beat.",
-            "10÷4=5/2格／拍。"
+            "10 ÷ 4 = 5/2 tiles per beat. Check by multiplying 5/2 by 4 to recover 10 tiles.",
+            "10 ÷ 4 ＝ 5/2 格／拍。驗算時，把 5/2 乘以 4，便得到原來的 10 格。"
           ]
         },
         {
@@ -1756,8 +1756,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-informalspeed",
           "objective": "6M4.6",
           "hint": [
-            "Use equal tiles and equally spaced beats for both trials.",
-            "兩次試驗用相同方格及等長節拍。"
+            "Share 21 tiles equally across 6 beats. A beat can end partway through a tile.",
+            "把 21 格平均分給 6 拍。一拍結束時可以只走了某格的一部分。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1778,8 +1778,8 @@ window.MathQuizP6SpeedData={
             "玩具在6個等長節拍走21個相同方格，每拍走多少格？"
           ],
           "feedback": [
-            "21 ÷ 6 = 7/2 tiles per beat.",
-            "21÷6=7/2格／拍。"
+            "21 ÷ 6 = 7/2 tiles per beat. Check by multiplying 7/2 by 6 to recover 21 tiles.",
+            "21 ÷ 6 ＝ 7/2 格／拍。驗算時，把 7/2 乘以 6，便得到原來的 21 格。"
           ]
         },
         {
@@ -1787,8 +1787,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-informalspeed",
           "objective": "6M4.6",
           "hint": [
-            "Use equal tiles and equally spaced beats for both trials.",
-            "兩次試驗用相同方格及等長節拍。"
+            "Share 16 tiles equally across 4 beats. A beat can end partway through a tile.",
+            "把 16 格平均分給 4 拍。一拍結束時可以只走了某格的一部分。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1809,8 +1809,8 @@ window.MathQuizP6SpeedData={
             "玩具在4個等長節拍走16個相同方格，每拍走多少格？"
           ],
           "feedback": [
-            "16 ÷ 4 = 4 tiles per beat.",
-            "16÷4=4格／拍。"
+            "16 ÷ 4 = 4 tiles per beat. Check by multiplying 4 by 4 to recover 16 tiles.",
+            "16 ÷ 4 ＝ 4 格／拍。驗算時，把 4 乘以 4，便得到原來的 16 格。"
           ]
         }
       ],
@@ -1820,8 +1820,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-informalspeed",
           "objective": "6M4.6",
           "hint": [
-            "Use equal tiles and equally spaced beats for both trials.",
-            "兩次試驗用相同方格及等長節拍。"
+            "Line up two large tiles and two small ones. Where do the rows end?",
+            "把兩塊大方磚和兩塊小方磚分兩行排好，終點在哪裏？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1869,8 +1869,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-informalspeed",
           "objective": "6M4.6",
           "hint": [
-            "Use equal tiles and equally spaced beats for both trials.",
-            "兩次試驗用相同方格及等長節拍。"
+            "Share 25 tiles equally across 10 beats. A beat can end partway through a tile.",
+            "把 25 格平均分給 10 拍。一拍結束時可以只走了某格的一部分。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1891,8 +1891,8 @@ window.MathQuizP6SpeedData={
             "玩具在10個等長節拍走25個相同方格，每拍走多少格？"
           ],
           "feedback": [
-            "25 ÷ 10 = 5/2 tiles per beat.",
-            "25÷10=5/2格／拍。"
+            "25 ÷ 10 = 5/2 tiles per beat. Check by multiplying 5/2 by 10 to recover 25 tiles.",
+            "25 ÷ 10 ＝ 5/2 格／拍。驗算時，把 5/2 乘以 10，便得到原來的 25 格。"
           ]
         },
         {
@@ -1900,8 +1900,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-informalspeed",
           "objective": "6M4.6",
           "hint": [
-            "Use equal tiles and equally spaced beats for both trials.",
-            "兩次試驗用相同方格及等長節拍。"
+            "Clap twice slowly, then twice quickly. Compare the time between claps.",
+            "慢慢拍兩下手，再快速拍兩下。比較兩次拍手的間隔。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1969,8 +1969,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-speedunits",
           "objective": "6M4.7",
           "hint": [
-            "m/s means metres per second. km/h means kilometres per hour.",
-            "m/s是米每秒，km/h是公里每小時。"
+            "In 6 m/s, read the slash as “per”. Which symbol names the time unit?",
+            "看 6 m/s，把斜線讀作「每」。哪個符號表示時間單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2010,8 +2010,8 @@ window.MathQuizP6SpeedData={
             "穩定速率為6 m/s，這表示甚麼？"
           ],
           "feedback": [
-            "6 metres each second",
-            "每秒6米"
+            "In 1 s the object travels 6 m. Reversing the units would tell you time per unit of distance.",
+            "每 1 s 走 6 m。若把兩個單位倒轉，便變成走一個距離單位所需的時間。"
           ]
         },
         {
@@ -2019,8 +2019,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-speedunits",
           "objective": "6M4.7",
           "hint": [
-            "m/s means metres per second. km/h means kilometres per hour.",
-            "m/s是米每秒，km/h是公里每小時。"
+            "In 45 km/h, read the slash as “per”. Which symbol names the time unit?",
+            "看 45 km/h，把斜線讀作「每」。哪個符號表示時間單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2060,8 +2060,8 @@ window.MathQuizP6SpeedData={
             "穩定速率為45 km/h，這表示甚麼？"
           ],
           "feedback": [
-            "45 kilometres each hour",
-            "每小時45公里"
+            "In 1 h the object travels 45 km. Reversing the units would tell you time per unit of distance.",
+            "每 1 h 走 45 km。若把兩個單位倒轉，便變成走一個距離單位所需的時間。"
           ]
         }
       ],
@@ -2071,8 +2071,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-speedunits",
           "objective": "6M4.7",
           "hint": [
-            "m/s means metres per second. km/h means kilometres per hour.",
-            "m/s是米每秒，km/h是公里每小時。"
+            "In 3 m/s, read the slash as “per”. Which symbol names the time unit?",
+            "看 3 m/s，把斜線讀作「每」。哪個符號表示時間單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2112,8 +2112,8 @@ window.MathQuizP6SpeedData={
             "穩定速率為3 m/s，這表示甚麼？"
           ],
           "feedback": [
-            "3 metres each second",
-            "每秒3米"
+            "In 1 s the object travels 3 m. Reversing the units would tell you time per unit of distance.",
+            "每 1 s 走 3 m。若把兩個單位倒轉，便變成走一個距離單位所需的時間。"
           ]
         },
         {
@@ -2121,8 +2121,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-speedunits",
           "objective": "6M4.7",
           "hint": [
-            "m/s means metres per second. km/h means kilometres per hour.",
-            "m/s是米每秒，km/h是公里每小時。"
+            "In 72 km/h, read the slash as “per”. Which symbol names the time unit?",
+            "看 72 km/h，把斜線讀作「每」。哪個符號表示時間單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2162,8 +2162,8 @@ window.MathQuizP6SpeedData={
             "穩定速率為72 km/h，這表示甚麼？"
           ],
           "feedback": [
-            "72 kilometres each hour",
-            "每小時72公里"
+            "In 1 h the object travels 72 km. Reversing the units would tell you time per unit of distance.",
+            "每 1 h 走 72 km。若把兩個單位倒轉，便變成走一個距離單位所需的時間。"
           ]
         },
         {
@@ -2171,8 +2171,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-speedunits",
           "objective": "6M4.7",
           "hint": [
-            "m/s means metres per second. km/h means kilometres per hour.",
-            "m/s是米每秒，km/h是公里每小時。"
+            "In 8 m/s, read the slash as “per”. Which symbol names the time unit?",
+            "看 8 m/s，把斜線讀作「每」。哪個符號表示時間單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2212,8 +2212,8 @@ window.MathQuizP6SpeedData={
             "穩定速率為8 m/s，這表示甚麼？"
           ],
           "feedback": [
-            "8 metres each second",
-            "每秒8米"
+            "In 1 s the object travels 8 m. Reversing the units would tell you time per unit of distance.",
+            "每 1 s 走 8 m。若把兩個單位倒轉，便變成走一個距離單位所需的時間。"
           ]
         }
       ],
@@ -2223,8 +2223,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-speedunits",
           "objective": "6M4.7",
           "hint": [
-            "m/s means metres per second. km/h means kilometres per hour.",
-            "m/s是米每秒，km/h是公里每小時。"
+            "In 54 km/h, read the slash as “per”. Which symbol names the time unit?",
+            "看 54 km/h，把斜線讀作「每」。哪個符號表示時間單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2264,8 +2264,8 @@ window.MathQuizP6SpeedData={
             "穩定速率為54 km/h，這表示甚麼？"
           ],
           "feedback": [
-            "54 kilometres each hour",
-            "每小時54公里"
+            "In 1 h the object travels 54 km. Reversing the units would tell you time per unit of distance.",
+            "每 1 h 走 54 km。若把兩個單位倒轉，便變成走一個距離單位所需的時間。"
           ]
         },
         {
@@ -2273,8 +2273,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-speedunits",
           "objective": "6M4.7",
           "hint": [
-            "m/s means metres per second. km/h means kilometres per hour.",
-            "m/s是米每秒，km/h是公里每小時。"
+            "In 12 m/s, read the slash as “per”. Which symbol names the time unit?",
+            "看 12 m/s，把斜線讀作「每」。哪個符號表示時間單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2314,8 +2314,8 @@ window.MathQuizP6SpeedData={
             "穩定速率為12 m/s，這表示甚麼？"
           ],
           "feedback": [
-            "12 metres each second",
-            "每秒12米"
+            "In 1 s the object travels 12 m. Reversing the units would tell you time per unit of distance.",
+            "每 1 s 走 12 m。若把兩個單位倒轉，便變成走一個距離單位所需的時間。"
           ]
         },
         {
@@ -2323,8 +2323,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-speedunits",
           "objective": "6M4.7",
           "hint": [
-            "m/s means metres per second. km/h means kilometres per hour.",
-            "m/s是米每秒，km/h是公里每小時。"
+            "In 80 km/h, read the slash as “per”. Which symbol names the time unit?",
+            "看 80 km/h，把斜線讀作「每」。哪個符號表示時間單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2364,8 +2364,8 @@ window.MathQuizP6SpeedData={
             "穩定速率為80 km/h，這表示甚麼？"
           ],
           "feedback": [
-            "80 kilometres each hour",
-            "每小時80公里"
+            "In 1 h the object travels 80 km. Reversing the units would tell you time per unit of distance.",
+            "每 1 h 走 80 km。若把兩個單位倒轉，便變成走一個距離單位所需的時間。"
           ]
         }
       ],
@@ -2375,8 +2375,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-speedunits",
           "objective": "6M4.7",
           "hint": [
-            "m/s means metres per second. km/h means kilometres per hour.",
-            "m/s是米每秒，km/h是公里每小時。"
+            "In 2.5 m/s, read the slash as “per”. Which symbol names the time unit?",
+            "看 2.5 m/s，把斜線讀作「每」。哪個符號表示時間單位？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2416,8 +2416,8 @@ window.MathQuizP6SpeedData={
             "穩定速率為2.5 m/s，這表示甚麼？"
           ],
           "feedback": [
-            "2.5 metres each second",
-            "每秒2.5米"
+            "In 1 s the object travels 2.5 m. Reversing the units would tell you time per unit of distance.",
+            "每 1 s 走 2.5 m。若把兩個單位倒轉，便變成走一個距離單位所需的時間。"
           ]
         },
         {
@@ -2425,8 +2425,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-speedunits",
           "objective": "6M4.7",
           "hint": [
-            "m/s means metres per second. km/h means kilometres per hour.",
-            "m/s是米每秒，km/h是公里每小時。"
+            "In 96 km/h, read the slash as “per”. Which symbol names the time unit?",
+            "看 96 km/h，把斜線讀作「每」。哪個符號表示時間單位？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2466,8 +2466,8 @@ window.MathQuizP6SpeedData={
             "穩定速率為96 km/h，這表示甚麼？"
           ],
           "feedback": [
-            "96 kilometres each hour",
-            "每小時96公里"
+            "In 1 h the object travels 96 km. Reversing the units would tell you time per unit of distance.",
+            "每 1 h 走 96 km。若把兩個單位倒轉，便變成走一個距離單位所需的時間。"
           ]
         },
         {
@@ -2475,8 +2475,8 @@ window.MathQuizP6SpeedData={
           "lesson": "p6-speedunits",
           "objective": "6M4.7",
           "hint": [
-            "m/s means metres per second. km/h means kilometres per hour.",
-            "m/s是米每秒，km/h是公里每小時。"
+            "Cover 4 and 10. Read only the labels beside the numbers.",
+            "遮住 4 和 10，只讀旁邊的單位。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2531,8 +2531,8 @@ window.MathQuizP6SpeedData={
       "lesson": "p6-speedmeaning",
       "objective": "6M4.3",
       "hint": [
-        "Speed tells how far something travels in a unit of time.",
-        "速率表示每單位時間走多遠。"
+        "Picture a one-second step. Where does the toy land if it starts at 0 m and moves 11 m?",
+        "玩具由 0 米起步，一秒走 11 米。想想一秒後它到達哪個刻度。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2552,8 +2552,8 @@ window.MathQuizP6SpeedData={
         "玩具每秒走11米，一秒走多少米？"
       ],
       "feedback": [
-        "Its speed is 11 metres per second.",
-        "速率是每秒11米。"
+        "In one second the toy moves 11 m. In two seconds at this speed it would move 22 m. Use the first step for metres per second.",
+        "玩具一秒走 11 米，照這速率兩秒會走 22 米。求每秒走多少米，只看第一步。"
       ]
     },
     {
@@ -2561,8 +2561,8 @@ window.MathQuizP6SpeedData={
       "lesson": "p6-speedmeaning",
       "objective": "6M4.3",
       "hint": [
-        "Speed tells how far something travels in a unit of time.",
-        "速率表示每單位時間走多遠。"
+        "Would a finish time alone tell you how fast a toy moved? Think about the track.",
+        "只知道完成時間，能知道玩具有多快嗎？想想跑道的長度。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2615,8 +2615,8 @@ window.MathQuizP6SpeedData={
       "lesson": "p6-watchspeed",
       "objective": "6M4.4",
       "hint": [
-        "Watch both objects over the same time.",
-        "觀察兩物體在相同時間內的移動。"
+        "Pause after one step. Use the starting line as zero for both rows.",
+        "走一步後暫停，把兩行的起點都當作零。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2660,8 +2660,8 @@ window.MathQuizP6SpeedData={
         "播放或逐步看模型，哪個較快？"
       ],
       "feedback": [
-        "Over the same time, A travels 9 units per second and B 2.",
-        "相同時間內，A每秒走9格，B每秒走2格。"
+        "In 4 s, A covers 36 model units and B covers 8. A goes farther in the same time, so it is faster.",
+        "4 秒內，A 走了 36 格，B 走了 8 格。A 在相同時間內走得較遠，所以較快。"
       ]
     },
     {
@@ -2669,8 +2669,8 @@ window.MathQuizP6SpeedData={
       "lesson": "p6-watchspeed",
       "objective": "6M4.4",
       "hint": [
-        "Watch both objects over the same time.",
-        "觀察兩物體在相同時間內的移動。"
+        "Compare the two end positions when the timer reaches 4 s.",
+        "計時器到達 4 秒時，比較兩者的終點位置。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2714,8 +2714,8 @@ window.MathQuizP6SpeedData={
         "播放或逐步看模型，哪個較快？"
       ],
       "feedback": [
-        "Over the same time, A travels 3 units per second and B 10.",
-        "相同時間內，A每秒走3格，B每秒走10格。"
+        "In 4 s, A covers 12 model units and B covers 40. B goes farther in the same time, so it is faster.",
+        "4 秒內，A 走了 12 格，B 走了 40 格。B 在相同時間內走得較遠，所以較快。"
       ]
     },
     {
@@ -2723,8 +2723,8 @@ window.MathQuizP6SpeedData={
       "lesson": "p6-fairspeed",
       "objective": "6M4.5",
       "hint": [
-        "Use the same time or the same distance.",
-        "用相同時間或相同距離比較。"
+        "Both clocks stop at 9 s. Compare the distances from the same start.",
+        "兩者都走了 9 秒。由同一起點量度，比較走過的距離。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2766,8 +2766,8 @@ window.MathQuizP6SpeedData={
         "兩者穩定移動9秒，A走27米，B走54米，哪個較快？"
       ],
       "feedback": [
-        "Same time: farther is faster. Same distance: less time is faster.",
-        "相同時間：走較遠的較快。相同距離：用較少時間的較快。"
+        "B travels farther in 9 seconds, so it is faster.",
+        "同樣用 9 秒，B 走得較遠，所以較快。"
       ]
     },
     {
@@ -2775,8 +2775,8 @@ window.MathQuizP6SpeedData={
       "lesson": "p6-fairspeed",
       "objective": "6M4.5",
       "hint": [
-        "Use the same time or the same distance.",
-        "用相同時間或相同距離比較。"
+        "Both finish the same 42 m course. Which clock shows less time, or do they tie?",
+        "兩者都走完 42 米。哪個計時器顯示較短時間，還是一樣？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2818,8 +2818,8 @@ window.MathQuizP6SpeedData={
         "兩者穩定地走相同42米，A用7秒，B用14秒，哪個較快？"
       ],
       "feedback": [
-        "Same time: farther is faster. Same distance: less time is faster.",
-        "相同時間：走較遠的較快。相同距離：用較少時間的較快。"
+        "A takes less time for 42 m, so it is faster.",
+        "同樣走 42 米，A 所用時間較短，所以較快。"
       ]
     },
     {
@@ -2827,8 +2827,8 @@ window.MathQuizP6SpeedData={
       "lesson": "p6-informalspeed",
       "objective": "6M4.6",
       "hint": [
-        "Use equal tiles and equally spaced beats for both trials.",
-        "兩次試驗用相同方格及等長節拍。"
+        "Share 28 tiles equally across 8 beats. A beat can end partway through a tile.",
+        "把 28 格平均分給 8 拍。一拍結束時可以只走了某格的一部分。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2849,8 +2849,8 @@ window.MathQuizP6SpeedData={
         "玩具在8個等長節拍走28個相同方格，每拍走多少格？"
       ],
       "feedback": [
-        "28 ÷ 8 = 7/2 tiles per beat.",
-        "28÷8=7/2格／拍。"
+        "28 ÷ 8 = 7/2 tiles per beat. Check by multiplying 7/2 by 8 to recover 28 tiles.",
+        "28 ÷ 8 ＝ 7/2 格／拍。驗算時，把 7/2 乘以 8，便得到原來的 28 格。"
       ]
     },
     {
@@ -2858,8 +2858,8 @@ window.MathQuizP6SpeedData={
       "lesson": "p6-informalspeed",
       "objective": "6M4.6",
       "hint": [
-        "Use equal tiles and equally spaced beats for both trials.",
-        "兩次試驗用相同方格及等長節拍。"
+        "Before comparing 5 and 7, ask how long one strip and one beat are for each toy.",
+        "比較 5 和 7 前，想想兩者各自的一條紙帶有多長、一拍有多久。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2907,8 +2907,8 @@ window.MathQuizP6SpeedData={
       "lesson": "p6-speedunits",
       "objective": "6M4.7",
       "hint": [
-        "m/s means metres per second. km/h means kilometres per hour.",
-        "m/s是米每秒，km/h是公里每小時。"
+        "In 11 km/h, read the slash as “per”. Which symbol names the time unit?",
+        "看 11 km/h，把斜線讀作「每」。哪個符號表示時間單位？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2948,8 +2948,8 @@ window.MathQuizP6SpeedData={
         "穩定速率為11 km/h，這表示甚麼？"
       ],
       "feedback": [
-        "11 kilometres each hour",
-        "每小時11公里"
+        "In 1 h the object travels 11 km. Reversing the units would tell you time per unit of distance.",
+        "每 1 h 走 11 km。若把兩個單位倒轉，便變成走一個距離單位所需的時間。"
       ]
     },
     {
@@ -2957,8 +2957,8 @@ window.MathQuizP6SpeedData={
       "lesson": "p6-speedunits",
       "objective": "6M4.7",
       "hint": [
-        "m/s means metres per second. km/h means kilometres per hour.",
-        "m/s是米每秒，km/h是公里每小時。"
+        "In 63 m/s, read the slash as “per”. Which symbol names the time unit?",
+        "看 63 m/s，把斜線讀作「每」。哪個符號表示時間單位？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2998,8 +2998,8 @@ window.MathQuizP6SpeedData={
         "穩定速率為63 m/s，這表示甚麼？"
       ],
       "feedback": [
-        "63 metres each second",
-        "每秒63米"
+        "In 1 s the object travels 63 m. Reversing the units would tell you time per unit of distance.",
+        "每 1 s 走 63 m。若把兩個單位倒轉，便變成走一個距離單位所需的時間。"
       ]
     }
   ]
