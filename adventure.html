@@ -891,14 +891,14 @@ dialog #world .welcome138 b{display:block;color:#11634c;font-size:14px}
 #world .nav66 #walkVillage small{line-height:1.1;white-space:normal}
 #rain11,#missions{min-height:44px;max-width:45vw}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
-<link rel="stylesheet" href="village-trail.css?v=trail164">
-<link rel="stylesheet" href="village-coach.css?v=trail164">
-<link rel="stylesheet" href="village-night.css?v=trail164">
-<link rel="stylesheet" href="village-bench.css?v=trail164">
-<link rel="stylesheet" href="village-example.css?v=trail164">
-<link rel="stylesheet" href="village-lamps.css?v=trail164">
-<link rel="stylesheet" href="village-study.css?v=trail164">
-<link rel="stylesheet" href="village-party.css?v=trail164"><link rel="stylesheet" href="village-atlas.css?v=trail164"><link rel="stylesheet" href="village-rooms.css?v=trail164">
+<link rel="stylesheet" href="village-trail.css?v=trail165">
+<link rel="stylesheet" href="village-coach.css?v=trail165">
+<link rel="stylesheet" href="village-night.css?v=trail165">
+<link rel="stylesheet" href="village-bench.css?v=trail165">
+<link rel="stylesheet" href="village-example.css?v=trail165">
+<link rel="stylesheet" href="village-lamps.css?v=trail165">
+<link rel="stylesheet" href="village-study.css?v=trail165">
+<link rel="stylesheet" href="village-party.css?v=trail165"><link rel="stylesheet" href="village-atlas.css?v=trail165"><link rel="stylesheet" href="village-rooms.css?v=trail165">
 <canvas id="villageMap" aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
 <div id=target><button id=goal></button><button id=quick></button></div><div id=hint><span></span></div>
@@ -906,23 +906,23 @@ dialog #world .welcome138 b{display:block;color:#11634c;font-size:14px}
 <nav id=route12 hidden><strong id=location12></strong><button id=out12></button><button id=skip12></button><button id=list12></button></nav><section id=trip hidden><nav><button id=returnMap></button><strong id=tripTitle></strong></nav><iframe id=lessonHost title="MathQuiz"></iframe></section>
 <footer><div id=joy><div id=knob></div></div><button id=action></button></footer>
 <dialog aria-labelledby="villageTitle"><button id=close aria-label="Close">×</button><h2 id="villageTitle"></h2><section hidden id=world></section><div id=pic></div><canvas id=poses width=640 height=310 style="width:100%;height:auto;background:#e1efd5;border-radius:18px" hidden></canvas><p id=question></p><div id=choices></div><p id=msg aria-live=polite></p><button id=done></button><a id=lesson hidden></a></dialog>
-<script src="village-trail.js?v=trail164"></script>
-<script src="village-map.js?v=trail164"></script>
-<script src="village-craft.js?v=trail164"></script>
-<script src="village-atlas.js?v=trail164"></script>
-<script src="village-rooms.js?v=trail164"></script>
-<script src="village-works.js?v=trail164"></script>
-<script src="village-walk.js?v=trail164"></script>
-<script src="village-guide.js?v=trail164"></script>
-<script src="village-coach.js?v=trail164"></script>
-<script src="village-maths.js?v=trail164"></script>
-<script src="village-jobs.js?v=trail164"></script>
-<script src="village-night.js?v=trail164"></script>
-<script src="village-bench.js?v=trail164"></script>
-<script src="village-example.js?v=trail164"></script>
-<script src="village-lamps.js?v=trail164"></script>
-<script src="village-study.js?v=trail164"></script>
-<script src="village-party.js?v=trail164"></script>
+<script src="village-trail.js?v=trail165"></script>
+<script src="village-map.js?v=trail165"></script>
+<script src="village-craft.js?v=trail165"></script>
+<script src="village-atlas.js?v=trail165"></script>
+<script src="village-rooms.js?v=trail165"></script>
+<script src="village-works.js?v=trail165"></script>
+<script src="village-walk.js?v=trail165"></script>
+<script src="village-guide.js?v=trail165"></script>
+<script src="village-coach.js?v=trail165"></script>
+<script src="village-maths.js?v=trail165"></script>
+<script src="village-jobs.js?v=trail165"></script>
+<script src="village-night.js?v=trail165"></script>
+<script src="village-bench.js?v=trail165"></script>
+<script src="village-example.js?v=trail165"></script>
+<script src="village-lamps.js?v=trail165"></script>
+<script src="village-study.js?v=trail165"></script>
+<script src="village-party.js?v=trail165"></script>
 <script src="shared-progress.js?v=bear512-r1"></script><script src="learner-catalog.js?v=p6-statistics-r1"></script><script src="learner-graphics.js?v=classroom1"></script><script src="buddy-rewards-data.js?v=bear512-r1"></script><script src="buddy-rewards-store.js?v=bear512-r1"></script><script>
 const $=id=>document.querySelector(id),cv=$('canvas'),view=cv.getContext('2d'),map=document.createElement('canvas'),W=2240,H=1200,pi=Math.PI,TAU=pi*2,clamp=(v,a,b)=>Math.max(a,Math.min(v,b)),hyp=Math.hypot;
 const light19=(navigator.deviceMemory||8)<=4||(navigator.hardwareConcurrency||8)<=4,density19=light19?1:2
@@ -8975,6 +8975,21 @@ const worlds19=[
 ]
 const title19=k=>worlds19[k][0]+' '+worlds19[k][zh?2:1],task19=(k,j)=>worlds19[k][zh?10:9].split('|')[j]
 function record19(k){return (book11().explore19??={})[k]??={step:0,round:0}}
+function offlineReady19(reg,repair=false){
+  const worker=reg?.active
+  if(!worker||worker.scriptURL!==new URL('./world-worker.js',location.href).href)return false
+  return new Promise(resolve=>{
+    const channel=new MessageChannel()
+    function settle(ok){
+      clearTimeout(limit)
+      channel.port1.close()
+      resolve(ok===true)
+    }
+    const limit=setTimeout(()=>settle(false),repair?30000:4500)
+    channel.port1.onmessage=e=>settle(e.data?.ready)
+    try{worker.postMessage({action:repair?'repair':'check',version:'mq-world-165a'},[channel.port2])}catch{settle(false)}
+  })
+}
 function hub19(){
  head11('🌍 '+T('Beyond the village','村外探險')+' · '+grade())
  el('p',panel,T('Choose a place. Walk or tap the gold shortcut to solve three challenges.','選一個地方。步行或按金色捷徑，解開三道謎題。'))
@@ -9240,23 +9255,30 @@ function controls19(){
  if(install19){await install19.prompt();install19=null}
  else msg.textContent=T('Use your browser menu or Share → Add to Home Screen, if available.','如支援，請在瀏覽器選單或分享中選「加入主畫面」。')
  },box)
- let ready=T('✓ Six worlds saved for offline practice','✓ 已儲存六個世界，可離線練習')
- let offline=button(T('Save 6 worlds offline','儲存六個世界供離線使用'),async()=>{
+ let ready=T('✓ Adventure saved offline','✓ 已儲存冒險模式，可離線遊玩')
+ let action=T('Save Adventure offline','儲存冒險模式供離線使用')
+ let started=false
+ let offline=button(action,async()=>{
+ if(offline.disabled)return
+ started=true
+ offline.textContent=action
  offline.disabled=true
  try{
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-164a'))throw Error()
+ if(!await offlineReady19(reg,true))throw Error()
  msg.textContent='';offline.textContent=ready;offline.disabled=false
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
  if('caches' in window&&'serviceWorker' in navigator){
-  Promise.all([caches.has('mq-world-164a'),navigator.serviceWorker.getRegistration()]).then(([ok,reg])=>{
-    if(ok&&reg?.active?.scriptURL===new URL('./world-worker.js',location.href).href)offline.textContent=ready
+  Promise.all([caches.has('mq-world-165a'),navigator.serviceWorker.getRegistration()]).then(([ok,reg])=>{
+    if(ok)return Promise.resolve(offlineReady19(reg)).then(full=>{
+       if(!started&&full&&offline.isConnected)offline.textContent=ready
+    })
   }).catch(()=>{})
  }
- el('small',panel,T('Offline includes these world puzzles. Open Adventure in the same browser. Regular lessons need internet.','離線模式包括這些探險題。請在同一瀏覽器開啟探險。一般課堂需要網絡。'))
+ el('small',panel,T('Play Honey Trail, Lantern Night and the six worlds here without internet. Open Adventure in this browser. School lessons still need a connection.','離線也能玩蜂蜜小徑、花燈之夜和六個世界。請在同一瀏覽器開啟冒險模式。一般課堂仍需連接網絡。'))
 }
 function track19(x,y){
  let f=!lively()||snap19||hyp(X-x,Y-y)>430?1:.19
