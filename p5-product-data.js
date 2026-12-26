@@ -35,12 +35,12 @@
             "2/5"
           ],
           "feedback": [
-            "3 × 2/5 = 6/5. Convert mixed numbers, multiply, then reduce.",
-            "3 × 2/5 = 6/5。帶分數先化假分數，相乘後約至最簡。"
+            "3 groups of 2 pieces give 6 pieces of size 1/5. 3 × 2/5 = 6/5. That is 1 1/5. Check: 6/5 ÷ 3 = 2/5.",
+            "每組有 2 個 1/5，3 組共有 6 個 1/5。3 × 2/5 = 6/5。即 1 1/5。 驗算：6/5 ÷ 3 = 2/5。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Count 3 groups of 2/5. How many pieces of size 1/5 are in each group?",
+            "每組有 2/5，共有 3 組。每組有多少個 1/5？"
           ],
           "id": "p5-fractiongroups-together-1",
           "lesson": "p5-fractiongroups",
@@ -58,12 +58,12 @@
             "3/4"
           ],
           "feedback": [
-            "4 × 3/4 = 3. Convert mixed numbers, multiply, then reduce.",
-            "4 × 3/4 = 3。帶分數先化假分數，相乘後約至最簡。"
+            "4 groups of 3 pieces give 12 pieces of size 1/4. 4 × 3/4 = 12/4. Divide top and bottom by 4 to get 3 m. Check: 3 ÷ 4 = 3/4.",
+            "每組有 3 個 1/4，4 組共有 12 個 1/4。4 × 3/4 = 12/4。分子和分母同除以 4，得 3米。 驗算：3 ÷ 4 = 3/4。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Count 4 groups of 3/4. How many pieces of size 1/4 are in each group?",
+            "每組有 3/4，共有 4 組。每組有多少個 1/4？"
           ],
           "id": "p5-fractiongroups-together-2",
           "lesson": "p5-fractiongroups",
@@ -83,12 +83,12 @@
             "1/3"
           ],
           "feedback": [
-            "2 × 1/3 = 2/3. Convert mixed numbers, multiply, then reduce.",
-            "2 × 1/3 = 2/3。帶分數先化假分數，相乘後約至最簡。"
+            "2 groups of 1 pieces give 2 pieces of size 1/3. 2 × 1/3 = 2/3. Check: 2/3 ÷ 2 = 1/3.",
+            "每組有 1 個 1/3，2 組共有 2 個 1/3。2 × 1/3 = 2/3。 驗算：2/3 ÷ 2 = 1/3。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Count 2 groups of 1/3. How many pieces of size 1/3 are in each group?",
+            "每組有 1/3，共有 2 組。每組有多少個 1/3？"
           ],
           "id": "p5-fractiongroups-easy-1",
           "lesson": "p5-fractiongroups",
@@ -106,12 +106,12 @@
             "2/7"
           ],
           "feedback": [
-            "5 × 2/7 = 10/7. Convert mixed numbers, multiply, then reduce.",
-            "5 × 2/7 = 10/7。帶分數先化假分數，相乘後約至最簡。"
+            "5 groups of 2 pieces give 10 pieces of size 1/7. 5 × 2/7 = 10/7. That is 1 3/7. Check: 10/7 ÷ 5 = 2/7.",
+            "每組有 2 個 1/7，5 組共有 10 個 1/7。5 × 2/7 = 10/7。即 1 3/7。 驗算：10/7 ÷ 5 = 2/7。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Count 5 groups of 2/7. How many pieces of size 1/7 are in each group?",
+            "每組有 2/7，共有 5 組。每組有多少個 1/7？"
           ],
           "id": "p5-fractiongroups-easy-2",
           "lesson": "p5-fractiongroups",
@@ -129,12 +129,12 @@
             "3/5"
           ],
           "feedback": [
-            "0 × 3/5 = 0. Convert mixed numbers, multiply, then reduce.",
-            "0 × 3/5 = 0。帶分數先化假分數，相乘後約至最簡。"
+            "0 groups of 3 pieces give 0 pieces of size 1/5. 0 × 3/5 = 0/5. Divide top and bottom by 5 to get 0.",
+            "每組有 3 個 1/5，0 組共有 0 個 1/5。0 × 3/5 = 0/5。分子和分母同除以 5，得 0。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Count 0 groups of 3/5. How many pieces of size 1/5 are in each group?",
+            "每組有 3/5，共有 0 組。每組有多少個 1/5？"
           ],
           "id": "p5-fractiongroups-easy-3",
           "lesson": "p5-fractiongroups",
@@ -154,12 +154,12 @@
             "5/6"
           ],
           "feedback": [
-            "3 × 5/6 = 5/2. Convert mixed numbers, multiply, then reduce.",
-            "3 × 5/6 = 5/2。帶分數先化假分數，相乘後約至最簡。"
+            "3 groups of 5 pieces give 15 pieces of size 1/6. 3 × 5/6 = 15/6. Divide top and bottom by 3 to get 5/2. That is 2 1/2. Check: 5/2 ÷ 3 = 5/6.",
+            "每組有 5 個 1/6，3 組共有 15 個 1/6。3 × 5/6 = 15/6。分子和分母同除以 3，得 5/2。即 2 1/2。 驗算：5/2 ÷ 3 = 5/6。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Count 3 groups of 5/6. How many pieces of size 1/6 are in each group?",
+            "每組有 5/6，共有 3 組。每組有多少個 1/6？"
           ],
           "id": "p5-fractiongroups-normal-1",
           "lesson": "p5-fractiongroups",
@@ -177,12 +177,12 @@
             "3/8"
           ],
           "feedback": [
-            "6 × 3/8 = 9/4. Convert mixed numbers, multiply, then reduce.",
-            "6 × 3/8 = 9/4。帶分數先化假分數，相乘後約至最簡。"
+            "6 groups of 3 pieces give 18 pieces of size 1/8. 6 × 3/8 = 18/8. Divide top and bottom by 2 to get 9/4. That is 2 1/4. Check: 9/4 ÷ 6 = 3/8.",
+            "每組有 3 個 1/8，6 組共有 18 個 1/8。6 × 3/8 = 18/8。分子和分母同除以 2，得 9/4。即 2 1/4。 驗算：9/4 ÷ 6 = 3/8。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Count 6 groups of 3/8. How many pieces of size 1/8 are in each group?",
+            "每組有 3/8，共有 6 組。每組有多少個 1/8？"
           ],
           "id": "p5-fractiongroups-normal-2",
           "lesson": "p5-fractiongroups",
@@ -200,12 +200,12 @@
             "1 1/4"
           ],
           "feedback": [
-            "4 × 1 1/4 = 5. Convert mixed numbers, multiply, then reduce.",
-            "4 × 1 1/4 = 5。帶分數先化假分數，相乘後約至最簡。"
+            "1 1/4 = (1 × 4 + 1)/4 = 5/4. 4 groups of 5 pieces give 20 pieces of size 1/4. 4 × 5/4 = 20/4. Divide top and bottom by 4 to get 5. Check: 5 ÷ 4 = 5/4.",
+            "1 1/4 = (1 × 4 + 1)/4 = 5/4。每組有 5 個 1/4，4 組共有 20 個 1/4。4 × 5/4 = 20/4。分子和分母同除以 4，得 5。 驗算：5 ÷ 4 = 5/4。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Count 4 groups of 1 1/4. How many pieces of size 1/4 are in each group?",
+            "每組有 1 1/4，共有 4 組。每組有多少個 1/4？"
           ],
           "id": "p5-fractiongroups-normal-3",
           "lesson": "p5-fractiongroups",
@@ -225,12 +225,12 @@
             "2/9"
           ],
           "feedback": [
-            "7 × 2/9 = 14/9. Convert mixed numbers, multiply, then reduce.",
-            "7 × 2/9 = 14/9。帶分數先化假分數，相乘後約至最簡。"
+            "7 groups of 2 pieces give 14 pieces of size 1/9. 7 × 2/9 = 14/9. That is 1 5/9. Check: 14/9 ÷ 7 = 2/9.",
+            "每組有 2 個 1/9，7 組共有 14 個 1/9。7 × 2/9 = 14/9。即 1 5/9。 驗算：14/9 ÷ 7 = 2/9。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Count 7 groups of 2/9. How many pieces of size 1/9 are in each group?",
+            "每組有 2/9，共有 7 組。每組有多少個 1/9？"
           ],
           "id": "p5-fractiongroups-difficult-1",
           "lesson": "p5-fractiongroups",
@@ -248,12 +248,12 @@
             "5/12"
           ],
           "feedback": [
-            "8 × 5/12 = 10/3. Convert mixed numbers, multiply, then reduce.",
-            "8 × 5/12 = 10/3。帶分數先化假分數，相乘後約至最簡。"
+            "8 groups of 5 pieces give 40 pieces of size 1/12. 8 × 5/12 = 40/12. Divide top and bottom by 4 to get 10/3. That is 3 1/3. Check: 10/3 ÷ 8 = 5/12.",
+            "每組有 5 個 1/12，8 組共有 40 個 1/12。8 × 5/12 = 40/12。分子和分母同除以 4，得 10/3。即 3 1/3。 驗算：10/3 ÷ 8 = 5/12。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Count 8 groups of 5/12. How many pieces of size 1/12 are in each group?",
+            "每組有 5/12，共有 8 組。每組有多少個 1/12？"
           ],
           "id": "p5-fractiongroups-difficult-2",
           "lesson": "p5-fractiongroups",
@@ -271,12 +271,12 @@
             "2 2/3"
           ],
           "feedback": [
-            "3 × 2 2/3 = 8. Convert mixed numbers, multiply, then reduce.",
-            "3 × 2 2/3 = 8。帶分數先化假分數，相乘後約至最簡。"
+            "2 2/3 = (2 × 3 + 2)/3 = 8/3. 3 groups of 8 pieces give 24 pieces of size 1/3. 3 × 8/3 = 24/3. Divide top and bottom by 3 to get 8. Check: 8 ÷ 3 = 8/3.",
+            "2 2/3 = (2 × 3 + 2)/3 = 8/3。每組有 8 個 1/3，3 組共有 24 個 1/3。3 × 8/3 = 24/3。分子和分母同除以 3，得 8。 驗算：8 ÷ 3 = 8/3。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Count 3 groups of 2 2/3. How many pieces of size 1/3 are in each group?",
+            "每組有 2 2/3，共有 3 組。每組有多少個 1/3？"
           ],
           "id": "p5-fractiongroups-difficult-3",
           "lesson": "p5-fractiongroups",
@@ -314,12 +314,12 @@
             "3/4"
           ],
           "feedback": [
-            "2/3 × 3/4 = 1/2. Convert mixed numbers, multiply, then reduce.",
-            "2/3 × 3/4 = 1/2。帶分數先化假分數，相乘後約至最簡。"
+            "One share: 3/4 ÷ 3 = 1/4. 2/3 × 3/4 = 6/12. Divide top and bottom by 6 to get 1/2. Check: 1/2 ÷ 2/3 = 3/4.",
+            "每份是 3/4 ÷ 3 = 1/4。2/3 × 3/4 = 6/12。分子和分母同除以 6，得 1/2。 驗算：1/2 ÷ 2/3 = 3/4。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Divide 3/4 into 3 equal shares. Take 2 of those shares.",
+            "把 3/4 平分成 3 份，取其中 2 份。"
           ],
           "grid": [
             "2/3",
@@ -341,12 +341,12 @@
             "4/5"
           ],
           "feedback": [
-            "1/2 × 4/5 = 2/5. Convert mixed numbers, multiply, then reduce.",
-            "1/2 × 4/5 = 2/5。帶分數先化假分數，相乘後約至最簡。"
+            "One share: 4/5 ÷ 2 = 2/5. 1/2 × 4/5 = 4/10. Divide top and bottom by 2 to get 2/5. Check: 2/5 ÷ 1/2 = 4/5.",
+            "每份是 4/5 ÷ 2 = 2/5。1/2 × 4/5 = 4/10。分子和分母同除以 2，得 2/5。 驗算：2/5 ÷ 1/2 = 4/5。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Divide 4/5 into 2 equal shares. Take 1 of those shares.",
+            "把 4/5 平分成 2 份，取其中 1 份。"
           ],
           "grid": [
             "1/2",
@@ -370,12 +370,12 @@
             "2/3"
           ],
           "feedback": [
-            "1/2 × 2/3 = 1/3. Convert mixed numbers, multiply, then reduce.",
-            "1/2 × 2/3 = 1/3。帶分數先化假分數，相乘後約至最簡。"
+            "One share: 2/3 ÷ 2 = 1/3. 1/2 × 2/3 = 2/6. Divide top and bottom by 2 to get 1/3. Check: 1/3 ÷ 1/2 = 2/3.",
+            "每份是 2/3 ÷ 2 = 1/3。1/2 × 2/3 = 2/6。分子和分母同除以 2，得 1/3。 驗算：1/3 ÷ 1/2 = 2/3。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Divide 2/3 into 2 equal shares. Take 1 of those shares.",
+            "把 2/3 平分成 2 份，取其中 1 份。"
           ],
           "id": "p5-fractionof-easy-1",
           "lesson": "p5-fractionof",
@@ -393,12 +393,12 @@
             "3/4"
           ],
           "feedback": [
-            "2/5 × 3/4 = 3/10. Convert mixed numbers, multiply, then reduce.",
-            "2/5 × 3/4 = 3/10。帶分數先化假分數，相乘後約至最簡。"
+            "One share: 3/4 ÷ 5 = 3/20. 2/5 × 3/4 = 6/20. Divide top and bottom by 2 to get 3/10. Check: 3/10 ÷ 2/5 = 3/4.",
+            "每份是 3/4 ÷ 5 = 3/20。2/5 × 3/4 = 6/20。分子和分母同除以 2，得 3/10。 驗算：3/10 ÷ 2/5 = 3/4。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Divide 3/4 into 5 equal shares. Take 2 of those shares.",
+            "把 3/4 平分成 5 份，取其中 2 份。"
           ],
           "id": "p5-fractionof-easy-2",
           "lesson": "p5-fractionof",
@@ -416,12 +416,12 @@
             "4/5"
           ],
           "feedback": [
-            "3/4 × 4/5 = 3/5. Convert mixed numbers, multiply, then reduce.",
-            "3/4 × 4/5 = 3/5。帶分數先化假分數，相乘後約至最簡。"
+            "One share: 4/5 ÷ 4 = 1/5. 3/4 × 4/5 = 12/20. Divide top and bottom by 4 to get 3/5. Check: 3/5 ÷ 3/4 = 4/5.",
+            "每份是 4/5 ÷ 4 = 1/5。3/4 × 4/5 = 12/20。分子和分母同除以 4，得 3/5。 驗算：3/5 ÷ 3/4 = 4/5。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Divide 4/5 into 4 equal shares. Take 3 of those shares.",
+            "把 4/5 平分成 4 份，取其中 3 份。"
           ],
           "id": "p5-fractionof-easy-3",
           "lesson": "p5-fractionof",
@@ -440,12 +440,12 @@
           ],
           "answer": "1/2",
           "hint": [
-            "Which amount is the whole for this fraction?",
-            "這個分數以哪個數量為整體？"
+            "Divide the juice in the jug into sixths. How much is in one share?",
+            "把壺內的果汁平分成六份，每份有多少公升？"
           ],
           "feedback": [
-            "Split 3/5 L into six equal parts. Five parts give 5/6 × 3/5 = 1/2 L.",
-            "把3/5公升平分成6份。取5份就是5/6 × 3/5 = 1/2公升。"
+            "3/5 ÷ 6 = 1/10 L per share. May pours 5 × 1/10 = 1/2 L. The other 1/10 L stays in the jug.",
+            "每份有 3/5 ÷ 6 = 1/10 公升。倒出 5 × 1/10 = 1/2 公升，壺內還有 1/10 公升。"
           ],
           "requiredReason": false
         },
@@ -460,12 +460,12 @@
           ],
           "answer": "7/12",
           "hint": [
-            "Which amount is the whole for this fraction?",
-            "這個分數以哪個數量為整體？"
+            "Draw the plot in eighths. Split each eighth into thirds to show the herbs.",
+            "把地塊分成八等份，再把每份平分成三份，標出香草的部分。"
           ],
           "feedback": [
-            "The whole is the plot. Herbs cover 2/3 × 7/8 = 14/24 = 7/12 of it.",
-            "以整幅地為整體。香草佔2/3 × 7/8 = 14/24 = 7/12。"
+            "The plot has 8 × 3 = 24 equal cells. The garden covers 7 rows. Herbs fill 2 cells per row, so 14/24 = 7/12 of the plot grows herbs.",
+            "地塊分成 8 × 3 = 24 格。花園佔 7 行，每行有 2 格種香草，所以香草佔全地塊的 14/24 = 7/12。"
           ],
           "requiredReason": false
         },
@@ -480,12 +480,12 @@
           ],
           "answer": "12/35",
           "hint": [
-            "Which amount is the whole for this fraction?",
-            "這個分數以哪個數量為整體？"
+            "How long is one of the seven pieces? Count four such pieces.",
+            "七段中每段長多少米？再求四段的長度。"
           ],
           "feedback": [
-            "Four of seven equal pieces make 4/7 of the length. 4/7 × 3/5 = 12/35 m.",
-            "7段中取4段，就是全長的4/7。4/7 × 3/5 = 12/35米。"
+            "Each piece is 3/5 ÷ 7 = 3/35 m. Four measure 12/35 m. Check: 12/35 + 9/35 = 3/5 m.",
+            "每段長 3/5 ÷ 7 = 3/35 米。四段長 12/35 米。加回另外三段驗算：12/35 + 9/35 = 3/5 米。"
           ],
           "requiredReason": false
         }
@@ -502,12 +502,12 @@
           ],
           "answer": "11/18",
           "hint": [
-            "Which amount is the whole for this fraction?",
-            "這個分數以哪個數量為整體？"
+            "Find the water left first. What must the water and empty space add up to?",
+            "先求剩下的水佔全缸多少。水和空位合共佔多少？"
           ],
           "feedback": [
-            "Water fills 7/8 × 4/9 = 7/18 of the tank. The empty part is 1 − 7/18.",
-            "水佔容量的7/8 × 4/9 = 7/18。空出的部分佔1 − 7/18 = 11/18。"
+            "Water fills 7/8 × 4/9 = 7/18 of the tank. Empty space takes 18/18 − 7/18 = 11/18. It grew from 5/9 to 11/18.",
+            "剩水佔全缸的 7/8 × 4/9 = 7/18。空位佔 18/18 − 7/18 = 11/18，比原來的 5/9 多。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -526,12 +526,12 @@
           ],
           "answer": "1/6",
           "hint": [
-            "Which amount is the whole for this fraction?",
-            "這個分數以哪個數量為整體？"
+            "Could Bo use more flour than he started with? What amount does 5/9 refer to?",
+            "用去的麵粉會比原有的多嗎？5/9 是哪個數量的五分之九？"
           ],
           "feedback": [
-            "The fraction refers to 3/10 kg. He used 5/9 × 3/10 = 1/6 kg, less than he had.",
-            "5/9是指3/10公斤的5/9。用了5/9 × 3/10 = 1/6公斤，比原有的少。"
+            "One ninth of 3/10 kg is 1/30 kg. Five shares weigh 5/30 = 1/6 kg. Bo’s 5/9 kg would exceed his supply.",
+            "3/10 公斤的九分之一是 1/30 公斤。五份重 5/30 = 1/6 公斤。5/9 公斤比原有的還多。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -550,12 +550,12 @@
           ],
           "answer": "4/11",
           "hint": [
-            "Which amount is the whole for this fraction?",
-            "這個分數以哪個數量為整體？"
+            "Which fraction of the painted part is left after removing blue? Then relate it to the whole wall.",
+            "已髹部分除去藍色後還佔已髹部分的幾分之幾？再換算成全牆的分數。"
           ],
           "feedback": [
-            "Yellow covers 4/7 of the painted part. Multiply by 7/11 to get 4/11 of the wall.",
-            "黃色佔已髹部分的4/7，所以佔整面牆的4/7 × 7/11 = 4/11。"
+            "Yellow takes 1 − 3/7 = 4/7 of the painted area. That is 4/7 × 7/11 = 4/11 of the wall. Blue and yellow cover 3/11 + 4/11 = 7/11.",
+            "黃色佔已髹部分的 1 − 3/7 = 4/7，即全牆的 4/7 × 7/11 = 4/11。藍黃合計佔 3/11 + 4/11 = 7/11。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -595,12 +595,12 @@
             "4/5"
           ],
           "feedback": [
-            "1 1/2 × 4/5 = 6/5. Convert mixed numbers, multiply, then reduce.",
-            "1 1/2 × 4/5 = 6/5。帶分數先化假分數，相乘後約至最簡。"
+            "1 1/2 = (1 × 2 + 1)/2 = 3/2. 3/2 × 4/5. Cancel across the fractions: 4 ÷ 2 = 2, 2 ÷ 2 = 1. Multiply what remains: 3 × 2/5 = 6/5.",
+            "1 1/2 = (1 × 2 + 1)/2 = 3/2。3/2 × 4/5。把分子和分母同除以公因數：4 ÷ 2 = 2, 2 ÷ 2 = 1。約分後再相乘：3 × 2/5 = 6/5。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 1 1/2 and 4/5 as simple fractions. Look for a numerator and a denominator with a common factor.",
+            "先把 1 1/2 和 4/5 中的帶分數化成假分數，再找分子和分母的公因數。"
           ],
           "id": "p5-productsimplify-together-1",
           "lesson": "p5-productsimplify",
@@ -618,12 +618,12 @@
             "4/9"
           ],
           "feedback": [
-            "3/8 × 4/9 = 1/6. Convert mixed numbers, multiply, then reduce.",
-            "3/8 × 4/9 = 1/6。帶分數先化假分數，相乘後約至最簡。"
+            "3/8 × 4/9. Cancel across the fractions: 3 ÷ 3 = 1, 9 ÷ 3 = 3. 4 ÷ 4 = 1, 8 ÷ 4 = 2. Multiply what remains: 1/2 × 1/3 = 1/6.",
+            "3/8 × 4/9。把分子和分母同除以公因數：3 ÷ 3 = 1, 9 ÷ 3 = 3。4 ÷ 4 = 1, 8 ÷ 4 = 2。約分後再相乘：1/2 × 1/3 = 1/6。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 3/8 and 4/9 as simple fractions. Look for a numerator and a denominator with a common factor.",
+            "在 3/8 和 4/9 中，哪個分子和另一個分母有公因數？"
           ],
           "id": "p5-productsimplify-together-2",
           "lesson": "p5-productsimplify",
@@ -643,12 +643,12 @@
             "3/7"
           ],
           "feedback": [
-            "2 1/3 × 3/7 = 1. Convert mixed numbers, multiply, then reduce.",
-            "2 1/3 × 3/7 = 1。帶分數先化假分數，相乘後約至最簡。"
+            "2 1/3 = (2 × 3 + 1)/3 = 7/3. 7/3 × 3/7. Cancel across the fractions: 7 ÷ 7 = 1, 7 ÷ 7 = 1. 3 ÷ 3 = 1, 3 ÷ 3 = 1. Multiply what remains: 1 × 1 = 1.",
+            "2 1/3 = (2 × 3 + 1)/3 = 7/3。7/3 × 3/7。把分子和分母同除以公因數：7 ÷ 7 = 1, 7 ÷ 7 = 1。3 ÷ 3 = 1, 3 ÷ 3 = 1。約分後再相乘：1 × 1 = 1。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 2 1/3 and 3/7 as simple fractions. Look for a numerator and a denominator with a common factor.",
+            "先把 2 1/3 和 3/7 中的帶分數化成假分數，再找分子和分母的公因數。"
           ],
           "id": "p5-productsimplify-easy-1",
           "lesson": "p5-productsimplify",
@@ -666,12 +666,12 @@
             "3/10"
           ],
           "feedback": [
-            "5/6 × 3/10 = 1/4. Convert mixed numbers, multiply, then reduce.",
-            "5/6 × 3/10 = 1/4。帶分數先化假分數，相乘後約至最簡。"
+            "5/6 × 3/10. Cancel across the fractions: 5 ÷ 5 = 1, 10 ÷ 5 = 2. 3 ÷ 3 = 1, 6 ÷ 3 = 2. Multiply what remains: 1/2 × 1/2 = 1/4.",
+            "5/6 × 3/10。把分子和分母同除以公因數：5 ÷ 5 = 1, 10 ÷ 5 = 2。3 ÷ 3 = 1, 6 ÷ 3 = 2。約分後再相乘：1/2 × 1/2 = 1/4。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 5/6 and 3/10 as simple fractions. Look for a numerator and a denominator with a common factor.",
+            "在 5/6 和 3/10 中，哪個分子和另一個分母有公因數？"
           ],
           "id": "p5-productsimplify-easy-2",
           "lesson": "p5-productsimplify",
@@ -689,12 +689,12 @@
             "2/7"
           ],
           "feedback": [
-            "1 3/4 × 2/7 = 1/2. Convert mixed numbers, multiply, then reduce.",
-            "1 3/4 × 2/7 = 1/2。帶分數先化假分數，相乘後約至最簡。"
+            "1 3/4 = (1 × 4 + 3)/4 = 7/4. 7/4 × 2/7. Cancel across the fractions: 7 ÷ 7 = 1, 7 ÷ 7 = 1. 2 ÷ 2 = 1, 4 ÷ 2 = 2. Multiply what remains: 1/2 × 1 = 1/2.",
+            "1 3/4 = (1 × 4 + 3)/4 = 7/4。7/4 × 2/7。把分子和分母同除以公因數：7 ÷ 7 = 1, 7 ÷ 7 = 1。2 ÷ 2 = 1, 4 ÷ 2 = 2。約分後再相乘：1/2 × 1 = 1/2。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 1 3/4 and 2/7 as simple fractions. Look for a numerator and a denominator with a common factor.",
+            "先把 1 3/4 和 2/7 中的帶分數化成假分數，再找分子和分母的公因數。"
           ],
           "id": "p5-productsimplify-easy-3",
           "lesson": "p5-productsimplify",
@@ -714,12 +714,12 @@
             "5/8"
           ],
           "feedback": [
-            "2 2/5 × 5/8 = 3/2. Convert mixed numbers, multiply, then reduce.",
-            "2 2/5 × 5/8 = 3/2。帶分數先化假分數，相乘後約至最簡。"
+            "2 2/5 = (2 × 5 + 2)/5 = 12/5. 12/5 × 5/8. Cancel across the fractions: 12 ÷ 4 = 3, 8 ÷ 4 = 2. 5 ÷ 5 = 1, 5 ÷ 5 = 1. Multiply what remains: 3 × 1/2 = 3/2.",
+            "2 2/5 = (2 × 5 + 2)/5 = 12/5。12/5 × 5/8。把分子和分母同除以公因數：12 ÷ 4 = 3, 8 ÷ 4 = 2。5 ÷ 5 = 1, 5 ÷ 5 = 1。約分後再相乘：3 × 1/2 = 3/2。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 2 2/5 and 5/8 as simple fractions. Look for a numerator and a denominator with a common factor.",
+            "先把 2 2/5 和 5/8 中的帶分數化成假分數，再找分子和分母的公因數。"
           ],
           "id": "p5-productsimplify-normal-1",
           "lesson": "p5-productsimplify",
@@ -737,12 +737,12 @@
             "3/14"
           ],
           "feedback": [
-            "7/9 × 3/14 = 1/6. Convert mixed numbers, multiply, then reduce.",
-            "7/9 × 3/14 = 1/6。帶分數先化假分數，相乘後約至最簡。"
+            "7/9 × 3/14. Cancel across the fractions: 7 ÷ 7 = 1, 14 ÷ 7 = 2. 3 ÷ 3 = 1, 9 ÷ 3 = 3. Multiply what remains: 1/3 × 1/2 = 1/6.",
+            "7/9 × 3/14。把分子和分母同除以公因數：7 ÷ 7 = 1, 14 ÷ 7 = 2。3 ÷ 3 = 1, 9 ÷ 3 = 3。約分後再相乘：1/3 × 1/2 = 1/6。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 7/9 and 3/14 as simple fractions. Look for a numerator and a denominator with a common factor.",
+            "在 7/9 和 3/14 中，哪個分子和另一個分母有公因數？"
           ],
           "id": "p5-productsimplify-normal-2",
           "lesson": "p5-productsimplify",
@@ -772,12 +772,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "No. Reducing both numerators changes the value. Divide a numerator and a denominator by the same factor.",
-            "不可以。兩個分子同除會改變大小，應把一個分子和一個分母同除以公因數。"
+            "The original product is 8/15. Halving both numerators gives 2/15, only a quarter as much. Cancel a common factor across a numerator and a denominator instead.",
+            "原來的積是 8/15。兩個分子各減半，積變成 2/15，只及原來的四分之一。約分時要把分子和分母同除以公因數。"
           ],
           "hint": [
-            "Check what each factor means.",
-            "想想每個因數的意思。"
+            "Compare the original product with 1/3 × 2/5. What happened to the denominator?",
+            "比較原來的積和 1/3 × 2/5 的積。分母有改變嗎？"
           ],
           "requiredReason": true,
           "misconception": "two-numerators",
@@ -799,12 +799,12 @@
             "1 1/3"
           ],
           "feedback": [
-            "2 1/4 × 1 1/3 = 3. Convert mixed numbers, multiply, then reduce.",
-            "2 1/4 × 1 1/3 = 3。帶分數先化假分數，相乘後約至最簡。"
+            "2 1/4 = (2 × 4 + 1)/4 = 9/4; 1 1/3 = (1 × 3 + 1)/3 = 4/3. 9/4 × 4/3. Cancel across the fractions: 9 ÷ 3 = 3, 3 ÷ 3 = 1. 4 ÷ 4 = 1, 4 ÷ 4 = 1. Multiply what remains: 3 × 1 = 3.",
+            "2 1/4 = (2 × 4 + 1)/4 = 9/4，1 1/3 = (1 × 3 + 1)/3 = 4/3。9/4 × 4/3。把分子和分母同除以公因數：9 ÷ 3 = 3, 3 ÷ 3 = 1。4 ÷ 4 = 1, 4 ÷ 4 = 1。約分後再相乘：3 × 1 = 3。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 2 1/4 and 1 1/3 as simple fractions. Look for a numerator and a denominator with a common factor.",
+            "先把 2 1/4 和 1 1/3 中的帶分數化成假分數，再找分子和分母的公因數。"
           ],
           "id": "p5-productsimplify-difficult-1",
           "lesson": "p5-productsimplify",
@@ -822,12 +822,12 @@
             "5/12"
           ],
           "feedback": [
-            "3 1/5 × 5/12 = 4/3. Convert mixed numbers, multiply, then reduce.",
-            "3 1/5 × 5/12 = 4/3。帶分數先化假分數，相乘後約至最簡。"
+            "3 1/5 = (3 × 5 + 1)/5 = 16/5. 16/5 × 5/12. Cancel across the fractions: 16 ÷ 4 = 4, 12 ÷ 4 = 3. 5 ÷ 5 = 1, 5 ÷ 5 = 1. Multiply what remains: 4 × 1/3 = 4/3.",
+            "3 1/5 = (3 × 5 + 1)/5 = 16/5。16/5 × 5/12。把分子和分母同除以公因數：16 ÷ 4 = 4, 12 ÷ 4 = 3。5 ÷ 5 = 1, 5 ÷ 5 = 1。約分後再相乘：4 × 1/3 = 4/3。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 3 1/5 and 5/12 as simple fractions. Look for a numerator and a denominator with a common factor.",
+            "先把 3 1/5 和 5/12 中的帶分數化成假分數，再找分子和分母的公因數。"
           ],
           "id": "p5-productsimplify-difficult-2",
           "lesson": "p5-productsimplify",
@@ -845,12 +845,12 @@
             "1 7/8"
           ],
           "feedback": [
-            "8/15 × 1 7/8 = 1. Convert mixed numbers, multiply, then reduce.",
-            "8/15 × 1 7/8 = 1。帶分數先化假分數，相乘後約至最簡。"
+            "1 7/8 = (1 × 8 + 7)/8 = 15/8. 8/15 × 15/8. Cancel across the fractions: 8 ÷ 8 = 1, 8 ÷ 8 = 1. 15 ÷ 15 = 1, 15 ÷ 15 = 1. Multiply what remains: 1 × 1 = 1.",
+            "1 7/8 = (1 × 8 + 7)/8 = 15/8。8/15 × 15/8。把分子和分母同除以公因數：8 ÷ 8 = 1, 8 ÷ 8 = 1。15 ÷ 15 = 1, 15 ÷ 15 = 1。約分後再相乘：1 × 1 = 1。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 8/15 and 1 7/8 as simple fractions. Look for a numerator and a denominator with a common factor.",
+            "先把 8/15 和 1 7/8 中的帶分數化成假分數，再找分子和分母的公因數。"
           ],
           "id": "p5-productsimplify-difficult-3",
           "lesson": "p5-productsimplify",
@@ -889,12 +889,12 @@
             "2/5"
           ],
           "feedback": [
-            "2 × 3/4 × 2/5 = 3/5. Convert mixed numbers, multiply, then reduce.",
-            "2 × 3/4 × 2/5 = 3/5。帶分數先化假分數，相乘後約至最簡。"
+            "2 × 3/4 × 2/5. Cancel across the fractions: 2 ÷ 2 = 1, 4 ÷ 2 = 2. 2 ÷ 2 = 1, 2 ÷ 2 = 1. Multiply what remains: 1 × 3 × 1/5 = 3/5.",
+            "2 × 3/4 × 2/5。把分子和分母同除以公因數：2 ÷ 2 = 1, 4 ÷ 2 = 2。2 ÷ 2 = 1, 2 ÷ 2 = 1。約分後再相乘：1 × 3 × 1/5 = 3/5。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 2 and 3/4 as fractions. Which factors can cancel before multiplying by 2/5?",
+            "把 2 和 3/4 寫成分數。乘以 2/5 前，哪些公因數可以先約去？"
           ],
           "id": "p5-threeproducts-together-1",
           "lesson": "p5-threeproducts",
@@ -913,12 +913,12 @@
             "3/5"
           ],
           "feedback": [
-            "1 1/2 × 2/3 × 3/5 = 3/5. Convert mixed numbers, multiply, then reduce.",
-            "1 1/2 × 2/3 × 3/5 = 3/5。帶分數先化假分數，相乘後約至最簡。"
+            "1 1/2 = (1 × 2 + 1)/2 = 3/2. 3/2 × 2/3 × 3/5. Cancel across the fractions: 3 ÷ 3 = 1, 3 ÷ 3 = 1. 2 ÷ 2 = 1, 2 ÷ 2 = 1. Multiply what remains: 1 × 1 × 3/5 = 3/5.",
+            "1 1/2 = (1 × 2 + 1)/2 = 3/2。3/2 × 2/3 × 3/5。把分子和分母同除以公因數：3 ÷ 3 = 1, 3 ÷ 3 = 1。2 ÷ 2 = 1, 2 ÷ 2 = 1。約分後再相乘：1 × 1 × 3/5 = 3/5。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 1 1/2 and 2/3 as fractions. Which factors can cancel before multiplying by 3/5?",
+            "把 1 1/2 和 2/3 寫成分數。乘以 3/5 前，哪些公因數可以先約去？"
           ],
           "id": "p5-threeproducts-together-2",
           "lesson": "p5-threeproducts",
@@ -939,12 +939,12 @@
             "2/5"
           ],
           "feedback": [
-            "3 × 1/2 × 2/5 = 3/5. Convert mixed numbers, multiply, then reduce.",
-            "3 × 1/2 × 2/5 = 3/5。帶分數先化假分數，相乘後約至最簡。"
+            "3 × 1/2 × 2/5. Cancel across the fractions: 2 ÷ 2 = 1, 2 ÷ 2 = 1. Multiply what remains: 3 × 1 × 1/5 = 3/5.",
+            "3 × 1/2 × 2/5。把分子和分母同除以公因數：2 ÷ 2 = 1, 2 ÷ 2 = 1。約分後再相乘：3 × 1 × 1/5 = 3/5。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 3 and 1/2 as fractions. Which factors can cancel before multiplying by 2/5?",
+            "把 3 和 1/2 寫成分數。乘以 2/5 前，哪些公因數可以先約去？"
           ],
           "id": "p5-threeproducts-easy-1",
           "lesson": "p5-threeproducts",
@@ -963,12 +963,12 @@
             "3/4"
           ],
           "feedback": [
-            "1/2 × 2/3 × 3/4 = 1/4. Convert mixed numbers, multiply, then reduce.",
-            "1/2 × 2/3 × 3/4 = 1/4。帶分數先化假分數，相乘後約至最簡。"
+            "1/2 × 2/3 × 3/4. Cancel across the fractions: 2 ÷ 2 = 1, 2 ÷ 2 = 1. 3 ÷ 3 = 1, 3 ÷ 3 = 1. Multiply what remains: 1 × 1 × 1/4 = 1/4.",
+            "1/2 × 2/3 × 3/4。把分子和分母同除以公因數：2 ÷ 2 = 1, 2 ÷ 2 = 1。3 ÷ 3 = 1, 3 ÷ 3 = 1。約分後再相乘：1 × 1 × 1/4 = 1/4。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 1/2 and 2/3 as fractions. Which factors can cancel before multiplying by 3/4?",
+            "把 1/2 和 2/3 寫成分數。乘以 3/4 前，哪些公因數可以先約去？"
           ],
           "id": "p5-threeproducts-easy-2",
           "lesson": "p5-threeproducts",
@@ -987,12 +987,12 @@
             "5/8"
           ],
           "feedback": [
-            "4 × 3/5 × 5/8 = 3/2. Convert mixed numbers, multiply, then reduce.",
-            "4 × 3/5 × 5/8 = 3/2。帶分數先化假分數，相乘後約至最簡。"
+            "4 × 3/5 × 5/8. Cancel across the fractions: 4 ÷ 4 = 1, 8 ÷ 4 = 2. 5 ÷ 5 = 1, 5 ÷ 5 = 1. Multiply what remains: 1 × 3 × 1/2 = 3/2.",
+            "4 × 3/5 × 5/8。把分子和分母同除以公因數：4 ÷ 4 = 1, 8 ÷ 4 = 2。5 ÷ 5 = 1, 5 ÷ 5 = 1。約分後再相乘：1 × 3 × 1/2 = 3/2。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 4 and 3/5 as fractions. Which factors can cancel before multiplying by 5/8?",
+            "把 4 和 3/5 寫成分數。乘以 5/8 前，哪些公因數可以先約去？"
           ],
           "id": "p5-threeproducts-easy-3",
           "lesson": "p5-threeproducts",
@@ -1013,12 +1013,12 @@
             "5/6"
           ],
           "feedback": [
-            "2 1/3 × 3/7 × 5/6 = 5/6. Convert mixed numbers, multiply, then reduce.",
-            "2 1/3 × 3/7 × 5/6 = 5/6。帶分數先化假分數，相乘後約至最簡。"
+            "2 1/3 = (2 × 3 + 1)/3 = 7/3. 7/3 × 3/7 × 5/6. Cancel across the fractions: 7 ÷ 7 = 1, 7 ÷ 7 = 1. 3 ÷ 3 = 1, 3 ÷ 3 = 1. Multiply what remains: 1 × 1 × 5/6 = 5/6.",
+            "2 1/3 = (2 × 3 + 1)/3 = 7/3。7/3 × 3/7 × 5/6。把分子和分母同除以公因數：7 ÷ 7 = 1, 7 ÷ 7 = 1。3 ÷ 3 = 1, 3 ÷ 3 = 1。約分後再相乘：1 × 1 × 5/6 = 5/6。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 2 1/3 and 3/7 as fractions. Which factors can cancel before multiplying by 5/6?",
+            "把 2 1/3 和 3/7 寫成分數。乘以 5/6 前，哪些公因數可以先約去？"
           ],
           "id": "p5-threeproducts-normal-1",
           "lesson": "p5-threeproducts",
@@ -1037,12 +1037,12 @@
             "3/5"
           ],
           "feedback": [
-            "5/8 × 4/9 × 3/5 = 1/6. Convert mixed numbers, multiply, then reduce.",
-            "5/8 × 4/9 × 3/5 = 1/6。帶分數先化假分數，相乘後約至最簡。"
+            "5/8 × 4/9 × 3/5. Cancel across the fractions: 5 ÷ 5 = 1, 5 ÷ 5 = 1. 4 ÷ 4 = 1, 8 ÷ 4 = 2. 3 ÷ 3 = 1, 9 ÷ 3 = 3. Multiply what remains: 1/2 × 1/3 × 1 = 1/6.",
+            "5/8 × 4/9 × 3/5。把分子和分母同除以公因數：5 ÷ 5 = 1, 5 ÷ 5 = 1。4 ÷ 4 = 1, 8 ÷ 4 = 2。3 ÷ 3 = 1, 9 ÷ 3 = 3。約分後再相乘：1/2 × 1/3 × 1 = 1/6。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 5/8 and 4/9 as fractions. Which factors can cancel before multiplying by 3/5?",
+            "把 5/8 和 4/9 寫成分數。乘以 3/5 前，哪些公因數可以先約去？"
           ],
           "id": "p5-threeproducts-normal-2",
           "lesson": "p5-threeproducts",
@@ -1061,12 +1061,12 @@
             "6/7"
           ],
           "feedback": [
-            "7/10 × 5/6 × 6/7 = 1/2. Convert mixed numbers, multiply, then reduce.",
-            "7/10 × 5/6 × 6/7 = 1/2。帶分數先化假分數，相乘後約至最簡。"
+            "7/10 × 5/6 × 6/7. Cancel across the fractions: 7 ÷ 7 = 1, 7 ÷ 7 = 1. 5 ÷ 5 = 1, 10 ÷ 5 = 2. 6 ÷ 2 = 3, 2 ÷ 2 = 1. 3 ÷ 3 = 1, 6 ÷ 3 = 2. Multiply what remains: 1 × 1/2 × 1 = 1/2.",
+            "7/10 × 5/6 × 6/7。把分子和分母同除以公因數：7 ÷ 7 = 1, 7 ÷ 7 = 1。5 ÷ 5 = 1, 10 ÷ 5 = 2。6 ÷ 2 = 3, 2 ÷ 2 = 1。3 ÷ 3 = 1, 6 ÷ 3 = 2。約分後再相乘：1 × 1/2 × 1 = 1/2。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 7/10 and 5/6 as fractions. Which factors can cancel before multiplying by 6/7?",
+            "把 7/10 和 5/6 寫成分數。乘以 6/7 前，哪些公因數可以先約去？"
           ],
           "id": "p5-threeproducts-normal-3",
           "lesson": "p5-threeproducts",
@@ -1087,12 +1087,12 @@
             "3/7"
           ],
           "feedback": [
-            "1 3/4 × 8/9 × 3/7 = 2/3. Convert mixed numbers, multiply, then reduce.",
-            "1 3/4 × 8/9 × 3/7 = 2/3。帶分數先化假分數，相乘後約至最簡。"
+            "1 3/4 = (1 × 4 + 3)/4 = 7/4. 7/4 × 8/9 × 3/7. Cancel across the fractions: 7 ÷ 7 = 1, 7 ÷ 7 = 1. 8 ÷ 4 = 2, 4 ÷ 4 = 1. 3 ÷ 3 = 1, 9 ÷ 3 = 3. Multiply what remains: 1 × 2/3 × 1 = 2/3.",
+            "1 3/4 = (1 × 4 + 3)/4 = 7/4。7/4 × 8/9 × 3/7。把分子和分母同除以公因數：7 ÷ 7 = 1, 7 ÷ 7 = 1。8 ÷ 4 = 2, 4 ÷ 4 = 1。3 ÷ 3 = 1, 9 ÷ 3 = 3。約分後再相乘：1 × 2/3 × 1 = 2/3。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 1 3/4 and 8/9 as fractions. Which factors can cancel before multiplying by 3/7?",
+            "把 1 3/4 和 8/9 寫成分數。乘以 3/7 前，哪些公因數可以先約去？"
           ],
           "id": "p5-threeproducts-difficult-1",
           "lesson": "p5-threeproducts",
@@ -1111,12 +1111,12 @@
             "4/9"
           ],
           "feedback": [
-            "3/14 × 7/8 × 4/9 = 1/12. Convert mixed numbers, multiply, then reduce.",
-            "3/14 × 7/8 × 4/9 = 1/12。帶分數先化假分數，相乘後約至最簡。"
+            "3/14 × 7/8 × 4/9. Cancel across the fractions: 3 ÷ 3 = 1, 9 ÷ 3 = 3. 7 ÷ 7 = 1, 14 ÷ 7 = 2. 4 ÷ 2 = 2, 2 ÷ 2 = 1. 2 ÷ 2 = 1, 8 ÷ 2 = 4. Multiply what remains: 1 × 1/4 × 1/3 = 1/12.",
+            "3/14 × 7/8 × 4/9。把分子和分母同除以公因數：3 ÷ 3 = 1, 9 ÷ 3 = 3。7 ÷ 7 = 1, 14 ÷ 7 = 2。4 ÷ 2 = 2, 2 ÷ 2 = 1。2 ÷ 2 = 1, 8 ÷ 2 = 4。約分後再相乘：1 × 1/4 × 1/3 = 1/12。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 3/14 and 7/8 as fractions. Which factors can cancel before multiplying by 4/9?",
+            "把 3/14 和 7/8 寫成分數。乘以 4/9 前，哪些公因數可以先約去？"
           ],
           "id": "p5-threeproducts-difficult-2",
           "lesson": "p5-threeproducts",
@@ -1135,12 +1135,12 @@
             "3/8"
           ],
           "feedback": [
-            "2 2/5 × 5/9 × 3/8 = 1/2. Convert mixed numbers, multiply, then reduce.",
-            "2 2/5 × 5/9 × 3/8 = 1/2。帶分數先化假分數，相乘後約至最簡。"
+            "2 2/5 = (2 × 5 + 2)/5 = 12/5. 12/5 × 5/9 × 3/8. Cancel across the fractions: 12 ÷ 3 = 4, 9 ÷ 3 = 3. 4 ÷ 4 = 1, 8 ÷ 4 = 2. 5 ÷ 5 = 1, 5 ÷ 5 = 1. 3 ÷ 3 = 1, 3 ÷ 3 = 1. Multiply what remains: 1 × 1 × 1/2 = 1/2.",
+            "2 2/5 = (2 × 5 + 2)/5 = 12/5。12/5 × 5/9 × 3/8。把分子和分母同除以公因數：12 ÷ 3 = 4, 9 ÷ 3 = 3。4 ÷ 4 = 1, 8 ÷ 4 = 2。5 ÷ 5 = 1, 5 ÷ 5 = 1。3 ÷ 3 = 1, 3 ÷ 3 = 1。約分後再相乘：1 × 1 × 1/2 = 1/2。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Write 2 2/5 and 5/9 as fractions. Which factors can cancel before multiplying by 3/8?",
+            "把 2 2/5 和 5/9 寫成分數。乘以 3/8 前，哪些公因數可以先約去？"
           ],
           "id": "p5-threeproducts-difficult-3",
           "lesson": "p5-threeproducts",
@@ -1178,12 +1178,12 @@
             "3/8"
           ],
           "feedback": [
-            "5 × 3/8 = 15/8. Convert mixed numbers, multiply, then reduce.",
-            "5 × 3/8 = 15/8。帶分數先化假分數，相乘後約至最簡。"
+            "5 groups of 3 pieces give 15 pieces of size 1/8. 5 × 3/8 = 15/8 m. That is 1 7/8 m. Check: 15/8 ÷ 5 = 3/8.",
+            "每組有 3 個 1/8，5 組共有 15 個 1/8。5 × 3/8 = 15/8米。即 1 7/8米。 驗算：15/8 ÷ 5 = 3/8。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Draw five equal ribbons. How many eighths are in each?",
+            "畫五條一樣長的絲帶。每條有多少個八分之一米？"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1207,12 +1207,12 @@
             "1 1/4"
           ],
           "feedback": [
-            "2/3 × 1 1/4 = 5/6. Convert mixed numbers, multiply, then reduce.",
-            "2/3 × 1 1/4 = 5/6。帶分數先化假分數，相乘後約至最簡。"
+            "1 1/4 = (1 × 4 + 1)/4 = 5/4. 2/3 × 5/4 = 10/12. Divide top and bottom by 2 to get 5/6 L. Check: 5/6 ÷ 2/3 = 5/4.",
+            "1 1/4 = (1 × 4 + 1)/4 = 5/4。2/3 × 5/4 = 10/12。分子和分母同除以 2，得 5/6升。 驗算：5/6 ÷ 2/3 = 5/4。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Split the bottle’s full volume into thirds. Which parts are used?",
+            "把整瓶的水量平分成三份，用去了其中多少份？"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1238,12 +1238,12 @@
             "2/7"
           ],
           "feedback": [
-            "3 × 2/7 = 6/7. Convert mixed numbers, multiply, then reduce.",
-            "3 × 2/7 = 6/7。帶分數先化假分數，相乘後約至最簡。"
+            "3 groups of 2 pieces give 6 pieces of size 1/7. 3 × 2/7 = 6/7 km. Check: 6/7 ÷ 3 = 2/7.",
+            "每組有 2 個 1/7，3 組共有 6 個 1/7。3 × 2/7 = 6/7公里。 驗算：6/7 ÷ 3 = 2/7。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Each path adds the same number of sevenths of a kilometre.",
+            "每段小徑都有相同數目的七分之一公里。"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1267,12 +1267,12 @@
             "3/5"
           ],
           "feedback": [
-            "1/2 × 3/5 = 3/10. Convert mixed numbers, multiply, then reduce.",
-            "1/2 × 3/5 = 3/10。帶分數先化假分數，相乘後約至最簡。"
+            "1/2 × 3/5 = 3/10 m. Check: 3/10 ÷ 1/2 = 3/5.",
+            "1/2 × 3/5 = 3/10米。 驗算：3/10 ÷ 1/2 = 3/5。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Halve the length of the strip, not a whole metre.",
+            "把紙條的實際長度平分成兩份。"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1296,12 +1296,12 @@
             "5/6"
           ],
           "feedback": [
-            "4 × 5/6 = 10/3. Convert mixed numbers, multiply, then reduce.",
-            "4 × 5/6 = 10/3。帶分數先化假分數，相乘後約至最簡。"
+            "4 groups of 5 pieces give 20 pieces of size 1/6. 4 × 5/6 = 20/6. Divide top and bottom by 2 to get 10/3 L. That is 3 1/3 L. Check: 10/3 ÷ 4 = 5/6.",
+            "每組有 5 個 1/6，4 組共有 20 個 1/6。4 × 5/6 = 20/6。分子和分母同除以 2，得 10/3升。即 3 1/3升。 驗算：10/3 ÷ 4 = 5/6。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Count five sixths of a litre for each of the four jars.",
+            "每罐有五個六分之一升，四罐共有多少個六分之一升？"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1327,12 +1327,12 @@
             "2 2/3"
           ],
           "feedback": [
-            "3/4 × 2 2/3 = 2. Convert mixed numbers, multiply, then reduce.",
-            "3/4 × 2 2/3 = 2。帶分數先化假分數，相乘後約至最簡。"
+            "2 2/3 = (2 × 3 + 2)/3 = 8/3. 3/4 × 8/3 = 24/12. Divide top and bottom by 12 to get 2 m. Check: 2 ÷ 3/4 = 8/3.",
+            "2 2/3 = (2 × 3 + 2)/3 = 8/3。3/4 × 8/3 = 24/12。分子和分母同除以 12，得 2米。 驗算：2 ÷ 3/4 = 8/3。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "The cut piece is three of four equal parts of the cloth. Convert the full length first.",
+            "剪去的是全長的四分之三。先把全長化成假分數。"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1356,12 +1356,12 @@
             "2/3"
           ],
           "feedback": [
-            "1 1/2 × 2/3 = 1. Convert mixed numbers, multiply, then reduce.",
-            "1 1/2 × 2/3 = 1。帶分數先化假分數，相乘後約至最簡。"
+            "1 1/2 = (1 × 2 + 1)/2 = 3/2. 3/2 × 2/3 = 6/6. Divide top and bottom by 6 to get 1 L. Check: 1 ÷ 3/2 = 2/3.",
+            "1 1/2 = (1 × 2 + 1)/2 = 3/2。3/2 × 2/3 = 6/6。分子和分母同除以 6，得 1升。 驗算：1 ÷ 3/2 = 2/3。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "One and a half batches need one full measure of milk plus half a measure.",
+            "一份半需要一份的奶量，再加上半份的奶量。"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1386,12 +1386,12 @@
             "3"
           ],
           "feedback": [
-            "2/3 × 3/4 × 3 = 3/2. Convert mixed numbers, multiply, then reduce.",
-            "2/3 × 3/4 × 3 = 3/2。帶分數先化假分數，相乘後約至最簡。"
+            "3/4 × 3 = 9/4. 2/3 × 3/4 × 3 = 18/12. Divide top and bottom by 6 to get 3/2 L. That is 1 1/2 L. Check: 3/2 ÷ 2/3 = 9/4.",
+            "3/4 × 3 = 9/4。2/3 × 3/4 × 3 = 18/12。分子和分母同除以 6，得 3/2升。即 1 1/2升。 驗算：3/2 ÷ 2/3 = 9/4。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "First find the juice kept. The two thirds apply only to that amount.",
+            "先求保留的果汁量，再取這部分的三分之二。"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1418,12 +1418,12 @@
             "2 1/4"
           ],
           "feedback": [
-            "3/5 × 5/6 × 2 1/4 = 9/8. Convert mixed numbers, multiply, then reduce.",
-            "3/5 × 5/6 × 2 1/4 = 9/8。帶分數先化假分數，相乘後約至最簡。"
+            "2 1/4 = (2 × 4 + 1)/4 = 9/4. 5/6 × 9/4 = 15/8. 3/5 × 5/6 × 9/4 = 135/120. Divide top and bottom by 15 to get 9/8 m. That is 1 1/8 m. Check: 9/8 ÷ 3/5 = 15/8.",
+            "2 1/4 = (2 × 4 + 1)/4 = 9/4。5/6 × 9/4 = 15/8。3/5 × 5/6 × 9/4 = 135/120。分子和分母同除以 15，得 9/8米。即 1 1/8米。 驗算：9/8 ÷ 3/5 = 15/8。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Find the length kept before taking three fifths of that piece.",
+            "先求留下的絲帶長度，再取這一段的五分之三。"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1447,12 +1447,12 @@
             "7/15"
           ],
           "feedback": [
-            "2 1/2 × 7/15 = 7/6. Convert mixed numbers, multiply, then reduce.",
-            "2 1/2 × 7/15 = 7/6。帶分數先化假分數，相乘後約至最簡。"
+            "2 1/2 = (2 × 2 + 1)/2 = 5/2. 5/2 × 7/15 = 35/30. Divide top and bottom by 5 to get 7/6 L. That is 1 1/6 L. Check: 7/6 ÷ 5/2 = 7/15.",
+            "2 1/2 = (2 × 2 + 1)/2 = 5/2。5/2 × 7/15 = 35/30。分子和分母同除以 5，得 7/6升。即 1 1/6升。 驗算：7/6 ÷ 5/2 = 7/15。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Two full batches and half a batch each use the same recipe. Scale the amount for one batch.",
+            "按每份的用量計算兩份半。先把份數化成假分數。"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1476,12 +1476,12 @@
             "2 2/7"
           ],
           "feedback": [
-            "7/8 × 2 2/7 = 2. Convert mixed numbers, multiply, then reduce.",
-            "7/8 × 2 2/7 = 2。帶分數先化假分數，相乘後約至最簡。"
+            "2 2/7 = (2 × 7 + 2)/7 = 16/7. 7/8 × 16/7 = 112/56. Divide top and bottom by 56 to get 2 km. Check: 2 ÷ 7/8 = 16/7.",
+            "2 2/7 = (2 × 7 + 2)/7 = 16/7。7/8 × 16/7 = 112/56。分子和分母同除以 56，得 2公里。 驗算：2 ÷ 7/8 = 16/7。"
           ],
           "hint": [
-            "Use equal groups or a fraction of the same whole.",
-            "用相等的組，或同一整體的一部分。"
+            "Convert the entire walk to sevenths before finding the part completed.",
+            "先把全程化成以七分之一公里為單位，再求已走的路程。"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1509,12 +1509,12 @@
         "4/7"
       ],
       "feedback": [
-        "9 × 4/7 = 36/7. Convert mixed numbers, multiply, then reduce.",
-        "9 × 4/7 = 36/7。帶分數先化假分數，相乘後約至最簡。"
+        "9 groups of 4 pieces give 36 pieces of size 1/7. 9 × 4/7 = 36/7. That is 5 1/7. Check: 36/7 ÷ 9 = 4/7.",
+        "每組有 4 個 1/7，9 組共有 36 個 1/7。9 × 4/7 = 36/7。即 5 1/7。 驗算：36/7 ÷ 9 = 4/7。"
       ],
       "hint": [
-        "Use equal groups or a fraction of the same whole.",
-        "用相等的組，或同一整體的一部分。"
+        "Count 9 groups of 4/7. How many pieces of size 1/7 are in each group?",
+        "每組有 4/7，共有 9 組。每組有多少個 1/7？"
       ],
       "id": "p5-pcheck-1",
       "lesson": "p5-fractiongroups",
@@ -1532,12 +1532,12 @@
         "1 2/9"
       ],
       "feedback": [
-        "5 × 1 2/9 = 55/9. Convert mixed numbers, multiply, then reduce.",
-        "5 × 1 2/9 = 55/9。帶分數先化假分數，相乘後約至最簡。"
+        "1 2/9 = (1 × 9 + 2)/9 = 11/9. 5 groups of 11 pieces give 55 pieces of size 1/9. 5 × 11/9 = 55/9. That is 6 1/9. Check: 55/9 ÷ 5 = 11/9.",
+        "1 2/9 = (1 × 9 + 2)/9 = 11/9。每組有 11 個 1/9，5 組共有 55 個 1/9。5 × 11/9 = 55/9。即 6 1/9。 驗算：55/9 ÷ 5 = 11/9。"
       ],
       "hint": [
-        "Use equal groups or a fraction of the same whole.",
-        "用相等的組，或同一整體的一部分。"
+        "Count 5 groups of 1 2/9. How many pieces of size 1/9 are in each group?",
+        "每組有 1 2/9，共有 5 組。每組有多少個 1/9？"
       ],
       "id": "p5-pcheck-2",
       "lesson": "p5-fractiongroups",
@@ -1555,12 +1555,12 @@
         "7/8"
       ],
       "feedback": [
-        "3/5 × 7/8 = 21/40. Convert mixed numbers, multiply, then reduce.",
-        "3/5 × 7/8 = 21/40。帶分數先化假分數，相乘後約至最簡。"
+        "One share: 7/8 ÷ 5 = 7/40. 3/5 × 7/8 = 21/40. Check: 21/40 ÷ 3/5 = 7/8.",
+        "每份是 7/8 ÷ 5 = 7/40。3/5 × 7/8 = 21/40。 驗算：21/40 ÷ 3/5 = 7/8。"
       ],
       "hint": [
-        "Use equal groups or a fraction of the same whole.",
-        "用相等的組，或同一整體的一部分。"
+        "Divide 7/8 into 5 equal shares. Take 3 of those shares.",
+        "把 7/8 平分成 5 份，取其中 3 份。"
       ],
       "grid": [
         "3/5",
@@ -1582,12 +1582,12 @@
         "5/7"
       ],
       "feedback": [
-        "4/9 × 5/7 = 20/63. Convert mixed numbers, multiply, then reduce.",
-        "4/9 × 5/7 = 20/63。帶分數先化假分數，相乘後約至最簡。"
+        "One share: 5/7 ÷ 9 = 5/63. 4/9 × 5/7 = 20/63. Check: 20/63 ÷ 4/9 = 5/7.",
+        "每份是 5/7 ÷ 9 = 5/63。4/9 × 5/7 = 20/63。 驗算：20/63 ÷ 4/9 = 5/7。"
       ],
       "hint": [
-        "Use equal groups or a fraction of the same whole.",
-        "用相等的組，或同一整體的一部分。"
+        "Divide 5/7 into 9 equal shares. Take 4 of those shares.",
+        "把 5/7 平分成 9 份，取其中 4 份。"
       ],
       "id": "p5-pcheck-4",
       "lesson": "p5-fractionof",
@@ -1605,12 +1605,12 @@
         "4/5"
       ],
       "feedback": [
-        "2 3/8 × 4/5 = 19/10. Convert mixed numbers, multiply, then reduce.",
-        "2 3/8 × 4/5 = 19/10。帶分數先化假分數，相乘後約至最簡。"
+        "2 3/8 = (2 × 8 + 3)/8 = 19/8. 19/8 × 4/5. Cancel across the fractions: 4 ÷ 4 = 1, 8 ÷ 4 = 2. Multiply what remains: 19/2 × 1/5 = 19/10.",
+        "2 3/8 = (2 × 8 + 3)/8 = 19/8。19/8 × 4/5。把分子和分母同除以公因數：4 ÷ 4 = 1, 8 ÷ 4 = 2。約分後再相乘：19/2 × 1/5 = 19/10。"
       ],
       "hint": [
-        "Use equal groups or a fraction of the same whole.",
-        "用相等的組，或同一整體的一部分。"
+        "Write 2 3/8 and 4/5 as simple fractions. Look for a numerator and a denominator with a common factor.",
+        "先把 2 3/8 和 4/5 中的帶分數化成假分數，再找分子和分母的公因數。"
       ],
       "id": "p5-pcheck-5",
       "lesson": "p5-productsimplify",
@@ -1628,12 +1628,12 @@
         "7/12"
       ],
       "feedback": [
-        "9/14 × 7/12 = 3/8. Convert mixed numbers, multiply, then reduce.",
-        "9/14 × 7/12 = 3/8。帶分數先化假分數，相乘後約至最簡。"
+        "9/14 × 7/12. Cancel across the fractions: 9 ÷ 3 = 3, 12 ÷ 3 = 4. 7 ÷ 7 = 1, 14 ÷ 7 = 2. Multiply what remains: 3/2 × 1/4 = 3/8.",
+        "9/14 × 7/12。把分子和分母同除以公因數：9 ÷ 3 = 3, 12 ÷ 3 = 4。7 ÷ 7 = 1, 14 ÷ 7 = 2。約分後再相乘：3/2 × 1/4 = 3/8。"
       ],
       "hint": [
-        "Use equal groups or a fraction of the same whole.",
-        "用相等的組，或同一整體的一部分。"
+        "Write 9/14 and 7/12 as simple fractions. Look for a numerator and a denominator with a common factor.",
+        "在 9/14 和 7/12 中，哪個分子和另一個分母有公因數？"
       ],
       "id": "p5-pcheck-6",
       "lesson": "p5-productsimplify",
@@ -1652,12 +1652,12 @@
         "2/3"
       ],
       "feedback": [
-        "1 5/6 × 9/11 × 2/3 = 1. Convert mixed numbers, multiply, then reduce.",
-        "1 5/6 × 9/11 × 2/3 = 1。帶分數先化假分數，相乘後約至最簡。"
+        "1 5/6 = (1 × 6 + 5)/6 = 11/6. 11/6 × 9/11 × 2/3. Cancel across the fractions: 11 ÷ 11 = 1, 11 ÷ 11 = 1. 9 ÷ 3 = 3, 6 ÷ 3 = 2. 3 ÷ 3 = 1, 3 ÷ 3 = 1. 2 ÷ 2 = 1, 2 ÷ 2 = 1. Multiply what remains: 1 × 1 × 1 = 1.",
+        "1 5/6 = (1 × 6 + 5)/6 = 11/6。11/6 × 9/11 × 2/3。把分子和分母同除以公因數：11 ÷ 11 = 1, 11 ÷ 11 = 1。9 ÷ 3 = 3, 6 ÷ 3 = 2。3 ÷ 3 = 1, 3 ÷ 3 = 1。2 ÷ 2 = 1, 2 ÷ 2 = 1。約分後再相乘：1 × 1 × 1 = 1。"
       ],
       "hint": [
-        "Use equal groups or a fraction of the same whole.",
-        "用相等的組，或同一整體的一部分。"
+        "Write 1 5/6 and 9/11 as fractions. Which factors can cancel before multiplying by 2/3?",
+        "把 1 5/6 和 9/11 寫成分數。乘以 2/3 前，哪些公因數可以先約去？"
       ],
       "id": "p5-pcheck-7",
       "lesson": "p5-threeproducts",
@@ -1676,12 +1676,12 @@
         "9/10"
       ],
       "feedback": [
-        "5/12 × 8/15 × 9/10 = 1/5. Convert mixed numbers, multiply, then reduce.",
-        "5/12 × 8/15 × 9/10 = 1/5。帶分數先化假分數，相乘後約至最簡。"
+        "5/12 × 8/15 × 9/10. Cancel across the fractions: 5 ÷ 5 = 1, 15 ÷ 5 = 3. 8 ÷ 4 = 2, 12 ÷ 4 = 3. 2 ÷ 2 = 1, 10 ÷ 2 = 5. 9 ÷ 3 = 3, 3 ÷ 3 = 1. 3 ÷ 3 = 1, 3 ÷ 3 = 1. Multiply what remains: 1 × 1 × 1/5 = 1/5.",
+        "5/12 × 8/15 × 9/10。把分子和分母同除以公因數：5 ÷ 5 = 1, 15 ÷ 5 = 3。8 ÷ 4 = 2, 12 ÷ 4 = 3。2 ÷ 2 = 1, 10 ÷ 2 = 5。9 ÷ 3 = 3, 3 ÷ 3 = 1。3 ÷ 3 = 1, 3 ÷ 3 = 1。約分後再相乘：1 × 1 × 1/5 = 1/5。"
       ],
       "hint": [
-        "Use equal groups or a fraction of the same whole.",
-        "用相等的組，或同一整體的一部分。"
+        "Write 5/12 and 8/15 as fractions. Which factors can cancel before multiplying by 9/10?",
+        "把 5/12 和 8/15 寫成分數。乘以 9/10 前，哪些公因數可以先約去？"
       ],
       "id": "p5-pcheck-8",
       "lesson": "p5-threeproducts",
@@ -1699,12 +1699,12 @@
         "2 1/2"
       ],
       "feedback": [
-        "4/9 × 5/2 = 10/9 L. The multiplier is below 1, so less than the starting amount is used.",
-        "4/9 × 5/2 = 10/9升。乘數小於1，所用的量少於起始量。"
+        "2 1/2 = (2 × 2 + 1)/2 = 5/2. 4/9 × 5/2 = 20/18. Divide top and bottom by 2 to get 10/9 L. That is 1 1/9 L. Check: 10/9 ÷ 4/9 = 5/2.",
+        "2 1/2 = (2 × 2 + 1)/2 = 5/2。4/9 × 5/2 = 20/18。分子和分母同除以 2，得 10/9升。即 1 1/9升。 驗算：10/9 ÷ 4/9 = 5/2。"
       ],
       "hint": [
-        "Use equal groups or a fraction of the same whole.",
-        "用相等的組，或同一整體的一部分。"
+        "The can holds more than two litres. Divide its contents into nine equal portions.",
+        "罐內有兩升多，把全部液體平分成九份。"
       ],
       "id": "p5-pcheck-9",
       "lesson": "p5-productstories",
@@ -1728,12 +1728,12 @@
         "8/21"
       ],
       "feedback": [
-        "1 3/4 × 8/21 = 2/3. Convert mixed numbers, multiply, then reduce.",
-        "1 3/4 × 8/21 = 2/3。帶分數先化假分數，相乘後約至最簡。"
+        "1 3/4 = (1 × 4 + 3)/4 = 7/4. 7/4 × 8/21 = 56/84. Divide top and bottom by 28 to get 2/3 m. Check: 2/3 ÷ 7/4 = 8/21.",
+        "1 3/4 = (1 × 4 + 3)/4 = 7/4。7/4 × 8/21 = 56/84。分子和分母同除以 28，得 2/3米。 驗算：2/3 ÷ 7/4 = 8/21。"
       ],
       "hint": [
-        "Use equal groups or a fraction of the same whole.",
-        "用相等的組，或同一整體的一部分。"
+        "Think of one full batch of cord and another three quarters of a batch.",
+        "先想一份繩子的長度，再考慮另外四分之三份。"
       ],
       "id": "p5-pcheck-10",
       "lesson": "p5-productstories",
