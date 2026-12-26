@@ -1495,8 +1495,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.3",
           "type": "decimal",
           "hint": [
-            "Find the total: average × count. Subtract the known values.",
-            "先用平均數乘個數求總數，再減去已知數據。"
+            "Count the blank too. The total must be 3 × 8. How much of it is already in 8 + 12?",
+            "空格也算一個數。總和應是 3 × 8。算出 8 + 12，還差多少？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1535,8 +1535,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.3",
           "type": "decimal",
           "hint": [
-            "Find the total: average × count. Subtract the known values.",
-            "先用平均數乘個數求總數，再減去已知數據。"
+            "The 0 is a known value. Count it and the blank when finding the total from the average of 6.",
+            "0 是已知的數。用平均數 6 求總和時，0 和空格都要算在個數內。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1577,8 +1577,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.3",
           "type": "decimal",
           "hint": [
-            "Find the total: average × count. Subtract the known values.",
-            "先用平均數乘個數求總數，再減去已知數據。"
+            "Count the blank too. The total must be 3 × 7. How much of it is already in 3 + 7?",
+            "空格也算一個數。總和應是 3 × 7。算出 3 + 7，還差多少？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1617,8 +1617,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.3",
           "type": "decimal",
           "hint": [
-            "Find the total: average × count. Subtract the known values.",
-            "先用平均數乘個數求總數，再減去已知數據。"
+            "Count the blank too. The total must be 3 × 8. How much of it is already in 8 + 16?",
+            "空格也算一個數。總和應是 3 × 8。算出 8 + 16，還差多少？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1657,8 +1657,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.3",
           "type": "decimal",
           "hint": [
-            "Find the total: average × count. Subtract the known values.",
-            "先用平均數乘個數求總數，再減去已知數據。"
+            "Count the blank too. The total must be 4 × 12. How much of it is already in 10 + 14 + 18?",
+            "空格也算一個數。總和應是 4 × 12。算出 10 + 14 + 18，還差多少？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1937,8 +1937,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.3",
           "type": "decimal",
           "hint": [
-            "Count all 6 values. The zero still has a place.",
-            "全部6個數都要數，零也佔一個位置。"
+            "Add the first three days (2 + 4 + 0), then the last three. Day 3 still counts when you divide.",
+            "先算首三天（2 + 4 + 0）的人次，再加上後三天的人次。做除法時，第三天也要算在內。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1974,8 +1974,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.3",
           "type": "decimal",
           "hint": [
-            "Count all 6 values. The zero still has a place.",
-            "全部6個數都要數，零也佔一個位置。"
+            "Add the first three days (3 + 5 + 0), then the last three. Day 3 still counts when you divide.",
+            "先算首三天（3 + 5 + 0）的人次，再加上後三天的人次。做除法時，第三天也要算在內。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2085,8 +2085,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.3",
           "type": "decimal",
           "hint": [
-            "Count all 6 values. The zero still has a place.",
-            "全部6個數都要數，零也佔一個位置。"
+            "Add the first three days (6 + 8 + 0), then the last three. Day 3 still counts when you divide.",
+            "先算首三天（6 + 8 + 0）的人次，再加上後三天的人次。做除法時，第三天也要算在內。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2196,8 +2196,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.3",
           "type": "decimal",
           "hint": [
-            "Count all 6 values. The zero still has a place.",
-            "全部6個數都要數，零也佔一個位置。"
+            "Add the first three days (9 + 11 + 0), then the last three. Day 3 still counts when you divide.",
+            "先算首三天（9 + 11 + 0）的人次，再加上後三天的人次。做除法時，第三天也要算在內。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2487,8 +2487,8 @@ window.MathQuizP6AveragesData={
       "objective": "6D1.1",
       "type": "decimal",
       "hint": [
-        "Count all 6 values. The zero still has a place.",
-        "全部6個數都要數，零也佔一個位置。"
+        "Imagine moving counters from the tallest bar to the shorter ones. Include the empty group when sharing equally.",
+        "想像把最高一棒的棋子分給較少的組別。平均分配時，別漏掉沒有棋子的那組。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2539,8 +2539,8 @@ window.MathQuizP6AveragesData={
       "objective": "6D1.2",
       "type": "decimal",
       "hint": [
-        "Count all 6 values. The zero still has a place.",
-        "全部6個數都要數，零也佔一個位置。"
+        "Pair the smallest count with the largest, then work inwards. How many original counts do the pairs represent?",
+        "把最小和最大的數配成一對，再把其餘的數依次配對。這些數對原來共有多少個數？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2613,8 +2613,8 @@ window.MathQuizP6AveragesData={
       "objective": "6D1.3",
       "type": "decimal",
       "hint": [
-        "Find the total: average × count. Subtract the known values.",
-        "先用平均數乘個數求總數，再減去已知數據。"
+        "Count the blank too. The total must be 6 × 10. How much of it is already in 6 + 9 + 12 + 15 + 18?",
+        "空格也算一個數。總和應是 6 × 10。算出 6 + 9 + 12 + 15 + 18，還差多少？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2659,8 +2659,8 @@ window.MathQuizP6AveragesData={
       "objective": "6D1.3",
       "type": "decimal",
       "hint": [
-        "Find the total: average × count. Subtract the known values.",
-        "先用平均數乘個數求總數，再減去已知數據。"
+        "Count the blank too. The total must be 4 × 4 cm. How much of it is already in 3.4 + 4.6 + 5.8?",
+        "空格也算一個數。總和應是 4 × 4 厘米。算出 3.4 + 4.6 + 5.8，還差多少？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2701,8 +2701,8 @@ window.MathQuizP6AveragesData={
       "objective": "6D1.3",
       "type": "decimal",
       "hint": [
-        "Count all 6 values. The zero still has a place.",
-        "全部6個數都要數，零也佔一個位置。"
+        "Add the first three days (13 + 15 + 0), then the last three. Day 3 still counts when you divide.",
+        "先算首三天（13 + 15 + 0）的人次，再加上後三天的人次。做除法時，第三天也要算在內。"
       ],
       "requiredReason": true,
       "reasonLabel": [
