@@ -93,6 +93,7 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
   function tap(x,y){
     const mark=pins.find(p=>hit(p,x,y,5))
     if(!mark)return false
+    if(mark.kind==='landmark'){VillageCraft.open(mark.i);return true}
     if(mark.kind==='friend'){meet(mark.i);return true}
     if(mark.kind==='stop'){
       const p=places[mark.i]
@@ -103,16 +104,16 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
     return false
   }
   function placeLabel(x,y,txt,kind,i,fresh=false,done=false,icon=''){
-    const person=kind==='friend',font=person?13:14,height=person?25:29
+    const person=kind==='friend',local=kind==='landmark',font=person?13:14,height=person?25:29
     g.font='800 '+font+'px system-ui,sans-serif'
     const size=Math.ceil(g.measureText(txt).width)+20+(icon?18:0)
     const box=area(x,y,size,height)
     if(!free(box))return false
-    const fill=fresh?'#10594c':done?'#d5f1cb':person?'#fff9ea':'#fff3cb'
-    const edge=fresh?'#f9dda1':done?'#38653c':person?'#8b6037':'#78512c'
+    const fill=local?'#e7fbff':fresh?'#10594c':done?'#d5f1cb':person?'#fff9ea':'#fff3cb'
+    const edge=local?'#21586b':fresh?'#f9dda1':done?'#38653c':person?'#8b6037':'#78512c'
     rect(box.left,box.top+2,size,height,12,'#45291548')
     rect(box.left,box.top,size,height,12,fill,edge,fresh?2:1.5)
-    g.fillStyle=fresh?'white':person?'#20513e':'#593315'
+    g.fillStyle=local?'#114757':fresh?'white':person?'#20513e':'#593315'
     g.textAlign='center';g.textBaseline='middle'
     g.fillText(txt,x+(icon?8:0),y+.5)
     if(icon){
@@ -174,6 +175,15 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
       order.push([i,Math.hypot(a-P.x,b-P.y)])
     })
     if(goal>=0)labelStop(goal)
+    if(window.VillageCraft){
+      for(const [id,site] of VillageCraft.sites.entries()){
+        const [a,b]=site.at,[u,v]=point(a,b-site.box[1]-28)
+        if(u<32||u>width-32||v>height-10||v<-170)continue
+        for(const offset of [0,(site.box[1]+57)*scale]){
+          if(placeLabel(u,v+offset,site.name[+zh]+' ›','landmark',id))break
+        }
+      }
+    }
     if(close>=0)labelFriend(close,true)
     for(let i=0;i<3;i++)if(goal!==i)labelStop(i)
     const limit=width<540?2:width<900?4:7

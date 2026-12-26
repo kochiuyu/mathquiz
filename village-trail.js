@@ -71,7 +71,7 @@ window.VillageTrail=(()=>{
           at(x,58,.46,()=>tree(0))
           for(let [u,v] of [[-9,26],[7,31],[0,17]])at(x+u,v,.2,apple)
         }
-        at(44,62,.34,stall)
+        at(44,62,.31,window.VillageCraft?.appleStand||stall)
       }else at(45,59,.258,()=>front56(i===0?3:1))
       for(let j=0;j<5;j++)flower(6+j*5,68+(j*7%4),.75)
       at(87,54,1,()=>{
