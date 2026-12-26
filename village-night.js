@@ -427,7 +427,13 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
       hideHint()
     }
     source=origin
+    if(origin==='nightMenu'&&canResume(peek()))return VillageParty.open('board')
     show(index)
+  }
+  function canResume(data){
+    const t=data?.table
+    return data?.best===6&&count(data)===6&&window.VillageParty?.valid(t)&&
+      t.count<10&&(t.count>0||t.misses>0)
   }
   function welcome(box){
     const data=peek()
@@ -443,10 +449,12 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
     })
     const body=el('span',b)
     el('strong',body,title())
-    el('small',body,(i<0?supperHint(data):T('Next · ','下一站 · ')+where(i)))
-    const progress=el('span',b,n+'/6 ›')
+    const resume=canResume(data)
+    const hint=resume?T('Resume feast','繼續安排座位'):i<0?supperHint(data):T('Next · ','下一站 · ')+where(i)
+    el('small',body,hint)
+    const progress=el('span',b,(resume?data.table.count+'/10':n+'/6')+' ›')
     progress.ariaHidden='true'
-    b.ariaLabel=lanterns()+' · '+body.lastChild.textContent
+    b.ariaLabel=resume?title()+' · '+hint+' · '+supperHint(data):lanterns()+' · '+hint
     const after=box.querySelector('.nav66,#explore44,#walkVillage')
     if(after)after.after(b)
     else box.querySelector('nav')?.before(b)
