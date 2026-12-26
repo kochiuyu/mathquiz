@@ -196,7 +196,8 @@ window.VillageCoach=window.VillageTrail&&(()=>{
       dlg.classList.remove('puzzleTry');dlg.classList.add('puzzleHint')
       if(phase===3)correctText()
       const detail=phase===3?T('Follow each step. Then choose your answer.','逐步看解法，再選答案。'):hints[phase-1]
-      showBuddy(msg,null,detail)
+      const note=showBuddy(msg,null,detail)
+      if(phase<3)window.VillageExample?.link(spec,note)
       delete dlg.dataset.reaction
       hintLabel();draw()
     }
@@ -210,7 +211,8 @@ window.VillageCoach=window.VillageTrail&&(()=>{
       dlg.classList.remove('puzzleHint')
       dlg.classList.add('puzzleTry')
       const detail=model.correct(n,phase)||hints[phase-1]
-      showBuddy(msg,react(0),detail)
+      const words=showBuddy(msg,react(0),detail)
+      window.VillageExample?.link(spec,words)
       for(const b of answers.children){
         const picked=Number(b.dataset.value)===n
         b.classList.toggle('tryAgain',picked)
@@ -257,7 +259,9 @@ window.VillageCoach=window.VillageTrail&&(()=>{
       hintLabel()
       if(tries){
         const detail=wrong!=null&&model.correct(wrong,phase)||hints[phase-1]
-        showBuddy(msg,null,detail);lesson.hidden=!spec.lesson
+        const words=showBuddy(msg,null,detail)
+        window.VillageExample?.link(spec,words)
+        lesson.hidden=!spec.lesson
         dlg.classList.add('puzzleTry')
       }
       draw()
@@ -266,5 +270,5 @@ window.VillageCoach=window.VillageTrail&&(()=>{
     ;(completed?done:q).focus({preventScroll:true})
     dlg.scrollTop=0
   }
-  return {ink,teal,gold,red,blue,text,icon,band,row,parts,bracket,cross,options,rnd,react,playPuzzle,reset,showBuddy}
+  return {ink,teal,gold,red,blue,text,icon,band,row,parts,bracket,cross,options,rnd,react,playPuzzle,reset,showBuddy,backdrop}
 })()
