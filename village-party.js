@@ -110,6 +110,30 @@ window.VillageParty=window.VillageLamps&&(()=>{
       mean+' × 2 − '+x+' = '+n,['chain',mean,'× 2','− '+x],[x,mean])
   }
   // Fit every clue on one card. Dots, jumps and split bars are countable.
+  // Undo the final step using the child's chosen seat, not the answer.
+  function seatProof(ticket,n){
+    const [x,y,z,w]=ticket.nums
+    const plus=(a,b,c)=>a+' + '+b+' = '+(a+b)+' ≠ '+c
+    const times=(a,b,c)=>a+' × '+b+' = '+(a*b)+' ≠ '+c
+    switch(ticket.form){
+      case 'join':return x+' + '+y+' ≠ '+n
+      case 'missing':return plus(x,n,y)
+      case 'minus':case 'gap':return plus(n,y,x)
+      case 'share':case 'divide':return times(n,y,x)
+      case 'factor':case 'fraction':return times(n,x,y)
+      case 'group':return times(n,y+z,x)
+      case 'order':return plus(n,w,z+x*y)
+      case 'pieces':return times(n,z,x-y)
+      case 'compare':return plus(n,z,x*y)
+      case 'tens':return plus(n,z,x/y)
+      case 'decimal':return times(n,Math.round(1/y),x)
+      case 'tenths':return plus(n,z,Math.round(x*10))
+      case 'percent':return times(n,100/x,y)
+      case 'equation':return n+' × '+x+' + '+y+' = '+(n*x+y)+' ≠ '+z
+      case 'mean':return plus(x,n,2*y)
+      default:return ticket.tip
+    }
+  }
   function model(ticket,result){
     const [shape,x,y,k,end]=ticket.diagram
     rect(0,0,302,58,12,'#fff8de')
@@ -438,7 +462,7 @@ window.VillageParty=window.VillageLamps&&(()=>{
         phase=Math.max(phase,1)
         const where=n<guest.n?T('Try a bigger number.','再試大一點的數。'):T('Try a smaller number.','再試小一點的數。')
         el('strong',words,reaction.message+' '+where)
-        el('span',words,phase===2?ticket.work:ticket.tip)
+        el('span',words,phase===2?ticket.work:s.misses>1?seatProof(ticket,n):ticket.tip)
         explain();persist();redraw()
       }
     }
@@ -475,7 +499,7 @@ window.VillageParty=window.VillageLamps&&(()=>{
       portrait(guest.person,null)
       next.hidden=preview.hidden=true
       guide.hidden=false
-      words.textContent=phase?ticket.tip:T('Choose the matching seat.','算一算，找出座位號碼。')
+      words.textContent=phase?(s.misses>1&&Number.isInteger(s.last)&&s.last>0&&s.last<=10&&s.last!==guest.n?seatProof(ticket,s.last):ticket.tip):T('Choose the matching seat.','算一算，找出座位號碼。')
       redraw();explain()
       heading.focus({preventScroll:true});dlg.scrollTop=0
     }
