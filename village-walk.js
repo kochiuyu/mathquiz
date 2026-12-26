@@ -255,3 +255,106 @@ window.VillageWalk=window.VillageMap&&(()=>{
   }
   return {find,plan,steer,step,travel,trail,blocked:()=>stuck}
 })()
+
+// Frame the full character between the task and the controls, including at
+// the limits of the walkable area. World coordinates and collisions stay put.
+window.VillageCamera=window.VillageWalk&&(()=>{
+  'use strict'
+  function follow(dt){
+    const short=height<=500||height<width*.54&&height<620
+    const k=scale*(classic?1:height<490?1.18:width<700?1.48:1.32)
+    const left=short?Math.min(width*.455,139+48*k):Math.min(width*.44,58*k+10)
+    const right=short?Math.min(width*.465,174+46*k):left
+    const lower=height-(short?18+7*k:width<=560?147:137)
+    const upper=Math.min(lower,(height<=500?111:125)+103*k)
+    const center=clamp(height*(short?.65:width<700?.555:.59),upper,lower)
+    const vw=width/scale,vh=height/scale
+    const x0=Math.min(0,214-left/scale),x1=Math.max(W-vw,2065-(width-right)/scale)
+    const y0=Math.min(0,180-(upper+12)/scale),y1=Math.max(H-vh,1040-(lower-9)/scale)
+    const x=clamp(P.x-vw/2,x0,x1),y=clamp(P.y-center/scale,y0,y1)
+    const snap=!lively()||snap19||hyp(x-X,y-Y)>430
+    const weight=snap?1:1-Math.exp(-13*Math.max(0,dt))
+    const dx=X+(x-X)*weight,dy=Y+(y-Y)*weight
+    const span=Math.min(width*.113,42)
+    X=clamp(clamp(Math.abs(dx-x)<.04?x:dx,P.x-(width*.5+span)/scale,P.x-(width*.5-span)/scale),x0,x1)
+    Y=clamp(clamp(Math.abs(dy-y)<.04?y:dy,P.y-lower/scale,P.y-upper/scale),y0,y1)
+    snap19=false
+  }
+  function pines(start,end,y,step,kind=0){
+    let first=Math.max(start,start+Math.floor((X-106-start)/step)*step)
+    const to=Math.min(end,X+width/scale+100)
+    for(let x=first;x<=to;x+=step){
+      const j=Math.floor(Math.abs(x+17*y+5367)/step)
+      const k=.84+((j*17)%8)*.049,base=y+j*23%22
+      if(base<Y-20||base>Y+height/scale+210)continue
+      const tile=trees[(j+kind)%4===1?1:0]
+      if(tile)g.drawImage(tile,x-140*k,base-230*k,280*k,255*k)
+    }
+  }
+  function north(){
+    // Distant hills give the path a horizon above the north woods.
+    g.fillStyle=grad(-255,255,'#96dbec','#c5eee5','#74bf79')
+    g.fillRect(X-2,Y-2,width/scale+4,5-Y)
+    for(let [dy,tone] of [[-145,'#6db7a2'],[-105,'#529980'],[-64,'#398467']]){
+      for(let x=Math.floor((X-155)/190)*190+dy*.75;x<X+width/scale+200;x+=190)
+        oval(x,dy+76+(x*11%18),175,79,tone)
+    }
+    // Carry the actual curve through y=0 to avoid a seam at the river bank.
+    if(X<1285&&X+width/scale>985){
+      const pathD='M1190 -315C1125 -270 1161 -165 1120 -55C990 297 1235 380 1120 610'
+      for(let [stroke,c] of [[156,'#619948'],[144,'#b77c44'],[132,'#ffd488'],[122,'#85e4d9'],[110,'#4ec6cc'],[94,'#36b8c7'],[76,'#2396b7']])path(pathD,null,c,stroke)
+      for(let j=0;j<25;j++){
+        const y=-8-j*9,x=1103-y*.22+j*43%61-30
+        line(x,y,x+4+j%11,y,'#bef8f4b0',2.8)
+      }
+    }
+    for(let i=0;i<2;i++){
+      const y=-107+63*i
+      pines(-320,1025,y,71,i)
+      pines(1225,2570,y,68,i)
+    }
+  }
+  function south(){
+    g.fillStyle=grad(H,170,'#85c267','#529969','#397c60')
+    g.fillRect(X-2,H-1,width/scale+4,Y+height/scale-H+4)
+    const channel='M1120 610C1005 840 1070 955 1140 1255Q1156 1320 1214 1470'
+    for(let [w,c] of [[156,'#619948'],[144,'#b77c44'],[132,'#ffd488'],[122,'#85e4d9'],[110,'#4ec6cc'],[94,'#36b8c7'],[76,'#2b91b0']])path(channel,null,c,w)
+    const coast='M1670 1500 Q1715 1350 1720 1260 Q1740 975 1960 973 Q2090 963 2240 783 Q2315 693 2570 630V1500Z'
+    for(let [w,c] of [[27,'#fff1bc'],[14,'#98ecdc'],[6,'#50bfc8']])path(coast,'#47bbc9',c,w)
+    for(let i=0;i<33;i++){
+      const x=1756+i*79%655,y=1209+i*29%155
+      line(x,y,x+20,y,'#c0fff0',3)
+    }
+    for(let y=1318;y<=Y+height/scale+145;y+=64){
+      pines(-300,1016,y,69)
+      pines(1248,1640,y,70)
+    }
+  }
+  function border(){
+    const u=X+width/scale,v=Y+height/scale
+    if(X>=0&&Y>=0&&u<=W+.01&&v<=H+.01)return
+    g.save()
+    if(Y<0)north()
+    if(v>H+.01)south()
+    if(X<0||u>W){
+      for(let right of [false,true]){
+        if(right?u<=W:X>=0)continue
+        const l=right?W-1:X-2,r=right?u+2:2
+        const t=Math.max(0,Y-2),b=Math.min(H,v+2)
+        g.fillStyle=grad(0,H,'#74bf79','#8eb957','#619c54')
+        g.fillRect(l,t,r-l,b-t)
+        for(let y=Math.floor(t/67)*67;y<b+150;y+=67){
+          if(right&&y>660)break
+          pines(right?W+68:-302,right?W+320:-48,y,68)
+        }
+        if(right&&b>=630){
+          const coast='M1960 973 Q2090 963 2240 783 Q2315 693 2570 630V1500H1960Z'
+          for(let [w,c] of [[27,'#fff1bc'],[14,'#98ecdc'],[6,'#50bfc8']])path(coast,'#47bbc9',c,w)
+          for(let j=0;j<20;j++)line(2251+j*37%240,823+j*18,2265+j*37%240,823+j*18,'#c2f8ff',3)
+        }
+      }
+    }
+    g.restore()
+  }
+  return {follow,border}
+})()

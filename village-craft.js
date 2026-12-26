@@ -246,7 +246,7 @@ window.VillageCraft = window.VillageTrail?.icons && (()=>{
   }
   function coastal(x,y){
     // Frames along the south border used to put a solid forest over the sea.
-    return x>1700&&y>Math.max(850,1064-(x-1770)*.47)
+    return x>1700&&y>(x>1975?963-(x-1975)*.4-(x-1975)**2*.0011:Math.max(970,1064-(x-1770)*.47))
   }
   function harbour(){
     // Timber pilings, mooring ropes and ring buoy. Keep the jetty open at the top.
