@@ -109,7 +109,8 @@ window.VillageJobs=window.VillageCoach&&(()=>{
     const extra=y===3?r(2,5)*n:y===6?usable/4:0,total=rnd(usable+extra)
     const whole=y===4?Math.floor(total/1000):0,part=y===4?total%1000:total
     const desc=y===4?(whole?whole+' L ':'')+(part?part+' mL':''):total+unit
-    const act=T('Fill '+n+' jars equally. How many '+(y===2?'spoons':y===5?'litres':'mL')+' per jar?','平均分入 '+n+' 罐，每罐有多少'+(y===2?'匙':unit)+'？')
+    const act=extra?T('Share the rest equally among '+n+' jars. How many mL in each?',
+      '把餘下的蜜糖平均分入 '+n+' 罐，每罐有多少 mL？'):T('Fill '+n+' jars equally. How many '+(y===2?'spoons':y===5?'litres':'mL')+' per jar?','平均分入 '+n+' 罐，每罐有多少'+(y===2?'匙':unit)+'？')
     const stem=[
       '', '', T('There are '+total+' spoons of honey. ','共有 '+total+' 匙蜜糖。'),
       T('From '+total+' mL of honey, save '+extra+' mL for tea. ','共有 '+total+' mL 蜜糖，預留 '+extra+' mL 泡茶。'),
@@ -399,7 +400,8 @@ window.VillageJobs=window.VillageCoach&&(()=>{
       [[rnd(Math.abs(a-b)),T('The difference compares two legs. We sailed both.','相減是比較兩段路程。渡輪兩段都要行駛。')],[a,T('You stopped at the island. Include the trip to the feast.','你只算到小島，還要計算去會場的路程。')]],
       fast?[T('One hour has six intervals of 10 min.','一小時有 6 個 10 分鐘。'),T('Each 10 min covers '+rate/6+' km. Count '+units+' intervals.','每 10 分鐘行駛 '+rate/6+' 公里。共計 '+units+' 段。')]:
       [T('Follow both legs, from the dock to the island to the feast.','由碼頭經小島到會場，兩段路程都要計算。'),T('Line up the decimal points and add the tenths first.','對齊小數點，先把十分位相加。')],
-      fast?[rate+' ÷ 6 = '+rate/6+' km',rate/6+' × '+units+' = '+ans+' km']:[a+' + '+b+' = '+ans+' km'],
+      fast?[T('1 h = 6 lots of 10 min','1 小時有 6 個 10 分鐘'),
+        '10 min  ·  '+rate+' ÷ 6 = '+rate/6+' km',mins+' min  ·  '+rate/6+' × '+units+' = '+ans+' km']:[a+' + '+b+' = '+ans+' km'],
       step=>{
         if(fast){
           bracket(14,32,314,'60 min · '+rate+' km',-1)
