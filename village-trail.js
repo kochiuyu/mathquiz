@@ -105,6 +105,7 @@ window.VillageTrail=(()=>{
     const cap=el('div',card);cap.className='trailHeading'
     el('strong',cap,T('Honey Trail','蜂蜜小徑'))
     el('span',cap,'🍯 '+won.size+'/3')
+    window.VillageAtlas?.link(card,cap)
     let next
     for(const [i,p] of places.entries()){
       const done=won.has(i)
@@ -127,5 +128,5 @@ window.VillageTrail=(()=>{
     }
     primary(saved?panel.querySelector('.go'):next)
   }
-  return {welcome,directory,icons:{honey,apple,books},postcard,preserveSeed}
+  return {welcome,directory,icons:{honey,apple,books},postcard,goalText,preserveSeed}
 })()

@@ -36,6 +36,8 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
     return goal<0?null:{i:goal,...places[goal]}
   }
   function context(){
+    const aim=window.VillageAtlas?.aim()
+    if(aim?.arrived)return ['arrived',aim.id]
     const stop=nearby(),friend=friendNear()
     if(stop>=0&&!won.has(stop))return ['play',stop]
     if(friend>=0)return ['talk',friend]
@@ -44,6 +46,7 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
   }
   function act(){
     const [mode,i]=context()
+    if(mode==='arrived')return VillageAtlas.enter(i)
     if(mode==='talk')return meet(i)
     if(mode==='run'){fast=!fast;ui();return}
     openCard(i)
@@ -56,6 +59,7 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
     back.ariaLabel=T('Back to my village','返回我的村莊')
     $('#home').ariaLabel=T('Home · MathQuiz','主頁 · MathQuiz')
     const where=$('#goal'),progress=$('#score').textContent
+    delete where.dataset.to
     where.replaceChildren()
     const action=destination?(here?T('Play here','在這裏挑戰'):T('Walk to','前往')):T('All jars found','集齊蜂蜜')
     const name=destination?destination.name[+zh]:T('Picnic time!','去野餐！')
@@ -79,6 +83,7 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
       btn.textContent=T('Run','跑步')+(fast?' ✓':'')
       btn.setAttribute('aria-pressed',String(fast))
     }
+    window.VillageAtlas?.customHUD()
   }
   function pick(x,y){
     // Hit the visible buddy, not an invisible box reaching several lines above its head.
@@ -130,7 +135,7 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
     const text=p.name[+zh],cy=y-(i===2?274:i===1?332:310)*scale-9
     const symbol=done?'✓':String(i+1)
     for(const pos of [cy,y+38*scale+6]){
-      if(placeLabel(x,pos,text,'stop',i,current,done,symbol))return
+      for(const dx of [0,22,-22,40,-40])if(placeLabel(x+dx,pos,text,'stop',i,current,done,symbol))return
     }
   }
   function labelFriend(id,nearest=false){

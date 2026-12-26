@@ -360,7 +360,7 @@ window.VillageCraft = window.VillageTrail?.icons && (()=>{
   const sites=[
     {id:'market',at:[1650,427],door:[1584,501],box:[100,157],name:['Market','市集'],cue:['Pay for oranges','買橙付款'],open:()=>play11(2)},
     {id:'post',at:[1661,832],door:[1590,908],box:[114,160],name:['Post office','郵局'],cue:['Open letters and earn stamps','拆信收集郵票'],open:()=>mail39()},
-    {id:'harbour',at:[1944,1066],door:[1866,897],box:[63,116],name:['Harbour','海港'],cue:['Get the ferry ready','預備渡輪出發'],open:()=>ferry99(()=>mapList())},
+    {id:'harbour',at:[1944,1066],door:[1936,934],box:[63,116],name:['Harbour','海港'],cue:['Get the ferry ready','預備渡輪出發'],open:()=>ferry99(()=>mapList())},
     {id:'workshop',at:[386,666],door:[390,732],box:[70,102],name:['Workshop','工場'],cue:['Build an invention','動手製作發明品'],open:()=>craft37()},
     {id:'fish',at:[1205,317],door:[1248,353],box:[60,98],name:['Fishing pier','釣魚碼頭'],cue:['Read a fish chart','閱讀小魚統計圖'],open:()=>play11(4)},
     {id:'oak',at:[261,450],door:[261,517],box:[58,166],name:['Treehouse','樹屋'],cue:['Arrange your room','佈置房間'],open:()=>visitRoom()},
@@ -634,5 +634,5 @@ window.VillageCraft = window.VillageTrail?.icons && (()=>{
     room()
     Object.assign(P,{x,y,d});ui()
   }
-  return {emblem,appleStand,market,post,bee,basket,orange,pear,letter,leaf,woodPanel,hive,lit,pip,turned,workshop,coastal,harbour,motion,hit,sites,open,grounds,oldOak,plans,bookshelf,shade,homeAt,visitRoom}
+  return {emblem,appleStand,market,post,bee,basket,orange,pear,letter,leaf,woodPanel,hive,lit,pip,turned,workshop,coastal,harbour,motion,hit,sites,open,grounds,oldOak,plans,bookshelf,shade,homeAt,visitRoom,playArea}
 })()
