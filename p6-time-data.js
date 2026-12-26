@@ -56,8 +56,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-hourminute",
           "objective": "6M4.1",
           "hint": [
-            "1 hour = 60 minutes. Multiply or divide by 60.",
-            "1小時=60分鐘，乘或除以60。"
+            "Each h contains 60 min. Scale that group by 2.",
+            "每小時有 60分鐘。想想 2小時 包含多少個這樣的單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -79,8 +79,8 @@ window.MathQuizP6TimeData={
             "2小時 = ？分鐘。"
           ],
           "feedback": [
-            "2 × 60 = 120 minutes.",
-            "2×60=120分鐘。"
+            "Convert to a smaller unit. 2 × 60 = 120 minutes.",
+            "換成較小的單位。2×60=120分鐘。"
           ]
         },
         {
@@ -88,8 +88,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-hourminute",
           "objective": "6M4.1",
           "hint": [
-            "1 hour = 60 minutes. Multiply or divide by 60.",
-            "1小時=60分鐘，乘或除以60。"
+            "Each h contains 60 min. Scale that group by 0.5.",
+            "每小時有 60分鐘。想想 0.5小時 包含多少個這樣的單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -111,8 +111,8 @@ window.MathQuizP6TimeData={
             "0.5小時 = ？分鐘。"
           ],
           "feedback": [
-            "0.5 × 60 = 30 minutes.",
-            "0.5×60=30分鐘。"
+            "Convert to a smaller unit. 0.5 × 60 = 30 minutes.",
+            "換成較小的單位。0.5×60=30分鐘。"
           ]
         }
       ],
@@ -122,8 +122,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-hourminute",
           "objective": "6M4.1",
           "hint": [
-            "1 hour = 60 minutes. Multiply or divide by 60.",
-            "1小時=60分鐘，乘或除以60。"
+            "Each h contains 60 min. Scale that group by 3/4.",
+            "每小時有 60分鐘。想想 3/4小時 包含多少個這樣的單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -145,8 +145,8 @@ window.MathQuizP6TimeData={
             "3/4小時 = ？分鐘。"
           ],
           "feedback": [
-            "3/4 × 60 = 45 minutes.",
-            "3/4×60=45分鐘。"
+            "Convert to a smaller unit. 3/4 × 60 = 45 minutes.",
+            "換成較小的單位。3/4×60=45分鐘。"
           ]
         },
         {
@@ -154,8 +154,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-hourminute",
           "objective": "6M4.1",
           "hint": [
-            "1 hour = 60 minutes. Multiply or divide by 60.",
-            "1小時=60分鐘，乘或除以60。"
+            "Each h contains 60 min. Scale that group by 1.25.",
+            "每小時有 60分鐘。想想 1.25小時 包含多少個這樣的單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -177,8 +177,8 @@ window.MathQuizP6TimeData={
             "1.25小時 = ？分鐘。"
           ],
           "feedback": [
-            "1.25 × 60 = 75 minutes.",
-            "1.25×60=75分鐘。"
+            "Convert to a smaller unit. 1.25 × 60 = 75 minutes.",
+            "換成較小的單位。1.25×60=75分鐘。"
           ]
         },
         {
@@ -186,8 +186,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-hourminute",
           "objective": "6M4.1",
           "hint": [
-            "1 hour = 60 minutes. Multiply or divide by 60.",
-            "1小時=60分鐘，乘或除以60。"
+            "How many groups of 60 fit into 90 min? Keep any leftover as a fraction of 60.",
+            "90分鐘 有多少組 60？餘數可寫成以 60 為分母的分數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -209,8 +209,8 @@ window.MathQuizP6TimeData={
             "90分鐘 = ？小時。"
           ],
           "feedback": [
-            "90 ÷ 60 = 3/2 hours.",
-            "90÷60=3/2小時。"
+            "Convert to a larger unit. 90 ÷ 60 = 3/2 hours.",
+            "換成較大的單位。90÷60=3/2小時。"
           ]
         }
       ],
@@ -220,8 +220,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-hourminute",
           "objective": "6M4.1",
           "hint": [
-            "1 hour = 60 minutes. Multiply or divide by 60.",
-            "1小時=60分鐘，乘或除以60。"
+            "How many groups of 60 fit into 150 min? Keep any leftover as a fraction of 60.",
+            "150分鐘 有多少組 60？餘數可寫成以 60 為分母的分數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -243,8 +243,8 @@ window.MathQuizP6TimeData={
             "150分鐘 = ？小時。"
           ],
           "feedback": [
-            "150 ÷ 60 = 5/2 hours.",
-            "150÷60=5/2小時。"
+            "Convert to a larger unit. 150 ÷ 60 = 5/2 hours.",
+            "換成較大的單位。150÷60=5/2小時。"
           ]
         },
         {
@@ -252,8 +252,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-hourminute",
           "objective": "6M4.1",
           "hint": [
-            "1 hour = 60 minutes. Multiply or divide by 60.",
-            "1小時=60分鐘，乘或除以60。"
+            "Each h contains 60 min. Scale that group by 2 1/4.",
+            "每小時有 60分鐘。想想 2 1/4小時 包含多少個這樣的單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -275,8 +275,8 @@ window.MathQuizP6TimeData={
             "2 1/4小時 = ？分鐘。"
           ],
           "feedback": [
-            "2 1/4 × 60 = 135 minutes.",
-            "2 1/4×60=135分鐘。"
+            "Convert to a smaller unit. 2 1/4 × 60 = 135 minutes.",
+            "換成較小的單位。2 1/4×60=135分鐘。"
           ]
         },
         {
@@ -284,8 +284,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-hourminute",
           "objective": "6M4.1",
           "hint": [
-            "1 hour = 60 minutes. Multiply or divide by 60.",
-            "1小時=60分鐘，乘或除以60。"
+            "How many groups of 60 fit into 45 min? Keep any leftover as a fraction of 60.",
+            "45分鐘 有多少組 60？餘數可寫成以 60 為分母的分數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -307,8 +307,8 @@ window.MathQuizP6TimeData={
             "45分鐘 = ？小時。"
           ],
           "feedback": [
-            "45 ÷ 60 = 3/4 hours.",
-            "45÷60=3/4小時。"
+            "Convert to a larger unit. 45 ÷ 60 = 3/4 hours.",
+            "換成較大的單位。45÷60=3/4小時。"
           ]
         }
       ],
@@ -318,8 +318,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-hourminute",
           "objective": "6M4.1",
           "hint": [
-            "1 hour = 60 minutes. Multiply or divide by 60.",
-            "1小時=60分鐘，乘或除以60。"
+            "How many groups of 60 fit into 210 min? Keep any leftover as a fraction of 60.",
+            "210分鐘 有多少組 60？餘數可寫成以 60 為分母的分數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -341,8 +341,8 @@ window.MathQuizP6TimeData={
             "210分鐘 = ？小時。"
           ],
           "feedback": [
-            "210 ÷ 60 = 7/2 hours.",
-            "210÷60=7/2小時。"
+            "Convert to a larger unit. 210 ÷ 60 = 7/2 hours.",
+            "換成較大的單位。210÷60=7/2小時。"
           ]
         },
         {
@@ -350,8 +350,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-hourminute",
           "objective": "6M4.1",
           "hint": [
-            "1 hour = 60 minutes. Multiply or divide by 60.",
-            "1小時=60分鐘，乘或除以60。"
+            "Each h contains 60 min. Scale that group by 7/3.",
+            "每小時有 60分鐘。想想 7/3小時 包含多少個這樣的單位。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -373,8 +373,8 @@ window.MathQuizP6TimeData={
             "7/3小時 = ？分鐘。"
           ],
           "feedback": [
-            "7/3 × 60 = 140 minutes.",
-            "7/3×60=140分鐘。"
+            "Convert to a smaller unit. 7/3 × 60 = 140 minutes.",
+            "換成較小的單位。7/3×60=140分鐘。"
           ]
         },
         {
@@ -382,8 +382,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-hourminute",
           "objective": "6M4.1",
           "hint": [
-            "1 hour = 60 minutes. Multiply or divide by 60.",
-            "1小時=60分鐘，乘或除以60。"
+            "How many groups of 60 fit into 100 min? Keep any leftover as a fraction of 60.",
+            "100分鐘 有多少組 60？餘數可寫成以 60 為分母的分數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -405,8 +405,8 @@ window.MathQuizP6TimeData={
             "100分鐘 = ？小時。"
           ],
           "feedback": [
-            "100 ÷ 60 = 5/3 hours.",
-            "100÷60=5/3小時。"
+            "Convert to a larger unit. 100 ÷ 60 = 5/3 hours.",
+            "換成較大的單位。100÷60=5/3小時。"
           ]
         }
       ]
@@ -434,8 +434,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-minutesecond",
           "objective": "6M4.1",
           "hint": [
-            "1 minute = 60 seconds. Multiply or divide by 60.",
-            "1分鐘=60秒，乘或除以60。"
+            "Each min contains 60 s. Scale that group by 3.",
+            "每分鐘有 60秒。想想 3分鐘 包含多少個這樣的單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -457,8 +457,8 @@ window.MathQuizP6TimeData={
             "3分鐘 = ？秒。"
           ],
           "feedback": [
-            "3 × 60 = 180 seconds.",
-            "3×60=180秒。"
+            "Convert to a smaller unit. 3 × 60 = 180 seconds.",
+            "換成較小的單位。3×60=180秒。"
           ]
         },
         {
@@ -466,8 +466,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-minutesecond",
           "objective": "6M4.1",
           "hint": [
-            "1 minute = 60 seconds. Multiply or divide by 60.",
-            "1分鐘=60秒，乘或除以60。"
+            "Each min contains 60 s. Scale that group by 0.5.",
+            "每分鐘有 60秒。想想 0.5分鐘 包含多少個這樣的單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -489,8 +489,8 @@ window.MathQuizP6TimeData={
             "0.5分鐘 = ？秒。"
           ],
           "feedback": [
-            "0.5 × 60 = 30 seconds.",
-            "0.5×60=30秒。"
+            "Convert to a smaller unit. 0.5 × 60 = 30 seconds.",
+            "換成較小的單位。0.5×60=30秒。"
           ]
         }
       ],
@@ -500,8 +500,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-minutesecond",
           "objective": "6M4.1",
           "hint": [
-            "1 minute = 60 seconds. Multiply or divide by 60.",
-            "1分鐘=60秒，乘或除以60。"
+            "Each min contains 60 s. Scale that group by 1/4.",
+            "每分鐘有 60秒。想想 1/4分鐘 包含多少個這樣的單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -523,8 +523,8 @@ window.MathQuizP6TimeData={
             "1/4分鐘 = ？秒。"
           ],
           "feedback": [
-            "1/4 × 60 = 15 seconds.",
-            "1/4×60=15秒。"
+            "Convert to a smaller unit. 1/4 × 60 = 15 seconds.",
+            "換成較小的單位。1/4×60=15秒。"
           ]
         },
         {
@@ -532,8 +532,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-minutesecond",
           "objective": "6M4.1",
           "hint": [
-            "1 minute = 60 seconds. Multiply or divide by 60.",
-            "1分鐘=60秒，乘或除以60。"
+            "Each min contains 60 s. Scale that group by 1.25.",
+            "每分鐘有 60秒。想想 1.25分鐘 包含多少個這樣的單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -555,8 +555,8 @@ window.MathQuizP6TimeData={
             "1.25分鐘 = ？秒。"
           ],
           "feedback": [
-            "1.25 × 60 = 75 seconds.",
-            "1.25×60=75秒。"
+            "Convert to a smaller unit. 1.25 × 60 = 75 seconds.",
+            "換成較小的單位。1.25×60=75秒。"
           ]
         },
         {
@@ -564,8 +564,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-minutesecond",
           "objective": "6M4.1",
           "hint": [
-            "1 minute = 60 seconds. Multiply or divide by 60.",
-            "1分鐘=60秒，乘或除以60。"
+            "How many groups of 60 fit into 90 s? Keep any leftover as a fraction of 60.",
+            "90秒 有多少組 60？餘數可寫成以 60 為分母的分數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -587,8 +587,8 @@ window.MathQuizP6TimeData={
             "90秒 = ？分鐘。"
           ],
           "feedback": [
-            "90 ÷ 60 = 3/2 minutes.",
-            "90÷60=3/2分鐘。"
+            "Convert to a larger unit. 90 ÷ 60 = 3/2 minutes.",
+            "換成較大的單位。90÷60=3/2分鐘。"
           ]
         }
       ],
@@ -598,8 +598,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-minutesecond",
           "objective": "6M4.1",
           "hint": [
-            "1 minute = 60 seconds. Multiply or divide by 60.",
-            "1分鐘=60秒，乘或除以60。"
+            "How many groups of 60 fit into 150 s? Keep any leftover as a fraction of 60.",
+            "150秒 有多少組 60？餘數可寫成以 60 為分母的分數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -621,8 +621,8 @@ window.MathQuizP6TimeData={
             "150秒 = ？分鐘。"
           ],
           "feedback": [
-            "150 ÷ 60 = 5/2 minutes.",
-            "150÷60=5/2分鐘。"
+            "Convert to a larger unit. 150 ÷ 60 = 5/2 minutes.",
+            "換成較大的單位。150÷60=5/2分鐘。"
           ]
         },
         {
@@ -630,8 +630,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-minutesecond",
           "objective": "6M4.1",
           "hint": [
-            "1 minute = 60 seconds. Multiply or divide by 60.",
-            "1分鐘=60秒，乘或除以60。"
+            "Each min contains 60 s. Scale that group by 2 1/2.",
+            "每分鐘有 60秒。想想 2 1/2分鐘 包含多少個這樣的單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -653,8 +653,8 @@ window.MathQuizP6TimeData={
             "2 1/2分鐘 = ？秒。"
           ],
           "feedback": [
-            "2 1/2 × 60 = 150 seconds.",
-            "2 1/2×60=150秒。"
+            "Convert to a smaller unit. 2 1/2 × 60 = 150 seconds.",
+            "換成較小的單位。2 1/2×60=150秒。"
           ]
         },
         {
@@ -662,8 +662,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-minutesecond",
           "objective": "6M4.1",
           "hint": [
-            "1 minute = 60 seconds. Multiply or divide by 60.",
-            "1分鐘=60秒，乘或除以60。"
+            "How many groups of 60 fit into 45 s? Keep any leftover as a fraction of 60.",
+            "45秒 有多少組 60？餘數可寫成以 60 為分母的分數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -685,8 +685,8 @@ window.MathQuizP6TimeData={
             "45秒 = ？分鐘。"
           ],
           "feedback": [
-            "45 ÷ 60 = 3/4 minutes.",
-            "45÷60=3/4分鐘。"
+            "Convert to a larger unit. 45 ÷ 60 = 3/4 minutes.",
+            "換成較大的單位。45÷60=3/4分鐘。"
           ]
         }
       ],
@@ -696,8 +696,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-minutesecond",
           "objective": "6M4.1",
           "hint": [
-            "1 minute = 60 seconds. Multiply or divide by 60.",
-            "1分鐘=60秒，乘或除以60。"
+            "How many groups of 60 fit into 210 s? Keep any leftover as a fraction of 60.",
+            "210秒 有多少組 60？餘數可寫成以 60 為分母的分數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -719,8 +719,8 @@ window.MathQuizP6TimeData={
             "210秒 = ？分鐘。"
           ],
           "feedback": [
-            "210 ÷ 60 = 7/2 minutes.",
-            "210÷60=7/2分鐘。"
+            "Convert to a larger unit. 210 ÷ 60 = 7/2 minutes.",
+            "換成較大的單位。210÷60=7/2分鐘。"
           ]
         },
         {
@@ -728,8 +728,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-minutesecond",
           "objective": "6M4.1",
           "hint": [
-            "1 minute = 60 seconds. Multiply or divide by 60.",
-            "1分鐘=60秒，乘或除以60。"
+            "Each min contains 60 s. Scale that group by 4/3.",
+            "每分鐘有 60秒。想想 4/3分鐘 包含多少個這樣的單位。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -751,8 +751,8 @@ window.MathQuizP6TimeData={
             "4/3分鐘 = ？秒。"
           ],
           "feedback": [
-            "4/3 × 60 = 80 seconds.",
-            "4/3×60=80秒。"
+            "Convert to a smaller unit. 4/3 × 60 = 80 seconds.",
+            "換成較小的單位。4/3×60=80秒。"
           ]
         },
         {
@@ -760,8 +760,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-minutesecond",
           "objective": "6M4.1",
           "hint": [
-            "1 minute = 60 seconds. Multiply or divide by 60.",
-            "1分鐘=60秒，乘或除以60。"
+            "How many groups of 60 fit into 100 s? Keep any leftover as a fraction of 60.",
+            "100秒 有多少組 60？餘數可寫成以 60 為分母的分數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -783,8 +783,8 @@ window.MathQuizP6TimeData={
             "100秒 = ？分鐘。"
           ],
           "feedback": [
-            "100 ÷ 60 = 5/3 minutes.",
-            "100÷60=5/3分鐘。"
+            "Convert to a larger unit. 100 ÷ 60 = 5/3 minutes.",
+            "換成較大的單位。100÷60=5/3分鐘。"
           ]
         }
       ]
@@ -812,8 +812,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-elapsedtime",
           "objective": "6M4.2",
           "hint": [
-            "Count forward from the start to the finish.",
-            "從開始時刻向前數到結束時刻。"
+            "Count full hours from 08:30 without changing the minutes. Then count on to 10:05.",
+            "從 08:30 起，先數整小時，保持分鐘數不變，再數到 10:05。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -841,8 +841,8 @@ window.MathQuizP6TimeData={
             "第1天 08:30 → 第1天 10:05，經過多久？"
           ],
           "feedback": [
-            "Day 1 08:30 + 1 h 35 min = Day 1 10:05.",
-            "第1天 08:30 + 1小時35分鐘 = 第1天 10:05。"
+            "Day 1 08:30 + 1 h 35 min = Day 1 10:05. A full hour has 60 minutes.",
+            "第1天 08:30 + 1小時35分鐘 = 第1天 10:05。每小時有 60 分鐘。"
           ]
         },
         {
@@ -850,8 +850,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-elapsedtime",
           "objective": "6M4.2",
           "hint": [
-            "Count forward from the start to the finish.",
-            "從開始時刻向前數到結束時刻。"
+            "Count full hours from 11:10 without changing the minutes. Then count on to 12:00.",
+            "從 11:10 起，先數整小時，保持分鐘數不變，再數到 12:00。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -879,8 +879,8 @@ window.MathQuizP6TimeData={
             "第1天 11:10 → 第1天 12:00，經過多久？"
           ],
           "feedback": [
-            "Day 1 11:10 + 0 h 50 min = Day 1 12:00.",
-            "第1天 11:10 + 0小時50分鐘 = 第1天 12:00。"
+            "Day 1 11:10 + 0 h 50 min = Day 1 12:00. A full hour has 60 minutes.",
+            "第1天 11:10 + 0小時50分鐘 = 第1天 12:00。每小時有 60 分鐘。"
           ]
         }
       ],
@@ -890,8 +890,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-elapsedtime",
           "objective": "6M4.2",
           "hint": [
-            "Count forward from the start to the finish.",
-            "從開始時刻向前數到結束時刻。"
+            "Count full hours from 09:05 without changing the minutes. Then count on to 10:20.",
+            "從 09:05 起，先數整小時，保持分鐘數不變，再數到 10:20。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -919,8 +919,8 @@ window.MathQuizP6TimeData={
             "第1天 09:05 → 第1天 10:20，經過多久？"
           ],
           "feedback": [
-            "Day 1 09:05 + 1 h 15 min = Day 1 10:20.",
-            "第1天 09:05 + 1小時15分鐘 = 第1天 10:20。"
+            "Day 1 09:05 + 1 h 15 min = Day 1 10:20. A full hour has 60 minutes.",
+            "第1天 09:05 + 1小時15分鐘 = 第1天 10:20。每小時有 60 分鐘。"
           ]
         },
         {
@@ -928,8 +928,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-elapsedtime",
           "objective": "6M4.2",
           "hint": [
-            "Count forward from the start to the finish.",
-            "從開始時刻向前數到結束時刻。"
+            "Count full hours from 11:55 without changing the minutes. Then count on to 13:40.",
+            "從 11:55 起，先數整小時，保持分鐘數不變，再數到 13:40。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -957,8 +957,8 @@ window.MathQuizP6TimeData={
             "第1天 11:55 → 第1天 13:40，經過多久？"
           ],
           "feedback": [
-            "Day 1 11:55 + 1 h 45 min = Day 1 13:40.",
-            "第1天 11:55 + 1小時45分鐘 = 第1天 13:40。"
+            "Day 1 11:55 + 1 h 45 min = Day 1 13:40. A full hour has 60 minutes.",
+            "第1天 11:55 + 1小時45分鐘 = 第1天 13:40。每小時有 60 分鐘。"
           ]
         },
         {
@@ -966,8 +966,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-elapsedtime",
           "objective": "6M4.2",
           "hint": [
-            "Count forward from the start to the finish.",
-            "從開始時刻向前數到結束時刻。"
+            "Count full hours from 23:35 without changing the minutes. Then count on to 00:55.",
+            "從 23:35 起，先數整小時，保持分鐘數不變，再數到 00:55。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -995,8 +995,8 @@ window.MathQuizP6TimeData={
             "第1天 23:35 → 第2天 00:55，經過多久？"
           ],
           "feedback": [
-            "Day 1 23:35 + 1 h 20 min = Day 2 00:55.",
-            "第1天 23:35 + 1小時20分鐘 = 第2天 00:55。"
+            "Day 1 23:35 + 1 h 20 min = Day 2 00:55. Midnight is 00:00 on the next day.",
+            "第1天 23:35 + 1小時20分鐘 = 第2天 00:55。午夜是翌日的 00:00。"
           ]
         }
       ],
@@ -1256,8 +1256,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-finishtime",
           "objective": "6M4.2",
           "hint": [
-            "Add the time taken to the start.",
-            "開始時刻加上經過時間。"
+            "From 08:37, add 1 h first, then 40 min. Regroup every 60 minutes.",
+            "從 08:37 起，先加 1 小時，再加 40 分鐘。每滿 60 分鐘進一小時。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1276,8 +1276,8 @@ window.MathQuizP6TimeData={
             "第1天 08:37開始，經過1小時40分鐘，第1天何時結束？"
           ],
           "feedback": [
-            "Day 1 08:37 + 1 h 40 min = Day 1 10:17.",
-            "第1天 08:37 + 1小時40分鐘 = 第1天 10:17。"
+            "Day 1 08:37 + 1 h 40 min = Day 1 10:17. A full hour has 60 minutes.",
+            "第1天 08:37 + 1小時40分鐘 = 第1天 10:17。每小時有 60 分鐘。"
           ]
         },
         {
@@ -1285,8 +1285,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-finishtime",
           "objective": "6M4.2",
           "hint": [
-            "Add the time taken to the start.",
-            "開始時刻加上經過時間。"
+            "From 11:17, add 0 h first, then 55 min. Regroup every 60 minutes.",
+            "從 11:17 起，先加 0 小時，再加 55 分鐘。每滿 60 分鐘進一小時。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1305,8 +1305,8 @@ window.MathQuizP6TimeData={
             "第1天 11:17開始，經過0小時55分鐘，第1天何時結束？"
           ],
           "feedback": [
-            "Day 1 11:17 + 0 h 55 min = Day 1 12:12.",
-            "第1天 11:17 + 0小時55分鐘 = 第1天 12:12。"
+            "Day 1 11:17 + 0 h 55 min = Day 1 12:12. A full hour has 60 minutes.",
+            "第1天 11:17 + 0小時55分鐘 = 第1天 12:12。每小時有 60 分鐘。"
           ]
         }
       ],
@@ -1316,8 +1316,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-finishtime",
           "objective": "6M4.2",
           "hint": [
-            "Add the time taken to the start.",
-            "開始時刻加上經過時間。"
+            "From 09:12, add 1 h first, then 20 min. Regroup every 60 minutes.",
+            "從 09:12 起，先加 1 小時，再加 20 分鐘。每滿 60 分鐘進一小時。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1336,8 +1336,8 @@ window.MathQuizP6TimeData={
             "第1天 09:12開始，經過1小時20分鐘，第1天何時結束？"
           ],
           "feedback": [
-            "Day 1 09:12 + 1 h 20 min = Day 1 10:32.",
-            "第1天 09:12 + 1小時20分鐘 = 第1天 10:32。"
+            "Day 1 09:12 + 1 h 20 min = Day 1 10:32. A full hour has 60 minutes.",
+            "第1天 09:12 + 1小時20分鐘 = 第1天 10:32。每小時有 60 分鐘。"
           ]
         },
         {
@@ -1345,8 +1345,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-finishtime",
           "objective": "6M4.2",
           "hint": [
-            "Add the time taken to the start.",
-            "開始時刻加上經過時間。"
+            "From 12:02, add 1 h first, then 50 min. Regroup every 60 minutes.",
+            "從 12:02 起，先加 1 小時，再加 50 分鐘。每滿 60 分鐘進一小時。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1365,8 +1365,8 @@ window.MathQuizP6TimeData={
             "第1天 12:02開始，經過1小時50分鐘，第1天何時結束？"
           ],
           "feedback": [
-            "Day 1 12:02 + 1 h 50 min = Day 1 13:52.",
-            "第1天 12:02 + 1小時50分鐘 = 第1天 13:52。"
+            "Day 1 12:02 + 1 h 50 min = Day 1 13:52. A full hour has 60 minutes.",
+            "第1天 12:02 + 1小時50分鐘 = 第1天 13:52。每小時有 60 分鐘。"
           ]
         },
         {
@@ -1374,8 +1374,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-finishtime",
           "objective": "6M4.2",
           "hint": [
-            "Add the time taken to the start.",
-            "開始時刻加上經過時間。"
+            "From 23:42, add 1 h first, then 25 min. Regroup every 60 minutes.",
+            "從 23:42 起，先加 1 小時，再加 25 分鐘。每滿 60 分鐘進一小時。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1394,8 +1394,8 @@ window.MathQuizP6TimeData={
             "第1天 23:42開始，經過1小時25分鐘，第2天何時結束？"
           ],
           "feedback": [
-            "Day 1 23:42 + 1 h 25 min = Day 2 01:07.",
-            "第1天 23:42 + 1小時25分鐘 = 第2天 01:07。"
+            "Day 1 23:42 + 1 h 25 min = Day 2 01:07. Midnight is 00:00 on the next day.",
+            "第1天 23:42 + 1小時25分鐘 = 第2天 01:07。午夜是翌日的 00:00。"
           ]
         }
       ],
@@ -1601,8 +1601,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-starttime",
           "objective": "6M4.2",
           "hint": [
-            "Count back from the finish.",
-            "從結束時刻倒數。"
+            "From 10:29, step back 1 h and then 45 min. Borrow 60 minutes if needed.",
+            "從 10:29 倒數 1 小時，再倒數 45 分鐘。不夠減時，借一小時作 60 分鐘。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1621,8 +1621,8 @@ window.MathQuizP6TimeData={
             "第1天 10:29結束，經過1小時45分鐘，第1天何時開始？"
           ],
           "feedback": [
-            "Day 1 10:29 − 1 h 45 min = Day 1 08:44. Check forward.",
-            "第1天 10:29 − 1小時45分鐘 = 第1天 08:44，再向前核對。"
+            "Day 1 10:29 − 1 h 45 min = Day 1 08:44. Check forward. A full hour has 60 minutes.",
+            "第1天 10:29 − 1小時45分鐘 = 第1天 08:44，再向前核對。每小時有 60 分鐘。"
           ]
         },
         {
@@ -1630,8 +1630,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-starttime",
           "objective": "6M4.2",
           "hint": [
-            "Count back from the finish.",
-            "從結束時刻倒數。"
+            "From 12:24, step back 1 h and then 0 min. Borrow 60 minutes if needed.",
+            "從 12:24 倒數 1 小時，再倒數 0 分鐘。不夠減時，借一小時作 60 分鐘。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1650,8 +1650,8 @@ window.MathQuizP6TimeData={
             "第1天 12:24結束，經過1小時0分鐘，第1天何時開始？"
           ],
           "feedback": [
-            "Day 1 12:24 − 1 h 0 min = Day 1 11:24. Check forward.",
-            "第1天 12:24 − 1小時0分鐘 = 第1天 11:24，再向前核對。"
+            "Day 1 12:24 − 1 h 0 min = Day 1 11:24. Check forward. A full hour has 60 minutes.",
+            "第1天 12:24 − 1小時0分鐘 = 第1天 11:24，再向前核對。每小時有 60 分鐘。"
           ]
         }
       ],
@@ -1661,8 +1661,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-starttime",
           "objective": "6M4.2",
           "hint": [
-            "Count back from the finish.",
-            "從結束時刻倒數。"
+            "From 10:44, step back 1 h and then 25 min. Borrow 60 minutes if needed.",
+            "從 10:44 倒數 1 小時，再倒數 25 分鐘。不夠減時，借一小時作 60 分鐘。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1681,8 +1681,8 @@ window.MathQuizP6TimeData={
             "第1天 10:44結束，經過1小時25分鐘，第1天何時開始？"
           ],
           "feedback": [
-            "Day 1 10:44 − 1 h 25 min = Day 1 09:19. Check forward.",
-            "第1天 10:44 − 1小時25分鐘 = 第1天 09:19，再向前核對。"
+            "Day 1 10:44 − 1 h 25 min = Day 1 09:19. Check forward. A full hour has 60 minutes.",
+            "第1天 10:44 − 1小時25分鐘 = 第1天 09:19，再向前核對。每小時有 60 分鐘。"
           ]
         },
         {
@@ -1690,8 +1690,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-starttime",
           "objective": "6M4.2",
           "hint": [
-            "Count back from the finish.",
-            "從結束時刻倒數。"
+            "From 14:04, step back 1 h and then 55 min. Borrow 60 minutes if needed.",
+            "從 14:04 倒數 1 小時，再倒數 55 分鐘。不夠減時，借一小時作 60 分鐘。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1710,8 +1710,8 @@ window.MathQuizP6TimeData={
             "第1天 14:04結束，經過1小時55分鐘，第1天何時開始？"
           ],
           "feedback": [
-            "Day 1 14:04 − 1 h 55 min = Day 1 12:09. Check forward.",
-            "第1天 14:04 − 1小時55分鐘 = 第1天 12:09，再向前核對。"
+            "Day 1 14:04 − 1 h 55 min = Day 1 12:09. Check forward. A full hour has 60 minutes.",
+            "第1天 14:04 − 1小時55分鐘 = 第1天 12:09，再向前核對。每小時有 60 分鐘。"
           ]
         },
         {
@@ -1719,8 +1719,8 @@ window.MathQuizP6TimeData={
           "lesson": "p6-starttime",
           "objective": "6M4.2",
           "hint": [
-            "Count back from the finish.",
-            "從結束時刻倒數。"
+            "From 01:19, step back 1 h and then 30 min. Borrow 60 minutes if needed.",
+            "從 01:19 倒數 1 小時，再倒數 30 分鐘。不夠減時，借一小時作 60 分鐘。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1739,8 +1739,8 @@ window.MathQuizP6TimeData={
             "第2天 01:19結束，經過1小時30分鐘，第1天何時開始？"
           ],
           "feedback": [
-            "Day 2 01:19 − 1 h 30 min = Day 1 23:49. Check forward.",
-            "第2天 01:19 − 1小時30分鐘 = 第1天 23:49，再向前核對。"
+            "Day 2 01:19 − 1 h 30 min = Day 1 23:49. Check forward. Midnight is 00:00 on the next day.",
+            "第2天 01:19 − 1小時30分鐘 = 第1天 23:49，再向前核對。午夜是翌日的 00:00。"
           ]
         }
       ],
@@ -1930,8 +1930,8 @@ window.MathQuizP6TimeData={
       "lesson": "p6-hourminute",
       "objective": "6M4.1",
       "hint": [
-        "1 hour = 60 minutes. Multiply or divide by 60.",
-        "1小時=60分鐘，乘或除以60。"
+        "How many groups of 60 fit into 165 min? Keep any leftover as a fraction of 60.",
+        "165分鐘 有多少組 60？餘數可寫成以 60 為分母的分數。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -1953,8 +1953,8 @@ window.MathQuizP6TimeData={
         "165分鐘 = ？小時。"
       ],
       "feedback": [
-        "165 ÷ 60 = 11/4 hours.",
-        "165÷60=11/4小時。"
+        "Convert to a larger unit. 165 ÷ 60 = 11/4 hours.",
+        "換成較大的單位。165÷60=11/4小時。"
       ]
     },
     {
@@ -1962,8 +1962,8 @@ window.MathQuizP6TimeData={
       "lesson": "p6-hourminute",
       "objective": "6M4.1",
       "hint": [
-        "1 hour = 60 minutes. Multiply or divide by 60.",
-        "1小時=60分鐘，乘或除以60。"
+        "Each h contains 60 min. Scale that group by 17/4.",
+        "每小時有 60分鐘。想想 17/4小時 包含多少個這樣的單位。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -1985,8 +1985,8 @@ window.MathQuizP6TimeData={
         "17/4小時 = ？分鐘。"
       ],
       "feedback": [
-        "17/4 × 60 = 255 minutes.",
-        "17/4×60=255分鐘。"
+        "Convert to a smaller unit. 17/4 × 60 = 255 minutes.",
+        "換成較小的單位。17/4×60=255分鐘。"
       ]
     },
     {
@@ -1994,8 +1994,8 @@ window.MathQuizP6TimeData={
       "lesson": "p6-minutesecond",
       "objective": "6M4.1",
       "hint": [
-        "1 minute = 60 seconds. Multiply or divide by 60.",
-        "1分鐘=60秒，乘或除以60。"
+        "How many groups of 60 fit into 195 s? Keep any leftover as a fraction of 60.",
+        "195秒 有多少組 60？餘數可寫成以 60 為分母的分數。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2017,8 +2017,8 @@ window.MathQuizP6TimeData={
         "195秒 = ？分鐘。"
       ],
       "feedback": [
-        "195 ÷ 60 = 13/4 minutes.",
-        "195÷60=13/4分鐘。"
+        "Convert to a larger unit. 195 ÷ 60 = 13/4 minutes.",
+        "換成較大的單位。195÷60=13/4分鐘。"
       ]
     },
     {
@@ -2026,8 +2026,8 @@ window.MathQuizP6TimeData={
       "lesson": "p6-minutesecond",
       "objective": "6M4.1",
       "hint": [
-        "1 minute = 60 seconds. Multiply or divide by 60.",
-        "1分鐘=60秒，乘或除以60。"
+        "Each min contains 60 s. Scale that group by 19/4.",
+        "每分鐘有 60秒。想想 19/4分鐘 包含多少個這樣的單位。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2049,8 +2049,8 @@ window.MathQuizP6TimeData={
         "19/4分鐘 = ？秒。"
       ],
       "feedback": [
-        "19/4 × 60 = 285 seconds.",
-        "19/4×60=285秒。"
+        "Convert to a smaller unit. 19/4 × 60 = 285 seconds.",
+        "換成較小的單位。19/4×60=285秒。"
       ]
     },
     {
@@ -2058,8 +2058,8 @@ window.MathQuizP6TimeData={
       "lesson": "p6-elapsedtime",
       "objective": "6M4.2",
       "hint": [
-        "Count forward from the start to the finish.",
-        "從開始時刻向前數到結束時刻。"
+        "Count full hours from 16:15 without changing the minutes. Then count on to 18:40.",
+        "從 16:15 起，先數整小時，保持分鐘數不變，再數到 18:40。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2087,8 +2087,8 @@ window.MathQuizP6TimeData={
         "第1天 16:15 → 第1天 18:40，經過多久？"
       ],
       "feedback": [
-        "Day 1 16:15 + 2 h 25 min = Day 1 18:40.",
-        "第1天 16:15 + 2小時25分鐘 = 第1天 18:40。"
+        "Day 1 16:15 + 2 h 25 min = Day 1 18:40. A full hour has 60 minutes.",
+        "第1天 16:15 + 2小時25分鐘 = 第1天 18:40。每小時有 60 分鐘。"
       ]
     },
     {
@@ -2096,8 +2096,8 @@ window.MathQuizP6TimeData={
       "lesson": "p6-elapsedtime",
       "objective": "6M4.2",
       "hint": [
-        "Count forward from the start to the finish.",
-        "從開始時刻向前數到結束時刻。"
+        "Count full hours from 23:40 without changing the minutes. Then count on to 00:45.",
+        "從 23:40 起，先數整小時，保持分鐘數不變，再數到 00:45。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2125,8 +2125,8 @@ window.MathQuizP6TimeData={
         "第1天 23:40 → 第2天 00:45，經過多久？"
       ],
       "feedback": [
-        "Day 1 23:40 + 1 h 5 min = Day 2 00:45.",
-        "第1天 23:40 + 1小時5分鐘 = 第2天 00:45。"
+        "Day 1 23:40 + 1 h 5 min = Day 2 00:45. Midnight is 00:00 on the next day.",
+        "第1天 23:40 + 1小時5分鐘 = 第2天 00:45。午夜是翌日的 00:00。"
       ]
     },
     {
@@ -2134,8 +2134,8 @@ window.MathQuizP6TimeData={
       "lesson": "p6-finishtime",
       "objective": "6M4.2",
       "hint": [
-        "Add the time taken to the start.",
-        "開始時刻加上經過時間。"
+        "From 16:22, add 2 h first, then 30 min. Regroup every 60 minutes.",
+        "從 16:22 起，先加 2 小時，再加 30 分鐘。每滿 60 分鐘進一小時。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2154,8 +2154,8 @@ window.MathQuizP6TimeData={
         "第1天 16:22開始，經過2小時30分鐘，第1天何時結束？"
       ],
       "feedback": [
-        "Day 1 16:22 + 2 h 30 min = Day 1 18:52.",
-        "第1天 16:22 + 2小時30分鐘 = 第1天 18:52。"
+        "Day 1 16:22 + 2 h 30 min = Day 1 18:52. A full hour has 60 minutes.",
+        "第1天 16:22 + 2小時30分鐘 = 第1天 18:52。每小時有 60 分鐘。"
       ]
     },
     {
@@ -2163,8 +2163,8 @@ window.MathQuizP6TimeData={
       "lesson": "p6-finishtime",
       "objective": "6M4.2",
       "hint": [
-        "Add the time taken to the start.",
-        "開始時刻加上經過時間。"
+        "From 23:47, add 1 h first, then 10 min. Regroup every 60 minutes.",
+        "從 23:47 起，先加 1 小時，再加 10 分鐘。每滿 60 分鐘進一小時。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2183,8 +2183,8 @@ window.MathQuizP6TimeData={
         "第1天 23:47開始，經過1小時10分鐘，第2天何時結束？"
       ],
       "feedback": [
-        "Day 1 23:47 + 1 h 10 min = Day 2 00:57.",
-        "第1天 23:47 + 1小時10分鐘 = 第2天 00:57。"
+        "Day 1 23:47 + 1 h 10 min = Day 2 00:57. Midnight is 00:00 on the next day.",
+        "第1天 23:47 + 1小時10分鐘 = 第2天 00:57。午夜是翌日的 00:00。"
       ]
     },
     {
@@ -2192,8 +2192,8 @@ window.MathQuizP6TimeData={
       "lesson": "p6-starttime",
       "objective": "6M4.2",
       "hint": [
-        "Count back from the finish.",
-        "從結束時刻倒數。"
+        "From 19:04, step back 2 h and then 35 min. Borrow 60 minutes if needed.",
+        "從 19:04 倒數 2 小時，再倒數 35 分鐘。不夠減時，借一小時作 60 分鐘。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2212,8 +2212,8 @@ window.MathQuizP6TimeData={
         "第1天 19:04結束，經過2小時35分鐘，第1天何時開始？"
       ],
       "feedback": [
-        "Day 1 19:04 − 2 h 35 min = Day 1 16:29. Check forward.",
-        "第1天 19:04 − 2小時35分鐘 = 第1天 16:29，再向前核對。"
+        "Day 1 19:04 − 2 h 35 min = Day 1 16:29. Check forward. A full hour has 60 minutes.",
+        "第1天 19:04 − 2小時35分鐘 = 第1天 16:29，再向前核對。每小時有 60 分鐘。"
       ]
     },
     {
@@ -2221,8 +2221,8 @@ window.MathQuizP6TimeData={
       "lesson": "p6-starttime",
       "objective": "6M4.2",
       "hint": [
-        "Count back from the finish.",
-        "從結束時刻倒數。"
+        "From 01:09, step back 1 h and then 15 min. Borrow 60 minutes if needed.",
+        "從 01:09 倒數 1 小時，再倒數 15 分鐘。不夠減時，借一小時作 60 分鐘。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2241,8 +2241,8 @@ window.MathQuizP6TimeData={
         "第2天 01:09結束，經過1小時15分鐘，第1天何時開始？"
       ],
       "feedback": [
-        "Day 2 01:09 − 1 h 15 min = Day 1 23:54. Check forward.",
-        "第2天 01:09 − 1小時15分鐘 = 第1天 23:54，再向前核對。"
+        "Day 2 01:09 − 1 h 15 min = Day 1 23:54. Check forward. Midnight is 00:00 on the next day.",
+        "第2天 01:09 − 1小時15分鐘 = 第1天 23:54，再向前核對。午夜是翌日的 00:00。"
       ]
     }
   ]

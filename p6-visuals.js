@@ -860,3 +860,49 @@ window.p6Review=(q,T,answer,S)=>{
   return {id:'demo-'+q.lesson,lesson:q.lesson,type:q.type,fields:q.fields,unit:q.unit,base:'40',value,operation,prompt,answer,feedback};
  };
 })();
+
+(()=>{
+ const why=window.p6Why,demo=window.p6SeparateExample,ids=['p6-hourminute','p6-minutesecond','p6-elapsedtime','p6-finishtime','p6-starttime'];
+ window.p6Why=(q,T)=>{
+  if(!ids.includes(q.lesson))return why(q,T);
+  const row=(y,t)=>'<text x="150" y="'+y+'" text-anchor="middle" font-size="17" fill="#132f4e">'+t+'</text>';
+  const arrow=y=>'<path d="M48 '+y+'v38m-7-7 7 7 7-7" fill="none" stroke-width="3" stroke="#075f55"/>';
+  let s,tip,labels;
+  if(q.operation==='convert'){
+   const u=x=>T(x,{'h':'小時',min:'分鐘',s:'秒'}[x]);
+   const mul=['h','min','s'].indexOf(q.fromUnit)<['h','min','s'].indexOf(q.toUnit);
+   const a=q.value+' '+u(q.fromUnit),b=q.answer+' '+u(q.toUnit),r=(mul?'×':'÷')+' 60';
+   labels=[a,r,b];
+   s=row(23,a)+arrow(32)+row(57,r)+row(94,b);
+   const big=mul?q.fromUnit:q.toUnit,small=mul?q.toUnit:q.fromUnit;
+   for(let i=0;i<6;i++)s+='<rect x="'+(12+i*46)+'" y="112" width="46" height="27" fill="'+(i%2?'#d4e5f5':'#d6f4e5')+'" stroke="#153552"/><text x="'+(35+i*46)+'" y="131" text-anchor="middle" fill="#143852" font-size="16">10</text>';
+   tip='1 '+u(big)+' = 6 × 10 '+u(small)+' = 60 '+u(small);
+  }else{
+   const back=q.operation==='start',start=back?q.finish:q.start,stop=back?q.start:q.finish,sign=back?'−':'+',delta=back?-1:1;
+   const pad=n=>String(n).padStart(2,'0'),clock=t=>T('Day ','第')+(1+Math.floor(t/1440))+T(' ','天 ')+pad(Math.floor(t/60)%24)+':'+pad(t%60);
+   const h=Math.floor(q.duration/60),m=q.duration%60;
+   let steps=[];
+   if(h)steps.push([sign+h+T(' h',' 小時'),start+delta*h*60]);
+   if(m)steps.push([sign+m+T(' min',' 分鐘'),stop]);
+   labels=[clock(start)];s=row(22,labels[0]);
+   steps.forEach(([amount,t],i)=>{
+    labels.push(amount,clock(t));
+    s+=arrow(26+i*70)+row(51+i*70,amount)+row(92+i*70,clock(t));
+   });
+   tip=q.duration+T(' min',' 分鐘')+' = '+h+T(' h ',' 小時 ')+m+T(' min',' 分鐘');
+   if(q.finish>=1440)tip+=T('. The day changes at midnight.','。午夜踏入新一天。');
+  }
+  return '<figure style="margin:8px 0;background:white;text-align:center;color:#153552"><svg style="width:100%;max-width:340px;display:block;margin:auto" role="img" aria-label="'+labels.join(' · ')+'" viewBox="0 0 300 '+(q.operation==='convert'?148:labels.length===3?102:173)+'">'+s+'</svg><figcaption>'+tip+'</figcaption></figure>';
+ };
+ window.p6SeparateExample=q=>{
+  const i=ids.indexOf(q.lesson);if(i<0)return demo(q);
+  const [prompt,answer,feedback]=[
+   [['5 hours = ? minutes','5小時等於多少分鐘？'],'300',['5 × 60 = 300 min.','5 × 60 ＝ 300分鐘。']],
+   [['6 minutes = ? seconds','6分鐘等於多少秒？'],'360',['6 × 60 = 360 s.','6 × 60 ＝ 360秒。']],
+   [['How long from 09:15 to 10:40?','從09:15至10:40相隔多久？'],'1,25',['09:15 to 10:15 is 1 hour. Add 25 minutes.','09:15至10:15是1小時，再加25分鐘。']],
+   [['Start at 09:15. Finish 85 minutes later. When?','09:15開始，85分鐘後何時結束？'],'10:40',['Add 1 hour and 25 minutes to reach 10:40.','加1小時25分鐘，得10:40。']],
+   [['End at 10:40. When was the start 85 minutes earlier?','10:40結束，85分鐘前何時開始？'],'09:15',['Count back 1 hour, then 25 minutes to 09:15.','倒數1小時再倒數25分鐘，得09:15。']]
+  ][i];
+  return {id:'demo-'+q.lesson,lesson:q.lesson,type:q.type,operation:q.operation,fields:q.fields,unitLabel:q.unitLabel,prompt,feedback,answer,...(i<2?{value:String(i+5),fromUnit:q.fromUnit,toUnit:q.toUnit}:{start:555,finish:640,duration:85})};
+ };
+})();
