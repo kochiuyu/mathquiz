@@ -1,0 +1,60 @@
+#world.rain11 .nightLead button#lightStyle{
+ margin:0;border:1.6px solid #97612a;background:#ffedb1;color:#74380c;
+ border-radius:14px;box-shadow:0 2px #9c6430;font-size:16px;font-weight:850;
+ line-height:1.12;display:grid;align-items:center;justify-items:center;gap:1px;
+ text-align:center;padding:4px 8px;min-height:45px;width:auto
+}
+#world.rain11 #lightStyle small{display:block;font-size:13px;font-weight:770;margin:0;line-height:1.13}
+#world.rain11 .nightKeeps button{
+ margin:0;padding:4px 2px;display:grid;place-items:center;align-content:start;
+ border:1.5px solid #b59b62;background:#fdf3cf;color:#4a3b1a;font-weight:740;
+ box-shadow:0 2px #a69062;line-height:1.08;border-radius:12px;min-height:46px;min-width:0
+}
+#world.rain11 .nightKeeps button small{font-size:14px;display:block;line-height:1.15;text-align:center}
+#world .lampStudio,#world .lampEdit,#world .lampWindow{
+ display:grid;grid-template-columns:minmax(0,1fr);gap:10px;text-align:center;align-items:center
+}
+#world .lampStudio{margin-top:6px;color:#203553}
+#world .lampWindow{border:2px solid #343054;overflow:hidden;border-radius:17px;background:#312b56;color:#ffffec;gap:0}
+#world .lampWindow canvas{width:100%;height:auto;display:block;margin:0;max-height:none}
+#world .lampNav{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;gap:5px;align-items:center;padding:4px 7px 8px}
+#world .lampNav strong{display:block;line-height:1.16;font-size:18px}
+#world .lampNav span{display:block;color:#ffeba6;font-size:15px;font-weight:680;line-height:1.2;margin-top:3px}
+#world.rain11 .lampNav button{margin:0;min-height:44px;padding:0;line-height:1;font-size:28px;color:#3a325a;background:#fff9dc;border:1.4px solid #e4d4a5;box-shadow:0 2px #89829b}
+#world.rain11 .lampNav button:disabled{opacity:.44}
+#world #lampCue{font-weight:700;font-size:16px;margin:0;color:#3b3d58;line-height:1.22}
+#world .lampTray{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px 6px}
+#world.rain11 .lampTray button{
+ display:grid;grid-template-rows:39px auto;align-content:center;place-items:center;position:relative;
+ margin:0;padding:1px 2px 5px;line-height:1.12;min-width:0;min-height:62px;background:#fff9df;
+ font-size:15px;font-weight:780;color:#53362c;border:1.8px solid #a77946;box-shadow:0 2px #996537;border-radius:15px
+}
+#world .lampTray canvas{display:block;width:59px;margin:0;height:auto;max-width:100%}
+#world.rain11 .lampTray button:disabled{color:#48576a;background:#f0ede8;border-color:#9399a6;box-shadow:none;opacity:1;line-height:1.14;font-size:13px}
+#world.rain11 .lampStudio [aria-pressed=true]{background:#d4f3e6;color:#0c4f42;border-color:#186859;box-shadow:0 2px #1c594d,inset 0 0 0 1px #176557}
+#world.rain11 .lampTray button[aria-pressed=true]::after{
+ content:'✓';position:absolute;top:1px;right:1px;display:grid;place-items:center;
+ font-size:13px;width:18px;height:18px;border-radius:100%;background:#126953;color:white
+}
+#world .lampLower{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.65fr);gap:8px}
+#world.rain11 .lampLower button{min-height:46px;line-height:1.1;font-size:16px;margin:0;padding:6px;font-weight:770}
+#world.rain11 .lampLower #lampHeart:not([aria-pressed=true]){color:#88324e;background:#ffedec;border-color:#a14d64;box-shadow:0 2px #93354c}
+#world.rain11 .lampLower #lampSave{color:white;background:#105e4c;border-color:#134d40;box-shadow:0 2px #133931}
+#world .lampStudio button:focus-visible,#world .nightKeeps button:focus-visible,#lightStyle:focus-visible{outline:3px solid #2d8cb4;outline-offset:2px}
+@media(max-width:375px),(max-height:650px){
+ dialog:has(#world:not([hidden]) .lampStudio){padding:8px 10px 13px;width:min(95vw,464px);max-height:calc(100dvh - 12px)}
+ #world .lampStudio,#world .lampEdit{gap:8px}
+ #world #lampCue{font-size:15px}
+ #world .lampTray canvas{width:49px}
+ #world.rain11 .lampTray button{grid-template-rows:32px auto;font-size:14px;min-height:55px}
+ #world.rain11 .lampLower button{font-size:15px}
+ #world .lampNav{padding:3px 5px 7px}
+}
+@media(min-width:540px) and (max-height:545px){
+ dialog:has(#world:not([hidden]) .lampStudio){width:min(96vw,769px);padding:5px 9px 10px;max-height:calc(100dvh - 10px)}
+ #world .lampStudio{grid-template-columns:.94fr 1.2fr;margin-top:3px;gap:9px}
+ #world .lampEdit{gap:7px}
+ #world .lampTray{gap:6px 5px}
+ #world .lampNav strong{font-size:16px}
+ #world.rain11 .lampTray button{min-height:51px;grid-template-rows:29px auto}
+}

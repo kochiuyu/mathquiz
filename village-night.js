@@ -17,7 +17,7 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
   const lanterns=()=>title()+' · '+count(peek())+'/6'
   function fresh(old){
     const seed=1+Math.floor(Math.random()*2e9)
-    return {seed,stops:{},best:old?6:0,round:old?Math.min(9999,old.round+1):1}
+    return {seed,stops:{},...(Array.isArray(old?.patterns)?{patterns:old.patterns.slice(0,6)}:{}),best:old?6:0,round:old?Math.min(9999,old.round+1):1}
   }
   function get(){
     let data=peek()
@@ -145,7 +145,8 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
       line(x,h,x,v,dim,2)
       at(x,v,.93,()=>{
         if(frame&&lively())g.rotate(.036*Math.sin(t+j))
-        lantern(0,0,1,colors[j],done(j),done(j)?'':String(j+1))
+        if(done(j)&&window.VillageLamps)VillageLamps.show(0,0,1,j,data)
+        else lantern(0,0,1,colors[j],done(j),done(j)?'':String(j+1))
       })
     }
     for(let i=0;i<7;i++){
@@ -199,7 +200,7 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
   }
   function show(index,lamp=-1){
     const data=get(),n=count(data),all=n===6
-    const initial=ids[index]?index:all?0:next(data)
+    const initial=ids[index]?index:all?Math.max(0,lamp):next(data)
     head11(title())
     if(source==='nightMenu')back('nightMenu',T('Menu','選單'),T('Back to the village menu','返回村莊選單'))
     else if(source==='nightPicnic')back('nightPicnic',T('Picnic','野餐'),T('Back to the picnic','返回野餐'))
@@ -225,6 +226,7 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
     const about=el('div',detail);about.setAttribute('aria-live','polite');about.setAttribute('aria-atomic','true')
     const actions=el('div',detail);actions.className='nightAct'
     let current=initial
+    window.VillageLamps?.entry(line,tally,data,lamp,()=>current)
     const walk=button(T('Walk there','步行前往'),()=>VillageAtlas.walk(ids[current],true),actions)
     const start=button('',()=>play(ids[current]),actions)
     start.id='nightGo';walk.id='nightWalk'
@@ -277,8 +279,10 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
     el('p',card,T('You helped '+nameOf(buddy)+' get everyone to the table. The lanterns are yours to keep.','你幫'+nameOf(buddy)+'和朋友們準備好晚宴。六盞花燈都會保留下來。'))
     const row=el('div',card);row.className='nightKeeps'
     for(let i=0;i<6;i++){
-      const tile=el('div',row)
-      art(tile,52,54,()=>lantern(26,24,1.1,colors[i],true))
+      const tile=window.VillageLamps?button('',()=>VillageLamps.open(i,'feast'),row):el('div',row)
+      tile.dataset.gift=i
+      tile.ariaLabel=T('Decorate','裝飾')+' · '+where(i)+' · '+prize(i)
+      art(tile,52,54,()=>window.VillageLamps?VillageLamps.show(26,23,1,i,data):lantern(26,24,1.1,colors[i],true))
       el('small',tile,prize(i))
     }
     const ok=button(T('Walk in the village','回到村莊散步'),()=>{dlg.close();paint()},card)
@@ -458,5 +462,5 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
     title.focus({preventScroll:true});dlg.scrollTop=0
     return true
   }
-  return {has,show,play,atlas,link,leave,stage,peek,count,earned,feast,welcome,picnic}
+  return {has,show,play,atlas,link,leave,stage,peek,count,earned,feast,welcome,picnic,keep,warning}
 })()

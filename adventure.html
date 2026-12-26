@@ -891,11 +891,12 @@ dialog #world .welcome138 b{display:block;color:#11634c;font-size:14px}
 #world .nav66 #walkVillage small{line-height:1.1;white-space:normal}
 #rain11,#missions{min-height:44px;max-width:45vw}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
-<link rel="stylesheet" href="village-trail.css?v=trail160">
-<link rel="stylesheet" href="village-coach.css?v=trail160">
-<link rel="stylesheet" href="village-night.css?v=trail160">
-<link rel="stylesheet" href="village-bench.css?v=trail160">
-<link rel="stylesheet" href="village-example.css?v=trail160"><link rel="stylesheet" href="village-atlas.css?v=trail160"><link rel="stylesheet" href="village-rooms.css?v=trail160">
+<link rel="stylesheet" href="village-trail.css?v=trail161">
+<link rel="stylesheet" href="village-coach.css?v=trail161">
+<link rel="stylesheet" href="village-night.css?v=trail161">
+<link rel="stylesheet" href="village-bench.css?v=trail161">
+<link rel="stylesheet" href="village-example.css?v=trail161">
+<link rel="stylesheet" href="village-lamps.css?v=trail161"><link rel="stylesheet" href="village-atlas.css?v=trail161"><link rel="stylesheet" href="village-rooms.css?v=trail161">
 <canvas id="villageMap" aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
 <div id=target><button id=goal></button><button id=quick></button></div><div id=hint><span></span></div>
@@ -903,20 +904,21 @@ dialog #world .welcome138 b{display:block;color:#11634c;font-size:14px}
 <nav id=route12 hidden><strong id=location12></strong><button id=out12></button><button id=skip12></button><button id=list12></button></nav><section id=trip hidden><nav><button id=returnMap></button><strong id=tripTitle></strong></nav><iframe id=lessonHost title="MathQuiz"></iframe></section>
 <footer><div id=joy><div id=knob></div></div><button id=action></button></footer>
 <dialog aria-labelledby="villageTitle"><button id=close aria-label="Close">×</button><h2 id="villageTitle"></h2><section hidden id=world></section><div id=pic></div><canvas id=poses width=640 height=310 style="width:100%;height:auto;background:#e1efd5;border-radius:18px" hidden></canvas><p id=question></p><div id=choices></div><p id=msg aria-live=polite></p><button id=done></button><a id=lesson hidden></a></dialog>
-<script src="village-trail.js?v=trail160"></script>
-<script src="village-map.js?v=trail160"></script>
-<script src="village-craft.js?v=trail160"></script>
-<script src="village-atlas.js?v=trail160"></script>
-<script src="village-rooms.js?v=trail160"></script>
-<script src="village-works.js?v=trail160"></script>
-<script src="village-walk.js?v=trail160"></script>
-<script src="village-guide.js?v=trail160"></script>
-<script src="village-coach.js?v=trail160"></script>
-<script src="village-maths.js?v=trail160"></script>
-<script src="village-jobs.js?v=trail160"></script>
-<script src="village-night.js?v=trail160"></script>
-<script src="village-bench.js?v=trail160"></script>
-<script src="village-example.js?v=trail160"></script>
+<script src="village-trail.js?v=trail161"></script>
+<script src="village-map.js?v=trail161"></script>
+<script src="village-craft.js?v=trail161"></script>
+<script src="village-atlas.js?v=trail161"></script>
+<script src="village-rooms.js?v=trail161"></script>
+<script src="village-works.js?v=trail161"></script>
+<script src="village-walk.js?v=trail161"></script>
+<script src="village-guide.js?v=trail161"></script>
+<script src="village-coach.js?v=trail161"></script>
+<script src="village-maths.js?v=trail161"></script>
+<script src="village-jobs.js?v=trail161"></script>
+<script src="village-night.js?v=trail161"></script>
+<script src="village-bench.js?v=trail161"></script>
+<script src="village-example.js?v=trail161"></script>
+<script src="village-lamps.js?v=trail161"></script>
 <script src="shared-progress.js?v=bear512-r1"></script><script src="learner-catalog.js?v=p6-statistics-r1"></script><script src="learner-graphics.js?v=classroom1"></script><script src="buddy-rewards-data.js?v=bear512-r1"></script><script src="buddy-rewards-store.js?v=bear512-r1"></script><script>
 const $=id=>document.querySelector(id),cv=$('canvas'),view=cv.getContext('2d'),map=document.createElement('canvas'),W=2240,H=1200,pi=Math.PI,TAU=pi*2,clamp=(v,a,b)=>Math.max(a,Math.min(v,b)),hyp=Math.hypot;
 const light19=(navigator.deviceMemory||8)<=4||(navigator.hardwareConcurrency||8)<=4,density19=light19?1:2
@@ -9235,12 +9237,12 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-160a'))throw Error()
+ if(!await caches.has('mq-world-161a'))throw Error()
  msg.textContent='';offline.textContent=ready;offline.disabled=false
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
  if('caches' in window&&'serviceWorker' in navigator){
-  Promise.all([caches.has('mq-world-160a'),navigator.serviceWorker.getRegistration()]).then(([ok,reg])=>{
+  Promise.all([caches.has('mq-world-161a'),navigator.serviceWorker.getRegistration()]).then(([ok,reg])=>{
     if(ok&&reg?.active?.scriptURL===new URL('./world-worker.js',location.href).href)offline.textContent=ready
   }).catch(()=>{})
  }
@@ -15827,6 +15829,7 @@ if(!dlg.open)dlg.showModal()
 }
 function nightBack(){
  const dest=$('#close').dataset.dest
+ if(dest==='nightLamps'&&window.VillageLamps){VillageLamps.leave();return true}
  if(!window.VillageNight||!['nightPlaces','nightBoard','nightAtlas','nightMenu','nightPicnic'].includes(dest))return false
  VillageNight.leave(dest);return true
 }
@@ -15838,7 +15841,7 @@ function steer(e){if(!trail12&&window.VillageWalk)return VillageWalk.steer(e);le
 joy.onpointerdown=e=>{if(finger!==null||dlg.open||e.button!==0)return;finger=e.pointerId;joy.setPointerCapture(finger);window.VillageAtlas?.clear();route=[];hideHint();steer(e)}
 joy.onpointermove=e=>{if(e.pointerId===finger)steer(e)}
 joy.onlostpointercapture=joy.onpointerup=joy.onpointercancel=e=>{if(e.pointerId===finger)resetStick()}
-cv.onpointerdown=e=>{if(finger!==null||e.button!==0||dlg.open)return;if(trail12)return tap12(X+e.clientX/trail12.z,Y+e.clientY/trail12.z);if(window.VillageMap?.tap(e.clientX,e.clientY))return;let x=X+e.clientX/scale,y=Y+e.clientY/scale;if(Math.abs(x-261)<59&&y>=284&&y<=458){if(window.VillageCraft?.visitRoom)VillageCraft.visitRoom();else room();return}if(guest57>=0&&friendNear()===guest57&&pickFriend(x,y)===guest57){meet(guest57);return}if(Math.abs(x-1435)<40&&y>=552&&y<=625&&pickFriend(x,y)<0){fair58();return}if(doorHit56(x,y)||window.VillageCraft?.hit?.(x,y)||interact(x,y))return;let i=places.findIndex(p=>Math.abs(x-p.x)<95&&y>p.y-290&&y<p.y+27);if(i===-1)go(x,y);else if(nearby()===i)openCard(i);else go(places[i].x,places[i].y)}
+cv.onpointerdown=e=>{if(finger!==null||e.button!==0||dlg.open)return;if(trail12)return tap12(X+e.clientX/trail12.z,Y+e.clientY/trail12.z);if(window.VillageMap?.tap(e.clientX,e.clientY))return;let x=X+e.clientX/scale,y=Y+e.clientY/scale;if(window.VillageLamps?.tap(x,y))return;if(Math.abs(x-261)<59&&y>=284&&y<=458){if(window.VillageCraft?.visitRoom)VillageCraft.visitRoom();else room();return}if(guest57>=0&&friendNear()===guest57&&pickFriend(x,y)===guest57){meet(guest57);return}if(Math.abs(x-1435)<40&&y>=552&&y<=625&&pickFriend(x,y)<0){fair58();return}if(doorHit56(x,y)||window.VillageCraft?.hit?.(x,y)||interact(x,y))return;let i=places.findIndex(p=>Math.abs(x-p.x)<95&&y>p.y-290&&y<p.y+27);if(i===-1)go(x,y);else if(nearby()===i)openCard(i);else go(places[i].x,places[i].y)}
 window.onkeydown=e=>{if(activeJob||e.target.tagName==='SELECT'||dlg.open||e.ctrlKey||e.metaKey||e.altKey)return;let k=e.key.toLowerCase();if(trail12&&(k===' '||k==='enter')&&document.activeElement.tagName!=='BUTTON'){e.preventDefault();$('#action').click();return}if(!trail12&&window.VillageMap&&[' ','enter'].includes(k)&&!e.target.closest('a,button,input,textarea,select,[contenteditable]')){e.preventDefault();if(!e.repeat)VillageMap.act();return}if(k===' '&&friendNear()>=0&&document.activeElement.tagName!=='BUTTON'){e.preventDefault();meet(friendNear());return}if(k===' '&&nearby()>=0&&document.activeElement.tagName!=='BUTTON'){e.preventDefault();openCard(nearby());return}if(['arrowdown','arrowleft','arrowright','arrowup','w','a','s','d','shift'].includes(k)){e.preventDefault();keys.add(k);window.VillageAtlas?.clear();route=[];hideHint();document.activeElement.blur()}}
 window.onkeyup=e=>keys.delete(e.key.toLowerCase())
 // Split long frames evenly. A near-zero final slice used to cancel a valid route.
@@ -15891,7 +15894,7 @@ g.globalAlpha=o.y>P.y&&o.y-P.y<135*o.k&&Math.abs(P.x-o.x)<70*o.k?.46:1;g.drawIma
 at(261,450,1.07,()=>{if(hyp(P.x-261,P.y-412)<65)g.globalAlpha=.5;const n=oakLevel();if(!n&&window.VillageCraft?.plans)VillageCraft.plans();else oak(n)})
 town97(state.rainbow?.[year]?.order95?.step||0,X+width/scale/2,Y+height/scale/2,width/scale/2,height/scale/2);map11();district17();wildlife9();sky9();lamps33();street58();tripPins()
  if(window.VillageCraft){
-  VillageCraft.motion?.();signs56();displayHosts();pass49();showPet();player()
+  VillageCraft.motion?.();window.VillageLamps?.street();signs56();displayHosts();pass49();showPet();player()
  }else{displayHosts();pass49();if(!drawn)player();showPet();signs56()}
 if(window.VillageMap)VillageMap.overlay()
 else for(let [i,p] of places.entries()){
