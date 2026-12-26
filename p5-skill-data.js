@@ -111,7 +111,17 @@ for(const [skill,s]of Object.entries(source.skills))for(const level of Object.ke
  const q=seed.q,reason=reasons[skill];if(!reason)throw Error('Missing P5 demand map '+skill);const h=['circleradiusdiam5a','solidparts5a','compoundread5a','compoundcompare5a','compoundscale5a','compoundround5a'].includes(skill)?reason.slice(0,2):(q.practiceHint||reason.slice(0,2)),fields=q.choices?[C(q.choices.map(k=>q.choiceLabels?.[k]||[String(k),String(k)]),q.choices.indexOf(q.answer[0]),i,['Answer','答案'])]:q.answer.map((n,j)=>({...N(q.fields?.[j]?.every(Boolean)?q.fields[j]:['Answer','答案'],n),fractionSpec:q.fraction4N6Answer||null,decimalSpec:q.decimal4N7?.[j]||null,equationSpec:q.purchaseEquation||null,algebraSpec:q.algebra5||null}));
  const baseFields=fields.length,prompt=q.prompt.slice(),why=q.why?.slice()||h.slice();
  if(level==='easy'){prompt[0]+=' Guided step: '+h[0];prompt[1]+=' 引導：'+h[1];}
- if(level==='difficult'){if(skill==='productstory5b'){const expression=q.product5.texts.join(' × ');prompt[0]+=' For the extra check, use this ordered expression: '+expression+'.';prompt[1]+=' 額外核對請按此排列的算式：'+expression+'。';}prompt[0]+=' Complete the answer and the extra checks below.';prompt[1]+=' 完成答案及下方的額外核對。';fields.push(...extras(skill,q),C([reason.slice(0,2),reason.slice(2,4)],0,i));why[0]+=' '+reason[0];why[1]+=' '+reason[1];}
+ if(level==='difficult'){if(skill==='productstory5b'){const expression=q.product5.texts.join(' × ');prompt[0]+=' For the extra check, use this ordered expression: '+expression+'.';prompt[1]+=' 額外核對請按此排列的算式：'+expression+'。';}prompt[0]+=' Complete the answer and the extra checks below.';prompt[1]+=' 完成答案及下方的額外核對。';fields.push(...extras(skill,q),C([reason.slice(0,2),reason.slice(2,4)],0,i));if(skill==='compoundread5a'||skill==='compoundcompare5a'){
+  const m=q.shapeData5,[x,y]=m.values[m.row],category=q.figure.cats[m.row];
+  why[0]+=` For the total, stay in category ${category} and add both bars. X + Y = ${x} + ${y} = ${x+y} visits.`;
+  why[1]+=` 求總數時，把類別${category}的兩條棒所代表的次數相加。X + Y = ${x} + ${y} = ${x+y}次。`;
+ }
+ if(skill==='compoundround5a'){
+  const {raw,scale}=q.shapeData5,lo=Math.floor(raw/scale)*scale,hi=lo+scale;
+  why[0]+=` The neighbouring multiples are ${lo} and ${hi}. The gaps are ${raw} − ${lo} = ${raw-lo} and ${hi} − ${raw} = ${hi-raw}. ${raw-lo===hi-raw?'Equal gaps mean we round up.':'Choose the end with the smaller gap.'}`;
+  why[1]+=` 相鄰的兩個倍數是${lo}和${hi}。兩段距離分別是${raw} − ${lo} = ${raw-lo}和${hi} − ${raw} = ${hi-raw}。${raw-lo===hi-raw?'距離相等，按四捨五入法向上取近似值。':'選距離較短的一端。'}`;
+ }
+ why[0]+=' '+reason[0];why[1]+=' '+reason[1];}
  questions.push({id:`p5s-${skill}-${level}-${i+1}`,skill,unit:s.unit,level,prompt,fields,baseFields,why,guide:h,visual:{type:'frozen',pictures:seed.pictures},fraction:!!q.fractionAddition,pairedFraction:q.fractionAddition||null,meta:{coreId:skill+'-'+seed.index,source:q,adaptation:seed.adaptation}});
 }
 const norm=s=>String(s).normalize('NFKC').trim();
