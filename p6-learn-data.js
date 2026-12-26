@@ -30,8 +30,8 @@ window.MathQuizP6Data={
           ],
           "answer": "4.78",
           "feedback": [
-            "47.8 ÷ 10 = 4.78. Multiply the quotient by the divisor to check.",
-            "47.8 ÷ 10 = 4.78。用商乘除數核對。"
+            "Dividing by 10 moves every digit 1 place to the right in the table. Fill empty places with zeros. Check 4.78 × 10 = 47.8.",
+            "除以 10，每個數字在數位表中向右移 1 位，空位補 0。驗算：4.78 × 10 ＝ 47.8。"
           ],
           "calc": [
             "div",
@@ -44,8 +44,8 @@ window.MathQuizP6Data={
           "objective": "6N1.1",
           "type": "decimal",
           "hint": [
-            "The digits move to smaller place values. Keep the place-holding zeros.",
-            "數字移到較小的數位，保留佔位的0。"
+            "Underline the ones digit in 47.8. How many zeros follow the 1 in 10? Move each digit that many places towards smaller values.",
+            "在 47.8 的個位數字下畫線。10 的 1 後面有多少個 0？把每個數字向較小的數位移動相同格數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -60,8 +60,8 @@ window.MathQuizP6Data={
           ],
           "answer": "0.0362",
           "feedback": [
-            "3.62 ÷ 100 = 0.0362. Multiply the quotient by the divisor to check.",
-            "3.62 ÷ 100 = 0.0362。用商乘除數核對。"
+            "Dividing by 100 moves every digit 2 places to the right in the table. Fill empty places with zeros. Check 0.0362 × 100 = 3.62.",
+            "除以 100，每個數字在數位表中向右移 2 位，空位補 0。驗算：0.0362 × 100 ＝ 3.62。"
           ],
           "calc": [
             "div",
@@ -74,8 +74,8 @@ window.MathQuizP6Data={
           "objective": "6N1.1",
           "type": "decimal",
           "hint": [
-            "The digits move to smaller place values. Keep the place-holding zeros.",
-            "數字移到較小的數位，保留佔位的0。"
+            "Underline the ones digit in 3.62. How many zeros follow the 1 in 100? Move each digit that many places towards smaller values.",
+            "在 3.62 的個位數字下畫線。100 的 1 後面有多少個 0？把每個數字向較小的數位移動相同格數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -92,8 +92,8 @@ window.MathQuizP6Data={
           ],
           "answer": "5.6",
           "feedback": [
-            "56 ÷ 10 = 5.6. Multiply the quotient by the divisor to check.",
-            "56 ÷ 10 = 5.6。用商乘除數核對。"
+            "Dividing by 10 moves every digit 1 place to the right in the table. Fill empty places with zeros. Check 5.6 × 10 = 56.",
+            "除以 10，每個數字在數位表中向右移 1 位，空位補 0。驗算：5.6 × 10 ＝ 56。"
           ],
           "calc": [
             "div",
@@ -106,8 +106,8 @@ window.MathQuizP6Data={
           "objective": "6N1.1",
           "type": "decimal",
           "hint": [
-            "The digits move to smaller place values. Keep the place-holding zeros.",
-            "數字移到較小的數位，保留佔位的0。"
+            "Underline the ones digit in 56. How many zeros follow the 1 in 10? Move each digit that many places towards smaller values.",
+            "在 56 的個位數字下畫線。10 的 1 後面有多少個 0？把每個數字向較小的數位移動相同格數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -122,8 +122,8 @@ window.MathQuizP6Data={
           ],
           "answer": "3.04",
           "feedback": [
-            "304 ÷ 100 = 3.04. Multiply the quotient by the divisor to check.",
-            "304 ÷ 100 = 3.04。用商乘除數核對。"
+            "Dividing by 100 moves every digit 2 places to the right in the table. Fill empty places with zeros. Check 3.04 × 100 = 304.",
+            "除以 100，每個數字在數位表中向右移 2 位，空位補 0。驗算：3.04 × 100 ＝ 304。"
           ],
           "calc": [
             "div",
@@ -136,8 +136,8 @@ window.MathQuizP6Data={
           "objective": "6N1.1",
           "type": "decimal",
           "hint": [
-            "The digits move to smaller place values. Keep the place-holding zeros.",
-            "數字移到較小的數位，保留佔位的0。"
+            "Underline the ones digit in 304. How many zeros follow the 1 in 100? Move each digit that many places towards smaller values.",
+            "在 304 的個位數字下畫線。100 的 1 後面有多少個 0？把每個數字向較小的數位移動相同格數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -152,8 +152,8 @@ window.MathQuizP6Data={
           ],
           "answer": "0.008",
           "feedback": [
-            "8 ÷ 1000 = 0.008. Multiply the quotient by the divisor to check.",
-            "8 ÷ 1000 = 0.008。用商乘除數核對。"
+            "Dividing by 1000 moves every digit 3 places to the right in the table. Fill empty places with zeros. Check 0.008 × 1000 = 8.",
+            "除以 1000，每個數字在數位表中向右移 3 位，空位補 0。驗算：0.008 × 1000 ＝ 8。"
           ],
           "calc": [
             "div",
@@ -166,8 +166,8 @@ window.MathQuizP6Data={
           "objective": "6N1.1",
           "type": "decimal",
           "hint": [
-            "The digits move to smaller place values. Keep the place-holding zeros.",
-            "數字移到較小的數位，保留佔位的0。"
+            "Underline the ones digit in 8. How many zeros follow the 1 in 1000? Move each digit that many places towards smaller values.",
+            "在 8 的個位數字下畫線。1000 的 1 後面有多少個 0？把每個數字向較小的數位移動相同格數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -184,8 +184,8 @@ window.MathQuizP6Data={
           ],
           "answer": "0.905",
           "feedback": [
-            "9.05 ÷ 10 = 0.905. Multiply the quotient by the divisor to check.",
-            "9.05 ÷ 10 = 0.905。用商乘除數核對。"
+            "Dividing by 10 moves every digit 1 place to the right in the table. Fill empty places with zeros. Check 0.905 × 10 = 9.05.",
+            "除以 10，每個數字在數位表中向右移 1 位，空位補 0。驗算：0.905 × 10 ＝ 9.05。"
           ],
           "calc": [
             "div",
@@ -198,8 +198,8 @@ window.MathQuizP6Data={
           "objective": "6N1.1",
           "type": "decimal",
           "hint": [
-            "The digits move to smaller place values. Keep the place-holding zeros.",
-            "數字移到較小的數位，保留佔位的0。"
+            "Underline the ones digit in 9.05. How many zeros follow the 1 in 10? Move each digit that many places towards smaller values.",
+            "在 9.05 的個位數字下畫線。10 的 1 後面有多少個 0？把每個數字向較小的數位移動相同格數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -214,8 +214,8 @@ window.MathQuizP6Data={
           ],
           "answer": "0.406",
           "feedback": [
-            "40.6 ÷ 100 = 0.406. Multiply the quotient by the divisor to check.",
-            "40.6 ÷ 100 = 0.406。用商乘除數核對。"
+            "Dividing by 100 moves every digit 2 places to the right in the table. Fill empty places with zeros. Check 0.406 × 100 = 40.6.",
+            "除以 100，每個數字在數位表中向右移 2 位，空位補 0。驗算：0.406 × 100 ＝ 40.6。"
           ],
           "calc": [
             "div",
@@ -228,8 +228,8 @@ window.MathQuizP6Data={
           "objective": "6N1.1",
           "type": "decimal",
           "hint": [
-            "The digits move to smaller place values. Keep the place-holding zeros.",
-            "數字移到較小的數位，保留佔位的0。"
+            "Underline the ones digit in 40.6. How many zeros follow the 1 in 100? Move each digit that many places towards smaller values.",
+            "在 40.6 的個位數字下畫線。100 的 1 後面有多少個 0？把每個數字向較小的數位移動相同格數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -244,8 +244,8 @@ window.MathQuizP6Data={
           ],
           "answer": "0.00072",
           "feedback": [
-            "0.72 ÷ 1000 = 0.00072. Multiply the quotient by the divisor to check.",
-            "0.72 ÷ 1000 = 0.00072。用商乘除數核對。"
+            "Dividing by 1000 moves every digit 3 places to the right in the table. Fill empty places with zeros. Check 0.00072 × 1000 = 0.72.",
+            "除以 1000，每個數字在數位表中向右移 3 位，空位補 0。驗算：0.00072 × 1000 ＝ 0.72。"
           ],
           "calc": [
             "div",
@@ -258,8 +258,8 @@ window.MathQuizP6Data={
           "objective": "6N1.1",
           "type": "decimal",
           "hint": [
-            "The digits move to smaller place values. Keep the place-holding zeros.",
-            "數字移到較小的數位，保留佔位的0。"
+            "Underline the ones digit in 0.72. How many zeros follow the 1 in 1000? Move each digit that many places towards smaller values.",
+            "在 0.72 的個位數字下畫線。1000 的 1 後面有多少個 0？把每個數字向較小的數位移動相同格數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -276,8 +276,8 @@ window.MathQuizP6Data={
           ],
           "answer": "0.6",
           "feedback": [
-            "600 ÷ 1000 = 0.6. Multiply the quotient by the divisor to check.",
-            "600 ÷ 1000 = 0.6。用商乘除數核對。"
+            "Dividing by 1000 moves every digit 3 places to the right in the table. Fill empty places with zeros. Check 0.6 × 1000 = 600.",
+            "除以 1000，每個數字在數位表中向右移 3 位，空位補 0。驗算：0.6 × 1000 ＝ 600。"
           ],
           "calc": [
             "div",
@@ -290,8 +290,8 @@ window.MathQuizP6Data={
           "objective": "6N1.1",
           "type": "decimal",
           "hint": [
-            "The digits move to smaller place values. Keep the place-holding zeros.",
-            "數字移到較小的數位，保留佔位的0。"
+            "Underline the ones digit in 600. How many zeros follow the 1 in 1000? Move each digit that many places towards smaller values.",
+            "在 600 的個位數字下畫線。1000 的 1 後面有多少個 0？把每個數字向較小的數位移動相同格數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -306,8 +306,8 @@ window.MathQuizP6Data={
           ],
           "answer": "0.02008",
           "feedback": [
-            "2.008 ÷ 100 = 0.02008. Multiply the quotient by the divisor to check.",
-            "2.008 ÷ 100 = 0.02008。用商乘除數核對。"
+            "Dividing by 100 moves every digit 2 places to the right in the table. Fill empty places with zeros. Check 0.02008 × 100 = 2.008.",
+            "除以 100，每個數字在數位表中向右移 2 位，空位補 0。驗算：0.02008 × 100 ＝ 2.008。"
           ],
           "calc": [
             "div",
@@ -320,8 +320,8 @@ window.MathQuizP6Data={
           "objective": "6N1.1",
           "type": "decimal",
           "hint": [
-            "The digits move to smaller place values. Keep the place-holding zeros.",
-            "數字移到較小的數位，保留佔位的0。"
+            "Underline the ones digit in 2.008. How many zeros follow the 1 in 100? Move each digit that many places towards smaller values.",
+            "在 2.008 的個位數字下畫線。100 的 1 後面有多少個 0？把每個數字向較小的數位移動相同格數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -336,8 +336,8 @@ window.MathQuizP6Data={
           ],
           "answer": "0",
           "feedback": [
-            "0 ÷ 1000 = 0. Multiply the quotient by the divisor to check.",
-            "0 ÷ 1000 = 0。用商乘除數核對。"
+            "Nothing is shared. 0 ÷ 1000 = 0. Check with 0 × 1000 = 0.",
+            "沒有東西可分。0 ÷ 1000 ＝ 0。驗算：0 × 1000 ＝ 0。"
           ],
           "calc": [
             "div",
@@ -350,8 +350,8 @@ window.MathQuizP6Data={
           "objective": "6N1.1",
           "type": "decimal",
           "hint": [
-            "The digits move to smaller place values. Keep the place-holding zeros.",
-            "數字移到較小的數位，保留佔位的0。"
+            "How many groups of 1000 can you form from an empty collection?",
+            "從空盒中可以取出多少組數量為 1000 的物件？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -386,8 +386,8 @@ window.MathQuizP6Data={
           ],
           "answer": "14",
           "feedback": [
-            "1.4 ÷ 0.1 = 14. Multiply the quotient by the divisor to check.",
-            "1.4 ÷ 0.1 = 14。用商乘除數核對。"
+            "Each whole has 10 units of size 0.1. Count them with 1.4 × 10 = 14. Check 14 × 0.1 = 1.4.",
+            "每個 1 有 10 個 0.1。所以 1.4 × 10 ＝ 14。驗算：14 × 0.1 ＝ 1.4。"
           ],
           "calc": [
             "div",
@@ -400,8 +400,8 @@ window.MathQuizP6Data={
           "objective": "6N1.2",
           "type": "decimal",
           "hint": [
-            "How many small units fit? Dividing by 0.1 counts tenths.",
-            "能放多少個小單位？除以0.1就是數十分之一。"
+            "How many pieces of size 0.1 make one whole? Use that count for 1.4 wholes.",
+            "多少個 0.1 合成 1？想一想 1.4 裏有多少個這樣的小單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -416,8 +416,8 @@ window.MathQuizP6Data={
           ],
           "answer": "26",
           "feedback": [
-            "0.26 ÷ 0.01 = 26. Multiply the quotient by the divisor to check.",
-            "0.26 ÷ 0.01 = 26。用商乘除數核對。"
+            "Each whole has 100 units of size 0.01. Count them with 0.26 × 100 = 26. Check 26 × 0.01 = 0.26.",
+            "每個 1 有 100 個 0.01。所以 0.26 × 100 ＝ 26。驗算：26 × 0.01 ＝ 0.26。"
           ],
           "calc": [
             "div",
@@ -430,8 +430,8 @@ window.MathQuizP6Data={
           "objective": "6N1.2",
           "type": "decimal",
           "hint": [
-            "How many small units fit? Dividing by 0.1 counts tenths.",
-            "能放多少個小單位？除以0.1就是數十分之一。"
+            "How many pieces of size 0.01 make one whole? Use that count for 0.26 wholes.",
+            "多少個 0.01 合成 1？想一想 0.26 裏有多少個這樣的小單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -448,8 +448,8 @@ window.MathQuizP6Data={
           ],
           "answer": "30",
           "feedback": [
-            "3 ÷ 0.1 = 30. Multiply the quotient by the divisor to check.",
-            "3 ÷ 0.1 = 30。用商乘除數核對。"
+            "Each whole has 10 units of size 0.1. Count them with 3 × 10 = 30. Check 30 × 0.1 = 3.",
+            "每個 1 有 10 個 0.1。所以 3 × 10 ＝ 30。驗算：30 × 0.1 ＝ 3。"
           ],
           "calc": [
             "div",
@@ -462,8 +462,8 @@ window.MathQuizP6Data={
           "objective": "6N1.2",
           "type": "decimal",
           "hint": [
-            "How many small units fit? Dividing by 0.1 counts tenths.",
-            "能放多少個小單位？除以0.1就是數十分之一。"
+            "How many pieces of size 0.1 make one whole? Use that count for 3 wholes.",
+            "多少個 0.1 合成 1？想一想 3 裏有多少個這樣的小單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -478,8 +478,8 @@ window.MathQuizP6Data={
           ],
           "answer": "70",
           "feedback": [
-            "0.7 ÷ 0.01 = 70. Multiply the quotient by the divisor to check.",
-            "0.7 ÷ 0.01 = 70。用商乘除數核對。"
+            "Each whole has 100 units of size 0.01. Count them with 0.7 × 100 = 70. Check 70 × 0.01 = 0.7.",
+            "每個 1 有 100 個 0.01。所以 0.7 × 100 ＝ 70。驗算：70 × 0.01 ＝ 0.7。"
           ],
           "calc": [
             "div",
@@ -492,8 +492,8 @@ window.MathQuizP6Data={
           "objective": "6N1.2",
           "type": "decimal",
           "hint": [
-            "How many small units fit? Dividing by 0.1 counts tenths.",
-            "能放多少個小單位？除以0.1就是數十分之一。"
+            "How many pieces of size 0.01 make one whole? Use that count for 0.7 wholes.",
+            "多少個 0.01 合成 1？想一想 0.7 裏有多少個這樣的小單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -508,8 +508,8 @@ window.MathQuizP6Data={
           ],
           "answer": "80",
           "feedback": [
-            "0.08 ÷ 0.001 = 80. Multiply the quotient by the divisor to check.",
-            "0.08 ÷ 0.001 = 80。用商乘除數核對。"
+            "Each whole has 1000 units of size 0.001. Count them with 0.08 × 1000 = 80. Check 80 × 0.001 = 0.08.",
+            "每個 1 有 1000 個 0.001。所以 0.08 × 1000 ＝ 80。驗算：80 × 0.001 ＝ 0.08。"
           ],
           "calc": [
             "div",
@@ -522,8 +522,8 @@ window.MathQuizP6Data={
           "objective": "6N1.2",
           "type": "decimal",
           "hint": [
-            "How many small units fit? Dividing by 0.1 counts tenths.",
-            "能放多少個小單位？除以0.1就是數十分之一。"
+            "How many pieces of size 0.001 make one whole? Use that count for 0.08 wholes.",
+            "多少個 0.001 合成 1？想一想 0.08 裏有多少個這樣的小單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -540,8 +540,8 @@ window.MathQuizP6Data={
           ],
           "answer": "23.5",
           "feedback": [
-            "2.35 ÷ 0.1 = 23.5. Multiply the quotient by the divisor to check.",
-            "2.35 ÷ 0.1 = 23.5。用商乘除數核對。"
+            "Each whole has 10 units of size 0.1. Count them with 2.35 × 10 = 23.5. Check 23.5 × 0.1 = 2.35.",
+            "每個 1 有 10 個 0.1。所以 2.35 × 10 ＝ 23.5。驗算：23.5 × 0.1 ＝ 2.35。"
           ],
           "calc": [
             "div",
@@ -554,8 +554,8 @@ window.MathQuizP6Data={
           "objective": "6N1.2",
           "type": "decimal",
           "hint": [
-            "How many small units fit? Dividing by 0.1 counts tenths.",
-            "能放多少個小單位？除以0.1就是數十分之一。"
+            "How many pieces of size 0.1 make one whole? Use that count for 2.35 wholes.",
+            "多少個 0.1 合成 1？想一想 2.35 裏有多少個這樣的小單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -570,8 +570,8 @@ window.MathQuizP6Data={
           ],
           "answer": "3.6",
           "feedback": [
-            "0.036 ÷ 0.01 = 3.6. Multiply the quotient by the divisor to check.",
-            "0.036 ÷ 0.01 = 3.6。用商乘除數核對。"
+            "Each whole has 100 units of size 0.01. Count them with 0.036 × 100 = 3.6. Check 3.6 × 0.01 = 0.036.",
+            "每個 1 有 100 個 0.01。所以 0.036 × 100 ＝ 3.6。驗算：3.6 × 0.01 ＝ 0.036。"
           ],
           "calc": [
             "div",
@@ -584,8 +584,8 @@ window.MathQuizP6Data={
           "objective": "6N1.2",
           "type": "decimal",
           "hint": [
-            "How many small units fit? Dividing by 0.1 counts tenths.",
-            "能放多少個小單位？除以0.1就是數十分之一。"
+            "How many pieces of size 0.01 make one whole? Use that count for 0.036 wholes.",
+            "多少個 0.01 合成 1？想一想 0.036 裏有多少個這樣的小單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -600,8 +600,8 @@ window.MathQuizP6Data={
           ],
           "answer": "905",
           "feedback": [
-            "0.905 ÷ 0.001 = 905. Multiply the quotient by the divisor to check.",
-            "0.905 ÷ 0.001 = 905。用商乘除數核對。"
+            "Each whole has 1000 units of size 0.001. Count them with 0.905 × 1000 = 905. Check 905 × 0.001 = 0.905.",
+            "每個 1 有 1000 個 0.001。所以 0.905 × 1000 ＝ 905。驗算：905 × 0.001 ＝ 0.905。"
           ],
           "calc": [
             "div",
@@ -614,8 +614,8 @@ window.MathQuizP6Data={
           "objective": "6N1.2",
           "type": "decimal",
           "hint": [
-            "How many small units fit? Dividing by 0.1 counts tenths.",
-            "能放多少個小單位？除以0.1就是數十分之一。"
+            "How many pieces of size 0.001 make one whole? Use that count for 0.905 wholes.",
+            "多少個 0.001 合成 1？想一想 0.905 裏有多少個這樣的小單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -632,8 +632,8 @@ window.MathQuizP6Data={
           ],
           "answer": "0",
           "feedback": [
-            "0 ÷ 0.01 = 0. Multiply the quotient by the divisor to check.",
-            "0 ÷ 0.01 = 0。用商乘除數核對。"
+            "Nothing is shared. 0 ÷ 0.01 = 0. Check with 0 × 0.01 = 0.",
+            "沒有東西可分。0 ÷ 0.01 ＝ 0。驗算：0 × 0.01 ＝ 0。"
           ],
           "calc": [
             "div",
@@ -646,8 +646,8 @@ window.MathQuizP6Data={
           "objective": "6N1.2",
           "type": "decimal",
           "hint": [
-            "How many small units fit? Dividing by 0.1 counts tenths.",
-            "能放多少個小單位？除以0.1就是數十分之一。"
+            "How many groups of 0.01 can you form from an empty collection?",
+            "從空盒中可以取出多少組數量為 0.01 的物件？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -662,8 +662,8 @@ window.MathQuizP6Data={
           ],
           "answer": "0.04",
           "feedback": [
-            "0.004 ÷ 0.1 = 0.04. Multiply the quotient by the divisor to check.",
-            "0.004 ÷ 0.1 = 0.04。用商乘除數核對。"
+            "Each whole has 10 units of size 0.1. Count them with 0.004 × 10 = 0.04. Check 0.04 × 0.1 = 0.004.",
+            "每個 1 有 10 個 0.1。所以 0.004 × 10 ＝ 0.04。驗算：0.04 × 0.1 ＝ 0.004。"
           ],
           "calc": [
             "div",
@@ -676,8 +676,8 @@ window.MathQuizP6Data={
           "objective": "6N1.2",
           "type": "decimal",
           "hint": [
-            "How many small units fit? Dividing by 0.1 counts tenths.",
-            "能放多少個小單位？除以0.1就是數十分之一。"
+            "How many pieces of size 0.1 make one whole? Use that count for 0.004 wholes.",
+            "多少個 0.1 合成 1？想一想 0.004 裏有多少個這樣的小單位。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -692,8 +692,8 @@ window.MathQuizP6Data={
           ],
           "answer": "6200",
           "feedback": [
-            "6.2 ÷ 0.001 = 6200. Multiply the quotient by the divisor to check.",
-            "6.2 ÷ 0.001 = 6200。用商乘除數核對。"
+            "Each whole has 1000 units of size 0.001. Count them with 6.2 × 1000 = 6200. Check 6200 × 0.001 = 6.2.",
+            "每個 1 有 1000 個 0.001。所以 6.2 × 1000 ＝ 6200。驗算：6200 × 0.001 ＝ 6.2。"
           ],
           "calc": [
             "div",
@@ -706,8 +706,8 @@ window.MathQuizP6Data={
           "objective": "6N1.2",
           "type": "decimal",
           "hint": [
-            "How many small units fit? Dividing by 0.1 counts tenths.",
-            "能放多少個小單位？除以0.1就是數十分之一。"
+            "How many pieces of size 0.001 make one whole? Use that count for 6.2 wholes.",
+            "多少個 0.001 合成 1？想一想 6.2 裏有多少個這樣的小單位。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -742,8 +742,8 @@ window.MathQuizP6Data={
           ],
           "answer": "2.24",
           "feedback": [
-            "6.72 ÷ 3 = 2.24. Multiply the quotient by the divisor to check.",
-            "6.72 ÷ 3 = 2.24。用商乘除數核對。"
+            "Each row gives a digit. Place the decimal point directly below the one in 6.72, adding zeros if needed. 6.72 ÷ 3 = 2.24. Check 2.24 × 3 = 6.72.",
+            "每行求一位商，小數點與被除數的小數點對齊，需要時在末尾補 0。6.72 ÷ 3 ＝ 2.24。驗算：2.24 × 3 ＝ 6.72。"
           ],
           "calc": [
             "div",
@@ -756,8 +756,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Share each place in turn. Exchange a remainder for smaller units.",
-            "逐個數位分，將餘量換成較小單位。"
+            "Share 6.72 among 3 groups. When a remainder is left, trade it for ten times as many units of the next smaller place.",
+            "把 6.72 平分成 3 份。若有餘數，就把它換成下一個較小數位的單位再分。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -772,8 +772,8 @@ window.MathQuizP6Data={
           ],
           "answer": "3.75",
           "feedback": [
-            "45 ÷ 12 = 3.75. Multiply the quotient by the divisor to check.",
-            "45 ÷ 12 = 3.75。用商乘除數核對。"
+            "Each row gives a digit. Place the decimal point directly below the one in 45, adding zeros if needed. 45 ÷ 12 = 3.75. Check 3.75 × 12 = 45.",
+            "每行求一位商，小數點與被除數的小數點對齊，需要時在末尾補 0。45 ÷ 12 ＝ 3.75。驗算：3.75 × 12 ＝ 45。"
           ],
           "calc": [
             "div",
@@ -786,8 +786,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Share each place in turn. Exchange a remainder for smaller units.",
-            "逐個數位分，將餘量換成較小單位。"
+            "Share 45 among 12 groups. When a remainder is left, trade it for ten times as many units of the next smaller place.",
+            "把 45 平分成 12 份。若有餘數，就把它換成下一個較小數位的單位再分。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -804,8 +804,8 @@ window.MathQuizP6Data={
           ],
           "answer": "2.1",
           "feedback": [
-            "8.4 ÷ 4 = 2.1. Multiply the quotient by the divisor to check.",
-            "8.4 ÷ 4 = 2.1。用商乘除數核對。"
+            "Each row gives a digit. Place the decimal point directly below the one in 8.4, adding zeros if needed. 8.4 ÷ 4 = 2.1. Check 2.1 × 4 = 8.4.",
+            "每行求一位商，小數點與被除數的小數點對齊，需要時在末尾補 0。8.4 ÷ 4 ＝ 2.1。驗算：2.1 × 4 ＝ 8.4。"
           ],
           "calc": [
             "div",
@@ -818,8 +818,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Share each place in turn. Exchange a remainder for smaller units.",
-            "逐個數位分，將餘量換成較小單位。"
+            "Share 8.4 among 4 groups. When a remainder is left, trade it for ten times as many units of the next smaller place.",
+            "把 8.4 平分成 4 份。若有餘數，就把它換成下一個較小數位的單位再分。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -834,8 +834,8 @@ window.MathQuizP6Data={
           ],
           "answer": "3.5",
           "feedback": [
-            "7 ÷ 2 = 3.5. Multiply the quotient by the divisor to check.",
-            "7 ÷ 2 = 3.5。用商乘除數核對。"
+            "Each row gives a digit. Place the decimal point directly below the one in 7, adding zeros if needed. 7 ÷ 2 = 3.5. Check 3.5 × 2 = 7.",
+            "每行求一位商，小數點與被除數的小數點對齊，需要時在末尾補 0。7 ÷ 2 ＝ 3.5。驗算：3.5 × 2 ＝ 7。"
           ],
           "calc": [
             "div",
@@ -848,8 +848,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Share each place in turn. Exchange a remainder for smaller units.",
-            "逐個數位分，將餘量換成較小單位。"
+            "Share 7 among 2 groups. When a remainder is left, trade it for ten times as many units of the next smaller place.",
+            "把 7 平分成 2 份。若有餘數，就把它換成下一個較小數位的單位再分。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -864,8 +864,8 @@ window.MathQuizP6Data={
           ],
           "answer": "2.1",
           "feedback": [
-            "12.6 ÷ 6 = 2.1. Multiply the quotient by the divisor to check.",
-            "12.6 ÷ 6 = 2.1。用商乘除數核對。"
+            "Each row gives a digit. Place the decimal point directly below the one in 12.6, adding zeros if needed. 12.6 ÷ 6 = 2.1. Check 2.1 × 6 = 12.6.",
+            "每行求一位商，小數點與被除數的小數點對齊，需要時在末尾補 0。12.6 ÷ 6 ＝ 2.1。驗算：2.1 × 6 ＝ 12.6。"
           ],
           "calc": [
             "div",
@@ -878,8 +878,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Share each place in turn. Exchange a remainder for smaller units.",
-            "逐個數位分，將餘量換成較小單位。"
+            "Share 12.6 among 6 groups. When a remainder is left, trade it for ten times as many units of the next smaller place.",
+            "把 12.6 平分成 6 份。若有餘數，就把它換成下一個較小數位的單位再分。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -896,8 +896,8 @@ window.MathQuizP6Data={
           ],
           "answer": "2.25",
           "feedback": [
-            "9 ÷ 4 = 2.25. Multiply the quotient by the divisor to check.",
-            "9 ÷ 4 = 2.25。用商乘除數核對。"
+            "Each row gives a digit. Place the decimal point directly below the one in 9, adding zeros if needed. 9 ÷ 4 = 2.25. Check 2.25 × 4 = 9.",
+            "每行求一位商，小數點與被除數的小數點對齊，需要時在末尾補 0。9 ÷ 4 ＝ 2.25。驗算：2.25 × 4 ＝ 9。"
           ],
           "calc": [
             "div",
@@ -910,8 +910,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Share each place in turn. Exchange a remainder for smaller units.",
-            "逐個數位分，將餘量換成較小單位。"
+            "Share 9 among 4 groups. When a remainder is left, trade it for ten times as many units of the next smaller place.",
+            "把 9 平分成 4 份。若有餘數，就把它換成下一個較小數位的單位再分。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -926,8 +926,8 @@ window.MathQuizP6Data={
           ],
           "answer": "0.12",
           "feedback": [
-            "0.84 ÷ 7 = 0.12. Multiply the quotient by the divisor to check.",
-            "0.84 ÷ 7 = 0.12。用商乘除數核對。"
+            "Each row gives a digit. Place the decimal point directly below the one in 0.84, adding zeros if needed. 0.84 ÷ 7 = 0.12. Check 0.12 × 7 = 0.84.",
+            "每行求一位商，小數點與被除數的小數點對齊，需要時在末尾補 0。0.84 ÷ 7 ＝ 0.12。驗算：0.12 × 7 ＝ 0.84。"
           ],
           "calc": [
             "div",
@@ -940,8 +940,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Share each place in turn. Exchange a remainder for smaller units.",
-            "逐個數位分，將餘量換成較小單位。"
+            "Share 0.84 among 7 groups. When a remainder is left, trade it for ten times as many units of the next smaller place.",
+            "把 0.84 平分成 7 份。若有餘數，就把它換成下一個較小數位的單位再分。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -956,8 +956,8 @@ window.MathQuizP6Data={
           ],
           "answer": "1.875",
           "feedback": [
-            "15 ÷ 8 = 1.875. Multiply the quotient by the divisor to check.",
-            "15 ÷ 8 = 1.875。用商乘除數核對。"
+            "Each row gives a digit. Place the decimal point directly below the one in 15, adding zeros if needed. 15 ÷ 8 = 1.875. Check 1.875 × 8 = 15.",
+            "每行求一位商，小數點與被除數的小數點對齊，需要時在末尾補 0。15 ÷ 8 ＝ 1.875。驗算：1.875 × 8 ＝ 15。"
           ],
           "calc": [
             "div",
@@ -970,8 +970,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Share each place in turn. Exchange a remainder for smaller units.",
-            "逐個數位分，將餘量換成較小單位。"
+            "Share 15 among 8 groups. When a remainder is left, trade it for ten times as many units of the next smaller place.",
+            "把 15 平分成 8 份。若有餘數，就把它換成下一個較小數位的單位再分。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -988,8 +988,8 @@ window.MathQuizP6Data={
           ],
           "answer": "2.1",
           "feedback": [
-            "25.2 ÷ 12 = 2.1. Multiply the quotient by the divisor to check.",
-            "25.2 ÷ 12 = 2.1。用商乘除數核對。"
+            "Each row gives a digit. Place the decimal point directly below the one in 25.2, adding zeros if needed. 25.2 ÷ 12 = 2.1. Check 2.1 × 12 = 25.2.",
+            "每行求一位商，小數點與被除數的小數點對齊，需要時在末尾補 0。25.2 ÷ 12 ＝ 2.1。驗算：2.1 × 12 ＝ 25.2。"
           ],
           "calc": [
             "div",
@@ -1002,8 +1002,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Share each place in turn. Exchange a remainder for smaller units.",
-            "逐個數位分，將餘量換成較小單位。"
+            "Share 25.2 among 12 groups. When a remainder is left, trade it for ten times as many units of the next smaller place.",
+            "把 25.2 平分成 12 份。若有餘數，就把它換成下一個較小數位的單位再分。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1018,8 +1018,8 @@ window.MathQuizP6Data={
           ],
           "answer": "0.51",
           "feedback": [
-            "4.08 ÷ 8 = 0.51. Multiply the quotient by the divisor to check.",
-            "4.08 ÷ 8 = 0.51。用商乘除數核對。"
+            "Each row gives a digit. Place the decimal point directly below the one in 4.08, adding zeros if needed. 4.08 ÷ 8 = 0.51. Check 0.51 × 8 = 4.08.",
+            "每行求一位商，小數點與被除數的小數點對齊，需要時在末尾補 0。4.08 ÷ 8 ＝ 0.51。驗算：0.51 × 8 ＝ 4.08。"
           ],
           "calc": [
             "div",
@@ -1032,8 +1032,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Share each place in turn. Exchange a remainder for smaller units.",
-            "逐個數位分，將餘量換成較小單位。"
+            "Share 4.08 among 8 groups. When a remainder is left, trade it for ten times as many units of the next smaller place.",
+            "把 4.08 平分成 8 份。若有餘數，就把它換成下一個較小數位的單位再分。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1048,8 +1048,8 @@ window.MathQuizP6Data={
           ],
           "answer": "2.625",
           "feedback": [
-            "63 ÷ 24 = 2.625. Multiply the quotient by the divisor to check.",
-            "63 ÷ 24 = 2.625。用商乘除數核對。"
+            "Each row gives a digit. Place the decimal point directly below the one in 63, adding zeros if needed. 63 ÷ 24 = 2.625. Check 2.625 × 24 = 63.",
+            "每行求一位商，小數點與被除數的小數點對齊，需要時在末尾補 0。63 ÷ 24 ＝ 2.625。驗算：2.625 × 24 ＝ 63。"
           ],
           "calc": [
             "div",
@@ -1062,8 +1062,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Share each place in turn. Exchange a remainder for smaller units.",
-            "逐個數位分，將餘量換成較小單位。"
+            "Share 63 among 24 groups. When a remainder is left, trade it for ten times as many units of the next smaller place.",
+            "把 63 平分成 24 份。若有餘數，就把它換成下一個較小數位的單位再分。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1098,8 +1098,8 @@ window.MathQuizP6Data={
           ],
           "answer": "12.6",
           "feedback": [
-            "7.56 ÷ 0.6 = 12.6. Multiply the quotient by the divisor to check.",
-            "7.56 ÷ 0.6 = 12.6。用商乘除數核對。"
+            "Scale both numbers by 10. The quotient stays the same. 75.6 ÷ 6 = 12.6. Check 12.6 × 0.6 = 7.56.",
+            "被除數和除數同乘 10，商不變。75.6 ÷ 6 ＝ 12.6。驗算：12.6 × 0.6 ＝ 7.56。"
           ],
           "calc": [
             "div",
@@ -1112,8 +1112,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Multiply both numbers by the same power of ten. The quotient stays the same.",
-            "兩個數同乘10、100或1000，商不變。"
+            "What power of ten makes 0.6 a whole number? Multiply 7.56 by that same number.",
+            "要把 0.6 變成整數，應乘 10 還是 100？把 7.56 也乘相同的數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1128,8 +1128,8 @@ window.MathQuizP6Data={
           ],
           "answer": "12",
           "feedback": [
-            "18 ÷ 1.5 = 12. Multiply the quotient by the divisor to check.",
-            "18 ÷ 1.5 = 12。用商乘除數核對。"
+            "Scale both numbers by 10. The quotient stays the same. 180 ÷ 15 = 12. Check 12 × 1.5 = 18.",
+            "被除數和除數同乘 10，商不變。180 ÷ 15 ＝ 12。驗算：12 × 1.5 ＝ 18。"
           ],
           "calc": [
             "div",
@@ -1142,8 +1142,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Multiply both numbers by the same power of ten. The quotient stays the same.",
-            "兩個數同乘10、100或1000，商不變。"
+            "What power of ten makes 1.5 a whole number? Multiply 18 by that same number.",
+            "要把 1.5 變成整數，應乘 10 還是 100？把 18 也乘相同的數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1160,8 +1160,8 @@ window.MathQuizP6Data={
           ],
           "answer": "9",
           "feedback": [
-            "3.6 ÷ 0.4 = 9. Multiply the quotient by the divisor to check.",
-            "3.6 ÷ 0.4 = 9。用商乘除數核對。"
+            "Scale both numbers by 10. The quotient stays the same. 36 ÷ 4 = 9. Check 9 × 0.4 = 3.6.",
+            "被除數和除數同乘 10，商不變。36 ÷ 4 ＝ 9。驗算：9 × 0.4 ＝ 3.6。"
           ],
           "calc": [
             "div",
@@ -1174,8 +1174,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Multiply both numbers by the same power of ten. The quotient stays the same.",
-            "兩個數同乘10、100或1000，商不變。"
+            "What power of ten makes 0.4 a whole number? Multiply 3.6 by that same number.",
+            "要把 0.4 變成整數，應乘 10 還是 100？把 3.6 也乘相同的數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1190,8 +1190,8 @@ window.MathQuizP6Data={
           ],
           "answer": "7",
           "feedback": [
-            "6.3 ÷ 0.9 = 7. Multiply the quotient by the divisor to check.",
-            "6.3 ÷ 0.9 = 7。用商乘除數核對。"
+            "Scale both numbers by 10. The quotient stays the same. 63 ÷ 9 = 7. Check 7 × 0.9 = 6.3.",
+            "被除數和除數同乘 10，商不變。63 ÷ 9 ＝ 7。驗算：7 × 0.9 ＝ 6.3。"
           ],
           "calc": [
             "div",
@@ -1204,8 +1204,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Multiply both numbers by the same power of ten. The quotient stays the same.",
-            "兩個數同乘10、100或1000，商不變。"
+            "What power of ten makes 0.9 a whole number? Multiply 6.3 by that same number.",
+            "要把 0.9 變成整數，應乘 10 還是 100？把 6.3 也乘相同的數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1220,8 +1220,8 @@ window.MathQuizP6Data={
           ],
           "answer": "4",
           "feedback": [
-            "4.8 ÷ 1.2 = 4. Multiply the quotient by the divisor to check.",
-            "4.8 ÷ 1.2 = 4。用商乘除數核對。"
+            "Scale both numbers by 10. The quotient stays the same. 48 ÷ 12 = 4. Check 4 × 1.2 = 4.8.",
+            "被除數和除數同乘 10，商不變。48 ÷ 12 ＝ 4。驗算：4 × 1.2 ＝ 4.8。"
           ],
           "calc": [
             "div",
@@ -1234,8 +1234,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Multiply both numbers by the same power of ten. The quotient stays the same.",
-            "兩個數同乘10、100或1000，商不變。"
+            "What power of ten makes 1.2 a whole number? Multiply 4.8 by that same number.",
+            "要把 1.2 變成整數，應乘 10 還是 100？把 4.8 也乘相同的數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1252,8 +1252,8 @@ window.MathQuizP6Data={
           ],
           "answer": "36",
           "feedback": [
-            "8.64 ÷ 0.24 = 36. Multiply the quotient by the divisor to check.",
-            "8.64 ÷ 0.24 = 36。用商乘除數核對。"
+            "Scale both numbers by 100. The quotient stays the same. 864 ÷ 24 = 36. Check 36 × 0.24 = 8.64.",
+            "被除數和除數同乘 100，商不變。864 ÷ 24 ＝ 36。驗算：36 × 0.24 ＝ 8.64。"
           ],
           "calc": [
             "div",
@@ -1266,8 +1266,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Multiply both numbers by the same power of ten. The quotient stays the same.",
-            "兩個數同乘10、100或1000，商不變。"
+            "What power of ten makes 0.24 a whole number? Multiply 8.64 by that same number.",
+            "要把 0.24 變成整數，應乘 10 還是 100？把 8.64 也乘相同的數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1282,8 +1282,8 @@ window.MathQuizP6Data={
           ],
           "answer": "36",
           "feedback": [
-            "9 ÷ 0.25 = 36. Multiply the quotient by the divisor to check.",
-            "9 ÷ 0.25 = 36。用商乘除數核對。"
+            "Scale both numbers by 100. The quotient stays the same. 900 ÷ 25 = 36. Check 36 × 0.25 = 9.",
+            "被除數和除數同乘 100，商不變。900 ÷ 25 ＝ 36。驗算：36 × 0.25 ＝ 9。"
           ],
           "calc": [
             "div",
@@ -1296,8 +1296,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Multiply both numbers by the same power of ten. The quotient stays the same.",
-            "兩個數同乘10、100或1000，商不變。"
+            "What power of ten makes 0.25 a whole number? Multiply 9 by that same number.",
+            "要把 0.25 變成整數，應乘 10 還是 100？把 9 也乘相同的數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1312,8 +1312,8 @@ window.MathQuizP6Data={
           ],
           "answer": "0.9",
           "feedback": [
-            "0.72 ÷ 0.8 = 0.9. Multiply the quotient by the divisor to check.",
-            "0.72 ÷ 0.8 = 0.9。用商乘除數核對。"
+            "Scale both numbers by 10. The quotient stays the same. 7.2 ÷ 8 = 0.9. Check 0.9 × 0.8 = 0.72.",
+            "被除數和除數同乘 10，商不變。7.2 ÷ 8 ＝ 0.9。驗算：0.9 × 0.8 ＝ 0.72。"
           ],
           "calc": [
             "div",
@@ -1326,8 +1326,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Multiply both numbers by the same power of ten. The quotient stays the same.",
-            "兩個數同乘10、100或1000，商不變。"
+            "What power of ten makes 0.8 a whole number? Multiply 0.72 by that same number.",
+            "要把 0.8 變成整數，應乘 10 還是 100？把 0.72 也乘相同的數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1344,8 +1344,8 @@ window.MathQuizP6Data={
           ],
           "answer": "4.2",
           "feedback": [
-            "5.04 ÷ 1.2 = 4.2. Multiply the quotient by the divisor to check.",
-            "5.04 ÷ 1.2 = 4.2。用商乘除數核對。"
+            "Scale both numbers by 10. The quotient stays the same. 50.4 ÷ 12 = 4.2. Check 4.2 × 1.2 = 5.04.",
+            "被除數和除數同乘 10，商不變。50.4 ÷ 12 ＝ 4.2。驗算：4.2 × 1.2 ＝ 5.04。"
           ],
           "calc": [
             "div",
@@ -1358,8 +1358,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Multiply both numbers by the same power of ten. The quotient stays the same.",
-            "兩個數同乘10、100或1000，商不變。"
+            "What power of ten makes 1.2 a whole number? Multiply 5.04 by that same number.",
+            "要把 1.2 變成整數，應乘 10 還是 100？把 5.04 也乘相同的數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1374,8 +1374,8 @@ window.MathQuizP6Data={
           ],
           "answer": "7.5",
           "feedback": [
-            "4.2 ÷ 0.56 = 7.5. Multiply the quotient by the divisor to check.",
-            "4.2 ÷ 0.56 = 7.5。用商乘除數核對。"
+            "Scale both numbers by 100. The quotient stays the same. 420 ÷ 56 = 7.5. Check 7.5 × 0.56 = 4.2.",
+            "被除數和除數同乘 100，商不變。420 ÷ 56 ＝ 7.5。驗算：7.5 × 0.56 ＝ 4.2。"
           ],
           "calc": [
             "div",
@@ -1388,8 +1388,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Multiply both numbers by the same power of ten. The quotient stays the same.",
-            "兩個數同乘10、100或1000，商不變。"
+            "What power of ten makes 0.56 a whole number? Multiply 4.2 by that same number.",
+            "要把 0.56 變成整數，應乘 10 還是 100？把 4.2 也乘相同的數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1404,8 +1404,8 @@ window.MathQuizP6Data={
           ],
           "answer": "37.5",
           "feedback": [
-            "6 ÷ 0.16 = 37.5. Multiply the quotient by the divisor to check.",
-            "6 ÷ 0.16 = 37.5。用商乘除數核對。"
+            "Scale both numbers by 100. The quotient stays the same. 600 ÷ 16 = 37.5. Check 37.5 × 0.16 = 6.",
+            "被除數和除數同乘 100，商不變。600 ÷ 16 ＝ 37.5。驗算：37.5 × 0.16 ＝ 6。"
           ],
           "calc": [
             "div",
@@ -1418,8 +1418,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Multiply both numbers by the same power of ten. The quotient stays the same.",
-            "兩個數同乘10、100或1000，商不變。"
+            "What power of ten makes 0.16 a whole number? Multiply 6 by that same number.",
+            "要把 0.16 變成整數，應乘 10 還是 100？把 6 也乘相同的數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1454,8 +1454,8 @@ window.MathQuizP6Data={
           ],
           "answer": "1.17",
           "feedback": [
-            "7 ÷ 6 ≈ 1.17. Keep the unrounded value until this final step.",
-            "7 ÷ 6 ≈ 1.17。保留未取近似值的數，直到最後一步。"
+            "7 ÷ 6 = 1.166…. The next digit is 6. Round up, carrying if needed. Write 1.17.",
+            "7 ÷ 6 ＝ 1.166…。下一位是 6，要進一，滿十再進位。寫成 1.17。"
           ],
           "calc": [
             "div",
@@ -1470,8 +1470,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Use the next digit to round. Write ≈ for a rounded answer.",
-            "用下一位數字四捨五入，近似答案用≈表示。"
+            "For 7 ÷ 6, work out digit 3 after the point before rounding. Keep the requested number of places.",
+            "計算 7 ÷ 6 時，先算到小數點後第 3 位，再按指定的小數位數四捨五入。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1486,8 +1486,8 @@ window.MathQuizP6Data={
           ],
           "answer": "0.4",
           "feedback": [
-            "4 ÷ 9 ≈ 0.4. Keep the unrounded value until this final step.",
-            "4 ÷ 9 ≈ 0.4。保留未取近似值的數，直到最後一步。"
+            "4 ÷ 9 = 0.44…. The next digit is 4. Keep the last required digit. Write 0.4.",
+            "4 ÷ 9 ＝ 0.44…。下一位是 4，保留位不變。寫成 0.4。"
           ],
           "calc": [
             "div",
@@ -1502,8 +1502,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Use the next digit to round. Write ≈ for a rounded answer.",
-            "用下一位數字四捨五入，近似答案用≈表示。"
+            "For 4 ÷ 9, work out digit 2 after the point before rounding. Keep the requested number of places.",
+            "計算 4 ÷ 9 時，先算到小數點後第 2 位，再按指定的小數位數四捨五入。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1520,8 +1520,8 @@ window.MathQuizP6Data={
           ],
           "answer": "2.67",
           "feedback": [
-            "8 ÷ 3 ≈ 2.67. Keep the unrounded value until this final step.",
-            "8 ÷ 3 ≈ 2.67。保留未取近似值的數，直到最後一步。"
+            "8 ÷ 3 = 2.666…. The next digit is 6. Round up, carrying if needed. Write 2.67.",
+            "8 ÷ 3 ＝ 2.666…。下一位是 6，要進一，滿十再進位。寫成 2.67。"
           ],
           "calc": [
             "div",
@@ -1536,8 +1536,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Use the next digit to round. Write ≈ for a rounded answer.",
-            "用下一位數字四捨五入，近似答案用≈表示。"
+            "For 8 ÷ 3, work out digit 3 after the point before rounding. Keep the requested number of places.",
+            "計算 8 ÷ 3 時，先算到小數點後第 3 位，再按指定的小數位數四捨五入。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1552,8 +1552,8 @@ window.MathQuizP6Data={
           ],
           "answer": "1.1",
           "feedback": [
-            "9 ÷ 8 ≈ 1.1. Keep the unrounded value until this final step.",
-            "9 ÷ 8 ≈ 1.1。保留未取近似值的數，直到最後一步。"
+            "9 ÷ 8 = 1.12…. The next digit is 2. Keep the last required digit. Write 1.1.",
+            "9 ÷ 8 ＝ 1.12…。下一位是 2，保留位不變。寫成 1.1。"
           ],
           "calc": [
             "div",
@@ -1568,8 +1568,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Use the next digit to round. Write ≈ for a rounded answer.",
-            "用下一位數字四捨五入，近似答案用≈表示。"
+            "For 9 ÷ 8, work out digit 2 after the point before rounding. Keep the requested number of places.",
+            "計算 9 ÷ 8 時，先算到小數點後第 2 位，再按指定的小數位數四捨五入。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1584,8 +1584,8 @@ window.MathQuizP6Data={
           ],
           "answer": "0.29",
           "feedback": [
-            "2 ÷ 7 ≈ 0.29. Keep the unrounded value until this final step.",
-            "2 ÷ 7 ≈ 0.29。保留未取近似值的數，直到最後一步。"
+            "2 ÷ 7 = 0.285…. The next digit is 5. Round up, carrying if needed. Write 0.29.",
+            "2 ÷ 7 ＝ 0.285…。下一位是 5，要進一，滿十再進位。寫成 0.29。"
           ],
           "calc": [
             "div",
@@ -1600,8 +1600,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Use the next digit to round. Write ≈ for a rounded answer.",
-            "用下一位數字四捨五入，近似答案用≈表示。"
+            "For 2 ÷ 7, work out digit 3 after the point before rounding. Keep the requested number of places.",
+            "計算 2 ÷ 7 時，先算到小數點後第 3 位，再按指定的小數位數四捨五入。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1618,8 +1618,8 @@ window.MathQuizP6Data={
           ],
           "answer": "0.63",
           "feedback": [
-            "5 ÷ 8 ≈ 0.63. Keep the unrounded value until this final step.",
-            "5 ÷ 8 ≈ 0.63。保留未取近似值的數，直到最後一步。"
+            "5 ÷ 8 = 0.625. The next digit is 5. Round up, carrying if needed. Write 0.63.",
+            "5 ÷ 8 ＝ 0.625。下一位是 5，要進一，滿十再進位。寫成 0.63。"
           ],
           "calc": [
             "div",
@@ -1634,8 +1634,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Use the next digit to round. Write ≈ for a rounded answer.",
-            "用下一位數字四捨五入，近似答案用≈表示。"
+            "For 5 ÷ 8, work out digit 3 after the point before rounding. Keep the requested number of places.",
+            "計算 5 ÷ 8 時，先算到小數點後第 3 位，再按指定的小數位數四捨五入。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1650,8 +1650,8 @@ window.MathQuizP6Data={
           ],
           "answer": "0.69",
           "feedback": [
-            "11 ÷ 16 ≈ 0.69. Keep the unrounded value until this final step.",
-            "11 ÷ 16 ≈ 0.69。保留未取近似值的數，直到最後一步。"
+            "11 ÷ 16 = 0.687…. The next digit is 7. Round up, carrying if needed. Write 0.69.",
+            "11 ÷ 16 ＝ 0.687…。下一位是 7，要進一，滿十再進位。寫成 0.69。"
           ],
           "calc": [
             "div",
@@ -1666,8 +1666,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Use the next digit to round. Write ≈ for a rounded answer.",
-            "用下一位數字四捨五入，近似答案用≈表示。"
+            "For 11 ÷ 16, work out digit 3 after the point before rounding. Keep the requested number of places.",
+            "計算 11 ÷ 16 時，先算到小數點後第 3 位，再按指定的小數位數四捨五入。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1682,8 +1682,8 @@ window.MathQuizP6Data={
           ],
           "answer": "1.00",
           "feedback": [
-            "2.99 ÷ 3 ≈ 1.00. Keep the unrounded value until this final step.",
-            "2.99 ÷ 3 ≈ 1.00。保留未取近似值的數，直到最後一步。"
+            "2.99 ÷ 3 = 0.996…. The next digit is 6. Round up, carrying if needed. Write 1.00 with the final zero.",
+            "2.99 ÷ 3 ＝ 0.996…。下一位是 6，要進一，滿十再進位。寫成 1.00，末尾的 0 要保留。"
           ],
           "calc": [
             "div",
@@ -1698,8 +1698,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Use the next digit to round. Write ≈ for a rounded answer.",
-            "用下一位數字四捨五入，近似答案用≈表示。"
+            "For 2.99 ÷ 3, work out digit 3 after the point before rounding. Keep the requested number of places.",
+            "計算 2.99 ÷ 3 時，先算到小數點後第 3 位，再按指定的小數位數四捨五入。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1716,8 +1716,8 @@ window.MathQuizP6Data={
           ],
           "answer": "0.0",
           "feedback": [
-            "0.04 ÷ 3 ≈ 0.0. Keep the unrounded value until this final step.",
-            "0.04 ÷ 3 ≈ 0.0。保留未取近似值的數，直到最後一步。"
+            "0.04 ÷ 3 = 0.01…. The next digit is 1. Keep the last required digit. Write 0.0 with the final zero.",
+            "0.04 ÷ 3 ＝ 0.01…。下一位是 1，保留位不變。寫成 0.0，末尾的 0 要保留。"
           ],
           "calc": [
             "div",
@@ -1732,8 +1732,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Use the next digit to round. Write ≈ for a rounded answer.",
-            "用下一位數字四捨五入，近似答案用≈表示。"
+            "For 0.04 ÷ 3, work out digit 2 after the point before rounding. Keep the requested number of places.",
+            "計算 0.04 ÷ 3 時，先算到小數點後第 2 位，再按指定的小數位數四捨五入。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1748,8 +1748,8 @@ window.MathQuizP6Data={
           ],
           "answer": "0.13",
           "feedback": [
-            "1 ÷ 8 ≈ 0.13. Keep the unrounded value until this final step.",
-            "1 ÷ 8 ≈ 0.13。保留未取近似值的數，直到最後一步。"
+            "1 ÷ 8 = 0.125. The next digit is 5. Round up, carrying if needed. Write 0.13.",
+            "1 ÷ 8 ＝ 0.125。下一位是 5，要進一，滿十再進位。寫成 0.13。"
           ],
           "calc": [
             "div",
@@ -1764,8 +1764,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Use the next digit to round. Write ≈ for a rounded answer.",
-            "用下一位數字四捨五入，近似答案用≈表示。"
+            "For 1 ÷ 8, work out digit 3 after the point before rounding. Keep the requested number of places.",
+            "計算 1 ÷ 8 時，先算到小數點後第 3 位，再按指定的小數位數四捨五入。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1780,8 +1780,8 @@ window.MathQuizP6Data={
           ],
           "answer": "1.00",
           "feedback": [
-            "9.95 ÷ 10 ≈ 1.00. Keep the unrounded value until this final step.",
-            "9.95 ÷ 10 ≈ 1.00。保留未取近似值的數，直到最後一步。"
+            "9.95 ÷ 10 = 0.995. The next digit is 5. Round up, carrying if needed. Write 1.00 with the final zero.",
+            "9.95 ÷ 10 ＝ 0.995。下一位是 5，要進一，滿十再進位。寫成 1.00，末尾的 0 要保留。"
           ],
           "calc": [
             "div",
@@ -1796,8 +1796,8 @@ window.MathQuizP6Data={
           "objective": "6N1.3",
           "type": "decimal",
           "hint": [
-            "Use the next digit to round. Write ≈ for a rounded answer.",
-            "用下一位數字四捨五入，近似答案用≈表示。"
+            "For 9.95 ÷ 10, work out digit 3 after the point before rounding. Keep the requested number of places.",
+            "計算 9.95 ÷ 10 時，先算到小數點後第 3 位，再按指定的小數位數四捨五入。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1832,8 +1832,8 @@ window.MathQuizP6Data={
           ],
           "answer": "9.5",
           "feedback": [
-            "6.4 ÷ 0.8 + 1.5 = 9.5. Keep the stated order; do not round intermediate values.",
-            "6.4 ÷ 0.8 + 1.5 = 9.5。按運算次序計算，中途不取近似值。"
+            "Do brackets first. Multiplication and division have equal priority, so work from left to right. 6.4 ÷ 0.8 = 8. 8 + 1.5 = 9.5.",
+            "先算括號內的部分，乘除同級，由左至右計算。6.4 ÷ 0.8 = 8。8 + 1.5 = 9.5。"
           ],
           "calc": [
             "add",
@@ -1850,8 +1850,8 @@ window.MathQuizP6Data={
           "objective": "6N1.4",
           "type": "decimal",
           "hint": [
-            "Brackets first. Then × and ÷ from left to right, then + and −.",
-            "先括號；乘除由左至右，再算加減。"
+            "Find 6.4 ÷ 0.8 in the expression. What can you replace it with before doing the next operation?",
+            "在算式中找出 6.4 ÷ 0.8，先把這部分換成一個數，再做下一步。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1866,8 +1866,8 @@ window.MathQuizP6Data={
           ],
           "answer": "20",
           "feedback": [
-            "(4.5 + 1.5) ÷ 0.3 = 20. Keep the stated order; do not round intermediate values.",
-            "(4.5 + 1.5) ÷ 0.3 = 20。按運算次序計算，中途不取近似值。"
+            "Do brackets first. Multiplication and division have equal priority, so work from left to right. 4.5 + 1.5 = 6. 6 ÷ 0.3 = 20.",
+            "先算括號內的部分，乘除同級，由左至右計算。4.5 + 1.5 = 6。6 ÷ 0.3 = 20。"
           ],
           "calc": [
             "div",
@@ -1884,8 +1884,8 @@ window.MathQuizP6Data={
           "objective": "6N1.4",
           "type": "decimal",
           "hint": [
-            "Brackets first. Then × and ÷ from left to right, then + and −.",
-            "先括號；乘除由左至右，再算加減。"
+            "Find 4.5 + 1.5 in the expression. What can you replace it with before doing the next operation?",
+            "在算式中找出 4.5 + 1.5，先把這部分換成一個數，再做下一步。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1902,8 +1902,8 @@ window.MathQuizP6Data={
           ],
           "answer": "8.4",
           "feedback": [
-            "2.4 + 3.6 ÷ 0.6 = 8.4. Keep the stated order; do not round intermediate values.",
-            "2.4 + 3.6 ÷ 0.6 = 8.4。按運算次序計算，中途不取近似值。"
+            "Do brackets first. Multiplication and division have equal priority, so work from left to right. 3.6 ÷ 0.6 = 6. 2.4 + 6 = 8.4.",
+            "先算括號內的部分，乘除同級，由左至右計算。3.6 ÷ 0.6 = 6。2.4 + 6 = 8.4。"
           ],
           "calc": [
             "add",
@@ -1920,8 +1920,8 @@ window.MathQuizP6Data={
           "objective": "6N1.4",
           "type": "decimal",
           "hint": [
-            "Brackets first. Then × and ÷ from left to right, then + and −.",
-            "先括號；乘除由左至右，再算加減。"
+            "Find 3.6 ÷ 0.6 in the expression. What can you replace it with before doing the next operation?",
+            "在算式中找出 3.6 ÷ 0.6，先把這部分換成一個數，再做下一步。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1936,8 +1936,8 @@ window.MathQuizP6Data={
           ],
           "answer": "9.5",
           "feedback": [
-            "8.4 ÷ 0.7 − 2.5 = 9.5. Keep the stated order; do not round intermediate values.",
-            "8.4 ÷ 0.7 − 2.5 = 9.5。按運算次序計算，中途不取近似值。"
+            "Do brackets first. Multiplication and division have equal priority, so work from left to right. 8.4 ÷ 0.7 = 12. 12 − 2.5 = 9.5.",
+            "先算括號內的部分，乘除同級，由左至右計算。8.4 ÷ 0.7 = 12。12 − 2.5 = 9.5。"
           ],
           "calc": [
             "sub",
@@ -1954,8 +1954,8 @@ window.MathQuizP6Data={
           "objective": "6N1.4",
           "type": "decimal",
           "hint": [
-            "Brackets first. Then × and ÷ from left to right, then + and −.",
-            "先括號；乘除由左至右，再算加減。"
+            "Find 8.4 ÷ 0.7 in the expression. What can you replace it with before doing the next operation?",
+            "在算式中找出 8.4 ÷ 0.7，先把這部分換成一個數，再做下一步。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1970,8 +1970,8 @@ window.MathQuizP6Data={
           ],
           "answer": "3",
           "feedback": [
-            "7.2 ÷ (1.8 + 0.6) = 3. Keep the stated order; do not round intermediate values.",
-            "7.2 ÷ (1.8 + 0.6) = 3。按運算次序計算，中途不取近似值。"
+            "Do brackets first. Multiplication and division have equal priority, so work from left to right. 1.8 + 0.6 = 2.4. 7.2 ÷ 2.4 = 3.",
+            "先算括號內的部分，乘除同級，由左至右計算。1.8 + 0.6 = 2.4。7.2 ÷ 2.4 = 3。"
           ],
           "calc": [
             "div",
@@ -1988,8 +1988,8 @@ window.MathQuizP6Data={
           "objective": "6N1.4",
           "type": "decimal",
           "hint": [
-            "Brackets first. Then × and ÷ from left to right, then + and −.",
-            "先括號；乘除由左至右，再算加減。"
+            "Find 1.8 + 0.6 in the expression. What can you replace it with before doing the next operation?",
+            "在算式中找出 1.8 + 0.6，先把這部分換成一個數，再做下一步。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2006,8 +2006,8 @@ window.MathQuizP6Data={
           ],
           "answer": "4",
           "feedback": [
-            "4.8 ÷ 0.6 × 0.5 = 4. Keep the stated order; do not round intermediate values.",
-            "4.8 ÷ 0.6 × 0.5 = 4。按運算次序計算，中途不取近似值。"
+            "Do brackets first. Multiplication and division have equal priority, so work from left to right. 4.8 ÷ 0.6 = 8. 8 × 0.5 = 4.",
+            "先算括號內的部分，乘除同級，由左至右計算。4.8 ÷ 0.6 = 8。8 × 0.5 = 4。"
           ],
           "calc": [
             "mul",
@@ -2024,8 +2024,8 @@ window.MathQuizP6Data={
           "objective": "6N1.4",
           "type": "decimal",
           "hint": [
-            "Brackets first. Then × and ÷ from left to right, then + and −.",
-            "先括號；乘除由左至右，再算加減。"
+            "Find 4.8 ÷ 0.6 in the expression. What can you replace it with before doing the next operation?",
+            "在算式中找出 4.8 ÷ 0.6，先把這部分換成一個數，再做下一步。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2040,8 +2040,8 @@ window.MathQuizP6Data={
           ],
           "answer": "4",
           "feedback": [
-            "(5.4 − 1.8) ÷ 0.9 = 4. Keep the stated order; do not round intermediate values.",
-            "(5.4 − 1.8) ÷ 0.9 = 4。按運算次序計算，中途不取近似值。"
+            "Do brackets first. Multiplication and division have equal priority, so work from left to right. 5.4 − 1.8 = 3.6. 3.6 ÷ 0.9 = 4.",
+            "先算括號內的部分，乘除同級，由左至右計算。5.4 − 1.8 = 3.6。3.6 ÷ 0.9 = 4。"
           ],
           "calc": [
             "div",
@@ -2058,8 +2058,8 @@ window.MathQuizP6Data={
           "objective": "6N1.4",
           "type": "decimal",
           "hint": [
-            "Brackets first. Then × and ÷ from left to right, then + and −.",
-            "先括號；乘除由左至右，再算加減。"
+            "Find 5.4 − 1.8 in the expression. What can you replace it with before doing the next operation?",
+            "在算式中找出 5.4 − 1.8，先把這部分換成一個數，再做下一步。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2074,8 +2074,8 @@ window.MathQuizP6Data={
           ],
           "answer": "5.1",
           "feedback": [
-            "3.6 + 2.4 ÷ 0.8 − 1.5 = 5.1. Keep the stated order; do not round intermediate values.",
-            "3.6 + 2.4 ÷ 0.8 − 1.5 = 5.1。按運算次序計算，中途不取近似值。"
+            "Do brackets first. Multiplication and division have equal priority, so work from left to right. 2.4 ÷ 0.8 = 3. 3.6 + 3 = 6.6. 6.6 − 1.5 = 5.1.",
+            "先算括號內的部分，乘除同級，由左至右計算。2.4 ÷ 0.8 = 3。3.6 + 3 = 6.6。6.6 − 1.5 = 5.1。"
           ],
           "calc": [
             "sub",
@@ -2096,8 +2096,8 @@ window.MathQuizP6Data={
           "objective": "6N1.4",
           "type": "decimal",
           "hint": [
-            "Brackets first. Then × and ÷ from left to right, then + and −.",
-            "先括號；乘除由左至右，再算加減。"
+            "Find 2.4 ÷ 0.8 in the expression. What can you replace it with before doing the next operation?",
+            "在算式中找出 2.4 ÷ 0.8，先把這部分換成一個數，再做下一步。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2114,8 +2114,8 @@ window.MathQuizP6Data={
           ],
           "answer": "30",
           "feedback": [
-            "6.3 ÷ 0.7 ÷ 0.3 = 30. Keep the stated order; do not round intermediate values.",
-            "6.3 ÷ 0.7 ÷ 0.3 = 30。按運算次序計算，中途不取近似值。"
+            "Do brackets first. Multiplication and division have equal priority, so work from left to right. 6.3 ÷ 0.7 = 9. 9 ÷ 0.3 = 30.",
+            "先算括號內的部分，乘除同級，由左至右計算。6.3 ÷ 0.7 = 9。9 ÷ 0.3 = 30。"
           ],
           "calc": [
             "div",
@@ -2132,8 +2132,8 @@ window.MathQuizP6Data={
           "objective": "6N1.4",
           "type": "decimal",
           "hint": [
-            "Brackets first. Then × and ÷ from left to right, then + and −.",
-            "先括號；乘除由左至右，再算加減。"
+            "Find 6.3 ÷ 0.7 in the expression. What can you replace it with before doing the next operation?",
+            "在算式中找出 6.3 ÷ 0.7，先把這部分換成一個數，再做下一步。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2148,8 +2148,8 @@ window.MathQuizP6Data={
           ],
           "answer": "8.6",
           "feedback": [
-            "2.5 × (3.6 ÷ 0.9) − 1.4 = 8.6. Keep the stated order; do not round intermediate values.",
-            "2.5 × (3.6 ÷ 0.9) − 1.4 = 8.6。按運算次序計算，中途不取近似值。"
+            "Do brackets first. Multiplication and division have equal priority, so work from left to right. 3.6 ÷ 0.9 = 4. 2.5 × 4 = 10. 10 − 1.4 = 8.6.",
+            "先算括號內的部分，乘除同級，由左至右計算。3.6 ÷ 0.9 = 4。2.5 × 4 = 10。10 − 1.4 = 8.6。"
           ],
           "calc": [
             "sub",
@@ -2170,8 +2170,8 @@ window.MathQuizP6Data={
           "objective": "6N1.4",
           "type": "decimal",
           "hint": [
-            "Brackets first. Then × and ÷ from left to right, then + and −.",
-            "先括號；乘除由左至右，再算加減。"
+            "Find 3.6 ÷ 0.9 in the expression. What can you replace it with before doing the next operation?",
+            "在算式中找出 3.6 ÷ 0.9，先把這部分換成一個數，再做下一步。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2186,8 +2186,8 @@ window.MathQuizP6Data={
           ],
           "answer": "5",
           "feedback": [
-            "(8.4 − 2.4) ÷ (0.5 + 0.7) = 5. Keep the stated order; do not round intermediate values.",
-            "(8.4 − 2.4) ÷ (0.5 + 0.7) = 5。按運算次序計算，中途不取近似值。"
+            "Do brackets first. Multiplication and division have equal priority, so work from left to right. 8.4 − 2.4 = 6. 0.5 + 0.7 = 1.2. 6 ÷ 1.2 = 5.",
+            "先算括號內的部分，乘除同級，由左至右計算。8.4 − 2.4 = 6。0.5 + 0.7 = 1.2。6 ÷ 1.2 = 5。"
           ],
           "calc": [
             "div",
@@ -2208,8 +2208,8 @@ window.MathQuizP6Data={
           "objective": "6N1.4",
           "type": "decimal",
           "hint": [
-            "Brackets first. Then × and ÷ from left to right, then + and −.",
-            "先括號；乘除由左至右，再算加減。"
+            "Find 8.4 − 2.4 in the expression. What can you replace it with before doing the next operation?",
+            "在算式中找出 8.4 − 2.4，先把這部分換成一個數，再做下一步。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2255,8 +2255,8 @@ window.MathQuizP6Data={
             ]
           ],
           "feedback": [
-            "6 cards cost $21; $3 remains. Another card would cost more than the leftover.",
-            "6張卡共$21，餘$3。餘款不足買多一張。"
+            "6 cards cost 6 × $3.5 = $21. Money left = $24 − $21 = $3. That is less than $3.5, so another card is out of reach.",
+            "6 張卡共需 6 × $3.5 ＝ $21。餘款 ＝ $24 − $21 ＝ $3，不足 $3.5，不能再多買一張。"
           ],
           "calc": [
             "purchase",
@@ -2269,8 +2269,8 @@ window.MathQuizP6Data={
           "lesson": "p6-leftovers",
           "objective": "6N1.5",
           "hint": [
-            "Count only whole items. Check: cost + leftover = starting money.",
-            "只計完整物件。核對：總價＋餘款＝原有金額。"
+            "Find a multiple of $3.5 just below $24. Would one more card take you over budget?",
+            "找出最接近而不超過 $24 的 $3.5 的倍數。多買一張會超支嗎？"
           ],
           "reasonLabel": [
             "Explain. You can say or draw it.",
@@ -2295,8 +2295,8 @@ window.MathQuizP6Data={
             ]
           ],
           "feedback": [
-            "6 cards cost $16.8; $1.2 remains. Another card would cost more than the leftover.",
-            "6張卡共$16.8，餘$1.2。餘款不足買多一張。"
+            "6 cards cost 6 × $2.8 = $16.8. Money left = $18 − $16.8 = $1.2. That is less than $2.8, so another card is out of reach.",
+            "6 張卡共需 6 × $2.8 ＝ $16.8。餘款 ＝ $18 − $16.8 ＝ $1.2，不足 $2.8，不能再多買一張。"
           ],
           "calc": [
             "purchase",
@@ -2309,8 +2309,8 @@ window.MathQuizP6Data={
           "lesson": "p6-leftovers",
           "objective": "6N1.5",
           "hint": [
-            "Count only whole items. Check: cost + leftover = starting money.",
-            "只計完整物件。核對：總價＋餘款＝原有金額。"
+            "Find a multiple of $2.8 just below $18. Would one more card take you over budget?",
+            "找出最接近而不超過 $18 的 $2.8 的倍數。多買一張會超支嗎？"
           ],
           "reasonLabel": [
             "Explain. You can say or draw it.",
@@ -2337,8 +2337,8 @@ window.MathQuizP6Data={
             ]
           ],
           "feedback": [
-            "7 cards cost $44.1; $1.9 remains. Another card would cost more than the leftover.",
-            "7張卡共$44.1，餘$1.9。餘款不足買多一張。"
+            "7 cards cost 7 × $6.3 = $44.1. Money left = $46 − $44.1 = $1.9. That is less than $6.3, so another card is out of reach.",
+            "7 張卡共需 7 × $6.3 ＝ $44.1。餘款 ＝ $46 − $44.1 ＝ $1.9，不足 $6.3，不能再多買一張。"
           ],
           "calc": [
             "purchase",
@@ -2351,8 +2351,8 @@ window.MathQuizP6Data={
           "lesson": "p6-leftovers",
           "objective": "6N1.5",
           "hint": [
-            "Count only whole items. Check: cost + leftover = starting money.",
-            "只計完整物件。核對：總價＋餘款＝原有金額。"
+            "Find a multiple of $6.3 just below $46. Would one more card take you over budget?",
+            "找出最接近而不超過 $46 的 $6.3 的倍數。多買一張會超支嗎？"
           ],
           "reasonLabel": [
             "Explain. You can say or draw it.",
@@ -2377,8 +2377,8 @@ window.MathQuizP6Data={
             ]
           ],
           "feedback": [
-            "8 cards cost $38.4; $0.6 remains. Another card would cost more than the leftover.",
-            "8張卡共$38.4，餘$0.6。餘款不足買多一張。"
+            "8 cards cost 8 × $4.8 = $38.4. Money left = $39 − $38.4 = $0.6. That is less than $4.8, so another card is out of reach.",
+            "8 張卡共需 8 × $4.8 ＝ $38.4。餘款 ＝ $39 − $38.4 ＝ $0.6，不足 $4.8，不能再多買一張。"
           ],
           "calc": [
             "purchase",
@@ -2391,8 +2391,8 @@ window.MathQuizP6Data={
           "lesson": "p6-leftovers",
           "objective": "6N1.5",
           "hint": [
-            "Count only whole items. Check: cost + leftover = starting money.",
-            "只計完整物件。核對：總價＋餘款＝原有金額。"
+            "Find a multiple of $4.8 just below $39. Would one more card take you over budget?",
+            "找出最接近而不超過 $39 的 $4.8 的倍數。多買一張會超支嗎？"
           ],
           "reasonLabel": [
             "Explain. You can say or draw it.",
@@ -2417,8 +2417,8 @@ window.MathQuizP6Data={
             ]
           ],
           "feedback": [
-            "11 cards cost $26.4; $0.6 remains. Another card would cost more than the leftover.",
-            "11張卡共$26.4，餘$0.6。餘款不足買多一張。"
+            "11 cards cost 11 × $2.4 = $26.4. Money left = $27 − $26.4 = $0.6. That is less than $2.4, so another card is out of reach.",
+            "11 張卡共需 11 × $2.4 ＝ $26.4。餘款 ＝ $27 − $26.4 ＝ $0.6，不足 $2.4，不能再多買一張。"
           ],
           "calc": [
             "purchase",
@@ -2431,8 +2431,8 @@ window.MathQuizP6Data={
           "lesson": "p6-leftovers",
           "objective": "6N1.5",
           "hint": [
-            "Count only whole items. Check: cost + leftover = starting money.",
-            "只計完整物件。核對：總價＋餘款＝原有金額。"
+            "Find a multiple of $2.4 just below $27. Would one more card take you over budget?",
+            "找出最接近而不超過 $27 的 $2.4 的倍數。多買一張會超支嗎？"
           ],
           "reasonLabel": [
             "Explain. You can say or draw it.",
@@ -2459,8 +2459,8 @@ window.MathQuizP6Data={
             ]
           ],
           "feedback": [
-            "6 cards cost $45; $3 remains. Another card would cost more than the leftover.",
-            "6張卡共$45，餘$3。餘款不足買多一張。"
+            "6 cards cost 6 × $7.5 = $45. Money left = $48 − $45 = $3. That is less than $7.5, so another card is out of reach.",
+            "6 張卡共需 6 × $7.5 ＝ $45。餘款 ＝ $48 − $45 ＝ $3，不足 $7.5，不能再多買一張。"
           ],
           "calc": [
             "purchase",
@@ -2473,8 +2473,8 @@ window.MathQuizP6Data={
           "lesson": "p6-leftovers",
           "objective": "6N1.5",
           "hint": [
-            "Count only whole items. Check: cost + leftover = starting money.",
-            "只計完整物件。核對：總價＋餘款＝原有金額。"
+            "Find a multiple of $7.5 just below $48. Would one more card take you over budget?",
+            "找出最接近而不超過 $48 的 $7.5 的倍數。多買一張會超支嗎？"
           ],
           "reasonLabel": [
             "Explain. You can say or draw it.",
@@ -2499,8 +2499,8 @@ window.MathQuizP6Data={
             ]
           ],
           "feedback": [
-            "12 cards cost $14.4; $0.6 remains. Another card would cost more than the leftover.",
-            "12張卡共$14.4，餘$0.6。餘款不足買多一張。"
+            "12 cards cost 12 × $1.2 = $14.4. Money left = $15 − $14.4 = $0.6. That is less than $1.2, so another card is out of reach.",
+            "12 張卡共需 12 × $1.2 ＝ $14.4。餘款 ＝ $15 − $14.4 ＝ $0.6，不足 $1.2，不能再多買一張。"
           ],
           "calc": [
             "purchase",
@@ -2513,8 +2513,8 @@ window.MathQuizP6Data={
           "lesson": "p6-leftovers",
           "objective": "6N1.5",
           "hint": [
-            "Count only whole items. Check: cost + leftover = starting money.",
-            "只計完整物件。核對：總價＋餘款＝原有金額。"
+            "Find a multiple of $1.2 just below $15. Would one more card take you over budget?",
+            "找出最接近而不超過 $15 的 $1.2 的倍數。多買一張會超支嗎？"
           ],
           "reasonLabel": [
             "Explain. You can say or draw it.",
@@ -2539,8 +2539,8 @@ window.MathQuizP6Data={
             ]
           ],
           "feedback": [
-            "6 cards cost $21.6; $1.4 remains. Another card would cost more than the leftover.",
-            "6張卡共$21.6，餘$1.4。餘款不足買多一張。"
+            "6 cards cost 6 × $3.6 = $21.6. Money left = $23 − $21.6 = $1.4. That is less than $3.6, so another card is out of reach.",
+            "6 張卡共需 6 × $3.6 ＝ $21.6。餘款 ＝ $23 − $21.6 ＝ $1.4，不足 $3.6，不能再多買一張。"
           ],
           "calc": [
             "purchase",
@@ -2553,8 +2553,8 @@ window.MathQuizP6Data={
           "lesson": "p6-leftovers",
           "objective": "6N1.5",
           "hint": [
-            "Count only whole items. Check: cost + leftover = starting money.",
-            "只計完整物件。核對：總價＋餘款＝原有金額。"
+            "Find a multiple of $3.6 just below $23. Would one more card take you over budget?",
+            "找出最接近而不超過 $23 的 $3.6 的倍數。多買一張會超支嗎？"
           ],
           "reasonLabel": [
             "Explain. You can say or draw it.",
@@ -2581,8 +2581,8 @@ window.MathQuizP6Data={
             ]
           ],
           "feedback": [
-            "7 cards cost $18.9; $0.1 remains. Another card would cost more than the leftover.",
-            "7張卡共$18.9，餘$0.1。餘款不足買多一張。"
+            "7 cards cost 7 × $2.7 = $18.9. Money left = $19 − $18.9 = $0.1. That is less than $2.7, so another card is out of reach.",
+            "7 張卡共需 7 × $2.7 ＝ $18.9。餘款 ＝ $19 − $18.9 ＝ $0.1，不足 $2.7，不能再多買一張。"
           ],
           "calc": [
             "purchase",
@@ -2595,8 +2595,8 @@ window.MathQuizP6Data={
           "lesson": "p6-leftovers",
           "objective": "6N1.5",
           "hint": [
-            "Count only whole items. Check: cost + leftover = starting money.",
-            "只計完整物件。核對：總價＋餘款＝原有金額。"
+            "Find a multiple of $2.7 just below $19. Would one more card take you over budget?",
+            "找出最接近而不超過 $19 的 $2.7 的倍數。多買一張會超支嗎？"
           ],
           "reasonLabel": [
             "Explain. You can say or draw it.",
@@ -2621,8 +2621,8 @@ window.MathQuizP6Data={
             ]
           ],
           "feedback": [
-            "6 cards cost $50.4; $7.6 remains. Another card would cost more than the leftover.",
-            "6張卡共$50.4，餘$7.6。餘款不足買多一張。"
+            "6 cards cost 6 × $8.4 = $50.4. Money left = $58 − $50.4 = $7.6. That is less than $8.4, so another card is out of reach.",
+            "6 張卡共需 6 × $8.4 ＝ $50.4。餘款 ＝ $58 − $50.4 ＝ $7.6，不足 $8.4，不能再多買一張。"
           ],
           "calc": [
             "purchase",
@@ -2635,8 +2635,8 @@ window.MathQuizP6Data={
           "lesson": "p6-leftovers",
           "objective": "6N1.5",
           "hint": [
-            "Count only whole items. Check: cost + leftover = starting money.",
-            "只計完整物件。核對：總價＋餘款＝原有金額。"
+            "Find a multiple of $8.4 just below $58. Would one more card take you over budget?",
+            "找出最接近而不超過 $58 的 $8.4 的倍數。多買一張會超支嗎？"
           ],
           "reasonLabel": [
             "Explain. You can say or draw it.",
@@ -2661,8 +2661,8 @@ window.MathQuizP6Data={
             ]
           ],
           "feedback": [
-            "8 cards cost $33.6; $1.4 remains. Another card would cost more than the leftover.",
-            "8張卡共$33.6，餘$1.4。餘款不足買多一張。"
+            "8 cards cost 8 × $4.2 = $33.6. Money left = $35 − $33.6 = $1.4. That is less than $4.2, so another card is out of reach.",
+            "8 張卡共需 8 × $4.2 ＝ $33.6。餘款 ＝ $35 − $33.6 ＝ $1.4，不足 $4.2，不能再多買一張。"
           ],
           "calc": [
             "purchase",
@@ -2675,8 +2675,8 @@ window.MathQuizP6Data={
           "lesson": "p6-leftovers",
           "objective": "6N1.5",
           "hint": [
-            "Count only whole items. Check: cost + leftover = starting money.",
-            "只計完整物件。核對：總價＋餘款＝原有金額。"
+            "Find a multiple of $4.2 just below $35. Would one more card take you over budget?",
+            "找出最接近而不超過 $35 的 $4.2 的倍數。多買一張會超支嗎？"
           ],
           "reasonLabel": [
             "Explain. You can say or draw it.",
@@ -2694,8 +2694,8 @@ window.MathQuizP6Data={
       ],
       "answer": "0.0713",
       "feedback": [
-        "71.3 ÷ 1000 = 0.0713. Multiply the quotient by the divisor to check.",
-        "71.3 ÷ 1000 = 0.0713。用商乘除數核對。"
+        "Dividing by 1000 moves every digit 3 places to the right in the table. Fill empty places with zeros. Check 0.0713 × 1000 = 71.3.",
+        "除以 1000，每個數字在數位表中向右移 3 位，空位補 0。驗算：0.0713 × 1000 ＝ 71.3。"
       ],
       "calc": [
         "div",
@@ -2708,8 +2708,8 @@ window.MathQuizP6Data={
       "objective": "6N1.1",
       "type": "decimal",
       "hint": [
-        "The digits move to smaller place values. Keep the place-holding zeros.",
-        "數字移到較小的數位，保留佔位的0。"
+        "Underline the ones digit in 71.3. How many zeros follow the 1 in 1000? Move each digit that many places towards smaller values.",
+        "在 71.3 的個位數字下畫線。1000 的 1 後面有多少個 0？把每個數字向較小的數位移動相同格數。"
       ],
       "requiredReason": false,
       "reasonLabel": [
@@ -2724,8 +2724,8 @@ window.MathQuizP6Data={
       ],
       "answer": "0.0409",
       "feedback": [
-        "0.409 ÷ 10 = 0.0409. Multiply the quotient by the divisor to check.",
-        "0.409 ÷ 10 = 0.0409。用商乘除數核對。"
+        "Dividing by 10 moves every digit 1 place to the right in the table. Fill empty places with zeros. Check 0.0409 × 10 = 0.409.",
+        "除以 10，每個數字在數位表中向右移 1 位，空位補 0。驗算：0.0409 × 10 ＝ 0.409。"
       ],
       "calc": [
         "div",
@@ -2738,8 +2738,8 @@ window.MathQuizP6Data={
       "objective": "6N1.1",
       "type": "decimal",
       "hint": [
-        "The digits move to smaller place values. Keep the place-holding zeros.",
-        "數字移到較小的數位，保留佔位的0。"
+        "Underline the ones digit in 0.409. How many zeros follow the 1 in 10? Move each digit that many places towards smaller values.",
+        "在 0.409 的個位數字下畫線。10 的 1 後面有多少個 0？把每個數字向較小的數位移動相同格數。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2754,8 +2754,8 @@ window.MathQuizP6Data={
       ],
       "answer": "57",
       "feedback": [
-        "0.057 ÷ 0.001 = 57. Multiply the quotient by the divisor to check.",
-        "0.057 ÷ 0.001 = 57。用商乘除數核對。"
+        "Each whole has 1000 units of size 0.001. Count them with 0.057 × 1000 = 57. Check 57 × 0.001 = 0.057.",
+        "每個 1 有 1000 個 0.001。所以 0.057 × 1000 ＝ 57。驗算：57 × 0.001 ＝ 0.057。"
       ],
       "calc": [
         "div",
@@ -2768,8 +2768,8 @@ window.MathQuizP6Data={
       "objective": "6N1.2",
       "type": "decimal",
       "hint": [
-        "How many small units fit? Dividing by 0.1 counts tenths.",
-        "能放多少個小單位？除以0.1就是數十分之一。"
+        "How many pieces of size 0.001 make one whole? Use that count for 0.057 wholes.",
+        "多少個 0.001 合成 1？想一想 0.057 裏有多少個這樣的小單位。"
       ],
       "requiredReason": false,
       "reasonLabel": [
@@ -2784,8 +2784,8 @@ window.MathQuizP6Data={
       ],
       "answer": "309",
       "feedback": [
-        "3.09 ÷ 0.01 = 309. Multiply the quotient by the divisor to check.",
-        "3.09 ÷ 0.01 = 309。用商乘除數核對。"
+        "Each whole has 100 units of size 0.01. Count them with 3.09 × 100 = 309. Check 309 × 0.01 = 3.09.",
+        "每個 1 有 100 個 0.01。所以 3.09 × 100 ＝ 309。驗算：309 × 0.01 ＝ 3.09。"
       ],
       "calc": [
         "div",
@@ -2798,8 +2798,8 @@ window.MathQuizP6Data={
       "objective": "6N1.2",
       "type": "decimal",
       "hint": [
-        "How many small units fit? Dividing by 0.1 counts tenths.",
-        "能放多少個小單位？除以0.1就是數十分之一。"
+        "How many pieces of size 0.01 make one whole? Use that count for 3.09 wholes.",
+        "多少個 0.01 合成 1？想一想 3.09 裏有多少個這樣的小單位。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2814,8 +2814,8 @@ window.MathQuizP6Data={
       ],
       "answer": "2.34",
       "feedback": [
-        "9.36 ÷ 4 = 2.34. Multiply the quotient by the divisor to check.",
-        "9.36 ÷ 4 = 2.34。用商乘除數核對。"
+        "Each row gives a digit. Place the decimal point directly below the one in 9.36, adding zeros if needed. 9.36 ÷ 4 = 2.34. Check 2.34 × 4 = 9.36.",
+        "每行求一位商，小數點與被除數的小數點對齊，需要時在末尾補 0。9.36 ÷ 4 ＝ 2.34。驗算：2.34 × 4 ＝ 9.36。"
       ],
       "calc": [
         "div",
@@ -2828,8 +2828,8 @@ window.MathQuizP6Data={
       "objective": "6N1.3",
       "type": "decimal",
       "hint": [
-        "Share each place in turn. Exchange a remainder for smaller units.",
-        "逐個數位分，將餘量換成較小單位。"
+        "Share 9.36 among 4 groups. When a remainder is left, trade it for ten times as many units of the next smaller place.",
+        "把 9.36 平分成 4 份。若有餘數，就把它換成下一個較小數位的單位再分。"
       ],
       "requiredReason": false,
       "reasonLabel": [
@@ -2844,8 +2844,8 @@ window.MathQuizP6Data={
       ],
       "answer": "2.875",
       "feedback": [
-        "23 ÷ 8 = 2.875. Multiply the quotient by the divisor to check.",
-        "23 ÷ 8 = 2.875。用商乘除數核對。"
+        "Each row gives a digit. Place the decimal point directly below the one in 23, adding zeros if needed. 23 ÷ 8 = 2.875. Check 2.875 × 8 = 23.",
+        "每行求一位商，小數點與被除數的小數點對齊，需要時在末尾補 0。23 ÷ 8 ＝ 2.875。驗算：2.875 × 8 ＝ 23。"
       ],
       "calc": [
         "div",
@@ -2858,8 +2858,8 @@ window.MathQuizP6Data={
       "objective": "6N1.3",
       "type": "decimal",
       "hint": [
-        "Share each place in turn. Exchange a remainder for smaller units.",
-        "逐個數位分，將餘量換成較小單位。"
+        "Share 23 among 8 groups. When a remainder is left, trade it for ten times as many units of the next smaller place.",
+        "把 23 平分成 8 份。若有餘數，就把它換成下一個較小數位的單位再分。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2874,8 +2874,8 @@ window.MathQuizP6Data={
       ],
       "answer": "10.2",
       "feedback": [
-        "7.14 ÷ 0.7 = 10.2. Multiply the quotient by the divisor to check.",
-        "7.14 ÷ 0.7 = 10.2。用商乘除數核對。"
+        "Scale both numbers by 10. The quotient stays the same. 71.4 ÷ 7 = 10.2. Check 10.2 × 0.7 = 7.14.",
+        "被除數和除數同乘 10，商不變。71.4 ÷ 7 ＝ 10.2。驗算：10.2 × 0.7 ＝ 7.14。"
       ],
       "calc": [
         "div",
@@ -2888,8 +2888,8 @@ window.MathQuizP6Data={
       "objective": "6N1.3",
       "type": "decimal",
       "hint": [
-        "Multiply both numbers by the same power of ten. The quotient stays the same.",
-        "兩個數同乘10、100或1000，商不變。"
+        "What power of ten makes 0.7 a whole number? Multiply 7.14 by that same number.",
+        "要把 0.7 變成整數，應乘 10 還是 100？把 7.14 也乘相同的數。"
       ],
       "requiredReason": false,
       "reasonLabel": [
@@ -2904,8 +2904,8 @@ window.MathQuizP6Data={
       ],
       "answer": "22.5",
       "feedback": [
-        "8.1 ÷ 0.36 = 22.5. Multiply the quotient by the divisor to check.",
-        "8.1 ÷ 0.36 = 22.5。用商乘除數核對。"
+        "Scale both numbers by 100. The quotient stays the same. 810 ÷ 36 = 22.5. Check 22.5 × 0.36 = 8.1.",
+        "被除數和除數同乘 100，商不變。810 ÷ 36 ＝ 22.5。驗算：22.5 × 0.36 ＝ 8.1。"
       ],
       "calc": [
         "div",
@@ -2918,8 +2918,8 @@ window.MathQuizP6Data={
       "objective": "6N1.3",
       "type": "decimal",
       "hint": [
-        "Multiply both numbers by the same power of ten. The quotient stays the same.",
-        "兩個數同乘10、100或1000，商不變。"
+        "What power of ten makes 0.36 a whole number? Multiply 8.1 by that same number.",
+        "要把 0.36 變成整數，應乘 10 還是 100？把 8.1 也乘相同的數。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2934,8 +2934,8 @@ window.MathQuizP6Data={
       ],
       "answer": "1.42",
       "feedback": [
-        "17 ÷ 12 ≈ 1.42. Keep the unrounded value until this final step.",
-        "17 ÷ 12 ≈ 1.42。保留未取近似值的數，直到最後一步。"
+        "17 ÷ 12 = 1.416…. The next digit is 6. Round up, carrying if needed. Write 1.42.",
+        "17 ÷ 12 ＝ 1.416…。下一位是 6，要進一，滿十再進位。寫成 1.42。"
       ],
       "calc": [
         "div",
@@ -2950,8 +2950,8 @@ window.MathQuizP6Data={
       "objective": "6N1.3",
       "type": "decimal",
       "hint": [
-        "Use the next digit to round. Write ≈ for a rounded answer.",
-        "用下一位數字四捨五入，近似答案用≈表示。"
+        "For 17 ÷ 12, work out digit 3 after the point before rounding. Keep the requested number of places.",
+        "計算 17 ÷ 12 時，先算到小數點後第 3 位，再按指定的小數位數四捨五入。"
       ],
       "requiredReason": false,
       "reasonLabel": [
@@ -2966,8 +2966,8 @@ window.MathQuizP6Data={
       ],
       "answer": "0.8",
       "feedback": [
-        "6.77 ÷ 8 ≈ 0.8. Keep the unrounded value until this final step.",
-        "6.77 ÷ 8 ≈ 0.8。保留未取近似值的數，直到最後一步。"
+        "6.77 ÷ 8 = 0.84…. The next digit is 4. Keep the last required digit. Write 0.8.",
+        "6.77 ÷ 8 ＝ 0.84…。下一位是 4，保留位不變。寫成 0.8。"
       ],
       "calc": [
         "div",
@@ -2982,8 +2982,8 @@ window.MathQuizP6Data={
       "objective": "6N1.3",
       "type": "decimal",
       "hint": [
-        "Use the next digit to round. Write ≈ for a rounded answer.",
-        "用下一位數字四捨五入，近似答案用≈表示。"
+        "For 6.77 ÷ 8, work out digit 2 after the point before rounding. Keep the requested number of places.",
+        "計算 6.77 ÷ 8 時，先算到小數點後第 2 位，再按指定的小數位數四捨五入。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2998,8 +2998,8 @@ window.MathQuizP6Data={
       ],
       "answer": "5.1",
       "feedback": [
-        "5.6 ÷ 0.7 × 0.4 + 1.9 = 5.1. Keep the stated order; do not round intermediate values.",
-        "5.6 ÷ 0.7 × 0.4 + 1.9 = 5.1。按運算次序計算，中途不取近似值。"
+        "Do brackets first. Multiplication and division have equal priority, so work from left to right. 5.6 ÷ 0.7 = 8. 8 × 0.4 = 3.2. 3.2 + 1.9 = 5.1.",
+        "先算括號內的部分，乘除同級，由左至右計算。5.6 ÷ 0.7 = 8。8 × 0.4 = 3.2。3.2 + 1.9 = 5.1。"
       ],
       "calc": [
         "add",
@@ -3020,8 +3020,8 @@ window.MathQuizP6Data={
       "objective": "6N1.4",
       "type": "decimal",
       "hint": [
-        "Brackets first. Then × and ÷ from left to right, then + and −.",
-        "先括號；乘除由左至右，再算加減。"
+        "Find 5.6 ÷ 0.7 in the expression. What can you replace it with before doing the next operation?",
+        "在算式中找出 5.6 ÷ 0.7，先把這部分換成一個數，再做下一步。"
       ],
       "requiredReason": false,
       "reasonLabel": [
@@ -3036,8 +3036,8 @@ window.MathQuizP6Data={
       ],
       "answer": "12.3",
       "feedback": [
-        "(7.8 − 1.8) ÷ 0.4 − 2.7 = 12.3. Keep the stated order; do not round intermediate values.",
-        "(7.8 − 1.8) ÷ 0.4 − 2.7 = 12.3。按運算次序計算，中途不取近似值。"
+        "Do brackets first. Multiplication and division have equal priority, so work from left to right. 7.8 − 1.8 = 6. 6 ÷ 0.4 = 15. 15 − 2.7 = 12.3.",
+        "先算括號內的部分，乘除同級，由左至右計算。7.8 − 1.8 = 6。6 ÷ 0.4 = 15。15 − 2.7 = 12.3。"
       ],
       "calc": [
         "sub",
@@ -3058,8 +3058,8 @@ window.MathQuizP6Data={
       "objective": "6N1.4",
       "type": "decimal",
       "hint": [
-        "Brackets first. Then × and ÷ from left to right, then + and −.",
-        "先括號；乘除由左至右，再算加減。"
+        "Find 7.8 − 1.8 in the expression. What can you replace it with before doing the next operation?",
+        "在算式中找出 7.8 − 1.8，先把這部分換成一個數，再做下一步。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3085,8 +3085,8 @@ window.MathQuizP6Data={
         ]
       ],
       "feedback": [
-        "8 cards cost $65.6; $1.4 remains. Another card would cost more than the leftover.",
-        "8張卡共$65.6，餘$1.4。餘款不足買多一張。"
+        "8 cards cost 8 × $8.2 = $65.6. Money left = $67 − $65.6 = $1.4. That is less than $8.2, so another card is out of reach.",
+        "8 張卡共需 8 × $8.2 ＝ $65.6。餘款 ＝ $67 − $65.6 ＝ $1.4，不足 $8.2，不能再多買一張。"
       ],
       "calc": [
         "purchase",
@@ -3099,8 +3099,8 @@ window.MathQuizP6Data={
       "lesson": "p6-leftovers",
       "objective": "6N1.5",
       "hint": [
-        "Count only whole items. Check: cost + leftover = starting money.",
-        "只計完整物件。核對：總價＋餘款＝原有金額。"
+        "Find a multiple of $8.2 just below $67. Would one more card take you over budget?",
+        "找出最接近而不超過 $67 的 $8.2 的倍數。多買一張會超支嗎？"
       ],
       "reasonLabel": [
         "Explain. You can say or draw it.",
@@ -3125,8 +3125,8 @@ window.MathQuizP6Data={
         ]
       ],
       "feedback": [
-        "7 cards cost $26.6; $2.4 remains. Another card would cost more than the leftover.",
-        "7張卡共$26.6，餘$2.4。餘款不足買多一張。"
+        "7 cards cost 7 × $3.8 = $26.6. Money left = $29 − $26.6 = $2.4. That is less than $3.8, so another card is out of reach.",
+        "7 張卡共需 7 × $3.8 ＝ $26.6。餘款 ＝ $29 − $26.6 ＝ $2.4，不足 $3.8，不能再多買一張。"
       ],
       "calc": [
         "purchase",
@@ -3139,8 +3139,8 @@ window.MathQuizP6Data={
       "lesson": "p6-leftovers",
       "objective": "6N1.5",
       "hint": [
-        "Count only whole items. Check: cost + leftover = starting money.",
-        "只計完整物件。核對：總價＋餘款＝原有金額。"
+        "Find a multiple of $3.8 just below $29. Would one more card take you over budget?",
+        "找出最接近而不超過 $29 的 $3.8 的倍數。多買一張會超支嗎？"
       ],
       "reasonLabel": [
         "Explain. You can say or draw it.",

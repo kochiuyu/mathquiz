@@ -65,16 +65,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-keepequal",
           "objective": "6A1.1",
           "hint": [
-            "Do the same operation on both sides. Keep the equality.",
-            "兩邊做相同運算，保持相等。"
+            "Which operation undoes + 1.5 in x+1.5? Keep the two sides balanced.",
+            "在 x+1.5 中，哪個運算能抵消「+ 1.5」？別忘記兩邊要保持相等。"
           ],
           "prompt": [
             "Solve 1 × x+1.5=4. Find x.",
             "解1 × x+1.5=4，求x。"
           ],
           "feedback": [
-            "x = 5/2. In 1*x+1.5=4, substitution gives 4 = 4.",
-            "x = 5/2。代入1*x+1.5=4，得4 = 4。"
+            "Apply each marked operation to both sides. x+1.5 = 4 → x = 2.5. Check by substitution. (2.5)+1.5 = 4.",
+            "兩邊同時做圖中標示的運算。x+1.5 ＝ 4 → x ＝ 2.5。代入驗算：(2.5)+1.5 = 4。"
           ]
         },
         {
@@ -91,16 +91,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-keepequal",
           "objective": "6A1.1",
           "hint": [
-            "Do the same operation on both sides. Keep the equality.",
-            "兩邊做相同運算，保持相等。"
+            "Which operation undoes − 3/4 in x−3/4? Keep the two sides balanced.",
+            "在 x−3/4 中，哪個運算能抵消「− 3/4」？別忘記兩邊要保持相等。"
           ],
           "prompt": [
             "Solve 1 × x-3/4=1/2. Find x.",
             "解1 × x-3/4=1/2，求x。"
           ],
           "feedback": [
-            "x = 5/4. In 1*x-3/4=1/2, substitution gives 1/2 = 1/2.",
-            "x = 5/4。代入1*x-3/4=1/2，得1/2 = 1/2。"
+            "Apply each marked operation to both sides. x−3/4 = 1/2 → x = 1.25. Check by substitution. (1.25)−3/4 = 1/2.",
+            "兩邊同時做圖中標示的運算。x−3/4 ＝ 1/2 → x ＝ 1.25。代入驗算：(1.25)−3/4 = 1/2。"
           ]
         }
       ],
@@ -119,16 +119,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-keepequal",
           "objective": "6A1.1",
           "hint": [
-            "Do the same operation on both sides. Keep the equality.",
-            "兩邊做相同運算，保持相等。"
+            "Which operation undoes + 0.4 in x+0.4? Keep the two sides balanced.",
+            "在 x+0.4 中，哪個運算能抵消「+ 0.4」？別忘記兩邊要保持相等。"
           ],
           "prompt": [
             "Solve 1 × x+0.4=2. Find x.",
             "解1 × x+0.4=2，求x。"
           ],
           "feedback": [
-            "x = 8/5. In 1*x+0.4=2, substitution gives 2 = 2.",
-            "x = 8/5。代入1*x+0.4=2，得2 = 2。"
+            "Apply each marked operation to both sides. x+0.4 = 2 → x = 1.6. Check by substitution. (1.6)+0.4 = 2.",
+            "兩邊同時做圖中標示的運算。x+0.4 ＝ 2 → x ＝ 1.6。代入驗算：(1.6)+0.4 = 2。"
           ]
         },
         {
@@ -145,16 +145,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-keepequal",
           "objective": "6A1.1",
           "hint": [
-            "Do the same operation on both sides. Keep the equality.",
-            "兩邊做相同運算，保持相等。"
+            "Which operation undoes − 1/2 in x−1/2? Keep the two sides balanced.",
+            "在 x−1/2 中，哪個運算能抵消「− 1/2」？別忘記兩邊要保持相等。"
           ],
           "prompt": [
             "Solve 1 × x-1/2=3. Find x.",
             "解1 × x-1/2=3，求x。"
           ],
           "feedback": [
-            "x = 7/2. In 1*x-1/2=3, substitution gives 3 = 3.",
-            "x = 7/2。代入1*x-1/2=3，得3 = 3。"
+            "Apply each marked operation to both sides. x−1/2 = 3 → x = 3.5. Check by substitution. (3.5)−1/2 = 3.",
+            "兩邊同時做圖中標示的運算。x−1/2 ＝ 3 → x ＝ 3.5。代入驗算：(3.5)−1/2 = 3。"
           ]
         },
         {
@@ -171,16 +171,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-keepequal",
           "objective": "6A1.1",
           "hint": [
-            "Do the same operation on both sides. Keep the equality.",
-            "兩邊做相同運算，保持相等。"
+            "Which operation undoes + 2/3 in x+2/3? Keep the two sides balanced.",
+            "在 x+2/3 中，哪個運算能抵消「+ 2/3」？別忘記兩邊要保持相等。"
           ],
           "prompt": [
             "Solve 1 × x+2/3=1. Find x.",
             "解1 × x+2/3=1，求x。"
           ],
           "feedback": [
-            "x = 1/3. In 1*x+2/3=1, substitution gives 1 = 1.",
-            "x = 1/3。代入1*x+2/3=1，得1 = 1。"
+            "Apply each marked operation to both sides. x+2/3 = 1 → x = 1/3. Check by substitution. (1/3)+2/3 = 1.",
+            "兩邊同時做圖中標示的運算。x+2/3 ＝ 1 → x ＝ 1/3。代入驗算：(1/3)+2/3 = 1。"
           ]
         }
       ],
@@ -392,16 +392,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo + or − first. Then divide both sides by the coefficient.",
-            "先處理加減，再把兩邊除以係數。"
+            "Which operation undoes + 0.7 in 0.5×x+0.7? Keep the two sides balanced.",
+            "在 0.5×x+0.7 中，哪個運算能抵消「+ 0.7」？別忘記兩邊要保持相等。"
           ],
           "prompt": [
             "Solve 0.5 × x+0.7=37/10. Find x.",
             "解0.5 × x+0.7=37/10，求x。"
           ],
           "feedback": [
-            "x = 6. In 0.5*x+0.7=37/10, substitution gives 37/10 = 37/10.",
-            "x = 6。代入0.5*x+0.7=37/10，得37/10 = 37/10。"
+            "Apply each marked operation to both sides. 0.5×x+0.7 = 37/10 → 0.5×x = 3 → x = 6. Check by substitution. 0.5×(6)+0.7 = 37/10.",
+            "兩邊同時做圖中標示的運算。0.5×x+0.7 ＝ 37/10 → 0.5×x ＝ 3 → x ＝ 6。代入驗算：0.5×(6)+0.7 = 37/10。"
           ]
         },
         {
@@ -418,16 +418,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo + or − first. Then divide both sides by the coefficient.",
-            "先處理加減，再把兩邊除以係數。"
+            "Which operation undoes − 1/3 in 2/3×x−1/3? Keep the two sides balanced.",
+            "在 2/3×x−1/3 中，哪個運算能抵消「− 1/3」？別忘記兩邊要保持相等。"
           ],
           "prompt": [
             "Solve 2/3 × x-1/3=3. Find x.",
             "解2/3 × x-1/3=3，求x。"
           ],
           "feedback": [
-            "x = 5. In 2/3*x-1/3=3, substitution gives 3 = 3.",
-            "x = 5。代入2/3*x-1/3=3，得3 = 3。"
+            "Apply each marked operation to both sides. 2/3×x−1/3 = 3 → 2/3×x = 10/3 → x = 5. Check by substitution. 2/3×(5)−1/3 = 3.",
+            "兩邊同時做圖中標示的運算。2/3×x−1/3 ＝ 3 → 2/3×x ＝ 10/3 → x ＝ 5。代入驗算：2/3×(5)−1/3 = 3。"
           ]
         }
       ],
@@ -446,16 +446,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo + or − first. Then divide both sides by the coefficient.",
-            "先處理加減，再把兩邊除以係數。"
+            "Which operation undoes + 0.4 in 0.2×x+0.4? Keep the two sides balanced.",
+            "在 0.2×x+0.4 中，哪個運算能抵消「+ 0.4」？別忘記兩邊要保持相等。"
           ],
           "prompt": [
             "Solve 0.2 × x+0.4=2. Find x.",
             "解0.2 × x+0.4=2，求x。"
           ],
           "feedback": [
-            "x = 8. In 0.2*x+0.4=2, substitution gives 2 = 2.",
-            "x = 8。代入0.2*x+0.4=2，得2 = 2。"
+            "Apply each marked operation to both sides. 0.2×x+0.4 = 2 → 0.2×x = 1.6 → x = 8. Check by substitution. 0.2×(8)+0.4 = 2.",
+            "兩邊同時做圖中標示的運算。0.2×x+0.4 ＝ 2 → 0.2×x ＝ 1.6 → x ＝ 8。代入驗算：0.2×(8)+0.4 = 2。"
           ]
         },
         {
@@ -472,16 +472,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo + or − first. Then divide both sides by the coefficient.",
-            "先處理加減，再把兩邊除以係數。"
+            "Which operation undoes − 1/4 in 1/2×x−1/4? Keep the two sides balanced.",
+            "在 1/2×x−1/4 中，哪個運算能抵消「− 1/4」？別忘記兩邊要保持相等。"
           ],
           "prompt": [
             "Solve 1/2 × x-1/4=7/4. Find x.",
             "解1/2 × x-1/4=7/4，求x。"
           ],
           "feedback": [
-            "x = 4. In 1/2*x-1/4=7/4, substitution gives 7/4 = 7/4.",
-            "x = 4。代入1/2*x-1/4=7/4，得7/4 = 7/4。"
+            "Apply each marked operation to both sides. 1/2×x−1/4 = 7/4 → 1/2×x = 2 → x = 4. Check by substitution. 1/2×(4)−1/4 = 7/4.",
+            "兩邊同時做圖中標示的運算。1/2×x−1/4 ＝ 7/4 → 1/2×x ＝ 2 → x ＝ 4。代入驗算：1/2×(4)−1/4 = 7/4。"
           ]
         },
         {
@@ -498,16 +498,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-coefficients",
           "objective": "6A1.1",
           "hint": [
-            "Undo + or − first. Then divide both sides by the coefficient.",
-            "先處理加減，再把兩邊除以係數。"
+            "Which operation undoes + 0.5 in 1.5×x+0.5? Keep the two sides balanced.",
+            "在 1.5×x+0.5 中，哪個運算能抵消「+ 0.5」？別忘記兩邊要保持相等。"
           ],
           "prompt": [
             "Solve 1.5 × x+0.5=5. Find x.",
             "解1.5 × x+0.5=5，求x。"
           ],
           "feedback": [
-            "x = 3. In 1.5*x+0.5=5, substitution gives 5 = 5.",
-            "x = 3。代入1.5*x+0.5=5，得5 = 5。"
+            "Apply each marked operation to both sides. 1.5×x+0.5 = 5 → 1.5×x = 4.5 → x = 3. Check by substitution. 1.5×(3)+0.5 = 5.",
+            "兩邊同時做圖中標示的運算。1.5×x+0.5 ＝ 5 → 1.5×x ＝ 4.5 → x ＝ 3。代入驗算：1.5×(3)+0.5 = 5。"
           ]
         }
       ],
@@ -719,16 +719,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-brackets",
           "objective": "6A1.1",
           "hint": [
-            "Divide both sides by the number outside the brackets first.",
-            "先把兩邊除以括號外的數。"
+            "Treat (x + 1.5) as one box. How can you remove the factor 0.5 outside it?",
+            "把 (x + 1.5) 看作一整格。怎樣消去括號外的因數 0.5？"
           ],
           "prompt": [
             "Solve 0.5 × (x+1.5)=3. Find x.",
             "解0.5 × (x+1.5)=3，求x。"
           ],
           "feedback": [
-            "x = 9/2. In 0.5*(x+1.5)=3, substitution gives 3 = 3.",
-            "x = 9/2。代入0.5*(x+1.5)=3，得3 = 3。"
+            "Apply each marked operation to both sides. 0.5×(x+1.5) = 3 → x+1.5 = 6 → x = 4.5. Check by substitution. 0.5×((4.5)+1.5) = 3.",
+            "兩邊同時做圖中標示的運算。0.5×(x+1.5) ＝ 3 → x+1.5 ＝ 6 → x ＝ 4.5。代入驗算：0.5×((4.5)+1.5) = 3。"
           ]
         },
         {
@@ -745,16 +745,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-brackets",
           "objective": "6A1.1",
           "hint": [
-            "Divide both sides by the number outside the brackets first.",
-            "先把兩邊除以括號外的數。"
+            "Treat (x − 2/3) as one box. How can you remove the factor 3/4 outside it?",
+            "把 (x − 2/3) 看作一整格。怎樣消去括號外的因數 3/4？"
           ],
           "prompt": [
             "Solve 3/4 × (x-2/3)=3. Find x.",
             "解3/4 × (x-2/3)=3，求x。"
           ],
           "feedback": [
-            "x = 14/3. In 3/4*(x-2/3)=3, substitution gives 3 = 3.",
-            "x = 14/3。代入3/4*(x-2/3)=3，得3 = 3。"
+            "Apply each marked operation to both sides. 3/4×(x−2/3) = 3 → x−2/3 = 4 → x = 14/3. Check by substitution. 3/4×((14/3)−2/3) = 3.",
+            "兩邊同時做圖中標示的運算。3/4×(x−2/3) ＝ 3 → x−2/3 ＝ 4 → x ＝ 14/3。代入驗算：3/4×((14/3)−2/3) = 3。"
           ]
         }
       ],
@@ -773,16 +773,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-brackets",
           "objective": "6A1.1",
           "hint": [
-            "Divide both sides by the number outside the brackets first.",
-            "先把兩邊除以括號外的數。"
+            "Treat (x + 0.4) as one box. How can you remove the factor 2 outside it?",
+            "把 (x + 0.4) 看作一整格。怎樣消去括號外的因數 2？"
           ],
           "prompt": [
             "Solve 2 × (x+0.4)=4. Find x.",
             "解2 × (x+0.4)=4，求x。"
           ],
           "feedback": [
-            "x = 8/5. In 2*(x+0.4)=4, substitution gives 4 = 4.",
-            "x = 8/5。代入2*(x+0.4)=4，得4 = 4。"
+            "Apply each marked operation to both sides. 2×(x+0.4) = 4 → x+0.4 = 2 → x = 1.6. Check by substitution. 2×((1.6)+0.4) = 4.",
+            "兩邊同時做圖中標示的運算。2×(x+0.4) ＝ 4 → x+0.4 ＝ 2 → x ＝ 1.6。代入驗算：2×((1.6)+0.4) = 4。"
           ]
         },
         {
@@ -799,16 +799,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-brackets",
           "objective": "6A1.1",
           "hint": [
-            "Divide both sides by the number outside the brackets first.",
-            "先把兩邊除以括號外的數。"
+            "Treat (x − 0.5) as one box. How can you remove the factor 3 outside it?",
+            "把 (x − 0.5) 看作一整格。怎樣消去括號外的因數 3？"
           ],
           "prompt": [
             "Solve 3 × (x-0.5)=6. Find x.",
             "解3 × (x-0.5)=6，求x。"
           ],
           "feedback": [
-            "x = 5/2. In 3*(x-0.5)=6, substitution gives 6 = 6.",
-            "x = 5/2。代入3*(x-0.5)=6，得6 = 6。"
+            "Apply each marked operation to both sides. 3×(x−0.5) = 6 → x−0.5 = 2 → x = 2.5. Check by substitution. 3×((2.5)−0.5) = 6.",
+            "兩邊同時做圖中標示的運算。3×(x−0.5) ＝ 6 → x−0.5 ＝ 2 → x ＝ 2.5。代入驗算：3×((2.5)−0.5) = 6。"
           ]
         },
         {
@@ -825,16 +825,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-brackets",
           "objective": "6A1.1",
           "hint": [
-            "Divide both sides by the number outside the brackets first.",
-            "先把兩邊除以括號外的數。"
+            "Treat (x + 1/4) as one box. How can you remove the factor 1/2 outside it?",
+            "把 (x + 1/4) 看作一整格。怎樣消去括號外的因數 1/2？"
           ],
           "prompt": [
             "Solve 1/2 × (x+1/4)=1. Find x.",
             "解1/2 × (x+1/4)=1，求x。"
           ],
           "feedback": [
-            "x = 7/4. In 1/2*(x+1/4)=1, substitution gives 1 = 1.",
-            "x = 7/4。代入1/2*(x+1/4)=1，得1 = 1。"
+            "Apply each marked operation to both sides. 1/2×(x+1/4) = 1 → x+1/4 = 2 → x = 1.75. Check by substitution. 1/2×((1.75)+1/4) = 1.",
+            "兩邊同時做圖中標示的運算。1/2×(x+1/4) ＝ 1 → x+1/4 ＝ 2 → x ＝ 1.75。代入驗算：1/2×((1.75)+1/4) = 1。"
           ]
         }
       ],
@@ -1046,16 +1046,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-liketerms",
           "objective": "6A1.1",
           "hint": [
-            "Combine the x terms on one side. Then divide both sides.",
-            "把同一邊的x項合併，再把兩邊同除。"
+            "Picture 2 equal boxes of x. The sign tells you what to do with the other 3 boxes.",
+            "想像有 2 盒，每盒有 x 件。看清楚運算符號，另外 3 盒應怎樣處理？"
           ],
           "prompt": [
             "Solve 2 × x+3 × x=6. Find x.",
             "解2 × x+3 × x=6，求x。"
           ],
           "feedback": [
-            "x = 6/5. In 2*x+3*x=6, substitution gives 6 = 6.",
-            "x = 6/5。代入2*x+3*x=6，得6 = 6。"
+            "Combine the x terms first. 2×x+3×x = 6 → 5×x = 6 → x = 1.2. Check by substitution. 2×(1.2)+3×(1.2) = 6.",
+            "先合併同類項。2×x+3×x ＝ 6 → 5×x ＝ 6 → x ＝ 1.2。代入驗算：2×(1.2)+3×(1.2) = 6。"
           ]
         },
         {
@@ -1072,16 +1072,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-liketerms",
           "objective": "6A1.1",
           "hint": [
-            "Combine the x terms on one side. Then divide both sides.",
-            "把同一邊的x項合併，再把兩邊同除。"
+            "Picture 7 equal boxes of x. The sign tells you what to do with the other 2 boxes.",
+            "想像有 7 盒，每盒有 x 件。看清楚運算符號，另外 2 盒應怎樣處理？"
           ],
           "prompt": [
             "Solve 7 × x-2 × x=15/4. Find x.",
             "解7 × x-2 × x=15/4，求x。"
           ],
           "feedback": [
-            "x = 3/4. In 7*x-2*x=15/4, substitution gives 15/4 = 15/4.",
-            "x = 3/4。代入7*x-2*x=15/4，得15/4 = 15/4。"
+            "Combine the x terms first. 7×x−2×x = 15/4 → 5×x = 15/4 → x = 0.75. Check by substitution. 7×(0.75)−2×(0.75) = 15/4.",
+            "先合併同類項。7×x−2×x ＝ 15/4 → 5×x ＝ 15/4 → x ＝ 0.75。代入驗算：7×(0.75)−2×(0.75) = 15/4。"
           ]
         }
       ],
@@ -1100,16 +1100,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-liketerms",
           "objective": "6A1.1",
           "hint": [
-            "Combine the x terms on one side. Then divide both sides.",
-            "把同一邊的x項合併，再把兩邊同除。"
+            "Picture 1 equal boxes of x. The sign tells you what to do with the other 2 boxes.",
+            "想像有 1 盒，每盒有 x 件。看清楚運算符號，另外 2 盒應怎樣處理？"
           ],
           "prompt": [
             "Solve 1 × x+2 × x=3/2. Find x.",
             "解1 × x+2 × x=3/2，求x。"
           ],
           "feedback": [
-            "x = 1/2. In 1*x+2*x=3/2, substitution gives 3/2 = 3/2.",
-            "x = 1/2。代入1*x+2*x=3/2，得3/2 = 3/2。"
+            "Combine the x terms first. x+2×x = 3/2 → 3×x = 3/2 → x = 0.5. Check by substitution. (0.5)+2×(0.5) = 3/2.",
+            "先合併同類項。x+2×x ＝ 3/2 → 3×x ＝ 3/2 → x ＝ 0.5。代入驗算：(0.5)+2×(0.5) = 3/2。"
           ]
         },
         {
@@ -1126,16 +1126,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-liketerms",
           "objective": "6A1.1",
           "hint": [
-            "Combine the x terms on one side. Then divide both sides.",
-            "把同一邊的x項合併，再把兩邊同除。"
+            "Picture 5 equal boxes of x. The sign tells you what to do with the other 2 boxes.",
+            "想像有 5 盒，每盒有 x 件。看清楚運算符號，另外 2 盒應怎樣處理？"
           ],
           "prompt": [
             "Solve 5 × x-2 × x=9/2. Find x.",
             "解5 × x-2 × x=9/2，求x。"
           ],
           "feedback": [
-            "x = 3/2. In 5*x-2*x=9/2, substitution gives 9/2 = 9/2.",
-            "x = 3/2。代入5*x-2*x=9/2，得9/2 = 9/2。"
+            "Combine the x terms first. 5×x−2×x = 9/2 → 3×x = 9/2 → x = 1.5. Check by substitution. 5×(1.5)−2×(1.5) = 9/2.",
+            "先合併同類項。5×x−2×x ＝ 9/2 → 3×x ＝ 9/2 → x ＝ 1.5。代入驗算：5×(1.5)−2×(1.5) = 9/2。"
           ]
         },
         {
@@ -1152,16 +1152,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-liketerms",
           "objective": "6A1.1",
           "hint": [
-            "Combine the x terms on one side. Then divide both sides.",
-            "把同一邊的x項合併，再把兩邊同除。"
+            "Picture 2 equal boxes of x. The sign tells you what to do with the other 4 boxes.",
+            "想像有 2 盒，每盒有 x 件。看清楚運算符號，另外 4 盒應怎樣處理？"
           ],
           "prompt": [
             "Solve 2 × x+4 × x=4. Find x.",
             "解2 × x+4 × x=4，求x。"
           ],
           "feedback": [
-            "x = 2/3. In 2*x+4*x=4, substitution gives 4 = 4.",
-            "x = 2/3。代入2*x+4*x=4，得4 = 4。"
+            "Combine the x terms first. 2×x+4×x = 4 → 6×x = 4 → x = 2/3. Check by substitution. 2×(2/3)+4×(2/3) = 4.",
+            "先合併同類項。2×x+4×x ＝ 4 → 6×x ＝ 4 → x ＝ 2/3。代入驗算：2×(2/3)+4×(2/3) = 4。"
           ]
         }
       ],
@@ -1374,16 +1374,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-originalamount",
           "objective": "6A1.2",
           "hint": [
-            "Let x be the original amount. Write the given relationship.",
-            "設原數為x，按題意列方程。"
+            "The given 15 m is only part of x. Express 3/5 as a fraction. How many equal parts make the whole?",
+            "已知的 15 米只是 x 的一部分。把 3/5 寫成分數，想想多少等份才是全長。"
           ],
           "prompt": [
             "3/5 of a ribbon is 15 m. Let x be its whole length in metres. Write an equation and find x.",
             "絲帶的3/5長15米。設全長為x米，列方程及求x。"
           ],
           "feedback": [
-            "x = 25 m. In 3/5*x+0=15, substitution gives 15 = 15.",
-            "x = 25 m。代入3/5*x+0=15，得15 = 15。"
+            "3 parts measure 15 m. One part is 15 ÷ 3 = 5 m. All 5 parts measure 25 m. Check by substitution. 3/5×(25) = 15.",
+            "3 份共長 15 米。每份長 15 ÷ 3 ＝ 5 米。5 份共長 25 米。代入驗算：3/5×(25) = 15。"
           ],
           "fields": [
             [
@@ -1415,16 +1415,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-originalamount",
           "objective": "6A1.2",
           "hint": [
-            "Let x be the original amount. Write the given relationship.",
-            "設原數為x，按題意列方程。"
+            "The given 14 m is only part of x. Express 40% as a fraction. How many equal parts make the whole?",
+            "已知的 14 米只是 x 的一部分。把 40% 寫成分數，想想多少等份才是全長。"
           ],
           "prompt": [
             "40% of a ribbon is 14 m. Let x be its whole length in metres. Write an equation and find x.",
             "絲帶的40%長14米。設全長為x米，列方程及求x。"
           ],
           "feedback": [
-            "x = 35 m. In 40%*x+0=14, substitution gives 14 = 14.",
-            "x = 35 m。代入40%*x+0=14，得14 = 14。"
+            "2 parts measure 14 m. One part is 14 ÷ 2 = 7 m. All 5 parts measure 35 m. Check by substitution. 40%×(35) = 14.",
+            "2 份共長 14 米。每份長 14 ÷ 2 ＝ 7 米。5 份共長 35 米。代入驗算：40%×(35) = 14。"
           ],
           "fields": [
             [
@@ -1458,16 +1458,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-originalamount",
           "objective": "6A1.2",
           "hint": [
-            "Let x be the original amount. Write the given relationship.",
-            "設原數為x，按題意列方程。"
+            "The given 9/2 m is only part of x. Express 1/4 as a fraction. How many equal parts make the whole?",
+            "已知的 9/2 米只是 x 的一部分。把 1/4 寫成分數，想想多少等份才是全長。"
           ],
           "prompt": [
             "1/4 of a ribbon is 9/2 m. Let x be its whole length in metres. Write an equation and find x.",
             "絲帶的1/4長9/2米。設全長為x米，列方程及求x。"
           ],
           "feedback": [
-            "x = 18 m. In 1/4*x+0=9/2, substitution gives 9/2 = 9/2.",
-            "x = 18 m。代入1/4*x+0=9/2，得9/2 = 9/2。"
+            "1 parts measure 9/2 m. One part is 9/2 ÷ 1 = 4.5 m. All 4 parts measure 18 m. Check by substitution. 1/4×(18) = 9/2.",
+            "1 份共長 9/2 米。每份長 9/2 ÷ 1 ＝ 4.5 米。4 份共長 18 米。代入驗算：1/4×(18) = 9/2。"
           ],
           "fields": [
             [
@@ -1499,16 +1499,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-originalamount",
           "objective": "6A1.2",
           "hint": [
-            "Let x be the original amount. Write the given relationship.",
-            "設原數為x，按題意列方程。"
+            "The given 66/5 m is only part of x. Express 0.6 as a fraction. How many equal parts make the whole?",
+            "已知的 66/5 米只是 x 的一部分。把 0.6 寫成分數，想想多少等份才是全長。"
           ],
           "prompt": [
             "0.6 of a ribbon is 66/5 m. Let x be its whole length in metres. Write an equation and find x.",
             "絲帶的0.6長66/5米。設全長為x米，列方程及求x。"
           ],
           "feedback": [
-            "x = 22 m. In 0.6*x+0=66/5, substitution gives 66/5 = 66/5.",
-            "x = 22 m。代入0.6*x+0=66/5，得66/5 = 66/5。"
+            "3 parts measure 66/5 m. One part is 66/5 ÷ 3 = 4.4 m. All 5 parts measure 22 m. Check by substitution. 0.6×(22) = 66/5.",
+            "3 份共長 66/5 米。每份長 66/5 ÷ 3 ＝ 4.4 米。5 份共長 22 米。代入驗算：0.6×(22) = 66/5。"
           ],
           "fields": [
             [
@@ -1540,16 +1540,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-originalamount",
           "objective": "6A1.2",
           "hint": [
-            "Let x be the original amount. Write the given relationship.",
-            "設原數為x，按題意列方程。"
+            "The given 21/2 m is only part of x. Express 75% as a fraction. How many equal parts make the whole?",
+            "已知的 21/2 米只是 x 的一部分。把 75% 寫成分數，想想多少等份才是全長。"
           ],
           "prompt": [
             "75% of a ribbon is 21/2 m. Let x be its whole length in metres. Write an equation and find x.",
             "絲帶的75%長21/2米。設全長為x米，列方程及求x。"
           ],
           "feedback": [
-            "x = 14 m. In 75%*x+0=21/2, substitution gives 21/2 = 21/2.",
-            "x = 14 m。代入75%*x+0=21/2，得21/2 = 21/2。"
+            "3 parts measure 21/2 m. One part is 21/2 ÷ 3 = 3.5 m. All 4 parts measure 14 m. Check by substitution. 75%×(14) = 21/2.",
+            "3 份共長 21/2 米。每份長 21/2 ÷ 3 ＝ 3.5 米。4 份共長 14 米。代入驗算：75%×(14) = 21/2。"
           ],
           "fields": [
             [
@@ -1869,16 +1869,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-shapeequation",
           "objective": "6A1.2",
           "hint": [
-            "Name the unknown length x. Use the perimeter or area rule.",
-            "設未知長度為x，用周界或面積公式列方程。"
+            "Imagine a second copy of the triangle. Together they have twice the area of 35/8 cm². Which lengths give that product?",
+            "把兩個相同三角形拼起來，面積是 35/8 平方厘米的兩倍。哪兩個長度相乘可得這個面積？"
           ],
           "prompt": [
             "A triangle has base 3.5 cm and area 35/8 cm². Its perpendicular height is x cm. Write an equation and find x.",
             "三角形底3.5厘米，面積35/8平方厘米，垂直高x厘米。列方程及求x。"
           ],
           "feedback": [
-            "x = 5/2 cm. In 7/4*x+0=35/8, substitution gives 35/8 = 35/8.",
-            "x = 5/2 cm。代入7/4*x+0=35/8，得35/8 = 35/8。"
+            "Half the base times the height gives the area. 7/4×x = 35/8 → x = 2.5 cm. Check by substitution. 7/4×(2.5) = 35/8.",
+            "底的一半乘高就是面積。7/4×x ＝ 35/8 → x ＝ 2.5 厘米。代入驗算：7/4×(2.5) = 35/8。"
           ],
           "fields": [
             [
@@ -1913,16 +1913,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-shapeequation",
           "objective": "6A1.2",
           "hint": [
-            "Name the unknown length x. Use the perimeter or area rule.",
-            "設未知長度為x，用周界或面積公式列方程。"
+            "Add the parallel lengths x and 2.5 cm. How does their average help you use the height?",
+            "把兩條平行邊的長度 x 和 2.5 厘米相加。怎樣利用平均長度和高求面積？"
           ],
           "prompt": [
             "A trapezium has parallel sides x cm and 2.5 cm, height 4.5 cm and area 99/8 cm². Write an equation and find x.",
             "梯形兩條平行邊長x厘米及2.5厘米，高4.5厘米，面積99/8平方厘米。列方程及求x。"
           ],
           "feedback": [
-            "x = 3 cm. In 9/4*(x+2.5)=99/8, substitution gives 99/8 = 99/8.",
-            "x = 3 cm。代入9/4*(x+2.5)=99/8，得99/8 = 99/8。"
+            "Multiply the sum of the parallel sides by half the height. 9/4×(x+2.5) = 99/8 → x+2.5 = 5.5 → x = 3 cm. Check by substitution. 9/4×((3)+2.5) = 99/8.",
+            "兩條平行邊的長度之和乘高的一半。9/4×(x+2.5) ＝ 99/8 → x+2.5 ＝ 5.5 → x ＝ 3 厘米。代入驗算：9/4×((3)+2.5) = 99/8。"
           ],
           "fields": [
             [
@@ -1959,16 +1959,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-shapeequation",
           "objective": "6A1.2",
           "hint": [
-            "Name the unknown length x. Use the perimeter or area rule.",
-            "設未知長度為x，用周界或面積公式列方程。"
+            "Trace the 12 cm boundary. How many times do you pass a side of length x?",
+            "沿着 12 厘米的周界走一圈，會經過多少條長 x 厘米的邊？"
           ],
           "prompt": [
             "A rectangle has width 2.5 cm and perimeter 12 cm. Its length is x cm. Write an equation and find x.",
             "長方形闊2.5厘米，周界12厘米，長x厘米。列方程及求x。"
           ],
           "feedback": [
-            "x = 7/2 cm. In 2*(x+2.5)=12, substitution gives 12 = 12.",
-            "x = 7/2 cm。代入2*(x+2.5)=12，得12 = 12。"
+            "The perimeter is two lengths plus two widths. 2×(x+2.5) = 12 → x+2.5 = 6 → x = 3.5 cm. Check by substitution. 2×((3.5)+2.5) = 12.",
+            "周界是兩條長和兩條闊的總和。2×(x+2.5) ＝ 12 → x+2.5 ＝ 6 → x ＝ 3.5 厘米。代入驗算：2×((3.5)+2.5) = 12。"
           ],
           "fields": [
             [
@@ -2003,16 +2003,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-shapeequation",
           "objective": "6A1.2",
           "hint": [
-            "Name the unknown length x. Use the perimeter or area rule.",
-            "設未知長度為x，用周界或面積公式列方程。"
+            "The area is 6 cm². Which length pairs with 1.5 cm in the product?",
+            "面積是 6 平方厘米。要把 1.5 厘米和哪一條邊的長度相乘？"
           ],
           "prompt": [
             "A rectangle has width 1.5 cm and area 6 cm². Its length is x cm. Write an equation and find x.",
             "長方形闊1.5厘米，面積6平方厘米，長x厘米。列方程及求x。"
           ],
           "feedback": [
-            "x = 4 cm. In 1.5*x+0=6, substitution gives 6 = 6.",
-            "x = 4 cm。代入1.5*x+0=6，得6 = 6。"
+            "Multiply length by width. 1.5×x = 6 → x = 4 cm. Check by substitution. 1.5×(4) = 6.",
+            "長乘闊就是面積。1.5×x ＝ 6 → x ＝ 4 厘米。代入驗算：1.5×(4) = 6。"
           ],
           "fields": [
             [
@@ -2047,16 +2047,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-shapeequation",
           "objective": "6A1.2",
           "hint": [
-            "Name the unknown length x. Use the perimeter or area rule.",
-            "設未知長度為x，用周界或面積公式列方程。"
+            "Imagine a second copy of the triangle. Together they have twice the area of 63/8 cm². Which lengths give that product?",
+            "把兩個相同三角形拼起來，面積是 63/8 平方厘米的兩倍。哪兩個長度相乘可得這個面積？"
           ],
           "prompt": [
             "A triangle has base 3.5 cm and area 63/8 cm². Its perpendicular height is x cm. Write an equation and find x.",
             "三角形底3.5厘米，面積63/8平方厘米，垂直高x厘米。列方程及求x。"
           ],
           "feedback": [
-            "x = 9/2 cm. In 7/4*x+0=63/8, substitution gives 63/8 = 63/8.",
-            "x = 9/2 cm。代入7/4*x+0=63/8，得63/8 = 63/8。"
+            "Half the base times the height gives the area. 7/4×x = 63/8 → x = 4.5 cm. Check by substitution. 7/4×(4.5) = 63/8.",
+            "底的一半乘高就是面積。7/4×x ＝ 63/8 → x ＝ 4.5 厘米。代入驗算：7/4×(4.5) = 63/8。"
           ],
           "fields": [
             [
@@ -2391,16 +2391,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Substitute into the original equation. Check both sides and units.",
-            "代入原方程，核對兩邊及單位。"
+            "The given 171/10 m is only part of x. Express 3/5 as a fraction. How many equal parts make the whole? Put your result back into the original equation.",
+            "已知的 171/10 米只是 x 的一部分。把 3/5 寫成分數，想想多少等份才是全長。把所得的數代回原方程核對。"
           ],
           "prompt": [
             "3/5 of a ribbon is 171/10 m. Let x be its whole length in metres. Write an equation and find x.",
             "絲帶的3/5長171/10米。設全長為x米，列方程及求x。"
           ],
           "feedback": [
-            "x = 57/2 m. In 3/5*x+0=171/10, substitution gives 171/10 = 171/10.",
-            "x = 57/2 m。代入3/5*x+0=171/10，得171/10 = 171/10。"
+            "3 parts measure 171/10 m. One part is 171/10 ÷ 3 = 5.7 m. All 5 parts measure 28.5 m. Check by substitution. 3/5×(28.5) = 171/10.",
+            "3 份共長 171/10 米。每份長 171/10 ÷ 3 ＝ 5.7 米。5 份共長 28.5 米。代入驗算：3/5×(28.5) = 171/10。"
           ],
           "fields": [
             [
@@ -2440,16 +2440,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Substitute into the original equation. Check both sides and units.",
-            "代入原方程，核對兩邊及單位。"
+            "Add the parallel lengths x and 2.5 cm. How does their average help you use the height? Put your result back into the original equation.",
+            "把兩條平行邊的長度 x 和 2.5 厘米相加。怎樣利用平均長度和高求面積？把所得的數代回原方程核對。"
           ],
           "prompt": [
             "A trapezium has parallel sides x cm and 2.5 cm, height 4.5 cm and area 207/16 cm². Write an equation and find x.",
             "梯形兩條平行邊長x厘米及2.5厘米，高4.5厘米，面積207/16平方厘米。列方程及求x。"
           ],
           "feedback": [
-            "x = 13/4 cm. In 9/4*(x+2.5)=207/16, substitution gives 207/16 = 207/16.",
-            "x = 13/4 cm。代入9/4*(x+2.5)=207/16，得207/16 = 207/16。"
+            "Multiply the sum of the parallel sides by half the height. 9/4×(x+2.5) = 207/16 → x+2.5 = 5.75 → x = 3.25 cm. Check by substitution. 9/4×((3.25)+2.5) = 207/16.",
+            "兩條平行邊的長度之和乘高的一半。9/4×(x+2.5) ＝ 207/16 → x+2.5 ＝ 5.75 → x ＝ 3.25 厘米。代入驗算：9/4×((3.25)+2.5) = 207/16。"
           ],
           "fields": [
             [
@@ -2488,16 +2488,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Substitute into the original equation. Check both sides and units.",
-            "代入原方程，核對兩邊及單位。"
+            "The given 43/8 m is only part of x. Express 1/4 as a fraction. How many equal parts make the whole? Put your result back into the original equation.",
+            "已知的 43/8 米只是 x 的一部分。把 1/4 寫成分數，想想多少等份才是全長。把所得的數代回原方程核對。"
           ],
           "prompt": [
             "1/4 of a ribbon is 43/8 m. Let x be its whole length in metres. Write an equation and find x.",
             "絲帶的1/4長43/8米。設全長為x米，列方程及求x。"
           ],
           "feedback": [
-            "x = 43/2 m. In 1/4*x+0=43/8, substitution gives 43/8 = 43/8.",
-            "x = 43/2 m。代入1/4*x+0=43/8，得43/8 = 43/8。"
+            "1 parts measure 43/8 m. One part is 43/8 ÷ 1 = 5.375 m. All 4 parts measure 21.5 m. Check by substitution. 1/4×(21.5) = 43/8.",
+            "1 份共長 43/8 米。每份長 43/8 ÷ 1 ＝ 5.375 米。4 份共長 21.5 米。代入驗算：1/4×(21.5) = 43/8。"
           ],
           "fields": [
             [
@@ -2537,16 +2537,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Substitute into the original equation. Check both sides and units.",
-            "代入原方程，核對兩邊及單位。"
+            "The area is 51/8 cm². Which length pairs with 1.5 cm in the product? Put your result back into the original equation.",
+            "面積是 51/8 平方厘米。要把 1.5 厘米和哪一條邊的長度相乘？把所得的數代回原方程核對。"
           ],
           "prompt": [
             "A rectangle has width 1.5 cm and area 51/8 cm². Its length is x cm. Write an equation and find x.",
             "長方形闊1.5厘米，面積51/8平方厘米，長x厘米。列方程及求x。"
           ],
           "feedback": [
-            "x = 17/4 cm. In 1.5*x+0=51/8, substitution gives 51/8 = 51/8.",
-            "x = 17/4 cm。代入1.5*x+0=51/8，得51/8 = 51/8。"
+            "Multiply length by width. 1.5×x = 51/8 → x = 4.25 cm. Check by substitution. 1.5×(4.25) = 51/8.",
+            "長乘闊就是面積。1.5×x ＝ 51/8 → x ＝ 4.25 厘米。代入驗算：1.5×(4.25) = 51/8。"
           ],
           "fields": [
             [
@@ -2583,16 +2583,16 @@ window.MathQuizP6EquationsData={
           "lesson": "p6-substitute",
           "objective": "6A1.2",
           "hint": [
-            "Substitute into the original equation. Check both sides and units.",
-            "代入原方程，核對兩邊及單位。"
+            "The given 105/8 m is only part of x. Express 75% as a fraction. How many equal parts make the whole? Put your result back into the original equation.",
+            "已知的 105/8 米只是 x 的一部分。把 75% 寫成分數，想想多少等份才是全長。把所得的數代回原方程核對。"
           ],
           "prompt": [
             "75% of a ribbon is 105/8 m. Let x be its whole length in metres. Write an equation and find x.",
             "絲帶的75%長105/8米。設全長為x米，列方程及求x。"
           ],
           "feedback": [
-            "x = 35/2 m. In 75%*x+0=105/8, substitution gives 105/8 = 105/8.",
-            "x = 35/2 m。代入75%*x+0=105/8，得105/8 = 105/8。"
+            "3 parts measure 105/8 m. One part is 105/8 ÷ 3 = 4.375 m. All 4 parts measure 17.5 m. Check by substitution. 75%×(17.5) = 105/8.",
+            "3 份共長 105/8 米。每份長 105/8 ÷ 3 ＝ 4.375 米。4 份共長 17.5 米。代入驗算：75%×(17.5) = 105/8。"
           ],
           "fields": [
             [
@@ -2921,16 +2921,16 @@ window.MathQuizP6EquationsData={
       "lesson": "p6-keepequal",
       "objective": "6A1.1",
       "hint": [
-        "Do the same operation on both sides. Keep the equality.",
-        "兩邊做相同運算，保持相等。"
+        "Which operation undoes + 1.6 in x+1.6? Keep the two sides balanced.",
+        "在 x+1.6 中，哪個運算能抵消「+ 1.6」？別忘記兩邊要保持相等。"
       ],
       "prompt": [
         "Solve 1 × x+1.6=53/10. Find x.",
         "解1 × x+1.6=53/10，求x。"
       ],
       "feedback": [
-        "x = 37/10. In 1*x+1.6=53/10, substitution gives 53/10 = 53/10.",
-        "x = 37/10。代入1*x+1.6=53/10，得53/10 = 53/10。"
+        "Apply each marked operation to both sides. x+1.6 = 53/10 → x = 3.7. Check by substitution. (3.7)+1.6 = 53/10.",
+        "兩邊同時做圖中標示的運算。x+1.6 ＝ 53/10 → x ＝ 3.7。代入驗算：(3.7)+1.6 = 53/10。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2952,16 +2952,16 @@ window.MathQuizP6EquationsData={
       "lesson": "p6-keepequal",
       "objective": "6A1.1",
       "hint": [
-        "Do the same operation on both sides. Keep the equality.",
-        "兩邊做相同運算，保持相等。"
+        "Which operation undoes − 5/6 in x−5/6? Keep the two sides balanced.",
+        "在 x−5/6 中，哪個運算能抵消「− 5/6」？別忘記兩邊要保持相等。"
       ],
       "prompt": [
         "Solve 1 × x-5/6=4/3. Find x.",
         "解1 × x-5/6=4/3，求x。"
       ],
       "feedback": [
-        "x = 13/6. In 1*x-5/6=4/3, substitution gives 4/3 = 4/3.",
-        "x = 13/6。代入1*x-5/6=4/3，得4/3 = 4/3。"
+        "Apply each marked operation to both sides. x−5/6 = 4/3 → x = 13/6. Check by substitution. (13/6)−5/6 = 4/3.",
+        "兩邊同時做圖中標示的運算。x−5/6 ＝ 4/3 → x ＝ 13/6。代入驗算：(13/6)−5/6 = 4/3。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2983,16 +2983,16 @@ window.MathQuizP6EquationsData={
       "lesson": "p6-coefficients",
       "objective": "6A1.1",
       "hint": [
-        "Undo + or − first. Then divide both sides by the coefficient.",
-        "先處理加減，再把兩邊除以係數。"
+        "Which operation undoes + 0.9 in 0.6×x+0.9? Keep the two sides balanced.",
+        "在 0.6×x+0.9 中，哪個運算能抵消「+ 0.9」？別忘記兩邊要保持相等。"
       ],
       "prompt": [
         "Solve 0.6 × x+0.9=18/5. Find x.",
         "解0.6 × x+0.9=18/5，求x。"
       ],
       "feedback": [
-        "x = 9/2. In 0.6*x+0.9=18/5, substitution gives 18/5 = 18/5.",
-        "x = 9/2。代入0.6*x+0.9=18/5，得18/5 = 18/5。"
+        "Apply each marked operation to both sides. 0.6×x+0.9 = 18/5 → 0.6×x = 2.7 → x = 4.5. Check by substitution. 0.6×(4.5)+0.9 = 18/5.",
+        "兩邊同時做圖中標示的運算。0.6×x+0.9 ＝ 18/5 → 0.6×x ＝ 2.7 → x ＝ 4.5。代入驗算：0.6×(4.5)+0.9 = 18/5。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3014,16 +3014,16 @@ window.MathQuizP6EquationsData={
       "lesson": "p6-coefficients",
       "objective": "6A1.1",
       "hint": [
-        "Undo + or − first. Then divide both sides by the coefficient.",
-        "先處理加減，再把兩邊除以係數。"
+        "Which operation undoes − 1/4 in 5/8×x−1/4? Keep the two sides balanced.",
+        "在 5/8×x−1/4 中，哪個運算能抵消「− 1/4」？別忘記兩邊要保持相等。"
       ],
       "prompt": [
         "Solve 5/8 × x-1/4=7/4. Find x.",
         "解5/8 × x-1/4=7/4，求x。"
       ],
       "feedback": [
-        "x = 16/5. In 5/8*x-1/4=7/4, substitution gives 7/4 = 7/4.",
-        "x = 16/5。代入5/8*x-1/4=7/4，得7/4 = 7/4。"
+        "Apply each marked operation to both sides. 5/8×x−1/4 = 7/4 → 5/8×x = 2 → x = 3.2. Check by substitution. 5/8×(3.2)−1/4 = 7/4.",
+        "兩邊同時做圖中標示的運算。5/8×x−1/4 ＝ 7/4 → 5/8×x ＝ 2 → x ＝ 3.2。代入驗算：5/8×(3.2)−1/4 = 7/4。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3045,16 +3045,16 @@ window.MathQuizP6EquationsData={
       "lesson": "p6-brackets",
       "objective": "6A1.1",
       "hint": [
-        "Divide both sides by the number outside the brackets first.",
-        "先把兩邊除以括號外的數。"
+        "Treat (x + 1.25) as one box. How can you remove the factor 0.8 outside it?",
+        "把 (x + 1.25) 看作一整格。怎樣消去括號外的因數 0.8？"
       ],
       "prompt": [
         "Solve 0.8 × (x+1.25)=16/5. Find x.",
         "解0.8 × (x+1.25)=16/5，求x。"
       ],
       "feedback": [
-        "x = 11/4. In 0.8*(x+1.25)=16/5, substitution gives 16/5 = 16/5.",
-        "x = 11/4。代入0.8*(x+1.25)=16/5，得16/5 = 16/5。"
+        "Apply each marked operation to both sides. 0.8×(x+1.25) = 16/5 → x+1.25 = 4 → x = 2.75. Check by substitution. 0.8×((2.75)+1.25) = 16/5.",
+        "兩邊同時做圖中標示的運算。0.8×(x+1.25) ＝ 16/5 → x+1.25 ＝ 4 → x ＝ 2.75。代入驗算：0.8×((2.75)+1.25) = 16/5。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3076,16 +3076,16 @@ window.MathQuizP6EquationsData={
       "lesson": "p6-brackets",
       "objective": "6A1.1",
       "hint": [
-        "Divide both sides by the number outside the brackets first.",
-        "先把兩邊除以括號外的數。"
+        "Treat (x − 1/5) as one box. How can you remove the factor 5/6 outside it?",
+        "把 (x − 1/5) 看作一整格。怎樣消去括號外的因數 5/6？"
       ],
       "prompt": [
         "Solve 5/6 × (x-1/5)=3. Find x.",
         "解5/6 × (x-1/5)=3，求x。"
       ],
       "feedback": [
-        "x = 19/5. In 5/6*(x-1/5)=3, substitution gives 3 = 3.",
-        "x = 19/5。代入5/6*(x-1/5)=3，得3 = 3。"
+        "Apply each marked operation to both sides. 5/6×(x−1/5) = 3 → x−1/5 = 3.6 → x = 3.8. Check by substitution. 5/6×((3.8)−1/5) = 3.",
+        "兩邊同時做圖中標示的運算。5/6×(x−1/5) ＝ 3 → x−1/5 ＝ 3.6 → x ＝ 3.8。代入驗算：5/6×((3.8)−1/5) = 3。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3107,16 +3107,16 @@ window.MathQuizP6EquationsData={
       "lesson": "p6-liketerms",
       "objective": "6A1.1",
       "hint": [
-        "Combine the x terms on one side. Then divide both sides.",
-        "把同一邊的x項合併，再把兩邊同除。"
+        "Picture 5 equal boxes of x. The sign tells you what to do with the other 7 boxes.",
+        "想像有 5 盒，每盒有 x 件。看清楚運算符號，另外 7 盒應怎樣處理？"
       ],
       "prompt": [
         "Solve 5 × x+7 × x=78/5. Find x.",
         "解5 × x+7 × x=78/5，求x。"
       ],
       "feedback": [
-        "x = 13/10. In 5*x+7*x=78/5, substitution gives 78/5 = 78/5.",
-        "x = 13/10。代入5*x+7*x=78/5，得78/5 = 78/5。"
+        "Combine the x terms first. 5×x+7×x = 78/5 → 12×x = 78/5 → x = 1.3. Check by substitution. 5×(1.3)+7×(1.3) = 78/5.",
+        "先合併同類項。5×x+7×x ＝ 78/5 → 12×x ＝ 78/5 → x ＝ 1.3。代入驗算：5×(1.3)+7×(1.3) = 78/5。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3138,16 +3138,16 @@ window.MathQuizP6EquationsData={
       "lesson": "p6-liketerms",
       "objective": "6A1.1",
       "hint": [
-        "Combine the x terms on one side. Then divide both sides.",
-        "把同一邊的x項合併，再把兩邊同除。"
+        "Picture 13 equal boxes of x. The sign tells you what to do with the other 5 boxes.",
+        "想像有 13 盒，每盒有 x 件。看清楚運算符號，另外 5 盒應怎樣處理？"
       ],
       "prompt": [
         "Solve 13 × x-5 × x=36/5. Find x.",
         "解13 × x-5 × x=36/5，求x。"
       ],
       "feedback": [
-        "x = 9/10. In 13*x-5*x=36/5, substitution gives 36/5 = 36/5.",
-        "x = 9/10。代入13*x-5*x=36/5，得36/5 = 36/5。"
+        "Combine the x terms first. 13×x−5×x = 36/5 → 8×x = 36/5 → x = 0.9. Check by substitution. 13×(0.9)−5×(0.9) = 36/5.",
+        "先合併同類項。13×x−5×x ＝ 36/5 → 8×x ＝ 36/5 → x ＝ 0.9。代入驗算：13×(0.9)−5×(0.9) = 36/5。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3170,16 +3170,16 @@ window.MathQuizP6EquationsData={
       "lesson": "p6-originalamount",
       "objective": "6A1.2",
       "hint": [
-        "Let x be the original amount. Write the given relationship.",
-        "設原數為x，按題意列方程。"
+        "The given 117/10 m is only part of x. Express 45% as a fraction. How many equal parts make the whole?",
+        "已知的 117/10 米只是 x 的一部分。把 45% 寫成分數，想想多少等份才是全長。"
       ],
       "prompt": [
         "45% of a ribbon is 117/10 m. Let x be its whole length in metres. Write an equation and find x.",
         "絲帶的45%長117/10米。設全長為x米，列方程及求x。"
       ],
       "feedback": [
-        "x = 26 m. In 45%*x+0=117/10, substitution gives 117/10 = 117/10.",
-        "x = 26 m。代入45%*x+0=117/10，得117/10 = 117/10。"
+        "9 parts measure 117/10 m. One part is 117/10 ÷ 9 = 1.3 m. All 20 parts measure 26 m. Check by substitution. 45%×(26) = 117/10.",
+        "9 份共長 117/10 米。每份長 117/10 ÷ 9 ＝ 1.3 米。20 份共長 26 米。代入驗算：45%×(26) = 117/10。"
       ],
       "fields": [
         [
@@ -3216,16 +3216,16 @@ window.MathQuizP6EquationsData={
       "lesson": "p6-originalamount",
       "objective": "6A1.2",
       "hint": [
-        "Let x be the original amount. Write the given relationship.",
-        "設原數為x，按題意列方程。"
+        "The given 33/2 m is only part of x. Express 3/8 as a fraction. How many equal parts make the whole?",
+        "已知的 33/2 米只是 x 的一部分。把 3/8 寫成分數，想想多少等份才是全長。"
       ],
       "prompt": [
         "3/8 of a ribbon is 33/2 m. Let x be its whole length in metres. Write an equation and find x.",
         "絲帶的3/8長33/2米。設全長為x米，列方程及求x。"
       ],
       "feedback": [
-        "x = 44 m. In 3/8*x+0=33/2, substitution gives 33/2 = 33/2.",
-        "x = 44 m。代入3/8*x+0=33/2，得33/2 = 33/2。"
+        "3 parts measure 33/2 m. One part is 33/2 ÷ 3 = 5.5 m. All 8 parts measure 44 m. Check by substitution. 3/8×(44) = 33/2.",
+        "3 份共長 33/2 米。每份長 33/2 ÷ 3 ＝ 5.5 米。8 份共長 44 米。代入驗算：3/8×(44) = 33/2。"
       ],
       "fields": [
         [
@@ -3265,16 +3265,16 @@ window.MathQuizP6EquationsData={
       "lesson": "p6-shapeequation",
       "objective": "6A1.2",
       "hint": [
-        "Name the unknown length x. Use the perimeter or area rule.",
-        "設未知長度為x，用周界或面積公式列方程。"
+        "The area is 63/5 cm². Which length pairs with 1.5 cm in the product?",
+        "面積是 63/5 平方厘米。要把 1.5 厘米和哪一條邊的長度相乘？"
       ],
       "prompt": [
         "A rectangle has width 1.5 cm and area 63/5 cm². Its length is x cm. Write an equation and find x.",
         "長方形闊1.5厘米，面積63/5平方厘米，長x厘米。列方程及求x。"
       ],
       "feedback": [
-        "x = 42/5 cm. Substitution: 1.5 × 42/5 = 63/5 cm².",
-        "x = 42/5厘米。代入檢查：1.5 × 42/5 = 63/5平方厘米。"
+        "Multiply length by width. 1.5×x = 63/5 → x = 8.4 cm. Check by substitution. 1.5×(8.4) = 63/5.",
+        "長乘闊就是面積。1.5×x ＝ 63/5 → x ＝ 8.4 厘米。代入驗算：1.5×(8.4) = 63/5。"
       ],
       "fields": [
         [
@@ -3314,16 +3314,16 @@ window.MathQuizP6EquationsData={
       "lesson": "p6-shapeequation",
       "objective": "6A1.2",
       "hint": [
-        "Name the unknown length x. Use the perimeter or area rule.",
-        "設未知長度為x，用周界或面積公式列方程。"
+        "Imagine a second copy of the triangle. Together they have twice the area of 119/8 cm². Which lengths give that product?",
+        "把兩個相同三角形拼起來，面積是 119/8 平方厘米的兩倍。哪兩個長度相乘可得這個面積？"
       ],
       "prompt": [
         "A triangle has base 3.5 cm and area 119/8 cm². Its perpendicular height is x cm. Write an equation and find x.",
         "三角形底3.5厘米，面積119/8平方厘米，垂直高x厘米。列方程及求x。"
       ],
       "feedback": [
-        "x = 17/2 cm. In 7/4*x+0=119/8, substitution gives 119/8 = 119/8.",
-        "x = 17/2 cm。代入7/4*x+0=119/8，得119/8 = 119/8。"
+        "Half the base times the height gives the area. 7/4×x = 119/8 → x = 8.5 cm. Check by substitution. 7/4×(8.5) = 119/8.",
+        "底的一半乘高就是面積。7/4×x ＝ 119/8 → x ＝ 8.5 厘米。代入驗算：7/4×(8.5) = 119/8。"
       ],
       "fields": [
         [
@@ -3363,16 +3363,16 @@ window.MathQuizP6EquationsData={
       "lesson": "p6-substitute",
       "objective": "6A1.2",
       "hint": [
-        "Substitute into the original equation. Check both sides and units.",
-        "代入原方程，核對兩邊及單位。"
+        "The area is 99/8 cm². Which length pairs with 1.5 cm in the product? Put your result back into the original equation.",
+        "面積是 99/8 平方厘米。要把 1.5 厘米和哪一條邊的長度相乘？把所得的數代回原方程核對。"
       ],
       "prompt": [
         "A rectangle has width 1.5 cm and area 99/8 cm². Its length is x cm. Write an equation and find x.",
         "長方形闊1.5厘米，面積99/8平方厘米，長x厘米。列方程及求x。"
       ],
       "feedback": [
-        "x = 33/4 cm. In 1.5*x+0=99/8, substitution gives 99/8 = 99/8.",
-        "x = 33/4 cm。代入1.5*x+0=99/8，得99/8 = 99/8。"
+        "Multiply length by width. 1.5×x = 99/8 → x = 8.25 cm. Check by substitution. 1.5×(8.25) = 99/8.",
+        "長乘闊就是面積。1.5×x ＝ 99/8 → x ＝ 8.25 厘米。代入驗算：1.5×(8.25) = 99/8。"
       ],
       "fields": [
         [
@@ -3409,16 +3409,16 @@ window.MathQuizP6EquationsData={
       "lesson": "p6-substitute",
       "objective": "6A1.2",
       "hint": [
-        "Substitute into the original equation. Check both sides and units.",
-        "代入原方程，核對兩邊及單位。"
+        "The given 285/16 m is only part of x. Express 3/8 as a fraction. How many equal parts make the whole? Put your result back into the original equation.",
+        "已知的 285/16 米只是 x 的一部分。把 3/8 寫成分數，想想多少等份才是全長。把所得的數代回原方程核對。"
       ],
       "prompt": [
         "3/8 of a ribbon is 285/16 m. Let x be its whole length in metres. Write an equation and find x.",
         "絲帶的3/8長285/16米。設全長為x米，列方程及求x。"
       ],
       "feedback": [
-        "x = 95/2 m. In 3/8*x+0=285/16, substitution gives 285/16 = 285/16.",
-        "x = 95/2 m。代入3/8*x+0=285/16，得285/16 = 285/16。"
+        "3 parts measure 285/16 m. One part is 285/16 ÷ 3 = 5.9375 m. All 8 parts measure 47.5 m. Check by substitution. 3/8×(47.5) = 285/16.",
+        "3 份共長 285/16 米。每份長 285/16 ÷ 3 ＝ 5.9375 米。8 份共長 47.5 米。代入驗算：3/8×(47.5) = 285/16。"
       ],
       "fields": [
         [

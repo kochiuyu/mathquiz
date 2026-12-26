@@ -48,8 +48,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-foldmatch",
           "objective": "6S1.1",
           "hint": [
-            "Fold along the line. The two sides must match exactly.",
-            "沿線摺合，兩邊必須完全重疊。"
+            "Imagine folding one long edge onto the other. Where would its endpoints land?",
+            "想像把一條長邊摺向另一條長邊，兩端會落在哪裏？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -92,8 +92,8 @@ window.MathQuizP6SymmetryData={
             "沿標示直線摺合，輪廓能完全重疊嗎？"
           ],
           "feedback": [
-            "An axis of symmetry makes every edge match its partner.",
-            "對稱軸使每段邊緣與另一邊完全重疊。"
+            "The tilted line passes through the centre, but the long edges land at a slant to each other. The corners miss.",
+            "斜線雖經過中心，但摺合後兩條長邊互相傾斜，頂點不能重疊。"
           ]
         },
         {
@@ -101,8 +101,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-foldmatch",
           "objective": "6S1.1",
           "hint": [
-            "Fold along the line. The two sides must match exactly.",
-            "沿線摺合，兩邊必須完全重疊。"
+            "For a fold through corners, check the two corners away from the line.",
+            "沿頂點摺合時，看看不在線上的兩個頂點能否重疊。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -145,8 +145,8 @@ window.MathQuizP6SymmetryData={
             "沿標示直線摺合，輪廓能完全重疊嗎？"
           ],
           "feedback": [
-            "An axis of symmetry makes every edge match its partner.",
-            "對稱軸使每段邊緣與另一邊完全重疊。"
+            "The fold follows a diagonal. Two opposite corners stay on it and the other two land together.",
+            "摺線沿着對角線。線上的兩個頂點不動，另外兩個頂點重疊。"
           ]
         }
       ],
@@ -156,8 +156,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-foldmatch",
           "objective": "6S1.1",
           "hint": [
-            "Fold along the line. The two sides must match exactly.",
-            "沿線摺合，兩邊必須完全重疊。"
+            "Find the two equal sides. Does the marked line bring them together?",
+            "找出兩條等長的邊，標示的直線能否使它們重疊？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -200,8 +200,8 @@ window.MathQuizP6SymmetryData={
             "沿標示直線摺合，輪廓能完全重疊嗎？"
           ],
           "feedback": [
-            "An axis of symmetry makes every edge match its partner.",
-            "對稱軸使每段邊緣與另一邊完全重疊。"
+            "The crease goes from the top vertex to the midpoint of the base. It brings the two equal sides together.",
+            "摺線由頂角的頂點連到底邊中點，使兩條等長的邊重疊。"
           ]
         },
         {
@@ -209,8 +209,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-foldmatch",
           "objective": "6S1.1",
           "hint": [
-            "Fold along the line. The two sides must match exactly.",
-            "沿線摺合，兩邊必須完全重疊。"
+            "Look for a corner on the fold and the midpoint of the opposite side.",
+            "看看摺線有沒有經過一個頂點及其對邊的中點。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -253,8 +253,8 @@ window.MathQuizP6SymmetryData={
             "沿標示直線摺合，輪廓能完全重疊嗎？"
           ],
           "feedback": [
-            "An axis of symmetry makes every edge match its partner.",
-            "對稱軸使每段邊緣與另一邊完全重疊。"
+            "This line misses all three vertices. A matching fold must keep one vertex fixed and swap the other two.",
+            "這條線沒有經過任何頂點。能完全重疊的摺線須固定一個頂點，使另外兩個頂點重疊。"
           ]
         },
         {
@@ -262,8 +262,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-foldmatch",
           "objective": "6S1.1",
           "hint": [
-            "Fold along the line. The two sides must match exactly.",
-            "沿線摺合，兩邊必須完全重疊。"
+            "Choose a corner off the line and predict its landing point on the other side.",
+            "選一個不在線上的頂點，估計摺合後它落在另一邊的哪裏。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -306,8 +306,8 @@ window.MathQuizP6SymmetryData={
             "沿標示直線摺合，輪廓能完全重疊嗎？"
           ],
           "feedback": [
-            "An axis of symmetry makes every edge match its partner.",
-            "對稱軸使每段邊緣與另一邊完全重疊。"
+            "The long diagonal divides the short one into equal halves at right angles. Its two ends fold together.",
+            "長對角線垂直平分短對角線，所以短對角線的兩端摺合後重疊。"
           ]
         }
       ],
@@ -317,8 +317,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-foldmatch",
           "objective": "6S1.1",
           "hint": [
-            "Check where the crease passes in relation to the centre.",
-            "觀察摺痕和圓心的位置關係。"
+            "Check where the crease crosses the circle in relation to its centre.",
+            "留意摺線與圓心的相對位置。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -370,8 +370,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-foldmatch",
           "objective": "6S1.1",
           "hint": [
-            "Trace where an acute corner would land when folded.",
-            "看看對摺後一個銳角頂點會落在哪裏。"
+            "Trace one acute corner across the line. A half turn moves it in a different way.",
+            "試把一個銳角沿線摺過去，想想這跟轉半周有何不同。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -423,8 +423,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-foldmatch",
           "objective": "6S1.1",
           "hint": [
-            "Compare the lengths of the edges that would have to meet.",
-            "比較需要重疊的兩條邊的長度。"
+            "If a fold swaps two corners of a triangle, which sides would have to be equal?",
+            "如果摺合後兩個頂點重疊，三角形的哪兩條邊必須等長？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -479,8 +479,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-foldmatch",
           "objective": "6S1.1",
           "hint": [
-            "Look at where the crease cuts each short side.",
-            "觀察摺痕在兩條短邊上的位置。"
+            "Look at both ends of each short edge. Where does the fold cut that edge?",
+            "看看每條短邊的兩端，摺線在哪裏把短邊分開？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -532,8 +532,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-foldmatch",
           "objective": "6S1.1",
           "hint": [
-            "Which corners would swap if you folded along a diagonal? Compare with the marked line.",
-            "沿對角線摺時，哪兩個頂點會互換位置？與標示直線比較。"
+            "Trace both diagonals with your finger. Compare the marked line with them.",
+            "用手指沿兩條對角線走一遍，再與標示的直線比較。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -585,8 +585,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-foldmatch",
           "objective": "6S1.1",
           "hint": [
-            "Think of the directions from the centre to a side midpoint and to a neighbouring corner.",
-            "想想從中心指向一邊中點和相鄰頂點的兩個方向。"
+            "Hold the square still. Sketch the new crease halfway through a quarter turn.",
+            "保持正方形不動，把摺線轉四分之一周的一半，畫出新位置。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -659,8 +659,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-countaxes",
           "objective": "6S1.1",
           "hint": [
-            "Find every line that makes the outline match when folded.",
-            "找出每條摺合後使輪廓完全重疊的直線。"
+            "Try a fold from each corner to the midpoint across from it.",
+            "試從每個頂點連到對邊的中點，再沿線摺合。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -727,8 +727,8 @@ window.MathQuizP6SymmetryData={
             "這個輪廓有多少條對稱軸？"
           ],
           "feedback": [
-            "It has 3 axes. Turning a shape does not change the number.",
-            "共有3條，轉動圖形不會改變數目。"
+            "Join each vertex to the midpoint of its opposite side. The 3 vertices give 3 different axes.",
+            "把每個頂點連到對邊中點。三個頂點可畫出三條不同的對稱軸。"
           ]
         },
         {
@@ -736,8 +736,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-countaxes",
           "objective": "6S1.1",
           "hint": [
-            "Find every line that makes the outline match when folded.",
-            "找出每條摺合後使輪廓完全重疊的直線。"
+            "Try both diagonals, then a line between opposite side midpoints. Check every corner.",
+            "試兩條對角線，再試對邊中點的連線，逐一核對頂點。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -804,8 +804,8 @@ window.MathQuizP6SymmetryData={
             "這個輪廓有多少條對稱軸？"
           ],
           "feedback": [
-            "It has 2 axes. Turning a shape does not change the number.",
-            "共有2條，轉動圖形不會改變數目。"
+            "Both diagonals work. A fold through side midpoints would put an acute corner on an obtuse one, so there are only 2 axes.",
+            "兩條對角線都可作對稱軸。沿對邊中點連線摺合，銳角和鈍角不能重疊，所以只有兩條。"
           ]
         }
       ],
@@ -815,8 +815,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-countaxes",
           "objective": "6S1.1",
           "hint": [
-            "Find every line that makes the outline match when folded.",
-            "找出每條摺合後使輪廓完全重疊的直線。"
+            "After drawing a fold through the centre, turn it slightly. Does it still work?",
+            "畫一條通過圓心的摺線，稍微轉動它，還能完全重疊嗎？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -883,8 +883,8 @@ window.MathQuizP6SymmetryData={
             "這個輪廓有多少條對稱軸？"
           ],
           "feedback": [
-            "Every diameter is an axis.",
-            "每條直徑都是對稱軸。"
+            "Every line through the centre gives matching semicircles. You can choose infinitely many directions.",
+            "每條通過圓心的直線都可把圓分成兩個能重疊的半圓。方向有無限多個，所以對稱軸也有無限多條。"
           ]
         },
         {
@@ -892,8 +892,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-countaxes",
           "objective": "6S1.1",
           "hint": [
-            "Find every line that makes the outline match when folded.",
-            "找出每條摺合後使輪廓完全重疊的直線。"
+            "Try bringing opposite sides together. Do their endpoints line up?",
+            "試把對邊摺在一起，看看兩端能否對齊。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -960,8 +960,8 @@ window.MathQuizP6SymmetryData={
             "這個輪廓有多少條對稱軸？"
           ],
           "feedback": [
-            "It has 0 axes. Turning a shape does not change the number.",
-            "共有0條，轉動圖形不會改變數目。"
+            "A diagonal pairs unequal sides. A midpoint fold pairs different corners. No line works, so the count is 0.",
+            "沿對角線摺合會把不等長的邊配在一起，沿對邊中點連線摺合又令不同大小的角相碰，所以有 0 條。"
           ]
         },
         {
@@ -969,8 +969,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-countaxes",
           "objective": "6S1.1",
           "hint": [
-            "Find every line that makes the outline match when folded.",
-            "找出每條摺合後使輪廓完全重疊的直線。"
+            "Can a fold pair two sides of this triangle? Compare their lengths.",
+            "摺合能使這三角形的兩條邊重疊嗎？比較邊長。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1037,8 +1037,8 @@ window.MathQuizP6SymmetryData={
             "這個輪廓有多少條對稱軸？"
           ],
           "feedback": [
-            "It has 0 axes. Turning a shape does not change the number.",
-            "共有0條，轉動圖形不會改變數目。"
+            "A matching fold would pair two sides of equal length. These three lengths are all different, so there are 0 axes.",
+            "能重疊的摺法需要兩邊等長，但三邊長度都不同，所以有 0 條對稱軸。"
           ]
         }
       ],
@@ -1048,8 +1048,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-countaxes",
           "objective": "6S1.1",
           "hint": [
-            "Test a fold across the other pair of sides and a fold along a diagonal.",
-            "試想沿另一組對邊的中點連線和沿對角線摺的情況。"
+            "List the possible folds first. Cross out the crease that is already there.",
+            "先列出所有可行的摺法，再刪去已有的摺痕。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1126,8 +1126,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-countaxes",
           "objective": "6S1.1",
           "hint": [
-            "Try each pair of opposite corners in turn.",
-            "逐一試試每一組相對的頂點。"
+            "Test the long and short diagonals separately. Which corners swap places?",
+            "分別試長、短兩條對角線，看看哪些頂點會對調。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1203,8 +1203,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-countaxes",
           "objective": "6S1.1",
           "hint": [
-            "Look for folds that do not go through a corner.",
-            "找找不通過頂點的摺痕。"
+            "Sort the folds into those through corners and those through side midpoints.",
+            "把摺線分成通過頂點和通過邊的中點兩類。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1283,8 +1283,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-countaxes",
           "objective": "6S1.1",
           "hint": [
-            "Would tracing a crease in reverse make a new crease?",
-            "反方向描同一條摺痕，會產生新的摺痕嗎？"
+            "Trace a line forwards and backwards. Does it make a new crease?",
+            "沿同一直線來回畫一次，會多出一條摺痕嗎？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1360,8 +1360,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-countaxes",
           "objective": "6S1.1",
           "hint": [
-            "Choose a point on the circumference that no crease has reached.",
-            "在圓周上找一個還沒有摺痕經過的點。"
+            "Pick a point between two marked ends on the circle. Draw from it through the centre.",
+            "在圓周上兩個已標示的端點之間另選一點，從該點畫直線通過圓心。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1438,8 +1438,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-countaxes",
           "objective": "6S1.1",
           "hint": [
-            "Compare a diagonal fold before and after the change.",
-            "比較改變前後沿對角線摺的情況。"
+            "Which corner folds become possible once adjacent sides have equal length?",
+            "當相鄰兩邊變成等長，哪些經過頂點的摺法才可行？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1536,8 +1536,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-testaxis",
           "objective": "6S1.1",
           "hint": [
-            "Equal areas alone are not enough. Check the whole outline.",
-            "面積相等並不足夠，要核對整個輪廓。"
+            "Check where a sharp corner lands for each line. Is there a matching corner there?",
+            "逐條摺線看看銳角會落在哪裏，該處有相應的頂點嗎？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1604,8 +1604,8 @@ window.MathQuizP6SymmetryData={
             "哪條標示直線是對稱軸？"
           ],
           "feedback": [
-            "Test all the edges. A line through the centre can still fail.",
-            "核對所有邊緣，穿過中心的直線也可能不符合。"
+            "None works. B misses the centre. The other folds pass through it, but their reflected corners miss the original corners.",
+            "三條都不行。B 沒有經過中心，其餘摺線雖經過中心，反映後的頂點卻未能重疊。"
           ]
         },
         {
@@ -1613,8 +1613,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-testaxis",
           "objective": "6S1.1",
           "hint": [
-            "Equal areas alone are not enough. Check the whole outline.",
-            "面積相等並不足夠，要核對整個輪廓。"
+            "Check whether any proposed fold could pair two equal sides of the triangle.",
+            "看看三條摺線中，有沒有一條能令三角形的兩條等長邊重疊。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1681,8 +1681,8 @@ window.MathQuizP6SymmetryData={
             "哪條標示直線是對稱軸？"
           ],
           "feedback": [
-            "Test all the edges. A line through the centre can still fail.",
-            "核對所有邊緣，穿過中心的直線也可能不符合。"
+            "None works. A matching fold would bring two sides of this triangle together, but all three lengths differ.",
+            "三條都不行。能重疊的摺法要把三角形兩邊疊在一起，但三邊長度各不相同。"
           ]
         }
       ],
@@ -1692,8 +1692,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-testaxis",
           "objective": "6S1.1",
           "hint": [
-            "Equal areas alone are not enough. Check the whole outline.",
-            "面積相等並不足夠，要核對整個輪廓。"
+            "Test whether each line cuts a pair of opposite edges at their midpoints.",
+            "看看各直線能否通過一組對邊的中點。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1760,8 +1760,8 @@ window.MathQuizP6SymmetryData={
             "哪條標示直線是對稱軸？"
           ],
           "feedback": [
-            "Test all the edges. A line through the centre can still fail.",
-            "核對所有邊緣，穿過中心的直線也可能不符合。"
+            "C joins the midpoints of the two short sides. Folding there pairs the long edges and all their endpoints.",
+            "C 連接兩條短邊的中點。沿 C 摺合，兩條長邊及其端點完全重疊。"
           ]
         },
         {
@@ -1769,8 +1769,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-testaxis",
           "objective": "6S1.1",
           "hint": [
-            "Equal areas alone are not enough. Check the whole outline.",
-            "面積相等並不足夠，要核對整個輪廓。"
+            "Compare each proposed crease with a diagonal of the rhombus.",
+            "把每條候選摺線與菱形的對角線比較。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1837,8 +1837,8 @@ window.MathQuizP6SymmetryData={
             "哪條標示直線是對稱軸？"
           ],
           "feedback": [
-            "Test all the edges. A line through the centre can still fail.",
-            "核對所有邊緣，穿過中心的直線也可能不符合。"
+            "A lies along the short diagonal. The two ends of the long diagonal land together. The other lines miss this pairing.",
+            "A 沿着短對角線，長對角線兩端摺合後重疊。其餘兩條直線不能使這兩點重疊。"
           ]
         },
         {
@@ -1846,8 +1846,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-testaxis",
           "objective": "6S1.1",
           "hint": [
-            "Equal areas alone are not enough. Check the whole outline.",
-            "面積相等並不足夠，要核對整個輪廓。"
+            "For a tilted square, look for opposite corners or opposite side midpoints.",
+            "正方形即使傾斜，也可找出相對的頂點或對邊中點。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1914,8 +1914,8 @@ window.MathQuizP6SymmetryData={
             "哪條標示直線是對稱軸？"
           ],
           "feedback": [
-            "Test all the edges. A line through the centre can still fail.",
-            "核對所有邊緣，穿過中心的直線也可能不符合。"
+            "B is a diagonal of the square. Its two corners stay fixed and the remaining two corners swap places.",
+            "B 是正方形的對角線。線上的兩個頂點不動，另外兩個頂點對調。"
           ]
         }
       ],
@@ -1925,8 +1925,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-testaxis",
           "objective": "6S1.1",
           "hint": [
-            "Follow the crease from a corner towards the opposite side.",
-            "從一個頂點沿摺痕望向對邊。"
+            "For each line, find the vertex it passes through and check the opposite side.",
+            "逐條直線檢查它有沒有經過頂點和對邊中點。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2002,8 +2002,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-testaxis",
           "objective": "6S1.1",
           "hint": [
-            "Look at the distance from each line to the centre, not the slope.",
-            "比較各線與圓心的距離，不要只看斜度。"
+            "Would the crease divide the longest distance across the sticker into equal halves at right angles?",
+            "摺線能否把一條與它垂直的直徑平分？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2079,8 +2079,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-testaxis",
           "objective": "6S1.1",
           "hint": [
-            "Locate the midpoints of the two short edges.",
-            "找出兩條短邊的中點。"
+            "Look for a line halfway between the long edges and running in their direction.",
+            "找出在兩條長邊正中間且與長邊平行的直線。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2158,8 +2158,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-testaxis",
           "objective": "6S1.1",
           "hint": [
-            "Check where the vertices land, even for a line through the centre.",
-            "即使直線通過中心，也要檢查頂點摺後的位置。"
+            "Check the corners as well as the centre. Where would each one land?",
+            "除了中心，也要檢查每個頂點摺合後的位置。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2235,8 +2235,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-testaxis",
           "objective": "6S1.1",
           "hint": [
-            "Which side is different in length? Where must it go after a fold?",
-            "哪一邊的長度與另外兩邊不同？對摺後它必須落在哪裏？"
+            "Find where the two equal sides meet. Which line keeps this point still and halves the base?",
+            "找出兩條等邊的交點，哪條直線令它不動又平分底邊？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2312,8 +2312,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-testaxis",
           "objective": "6S1.1",
           "hint": [
-            "Inspect the points where B meets the outline. Is one of them a vertex?",
-            "觀察B線與輪廓的交點，其中有頂點嗎？"
+            "Draw a possible axis yourself. Does any marked line join a vertex to the opposite midpoint?",
+            "自己畫一條可能的對稱軸，有哪條標示直線連接頂點與對邊中點？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2409,8 +2409,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-completehalf",
           "objective": "6S1.2",
           "hint": [
-            "Count equal squares on opposite sides of the mirror line.",
-            "在對稱軸兩邊數相同格數。"
+            "Find the diagonal running from bottom left to top right. Travel towards it at right angles.",
+            "找出左下至右上的對角線，沿垂直於它的方向移動。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2442,8 +2442,8 @@ window.MathQuizP6SymmetryData={
             "把P的對應點放在哪裏？填直行及橫行。"
           ],
           "feedback": [
-            "Column 6, row 6. Both points are equally far from the axis.",
-            "第6直行、第6橫行，兩點與對稱軸距離相同。"
+            "Count from the bottom left. P is 1 right and 5 up. Swap these distances to go 5 right and 1 up to (6, 6).",
+            "從左下角起，P 在向右 1 格、向上 5 格的位置。對調兩段距離，向右 5 格、向上 1 格，得到 (6, 6)。"
           ]
         },
         {
@@ -2451,8 +2451,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-completehalf",
           "objective": "6S1.2",
           "hint": [
-            "Count equal squares on opposite sides of the mirror line.",
-            "在對稱軸兩邊數相同格數。"
+            "Count the spaces from P to the vertical line. Stay in the same row.",
+            "數出 P 到垂直線有多少格，保持在同一橫行。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2484,8 +2484,8 @@ window.MathQuizP6SymmetryData={
             "把P的對應點放在哪裏？填直行及橫行。"
           ],
           "feedback": [
-            "Column 5, row 2. Both points are equally far from the axis.",
-            "第5直行、第2橫行，兩點與對稱軸距離相同。"
+            "Stay on row 2. Column 3 is 1 space left of 4. Go 1 space right of 4 to column 5.",
+            "保持在第 2 橫行。第 3 直行在第 4 直行左方 1 格，從第 4 直行向右走 1 格，到第 5 直行。"
           ]
         }
       ],
@@ -2495,8 +2495,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-completehalf",
           "objective": "6S1.2",
           "hint": [
-            "Count equal squares on opposite sides of the mirror line.",
-            "在對稱軸兩邊數相同格數。"
+            "With a horizontal mirror, which column will contain both points?",
+            "對稱軸是水平線時，兩點會在哪一個直行？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2528,8 +2528,8 @@ window.MathQuizP6SymmetryData={
             "把P的對應點放在哪裏？填直行及橫行。"
           ],
           "feedback": [
-            "Column 2, row 5. Both points are equally far from the axis.",
-            "第2直行、第5橫行，兩點與對稱軸距離相同。"
+            "Stay in column 2. Row 3 is 1 space above 4. Go 1 space below 4 to row 5.",
+            "保持在第 2 直行。第 3 橫行在第 4 橫行上方 1 格，從第 4 橫行向下走 1 格，到第 5 橫行。"
           ]
         },
         {
@@ -2537,8 +2537,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-completehalf",
           "objective": "6S1.2",
           "hint": [
-            "Count equal squares on opposite sides of the mirror line.",
-            "在對稱軸兩邊數相同格數。"
+            "Imagine the left edge folding onto the top edge. Count from their shared corner.",
+            "想像把左邊摺到上邊，從兩邊共用的角開始數格。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2570,8 +2570,8 @@ window.MathQuizP6SymmetryData={
             "把P的對應點放在哪裏？填直行及橫行。"
           ],
           "feedback": [
-            "Column 3, row 1. Both points are equally far from the axis.",
-            "第3直行、第1橫行，兩點與對稱軸距離相同。"
+            "This diagonal exchanges the steps right and down from the top left. Swap the numbers in (1, 3) to get (3, 1).",
+            "沿這條對角線摺合，從左上角向右和向下的格數對調。把 (1, 3) 的數字對調，得到 (3, 1)。"
           ]
         },
         {
@@ -2579,8 +2579,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-completehalf",
           "objective": "6S1.2",
           "hint": [
-            "Count equal squares on opposite sides of the mirror line.",
-            "在對稱軸兩邊數相同格數。"
+            "Fold the top edge onto the right edge. Measure from the top right corner.",
+            "把上邊摺到右邊，從右上角開始數格。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2612,8 +2612,8 @@ window.MathQuizP6SymmetryData={
             "把P的對應點放在哪裏？填直行及橫行。"
           ],
           "feedback": [
-            "Column 7, row 5. Both points are equally far from the axis.",
-            "第7直行、第5橫行，兩點與對稱軸距離相同。"
+            "Count from the bottom left. P is 2 right and 6 up. Swap these distances to go 6 right and 2 up to (7, 5).",
+            "從左下角起，P 在向右 2 格、向上 6 格的位置。對調兩段距離，向右 6 格、向上 2 格，得到 (7, 5)。"
           ]
         }
       ],
@@ -2623,8 +2623,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-completehalf",
           "objective": "6S1.2",
           "hint": [
-            "Which coordinate stays fixed when you move straight across this mirror?",
-            "沿垂直於這條對稱軸的方向移動，哪個位置數字不變？"
+            "Keep both eyes level. Count the gap from the first eye to the mirror.",
+            "兩眼要一樣高，數出第一隻眼與對稱軸相隔多少格。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2665,8 +2665,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-completehalf",
           "objective": "6S1.2",
           "hint": [
-            "Mark the moved point first. Count the spaces to the horizontal line.",
-            "先標出移動後的點，再數它與水平線相隔多少格。"
+            "Mark the new P before folding. Which column does it now occupy?",
+            "先標出移動後的 P，它現在在哪個直行？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2711,8 +2711,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-completehalf",
           "objective": "6S1.2",
           "hint": [
-            "Use the top left corner as a reference. Which two edges meet when folded?",
-            "以左上角為起點，想想哪兩條邊會在對摺時重疊。"
+            "Use the corner shared by the top and left edges as your starting point.",
+            "從上邊與左邊相交的角開始數格。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2755,8 +2755,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-completehalf",
           "objective": "6S1.2",
           "hint": [
-            "Which corner on the top edge stays fixed? Trace a step along the edge from it.",
-            "頂邊哪一個角保持不動？由那個角沿邊數格。"
+            "Check which two edges meet at the top right. Which one takes the place of the other?",
+            "看看哪兩條邊在右上角相交，摺合後兩邊怎樣重疊？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2797,8 +2797,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-completehalf",
           "objective": "6S1.2",
           "hint": [
-            "Compare the distances from P to the old and new lines.",
-            "比較P與新舊兩條線的距離。"
+            "Draw the new mirror first. Count from P to that line, then repeat the distance beyond it.",
+            "先畫出新的對稱軸，從 P 數到新軸，再往另一邊走相同格數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2840,8 +2840,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-completehalf",
           "objective": "6S1.2",
           "hint": [
-            "Record the first image before starting the second fold.",
-            "先記下第一次反射的結果，才作第二次反射。"
+            "Mark the first image before using the second mirror. Which number stays fixed at each step?",
+            "先標出第一個對應點，才用第二條對稱軸。每次哪個數不變？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2903,8 +2903,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-makesymmetric",
           "objective": "6S1.2",
           "hint": [
-            "Draw the outline, then fold or reflect it to check.",
-            "先畫輪廓，再摺合或映照核對。"
+            "Keep the ends on the fold fixed. Place the missing corner directly across from P.",
+            "摺線上的兩端不動，在 P 正對面找出所欠的頂點。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2950,8 +2950,8 @@ window.MathQuizP6SymmetryData={
             "補畫另一半，P的對應點在哪裏？"
           ],
           "feedback": [
-            "Column 6, row 2. Both points are equally far from the axis.",
-            "第6直行、第2橫行，兩點與對稱軸距離相同。"
+            "Stay on row 2. Column 2 is 2 spaces left of 4. Go 2 spaces right of 4 to column 6. Join the new point to both ends of the given outline.",
+            "保持在第 2 橫行。第 2 直行在第 4 直行左方 2 格，從第 4 直行向右走 2 格，到第 6 直行。 把新點連到已畫輪廓的兩端。"
           ]
         },
         {
@@ -2959,8 +2959,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-makesymmetric",
           "objective": "6S1.2",
           "hint": [
-            "Draw the outline, then fold or reflect it to check.",
-            "先畫輪廓，再摺合或映照核對。"
+            "Count vertically from P to the crease. Join its partner to the two ends on that crease.",
+            "從 P 垂直數到摺線，再把對應點連到摺線上的兩端。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3006,8 +3006,8 @@ window.MathQuizP6SymmetryData={
             "補畫另一半，P的對應點在哪裏？"
           ],
           "feedback": [
-            "Column 3, row 6. Both points are equally far from the axis.",
-            "第3直行、第6橫行，兩點與對稱軸距離相同。"
+            "Stay in column 3. Row 2 is 2 spaces above 4. Go 2 spaces below 4 to row 6. Join the new point to both ends of the given outline.",
+            "保持在第 3 直行。第 2 橫行在第 4 橫行上方 2 格，從第 4 橫行向下走 2 格，到第 6 橫行。 把新點連到已畫輪廓的兩端。"
           ]
         }
       ],
@@ -3017,8 +3017,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-makesymmetric",
           "objective": "6S1.2",
           "hint": [
-            "Draw the outline, then fold or reflect it to check.",
-            "先畫輪廓，再摺合或映照核對。"
+            "Count across and down from the top left. Which distances change places across this diagonal?",
+            "從左上角向右和向下數格，哪兩段距離在摺合後對調？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3064,8 +3064,8 @@ window.MathQuizP6SymmetryData={
             "補畫另一半，P的對應點在哪裏？"
           ],
           "feedback": [
-            "Column 3, row 2. Both points are equally far from the axis.",
-            "第3直行、第2橫行，兩點與對稱軸距離相同。"
+            "This diagonal exchanges the steps right and down from the top left. Swap the numbers in (2, 3) to get (3, 2). Join the new point to both ends of the given outline.",
+            "沿這條對角線摺合，從左上角向右和向下的格數對調。把 (2, 3) 的數字對調，得到 (3, 2)。 把新點連到已畫輪廓的兩端。"
           ]
         },
         {
@@ -3073,8 +3073,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-makesymmetric",
           "objective": "6S1.2",
           "hint": [
-            "Draw the outline, then fold or reflect it to check.",
-            "先畫輪廓，再摺合或映照核對。"
+            "Where does the left edge land? Use the corner at the lower end of the diagonal.",
+            "左邊會摺到哪裏？從對角線下端的角開始數格。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3120,8 +3120,8 @@ window.MathQuizP6SymmetryData={
             "補畫另一半，P的對應點在哪裏？"
           ],
           "feedback": [
-            "Column 5, row 7. Both points are equally far from the axis.",
-            "第5直行、第7橫行，兩點與對稱軸距離相同。"
+            "Count from the bottom left. P is 0 right and 4 up. Swap these distances to go 4 right and 0 up to (5, 7). Join the new point to both ends of the given outline.",
+            "從左下角起，P 在向右 0 格、向上 4 格的位置。對調兩段距離，向右 4 格、向上 0 格，得到 (5, 7)。 把新點連到已畫輪廓的兩端。"
           ]
         },
         {
@@ -3129,8 +3129,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-makesymmetric",
           "objective": "6S1.2",
           "hint": [
-            "Draw the outline, then fold or reflect it to check.",
-            "先畫輪廓，再摺合或映照核對。"
+            "P is on the top edge. Trace horizontally across the mirror and check the two new edges.",
+            "P 在上邊，沿水平方向越過對稱軸，再檢查兩條新邊。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3176,8 +3176,8 @@ window.MathQuizP6SymmetryData={
             "補畫另一半，P的對應點在哪裏？"
           ],
           "feedback": [
-            "Column 5, row 1. Both points are equally far from the axis.",
-            "第5直行、第1橫行，兩點與對稱軸距離相同。"
+            "Stay on row 1. Column 3 is 1 space left of 4. Go 1 space right of 4 to column 5. Join the new point to both ends of the given outline.",
+            "保持在第 1 橫行。第 3 直行在第 4 直行左方 1 格，從第 4 直行向右走 1 格，到第 5 直行。 把新點連到已畫輪廓的兩端。"
           ]
         }
       ],
@@ -3187,8 +3187,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-makesymmetric",
           "objective": "6S1.2",
           "hint": [
-            "The two ends on the crease stay where they are. Which point must move?",
-            "摺痕上的兩個端點不動。哪一個點要找對應點？"
+            "The matching corner must be directly above P. How far is P below the crease?",
+            "對應的頂點在 P 正上方，P 在摺線下方多少格？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3243,8 +3243,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-makesymmetric",
           "objective": "6S1.2",
           "hint": [
-            "The diagonal joins the two fixed corners. Compare the column and row of P.",
-            "對角線連接兩個不動的頂點。比較P的直行和橫行。"
+            "The ends of the diagonal stay fixed. Compare the column and row of P.",
+            "對角線的兩端不動，比較 P 所在的直行和橫行。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3299,8 +3299,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-makesymmetric",
           "objective": "6S1.2",
           "hint": [
-            "Measure from the bottom left corner along the two edges that fold together.",
-            "從左下角開始，沿對摺後重合的兩邊數格。"
+            "Start at the bottom left corner. Count up to P and transfer that distance along the bottom.",
+            "由左下角向上數至 P，再沿底邊數相同的格數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3357,8 +3357,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-makesymmetric",
           "objective": "6S1.2",
           "hint": [
-            "Look at the direction of the segment joining P to its partner.",
-            "看看連接P和對應點的線段應朝哪個方向。"
+            "Draw a line from P to the suggested point. Does it cross the mirror at right angles?",
+            "把 P 與建議的點連起來，連線是否垂直於對稱軸？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -3413,8 +3413,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-makesymmetric",
           "objective": "6S1.2",
           "hint": [
-            "Count the gaps above and below the crease both before and after the move.",
-            "分別數出改動前後摺痕上方和下方的格數。"
+            "Redraw the edges after moving P. Compare the old and new gaps from the fold.",
+            "移動 P 後重畫兩邊，比較移動前後與摺線的距離。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -3473,8 +3473,8 @@ window.MathQuizP6SymmetryData={
           "lesson": "p6-makesymmetric",
           "objective": "6S1.2",
           "hint": [
-            "Compare the short edge from the top left to P with the edge from P to the bottom right. How many columns does each span?",
-            "比較左上角至P的短邊和P至右下角的邊。後者橫跨多少格？"
+            "Find the partner by folding. Then compare a short edge with the edge that crosses the grid.",
+            "摺合找出對應點，再把短邊與橫跨方格的邊比較。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -3533,8 +3533,8 @@ window.MathQuizP6SymmetryData={
       "lesson": "p6-foldmatch",
       "objective": "6S1.1",
       "hint": [
-        "Fold along the line. The two sides must match exactly.",
-        "沿線摺合，兩邊必須完全重疊。"
+        "Check the distances from the two free corners to the fold.",
+        "比較兩個不在摺線上的頂點與摺線的距離。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3577,8 +3577,8 @@ window.MathQuizP6SymmetryData={
         "沿標示直線摺合，輪廓能完全重疊嗎？"
       ],
       "feedback": [
-        "An axis of symmetry makes every edge match its partner.",
-        "對稱軸使每段邊緣與另一邊完全重疊。"
+        "The line passes through one vertex and the midpoint opposite it. The two free corners meet when folded.",
+        "直線經過一個頂點及其對邊中點。摺合後其餘兩個頂點重疊。"
       ]
     },
     {
@@ -3586,8 +3586,8 @@ window.MathQuizP6SymmetryData={
       "lesson": "p6-foldmatch",
       "objective": "6S1.1",
       "hint": [
-        "Fold along the line. The two sides must match exactly.",
-        "沿線摺合，兩邊必須完全重疊。"
+        "Compare the widths of the two pieces through the centre of the circle.",
+        "沿通過圓心且垂直於摺線的方向，比較兩部分的寬度。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3630,8 +3630,8 @@ window.MathQuizP6SymmetryData={
         "沿標示直線摺合，輪廓能完全重疊嗎？"
       ],
       "feedback": [
-        "An axis of symmetry makes every edge match its partner.",
-        "對稱軸使每段邊緣與另一邊完全重疊。"
+        "The crease misses the centre. The two pieces have different widths, so the curved edges cannot match.",
+        "摺線沒有經過圓心，兩部分寬度不同，弧形邊界不能重疊。"
       ]
     },
     {
@@ -3639,8 +3639,8 @@ window.MathQuizP6SymmetryData={
       "lesson": "p6-countaxes",
       "objective": "6S1.1",
       "hint": [
-        "Find every line that makes the outline match when folded.",
-        "找出每條摺合後使輪廓完全重疊的直線。"
+        "Try joining opposite corners and opposite side midpoints. Avoid counting the same line twice.",
+        "試連接相對的頂點和對邊中點，別把同一直線重複計算。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3707,8 +3707,8 @@ window.MathQuizP6SymmetryData={
         "這個輪廓有多少條對稱軸？"
       ],
       "feedback": [
-        "It has 4 axes. Turning a shape does not change the number.",
-        "共有4條，轉動圖形不會改變數目。"
+        "Count 2 diagonals and 2 lines joining opposite side midpoints. That gives 2 + 2 = 4 axes.",
+        "兩條對角線加上兩條對邊中點連線，共有 2 ＋ 2 ＝ 4 條對稱軸。"
       ]
     },
     {
@@ -3716,8 +3716,8 @@ window.MathQuizP6SymmetryData={
       "lesson": "p6-countaxes",
       "objective": "6S1.1",
       "hint": [
-        "Find every line that makes the outline match when folded.",
-        "找出每條摺合後使輪廓完全重疊的直線。"
+        "Find the side with a different length. Think where its two endpoints must land.",
+        "找出長度不同的邊，想想它的兩端摺合後應落在哪裏。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3784,8 +3784,8 @@ window.MathQuizP6SymmetryData={
         "這個輪廓有多少條對稱軸？"
       ],
       "feedback": [
-        "It has 1 axes. Turning a shape does not change the number.",
-        "共有1條，轉動圖形不會改變數目。"
+        "Only the line from the top vertex to the midpoint of the base pairs the equal sides. There is 1 axis.",
+        "只有從頂角的頂點連到底邊中點的直線能使兩腰重疊，所以只有一條對稱軸。"
       ]
     },
     {
@@ -3793,8 +3793,8 @@ window.MathQuizP6SymmetryData={
       "lesson": "p6-testaxis",
       "objective": "6S1.1",
       "hint": [
-        "Equal areas alone are not enough. Check the whole outline.",
-        "面積相等並不足夠，要核對整個輪廓。"
+        "Try folding the rhombus so that two opposite corners meet.",
+        "試把菱形摺合，使兩個相對的頂點重疊。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3861,8 +3861,8 @@ window.MathQuizP6SymmetryData={
         "哪條標示直線是對稱軸？"
       ],
       "feedback": [
-        "Test all the edges. A line through the centre can still fail.",
-        "核對所有邊緣，穿過中心的直線也可能不符合。"
+        "C joins two opposite corners of the rhombus. The fold swaps the other two corners and matches all four sides.",
+        "C 連接菱形兩個相對的頂點，摺合後其餘兩個頂點重疊，四邊也兩兩重疊。"
       ]
     },
     {
@@ -3870,8 +3870,8 @@ window.MathQuizP6SymmetryData={
       "lesson": "p6-testaxis",
       "objective": "6S1.1",
       "hint": [
-        "Equal areas alone are not enough. Check the whole outline.",
-        "面積相等並不足夠，要核對整個輪廓。"
+        "Look for the centre of the circle. Which lines miss it even slightly?",
+        "找出圓心，哪些直線即使只偏離少許，也沒有經過圓心？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3938,8 +3938,8 @@ window.MathQuizP6SymmetryData={
         "哪條標示直線是對稱軸？"
       ],
       "feedback": [
-        "Test all the edges. A line through the centre can still fail.",
-        "核對所有邊緣，穿過中心的直線也可能不符合。"
+        "Only A passes through the centre. It gives two semicircles. B and C leave one piece wider than the other.",
+        "只有 A 通過圓心，把圓分成兩個半圓。沿 B 或 C 摺合，兩部分寬度不同。"
       ]
     },
     {
@@ -3947,8 +3947,8 @@ window.MathQuizP6SymmetryData={
       "lesson": "p6-completehalf",
       "objective": "6S1.2",
       "hint": [
-        "Count equal squares on opposite sides of the mirror line.",
-        "在對稱軸兩邊數相同格數。"
+        "Compare the steps right and down from the top left corner. What happens when you fold?",
+        "從左上角起，比較向右和向下的格數。摺合後有甚麼改變？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3980,8 +3980,8 @@ window.MathQuizP6SymmetryData={
         "把P的對應點放在哪裏？填直行及橫行。"
       ],
       "feedback": [
-        "Column 5, row 2. Both points are equally far from the axis.",
-        "第5直行、第2橫行，兩點與對稱軸距離相同。"
+        "This diagonal exchanges the steps right and down from the top left. Swap the numbers in (2, 5) to get (5, 2).",
+        "沿這條對角線摺合，從左上角向右和向下的格數對調。把 (2, 5) 的數字對調，得到 (5, 2)。"
       ]
     },
     {
@@ -3989,8 +3989,8 @@ window.MathQuizP6SymmetryData={
       "lesson": "p6-completehalf",
       "objective": "6S1.2",
       "hint": [
-        "Count equal squares on opposite sides of the mirror line.",
-        "在對稱軸兩邊數相同格數。"
+        "Use the bottom left corner as a reference. Measure up and across from it.",
+        "以左下角為起點，比較向上和向右的格數。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4022,8 +4022,8 @@ window.MathQuizP6SymmetryData={
         "把P的對應點放在哪裏？填直行及橫行。"
       ],
       "feedback": [
-        "Column 2, row 5. Both points are equally far from the axis.",
-        "第2直行、第5橫行，兩點與對稱軸距離相同。"
+        "Count from the bottom left. P is 2 right and 1 up. Swap these distances to go 1 right and 2 up to (2, 5).",
+        "從左下角起，P 在向右 2 格、向上 1 格的位置。對調兩段距離，向右 1 格、向上 2 格，得到 (2, 5)。"
       ]
     },
     {
@@ -4031,8 +4031,8 @@ window.MathQuizP6SymmetryData={
       "lesson": "p6-makesymmetric",
       "objective": "6S1.2",
       "hint": [
-        "Draw the outline, then fold or reflect it to check.",
-        "先畫輪廓，再摺合或映照核對。"
+        "Use the diagonal from bottom left to top right. Connect the partner to both fixed corners.",
+        "沿左下至右上的對角線摺合，把對應點連到兩個固定的角。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4078,8 +4078,8 @@ window.MathQuizP6SymmetryData={
         "補畫另一半，P的對應點在哪裏？"
       ],
       "feedback": [
-        "Column 3, row 6. Both points are equally far from the axis.",
-        "第3直行、第6橫行，兩點與對稱軸距離相同。"
+        "Count from the bottom left. P is 1 right and 2 up. Swap these distances to go 2 right and 1 up to (3, 6). Join the new point to both ends of the given outline.",
+        "從左下角起，P 在向右 1 格、向上 2 格的位置。對調兩段距離，向右 2 格、向上 1 格，得到 (3, 6)。 把新點連到已畫輪廓的兩端。"
       ]
     },
     {
@@ -4087,8 +4087,8 @@ window.MathQuizP6SymmetryData={
       "lesson": "p6-makesymmetric",
       "objective": "6S1.2",
       "hint": [
-        "Draw the outline, then fold or reflect it to check.",
-        "先畫輪廓，再摺合或映照核對。"
+        "Trace a perpendicular from P to the vertical line. Continue the same distance before joining the ends.",
+        "從 P 向垂直的對稱軸畫垂線，再走相同距離，然後連接兩端。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4134,8 +4134,8 @@ window.MathQuizP6SymmetryData={
         "補畫另一半，P的對應點在哪裏？"
       ],
       "feedback": [
-        "Column 5, row 5. Both points are equally far from the axis.",
-        "第5直行、第5橫行，兩點與對稱軸距離相同。"
+        "Stay on row 5. Column 3 is 1 space left of 4. Go 1 space right of 4 to column 5. Join the new point to both ends of the given outline.",
+        "保持在第 5 橫行。第 3 直行在第 4 直行左方 1 格，從第 4 直行向右走 1 格，到第 5 直行。 把新點連到已畫輪廓的兩端。"
       ]
     }
   ]

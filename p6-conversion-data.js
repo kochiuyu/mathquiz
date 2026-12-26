@@ -42,15 +42,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "7/10",
           "feedback": [
-            "0.7 = 7/10. Count the decimal places, then divide both terms by their common factor.",
-            "0.7 = 7/10。數小數位數，再把分子和分母同除以公因數。"
+            "0.7 ends in the tenths place. Start with 7/10. The only common factor is 1, so it is in lowest terms.",
+            "0.7 的末位是十分位，先寫成 7/10。公因數只有 1，已是最簡分數。"
           ],
           "id": "p6-decimalfraction-together-1",
           "lesson": "p6-decimalfraction",
           "objective": "6N2.1",
           "hint": [
-            "Read tenths, hundredths or thousandths. Then reduce.",
-            "讀出十分位、百分位或千分位，再約分。"
+            "In 0.7, which place does the last digit occupy? Use that place to choose the denominator.",
+            "看看 0.7 最後一位數字在哪個數位，再決定分母。"
           ],
           "requiredReason": false
         },
@@ -64,15 +64,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "6/25",
           "feedback": [
-            "0.24 = 6/25. Count the decimal places, then divide both terms by their common factor.",
-            "0.24 = 6/25。數小數位數，再把分子和分母同除以公因數。"
+            "0.24 ends in the hundredths place. Start with 24/100. Divide both by 4 to get 6/25.",
+            "0.24 的末位是百分位，先寫成 24/100。分子和分母同除以 4，得 6/25。"
           ],
           "id": "p6-decimalfraction-together-2",
           "lesson": "p6-decimalfraction",
           "objective": "6N2.1",
           "hint": [
-            "Read tenths, hundredths or thousandths. Then reduce.",
-            "讀出十分位、百分位或千分位，再約分。"
+            "In 0.24, which place does the last digit occupy? Use that place to choose the denominator.",
+            "看看 0.24 最後一位數字在哪個數位，再決定分母。"
           ],
           "requiredReason": false
         }
@@ -88,15 +88,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "4/5",
           "feedback": [
-            "0.8 = 4/5. Count the decimal places, then divide both terms by their common factor.",
-            "0.8 = 4/5。數小數位數，再把分子和分母同除以公因數。"
+            "0.8 ends in the tenths place. Start with 8/10. Divide both by 2 to get 4/5.",
+            "0.8 的末位是十分位，先寫成 8/10。分子和分母同除以 2，得 4/5。"
           ],
           "id": "p6-decimalfraction-easy-1",
           "lesson": "p6-decimalfraction",
           "objective": "6N2.1",
           "hint": [
-            "Read tenths, hundredths or thousandths. Then reduce.",
-            "讀出十分位、百分位或千分位，再約分。"
+            "In 0.8, which place does the last digit occupy? Use that place to choose the denominator.",
+            "看看 0.8 最後一位數字在哪個數位，再決定分母。"
           ],
           "requiredReason": false
         },
@@ -110,15 +110,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "9/20",
           "feedback": [
-            "0.45 = 9/20. Count the decimal places, then divide both terms by their common factor.",
-            "0.45 = 9/20。數小數位數，再把分子和分母同除以公因數。"
+            "0.45 ends in the hundredths place. Start with 45/100. Divide both by 5 to get 9/20.",
+            "0.45 的末位是百分位，先寫成 45/100。分子和分母同除以 5，得 9/20。"
           ],
           "id": "p6-decimalfraction-easy-2",
           "lesson": "p6-decimalfraction",
           "objective": "6N2.1",
           "hint": [
-            "Read tenths, hundredths or thousandths. Then reduce.",
-            "讀出十分位、百分位或千分位，再約分。"
+            "In 0.45, which place does the last digit occupy? Use that place to choose the denominator.",
+            "看看 0.45 最後一位數字在哪個數位，再決定分母。"
           ],
           "requiredReason": false
         },
@@ -132,15 +132,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "1/8",
           "feedback": [
-            "0.125 = 1/8. Count the decimal places, then divide both terms by their common factor.",
-            "0.125 = 1/8。數小數位數，再把分子和分母同除以公因數。"
+            "0.125 ends in the thousandths place. Start with 125/1000. Divide both by 125 to get 1/8.",
+            "0.125 的末位是千分位，先寫成 125/1000。分子和分母同除以 125，得 1/8。"
           ],
           "id": "p6-decimalfraction-easy-3",
           "lesson": "p6-decimalfraction",
           "objective": "6N2.1",
           "hint": [
-            "Read tenths, hundredths or thousandths. Then reduce.",
-            "讀出十分位、百分位或千分位，再約分。"
+            "In 0.125, which place does the last digit occupy? Use that place to choose the denominator.",
+            "看看 0.125 最後一位數字在哪個數位，再決定分母。"
           ],
           "requiredReason": false
         }
@@ -156,15 +156,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "53/50",
           "feedback": [
-            "1.06 = 53/50. Count the decimal places, then divide both terms by their common factor.",
-            "1.06 = 53/50。數小數位數，再把分子和分母同除以公因數。"
+            "1.06 ends in the hundredths place. Start with 106/100. Divide both by 2 to get 53/50.",
+            "1.06 的末位是百分位，先寫成 106/100。分子和分母同除以 2，得 53/50。"
           ],
           "id": "p6-decimalfraction-normal-1",
           "lesson": "p6-decimalfraction",
           "objective": "6N2.1",
           "hint": [
-            "Read tenths, hundredths or thousandths. Then reduce.",
-            "讀出十分位、百分位或千分位，再約分。"
+            "In 1.06, which place does the last digit occupy? Use that place to choose the denominator.",
+            "看看 1.06 最後一位數字在哪個數位，再決定分母。"
           ],
           "requiredReason": false
         },
@@ -178,15 +178,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "19/8",
           "feedback": [
-            "2.375 = 19/8. Count the decimal places, then divide both terms by their common factor.",
-            "2.375 = 19/8。數小數位數，再把分子和分母同除以公因數。"
+            "2.375 ends in the thousandths place. Start with 2375/1000. Divide both by 125 to get 19/8.",
+            "2.375 的末位是千分位，先寫成 2375/1000。分子和分母同除以 125，得 19/8。"
           ],
           "id": "p6-decimalfraction-normal-2",
           "lesson": "p6-decimalfraction",
           "objective": "6N2.1",
           "hint": [
-            "Read tenths, hundredths or thousandths. Then reduce.",
-            "讀出十分位、百分位或千分位，再約分。"
+            "In 2.375, which place does the last digit occupy? Use that place to choose the denominator.",
+            "看看 2.375 最後一位數字在哪個數位，再決定分母。"
           ],
           "requiredReason": false
         },
@@ -200,15 +200,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "1/125",
           "feedback": [
-            "0.008 = 1/125. Count the decimal places, then divide both terms by their common factor.",
-            "0.008 = 1/125。數小數位數，再把分子和分母同除以公因數。"
+            "0.008 ends in the thousandths place. Start with 8/1000. Divide both by 8 to get 1/125.",
+            "0.008 的末位是千分位，先寫成 8/1000。分子和分母同除以 8，得 1/125。"
           ],
           "id": "p6-decimalfraction-normal-3",
           "lesson": "p6-decimalfraction",
           "objective": "6N2.1",
           "hint": [
-            "Read tenths, hundredths or thousandths. Then reduce.",
-            "讀出十分位、百分位或千分位，再約分。"
+            "In 0.008, which place does the last digit occupy? Use that place to choose the denominator.",
+            "看看 0.008 最後一位數字在哪個數位，再決定分母。"
           ],
           "requiredReason": false
         }
@@ -224,15 +224,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "8/25",
           "feedback": [
-            "0.320 = 8/25. Count the decimal places, then divide both terms by their common factor.",
-            "0.320 = 8/25。數小數位數，再把分子和分母同除以公因數。"
+            "0.320 ends in the thousandths place. Start with 320/1000. Divide both by 40 to get 8/25.",
+            "0.320 的末位是千分位，先寫成 320/1000。分子和分母同除以 40，得 8/25。"
           ],
           "id": "p6-decimalfraction-difficult-1",
           "lesson": "p6-decimalfraction",
           "objective": "6N2.1",
           "hint": [
-            "Read tenths, hundredths or thousandths. Then reduce.",
-            "讀出十分位、百分位或千分位，再約分。"
+            "In 0.320, which place does the last digit occupy? Use that place to choose the denominator.",
+            "看看 0.320 最後一位數字在哪個數位，再決定分母。"
           ],
           "requiredReason": true
         },
@@ -246,15 +246,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "381/125",
           "feedback": [
-            "3.048 = 381/125. Count the decimal places, then divide both terms by their common factor.",
-            "3.048 = 381/125。數小數位數，再把分子和分母同除以公因數。"
+            "3.048 ends in the thousandths place. Start with 3048/1000. Divide both by 8 to get 381/125.",
+            "3.048 的末位是千分位，先寫成 3048/1000。分子和分母同除以 8，得 381/125。"
           ],
           "id": "p6-decimalfraction-difficult-2",
           "lesson": "p6-decimalfraction",
           "objective": "6N2.1",
           "hint": [
-            "Read tenths, hundredths or thousandths. Then reduce.",
-            "讀出十分位、百分位或千分位，再約分。"
+            "In 3.048, which place does the last digit occupy? Use that place to choose the denominator.",
+            "看看 3.048 最後一位數字在哪個數位，再決定分母。"
           ],
           "requiredReason": true
         },
@@ -268,15 +268,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0",
           "feedback": [
-            "0 = 0. Count the decimal places, then divide both terms by their common factor.",
-            "0 = 0。數小數位數，再把分子和分母同除以公因數。"
+            "No parts are shaded. 0/10 reduces to 0/1. The same value can be entered as 0.",
+            "沒有塗色部分。0/10 約分為 0/1，也可以直接填 0。"
           ],
           "id": "p6-decimalfraction-difficult-3",
           "lesson": "p6-decimalfraction",
           "objective": "6N2.1",
           "hint": [
-            "Read tenths, hundredths or thousandths. Then reduce.",
-            "讀出十分位、百分位或千分位，再約分。"
+            "Imagine an empty strip. How many parts are shaded, however you divide it?",
+            "把一條沒有塗色的紙條分成任意等份，塗色部分有多少份？"
           ],
           "requiredReason": true
         }
@@ -311,15 +311,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0.15",
           "feedback": [
-            "3/20 = 0.15. Expand both terms by the same factor.",
-            "3/20 = 0.15。把分子和分母乘相同的數。"
+            "3/20 = 15/100. Multiply both terms by 5. The decimal is 0.15.",
+            "3/20 ＝ 15/100。分子和分母同乘 5。化為小數是 0.15。"
           ],
           "id": "p6-expandfraction-together-1",
           "lesson": "p6-expandfraction",
           "objective": "6N2.1",
           "hint": [
-            "Multiply the numerator and denominator by the same number.",
-            "分子和分母乘相同的數。"
+            "Which of 10, 100 or 1000 is a multiple of 20? Keep the whole part of 3/20 separate.",
+            "10、100 和 1000 中，哪個是 20 的倍數？先把 3/20 的整數部分留起。"
           ],
           "requiredReason": false
         },
@@ -334,15 +334,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0.28",
           "feedback": [
-            "7/25 = 0.28. Expand both terms by the same factor.",
-            "7/25 = 0.28。把分子和分母乘相同的數。"
+            "7/25 = 28/100. Multiply both terms by 4. The decimal is 0.28.",
+            "7/25 ＝ 28/100。分子和分母同乘 4。化為小數是 0.28。"
           ],
           "id": "p6-expandfraction-together-2",
           "lesson": "p6-expandfraction",
           "objective": "6N2.1",
           "hint": [
-            "Multiply the numerator and denominator by the same number.",
-            "分子和分母乘相同的數。"
+            "Which of 10, 100 or 1000 is a multiple of 25? Keep the whole part of 7/25 separate.",
+            "10、100 和 1000 中，哪個是 25 的倍數？先把 7/25 的整數部分留起。"
           ],
           "requiredReason": false
         }
@@ -359,15 +359,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0.5",
           "feedback": [
-            "1/2 = 0.5. Expand both terms by the same factor.",
-            "1/2 = 0.5。把分子和分母乘相同的數。"
+            "1/2 = 5/10. Multiply both terms by 5. The decimal is 0.5.",
+            "1/2 ＝ 5/10。分子和分母同乘 5。化為小數是 0.5。"
           ],
           "id": "p6-expandfraction-easy-1",
           "lesson": "p6-expandfraction",
           "objective": "6N2.1",
           "hint": [
-            "Multiply the numerator and denominator by the same number.",
-            "分子和分母乘相同的數。"
+            "Which of 10, 100 or 1000 is a multiple of 2? Keep the whole part of 1/2 separate.",
+            "10、100 和 1000 中，哪個是 2 的倍數？先把 1/2 的整數部分留起。"
           ],
           "requiredReason": false
         },
@@ -382,15 +382,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0.8",
           "feedback": [
-            "4/5 = 0.8. Expand both terms by the same factor.",
-            "4/5 = 0.8。把分子和分母乘相同的數。"
+            "4/5 = 8/10. Multiply both terms by 2. The decimal is 0.8.",
+            "4/5 ＝ 8/10。分子和分母同乘 2。化為小數是 0.8。"
           ],
           "id": "p6-expandfraction-easy-2",
           "lesson": "p6-expandfraction",
           "objective": "6N2.1",
           "hint": [
-            "Multiply the numerator and denominator by the same number.",
-            "分子和分母乘相同的數。"
+            "Which of 10, 100 or 1000 is a multiple of 5? Keep the whole part of 4/5 separate.",
+            "10、100 和 1000 中，哪個是 5 的倍數？先把 4/5 的整數部分留起。"
           ],
           "requiredReason": false
         },
@@ -405,15 +405,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0.9",
           "feedback": [
-            "9/10 = 0.9. Expand both terms by the same factor.",
-            "9/10 = 0.9。把分子和分母乘相同的數。"
+            "9/10 = 9/10. The denominator is already 10. The decimal is 0.9.",
+            "9/10 ＝ 9/10。分母已是 10。化為小數是 0.9。"
           ],
           "id": "p6-expandfraction-easy-3",
           "lesson": "p6-expandfraction",
           "objective": "6N2.1",
           "hint": [
-            "Multiply the numerator and denominator by the same number.",
-            "分子和分母乘相同的數。"
+            "Which of 10, 100 or 1000 is a multiple of 10? Keep the whole part of 9/10 separate.",
+            "10、100 和 1000 中，哪個是 10 的倍數？先把 9/10 的整數部分留起。"
           ],
           "requiredReason": false
         }
@@ -430,15 +430,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0.55",
           "feedback": [
-            "11/20 = 0.55. Expand both terms by the same factor.",
-            "11/20 = 0.55。把分子和分母乘相同的數。"
+            "11/20 = 55/100. Multiply both terms by 5. The decimal is 0.55.",
+            "11/20 ＝ 55/100。分子和分母同乘 5。化為小數是 0.55。"
           ],
           "id": "p6-expandfraction-normal-1",
           "lesson": "p6-expandfraction",
           "objective": "6N2.1",
           "hint": [
-            "Multiply the numerator and denominator by the same number.",
-            "分子和分母乘相同的數。"
+            "Which of 10, 100 or 1000 is a multiple of 20? Keep the whole part of 11/20 separate.",
+            "10、100 和 1000 中，哪個是 20 的倍數？先把 11/20 的整數部分留起。"
           ],
           "requiredReason": false
         },
@@ -453,15 +453,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0.76",
           "feedback": [
-            "19/25 = 0.76. Expand both terms by the same factor.",
-            "19/25 = 0.76。把分子和分母乘相同的數。"
+            "19/25 = 76/100. Multiply both terms by 4. The decimal is 0.76.",
+            "19/25 ＝ 76/100。分子和分母同乘 4。化為小數是 0.76。"
           ],
           "id": "p6-expandfraction-normal-2",
           "lesson": "p6-expandfraction",
           "objective": "6N2.1",
           "hint": [
-            "Multiply the numerator and denominator by the same number.",
-            "分子和分母乘相同的數。"
+            "Which of 10, 100 or 1000 is a multiple of 25? Keep the whole part of 19/25 separate.",
+            "10、100 和 1000 中，哪個是 25 的倍數？先把 19/25 的整數部分留起。"
           ],
           "requiredReason": false
         },
@@ -476,15 +476,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0.136",
           "feedback": [
-            "17/125 = 0.136. Expand both terms by the same factor.",
-            "17/125 = 0.136。把分子和分母乘相同的數。"
+            "17/125 = 136/1000. Multiply both terms by 8. The decimal is 0.136.",
+            "17/125 ＝ 136/1000。分子和分母同乘 8。化為小數是 0.136。"
           ],
           "id": "p6-expandfraction-normal-3",
           "lesson": "p6-expandfraction",
           "objective": "6N2.1",
           "hint": [
-            "Multiply the numerator and denominator by the same number.",
-            "分子和分母乘相同的數。"
+            "Which of 10, 100 or 1000 is a multiple of 125? Keep the whole part of 17/125 separate.",
+            "10、100 和 1000 中，哪個是 125 的倍數？先把 17/125 的整數部分留起。"
           ],
           "requiredReason": false
         }
@@ -501,15 +501,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "3.35",
           "feedback": [
-            "3 7/20 = 3.35. Expand both terms by the same factor.",
-            "3 7/20 = 3.35。把分子和分母乘相同的數。"
+            "7/20 = 35/100. Multiply both terms by 5. Add back 3. The decimal is 3.35.",
+            "7/20 ＝ 35/100。分子和分母同乘 5。加回整數 3。化為小數是 3.35。"
           ],
           "id": "p6-expandfraction-difficult-1",
           "lesson": "p6-expandfraction",
           "objective": "6N2.1",
           "hint": [
-            "Multiply the numerator and denominator by the same number.",
-            "分子和分母乘相同的數。"
+            "Which of 10, 100 or 1000 is a multiple of 20? Keep the whole part of 3 7/20 separate.",
+            "10、100 和 1000 中，哪個是 20 的倍數？先把 3 7/20 的整數部分留起。"
           ],
           "requiredReason": true
         },
@@ -524,15 +524,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0.675",
           "feedback": [
-            "27/40 = 0.675. Expand both terms by the same factor.",
-            "27/40 = 0.675。把分子和分母乘相同的數。"
+            "27/40 = 675/1000. Multiply both terms by 25. The decimal is 0.675.",
+            "27/40 ＝ 675/1000。分子和分母同乘 25。化為小數是 0.675。"
           ],
           "id": "p6-expandfraction-difficult-2",
           "lesson": "p6-expandfraction",
           "objective": "6N2.1",
           "hint": [
-            "Multiply the numerator and denominator by the same number.",
-            "分子和分母乘相同的數。"
+            "Which of 10, 100 or 1000 is a multiple of 40? Keep the whole part of 27/40 separate.",
+            "10、100 和 1000 中，哪個是 40 的倍數？先把 27/40 的整數部分留起。"
           ],
           "requiredReason": true
         },
@@ -547,15 +547,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0.42",
           "feedback": [
-            "21/50 = 0.42. Expand both terms by the same factor.",
-            "21/50 = 0.42。把分子和分母乘相同的數。"
+            "21/50 = 42/100. Multiply both terms by 2. The decimal is 0.42.",
+            "21/50 ＝ 42/100。分子和分母同乘 2。化為小數是 0.42。"
           ],
           "id": "p6-expandfraction-difficult-3",
           "lesson": "p6-expandfraction",
           "objective": "6N2.1",
           "hint": [
-            "Multiply the numerator and denominator by the same number.",
-            "分子和分母乘相同的數。"
+            "Which of 10, 100 or 1000 is a multiple of 50? Keep the whole part of 21/50 separate.",
+            "10、100 和 1000 中，哪個是 50 的倍數？先把 21/50 的整數部分留起。"
           ],
           "requiredReason": true
         }
@@ -590,15 +590,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0.625",
           "feedback": [
-            "5/8 = 0.625. Divide the numerator by the denominator.",
-            "5/8 = 0.625。用分子除以分母。"
+            "5 ÷ 8 = 0.625. Each row gives one digit. Stop at remainder 0. Check: 0.625 × 8 = 5.",
+            "5 ÷ 8 ＝ 0.625。每行求一位商，餘數為 0 時停止。驗算：0.625 × 8 ＝ 5。"
           ],
           "id": "p6-fractiondivision-together-1",
           "lesson": "p6-fractiondivision",
           "objective": "6N2.1",
           "hint": [
-            "The fraction bar means divide. Keep the whole-number part too.",
-            "分數線表示除，別忘記整數部分。"
+            "In 5/8, divide the top by the bottom. After each step, exchange the remainder for ten times as many smaller units.",
+            "把 5/8 的分子除以分母。每次把餘數換成下一個較小單位的十倍數量。"
           ],
           "requiredReason": false
         },
@@ -613,15 +613,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "2.25",
           "feedback": [
-            "9/4 = 2.25. Divide the numerator by the denominator.",
-            "9/4 = 2.25。用分子除以分母。"
+            "9 ÷ 4 = 2.25. Each row gives one digit. Stop at remainder 0. Check: 2.25 × 4 = 9.",
+            "9 ÷ 4 ＝ 2.25。每行求一位商，餘數為 0 時停止。驗算：2.25 × 4 ＝ 9。"
           ],
           "id": "p6-fractiondivision-together-2",
           "lesson": "p6-fractiondivision",
           "objective": "6N2.1",
           "hint": [
-            "The fraction bar means divide. Keep the whole-number part too.",
-            "分數線表示除，別忘記整數部分。"
+            "In 9/4, divide the top by the bottom. After each step, exchange the remainder for ten times as many smaller units.",
+            "把 9/4 的分子除以分母。每次把餘數換成下一個較小單位的十倍數量。"
           ],
           "requiredReason": false
         }
@@ -638,15 +638,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0.75",
           "feedback": [
-            "3/4 = 0.75. Divide the numerator by the denominator.",
-            "3/4 = 0.75。用分子除以分母。"
+            "3 ÷ 4 = 0.75. Each row gives one digit. Stop at remainder 0. Check: 0.75 × 4 = 3.",
+            "3 ÷ 4 ＝ 0.75。每行求一位商，餘數為 0 時停止。驗算：0.75 × 4 ＝ 3。"
           ],
           "id": "p6-fractiondivision-easy-1",
           "lesson": "p6-fractiondivision",
           "objective": "6N2.1",
           "hint": [
-            "The fraction bar means divide. Keep the whole-number part too.",
-            "分數線表示除，別忘記整數部分。"
+            "In 3/4, divide the top by the bottom. After each step, exchange the remainder for ten times as many smaller units.",
+            "把 3/4 的分子除以分母。每次把餘數換成下一個較小單位的十倍數量。"
           ],
           "requiredReason": false
         },
@@ -661,15 +661,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "3.5",
           "feedback": [
-            "7/2 = 3.5. Divide the numerator by the denominator.",
-            "7/2 = 3.5。用分子除以分母。"
+            "7 ÷ 2 = 3.5. Each row gives one digit. Stop at remainder 0. Check: 3.5 × 2 = 7.",
+            "7 ÷ 2 ＝ 3.5。每行求一位商，餘數為 0 時停止。驗算：3.5 × 2 ＝ 7。"
           ],
           "id": "p6-fractiondivision-easy-2",
           "lesson": "p6-fractiondivision",
           "objective": "6N2.1",
           "hint": [
-            "The fraction bar means divide. Keep the whole-number part too.",
-            "分數線表示除，別忘記整數部分。"
+            "In 7/2, divide the top by the bottom. After each step, exchange the remainder for ten times as many smaller units.",
+            "把 7/2 的分子除以分母。每次把餘數換成下一個較小單位的十倍數量。"
           ],
           "requiredReason": false
         },
@@ -684,15 +684,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0.125",
           "feedback": [
-            "1/8 = 0.125. Divide the numerator by the denominator.",
-            "1/8 = 0.125。用分子除以分母。"
+            "1 ÷ 8 = 0.125. Each row gives one digit. Stop at remainder 0. Check: 0.125 × 8 = 1.",
+            "1 ÷ 8 ＝ 0.125。每行求一位商，餘數為 0 時停止。驗算：0.125 × 8 ＝ 1。"
           ],
           "id": "p6-fractiondivision-easy-3",
           "lesson": "p6-fractiondivision",
           "objective": "6N2.1",
           "hint": [
-            "The fraction bar means divide. Keep the whole-number part too.",
-            "分數線表示除，別忘記整數部分。"
+            "In 1/8, divide the top by the bottom. After each step, exchange the remainder for ten times as many smaller units.",
+            "把 1/8 的分子除以分母。每次把餘數換成下一個較小單位的十倍數量。"
           ],
           "requiredReason": false
         }
@@ -709,15 +709,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "1.625",
           "feedback": [
-            "13/8 = 1.625. Divide the numerator by the denominator.",
-            "13/8 = 1.625。用分子除以分母。"
+            "13 ÷ 8 = 1.625. Each row gives one digit. Stop at remainder 0. Check: 1.625 × 8 = 13.",
+            "13 ÷ 8 ＝ 1.625。每行求一位商，餘數為 0 時停止。驗算：1.625 × 8 ＝ 13。"
           ],
           "id": "p6-fractiondivision-normal-1",
           "lesson": "p6-fractiondivision",
           "objective": "6N2.1",
           "hint": [
-            "The fraction bar means divide. Keep the whole-number part too.",
-            "分數線表示除，別忘記整數部分。"
+            "In 13/8, divide the top by the bottom. After each step, exchange the remainder for ten times as many smaller units.",
+            "把 13/8 的分子除以分母。每次把餘數換成下一個較小單位的十倍數量。"
           ],
           "requiredReason": false
         },
@@ -732,15 +732,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0.4375",
           "feedback": [
-            "7/16 = 0.4375. Divide the numerator by the denominator.",
-            "7/16 = 0.4375。用分子除以分母。"
+            "7 ÷ 16 = 0.4375. Each row gives one digit. Stop at remainder 0. Check: 0.4375 × 16 = 7.",
+            "7 ÷ 16 ＝ 0.4375。每行求一位商，餘數為 0 時停止。驗算：0.4375 × 16 ＝ 7。"
           ],
           "id": "p6-fractiondivision-normal-2",
           "lesson": "p6-fractiondivision",
           "objective": "6N2.1",
           "hint": [
-            "The fraction bar means divide. Keep the whole-number part too.",
-            "分數線表示除，別忘記整數部分。"
+            "In 7/16, divide the top by the bottom. After each step, exchange the remainder for ten times as many smaller units.",
+            "把 7/16 的分子除以分母。每次把餘數換成下一個較小單位的十倍數量。"
           ],
           "requiredReason": false
         },
@@ -755,15 +755,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "3.375",
           "feedback": [
-            "3 3/8 = 3.375. Divide the numerator by the denominator.",
-            "3 3/8 = 3.375。用分子除以分母。"
+            "3 3/8 = 27/8. 27 ÷ 8 = 3.375. Each row gives one digit. Stop at remainder 0. Check: 3.375 × 8 = 27.",
+            "3 3/8 ＝ 27/8。27 ÷ 8 ＝ 3.375。每行求一位商，餘數為 0 時停止。驗算：3.375 × 8 ＝ 27。"
           ],
           "id": "p6-fractiondivision-normal-3",
           "lesson": "p6-fractiondivision",
           "objective": "6N2.1",
           "hint": [
-            "The fraction bar means divide. Keep the whole-number part too.",
-            "分數線表示除，別忘記整數部分。"
+            "In 3 3/8, divide the top by the bottom. Convert the mixed number to an improper fraction first.",
+            "把 3 3/8 的分子除以分母。先把帶分數化為假分數。"
           ],
           "requiredReason": false
         }
@@ -780,15 +780,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "1.8125",
           "feedback": [
-            "29/16 = 1.8125. Divide the numerator by the denominator.",
-            "29/16 = 1.8125。用分子除以分母。"
+            "29 ÷ 16 = 1.8125. Each row gives one digit. Stop at remainder 0. Check: 1.8125 × 16 = 29.",
+            "29 ÷ 16 ＝ 1.8125。每行求一位商，餘數為 0 時停止。驗算：1.8125 × 16 ＝ 29。"
           ],
           "id": "p6-fractiondivision-difficult-1",
           "lesson": "p6-fractiondivision",
           "objective": "6N2.1",
           "hint": [
-            "The fraction bar means divide. Keep the whole-number part too.",
-            "分數線表示除，別忘記整數部分。"
+            "In 29/16, divide the top by the bottom. After each step, exchange the remainder for ten times as many smaller units.",
+            "把 29/16 的分子除以分母。每次把餘數換成下一個較小單位的十倍數量。"
           ],
           "requiredReason": true
         },
@@ -803,15 +803,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0.21875",
           "feedback": [
-            "7/32 = 0.21875. Divide the numerator by the denominator.",
-            "7/32 = 0.21875。用分子除以分母。"
+            "7 ÷ 32 = 0.21875. Each row gives one digit. Stop at remainder 0. Check: 0.21875 × 32 = 7.",
+            "7 ÷ 32 ＝ 0.21875。每行求一位商，餘數為 0 時停止。驗算：0.21875 × 32 ＝ 7。"
           ],
           "id": "p6-fractiondivision-difficult-2",
           "lesson": "p6-fractiondivision",
           "objective": "6N2.1",
           "hint": [
-            "The fraction bar means divide. Keep the whole-number part too.",
-            "分數線表示除，別忘記整數部分。"
+            "In 7/32, divide the top by the bottom. After each step, exchange the remainder for ten times as many smaller units.",
+            "把 7/32 的分子除以分母。每次把餘數換成下一個較小單位的十倍數量。"
           ],
           "requiredReason": true
         },
@@ -826,15 +826,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "2.8125",
           "feedback": [
-            "2 13/16 = 2.8125. Divide the numerator by the denominator.",
-            "2 13/16 = 2.8125。用分子除以分母。"
+            "2 13/16 = 45/16. 45 ÷ 16 = 2.8125. Each row gives one digit. Stop at remainder 0. Check: 2.8125 × 16 = 45.",
+            "2 13/16 ＝ 45/16。45 ÷ 16 ＝ 2.8125。每行求一位商，餘數為 0 時停止。驗算：2.8125 × 16 ＝ 45。"
           ],
           "id": "p6-fractiondivision-difficult-3",
           "lesson": "p6-fractiondivision",
           "objective": "6N2.1",
           "hint": [
-            "The fraction bar means divide. Keep the whole-number part too.",
-            "分數線表示除，別忘記整數部分。"
+            "In 2 13/16, divide the top by the bottom. Convert the mixed number to an improper fraction first.",
+            "把 2 13/16 的分子除以分母。先把帶分數化為假分數。"
           ],
           "requiredReason": true
         }
@@ -885,15 +885,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "=",
           "feedback": [
-            "0.8 is the exact value.",
-            "0.8是準確值。"
+            "4/5 = 0.8. The remainder is zero, so no rounding was needed.",
+            "4/5 ＝ 0.8，餘數是 0，沒有改變數值。"
           ],
           "id": "p6-exactorrounded-together-1",
           "lesson": "p6-exactorrounded",
           "objective": "6N2.1",
           "hint": [
-            "Use = for an exact value. Use ≈ when rounding changes it.",
-            "準確值用=；四捨五入後改變了數值，就用≈。"
+            "Divide 4 by 5. Check digit 2 after the point and any remainder.",
+            "用 4 除以 5，看看小數點後第 2 位和餘數。"
           ],
           "requiredReason": false
         },
@@ -924,15 +924,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "approx",
           "feedback": [
-            "0.83 is a rounded value; the fraction keeps its exact value.",
-            "0.83是近似值；分數保留其準確值。"
+            "5/6 starts with 0.833…. The next digit is 3. Keep the last retained digit. 5/6 ≈ 0.83.",
+            "5/6 化為小數得 0.833…。下一位是 3，保留位不變。5/6 ≈ 0.83。"
           ],
           "id": "p6-exactorrounded-together-2",
           "lesson": "p6-exactorrounded",
           "objective": "6N2.1",
           "hint": [
-            "Use = for an exact value. Use ≈ when rounding changes it.",
-            "準確值用=；四捨五入後改變了數值，就用≈。"
+            "Divide 5 by 6. Check digit 3 after the point and any remainder.",
+            "用 5 除以 6，看看小數點後第 3 位和餘數。"
           ],
           "requiredReason": false
         }
@@ -944,21 +944,21 @@ window.MathQuizP6ConversionData={
           "operation": "fractionToDecimal",
           "method": "divide",
           "prompt": [
-            "Write 1/3 to 1 decimal places. Look at the next digit.",
+            "Write 1/3 to 1 decimal place. Look at the next digit.",
             "把1/3取至1位小數。看下一位數字。"
           ],
           "answer": "0.3",
           "feedback": [
-            "1/3 ≈ 0.3. Divide the numerator by the denominator.",
-            "1/3 ≈ 0.3。用分子除以分母。"
+            "1/3 starts with 0.33…. The next digit is 3. Keep the last retained digit. 1/3 ≈ 0.3.",
+            "1/3 化為小數得 0.33…。下一位是 3，保留位不變。1/3 ≈ 0.3。"
           ],
           "writtenPlaces": 1,
           "id": "p6-exactorrounded-easy-1",
           "lesson": "p6-exactorrounded",
           "objective": "6N2.1",
           "hint": [
-            "Use = for an exact value. Use ≈ when rounding changes it.",
-            "準確值用=；四捨五入後改變了數值，就用≈。"
+            "Divide 1 by 3. Check digit 2 after the point before rounding.",
+            "用 1 除以 3，看看小數點後第 2 位再四捨五入。"
           ],
           "requiredReason": false
         },
@@ -973,16 +973,16 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0.29",
           "feedback": [
-            "2/7 ≈ 0.29. Divide the numerator by the denominator.",
-            "2/7 ≈ 0.29。用分子除以分母。"
+            "2/7 starts with 0.285…. The next digit is 5. Round up. 2/7 ≈ 0.29.",
+            "2/7 化為小數得 0.285…。下一位是 5，要進一。2/7 ≈ 0.29。"
           ],
           "writtenPlaces": 2,
           "id": "p6-exactorrounded-easy-2",
           "lesson": "p6-exactorrounded",
           "objective": "6N2.1",
           "hint": [
-            "Use = for an exact value. Use ≈ when rounding changes it.",
-            "準確值用=；四捨五入後改變了數值，就用≈。"
+            "Divide 2 by 7. Check digit 3 after the point before rounding.",
+            "用 2 除以 7，看看小數點後第 3 位再四捨五入。"
           ],
           "requiredReason": false
         },
@@ -1013,15 +1013,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "approx",
           "feedback": [
-            "0.88 is a rounded value; the fraction keeps its exact value.",
-            "0.88是近似值；分數保留其準確值。"
+            "7/8 = 0.875. The next digit is 5. Round up. 7/8 ≈ 0.88.",
+            "7/8 化為小數得 0.875。下一位是 5，要進一。7/8 ≈ 0.88。"
           ],
           "id": "p6-exactorrounded-easy-3",
           "lesson": "p6-exactorrounded",
           "objective": "6N2.1",
           "hint": [
-            "Use = for an exact value. Use ≈ when rounding changes it.",
-            "準確值用=；四捨五入後改變了數值，就用≈。"
+            "Divide 7 by 8. Check digit 3 after the point and any remainder.",
+            "用 7 除以 8，看看小數點後第 3 位和餘數。"
           ],
           "requiredReason": false
         }
@@ -1038,16 +1038,16 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0.92",
           "feedback": [
-            "11/12 ≈ 0.92. Divide the numerator by the denominator.",
-            "11/12 ≈ 0.92。用分子除以分母。"
+            "11/12 starts with 0.916…. The next digit is 6. Round up. 11/12 ≈ 0.92.",
+            "11/12 化為小數得 0.916…。下一位是 6，要進一。11/12 ≈ 0.92。"
           ],
           "writtenPlaces": 2,
           "id": "p6-exactorrounded-normal-1",
           "lesson": "p6-exactorrounded",
           "objective": "6N2.1",
           "hint": [
-            "Use = for an exact value. Use ≈ when rounding changes it.",
-            "準確值用=；四捨五入後改變了數值，就用≈。"
+            "Divide 11 by 12. Check digit 3 after the point before rounding.",
+            "用 11 除以 12，看看小數點後第 3 位再四捨五入。"
           ],
           "requiredReason": false
         },
@@ -1057,21 +1057,21 @@ window.MathQuizP6ConversionData={
           "operation": "fractionToDecimal",
           "method": "divide",
           "prompt": [
-            "Write 5/9 to 1 decimal places.",
+            "Write 5/9 to 1 decimal place.",
             "把5/9取至1位小數。"
           ],
           "answer": "0.6",
           "feedback": [
-            "5/9 ≈ 0.6. Divide the numerator by the denominator.",
-            "5/9 ≈ 0.6。用分子除以分母。"
+            "5/9 starts with 0.55…. The next digit is 5. Round up. 5/9 ≈ 0.6.",
+            "5/9 化為小數得 0.55…。下一位是 5，要進一。5/9 ≈ 0.6。"
           ],
           "writtenPlaces": 1,
           "id": "p6-exactorrounded-normal-2",
           "lesson": "p6-exactorrounded",
           "objective": "6N2.1",
           "hint": [
-            "Use = for an exact value. Use ≈ when rounding changes it.",
-            "準確值用=；四捨五入後改變了數值，就用≈。"
+            "Divide 5 by 9. Check digit 2 after the point before rounding.",
+            "用 5 除以 9，看看小數點後第 2 位再四捨五入。"
           ],
           "requiredReason": false
         },
@@ -1102,15 +1102,15 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "=",
           "feedback": [
-            "0.45 is the exact value.",
-            "0.45是準確值。"
+            "9/20 = 0.45. The remainder is zero, so no rounding was needed.",
+            "9/20 ＝ 0.45，餘數是 0，沒有改變數值。"
           ],
           "id": "p6-exactorrounded-normal-3",
           "lesson": "p6-exactorrounded",
           "objective": "6N2.1",
           "hint": [
-            "Use = for an exact value. Use ≈ when rounding changes it.",
-            "準確值用=；四捨五入後改變了數值，就用≈。"
+            "Divide 9 by 20. Check digit 3 after the point and any remainder.",
+            "用 9 除以 20，看看小數點後第 3 位和餘數。"
           ],
           "requiredReason": false
         }
@@ -1122,21 +1122,21 @@ window.MathQuizP6ConversionData={
           "operation": "fractionToDecimal",
           "method": "divide",
           "prompt": [
-            "Write 23/24 to 1 decimal places.",
+            "Write 23/24 to 1 decimal place.",
             "把23/24取至1位小數。"
           ],
           "answer": "1.0",
           "feedback": [
-            "23/24 ≈ 1.0. Divide the numerator by the denominator.",
-            "23/24 ≈ 1.0。用分子除以分母。"
+            "23/24 starts with 0.95…. The next digit is 5. Round up. 23/24 ≈ 1.0. Keep the zero to show one decimal place.",
+            "23/24 化為小數得 0.95…。下一位是 5，要進一。23/24 ≈ 1.0。保留 0，表示取至一位小數。"
           ],
           "writtenPlaces": 1,
           "id": "p6-exactorrounded-difficult-1",
           "lesson": "p6-exactorrounded",
           "objective": "6N2.1",
           "hint": [
-            "Use = for an exact value. Use ≈ when rounding changes it.",
-            "準確值用=；四捨五入後改變了數值，就用≈。"
+            "Divide 23 by 24. Check digit 2 after the point before rounding.",
+            "用 23 除以 24，看看小數點後第 2 位再四捨五入。"
           ],
           "requiredReason": true,
           "estimate": true
@@ -1152,16 +1152,16 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0.94",
           "feedback": [
-            "17/18 ≈ 0.94. Divide the numerator by the denominator.",
-            "17/18 ≈ 0.94。用分子除以分母。"
+            "17/18 starts with 0.944…. The next digit is 4. Keep the last retained digit. 17/18 ≈ 0.94.",
+            "17/18 化為小數得 0.944…。下一位是 4，保留位不變。17/18 ≈ 0.94。"
           ],
           "writtenPlaces": 2,
           "id": "p6-exactorrounded-difficult-2",
           "lesson": "p6-exactorrounded",
           "objective": "6N2.1",
           "hint": [
-            "Use = for an exact value. Use ≈ when rounding changes it.",
-            "準確值用=；四捨五入後改變了數值，就用≈。"
+            "Divide 17 by 18. Check digit 3 after the point before rounding.",
+            "用 17 除以 18，看看小數點後第 3 位再四捨五入。"
           ],
           "requiredReason": true,
           "estimate": true
@@ -1177,16 +1177,16 @@ window.MathQuizP6ConversionData={
           ],
           "answer": "0.42",
           "feedback": [
-            "5/12 ≈ 0.42. Divide the numerator by the denominator.",
-            "5/12 ≈ 0.42。用分子除以分母。"
+            "5/12 starts with 0.416…. The next digit is 6. Round up. 5/12 ≈ 0.42.",
+            "5/12 化為小數得 0.416…。下一位是 6，要進一。5/12 ≈ 0.42。"
           ],
           "writtenPlaces": 2,
           "id": "p6-exactorrounded-difficult-3",
           "lesson": "p6-exactorrounded",
           "objective": "6N2.1",
           "hint": [
-            "Use = for an exact value. Use ≈ when rounding changes it.",
-            "準確值用=；四捨五入後改變了數值，就用≈。"
+            "Divide 5 by 12. Check digit 3 after the point before rounding.",
+            "用 5 除以 12，看看小數點後第 3 位再四捨五入。"
           ],
           "requiredReason": true,
           "estimate": true
@@ -1250,15 +1250,15 @@ window.MathQuizP6ConversionData={
             "寫出能比較大小的小數。"
           ],
           "feedback": [
-            "3/5 = 0.6; 5/8 = 0.625. 3/5 < 5/8. Compare enough decimal digits; a rounded tie alone cannot prove equality.",
-            "3/5 = 0.6; 5/8 = 0.625. 3/5 < 5/8。比較足夠的小數位；近似值相同不能證明原數相等。"
+            "Compare 0.6000 with 0.6250. The first different digits give 0 < 2. So 3/5 < 5/8.",
+            "比較 0.6000 和 0.6250。首對不同的數字是 0 和 2，因為 0 < 2，所以 3/5 < 5/8。"
           ],
           "id": "p6-comparedecimals-together-1",
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Rounded numbers can look the same. Write more decimal places before you compare.",
-            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
+            "Write 3/5 and 5/8 with aligned decimal points. If a digit matches, move one place right.",
+            "把 3/5 和 5/8 化為小數，小數點上下對齊。數字相同就向右多看一位。"
           ]
         },
         {
@@ -1300,15 +1300,15 @@ window.MathQuizP6ConversionData={
             "寫出能比較大小的小數。"
           ],
           "feedback": [
-            "2/3 = 0.666666…; 67/100 = 0.67. 2/3 < 67/100. Compare enough decimal digits; a rounded tie alone cannot prove equality.",
-            "2/3 = 0.666666…; 67/100 = 0.67. 2/3 < 67/100。比較足夠的小數位；近似值相同不能證明原數相等。"
+            "Compare 0.6666… with 0.6700. The first different digits give 6 < 7. So 2/3 < 67/100.",
+            "比較 0.6666… 和 0.6700。首對不同的數字是 6 和 7，因為 6 < 7，所以 2/3 < 67/100。"
           ],
           "id": "p6-comparedecimals-together-2",
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Rounded numbers can look the same. Write more decimal places before you compare.",
-            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
+            "Write 2/3 and 67/100 with aligned decimal points. If a digit matches, move one place right.",
+            "把 2/3 和 67/100 化為小數，小數點上下對齊。數字相同就向右多看一位。"
           ]
         }
       ],
@@ -1352,15 +1352,15 @@ window.MathQuizP6ConversionData={
             "寫出能比較大小的小數。"
           ],
           "feedback": [
-            "1/4 = 0.25; 3/10 = 0.3. 1/4 < 3/10. Compare enough decimal digits; a rounded tie alone cannot prove equality.",
-            "1/4 = 0.25; 3/10 = 0.3. 1/4 < 3/10。比較足夠的小數位；近似值相同不能證明原數相等。"
+            "Compare 0.2500 with 0.3000. The first different digits give 2 < 3. So 1/4 < 3/10.",
+            "比較 0.2500 和 0.3000。首對不同的數字是 2 和 3，因為 2 < 3，所以 1/4 < 3/10。"
           ],
           "id": "p6-comparedecimals-easy-1",
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Rounded numbers can look the same. Write more decimal places before you compare.",
-            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
+            "Write 1/4 and 3/10 with aligned decimal points. If a digit matches, move one place right.",
+            "把 1/4 和 3/10 化為小數，小數點上下對齊。數字相同就向右多看一位。"
           ]
         },
         {
@@ -1402,15 +1402,15 @@ window.MathQuizP6ConversionData={
             "寫出能比較大小的小數。"
           ],
           "feedback": [
-            "7/10 = 0.7; 3/4 = 0.75. 7/10 < 3/4. Compare enough decimal digits; a rounded tie alone cannot prove equality.",
-            "7/10 = 0.7; 3/4 = 0.75. 7/10 < 3/4。比較足夠的小數位；近似值相同不能證明原數相等。"
+            "Compare 0.7000 with 0.7500. The first different digits give 0 < 5. So 7/10 < 3/4.",
+            "比較 0.7000 和 0.7500。首對不同的數字是 0 和 5，因為 0 < 5，所以 7/10 < 3/4。"
           ],
           "id": "p6-comparedecimals-easy-2",
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Rounded numbers can look the same. Write more decimal places before you compare.",
-            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
+            "Write 7/10 and 3/4 with aligned decimal points. If a digit matches, move one place right.",
+            "把 7/10 和 3/4 化為小數，小數點上下對齊。數字相同就向右多看一位。"
           ]
         },
         {
@@ -1452,15 +1452,15 @@ window.MathQuizP6ConversionData={
             "寫出能比較大小的小數。"
           ],
           "feedback": [
-            "2/5 = 0.4; 4/10 = 0.4. 2/5 = 4/10. Compare enough decimal digits; a rounded tie alone cannot prove equality.",
-            "2/5 = 0.4; 4/10 = 0.4. 2/5 = 4/10。比較足夠的小數位；近似值相同不能證明原數相等。"
+            "Both divisions end at 0.4000. Adding trailing zeros keeps the value. 2/5 = 4/10.",
+            "兩個除式都剛好得 0.4000。小數末尾添 0 不改變數值，所以 2/5 ＝ 4/10。"
           ],
           "id": "p6-comparedecimals-easy-3",
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Rounded numbers can look the same. Write more decimal places before you compare.",
-            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
+            "Write 2/5 and 4/10 with aligned decimal points. If a digit matches, move one place right.",
+            "把 2/5 和 4/10 化為小數，小數點上下對齊。數字相同就向右多看一位。"
           ]
         }
       ],
@@ -1504,15 +1504,15 @@ window.MathQuizP6ConversionData={
             "寫出能比較大小的小數。"
           ],
           "feedback": [
-            "5/6 = 0.833333…; 83/100 = 0.83. 5/6 > 83/100. Compare enough decimal digits; a rounded tie alone cannot prove equality.",
-            "5/6 = 0.833333…; 83/100 = 0.83. 5/6 > 83/100。比較足夠的小數位；近似值相同不能證明原數相等。"
+            "Compare 0.8333… with 0.8300. The first different digits give 3 > 0. So 5/6 > 83/100.",
+            "比較 0.8333… 和 0.8300。首對不同的數字是 3 和 0，因為 3 > 0，所以 5/6 > 83/100。"
           ],
           "id": "p6-comparedecimals-normal-1",
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Rounded numbers can look the same. Write more decimal places before you compare.",
-            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
+            "Write 5/6 and 83/100 with aligned decimal points. If a digit matches, move one place right.",
+            "把 5/6 和 83/100 化為小數，小數點上下對齊。數字相同就向右多看一位。"
           ]
         },
         {
@@ -1554,15 +1554,15 @@ window.MathQuizP6ConversionData={
             "寫出能比較大小的小數。"
           ],
           "feedback": [
-            "7/8 = 0.875; 9/10 = 0.9. 7/8 < 9/10. Compare enough decimal digits; a rounded tie alone cannot prove equality.",
-            "7/8 = 0.875; 9/10 = 0.9. 7/8 < 9/10。比較足夠的小數位；近似值相同不能證明原數相等。"
+            "Compare 0.8750 with 0.9000. The first different digits give 8 < 9. So 7/8 < 9/10.",
+            "比較 0.8750 和 0.9000。首對不同的數字是 8 和 9，因為 8 < 9，所以 7/8 < 9/10。"
           ],
           "id": "p6-comparedecimals-normal-2",
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Rounded numbers can look the same. Write more decimal places before you compare.",
-            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
+            "Write 7/8 and 9/10 with aligned decimal points. If a digit matches, move one place right.",
+            "把 7/8 和 9/10 化為小數，小數點上下對齊。數字相同就向右多看一位。"
           ]
         },
         {
@@ -1604,15 +1604,15 @@ window.MathQuizP6ConversionData={
             "寫出能比較大小的小數。"
           ],
           "feedback": [
-            "1 2/5 = 1.4; 7/5 = 1.4. 1 2/5 = 7/5. Compare enough decimal digits; a rounded tie alone cannot prove equality.",
-            "1 2/5 = 1.4; 7/5 = 1.4. 1 2/5 = 7/5。比較足夠的小數位；近似值相同不能證明原數相等。"
+            "Both divisions end at 1.4000. Adding trailing zeros keeps the value. 1 2/5 = 7/5.",
+            "兩個除式都剛好得 1.4000。小數末尾添 0 不改變數值，所以 1 2/5 ＝ 7/5。"
           ],
           "id": "p6-comparedecimals-normal-3",
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Rounded numbers can look the same. Write more decimal places before you compare.",
-            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
+            "Write 1 2/5 and 7/5 with aligned decimal points. If a digit matches, move one place right.",
+            "把 1 2/5 和 7/5 化為小數，小數點上下對齊。數字相同就向右多看一位。"
           ]
         }
       ],
@@ -1656,15 +1656,15 @@ window.MathQuizP6ConversionData={
             "寫出能比較大小的小數。"
           ],
           "feedback": [
-            "17/20 = 0.85; 6/7 = 0.857142…. 17/20 < 6/7. Compare enough decimal digits; a rounded tie alone cannot prove equality.",
-            "17/20 = 0.85; 6/7 = 0.857142…. 17/20 < 6/7。比較足夠的小數位；近似值相同不能證明原數相等。"
+            "Compare 0.8500 with 0.8571…. The first different digits give 0 < 7. So 17/20 < 6/7.",
+            "比較 0.8500 和 0.8571…。首對不同的數字是 0 和 7，因為 0 < 7，所以 17/20 < 6/7。"
           ],
           "id": "p6-comparedecimals-difficult-1",
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Rounded numbers can look the same. Write more decimal places before you compare.",
-            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
+            "Write 17/20 and 6/7 with aligned decimal points. If a digit matches, move one place right.",
+            "把 17/20 和 6/7 化為小數，小數點上下對齊。數字相同就向右多看一位。"
           ]
         },
         {
@@ -1706,15 +1706,15 @@ window.MathQuizP6ConversionData={
             "寫出能比較大小的小數。"
           ],
           "feedback": [
-            "23/25 = 0.92; 11/12 = 0.916666…. 23/25 > 11/12. Compare enough decimal digits; a rounded tie alone cannot prove equality.",
-            "23/25 = 0.92; 11/12 = 0.916666…. 23/25 > 11/12。比較足夠的小數位；近似值相同不能證明原數相等。"
+            "Compare 0.9200 with 0.9166…. The first different digits give 2 > 1. So 23/25 > 11/12.",
+            "比較 0.9200 和 0.9166…。首對不同的數字是 2 和 1，因為 2 > 1，所以 23/25 > 11/12。"
           ],
           "id": "p6-comparedecimals-difficult-2",
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Rounded numbers can look the same. Write more decimal places before you compare.",
-            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
+            "Write 23/25 and 11/12 with aligned decimal points. If a digit matches, move one place right.",
+            "把 23/25 和 11/12 化為小數，小數點上下對齊。數字相同就向右多看一位。"
           ]
         },
         {
@@ -1756,15 +1756,15 @@ window.MathQuizP6ConversionData={
             "寫出能比較大小的小數。"
           ],
           "feedback": [
-            "2 3/8 = 2.375; 19/8 = 2.375. 2 3/8 = 19/8. Compare enough decimal digits; a rounded tie alone cannot prove equality.",
-            "2 3/8 = 2.375; 19/8 = 2.375. 2 3/8 = 19/8。比較足夠的小數位；近似值相同不能證明原數相等。"
+            "Both divisions end at 2.3750. Adding trailing zeros keeps the value. 2 3/8 = 19/8.",
+            "兩個除式都剛好得 2.3750。小數末尾添 0 不改變數值，所以 2 3/8 ＝ 19/8。"
           ],
           "id": "p6-comparedecimals-difficult-3",
           "lesson": "p6-comparedecimals",
           "objective": "6N2.2",
           "hint": [
-            "Rounded numbers can look the same. Write more decimal places before you compare.",
-            "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
+            "Write 2 3/8 and 19/8 with aligned decimal points. If a digit matches, move one place right.",
+            "把 2 3/8 和 19/8 化為小數，小數點上下對齊。數字相同就向右多看一位。"
           ]
         }
       ]
@@ -1781,15 +1781,15 @@ window.MathQuizP6ConversionData={
       ],
       "answer": "57/125",
       "feedback": [
-        "0.456 = 57/125. Count the decimal places, then divide both terms by their common factor.",
-        "0.456 = 57/125。數小數位數，再把分子和分母同除以公因數。"
+        "0.456 ends in the thousandths place. Start with 456/1000. Divide both by 8 to get 57/125.",
+        "0.456 的末位是千分位，先寫成 456/1000。分子和分母同除以 8，得 57/125。"
       ],
       "id": "p6-fdcheck-1",
       "lesson": "p6-decimalfraction",
       "objective": "6N2.1",
       "hint": [
-        "Read tenths, hundredths or thousandths. Then reduce.",
-        "讀出十分位、百分位或千分位，再約分。"
+        "In 0.456, which place does the last digit occupy? Use that place to choose the denominator.",
+        "看看 0.456 最後一位數字在哪個數位，再決定分母。"
       ],
       "requiredReason": false
     },
@@ -1803,15 +1803,15 @@ window.MathQuizP6ConversionData={
       ],
       "answer": "509/125",
       "feedback": [
-        "4.072 = 509/125. Count the decimal places, then divide both terms by their common factor.",
-        "4.072 = 509/125。數小數位數，再把分子和分母同除以公因數。"
+        "4.072 ends in the thousandths place. Start with 4072/1000. Divide both by 8 to get 509/125.",
+        "4.072 的末位是千分位，先寫成 4072/1000。分子和分母同除以 8，得 509/125。"
       ],
       "id": "p6-fdcheck-2",
       "lesson": "p6-decimalfraction",
       "objective": "6N2.1",
       "hint": [
-        "Read tenths, hundredths or thousandths. Then reduce.",
-        "讀出十分位、百分位或千分位，再約分。"
+        "In 4.072, which place does the last digit occupy? Use that place to choose the denominator.",
+        "看看 4.072 最後一位數字在哪個數位，再決定分母。"
       ],
       "requiredReason": false
     },
@@ -1826,15 +1826,15 @@ window.MathQuizP6ConversionData={
       ],
       "answer": "0.344",
       "feedback": [
-        "43/125 = 0.344. Expand both terms by the same factor.",
-        "43/125 = 0.344。把分子和分母乘相同的數。"
+        "43/125 = 344/1000. Multiply both terms by 8. The decimal is 0.344.",
+        "43/125 ＝ 344/1000。分子和分母同乘 8。化為小數是 0.344。"
       ],
       "id": "p6-fdcheck-3",
       "lesson": "p6-expandfraction",
       "objective": "6N2.1",
       "hint": [
-        "Multiply the numerator and denominator by the same number.",
-        "分子和分母乘相同的數。"
+        "Which of 10, 100 or 1000 is a multiple of 125? Keep the whole part of 43/125 separate.",
+        "10、100 和 1000 中，哪個是 125 的倍數？先把 43/125 的整數部分留起。"
       ],
       "requiredReason": false
     },
@@ -1849,15 +1849,15 @@ window.MathQuizP6ConversionData={
       ],
       "answer": "2.725",
       "feedback": [
-        "2 29/40 = 2.725. Expand both terms by the same factor.",
-        "2 29/40 = 2.725。把分子和分母乘相同的數。"
+        "29/40 = 725/1000. Multiply both terms by 25. Add back 2. The decimal is 2.725.",
+        "29/40 ＝ 725/1000。分子和分母同乘 25。加回整數 2。化為小數是 2.725。"
       ],
       "id": "p6-fdcheck-4",
       "lesson": "p6-expandfraction",
       "objective": "6N2.1",
       "hint": [
-        "Multiply the numerator and denominator by the same number.",
-        "分子和分母乘相同的數。"
+        "Which of 10, 100 or 1000 is a multiple of 40? Keep the whole part of 2 29/40 separate.",
+        "10、100 和 1000 中，哪個是 40 的倍數？先把 2 29/40 的整數部分留起。"
       ],
       "requiredReason": false
     },
@@ -1872,15 +1872,15 @@ window.MathQuizP6ConversionData={
       ],
       "answer": "2.9375",
       "feedback": [
-        "47/16 = 2.9375. Divide the numerator by the denominator.",
-        "47/16 = 2.9375。用分子除以分母。"
+        "47 ÷ 16 = 2.9375. Each row gives one digit. Stop at remainder 0. Check: 2.9375 × 16 = 47.",
+        "47 ÷ 16 ＝ 2.9375。每行求一位商，餘數為 0 時停止。驗算：2.9375 × 16 ＝ 47。"
       ],
       "id": "p6-fdcheck-5",
       "lesson": "p6-fractiondivision",
       "objective": "6N2.1",
       "hint": [
-        "The fraction bar means divide. Keep the whole-number part too.",
-        "分數線表示除，別忘記整數部分。"
+        "In 47/16, divide the top by the bottom. After each step, exchange the remainder for ten times as many smaller units.",
+        "把 47/16 的分子除以分母。每次把餘數換成下一個較小單位的十倍數量。"
       ],
       "requiredReason": false
     },
@@ -1895,15 +1895,15 @@ window.MathQuizP6ConversionData={
       ],
       "answer": "3.59375",
       "feedback": [
-        "3 19/32 = 3.59375. Divide the numerator by the denominator.",
-        "3 19/32 = 3.59375。用分子除以分母。"
+        "3 19/32 = 115/32. 115 ÷ 32 = 3.59375. Each row gives one digit. Stop at remainder 0. Check: 3.59375 × 32 = 115.",
+        "3 19/32 ＝ 115/32。115 ÷ 32 ＝ 3.59375。每行求一位商，餘數為 0 時停止。驗算：3.59375 × 32 ＝ 115。"
       ],
       "id": "p6-fdcheck-6",
       "lesson": "p6-fractiondivision",
       "objective": "6N2.1",
       "hint": [
-        "The fraction bar means divide. Keep the whole-number part too.",
-        "分數線表示除，別忘記整數部分。"
+        "In 3 19/32, divide the top by the bottom. Convert the mixed number to an improper fraction first.",
+        "把 3 19/32 的分子除以分母。先把帶分數化為假分數。"
       ],
       "requiredReason": false
     },
@@ -1918,16 +1918,16 @@ window.MathQuizP6ConversionData={
       ],
       "answer": "0.86",
       "feedback": [
-        "19/22 ≈ 0.86. Divide the numerator by the denominator.",
-        "19/22 ≈ 0.86。用分子除以分母。"
+        "19/22 starts with 0.863…. The next digit is 3. Keep the last retained digit. 19/22 ≈ 0.86.",
+        "19/22 化為小數得 0.863…。下一位是 3，保留位不變。19/22 ≈ 0.86。"
       ],
       "writtenPlaces": 2,
       "id": "p6-fdcheck-7",
       "lesson": "p6-exactorrounded",
       "objective": "6N2.1",
       "hint": [
-        "Use = for an exact value. Use ≈ when rounding changes it.",
-        "準確值用=；四捨五入後改變了數值，就用≈。"
+        "Divide 19 by 22. Check digit 3 after the point before rounding.",
+        "用 19 除以 22，看看小數點後第 3 位再四捨五入。"
       ],
       "requiredReason": false,
       "estimate": true
@@ -1959,15 +1959,15 @@ window.MathQuizP6ConversionData={
       ],
       "answer": "approx",
       "feedback": [
-        "0.81 is a rounded value; the fraction keeps its exact value.",
-        "0.81是近似值；分數保留其準確值。"
+        "13/16 starts with 0.812…. The next digit is 2. Keep the last retained digit. 13/16 ≈ 0.81.",
+        "13/16 化為小數得 0.812…。下一位是 2，保留位不變。13/16 ≈ 0.81。"
       ],
       "id": "p6-fdcheck-8",
       "lesson": "p6-exactorrounded",
       "objective": "6N2.1",
       "hint": [
-        "Use = for an exact value. Use ≈ when rounding changes it.",
-        "準確值用=；四捨五入後改變了數值，就用≈。"
+        "Divide 13 by 16. Check digit 3 after the point and any remainder.",
+        "用 13 除以 16，看看小數點後第 3 位和餘數。"
       ],
       "requiredReason": false
     },
@@ -2010,15 +2010,15 @@ window.MathQuizP6ConversionData={
         "寫出能比較大小的小數。"
       ],
       "feedback": [
-        "31/40 = 0.775; 7/9 = 0.777777…. 31/40 < 7/9. Compare enough decimal digits; a rounded tie alone cannot prove equality.",
-        "31/40 = 0.775; 7/9 = 0.777777…. 31/40 < 7/9。比較足夠的小數位；近似值相同不能證明原數相等。"
+        "Compare 0.7750 with 0.7777…. The first different digits give 5 < 7. So 31/40 < 7/9.",
+        "比較 0.7750 和 0.7777…。首對不同的數字是 5 和 7，因為 5 < 7，所以 31/40 < 7/9。"
       ],
       "id": "p6-fdcheck-9",
       "lesson": "p6-comparedecimals",
       "objective": "6N2.2",
       "hint": [
-        "Rounded numbers can look the same. Write more decimal places before you compare.",
-        "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
+        "Write 31/40 and 7/9 with aligned decimal points. If a digit matches, move one place right.",
+        "把 31/40 和 7/9 化為小數，小數點上下對齊。數字相同就向右多看一位。"
       ]
     },
     {
@@ -2060,15 +2060,15 @@ window.MathQuizP6ConversionData={
         "寫出能比較大小的小數。"
       ],
       "feedback": [
-        "2 11/16 = 2.6875; 43/16 = 2.6875. 2 11/16 = 43/16. Compare enough decimal digits; a rounded tie alone cannot prove equality.",
-        "2 11/16 = 2.6875; 43/16 = 2.6875. 2 11/16 = 43/16。比較足夠的小數位；近似值相同不能證明原數相等。"
+        "Both divisions end at 2.6875. Adding trailing zeros keeps the value. 2 11/16 = 43/16.",
+        "兩個除式都剛好得 2.6875。小數末尾添 0 不改變數值，所以 2 11/16 ＝ 43/16。"
       ],
       "id": "p6-fdcheck-10",
       "lesson": "p6-comparedecimals",
       "objective": "6N2.2",
       "hint": [
-        "Rounded numbers can look the same. Write more decimal places before you compare.",
-        "兩個數四捨五入後可能一樣。多寫幾個小數位再比較。"
+        "Write 2 11/16 and 43/16 with aligned decimal points. If a digit matches, move one place right.",
+        "把 2 11/16 和 43/16 化為小數，小數點上下對齊。數字相同就向右多看一位。"
       ]
     }
   ]

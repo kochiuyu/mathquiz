@@ -49,8 +49,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.1",
           "type": "number",
           "hint": [
-            "One full turn is 360°. A right angle is 90°.",
-            "一周是360°，直角是90°。"
+            "How many equal quarters fit in one turn?",
+            "一周可分成多少個四分之一周？"
           ],
           "requiredReason": false,
           "prompt": [
@@ -59,8 +59,8 @@ window.MathQuizP6AnglesData={
           ],
           "answer": "90",
           "feedback": [
-            "A quarter turn = 90°. Use 360° for one full turn.",
-            "四分之一周 = 90°，一周是360°。"
+            "Split 360° into four equal parts. Each quarter is 360° ÷ 4 = 90°.",
+            "把一周平分成四份，每份是 360° ÷ 4 ＝ 90°。"
           ]
         },
         {
@@ -69,8 +69,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.1",
           "type": "number",
           "hint": [
-            "One full turn is 360°. A right angle is 90°.",
-            "一周是360°，直角是90°。"
+            "Imagine a pointer moving from 12 to 6. What fraction of the dial does it cover?",
+            "想像指針從12轉到6，走了鐘面的幾分之幾？"
           ],
           "requiredReason": false,
           "prompt": [
@@ -79,8 +79,8 @@ window.MathQuizP6AnglesData={
           ],
           "answer": "180",
           "feedback": [
-            "A half turn = 180°. Use 360° for one full turn.",
-            "半周 = 180°，一周是360°。"
+            "Two equal half turns make a full turn. Each is 360° ÷ 2 = 180°.",
+            "兩個半周合成一周，所以半周是 360° ÷ 2 ＝ 180°。"
           ]
         }
       ],
@@ -115,18 +115,18 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.1",
           "type": "number",
           "hint": [
-            "One full turn is 360°. A right angle is 90°.",
-            "一周是360°，直角是90°。"
+            "Split a quarter turn into two equal turns.",
+            "把四分之一周再平分成兩份。"
           ],
           "requiredReason": false,
           "prompt": [
-            "How many degrees is an eighth turn? One full turn is 360°. A right angle is 90°.",
-            "八分之一周是多少度？一周是360°，直角是90°。"
+            "How many degrees is one eighth of a turn?",
+            "八分之一周是多少度？"
           ],
           "answer": "45",
           "feedback": [
-            "An eighth turn = 45°. Use 360° for one full turn.",
-            "八分之一周 = 45°，一周是360°。"
+            "A quarter turn is 90°. Half of that is 90° ÷ 2 = 45°.",
+            "四分之一周是 90°，再平分得 90° ÷ 2 ＝ 45°。"
           ]
         },
         {
@@ -135,18 +135,18 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.1",
           "type": "number",
           "hint": [
-            "One full turn is 360°. A right angle is 90°.",
-            "一周是360°，直角是90°。"
+            "How many quarters are left to complete the turn?",
+            "還差多少個四分之一周才轉完一周？"
           ],
           "requiredReason": false,
           "prompt": [
-            "How many degrees is three quarter turns? One full turn is 360°. A right angle is 90°.",
-            "四分之三周是多少度？一周是360°，直角是90°。"
+            "How many degrees are in three quarters of a turn?",
+            "四分之三周是多少度？"
           ],
           "answer": "270",
           "feedback": [
-            "Three quarter turns = 270°. Use 360° for one full turn.",
-            "四分之三周 = 270°，一周是360°。"
+            "One quarter is missing. Subtract 90° from 360° to get 270°.",
+            "還差四分之一周。360° − 90° ＝ 270°。"
           ]
         }
       ],
@@ -335,8 +335,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Put the centre on the vertex. Start from the baseline’s 0.",
-            "中心對準頂點，由底邊的0起讀。"
+            "Centre the tool at O. Which zero is on OA?",
+            "把量角器的中心對準 O，哪個 0 刻度在 OA 上？"
           ],
           "requiredReason": false,
           "angle": {
@@ -362,8 +362,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Put the centre on the vertex. Start from the baseline’s 0.",
-            "中心對準頂點，由底邊的0起讀。"
+            "Does OB pass the right-angle mark when you start at A?",
+            "由 A 開始數，OB 有沒有越過直角的刻度？"
           ],
           "requiredReason": false,
           "angle": {
@@ -391,8 +391,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Put the centre on the vertex. Start from the baseline’s 0.",
-            "中心對準頂點，由底邊的0起讀。"
+            "Trace from A towards B. Count the long intervals of ten degrees.",
+            "由 A 向 B 數，每兩個相鄰的長刻度相隔十度。"
           ],
           "requiredReason": false,
           "angle": {
@@ -418,8 +418,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Put the centre on the vertex. Start from the baseline’s 0.",
-            "中心對準頂點，由底邊的0起讀。"
+            "Look between the 60° and 90° marks on the scale starting at A.",
+            "在 A 端由 0 起讀，留意 60° 至 90° 之間的刻度。"
           ],
           "requiredReason": false,
           "angle": {
@@ -445,8 +445,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Put the centre on the vertex. Start from the baseline’s 0.",
-            "中心對準頂點，由底邊的0起讀。"
+            "Compare the opening with a square corner before choosing a reading.",
+            "先把角的張開程度與正方形的一角比較，再選讀數。"
           ],
           "requiredReason": false,
           "angle": {
@@ -474,8 +474,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Read from the zero on OA.",
-            "從OA所在的0刻度讀起。"
+            "Read the door opening from OA. Which part of a right angle is still missing?",
+            "由 OA 起量門打開的角，想想還欠多少才成直角。"
           ],
           "requiredReason": false,
           "angle": {
@@ -505,8 +505,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Check which scale gives an obtuse angle.",
-            "看看哪一圈刻度讀出鈍角。"
+            "Locate the right-angle mark. Measure only the part beyond it.",
+            "找出直角的刻度，只量超過直角的部分。"
           ],
           "requiredReason": false,
           "angle": {
@@ -536,8 +536,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "The two angles form a straight angle.",
-            "兩角合成一個平角。"
+            "Imagine a ray opposite OA. Which part of the straight angle lies between it and OB?",
+            "想像從 O 向 OA 的相反方向畫射線。它與 OB 夾着平角的哪一部分？"
           ],
           "requiredReason": false,
           "angle": {
@@ -569,8 +569,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Compare the two zeros and check the shape of the angle.",
-            "比較兩個0刻度，再觀察角的形狀。"
+            "Is Kit’s reading on the scale that starts at A? Find the gap between the readings.",
+            "阿傑的讀數來自 A 端由 0 起的那圈嗎？求兩個讀數的差。"
           ],
           "requiredReason": true,
           "angle": {
@@ -604,8 +604,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Compare the unused part of a turn with one copy.",
-            "把一周餘下的角與原來的角比較。"
+            "Add three equal openings. Compare the space left in a full turn with one opening.",
+            "把三個相同的角相加，再把一周餘下的角與其中一個角比較。"
           ],
           "requiredReason": true,
           "angle": {
@@ -639,8 +639,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Try multiples of the reading on the scale starting at OA.",
-            "從OA讀出角度，再試算它的倍數。"
+            "Keep adding the reading from OA. Stop before the total passes a straight angle.",
+            "由 OA 起讀，把讀數逐次相加，在總和超過平角前停下來。"
           ],
           "requiredReason": true,
           "angle": {
@@ -694,8 +694,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Follow the scale that starts at 0 on your baseline.",
-            "選底邊由0起的刻度。"
+            "Start at the left end. Which row increases towards B?",
+            "從左端開始，哪一圈的數值向 B 遞增？"
           ],
           "requiredReason": false,
           "angle": {
@@ -721,8 +721,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Follow the scale that starts at 0 on your baseline.",
-            "選底邊由0起的刻度。"
+            "Tilt your head so OA looks level. Does OB go beyond a right angle?",
+            "把頭側一側，讓 OA 看來水平。OB 有沒有越過直角？"
           ],
           "requiredReason": false,
           "angle": {
@@ -750,8 +750,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Follow the scale that starts at 0 on your baseline.",
-            "選底邊由0起的刻度。"
+            "Find A on the tilted baseline. Follow the numbers that increase from there.",
+            "在傾斜的底邊找出 A，沿着由這端遞增的刻度讀數。"
           ],
           "requiredReason": false,
           "angle": {
@@ -777,8 +777,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Follow the scale that starts at 0 on your baseline.",
-            "選底邊由0起的刻度。"
+            "Start at the right-hand zero. How far is B from the right-angle mark?",
+            "從右端的 0 起讀，B 與直角刻度相差多少？"
           ],
           "requiredReason": false,
           "angle": {
@@ -804,8 +804,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Follow the scale that starts at 0 on your baseline.",
-            "選底邊由0起的刻度。"
+            "Follow the arc from A. Is it nearer a straight angle or a right angle?",
+            "沿着弧線由 A 起看，這角較接近平角還是直角？"
           ],
           "requiredReason": false,
           "angle": {
@@ -833,8 +833,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Find the scale with its zero on OA before doubling.",
-            "先找出0刻度在OA上的一圈，再把讀數加倍。"
+            "Read one opening from OA, then put two equal openings side by side.",
+            "從 OA 起讀一個角的度數，再把兩個相同的角拼在一起。"
           ],
           "requiredReason": false,
           "angle": {
@@ -864,8 +864,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Start at OA. Check whether OB goes past the right-angle mark.",
-            "從OA開始，看看OB有沒有越過直角的刻度。"
+            "Follow the scale from A. Which part goes beyond a square corner?",
+            "由 A 端起讀，哪一部分超過正方形的一角？"
           ],
           "requiredReason": false,
           "angle": {
@@ -895,8 +895,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Check whether the marked angle is acute or obtuse.",
-            "觀察所示的角是銳角還是鈍角。"
+            "Compare the opening with a right angle before finding the difference between the two readings.",
+            "先與直角比較，再求兩個讀數的差。"
           ],
           "requiredReason": false,
           "angle": {
@@ -928,8 +928,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Do both scales start at the same end of the baseline?",
-            "兩圈刻度是否從底邊的同一端開始？"
+            "For two identical angles, should the second copy start at a different zero?",
+            "兩個角完全相同，量第二個角時應改用另一端的 0 嗎？"
           ],
           "requiredReason": true,
           "angle": {
@@ -963,8 +963,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Find the zero on OA and keep track of all three turns.",
-            "找出OA上的0刻度，記下三次轉動的角度。"
+            "Count two equal turns and the extra turn. Compare their sum with a full turn.",
+            "把兩次相同的轉角和多轉的角相加，再與一周比較。"
           ],
           "requiredReason": true,
           "angle": {
@@ -998,8 +998,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Compare the readings at OB before multiplying.",
-            "先比較OB所指的兩個讀數，再考慮乘4的影響。"
+            "Find the difference for one pair of readings. How many such gaps are there?",
+            "先求一對讀數的差，再想想共有多少個這樣的差。"
           ],
           "requiredReason": true,
           "angle": {
@@ -1053,8 +1053,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Measure the smaller angle. Subtract it from 360°.",
-            "量度較小的角，再用360°減去它。"
+            "The short route and the marked route make one turn. Which can you measure directly?",
+            "短弧和所標的長弧合成一周。哪個角可以直接量度？"
           ],
           "requiredReason": false,
           "angle": {
@@ -1080,8 +1080,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Measure the smaller angle. Subtract it from 360°.",
-            "量度較小的角，再用360°減去它。"
+            "Find the zero on OA. Use the small opening to work out how far the long arc goes.",
+            "找出 OA 上的 0。先量小角，再求長弧所示的角。"
           ],
           "requiredReason": false,
           "angle": {
@@ -1109,8 +1109,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Measure the smaller angle. Subtract it from 360°.",
-            "量度較小的角，再用360°減去它。"
+            "Is the long arc just over half a turn or nearly a full turn? Check your reading against that estimate.",
+            "長弧剛超過半周，還是接近一周？用估計核對讀數。"
           ],
           "requiredReason": false,
           "angle": {
@@ -1136,8 +1136,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Measure the smaller angle. Subtract it from 360°.",
-            "量度較小的角，再用360°減去它。"
+            "Follow the scale from A to B. Which part of a full turn is still missing?",
+            "沿刻度由 A 讀到 B，想想還欠哪一部分才滿一周。"
           ],
           "requiredReason": false,
           "angle": {
@@ -1163,8 +1163,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Measure the smaller angle. Subtract it from 360°.",
-            "量度較小的角，再用360°減去它。"
+            "The gap is narrower than a square corner. Which scale agrees with that?",
+            "缺口比直角小，哪一圈的讀數才合理？"
           ],
           "requiredReason": false,
           "angle": {
@@ -1192,8 +1192,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Use the small angle to find the long turn first.",
-            "先利用小角求出沿長弧線轉動的角度。"
+            "First find the whole long turn. Which part lies beyond a straight angle?",
+            "先求整個優角，再找出超過平角的部分。"
           ],
           "requiredReason": false,
           "angle": {
@@ -1224,8 +1224,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "A turn back undoes part of the first turn.",
-            "反向轉動會抵消部分原來的轉動。"
+            "Sketch the outward turn and the return with arrows pointing in opposite directions.",
+            "用方向相反的箭嘴畫出機械人轉動和回轉的路線。"
           ],
           "requiredReason": false,
           "angle": {
@@ -1256,8 +1256,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Compare both routes between the same two arms.",
-            "比較同一對角邊之間的兩條路線。"
+            "Find both routes between the same two arms. Compare how far the camera turns on each.",
+            "同一對邊之間有兩條路線。求出兩個轉角，再比較它們。"
           ],
           "requiredReason": false,
           "angle": {
@@ -1290,8 +1290,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Check which zero lies on OA. Compare what each subtraction leaves.",
-            "找出OA上的0刻度，比較兩次相減的結果。"
+            "Both scale readings are at B. Check which fits the short arc before comparing the two results.",
+            "B 處有兩個讀數，先看哪個符合短弧所示的角，再比較兩個結果。"
           ],
           "requiredReason": true,
           "angle": {
@@ -1326,8 +1326,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "What stays the same when the two arms move apart?",
-            "兩邊張開時，兩角的和有甚麼變化？"
+            "Draw the gap twice in one circle. How much of the same circle remains?",
+            "在同一個圓內畫出兩個相同的缺口，看看還餘下多少。"
           ],
           "requiredReason": true,
           "angle": {
@@ -1362,8 +1362,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Compare the two turns together with two complete turns.",
-            "把兩次轉動的總角度與兩整周比較。"
+            "How far short of a full turn is each turn? Count that gap twice.",
+            "每次還差多少才轉滿一周？把兩次相差的角度合起來。"
           ],
           "requiredReason": true,
           "angle": {
@@ -1418,8 +1418,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "choice",
           "hint": [
-            "Put the vertex in the middle. Compare openings, not arm lengths.",
-            "頂點字母放中間，比較張開大小，不是邊長。"
+            "Follow each arm towards the corner. Which letter do both arms reach?",
+            "沿兩邊走向角的位置，兩邊都到達哪個字母？"
           ],
           "requiredReason": false,
           "angle": {
@@ -1473,8 +1473,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "choice",
           "hint": [
-            "Put the vertex in the middle. Compare openings, not arm lengths.",
-            "頂點字母放中間，比較張開大小，不是邊長。"
+            "Imagine sliding each endpoint farther out along its own ray. Does either ray turn?",
+            "想像把兩個端點沿原來的射線移遠，射線有沒有轉動？"
           ],
           "requiredReason": false,
           "angle": {
@@ -1530,8 +1530,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "choice",
           "hint": [
-            "Put the vertex in the middle. Compare openings, not arm lengths.",
-            "頂點字母放中間，比較張開大小，不是邊長。"
+            "Start at A and trace through the corner to C. Say the three letters in order.",
+            "從 A 經過頂點走到 C，依次讀出三個字母。"
           ],
           "requiredReason": false,
           "angle": {
@@ -1585,8 +1585,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "choice",
           "hint": [
-            "Put the vertex in the middle. Compare openings, not arm lengths.",
-            "頂點字母放中間，比較張開大小，不是邊長。"
+            "Imagine the two baselines pointing the same way. Which opening reaches farther?",
+            "想像兩條底邊指向同一方向，哪個角張開得更大？"
           ],
           "requiredReason": false,
           "angle": {
@@ -1652,8 +1652,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "choice",
           "hint": [
-            "Put the vertex in the middle. Compare openings, not arm lengths.",
-            "頂點字母放中間，比較張開大小，不是邊長。"
+            "Look for the letter at the bend, even though the drawing is tilted.",
+            "圖形雖然傾斜，仍要找出轉彎處的字母。"
           ],
           "requiredReason": false,
           "angle": {
@@ -1709,8 +1709,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Use the middle letter to find each vertex. Read both scales from zero.",
-            "按中間的字母找出各頂點，從各自的0刻度讀起。"
+            "Write each reading beside its vertex letter. Compare the reading at O with the one at Y.",
+            "把讀數寫在相應的頂點字母旁，再比較 O 和 Y 處的角。"
           ],
           "requiredReason": false,
           "angle": {
@@ -1757,8 +1757,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "choice",
           "hint": [
-            "Where do the two arms meet?",
-            "兩條角邊在哪一點相交？"
+            "Begin at C and pass through the corner before reaching the other endpoint.",
+            "由 C 出發，經過頂點才到另一端。"
           ],
           "requiredReason": false,
           "angle": {
@@ -1812,8 +1812,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Use the marked arcs to decide what to measure.",
-            "沿弧線找出要量度的角。"
+            "Imagine extending the shorter arms. Then compare the two scale readings.",
+            "想像把較短的兩邊延長，再比較兩個讀數。"
           ],
           "requiredReason": false,
           "angle": {
@@ -1862,8 +1862,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "choice",
           "hint": [
-            "Check which letter must stay between the other two in the corrected name.",
-            "改正後，哪個字母必須放在其餘兩個字母之間？"
+            "Check the middle letter in Mei’s name against the point where the arms meet.",
+            "看看所寫角名中間的字母是否代表兩邊的交點。"
           ],
           "requiredReason": true,
           "angle": {
@@ -1921,8 +1921,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "number",
           "hint": [
-            "Use the vertices to identify which reading to double.",
-            "根據頂點找出要加倍的角。"
+            "Draw two copies of the angle at T, then one at O. Compare the total with a half turn.",
+            "把 T 處的角畫兩次，再接上 O 處的角，與半周比較。"
           ],
           "requiredReason": true,
           "angle": {
@@ -1973,8 +1973,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.2",
           "type": "choice",
           "hint": [
-            "Trace the directions from J towards the two new points.",
-            "從J出發，沿兩個新點的方向觀察。"
+            "P and Q are nearer the corner. Which point is still shared by both rays?",
+            "P 和 Q 較接近頂點，兩條射線仍以哪一點為共同端點？"
           ],
           "requiredReason": true,
           "angle": {
@@ -2052,8 +2052,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.3",
           "type": "choice",
           "hint": [
-            "Draw a baseline. Centre, align, mark, then join.",
-            "先畫底邊，對準中心及0刻度，標點，再連線。"
+            "Compare the target and the drawing with a right angle before reading the scale.",
+            "先把目標角和所示角分別與直角比較，再讀刻度。"
           ],
           "requiredReason": false,
           "angle": {
@@ -2086,8 +2086,8 @@ window.MathQuizP6AnglesData={
           ],
           "answer": "no",
           "feedback": [
-            "The marked angle is 120°. The target is 60°.",
-            "所示的角是120°。目標是60°。"
+            "Start at the outer zero on OA. OB reads 120°. The 60° mark belongs to the opposite scale. Narrow the opening by 60°.",
+            "從 OA 的外圈 0 刻度起讀，OB 指向 120°。60° 是另一圈的讀數。要把角減小 60°。"
           ]
         },
         {
@@ -2096,8 +2096,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.3",
           "type": "choice",
           "hint": [
-            "Draw a baseline. Centre, align, mark, then join.",
-            "先畫底邊，對準中心及0刻度，標點，再連線。"
+            "The target is larger than a straight angle. Check the size of the gap it leaves in a full turn.",
+            "目標角比平角大，看看它與一周相差多少。"
           ],
           "requiredReason": false,
           "angle": {
@@ -2130,8 +2130,8 @@ window.MathQuizP6AnglesData={
           ],
           "answer": "yes",
           "feedback": [
-            "The marked angle is 250°. It matches.",
-            "所示的角是250°。符合目標。"
+            "The gap is 110°. The marked long arc is 360° − 110° = 250°, exactly the target.",
+            "缺口是 110°。長弧所示的是 360° − 110° ＝ 250°，剛好符合目標。"
           ]
         }
       ],
@@ -2142,8 +2142,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.3",
           "type": "choice",
           "hint": [
-            "Draw a baseline. Centre, align, mark, then join.",
-            "先畫底邊，對準中心及0刻度，標點，再連線。"
+            "Start at the zero beside A and see how far B is from a right angle.",
+            "從 A 旁的 0 起讀，看看 B 離直角刻度有多遠。"
           ],
           "requiredReason": false,
           "angle": {
@@ -2176,8 +2176,8 @@ window.MathQuizP6AnglesData={
           ],
           "answer": "yes",
           "feedback": [
-            "The marked angle is 80°. It matches.",
-            "所示的角是80°。符合目標。"
+            "Start at the outer zero on OA. OB reads 80°. The opening is 10° short of a right angle, as required.",
+            "從 OA 的外圈 0 刻度起讀，OB 指向 80°。這個角比直角小 10°，符合目標。"
           ]
         },
         {
@@ -2186,8 +2186,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.3",
           "type": "choice",
           "hint": [
-            "Draw a baseline. Centre, align, mark, then join.",
-            "先畫底邊，對準中心及0刻度，標點，再連線。"
+            "Both scales have a number at B. Which row starts at zero beside A?",
+            "B 處兩圈都有讀數，哪一圈在 A 旁由 0 開始？"
           ],
           "requiredReason": false,
           "angle": {
@@ -2220,8 +2220,8 @@ window.MathQuizP6AnglesData={
           ],
           "answer": "no",
           "feedback": [
-            "The marked angle is 50°. The target is 130°.",
-            "所示的角是50°。目標是130°。"
+            "Start at the inner zero on OA. OB reads 50°. The 130° mark belongs to the opposite scale. Widen the opening by 80°.",
+            "從 OA 的內圈 0 刻度起讀，OB 指向 50°。130° 是另一圈的讀數。要把角增大 80°。"
           ]
         },
         {
@@ -2230,8 +2230,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.3",
           "type": "choice",
           "hint": [
-            "Draw a baseline. Centre, align, mark, then join.",
-            "先畫底邊，對準中心及0刻度，標點，再連線。"
+            "Check which arc is marked. How far does it go beyond a half turn?",
+            "留意所標的是哪一段弧，它超過半周多少？"
           ],
           "requiredReason": false,
           "angle": {
@@ -2264,8 +2264,8 @@ window.MathQuizP6AnglesData={
           ],
           "answer": "yes",
           "feedback": [
-            "The marked angle is 210°. It matches.",
-            "所示的角是210°。符合目標。"
+            "The gap is 150°. The marked long arc is 360° − 150° = 210°, exactly the target.",
+            "缺口是 150°。長弧所示的是 360° − 150° ＝ 210°，剛好符合目標。"
           ]
         }
       ],
@@ -2276,8 +2276,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.3",
           "type": "number",
           "hint": [
-            "Follow the scale starting at zero on OA. Find the gap to a right angle.",
-            "沿OA的0刻度開始讀，看看距離直角還差多少度。"
+            "Hold OA still. Trace the missing turn between OB and the right-angle mark.",
+            "固定 OA，沿着 OB 至直角刻度之間的弧線找出所欠的轉角。"
           ],
           "requiredReason": false,
           "angle": {
@@ -2308,8 +2308,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.3",
           "type": "number",
           "hint": [
-            "Check whether the drawing is acute or obtuse before choosing the scale.",
-            "先看圖中的是銳角還是鈍角，再選擇刻度。"
+            "Estimate whether the drawn angle is acute or obtuse. Then compare its reading with the target.",
+            "估計所畫的是銳角還是鈍角，再把讀數與目標比較。"
           ],
           "requiredReason": false,
           "angle": {
@@ -2340,8 +2340,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.3",
           "type": "number",
           "hint": [
-            "Measure the small gap left in a full turn. Compare it with the gap left by a three-quarter turn.",
-            "量出轉一圈還差的小角，再與轉四分之三圈後餘下的角比較。"
+            "Work out three quarters of a turn first. Compare it with the long arc, not the gap.",
+            "先求四分之三周的度數，再與長弧所示的角比較，別用缺口的度數。"
           ],
           "requiredReason": false,
           "angle": {
@@ -2374,8 +2374,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.3",
           "type": "number",
           "hint": [
-            "Which of the two zeros lies on OA? Would rotating the paper change the angle?",
-            "哪一圈的0刻度在OA上？轉動紙張會改變角的大小嗎？"
+            "Trace the scale used by Lin back to its zero. Is it on OA?",
+            "沿着所用的刻度找回 0，它在 OA 上嗎？"
           ],
           "requiredReason": true,
           "angle": {
@@ -2410,8 +2410,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.3",
           "type": "number",
           "hint": [
-            "Consider both angles formed by the same pair of arms.",
-            "想想同一對角邊所形成的兩個角。"
+            "Before moving an arm, check which two angles the same rays form.",
+            "移動角的邊之前，先看看同一對射線組成哪兩個角。"
           ],
           "requiredReason": true,
           "angle": {
@@ -2446,8 +2446,8 @@ window.MathQuizP6AnglesData={
           "objective": "6M1.3",
           "type": "number",
           "hint": [
-            "Compare the current and required gaps from a full turn.",
-            "比較現在和目標各相差多少度才滿一圈。"
+            "Find the gap left by the target and compare it with the gap in the drawing.",
+            "先求目標角與一周相差多少，再與圖中的缺口比較。"
           ],
           "requiredReason": true,
           "angle": {
@@ -2486,8 +2486,8 @@ window.MathQuizP6AnglesData={
       "objective": "6M1.1",
       "type": "number",
       "hint": [
-        "One full turn is 360°. A right angle is 90°.",
-        "一周是360°，直角是90°。"
+        "Find one eighth first. Count five of those equal turns.",
+        "先求八分之一周，再數出五份。"
       ],
       "requiredReason": true,
       "prompt": [
@@ -2496,8 +2496,8 @@ window.MathQuizP6AnglesData={
       ],
       "answer": "225",
       "feedback": [
-        "Five eighths of a turn = 225°. Use 360° for one full turn.",
-        "八分之五周 = 225°，一周是360°。"
+        "Each eighth is 360° ÷ 8 = 45°. Five eighths give 5 × 45° = 225°.",
+        "每份是 360° ÷ 8 ＝ 45°。五份是 5 × 45° ＝ 225°。"
       ],
       "reasonLabel": [
         "How did you check?",
@@ -2510,8 +2510,8 @@ window.MathQuizP6AnglesData={
       "objective": "6M1.1",
       "type": "number",
       "hint": [
-        "One full turn is 360°. A right angle is 90°.",
-        "一周是360°，直角是90°。"
+        "How much of a full turn is missing?",
+        "還差一周的幾分之幾？"
       ],
       "requiredReason": true,
       "prompt": [
@@ -2520,8 +2520,8 @@ window.MathQuizP6AnglesData={
       ],
       "answer": "315",
       "feedback": [
-        "Seven eighths of a turn = 315°. Use 360° for one full turn.",
-        "八分之七周 = 315°，一周是360°。"
+        "Only one eighth is missing. Subtract 360° ÷ 8 = 45° from 360° to get 315°.",
+        "還差八分之一周，即 360° ÷ 8 ＝ 45°。所以 360° − 45° ＝ 315°。"
       ],
       "reasonLabel": [
         "How did you check?",
@@ -2534,8 +2534,8 @@ window.MathQuizP6AnglesData={
       "objective": "6M1.2",
       "type": "number",
       "hint": [
-        "Put the centre on the vertex. Start from the baseline’s 0.",
-        "中心對準頂點，由底邊的0起讀。"
+        "Look closely at the short ticks just before a right angle.",
+        "仔細看直角刻度前的小刻度。"
       ],
       "requiredReason": true,
       "angle": {
@@ -2565,8 +2565,8 @@ window.MathQuizP6AnglesData={
       "objective": "6M1.2",
       "type": "number",
       "hint": [
-        "Put the centre on the vertex. Start from the baseline’s 0.",
-        "中心對準頂點，由底邊的0起讀。"
+        "Start at A and look for the halfway tick between two numbered marks.",
+        "由 A 端起讀，找出兩個相鄰數字刻度正中間的小刻度。"
       ],
       "requiredReason": true,
       "angle": {
@@ -2596,8 +2596,8 @@ window.MathQuizP6AnglesData={
       "objective": "6M1.2",
       "type": "number",
       "hint": [
-        "Follow the scale that starts at 0 on your baseline.",
-        "選底邊由0起的刻度。"
+        "Find the zero on OA. Count the small gaps to OB, even on a slant.",
+        "即使底邊傾斜，也要找出 OA 上的 0，數小格至 OB。"
       ],
       "requiredReason": true,
       "angle": {
@@ -2627,8 +2627,8 @@ window.MathQuizP6AnglesData={
       "objective": "6M1.2",
       "type": "number",
       "hint": [
-        "Follow the scale that starts at 0 on your baseline.",
-        "選底邊由0起的刻度。"
+        "Imagine extending AO past O. How close is OB to that extension?",
+        "想像把 AO 延長至 O 的另一邊，OB 離延長線有多近？"
       ],
       "requiredReason": true,
       "angle": {
@@ -2658,8 +2658,8 @@ window.MathQuizP6AnglesData={
       "objective": "6M1.2",
       "type": "number",
       "hint": [
-        "Measure the smaller angle. Subtract it from 360°.",
-        "量度較小的角，再用360°減去它。"
+        "Estimate the long turn against three quarters of a turn. Then measure the gap.",
+        "先把長弧所示的轉角與四分之三周比較，再量缺口。"
       ],
       "requiredReason": true,
       "angle": {
@@ -2690,8 +2690,8 @@ window.MathQuizP6AnglesData={
       "objective": "6M1.2",
       "type": "number",
       "hint": [
-        "Measure the smaller angle. Subtract it from 360°.",
-        "量度較小的角，再用360°減去它。"
+        "Trace the long arc with a finger. Which small part of a full turn did you miss?",
+        "用手指沿長弧走一遍，一周還欠哪一小段？"
       ],
       "requiredReason": true,
       "angle": {
@@ -2722,8 +2722,8 @@ window.MathQuizP6AnglesData={
       "objective": "6M1.2",
       "type": "choice",
       "hint": [
-        "Put the vertex in the middle. Compare openings, not arm lengths.",
-        "頂點字母放中間，比較張開大小，不是邊長。"
+        "Ignore how long the arms look. Read the angles at F and O from their own zeros.",
+        "先不理會邊長，從各自的 0 刻度量 F 和 O 處的角。"
       ],
       "requiredReason": true,
       "angle": {
@@ -2793,8 +2793,8 @@ window.MathQuizP6AnglesData={
       "objective": "6M1.2",
       "type": "choice",
       "hint": [
-        "Put the vertex in the middle. Compare openings, not arm lengths.",
-        "頂點字母放中間，比較張開大小，不是邊長。"
+        "Trace from C through the bend to A. Which letter belongs between the two endpoints?",
+        "由 C 經轉彎處走到 A，兩端的字母之間應放哪個字母？"
       ],
       "requiredReason": true,
       "angle": {
@@ -2852,8 +2852,8 @@ window.MathQuizP6AnglesData={
       "objective": "6M1.3",
       "type": "choice",
       "hint": [
-        "Draw a baseline. Centre, align, mark, then join.",
-        "先畫底邊，對準中心及0刻度，標點，再連線。"
+        "Use A as your starting point even when the baseline slopes. Check how far you pass a right angle.",
+        "即使底邊傾斜，也從 A 端開始讀，看看超過直角多少。"
       ],
       "requiredReason": true,
       "angle": {
@@ -2886,8 +2886,8 @@ window.MathQuizP6AnglesData={
       ],
       "answer": "yes",
       "feedback": [
-        "The marked angle is 105°. It matches.",
-        "所示的角是105°。符合目標。"
+        "Start at the inner zero on OA. OB reads 105°. The opening is 15° past a right angle, as required.",
+        "從 OA 的內圈 0 刻度起讀，OB 指向 105°。這個角比直角大 15°，符合目標。"
       ],
       "reasonLabel": [
         "How did you check?",
@@ -2900,8 +2900,8 @@ window.MathQuizP6AnglesData={
       "objective": "6M1.3",
       "type": "choice",
       "hint": [
-        "Draw a baseline. Centre, align, mark, then join.",
-        "先畫底邊，對準中心及0刻度，標點，再連線。"
+        "Check whether the target needs the short arc or the long arc. Which one has been marked?",
+        "目標角要用短弧還是長弧表示？圖中標了哪一段？"
       ],
       "requiredReason": true,
       "angle": {
@@ -2934,8 +2934,8 @@ window.MathQuizP6AnglesData={
       ],
       "answer": "no",
       "feedback": [
-        "The marked angle is 95°. The target is 265°.",
-        "所示的角是95°。目標是265°。"
+        "The short arc marks 95°. Keep both arms and mark the long arc instead. It gives 360° − 95° = 265°.",
+        "短弧表示 95°。兩邊不用移動，改標長弧，便是 360° − 95° ＝ 265°。"
       ],
       "reasonLabel": [
         "How did you check?",

@@ -78,15 +78,15 @@ window.MathQuizP6PercentData={
             ]
           ],
           "feedback": [
-            "The whole is all 30 cards; the percent compares the marked amount with that whole.",
-            "整體是全部30張卡；百分數比較被標記的數量和此整體。"
+            "The full bar includes all 30. The 18 marked and 12 unmarked together make 30, or 100%.",
+            "整條棒代表全部 30 個。有標記的 18 個和沒有標記的 12 個合共 30 個，即 100%。"
           ],
           "id": "p6-percentwhole-together-1",
           "lesson": "p6-percentwhole",
           "objective": "6N3.1",
           "hint": [
-            "100% means the reference whole. Compare quantities of the same kind.",
-            "100%表示參考整體。比較同類的量。"
+            "Imagine removing the marks from the 30 objects. Which group did you start with before marking 60%?",
+            "想像把 30 個物件上的標記擦去。在標記 60% 之前，原來的一組有多少個？"
           ],
           "requiredReason": false
         },
@@ -125,15 +125,15 @@ window.MathQuizP6PercentData={
             ]
           ],
           "feedback": [
-            "The whole is all 50 counters; the percent compares the marked amount with that whole.",
-            "整體是全部50粒棋子；百分數比較被標記的數量和此整體。"
+            "The full bar includes all 50. The 20 marked and 30 unmarked together make 50, or 100%.",
+            "整條棒代表全部 50 個。有標記的 20 個和沒有標記的 30 個合共 50 個，即 100%。"
           ],
           "id": "p6-percentwhole-together-2",
           "lesson": "p6-percentwhole",
           "objective": "6N3.1",
           "hint": [
-            "100% means the reference whole. Compare quantities of the same kind.",
-            "100%表示參考整體。比較同類的量。"
+            "Imagine removing the marks from the 50 objects. Which group did you start with before marking 40%?",
+            "想像把 50 個物件上的標記擦去。在標記 40% 之前，原來的一組有多少個？"
           ],
           "requiredReason": false
         }
@@ -174,15 +174,15 @@ window.MathQuizP6PercentData={
             ]
           ],
           "feedback": [
-            "The whole is all 80 books; the percent compares the marked amount with that whole.",
-            "整體是全部80本書；百分數比較被標記的數量和此整體。"
+            "The full bar includes all 80. The 20 marked and 60 unmarked together make 80, or 100%.",
+            "整條棒代表全部 80 個。有標記的 20 個和沒有標記的 60 個合共 80 個，即 100%。"
           ],
           "id": "p6-percentwhole-easy-1",
           "lesson": "p6-percentwhole",
           "objective": "6N3.1",
           "hint": [
-            "100% means the reference whole. Compare quantities of the same kind.",
-            "100%表示參考整體。比較同類的量。"
+            "Imagine removing the marks from the 80 objects. Which group did you start with before marking 25%?",
+            "想像把 80 個物件上的標記擦去。在標記 25% 之前，原來的一組有多少個？"
           ],
           "requiredReason": false
         },
@@ -221,15 +221,15 @@ window.MathQuizP6PercentData={
             ]
           ],
           "feedback": [
-            "The whole is all 24 pupils; the percent compares the marked amount with that whole.",
-            "整體是全部24位學生；百分數比較被標記的數量和此整體。"
+            "The full bar includes all 24. The 12 marked and 12 unmarked together make 24, or 100%.",
+            "整條棒代表全部 24 個。有標記的 12 個和沒有標記的 12 個合共 24 個，即 100%。"
           ],
           "id": "p6-percentwhole-easy-2",
           "lesson": "p6-percentwhole",
           "objective": "6N3.1",
           "hint": [
-            "100% means the reference whole. Compare quantities of the same kind.",
-            "100%表示參考整體。比較同類的量。"
+            "Imagine removing the marks from the 24 objects. Which group did you start with before marking 50%?",
+            "想像把 24 個物件上的標記擦去。在標記 50% 之前，原來的一組有多少個？"
           ],
           "requiredReason": false
         },
@@ -268,15 +268,15 @@ window.MathQuizP6PercentData={
             ]
           ],
           "feedback": [
-            "The whole is all 64 tiles; the percent compares the marked amount with that whole.",
-            "整體是全部64塊磚；百分數比較被標記的數量和此整體。"
+            "The full bar includes all 64. The 48 marked and 16 unmarked together make 64, or 100%.",
+            "整條棒代表全部 64 個。有標記的 48 個和沒有標記的 16 個合共 64 個，即 100%。"
           ],
           "id": "p6-percentwhole-easy-3",
           "lesson": "p6-percentwhole",
           "objective": "6N3.1",
           "hint": [
-            "100% means the reference whole. Compare quantities of the same kind.",
-            "100%表示參考整體。比較同類的量。"
+            "Imagine removing the marks from the 64 objects. Which group did you start with before marking 75%?",
+            "想像把 64 個物件上的標記擦去。在標記 75% 之前，原來的一組有多少個？"
           ],
           "requiredReason": false
         }
@@ -322,8 +322,8 @@ window.MathQuizP6PercentData={
           "lesson": "p6-percentwhole",
           "objective": "6N3.1",
           "hint": [
-            "100% means the reference whole. Compare quantities of the same kind.",
-            "100%表示參考整體。比較同類的量。"
+            "Look at the units on either side of each comparison. What does m measure?",
+            "看看每一組比較的兩個單位。米用來量度甚麼？"
           ],
           "requiredReason": false
         },
@@ -360,8 +360,8 @@ window.MathQuizP6PercentData={
           "lesson": "p6-percentwhole",
           "objective": "6N3.1",
           "hint": [
-            "100% means the reference whole. Compare quantities of the same kind.",
-            "100%表示參考整體。比較同類的量。"
+            "Imagine a full box holding 16 objects. What does the word full describe?",
+            "想像一個裝滿後有 16 件物品的盒子。「裝滿」表示甚麼？"
           ],
           "requiredReason": false
         },
@@ -400,15 +400,15 @@ window.MathQuizP6PercentData={
             ]
           ],
           "feedback": [
-            "The whole is all 36 ribbons; the percent compares the marked amount with that whole.",
-            "整體是全部36條絲帶；百分數比較被標記的數量和此整體。"
+            "The full bar includes all 36. The 9 marked and 27 unmarked together make 36, or 100%.",
+            "整條棒代表全部 36 個。有標記的 9 個和沒有標記的 27 個合共 36 個，即 100%。"
           ],
           "id": "p6-percentwhole-normal-3",
           "lesson": "p6-percentwhole",
           "objective": "6N3.1",
           "hint": [
-            "100% means the reference whole. Compare quantities of the same kind.",
-            "100%表示參考整體。比較同類的量。"
+            "Imagine removing the marks from the 36 objects. Which group did you start with before marking 25%?",
+            "想像把 36 個物件上的標記擦去。在標記 25% 之前，原來的一組有多少個？"
           ],
           "requiredReason": false
         }
@@ -447,8 +447,8 @@ window.MathQuizP6PercentData={
           "lesson": "p6-percentwhole",
           "objective": "6N3.1",
           "hint": [
-            "100% means the reference whole. Compare quantities of the same kind.",
-            "100%表示參考整體。比較同類的量。"
+            "Keep the 10 cards together. Which number goes below the fraction bar each time?",
+            "保留同一組 10 張卡。兩次的分母分別是甚麼？"
           ],
           "requiredReason": true
         },
@@ -485,8 +485,8 @@ window.MathQuizP6PercentData={
           "lesson": "p6-percentwhole",
           "objective": "6N3.1",
           "hint": [
-            "100% means the reference whole. Compare quantities of the same kind.",
-            "100%表示參考整體。比較同類的量。"
+            "Would a ruler tell you the total number of pupils in a class?",
+            "用尺可以量出全班的人數嗎？"
           ],
           "requiredReason": true
         },
@@ -530,8 +530,8 @@ window.MathQuizP6PercentData={
           "lesson": "p6-percentwhole",
           "objective": "6N3.1",
           "hint": [
-            "100% means the reference whole. Compare quantities of the same kind.",
-            "100%表示參考整體。比較同類的量。"
+            "Compare the length of each half with its own full strip after enlarging.",
+            "放大後，把每條紙帶的一半跟它的全長比較。"
           ],
           "requiredReason": true
         }
@@ -570,15 +570,15 @@ window.MathQuizP6PercentData={
             "一個整體有100個相等格子，14格已塗色。塗色部分佔多少百分比？"
           ],
           "feedback": [
-            "14 of the 100 cells are shaded: 14%.",
-            "100格中有14格塗色，即14%。"
+            "1 full rows and 4 more cells make 14 out of 100. This is 14%.",
+            "1 整行另加 4 格，合共佔 100 格中的 14 格，即 14%。"
           ],
           "id": "p6-hundredgrid-together-1",
           "lesson": "p6-hundredgrid",
           "objective": "6N3.1",
           "hint": [
-            "One whole has 100 equal parts. Each cell is 1%.",
-            "一個整體分成100等份，每格是1%。"
+            "For the 14 shaded cells, count groups of ten and any single cells left. What does the whole grid represent?",
+            "把 14 個塗色格按每十格一組來數，再數餘下的單格。整幅方格圖代表甚麼？"
           ],
           "requiredReason": false
         },
@@ -597,15 +597,15 @@ window.MathQuizP6PercentData={
             "一個整體有100個相等格子，36格已塗色。塗色部分佔多少百分比？"
           ],
           "feedback": [
-            "36 of the 100 cells are shaded: 36%.",
-            "100格中有36格塗色，即36%。"
+            "3 full rows and 6 more cells make 36 out of 100. This is 36%.",
+            "3 整行另加 6 格，合共佔 100 格中的 36 格，即 36%。"
           ],
           "id": "p6-hundredgrid-together-2",
           "lesson": "p6-hundredgrid",
           "objective": "6N3.1",
           "hint": [
-            "One whole has 100 equal parts. Each cell is 1%.",
-            "一個整體分成100等份，每格是1%。"
+            "For the 36 shaded cells, count groups of ten and any single cells left. What does the whole grid represent?",
+            "把 36 個塗色格按每十格一組來數，再數餘下的單格。整幅方格圖代表甚麼？"
           ],
           "requiredReason": false
         }
@@ -626,15 +626,15 @@ window.MathQuizP6PercentData={
             "一個整體有100個相等格子，10格已塗色。塗色部分佔多少百分比？數塗色格子。"
           ],
           "feedback": [
-            "10 of the 100 cells are shaded: 10%.",
-            "100格中有10格塗色，即10%。"
+            "1 full rows and 0 more cells make 10 out of 100. This is 10%.",
+            "1 整行另加 0 格，合共佔 100 格中的 10 格，即 10%。"
           ],
           "id": "p6-hundredgrid-easy-1",
           "lesson": "p6-hundredgrid",
           "objective": "6N3.1",
           "hint": [
-            "One whole has 100 equal parts. Each cell is 1%.",
-            "一個整體分成100等份，每格是1%。"
+            "For the 10 shaded cells, count groups of ten and any single cells left. What does the whole grid represent?",
+            "把 10 個塗色格按每十格一組來數，再數餘下的單格。整幅方格圖代表甚麼？"
           ],
           "requiredReason": false
         },
@@ -653,15 +653,15 @@ window.MathQuizP6PercentData={
             "一個整體有100個相等格子，50格已塗色。塗色部分佔多少百分比？數塗色格子。"
           ],
           "feedback": [
-            "50 of the 100 cells are shaded: 50%.",
-            "100格中有50格塗色，即50%。"
+            "5 full rows and 0 more cells make 50 out of 100. This is 50%.",
+            "5 整行另加 0 格，合共佔 100 格中的 50 格，即 50%。"
           ],
           "id": "p6-hundredgrid-easy-2",
           "lesson": "p6-hundredgrid",
           "objective": "6N3.1",
           "hint": [
-            "One whole has 100 equal parts. Each cell is 1%.",
-            "一個整體分成100等份，每格是1%。"
+            "For the 50 shaded cells, count groups of ten and any single cells left. What does the whole grid represent?",
+            "把 50 個塗色格按每十格一組來數，再數餘下的單格。整幅方格圖代表甚麼？"
           ],
           "requiredReason": false
         },
@@ -680,15 +680,15 @@ window.MathQuizP6PercentData={
             "一個整體有100個相等格子，0格已塗色。塗色部分佔多少百分比？數塗色格子。"
           ],
           "feedback": [
-            "0 of the 100 cells are shaded: 0%.",
-            "100格中有0格塗色，即0%。"
+            "0 full rows and 0 more cells make 0 out of 100. This is 0%.",
+            "0 整行另加 0 格，合共佔 100 格中的 0 格，即 0%。"
           ],
           "id": "p6-hundredgrid-easy-3",
           "lesson": "p6-hundredgrid",
           "objective": "6N3.1",
           "hint": [
-            "One whole has 100 equal parts. Each cell is 1%.",
-            "一個整體分成100等份，每格是1%。"
+            "For the 0 shaded cells, count groups of ten and any single cells left. What does the whole grid represent?",
+            "把 0 個塗色格按每十格一組來數，再數餘下的單格。整幅方格圖代表甚麼？"
           ],
           "requiredReason": false
         }
@@ -709,15 +709,15 @@ window.MathQuizP6PercentData={
             "一個整體有100個相等格子，25格已塗色。塗色部分佔多少百分比？"
           ],
           "feedback": [
-            "25 of the 100 cells are shaded: 25%.",
-            "100格中有25格塗色，即25%。"
+            "2 full rows and 5 more cells make 25 out of 100. This is 25%.",
+            "2 整行另加 5 格，合共佔 100 格中的 25 格，即 25%。"
           ],
           "id": "p6-hundredgrid-normal-1",
           "lesson": "p6-hundredgrid",
           "objective": "6N3.1",
           "hint": [
-            "One whole has 100 equal parts. Each cell is 1%.",
-            "一個整體分成100等份，每格是1%。"
+            "For the 25 shaded cells, count groups of ten and any single cells left. What does the whole grid represent?",
+            "把 25 個塗色格按每十格一組來數，再數餘下的單格。整幅方格圖代表甚麼？"
           ],
           "requiredReason": false
         },
@@ -736,15 +736,15 @@ window.MathQuizP6PercentData={
             "一個整體有100個相等格子，67格已塗色。塗色部分佔多少百分比？"
           ],
           "feedback": [
-            "67 of the 100 cells are shaded: 67%.",
-            "100格中有67格塗色，即67%。"
+            "6 full rows and 7 more cells make 67 out of 100. This is 67%.",
+            "6 整行另加 7 格，合共佔 100 格中的 67 格，即 67%。"
           ],
           "id": "p6-hundredgrid-normal-2",
           "lesson": "p6-hundredgrid",
           "objective": "6N3.1",
           "hint": [
-            "One whole has 100 equal parts. Each cell is 1%.",
-            "一個整體分成100等份，每格是1%。"
+            "For the 67 shaded cells, count groups of ten and any single cells left. What does the whole grid represent?",
+            "把 67 個塗色格按每十格一組來數，再數餘下的單格。整幅方格圖代表甚麼？"
           ],
           "requiredReason": false
         },
@@ -763,15 +763,15 @@ window.MathQuizP6PercentData={
             "一個整體有100個相等格子，100格已塗色。塗色部分佔多少百分比？"
           ],
           "feedback": [
-            "100 of the 100 cells are shaded: 100%.",
-            "100格中有100格塗色，即100%。"
+            "10 full rows and 0 more cells make 100 out of 100. This is 100%.",
+            "10 整行另加 0 格，合共佔 100 格中的 100 格，即 100%。"
           ],
           "id": "p6-hundredgrid-normal-3",
           "lesson": "p6-hundredgrid",
           "objective": "6N3.1",
           "hint": [
-            "One whole has 100 equal parts. Each cell is 1%.",
-            "一個整體分成100等份，每格是1%。"
+            "For the 100 shaded cells, count groups of ten and any single cells left. What does the whole grid represent?",
+            "把 100 個塗色格按每十格一組來數，再數餘下的單格。整幅方格圖代表甚麼？"
           ],
           "requiredReason": false
         }
@@ -792,15 +792,15 @@ window.MathQuizP6PercentData={
             "一個整體有100個相等格子，82格未塗色。塗色部分佔多少百分比？請解釋。"
           ],
           "feedback": [
-            "18 of the 100 cells are shaded: 18%.",
-            "100格中有18格塗色，即18%。"
+            "Subtract the blank cells. 100 − 82 = 18. So 18 out of 100 are shaded, or 18%.",
+            "減去沒有塗色的格子。100 − 82 ＝ 18。100 格中有 18 格塗色，即 18%。"
           ],
           "id": "p6-hundredgrid-difficult-1",
           "lesson": "p6-hundredgrid",
           "objective": "6N3.1",
           "hint": [
-            "One whole has 100 equal parts. Each cell is 1%.",
-            "一個整體分成100等份，每格是1%。"
+            "The 82 cells are blank. Which two groups together fill the whole grid?",
+            "82 格沒有塗色。哪兩組格子合起來才是整幅方格圖？"
           ],
           "requiredReason": true
         },
@@ -819,15 +819,15 @@ window.MathQuizP6PercentData={
             "一個整體有100個相等格子，19格未塗色。塗色部分佔多少百分比？請解釋。"
           ],
           "feedback": [
-            "81 of the 100 cells are shaded: 81%.",
-            "100格中有81格塗色，即81%。"
+            "Subtract the blank cells. 100 − 19 = 81. So 81 out of 100 are shaded, or 81%.",
+            "減去沒有塗色的格子。100 − 19 ＝ 81。100 格中有 81 格塗色，即 81%。"
           ],
           "id": "p6-hundredgrid-difficult-2",
           "lesson": "p6-hundredgrid",
           "objective": "6N3.1",
           "hint": [
-            "One whole has 100 equal parts. Each cell is 1%.",
-            "一個整體分成100等份，每格是1%。"
+            "The 19 cells are blank. Which two groups together fill the whole grid?",
+            "19 格沒有塗色。哪兩組格子合起來才是整幅方格圖？"
           ],
           "requiredReason": true
         },
@@ -846,15 +846,15 @@ window.MathQuizP6PercentData={
             "一個整體有100個相等格子，58格已塗色。塗色部分佔多少百分比？請解釋。"
           ],
           "feedback": [
-            "58 of the 100 cells are shaded: 58%.",
-            "100格中有58格塗色，即58%。"
+            "5 full rows and 8 more cells make 58 out of 100. This is 58%.",
+            "5 整行另加 8 格，合共佔 100 格中的 58 格，即 58%。"
           ],
           "id": "p6-hundredgrid-difficult-3",
           "lesson": "p6-hundredgrid",
           "objective": "6N3.1",
           "hint": [
-            "One whole has 100 equal parts. Each cell is 1%.",
-            "一個整體分成100等份，每格是1%。"
+            "For the 58 shaded cells, count groups of ten and any single cells left. What does the whole grid represent?",
+            "把 58 個塗色格按每十格一組來數，再數餘下的單格。整幅方格圖代表甚麼？"
           ],
           "requiredReason": true
         }
@@ -889,15 +889,15 @@ window.MathQuizP6PercentData={
             "把42%化為小數。"
           ],
           "feedback": [
-            "42% = 0.42. Percent means divide by 100.",
-            "42% = 0.42。百分數表示除以100。"
+            "42% means 42 per hundred. Divide by 100 to get 0.42. Check 0.42 × 100 = 42.",
+            "42% 表示每 100 份佔 42 份。除以 100 得 0.42。驗算：0.42 × 100 ＝ 42。"
           ],
           "id": "p6-percentdecimal-together-1",
           "lesson": "p6-percentdecimal",
           "objective": "6N3.2",
           "hint": [
-            "Percent means out of 100: 1% = 0.01.",
-            "百分數表示每100份中的份數：1% = 0.01。"
+            "Compare 42% with 100%. Should your decimal be smaller than, equal to or greater than 1?",
+            "比較 42% 和 100%。答案應小於、等於還是大於 1？"
           ],
           "requiredReason": false
         },
@@ -912,15 +912,15 @@ window.MathQuizP6PercentData={
             "把0.65化為百分數。"
           ],
           "feedback": [
-            "0.65 = 65%. Multiply the fraction or decimal by 100 to find the percent number.",
-            "0.65 = 65%。把分數或小數乘100，求出百分數的數值。"
+            "One whole is 100%. Multiply 0.65 by 100 to get 65, then attach the percent sign. The result is 65%.",
+            "整體 1 是 100%。把 0.65 乘 100，得 65，再加上百分號，即 65%。"
           ],
           "id": "p6-percentdecimal-together-2",
           "lesson": "p6-percentdecimal",
           "objective": "6N3.2",
           "hint": [
-            "Percent means out of 100: 1% = 0.01.",
-            "百分數表示每100份中的份數：1% = 0.01。"
+            "Treat 0.65 as a share of 1. How would you express the same share out of 100?",
+            "把 0.65 看作整體 1 的一部分。以 100 為整體時，怎樣表示同一比率？"
           ],
           "requiredReason": false
         }
@@ -937,15 +937,15 @@ window.MathQuizP6PercentData={
             "把7%化為小數。用1% = 0.01。"
           ],
           "feedback": [
-            "7% = 0.07. Percent means divide by 100.",
-            "7% = 0.07。百分數表示除以100。"
+            "7% means 7 per hundred. Divide by 100 to get 0.07. Check 0.07 × 100 = 7.",
+            "7% 表示每 100 份佔 7 份。除以 100 得 0.07。驗算：0.07 × 100 ＝ 7。"
           ],
           "id": "p6-percentdecimal-easy-1",
           "lesson": "p6-percentdecimal",
           "objective": "6N3.2",
           "hint": [
-            "Percent means out of 100: 1% = 0.01.",
-            "百分數表示每100份中的份數：1% = 0.01。"
+            "Compare 7% with 100%. Should your decimal be smaller than, equal to or greater than 1?",
+            "比較 7% 和 100%。答案應小於、等於還是大於 1？"
           ],
           "requiredReason": false
         },
@@ -960,15 +960,15 @@ window.MathQuizP6PercentData={
             "把0.09化為百分數。用1% = 0.01。"
           ],
           "feedback": [
-            "0.09 = 9%. Multiply the fraction or decimal by 100 to find the percent number.",
-            "0.09 = 9%。把分數或小數乘100，求出百分數的數值。"
+            "One whole is 100%. Multiply 0.09 by 100 to get 9, then attach the percent sign. The result is 9%.",
+            "整體 1 是 100%。把 0.09 乘 100，得 9，再加上百分號，即 9%。"
           ],
           "id": "p6-percentdecimal-easy-2",
           "lesson": "p6-percentdecimal",
           "objective": "6N3.2",
           "hint": [
-            "Percent means out of 100: 1% = 0.01.",
-            "百分數表示每100份中的份數：1% = 0.01。"
+            "Treat 0.09 as a share of 1. How would you express the same share out of 100?",
+            "把 0.09 看作整體 1 的一部分。以 100 為整體時，怎樣表示同一比率？"
           ],
           "requiredReason": false
         },
@@ -983,15 +983,15 @@ window.MathQuizP6PercentData={
             "把100%化為小數。用1% = 0.01。"
           ],
           "feedback": [
-            "100% = 1. Percent means divide by 100.",
-            "100% = 1。百分數表示除以100。"
+            "100% means 100 per hundred. Divide by 100 to get 1. Check 1 × 100 = 100.",
+            "100% 表示每 100 份佔 100 份。除以 100 得 1。驗算：1 × 100 ＝ 100。"
           ],
           "id": "p6-percentdecimal-easy-3",
           "lesson": "p6-percentdecimal",
           "objective": "6N3.2",
           "hint": [
-            "Percent means out of 100: 1% = 0.01.",
-            "百分數表示每100份中的份數：1% = 0.01。"
+            "Compare 100% with 100%. Should your decimal be smaller than, equal to or greater than 1?",
+            "比較 100% 和 100%。答案應小於、等於還是大於 1？"
           ],
           "requiredReason": false
         }
@@ -1168,15 +1168,15 @@ window.MathQuizP6PercentData={
             "把30%化為最簡分數。"
           ],
           "feedback": [
-            "30% = 3/10. Percent means divide by 100.",
-            "30% = 3/10。百分數表示除以100。"
+            "30% means 30 ÷ 100. With whole numbers this is 30/100. In lowest terms it is 3/10.",
+            "30% 表示 30 ÷ 100。把分子和分母化為整數得 30/100，最簡分數是 3/10。"
           ],
           "id": "p6-percentfraction-together-1",
           "lesson": "p6-percentfraction",
           "objective": "6N3.3",
           "hint": [
-            "Write the percent number over 100. Reduce the fraction.",
-            "把百分數的數值放在分子，分母是100，再約分。"
+            "Write 30 over 100. If the top is not a whole number, multiply both terms by the same factor before reducing.",
+            "先用 30 作分子、100 作分母。若分子不是整數，先把分子和分母同乘一個數，再約分。"
           ],
           "requiredReason": false
         },
@@ -1191,15 +1191,15 @@ window.MathQuizP6PercentData={
             "把3/8化為百分數。"
           ],
           "feedback": [
-            "3/8 = 37.5%. Multiply the fraction or decimal by 100 to find the percent number.",
-            "3/8 = 37.5%。把分數或小數乘100，求出百分數的數值。"
+            "One whole is 100%. Multiply 3/8 by 100 to get 37.5, then attach the percent sign. The result is 37.5%.",
+            "整體 1 是 100%。把 3/8 乘 100，得 37.5，再加上百分號，即 37.5%。"
           ],
           "id": "p6-percentfraction-together-2",
           "lesson": "p6-percentfraction",
           "objective": "6N3.3",
           "hint": [
-            "Write the percent number over 100. Reduce the fraction.",
-            "把百分數的數值放在分子，分母是100，再約分。"
+            "Treat 3/8 as a share of 1. How would you express the same share out of 100?",
+            "把 3/8 看作整體 1 的一部分。以 100 為整體時，怎樣表示同一比率？"
           ],
           "requiredReason": false
         }
@@ -1216,15 +1216,15 @@ window.MathQuizP6PercentData={
             "把50%化為最簡分數。用100作分母。"
           ],
           "feedback": [
-            "50% = 1/2. Percent means divide by 100.",
-            "50% = 1/2。百分數表示除以100。"
+            "50% means 50 ÷ 100. With whole numbers this is 50/100. In lowest terms it is 1/2.",
+            "50% 表示 50 ÷ 100。把分子和分母化為整數得 50/100，最簡分數是 1/2。"
           ],
           "id": "p6-percentfraction-easy-1",
           "lesson": "p6-percentfraction",
           "objective": "6N3.3",
           "hint": [
-            "Write the percent number over 100. Reduce the fraction.",
-            "把百分數的數值放在分子，分母是100，再約分。"
+            "Write 50 over 100. If the top is not a whole number, multiply both terms by the same factor before reducing.",
+            "先用 50 作分子、100 作分母。若分子不是整數，先把分子和分母同乘一個數，再約分。"
           ],
           "requiredReason": false
         },
@@ -1239,15 +1239,15 @@ window.MathQuizP6PercentData={
             "把1/5化為百分數。用100作分母。"
           ],
           "feedback": [
-            "1/5 = 20%. Multiply the fraction or decimal by 100 to find the percent number.",
-            "1/5 = 20%。把分數或小數乘100，求出百分數的數值。"
+            "One whole is 100%. Multiply 1/5 by 100 to get 20, then attach the percent sign. The result is 20%.",
+            "整體 1 是 100%。把 1/5 乘 100，得 20，再加上百分號，即 20%。"
           ],
           "id": "p6-percentfraction-easy-2",
           "lesson": "p6-percentfraction",
           "objective": "6N3.3",
           "hint": [
-            "Write the percent number over 100. Reduce the fraction.",
-            "把百分數的數值放在分子，分母是100，再約分。"
+            "Treat 1/5 as a share of 1. How would you express the same share out of 100?",
+            "把 1/5 看作整體 1 的一部分。以 100 為整體時，怎樣表示同一比率？"
           ],
           "requiredReason": false
         },
@@ -1262,15 +1262,15 @@ window.MathQuizP6PercentData={
             "把25%化為最簡分數。用100作分母。"
           ],
           "feedback": [
-            "25% = 1/4. Percent means divide by 100.",
-            "25% = 1/4。百分數表示除以100。"
+            "25% means 25 ÷ 100. With whole numbers this is 25/100. In lowest terms it is 1/4.",
+            "25% 表示 25 ÷ 100。把分子和分母化為整數得 25/100，最簡分數是 1/4。"
           ],
           "id": "p6-percentfraction-easy-3",
           "lesson": "p6-percentfraction",
           "objective": "6N3.3",
           "hint": [
-            "Write the percent number over 100. Reduce the fraction.",
-            "把百分數的數值放在分子，分母是100，再約分。"
+            "Write 25 over 100. If the top is not a whole number, multiply both terms by the same factor before reducing.",
+            "先用 25 作分子、100 作分母。若分子不是整數，先把分子和分母同乘一個數，再約分。"
           ],
           "requiredReason": false
         }
@@ -1447,15 +1447,15 @@ window.MathQuizP6PercentData={
             "把150%化為最簡分數。"
           ],
           "feedback": [
-            "150% = 3/2. Percent means divide by 100.",
-            "150% = 3/2。百分數表示除以100。"
+            "150% means 150 ÷ 100. With whole numbers this is 150/100. In lowest terms it is 3/2.",
+            "150% 表示 150 ÷ 100。把分子和分母化為整數得 150/100，最簡分數是 3/2。"
           ],
           "id": "p6-percentbeyond-together-1",
           "lesson": "p6-percentbeyond",
           "objective": "6N3.3",
           "hint": [
-            "Keep the same whole. More than one whole can exceed 100%.",
-            "保持同一整體。多於一個整體可超過100%。"
+            "Write 150 over 100. If the top is not a whole number, multiply both terms by the same factor before reducing.",
+            "先用 150 作分子、100 作分母。若分子不是整數，先把分子和分母同乘一個數，再約分。"
           ],
           "requiredReason": false
         },
@@ -1470,15 +1470,15 @@ window.MathQuizP6PercentData={
             "把0.5%化為最簡分數。"
           ],
           "feedback": [
-            "0.5% = 1/200. Percent means divide by 100.",
-            "0.5% = 1/200。百分數表示除以100。"
+            "0.5% means 0.5 ÷ 100. With whole numbers this is 1/200. In lowest terms it is 1/200.",
+            "0.5% 表示 0.5 ÷ 100。把分子和分母化為整數得 1/200，最簡分數是 1/200。"
           ],
           "id": "p6-percentbeyond-together-2",
           "lesson": "p6-percentbeyond",
           "objective": "6N3.3",
           "hint": [
-            "Keep the same whole. More than one whole can exceed 100%.",
-            "保持同一整體。多於一個整體可超過100%。"
+            "Write 0.5 over 100. If the top is not a whole number, multiply both terms by the same factor before reducing.",
+            "先用 0.5 作分子、100 作分母。若分子不是整數，先把分子和分母同乘一個數，再約分。"
           ],
           "requiredReason": false
         }
@@ -1495,15 +1495,15 @@ window.MathQuizP6PercentData={
             "把200%化為小數。保持同一整體。"
           ],
           "feedback": [
-            "200% = 2. Percent means divide by 100.",
-            "200% = 2。百分數表示除以100。"
+            "200% means 200 per hundred. Divide by 100 to get 2. Check 2 × 100 = 200.",
+            "200% 表示每 100 份佔 200 份。除以 100 得 2。驗算：2 × 100 ＝ 200。"
           ],
           "id": "p6-percentbeyond-easy-1",
           "lesson": "p6-percentbeyond",
           "objective": "6N3.2",
           "hint": [
-            "Keep the same whole. More than one whole can exceed 100%.",
-            "保持同一整體。多於一個整體可超過100%。"
+            "Compare 200% with 100%. Should your decimal be smaller than, equal to or greater than 1?",
+            "比較 200% 和 100%。答案應小於、等於還是大於 1？"
           ],
           "requiredReason": false
         },
@@ -1518,15 +1518,15 @@ window.MathQuizP6PercentData={
             "把125%化為最簡分數。保持同一整體。"
           ],
           "feedback": [
-            "125% = 5/4. Percent means divide by 100.",
-            "125% = 5/4。百分數表示除以100。"
+            "125% means 125 ÷ 100. With whole numbers this is 125/100. In lowest terms it is 5/4.",
+            "125% 表示 125 ÷ 100。把分子和分母化為整數得 125/100，最簡分數是 5/4。"
           ],
           "id": "p6-percentbeyond-easy-2",
           "lesson": "p6-percentbeyond",
           "objective": "6N3.3",
           "hint": [
-            "Keep the same whole. More than one whole can exceed 100%.",
-            "保持同一整體。多於一個整體可超過100%。"
+            "Write 125 over 100. If the top is not a whole number, multiply both terms by the same factor before reducing.",
+            "先用 125 作分子、100 作分母。若分子不是整數，先把分子和分母同乘一個數，再約分。"
           ],
           "requiredReason": false
         },
@@ -1541,15 +1541,15 @@ window.MathQuizP6PercentData={
             "把0.2%化為最簡分數。保持同一整體。"
           ],
           "feedback": [
-            "0.2% = 1/500. Percent means divide by 100.",
-            "0.2% = 1/500。百分數表示除以100。"
+            "0.2% means 0.2 ÷ 100. With whole numbers this is 1/500. In lowest terms it is 1/500.",
+            "0.2% 表示 0.2 ÷ 100。把分子和分母化為整數得 1/500，最簡分數是 1/500。"
           ],
           "id": "p6-percentbeyond-easy-3",
           "lesson": "p6-percentbeyond",
           "objective": "6N3.3",
           "hint": [
-            "Keep the same whole. More than one whole can exceed 100%.",
-            "保持同一整體。多於一個整體可超過100%。"
+            "Write 0.2 over 100. If the top is not a whole number, multiply both terms by the same factor before reducing.",
+            "先用 0.2 作分子、100 作分母。若分子不是整數，先把分子和分母同乘一個數，再約分。"
           ],
           "requiredReason": false
         }
@@ -1734,15 +1734,15 @@ window.MathQuizP6PercentData={
         ]
       ],
       "feedback": [
-        "The whole is all 60 tokens; the percent compares the marked amount with that whole.",
-        "整體是全部60枚代幣；百分數比較被標記的數量和此整體。"
+        "The full bar includes all 60. The 27 marked and 33 unmarked together make 60, or 100%.",
+        "整條棒代表全部 60 個。有標記的 27 個和沒有標記的 33 個合共 60 個，即 100%。"
       ],
       "id": "p6-pccheck-1",
       "lesson": "p6-percentwhole",
       "objective": "6N3.1",
       "hint": [
-        "100% means the reference whole. Compare quantities of the same kind.",
-        "100%表示參考整體。比較同類的量。"
+        "Imagine removing the marks from the 60 objects. Which group did you start with before marking 45%?",
+        "想像把 60 個物件上的標記擦去。在標記 45% 之前，原來的一組有多少個？"
       ],
       "requiredReason": true
     },
@@ -1786,8 +1786,8 @@ window.MathQuizP6PercentData={
       "lesson": "p6-percentwhole",
       "objective": "6N3.1",
       "hint": [
-        "100% means the reference whole. Compare quantities of the same kind.",
-        "100%表示參考整體。比較同類的量。"
+        "The 18 cm describes a length. What should the other quantity measure?",
+        "18 厘米表示長度，另一個量應量度甚麼？"
       ],
       "requiredReason": true
     },
@@ -1806,15 +1806,15 @@ window.MathQuizP6PercentData={
         "一個整體有100個相等格子，47格已塗色。塗色部分佔多少百分比？"
       ],
       "feedback": [
-        "47 of the 100 cells are shaded: 47%.",
-        "100格中有47格塗色，即47%。"
+        "4 full rows and 7 more cells make 47 out of 100. This is 47%.",
+        "4 整行另加 7 格，合共佔 100 格中的 47 格，即 47%。"
       ],
       "id": "p6-pccheck-3",
       "lesson": "p6-hundredgrid",
       "objective": "6N3.1",
       "hint": [
-        "One whole has 100 equal parts. Each cell is 1%.",
-        "一個整體分成100等份，每格是1%。"
+        "For the 47 shaded cells, count groups of ten and any single cells left. What does the whole grid represent?",
+        "把 47 個塗色格按每十格一組來數，再數餘下的單格。整幅方格圖代表甚麼？"
       ],
       "requiredReason": true
     },
@@ -1833,15 +1833,15 @@ window.MathQuizP6PercentData={
         "一個整體有100個相等格子，63格未塗色。塗色部分佔多少百分比？"
       ],
       "feedback": [
-        "37 of the 100 cells are shaded: 37%.",
-        "100格中有37格塗色，即37%。"
+        "Subtract the blank cells. 100 − 63 = 37. So 37 out of 100 are shaded, or 37%.",
+        "減去沒有塗色的格子。100 − 63 ＝ 37。100 格中有 37 格塗色，即 37%。"
       ],
       "id": "p6-pccheck-4",
       "lesson": "p6-hundredgrid",
       "objective": "6N3.1",
       "hint": [
-        "One whole has 100 equal parts. Each cell is 1%.",
-        "一個整體分成100等份，每格是1%。"
+        "The 63 cells are blank. Which two groups together fill the whole grid?",
+        "63 格沒有塗色。哪兩組格子合起來才是整幅方格圖？"
       ],
       "requiredReason": true
     },
@@ -1856,15 +1856,15 @@ window.MathQuizP6PercentData={
         "把0.413化為百分數。"
       ],
       "feedback": [
-        "0.413 = 41.3%. Multiply the fraction or decimal by 100 to find the percent number.",
-        "0.413 = 41.3%。把分數或小數乘100，求出百分數的數值。"
+        "One whole is 100%. Multiply 0.413 by 100 to get 41.3, then attach the percent sign. The result is 41.3%.",
+        "整體 1 是 100%。把 0.413 乘 100，得 41.3，再加上百分號，即 41.3%。"
       ],
       "id": "p6-pccheck-5",
       "lesson": "p6-percentdecimal",
       "objective": "6N3.2",
       "hint": [
-        "Percent means out of 100: 1% = 0.01.",
-        "百分數表示每100份中的份數：1% = 0.01。"
+        "Treat 0.413 as a share of 1. How would you express the same share out of 100?",
+        "把 0.413 看作整體 1 的一部分。以 100 為整體時，怎樣表示同一比率？"
       ],
       "requiredReason": true
     },
@@ -1879,15 +1879,15 @@ window.MathQuizP6PercentData={
         "把68.4%化為小數。"
       ],
       "feedback": [
-        "68.4% = 0.684. Percent means divide by 100.",
-        "68.4% = 0.684。百分數表示除以100。"
+        "68.4% means 68.4 per hundred. Divide by 100 to get 0.684. Check 0.684 × 100 = 68.4.",
+        "68.4% 表示每 100 份佔 68.4 份。除以 100 得 0.684。驗算：0.684 × 100 ＝ 68.4。"
       ],
       "id": "p6-pccheck-6",
       "lesson": "p6-percentdecimal",
       "objective": "6N3.2",
       "hint": [
-        "Percent means out of 100: 1% = 0.01.",
-        "百分數表示每100份中的份數：1% = 0.01。"
+        "Compare 68.4% with 100%. Should your decimal be smaller than, equal to or greater than 1?",
+        "比較 68.4% 和 100%。答案應小於、等於還是大於 1？"
       ],
       "requiredReason": true
     },
@@ -1902,15 +1902,15 @@ window.MathQuizP6PercentData={
         "把31.2%化為最簡分數。"
       ],
       "feedback": [
-        "31.2% = 39/125. Percent means divide by 100.",
-        "31.2% = 39/125。百分數表示除以100。"
+        "31.2% means 31.2 ÷ 100. With whole numbers this is 156/500. In lowest terms it is 39/125.",
+        "31.2% 表示 31.2 ÷ 100。把分子和分母化為整數得 156/500，最簡分數是 39/125。"
       ],
       "id": "p6-pccheck-7",
       "lesson": "p6-percentfraction",
       "objective": "6N3.3",
       "hint": [
-        "Write the percent number over 100. Reduce the fraction.",
-        "把百分數的數值放在分子，分母是100，再約分。"
+        "Write 31.2 over 100. If the top is not a whole number, multiply both terms by the same factor before reducing.",
+        "先用 31.2 作分子、100 作分母。若分子不是整數，先把分子和分母同乘一個數，再約分。"
       ],
       "requiredReason": true
     },
@@ -1925,15 +1925,15 @@ window.MathQuizP6PercentData={
         "把57/80化為百分數。"
       ],
       "feedback": [
-        "57/80 = 71.25%. Multiply the fraction or decimal by 100 to find the percent number.",
-        "57/80 = 71.25%。把分數或小數乘100，求出百分數的數值。"
+        "One whole is 100%. Multiply 57/80 by 100 to get 71.25, then attach the percent sign. The result is 71.25%.",
+        "整體 1 是 100%。把 57/80 乘 100，得 71.25，再加上百分號，即 71.25%。"
       ],
       "id": "p6-pccheck-8",
       "lesson": "p6-percentfraction",
       "objective": "6N3.3",
       "hint": [
-        "Write the percent number over 100. Reduce the fraction.",
-        "把百分數的數值放在分子，分母是100，再約分。"
+        "Treat 57/80 as a share of 1. How would you express the same share out of 100?",
+        "把 57/80 看作整體 1 的一部分。以 100 為整體時，怎樣表示同一比率？"
       ],
       "requiredReason": true
     },
@@ -1948,15 +1948,15 @@ window.MathQuizP6PercentData={
         "把(11/8)%化為最簡分數。"
       ],
       "feedback": [
-        "(11/8)% = 11/800. Percent means divide by 100.",
-        "(11/8)% = 11/800。百分數表示除以100。"
+        "11/8% means 11/8 ÷ 100. With whole numbers this is 11/800. In lowest terms it is 11/800.",
+        "11/8% 表示 11/8 ÷ 100。把分子和分母化為整數得 11/800，最簡分數是 11/800。"
       ],
       "id": "p6-pccheck-9",
       "lesson": "p6-percentbeyond",
       "objective": "6N3.3",
       "hint": [
-        "Keep the same whole. More than one whole can exceed 100%.",
-        "保持同一整體。多於一個整體可超過100%。"
+        "Write 11/8 over 100. If the top is not a whole number, multiply both terms by the same factor before reducing.",
+        "先用 11/8 作分子、100 作分母。若分子不是整數，先把分子和分母同乘一個數，再約分。"
       ],
       "requiredReason": true
     },
@@ -1971,15 +1971,15 @@ window.MathQuizP6PercentData={
         "把237.5%化為最簡分數。"
       ],
       "feedback": [
-        "237.5% = 19/8. Percent means divide by 100.",
-        "237.5% = 19/8。百分數表示除以100。"
+        "237.5% means 237.5 ÷ 100. With whole numbers this is 475/200. In lowest terms it is 19/8.",
+        "237.5% 表示 237.5 ÷ 100。把分子和分母化為整數得 475/200，最簡分數是 19/8。"
       ],
       "id": "p6-pccheck-10",
       "lesson": "p6-percentbeyond",
       "objective": "6N3.3",
       "hint": [
-        "Keep the same whole. More than one whole can exceed 100%.",
-        "保持同一整體。多於一個整體可超過100%。"
+        "Write 237.5 over 100. If the top is not a whole number, multiply both terms by the same factor before reducing.",
+        "先用 237.5 作分子、100 作分母。若分子不是整數，先把分子和分母同乘一個數，再約分。"
       ],
       "requiredReason": true
     }
