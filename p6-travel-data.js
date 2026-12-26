@@ -64,8 +64,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-travelread",
           "objective": "6M4.8",
           "hint": [
-            "Read the time, then the labelled distance.",
-            "先讀時間，再讀標示的距離。"
+            "Find 7 s below the graph. Trace up to the line and across to the vertical scale.",
+            "找出橫軸的 7 秒，向上找到折線，再向左讀數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -132,8 +132,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-travelread",
           "objective": "6M4.8",
           "hint": [
-            "Read the time, then the labelled distance.",
-            "先讀時間，再讀標示的距離。"
+            "Find the flat section at 8 m. Read the time at each end and subtract.",
+            "找出 8 米處的水平線段，讀出兩端的時刻再相減。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -203,8 +203,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-travelread",
           "objective": "6M4.8",
           "hint": [
-            "Read the time, then the labelled distance.",
-            "先讀時間，再讀標示的距離。"
+            "Read both distances at 5 s and 7 s. Find how much the reading changed.",
+            "讀出第 5 秒和第 7 秒的距離，求兩個讀數的差。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -272,8 +272,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-travelread",
           "objective": "6M4.8",
           "hint": [
-            "Read the time, then the labelled distance.",
-            "先讀時間，再讀標示的距離。"
+            "Find 7 s below the graph. Trace up to the line and across to the vertical scale.",
+            "找出橫軸的 7 秒，向上找到折線，再向左讀數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -340,8 +340,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-travelread",
           "objective": "6M4.8",
           "hint": [
-            "Read the time, then the labelled distance.",
-            "先讀時間，再讀標示的距離。"
+            "Find the flat section at 14 m. Read the time at each end and subtract.",
+            "找出 14 米處的水平線段，讀出兩端的時刻再相減。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -839,8 +839,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-travelreturn",
           "objective": "6M4.8",
           "hint": [
-            "Read the vertical label. A flat part means no movement in this model.",
-            "先讀縱軸標籤，本模型的水平部分表示停下。"
+            "From 5 s to 9 s, compare each end’s distance from the start. What would a smaller reading mean?",
+            "比較第 5 秒和第 9 秒離起點的距離。讀數變小表示甚麼？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -918,8 +918,8 @@ window.MathQuizP6TravelData={
             "從5秒至9秒發生甚麼事？"
           ],
           "feedback": [
-            "Distance from the start decreases as the toy returns.",
-            "玩具回程時，離起點距離減少。"
+            "Distance from the start decreases as the toy returns. The toy goes 9 m out and 9 m back. The final height is zero because it is home again.",
+            "玩具回程時，離起點距離減少。 玩具去程走 9 米，回程也走 9 米。最後高度是零，因為已回到起點。"
           ]
         },
         {
@@ -927,8 +927,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-travelreturn",
           "objective": "6M4.8",
           "hint": [
-            "Read the vertical label. A flat part means no movement in this model.",
-            "先讀縱軸標籤，本模型的水平部分表示停下。"
+            "Trace the path out to 12 m and back. Count both legs even if the last reading is zero.",
+            "沿線追蹤走到 12 米再折返的過程。即使最後讀數為零，也要計算來回兩段。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -985,8 +985,8 @@ window.MathQuizP6TravelData={
             "玩具總共走了多少米？"
           ],
           "feedback": [
-            "Out 12 m and back 12 m: 24 m.",
-            "去程12米，回程12米，共24米。"
+            "Out 12 m and back 12 m: 24 m. The toy goes 12 m out and 12 m back. The final height is zero because it is home again.",
+            "去程12米，回程12米，共24米。 玩具去程走 12 米，回程也走 12 米。最後高度是零，因為已回到起點。"
           ]
         }
       ],
@@ -996,8 +996,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-travelreturn",
           "objective": "6M4.8",
           "hint": [
-            "Read the vertical label. A flat part means no movement in this model.",
-            "先讀縱軸標籤，本模型的水平部分表示停下。"
+            "Trace the return from the 15 m mark. Read the final height, which measures distance from the start.",
+            "從 15 米處沿折線看回程。最後的高度表示離起點多遠。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1055,8 +1055,8 @@ window.MathQuizP6TravelData={
             "在9秒時，玩具離起點多少米？"
           ],
           "feedback": [
-            "It is back at the start: 0 m away. Its total journey is not zero.",
-            "已回到起點，相距0米，但總路程並非零。"
+            "It is back at the start: 0 m away. Its total journey is not zero. The toy goes 15 m out and 15 m back. The final height is zero because it is home again.",
+            "已回到起點，相距0米，但總路程並非零。 玩具去程走 15 米，回程也走 15 米。最後高度是零，因為已回到起點。"
           ]
         },
         {
@@ -1064,8 +1064,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-travelreturn",
           "objective": "6M4.8",
           "hint": [
-            "Read the vertical label. A flat part means no movement in this model.",
-            "先讀縱軸標籤，本模型的水平部分表示停下。"
+            "Find the flat section at 18 m. Read the time at each end and subtract.",
+            "找出 18 米處的水平線段，讀出兩端的時刻再相減。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1133,8 +1133,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-travelreturn",
           "objective": "6M4.8",
           "hint": [
-            "Read the vertical label. A flat part means no movement in this model.",
-            "先讀縱軸標籤，本模型的水平部分表示停下。"
+            "From 5 s to 9 s, compare each end’s distance from the start. What would a smaller reading mean?",
+            "比較第 5 秒和第 9 秒離起點的距離。讀數變小表示甚麼？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1212,8 +1212,8 @@ window.MathQuizP6TravelData={
             "從5秒至9秒發生甚麼事？"
           ],
           "feedback": [
-            "Distance from the start decreases as the toy returns.",
-            "玩具回程時，離起點距離減少。"
+            "Distance from the start decreases as the toy returns. The toy goes 21 m out and 21 m back. The final height is zero because it is home again.",
+            "玩具回程時，離起點距離減少。 玩具去程走 21 米，回程也走 21 米。最後高度是零，因為已回到起點。"
           ]
         }
       ],
@@ -1223,8 +1223,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-travelreturn",
           "objective": "6M4.8",
           "hint": [
-            "Read the vertical label. A flat part means no movement in this model.",
-            "先讀縱軸標籤，本模型的水平部分表示停下。"
+            "Trace the path out to 24 m and back. Count both legs even if the last reading is zero.",
+            "沿線追蹤走到 24 米再折返的過程。即使最後讀數為零，也要計算來回兩段。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1281,8 +1281,8 @@ window.MathQuizP6TravelData={
             "玩具總共走了多少米？"
           ],
           "feedback": [
-            "Out 24 m and back 24 m: 48 m.",
-            "去程24米，回程24米，共48米。"
+            "Out 24 m and back 24 m: 48 m. The toy goes 24 m out and 24 m back. The final height is zero because it is home again.",
+            "去程24米，回程24米，共48米。 玩具去程走 24 米，回程也走 24 米。最後高度是零，因為已回到起點。"
           ]
         },
         {
@@ -1290,8 +1290,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-travelreturn",
           "objective": "6M4.8",
           "hint": [
-            "Read the vertical label. A flat part means no movement in this model.",
-            "先讀縱軸標籤，本模型的水平部分表示停下。"
+            "Trace the return from the 27 m mark. Read the final height, which measures distance from the start.",
+            "從 27 米處沿折線看回程。最後的高度表示離起點多遠。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1349,8 +1349,8 @@ window.MathQuizP6TravelData={
             "在9秒時，玩具離起點多少米？"
           ],
           "feedback": [
-            "It is back at the start: 0 m away. Its total journey is not zero.",
-            "已回到起點，相距0米，但總路程並非零。"
+            "It is back at the start: 0 m away. Its total journey is not zero. The toy goes 27 m out and 27 m back. The final height is zero because it is home again.",
+            "已回到起點，相距0米，但總路程並非零。 玩具去程走 27 米，回程也走 27 米。最後高度是零，因為已回到起點。"
           ]
         },
         {
@@ -1358,8 +1358,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-travelreturn",
           "objective": "6M4.8",
           "hint": [
-            "Read the vertical label. A flat part means no movement in this model.",
-            "先讀縱軸標籤，本模型的水平部分表示停下。"
+            "Find the flat section at 30 m. Read the time at each end and subtract.",
+            "找出 30 米處的水平線段，讀出兩端的時刻再相減。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1429,8 +1429,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-travelreturn",
           "objective": "6M4.8",
           "hint": [
-            "Read the vertical label. A flat part means no movement in this model.",
-            "先讀縱軸標籤，本模型的水平部分表示停下。"
+            "From 5 s to 9 s, compare each end’s distance from the start. What would a smaller reading mean?",
+            "比較第 5 秒和第 9 秒離起點的距離。讀數變小表示甚麼？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1508,8 +1508,8 @@ window.MathQuizP6TravelData={
             "從5秒至9秒發生甚麼事？"
           ],
           "feedback": [
-            "Distance from the start decreases as the toy returns.",
-            "玩具回程時，離起點距離減少。"
+            "Distance from the start decreases as the toy returns. The toy goes 33 m out and 33 m back. The final height is zero because it is home again.",
+            "玩具回程時，離起點距離減少。 玩具去程走 33 米，回程也走 33 米。最後高度是零，因為已回到起點。"
           ]
         },
         {
@@ -1517,8 +1517,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-travelreturn",
           "objective": "6M4.8",
           "hint": [
-            "Read the vertical label. A flat part means no movement in this model.",
-            "先讀縱軸標籤，本模型的水平部分表示停下。"
+            "Trace the path out to 36 m and back. Count both legs even if the last reading is zero.",
+            "沿線追蹤走到 36 米再折返的過程。即使最後讀數為零，也要計算來回兩段。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1575,8 +1575,8 @@ window.MathQuizP6TravelData={
             "玩具總共走了多少米？"
           ],
           "feedback": [
-            "Out 36 m and back 36 m: 72 m.",
-            "去程36米，回程36米，共72米。"
+            "Out 36 m and back 36 m: 72 m. The toy goes 36 m out and 36 m back. The final height is zero because it is home again.",
+            "去程36米，回程36米，共72米。 玩具去程走 36 米，回程也走 36 米。最後高度是零，因為已回到起點。"
           ]
         },
         {
@@ -1584,8 +1584,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-travelreturn",
           "objective": "6M4.8",
           "hint": [
-            "Read the vertical label. A flat part means no movement in this model.",
-            "先讀縱軸標籤，本模型的水平部分表示停下。"
+            "Trace the return from the 39 m mark. Read the final height, which measures distance from the start.",
+            "從 39 米處沿折線看回程。最後的高度表示離起點多遠。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1643,8 +1643,8 @@ window.MathQuizP6TravelData={
             "在9秒時，玩具離起點多少米？"
           ],
           "feedback": [
-            "It is back at the start: 0 m away. Its total journey is not zero.",
-            "已回到起點，相距0米，但總路程並非零。"
+            "It is back at the start: 0 m away. Its total journey is not zero. The toy goes 39 m out and 39 m back. The final height is zero because it is home again.",
+            "已回到起點，相距0米，但總路程並非零。 玩具去程走 39 米，回程也走 39 米。最後高度是零，因為已回到起點。"
           ]
         }
       ]
@@ -1672,8 +1672,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-findspeed",
           "objective": "6M4.9",
           "hint": [
-            "Speed = distance ÷ time. Match the time unit first.",
-            "速率＝距離÷時間，先統一時間單位。"
+            "Share 10 m across 2 s. First express the time in s.",
+            "把 10 m 平均分配到 2 s。先把時間用 s 表示。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1699,8 +1699,8 @@ window.MathQuizP6TravelData={
             "車輛穩定地走了2秒，共10米，速率是多少m/s？"
           ],
           "feedback": [
-            "10 ÷ 2 = 5 m/s.",
-            "10÷2＝5 m/s。"
+            "10 ÷ 2 = 5 m/s. Check that speed multiplied by time gives the original distance.",
+            "10÷2＝5 m/s。 把速率乘以時間，核對所得的距離。"
           ]
         },
         {
@@ -1708,8 +1708,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-findspeed",
           "objective": "6M4.9",
           "hint": [
-            "Speed = distance ÷ time. Match the time unit first.",
-            "速率＝距離÷時間，先統一時間單位。"
+            "Share 18 km across 3 h. First express the time in h.",
+            "把 18 km 平均分配到 3 h。先把時間用 h 表示。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1735,8 +1735,8 @@ window.MathQuizP6TravelData={
             "車輛穩定地走了3小時，共18公里，速率是多少km/h？"
           ],
           "feedback": [
-            "18 ÷ 3 = 6 km/h.",
-            "18÷3＝6 km/h。"
+            "18 ÷ 3 = 6 km/h. Check that speed multiplied by time gives the original distance.",
+            "18÷3＝6 km/h。 把速率乘以時間，核對所得的距離。"
           ]
         }
       ],
@@ -1746,8 +1746,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-findspeed",
           "objective": "6M4.9",
           "hint": [
-            "Speed = distance ÷ time. Match the time unit first.",
-            "速率＝距離÷時間，先統一時間單位。"
+            "Share 28 m across 4 s. First express the time in s.",
+            "把 28 m 平均分配到 4 s。先把時間用 s 表示。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1773,8 +1773,8 @@ window.MathQuizP6TravelData={
             "車輛穩定地走了4秒，共28米，速率是多少m/s？"
           ],
           "feedback": [
-            "28 ÷ 4 = 7 m/s.",
-            "28÷4＝7 m/s。"
+            "28 ÷ 4 = 7 m/s. Check that speed multiplied by time gives the original distance.",
+            "28÷4＝7 m/s。 把速率乘以時間，核對所得的距離。"
           ]
         },
         {
@@ -1782,8 +1782,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-findspeed",
           "objective": "6M4.9",
           "hint": [
-            "Speed = distance ÷ time. Match the time unit first.",
-            "速率＝距離÷時間，先統一時間單位。"
+            "Share 40 km across 5 h. First express the time in h.",
+            "把 40 km 平均分配到 5 h。先把時間用 h 表示。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1809,8 +1809,8 @@ window.MathQuizP6TravelData={
             "車輛穩定地走了5小時，共40公里，速率是多少km/h？"
           ],
           "feedback": [
-            "40 ÷ 5 = 8 km/h.",
-            "40÷5＝8 km/h。"
+            "40 ÷ 5 = 8 km/h. Check that speed multiplied by time gives the original distance.",
+            "40÷5＝8 km/h。 把速率乘以時間，核對所得的距離。"
           ]
         },
         {
@@ -1818,8 +1818,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-findspeed",
           "objective": "6M4.9",
           "hint": [
-            "Speed = distance ÷ time. Match the time unit first.",
-            "速率＝距離÷時間，先統一時間單位。"
+            "Share 18 m across 2 s. First express the time in s.",
+            "把 18 m 平均分配到 2 s。先把時間用 s 表示。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1845,8 +1845,8 @@ window.MathQuizP6TravelData={
             "車輛穩定地走了2秒，共18米，速率是多少m/s？"
           ],
           "feedback": [
-            "18 ÷ 2 = 9 m/s.",
-            "18÷2＝9 m/s。"
+            "18 ÷ 2 = 9 m/s. Check that speed multiplied by time gives the original distance.",
+            "18÷2＝9 m/s。 把速率乘以時間，核對所得的距離。"
           ]
         }
       ],
@@ -2095,8 +2095,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-finddistance",
           "objective": "6M4.9",
           "hint": [
-            "At a steady speed, distance = speed × time.",
-            "速率穩定時，距離＝速率×時間。"
+            "At 5 m/s, how far in one s? Express 2 s in s before scaling up or down.",
+            "速率是 5 m/s，每 1 s 走多遠？先用 s 表示 2 s 再計算。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2122,8 +2122,8 @@ window.MathQuizP6TravelData={
             "車輛以穩定速率5 m/s走了2秒，走了多少米？"
           ],
           "feedback": [
-            "5 × 2 = 10 m.",
-            "5×2＝10米。"
+            "5 × 2 = 10 m. Check that speed multiplied by time gives the original distance.",
+            "5×2＝10米。 把速率乘以時間，核對所得的距離。"
           ]
         },
         {
@@ -2131,8 +2131,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-finddistance",
           "objective": "6M4.9",
           "hint": [
-            "At a steady speed, distance = speed × time.",
-            "速率穩定時，距離＝速率×時間。"
+            "At 6 km/h, how far in one h? Express 3 h in h before scaling up or down.",
+            "速率是 6 km/h，每 1 h 走多遠？先用 h 表示 3 h 再計算。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2158,8 +2158,8 @@ window.MathQuizP6TravelData={
             "車輛以穩定速率6 km/h走了3小時，走了多少公里？"
           ],
           "feedback": [
-            "6 × 3 = 18 km.",
-            "6×3＝18公里。"
+            "6 × 3 = 18 km. Check that speed multiplied by time gives the original distance.",
+            "6×3＝18公里。 把速率乘以時間，核對所得的距離。"
           ]
         }
       ],
@@ -2169,8 +2169,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-finddistance",
           "objective": "6M4.9",
           "hint": [
-            "At a steady speed, distance = speed × time.",
-            "速率穩定時，距離＝速率×時間。"
+            "At 7 m/s, how far in one s? Express 4 s in s before scaling up or down.",
+            "速率是 7 m/s，每 1 s 走多遠？先用 s 表示 4 s 再計算。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2196,8 +2196,8 @@ window.MathQuizP6TravelData={
             "車輛以穩定速率7 m/s走了4秒，走了多少米？"
           ],
           "feedback": [
-            "7 × 4 = 28 m.",
-            "7×4＝28米。"
+            "7 × 4 = 28 m. Check that speed multiplied by time gives the original distance.",
+            "7×4＝28米。 把速率乘以時間，核對所得的距離。"
           ]
         },
         {
@@ -2205,8 +2205,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-finddistance",
           "objective": "6M4.9",
           "hint": [
-            "At a steady speed, distance = speed × time.",
-            "速率穩定時，距離＝速率×時間。"
+            "At 8 km/h, how far in one h? Express 5 h in h before scaling up or down.",
+            "速率是 8 km/h，每 1 h 走多遠？先用 h 表示 5 h 再計算。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2232,8 +2232,8 @@ window.MathQuizP6TravelData={
             "車輛以穩定速率8 km/h走了5小時，走了多少公里？"
           ],
           "feedback": [
-            "8 × 5 = 40 km.",
-            "8×5＝40公里。"
+            "8 × 5 = 40 km. Check that speed multiplied by time gives the original distance.",
+            "8×5＝40公里。 把速率乘以時間，核對所得的距離。"
           ]
         },
         {
@@ -2241,8 +2241,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-finddistance",
           "objective": "6M4.9",
           "hint": [
-            "At a steady speed, distance = speed × time.",
-            "速率穩定時，距離＝速率×時間。"
+            "At 9 m/s, how far in one s? Express 2 s in s before scaling up or down.",
+            "速率是 9 m/s，每 1 s 走多遠？先用 s 表示 2 s 再計算。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2268,8 +2268,8 @@ window.MathQuizP6TravelData={
             "車輛以穩定速率9 m/s走了2秒，走了多少米？"
           ],
           "feedback": [
-            "9 × 2 = 18 m.",
-            "9×2＝18米。"
+            "9 × 2 = 18 m. Check that speed multiplied by time gives the original distance.",
+            "9×2＝18米。 把速率乘以時間，核對所得的距離。"
           ]
         }
       ],
@@ -2518,8 +2518,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-findtime",
           "objective": "6M4.9",
           "hint": [
-            "Time = distance ÷ speed. State the time unit.",
-            "時間＝距離÷速率，寫清時間單位。"
+            "How many groups of 5 m fit in 10 m? Each group takes 1 s. Check the requested unit.",
+            "10 m 中有多少組 5 m？每組需時 1 s。留意答案的時間單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2546,8 +2546,8 @@ window.MathQuizP6TravelData={
             "車輛以穩定速率5 m/s走10米，需多少秒？"
           ],
           "feedback": [
-            "10 ÷ 5 = 2 s.",
-            "10÷5＝2秒。"
+            "10 ÷ 5 = 2 s. Check that speed multiplied by time gives the original distance.",
+            "10÷5＝2秒。 把速率乘以時間，核對所得的距離。"
           ]
         },
         {
@@ -2555,8 +2555,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-findtime",
           "objective": "6M4.9",
           "hint": [
-            "Time = distance ÷ speed. State the time unit.",
-            "時間＝距離÷速率，寫清時間單位。"
+            "How many groups of 6 km fit in 18 km? Each group takes 1 h. Check the requested unit.",
+            "18 km 中有多少組 6 km？每組需時 1 h。留意答案的時間單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2583,8 +2583,8 @@ window.MathQuizP6TravelData={
             "車輛以穩定速率6 km/h走18公里，需多少小時？"
           ],
           "feedback": [
-            "18 ÷ 6 = 3 h.",
-            "18÷6＝3小時。"
+            "18 ÷ 6 = 3 h. Check that speed multiplied by time gives the original distance.",
+            "18÷6＝3小時。 把速率乘以時間，核對所得的距離。"
           ]
         }
       ],
@@ -2594,8 +2594,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-findtime",
           "objective": "6M4.9",
           "hint": [
-            "Time = distance ÷ speed. State the time unit.",
-            "時間＝距離÷速率，寫清時間單位。"
+            "How many groups of 7 m fit in 28 m? Each group takes 1 s. Check the requested unit.",
+            "28 m 中有多少組 7 m？每組需時 1 s。留意答案的時間單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2622,8 +2622,8 @@ window.MathQuizP6TravelData={
             "車輛以穩定速率7 m/s走28米，需多少秒？"
           ],
           "feedback": [
-            "28 ÷ 7 = 4 s.",
-            "28÷7＝4秒。"
+            "28 ÷ 7 = 4 s. Check that speed multiplied by time gives the original distance.",
+            "28÷7＝4秒。 把速率乘以時間，核對所得的距離。"
           ]
         },
         {
@@ -2631,8 +2631,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-findtime",
           "objective": "6M4.9",
           "hint": [
-            "Time = distance ÷ speed. State the time unit.",
-            "時間＝距離÷速率，寫清時間單位。"
+            "How many groups of 8 km fit in 40 km? Each group takes 1 h. Check the requested unit.",
+            "40 km 中有多少組 8 km？每組需時 1 h。留意答案的時間單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2659,8 +2659,8 @@ window.MathQuizP6TravelData={
             "車輛以穩定速率8 km/h走40公里，需多少小時？"
           ],
           "feedback": [
-            "40 ÷ 8 = 5 h.",
-            "40÷8＝5小時。"
+            "40 ÷ 8 = 5 h. Check that speed multiplied by time gives the original distance.",
+            "40÷8＝5小時。 把速率乘以時間，核對所得的距離。"
           ]
         },
         {
@@ -2668,8 +2668,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-findtime",
           "objective": "6M4.9",
           "hint": [
-            "Time = distance ÷ speed. State the time unit.",
-            "時間＝距離÷速率，寫清時間單位。"
+            "How many groups of 9 m fit in 18 m? Each group takes 1 s. Check the requested unit.",
+            "18 m 中有多少組 9 m？每組需時 1 s。留意答案的時間單位。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2696,8 +2696,8 @@ window.MathQuizP6TravelData={
             "車輛以穩定速率9 m/s走18米，需多少秒？"
           ],
           "feedback": [
-            "18 ÷ 9 = 2 s.",
-            "18÷9＝2秒。"
+            "18 ÷ 9 = 2 s. Check that speed multiplied by time gives the original distance.",
+            "18÷9＝2秒。 把速率乘以時間，核對所得的距離。"
           ]
         }
       ],
@@ -2952,8 +2952,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-journeyproblems",
           "objective": "6M4.9",
           "hint": [
-            "Add the distances and times. Include any stop in the whole journey.",
-            "把各段距離和時間相加，整段時間包括停留。"
+            "Between 4 s and 8 s, find the rise in metres and the time it takes. Divide the rise by the time.",
+            "由第 4 秒至第 8 秒，求增加的米數和所用時間，再把米數除以時間。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3021,8 +3021,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-journeyproblems",
           "objective": "6M4.9",
           "hint": [
-            "Add the distances and times. Include any stop in the whole journey.",
-            "把各段距離和時間相加，整段時間包括停留。"
+            "Use the full 8 seconds. Does a pause stop the clock?",
+            "考慮整段 8 秒。停下來時，計時器會停嗎？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3090,8 +3090,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-journeyproblems",
           "objective": "6M4.9",
           "hint": [
-            "Add the distances and times. Include any stop in the whole journey.",
-            "把各段距離和時間相加，整段時間包括停留。"
+            "The first section lasts 2 s. Compare each section’s distance per second, since their durations differ.",
+            "第一段用了 2 秒。兩段用的時間不同，試比較每秒走的距離。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3184,8 +3184,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-journeyproblems",
           "objective": "6M4.9",
           "hint": [
-            "Add the distances and times. Include any stop in the whole journey.",
-            "把各段距離和時間相加，整段時間包括停留。"
+            "Follow the time axis from 0 s to 8 s. Include the horizontal part.",
+            "沿時間軸由第 0 秒看到第 8 秒，包括水平的一段。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3253,8 +3253,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-journeyproblems",
           "objective": "6M4.9",
           "hint": [
-            "Add the distances and times. Include any stop in the whole journey.",
-            "把各段距離和時間相加，整段時間包括停留。"
+            "Between 4 s and 8 s, find the rise in metres and the time it takes. Divide the rise by the time.",
+            "由第 4 秒至第 8 秒，求增加的米數和所用時間，再把米數除以時間。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3324,8 +3324,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-journeyproblems",
           "objective": "6M4.9",
           "hint": [
-            "Add the distances and times. Include any stop in the whole journey.",
-            "把各段距離和時間相加，整段時間包括停留。"
+            "Use the full 8 seconds. Does a pause stop the clock?",
+            "考慮整段 8 秒。停下來時，計時器會停嗎？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3391,8 +3391,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-journeyproblems",
           "objective": "6M4.9",
           "hint": [
-            "Add the distances and times. Include any stop in the whole journey.",
-            "把各段距離和時間相加，整段時間包括停留。"
+            "The first section lasts 2 s. Compare each section’s distance per second, since their durations differ.",
+            "第一段用了 2 秒。兩段用的時間不同，試比較每秒走的距離。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3485,8 +3485,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-journeyproblems",
           "objective": "6M4.9",
           "hint": [
-            "Add the distances and times. Include any stop in the whole journey.",
-            "把各段距離和時間相加，整段時間包括停留。"
+            "Follow the time axis from 0 s to 8 s. Include the horizontal part.",
+            "沿時間軸由第 0 秒看到第 8 秒，包括水平的一段。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3556,8 +3556,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-journeyproblems",
           "objective": "6M4.9",
           "hint": [
-            "Add the distances and times. Include any stop in the whole journey.",
-            "把各段距離和時間相加，整段時間包括停留。"
+            "Between 4 s and 8 s, find the rise in metres and the time it takes. Divide the rise by the time.",
+            "由第 4 秒至第 8 秒，求增加的米數和所用時間，再把米數除以時間。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -3625,8 +3625,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-journeyproblems",
           "objective": "6M4.9",
           "hint": [
-            "Add the distances and times. Include any stop in the whole journey.",
-            "把各段距離和時間相加，整段時間包括停留。"
+            "Use the full 8 seconds. Does a pause stop the clock?",
+            "考慮整段 8 秒。停下來時，計時器會停嗎？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -3692,8 +3692,8 @@ window.MathQuizP6TravelData={
           "lesson": "p6-journeyproblems",
           "objective": "6M4.9",
           "hint": [
-            "Add the distances and times. Include any stop in the whole journey.",
-            "把各段距離和時間相加，整段時間包括停留。"
+            "The first section lasts 2 s. Compare each section’s distance per second, since their durations differ.",
+            "第一段用了 2 秒。兩段用的時間不同，試比較每秒走的距離。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -3790,8 +3790,8 @@ window.MathQuizP6TravelData={
       "lesson": "p6-travelread",
       "objective": "6M4.8",
       "hint": [
-        "Read the time, then the labelled distance.",
-        "先讀時間，再讀標示的距離。"
+        "Read both distances at 5 s and 7 s. Find how much the reading changed.",
+        "讀出第 5 秒和第 7 秒的距離，求兩個讀數的差。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3859,8 +3859,8 @@ window.MathQuizP6TravelData={
       "lesson": "p6-travelread",
       "objective": "6M4.8",
       "hint": [
-        "Read the time, then the labelled distance.",
-        "先讀時間，再讀標示的距離。"
+        "Find 7 s below the graph. Trace up to the line and across to the vertical scale.",
+        "找出橫軸的 7 秒，向上找到折線，再向左讀數。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3927,8 +3927,8 @@ window.MathQuizP6TravelData={
       "lesson": "p6-travelreturn",
       "objective": "6M4.8",
       "hint": [
-        "Read the vertical label. A flat part means no movement in this model.",
-        "先讀縱軸標籤，本模型的水平部分表示停下。"
+        "Find the flat section at 42 m. Read the time at each end and subtract.",
+        "找出 42 米處的水平線段，讀出兩端的時刻再相減。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3996,8 +3996,8 @@ window.MathQuizP6TravelData={
       "lesson": "p6-travelreturn",
       "objective": "6M4.8",
       "hint": [
-        "Read the vertical label. A flat part means no movement in this model.",
-        "先讀縱軸標籤，本模型的水平部分表示停下。"
+        "From 5 s to 9 s, compare each end’s distance from the start. What would a smaller reading mean?",
+        "比較第 5 秒和第 9 秒離起點的距離。讀數變小表示甚麼？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4075,8 +4075,8 @@ window.MathQuizP6TravelData={
         "從5秒至9秒發生甚麼事？"
       ],
       "feedback": [
-        "Distance from the start decreases as the toy returns.",
-        "玩具回程時，離起點距離減少。"
+        "Distance from the start decreases as the toy returns. The toy goes 45 m out and 45 m back. The final height is zero because it is home again.",
+        "玩具回程時，離起點距離減少。 玩具去程走 45 米，回程也走 45 米。最後高度是零，因為已回到起點。"
       ]
     },
     {
@@ -4084,8 +4084,8 @@ window.MathQuizP6TravelData={
       "lesson": "p6-findspeed",
       "objective": "6M4.9",
       "hint": [
-        "Speed = distance ÷ time. Match the time unit first.",
-        "速率＝距離÷時間，先統一時間單位。"
+        "Share 35 km across 5 h. First express the time in h.",
+        "把 35 km 平均分配到 5 h。先把時間用 h 表示。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4111,8 +4111,8 @@ window.MathQuizP6TravelData={
         "車輛穩定地走了5小時，共35公里，速率是多少km/h？"
       ],
       "feedback": [
-        "35 ÷ 5 = 7 km/h.",
-        "35÷5＝7 km/h。"
+        "35 ÷ 5 = 7 km/h. Check that speed multiplied by time gives the original distance.",
+        "35÷5＝7 km/h。 把速率乘以時間，核對所得的距離。"
       ]
     },
     {
@@ -4120,8 +4120,8 @@ window.MathQuizP6TravelData={
       "lesson": "p6-findspeed",
       "objective": "6M4.9",
       "hint": [
-        "Speed = distance ÷ time. Match the time unit first.",
-        "速率＝距離÷時間，先統一時間單位。"
+        "Share 1020 m across 1 min. First express the time in s.",
+        "把 1020 m 平均分配到 1 min。先把時間用 s 表示。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4147,8 +4147,8 @@ window.MathQuizP6TravelData={
         "車輛穩定地走了1分鐘，共1020米，速率是多少m/s？"
       ],
       "feedback": [
-        "1 min = 60 s. 1020 ÷ 60 = 17 m/s.",
-        "1分鐘＝60秒。1020÷60＝17 m/s。"
+        "1 min = 60 s. 1020 ÷ 60 = 17 m/s. Check that speed multiplied by time gives the original distance.",
+        "1分鐘＝60秒。1020÷60＝17 m/s。 把速率乘以時間，核對所得的距離。"
       ]
     },
     {
@@ -4156,8 +4156,8 @@ window.MathQuizP6TravelData={
       "lesson": "p6-finddistance",
       "objective": "6M4.9",
       "hint": [
-        "At a steady speed, distance = speed × time.",
-        "速率穩定時，距離＝速率×時間。"
+        "At 7 km/h, how far in one h? Express 5 h in h before scaling up or down.",
+        "速率是 7 km/h，每 1 h 走多遠？先用 h 表示 5 h 再計算。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4183,8 +4183,8 @@ window.MathQuizP6TravelData={
         "車輛以穩定速率7 km/h走了5小時，走了多少公里？"
       ],
       "feedback": [
-        "7 × 5 = 35 km.",
-        "7×5＝35公里。"
+        "7 × 5 = 35 km. Check that speed multiplied by time gives the original distance.",
+        "7×5＝35公里。 把速率乘以時間，核對所得的距離。"
       ]
     },
     {
@@ -4192,8 +4192,8 @@ window.MathQuizP6TravelData={
       "lesson": "p6-finddistance",
       "objective": "6M4.9",
       "hint": [
-        "At a steady speed, distance = speed × time.",
-        "速率穩定時，距離＝速率×時間。"
+        "At 17 m/s, how far in one s? Express 1 min in s before scaling up or down.",
+        "速率是 17 m/s，每 1 s 走多遠？先用 s 表示 1 min 再計算。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4219,8 +4219,8 @@ window.MathQuizP6TravelData={
         "車輛以穩定速率17 m/s走了1分鐘，走了多少米？"
       ],
       "feedback": [
-        "1 min = 60 s. 17 × 60 = 1020 m.",
-        "1分鐘＝60秒。17×60＝1020米。"
+        "1 min = 60 s. 17 × 60 = 1020 m. Check that speed multiplied by time gives the original distance.",
+        "1分鐘＝60秒。17×60＝1020米。 把速率乘以時間，核對所得的距離。"
       ]
     },
     {
@@ -4228,8 +4228,8 @@ window.MathQuizP6TravelData={
       "lesson": "p6-findtime",
       "objective": "6M4.9",
       "hint": [
-        "Time = distance ÷ speed. State the time unit.",
-        "時間＝距離÷速率，寫清時間單位。"
+        "How many groups of 7 km fit in 35 km? Each group takes 1 h. Check the requested unit.",
+        "35 km 中有多少組 7 km？每組需時 1 h。留意答案的時間單位。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4256,8 +4256,8 @@ window.MathQuizP6TravelData={
         "車輛以穩定速率7 km/h走35公里，需多少小時？"
       ],
       "feedback": [
-        "35 ÷ 7 = 5 h.",
-        "35÷7＝5小時。"
+        "35 ÷ 7 = 5 h. Check that speed multiplied by time gives the original distance.",
+        "35÷7＝5小時。 把速率乘以時間，核對所得的距離。"
       ]
     },
     {
@@ -4265,8 +4265,8 @@ window.MathQuizP6TravelData={
       "lesson": "p6-findtime",
       "objective": "6M4.9",
       "hint": [
-        "Time = distance ÷ speed. State the time unit.",
-        "時間＝距離÷速率，寫清時間單位。"
+        "How many groups of 17 m fit in 1020 m? Each group takes 1 s. Check the requested unit.",
+        "1020 m 中有多少組 17 m？每組需時 1 s。留意答案的時間單位。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4293,8 +4293,8 @@ window.MathQuizP6TravelData={
         "車輛以穩定速率17 m/s走1020米，需多少分鐘？"
       ],
       "feedback": [
-        "1020 ÷ 17 = 60 s = 1 min.",
-        "1020÷17＝60秒＝1分鐘。"
+        "1020 ÷ 17 = 60 s = 1 min. Check that speed multiplied by time gives the original distance.",
+        "1020÷17＝60秒＝1分鐘。 把速率乘以時間，核對所得的距離。"
       ]
     },
     {
@@ -4302,8 +4302,8 @@ window.MathQuizP6TravelData={
       "lesson": "p6-journeyproblems",
       "objective": "6M4.9",
       "hint": [
-        "Add the distances and times. Include any stop in the whole journey.",
-        "把各段距離和時間相加，整段時間包括停留。"
+        "Follow the time axis from 0 s to 8 s. Include the horizontal part.",
+        "沿時間軸由第 0 秒看到第 8 秒，包括水平的一段。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4371,8 +4371,8 @@ window.MathQuizP6TravelData={
       "lesson": "p6-journeyproblems",
       "objective": "6M4.9",
       "hint": [
-        "Add the distances and times. Include any stop in the whole journey.",
-        "把各段距離和時間相加，整段時間包括停留。"
+        "Between 4 s and 8 s, find the rise in metres and the time it takes. Divide the rise by the time.",
+        "由第 4 秒至第 8 秒，求增加的米數和所用時間，再把米數除以時間。"
       ],
       "requiredReason": true,
       "reasonLabel": [
