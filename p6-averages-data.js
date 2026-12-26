@@ -57,8 +57,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.1",
           "type": "choice",
           "hint": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "Trace one counter from one tray to the other.",
+            "跟着一粒棋子，看它怎樣從一盤移到另一盤。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -88,8 +88,8 @@ window.MathQuizP6AveragesData={
             ]
           ],
           "feedback": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "One tray loses what the other gains. The total stays at 6.",
+            "一盤少一粒，另一盤多一粒，總數仍是6。"
           ]
         },
         {
@@ -98,8 +98,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.1",
           "type": "choice",
           "hint": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "Look at just one tray after sharing.",
+            "平分後，只看其中一盤。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -129,8 +129,8 @@ window.MathQuizP6AveragesData={
             ]
           ],
           "feedback": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "6 counters shared equally between two trays give 3 per tray. That is the average.",
+            "6粒棋子平分在兩盤，每盤3粒，這就是平均數。"
           ]
         }
       ],
@@ -141,8 +141,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.1",
           "type": "choice",
           "hint": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "Check whether any counters came from outside.",
+            "看看有沒有從外面加進棋子。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -172,8 +172,8 @@ window.MathQuizP6AveragesData={
             ]
           ],
           "feedback": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "Moving one keeps all 6 counters. Adding one to each tray would give 8.",
+            "移動一粒後仍有6粒。每盤加一粒就有8粒。"
           ]
         },
         {
@@ -182,8 +182,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.1",
           "type": "choice",
           "hint": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "Count trays, even those with no counters.",
+            "數盤子，空盤也要數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -213,8 +213,8 @@ window.MathQuizP6AveragesData={
             ]
           ],
           "feedback": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "The empty tray is a recorded zero. All four trays receive a share.",
+            "空盤記作0。四個盤子都要分到棋子。"
           ]
         },
         {
@@ -223,8 +223,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.1",
           "type": "choice",
           "hint": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "Which tray could give counters to the first?",
+            "哪一盤可以分一些棋子給第一盤？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -254,8 +254,8 @@ window.MathQuizP6AveragesData={
             ]
           ],
           "feedback": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "Move 3 from the last tray to the first. The total is 15, so 15 ÷ 3 = 5.",
+            "從最後一盤移3粒到第一盤。共有15粒，15 ÷ 3 ＝ 5。"
           ]
         }
       ],
@@ -266,8 +266,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.1",
           "type": "choice",
           "hint": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "Try two different odd numbers.",
+            "試用兩個不同的奇數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -297,8 +297,8 @@ window.MathQuizP6AveragesData={
             ]
           ],
           "feedback": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "The average of 1 and 5 is 3. Neither tray started with 3.",
+            "1和5的平均數是3。原來兩盤都沒有3粒。"
           ]
         },
         {
@@ -307,8 +307,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.1",
           "type": "choice",
           "hint": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "Find the point halfway between the two counts.",
+            "找出兩個數的中點。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -338,8 +338,8 @@ window.MathQuizP6AveragesData={
             ]
           ],
           "feedback": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "The total is 3. Dividing by 2 gives 1.5, even though counters are whole.",
+            "共有3粒。3除以2得1.5，棋子雖是整粒，平均數也可有小數。"
           ]
         },
         {
@@ -348,8 +348,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.1",
           "type": "choice",
           "hint": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "Compare the number of trays before and after.",
+            "比較移走空盤前後的盤數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -379,8 +379,8 @@ window.MathQuizP6AveragesData={
             ]
           ],
           "feedback": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "The total stays at 6. With three trays the average is 2. With two trays it is 3.",
+            "總數仍是6。三盤的平均數是2，兩盤的平均數是3。"
           ]
         }
       ],
@@ -391,8 +391,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.1",
           "type": "choice",
           "hint": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "Check both numbers in total ÷ number of trays.",
+            "看看總數和盤數有沒有改變。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -422,8 +422,8 @@ window.MathQuizP6AveragesData={
             ]
           ],
           "feedback": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "Both arrangements give 9 ÷ 3 = 3. Moving counters changes neither number in the division.",
+            "兩種排法都是9 ÷ 3 ＝ 3。移動棋子後，總數和盤數都不變。"
           ]
         },
         {
@@ -432,8 +432,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.1",
           "type": "choice",
           "hint": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "Was the tray checked and found empty?",
+            "是否已經點算，確定盤子是空的？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -463,8 +463,8 @@ window.MathQuizP6AveragesData={
             ]
           ],
           "feedback": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "The question mark means unknown. Only a confirmed empty tray can be recorded as 0.",
+            "問號表示未知。只有確定是空盤，才可記作0。"
           ]
         },
         {
@@ -473,8 +473,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.1",
           "type": "choice",
           "hint": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "Compare the totals and the tray counts.",
+            "比較前後的總數和盤數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -504,8 +504,8 @@ window.MathQuizP6AveragesData={
             ]
           ],
           "feedback": [
-            "Move counters. Keep the total and the number of groups.",
-            "移動棋子，總數和組數不變。"
+            "All 12 counters and all 3 trays are kept. Each share is 4.",
+            "保留全部12粒棋子和3個盤子，平分後每盤4粒。"
           ]
         }
       ]
@@ -534,8 +534,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.1",
           "type": "decimal",
           "hint": [
-            "Estimate a level. Move the parts above it into the gaps below.",
-            "估一個水平，把線上多出的部分填到線下空位。"
+            "Add all 3 values, then share the total equally.",
+            "把3個數相加，再平分總數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -580,8 +580,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.1",
           "type": "decimal",
           "hint": [
-            "Estimate a level. Move the parts above it into the gaps below.",
-            "估一個水平，把線上多出的部分填到線下空位。"
+            "Add all 4 values, then share the total equally.",
+            "把4個數相加，再平分總數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -630,8 +630,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.1",
           "type": "decimal",
           "hint": [
-            "Estimate a level. Move the parts above it into the gaps below.",
-            "估一個水平，把線上多出的部分填到線下空位。"
+            "Add all 3 values, then share the total equally.",
+            "把3個數相加，再平分總數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -676,8 +676,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.1",
           "type": "decimal",
           "hint": [
-            "Estimate a level. Move the parts above it into the gaps below.",
-            "估一個水平，把線上多出的部分填到線下空位。"
+            "Count all 3 values. The zero still has a place.",
+            "全部3個數都要數，零也佔一個位置。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -722,8 +722,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.1",
           "type": "decimal",
           "hint": [
-            "Estimate a level. Move the parts above it into the gaps below.",
-            "估一個水平，把線上多出的部分填到線下空位。"
+            "Add all 4 values, then share the total equally.",
+            "把4個數相加，再平分總數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1084,8 +1084,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.2",
           "type": "decimal",
           "hint": [
-            "Average = total ÷ number of values. Count any zero.",
-            "平均數 = 總數 ÷ 數據個數，零也要計入個數。"
+            "Add all 3 values, then share the total equally.",
+            "把3個數相加，再平分總數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1118,8 +1118,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.2",
           "type": "decimal",
           "hint": [
-            "Average = total ÷ number of values. Count any zero.",
-            "平均數 = 總數 ÷ 數據個數，零也要計入個數。"
+            "Add all 4 values, then share the total equally.",
+            "把4個數相加，再平分總數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1155,8 +1155,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.2",
           "type": "decimal",
           "hint": [
-            "Average = total ÷ number of values. Count any zero.",
-            "平均數 = 總數 ÷ 數據個數，零也要計入個數。"
+            "Add all 3 values, then share the total equally.",
+            "把3個數相加，再平分總數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1189,8 +1189,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.2",
           "type": "decimal",
           "hint": [
-            "Average = total ÷ number of values. Count any zero.",
-            "平均數 = 總數 ÷ 數據個數，零也要計入個數。"
+            "Count all 3 values. The zero still has a place.",
+            "全部3個數都要數，零也佔一個位置。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1223,8 +1223,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.2",
           "type": "decimal",
           "hint": [
-            "Average = total ÷ number of values. Count any zero.",
-            "平均數 = 總數 ÷ 數據個數，零也要計入個數。"
+            "Add all 4 values, then share the total equally.",
+            "把4個數相加，再平分總數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1937,8 +1937,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.3",
           "type": "decimal",
           "hint": [
-            "Say what the average describes. Keep the unit.",
-            "說明平均數描述甚麼，保留單位。"
+            "Count all 6 values. The zero still has a place.",
+            "全部6個數都要數，零也佔一個位置。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1974,8 +1974,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.3",
           "type": "decimal",
           "hint": [
-            "Say what the average describes. Keep the unit.",
-            "說明平均數描述甚麼，保留單位。"
+            "Count all 6 values. The zero still has a place.",
+            "全部6個數都要數，零也佔一個位置。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2044,8 +2044,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.3",
           "type": "choice",
           "hint": [
-            "Say what the average describes. Keep the unit.",
-            "說明平均數描述甚麼，保留單位。"
+            "Imagine rearranging the books equally.",
+            "想像把書重新平分。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2075,8 +2075,8 @@ window.MathQuizP6AveragesData={
             ]
           ],
           "feedback": [
-            "Say what the average describes. Keep the unit.",
-            "說明平均數描述甚麼，保留單位。"
+            "Two shelves with 2 and 6 books average 4 books each. They need not start equal.",
+            "兩層書架各有2本和6本書，平均每層4本，原本不必一樣多。"
           ]
         },
         {
@@ -2085,8 +2085,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.3",
           "type": "decimal",
           "hint": [
-            "Say what the average describes. Keep the unit.",
-            "說明平均數描述甚麼，保留單位。"
+            "Count all 6 values. The zero still has a place.",
+            "全部6個數都要數，零也佔一個位置。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2155,8 +2155,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.3",
           "type": "choice",
           "hint": [
-            "Say what the average describes. Keep the unit.",
-            "說明平均數描述甚麼，保留單位。"
+            "Is the visitor count known for that day?",
+            "當天的訪客人數是否已知？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2186,8 +2186,8 @@ window.MathQuizP6AveragesData={
             ]
           ],
           "feedback": [
-            "Say what the average describes. Keep the unit.",
-            "說明平均數描述甚麼，保留單位。"
+            "A day with no visitors is a recorded day. In this example 4 ÷ 2 = 2 visitors per day.",
+            "沒有訪客的一天也有記錄。圖中平均每天有4 ÷ 2 ＝ 2人。"
           ]
         },
         {
@@ -2196,8 +2196,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.3",
           "type": "decimal",
           "hint": [
-            "Say what the average describes. Keep the unit.",
-            "說明平均數描述甚麼，保留單位。"
+            "Count all 6 values. The zero still has a place.",
+            "全部6個數都要數，零也佔一個位置。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2267,8 +2267,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.3",
           "type": "choice",
           "hint": [
-            "Say what the average describes. Keep the unit.",
-            "說明平均數描述甚麼，保留單位。"
+            "Try sharing the total of two whole numbers.",
+            "試把兩個整數的總和平分。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2298,8 +2298,8 @@ window.MathQuizP6AveragesData={
             ]
           ],
           "feedback": [
-            "Say what the average describes. Keep the unit.",
-            "說明平均數描述甚麼，保留單位。"
+            "Two apples and three apples give 5 ÷ 2 = 2.5 on average. No apple needs cutting.",
+            "兩籃分別有2個和3個蘋果，平均每籃5 ÷ 2 ＝ 2.5個，不必切開蘋果。"
           ]
         },
         {
@@ -2308,8 +2308,8 @@ window.MathQuizP6AveragesData={
           "objective": "6D1.3",
           "type": "choice",
           "hint": [
-            "Say what the average describes. Keep the unit.",
-            "說明平均數描述甚麼，保留單位。"
+            "Did someone record no visitors or miss a count?",
+            "是記錄了零人，還是沒有點算？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2339,8 +2339,8 @@ window.MathQuizP6AveragesData={
             ]
           ],
           "feedback": [
-            "Say what the average describes. Keep the unit.",
-            "說明平均數描述甚麼，保留單位。"
+            "Find the missing count first. Substituting 0 assumes there were no visitors.",
+            "先找回缺少的記錄。填0就等於假設當天沒有訪客。"
           ]
         }
       ]
@@ -2353,8 +2353,8 @@ window.MathQuizP6AveragesData={
       "objective": "6D1.1",
       "type": "choice",
       "hint": [
-        "Move counters. Keep the total and the number of groups.",
-        "移動棋子，總數和組數不變。"
+        "Track boxes B and E together.",
+        "一起看B和E兩個盒子。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2384,8 +2384,8 @@ window.MathQuizP6AveragesData={
         ]
       ],
       "feedback": [
-        "Move counters. Keep the total and the number of groups.",
-        "移動棋子，總數和組數不變。"
+        "B loses 3 and E gains 3. The same total is still divided by 6.",
+        "B少3粒，E多3粒。總數不變，仍然除以6。"
       ]
     },
     {
@@ -2394,8 +2394,8 @@ window.MathQuizP6AveragesData={
       "objective": "6D1.1",
       "type": "choice",
       "hint": [
-        "Move counters. Keep the total and the number of groups.",
-        "移動棋子，總數和組數不變。"
+        "Count the recorded values, including the smallest.",
+        "數一數有多少個記錄，包括最小的數。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2425,8 +2425,8 @@ window.MathQuizP6AveragesData={
         ]
       ],
       "feedback": [
-        "Move counters. Keep the total and the number of groups.",
-        "移動棋子，總數和組數不變。"
+        "Zero adds nothing to the sum but still counts as one value. Divide by 5.",
+        "零不增加總和，但仍是一個數據，所以除以5。"
       ]
     },
     {
@@ -2435,8 +2435,8 @@ window.MathQuizP6AveragesData={
       "objective": "6D1.1",
       "type": "decimal",
       "hint": [
-        "Estimate a level. Move the parts above it into the gaps below.",
-        "估一個水平，把線上多出的部分填到線下空位。"
+        "Add all 6 values, then share the total equally.",
+        "把6個數相加，再平分總數。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2487,8 +2487,8 @@ window.MathQuizP6AveragesData={
       "objective": "6D1.1",
       "type": "decimal",
       "hint": [
-        "Estimate a level. Move the parts above it into the gaps below.",
-        "估一個水平，把線上多出的部分填到線下空位。"
+        "Count all 6 values. The zero still has a place.",
+        "全部6個數都要數，零也佔一個位置。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2539,8 +2539,8 @@ window.MathQuizP6AveragesData={
       "objective": "6D1.2",
       "type": "decimal",
       "hint": [
-        "Average = total ÷ number of values. Count any zero.",
-        "平均數 = 總數 ÷ 數據個數，零也要計入個數。"
+        "Count all 6 values. The zero still has a place.",
+        "全部6個數都要數，零也佔一個位置。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2577,8 +2577,8 @@ window.MathQuizP6AveragesData={
       "objective": "6D1.2",
       "type": "decimal",
       "hint": [
-        "Average = total ÷ number of values. Count any zero.",
-        "平均數 = 總數 ÷ 數據個數，零也要計入個數。"
+        "Add all 4 values, then share the total equally.",
+        "把4個數相加，再平分總數。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2701,8 +2701,8 @@ window.MathQuizP6AveragesData={
       "objective": "6D1.3",
       "type": "decimal",
       "hint": [
-        "Say what the average describes. Keep the unit.",
-        "說明平均數描述甚麼，保留單位。"
+        "Count all 6 values. The zero still has a place.",
+        "全部6個數都要數，零也佔一個位置。"
       ],
       "requiredReason": true,
       "reasonLabel": [

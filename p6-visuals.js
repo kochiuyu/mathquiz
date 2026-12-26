@@ -906,3 +906,52 @@ window.p6Review=(q,T,answer,S)=>{
   return {id:'demo-'+q.lesson,lesson:q.lesson,type:q.type,operation:q.operation,fields:q.fields,unitLabel:q.unitLabel,prompt,feedback,answer,...(i<2?{value:String(i+5),fromUnit:q.fromUnit,toUnit:q.toUnit}:{start:555,finish:640,duration:85})};
  };
 })();
+
+;(()=>{
+ const old=window.p6Why,example=window.p6SeparateExample,rows={"p6-equalgroups-together-1": [["4", "2"], ["3", "3"]], "p6-equalgroups-together-2": [["2", "4"], ["3", "3"]], "p6-equalgroups-easy-1": [["5", "1"], ["4", "2"]], "p6-equalgroups-easy-2": [["0", "2", "2", "4"], ["2", "2", "2", "2"]], "p6-equalgroups-easy-3": [["2", "5", "8"], ["5", "5", "5"]], "p6-equalgroups-normal-1": [["1", "5"], ["3", "3"]], "p6-equalgroups-normal-2": [["1", "2"], ["1.5", "1.5"]], "p6-equalgroups-normal-3": [["0", "3", "3"], ["3", "3"]], "p6-equalgroups-difficult-1": [["1", "3", "5"], ["2", "3", "4"]], "p6-equalgroups-difficult-2": [["2", "?"], ["2", "0"]], "p6-equalgroups-difficult-3": [["1", "3", "8"], ["4", "4", "4"]], "p6-avcheck-1": [["2", "6", "3", "4", "1", "2"], ["2", "3", "3", "4", "4", "2"]], "p6-avcheck-2": [["0", "1", "2", "3", "4"], ["2", "2", "2", "2", "2"]], "p6-averagecontext-easy-2": [["2", "6"], ["4", "4"]], "p6-averagecontext-normal-2": [["0", "4"], ["2", "2"]], "p6-averagecontext-difficult-2": [["2", "3"], ["2.5", "2.5"]], "p6-averagecontext-difficult-3": [["4", "?"], ["4", "0"]]};
+ const keys=['equalgroups','averagebars','totalcount','missingdatum','averagecontext'].map(x=>'p6-'+x);
+ window.p6SeparateExample=q=>{
+  const i=keys.indexOf(q.lesson);if(i<0)return example(q);
+  const [en,zh,answer,why,whyZh]=[
+   ['Two trays hold 3 and 7 counters. How many per tray after sharing equally?','兩盤各有3粒和7粒棋子。平分後每盤有多少粒？','5','Move 2 from the second tray to the first. Both now have 5.','從第二盤移2粒到第一盤，兩盤各有5粒。'],
+   ['Find the equal height of bars of 3, 4 and 8 units.','三條棒高3、4和8個單位，拉平均後各高多少個單位？','5','Move 2 units to the first bar and 1 to the second. All reach 5.','把第三條棒的2個單位移到第一條，1個移到第二條，每條都高5個單位。'],
+   ['Find the average of 0, 5 and 7.','求0、5和7的平均數。','4','Count all three numbers. (0 + 5 + 7) ÷ 3 = 4.','零也要算在內。(0 + 5 + 7) ÷ 3 ＝ 4。'],
+   ['Two scores average 15. One is 11. Find the other.','兩次平均得15分，一次得11分，另一次得多少分？','19','The total is 2 × 15 = 30. Subtract 11 to get 19.','總分是2 × 15 ＝ 30。減去11得19。'],
+   ['Five boxes average 3.2 kg each. Find the total mass in kg.','五箱平均每箱重3.2公斤。共重多少公斤？','16','Five equal shares give 5 × 3.2 = 16 kg.','五份合共重5 × 3.2 ＝ 16公斤。']
+  ][i];return {id:'demo-'+q.lesson,lesson:q.lesson,type:'decimal',prompt:[en,zh],answer,hint:[why,whyZh],feedback:[why,whyZh]};
+ };
+ window.p6Why=(q,T)=>{
+ if(!keys.includes(q.lesson)||q.id.startsWith('demo-'))return old(q,T);
+ const v=(q.values||[]).map(Number),sum=a=>+a.reduce((s,x)=>s+Number(x),0).toFixed(4),n=v.length,op=q.operation;
+ let b='',title='',eq='';
+ const txt=(x,y,t)=>'<text x="'+x+'" y="'+y+'" text-anchor="middle" font-size="16" font-weight="bold" fill="#15364e">'+t+'</text>';
+ function box(x,y,w,h,fill){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+fill+'" stroke="#23475d" rx="3"/>'}
+ function row(a,y,color){const w=264/a.length;return a.map((x,i)=>box(20+w*i,y,w-4,33,color)+txt(18+w*(i+.5),y+22,x)).join('')}
+ if(rows[q.id]){
+  const [x,y]=rows[q.id],missing=x.includes('?'),remove=x.length!==y.length;
+  title=missing?T('Unknown or empty?','未記錄還是零？'):T('Example · one box per group','例子 · 每格代表一組');
+  b=txt(150,20,missing?T('Not recorded','未記錄'):T('Before','原來'))+row(x,31,'#fff0cd')+txt(150,94,missing?T('Confirmed empty','已確認是零'):remove?T('Empty tray removed','移走空盤後'):T('After','改變後'))+row(y,104,'#c6efe5');
+  eq=missing?'? ≠ '+T('a confirmed zero','已確認的零'):sum(x)+' ÷ '+x.length+' = '+sum(x)/x.length+'   →   '+sum(y)+' ÷ '+y.length+' = '+sum(y)/y.length;
+ }else if(op==='mean'||op==='withoutD'||op==='moves'||op==='misread'){
+  const a=op==='withoutD'?v.slice(0,3):v,avg=+(sum(a)/a.length).toFixed(4),scale=95/Math.max(...a),w=252/a.length;
+  a.forEach((x,i)=>{let h=scale*x;b+=box(30+i*w,130-h,w-12,h,'#9adacc')+txt(24+w*(i+.5),20,x)});
+  b+='<path d="M20 130H280" stroke="#15364e"/><path d="M20 '+(130-avg*scale)+'H280" stroke="#a53714" stroke-dasharray="5 4" stroke-width="2"/>';
+  title=T('Dashed line · average ','虛線 · 平均數 ')+avg;
+  eq=op==='moves'?'(8 − 4) + (8 − 6) = 6':op==='misread'?'(7 − 3) ÷ 4 = 1':sum(a)+' ÷ '+a.length+' = '+avg;
+ }else{
+ let a=q.known||[],z=[q.answer];
+ if(op==='total'){a=Array(q.count).fill(q.mean);eq=q.mean+' × '+q.count+' = '+q.answer}
+ if(op==='missing'){
+ if(n){a=v.slice();a.splice(a.indexOf(+q.answer),1)}
+ const total=+(sum(a)+Number(q.answer)).toFixed(4);
+ eq=total+' − '+sum(a)+' = '+q.answer;
+ }
+ if(op==='unequalPair'){a=['A = 8','B = 12'];z=['14','18'];eq='(52 − 20 − 4) ÷ 2 = 14'}
+ if(op==='correctMean'){a=[40,'− 4'];z=[36];eq='36 ÷ 4 = 9'}
+ if(op==='fifth'){a=v;eq='5 × 9 − 35 = 10'}
+ title=op==='total'?T('Equal shares → total','每份相等 → 總數'):op==='correctMean'?T('Correct the total','修正總數'):T('Known → missing','已知 → 所求');
+ b=row(a,20,'#fff0cd')+txt(150,81,'↓')+row(z,96,'#c6efe5');
+ }
+ return '<figure style="margin:10px 0;text-align:center;background:white;color:#15364e"><b>'+title+'</b><svg role="img" aria-label="'+title+' '+eq+'" viewBox="0 0 300 150" style="display:block;width:100%;max-width:340px;margin:auto">'+b+'</svg><figcaption>'+eq+'</figcaption></figure>';
+ };
+})();
