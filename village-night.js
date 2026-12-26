@@ -256,6 +256,7 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
       }))
       el('span',b,where(i))
       b.ariaLabel=[where(i),word(i),lit?T('Lit','已亮起'):T('Not lit','未亮起')].join(' · ')
+      if(lit)window.VillageStudy?.mark(b,i)
     })
     choose(initial)
     if(all){
@@ -317,7 +318,7 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
     snap19=true;ui();paint()
     let litNow=false
     VillageCoach.playPuzzle({
-      index:-4,model,card:p,title:where(i),ask:model.ask,completed:p.lit===true,
+      index:-4,stop:i,model,card:p,title:where(i),ask:model.ask,completed:p.lit===true,
       review:T('Lantern lit · ','花燈已亮起 · ')+prize(i),
       miss:()=>keep(),
       commit(retry){

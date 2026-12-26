@@ -54,6 +54,7 @@ window.VillageLamps=window.VillageNight&&(()=>{
       VillageJobs.lantern(0,0,1,colors[i],true,' ')
       oval(0,0,10,10,'#fff7d6','#8e523d',.95)
       symbol(style)
+      if(window.VillageStudy?.earned(i))VillageStudy.badge(12,12,.68,true)
       rect(-6,17,12,2,1,'#ffda78')
       for(let z=-1;z<=1;z++){
         line(z*2,20,z*3,24+(z===0?3:0),'#942f25',1.6)
@@ -180,7 +181,7 @@ window.VillageLamps=window.VillageNight&&(()=>{
       el('span',title,pattern+' · '+(available.indexOf(i)+1)+'/'+available.length)
       main.dataset.place=ids[i]
       main.dataset.style=String(drawings[i])
-      picture.ariaLabel=name(i)+' · '+pattern
+      picture.ariaLabel=name(i)+' · '+pattern+(window.VillageStudy?.earned(i)?T(' · Practice ribbon',' · 練習獎章'):'')
       buttons.forEach((b,j)=>b.setAttribute('aria-pressed',String(j===drawings[i])))
     }
     done=()=>{

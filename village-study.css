@@ -1,0 +1,25 @@
+dialog.walkPuzzle button#studyLink{
+  display:grid;grid-template-columns:38px minmax(0,1fr) 16px;
+  align-items:center;gap:6px;width:100%;min-height:62px;box-shadow:none;
+  background:#ebf5f6;border:1.5px solid #59858a;border-radius:15px;
+  margin:11px 0 2px;color:#164b51;text-align:left;line-height:1.24;
+  padding:7px 8px 7px 5px;white-space:normal
+}
+dialog.walkPuzzle #studyLink>span:last-child{font-size:25px;text-align:center}
+dialog.walkPuzzle #studyLink strong{display:block;font-size:15px;font-weight:820}
+dialog.walkPuzzle #studyLink small{display:block;font-size:14px;font-weight:660;margin-top:2px}
+dialog.walkPuzzle #studyLink canvas{display:block;width:36px;height:36px}
+dialog.walkPuzzle button#studyLink.hasRibbon{background:#fff2c4;border-color:#bb772e;color:#6b350d}
+dialog.walkPuzzle #studyLink:focus-visible{outline:3px solid #0a4a8a;outline-offset:1px}
+#world .nightGrid [data-task] .studySeal{
+ position:absolute;display:grid;right:3px;top:2px;width:26px;height:28px;
+ place-items:center;background:#fff8e4eb;border-radius:12px;pointer-events:none
+}
+#world .nightGrid [data-task] .studySeal canvas{display:block;width:26px;height:28px}
+#trip:not([hidden]) #returnMap{min-height:44px}
+#trip[data-trail] #tripTitle{white-space:normal;line-height:1.23;overflow-wrap:anywhere}
+#trip[data-trail] #studyFinish{display:block;margin-top:3px;font-size:14px;color:#ffe99b}
+@media(prefers-reduced-motion:no-preference){
+ #studyLink.freshRibbon canvas{animation:earnRibbon .9s ease-in-out}
+ @keyframes earnRibbon{30%{transform:scale(1.28) rotate(10deg)}60%{transform:scale(1.1) rotate(-8deg)}}
+}

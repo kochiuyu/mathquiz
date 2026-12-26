@@ -240,6 +240,7 @@ window.VillageCoach=window.VillageTrail&&(()=>{
       correctText();extra.hidden=false
       done.hidden=false
       after(done,extra,already)
+      window.VillageStudy?.offer(spec,done)
       if(dlg.open&&!already){done.focus({preventScroll:true});dlg.scrollTop=0}
     }
     if(completed)finish(true)
