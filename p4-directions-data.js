@@ -109,12 +109,12 @@ window.MathQuizP4DirectionsData={
             "A是哪一方？"
           ],
           "feedback": [
-            "NE means northeast.",
-            "NE表示東北。"
+            "A is halfway between north and east. This is northeast (NE).",
+            "A 在北方和東方的正中間，所以是東北方（NE）。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Start at O. Which two arrows is A halfway between?",
+            "從 O 看，A 在哪兩支箭咀的正中間？"
           ]
         },
         {
@@ -203,12 +203,12 @@ window.MathQuizP4DirectionsData={
             "A是哪一方？"
           ],
           "feedback": [
-            "SE means southeast.",
-            "SE表示東南。"
+            "A is halfway between east and south. This is southeast (SE).",
+            "A 在東方和南方的正中間，所以是東南方（SE）。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Start at O. Which two arrows is A halfway between?",
+            "從 O 看，A 在哪兩支箭咀的正中間？"
           ]
         }
       ],
@@ -299,12 +299,12 @@ window.MathQuizP4DirectionsData={
             "A是哪一方？"
           ],
           "feedback": [
-            "SW means southwest.",
-            "SW表示西南。"
+            "A is halfway between south and west. This is southwest (SW).",
+            "A 在南方和西方的正中間，所以是西南方（SW）。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Start at O. Which two arrows is A halfway between?",
+            "從 O 看，A 在哪兩支箭咀的正中間？"
           ]
         },
         {
@@ -393,12 +393,12 @@ window.MathQuizP4DirectionsData={
             "A是哪一方？"
           ],
           "feedback": [
-            "NW means northwest.",
-            "NW表示西北。"
+            "A is halfway between west and north. This is northwest (NW).",
+            "A 在西方和北方的正中間，所以是西北方（NW）。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Start at O. Which two arrows is A halfway between?",
+            "從 O 看，A 在哪兩支箭咀的正中間？"
           ]
         },
         {
@@ -487,12 +487,12 @@ window.MathQuizP4DirectionsData={
             "A是哪一方？"
           ],
           "feedback": [
-            "NE means northeast.",
-            "NE表示東北。"
+            "A is halfway between north and east. This is northeast (NE).",
+            "A 在北方和東方的正中間，所以是東北方（NE）。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Start at O. Which two arrows is A halfway between?",
+            "從 O 看，A 在哪兩支箭咀的正中間？"
           ]
         }
       ],
@@ -1173,12 +1173,12 @@ window.MathQuizP4DirectionsData={
             "B在A的哪一方？"
           ],
           "feedback": [
-            "Start at A, then use the north arrow to look towards B.",
-            "由A出發，根據北方箭咀望向B。"
+            "North points up. East points right. From A, move up and right to B. That is northeast (NE).",
+            "北方在上方，東方在右方。由 A 向右上方走到 B，就是向東北方（NE）走。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Trace from A to B. Is the path straight across, straight up or down, or diagonal?",
+            "由 A 移到 B，是橫走、直走，還是斜走？"
           ]
         },
         {
@@ -1271,12 +1271,12 @@ window.MathQuizP4DirectionsData={
             "B在A的哪一方？"
           ],
           "feedback": [
-            "Start at A, then use the north arrow to look towards B.",
-            "由A出發，根據北方箭咀望向B。"
+            "North points up. East points right. From A, move down to B. That is south (S).",
+            "北方在上方，東方在右方。由 A 向下方走到 B，就是向南方（S）走。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Trace from A to B. Is the path straight across, straight up or down, or diagonal?",
+            "由 A 移到 B，是橫走、直走，還是斜走？"
           ]
         }
       ],
@@ -1371,12 +1371,12 @@ window.MathQuizP4DirectionsData={
             "B在A的哪一方？"
           ],
           "feedback": [
-            "Start at A, then use the north arrow to look towards B.",
-            "由A出發，根據北方箭咀望向B。"
+            "North points up. East points right. From A, move up and left to B. That is northwest (NW).",
+            "北方在上方，東方在右方。由 A 向左上方走到 B，就是向西北方（NW）走。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Trace from A to B. Is the path straight across, straight up or down, or diagonal?",
+            "由 A 移到 B，是橫走、直走，還是斜走？"
           ]
         },
         {
@@ -1469,12 +1469,12 @@ window.MathQuizP4DirectionsData={
             "B在A的哪一方？"
           ],
           "feedback": [
-            "Start at A, then use the north arrow to look towards B.",
-            "由A出發，根據北方箭咀望向B。"
+            "North points up. East points right. From A, move right to B. That is east (E).",
+            "北方在上方，東方在右方。由 A 向右方走到 B，就是向東方（E）走。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Trace from A to B. Is the path straight across, straight up or down, or diagonal?",
+            "由 A 移到 B，是橫走、直走，還是斜走？"
           ]
         },
         {
@@ -1567,12 +1567,12 @@ window.MathQuizP4DirectionsData={
             "B在A的哪一方？"
           ],
           "feedback": [
-            "Start at A, then use the north arrow to look towards B.",
-            "由A出發，根據北方箭咀望向B。"
+            "North points up. East points right. From A, move down and left to B. That is southwest (SW).",
+            "北方在上方，東方在右方。由 A 向左下方走到 B，就是向西南方（SW）走。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Trace from A to B. Is the path straight across, straight up or down, or diagonal?",
+            "由 A 移到 B，是橫走、直走，還是斜走？"
           ]
         }
       ],
@@ -2277,12 +2277,12 @@ window.MathQuizP4DirectionsData={
             "由B望向A，是哪一方？"
           ],
           "feedback": [
-            "The return direction is opposite. Northeast reverses to southwest.",
-            "返回方向相反，例如東北的相反方向是西南。"
+            "B is east of A. Going back from B to A takes you west (W).",
+            "B 在 A 的東面。從 B 返回 A 要向西（W）走。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Trace from B to A. Which way do you move along the row?",
+            "從 B 沿橫行走到 A，看看向哪邊走。"
           ]
         },
         {
@@ -2375,12 +2375,12 @@ window.MathQuizP4DirectionsData={
             "由B望向A，是哪一方？"
           ],
           "feedback": [
-            "The return direction is opposite. Northeast reverses to southwest.",
-            "返回方向相反，例如東北的相反方向是西南。"
+            "From B, A is up and to the right. North and east together give northeast (NE).",
+            "從 B 看，A 在右上方。上方是北，右方是東，所以是東北（NE）。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Start at B. Check the vertical and sideways moves to A.",
+            "從 B 出發，看看要向上還是向下，再看看要向左還是向右。"
           ]
         }
       ],
@@ -2475,12 +2475,12 @@ window.MathQuizP4DirectionsData={
             "由B望向A，是哪一方？"
           ],
           "feedback": [
-            "The return direction is opposite. Northeast reverses to southwest.",
-            "返回方向相反，例如東北的相反方向是西南。"
+            "B is north of A. From B, go straight down to A. That is south (S).",
+            "B 在 A 的北面。從 B 直向下走到 A，就是向南（S）走。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Does the path from B to A follow the north arrow or go against it?",
+            "從 B 往 A 走的方向跟北箭嘴相同還是相反？"
           ]
         },
         {
@@ -2573,12 +2573,12 @@ window.MathQuizP4DirectionsData={
             "由B望向A，是哪一方？"
           ],
           "feedback": [
-            "The return direction is opposite. Northeast reverses to southwest.",
-            "返回方向相反，例如東北的相反方向是西南。"
+            "From B, A is up and to the left. Up is north and left is west, so A is northwest (NW) of B.",
+            "從 B 看，A 在左上方。上方是北，左方是西，所以 A 在 B 的西北面（NW）。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Trace the diagonal from B to A. Check both parts of the direction.",
+            "從 B 沿斜線走到 A，同時留意上下和左右兩個方向。"
           ]
         },
         {
@@ -2671,12 +2671,12 @@ window.MathQuizP4DirectionsData={
             "由B望向A，是哪一方？"
           ],
           "feedback": [
-            "The return direction is opposite. Northeast reverses to southwest.",
-            "返回方向相反，例如東北的相反方向是西南。"
+            "From B, go right to reach A. North points up, so right is east (E).",
+            "從 B 向右走到 A。北箭嘴向上，所以右方是東（E）。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Start at B and stop at A. Use the north arrow to name the direction.",
+            "由 B 走到 A 就停下來。對照北箭嘴，說出行走方向。"
           ]
         }
       ],
@@ -3381,12 +3381,12 @@ window.MathQuizP4DirectionsData={
             "B在A的哪一方？"
           ],
           "feedback": [
-            "The paper turned. Use its north arrow, not the top of the screen.",
-            "紙張轉了，根據北方箭咀，不要把螢幕上方當北方。"
+            "North points up. East points right. From A, move down and right to B. That is southeast (SE).",
+            "北方在上方，東方在右方。由 A 向右下方走到 B，就是向東南方（SE）走。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Trace from A to B. Is the path straight across, straight up or down, or diagonal?",
+            "由 A 移到 B，是橫走、直走，還是斜走？"
           ]
         },
         {
@@ -3479,12 +3479,12 @@ window.MathQuizP4DirectionsData={
             "B在A的哪一方？"
           ],
           "feedback": [
-            "The paper turned. Use its north arrow, not the top of the screen.",
-            "紙張轉了，根據北方箭咀，不要把螢幕上方當北方。"
+            "North points right. East points down. From A, move up to B. That is west (W).",
+            "北方在右方，東方在下方。由 A 向上方走到 B，就是向西方（W）走。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Picture the map turning until N points up. Move A and B with it.",
+            "想像把地圖轉至北方朝上，A 和 B 也要一起轉。"
           ]
         }
       ],
@@ -3579,12 +3579,12 @@ window.MathQuizP4DirectionsData={
             "B在A的哪一方？"
           ],
           "feedback": [
-            "The paper turned. Use its north arrow, not the top of the screen.",
-            "紙張轉了，根據北方箭咀，不要把螢幕上方當北方。"
+            "North points down. East points left. From A, move down and left to B. That is northeast (NE).",
+            "北方在下方，東方在左方。由 A 向左下方走到 B，就是向東北方（NE）走。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Picture the map turning until N points up. Move A and B with it.",
+            "想像把地圖轉至北方朝上，A 和 B 也要一起轉。"
           ]
         },
         {
@@ -3677,12 +3677,12 @@ window.MathQuizP4DirectionsData={
             "B在A的哪一方？"
           ],
           "feedback": [
-            "The paper turned. Use its north arrow, not the top of the screen.",
-            "紙張轉了，根據北方箭咀，不要把螢幕上方當北方。"
+            "North points left. East points up. From A, move right to B. That is south (S).",
+            "北方在左方，東方在上方。由 A 向右方走到 B，就是向南方（S）走。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Picture the map turning until N points up. Move A and B with it.",
+            "想像把地圖轉至北方朝上，A 和 B 也要一起轉。"
           ]
         },
         {
@@ -3775,12 +3775,12 @@ window.MathQuizP4DirectionsData={
             "B在A的哪一方？"
           ],
           "feedback": [
-            "The paper turned. Use its north arrow, not the top of the screen.",
-            "紙張轉了，根據北方箭咀，不要把螢幕上方當北方。"
+            "North points up. East points right. From A, move up and left to B. That is northwest (NW).",
+            "北方在上方，東方在右方。由 A 向左上方走到 B，就是向西北方（NW）走。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Trace from A to B. Is the path straight across, straight up or down, or diagonal?",
+            "由 A 移到 B，是橫走、直走，還是斜走？"
           ]
         }
       ],
@@ -4472,12 +4472,12 @@ window.MathQuizP4DirectionsData={
             "虛線所指是哪一方？"
           ],
           "feedback": [
-            "Align N with the labelled north-seeking end, then read the sighting line.",
-            "把N對準標示的指北端，再讀虛線所指方向。"
+            "The north end points up. The dashed arrow points down to S on the dial. That means south.",
+            "指北端指向上方。虛線箭咀指向下方，對準外圈的 S，即南方。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Check that N lines up with the north end. Trace the dashed arrow out to the dial.",
+            "先看 N 是否對準指北端，再由中心沿虛線箭咀望向外圈。"
           ],
           "look": [
             0,
@@ -4533,12 +4533,12 @@ window.MathQuizP4DirectionsData={
             "下一步應怎樣做？"
           ],
           "feedback": [
-            "Read only when level, settled and away from interference. Needle colours vary: follow the tool instructions.",
-            "保持水平、穩定及遠離干擾才讀數。指針顏色各異，要按儀器指示。"
+            "The compass is flat but the needle is moving. Wait until it stops before reading.",
+            "指南針已放平，但指針仍在移動。等指針停定才讀數。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Look at the needle. Would the reading stay the same if you read it again now?",
+            "看看指針。現在再讀一次，讀數會穩定嗎？"
           ],
           "look": [
             1,
@@ -4625,12 +4625,12 @@ window.MathQuizP4DirectionsData={
             "虛線所指是哪一方？"
           ],
           "feedback": [
-            "Align N with the labelled north-seeking end, then read the sighting line.",
-            "把N對準標示的指北端，再讀虛線所指方向。"
+            "The north end points down. The dashed arrow points left to E on the dial. That means east.",
+            "指北端指向下方。虛線箭咀指向左方，對準外圈的 E，即東方。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Check that N lines up with the north end. Trace the dashed arrow out to the dial.",
+            "先看 N 是否對準指北端，再由中心沿虛線箭咀望向外圈。"
           ],
           "look": [
             -1,
@@ -4714,12 +4714,12 @@ window.MathQuizP4DirectionsData={
             "虛線所指是哪一方？"
           ],
           "feedback": [
-            "Align N with the labelled north-seeking end, then read the sighting line.",
-            "把N對準標示的指北端，再讀虛線所指方向。"
+            "The north end points left. The dashed arrow points down and right to SW on the dial. That means southwest.",
+            "指北端指向左方。虛線箭咀指向右下方，對準外圈的 SW，即西南方。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Check that N lines up with the north end. Trace the dashed arrow out to the dial.",
+            "先看 N 是否對準指北端，再由中心沿虛線箭咀望向外圈。"
           ],
           "look": [
             1,
@@ -4775,12 +4775,12 @@ window.MathQuizP4DirectionsData={
             "下一步應怎樣做？"
           ],
           "feedback": [
-            "Read only when level, settled and away from interference. Needle colours vary: follow the tool instructions.",
-            "保持水平、穩定及遠離干擾才讀數。指針顏色各異，要按儀器指示。"
+            "A tilted compass can stop the needle moving freely. Lay it flat and wait for the needle to settle.",
+            "指南針傾斜時，指針可能無法自由轉動。先放平，再等指針停定。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "The needle has stopped. Check how the compass is being held.",
+            "指針已停定，看看拿着指南針的姿勢是否正確。"
           ],
           "look": [
             0,
@@ -5374,12 +5374,12 @@ window.MathQuizP4DirectionsData={
             "轉向後會面向哪一方？"
           ],
           "feedback": [
-            "Keep your starting direction, then turn by the stated right angles.",
-            "先確定原來方向，再按指定直角數轉向。"
+            "Turn right a quarter turn at a time. southwest → northwest. You face NW.",
+            "向右每次轉一個直角。西南 → 西北。最後面向西北方（NW）。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Point a pencil along the brown arrow. Turn it a quarter turn for each right angle.",
+            "把鉛筆尖指向啡色箭咀的方向。每轉一個直角，就把鉛筆轉四分之一圈。"
           ],
           "turn": 1,
           "facing": [
@@ -5479,12 +5479,12 @@ window.MathQuizP4DirectionsData={
             "轉向後會面向哪一方？"
           ],
           "feedback": [
-            "Keep your starting direction, then turn by the stated right angles.",
-            "先確定原來方向，再按指定直角數轉向。"
+            "Turn left a quarter turn at a time. north → west. You face W.",
+            "向左每次轉一個直角。北 → 西。最後面向西方（W）。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Point a pencil along the brown arrow. Turn it a quarter turn for each right angle.",
+            "把鉛筆尖指向啡色箭咀的方向。每轉一個直角，就把鉛筆轉四分之一圈。"
           ],
           "turn": -1,
           "facing": [
@@ -5586,12 +5586,12 @@ window.MathQuizP4DirectionsData={
             "轉向後會面向哪一方？"
           ],
           "feedback": [
-            "Keep your starting direction, then turn by the stated right angles.",
-            "先確定原來方向，再按指定直角數轉向。"
+            "Turn right a quarter turn at a time. southeast → southwest → northwest. You face NW.",
+            "向右每次轉一個直角。東南 → 西南 → 西北。最後面向西北方（NW）。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Point a pencil along the brown arrow. Turn it a quarter turn for each right angle.",
+            "把鉛筆尖指向啡色箭咀的方向。每轉一個直角，就把鉛筆轉四分之一圈。"
           ],
           "turn": 2,
           "facing": [
@@ -5691,12 +5691,12 @@ window.MathQuizP4DirectionsData={
             "轉向後會面向哪一方？"
           ],
           "feedback": [
-            "Keep your starting direction, then turn by the stated right angles.",
-            "先確定原來方向，再按指定直角數轉向。"
+            "Turn left a quarter turn at a time. west → south → east. You face E.",
+            "向左每次轉一個直角。西 → 南 → 東。最後面向東方（E）。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Point a pencil along the brown arrow. Turn it a quarter turn for each right angle.",
+            "把鉛筆尖指向啡色箭咀的方向。每轉一個直角，就把鉛筆轉四分之一圈。"
           ],
           "turn": -2,
           "facing": [
@@ -5796,12 +5796,12 @@ window.MathQuizP4DirectionsData={
             "轉向後會面向哪一方？"
           ],
           "feedback": [
-            "Keep your starting direction, then turn by the stated right angles.",
-            "先確定原來方向，再按指定直角數轉向。"
+            "Turn right a quarter turn at a time. northeast → southeast. You face SE.",
+            "向右每次轉一個直角。東北 → 東南。最後面向東南方（SE）。"
           ],
           "hint": [
-            "Find north first. Start at the named reference place.",
-            "先找北方，再由指定參照地點出發。"
+            "Point a pencil along the brown arrow. Turn it a quarter turn for each right angle.",
+            "把鉛筆尖指向啡色箭咀的方向。每轉一個直角，就把鉛筆轉四分之一圈。"
           ],
           "turn": 1,
           "facing": [
@@ -6603,12 +6603,12 @@ window.MathQuizP4DirectionsData={
         "A是哪一方？"
       ],
       "feedback": [
-        "SE means southeast.",
-        "SE表示東南。"
+        "A is halfway between east and south. This is southeast (SE).",
+        "A 在東方和南方的正中間，所以是東南方（SE）。"
       ],
       "hint": [
-        "Find north first. Start at the named reference place.",
-        "先找北方，再由指定參照地點出發。"
+        "Start at O. Which two arrows is A halfway between?",
+        "從 O 看，A 在哪兩支箭咀的正中間？"
       ]
     },
     {
@@ -6697,12 +6697,12 @@ window.MathQuizP4DirectionsData={
         "A是哪一方？"
       ],
       "feedback": [
-        "NE means northeast.",
-        "NE表示東北。"
+        "A is halfway between north and east. This is northeast (NE).",
+        "A 在北方和東方的正中間，所以是東北方（NE）。"
       ],
       "hint": [
-        "Find north first. Start at the named reference place.",
-        "先找北方，再由指定參照地點出發。"
+        "Start at O. Which two arrows is A halfway between?",
+        "從 O 看，A 在哪兩支箭咀的正中間？"
       ]
     },
     {
@@ -6795,12 +6795,12 @@ window.MathQuizP4DirectionsData={
         "B在A的哪一方？"
       ],
       "feedback": [
-        "Start at A, then use the north arrow to look towards B.",
-        "由A出發，根據北方箭咀望向B。"
+        "North points up. East points right. From A, move right to B. That is east (E).",
+        "北方在上方，東方在右方。由 A 向右方走到 B，就是向東方（E）走。"
       ],
       "hint": [
-        "Find north first. Start at the named reference place.",
-        "先找北方，再由指定參照地點出發。"
+        "Trace from A to B. Is the path straight across, straight up or down, or diagonal?",
+        "由 A 移到 B，是橫走、直走，還是斜走？"
       ]
     },
     {
@@ -6893,12 +6893,12 @@ window.MathQuizP4DirectionsData={
         "B在A的哪一方？"
       ],
       "feedback": [
-        "Start at A, then use the north arrow to look towards B.",
-        "由A出發，根據北方箭咀望向B。"
+        "North points up. East points right. From A, move down and left to B. That is southwest (SW).",
+        "北方在上方，東方在右方。由 A 向左下方走到 B，就是向西南方（SW）走。"
       ],
       "hint": [
-        "Find north first. Start at the named reference place.",
-        "先找北方，再由指定參照地點出發。"
+        "Trace from A to B. Is the path straight across, straight up or down, or diagonal?",
+        "由 A 移到 B，是橫走、直走，還是斜走？"
       ]
     },
     {
@@ -6991,12 +6991,12 @@ window.MathQuizP4DirectionsData={
         "由B望向A，是哪一方？"
       ],
       "feedback": [
-        "The return direction is opposite. Northeast reverses to southwest.",
-        "返回方向相反，例如東北的相反方向是西南。"
+        "From B, A is up and to the left. Up is north and left is west, so A is northwest (NW) of B.",
+        "從 B 看，A 在左上方。上方是北，左方是西，所以 A 在 B 的西北面（NW）。"
       ],
       "hint": [
-        "Find north first. Start at the named reference place.",
-        "先找北方，再由指定參照地點出發。"
+        "Trace the diagonal from B to A. Check both parts of the direction.",
+        "從 B 沿斜線走到 A，同時留意上下和左右兩個方向。"
       ]
     },
     {
@@ -7089,12 +7089,12 @@ window.MathQuizP4DirectionsData={
         "由B望向A，是哪一方？"
       ],
       "feedback": [
-        "The return direction is opposite. Northeast reverses to southwest.",
-        "返回方向相反，例如東北的相反方向是西南。"
+        "From B, go right to reach A. North points up, so right is east (E).",
+        "從 B 向右走到 A。北箭嘴向上，所以右方是東（E）。"
       ],
       "hint": [
-        "Find north first. Start at the named reference place.",
-        "先找北方，再由指定參照地點出發。"
+        "Start at B and stop at A. Use the north arrow to name the direction.",
+        "由 B 走到 A 就停下來。對照北箭嘴，說出行走方向。"
       ]
     },
     {
@@ -7187,12 +7187,12 @@ window.MathQuizP4DirectionsData={
         "B在A的哪一方？"
       ],
       "feedback": [
-        "The paper turned. Use its north arrow, not the top of the screen.",
-        "紙張轉了，根據北方箭咀，不要把螢幕上方當北方。"
+        "North points left. East points up. From A, move right to B. That is south (S).",
+        "北方在左方，東方在上方。由 A 向右方走到 B，就是向南方（S）走。"
       ],
       "hint": [
-        "Find north first. Start at the named reference place.",
-        "先找北方，再由指定參照地點出發。"
+        "Picture the map turning until N points up. Move A and B with it.",
+        "想像把地圖轉至北方朝上，A 和 B 也要一起轉。"
       ]
     },
     {
@@ -7285,12 +7285,12 @@ window.MathQuizP4DirectionsData={
         "B在A的哪一方？"
       ],
       "feedback": [
-        "The paper turned. Use its north arrow, not the top of the screen.",
-        "紙張轉了，根據北方箭咀，不要把螢幕上方當北方。"
+        "North points up. East points right. From A, move up and left to B. That is northwest (NW).",
+        "北方在上方，東方在右方。由 A 向左上方走到 B，就是向西北方（NW）走。"
       ],
       "hint": [
-        "Find north first. Start at the named reference place.",
-        "先找北方，再由指定參照地點出發。"
+        "Trace from A to B. Is the path straight across, straight up or down, or diagonal?",
+        "由 A 移到 B，是橫走、直走，還是斜走？"
       ]
     },
     {
@@ -7370,12 +7370,12 @@ window.MathQuizP4DirectionsData={
         "虛線所指是哪一方？"
       ],
       "feedback": [
-        "Align N with the labelled north-seeking end, then read the sighting line.",
-        "把N對準標示的指北端，再讀虛線所指方向。"
+        "The north end points left. The dashed arrow points down and right to SW on the dial. That means southwest.",
+        "指北端指向左方。虛線箭咀指向右下方，對準外圈的 SW，即西南方。"
       ],
       "hint": [
-        "Find north first. Start at the named reference place.",
-        "先找北方，再由指定參照地點出發。"
+        "Check that N lines up with the north end. Trace the dashed arrow out to the dial.",
+        "先看 N 是否對準指北端，再由中心沿虛線箭咀望向外圈。"
       ],
       "look": [
         1,
@@ -7459,12 +7459,12 @@ window.MathQuizP4DirectionsData={
         "虛線所指是哪一方？"
       ],
       "feedback": [
-        "Align N with the labelled north-seeking end, then read the sighting line.",
-        "把N對準標示的指北端，再讀虛線所指方向。"
+        "The north end points up. The dashed arrow points up to N on the dial. That means north.",
+        "指北端指向上方。虛線箭咀指向上方，對準外圈的 N，即北方。"
       ],
       "hint": [
-        "Find north first. Start at the named reference place.",
-        "先找北方，再由指定參照地點出發。"
+        "Check that N lines up with the north end. Trace the dashed arrow out to the dial.",
+        "先看 N 是否對準指北端，再由中心沿虛線箭咀望向外圈。"
       ],
       "look": [
         0,
@@ -7541,12 +7541,12 @@ window.MathQuizP4DirectionsData={
         "最後到達哪裡？"
       ],
       "feedback": [
-        "Your turn is from the direction you face at B, not from north.",
-        "在B按當時面向的方向轉，不是由北方開始轉。"
+        "Two right angles make a half turn. You face back along the same road to A.",
+        "兩個直角合起來是半圈。轉身後沿原路走，便回到 A。"
       ],
       "hint": [
-        "Find north first. Start at the named reference place.",
-        "先找北方，再由指定參照地點出發。"
+        "Trace A to B. Keep facing that way as you start the turn at B.",
+        "由 A 走到 B。到 B 時，先保持原來的朝向，才按指示轉彎。"
       ],
       "turn": -2,
       "facing": [
@@ -7656,12 +7656,12 @@ window.MathQuizP4DirectionsData={
         "最後到達哪裡？"
       ],
       "feedback": [
-        "Your turn is from the direction you face at B, not from north.",
-        "在B按當時面向的方向轉，不是由北方開始轉。"
+        "You reach B facing northeast. Turn right by a quarter turn to face southeast. That road leads to C.",
+        "到 B 時面向東北。向右轉一個直角後面向東南，沿路到達 C。"
       ],
       "hint": [
-        "Find north first. Start at the named reference place.",
-        "先找北方，再由指定參照地點出發。"
+        "Trace A to B. Keep facing that way as you start the turn at B.",
+        "由 A 走到 B。到 B 時，先保持原來的朝向，才按指示轉彎。"
       ],
       "turn": 1,
       "facing": [

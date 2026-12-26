@@ -34,8 +34,8 @@ window.MathQuizP4Data={
           ],
           "answer": "720",
           "feedback": [
-            "24 × 30 = 720.",
-            "24 × 30 = 720。"
+            "30 is 3 tens. 24 × 3 = 72, so we have 72 tens. That makes 720.",
+            "30 是 3 個十。24 × 3 = 72，所得的 72 個十就是 720。"
           ],
           "factors": [
             24,
@@ -43,8 +43,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the ones fact, then multiply by 10.",
-            "用個位乘法，再乘10。"
+            "How many tens are in 30? Multiply 24 by that many tens.",
+            "30 有多少個十？用 24 乘這個十的個數。"
           ]
         },
         {
@@ -58,8 +58,8 @@ window.MathQuizP4Data={
           ],
           "answer": "640",
           "feedback": [
-            "32 × 20 = 640.",
-            "32 × 20 = 640。"
+            "20 is 2 tens. 32 × 2 = 64, so we have 64 tens. That makes 640.",
+            "20 是 2 個十。32 × 2 = 64，所得的 64 個十就是 640。"
           ],
           "factors": [
             32,
@@ -67,8 +67,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the ones fact, then multiply by 10.",
-            "用個位乘法，再乘10。"
+            "How many tens are in 20? Multiply 32 by that many tens.",
+            "20 有多少個十？用 32 乘這個十的個數。"
           ]
         }
       ],
@@ -84,8 +84,8 @@ window.MathQuizP4Data={
           ],
           "answer": "260",
           "feedback": [
-            "13 × 20 = 260.",
-            "13 × 20 = 260。"
+            "20 is 2 tens. 13 × 2 = 26, so we have 26 tens. That makes 260.",
+            "20 是 2 個十。13 × 2 = 26，所得的 26 個十就是 260。"
           ],
           "factors": [
             13,
@@ -93,8 +93,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the ones fact, then multiply by 10.",
-            "用個位乘法，再乘10。"
+            "How many tens are in 20? Multiply 13 by that many tens.",
+            "20 有多少個十？用 13 乘這個十的個數。"
           ]
         },
         {
@@ -108,8 +108,8 @@ window.MathQuizP4Data={
           ],
           "answer": "630",
           "feedback": [
-            "21 × 30 = 630.",
-            "21 × 30 = 630。"
+            "30 is 3 tens. 21 × 3 = 63, so we have 63 tens. That makes 630.",
+            "30 是 3 個十。21 × 3 = 63，所得的 63 個十就是 630。"
           ],
           "factors": [
             21,
@@ -117,8 +117,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the ones fact, then multiply by 10.",
-            "用個位乘法，再乘10。"
+            "How many tens are in 30? Multiply 21 by that many tens.",
+            "30 有多少個十？用 21 乘這個十的個數。"
           ]
         },
         {
@@ -132,8 +132,8 @@ window.MathQuizP4Data={
           ],
           "answer": "840",
           "feedback": [
-            "42 × 20 = 840.",
-            "42 × 20 = 840。"
+            "20 is 2 tens. 42 × 2 = 84, so we have 84 tens. That makes 840.",
+            "20 是 2 個十。42 × 2 = 84，所得的 84 個十就是 840。"
           ],
           "factors": [
             42,
@@ -141,8 +141,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the ones fact, then multiply by 10.",
-            "用個位乘法，再乘10。"
+            "How many tens are in 20? Multiply 42 by that many tens.",
+            "20 有多少個十？用 42 乘這個十的個數。"
           ]
         }
       ],
@@ -300,8 +300,8 @@ window.MathQuizP4Data={
           ],
           "answer": "92,230,322",
           "feedback": [
-            "23 × 4 = 92; 23 × 10 = 230. Add both rows.",
-            "23 × 4 = 92；23 × 10 = 230。把兩行相加。"
+            "23 × 4 = 92 and 23 × 10 = 230. Add the rows. 92 + 230 = 322.",
+            "23 × 4 = 92，23 × 10 = 230。把兩行相加，92 + 230 = 322。"
           ],
           "factors": [
             23,
@@ -309,8 +309,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Split the two-digit factor into tens and ones.",
-            "把兩位數拆成十和個。"
+            "Split 14 into 10 and 4. Multiply each part by 23.",
+            "把 14 分成 10 和 4，再分別乘 23。"
           ],
           "fields": [
             [
@@ -338,8 +338,8 @@ window.MathQuizP4Data={
           ],
           "answer": "62,310,372",
           "feedback": [
-            "31 × 2 = 62; 31 × 10 = 310. Add both rows.",
-            "31 × 2 = 62；31 × 10 = 310。把兩行相加。"
+            "31 × 2 = 62 and 31 × 10 = 310. Add the rows. 62 + 310 = 372.",
+            "31 × 2 = 62，31 × 10 = 310。把兩行相加，62 + 310 = 372。"
           ],
           "factors": [
             31,
@@ -347,8 +347,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Split the two-digit factor into tens and ones.",
-            "把兩位數拆成十和個。"
+            "Split 12 into 10 and 2. Multiply each part by 31.",
+            "把 12 分成 10 和 2，再分別乘 31。"
           ],
           "fields": [
             [
@@ -378,8 +378,8 @@ window.MathQuizP4Data={
           ],
           "answer": "36,120,156",
           "feedback": [
-            "12 × 3 = 36; 12 × 10 = 120. Add both rows.",
-            "12 × 3 = 36；12 × 10 = 120。把兩行相加。"
+            "12 × 3 = 36 and 12 × 10 = 120. Add the rows. 36 + 120 = 156.",
+            "12 × 3 = 36，12 × 10 = 120。把兩行相加，36 + 120 = 156。"
           ],
           "factors": [
             12,
@@ -387,8 +387,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Split the two-digit factor into tens and ones.",
-            "把兩位數拆成十和個。"
+            "Split 13 into 10 and 3. Multiply each part by 12.",
+            "把 13 分成 10 和 3，再分別乘 12。"
           ],
           "fields": [
             [
@@ -416,8 +416,8 @@ window.MathQuizP4Data={
           ],
           "answer": "308",
           "feedback": [
-            "22 × 4 = 88; 22 × 10 = 220. Add both rows.",
-            "22 × 4 = 88；22 × 10 = 220。把兩行相加。"
+            "22 × 4 = 88 and 22 × 10 = 220. Add the rows. 88 + 220 = 308.",
+            "22 × 4 = 88，22 × 10 = 220。把兩行相加，88 + 220 = 308。"
           ],
           "factors": [
             22,
@@ -425,8 +425,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Split the two-digit factor into tens and ones.",
-            "把兩位數拆成十和個。"
+            "Split 14 into 10 and 4. Multiply each part by 22.",
+            "把 14 分成 10 和 4，再分別乘 22。"
           ]
         },
         {
@@ -440,8 +440,8 @@ window.MathQuizP4Data={
           ],
           "answer": "396",
           "feedback": [
-            "33 × 2 = 66; 33 × 10 = 330. Add both rows.",
-            "33 × 2 = 66；33 × 10 = 330。把兩行相加。"
+            "33 × 2 = 66 and 33 × 10 = 330. Add the rows. 66 + 330 = 396.",
+            "33 × 2 = 66，33 × 10 = 330。把兩行相加，66 + 330 = 396。"
           ],
           "factors": [
             33,
@@ -449,8 +449,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Split the two-digit factor into tens and ones.",
-            "把兩位數拆成十和個。"
+            "Split 12 into 10 and 2. Multiply each part by 33.",
+            "把 12 分成 10 和 2，再分別乘 33。"
           ]
         }
       ],
@@ -622,8 +622,8 @@ window.MathQuizP4Data={
           ],
           "answer": "368,920,1288",
           "feedback": [
-            "46 × 8 = 368; 46 × 20 = 920. Add both rows.",
-            "46 × 8 = 368；46 × 20 = 920。把兩行相加。"
+            "6 × 8 = 48. Write 8 and carry 4 to the tens column. 46 × 8 = 368 and 46 × 20 = 920. Add the rows. 368 + 920 = 1288.",
+            "6 × 8 = 48，個位寫 8，向十位進 4。46 × 8 = 368，46 × 20 = 920。把兩行相加，368 + 920 = 1288。"
           ],
           "factors": [
             46,
@@ -631,8 +631,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "The tens row counts tens, not ones.",
-            "十位那行數的是十，不是個。"
+            "Start with 6 × 8. How many tens can you carry to the tens column?",
+            "先算 6 × 8。要向十位進幾？"
           ],
           "fields": [
             [
@@ -660,8 +660,8 @@ window.MathQuizP4Data={
           ],
           "answer": "342,1710,2052",
           "feedback": [
-            "57 × 6 = 342; 57 × 30 = 1710. Add both rows.",
-            "57 × 6 = 342；57 × 30 = 1710。把兩行相加。"
+            "7 × 6 = 42. Write 2 and carry 4 to the tens column. 57 × 6 = 342 and 57 × 30 = 1710. Add the rows. 342 + 1710 = 2052.",
+            "7 × 6 = 42，個位寫 2，向十位進 4。57 × 6 = 342，57 × 30 = 1710。把兩行相加，342 + 1710 = 2052。"
           ],
           "factors": [
             57,
@@ -669,8 +669,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "The tens row counts tens, not ones.",
-            "十位那行數的是十，不是個。"
+            "Start with 7 × 6. How many tens can you carry to the tens column?",
+            "先算 7 × 6。要向十位進幾？"
           ],
           "fields": [
             [
@@ -700,8 +700,8 @@ window.MathQuizP4Data={
           ],
           "answer": "54,270,324",
           "feedback": [
-            "27 × 2 = 54; 27 × 10 = 270. Add both rows.",
-            "27 × 2 = 54；27 × 10 = 270。把兩行相加。"
+            "7 × 2 = 14. Write 4 and carry 1 to the tens column. 27 × 2 = 54 and 27 × 10 = 270. Add the rows. 54 + 270 = 324.",
+            "7 × 2 = 14，個位寫 4，向十位進 1。27 × 2 = 54，27 × 10 = 270。把兩行相加，54 + 270 = 324。"
           ],
           "factors": [
             27,
@@ -709,8 +709,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "The tens row counts tens, not ones.",
-            "十位那行數的是十，不是個。"
+            "Start with 7 × 2. How many tens can you carry to the tens column?",
+            "先算 7 × 2。要向十位進幾？"
           ],
           "fields": [
             [
@@ -738,8 +738,8 @@ window.MathQuizP4Data={
           ],
           "answer": "504",
           "feedback": [
-            "36 × 4 = 144; 36 × 10 = 360. Add both rows.",
-            "36 × 4 = 144；36 × 10 = 360。把兩行相加。"
+            "6 × 4 = 24. Write 4 and carry 2 to the tens column. 36 × 4 = 144 and 36 × 10 = 360. Add the rows. 144 + 360 = 504.",
+            "6 × 4 = 24，個位寫 4，向十位進 2。36 × 4 = 144，36 × 10 = 360。把兩行相加，144 + 360 = 504。"
           ],
           "factors": [
             36,
@@ -747,8 +747,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "The tens row counts tens, not ones.",
-            "十位那行數的是十，不是個。"
+            "Start with 6 × 4. How many tens can you carry to the tens column?",
+            "先算 6 × 4。要向十位進幾？"
           ]
         },
         {
@@ -762,8 +762,8 @@ window.MathQuizP4Data={
           ],
           "answer": "624",
           "feedback": [
-            "48 × 3 = 144; 48 × 10 = 480. Add both rows.",
-            "48 × 3 = 144；48 × 10 = 480。把兩行相加。"
+            "8 × 3 = 24. Write 4 and carry 2 to the tens column. 48 × 3 = 144 and 48 × 10 = 480. Add the rows. 144 + 480 = 624.",
+            "8 × 3 = 24，個位寫 4，向十位進 2。48 × 3 = 144，48 × 10 = 480。把兩行相加，144 + 480 = 624。"
           ],
           "factors": [
             48,
@@ -771,8 +771,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "The tens row counts tens, not ones.",
-            "十位那行數的是十，不是個。"
+            "Start with 8 × 3. How many tens can you carry to the tens column?",
+            "先算 8 × 3。要向十位進幾？"
           ]
         }
       ],
@@ -944,8 +944,8 @@ window.MathQuizP4Data={
           ],
           "answer": "1228,6140,7368",
           "feedback": [
-            "307 × 4 = 1228; 307 × 20 = 6140. Add both rows.",
-            "307 × 4 = 1228；307 × 20 = 6140。把兩行相加。"
+            "307 × 4 = 1228 and 307 × 20 = 6140. Add the rows. 1228 + 6140 = 7368.",
+            "307 × 4 = 1228，307 × 20 = 6140。把兩行相加，1228 + 6140 = 7368。"
           ],
           "factors": [
             307,
@@ -953,8 +953,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the two-digit factor for the two partial rows.",
-            "用兩位數的因數拆成兩行部分積。"
+            "Split 24 into 20 and 4. Multiply each part by 307.",
+            "把 24 分成 20 和 4，再分別乘 307。"
           ],
           "fields": [
             [
@@ -982,8 +982,8 @@ window.MathQuizP4Data={
           ],
           "answer": "1228,6140,7368",
           "feedback": [
-            "307 × 4 = 1228; 307 × 20 = 6140. Add both rows.",
-            "307 × 4 = 1228；307 × 20 = 6140。把兩行相加。"
+            "307 × 4 = 1228 and 307 × 20 = 6140. Add the rows. 1228 + 6140 = 7368.",
+            "307 × 4 = 1228，307 × 20 = 6140。把兩行相加，1228 + 6140 = 7368。"
           ],
           "factors": [
             24,
@@ -991,8 +991,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the two-digit factor for the two partial rows.",
-            "用兩位數的因數拆成兩行部分積。"
+            "Split 24 into 20 and 4. Multiply each part by 307.",
+            "把 24 分成 20 和 4，再分別乘 307。"
           ],
           "fields": [
             [
@@ -1022,8 +1022,8 @@ window.MathQuizP4Data={
           ],
           "answer": "204,1020,1224",
           "feedback": [
-            "102 × 2 = 204; 102 × 10 = 1020. Add both rows.",
-            "102 × 2 = 204；102 × 10 = 1020。把兩行相加。"
+            "102 × 2 = 204 and 102 × 10 = 1020. Add the rows. 204 + 1020 = 1224.",
+            "102 × 2 = 204，102 × 10 = 1020。把兩行相加，204 + 1020 = 1224。"
           ],
           "factors": [
             102,
@@ -1031,8 +1031,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the two-digit factor for the two partial rows.",
-            "用兩位數的因數拆成兩行部分積。"
+            "Keep the empty tens place when you double 102. Then find ten groups of 102.",
+            "把 102 加倍時，十位要留位。再算 10 個 102。"
           ],
           "fields": [
             [
@@ -1060,8 +1060,8 @@ window.MathQuizP4Data={
           ],
           "answer": "4263",
           "feedback": [
-            "203 × 1 = 203; 203 × 20 = 4060. Add both rows.",
-            "203 × 1 = 203；203 × 20 = 4060。把兩行相加。"
+            "203 × 1 = 203 and 203 × 20 = 4060. Add the rows. 203 + 4060 = 4263.",
+            "203 × 1 = 203，203 × 20 = 4060。把兩行相加，203 + 4060 = 4263。"
           ],
           "factors": [
             21,
@@ -1069,8 +1069,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the two-digit factor for the two partial rows.",
-            "用兩位數的因數拆成兩行部分積。"
+            "Swap the factors. Think of 21 groups of 203 as 20 groups and one more.",
+            "交換兩個因數的位置。把 21 組 203 分成 20 組和 1 組。"
           ]
         },
         {
@@ -1084,8 +1084,8 @@ window.MathQuizP4Data={
           ],
           "answer": "6080",
           "feedback": [
-            "304 × 0 = 0; 304 × 20 = 6080. Add both rows.",
-            "304 × 0 = 0；304 × 20 = 6080。把兩行相加。"
+            "304 × 2 = 608. We need 608 tens, so 304 × 20 = 6080.",
+            "304 × 2 = 608。608 個十是 6080，所以 304 × 20 = 6080。"
           ],
           "factors": [
             304,
@@ -1093,8 +1093,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Use the two-digit factor for the two partial rows.",
-            "用兩位數的因數拆成兩行部分積。"
+            "Think of 20 as two tens. Double 304 first. What is each ten worth?",
+            "20 是 2 個十。先把 304 加倍，再想每個十是多少。"
           ]
         }
       ],
@@ -1266,8 +1266,8 @@ window.MathQuizP4Data={
           ],
           "answer": "100,700",
           "feedback": [
-            "25 × 7 × 4 = 700.",
-            "25 × 7 × 4 = 700。"
+            "One way is to multiply the outer numbers first. 25 × 4 = 100. Multiply by the remaining number. 100 × 7 = 700.",
+            "其中一個方法是先乘首尾兩個數，25 × 4 = 100。再乘餘下的數，100 × 7 = 700。"
           ],
           "factors": [
             25,
@@ -1276,8 +1276,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 1000000,
           "hint": [
-            "Which pair makes 100 or 1000? Other pairs are valid too.",
-            "哪一對可組成100或1000？其他配對也可以。"
+            "Which number pairs with 4 to make a round number? Any pair can go first.",
+            "哪個數跟 4 相乘會得整百數？也可以先乘其他兩個數。"
           ],
           "fields": [
             [
@@ -1306,8 +1306,8 @@ window.MathQuizP4Data={
           ],
           "answer": "100,1300",
           "feedback": [
-            "2 × 13 × 50 = 1300.",
-            "2 × 13 × 50 = 1300。"
+            "One way is to multiply the outer numbers first. 2 × 50 = 100. Multiply by the remaining number. 100 × 13 = 1300.",
+            "其中一個方法是先乘首尾兩個數，2 × 50 = 100。再乘餘下的數，100 × 13 = 1300。"
           ],
           "factors": [
             2,
@@ -1316,8 +1316,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 1000000,
           "hint": [
-            "Which pair makes 100 or 1000? Other pairs are valid too.",
-            "哪一對可組成100或1000？其他配對也可以。"
+            "Which number pairs with 50 to make a round number? Any pair can go first.",
+            "哪個數跟 50 相乘會得整百數？也可以先乘其他兩個數。"
           ],
           "fields": [
             [
@@ -1348,8 +1348,8 @@ window.MathQuizP4Data={
           ],
           "answer": "100,300",
           "feedback": [
-            "5 × 3 × 20 = 300.",
-            "5 × 3 × 20 = 300。"
+            "One way is to multiply the outer numbers first. 5 × 20 = 100. Multiply by the remaining number. 100 × 3 = 300.",
+            "其中一個方法是先乘首尾兩個數，5 × 20 = 100。再乘餘下的數，100 × 3 = 300。"
           ],
           "factors": [
             5,
@@ -1358,8 +1358,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 1000000,
           "hint": [
-            "Which pair makes 100 or 1000? Other pairs are valid too.",
-            "哪一對可組成100或1000？其他配對也可以。"
+            "Which number pairs with 20 to make a round number? Any pair can go first.",
+            "哪個數跟 20 相乘會得整百數？也可以先乘其他兩個數。"
           ],
           "fields": [
             [
@@ -1388,8 +1388,8 @@ window.MathQuizP4Data={
           ],
           "answer": "100,900",
           "feedback": [
-            "4 × 9 × 25 = 900.",
-            "4 × 9 × 25 = 900。"
+            "One way is to multiply the outer numbers first. 4 × 25 = 100. Multiply by the remaining number. 100 × 9 = 900.",
+            "其中一個方法是先乘首尾兩個數，4 × 25 = 100。再乘餘下的數，100 × 9 = 900。"
           ],
           "factors": [
             4,
@@ -1398,8 +1398,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 1000000,
           "hint": [
-            "Which pair makes 100 or 1000? Other pairs are valid too.",
-            "哪一對可組成100或1000？其他配對也可以。"
+            "Which number pairs with 25 to make a round number? Any pair can go first.",
+            "哪個數跟 25 相乘會得整百數？也可以先乘其他兩個數。"
           ],
           "fields": [
             [
@@ -1428,8 +1428,8 @@ window.MathQuizP4Data={
           ],
           "answer": "100,1700",
           "feedback": [
-            "2 × 17 × 50 = 1700.",
-            "2 × 17 × 50 = 1700。"
+            "One way is to multiply the outer numbers first. 2 × 50 = 100. Multiply by the remaining number. 100 × 17 = 1700.",
+            "其中一個方法是先乘首尾兩個數，2 × 50 = 100。再乘餘下的數，100 × 17 = 1700。"
           ],
           "factors": [
             2,
@@ -1438,8 +1438,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 1000000,
           "hint": [
-            "Which pair makes 100 or 1000? Other pairs are valid too.",
-            "哪一對可組成100或1000？其他配對也可以。"
+            "Which number pairs with 50 to make a round number? Any pair can go first.",
+            "哪個數跟 50 相乘會得整百數？也可以先乘其他兩個數。"
           ],
           "fields": [
             [
@@ -1612,8 +1612,8 @@ window.MathQuizP4Data={
           ],
           "answer": "432",
           "feedback": [
-            "18 × 24 = 432.",
-            "18 × 24 = 432。"
+            "10 boxes hold 10 × 24 = 240 pencils. The other 8 hold 8 × 24 = 192. Altogether there are 240 + 192 = 432 pencils.",
+            "10 盒有 10 × 24 = 240 枝鉛筆。另外 8 盒有 8 × 24 = 192 枝鉛筆。合共有 240 + 192 = 432 枝鉛筆。"
           ],
           "factors": [
             18,
@@ -1621,8 +1621,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Each box has the same number.",
-            "每盒的數量相同。"
+            "Each of the 18 boxes has 24 pencils. Find the amount in 10 boxes first. How many boxes are left?",
+            "每盒有 24 枝鉛筆。先算 10 盒有多少，再想想 18 盒中還有多少盒未算。"
           ]
         },
         {
@@ -1636,8 +1636,8 @@ window.MathQuizP4Data={
           ],
           "answer": "910",
           "feedback": [
-            "26 × 35 = 910.",
-            "26 × 35 = 910。"
+            "20 rows hold 20 × 35 = 700 seats. The other 6 hold 6 × 35 = 210. Altogether there are 700 + 210 = 910 seats.",
+            "20 排有 20 × 35 = 700 個座位。另外 6 排有 6 × 35 = 210 個座位。合共有 700 + 210 = 910 個座位。"
           ],
           "factors": [
             26,
@@ -1645,8 +1645,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Each box has the same number.",
-            "每盒的數量相同。"
+            "Each of the 26 rows has 35 seats. Find the amount in 20 rows first. How many rows are left?",
+            "每排有 35 個座位。先算 20 排有多少，再想想 26 排中還有多少排未算。"
           ]
         }
       ],
@@ -1662,8 +1662,8 @@ window.MathQuizP4Data={
           ],
           "answer": "192",
           "feedback": [
-            "12 × 16 = 192.",
-            "12 × 16 = 192。"
+            "10 packs hold 10 × 16 = 160 stickers. The other 2 hold 2 × 16 = 32. Altogether there are 160 + 32 = 192 stickers.",
+            "10 包有 10 × 16 = 160 張貼紙。另外 2 包有 2 × 16 = 32 張貼紙。合共有 160 + 32 = 192 張貼紙。"
           ],
           "factors": [
             12,
@@ -1671,8 +1671,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Each box has the same number.",
-            "每盒的數量相同。"
+            "Each of the 12 packs has 16 stickers. Find the amount in 10 packs first. How many packs are left?",
+            "每包有 16 張貼紙。先算 10 包有多少，再想想 12 包中還有多少包未算。"
           ]
         },
         {
@@ -1686,8 +1686,8 @@ window.MathQuizP4Data={
           ],
           "answer": "308",
           "feedback": [
-            "14 × 22 = 308.",
-            "14 × 22 = 308。"
+            "10 shelves hold 10 × 22 = 220 books. The other 4 hold 4 × 22 = 88. Altogether there are 220 + 88 = 308 books.",
+            "10 層有 10 × 22 = 220 本書。另外 4 層有 4 × 22 = 88 本書。合共有 220 + 88 = 308 本書。"
           ],
           "factors": [
             14,
@@ -1695,8 +1695,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Each box has the same number.",
-            "每盒的數量相同。"
+            "Each of the 14 shelves has 22 books. Find the amount in 10 shelves first. How many shelves are left?",
+            "每層有 22 本書。先算 10 層有多少，再想想 14 層中還有多少層未算。"
           ]
         },
         {
@@ -1710,8 +1710,8 @@ window.MathQuizP4Data={
           ],
           "answer": "345",
           "feedback": [
-            "23 × 15 = 345.",
-            "23 × 15 = 345。"
+            "20 trays hold 20 × 15 = 300 cakes. The other 3 hold 3 × 15 = 45. Altogether there are 300 + 45 = 345 cakes.",
+            "20 盤有 20 × 15 = 300 個蛋糕。另外 3 盤有 3 × 15 = 45 個蛋糕。合共有 300 + 45 = 345 個蛋糕。"
           ],
           "factors": [
             23,
@@ -1719,8 +1719,8 @@ window.MathQuizP4Data={
           ],
           "maxAnswer": 99999,
           "hint": [
-            "Each box has the same number.",
-            "每盒的數量相同。"
+            "Each of the 23 trays has 15 cakes. Find the amount in 20 trays first. How many trays are left?",
+            "每盤有 15 個蛋糕。先算 20 盤有多少，再想想 23 盤中還有多少盤未算。"
           ]
         }
       ],
@@ -1862,8 +1862,8 @@ window.MathQuizP4Data={
       ],
       "answer": "2220",
       "feedback": [
-        "37 × 60 = 2220.",
-        "37 × 60 = 2220。"
+        "60 is 6 tens. 37 × 6 = 222, so we have 222 tens. That makes 2220.",
+        "60 是 6 個十。37 × 6 = 222，所得的 222 個十就是 2220。"
       ],
       "factors": [
         37,
@@ -1871,8 +1871,8 @@ window.MathQuizP4Data={
       ],
       "maxAnswer": 99999,
       "hint": [
-        "Use the ones fact, then multiply by 10.",
-        "用個位乘法，再乘10。"
+        "How many tens are in 60? Multiply 37 by that many tens.",
+        "60 有多少個十？用 37 乘這個十的個數。"
       ]
     },
     {
@@ -1886,8 +1886,8 @@ window.MathQuizP4Data={
       ],
       "answer": "4760",
       "feedback": [
-        "68 × 70 = 4760.",
-        "68 × 70 = 4760。"
+        "70 is 7 tens. 68 × 7 = 476, so we have 476 tens. That makes 4760.",
+        "70 是 7 個十。68 × 7 = 476，所得的 476 個十就是 4760。"
       ],
       "factors": [
         68,
@@ -1895,8 +1895,8 @@ window.MathQuizP4Data={
       ],
       "maxAnswer": 99999,
       "hint": [
-        "Use the ones fact, then multiply by 10.",
-        "用個位乘法，再乘10。"
+        "How many tens are in 70? Multiply 68 by that many tens.",
+        "70 有多少個十？用 68 乘這個十的個數。"
       ]
     },
     {
@@ -1910,8 +1910,8 @@ window.MathQuizP4Data={
       ],
       "answer": "34,680,714",
       "feedback": [
-        "34 × 1 = 34; 34 × 20 = 680. Add both rows.",
-        "34 × 1 = 34；34 × 20 = 680。把兩行相加。"
+        "34 × 1 = 34 and 34 × 20 = 680. Add the rows. 34 + 680 = 714.",
+        "34 × 1 = 34，34 × 20 = 680。把兩行相加，34 + 680 = 714。"
       ],
       "factors": [
         34,
@@ -1919,8 +1919,8 @@ window.MathQuizP4Data={
       ],
       "maxAnswer": 99999,
       "hint": [
-        "Split the two-digit factor into tens and ones.",
-        "把兩位數拆成十和個。"
+        "Split 21 into 20 and 1. Multiply each part by 34.",
+        "把 21 分成 20 和 1，再分別乘 34。"
       ],
       "fields": [
         [
@@ -1948,8 +1948,8 @@ window.MathQuizP4Data={
       ],
       "answer": "2666",
       "feedback": [
-        "62 × 3 = 186; 62 × 40 = 2480. Add both rows.",
-        "62 × 3 = 186；62 × 40 = 2480。把兩行相加。"
+        "62 × 3 = 186 and 62 × 40 = 2480. Add the rows. 186 + 2480 = 2666.",
+        "62 × 3 = 186，62 × 40 = 2480。把兩行相加，186 + 2480 = 2666。"
       ],
       "factors": [
         62,
@@ -1957,8 +1957,8 @@ window.MathQuizP4Data={
       ],
       "maxAnswer": 99999,
       "hint": [
-        "Split the two-digit factor into tens and ones.",
-        "把兩位數拆成十和個。"
+        "Split 43 into 40 and 3. Multiply each part by 62.",
+        "把 43 分成 40 和 3，再分別乘 62。"
       ]
     },
     {
@@ -1972,8 +1972,8 @@ window.MathQuizP4Data={
       ],
       "answer": "584,3650,4234",
       "feedback": [
-        "73 × 8 = 584; 73 × 50 = 3650. Add both rows.",
-        "73 × 8 = 584；73 × 50 = 3650。把兩行相加。"
+        "73 × 8 = 584 is correct. The 5 means 50, so the second row is 73 × 50 = 3650. Add 584 + 3650 = 4234.",
+        "73 × 8 = 584 是對的。5 在十位，表示 50，所以第二行是 73 × 50 = 3650。兩行相加，584 + 3650 = 4234。"
       ],
       "factors": [
         73,
@@ -1981,8 +1981,8 @@ window.MathQuizP4Data={
       ],
       "maxAnswer": 99999,
       "hint": [
-        "The tens row counts tens, not ones.",
-        "十位那行數的是十，不是個。"
+        "Look at the 5 in 58. Which place is it in?",
+        "看看 58 中的 5。它在哪一個數位？"
       ],
       "fields": [
         [
@@ -2010,8 +2010,8 @@ window.MathQuizP4Data={
       ],
       "answer": "4214",
       "feedback": [
-        "86 × 9 = 774; 86 × 40 = 3440. Add both rows.",
-        "86 × 9 = 774；86 × 40 = 3440。把兩行相加。"
+        "6 × 9 = 54. Write 4 and carry 5 to the tens column. 86 × 9 = 774 and 86 × 40 = 3440. Add the rows. 774 + 3440 = 4214.",
+        "6 × 9 = 54，個位寫 4，向十位進 5。86 × 9 = 774，86 × 40 = 3440。把兩行相加，774 + 3440 = 4214。"
       ],
       "factors": [
         86,
@@ -2019,8 +2019,8 @@ window.MathQuizP4Data={
       ],
       "maxAnswer": 99999,
       "hint": [
-        "The tens row counts tens, not ones.",
-        "十位那行數的是十，不是個。"
+        "Start with 6 × 9. How many tens can you carry to the tens column?",
+        "先算 6 × 9。要向十位進幾？"
       ]
     },
     {
@@ -2034,8 +2034,8 @@ window.MathQuizP4Data={
       ],
       "answer": "3521,10060,13581",
       "feedback": [
-        "503 × 7 = 3521; 503 × 20 = 10060. Add both rows.",
-        "503 × 7 = 3521；503 × 20 = 10060。把兩行相加。"
+        "503 × 7 = 3521 and 503 × 20 = 10060. Add the rows. 3521 + 10060 = 13581.",
+        "503 × 7 = 3521，503 × 20 = 10060。把兩行相加，3521 + 10060 = 13581。"
       ],
       "factors": [
         503,
@@ -2043,8 +2043,8 @@ window.MathQuizP4Data={
       ],
       "maxAnswer": 99999,
       "hint": [
-        "Use the two-digit factor for the two partial rows.",
-        "用兩位數的因數拆成兩行部分積。"
+        "Split 27 into 20 and 7. Multiply each part by 503.",
+        "把 27 分成 20 和 7，再分別乘 503。"
       ],
       "fields": [
         [
@@ -2072,8 +2072,8 @@ window.MathQuizP4Data={
       ],
       "answer": "61472",
       "feedback": [
-        "904 × 8 = 7232; 904 × 60 = 54240. Add both rows.",
-        "904 × 8 = 7232；904 × 60 = 54240。把兩行相加。"
+        "904 × 8 = 7232 and 904 × 60 = 54240. Add the rows. 7232 + 54240 = 61472.",
+        "904 × 8 = 7232，904 × 60 = 54240。把兩行相加，7232 + 54240 = 61472。"
       ],
       "factors": [
         68,
@@ -2081,8 +2081,8 @@ window.MathQuizP4Data={
       ],
       "maxAnswer": 99999,
       "hint": [
-        "Use the two-digit factor for the two partial rows.",
-        "用兩位數的因數拆成兩行部分積。"
+        "Split 68 into 60 and 8. Multiply each part by 904.",
+        "把 68 分成 60 和 8，再分別乘 904。"
       ]
     },
     {
@@ -2096,8 +2096,8 @@ window.MathQuizP4Data={
       ],
       "answer": "200,7400",
       "feedback": [
-        "25 × 37 × 8 = 7400.",
-        "25 × 37 × 8 = 7400。"
+        "One way is to multiply the outer numbers first. 25 × 8 = 200. Multiply by the remaining number. 200 × 37 = 7400.",
+        "其中一個方法是先乘首尾兩個數，25 × 8 = 200。再乘餘下的數，200 × 37 = 7400。"
       ],
       "factors": [
         25,
@@ -2106,8 +2106,8 @@ window.MathQuizP4Data={
       ],
       "maxAnswer": 1000000,
       "hint": [
-        "Which pair makes 100 or 1000? Other pairs are valid too.",
-        "哪一對可組成100或1000？其他配對也可以。"
+        "Which number pairs with 8 to make a round number? Any pair can go first.",
+        "哪個數跟 8 相乘會得整百數？也可以先乘其他兩個數。"
       ],
       "fields": [
         [
@@ -2136,8 +2136,8 @@ window.MathQuizP4Data={
       ],
       "answer": "500,14500",
       "feedback": [
-        "125 × 29 × 4 = 14500.",
-        "125 × 29 × 4 = 14500。"
+        "One way is to multiply the outer numbers first. 125 × 4 = 500. Multiply by the remaining number. 500 × 29 = 14500.",
+        "其中一個方法是先乘首尾兩個數，125 × 4 = 500。再乘餘下的數，500 × 29 = 14500。"
       ],
       "factors": [
         125,
@@ -2146,8 +2146,8 @@ window.MathQuizP4Data={
       ],
       "maxAnswer": 1000000,
       "hint": [
-        "Which pair makes 100 or 1000? Other pairs are valid too.",
-        "哪一對可組成100或1000？其他配對也可以。"
+        "Which number pairs with 4 to make a round number? Any pair can go first.",
+        "哪個數跟 4 相乘會得整百數？也可以先乘其他兩個數。"
       ],
       "fields": [
         [
@@ -2176,8 +2176,8 @@ window.MathQuizP4Data={
       ],
       "answer": "1148",
       "feedback": [
-        "41 × 28 = 1148.",
-        "41 × 28 = 1148。"
+        "40 bags hold 40 × 28 = 1120 marbles. Add the last bag. 1120 + 28 = 1148 marbles.",
+        "40 袋有 40 × 28 = 1120 粒彈珠。另外 1 袋有 1 × 28 = 28 粒彈珠。合共有 1120 + 28 = 1148 粒彈珠。"
       ],
       "factors": [
         41,
@@ -2185,8 +2185,8 @@ window.MathQuizP4Data={
       ],
       "maxAnswer": 99999,
       "hint": [
-        "Each box has the same number.",
-        "每盒的數量相同。"
+        "Each of the 41 bags has 28 marbles. Find the amount in 40 bags first. How many bags are left?",
+        "每袋有 28 粒彈珠。先算 40 袋有多少，再想想 41 袋中還有多少袋未算。"
       ]
     },
     {
@@ -2200,8 +2200,8 @@ window.MathQuizP4Data={
       ],
       "answer": "11501",
       "feedback": [
-        "217 × 53 = 11501.",
-        "217 × 53 = 11501。"
+        "200 boxes hold 200 × 53 = 10600 pencils. The other 17 hold 17 × 53 = 901. Altogether there are 10600 + 901 = 11501 pencils.",
+        "200 盒有 200 × 53 = 10600 枝鉛筆。另外 17 盒有 17 × 53 = 901 枝鉛筆。合共有 10600 + 901 = 11501 枝鉛筆。"
       ],
       "factors": [
         217,
@@ -2209,8 +2209,8 @@ window.MathQuizP4Data={
       ],
       "maxAnswer": 99999,
       "hint": [
-        "Each box has the same number.",
-        "每盒的數量相同。"
+        "Each of the 217 boxes has 53 pencils. Find the amount in 200 boxes first. How many boxes are left?",
+        "每盒有 53 枝鉛筆。先算 200 盒有多少，再想想 217 盒中還有多少盒未算。"
       ]
     }
   ],

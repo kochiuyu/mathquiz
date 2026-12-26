@@ -35,12 +35,12 @@ window.MathQuizP4MixedData={
             "拆開乘積：3 × (12 + 3)"
           ],
           "hint": [
-            "The multiplier belongs to both parts.",
-            "兩部分都要乘相同的數。"
+            "Imagine 3 bags. Each has both sorts of beads. Count each sort across all bags.",
+            "想像有 3 袋珠，每袋有兩種珠。分別找出每種珠在所有袋中的總數。"
           ],
           "feedback": [
-            "3 × 12 + 3 × 3 = 45",
-            "3 × 12 + 3 × 3 = 45"
+            "Each of the 3 groups contains both parts. 3 × (12 + 3) = 3 × 12 + 3 × 3 = 36 + 9 = 45",
+            "每組都有兩部分，兩部分各有 3 份。3 × (12 + 3) = 3 × 12 + 3 × 3 = 36 + 9 = 45"
           ],
           "a": 3,
           "b": 12,
@@ -83,12 +83,12 @@ window.MathQuizP4MixedData={
             "合併乘積：4 × 13 + 4 × 4"
           ],
           "hint": [
-            "The multiplier belongs to both parts.",
-            "兩部分都要乘相同的數。"
+            "Which factor appears in both products? Put it outside the brackets.",
+            "哪個因數在兩個乘積中都出現？把它寫在括號外。"
           ],
           "feedback": [
-            "4 × (13 + 4) = 68",
-            "4 × (13 + 4) = 68"
+            "Each of the 4 groups contains both parts. 4 × (13 + 4) = 4 × 13 + 4 × 4 = 52 + 16 = 68",
+            "每組都有兩部分，兩部分各有 4 份。4 × (13 + 4) = 4 × 13 + 4 × 4 = 52 + 16 = 68"
           ],
           "a": 4,
           "b": 13,
@@ -133,12 +133,12 @@ window.MathQuizP4MixedData={
             "拆開乘積：5 × (14 + 5)"
           ],
           "hint": [
-            "The multiplier belongs to both parts.",
-            "兩部分都要乘相同的數。"
+            "Imagine 5 bags. Each has both sorts of beads. Count each sort across all bags.",
+            "想像有 5 袋珠，每袋有兩種珠。分別找出每種珠在所有袋中的總數。"
           ],
           "feedback": [
-            "5 × 14 + 5 × 5 = 95",
-            "5 × 14 + 5 × 5 = 95"
+            "Each of the 5 groups contains both parts. 5 × (14 + 5) = 5 × 14 + 5 × 5 = 70 + 25 = 95",
+            "每組都有兩部分，兩部分各有 5 份。5 × (14 + 5) = 5 × 14 + 5 × 5 = 70 + 25 = 95"
           ],
           "a": 5,
           "b": 14,
@@ -181,12 +181,12 @@ window.MathQuizP4MixedData={
             "合併乘積：6 × 15 + 6 × 6"
           ],
           "hint": [
-            "The multiplier belongs to both parts.",
-            "兩部分都要乘相同的數。"
+            "Which factor appears in both products? Put it outside the brackets.",
+            "哪個因數在兩個乘積中都出現？把它寫在括號外。"
           ],
           "feedback": [
-            "6 × (15 + 6) = 126",
-            "6 × (15 + 6) = 126"
+            "Each of the 6 groups contains both parts. 6 × (15 + 6) = 6 × 15 + 6 × 6 = 90 + 36 = 126",
+            "每組都有兩部分，兩部分各有 6 份。6 × (15 + 6) = 6 × 15 + 6 × 6 = 90 + 36 = 126"
           ],
           "a": 6,
           "b": 15,
@@ -229,12 +229,12 @@ window.MathQuizP4MixedData={
             "拆開乘積：7 × (16 + 7)"
           ],
           "hint": [
-            "The multiplier belongs to both parts.",
-            "兩部分都要乘相同的數。"
+            "Imagine 7 bags. Each has both sorts of beads. Count each sort across all bags.",
+            "想像有 7 袋珠，每袋有兩種珠。分別找出每種珠在所有袋中的總數。"
           ],
           "feedback": [
-            "7 × 16 + 7 × 7 = 161",
-            "7 × 16 + 7 × 7 = 161"
+            "Each of the 7 groups contains both parts. 7 × (16 + 7) = 7 × 16 + 7 × 7 = 112 + 49 = 161",
+            "每組都有兩部分，兩部分各有 7 份。7 × (16 + 7) = 7 × 16 + 7 × 7 = 112 + 49 = 161"
           ],
           "a": 7,
           "b": 16,
@@ -427,12 +427,12 @@ window.MathQuizP4MixedData={
             "42 ÷ 6 + 14 = ?"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Do multiplication and division before addition and subtraction. Start with 42 ÷ 6.",
+            "先乘除，後加減。先算 42 ÷ 6。"
           ],
           "feedback": [
-            "42 ÷ 6 + 14 = 21",
-            "42 ÷ 6 + 14 = 21"
+            "Do multiplication and division before addition and subtraction. 42 ÷ 6 = 7 → 7 + 14 = 21",
+            "先乘除，後加減。42 ÷ 6 = 7 → 7 + 14 = 21"
           ],
           "expression": "42 ÷ 6 + 14"
         },
@@ -448,12 +448,12 @@ window.MathQuizP4MixedData={
             "96 ÷ 6 − 3 = ?"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Do multiplication and division before addition and subtraction. Start with 96 ÷ 6.",
+            "先乘除，後加減。先算 96 ÷ 6。"
           ],
           "feedback": [
-            "96 ÷ 6 − 3 = 13",
-            "96 ÷ 6 − 3 = 13"
+            "Do multiplication and division before addition and subtraction. 96 ÷ 6 = 16 → 16 − 3 = 13",
+            "先乘除，後加減。96 ÷ 6 = 16 → 16 − 3 = 13"
           ],
           "expression": "96 ÷ 6 − 3"
         }
@@ -471,12 +471,12 @@ window.MathQuizP4MixedData={
             "54 ÷ 6 × 4 = ?"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Multiplication and division have equal priority. Work from left to right. Start with 54 ÷ 6.",
+            "乘法和除法的運算次序相同，由左至右計算。先算 54 ÷ 6。"
           ],
           "feedback": [
-            "54 ÷ 6 × 4 = 36",
-            "54 ÷ 6 × 4 = 36"
+            "Multiplication and division have equal priority. Work from left to right. 54 ÷ 6 = 9 → 9 × 4 = 36",
+            "乘法和除法的運算次序相同，由左至右計算。54 ÷ 6 = 9 → 9 × 4 = 36"
           ],
           "expression": "54 ÷ 6 × 4"
         },
@@ -492,12 +492,12 @@ window.MathQuizP4MixedData={
             "(60 + 12) ÷ 6 = ?"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Work inside the brackets first. Start with 60 + 12.",
+            "先算括號內的部分。先算 60 + 12。"
           ],
           "feedback": [
-            "(60 + 12) ÷ 6 = 12",
-            "(60 + 12) ÷ 6 = 12"
+            "Work inside the brackets first. 60 + 12 = 72 → 72 ÷ 6 = 12",
+            "先算括號內的部分。60 + 12 = 72 → 72 ÷ 6 = 12"
           ],
           "expression": "(60 + 12) ÷ 6"
         },
@@ -513,12 +513,12 @@ window.MathQuizP4MixedData={
             "(90 − 12) ÷ 6 = ?"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Work inside the brackets first. Start with 90 − 12.",
+            "先算括號內的部分。先算 90 − 12。"
           ],
           "feedback": [
-            "(90 − 12) ÷ 6 = 13",
-            "(90 − 12) ÷ 6 = 13"
+            "Work inside the brackets first. 90 − 12 = 78 → 78 ÷ 6 = 13",
+            "先算括號內的部分。90 − 12 = 78 → 78 ÷ 6 = 13"
           ],
           "expression": "(90 − 12) ÷ 6"
         }
@@ -684,12 +684,12 @@ window.MathQuizP4MixedData={
             "144 ÷ 6 × 3 = ?"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Multiplication and division have equal priority. Work from left to right. Start with 144 ÷ 6.",
+            "乘法和除法的運算次序相同，由左至右計算。先算 144 ÷ 6。"
           ],
           "feedback": [
-            "144 ÷ 6 × 3 = 72",
-            "144 ÷ 6 × 3 = 72"
+            "Multiplication and division have equal priority. Work from left to right. 144 ÷ 6 = 24 → 24 × 3 = 72",
+            "乘法和除法的運算次序相同，由左至右計算。144 ÷ 6 = 24 → 24 × 3 = 72"
           ],
           "expression": "144 ÷ 6 × 3"
         },
@@ -705,12 +705,12 @@ window.MathQuizP4MixedData={
             "144 ÷ (6 × 3) = ?"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Work inside the brackets first. Start with 6 × 3.",
+            "先算括號內的部分。先算 6 × 3。"
           ],
           "feedback": [
-            "144 ÷ (6 × 3) = 8",
-            "144 ÷ (6 × 3) = 8"
+            "Work inside the brackets first. 6 × 3 = 18 → 144 ÷ 18 = 8",
+            "先算括號內的部分。6 × 3 = 18 → 144 ÷ 18 = 8"
           ],
           "expression": "144 ÷ (6 × 3)"
         }
@@ -728,12 +728,12 @@ window.MathQuizP4MixedData={
             "52 − 12 + 7 = ?"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Addition and subtraction have equal priority. Work from left to right. Start with 52 − 12.",
+            "加法和減法的運算次序相同，由左至右計算。先算 52 − 12。"
           ],
           "feedback": [
-            "52 − 12 + 7 = 47",
-            "52 − 12 + 7 = 47"
+            "Addition and subtraction have equal priority. Work from left to right. 52 − 12 = 40 → 40 + 7 = 47",
+            "加法和減法的運算次序相同，由左至右計算。52 − 12 = 40 → 40 + 7 = 47"
           ],
           "expression": "52 − 12 + 7"
         },
@@ -749,12 +749,12 @@ window.MathQuizP4MixedData={
             "53 − (12 + 7) = ?"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Work inside the brackets first. Start with 12 + 7.",
+            "先算括號內的部分。先算 12 + 7。"
           ],
           "feedback": [
-            "53 − (12 + 7) = 34",
-            "53 − (12 + 7) = 34"
+            "Work inside the brackets first. 12 + 7 = 19 → 53 − 19 = 34",
+            "先算括號內的部分。12 + 7 = 19 → 53 − 19 = 34"
           ],
           "expression": "53 − (12 + 7)"
         },
@@ -770,12 +770,12 @@ window.MathQuizP4MixedData={
             "66 ÷ 3 × 2 = ?"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Multiplication and division have equal priority. Work from left to right. Start with 66 ÷ 3.",
+            "乘法和除法的運算次序相同，由左至右計算。先算 66 ÷ 3。"
           ],
           "feedback": [
-            "66 ÷ 3 × 2 = 44",
-            "66 ÷ 3 × 2 = 44"
+            "Multiplication and division have equal priority. Work from left to right. 66 ÷ 3 = 22 → 22 × 2 = 44",
+            "乘法和除法的運算次序相同，由左至右計算。66 ÷ 3 = 22 → 22 × 2 = 44"
           ],
           "expression": "66 ÷ 3 × 2"
         }
@@ -941,12 +941,12 @@ window.MathQuizP4MixedData={
             "13 + 4 × 3 − 18 ÷ 6 = ?"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Do multiplication and division before addition and subtraction. Start with 4 × 3.",
+            "先乘除，後加減。先算 4 × 3。"
           ],
           "feedback": [
-            "13 + 4 × 3 − 18 ÷ 6 = 22",
-            "13 + 4 × 3 − 18 ÷ 6 = 22"
+            "Do multiplication and division before addition and subtraction. 4 × 3 = 12 → 18 ÷ 6 = 3 → 13 + 12 = 25 → 25 − 3 = 22",
+            "先乘除，後加減。4 × 3 = 12 → 18 ÷ 6 = 3 → 13 + 12 = 25 → 25 − 3 = 22"
           ],
           "expression": "13 + 4 × 3 − 18 ÷ 6"
         },
@@ -962,12 +962,12 @@ window.MathQuizP4MixedData={
             "(13 + 6) × 2 − 20 ÷ 5 = ?"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Work inside the brackets first. Start with 13 + 6.",
+            "先算括號內的部分。先算 13 + 6。"
           ],
           "feedback": [
-            "(13 + 6) × 2 − 20 ÷ 5 = 34",
-            "(13 + 6) × 2 − 20 ÷ 5 = 34"
+            "Work inside the brackets first. 13 + 6 = 19 → 19 × 2 = 38 → 20 ÷ 5 = 4 → 38 − 4 = 34",
+            "先算括號內的部分。13 + 6 = 19 → 19 × 2 = 38 → 20 ÷ 5 = 4 → 38 − 4 = 34"
           ],
           "expression": "(13 + 6) × 2 − 20 ÷ 5"
         }
@@ -985,12 +985,12 @@ window.MathQuizP4MixedData={
             "22 − 12 ÷ 3 + 2 × 4 = ?"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Do multiplication and division before addition and subtraction. Start with 12 ÷ 3.",
+            "先乘除，後加減。先算 12 ÷ 3。"
           ],
           "feedback": [
-            "22 − 12 ÷ 3 + 2 × 4 = 26",
-            "22 − 12 ÷ 3 + 2 × 4 = 26"
+            "Do multiplication and division before addition and subtraction. 12 ÷ 3 = 4 → 2 × 4 = 8 → 22 − 4 = 18 → 18 + 8 = 26",
+            "先乘除，後加減。12 ÷ 3 = 4 → 2 × 4 = 8 → 22 − 4 = 18 → 18 + 8 = 26"
           ],
           "expression": "22 − 12 ÷ 3 + 2 × 4"
         },
@@ -1006,12 +1006,12 @@ window.MathQuizP4MixedData={
             "(14 + 3) × (8 − 5) + 2 = ?"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Work inside the brackets first. Start with 14 + 3.",
+            "先算括號內的部分。先算 14 + 3。"
           ],
           "feedback": [
-            "(14 + 3) × (8 − 5) + 2 = 53",
-            "(14 + 3) × (8 − 5) + 2 = 53"
+            "Work inside the brackets first. 14 + 3 = 17 → 8 − 5 = 3 → 17 × 3 = 51 → 51 + 2 = 53",
+            "先算括號內的部分。14 + 3 = 17 → 8 − 5 = 3 → 17 × 3 = 51 → 51 + 2 = 53"
           ],
           "expression": "(14 + 3) × (8 − 5) + 2"
         },
@@ -1027,12 +1027,12 @@ window.MathQuizP4MixedData={
             "66 ÷ 6 + 5 × 2 − 3 = ?"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Do multiplication and division before addition and subtraction. Start with 66 ÷ 6.",
+            "先乘除，後加減。先算 66 ÷ 6。"
           ],
           "feedback": [
-            "66 ÷ 6 + 5 × 2 − 3 = 18",
-            "66 ÷ 6 + 5 × 2 − 3 = 18"
+            "Do multiplication and division before addition and subtraction. 66 ÷ 6 = 11 → 5 × 2 = 10 → 11 + 10 = 21 → 21 − 3 = 18",
+            "先乘除，後加減。66 ÷ 6 = 11 → 5 × 2 = 10 → 11 + 10 = 21 → 21 − 3 = 18"
           ],
           "expression": "66 ÷ 6 + 5 × 2 − 3"
         }
@@ -1198,12 +1198,12 @@ window.MathQuizP4MixedData={
             "5本簿共35元，單價不變。9本共多少元？"
           ],
           "hint": [
-            "Find one notebook’s price first.",
-            "先求一本簿的價錢。"
+            "Divide the cost of 5 notebooks by 5. How many copies of that price do you need?",
+            "把 5 本簿的總價除以 5，求出單價。新總價是單價的多少倍？"
           ],
           "feedback": [
-            "35 ÷ 5 = $7 each. 7 × 9 = $63.",
-            "35 ÷ 5 = 7元一本。7 × 9 = 63元。"
+            "One notebook costs $7 because 35 ÷ 5 = 7. For 9 notebooks, pay 7 × 9 = $63.",
+            "每本簿售 35 ÷ 5 = 7 元。9 本共需 7 × 9 = 63 元。"
           ],
           "quantity": 5,
           "price": 7,
@@ -1234,12 +1234,12 @@ window.MathQuizP4MixedData={
             "6本簿共48元，單價不變。96元可買多少本？"
           ],
           "hint": [
-            "Find one notebook’s price first.",
-            "先求一本簿的價錢。"
+            "Divide the cost of 6 notebooks by 6. How many times does that price fit into your budget?",
+            "把 6 本簿的總價除以 6，求出單價。預算中有多少個這樣的單價？"
           ],
           "feedback": [
-            "48 ÷ 6 = $8 each. 96 ÷ 8 = 12 notebooks.",
-            "48 ÷ 6 = 8元一本。96 ÷ 8 = 12本。"
+            "One notebook costs $8 because 48 ÷ 6 = 8. With $96, you can buy 96 ÷ 8 = 12 notebooks.",
+            "每本簿售 48 ÷ 6 = 8 元。96 元可買 96 ÷ 8 = 12 本。"
           ],
           "quantity": 6,
           "price": 8,
@@ -1272,12 +1272,12 @@ window.MathQuizP4MixedData={
             "7本簿共63元，單價不變。11本共多少元？"
           ],
           "hint": [
-            "Find one notebook’s price first.",
-            "先求一本簿的價錢。"
+            "Divide the cost of 7 notebooks by 7. How many copies of that price do you need?",
+            "把 7 本簿的總價除以 7，求出單價。新總價是單價的多少倍？"
           ],
           "feedback": [
-            "63 ÷ 7 = $9 each. 9 × 11 = $99.",
-            "63 ÷ 7 = 9元一本。9 × 11 = 99元。"
+            "One notebook costs $9 because 63 ÷ 7 = 9. For 11 notebooks, pay 9 × 11 = $99.",
+            "每本簿售 63 ÷ 7 = 9 元。11 本共需 9 × 11 = 99 元。"
           ],
           "quantity": 7,
           "price": 9,
@@ -1308,12 +1308,12 @@ window.MathQuizP4MixedData={
             "8本簿共80元，單價不變。140元可買多少本？"
           ],
           "hint": [
-            "Find one notebook’s price first.",
-            "先求一本簿的價錢。"
+            "Divide the cost of 8 notebooks by 8. How many times does that price fit into your budget?",
+            "把 8 本簿的總價除以 8，求出單價。預算中有多少個這樣的單價？"
           ],
           "feedback": [
-            "80 ÷ 8 = $10 each. 140 ÷ 10 = 14 notebooks.",
-            "80 ÷ 8 = 10元一本。140 ÷ 10 = 14本。"
+            "One notebook costs $10 because 80 ÷ 8 = 10. With $140, you can buy 140 ÷ 10 = 14 notebooks.",
+            "每本簿售 80 ÷ 8 = 10 元。140 元可買 140 ÷ 10 = 14 本。"
           ],
           "quantity": 8,
           "price": 10,
@@ -1344,12 +1344,12 @@ window.MathQuizP4MixedData={
             "9本簿共99元，單價不變。13本共多少元？"
           ],
           "hint": [
-            "Find one notebook’s price first.",
-            "先求一本簿的價錢。"
+            "Divide the cost of 9 notebooks by 9. How many copies of that price do you need?",
+            "把 9 本簿的總價除以 9，求出單價。新總價是單價的多少倍？"
           ],
           "feedback": [
-            "99 ÷ 9 = $11 each. 11 × 13 = $143.",
-            "99 ÷ 9 = 11元一本。11 × 13 = 143元。"
+            "One notebook costs $11 because 99 ÷ 9 = 11. For 13 notebooks, pay 11 × 13 = $143.",
+            "每本簿售 99 ÷ 9 = 11 元。13 本共需 11 × 13 = 143 元。"
           ],
           "quantity": 9,
           "price": 11,
@@ -1590,12 +1590,12 @@ window.MathQuizP4MixedData={
             "4盒，每盒6枝鉛筆。另加10枝，再送出8枝，剩多少枝？"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Find the pencils in all the boxes before you add or give any away.",
+            "先求所有盒內共有多少枝鉛筆，再算加上和送出的數量。"
           ],
           "feedback": [
-            "4 × 6 + 10 − 8 = 26 pencils.",
-            "4 × 6 + 10 − 8 = 26枝。"
+            "In the boxes = 4 × 6 = 24. After adding = 24 + 10 = 34. Pencils left = 34 − 8 = 26 pencils.",
+            "盒內共有 = 4 × 6 = 24。加上後共有 = 24 + 10 = 34。餘下的枝數 = 34 − 8 = 26枝。"
           ],
           "expression": "4 × 6 + 10 − 8",
           "storyType": 0,
@@ -1616,12 +1616,12 @@ window.MathQuizP4MixedData={
             "有35粒珠，再加14粒，每袋放7粒，可裝多少袋？"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Combine the beads before sorting them into bags.",
+            "先合計兩批珠子的數量，再按每袋的粒數分裝。"
           ],
           "feedback": [
-            "(35 + 14) ÷ 7 = 7 bags.",
-            "(35 + 14) ÷ 7 = 7袋。"
+            "Total beads = 35 + 14 = 49. Bags needed = 49 ÷ 7 = 7 bags.",
+            "珠子總數 = 35 + 14 = 49。所需袋數 = 49 ÷ 7 = 7袋。"
           ],
           "expression": "(35 + 14) ÷ 7",
           "storyType": 1,
@@ -1644,12 +1644,12 @@ window.MathQuizP4MixedData={
             "6張票共48元，票價不變。買9張，另付手續費12元，共多少元？"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Find the cost of one ticket. When should you add the single booking fee?",
+            "先求一張票的價錢。只收一次的手續費應在哪一步加上？"
           ],
           "feedback": [
-            "48 ÷ 6 × 9 + 12 = 84 dollars.",
-            "48 ÷ 6 × 9 + 12 = 84元。"
+            "One ticket = 48 ÷ 6 = 8. All tickets = 8 × 9 = 72. Total with fee = 72 + 12 = 84 dollars.",
+            "每張票價 = 48 ÷ 6 = 8。票價總和 = 8 × 9 = 72。連手續費的總額 = 72 + 12 = 84元。"
           ],
           "expression": "48 ÷ 6 × 9 + 12",
           "storyType": 2,
@@ -1670,12 +1670,12 @@ window.MathQuizP4MixedData={
             "7盒，每盒9枝鉛筆。另加13枝，再送出11枝，剩多少枝？"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Find the pencils in all the boxes before you add or give any away.",
+            "先求所有盒內共有多少枝鉛筆，再算加上和送出的數量。"
           ],
           "feedback": [
-            "7 × 9 + 13 − 11 = 65 pencils.",
-            "7 × 9 + 13 − 11 = 65枝。"
+            "In the boxes = 7 × 9 = 63. After adding = 63 + 13 = 76. Pencils left = 76 − 11 = 65 pencils.",
+            "盒內共有 = 7 × 9 = 63。加上後共有 = 63 + 13 = 76。餘下的枝數 = 76 − 11 = 65枝。"
           ],
           "expression": "7 × 9 + 13 − 11",
           "storyType": 0,
@@ -1696,12 +1696,12 @@ window.MathQuizP4MixedData={
             "有80粒珠，再加20粒，每袋放10粒，可裝多少袋？"
           ],
           "hint": [
-            "Work one step at a time.",
-            "逐步計算。"
+            "Combine the beads before sorting them into bags.",
+            "先合計兩批珠子的數量，再按每袋的粒數分裝。"
           ],
           "feedback": [
-            "(80 + 20) ÷ 10 = 10 bags.",
-            "(80 + 20) ÷ 10 = 10袋。"
+            "Total beads = 80 + 20 = 100. Bags needed = 100 ÷ 10 = 10 bags.",
+            "珠子總數 = 80 + 20 = 100。所需袋數 = 100 ÷ 10 = 10袋。"
           ],
           "expression": "(80 + 20) ÷ 10",
           "storyType": 1,
@@ -1856,12 +1856,12 @@ window.MathQuizP4MixedData={
         "合併乘積：14 × 23 + 14 × 4"
       ],
       "hint": [
-        "The multiplier belongs to both parts.",
-        "兩部分都要乘相同的數。"
+        "Which factor appears in both products? Put it outside the brackets.",
+        "哪個因數在兩個乘積中都出現？把它寫在括號外。"
       ],
       "feedback": [
-        "14 × (23 + 4) = 378",
-        "14 × (23 + 4) = 378"
+        "Each of the 14 groups contains both parts. 14 × (23 + 4) = 14 × 23 + 14 × 4 = 322 + 56 = 378",
+        "每組都有兩部分，兩部分各有 14 份。14 × (23 + 4) = 14 × 23 + 14 × 4 = 322 + 56 = 378"
       ],
       "a": 14,
       "b": 23,
@@ -1904,12 +1904,12 @@ window.MathQuizP4MixedData={
         "拆開乘積：15 × (24 + 5)"
       ],
       "hint": [
-        "The multiplier belongs to both parts.",
-        "兩部分都要乘相同的數。"
+        "Imagine 15 bags. Each has both sorts of beads. Count each sort across all bags.",
+        "想像有 15 袋珠，每袋有兩種珠。分別找出每種珠在所有袋中的總數。"
       ],
       "feedback": [
-        "15 × 24 + 15 × 5 = 435",
-        "15 × 24 + 15 × 5 = 435"
+        "Each of the 15 groups contains both parts. 15 × (24 + 5) = 15 × 24 + 15 × 5 = 360 + 75 = 435",
+        "每組都有兩部分，兩部分各有 15 份。15 × (24 + 5) = 15 × 24 + 15 × 5 = 360 + 75 = 435"
       ],
       "a": 15,
       "b": 24,
@@ -1952,12 +1952,12 @@ window.MathQuizP4MixedData={
         "108 ÷ 6 + 27 − 4 = ?"
       ],
       "hint": [
-        "Work one step at a time.",
-        "逐步計算。"
+        "Do multiplication and division before addition and subtraction. Start with 108 ÷ 6.",
+        "先乘除，後加減。先算 108 ÷ 6。"
       ],
       "feedback": [
-        "108 ÷ 6 + 27 − 4 = 41",
-        "108 ÷ 6 + 27 − 4 = 41"
+        "Do multiplication and division before addition and subtraction. 108 ÷ 6 = 18 → 18 + 27 = 45 → 45 − 4 = 41",
+        "先乘除，後加減。108 ÷ 6 = 18 → 18 + 27 = 45 → 45 − 4 = 41"
       ],
       "expression": "108 ÷ 6 + 27 − 4"
     },
@@ -1973,12 +1973,12 @@ window.MathQuizP4MixedData={
         "228 ÷ 6 × 3 ÷ 2 = ?"
       ],
       "hint": [
-        "Work one step at a time.",
-        "逐步計算。"
+        "Multiplication and division have equal priority. Work from left to right. Start with 228 ÷ 6.",
+        "乘法和除法的運算次序相同，由左至右計算。先算 228 ÷ 6。"
       ],
       "feedback": [
-        "228 ÷ 6 × 3 ÷ 2 = 57",
-        "228 ÷ 6 × 3 ÷ 2 = 57"
+        "Multiplication and division have equal priority. Work from left to right. 228 ÷ 6 = 38 → 38 × 3 = 114 → 114 ÷ 2 = 57",
+        "乘法和除法的運算次序相同，由左至右計算。228 ÷ 6 = 38 → 38 × 3 = 114 → 114 ÷ 2 = 57"
       ],
       "expression": "228 ÷ 6 × 3 ÷ 2"
     },
@@ -1994,12 +1994,12 @@ window.MathQuizP4MixedData={
         "108 ÷ 6 × 5 = ?"
       ],
       "hint": [
-        "Work one step at a time.",
-        "逐步計算。"
+        "Multiplication and division have equal priority. Work from left to right. Start with 108 ÷ 6.",
+        "乘法和除法的運算次序相同，由左至右計算。先算 108 ÷ 6。"
       ],
       "feedback": [
-        "108 ÷ 6 × 5 = 90",
-        "108 ÷ 6 × 5 = 90"
+        "Multiplication and division have equal priority. Work from left to right. 108 ÷ 6 = 18 → 18 × 5 = 90",
+        "乘法和除法的運算次序相同，由左至右計算。108 ÷ 6 = 18 → 18 × 5 = 90"
       ],
       "expression": "108 ÷ 6 × 5"
     },
@@ -2015,12 +2015,12 @@ window.MathQuizP4MixedData={
         "82 − 18 + 9 − 4 = ?"
       ],
       "hint": [
-        "Work one step at a time.",
-        "逐步計算。"
+        "Addition and subtraction have equal priority. Work from left to right. Start with 82 − 18.",
+        "加法和減法的運算次序相同，由左至右計算。先算 82 − 18。"
       ],
       "feedback": [
-        "82 − 18 + 9 − 4 = 69",
-        "82 − 18 + 9 − 4 = 69"
+        "Addition and subtraction have equal priority. Work from left to right. 82 − 18 = 64 → 64 + 9 = 73 → 73 − 4 = 69",
+        "加法和減法的運算次序相同，由左至右計算。82 − 18 = 64 → 64 + 9 = 73 → 73 − 4 = 69"
       ],
       "expression": "82 − 18 + 9 − 4"
     },
@@ -2036,12 +2036,12 @@ window.MathQuizP4MixedData={
         "(27 + 4) × (12 − 9) + 6 = ?"
       ],
       "hint": [
-        "Work one step at a time.",
-        "逐步計算。"
+        "Work inside the brackets first. Start with 27 + 4.",
+        "先算括號內的部分。先算 27 + 4。"
       ],
       "feedback": [
-        "(27 + 4) × (12 − 9) + 6 = 99",
-        "(27 + 4) × (12 − 9) + 6 = 99"
+        "Work inside the brackets first. 27 + 4 = 31 → 12 − 9 = 3 → 31 × 3 = 93 → 93 + 6 = 99",
+        "先算括號內的部分。27 + 4 = 31 → 12 − 9 = 3 → 31 × 3 = 93 → 93 + 6 = 99"
       ],
       "expression": "(27 + 4) × (12 − 9) + 6"
     },
@@ -2057,12 +2057,12 @@ window.MathQuizP4MixedData={
         "114 ÷ 6 + 7 × 3 − 8 = ?"
       ],
       "hint": [
-        "Work one step at a time.",
-        "逐步計算。"
+        "Do multiplication and division before addition and subtraction. Start with 114 ÷ 6.",
+        "先乘除，後加減。先算 114 ÷ 6。"
       ],
       "feedback": [
-        "114 ÷ 6 + 7 × 3 − 8 = 32",
-        "114 ÷ 6 + 7 × 3 − 8 = 32"
+        "Do multiplication and division before addition and subtraction. 114 ÷ 6 = 19 → 7 × 3 = 21 → 19 + 21 = 40 → 40 − 8 = 32",
+        "先乘除，後加減。114 ÷ 6 = 19 → 7 × 3 = 21 → 19 + 21 = 40 → 40 − 8 = 32"
       ],
       "expression": "114 ÷ 6 + 7 × 3 − 8"
     },
@@ -2078,12 +2078,12 @@ window.MathQuizP4MixedData={
         "16本簿共288元，單價不變。396元可買多少本？"
       ],
       "hint": [
-        "Find one notebook’s price first.",
-        "先求一本簿的價錢。"
+        "Divide the cost of 16 notebooks by 16. How many times does that price fit into your budget?",
+        "把 16 本簿的總價除以 16，求出單價。預算中有多少個這樣的單價？"
       ],
       "feedback": [
-        "288 ÷ 16 = $18 each. 396 ÷ 18 = 22 notebooks.",
-        "288 ÷ 16 = 18元一本。396 ÷ 18 = 22本。"
+        "One notebook costs $18 because 288 ÷ 16 = 18. With $396, you can buy 396 ÷ 18 = 22 notebooks.",
+        "每本簿售 288 ÷ 16 = 18 元。396 元可買 396 ÷ 18 = 22 本。"
       ],
       "quantity": 16,
       "price": 18,
@@ -2114,12 +2114,12 @@ window.MathQuizP4MixedData={
         "17本簿共323元，單價不變。21本共多少元？"
       ],
       "hint": [
-        "Find one notebook’s price first.",
-        "先求一本簿的價錢。"
+        "Divide the cost of 17 notebooks by 17. How many copies of that price do you need?",
+        "把 17 本簿的總價除以 17，求出單價。新總價是單價的多少倍？"
       ],
       "feedback": [
-        "323 ÷ 17 = $19 each. 19 × 21 = $399.",
-        "323 ÷ 17 = 19元一本。19 × 21 = 399元。"
+        "One notebook costs $19 because 323 ÷ 17 = 19. For 21 notebooks, pay 19 × 21 = $399.",
+        "每本簿售 323 ÷ 17 = 19 元。21 本共需 19 × 21 = 399 元。"
       ],
       "quantity": 17,
       "price": 19,
@@ -2150,12 +2150,12 @@ window.MathQuizP4MixedData={
         "15張票共255元，票價不變。買18張，另付手續費21元，共多少元？"
       ],
       "hint": [
-        "Work one step at a time.",
-        "逐步計算。"
+        "Find the cost of one ticket. When should you add the single booking fee?",
+        "先求一張票的價錢。只收一次的手續費應在哪一步加上？"
       ],
       "feedback": [
-        "255 ÷ 15 × 18 + 21 = 327 dollars.",
-        "255 ÷ 15 × 18 + 21 = 327元。"
+        "One ticket = 255 ÷ 15 = 17. All tickets = 17 × 18 = 306. Total with fee = 306 + 21 = 327 dollars.",
+        "每張票價 = 255 ÷ 15 = 17。票價總和 = 17 × 18 = 306。連手續費的總額 = 306 + 21 = 327元。"
       ],
       "expression": "255 ÷ 15 × 18 + 21",
       "storyType": 2,
@@ -2176,12 +2176,12 @@ window.MathQuizP4MixedData={
         "16盒，每盒18枝鉛筆。另加22枝，再送出20枝，剩多少枝？"
       ],
       "hint": [
-        "Work one step at a time.",
-        "逐步計算。"
+        "Find the pencils in all the boxes before you add or give any away.",
+        "先求所有盒內共有多少枝鉛筆，再算加上和送出的數量。"
       ],
       "feedback": [
-        "16 × 18 + 22 − 20 = 290 pencils.",
-        "16 × 18 + 22 − 20 = 290枝。"
+        "In the boxes = 16 × 18 = 288. After adding = 288 + 22 = 310. Pencils left = 310 − 20 = 290 pencils.",
+        "盒內共有 = 16 × 18 = 288。加上後共有 = 288 + 22 = 310。餘下的枝數 = 310 − 20 = 290枝。"
       ],
       "expression": "16 × 18 + 22 − 20",
       "storyType": 0,

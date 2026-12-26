@@ -60,12 +60,12 @@ window.MathQuizP4AreaData={
             "標示的部分表示甚麼？"
           ],
           "feedback": [
-            "Area covers the inside. Perimeter goes around the edge.",
-            "面積是覆蓋的表面，周界是邊界長度。"
+            "The whole inside is shaded. The amount it covers is the area.",
+            "圖形內部全塗了色，所佔的大小就是面積。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Imagine tracing with a pencil and shading with a crayon. Which matches the picture?",
+            "想想用鉛筆描邊和用蠟筆塗滿，哪個做法跟圖相符？"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -147,12 +147,12 @@ window.MathQuizP4AreaData={
             "哪個表面的面積較大？"
           ],
           "feedback": [
-            "B covers more surface. The pictures use the same scale.",
-            "B覆蓋較大表面，兩圖比例相同。"
+            "B is both longer and wider. It can cover A and still stick out, so B has more area.",
+            "B 較長，也較闊，蓋住 A 後還有餘，所以 B 的面積較大。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Imagine putting one corner of each mat together. Check both directions.",
+            "想像把兩張地墊的左上角對齊，再比較長和闊。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -243,12 +243,12 @@ window.MathQuizP4AreaData={
             "哪個表面的面積較大？"
           ],
           "feedback": [
-            "A covers more surface. The pictures use the same scale.",
-            "A覆蓋較大表面，兩圖比例相同。"
+            "A is both longer and wider. It can cover B and still stick out, so A has more area.",
+            "A 較長，也較闊，蓋住 B 後還有餘，所以 A 的面積較大。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Imagine putting one corner of each mat together. Check both directions.",
+            "想像把兩張地墊的左上角對齊，再比較長和闊。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -315,12 +315,12 @@ window.MathQuizP4AreaData={
             "標示的部分表示甚麼？"
           ],
           "feedback": [
-            "Area covers the inside. Perimeter goes around the edge.",
-            "面積是覆蓋的表面，周界是邊界長度。"
+            "Only the edge is marked. Its length all the way round is the perimeter.",
+            "只有邊界畫了粗線，沿邊走一圈的長度就是周界。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Imagine tracing with a pencil and shading with a crayon. Which matches the picture?",
+            "想想用鉛筆描邊和用蠟筆塗滿，哪個做法跟圖相符？"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -402,12 +402,12 @@ window.MathQuizP4AreaData={
             "哪個表面的面積較大？"
           ],
           "feedback": [
-            "A covers more surface. The pictures use the same scale.",
-            "A覆蓋較大表面，兩圖比例相同。"
+            "A is both longer and wider. It can cover B and still stick out, so A has more area.",
+            "A 較長，也較闊，蓋住 B 後還有餘，所以 A 的面積較大。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Imagine putting one corner of each mat together. Check both directions.",
+            "想像把兩張地墊的左上角對齊，再比較長和闊。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -1040,12 +1040,12 @@ window.MathQuizP4AreaData={
             "哪個覆蓋說法正確？"
           ],
           "feedback": [
-            "A covers the other shape completely, with some surface left.",
-            "A完全覆蓋另一圖形，仍有餘下表面。"
+            "All four corners of B lie inside A. There is a strip of A left on every side.",
+            "B 的四個角都在 A 裏面。A 蓋住 B 後，四邊還有餘。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Follow the solid and dashed edges. Check the right and bottom edges too.",
+            "沿實線和虛線看一圈，別漏看右邊和下方。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -1142,12 +1142,12 @@ window.MathQuizP4AreaData={
             "哪個覆蓋說法正確？"
           ],
           "feedback": [
-            "B covers the other shape completely, with some surface left.",
-            "B完全覆蓋另一圖形，仍有餘下表面。"
+            "All four corners of A lie inside B. There is a strip of B left on every side.",
+            "A 的四個角都在 B 裏面。B 蓋住 A 後，四邊還有餘。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Follow the solid and dashed edges. Check the right and bottom edges too.",
+            "沿實線和虛線看一圈，別漏看右邊和下方。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -1246,12 +1246,12 @@ window.MathQuizP4AreaData={
             "哪個覆蓋說法正確？"
           ],
           "feedback": [
-            "Exact coverage means equal area.",
-            "完全重合表示面積相等。"
+            "All four dashed sides lie on the solid sides. The two sheets match exactly.",
+            "四條虛線都與實線重合，兩張紙剛好完全重合。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Follow the solid and dashed edges. Check the right and bottom edges too.",
+            "沿實線和虛線看一圈，別漏看右邊和下方。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -1348,12 +1348,12 @@ window.MathQuizP4AreaData={
             "哪個覆蓋說法正確？"
           ],
           "feedback": [
-            "Partial overlap alone does not decide which area is larger.",
-            "單憑局部重疊，不能判斷哪個面積較大。"
+            "A sticks out to the right and B sticks out below. Neither covers the other in this position.",
+            "A 向右伸出，B 向下伸出。這樣放，兩者都不能完全蓋住對方。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Follow the solid and dashed edges. Check the right and bottom edges too.",
+            "沿實線和虛線看一圈，別漏看右邊和下方。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -1450,12 +1450,12 @@ window.MathQuizP4AreaData={
             "哪個覆蓋說法正確？"
           ],
           "feedback": [
-            "A covers the other shape completely, with some surface left.",
-            "A完全覆蓋另一圖形，仍有餘下表面。"
+            "All four corners of B lie inside A. There is a strip of A left on every side.",
+            "B 的四個角都在 A 裏面。A 蓋住 B 後，四邊還有餘。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Follow the solid and dashed edges. Check the right and bottom edges too.",
+            "沿實線和虛線看一圈，別漏看右邊和下方。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -2162,12 +2162,12 @@ window.MathQuizP4AreaData={
             "這種覆蓋方法合適嗎？"
           ],
           "feedback": [
-            "Use equal-sized tiles, fitted without gaps or overlaps.",
-            "用相同大小的紙片，不留空隙，也不重疊。"
+            "Two rows of three identical squares cover every spot once. Counting them is fair.",
+            "兩行各有三張相同的正方形紙片，每處只蓋一次，可以數紙片量度面積。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Check the tile sizes, then scan each row. Is every spot covered exactly once?",
+            "先比較紙片的大小，再逐行看。每個位置是否剛好蓋了一次？"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -2310,12 +2310,12 @@ window.MathQuizP4AreaData={
             "這種覆蓋方法合適嗎？"
           ],
           "feedback": [
-            "Use equal-sized tiles, fitted without gaps or overlaps.",
-            "用相同大小的紙片，不留空隙，也不重疊。"
+            "The bottom right corner is bare. Counting only the tiles misses one square.",
+            "右下角有空隙。只數紙片便會少算一格。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Check the tile sizes, then scan each row. Is every spot covered exactly once?",
+            "先比較紙片的大小，再逐行看。每個位置是否剛好蓋了一次？"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -2460,12 +2460,12 @@ window.MathQuizP4AreaData={
             "這種覆蓋方法合適嗎？"
           ],
           "feedback": [
-            "Use equal-sized tiles, fitted without gaps or overlaps.",
-            "用相同大小的紙片，不留空隙，也不重疊。"
+            "An extra tile lies across four others. Counting it counts the darker patch twice.",
+            "有一張紙片疊在另外四張上面。把它也算進去，深色部分便會算了兩次。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Check the tile sizes, then scan each row. Is every spot covered exactly once?",
+            "先比較紙片的大小，再逐行看。每個位置是否剛好蓋了一次？"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -2596,12 +2596,12 @@ window.MathQuizP4AreaData={
             "這種覆蓋方法合適嗎？"
           ],
           "feedback": [
-            "Use equal-sized tiles, fitted without gaps or overlaps.",
-            "用相同大小的紙片，不留空隙，也不重疊。"
+            "The first two tiles in the top row have different widths. They cannot each count as one equal unit.",
+            "第一行的頭兩張紙片闊度不同，不能各算作一個相同的面積單位。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Check the tile sizes, then scan each row. Is every spot covered exactly once?",
+            "先比較紙片的大小，再逐行看。每個位置是否剛好蓋了一次？"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -2726,12 +2726,12 @@ window.MathQuizP4AreaData={
             "多少塊相同紙片覆蓋這個表面？"
           ],
           "feedback": [
-            "4 tiles in each of 2 rows: 8 tiles.",
-            "2行，每行4塊，共8塊。"
+            "Each row has 4 tiles. Two rows give 4 × 2 = 8 tiles.",
+            "每行 4 張，共 2 行，所以有 4 × 2 = 8 張紙片。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Count one row. How many rows just like it are there?",
+            "先數一行有多少張，再數有多少行。"
           ],
           "answerLabel": [
             "Tiles",
@@ -3587,12 +3587,12 @@ window.MathQuizP4AreaData={
             "把A的面積與C比較。"
           ],
           "feedback": [
-            "Keep only conclusions that every clue supports.",
-            "只選所有線索都支持的結論。"
+            "A matches B. B is smaller than C, so A is smaller than C.",
+            "A 和 B 一樣大。B 比 C 小，所以 A 也比 C 小。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Which shape can take the place of B?",
+            "哪個圖形可以代替 B？"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -3659,12 +3659,12 @@ window.MathQuizP4AreaData={
             "把A的面積與C比較。"
           ],
           "feedback": [
-            "Keep only conclusions that every clue supports.",
-            "只選所有線索都支持的結論。"
+            "A is larger than B, and B is larger than C. A is therefore larger than C.",
+            "A 比 B 大，B 又比 C 大，所以 A 比 C 大。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Put B between the other two shapes in order of area.",
+            "按面積大小排列，把 B 放在中間。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -3733,12 +3733,12 @@ window.MathQuizP4AreaData={
             "把B的面積與C比較。"
           ],
           "feedback": [
-            "Keep only conclusions that every clue supports.",
-            "只選所有線索都支持的結論。"
+            "If A covers 2 squares, B and C could cover 3 and 4, or 4 and 3. We cannot tell which is larger.",
+            "假如 A 佔 2 格，B 和 C 可以分別佔 3 格和 4 格，也可以佔 4 格和 3 格。資料不足，無法比較。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Try two different sizes for B. Can both fit the clues?",
+            "試為 B 選兩個不同的面積，看看是否都符合線索。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -3805,12 +3805,12 @@ window.MathQuizP4AreaData={
             "把A的面積與C比較。"
           ],
           "feedback": [
-            "Keep only conclusions that every clue supports.",
-            "只選所有線索都支持的結論。"
+            "A and C both match B in area. They have equal area even if their shapes differ.",
+            "A 和 C 的面積都等於 B 的面積。即使形狀不同，面積也相等。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Imagine replacing each shape by a mat the size of B.",
+            "想像用和 B 一樣大的地墊代替每個圖形。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -3877,12 +3877,12 @@ window.MathQuizP4AreaData={
             "把B的面積與C比較。"
           ],
           "feedback": [
-            "Keep only conclusions that every clue supports.",
-            "只選所有線索都支持的結論。"
+            "B is smaller than A. C matches A, so B is smaller than C.",
+            "B 比 A 小。C 和 A 一樣大，所以 B 比 C 小。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Start with B. How does it compare with A? Which shape matches A?",
+            "先比較 B 和 A，再找出哪個圖形和 A 一樣大。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -4387,12 +4387,12 @@ window.MathQuizP4AreaData={
             "這個正方形的面積是多少？"
           ],
           "feedback": [
-            "Each side is 1 cm. The surface is 1 cm².",
-            "每邊長1厘米，面積是1平方厘米。"
+            "Each side measures 1 cm. The area is 1 × 1 = 1 cm².",
+            "邊長是 1 厘米，面積是 1 × 1 = 1 平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Read the side length. Which unit measures the space inside?",
+            "看清楚邊長。量度裏面的面積要用甚麼單位？"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -4460,12 +4460,12 @@ window.MathQuizP4AreaData={
             "這個正方形的面積是多少？"
           ],
           "feedback": [
-            "Each side is 1 m. The surface is 1 m².",
-            "每邊長1米，面積是1平方米。"
+            "Each side measures 1 m. The area is 1 × 1 = 1 m².",
+            "邊長是 1 米，面積是 1 × 1 = 1 平方米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Read the side length. Which unit measures the space inside?",
+            "看清楚邊長。量度裏面的面積要用甚麼單位？"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -4511,12 +4511,12 @@ window.MathQuizP4AreaData={
             "量度小卡紙面積，用哪個單位較方便？"
           ],
           "feedback": [
-            "Use square units. Choose a size suited to the surface.",
-            "用平方單位，選擇適合表面大小的單位。"
+            "A square metre is much bigger than a small card. Use square centimetres (cm²).",
+            "1 平方米比小卡紙大得多，用平方厘米較方便。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Picture squares with sides of 1 cm and 1 m. Which would be easier to use here?",
+            "想像邊長分別是 1 厘米和 1 米的正方形。用哪一種較方便？"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -4561,12 +4561,12 @@ window.MathQuizP4AreaData={
             "量度課室地面面積，用哪個單位較方便？"
           ],
           "feedback": [
-            "Use square units. Choose a size suited to the surface.",
-            "用平方單位，選擇適合表面大小的單位。"
+            "Tiny squares would take too long to count across the floor. Use square metres (m²).",
+            "用小方格鋪滿課室地面，要數的格數太多，用平方米較方便。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Picture squares with sides of 1 cm and 1 m. Which would be easier to use here?",
+            "想像邊長分別是 1 厘米和 1 米的正方形。用哪一種較方便？"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -4635,12 +4635,12 @@ window.MathQuizP4AreaData={
             "這個正方形的面積是多少？"
           ],
           "feedback": [
-            "Each side is 1 cm. The surface is 1 cm².",
-            "每邊長1厘米，面積是1平方厘米。"
+            "Each side measures 1 cm. The area is 1 × 1 = 1 cm².",
+            "邊長是 1 厘米，面積是 1 × 1 = 1 平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Read the side length. Which unit measures the space inside?",
+            "看清楚邊長。量度裏面的面積要用甚麼單位？"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -5100,12 +5100,12 @@ window.MathQuizP4AreaData={
             "求覆蓋部分的面積。"
           ],
           "feedback": [
-            "Count 9 unit squares: 9 cm².",
-            "共有9個單位正方形，面積是9平方厘米。"
+            "From top to bottom, the rows give 3 + 3 + 3 = 9 cm².",
+            "從上往下逐行加，面積是 3 + 3 + 3 = 9 平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Count shaded squares in each row. Skip empty spaces and read the unit below.",
+            "逐行數塗色的方格，跳過空位，再看看圖下的單位。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -5172,12 +5172,12 @@ window.MathQuizP4AreaData={
             "求覆蓋部分的面積。"
           ],
           "feedback": [
-            "Count 16 unit squares: 16 m².",
-            "共有16個單位正方形，面積是16平方米。"
+            "From top to bottom, the rows give 6 + 6 + 2 + 2 = 16 m².",
+            "從上往下逐行加，面積是 6 + 6 + 2 + 2 = 16 平方米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Count shaded squares in each row. Skip empty spaces and read the unit below.",
+            "逐行數塗色的方格，跳過空位，再看看圖下的單位。"
           ],
           "answerLabel": [
             "Area (m²)",
@@ -5260,12 +5260,12 @@ window.MathQuizP4AreaData={
             "求覆蓋部分的面積。"
           ],
           "feedback": [
-            "Count 28 unit squares: 28 cm².",
-            "共有28個單位正方形，面積是28平方厘米。"
+            "From top to bottom, the rows give 6 + 6 + 8 + 8 = 28 cm².",
+            "從上往下逐行加，面積是 6 + 6 + 8 + 8 = 28 平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Count shaded squares in each row. Skip empty spaces and read the unit below.",
+            "逐行數塗色的方格，跳過空位，再看看圖下的單位。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -5332,12 +5332,12 @@ window.MathQuizP4AreaData={
             "哪個圖形的面積較大？"
           ],
           "feedback": [
-            "A: 18 m². B: 18 m².",
-            "A：18平方米，B：18平方米。"
+            "A covers 6 × 3 and B covers 3 × 6 squares. Both cover 18 m².",
+            "A 佔 6 × 3 格，B 佔 3 × 6 格，面積都是 18 平方米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Try turning A a quarter turn. Do the rows line up with B?",
+            "試把 A 轉四分之一圈，看看每行能否和 B 對齊。"
           ],
           "answerLabel": [
             "Area (m²)",
@@ -5427,12 +5427,12 @@ window.MathQuizP4AreaData={
             "求覆蓋部分的面積。"
           ],
           "feedback": [
-            "Count 22 unit squares: 22 cm².",
-            "共有22個單位正方形，面積是22平方厘米。"
+            "From top to bottom, the rows give 9 + 9 + 2 + 2 = 22 cm².",
+            "從上往下逐行加，面積是 9 + 9 + 2 + 2 = 22 平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Count shaded squares in each row. Skip empty spaces and read the unit below.",
+            "逐行數塗色的方格，跳過空位，再看看圖下的單位。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -5962,12 +5962,12 @@ window.MathQuizP4AreaData={
             "求面積。"
           ],
           "feedback": [
-            "4 × 4 = 16 cm².",
-            "4 × 4 = 16平方厘米。"
+            "Each of the 4 rows holds 4 squares of 1 cm². Area = 4 × 4 = 16 cm².",
+            "每行有 4 個 1 平方厘米的方格，共 4 行。面積是 4 × 4 = 16 平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Imagine rows of 1 cm² squares. Multiply the number across by the number of rows.",
+            "想像用 1 平方厘米的方格鋪滿。把每行的格數乘以行數。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -6012,12 +6012,12 @@ window.MathQuizP4AreaData={
             "求面積。"
           ],
           "feedback": [
-            "5 × 3 = 15 cm².",
-            "5 × 3 = 15平方厘米。"
+            "Each of the 3 rows holds 5 squares of 1 cm². Area = 5 × 3 = 15 cm².",
+            "每行有 5 個 1 平方厘米的方格，共 3 行。面積是 5 × 3 = 15 平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Imagine rows of 1 cm² squares. Multiply the number across by the number of rows.",
+            "想像用 1 平方厘米的方格鋪滿。把每行的格數乘以行數。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -6064,12 +6064,12 @@ window.MathQuizP4AreaData={
             "求面積。"
           ],
           "feedback": [
-            "6 × 4 = 24 cm².",
-            "6 × 4 = 24平方厘米。"
+            "Each of the 4 rows holds 6 squares of 1 cm². Area = 6 × 4 = 24 cm².",
+            "每行有 6 個 1 平方厘米的方格，共 4 行。面積是 6 × 4 = 24 平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Imagine rows of 1 cm² squares. Multiply the number across by the number of rows.",
+            "想像用 1 平方厘米的方格鋪滿。把每行的格數乘以行數。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -6115,12 +6115,12 @@ window.MathQuizP4AreaData={
             "面積是49平方厘米，求未知的闊。"
           ],
           "feedback": [
-            "49 ÷ 7 = 7 cm.",
-            "49 ÷ 7 = 7厘米。"
+            "Width = 49 ÷ 7 = 7 cm. Check by multiplying 7 × 7 = 49 cm².",
+            "闊是 49 ÷ 7 = 7 厘米。驗算時，面積是 7 × 7 = 49 平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Divide the area by the known length to find how many rows fit.",
+            "用面積除以已知的長，看看可以排多少行。"
           ],
           "answerLabel": [
             "Width (cm)",
@@ -6166,12 +6166,12 @@ window.MathQuizP4AreaData={
             "求面積。"
           ],
           "feedback": [
-            "8 × 2 = 16 cm².",
-            "8 × 2 = 16平方厘米。"
+            "Each of the 2 rows holds 8 squares of 1 cm². Area = 8 × 2 = 16 cm².",
+            "每行有 8 個 1 平方厘米的方格，共 2 行。面積是 8 × 2 = 16 平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Imagine rows of 1 cm² squares. Multiply the number across by the number of rows.",
+            "想像用 1 平方厘米的方格鋪滿。把每行的格數乘以行數。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -6564,12 +6564,12 @@ window.MathQuizP4AreaData={
             "求整個圖形的面積。"
           ],
           "feedback": [
-            "6 × 2 + 3 × 3 = 21 cm².",
-            "6 × 2＋3 × 3 = 21平方厘米。"
+            "The rectangles fit without overlap. Add their areas to get 6 × 2 + 3 × 3 = 21 cm².",
+            "各個長方形沒有重疊，面積合共是 6 × 2 + 3 × 3 = 21 平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Extend the short horizontal edge to the left. Find the area above and below the line.",
+            "把短的橫邊向左延長，分別求線上方和下方的面積。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -6636,12 +6636,12 @@ window.MathQuizP4AreaData={
             "求整個圖形的面積。"
           ],
           "feedback": [
-            "7 × 2 + 3 × 4 = 26 cm².",
-            "7 × 2＋3 × 4 = 26平方厘米。"
+            "The rectangles fit without overlap. Add their areas to get 7 × 2 + 3 × 4 = 26 cm².",
+            "各個長方形沒有重疊，面積合共是 7 × 2 + 3 × 4 = 26 平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Extend the short horizontal edge to the left. Find the area above and below the line.",
+            "把短的橫邊向左延長，分別求線上方和下方的面積。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -6724,14 +6724,14 @@ window.MathQuizP4AreaData={
             "求整個圖形的面積。"
           ],
           "feedback": [
-            "2 × 7 + 2 × 5 + 4 × 7 = 52 cm².",
-            "2 × 7＋2 × 5＋4 × 7 = 52平方厘米。"
+            "The rectangles fit without overlap. Add their areas to get 2 × 7 + 2 × 5 + 4 × 7 = 52 cm².",
+            "各個長方形沒有重疊，面積合共是 2 × 7 + 2 × 5 + 4 × 7 = 52 平方厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Draw vertical lines down from both inner corners. Add the areas of the three rectangles.",
+            "從兩個凹角向下畫直線，再把三個長方形的面積相加。"
           ],
-  "answerLabel": [
+          "answerLabel": [
             "Area (cm²)",
             "面積（平方厘米）"
           ]
@@ -6774,12 +6774,12 @@ window.MathQuizP4AreaData={
             "求面積及周界。"
           ],
           "feedback": [
-            "Area: 12 cm². Perimeter: 14 cm.",
-            "面積：12平方厘米，周界：14厘米。"
+            "Area = 4 × 3 = 12 cm². Perimeter = (4 + 3) × 2 = 14 cm.",
+            "面積是 4 × 3 = 12 平方厘米。周界是（4 + 3）× 2 = 14 厘米。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Multiply to find the space inside. Add all four sides for the distance around.",
+            "用乘法求裏面的面積，再把四條邊的長度相加求周界。"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -6857,12 +6857,12 @@ window.MathQuizP4AreaData={
             "周界相同，哪個面積較大？"
           ],
           "feedback": [
-            "Both perimeters are 16 cm. Areas: A = 7 cm²; B = 15 cm².",
-            "兩者周界都是16厘米。面積：A＝7平方厘米，B＝15平方厘米。"
+            "A covers 1 × 7 = 7 cm². B covers 3 × 5 = 15 cm². B has more area even with the same perimeter.",
+            "A 的面積是 1 × 7 = 7 平方厘米，B 是 3 × 5 = 15 平方厘米。周界相同，B 的面積卻較大。"
           ],
           "hint": [
-            "Look at the covered surface and the stated units.",
-            "留意覆蓋的表面及指定單位。"
+            "Picture filling each frame with little squares. How many fit in each row?",
+            "想像用小方格鋪滿兩個框。每行各能放多少格？"
           ],
           "answerLabel": [
             "Area (cm²)",
@@ -7384,12 +7384,12 @@ window.MathQuizP4AreaData={
         "哪個表面的面積較大？"
       ],
       "feedback": [
-        "B covers more surface. The pictures use the same scale.",
-        "B覆蓋較大表面，兩圖比例相同。"
+        "B is both longer and wider. It can cover A and still stick out, so B has more area.",
+        "B 較長，也較闊，蓋住 A 後還有餘，所以 B 的面積較大。"
       ],
       "hint": [
-        "Look at the covered surface and the stated units.",
-        "留意覆蓋的表面及指定單位。"
+        "Imagine putting one corner of each mat together. Check both directions.",
+        "想像把兩張地墊的左上角對齊，再比較長和闊。"
       ],
       "answerLabel": [
         "Area (cm²)",
@@ -7456,12 +7456,12 @@ window.MathQuizP4AreaData={
         "標示的部分表示甚麼？"
       ],
       "feedback": [
-        "Area covers the inside. Perimeter goes around the edge.",
-        "面積是覆蓋的表面，周界是邊界長度。"
+        "The whole inside is shaded. The amount it covers is the area.",
+        "圖形內部全塗了色，所佔的大小就是面積。"
       ],
       "hint": [
-        "Look at the covered surface and the stated units.",
-        "留意覆蓋的表面及指定單位。"
+        "Imagine tracing with a pencil and shading with a crayon. Which matches the picture?",
+        "想想用鉛筆描邊和用蠟筆塗滿，哪個做法跟圖相符？"
       ],
       "answerLabel": [
         "Area (cm²)",
@@ -7543,12 +7543,12 @@ window.MathQuizP4AreaData={
         "哪個覆蓋說法正確？"
       ],
       "feedback": [
-        "Partial overlap alone does not decide which area is larger.",
-        "單憑局部重疊，不能判斷哪個面積較大。"
+        "A sticks out to the right and B sticks out below. Neither covers the other in this position.",
+        "A 向右伸出，B 向下伸出。這樣放，兩者都不能完全蓋住對方。"
       ],
       "hint": [
-        "Look at the covered surface and the stated units.",
-        "留意覆蓋的表面及指定單位。"
+        "Follow the solid and dashed edges. Check the right and bottom edges too.",
+        "沿實線和虛線看一圈，別漏看右邊和下方。"
       ],
       "answerLabel": [
         "Area (cm²)",
@@ -7645,12 +7645,12 @@ window.MathQuizP4AreaData={
         "哪個覆蓋說法正確？"
       ],
       "feedback": [
-        "A covers the other shape completely, with some surface left.",
-        "A完全覆蓋另一圖形，仍有餘下表面。"
+        "All four corners of B lie inside A. There is a strip of A left on every side.",
+        "B 的四個角都在 A 裏面。A 蓋住 B 後，四邊還有餘。"
       ],
       "hint": [
-        "Look at the covered surface and the stated units.",
-        "留意覆蓋的表面及指定單位。"
+        "Follow the solid and dashed edges. Check the right and bottom edges too.",
+        "沿實線和虛線看一圈，別漏看右邊和下方。"
       ],
       "answerLabel": [
         "Area (cm²)",
@@ -7811,12 +7811,12 @@ window.MathQuizP4AreaData={
         "這種覆蓋方法合適嗎？"
       ],
       "feedback": [
-        "Use equal-sized tiles, fitted without gaps or overlaps.",
-        "用相同大小的紙片，不留空隙，也不重疊。"
+        "The bottom right corner is bare. Counting only the tiles misses one square.",
+        "右下角有空隙。只數紙片便會少算一格。"
       ],
       "hint": [
-        "Look at the covered surface and the stated units.",
-        "留意覆蓋的表面及指定單位。"
+        "Check the tile sizes, then scan each row. Is every spot covered exactly once?",
+        "先比較紙片的大小，再逐行看。每個位置是否剛好蓋了一次？"
       ],
       "answerLabel": [
         "Area (cm²)",
@@ -7935,12 +7935,12 @@ window.MathQuizP4AreaData={
         "這種覆蓋方法合適嗎？"
       ],
       "feedback": [
-        "Use equal-sized tiles, fitted without gaps or overlaps.",
-        "用相同大小的紙片，不留空隙，也不重疊。"
+        "An extra tile lies across four others. Counting it counts the darker patch twice.",
+        "有一張紙片疊在另外四張上面。把它也算進去，深色部分便會算了兩次。"
       ],
       "hint": [
-        "Look at the covered surface and the stated units.",
-        "留意覆蓋的表面及指定單位。"
+        "Check the tile sizes, then scan each row. Is every spot covered exactly once?",
+        "先比較紙片的大小，再逐行看。每個位置是否剛好蓋了一次？"
       ],
       "answerLabel": [
         "Area (cm²)",
@@ -7992,12 +7992,12 @@ window.MathQuizP4AreaData={
         "把A的面積與B比較。"
       ],
       "feedback": [
-        "Keep only conclusions that every clue supports.",
-        "只選所有線索都支持的結論。"
+        "Both fit below 6. A and B might cover 2 and 5 squares or 5 and 2. Their order is unknown.",
+        "假如 C 佔 6 格，A 和 B 可以分別佔 2 格和 5 格，也可以佔 5 格和 2 格。資料不足，無法排序。"
       ],
       "hint": [
-        "Look at the covered surface and the stated units.",
-        "留意覆蓋的表面及指定單位。"
+        "Imagine C covers 6 squares. Try different areas for A and B.",
+        "假設 C 佔 6 格，試為 A 和 B 選不同的面積。"
       ],
       "answerLabel": [
         "Area (cm²)",
@@ -8064,12 +8064,12 @@ window.MathQuizP4AreaData={
         "把A的面積與C比較。"
       ],
       "feedback": [
-        "Keep only conclusions that every clue supports.",
-        "只選所有線索都支持的結論。"
+        "A and B have equal area. Since B is smaller than C, A is smaller than C too.",
+        "A 和 B 的面積相等。B 比 C 小，所以 A 也比 C 小。"
       ],
       "hint": [
-        "Look at the covered surface and the stated units.",
-        "留意覆蓋的表面及指定單位。"
+        "In the second clue, replace B with a shape of equal area.",
+        "在第二條線索中，用面積相等的圖形代替 B。"
       ],
       "answerLabel": [
         "Area (cm²)",
@@ -8136,12 +8136,12 @@ window.MathQuizP4AreaData={
         "量度課室地面面積，用哪個單位較方便？"
       ],
       "feedback": [
-        "Use square units. Choose a size suited to the surface.",
-        "用平方單位，選擇適合表面大小的單位。"
+        "Tiny squares would take too long to count across the floor. Use square metres (m²).",
+        "用小方格鋪滿課室地面，要數的格數太多，用平方米較方便。"
       ],
       "hint": [
-        "Look at the covered surface and the stated units.",
-        "留意覆蓋的表面及指定單位。"
+        "Picture squares with sides of 1 cm and 1 m. Which would be easier to use here?",
+        "想像邊長分別是 1 厘米和 1 米的正方形。用哪一種較方便？"
       ],
       "answerLabel": [
         "Area (cm²)",
@@ -8210,12 +8210,12 @@ window.MathQuizP4AreaData={
         "這個正方形的面積是多少？"
       ],
       "feedback": [
-        "Each side is 1 cm. The surface is 1 cm².",
-        "每邊長1厘米，面積是1平方厘米。"
+        "Each side measures 1 cm. The area is 1 × 1 = 1 cm².",
+        "邊長是 1 厘米，面積是 1 × 1 = 1 平方厘米。"
       ],
       "hint": [
-        "Look at the covered surface and the stated units.",
-        "留意覆蓋的表面及指定單位。"
+        "Read the side length. Which unit measures the space inside?",
+        "看清楚邊長。量度裏面的面積要用甚麼單位？"
       ],
       "answerLabel": [
         "Area (cm²)",
@@ -8318,12 +8318,12 @@ window.MathQuizP4AreaData={
         "求覆蓋部分的面積。"
       ],
       "feedback": [
-        "Count 24 unit squares: 24 m².",
-        "共有24個單位正方形，面積是24平方米。"
+        "From top to bottom, the rows give 5 + 5 + 7 + 7 = 24 m².",
+        "從上往下逐行加，面積是 5 + 5 + 7 + 7 = 24 平方米。"
       ],
       "hint": [
-        "Look at the covered surface and the stated units.",
-        "留意覆蓋的表面及指定單位。"
+        "Count shaded squares in each row. Skip empty spaces and read the unit below.",
+        "逐行數塗色的方格，跳過空位，再看看圖下的單位。"
       ],
       "answerLabel": [
         "Area (m²)",
@@ -8390,12 +8390,12 @@ window.MathQuizP4AreaData={
         "哪個圖形的面積較大？"
       ],
       "feedback": [
-        "A: 15 cm². B: 15 cm².",
-        "A：15平方厘米，B：15平方厘米。"
+        "A covers 5 × 3 and B covers 3 × 5 squares. Both cover 15 cm².",
+        "A 佔 5 × 3 格，B 佔 3 × 5 格，面積都是 15 平方厘米。"
       ],
       "hint": [
-        "Look at the covered surface and the stated units.",
-        "留意覆蓋的表面及指定單位。"
+        "Try turning A a quarter turn. Do the rows line up with B?",
+        "試把 A 轉四分之一圈，看看每行能否和 B 對齊。"
       ],
       "answerLabel": [
         "Area (cm²)",
@@ -8465,12 +8465,12 @@ window.MathQuizP4AreaData={
         "面積是45平方厘米，求未知的闊。"
       ],
       "feedback": [
-        "45 ÷ 9 = 5 cm.",
-        "45 ÷ 9 = 5厘米。"
+        "Width = 45 ÷ 9 = 5 cm. Check by multiplying 9 × 5 = 45 cm².",
+        "闊是 45 ÷ 9 = 5 厘米。驗算時，面積是 9 × 5 = 45 平方厘米。"
       ],
       "hint": [
-        "Look at the covered surface and the stated units.",
-        "留意覆蓋的表面及指定單位。"
+        "Divide the area by the known length to find how many rows fit.",
+        "用面積除以已知的長，看看可以排多少行。"
       ],
       "answerLabel": [
         "Width (cm)",
@@ -8516,12 +8516,12 @@ window.MathQuizP4AreaData={
         "求面積。"
       ],
       "feedback": [
-        "4 × 4 = 16 cm².",
-        "4 × 4 = 16平方厘米。"
+        "Each of the 4 rows holds 4 squares of 1 cm². Area = 4 × 4 = 16 cm².",
+        "每行有 4 個 1 平方厘米的方格，共 4 行。面積是 4 × 4 = 16 平方厘米。"
       ],
       "hint": [
-        "Look at the covered surface and the stated units.",
-        "留意覆蓋的表面及指定單位。"
+        "Imagine rows of 1 cm² squares. Multiply the number across by the number of rows.",
+        "想像用 1 平方厘米的方格鋪滿。把每行的格數乘以行數。"
       ],
       "answerLabel": [
         "Area (cm²)",
@@ -8566,12 +8566,12 @@ window.MathQuizP4AreaData={
         "求面積及周界。"
       ],
       "feedback": [
-        "Area: 18 cm². Perimeter: 18 cm.",
-        "面積：18平方厘米，周界：18厘米。"
+        "Area = 6 × 3 = 18 cm². Perimeter = (6 + 3) × 2 = 18 cm.",
+        "面積是 6 × 3 = 18 平方厘米。周界是（6 + 3）× 2 = 18 厘米。"
       ],
       "hint": [
-        "Look at the covered surface and the stated units.",
-        "留意覆蓋的表面及指定單位。"
+        "Multiply to find the space inside. Add all four sides for the distance around.",
+        "用乘法求裏面的面積，再把四條邊的長度相加求周界。"
       ],
       "answerLabel": [
         "Area (cm²)",
@@ -8649,12 +8649,12 @@ window.MathQuizP4AreaData={
         "周界相同，哪個面積較大？"
       ],
       "feedback": [
-        "Both perimeters are 16 cm. Areas: A = 7 cm²; B = 15 cm².",
-        "兩者周界都是16厘米。面積：A＝7平方厘米，B＝15平方厘米。"
+        "A covers 1 × 7 = 7 cm². B covers 3 × 5 = 15 cm². B has more area even with the same perimeter.",
+        "A 的面積是 1 × 7 = 7 平方厘米，B 是 3 × 5 = 15 平方厘米。周界相同，B 的面積卻較大。"
       ],
       "hint": [
-        "Look at the covered surface and the stated units.",
-        "留意覆蓋的表面及指定單位。"
+        "Picture filling each frame with little squares. How many fit in each row?",
+        "想像用小方格鋪滿兩個框。每行各能放多少格？"
       ],
       "answerLabel": [
         "Area (cm²)",

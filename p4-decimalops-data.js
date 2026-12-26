@@ -36,16 +36,16 @@ window.MathQuizP4DecimalOpsData={
           "ops": "+",
           "answer": "A",
           "prompt": [
-            "Which row lines up equal places?",
-            "哪一行對齊相同數位？"
+            "Which row shows the second number in the correct columns?",
+            "哪一行把算式中第二個數的各個數字放在正確的數位上？"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Check the second number digit by digit. Did any digit move to a different place?",
+            "逐位核對第二個數。哪一行的數字仍在原來的數位？"
           ],
           "feedback": [
-            "Keep the value. Add end zeros; align the decimal points.",
-            "數值不變，補上末端零，對齊小數點。"
+            "Row A keeps 0.35 in the right places. Line up the points in 2.40 and 0.35 so tenths meet tenths.",
+            "A 行保留了 0.35 的數值。把 2.40 和 0.35 的小數點對齊，十分位便會對着十分位。"
           ],
           "options": [
             [
@@ -93,12 +93,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Line up the points. Think of both numbers as hundredths. Start on the right.",
+            "對齊小數點，把兩個數都看成若干個百分之一，從右邊算起。"
           ],
           "feedback": [
-            "7 + 1.26 = 8.26.",
-            "7 + 1.26 = 8.26。"
+            "Count in hundredths. 700 + 126 = 826. Put the point back to get 7.00 + 1.26 = 8.26.",
+            "以百分之一為單位，700 + 126 = 826。所以 7.00 + 1.26 = 8.26。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -120,16 +120,16 @@ window.MathQuizP4DecimalOpsData={
           "ops": "+",
           "answer": "B",
           "prompt": [
-            "Which row lines up equal places?",
-            "哪一行對齊相同數位？"
+            "Which row shows the second number in the correct columns?",
+            "哪一行把算式中第二個數的各個數字放在正確的數位上？"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Check the second number digit by digit. Did any digit move to a different place?",
+            "逐位核對第二個數。哪一行的數字仍在原來的數位？"
           ],
           "feedback": [
-            "Keep the value. Add end zeros; align the decimal points.",
-            "數值不變，補上末端零，對齊小數點。"
+            "Row B keeps 0.6 in the right places. Line up the points in 3.2 and 0.6 so tenths meet tenths.",
+            "B 行保留了 0.6 的數值。把 3.2 和 0.6 的小數點對齊，十分位便會對着十分位。"
           ],
           "options": [
             [
@@ -177,12 +177,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Line up the points. Think of both numbers as hundredths. Start on the right.",
+            "對齊小數點，把兩個數都看成若干個百分之一，從右邊算起。"
           ],
           "feedback": [
-            "4.7 + 2.18 = 6.88.",
-            "4.7 + 2.18 = 6.88。"
+            "Count in hundredths. 470 + 218 = 688. Put the point back to get 4.70 + 2.18 = 6.88.",
+            "以百分之一為單位，470 + 218 = 688。所以 4.70 + 2.18 = 6.88。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -202,16 +202,16 @@ window.MathQuizP4DecimalOpsData={
           "ops": "+",
           "answer": "C",
           "prompt": [
-            "Which row lines up equal places?",
-            "哪一行對齊相同數位？"
+            "Which row shows the second number in the correct columns?",
+            "哪一行把算式中第二個數的各個數字放在正確的數位上？"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Check the second number digit by digit. Did any digit move to a different place?",
+            "逐位核對第二個數。哪一行的數字仍在原來的數位？"
           ],
           "feedback": [
-            "Keep the value. Add end zeros; align the decimal points.",
-            "數值不變，補上末端零，對齊小數點。"
+            "Row C keeps 1.3 in the right places. Line up the points in 0.09 and 1.30 so tenths meet tenths.",
+            "C 行保留了 1.3 的數值。把 0.09 和 1.30 的小數點對齊，十分位便會對着十分位。"
           ],
           "options": [
             [
@@ -511,12 +511,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Line up the points. Think of both numbers as hundredths. Start on the right.",
+            "對齊小數點，把兩個數都看成若干個百分之一，從右邊算起。"
           ],
           "feedback": [
-            "2.68 + 1.57 = 4.25.",
-            "2.68 + 1.57 = 4.25。"
+            "Count in hundredths. 268 + 157 = 425. Put the point back to get 2.68 + 1.57 = 4.25.",
+            "以百分之一為單位，268 + 157 = 425。所以 2.68 + 1.57 = 4.25。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -540,12 +540,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Line up the points. Think of both numbers as hundredths. Start on the right.",
+            "對齊小數點，把兩個數都看成若干個百分之一，從右邊算起。"
           ],
           "feedback": [
-            "6.75 + 2.85 = 9.60.",
-            "6.75 + 2.85 = 9.60。"
+            "Count in hundredths. 675 + 285 = 960. Put the point back to get 6.75 + 2.85 = 9.60.",
+            "以百分之一為單位，675 + 285 = 960。所以 6.75 + 2.85 = 9.60。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -571,12 +571,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Line up the points. Think of both numbers as tenths. Start on the right.",
+            "對齊小數點，把兩個數都看成若干個十分之一，從右邊算起。"
           ],
           "feedback": [
-            "1.4 + 2.3 = 3.7.",
-            "1.4 + 2.3 = 3.7。"
+            "Count in tenths. 14 + 23 = 37. Put the point back to get 1.4 + 2.3 = 3.7.",
+            "以十分之一為單位，14 + 23 = 37。所以 1.4 + 2.3 = 3.7。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -600,12 +600,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Line up the points. Think of both numbers as hundredths. Start on the right.",
+            "對齊小數點，把兩個數都看成若干個百分之一，從右邊算起。"
           ],
           "feedback": [
-            "3.25 + 1.42 = 4.67.",
-            "3.25 + 1.42 = 4.67。"
+            "Count in hundredths. 325 + 142 = 467. Put the point back to get 3.25 + 1.42 = 4.67.",
+            "以百分之一為單位，325 + 142 = 467。所以 3.25 + 1.42 = 4.67。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -629,12 +629,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Line up the points. Think of both numbers as hundredths. Start on the right.",
+            "對齊小數點，把兩個數都看成若干個百分之一，從右邊算起。"
           ],
           "feedback": [
-            "0.56 + 0.34 = 0.90.",
-            "0.56 + 0.34 = 0.90。"
+            "Count in hundredths. 56 + 34 = 90. Put the point back to get 0.56 + 0.34 = 0.90.",
+            "以百分之一為單位，56 + 34 = 90。所以 0.56 + 0.34 = 0.90。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -781,8 +781,8 @@ window.MathQuizP4DecimalOpsData={
             "檢查十分位向個位的進位。"
           ],
           "feedback": [
-            "0.78 + 0.49 = 1.27 m. 88.27 − 87.27 = 1 m.",
-            "0.78 + 0.49 = 1.27米。 88.27 − 87.27 = 1米。"
+            "0.78 + 0.49 = 1.27 m. Carry the whole metre. The total is 56 + 31 + 1.27 = 88.27 m. Jo missed 88.27 − 87.27 = 1 m.",
+            "0.78 + 0.49 = 1.27 米，要向個位進 1。全長是 56 + 31 + 1.27 = 88.27 米。小祖少算了 88.27 − 87.27 = 1 米。"
           ],
           "story": [
             "Jo says 56.78 m and 31.49 m total 87.27 m. How much length did Jo miss? Explain your reasoning.",
@@ -913,12 +913,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Exchange one whole for 100 hundredths. How many hundredths can you use now?",
+            "把 1 個整體換成 100 個百分之一。現在有多少個百分之一可用？"
           ],
           "feedback": [
-            "4.32 − 1.58 = 2.74.",
-            "4.32 − 1.58 = 2.74。"
+            "Count in hundredths. 432 − 158 = 274. Put the point back to get 4.32 − 1.58 = 2.74.",
+            "以百分之一為單位，432 − 158 = 274。所以 4.32 − 1.58 = 2.74。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -942,12 +942,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Exchange one whole for 100 hundredths. How many hundredths can you use now?",
+            "把 1 個整體換成 100 個百分之一。現在有多少個百分之一可用？"
           ],
           "feedback": [
-            "5 − 2.37 = 2.63.",
-            "5 − 2.37 = 2.63。"
+            "Count in hundredths. 500 − 237 = 263. Put the point back to get 5.00 − 2.37 = 2.63.",
+            "以百分之一為單位，500 − 237 = 263。所以 5.00 − 2.37 = 2.63。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -973,12 +973,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Line up the points. Think of both numbers as tenths. Start on the right.",
+            "對齊小數點，把兩個數都看成若干個十分之一，從右邊算起。"
           ],
           "feedback": [
-            "3.8 − 1.4 = 2.4.",
-            "3.8 − 1.4 = 2.4。"
+            "Count in tenths. 38 − 14 = 24. Put the point back to get 3.8 − 1.4 = 2.4.",
+            "以十分之一為單位，38 − 14 = 24。所以 3.8 − 1.4 = 2.4。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -1002,12 +1002,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Line up the points. Think of both numbers as hundredths. Start on the right.",
+            "對齊小數點，把兩個數都看成若干個百分之一，從右邊算起。"
           ],
           "feedback": [
-            "6.57 − 2.23 = 4.34.",
-            "6.57 − 2.23 = 4.34。"
+            "Count in hundredths. 657 − 223 = 434. Put the point back to get 6.57 − 2.23 = 4.34.",
+            "以百分之一為單位，657 − 223 = 434。所以 6.57 − 2.23 = 4.34。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -1031,12 +1031,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Exchange one whole for 10 tenths. How many tenths can you use now?",
+            "把 1 個整體換成 10 個十分之一。現在有多少個十分之一可用？"
           ],
           "feedback": [
-            "2.6 − 0.8 = 1.8.",
-            "2.6 − 0.8 = 1.8。"
+            "Count in tenths. 26 − 8 = 18. Put the point back to get 2.6 − 0.8 = 1.8.",
+            "以十分之一為單位，26 − 8 = 18。所以 2.6 − 0.8 = 1.8。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -1066,8 +1066,8 @@ window.MathQuizP4DecimalOpsData={
             "把1個一換成10個十分之一。"
           ],
           "feedback": [
-            "7.04 − 2 = 5.04 m. 5.04 − 0.68 = 4.36 m.",
-            "7.04 − 2 = 5.04米。 5.04 − 0.68 = 4.36米。"
+            "Exchange 1 m for 10 tenths of a metre, then 1 tenth for 10 hundredths. Now 7.04 m is 6 m, 9 tenths and 14 hundredths. Subtract 2.68 m to get 4.36 m.",
+            "把 1 米換成 10 個 0.1 米，再把其中 1 個 0.1 米換成 10 個 0.01 米。7.04 米可分成 6 米、9 個 0.1 米和 14 個 0.01 米。減去 2.68 米，餘下 4.36 米。"
           ],
           "story": [
             "Cut 2.68 m from a 7.04 m roll. How much remains?",
@@ -1104,8 +1104,8 @@ window.MathQuizP4DecimalOpsData={
             "試從漏去的水量向上數至20。"
           ],
           "feedback": [
-            "6.75 + 0.25 = 7 L. 0.25 + 13 = 13.25 L.",
-            "6.75 + 0.25 = 7升。 0.25 + 13 = 13.25升。"
+            "Count up from the water lost. From 6.75 L to 7 L is 0.25 L. From 7 L to 20 L is 13 L. The water left is 0.25 + 13 = 13.25 L.",
+            "由漏去的水量往上數。從 6.75 升到 7 升相差 0.25 升，從 7 升到 20 升相差 13 升。餘下 0.25 + 13 = 13.25 升。"
           ],
           "story": [
             "A full 20 L tank loses 6.75 L. How much is left?",
@@ -1142,8 +1142,8 @@ window.MathQuizP4DecimalOpsData={
             "比較每個數字的數值。"
           ],
           "feedback": [
-            "8.5 = 8.50. 8.50 − 8.50 = 0 kg.",
-            "8.5 = 8.50。 8.50 − 8.50 = 0公斤。"
+            "5 tenths and 50 hundredths are equal. The final zero adds no mass. The difference is 8.50 − 8.50 = 0 kg.",
+            "5 個十分之一等於 50 個百分之一。末尾補 0 不會增加重量，所以相差 8.50 − 8.50 = 0 公斤。"
           ],
           "story": [
             "Two scales show 8.50 kg and 8.5 kg. What is the difference in kg?",
@@ -1182,8 +1182,8 @@ window.MathQuizP4DecimalOpsData={
             "把建議答案加上已走的路程核對。"
           ],
           "feedback": [
-            "27.68 + 36.66 = 64.34 km ≠ 63.02 km. 27.68 + 35.34 = 63.02 km.",
-            "27.68 + 36.66 = 64.34公里 ≠ 63.02公里。 27.68 + 35.34 = 63.02公里。"
+            "27.68 + 36.66 = 64.34 km, longer than the route. Subtract instead. 63.02 − 27.68 = 35.34 km. Check that 27.68 + 35.34 = 63.02 km.",
+            "27.68 + 36.66 = 64.34 公里，比全程還長。用全程減去已走的路程，63.02 − 27.68 = 35.34 公里。驗算得 27.68 + 35.34 = 63.02 公里。"
           ],
           "story": [
             "A route is 63.02 km. After 27.68 km, a rider says 36.66 km remain. What is the correct distance left? Explain your reasoning.",
@@ -1213,20 +1213,20 @@ window.MathQuizP4DecimalOpsData={
           "ops": "-+",
           "answer": "314.8",
           "prompt": [
-            "A delivery note says 27.6 kg left a 340 kg store. In fact 2.4 kg of that delivery stayed behind. What mass remains? Explain your reasoning.",
-            "貨倉原有340公斤貨物。送貨單寫運走27.6公斤，但其中2.4公斤仍在倉內。現存多少公斤？說明理由。"
+            "A warehouse had 340 kg of goods. The delivery note lists 27.6 kg, but 2.4 kg of that stayed in the warehouse. How much is left in the warehouse? Explain your reasoning.",
+            "貨倉原有 340 公斤貨物。送貨單列出 27.6 公斤，但當中有 2.4 公斤沒有運走。貨倉還有多少公斤貨物？說明理由。"
           ],
           "hint": [
             "Find the actual mass delivered.",
             "先求實際運走的重量。"
           ],
           "feedback": [
-            "27.6 − 2.4 = 25.2 kg. 340 − 25.2 = 314.8 kg.",
-            "27.6 − 2.4 = 25.2公斤。 340 − 25.2 = 314.8公斤。"
+            "The 2.4 kg stayed in the warehouse. Only 27.6 − 2.4 = 25.2 kg left, so 340 − 25.2 = 314.8 kg remains.",
+            "有 2.4 公斤沒有運走，所以實際運走 27.6 − 2.4 = 25.2 公斤。倉內還有 340 − 25.2 = 314.8 公斤。"
           ],
           "story": [
-            "A delivery note says 27.6 kg left a 340 kg store. In fact 2.4 kg of that delivery stayed behind. What mass remains? Explain your reasoning.",
-            "貨倉原有340公斤貨物。送貨單寫運走27.6公斤，但其中2.4公斤仍在倉內。現存多少公斤？說明理由。"
+            "A warehouse had 340 kg of goods. The delivery note lists 27.6 kg, but 2.4 kg of that stayed in the warehouse. How much is left in the warehouse? Explain your reasoning.",
+            "貨倉原有 340 公斤貨物。送貨單列出 27.6 公斤，但當中有 2.4 公斤沒有運走。貨倉還有多少公斤貨物？說明理由。"
           ],
           "unit": "kg",
           "answerLabel": [
@@ -1260,8 +1260,8 @@ window.MathQuizP4DecimalOpsData={
             "先預留必須保留的長度。"
           ],
           "feedback": [
-            "9.01 − 0.92 = 8.09 m. 8.09 − 8 = 0.09 m.",
-            "9.01 − 0.92 = 8.09米。 8.09 − 8 = 0.09米。"
+            "After the first cut, 9.01 − 0.92 = 8.09 m remains. Keep 8 m. At most 8.09 − 8 = 0.09 m can be cut off.",
+            "第一次剪後餘下 9.01 − 0.92 = 8.09 米。要保留 8 米，最多還可剪去 8.09 − 8 = 0.09 米。"
           ],
           "story": [
             "A rope is 9.01 m long. Cut off 0.92 m. How much more can you cut while keeping at least 8 m? Explain your reasoning.",
@@ -1315,12 +1315,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Look for a pair whose decimal parts make a whole. Keep every addend once.",
+            "找出小數部分能湊成 1 的一對數。每個加數只用一次。"
           ],
           "feedback": [
-            "1.25 + 2.4 + 0.75 = 4.40.",
-            "1.25 + 2.4 + 0.75 = 4.40。"
+            "Add the first and last numbers first. (1.25 + 0.75) + 2.4 = 2.00 + 2.4 = 4.40.",
+            "先把第一個和最後一個數相加。(1.25 + 0.75) + 2.4 = 2.00 + 2.4 = 4.40。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -1345,12 +1345,12 @@ window.MathQuizP4DecimalOpsData={
             "哪一式總和不變？"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Look for a pair whose decimal parts make a whole. Keep every addend once.",
+            "找出小數部分能湊成 1 的一對數。每個加數只用一次。"
           ],
           "feedback": [
-            "Addition can change order and grouping. Each amount stays positive.",
-            "加法可交換次序及改變組合，每個數仍然相加。"
+            "Add the first and last numbers first. (3.6 + 2.4) + 1.75 = 6.0 + 1.75 = 7.75.",
+            "先把第一個和最後一個數相加。(3.6 + 2.4) + 1.75 = 6.0 + 1.75 = 7.75。"
           ],
           "options": [
             [
@@ -1396,12 +1396,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Which two tenths amounts add up to the same amount as the middle number?",
+            "哪兩個數的和與中間的數相同？"
           ],
           "feedback": [
-            "0.2 + 0.5 + 0.3 = 1.0.",
-            "0.2 + 0.5 + 0.3 = 1.0。"
+            "Pair 0.2 with 0.3 to make 0.5. Then 0.5 + 0.5 = 1.0.",
+            "先算 0.2 + 0.3 = 0.5，再算 0.5 + 0.5 = 1.0。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -1426,12 +1426,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Look for a pair whose decimal parts make a whole. Keep every addend once.",
+            "找出小數部分能湊成 1 的一對數。每個加數只用一次。"
           ],
           "feedback": [
-            "2.35 + 1.2 + 0.65 = 4.20.",
-            "2.35 + 1.2 + 0.65 = 4.20。"
+            "Add the first and last numbers first. (2.35 + 0.65) + 1.2 = 3.00 + 1.2 = 4.20.",
+            "先把第一個和最後一個數相加。(2.35 + 0.65) + 1.2 = 3.00 + 1.2 = 4.20。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -1456,12 +1456,12 @@ window.MathQuizP4DecimalOpsData={
             "哪一式總和不變？"
           ],
           "hint": [
-            "Line up equal places. Work from the right.",
-            "對齊相同數位，從右邊開始算。"
+            "Look for a pair whose decimal parts make a whole. Keep every addend once.",
+            "找出小數部分能湊成 1 的一對數。每個加數只用一次。"
           ],
           "feedback": [
-            "Addition can change order and grouping. Each amount stays positive.",
-            "加法可交換次序及改變組合，每個數仍然相加。"
+            "Add the first and last numbers first. (4.5 + 0.5) + 2 = 5.0 + 2 = 7.0.",
+            "先把第一個和最後一個數相加。(4.5 + 0.5) + 2 = 5.0 + 2 = 7.0。"
           ],
           "options": [
             [
@@ -1710,8 +1710,8 @@ window.MathQuizP4DecimalOpsData={
             "從9.99起再加百分之一。"
           ],
           "feedback": [
-            "9.99 + 0.01 = 10 L. 13.28 − 12.28 = 1 L.",
-            "9.99 + 0.01 = 10升。 13.28 − 12.28 = 1升。"
+            "99 hundredths and 1 hundredth make a whole litre. So 9.99 + 0.01 = 10 L. The total is 10 + 3.28 = 13.28 L, which is 1 L more than 12.28 L.",
+            "99 個 0.01 升加 1 個 0.01 升剛好是 1 升，所以 9.99 + 0.01 = 10 升。合共 10 + 3.28 = 13.28 升，比 12.28 升多 1 升。"
           ],
           "story": [
             "A pupil groups 9.99 L and 0.01 L as 9 L, then adds 3.28 L to get 12.28 L. How far below the true total is this? Explain your reasoning.",
@@ -1765,12 +1765,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Use the first two amounts, then the third.",
-            "先算前兩個數，再與第三個數計算。"
+            "Start with 6.50 − 2.75. Check the sign before 0.4 before the next step.",
+            "先算 6.50 − 2.75，再看清楚 0.4 前的運算符號。"
           ],
           "feedback": [
-            "6.5 − 2.75 + 0.4 = 4.15.",
-            "6.5 − 2.75 + 0.4 = 4.15。"
+            "Work from left to right. 6.50 − 2.75 = 3.75. Then 3.75 + 0.40 = 4.15.",
+            "由左至右計算。6.50 − 2.75 = 3.75，再算 3.75 + 0.40 = 4.15。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -1795,12 +1795,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Use the first two amounts, then the third.",
-            "先算前兩個數，再與第三個數計算。"
+            "Start with 4.25 + 1.80. Check the sign before 2.05 before the next step.",
+            "先算 4.25 + 1.80，再看清楚 2.05 前的運算符號。"
           ],
           "feedback": [
-            "4.25 + 1.8 − 2.05 = 4.00.",
-            "4.25 + 1.8 − 2.05 = 4.00。"
+            "Work from left to right. 4.25 + 1.80 = 6.05. Then 6.05 − 2.05 = 4.00.",
+            "由左至右計算。4.25 + 1.80 = 6.05，再算 6.05 − 2.05 = 4.00。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -1827,12 +1827,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Use the first two amounts, then the third.",
-            "先算前兩個數，再與第三個數計算。"
+            "Start with 3.8 − 1.2. Check the sign before 0.4 before the next step.",
+            "先算 3.8 − 1.2，再看清楚 0.4 前的運算符號。"
           ],
           "feedback": [
-            "3.8 − 1.2 + 0.4 = 3.0.",
-            "3.8 − 1.2 + 0.4 = 3.0。"
+            "Work from left to right. 3.8 − 1.2 = 2.6. Then 2.6 + 0.4 = 3.0.",
+            "由左至右計算。3.8 − 1.2 = 2.6，再算 2.6 + 0.4 = 3.0。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -1857,12 +1857,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Use the first two amounts, then the third.",
-            "先算前兩個數，再與第三個數計算。"
+            "Start with 2.4 + 0.5. Check the sign before 1.3 before the next step.",
+            "先算 2.4 + 0.5，再看清楚 1.3 前的運算符號。"
           ],
           "feedback": [
-            "2.4 + 0.5 − 1.3 = 1.6.",
-            "2.4 + 0.5 − 1.3 = 1.6。"
+            "Work from left to right. 2.4 + 0.5 = 2.9. Then 2.9 − 1.3 = 1.6.",
+            "由左至右計算。2.4 + 0.5 = 2.9，再算 2.9 − 1.3 = 1.6。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -1887,12 +1887,12 @@ window.MathQuizP4DecimalOpsData={
             "計算。"
           ],
           "hint": [
-            "Use the first two amounts, then the third.",
-            "先算前兩個數，再與第三個數計算。"
+            "Start with 5.0 − 1.4. Check the sign before 2.1 before the next step.",
+            "先算 5.0 − 1.4，再看清楚 2.1 前的運算符號。"
           ],
           "feedback": [
-            "5 − 1.4 − 2.1 = 1.5.",
-            "5 − 1.4 − 2.1 = 1.5。"
+            "Work from left to right. 5.0 − 1.4 = 3.6. Then 3.6 − 2.1 = 1.5.",
+            "由左至右計算。5.0 − 1.4 = 3.6，再算 3.6 − 2.1 = 1.5。"
           ],
           "decimalSpec": {
             "mode": "value",
@@ -2042,8 +2042,8 @@ window.MathQuizP4DecimalOpsData={
             "想想倒回水後水量會增加還是減少。"
           ],
           "feedback": [
-            "36.80 − 14.75 = 22.05 L. 22.05 + 2.60 = 24.65 L.",
-            "36.80 − 14.75 = 22.05升。 22.05 + 2.60 = 24.65升。"
+            "Draining takes water away, so 36.80 − 14.75 = 22.05 L remains. Putting water back increases the amount. Add 22.05 + 2.60 = 24.65 L.",
+            "排水後餘下 36.80 − 14.75 = 22.05 升。倒回水後水量增加，所以要用加法，22.05 + 2.60 = 24.65 升。"
           ],
           "story": [
             "A tank held 36.8 L. After 14.75 L was drained, 2.6 L was put back. A pupil subtracts both amounts. What should be in the tank? Explain your reasoning.",
@@ -2081,8 +2081,8 @@ window.MathQuizP4DecimalOpsData={
             "原有的那一段不用再走。"
           ],
           "feedback": [
-            "204.5 − 7 = 197.5 km. 197.5 + 18.6 = 216.1 km.",
-            "204.5 − 7 = 197.5公里。 197.5 + 18.6 = 216.1公里。"
+            "Remove the old road first so it is not counted twice. The rest of the route is 204.5 − 7 = 197.5 km. Add the detour to get 197.5 + 18.6 = 216.1 km.",
+            "先扣除不再行走的路段，其餘路段長 204.5 − 7 = 197.5 公里。再加上新路段，全長是 197.5 + 18.6 = 216.1 公里。"
           ],
           "story": [
             "A planned route of 204.5 km includes a 7 km road. A detour of 18.6 km replaces that road. Find the new distance. Explain your reasoning.",
@@ -2120,8 +2120,8 @@ window.MathQuizP4DecimalOpsData={
             "先還原售出前的重量，再還原補貨前的重量。"
           ],
           "feedback": [
-            "20.03 + 1.90 = 21.93 kg. 21.93 − 8.76 = 13.17 kg.",
-            "20.03 + 1.90 = 21.93公斤。 21.93 − 8.76 = 13.17公斤。"
+            "Before the sale there was 20.03 + 1.90 = 21.93 kg. Remove the delivery to find the starting mass, 21.93 − 8.76 = 13.17 kg.",
+            "售出前有 20.03 + 1.90 = 21.93 公斤。扣除補貨的重量，原有 21.93 − 8.76 = 13.17 公斤。"
           ],
           "story": [
             "After receiving 8.76 kg of fruit and selling 1.9 kg, a stall has 20.03 kg. How much was there at first? Explain your reasoning.",
@@ -2174,12 +2174,12 @@ window.MathQuizP4DecimalOpsData={
             "買兩件物品，價錢是4.85元及3.6元，共多少元？選出算式。"
           ],
           "hint": [
-            "Choose add or subtract. Keep the same unit.",
-            "選擇加或減，保持相同單位。"
+            "Think about the amount paid for both items. Count each price once.",
+            "兩件貨品都要付錢，每件的價錢要計一次。"
           ],
           "feedback": [
-            "4.85 + 3.6 = 8.45 dollars.",
-            "4.85 + 3.6 = 8.45元。"
+            "Both prices count towards the total. Write $3.6 as $3.60, then add $4.85 + $3.60 = $8.45.",
+            "兩件貨品的價錢都要計算。把 3.6 元寫成 3.60 元，合共 4.85 + 3.60 = 8.45 元。"
           ],
           "story": [
             "Buy two items: $4.85 and $3.6. Total cost?",
@@ -2232,12 +2232,12 @@ window.MathQuizP4DecimalOpsData={
             "付20元，花去6.75元及2.8元，找回多少元？"
           ],
           "hint": [
-            "Choose add or subtract. Keep the same unit.",
-            "選擇加或減，保持相同單位。"
+            "Find the cost of both items first. How much of the payment is left?",
+            "先算兩件貨品的總價。付出的錢還剩多少？"
           ],
           "feedback": [
-            "20 − 6.75 − 2.8 = 10.45 dollars.",
-            "20 − 6.75 − 2.8 = 10.45元。"
+            "The two items cost $6.75 + $2.80 = $9.55. The change is $20 − $9.55 = $10.45.",
+            "兩件貨品共 6.75 + 2.80 = 9.55 元。找回 20 − 9.55 = 10.45 元。"
           ],
           "story": [
             "Pay $20; spend $6.75 and $2.8. Change?",
@@ -2272,12 +2272,12 @@ window.MathQuizP4DecimalOpsData={
             "兩段絲帶長2.4米及1.3米，合共多少米？"
           ],
           "hint": [
-            "Choose add or subtract. Keep the same unit.",
-            "選擇加或減，保持相同單位。"
+            "Picture the ribbons laid end to end without overlapping.",
+            "想像把兩段絲帶首尾相接，沒有重疊。"
           ],
           "feedback": [
-            "2.4 + 1.3 = 3.7 m.",
-            "2.4 + 1.3 = 3.7米。"
+            "Combine 2 m and 1 m, then 0.4 m and 0.3 m. Together they make 3 m + 0.7 m = 3.7 m.",
+            "先合併整米，再合併不足一米的部分。2 + 1 = 3，0.4 + 0.3 = 0.7，合共 3.7 米。"
           ],
           "story": [
             "Ribbons: 2.4 m and 1.3 m. Total length?",
@@ -2310,12 +2310,12 @@ window.MathQuizP4DecimalOpsData={
             "絲帶長6.8米，剪去2.5米，餘下多少米？"
           ],
           "hint": [
-            "Choose add or subtract. Keep the same unit.",
-            "選擇加或減，保持相同單位。"
+            "Draw the whole ribbon and cross out the cut piece. Which length is left?",
+            "畫出整條絲帶，劃去剪掉的一段。餘下的是哪一段？"
           ],
           "feedback": [
-            "6.8 − 2.5 = 4.3 m.",
-            "6.8 − 2.5 = 4.3米。"
+            "The cut piece comes out of the original length. That leaves 6.8 − 2.5 = 4.3 m.",
+            "從原長減去剪掉的一段，餘下 6.8 − 2.5 = 4.3 米。"
           ],
           "story": [
             "Ribbon: 6.8 m. Cut off 2.5 m. Length left?",
@@ -2348,12 +2348,12 @@ window.MathQuizP4DecimalOpsData={
             "絲帶長5米，剪去1.75米，餘下多少米？選出算式。"
           ],
           "hint": [
-            "Choose add or subtract. Keep the same unit.",
-            "選擇加或減，保持相同單位。"
+            "Draw the whole ribbon and cross out the cut piece. Which length is left?",
+            "畫出整條絲帶，劃去剪掉的一段。餘下的是哪一段？"
           ],
           "feedback": [
-            "5 − 1.75 = 3.25 m.",
-            "5 − 1.75 = 3.25米。"
+            "The cut piece comes out of the original length. That leaves 5.00 − 1.75 = 3.25 m.",
+            "從原長減去剪掉的一段，餘下 5.00 − 1.75 = 3.25 米。"
           ],
           "story": [
             "Ribbon: 5 m. Cut off 1.75 m. Length left?",
@@ -2571,8 +2571,8 @@ window.MathQuizP4DecimalOpsData={
             "倒推時先還原補充前的水量。"
           ],
           "feedback": [
-            "15 − 2.50 = 12.50 L. 12.50 + 4.68 = 17.18 L.",
-            "15 − 2.50 = 12.50升。 12.50 + 4.68 = 17.18升。"
+            "Undo the refill by subtracting 2.50 L. That leaves 15 − 2.50 = 12.50 L. Add back the water used to get 12.50 + 4.68 = 17.18 L.",
+            "倒推時先減去補充的水量，15 − 2.50 = 12.50 升。再加回用去的水量，原有 12.50 + 4.68 = 17.18 升。"
           ],
           "story": [
             "After 4.68 L was used and 2.5 L was added, a tank held 15 L. How much did it hold at the start? Explain your reasoning.",
@@ -2645,16 +2645,16 @@ window.MathQuizP4DecimalOpsData={
       "ops": "+",
       "answer": "A",
       "prompt": [
-        "Which row lines up equal places?",
-        "哪一行對齊相同數位？"
+        "Which row shows the second number in the correct columns?",
+        "哪一行把算式中第二個數的各個數字放在正確的數位上？"
       ],
       "hint": [
-        "Line up equal places. Work from the right.",
-        "對齊相同數位，從右邊開始算。"
+        "Check the second number digit by digit. Did any digit move to a different place?",
+        "逐位核對第二個數。哪一行的數字仍在原來的數位？"
       ],
       "feedback": [
-        "Keep the value. Add end zeros; align the decimal points.",
-        "數值不變，補上末端零，對齊小數點。"
+        "Row A keeps 4.27 in the right places. Line up the points in 13.60 and 4.27 so tenths meet tenths.",
+        "A 行保留了 4.27 的數值。把 13.60 和 4.27 的小數點對齊，十分位便會對着十分位。"
       ],
       "options": [
         [
@@ -2702,12 +2702,12 @@ window.MathQuizP4DecimalOpsData={
         "計算。"
       ],
       "hint": [
-        "Line up equal places. Work from the right.",
-        "對齊相同數位，從右邊開始算。"
+        "Line up the points. Think of both numbers as hundredths. Start on the right.",
+        "對齊小數點，把兩個數都看成若干個百分之一，從右邊算起。"
       ],
       "feedback": [
-        "9 + 0.64 = 9.64.",
-        "9 + 0.64 = 9.64。"
+        "Count in hundredths. 900 + 64 = 964. Put the point back to get 9.00 + 0.64 = 9.64.",
+        "以百分之一為單位，900 + 64 = 964。所以 9.00 + 0.64 = 9.64。"
       ],
       "decimalSpec": {
         "mode": "value",
@@ -2731,12 +2731,12 @@ window.MathQuizP4DecimalOpsData={
         "計算。"
       ],
       "hint": [
-        "Line up equal places. Work from the right.",
-        "對齊相同數位，從右邊開始算。"
+        "Line up the points. Think of both numbers as hundredths. Start on the right.",
+        "對齊小數點，把兩個數都看成若干個百分之一，從右邊算起。"
       ],
       "feedback": [
-        "17.65 + 8.78 = 26.43.",
-        "17.65 + 8.78 = 26.43。"
+        "Count in hundredths. 1765 + 878 = 2643. Put the point back to get 17.65 + 8.78 = 26.43.",
+        "以百分之一為單位，1765 + 878 = 2643。所以 17.65 + 8.78 = 26.43。"
       ],
       "decimalSpec": {
         "mode": "value",
@@ -2760,12 +2760,12 @@ window.MathQuizP4DecimalOpsData={
         "計算。"
       ],
       "hint": [
-        "Line up equal places. Work from the right.",
-        "對齊相同數位，從右邊開始算。"
+        "Line up the points. Think of both numbers as hundredths. Start on the right.",
+        "對齊小數點，把兩個數都看成若干個百分之一，從右邊算起。"
       ],
       "feedback": [
-        "68.07 + 9.93 = 78.00.",
-        "68.07 + 9.93 = 78.00。"
+        "Count in hundredths. 6807 + 993 = 7800. Put the point back to get 68.07 + 9.93 = 78.00.",
+        "以百分之一為單位，6807 + 993 = 7800。所以 68.07 + 9.93 = 78.00。"
       ],
       "decimalSpec": {
         "mode": "value",
@@ -2789,12 +2789,12 @@ window.MathQuizP4DecimalOpsData={
         "計算。"
       ],
       "hint": [
-        "Line up equal places. Work from the right.",
-        "對齊相同數位，從右邊開始算。"
+        "Exchange one whole for 100 hundredths. How many hundredths can you use now?",
+        "把 1 個整體換成 100 個百分之一。現在有多少個百分之一可用？"
       ],
       "feedback": [
-        "12 − 4.86 = 7.14.",
-        "12 − 4.86 = 7.14。"
+        "Count in hundredths. 1200 − 486 = 714. Put the point back to get 12.00 − 4.86 = 7.14.",
+        "以百分之一為單位，1200 − 486 = 714。所以 12.00 − 4.86 = 7.14。"
       ],
       "decimalSpec": {
         "mode": "value",
@@ -2818,12 +2818,12 @@ window.MathQuizP4DecimalOpsData={
         "計算。"
       ],
       "hint": [
-        "Line up equal places. Work from the right.",
-        "對齊相同數位，從右邊開始算。"
+        "Exchange one whole for 100 hundredths. How many hundredths can you use now?",
+        "把 1 個整體換成 100 個百分之一。現在有多少個百分之一可用？"
       ],
       "feedback": [
-        "54.03 − 18.79 = 35.24.",
-        "54.03 − 18.79 = 35.24。"
+        "Count in hundredths. 5403 − 1879 = 3524. Put the point back to get 54.03 − 18.79 = 35.24.",
+        "以百分之一為單位，5403 − 1879 = 3524。所以 54.03 − 18.79 = 35.24。"
       ],
       "decimalSpec": {
         "mode": "value",
@@ -2848,12 +2848,12 @@ window.MathQuizP4DecimalOpsData={
         "計算。"
       ],
       "hint": [
-        "Line up equal places. Work from the right.",
-        "對齊相同數位，從右邊開始算。"
+        "Look for a pair whose decimal parts make a whole. Keep every addend once.",
+        "找出小數部分能湊成 1 的一對數。每個加數只用一次。"
       ],
       "feedback": [
-        "6.45 + 2.8 + 3.55 = 12.80.",
-        "6.45 + 2.8 + 3.55 = 12.80。"
+        "Add the first and last numbers first. (6.45 + 3.55) + 2.8 = 10.00 + 2.8 = 12.80.",
+        "先把第一個和最後一個數相加。(6.45 + 3.55) + 2.8 = 10.00 + 2.8 = 12.80。"
       ],
       "decimalSpec": {
         "mode": "value",
@@ -2878,12 +2878,12 @@ window.MathQuizP4DecimalOpsData={
         "哪一式總和不變？"
       ],
       "hint": [
-        "Line up equal places. Work from the right.",
-        "對齊相同數位，從右邊開始算。"
+        "Look for a pair whose decimal parts make a whole. Keep every addend once.",
+        "找出小數部分能湊成 1 的一對數。每個加數只用一次。"
       ],
       "feedback": [
-        "Addition can change order and grouping. Each amount stays positive.",
-        "加法可交換次序及改變組合，每個數仍然相加。"
+        "Add the first and last numbers first. (17.6 + 2.4) + 8.35 = 20.0 + 8.35 = 28.35.",
+        "先把第一個和最後一個數相加。(17.6 + 2.4) + 8.35 = 20.0 + 8.35 = 28.35。"
       ],
       "options": [
         [
@@ -2927,12 +2927,12 @@ window.MathQuizP4DecimalOpsData={
         "計算。"
       ],
       "hint": [
-        "Use the first two amounts, then the third.",
-        "先算前兩個數，再與第三個數計算。"
+        "Start with 15.00 + 6.85. Check the sign before 2.7 before the next step.",
+        "先算 15.00 + 6.85，再看清楚 2.7 前的運算符號。"
       ],
       "feedback": [
-        "15 + 6.85 − 2.7 = 19.15.",
-        "15 + 6.85 − 2.7 = 19.15。"
+        "Work from left to right. 15.00 + 6.85 = 21.85. Then 21.85 − 2.70 = 19.15.",
+        "由左至右計算。15.00 + 6.85 = 21.85，再算 21.85 − 2.70 = 19.15。"
       ],
       "decimalSpec": {
         "mode": "value",
@@ -2957,12 +2957,12 @@ window.MathQuizP4DecimalOpsData={
         "計算。"
       ],
       "hint": [
-        "Use the first two amounts, then the third.",
-        "先算前兩個數，再與第三個數計算。"
+        "Start with 23.40 − 8.65. Check the sign before 4.75 before the next step.",
+        "先算 23.40 − 8.65，再看清楚 4.75 前的運算符號。"
       ],
       "feedback": [
-        "23.4 − 8.65 + 4.75 = 19.50.",
-        "23.4 − 8.65 + 4.75 = 19.50。"
+        "Work from left to right. 23.40 − 8.65 = 14.75. Then 14.75 + 4.75 = 19.50.",
+        "由左至右計算。23.40 − 8.65 = 14.75，再算 14.75 + 4.75 = 19.50。"
       ],
       "decimalSpec": {
         "mode": "value",
@@ -2987,12 +2987,12 @@ window.MathQuizP4DecimalOpsData={
         "付40元，花去12.85元及6.7元，找回多少元？選出算式。"
       ],
       "hint": [
-        "Choose add or subtract. Keep the same unit.",
-        "選擇加或減，保持相同單位。"
+        "Find the cost of both items first. How much of the payment is left?",
+        "先算兩件貨品的總價。付出的錢還剩多少？"
       ],
       "feedback": [
-        "40 − 12.85 − 6.7 = 20.45 dollars.",
-        "40 − 12.85 − 6.7 = 20.45元。"
+        "The two items cost $12.85 + $6.70 = $19.55. The change is $40 − $19.55 = $20.45.",
+        "兩件貨品共 12.85 + 6.70 = 19.55 元。找回 40 − 19.55 = 20.45 元。"
       ],
       "story": [
         "Pay $40; spend $12.85 and $6.7. Change?",
@@ -3045,12 +3045,12 @@ window.MathQuizP4DecimalOpsData={
         "有7.25升水，加入1.8升，再用去2.45升，現有多少升？"
       ],
       "hint": [
-        "Choose add or subtract. Keep the same unit.",
-        "選擇加或減，保持相同單位。"
+        "How much water was there just before some was used? Keep all amounts in litres.",
+        "用水前有多少升水？每一步都用升計算。"
       ],
       "feedback": [
-        "7.25 + 1.8 − 2.45 = 6.60 L.",
-        "7.25 + 1.8 − 2.45 = 6.60升。"
+        "After adding water, 7.25 + 1.80 = 9.05 L. After using some, 9.05 − 2.45 = 6.60 L.",
+        "加水後有 7.25 + 1.80 = 9.05 升。用水後剩 9.05 − 2.45 = 6.60 升。"
       ],
       "story": [
         "Water: 7.25 L. Add 1.8 L, then use 2.45 L. How much now?",

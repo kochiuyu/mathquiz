@@ -32,12 +32,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.1",
           "kind": "multiples",
           "hint": [
-            "Find the first shared multiple. Keep counting in that step.",
-            "找第一個公倍數，再按這個步距繼續數。"
+            "Find where counting in 4s and counting in 6s first meet after 0. Repeat that jump.",
+            "分別由 0 開始每次加 4 和每次加 6，找出首次相遇的正數，再按這個間距往下數。"
           ],
           "feedback": [
-            "12, 24, 36. They are multiples of the L.C.M., 12.",
-            "12、24、36，它們都是最小公倍數12的倍數。"
+            "Multiples of 6 start with 6, 12. The first also divisible by 4 is 12 (4 × 3). Add 12 each time to get 12, 24, 36.",
+            "6 的倍數依次有 6, 12。第一個也能被 4 整除的是 12（4 × 3）。每次加 12，得到 12, 24, 36。"
           ],
           "type": "fields",
           "fields": [
@@ -69,12 +69,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.1",
           "kind": "multiples",
           "hint": [
-            "Find the first shared multiple. Keep counting in that step.",
-            "找第一個公倍數，再按這個步距繼續數。"
+            "Find where counting in 6s and counting in 8s first meet after 0. Repeat that jump.",
+            "分別由 0 開始每次加 6 和每次加 8，找出首次相遇的正數，再按這個間距往下數。"
           ],
           "feedback": [
-            "24, 48, 72. They are multiples of the L.C.M., 24.",
-            "24、48、72，它們都是最小公倍數24的倍數。"
+            "Multiples of 8 start with 8, 16, 24. The first also divisible by 6 is 24 (6 × 4). Add 24 each time to get 24, 48, 72.",
+            "8 的倍數依次有 8, 16, 24。第一個也能被 6 整除的是 24（6 × 4）。每次加 24，得到 24, 48, 72。"
           ],
           "type": "fields",
           "fields": [
@@ -108,12 +108,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.1",
           "kind": "multiples",
           "hint": [
-            "Find the first shared multiple. Keep counting in that step.",
-            "找第一個公倍數，再按這個步距繼續數。"
+            "Find where counting in 8s and counting in 12s first meet after 0. Repeat that jump.",
+            "分別由 0 開始每次加 8 和每次加 12，找出首次相遇的正數，再按這個間距往下數。"
           ],
           "feedback": [
-            "24, 48, 72. They are multiples of the L.C.M., 24.",
-            "24、48、72，它們都是最小公倍數24的倍數。"
+            "Multiples of 12 start with 12, 24. The first also divisible by 8 is 24 (8 × 3). Add 24 each time to get 24, 48, 72.",
+            "12 的倍數依次有 12, 24。第一個也能被 8 整除的是 24（8 × 3）。每次加 24，得到 24, 48, 72。"
           ],
           "type": "fields",
           "fields": [
@@ -145,12 +145,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.1",
           "kind": "multiples",
           "hint": [
-            "Find the first shared multiple. Keep counting in that step.",
-            "找第一個公倍數，再按這個步距繼續數。"
+            "Find where counting in 9s and counting in 12s first meet after 0. Repeat that jump.",
+            "分別由 0 開始每次加 9 和每次加 12，找出首次相遇的正數，再按這個間距往下數。"
           ],
           "feedback": [
-            "36, 72, 108. They are multiples of the L.C.M., 36.",
-            "36、72、108，它們都是最小公倍數36的倍數。"
+            "Multiples of 12 start with 12, 24, 36. The first also divisible by 9 is 36 (9 × 4). Add 36 each time to get 36, 72, 108.",
+            "12 的倍數依次有 12, 24, 36。第一個也能被 9 整除的是 36（9 × 4）。每次加 36，得到 36, 72, 108。"
           ],
           "type": "fields",
           "fields": [
@@ -182,12 +182,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.1",
           "kind": "multiples",
           "hint": [
-            "Find the first shared multiple. Keep counting in that step.",
-            "找第一個公倍數，再按這個步距繼續數。"
+            "Find where counting in 12s and counting in 18s first meet after 0. Repeat that jump.",
+            "分別由 0 開始每次加 12 和每次加 18，找出首次相遇的正數，再按這個間距往下數。"
           ],
           "feedback": [
-            "36, 72, 108. They are multiples of the L.C.M., 36.",
-            "36、72、108，它們都是最小公倍數36的倍數。"
+            "Multiples of 18 start with 18, 36. The first also divisible by 12 is 36 (12 × 3). Add 36 each time to get 36, 72, 108.",
+            "18 的倍數依次有 18, 36。第一個也能被 12 整除的是 36（12 × 3）。每次加 36，得到 36, 72, 108。"
           ],
           "type": "fields",
           "fields": [
@@ -363,12 +363,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.1",
           "kind": "factors",
           "hint": [
-            "List all factors of each number. Keep those in both lists.",
-            "列出兩個數的所有因數，找兩表都有的數。"
+            "Find the factor pairs of 6 and of 8. Circle numbers in both lists.",
+            "分別找出 6 和 8 的因數對，圈出兩表都有的數。"
           ],
           "feedback": [
-            "All common factors: 1, 2.",
-            "所有公因數：1、2。"
+            "Factors of 6 are 1, 2, 3, 6. Factors of 8 are 1, 2, 4, 8. Common factors are 1, 2.",
+            "6 的因數有 1, 2, 3, 6。8 的因數有 1, 2, 4, 8。公因數有 1, 2。"
           ],
           "type": "factorlist",
           "prompt": [
@@ -386,12 +386,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.1",
           "kind": "factors",
           "hint": [
-            "List all factors of each number. Keep those in both lists.",
-            "列出兩個數的所有因數，找兩表都有的數。"
+            "Find the factor pairs of 8 and of 12. Circle numbers in both lists.",
+            "分別找出 8 和 12 的因數對，圈出兩表都有的數。"
           ],
           "feedback": [
-            "All common factors: 1, 2, 4.",
-            "所有公因數：1、2、4。"
+            "Factors of 8 are 1, 2, 4, 8. Factors of 12 are 1, 2, 3, 4, 6, 12. Common factors are 1, 2, 4.",
+            "8 的因數有 1, 2, 4, 8。12 的因數有 1, 2, 3, 4, 6, 12。公因數有 1, 2, 4。"
           ],
           "type": "factorlist",
           "prompt": [
@@ -411,12 +411,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.1",
           "kind": "factors",
           "hint": [
-            "List all factors of each number. Keep those in both lists.",
-            "列出兩個數的所有因數，找兩表都有的數。"
+            "Find the factor pairs of 9 and of 12. Circle numbers in both lists.",
+            "分別找出 9 和 12 的因數對，圈出兩表都有的數。"
           ],
           "feedback": [
-            "All common factors: 1, 3.",
-            "所有公因數：1、3。"
+            "Factors of 9 are 1, 3, 9. Factors of 12 are 1, 2, 3, 4, 6, 12. Common factors are 1, 3.",
+            "9 的因數有 1, 3, 9。12 的因數有 1, 2, 3, 4, 6, 12。公因數有 1, 3。"
           ],
           "type": "factorlist",
           "prompt": [
@@ -434,12 +434,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.1",
           "kind": "factors",
           "hint": [
-            "List all factors of each number. Keep those in both lists.",
-            "列出兩個數的所有因數，找兩表都有的數。"
+            "Find the factor pairs of 12 and of 18. Circle numbers in both lists.",
+            "分別找出 12 和 18 的因數對，圈出兩表都有的數。"
           ],
           "feedback": [
-            "All common factors: 1, 2, 3, 6.",
-            "所有公因數：1、2、3、6。"
+            "Factors of 12 are 1, 2, 3, 4, 6, 12. Factors of 18 are 1, 2, 3, 6, 9, 18. Common factors are 1, 2, 3, 6.",
+            "12 的因數有 1, 2, 3, 4, 6, 12。18 的因數有 1, 2, 3, 6, 9, 18。公因數有 1, 2, 3, 6。"
           ],
           "type": "factorlist",
           "prompt": [
@@ -457,12 +457,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.1",
           "kind": "factors",
           "hint": [
-            "List all factors of each number. Keep those in both lists.",
-            "列出兩個數的所有因數，找兩表都有的數。"
+            "Find the factor pairs of 15 and of 20. Circle numbers in both lists.",
+            "分別找出 15 和 20 的因數對，圈出兩表都有的數。"
           ],
           "feedback": [
-            "All common factors: 1, 5.",
-            "所有公因數：1、5。"
+            "Factors of 15 are 1, 3, 5, 15. Factors of 20 are 1, 2, 4, 5, 10, 20. Common factors are 1, 5.",
+            "15 的因數有 1, 3, 5, 15。20 的因數有 1, 2, 4, 5, 10, 20。公因數有 1, 5。"
           ],
           "type": "factorlist",
           "prompt": [
@@ -624,12 +624,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.3",
           "kind": "lcm",
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Count up in 12s. Check each number by dividing by 8. Look for the first exact division.",
+            "從 12 開始，每次加 12，找出第一個能被 8 整除的數。"
           ],
           "feedback": [
-            "L.C.M. = 24; H.C.F. = 4.",
-            "最小公倍數 = 24；最大公因數 = 4。"
+            "Multiples of 12 start with 12, 24. The first also divisible by 8 is 24 (8 × 3).",
+            "12 的倍數依次有 12, 24。第一個也能被 8 整除的是 24（8 × 3）。"
           ],
           "type": "number",
           "prompt": [
@@ -647,12 +647,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.3",
           "kind": "lcm",
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Count up in 12s. Check each number by dividing by 9. Look for the first exact division.",
+            "從 12 開始，每次加 12，找出第一個能被 9 整除的數。"
           ],
           "feedback": [
-            "L.C.M. = 36; H.C.F. = 3.",
-            "最小公倍數 = 36；最大公因數 = 3。"
+            "Multiples of 12 start with 12, 24, 36. The first also divisible by 9 is 36 (9 × 4).",
+            "12 的倍數依次有 12, 24, 36。第一個也能被 9 整除的是 36（9 × 4）。"
           ],
           "type": "number",
           "prompt": [
@@ -672,12 +672,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.3",
           "kind": "lcm",
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Count up in 18s. Check each number by dividing by 12. Look for the first exact division.",
+            "從 18 開始，每次加 18，找出第一個能被 12 整除的數。"
           ],
           "feedback": [
-            "L.C.M. = 36; H.C.F. = 6.",
-            "最小公倍數 = 36；最大公因數 = 6。"
+            "Multiples of 18 start with 18, 36. The first also divisible by 12 is 36 (12 × 3).",
+            "18 的倍數依次有 18, 36。第一個也能被 12 整除的是 36（12 × 3）。"
           ],
           "type": "number",
           "prompt": [
@@ -695,12 +695,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.3",
           "kind": "lcm",
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Count up in 20s. Check each number by dividing by 15. Look for the first exact division.",
+            "從 20 開始，每次加 20，找出第一個能被 15 整除的數。"
           ],
           "feedback": [
-            "L.C.M. = 60; H.C.F. = 5.",
-            "最小公倍數 = 60；最大公因數 = 5。"
+            "Multiples of 20 start with 20, 40, 60. The first also divisible by 15 is 60 (15 × 4).",
+            "20 的倍數依次有 20, 40, 60。第一個也能被 15 整除的是 60（15 × 4）。"
           ],
           "type": "number",
           "prompt": [
@@ -718,12 +718,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.3",
           "kind": "lcm",
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Count up in 15s. Check each number by dividing by 6. Look for the first exact division.",
+            "從 15 開始，每次加 15，找出第一個能被 6 整除的數。"
           ],
           "feedback": [
-            "L.C.M. = 30; H.C.F. = 3.",
-            "最小公倍數 = 30；最大公因數 = 3。"
+            "Multiples of 15 start with 15, 30. The first also divisible by 6 is 30 (6 × 5).",
+            "15 的倍數依次有 15, 30。第一個也能被 6 整除的是 30（6 × 5）。"
           ],
           "type": "number",
           "prompt": [
@@ -885,12 +885,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.3",
           "kind": "hcf",
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Find the factor pairs of 9 and of 12. Circle numbers in both lists.",
+            "分別找出 9 和 12 的因數對，圈出兩表都有的數。"
           ],
           "feedback": [
-            "L.C.M. = 36; H.C.F. = 3.",
-            "最小公倍數 = 36；最大公因數 = 3。"
+            "Factors of 9 are 1, 3, 9. Factors of 12 are 1, 2, 3, 4, 6, 12. Common factors are 1, 3. The greatest is 3.",
+            "9 的因數有 1, 3, 9。12 的因數有 1, 2, 3, 4, 6, 12。公因數有 1, 3。最大的是 3。"
           ],
           "type": "number",
           "prompt": [
@@ -908,12 +908,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.3",
           "kind": "hcf",
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Find the factor pairs of 12 and of 18. Circle numbers in both lists.",
+            "分別找出 12 和 18 的因數對，圈出兩表都有的數。"
           ],
           "feedback": [
-            "L.C.M. = 36; H.C.F. = 6.",
-            "最小公倍數 = 36；最大公因數 = 6。"
+            "Factors of 12 are 1, 2, 3, 4, 6, 12. Factors of 18 are 1, 2, 3, 6, 9, 18. Common factors are 1, 2, 3, 6. The greatest is 6.",
+            "12 的因數有 1, 2, 3, 4, 6, 12。18 的因數有 1, 2, 3, 6, 9, 18。公因數有 1, 2, 3, 6。最大的是 6。"
           ],
           "type": "number",
           "prompt": [
@@ -933,12 +933,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.3",
           "kind": "hcf",
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Find the factor pairs of 15 and of 20. Circle numbers in both lists.",
+            "分別找出 15 和 20 的因數對，圈出兩表都有的數。"
           ],
           "feedback": [
-            "L.C.M. = 60; H.C.F. = 5.",
-            "最小公倍數 = 60；最大公因數 = 5。"
+            "Factors of 15 are 1, 3, 5, 15. Factors of 20 are 1, 2, 4, 5, 10, 20. Common factors are 1, 5. The greatest is 5.",
+            "15 的因數有 1, 3, 5, 15。20 的因數有 1, 2, 4, 5, 10, 20。公因數有 1, 5。最大的是 5。"
           ],
           "type": "number",
           "prompt": [
@@ -956,12 +956,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.3",
           "kind": "hcf",
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Find the factor pairs of 6 and of 15. Circle numbers in both lists.",
+            "分別找出 6 和 15 的因數對，圈出兩表都有的數。"
           ],
           "feedback": [
-            "L.C.M. = 30; H.C.F. = 3.",
-            "最小公倍數 = 30；最大公因數 = 3。"
+            "Factors of 6 are 1, 2, 3, 6. Factors of 15 are 1, 3, 5, 15. Common factors are 1, 3. The greatest is 3.",
+            "6 的因數有 1, 2, 3, 6。15 的因數有 1, 3, 5, 15。公因數有 1, 3。最大的是 3。"
           ],
           "type": "number",
           "prompt": [
@@ -979,12 +979,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.3",
           "kind": "hcf",
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Find the factor pairs of 7 and of 9. Circle numbers in both lists.",
+            "分別找出 7 和 9 的因數對，圈出兩表都有的數。"
           ],
           "feedback": [
-            "L.C.M. = 63; H.C.F. = 1.",
-            "最小公倍數 = 63；最大公因數 = 1。"
+            "Factors of 7 are 1, 7. Factors of 9 are 1, 3, 9. Common factors are 1. The greatest is 1.",
+            "7 的因數有 1, 7。9 的因數有 1, 3, 9。公因數有 1。最大的是 1。"
           ],
           "type": "number",
           "prompt": [
@@ -1146,12 +1146,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.4",
           "kind": "ladder",
           "hint": [
-            "Keep your ladder steps. Stop when 1 is the only common factor.",
-            "保留短除法步驟，直到公因數只有1。"
+            "Look for a number above 1 that divides both 12 and 18. Stop when none works. Include the bottom pair only for the L.C.M.",
+            "找出大於 1 又能同時整除 12 和 18 的數。找不到就停。只有求最小公倍數時才要乘最下方的兩數。"
           ],
           "feedback": [
-            "L.C.M. = 36; H.C.F. = 6.",
-            "最小公倍數 = 36；最大公因數 = 6。"
+            "12 ÷ 2 = 6, 18 ÷ 2 = 9. 6 ÷ 3 = 2, 9 ÷ 3 = 3. 2 and 3 share only 1. L.C.M. = 2 × 3 × 2 × 3 = 36. H.C.F. = 2 × 3 = 6.",
+            "12 ÷ 2 = 6, 18 ÷ 2 = 9。6 ÷ 3 = 2, 9 ÷ 3 = 3。2 和 3 的公因數只有 1。最小公倍數 = 2 × 3 × 2 × 3 = 36。最大公因數 = 2 × 3 = 6。"
           ],
           "type": "fields",
           "fields": [
@@ -1179,12 +1179,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.4",
           "kind": "ladder",
           "hint": [
-            "Keep your ladder steps. Stop when 1 is the only common factor.",
-            "保留短除法步驟，直到公因數只有1。"
+            "Look for a number above 1 that divides both 15 and 20. Stop when none works. Include the bottom pair only for the L.C.M.",
+            "找出大於 1 又能同時整除 15 和 20 的數。找不到就停。只有求最小公倍數時才要乘最下方的兩數。"
           ],
           "feedback": [
-            "L.C.M. = 60; H.C.F. = 5.",
-            "最小公倍數 = 60；最大公因數 = 5。"
+            "15 ÷ 5 = 3, 20 ÷ 5 = 4. 3 and 4 share only 1. L.C.M. = 5 × 3 × 4 = 60. H.C.F. = 5.",
+            "15 ÷ 5 = 3, 20 ÷ 5 = 4。3 和 4 的公因數只有 1。最小公倍數 = 5 × 3 × 4 = 60。最大公因數 = 5。"
           ],
           "type": "fields",
           "fields": [
@@ -1214,12 +1214,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.4",
           "kind": "ladder",
           "hint": [
-            "Keep your ladder steps. Stop when 1 is the only common factor.",
-            "保留短除法步驟，直到公因數只有1。"
+            "Look for a number above 1 that divides both 6 and 15. Stop when none works. Include the bottom pair only for the L.C.M.",
+            "找出大於 1 又能同時整除 6 和 15 的數。找不到就停。只有求最小公倍數時才要乘最下方的兩數。"
           ],
           "feedback": [
-            "L.C.M. = 30; H.C.F. = 3.",
-            "最小公倍數 = 30；最大公因數 = 3。"
+            "6 ÷ 3 = 2, 15 ÷ 3 = 5. 2 and 5 share only 1. L.C.M. = 3 × 2 × 5 = 30. H.C.F. = 3.",
+            "6 ÷ 3 = 2, 15 ÷ 3 = 5。2 和 5 的公因數只有 1。最小公倍數 = 3 × 2 × 5 = 30。最大公因數 = 3。"
           ],
           "type": "fields",
           "fields": [
@@ -1247,12 +1247,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.4",
           "kind": "ladder",
           "hint": [
-            "Keep your ladder steps. Stop when 1 is the only common factor.",
-            "保留短除法步驟，直到公因數只有1。"
+            "Look for a number above 1 that divides both 7 and 9. Stop when none works. Include the bottom pair only for the L.C.M.",
+            "找出大於 1 又能同時整除 7 和 9 的數。找不到就停。只有求最小公倍數時才要乘最下方的兩數。"
           ],
           "feedback": [
-            "L.C.M. = 63; H.C.F. = 1.",
-            "最小公倍數 = 63；最大公因數 = 1。"
+            "7 and 9 share only 1. L.C.M. = 7 × 9 = 63. H.C.F. = 1.",
+            "7 和 9 的公因數只有 1。最小公倍數 = 7 × 9 = 63。最大公因數 = 1。"
           ],
           "type": "fields",
           "fields": [
@@ -1280,12 +1280,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.4",
           "kind": "ladder",
           "hint": [
-            "Keep your ladder steps. Stop when 1 is the only common factor.",
-            "保留短除法步驟，直到公因數只有1。"
+            "Look for a number above 1 that divides both 5 and 8. Stop when none works. Include the bottom pair only for the L.C.M.",
+            "找出大於 1 又能同時整除 5 和 8 的數。找不到就停。只有求最小公倍數時才要乘最下方的兩數。"
           ],
           "feedback": [
-            "L.C.M. = 40; H.C.F. = 1.",
-            "最小公倍數 = 40；最大公因數 = 1。"
+            "5 and 8 share only 1. L.C.M. = 5 × 8 = 40. H.C.F. = 1.",
+            "5 和 8 的公因數只有 1。最小公倍數 = 5 × 8 = 40。最大公因數 = 1。"
           ],
           "type": "fields",
           "fields": [
@@ -1457,12 +1457,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.2",
           "kind": "compare",
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "List the times after now for each bell, jumping 15 minutes for one and 20 for the other. Where do they first match?",
+            "從現在起，一個鐘每隔 15 分鐘響，另一個每隔 20 分鐘響。列出兩排時間，第一次相同的是哪個？"
           ],
           "feedback": [
-            "The first shared time is 60 minutes: the L.C.M.",
-            "首次共同時間是60分鐘，即最小公倍數。"
+            "Multiples of 20 start with 20, 40, 60. The first also divisible by 15 is 60 (15 × 4). Both ring again after 60 minutes.",
+            "20 的倍數依次有 20, 40, 60。第一個也能被 15 整除的是 60（15 × 4）。兩個鐘在 60 分鐘後再次同時響。"
           ],
           "type": "number",
           "context": "bells",
@@ -1481,12 +1481,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.2",
           "kind": "compare",
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Try a piece length that divides both 6 cm and 15 cm exactly. Can you find a longer one?",
+            "試找一個長度，讓 6 厘米和 15 厘米的絲帶都剛好剪完。還有更長的嗎？"
           ],
           "feedback": [
-            "3 cm divides both lengths exactly: the H.C.F.",
-            "3厘米能整除兩個長度，即最大公因數。"
+            "Factors of 6 are 1, 2, 3, 6. Factors of 15 are 1, 3, 5, 15. Common factors are 1, 3. The longest piece is 3 cm, giving 2 and 5 pieces.",
+            "6 的因數有 1, 2, 3, 6。15 的因數有 1, 3, 5, 15。公因數有 1, 3。最長每段 3 厘米，分別剪成 2 段和 5 段。"
           ],
           "type": "number",
           "context": "ribbon",
@@ -1507,12 +1507,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.2",
           "kind": "compare",
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Count up in 9s. Check each number by dividing by 7. Look for the first exact division.",
+            "從 9 開始，每次加 9，找出第一個能被 7 整除的數。"
           ],
           "feedback": [
-            "No. 63 is a smaller common multiple and is the L.C.M.",
-            "不是。63是較小的公倍數，也是最小公倍數。"
+            "Multiples of 9 start with 9, 18, 27, 36, 45, 54, 63. The first also divisible by 7 is 63 (7 × 9). Since 63 < 126, 126 is not the least.",
+            "9 的倍數依次有 9, 18, 27, 36, 45, 54, 63。第一個也能被 7 整除的是 63（7 × 9）。63 < 126，所以 126 不是最小的公倍數。"
           ],
           "type": "choice",
           "context": "claim",
@@ -1547,12 +1547,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.2",
           "kind": "compare",
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "List the times after now for each bell, jumping 5 minutes for one and 8 for the other. Where do they first match?",
+            "從現在起，一個鐘每隔 5 分鐘響，另一個每隔 8 分鐘響。列出兩排時間，第一次相同的是哪個？"
           ],
           "feedback": [
-            "The first shared time is 40 minutes: the L.C.M.",
-            "首次共同時間是40分鐘，即最小公倍數。"
+            "Multiples of 8 start with 8, 16, 24, 32, 40. The first also divisible by 5 is 40 (5 × 8). Both ring again after 40 minutes.",
+            "8 的倍數依次有 8, 16, 24, 32, 40。第一個也能被 5 整除的是 40（5 × 8）。兩個鐘在 40 分鐘後再次同時響。"
           ],
           "type": "number",
           "context": "bells",
@@ -1571,12 +1571,12 @@ window.MathQuizP4CommonData={
           "objective": "4N4.2",
           "kind": "compare",
           "hint": [
-            "List multiples for the L.C.M.; list factors for the H.C.F.",
-            "求最小公倍數列倍數；求最大公因數列因數。"
+            "Try a piece length that divides both 4 cm and 12 cm exactly. Can you find a longer one?",
+            "試找一個長度，讓 4 厘米和 12 厘米的絲帶都剛好剪完。還有更長的嗎？"
           ],
           "feedback": [
-            "4 cm divides both lengths exactly: the H.C.F.",
-            "4厘米能整除兩個長度，即最大公因數。"
+            "Factors of 4 are 1, 2, 4. Factors of 12 are 1, 2, 3, 4, 6, 12. Common factors are 1, 2, 4. The longest piece is 4 cm, giving 1 and 3 pieces.",
+            "4 的因數有 1, 2, 4。12 的因數有 1, 2, 3, 4, 6, 12。公因數有 1, 2, 4。最長每段 4 厘米，分別剪成 1 段和 3 段。"
           ],
           "type": "number",
           "context": "ribbon",
@@ -1723,12 +1723,12 @@ window.MathQuizP4CommonData={
       "objective": "4N4.1",
       "kind": "multiples",
       "hint": [
-        "Find the first shared multiple. Keep counting in that step.",
-        "找第一個公倍數，再按這個步距繼續數。"
+        "Find where counting in 10s and counting in 14s first meet after 0. Repeat that jump.",
+        "分別由 0 開始每次加 10 和每次加 14，找出首次相遇的正數，再按這個間距往下數。"
       ],
       "feedback": [
-        "70, 140, 210. They are multiples of the L.C.M., 70.",
-        "70、140、210，它們都是最小公倍數70的倍數。"
+        "Multiples of 14 start with 14, 28, 42, 56, 70. The first also divisible by 10 is 70 (10 × 7). Add 70 each time to get 70, 140, 210.",
+        "14 的倍數依次有 14, 28, 42, 56, 70。第一個也能被 10 整除的是 70（10 × 7）。每次加 70，得到 70, 140, 210。"
       ],
       "type": "fields",
       "fields": [
@@ -1760,12 +1760,12 @@ window.MathQuizP4CommonData={
       "objective": "4N4.1",
       "kind": "multiples",
       "hint": [
-        "Find the first shared multiple. Keep counting in that step.",
-        "找第一個公倍數，再按這個步距繼續數。"
+        "Find where counting in 9s and counting in 15s first meet after 0. Repeat that jump.",
+        "分別由 0 開始每次加 9 和每次加 15，找出首次相遇的正數，再按這個間距往下數。"
       ],
       "feedback": [
-        "45, 90, 135. They are multiples of the L.C.M., 45.",
-        "45、90、135，它們都是最小公倍數45的倍數。"
+        "Multiples of 15 start with 15, 30, 45. The first also divisible by 9 is 45 (9 × 5). Add 45 each time to get 45, 90, 135.",
+        "15 的倍數依次有 15, 30, 45。第一個也能被 9 整除的是 45（9 × 5）。每次加 45，得到 45, 90, 135。"
       ],
       "type": "fields",
       "fields": [
@@ -1797,12 +1797,12 @@ window.MathQuizP4CommonData={
       "objective": "4N4.1",
       "kind": "factors",
       "hint": [
-        "List all factors of each number. Keep those in both lists.",
-        "列出兩個數的所有因數，找兩表都有的數。"
+        "Find the factor pairs of 16 and of 24. Circle numbers in both lists.",
+        "分別找出 16 和 24 的因數對，圈出兩表都有的數。"
       ],
       "feedback": [
-        "All common factors: 1, 2, 4, 8.",
-        "所有公因數：1、2、4、8。"
+        "Factors of 16 are 1, 2, 4, 8, 16. Factors of 24 are 1, 2, 3, 4, 6, 8, 12, 24. Common factors are 1, 2, 4, 8.",
+        "16 的因數有 1, 2, 4, 8, 16。24 的因數有 1, 2, 3, 4, 6, 8, 12, 24。公因數有 1, 2, 4, 8。"
       ],
       "type": "factorlist",
       "prompt": [
@@ -1820,12 +1820,12 @@ window.MathQuizP4CommonData={
       "objective": "4N4.1",
       "kind": "factors",
       "hint": [
-        "List all factors of each number. Keep those in both lists.",
-        "列出兩個數的所有因數，找兩表都有的數。"
+        "Find the factor pairs of 18 and of 30. Circle numbers in both lists.",
+        "分別找出 18 和 30 的因數對，圈出兩表都有的數。"
       ],
       "feedback": [
-        "All common factors: 1, 2, 3, 6.",
-        "所有公因數：1、2、3、6。"
+        "Factors of 18 are 1, 2, 3, 6, 9, 18. Factors of 30 are 1, 2, 3, 5, 6, 10, 15, 30. Common factors are 1, 2, 3, 6.",
+        "18 的因數有 1, 2, 3, 6, 9, 18。30 的因數有 1, 2, 3, 5, 6, 10, 15, 30。公因數有 1, 2, 3, 6。"
       ],
       "type": "factorlist",
       "prompt": [
@@ -1843,12 +1843,12 @@ window.MathQuizP4CommonData={
       "objective": "4N4.3",
       "kind": "lcm",
       "hint": [
-        "List multiples for the L.C.M.; list factors for the H.C.F.",
-        "求最小公倍數列倍數；求最大公因數列因數。"
+        "Count up in 21s. Check each number by dividing by 14. Look for the first exact division.",
+        "從 21 開始，每次加 21，找出第一個能被 14 整除的數。"
       ],
       "feedback": [
-        "L.C.M. = 42; H.C.F. = 7.",
-        "最小公倍數 = 42；最大公因數 = 7。"
+        "Multiples of 21 start with 21, 42. The first also divisible by 14 is 42 (14 × 3).",
+        "21 的倍數依次有 21, 42。第一個也能被 14 整除的是 42（14 × 3）。"
       ],
       "type": "number",
       "prompt": [
@@ -1866,12 +1866,12 @@ window.MathQuizP4CommonData={
       "objective": "4N4.3",
       "kind": "lcm",
       "hint": [
-        "List multiples for the L.C.M.; list factors for the H.C.F.",
-        "求最小公倍數列倍數；求最大公因數列因數。"
+        "Count up in 16s. Check each number by dividing by 9. Look for the first exact division.",
+        "從 16 開始，每次加 16，找出第一個能被 9 整除的數。"
       ],
       "feedback": [
-        "L.C.M. = 144; H.C.F. = 1.",
-        "最小公倍數 = 144；最大公因數 = 1。"
+        "Multiples of 16 start with 16, 32, 48, 64, 80, 96, 112, 128, 144. The first also divisible by 9 is 144 (9 × 16).",
+        "16 的倍數依次有 16, 32, 48, 64, 80, 96, 112, 128, 144。第一個也能被 9 整除的是 144（9 × 16）。"
       ],
       "type": "number",
       "prompt": [
@@ -1889,12 +1889,12 @@ window.MathQuizP4CommonData={
       "objective": "4N4.3",
       "kind": "hcf",
       "hint": [
-        "List multiples for the L.C.M.; list factors for the H.C.F.",
-        "求最小公倍數列倍數；求最大公因數列因數。"
+        "Find the factor pairs of 20 and of 30. Circle numbers in both lists.",
+        "分別找出 20 和 30 的因數對，圈出兩表都有的數。"
       ],
       "feedback": [
-        "L.C.M. = 60; H.C.F. = 10.",
-        "最小公倍數 = 60；最大公因數 = 10。"
+        "Factors of 20 are 1, 2, 4, 5, 10, 20. Factors of 30 are 1, 2, 3, 5, 6, 10, 15, 30. Common factors are 1, 2, 5, 10. The greatest is 10.",
+        "20 的因數有 1, 2, 4, 5, 10, 20。30 的因數有 1, 2, 3, 5, 6, 10, 15, 30。公因數有 1, 2, 5, 10。最大的是 10。"
       ],
       "type": "number",
       "prompt": [
@@ -1912,12 +1912,12 @@ window.MathQuizP4CommonData={
       "objective": "4N4.3",
       "kind": "hcf",
       "hint": [
-        "List multiples for the L.C.M.; list factors for the H.C.F.",
-        "求最小公倍數列倍數；求最大公因數列因數。"
+        "Find the factor pairs of 21 and of 28. Circle numbers in both lists.",
+        "分別找出 21 和 28 的因數對，圈出兩表都有的數。"
       ],
       "feedback": [
-        "L.C.M. = 84; H.C.F. = 7.",
-        "最小公倍數 = 84；最大公因數 = 7。"
+        "Factors of 21 are 1, 3, 7, 21. Factors of 28 are 1, 2, 4, 7, 14, 28. Common factors are 1, 7. The greatest is 7.",
+        "21 的因數有 1, 3, 7, 21。28 的因數有 1, 2, 4, 7, 14, 28。公因數有 1, 7。最大的是 7。"
       ],
       "type": "number",
       "prompt": [
@@ -1935,12 +1935,12 @@ window.MathQuizP4CommonData={
       "objective": "4N4.4",
       "kind": "ladder",
       "hint": [
-        "Keep your ladder steps. Stop when 1 is the only common factor.",
-        "保留短除法步驟，直到公因數只有1。"
+        "Look for a number above 1 that divides both 18 and 24. Stop when none works. Include the bottom pair only for the L.C.M.",
+        "找出大於 1 又能同時整除 18 和 24 的數。找不到就停。只有求最小公倍數時才要乘最下方的兩數。"
       ],
       "feedback": [
-        "L.C.M. = 72; H.C.F. = 6.",
-        "最小公倍數 = 72；最大公因數 = 6。"
+        "18 ÷ 2 = 9, 24 ÷ 2 = 12. 9 ÷ 3 = 3, 12 ÷ 3 = 4. 3 and 4 share only 1. L.C.M. = 2 × 3 × 3 × 4 = 72. H.C.F. = 2 × 3 = 6.",
+        "18 ÷ 2 = 9, 24 ÷ 2 = 12。9 ÷ 3 = 3, 12 ÷ 3 = 4。3 和 4 的公因數只有 1。最小公倍數 = 2 × 3 × 3 × 4 = 72。最大公因數 = 2 × 3 = 6。"
       ],
       "type": "fields",
       "fields": [
@@ -1968,12 +1968,12 @@ window.MathQuizP4CommonData={
       "objective": "4N4.4",
       "kind": "ladder",
       "hint": [
-        "Keep your ladder steps. Stop when 1 is the only common factor.",
-        "保留短除法步驟，直到公因數只有1。"
+        "Look for a number above 1 that divides both 25 and 35. Stop when none works. Include the bottom pair only for the L.C.M.",
+        "找出大於 1 又能同時整除 25 和 35 的數。找不到就停。只有求最小公倍數時才要乘最下方的兩數。"
       ],
       "feedback": [
-        "L.C.M. = 175; H.C.F. = 5.",
-        "最小公倍數 = 175；最大公因數 = 5。"
+        "25 ÷ 5 = 5, 35 ÷ 5 = 7. 5 and 7 share only 1. L.C.M. = 5 × 5 × 7 = 175. H.C.F. = 5.",
+        "25 ÷ 5 = 5, 35 ÷ 5 = 7。5 和 7 的公因數只有 1。最小公倍數 = 5 × 5 × 7 = 175。最大公因數 = 5。"
       ],
       "type": "fields",
       "fields": [
@@ -2001,12 +2001,12 @@ window.MathQuizP4CommonData={
       "objective": "4N4.2",
       "kind": "compare",
       "hint": [
-        "List multiples for the L.C.M.; list factors for the H.C.F.",
-        "求最小公倍數列倍數；求最大公因數列因數。"
+        "List the times after now for each bell, jumping 10 minutes for one and 15 for the other. Where do they first match?",
+        "從現在起，一個鐘每隔 10 分鐘響，另一個每隔 15 分鐘響。列出兩排時間，第一次相同的是哪個？"
       ],
       "feedback": [
-        "The first shared time is 30 minutes: the L.C.M.",
-        "首次共同時間是30分鐘，即最小公倍數。"
+        "Multiples of 15 start with 15, 30. The first also divisible by 10 is 30 (10 × 3). Both ring again after 30 minutes.",
+        "15 的倍數依次有 15, 30。第一個也能被 10 整除的是 30（10 × 3）。兩個鐘在 30 分鐘後再次同時響。"
       ],
       "type": "number",
       "context": "bells",
@@ -2025,12 +2025,12 @@ window.MathQuizP4CommonData={
       "objective": "4N4.2",
       "kind": "compare",
       "hint": [
-        "List multiples for the L.C.M.; list factors for the H.C.F.",
-        "求最小公倍數列倍數；求最大公因數列因數。"
+        "Try a piece length that divides both 24 cm and 36 cm exactly. Can you find a longer one?",
+        "試找一個長度，讓 24 厘米和 36 厘米的絲帶都剛好剪完。還有更長的嗎？"
       ],
       "feedback": [
-        "12 cm divides both lengths exactly: the H.C.F.",
-        "12厘米能整除兩個長度，即最大公因數。"
+        "Factors of 24 are 1, 2, 3, 4, 6, 8, 12, 24. Factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18, 36. Common factors are 1, 2, 3, 4, 6, 12. The longest piece is 12 cm, giving 2 and 3 pieces.",
+        "24 的因數有 1, 2, 3, 4, 6, 8, 12, 24。36 的因數有 1, 2, 3, 4, 6, 9, 12, 18, 36。公因數有 1, 2, 3, 4, 6, 12。最長每段 12 厘米，分別剪成 2 段和 3 段。"
       ],
       "type": "number",
       "context": "ribbon",

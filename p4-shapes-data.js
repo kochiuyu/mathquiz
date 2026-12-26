@@ -58,12 +58,12 @@ window.MathQuizP4ShapesData={
             "這是菱形嗎？"
           ],
           "feedback": [
-            "Check all four sides. A square also counts.",
-            "檢查四條邊，正方形也是菱形。"
+            "Each side measures 4, so this is a rhombus. Its four right angles also make it a square.",
+            "四條邊的長度都是4，所以是菱形。它還有四個直角，所以也是正方形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Start at one side. Compare its length with each of the other three.",
+            "選一條邊，把它的長度跟其餘三條邊逐一比較。"
           ],
           "options": [
             [
@@ -117,12 +117,12 @@ window.MathQuizP4ShapesData={
             "這是菱形嗎？"
           ],
           "feedback": [
-            "Check all four sides. A square also counts.",
-            "檢查四條邊，正方形也是菱形。"
+            "Each side measures 5, so this is a rhombus. Its four right angles also make it a square.",
+            "四條邊的長度都是5，所以是菱形。它還有四個直角，所以也是正方形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Start at one side. Compare its length with each of the other three.",
+            "選一條邊，把它的長度跟其餘三條邊逐一比較。"
           ],
           "options": [
             [
@@ -178,12 +178,12 @@ window.MathQuizP4ShapesData={
             "這是菱形嗎？"
           ],
           "feedback": [
-            "Check all four sides. A square also counts.",
-            "檢查四條邊，正方形也是菱形。"
+            "Each side measures 5, so this is a rhombus. A rhombus need not have right angles.",
+            "四條邊的長度都是5，所以是菱形。菱形不一定有直角。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Start at one side. Compare its length with each of the other three.",
+            "選一條邊，把它的長度跟其餘三條邊逐一比較。"
           ],
           "options": [
             [
@@ -237,12 +237,12 @@ window.MathQuizP4ShapesData={
             "這是菱形嗎？"
           ],
           "feedback": [
-            "Check all four sides. A square also counts.",
-            "檢查四條邊，正方形也是菱形。"
+            "Each side measures 5, so this is a rhombus. A rhombus need not have right angles.",
+            "四條邊的長度都是5，所以是菱形。菱形不一定有直角。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Start at one side. Compare its length with each of the other three.",
+            "選一條邊，把它的長度跟其餘三條邊逐一比較。"
           ],
           "options": [
             [
@@ -296,12 +296,12 @@ window.MathQuizP4ShapesData={
             "這是菱形嗎？"
           ],
           "feedback": [
-            "Check all four sides. A square also counts.",
-            "檢查四條邊，正方形也是菱形。"
+            "Two sides meeting at a corner measure 12 and 6. A rhombus needs four equal sides.",
+            "兩條鄰邊的長度分別是12和6，不相等。菱形的四條邊必須等長。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Compare two sides that meet at a corner.",
+            "比較在同一頂點相接的兩條邊。"
           ],
           "options": [
             [
@@ -775,12 +775,12 @@ window.MathQuizP4ShapesData={
             "有多少對平行的對邊？"
           ],
           "feedback": [
-            "Both pairs of opposite sides are parallel.",
-            "兩對對邊都互相平行。"
+            "Each side runs in the same direction as the side opposite it. Count each pair once to get 2 parallel pairs.",
+            "每條邊都跟它的對邊平行。每對只數一次，共有兩對平行的對邊。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Trace one side and the side across from it. Would they meet if extended? Repeat for the other pair.",
+            "沿着一條邊和它的對邊看。把兩邊延長會相交嗎？再看另一對。"
           ],
           "options": [
             [
@@ -841,12 +841,12 @@ window.MathQuizP4ShapesData={
             "這個菱形有四個直角嗎？"
           ],
           "feedback": [
-            "Some rhombuses are squares. Others have no right angles.",
-            "有些菱形是正方形，其他菱形沒有直角。"
+            "All four corners have right-angle marks. This rhombus is also a square.",
+            "四個角都有直角記號。這個菱形也是正方形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Look for a small square mark at each corner. It marks a right angle.",
+            "逐個角找小方格記號。它代表直角。"
           ],
           "options": [
             [
@@ -902,12 +902,12 @@ window.MathQuizP4ShapesData={
             "轉動後，仍是菱形嗎？"
           ],
           "feedback": [
-            "Turning keeps side lengths and parallel sides unchanged.",
-            "轉動不改變邊長及平行關係。"
+            "Yes. Each side stays 5 units long as the shape turns. The four sides are still equal.",
+            "是。旋轉後每條邊仍長5個單位，四邊仍然等長，所以仍是菱形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Imagine turning a paper cut-out. Would any edge get longer?",
+            "想像把紙形轉一轉，會有哪條邊變長嗎？"
           ],
           "turn": true,
           "options": [
@@ -962,12 +962,12 @@ window.MathQuizP4ShapesData={
             "有多少對平行的對邊？"
           ],
           "feedback": [
-            "Both pairs of opposite sides are parallel.",
-            "兩對對邊都互相平行。"
+            "Each side runs in the same direction as the side opposite it. Count each pair once to get 2 parallel pairs.",
+            "每條邊都跟它的對邊平行。每對只數一次，共有兩對平行的對邊。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Trace one side and the side across from it. Would they meet if extended? Repeat for the other pair.",
+            "沿着一條邊和它的對邊看。把兩邊延長會相交嗎？再看另一對。"
           ],
           "options": [
             [
@@ -1028,12 +1028,12 @@ window.MathQuizP4ShapesData={
             "這個菱形有四個直角嗎？"
           ],
           "feedback": [
-            "Some rhombuses are squares. Others have no right angles.",
-            "有些菱形是正方形，其他菱形沒有直角。"
+            "There are two sharp angles and two wide angles. None is a right angle.",
+            "這個菱形有兩個銳角和兩個鈍角，沒有直角。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Look for a small square mark at each corner. It marks a right angle.",
+            "逐個角找小方格記號。它代表直角。"
           ],
           "options": [
             [
@@ -1089,12 +1089,12 @@ window.MathQuizP4ShapesData={
             "轉動後，仍是菱形嗎？"
           ],
           "feedback": [
-            "Turning keeps side lengths and parallel sides unchanged.",
-            "轉動不改變邊長及平行關係。"
+            "Yes. Each side stays 8 units long as the shape turns. The four sides are still equal.",
+            "是。旋轉後每條邊仍長8個單位，四邊仍然等長，所以仍是菱形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Imagine turning a paper cut-out. Would any edge get longer?",
+            "想像把紙形轉一轉，會有哪條邊變長嗎？"
           ],
           "turn": true,
           "options": [
@@ -1149,12 +1149,12 @@ window.MathQuizP4ShapesData={
             "有多少對平行的對邊？"
           ],
           "feedback": [
-            "Both pairs of opposite sides are parallel.",
-            "兩對對邊都互相平行。"
+            "Each side runs in the same direction as the side opposite it. Count each pair once to get 2 parallel pairs.",
+            "每條邊都跟它的對邊平行。每對只數一次，共有兩對平行的對邊。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Trace one side and the side across from it. Would they meet if extended? Repeat for the other pair.",
+            "沿着一條邊和它的對邊看。把兩邊延長會相交嗎？再看另一對。"
           ],
           "options": [
             [
@@ -1215,12 +1215,12 @@ window.MathQuizP4ShapesData={
             "這個菱形有四個直角嗎？"
           ],
           "feedback": [
-            "Some rhombuses are squares. Others have no right angles.",
-            "有些菱形是正方形，其他菱形沒有直角。"
+            "All four corners have right-angle marks. This rhombus is also a square.",
+            "四個角都有直角記號。這個菱形也是正方形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Look for a small square mark at each corner. It marks a right angle.",
+            "逐個角找小方格記號。它代表直角。"
           ],
           "options": [
             [
@@ -1276,12 +1276,12 @@ window.MathQuizP4ShapesData={
             "轉動後，仍是菱形嗎？"
           ],
           "feedback": [
-            "Turning keeps side lengths and parallel sides unchanged.",
-            "轉動不改變邊長及平行關係。"
+            "Yes. Each side stays 5 units long as the shape turns. The four sides are still equal.",
+            "是。旋轉後每條邊仍長5個單位，四邊仍然等長，所以仍是菱形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Imagine turning a paper cut-out. Would any edge get longer?",
+            "想像把紙形轉一轉，會有哪條邊變長嗎？"
           ],
           "turn": true,
           "options": [
@@ -1336,12 +1336,12 @@ window.MathQuizP4ShapesData={
             "有多少對平行的對邊？"
           ],
           "feedback": [
-            "Both pairs of opposite sides are parallel.",
-            "兩對對邊都互相平行。"
+            "Each side runs in the same direction as the side opposite it. Count each pair once to get 2 parallel pairs.",
+            "每條邊都跟它的對邊平行。每對只數一次，共有兩對平行的對邊。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Trace one side and the side across from it. Would they meet if extended? Repeat for the other pair.",
+            "沿着一條邊和它的對邊看。把兩邊延長會相交嗎？再看另一對。"
           ],
           "options": [
             [
@@ -1402,12 +1402,12 @@ window.MathQuizP4ShapesData={
             "這個菱形有四個直角嗎？"
           ],
           "feedback": [
-            "Some rhombuses are squares. Others have no right angles.",
-            "有些菱形是正方形，其他菱形沒有直角。"
+            "There are two sharp angles and two wide angles. None is a right angle.",
+            "這個菱形有兩個銳角和兩個鈍角，沒有直角。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Look for a small square mark at each corner. It marks a right angle.",
+            "逐個角找小方格記號。它代表直角。"
           ],
           "options": [
             [
@@ -1482,12 +1482,12 @@ window.MathQuizP4ShapesData={
             "哪一點可完成菱形？"
           ],
           "feedback": [
-            "Join A–B–C–D–A. Check all four sides.",
-            "依次連接A–B–C–D–A，再檢查四邊等長。"
+            "From B to C, move two spaces up. From A this lands on P. Join P to A and C to make four equal sides.",
+            "從 B 到 C 要向上兩格。從 A 照樣走便到 P。把 P 分別和 A、C 連起來，四條邊便等長。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Count the steps from B to C. Copy that move from A, keeping the same direction.",
+            "從 B 到 C 要怎樣走？從 A 起步，照相同方向走相同格數。"
           ],
           "candidates": [
             {
@@ -1572,12 +1572,12 @@ window.MathQuizP4ShapesData={
             "哪一點可完成菱形？"
           ],
           "feedback": [
-            "Join A–B–C–D–A. Check all four sides.",
-            "依次連接A–B–C–D–A，再檢查四邊等長。"
+            "From B to C, move one space right and two up. From A this lands on R. Join R to A and C to make four equal sides.",
+            "從 B 到 C 要向右一格，再向上兩格。從 A 照樣走便到 R。把 R 分別和 A、C 連起來，四條邊便等長。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Count the steps from B to C. Copy that move from A, keeping the same direction.",
+            "從 B 到 C 要怎樣走？從 A 起步，照相同方向走相同格數。"
           ],
           "candidates": [
             {
@@ -1664,12 +1664,12 @@ window.MathQuizP4ShapesData={
             "哪一點可完成菱形？"
           ],
           "feedback": [
-            "Join A–B–C–D–A. Check all four sides.",
-            "依次連接A–B–C–D–A，再檢查四邊等長。"
+            "From B to C, move one space right and two up. The same move from A lands on Q. Join Q to A and C. All four sides are equal.",
+            "從 B 到 C 要向右一格，再向上兩格。從 A 照樣移動，便到達 Q。把 Q 分別連到 A 和 C，四條邊都一樣長。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Trace the move from B to C on the grid. Start at A and repeat that move.",
+            "在點格紙上看看從 B 到 C 怎樣移動。從 A 出發，照樣移動。"
           ],
           "candidates": [
             {
@@ -1754,12 +1754,12 @@ window.MathQuizP4ShapesData={
             "哪一點可完成菱形？"
           ],
           "feedback": [
-            "Join A–B–C–D–A. Check all four sides.",
-            "依次連接A–B–C–D–A，再檢查四邊等長。"
+            "From B to C, move one space left and two up. The same move from A lands on P. Join P to A and C. All four sides are equal.",
+            "從 B 到 C 要向左一格，再向上兩格。從 A 照樣移動，便到達 P。把 P 分別連到 A 和 C，四條邊都一樣長。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Trace the move from B to C on the grid. Start at A and repeat that move.",
+            "在點格紙上看看從 B 到 C 怎樣移動。從 A 出發，照樣移動。"
           ],
           "candidates": [
             {
@@ -1844,12 +1844,12 @@ window.MathQuizP4ShapesData={
             "哪一點可完成菱形？"
           ],
           "feedback": [
-            "Join A–B–C–D–A. Check all four sides.",
-            "依次連接A–B–C–D–A，再檢查四邊等長。"
+            "From B to C, move two spaces up. The same move from A lands on R. Join R to A and C. All four sides are equal.",
+            "從 B 到 C 要向上兩格。從 A 照樣移動，便到達 R。把 R 分別連到 A 和 C，四條邊都一樣長。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Trace the move from B to C on the grid. Start at A and repeat that move.",
+            "在點格紙上看看從 B 到 C 怎樣移動。從 A 出發，照樣移動。"
           ],
           "candidates": [
             {
@@ -1936,12 +1936,12 @@ window.MathQuizP4ShapesData={
             "哪一點可完成菱形？"
           ],
           "feedback": [
-            "Join A–B–C–D–A. Check all four sides.",
-            "依次連接A–B–C–D–A，再檢查四邊等長。"
+            "From B to C, move one space left and two up. From A this lands on Q. Join Q to A and C to make four equal sides.",
+            "從 B 到 C 要向左一格，再向上兩格。從 A 照樣走便到 Q。把 Q 分別和 A、C 連起來，四條邊便等長。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Count the steps from B to C. Copy that move from A, keeping the same direction.",
+            "從 B 到 C 要怎樣走？從 A 起步，照相同方向走相同格數。"
           ],
           "candidates": [
             {
@@ -2026,12 +2026,12 @@ window.MathQuizP4ShapesData={
             "哪一點可完成菱形？"
           ],
           "feedback": [
-            "Join A–B–C–D–A. Check all four sides.",
-            "依次連接A–B–C–D–A，再檢查四邊等長。"
+            "From B to C, move two spaces up. From A this lands on P. Join P to A and C to make four equal sides.",
+            "從 B 到 C 要向上兩格。從 A 照樣走便到 P。把 P 分別和 A、C 連起來，四條邊便等長。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Count the steps from B to C. Copy that move from A, keeping the same direction.",
+            "從 B 到 C 要怎樣走？從 A 起步，照相同方向走相同格數。"
           ],
           "candidates": [
             {
@@ -2116,12 +2116,12 @@ window.MathQuizP4ShapesData={
             "哪一點可完成菱形？"
           ],
           "feedback": [
-            "Join A–B–C–D–A. Check all four sides.",
-            "依次連接A–B–C–D–A，再檢查四邊等長。"
+            "From B to C, move one space left and two up. From A this lands on R. Join R to A and C to make four equal sides.",
+            "從 B 到 C 要向左一格，再向上兩格。從 A 照樣走便到 R。把 R 分別和 A、C 連起來，四條邊便等長。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Count the steps from B to C. Copy that move from A, keeping the same direction.",
+            "從 B 到 C 要怎樣走？從 A 起步，照相同方向走相同格數。"
           ],
           "candidates": [
             {
@@ -2208,12 +2208,12 @@ window.MathQuizP4ShapesData={
             "哪一點可完成菱形？"
           ],
           "feedback": [
-            "Join A–B–C–D–A. Check all four sides.",
-            "依次連接A–B–C–D–A，再檢查四邊等長。"
+            "From B to C, move one space left and two up. From A this lands on Q. Join Q to A and C to make four equal sides.",
+            "從 B 到 C 要向左一格，再向上兩格。從 A 照樣走便到 Q。把 Q 分別和 A、C 連起來，四條邊便等長。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Count the steps from B to C. Copy that move from A, keeping the same direction.",
+            "從 B 到 C 要怎樣走？從 A 起步，照相同方向走相同格數。"
           ],
           "candidates": [
             {
@@ -2298,12 +2298,12 @@ window.MathQuizP4ShapesData={
             "哪一點可完成菱形？"
           ],
           "feedback": [
-            "Join A–B–C–D–A. Check all four sides.",
-            "依次連接A–B–C–D–A，再檢查四邊等長。"
+            "From B to C, move one space right and two up. From A this lands on P. Join P to A and C to make four equal sides.",
+            "從 B 到 C 要向右一格，再向上兩格。從 A 照樣走便到 P。把 P 分別和 A、C 連起來，四條邊便等長。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Count the steps from B to C. Copy that move from A, keeping the same direction.",
+            "從 B 到 C 要怎樣走？從 A 起步，照相同方向走相同格數。"
           ],
           "candidates": [
             {
@@ -2388,12 +2388,12 @@ window.MathQuizP4ShapesData={
             "哪一點可完成菱形？"
           ],
           "feedback": [
-            "Join A–B–C–D–A. Check all four sides.",
-            "依次連接A–B–C–D–A，再檢查四邊等長。"
+            "From B to C, move two spaces up. From A this lands on R. Join R to A and C to make four equal sides.",
+            "從 B 到 C 要向上兩格。從 A 照樣走便到 R。把 R 分別和 A、C 連起來，四條邊便等長。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Count the steps from B to C. Copy that move from A, keeping the same direction.",
+            "從 B 到 C 要怎樣走？從 A 起步，照相同方向走相同格數。"
           ],
           "candidates": [
             {
@@ -2475,12 +2475,12 @@ window.MathQuizP4ShapesData={
             "三條紙條等長，第四條應多長？"
           ],
           "feedback": [
-            "Use four 3 cm strips. Join their ends into a non-crossed loop.",
-            "用四條3厘米的紙條，首尾連接，邊不可交叉。"
+            "A rhombus has four equal sides. The first three strips are each 3 cm, so the fourth must also be 3 cm.",
+            "菱形的四條邊等長。首三條紙條各長3厘米，所以第四條也要長3厘米。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "One strip makes one side. Compare the missing strip with strip A.",
+            "每條紙條做一條邊。想想第四條紙條跟紙條 A 的長度有甚麼關係。"
           ],
           "answerLabel": [
             "Strip length (cm)",
@@ -2506,12 +2506,12 @@ window.MathQuizP4ShapesData={
             "這些直紙條能製作菱形嗎？"
           ],
           "feedback": [
-            "Two equal pairs are not four equal sides.",
-            "兩對等長的邊，不等於四邊等長。"
+            "A and B are 4 cm each, but C and D are 5 cm each. A rhombus needs four equal lengths.",
+            "A 和 B 各長4厘米，C 和 D 各長5厘米。四條紙條不是全部等長，不能圍成菱形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Use one whole strip for each side. Compare A with B, C and D.",
+            "每條邊用一整條紙條。把 A 跟 B、C、D 逐一比較。"
           ],
           "answerLabel": [
             "Strip length (cm)",
@@ -2555,12 +2555,12 @@ window.MathQuizP4ShapesData={
             "這些直紙條能製作菱形嗎？"
           ],
           "feedback": [
-            "Join the four equal strips. A square is one possibility.",
-            "連接四條等長紙條，其中一種可能是正方形。"
+            "All four strips are 5 cm long. Join them end to end to make a rhombus.",
+            "四條紙條各長5厘米，首尾相接便可圍成菱形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Use one whole strip for each side. Compare A with B, C and D.",
+            "每條邊用一整條紙條。把 A 跟 B、C、D 逐一比較。"
           ],
           "answerLabel": [
             "Strip length (cm)",
@@ -2602,12 +2602,12 @@ window.MathQuizP4ShapesData={
             "三條紙條等長，第四條應多長？"
           ],
           "feedback": [
-            "Use four 6 cm strips. Join their ends into a non-crossed loop.",
-            "用四條6厘米的紙條，首尾連接，邊不可交叉。"
+            "A rhombus has four equal sides. The first three strips are each 6 cm, so the fourth must also be 6 cm.",
+            "菱形的四條邊等長。首三條紙條各長6厘米，所以第四條也要長6厘米。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "One strip makes one side. Compare the missing strip with strip A.",
+            "每條紙條做一條邊。想想第四條紙條跟紙條 A 的長度有甚麼關係。"
           ],
           "answerLabel": [
             "Strip length (cm)",
@@ -2633,12 +2633,12 @@ window.MathQuizP4ShapesData={
             "這些直紙條能製作菱形嗎？"
           ],
           "feedback": [
-            "Two equal pairs are not four equal sides.",
-            "兩對等長的邊，不等於四邊等長。"
+            "A and B are 7 cm each, but C and D are 8 cm each. A rhombus needs four equal lengths.",
+            "A 和 B 各長7厘米，C 和 D 各長8厘米。四條紙條不是全部等長，不能圍成菱形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Use one whole strip for each side. Compare A with B, C and D.",
+            "每條邊用一整條紙條。把 A 跟 B、C、D 逐一比較。"
           ],
           "answerLabel": [
             "Strip length (cm)",
@@ -2682,12 +2682,12 @@ window.MathQuizP4ShapesData={
             "這些直紙條能製作菱形嗎？"
           ],
           "feedback": [
-            "Join the four equal strips. A square is one possibility.",
-            "連接四條等長紙條，其中一種可能是正方形。"
+            "All four strips are 8 cm long. Join them end to end to make a rhombus.",
+            "四條紙條各長8厘米，首尾相接便可圍成菱形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Use one whole strip for each side. Compare A with B, C and D.",
+            "每條邊用一整條紙條。把 A 跟 B、C、D 逐一比較。"
           ],
           "answerLabel": [
             "Strip length (cm)",
@@ -2729,12 +2729,12 @@ window.MathQuizP4ShapesData={
             "三條紙條等長，第四條應多長？"
           ],
           "feedback": [
-            "Use four 9 cm strips. Join their ends into a non-crossed loop.",
-            "用四條9厘米的紙條，首尾連接，邊不可交叉。"
+            "A rhombus has four equal sides. The first three strips are each 9 cm, so the fourth must also be 9 cm.",
+            "菱形的四條邊等長。首三條紙條各長9厘米，所以第四條也要長9厘米。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "One strip makes one side. Compare the missing strip with strip A.",
+            "每條紙條做一條邊。想想第四條紙條跟紙條 A 的長度有甚麼關係。"
           ],
           "answerLabel": [
             "Strip length (cm)",
@@ -2760,12 +2760,12 @@ window.MathQuizP4ShapesData={
             "這些直紙條能製作菱形嗎？"
           ],
           "feedback": [
-            "Two equal pairs are not four equal sides.",
-            "兩對等長的邊，不等於四邊等長。"
+            "A and B are 10 cm each, but C and D are 11 cm each. A rhombus needs four equal lengths.",
+            "A 和 B 各長10厘米，C 和 D 各長11厘米。四條紙條不是全部等長，不能圍成菱形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Use one whole strip for each side. Compare A with B, C and D.",
+            "每條邊用一整條紙條。把 A 跟 B、C、D 逐一比較。"
           ],
           "answerLabel": [
             "Strip length (cm)",
@@ -2809,12 +2809,12 @@ window.MathQuizP4ShapesData={
             "這些直紙條能製作菱形嗎？"
           ],
           "feedback": [
-            "Join the four equal strips. A square is one possibility.",
-            "連接四條等長紙條，其中一種可能是正方形。"
+            "All four strips are 11 cm long. Join them end to end to make a rhombus.",
+            "四條紙條各長11厘米，首尾相接便可圍成菱形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Use one whole strip for each side. Compare A with B, C and D.",
+            "每條邊用一整條紙條。把 A 跟 B、C、D 逐一比較。"
           ],
           "answerLabel": [
             "Strip length (cm)",
@@ -2856,12 +2856,12 @@ window.MathQuizP4ShapesData={
             "三條紙條等長，第四條應多長？"
           ],
           "feedback": [
-            "Use four 12 cm strips. Join their ends into a non-crossed loop.",
-            "用四條12厘米的紙條，首尾連接，邊不可交叉。"
+            "A rhombus has four equal sides. The first three strips are each 12 cm, so the fourth must also be 12 cm.",
+            "菱形的四條邊等長。首三條紙條各長12厘米，所以第四條也要長12厘米。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "One strip makes one side. Compare the missing strip with strip A.",
+            "每條紙條做一條邊。想想第四條紙條跟紙條 A 的長度有甚麼關係。"
           ],
           "answerLabel": [
             "Strip length (cm)",
@@ -2887,12 +2887,12 @@ window.MathQuizP4ShapesData={
             "這些直紙條能製作菱形嗎？"
           ],
           "feedback": [
-            "Two equal pairs are not four equal sides.",
-            "兩對等長的邊，不等於四邊等長。"
+            "A and B are 13 cm each, but C and D are 14 cm each. A rhombus needs four equal lengths.",
+            "A 和 B 各長13厘米，C 和 D 各長14厘米。四條紙條不是全部等長，不能圍成菱形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Use one whole strip for each side. Compare A with B, C and D.",
+            "每條邊用一整條紙條。把 A 跟 B、C、D 逐一比較。"
           ],
           "answerLabel": [
             "Strip length (cm)",
@@ -2976,12 +2976,12 @@ window.MathQuizP4ShapesData={
             "選出所有適用的名稱。"
           ],
           "feedback": [
-            "Names can overlap: check sides, parallel pairs and right angles.",
-            "名稱可以重疊，檢查邊長、平行對邊及直角。"
+            "Four sides make a quadrilateral. Both opposite pairs are parallel, so it is a parallelogram. Four sides of length 4 make a rhombus. Four right angles make a rectangle. Together these make a square.",
+            "四條邊圍成四邊形。兩對對邊平行，所以是平行四邊形。四邊都長4，所以是菱形。四個角都是直角，所以是長方形。四邊等長又有四個直角，所以也是正方形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Check each name separately. Count sides, parallel pairs and right angles. Then compare lengths.",
+            "逐個名稱檢查。先數邊、平行的對邊和直角，再比較邊長。"
           ],
           "options": [
             [
@@ -3056,12 +3056,12 @@ window.MathQuizP4ShapesData={
             "選出所有適用的名稱。"
           ],
           "feedback": [
-            "Names can overlap: check sides, parallel pairs and right angles.",
-            "名稱可以重疊，檢查邊長、平行對邊及直角。"
+            "Four sides make a quadrilateral. Both opposite pairs are parallel, so it is a parallelogram. Four sides of length 5 make a rhombus. Four right angles make a rectangle. Together these make a square.",
+            "四條邊圍成四邊形。兩對對邊平行，所以是平行四邊形。四邊都長5，所以是菱形。四個角都是直角，所以是長方形。四邊等長又有四個直角，所以也是正方形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Check each name separately. Count sides, parallel pairs and right angles. Then compare lengths.",
+            "逐個名稱檢查。先數邊、平行的對邊和直角，再比較邊長。"
           ],
           "options": [
             [
@@ -3138,12 +3138,12 @@ window.MathQuizP4ShapesData={
             "選出所有適用的名稱。"
           ],
           "feedback": [
-            "Names can overlap: check sides, parallel pairs and right angles.",
-            "名稱可以重疊，檢查邊長、平行對邊及直角。"
+            "This quadrilateral has two pairs of parallel sides, so it is a parallelogram. All four sides measure 5, so it is a rhombus too. It has no right angles.",
+            "這個四邊形有兩對平行的對邊，所以是平行四邊形。四條邊都長5，所以也是菱形。它沒有直角。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Check each name separately. Count sides, parallel pairs and right angles. Then compare lengths.",
+            "逐個名稱檢查。先數邊、平行的對邊和直角，再比較邊長。"
           ],
           "options": [
             [
@@ -3218,12 +3218,12 @@ window.MathQuizP4ShapesData={
             "選出所有適用的名稱。"
           ],
           "feedback": [
-            "Names can overlap: check sides, parallel pairs and right angles.",
-            "名稱可以重疊，檢查邊長、平行對邊及直角。"
+            "This quadrilateral has two pairs of parallel sides, so it is a parallelogram. All four sides measure 5, so it is a rhombus too. It has no right angles.",
+            "這個四邊形有兩對平行的對邊，所以是平行四邊形。四條邊都長5，所以也是菱形。它沒有直角。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Check each name separately. Count sides, parallel pairs and right angles. Then compare lengths.",
+            "逐個名稱檢查。先數邊、平行的對邊和直角，再比較邊長。"
           ],
           "options": [
             [
@@ -3298,12 +3298,12 @@ window.MathQuizP4ShapesData={
             "選出所有適用的名稱。"
           ],
           "feedback": [
-            "Names can overlap: check sides, parallel pairs and right angles.",
-            "名稱可以重疊，檢查邊長、平行對邊及直角。"
+            "This quadrilateral has two pairs of parallel sides and four right angles. It is a parallelogram and a rectangle. The lengths 12 and 6 differ, so it cannot be a rhombus or square.",
+            "這個四邊形有兩對平行的對邊和四個直角，是平行四邊形，也是長方形。邊長12和6不相等，所以不是菱形或正方形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Check each name separately. Count sides, parallel pairs and right angles. Then compare lengths.",
+            "逐個名稱檢查。先數邊、平行的對邊和直角，再比較邊長。"
           ],
           "options": [
             [
@@ -3380,12 +3380,12 @@ window.MathQuizP4ShapesData={
             "選出所有適用的名稱。"
           ],
           "feedback": [
-            "Names can overlap: check sides, parallel pairs and right angles.",
-            "名稱可以重疊，檢查邊長、平行對邊及直角。"
+            "This quadrilateral has two pairs of parallel sides, so it is a parallelogram. Its sides measure 12 and 10 in turn and it has no right angles.",
+            "這個四邊形有兩對平行的對邊，所以是平行四邊形。邊長交替為12和10，沒有直角。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Check each name separately. Count sides, parallel pairs and right angles. Then compare lengths.",
+            "逐個名稱檢查。先數邊、平行的對邊和直角，再比較邊長。"
           ],
           "options": [
             [
@@ -3460,12 +3460,12 @@ window.MathQuizP4ShapesData={
             "選出所有適用的名稱。"
           ],
           "feedback": [
-            "Names can overlap: check sides, parallel pairs and right angles.",
-            "名稱可以重疊，檢查邊長、平行對邊及直角。"
+            "Only quadrilateral fits the list. It has four sides and no parallel sides. Every other name listed needs two parallel pairs.",
+            "在選項中，只有四邊形適用。它有四條邊，沒有平行的對邊。其餘選項都要有兩對平行的對邊。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Check each name separately. Count sides, parallel pairs and right angles. Then compare lengths.",
+            "逐個名稱檢查。先數邊、平行的對邊和直角，再比較邊長。"
           ],
           "options": [
             [
@@ -3540,12 +3540,12 @@ window.MathQuizP4ShapesData={
             "選出所有適用的名稱。"
           ],
           "feedback": [
-            "Names can overlap: check sides, parallel pairs and right angles.",
-            "名稱可以重疊，檢查邊長、平行對邊及直角。"
+            "Only quadrilateral fits the list. It has four sides and just one parallel pair. Every other name listed needs two parallel pairs.",
+            "在選項中，只有四邊形適用。它有四條邊，只有一對對邊平行。其餘選項都要有兩對平行的對邊。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Check each name separately. Count sides, parallel pairs and right angles. Then compare lengths.",
+            "逐個名稱檢查。先數邊、平行的對邊和直角，再比較邊長。"
           ],
           "options": [
             [
@@ -3622,12 +3622,12 @@ window.MathQuizP4ShapesData={
             "選出所有適用的名稱。"
           ],
           "feedback": [
-            "Names can overlap: check sides, parallel pairs and right angles.",
-            "名稱可以重疊，檢查邊長、平行對邊及直角。"
+            "Four sides make a quadrilateral. Both opposite pairs are parallel, so it is a parallelogram. Four sides of length 4 make a rhombus. Four right angles make a rectangle. Together these make a square.",
+            "四條邊圍成四邊形。兩對對邊平行，所以是平行四邊形。四邊都長4，所以是菱形。四個角都是直角，所以是長方形。四邊等長又有四個直角，所以也是正方形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Check each name separately. Count sides, parallel pairs and right angles. Then compare lengths.",
+            "逐個名稱檢查。先數邊、平行的對邊和直角，再比較邊長。"
           ],
           "options": [
             [
@@ -3702,12 +3702,12 @@ window.MathQuizP4ShapesData={
             "選出所有適用的名稱。"
           ],
           "feedback": [
-            "Names can overlap: check sides, parallel pairs and right angles.",
-            "名稱可以重疊，檢查邊長、平行對邊及直角。"
+            "Four sides make a quadrilateral. Both opposite pairs are parallel, so it is a parallelogram. Four sides of length 5 make a rhombus. Four right angles make a rectangle. Together these make a square.",
+            "四條邊圍成四邊形。兩對對邊平行，所以是平行四邊形。四邊都長5，所以是菱形。四個角都是直角，所以是長方形。四邊等長又有四個直角，所以也是正方形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Check each name separately. Count sides, parallel pairs and right angles. Then compare lengths.",
+            "逐個名稱檢查。先數邊、平行的對邊和直角，再比較邊長。"
           ],
           "options": [
             [
@@ -3782,12 +3782,12 @@ window.MathQuizP4ShapesData={
             "選出所有適用的名稱。"
           ],
           "feedback": [
-            "Names can overlap: check sides, parallel pairs and right angles.",
-            "名稱可以重疊，檢查邊長、平行對邊及直角。"
+            "This quadrilateral has two pairs of parallel sides, so it is a parallelogram. All four sides measure 5, so it is a rhombus too. It has no right angles.",
+            "這個四邊形有兩對平行的對邊，所以是平行四邊形。四條邊都長5，所以也是菱形。它沒有直角。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Check each name separately. Count sides, parallel pairs and right angles. Then compare lengths.",
+            "逐個名稱檢查。先數邊、平行的對邊和直角，再比較邊長。"
           ],
           "options": [
             [
@@ -3882,12 +3882,12 @@ window.MathQuizP4ShapesData={
             "這個說法一定正確嗎？"
           ],
           "feedback": [
-            "The properties of every square also meet the rhombus rule.",
-            "每個正方形的特性也符合菱形的定義。"
+            "Every square has four equal sides. That is enough for it to be a rhombus, even with right angles.",
+            "每個正方形都四邊等長，符合菱形的定義。有直角也可以是菱形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Which side lengths would you compare to test this claim?",
+            "要驗證這個說法，你會比較哪些邊的長度？"
           ],
           "claim": [
             "square",
@@ -3949,12 +3949,12 @@ window.MathQuizP4ShapesData={
             "這個說法一定正確嗎？"
           ],
           "feedback": [
-            "The properties of every square also meet the rectangle rule.",
-            "每個正方形的特性也符合長方形的定義。"
+            "Every square has four right angles. That makes it a rectangle, even when all its sides are equal.",
+            "每個正方形都有四個直角，符合長方形的定義。四邊等長也可以是長方形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Which corners would you check to test the rectangle rule?",
+            "要檢查是否符合長方形的定義，你會看哪些角？"
           ],
           "claim": [
             "square",
@@ -4018,12 +4018,12 @@ window.MathQuizP4ShapesData={
             "這個說法一定正確嗎？"
           ],
           "feedback": [
-            "The properties of every rhombus also meet the parallelogram rule.",
-            "每個菱形的特性也符合平行四邊形的定義。"
+            "Every rhombus has two pairs of parallel opposite sides. That is exactly what makes a quadrilateral a parallelogram.",
+            "每個菱形的兩對對邊都分別平行，符合平行四邊形的定義。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Think about both pairs of opposite sides. Which property must each pair have?",
+            "想想兩對對邊。每一對都必須有甚麼特性？"
           ],
           "claim": [
             "rhombus",
@@ -4085,12 +4085,12 @@ window.MathQuizP4ShapesData={
             "這個說法一定正確嗎？"
           ],
           "feedback": [
-            "The properties of every rectangle also meet the parallelogram rule.",
-            "每個長方形的特性也符合平行四邊形的定義。"
+            "Every rectangle has two pairs of parallel opposite sides. That is exactly what makes a quadrilateral a parallelogram.",
+            "每個長方形的兩對對邊都分別平行，符合平行四邊形的定義。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Think about both pairs of opposite sides. Which property must each pair have?",
+            "想想兩對對邊。每一對都必須有甚麼特性？"
           ],
           "claim": [
             "rectangle",
@@ -4173,12 +4173,12 @@ window.MathQuizP4ShapesData={
             "哪個圖形能推翻這個說法？"
           ],
           "feedback": [
-            "A is a rectangle, but not a square.",
-            "A是長方形，但不是正方形。"
+            "A has four right angles, so it is a rectangle. It has different side lengths (12 and 6), so it cannot be a square.",
+            "A 有四個直角，是長方形。它有兩種邊長（12和6），所以不是正方形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Look for a shape that fits the first name but fails the second test.",
+            "找出符合第一個名稱、卻不符合第二個名稱的圖形。"
           ],
           "claim": [
             "rectangle",
@@ -4263,12 +4263,12 @@ window.MathQuizP4ShapesData={
             "哪個圖形能推翻這個說法？"
           ],
           "feedback": [
-            "B is a rhombus, but not a rectangle.",
-            "B是菱形，但不是長方形。"
+            "B has four equal sides, so it is a rhombus. It has no right angles, so it cannot be a rectangle.",
+            "B 四邊等長，是菱形。它沒有直角，所以不是長方形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Look for a shape that fits the first name but fails the second test.",
+            "找出符合第一個名稱、卻不符合第二個名稱的圖形。"
           ],
           "claim": [
             "rhombus",
@@ -4351,12 +4351,12 @@ window.MathQuizP4ShapesData={
             "哪個圖形能推翻這個說法？"
           ],
           "feedback": [
-            "A is a parallelogram, but not a rhombus.",
-            "A是平行四邊形，但不是菱形。"
+            "A has two pairs of parallel sides, so it is a parallelogram. It has different side lengths (12 and 10), so it cannot be a rhombus.",
+            "A 有兩對平行的對邊，是平行四邊形。它有兩種邊長（12和10），所以不是菱形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Look for a shape that fits the first name but fails the second test.",
+            "找出符合第一個名稱、卻不符合第二個名稱的圖形。"
           ],
           "claim": [
             "parallelogram",
@@ -4439,12 +4439,12 @@ window.MathQuizP4ShapesData={
             "哪個圖形能推翻這個說法？"
           ],
           "feedback": [
-            "B is a parallelogram, but not a rectangle.",
-            "B是平行四邊形，但不是長方形。"
+            "B has two pairs of parallel sides, so it is a parallelogram. It has no right angles, so it cannot be a rectangle.",
+            "B 有兩對平行的對邊，是平行四邊形。它沒有直角，所以不是長方形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Look for a shape that fits the first name but fails the second test.",
+            "找出符合第一個名稱、卻不符合第二個名稱的圖形。"
           ],
           "claim": [
             "parallelogram",
@@ -4508,12 +4508,12 @@ window.MathQuizP4ShapesData={
             "這個說法一定正確嗎？"
           ],
           "feedback": [
-            "The properties of every square also meet the rhombus rule.",
-            "每個正方形的特性也符合菱形的定義。"
+            "Every square has four equal sides. That is enough for it to be a rhombus, even with right angles.",
+            "每個正方形都四邊等長，符合菱形的定義。有直角也可以是菱形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Which side lengths would you compare to test this claim?",
+            "要驗證這個說法，你會比較哪些邊的長度？"
           ],
           "claim": [
             "square",
@@ -4575,12 +4575,12 @@ window.MathQuizP4ShapesData={
             "這個說法一定正確嗎？"
           ],
           "feedback": [
-            "The properties of every square also meet the rectangle rule.",
-            "每個正方形的特性也符合長方形的定義。"
+            "Every square has four right angles. That makes it a rectangle, even when all its sides are equal.",
+            "每個正方形都有四個直角，符合長方形的定義。四邊等長也可以是長方形。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Which corners would you check to test the rectangle rule?",
+            "要檢查是否符合長方形的定義，你會看哪些角？"
           ],
           "claim": [
             "square",
@@ -4642,12 +4642,12 @@ window.MathQuizP4ShapesData={
             "這個說法一定正確嗎？"
           ],
           "feedback": [
-            "The properties of every rhombus also meet the parallelogram rule.",
-            "每個菱形的特性也符合平行四邊形的定義。"
+            "Every rhombus has two pairs of parallel opposite sides. That is exactly what makes a quadrilateral a parallelogram.",
+            "每個菱形的兩對對邊都分別平行，符合平行四邊形的定義。"
           ],
           "hint": [
-            "Use side lengths and corner marks, not the way it points.",
-            "根據邊長和角的標記，不要只看圖形朝向。"
+            "Think about both pairs of opposite sides. Which property must each pair have?",
+            "想想兩對對邊。每一對都必須有甚麼特性？"
           ],
           "claim": [
             "rhombus",
@@ -4713,12 +4713,12 @@ window.MathQuizP4ShapesData={
         "這是菱形嗎？"
       ],
       "feedback": [
-        "Check all four sides. A square also counts.",
-        "檢查四條邊，正方形也是菱形。"
+        "Each side measures 5, so this is a rhombus. A rhombus need not have right angles.",
+        "四條邊的長度都是5，所以是菱形。菱形不一定有直角。"
       ],
       "hint": [
-        "Use side lengths and corner marks, not the way it points.",
-        "根據邊長和角的標記，不要只看圖形朝向。"
+        "Start at one side. Compare its length with each of the other three.",
+        "選一條邊，把它的長度跟其餘三條邊逐一比較。"
       ],
       "options": [
         [
@@ -4772,12 +4772,12 @@ window.MathQuizP4ShapesData={
         "這是菱形嗎？"
       ],
       "feedback": [
-        "Check all four sides. A square also counts.",
-        "檢查四條邊，正方形也是菱形。"
+        "Two sides meeting at a corner measure 12 and 6. A rhombus needs four equal sides.",
+        "兩條鄰邊的長度分別是12和6，不相等。菱形的四條邊必須等長。"
       ],
       "hint": [
-        "Use side lengths and corner marks, not the way it points.",
-        "根據邊長和角的標記，不要只看圖形朝向。"
+        "Compare two sides that meet at a corner.",
+        "比較在同一頂點相接的兩條邊。"
       ],
       "options": [
         [
@@ -4831,12 +4831,12 @@ window.MathQuizP4ShapesData={
         "轉動後，仍是菱形嗎？"
       ],
       "feedback": [
-        "Turning keeps side lengths and parallel sides unchanged.",
-        "轉動不改變邊長及平行關係。"
+        "Yes. Each side stays 5 units long as the shape turns. The four sides are still equal.",
+        "是。旋轉後每條邊仍長5個單位，四邊仍然等長，所以仍是菱形。"
       ],
       "hint": [
-        "Use side lengths and corner marks, not the way it points.",
-        "根據邊長和角的標記，不要只看圖形朝向。"
+        "Imagine turning a paper cut-out. Would any edge get longer?",
+        "想像把紙形轉一轉，會有哪條邊變長嗎？"
       ],
       "turn": true,
       "options": [
@@ -4891,12 +4891,12 @@ window.MathQuizP4ShapesData={
         "有多少對平行的對邊？"
       ],
       "feedback": [
-        "Both pairs of opposite sides are parallel.",
-        "兩對對邊都互相平行。"
+        "Each side runs in the same direction as the side opposite it. Count each pair once to get 2 parallel pairs.",
+        "每條邊都跟它的對邊平行。每對只數一次，共有兩對平行的對邊。"
       ],
       "hint": [
-        "Use side lengths and corner marks, not the way it points.",
-        "根據邊長和角的標記，不要只看圖形朝向。"
+        "Trace one side and the side across from it. Would they meet if extended? Repeat for the other pair.",
+        "沿着一條邊和它的對邊看。把兩邊延長會相交嗎？再看另一對。"
       ],
       "options": [
         [
@@ -4958,12 +4958,12 @@ window.MathQuizP4ShapesData={
         "哪一點可完成菱形？"
       ],
       "feedback": [
-        "Join A–B–C–D–A. Check all four sides.",
-        "依次連接A–B–C–D–A，再檢查四邊等長。"
+        "From B to C, move one space right and two up. From A this lands on Q. Join Q to A and C to make four equal sides.",
+        "從 B 到 C 要向右一格，再向上兩格。從 A 照樣走便到 Q。把 Q 分別和 A、C 連起來，四條邊便等長。"
       ],
       "hint": [
-        "Use side lengths and corner marks, not the way it points.",
-        "根據邊長和角的標記，不要只看圖形朝向。"
+        "Count the steps from B to C. Copy that move from A, keeping the same direction.",
+        "從 B 到 C 要怎樣走？從 A 起步，照相同方向走相同格數。"
       ],
       "candidates": [
         {
@@ -5048,12 +5048,12 @@ window.MathQuizP4ShapesData={
         "哪一點可完成菱形？"
       ],
       "feedback": [
-        "Join A–B–C–D–A. Check all four sides.",
-        "依次連接A–B–C–D–A，再檢查四邊等長。"
+        "From B to C, move two spaces up. From A this lands on P. Join P to A and C to make four equal sides.",
+        "從 B 到 C 要向上兩格。從 A 照樣走便到 P。把 P 分別和 A、C 連起來，四條邊便等長。"
       ],
       "hint": [
-        "Use side lengths and corner marks, not the way it points.",
-        "根據邊長和角的標記，不要只看圖形朝向。"
+        "Count the steps from B to C. Copy that move from A, keeping the same direction.",
+        "從 B 到 C 要怎樣走？從 A 起步，照相同方向走相同格數。"
       ],
       "candidates": [
         {
@@ -5115,12 +5115,12 @@ window.MathQuizP4ShapesData={
         "這些直紙條能製作菱形嗎？"
       ],
       "feedback": [
-        "Join the four equal strips. A square is one possibility.",
-        "連接四條等長紙條，其中一種可能是正方形。"
+        "All four strips are 14 cm long. Join them end to end to make a rhombus.",
+        "四條紙條各長14厘米，首尾相接便可圍成菱形。"
       ],
       "hint": [
-        "Use side lengths and corner marks, not the way it points.",
-        "根據邊長和角的標記，不要只看圖形朝向。"
+        "Use one whole strip for each side. Compare A with B, C and D.",
+        "每條邊用一整條紙條。把 A 跟 B、C、D 逐一比較。"
       ],
       "answerLabel": [
         "Strip length (cm)",
@@ -5162,12 +5162,12 @@ window.MathQuizP4ShapesData={
         "三條紙條等長，第四條應多長？"
       ],
       "feedback": [
-        "Use four 15 cm strips. Join their ends into a non-crossed loop.",
-        "用四條15厘米的紙條，首尾連接，邊不可交叉。"
+        "A rhombus has four equal sides. The first three strips are each 15 cm, so the fourth must also be 15 cm.",
+        "菱形的四條邊等長。首三條紙條各長15厘米，所以第四條也要長15厘米。"
       ],
       "hint": [
-        "Use side lengths and corner marks, not the way it points.",
-        "根據邊長和角的標記，不要只看圖形朝向。"
+        "One strip makes one side. Compare the missing strip with strip A.",
+        "每條紙條做一條邊。想想第四條紙條跟紙條 A 的長度有甚麼關係。"
       ],
       "answerLabel": [
         "Strip length (cm)",
@@ -5215,12 +5215,12 @@ window.MathQuizP4ShapesData={
         "選出所有適用的名稱。"
       ],
       "feedback": [
-        "Names can overlap: check sides, parallel pairs and right angles.",
-        "名稱可以重疊，檢查邊長、平行對邊及直角。"
+        "This quadrilateral has two pairs of parallel sides, so it is a parallelogram. All four sides measure 5, so it is a rhombus too. It has no right angles.",
+        "這個四邊形有兩對平行的對邊，所以是平行四邊形。四條邊都長5，所以也是菱形。它沒有直角。"
       ],
       "hint": [
-        "Use side lengths and corner marks, not the way it points.",
-        "根據邊長和角的標記，不要只看圖形朝向。"
+        "Check each name separately. Count sides, parallel pairs and right angles. Then compare lengths.",
+        "逐個名稱檢查。先數邊、平行的對邊和直角，再比較邊長。"
       ],
       "options": [
         [
@@ -5295,12 +5295,12 @@ window.MathQuizP4ShapesData={
         "選出所有適用的名稱。"
       ],
       "feedback": [
-        "Names can overlap: check sides, parallel pairs and right angles.",
-        "名稱可以重疊，檢查邊長、平行對邊及直角。"
+        "This quadrilateral has two pairs of parallel sides and four right angles. It is a parallelogram and a rectangle. The lengths 12 and 6 differ, so it cannot be a rhombus or square.",
+        "這個四邊形有兩對平行的對邊和四個直角，是平行四邊形，也是長方形。邊長12和6不相等，所以不是菱形或正方形。"
       ],
       "hint": [
-        "Use side lengths and corner marks, not the way it points.",
-        "根據邊長和角的標記，不要只看圖形朝向。"
+        "Check each name separately. Count sides, parallel pairs and right angles. Then compare lengths.",
+        "逐個名稱檢查。先數邊、平行的對邊和直角，再比較邊長。"
       ],
       "options": [
         [
@@ -5375,12 +5375,12 @@ window.MathQuizP4ShapesData={
         "這個說法一定正確嗎？"
       ],
       "feedback": [
-        "The properties of every rectangle also meet the parallelogram rule.",
-        "每個長方形的特性也符合平行四邊形的定義。"
+        "Every rectangle has two pairs of parallel opposite sides. That is exactly what makes a quadrilateral a parallelogram.",
+        "每個長方形的兩對對邊都分別平行，符合平行四邊形的定義。"
       ],
       "hint": [
-        "Use side lengths and corner marks, not the way it points.",
-        "根據邊長和角的標記，不要只看圖形朝向。"
+        "Think about both pairs of opposite sides. Which property must each pair have?",
+        "想想兩對對邊。每一對都必須有甚麼特性？"
       ],
       "claim": [
         "rectangle",
@@ -5463,12 +5463,12 @@ window.MathQuizP4ShapesData={
         "哪個圖形能推翻這個說法？"
       ],
       "feedback": [
-        "A is a rectangle, but not a square.",
-        "A是長方形，但不是正方形。"
+        "A has four right angles, so it is a rectangle. It has different side lengths (12 and 6), so it cannot be a square.",
+        "A 有四個直角，是長方形。它有兩種邊長（12和6），所以不是正方形。"
       ],
       "hint": [
-        "Use side lengths and corner marks, not the way it points.",
-        "根據邊長和角的標記，不要只看圖形朝向。"
+        "Look for a shape that fits the first name but fails the second test.",
+        "找出符合第一個名稱、卻不符合第二個名稱的圖形。"
       ],
       "claim": [
         "rectangle",

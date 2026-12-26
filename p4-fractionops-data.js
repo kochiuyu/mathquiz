@@ -57,12 +57,12 @@ window.MathQuizP4FractionOpsData={
             "3/4 + 2/4 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Each part is 1/4. How many parts do you have altogether? Keep the size of each part the same.",
+            "每份是 1/4。合起來有多少份？每份的大小不變。"
           ],
           "feedback": [
-            "3/4 + 2/4 = 5/4 = 5/4.",
-            "3/4 + 2/4 = 5/4 = 5/4。"
+            "3/4 + 2/4 = 5/4. The numerator and denominator have no common factor greater than 1.",
+            "3/4 + 2/4 = 5/4。分子和分母的公因數只有 1。"
           ]
         },
         {
@@ -99,12 +99,12 @@ window.MathQuizP4FractionOpsData={
             "5/6 + 3/6 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Each part is 1/6. How many parts do you have altogether? Keep the size of each part the same.",
+            "每份是 1/6。合起來有多少份？每份的大小不變。"
           ],
           "feedback": [
-            "5/6 + 3/6 = 8/6 = 4/3.",
-            "5/6 + 3/6 = 8/6 = 4/3。"
+            "5/6 + 3/6 = 8/6. Divide the top and bottom by 2. The result is 4/3.",
+            "5/6 + 3/6 = 8/6。分子和分母同除以 2。所以答案是 4/3。"
           ]
         }
       ],
@@ -143,12 +143,12 @@ window.MathQuizP4FractionOpsData={
             "1/5 + 2/5 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Each part is 1/5. How many parts do you have altogether? Keep the size of each part the same.",
+            "每份是 1/5。合起來有多少份？每份的大小不變。"
           ],
           "feedback": [
-            "1/5 + 2/5 = 3/5 = 3/5.",
-            "1/5 + 2/5 = 3/5 = 3/5。"
+            "1/5 + 2/5 = 3/5. The numerator and denominator have no common factor greater than 1.",
+            "1/5 + 2/5 = 3/5。分子和分母的公因數只有 1。"
           ]
         },
         {
@@ -185,12 +185,12 @@ window.MathQuizP4FractionOpsData={
             "3/8 + 1/8 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Each part is 1/8. How many parts do you have altogether? Keep the size of each part the same.",
+            "每份是 1/8。合起來有多少份？每份的大小不變。"
           ],
           "feedback": [
-            "3/8 + 1/8 = 4/8 = 1/2.",
-            "3/8 + 1/8 = 4/8 = 1/2。"
+            "3/8 + 1/8 = 4/8. Divide the top and bottom by 4. The result is 1/2.",
+            "3/8 + 1/8 = 4/8。分子和分母同除以 4。所以答案是 1/2。"
           ]
         },
         {
@@ -227,12 +227,12 @@ window.MathQuizP4FractionOpsData={
             "2/3 + 2/3 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Each part is 1/3. How many parts do you have altogether? Keep the size of each part the same.",
+            "每份是 1/3。合起來有多少份？每份的大小不變。"
           ],
           "feedback": [
-            "2/3 + 2/3 = 4/3 = 4/3.",
-            "2/3 + 2/3 = 4/3 = 4/3。"
+            "2/3 + 2/3 = 4/3. The numerator and denominator have no common factor greater than 1.",
+            "2/3 + 2/3 = 4/3。分子和分母的公因數只有 1。"
           ]
         }
       ],
@@ -449,12 +449,12 @@ window.MathQuizP4FractionOpsData={
             "5/4 − 2/4 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Start with 5/4. Cross out the parts you take away. Each part is still 1/4.",
+            "先畫出 5/4，再劃去要減的份數。每份仍是 1/4。"
           ],
           "feedback": [
-            "5/4 − 2/4 = 3/4 = 3/4.",
-            "5/4 − 2/4 = 3/4 = 3/4。"
+            "5/4 − 2/4 = 3/4. The numerator and denominator have no common factor greater than 1.",
+            "5/4 − 2/4 = 3/4。分子和分母的公因數只有 1。"
           ]
         },
         {
@@ -491,12 +491,12 @@ window.MathQuizP4FractionOpsData={
             "7/6 − 3/6 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Start with 7/6. Cross out the parts you take away. Each part is still 1/6.",
+            "先畫出 7/6，再劃去要減的份數。每份仍是 1/6。"
           ],
           "feedback": [
-            "7/6 − 3/6 = 4/6 = 2/3.",
-            "7/6 − 3/6 = 4/6 = 2/3。"
+            "7/6 − 3/6 = 4/6. Divide the top and bottom by 2. The result is 2/3.",
+            "7/6 − 3/6 = 4/6。分子和分母同除以 2。所以答案是 2/3。"
           ]
         }
       ],
@@ -535,12 +535,12 @@ window.MathQuizP4FractionOpsData={
             "4/5 − 1/5 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Start with 4/5. Cross out the parts you take away. Each part is still 1/5.",
+            "先畫出 4/5，再劃去要減的份數。每份仍是 1/5。"
           ],
           "feedback": [
-            "4/5 − 1/5 = 3/5 = 3/5.",
-            "4/5 − 1/5 = 3/5 = 3/5。"
+            "4/5 − 1/5 = 3/5. The numerator and denominator have no common factor greater than 1.",
+            "4/5 − 1/5 = 3/5。分子和分母的公因數只有 1。"
           ]
         },
         {
@@ -577,12 +577,12 @@ window.MathQuizP4FractionOpsData={
             "7/8 − 3/8 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Start with 7/8. Cross out the parts you take away. Each part is still 1/8.",
+            "先畫出 7/8，再劃去要減的份數。每份仍是 1/8。"
           ],
           "feedback": [
-            "7/8 − 3/8 = 4/8 = 1/2.",
-            "7/8 − 3/8 = 4/8 = 1/2。"
+            "7/8 − 3/8 = 4/8. Divide the top and bottom by 4. The result is 1/2.",
+            "7/8 − 3/8 = 4/8。分子和分母同除以 4。所以答案是 1/2。"
           ]
         },
         {
@@ -619,12 +619,12 @@ window.MathQuizP4FractionOpsData={
             "2/3 − 2/3 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Start with 2/3. Cross out the parts you take away. Each part is still 1/3.",
+            "先畫出 2/3，再劃去要減的份數。每份仍是 1/3。"
           ],
           "feedback": [
-            "2/3 − 2/3 = 0/3 = 0.",
-            "2/3 − 2/3 = 0/3 = 0。"
+            "2/3 − 2/3 = 0/3. All the parts are gone. The result is 0.",
+            "2/3 − 2/3 = 0/3。全部減去後，沒有餘下。所以答案是 0。"
           ]
         }
       ],
@@ -841,12 +841,12 @@ window.MathQuizP4FractionOpsData={
             "2 − 3/4 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Exchange one whole for 4 equal parts. Count all the parts before you subtract.",
+            "把一個整體換成 4 等份。先數一共有多少份，再做減法。"
           ],
           "feedback": [
-            "2 − 3/4 = 5/4 = 5/4.",
-            "2 − 3/4 = 5/4 = 5/4。"
+            "2 = 8/4. 8/4 − 3/4 = 5/4. The numerator and denominator have no common factor greater than 1.",
+            "2 = 8/4。8/4 − 3/4 = 5/4。分子和分母的公因數只有 1。"
           ]
         },
         {
@@ -883,12 +883,12 @@ window.MathQuizP4FractionOpsData={
             "2 1/4 − 3/4 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Exchange one whole for 4 equal parts. Count all the parts before you subtract.",
+            "把一個整體換成 4 等份。先數一共有多少份，再做減法。"
           ],
           "feedback": [
-            "2 1/4 − 3/4 = 6/4 = 3/2.",
-            "2 1/4 − 3/4 = 6/4 = 3/2。"
+            "2 1/4 = 9/4. 9/4 − 3/4 = 6/4. Divide the top and bottom by 2. The result is 3/2.",
+            "2 1/4 = 9/4。9/4 − 3/4 = 6/4。分子和分母同除以 2。所以答案是 3/2。"
           ]
         }
       ],
@@ -927,12 +927,12 @@ window.MathQuizP4FractionOpsData={
             "1 − 2/3 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Exchange one whole for 3 equal parts. Count all the parts before you subtract.",
+            "把一個整體換成 3 等份。先數一共有多少份，再做減法。"
           ],
           "feedback": [
-            "1 − 2/3 = 1/3 = 1/3.",
-            "1 − 2/3 = 1/3 = 1/3。"
+            "1 = 3/3. 3/3 − 2/3 = 1/3. The numerator and denominator have no common factor greater than 1.",
+            "1 = 3/3。3/3 − 2/3 = 1/3。分子和分母的公因數只有 1。"
           ]
         },
         {
@@ -969,12 +969,12 @@ window.MathQuizP4FractionOpsData={
             "2 − 4/5 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Exchange one whole for 5 equal parts. Count all the parts before you subtract.",
+            "把一個整體換成 5 等份。先數一共有多少份，再做減法。"
           ],
           "feedback": [
-            "2 − 4/5 = 6/5 = 6/5.",
-            "2 − 4/5 = 6/5 = 6/5。"
+            "2 = 10/5. 10/5 − 4/5 = 6/5. The numerator and denominator have no common factor greater than 1.",
+            "2 = 10/5。10/5 − 4/5 = 6/5。分子和分母的公因數只有 1。"
           ]
         },
         {
@@ -1011,12 +1011,12 @@ window.MathQuizP4FractionOpsData={
             "1 − 5/6 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Exchange one whole for 6 equal parts. Count all the parts before you subtract.",
+            "把一個整體換成 6 等份。先數一共有多少份，再做減法。"
           ],
           "feedback": [
-            "1 − 5/6 = 1/6 = 1/6.",
-            "1 − 5/6 = 1/6 = 1/6。"
+            "1 = 6/6. 6/6 − 5/6 = 1/6. The numerator and denominator have no common factor greater than 1.",
+            "1 = 6/6。6/6 − 5/6 = 1/6。分子和分母的公因數只有 1。"
           ]
         }
       ],
@@ -1236,12 +1236,12 @@ window.MathQuizP4FractionOpsData={
             "2 − 3/5 + 1/5 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Count in steps of 1/5. Work from left to right. Which way does the second sign tell you to move?",
+            "每步是 1/5，由左至右計算。第二個運算符號表示要向前走還是向後走？"
           ],
           "feedback": [
-            "2 − 3/5 + 1/5 = 8/5 = 8/5.",
-            "2 − 3/5 + 1/5 = 8/5 = 8/5。"
+            "2 = 10/5. 10/5 − 3/5 = 7/5. 7/5 + 1/5 = 8/5. The numerator and denominator have no common factor greater than 1.",
+            "2 = 10/5。10/5 − 3/5 = 7/5。7/5 + 1/5 = 8/5。分子和分母的公因數只有 1。"
           ]
         },
         {
@@ -1281,12 +1281,12 @@ window.MathQuizP4FractionOpsData={
             "1 3/4 + 2/4 − 3/4 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Count in steps of 1/4. Work from left to right. Which way does the second sign tell you to move?",
+            "每步是 1/4，由左至右計算。第二個運算符號表示要向前走還是向後走？"
           ],
           "feedback": [
-            "1 3/4 + 2/4 − 3/4 = 6/4 = 3/2.",
-            "1 3/4 + 2/4 − 3/4 = 6/4 = 3/2。"
+            "1 3/4 = 7/4. 7/4 + 2/4 = 9/4. 9/4 − 3/4 = 6/4. Divide the top and bottom by 2. The result is 3/2.",
+            "1 3/4 = 7/4。7/4 + 2/4 = 9/4。9/4 − 3/4 = 6/4。分子和分母同除以 2。所以答案是 3/2。"
           ]
         }
       ],
@@ -1328,12 +1328,12 @@ window.MathQuizP4FractionOpsData={
             "4/6 + 3/6 − 1/6 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Count in steps of 1/6. Work from left to right. Which way does the second sign tell you to move?",
+            "每步是 1/6，由左至右計算。第二個運算符號表示要向前走還是向後走？"
           ],
           "feedback": [
-            "4/6 + 3/6 − 1/6 = 6/6 = 1.",
-            "4/6 + 3/6 − 1/6 = 6/6 = 1。"
+            "4/6 + 3/6 = 7/6. 7/6 − 1/6 = 6/6. Each group of 6 parts makes one whole. The result is 1.",
+            "4/6 + 3/6 = 7/6。7/6 − 1/6 = 6/6。每 6 份合成一個整體。所以答案是 1。"
           ]
         },
         {
@@ -1373,12 +1373,12 @@ window.MathQuizP4FractionOpsData={
             "6/8 − 2/8 + 3/8 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Count in steps of 1/8. Work from left to right. Which way does the second sign tell you to move?",
+            "每步是 1/8，由左至右計算。第二個運算符號表示要向前走還是向後走？"
           ],
           "feedback": [
-            "6/8 − 2/8 + 3/8 = 7/8 = 7/8.",
-            "6/8 − 2/8 + 3/8 = 7/8 = 7/8。"
+            "6/8 − 2/8 = 4/8. 4/8 + 3/8 = 7/8. The numerator and denominator have no common factor greater than 1.",
+            "6/8 − 2/8 = 4/8。4/8 + 3/8 = 7/8。分子和分母的公因數只有 1。"
           ]
         },
         {
@@ -1418,12 +1418,12 @@ window.MathQuizP4FractionOpsData={
             "1 − 2/3 + 1/3 = ？答案須約成最簡分數。"
           ],
           "hint": [
-            "Count equal-sized parts. Reduce only after calculating.",
-            "數同樣大小的小份，計算後再約分。"
+            "Count in steps of 1/3. Work from left to right. Which way does the second sign tell you to move?",
+            "每步是 1/3，由左至右計算。第二個運算符號表示要向前走還是向後走？"
           ],
           "feedback": [
-            "1 − 2/3 + 1/3 = 2/3 = 2/3.",
-            "1 − 2/3 + 1/3 = 2/3 = 2/3。"
+            "1 = 3/3. 3/3 − 2/3 = 1/3. 1/3 + 1/3 = 2/3. The numerator and denominator have no common factor greater than 1.",
+            "1 = 3/3。3/3 − 2/3 = 1/3。1/3 + 1/3 = 2/3。分子和分母的公因數只有 1。"
           ]
         }
       ],
@@ -1640,12 +1640,12 @@ window.MathQuizP4FractionOpsData={
             "兩段絲帶長1 1/4米和3/4米，合共多少米？"
           ],
           "hint": [
-            "Join: add. Left or difference: subtract.",
-            "合共用加法，餘下或相差用減法。"
+            "Put the two ribbons end to end. Count both lengths in pieces of 1/4 m.",
+            "把兩段絲帶首尾相接。以 1/4 米為一份，數兩段合共有多少份。"
           ],
           "feedback": [
-            "1 1/4 + 3/4 = 2 m.",
-            "1 1/4 + 3/4 = 2米。"
+            "1 1/4 = 5/4. 5/4 + 3/4 = 8/4. Each group of 4 parts makes one whole. The result is 2 m.",
+            "1 1/4 = 5/4。5/4 + 3/4 = 8/4。每 4 份合成一個整體。所以答案是 2 米。"
           ],
           "storyRole": "join",
           "answerLabel": [
@@ -1688,12 +1688,12 @@ window.MathQuizP4FractionOpsData={
             "絲帶長2 1/4米，剪去3/4米，餘下多少米？"
           ],
           "hint": [
-            "Join: add. Left or difference: subtract.",
-            "合共用加法，餘下或相差用減法。"
+            "Picture a ribbon 2 1/4 m long. Mark the cut and count the pieces of 1/4 m left.",
+            "想像有一段長 2 1/4 米的絲帶。標出剪去的部分，再數餘下多少份，每份是 1/4 米。"
           ],
           "feedback": [
-            "2 1/4 − 3/4 = 3/2 m.",
-            "2 1/4 − 3/4 = 3/2米。"
+            "2 1/4 = 9/4. 9/4 − 3/4 = 6/4. Divide the top and bottom by 2. The result is 3/2 m.",
+            "2 1/4 = 9/4。9/4 − 3/4 = 6/4。分子和分母同除以 2。所以答案是 3/2 米。"
           ],
           "storyRole": "left",
           "answerLabel": [
@@ -1738,12 +1738,12 @@ window.MathQuizP4FractionOpsData={
             "兩段絲帶長2/5米和1/5米，合共多少米？"
           ],
           "hint": [
-            "Join: add. Left or difference: subtract.",
-            "合共用加法，餘下或相差用減法。"
+            "Put the two ribbons end to end. Count both lengths in pieces of 1/5 m.",
+            "把兩段絲帶首尾相接。以 1/5 米為一份，數兩段合共有多少份。"
           ],
           "feedback": [
-            "2/5 + 1/5 = 3/5 m.",
-            "2/5 + 1/5 = 3/5米。"
+            "2/5 + 1/5 = 3/5. The numerator and denominator have no common factor greater than 1. The result is 3/5 m.",
+            "2/5 + 1/5 = 3/5。分子和分母的公因數只有 1。所以答案是 3/5 米。"
           ],
           "storyRole": "join",
           "answerLabel": [
@@ -1786,12 +1786,12 @@ window.MathQuizP4FractionOpsData={
             "絲帶長5/6米，剪去2/6米，餘下多少米？"
           ],
           "hint": [
-            "Join: add. Left or difference: subtract.",
-            "合共用加法，餘下或相差用減法。"
+            "Picture a ribbon 5/6 m long. Mark the cut and count the pieces of 1/6 m left.",
+            "想像有一段長 5/6 米的絲帶。標出剪去的部分，再數餘下多少份，每份是 1/6 米。"
           ],
           "feedback": [
-            "5/6 − 2/6 = 1/2 m.",
-            "5/6 − 2/6 = 1/2米。"
+            "5/6 − 2/6 = 3/6. Divide the top and bottom by 3. The result is 1/2 m.",
+            "5/6 − 2/6 = 3/6。分子和分母同除以 3。所以答案是 1/2 米。"
           ],
           "storyRole": "left",
           "answerLabel": [
@@ -1834,12 +1834,12 @@ window.MathQuizP4FractionOpsData={
             "兩段絲帶長3/8米和3/8米，合共多少米？"
           ],
           "hint": [
-            "Join: add. Left or difference: subtract.",
-            "合共用加法，餘下或相差用減法。"
+            "Put the two ribbons end to end. Count both lengths in pieces of 1/8 m.",
+            "把兩段絲帶首尾相接。以 1/8 米為一份，數兩段合共有多少份。"
           ],
           "feedback": [
-            "3/8 + 3/8 = 3/4 m.",
-            "3/8 + 3/8 = 3/4米。"
+            "3/8 + 3/8 = 6/8. Divide the top and bottom by 2. The result is 3/4 m.",
+            "3/8 + 3/8 = 6/8。分子和分母同除以 2。所以答案是 3/4 米。"
           ],
           "storyRole": "join",
           "answerLabel": [
@@ -2065,12 +2065,12 @@ window.MathQuizP4FractionOpsData={
             "絲帶長3米，先剪去1 3/8米，再剪去3/8米，餘下多少米？"
           ],
           "hint": [
-            "Write the starting amount, then each change in order.",
-            "寫出原有的量，再依次寫出每次變化。"
+            "Each cut makes the ribbon shorter. How many pieces of 1/8 m are left after the first cut?",
+            "每剪一次，絲帶都會變短。每份是 1/8 米，第一次剪完還剩多少份？"
           ],
           "feedback": [
-            "3 − 1 3/8 − 3/8 = 5/4 m.",
-            "3 − 1 3/8 − 3/8 = 5/4米。"
+            "3 = 24/8. 1 3/8 = 11/8. 24/8 − 11/8 = 13/8. 13/8 − 3/8 = 10/8. Divide the top and bottom by 2. The result is 5/4 m.",
+            "3 = 24/8。1 3/8 = 11/8。24/8 − 11/8 = 13/8。13/8 − 3/8 = 10/8。分子和分母同除以 2。所以答案是 5/4 米。"
           ],
           "unit": "m",
           "answerLabel": [
@@ -2115,12 +2115,12 @@ window.MathQuizP4FractionOpsData={
             "有2 1/4升水，用去3/4升，再加入2/4升，現有多少升？"
           ],
           "hint": [
-            "Write the starting amount, then each change in order.",
-            "寫出原有的量，再依次寫出每次變化。"
+            "How much is left after using water? Count in parts of 1/4 L before adding more.",
+            "用水後還剩多少？以 1/4 升為一份，先算餘下的份數，再加上新加入的份數。"
           ],
           "feedback": [
-            "2 1/4 − 3/4 + 2/4 = 2 L.",
-            "2 1/4 − 3/4 + 2/4 = 2升。"
+            "2 1/4 = 9/4. 9/4 − 3/4 = 6/4. 6/4 + 2/4 = 8/4. Each group of 4 parts makes one whole. The result is 2 L.",
+            "2 1/4 = 9/4。9/4 − 3/4 = 6/4。6/4 + 2/4 = 8/4。每 4 份合成一個整體。所以答案是 2 升。"
           ],
           "unit": "L",
           "answerLabel": [
@@ -2167,12 +2167,12 @@ window.MathQuizP4FractionOpsData={
             "有4/5升水，加入3/5升，再用去2/5升，餘下多少升？"
           ],
           "hint": [
-            "Write the starting amount, then each change in order.",
-            "寫出原有的量，再依次寫出每次變化。"
+            "Count in parts of 1/5 L. Find the amount after pouring water in, then take away what was used.",
+            "每份是 1/5 升。先算加水後有多少份，再減去用掉的份數。"
           ],
           "feedback": [
-            "4/5 + 3/5 − 2/5 = 1 L.",
-            "4/5 + 3/5 − 2/5 = 1升。"
+            "4/5 + 3/5 = 7/5. 7/5 − 2/5 = 5/5. Each group of 5 parts makes one whole. The result is 1 L.",
+            "4/5 + 3/5 = 7/5。7/5 − 2/5 = 5/5。每 5 份合成一個整體。所以答案是 1 升。"
           ],
           "unit": "L",
           "answerLabel": [
@@ -2217,12 +2217,12 @@ window.MathQuizP4FractionOpsData={
             "有1升水，用去2/6升，再加入1/6升，現有多少升？"
           ],
           "hint": [
-            "Write the starting amount, then each change in order.",
-            "寫出原有的量，再依次寫出每次變化。"
+            "How much is left after using water? Count in parts of 1/6 L before adding more.",
+            "用水後還剩多少？以 1/6 升為一份，先算餘下的份數，再加上新加入的份數。"
           ],
           "feedback": [
-            "1 − 2/6 + 1/6 = 5/6 L.",
-            "1 − 2/6 + 1/6 = 5/6升。"
+            "1 = 6/6. 6/6 − 2/6 = 4/6. 4/6 + 1/6 = 5/6. The numerator and denominator have no common factor greater than 1. The result is 5/6 L.",
+            "1 = 6/6。6/6 − 2/6 = 4/6。4/6 + 1/6 = 5/6。分子和分母的公因數只有 1。所以答案是 5/6 升。"
           ],
           "unit": "L",
           "answerLabel": [
@@ -2267,12 +2267,12 @@ window.MathQuizP4FractionOpsData={
             "有7/8升水，加入3/8升，再用去2/8升，餘下多少升？"
           ],
           "hint": [
-            "Write the starting amount, then each change in order.",
-            "寫出原有的量，再依次寫出每次變化。"
+            "Count in parts of 1/8 L. Find the amount after pouring water in, then take away what was used.",
+            "每份是 1/8 升。先算加水後有多少份，再減去用掉的份數。"
           ],
           "feedback": [
-            "7/8 + 3/8 − 2/8 = 1 L.",
-            "7/8 + 3/8 − 2/8 = 1升。"
+            "7/8 + 3/8 = 10/8. 10/8 − 2/8 = 8/8. Each group of 8 parts makes one whole. The result is 1 L.",
+            "7/8 + 3/8 = 10/8。10/8 − 2/8 = 8/8。每 8 份合成一個整體。所以答案是 1 升。"
           ],
           "unit": "L",
           "answerLabel": [
@@ -2402,7 +2402,7 @@ window.MathQuizP4FractionOpsData={
           },
           "answer": "1/3",
           "prompt": [
-            "A full 2 L jug supplies 5/6 L for soup and 3/6 L for tea. Kit says there is still 1 L of water left. How many litres short is the jug? Give your answer in simplest form. Explain your thinking.",
+            "A full 2 L jug supplies 5/6 L for soup and 3/6 L for tea. Kit says there is still 1 L of water left. How many more litres are needed to have 1 L left? Give your answer in simplest form. Explain your thinking.",
             "一壺水有 2 升，煮湯用了 5/6 升，泡茶用了 3/6 升。小傑說餘下的水足夠再用 1 升。實際還欠多少升？答案須化為最簡形式。說明理由。"
           ],
           "hint": [
@@ -2478,12 +2478,12 @@ window.MathQuizP4FractionOpsData={
         "4/7 + 5/7 = ？答案須約成最簡分數。"
       ],
       "hint": [
-        "Count equal-sized parts. Reduce only after calculating.",
-        "數同樣大小的小份，計算後再約分。"
+        "Each part is 1/7. How many parts do you have altogether? Keep the size of each part the same.",
+        "每份是 1/7。合起來有多少份？每份的大小不變。"
       ],
       "feedback": [
-        "4/7 + 5/7 = 9/7 = 9/7.",
-        "4/7 + 5/7 = 9/7 = 9/7。"
+        "4/7 + 5/7 = 9/7. The numerator and denominator have no common factor greater than 1.",
+        "4/7 + 5/7 = 9/7。分子和分母的公因數只有 1。"
       ]
     },
     {
@@ -2523,12 +2523,12 @@ window.MathQuizP4FractionOpsData={
         "1 1/8 + 5/8 + 4/8 = ？答案須約成最簡分數。"
       ],
       "hint": [
-        "Count equal-sized parts. Reduce only after calculating.",
-        "數同樣大小的小份，計算後再約分。"
+        "Each part is 1/8. How many parts do you have altogether? Keep the size of each part the same.",
+        "每份是 1/8。合起來有多少份？每份的大小不變。"
       ],
       "feedback": [
-        "1 1/8 + 5/8 + 4/8 = 18/8 = 9/4.",
-        "1 1/8 + 5/8 + 4/8 = 18/8 = 9/4。"
+        "1 1/8 = 9/8. 9/8 + 5/8 = 14/8. 14/8 + 4/8 = 18/8. Divide the top and bottom by 2. The result is 9/4.",
+        "1 1/8 = 9/8。9/8 + 5/8 = 14/8。14/8 + 4/8 = 18/8。分子和分母同除以 2。所以答案是 9/4。"
       ]
     },
     {
@@ -2565,12 +2565,12 @@ window.MathQuizP4FractionOpsData={
         "1 5/7 − 5/7 = ？答案須約成最簡分數。"
       ],
       "hint": [
-        "Count equal-sized parts. Reduce only after calculating.",
-        "數同樣大小的小份，計算後再約分。"
+        "Start with 1 5/7. Cross out the parts you take away. Each part is still 1/7.",
+        "先畫出 1 5/7，再劃去要減的份數。每份仍是 1/7。"
       ],
       "feedback": [
-        "1 5/7 − 5/7 = 7/7 = 1.",
-        "1 5/7 − 5/7 = 7/7 = 1。"
+        "1 5/7 = 12/7. 12/7 − 5/7 = 7/7. Each group of 7 parts makes one whole. The result is 1.",
+        "1 5/7 = 12/7。12/7 − 5/7 = 7/7。每 7 份合成一個整體。所以答案是 1。"
       ]
     },
     {
@@ -2610,12 +2610,12 @@ window.MathQuizP4FractionOpsData={
         "1 9/10 − 7/10 − 2/10 = ？答案須約成最簡分數。"
       ],
       "hint": [
-        "Count equal-sized parts. Reduce only after calculating.",
-        "數同樣大小的小份，計算後再約分。"
+        "Start with 1 9/10. Cross out the parts you take away. Each part is still 1/10.",
+        "先畫出 1 9/10，再劃去要減的份數。每份仍是 1/10。"
       ],
       "feedback": [
-        "1 9/10 − 7/10 − 2/10 = 10/10 = 1.",
-        "1 9/10 − 7/10 − 2/10 = 10/10 = 1。"
+        "1 9/10 = 19/10. 19/10 − 7/10 = 12/10. 12/10 − 2/10 = 10/10. Each group of 10 parts makes one whole. The result is 1.",
+        "1 9/10 = 19/10。19/10 − 7/10 = 12/10。12/10 − 2/10 = 10/10。每 10 份合成一個整體。所以答案是 1。"
       ]
     },
     {
@@ -2652,12 +2652,12 @@ window.MathQuizP4FractionOpsData={
         "2 1/7 − 6/7 = ？答案須約成最簡分數。"
       ],
       "hint": [
-        "Count equal-sized parts. Reduce only after calculating.",
-        "數同樣大小的小份，計算後再約分。"
+        "Exchange one whole for 7 equal parts. Count all the parts before you subtract.",
+        "把一個整體換成 7 等份。先數一共有多少份，再做減法。"
       ],
       "feedback": [
-        "2 1/7 − 6/7 = 9/7 = 9/7.",
-        "2 1/7 − 6/7 = 9/7 = 9/7。"
+        "2 1/7 = 15/7. 15/7 − 6/7 = 9/7. The numerator and denominator have no common factor greater than 1.",
+        "2 1/7 = 15/7。15/7 − 6/7 = 9/7。分子和分母的公因數只有 1。"
       ]
     },
     {
@@ -2694,12 +2694,12 @@ window.MathQuizP4FractionOpsData={
         "3 − 1 1/6 = ？答案須約成最簡分數。"
       ],
       "hint": [
-        "Count equal-sized parts. Reduce only after calculating.",
-        "數同樣大小的小份，計算後再約分。"
+        "Exchange one whole for 6 equal parts. Count all the parts before you subtract.",
+        "把一個整體換成 6 等份。先數一共有多少份，再做減法。"
       ],
       "feedback": [
-        "3 − 1 1/6 = 11/6 = 11/6.",
-        "3 − 1 1/6 = 11/6 = 11/6。"
+        "3 = 18/6. 1 1/6 = 7/6. 18/6 − 7/6 = 11/6. The numerator and denominator have no common factor greater than 1.",
+        "3 = 18/6。1 1/6 = 7/6。18/6 − 7/6 = 11/6。分子和分母的公因數只有 1。"
       ]
     },
     {
@@ -2739,12 +2739,12 @@ window.MathQuizP4FractionOpsData={
         "2 − 5/7 + 3/7 = ？答案須約成最簡分數。"
       ],
       "hint": [
-        "Count equal-sized parts. Reduce only after calculating.",
-        "數同樣大小的小份，計算後再約分。"
+        "Count in steps of 1/7. Work from left to right. Which way does the second sign tell you to move?",
+        "每步是 1/7，由左至右計算。第二個運算符號表示要向前走還是向後走？"
       ],
       "feedback": [
-        "2 − 5/7 + 3/7 = 12/7 = 12/7.",
-        "2 − 5/7 + 3/7 = 12/7 = 12/7。"
+        "2 = 14/7. 14/7 − 5/7 = 9/7. 9/7 + 3/7 = 12/7. The numerator and denominator have no common factor greater than 1.",
+        "2 = 14/7。14/7 − 5/7 = 9/7。9/7 + 3/7 = 12/7。分子和分母的公因數只有 1。"
       ]
     },
     {
@@ -2784,12 +2784,12 @@ window.MathQuizP4FractionOpsData={
         "1 3/10 + 6/10 − 9/10 = ？答案須約成最簡分數。"
       ],
       "hint": [
-        "Count equal-sized parts. Reduce only after calculating.",
-        "數同樣大小的小份，計算後再約分。"
+        "Count in steps of 1/10. Work from left to right. Which way does the second sign tell you to move?",
+        "每步是 1/10，由左至右計算。第二個運算符號表示要向前走還是向後走？"
       ],
       "feedback": [
-        "1 3/10 + 6/10 − 9/10 = 10/10 = 1.",
-        "1 3/10 + 6/10 − 9/10 = 10/10 = 1。"
+        "1 3/10 = 13/10. 13/10 + 6/10 = 19/10. 19/10 − 9/10 = 10/10. Each group of 10 parts makes one whole. The result is 1.",
+        "1 3/10 = 13/10。13/10 + 6/10 = 19/10。19/10 − 9/10 = 10/10。每 10 份合成一個整體。所以答案是 1。"
       ]
     },
     {
@@ -2826,12 +2826,12 @@ window.MathQuizP4FractionOpsData={
         "兩段絲帶長1 4/7米和6/7米，合共多少米？"
       ],
       "hint": [
-        "Join: add. Left or difference: subtract.",
-        "合共用加法，餘下或相差用減法。"
+        "Put the two ribbons end to end. Count both lengths in pieces of 1/7 m.",
+        "把兩段絲帶首尾相接。以 1/7 米為一份，數兩段合共有多少份。"
       ],
       "feedback": [
-        "1 4/7 + 6/7 = 17/7 m.",
-        "1 4/7 + 6/7 = 17/7米。"
+        "1 4/7 = 11/7. 11/7 + 6/7 = 17/7. The numerator and denominator have no common factor greater than 1. The result is 17/7 m.",
+        "1 4/7 = 11/7。11/7 + 6/7 = 17/7。分子和分母的公因數只有 1。所以答案是 17/7 米。"
       ],
       "storyRole": "join",
       "answerLabel": [
@@ -2874,12 +2874,12 @@ window.MathQuizP4FractionOpsData={
         "絲帶長2 4/10米，剪去1 3/10米，餘下多少米？"
       ],
       "hint": [
-        "Join: add. Left or difference: subtract.",
-        "合共用加法，餘下或相差用減法。"
+        "Picture a ribbon 2 4/10 m long. Mark the cut and count the pieces of 1/10 m left.",
+        "想像有一段長 2 4/10 米的絲帶。標出剪去的部分，再數餘下多少份，每份是 1/10 米。"
       ],
       "feedback": [
-        "2 4/10 − 1 3/10 = 11/10 m.",
-        "2 4/10 − 1 3/10 = 11/10米。"
+        "2 4/10 = 24/10. 1 3/10 = 13/10. 24/10 − 13/10 = 11/10. The numerator and denominator have no common factor greater than 1. The result is 11/10 m.",
+        "2 4/10 = 24/10。1 3/10 = 13/10。24/10 − 13/10 = 11/10。分子和分母的公因數只有 1。所以答案是 11/10 米。"
       ],
       "storyRole": "left",
       "answerLabel": [
@@ -2925,12 +2925,12 @@ window.MathQuizP4FractionOpsData={
         "絲帶長3米，先剪去1 1/7米，再剪去4/7米，餘下多少米？"
       ],
       "hint": [
-        "Write the starting amount, then each change in order.",
-        "寫出原有的量，再依次寫出每次變化。"
+        "Each cut makes the ribbon shorter. How many pieces of 1/7 m are left after the first cut?",
+        "每剪一次，絲帶都會變短。每份是 1/7 米，第一次剪完還剩多少份？"
       ],
       "feedback": [
-        "3 − 1 1/7 − 4/7 = 9/7 m.",
-        "3 − 1 1/7 − 4/7 = 9/7米。"
+        "3 = 21/7. 1 1/7 = 8/7. 21/7 − 8/7 = 13/7. 13/7 − 4/7 = 9/7. The numerator and denominator have no common factor greater than 1. The result is 9/7 m.",
+        "3 = 21/7。1 1/7 = 8/7。21/7 − 8/7 = 13/7。13/7 − 4/7 = 9/7。分子和分母的公因數只有 1。所以答案是 9/7 米。"
       ],
       "unit": "m",
       "answerLabel": [
@@ -2975,12 +2975,12 @@ window.MathQuizP4FractionOpsData={
         "有1 2/10升水，用去7/10升，再加入5/10升，現有多少升？"
       ],
       "hint": [
-        "Write the starting amount, then each change in order.",
-        "寫出原有的量，再依次寫出每次變化。"
+        "How much is left after using water? Count in parts of 1/10 L before adding more.",
+        "用水後還剩多少？以 1/10 升為一份，先算餘下的份數，再加上新加入的份數。"
       ],
       "feedback": [
-        "1 2/10 − 7/10 + 5/10 = 1 L.",
-        "1 2/10 − 7/10 + 5/10 = 1升。"
+        "1 2/10 = 12/10. 12/10 − 7/10 = 5/10. 5/10 + 5/10 = 10/10. Each group of 10 parts makes one whole. The result is 1 L.",
+        "1 2/10 = 12/10。12/10 − 7/10 = 5/10。5/10 + 5/10 = 10/10。每 10 份合成一個整體。所以答案是 1 升。"
       ],
       "unit": "L",
       "answerLabel": [

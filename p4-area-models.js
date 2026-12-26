@@ -1,26 +1,77 @@
 (()=>{'use strict';let step=0,example=0,covered=new Set();
 const E=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),area=s=>Math.abs(s.vertices.reduce((n,a,i)=>{const b=s.vertices[(i+1)%s.vertices.length];return n+a[0]*b[1]-a[1]*b[0]},0))/2,perimeter=s=>s.vertices.reduce((n,a,i)=>{const b=s.vertices[(i+1)%s.vertices.length];return n+Math.hypot(a[0]-b[0],a[1]-b[1])},0),inside=(x,y,v)=>{let c=false;for(let i=0,j=v.length-1;i<v.length;j=i++){const a=v[i],b=v[j];if((a[1]>y)!==(b[1]>y)&&x<(b[0]-a[0])*(y-a[1])/(b[1]-a[1])+a[0])c=!c}return c},cells=s=>{const a=[];for(let y=0;y<30;y++)for(let x=0;x<30;x++)if(inside(x+.5,y+.5,s.vertices))a.push([x,y]);return a};
 function diagram(q,lang='en',mode=''){const T=(a,b)=>lang==='zh'?b:a;if(q.kind==='indirect')return `<div class="ar-clues"><b>${T('Area clues','面積線索')}</b>${q.clues.map(([a,o,b])=>`<p>${a} ${o==='='?T('has the same area as','面積等於'):o==='<'?T('has less area than','面積小於'):T('has more area than','面積大於')} ${b}</p>`).join('')}</div>`;if(!q.figure.length)return '';
-const shapes=q.figure,all=shapes.flatMap(s=>s.vertices),maxW=Math.max(...all.map(v=>v[0])),maxH=Math.max(...all.map(v=>v[1])),scale=Math.min(270/Math.max(1,maxW),160/Math.max(1,maxH)),groups=q.overlay?[shapes]:shapes.map(s=>[s]);return `<div class="ar-figures">${groups.map(group=>{let body='';for(const[sIndex,s]of group.entries()){const w=Math.max(...s.vertices.map(v=>v[0])),h=Math.max(...s.vertices.map(v=>v[1])),originX=65+(270-(q.overlay?maxW:w)*scale)/2,originY=65+(160-(q.overlay?maxH:h)*scale)/2,xy=([x,y])=>[originX+x*scale,originY+y*scale],pts=s.vertices.map(xy),pointStr=pts.map(p=>p.join(',')).join(' '),grid=q.grid||mode==='grid',fill=s.style==='boundary'?'none':'#cfdfca';
+const shapes=q.figure,all=shapes.flatMap(s=>s.vertices),maxW=Math.max(...all.map(v=>v[0])),maxH=Math.max(...all.map(v=>v[1])),scale=Math.min(270/Math.max(1,maxW),160/Math.max(1,maxH)),groups=q.overlay?[shapes]:shapes.map(s=>[s]);return `<div class="ar-figures">${groups.map(group=>{let body='';for(const[sIndex,s]of group.entries()){const w=Math.max(...s.vertices.map(v=>v[0])),h=Math.max(...s.vertices.map(v=>v[1])),originX=65+(270-(q.overlay?maxW:w)*scale)/2,originY=75+(160-(q.overlay?maxH:h)*scale)/2,xy=([x,y])=>[originX+x*scale,originY+y*scale],pts=s.vertices.map(xy),pointStr=pts.map(p=>p.join(',')).join(' '),grid=q.grid||mode==='grid',fill=s.style==='boundary'?'none':'#cfdfca';
 body+=`<polygon class="ar-outline" points="${pointStr}" fill="${q.overlay?(sIndex?'#e6b75e':'#88bdaa'):s.tiles?'none':fill}" fill-opacity="${q.overlay?'.3':'1'}" stroke="${q.overlay&&sIndex?'#8b450b':'#173b29'}" stroke-width="${s.style==='boundary'?6:2}" ${q.overlay&&sIndex?'stroke-dasharray="7 4"':''}/>`;
 if(grid)for(const[x,y]of cells(s)){const[a,b]=xy([x,y]);body+=`<rect class="ar-cell" data-x="${x}" data-y="${y}" x="${a}" y="${b}" width="${scale}" height="${scale}" fill="#d8e8d2" stroke="#436b4e" stroke-width="1"/>`}
 if(s.tiles)for(const[tIndex,t]of s.tiles.entries()){const[x,y,tw,th]=t,[a,b]=xy([x,y]);body+=`<rect class="ar-tile" data-tile="${tIndex}" x="${a}" y="${b}" width="${tw*scale}" height="${th*scale}" fill="#398b70" fill-opacity=".35" stroke="#173b29" stroke-width="2"/>`}
 if(mode==='split'&&s.parts)for(const[x,y,w,h]of s.parts){const[a,b]=xy([x,y]);body+=`<rect class="ar-part" x="${a}" y="${b}" width="${w*scale}" height="${h*scale}" fill="none" stroke="#8b450b" stroke-width="3" stroke-dasharray="6 4"/>`}
-if(s.dimensions){body+=`<text class="ar-dimension" x="${originX+w*scale/2}" y="${originY-17}" text-anchor="middle" font-size="16">${w} ${E(q.unit)}</text><text class="ar-dimension" x="${originX+w*scale+26}" y="${originY+h*scale/2}" text-anchor="middle" font-size="16">${s.hideHeight?'?':h+' '+E(q.unit)}</text>`}
-if(s.edgeLabels)pts.forEach((a,i)=>{const b=pts[(i+1)%pts.length],dx=b[0]-a[0],dy=b[1]-a[1],len=Math.hypot(dx,dy),flip=s.vertices.length===8&&[1,3].includes(i)?-1:1,x=(a[0]+b[0])/2+flip*dy/len*17,y=(a[1]+b[1])/2-flip*dx/len*17,n=Math.hypot(s.vertices[i][0]-s.vertices[(i+1)%pts.length][0],s.vertices[i][1]-s.vertices[(i+1)%pts.length][1]);body+=`<text class="ar-dimension" x="${x}" y="${y}" text-anchor="middle" dominant-baseline="middle" font-size="16">${n}</text>`});
+if(s.dimensions){body+=`<text class="ar-dimension" x="${originX+w*scale/2}" y="${originY-12}" text-anchor="middle" font-size="21">${w} ${E(q.unit)}</text><text class="ar-dimension" x="${originX+w*scale+32}" y="${originY+h*scale/2}" text-anchor="middle" font-size="21">${s.hideHeight?'?':h+' '+E(q.unit)}</text>`}
+if(s.edgeLabels)pts.forEach((a,i)=>{const b=pts[(i+1)%pts.length],dx=b[0]-a[0],dy=b[1]-a[1],len=Math.hypot(dx,dy),flip=s.vertices.length===8&&[1,3].includes(i)?-1:1,x=(a[0]+b[0])/2+flip*dy/len*17,y=(a[1]+b[1])/2-flip*dx/len*17+4,n=Math.hypot(s.vertices[i][0]-s.vertices[(i+1)%pts.length][0],s.vertices[i][1]-s.vertices[(i+1)%pts.length][1]);body+=`<text class="ar-dimension" x="${x}" y="${y}" text-anchor="middle" dominant-baseline="middle" font-size="21">${n}</text>`});
 }
-const note=q.overlay?T('A: solid; B: dashed. No resizing.','A實線，B虛線，不改大小。'):q.grid||mode==='grid'?T(`Each square: 1 ${q.unit||'unit'}²`,`每格：1${q.unit==='m'?'平方米':q.unit==='cm'?'平方厘米':'平方單位'}`):q.unit?T('Use labels; do not measure the screen.','按標示長度作答，不要量螢幕。'):T('Common scale; compare the surfaces.','比例相同，比較覆蓋的表面。');
-const desc=group.map(s=>{if(q.grid){const rows={};for(const[x,y]of cells(s))rows[y]=(rows[y]||0)+1;return s.label+': '+T('covered squares by row ','各行覆蓋的格數 ')+Object.values(rows).join(', ')}return s.label+': '+(s.dimensions?T('width ','長 ')+Math.max(...s.vertices.map(v=>v[0]))+' '+q.unit+'; '+T('height ','闊 ')+(s.hideHeight?'?':Math.max(...s.vertices.map(v=>v[1])))+' '+q.unit:T('vertices ','頂點 ')+s.vertices.map(v=>v.join(',')).join('; '))}).join(' / ');
-return `<svg class="ar-diagram" data-scale="${scale}" viewBox="0 0 400 285" role="img" aria-label="${E(desc+'; '+note)}"><title>${E(desc)}</title><text x="200" y="22" text-anchor="middle" font-size="18">${q.overlay?'A / B':E(group[0].label)}${q.unit?' · '+E(q.unit):''}</text>${body}<text x="200" y="270" text-anchor="middle" font-size="12">${E(note)}</text></svg>`}).join('')}</div>`}
-const examples=()=>window.MathQuizP4AreaData.lessons.map(l=>[1,2,3,4].includes(l.model)?[l.together[0],l.together[1],l.easy[0],l.easy[1]]:l.model===7?[l.together[0],l.easy[0],l.easy[1],l.difficult[0]]:[l.together[0],l.easy[1],l.difficult[0]]);
+const note=q.overlay?T('A solid · B dashed','A實線，B虛線，不改大小。'):q.grid||mode==='grid'?T(`Each square: 1 ${q.unit||'unit'}²`,`每格：1${q.unit==='m'?'平方米':q.unit==='cm'?'平方厘米':'平方單位'}`):q.unit?T('Use the lengths shown.','按標示長度作答，不要量螢幕。'):shapes.length===1?(shapes[0].tiles?T('Look along each row.','逐行觀察。'):T('Look at the outline and inside.','觀察邊界和內部。')):T('Same scale for both shapes.','比例相同，比較覆蓋的表面。');
+const desc=group.map(s=>{if(s.tiles){
+ const rows={},extra=[];
+ for(const [x,y,w,h] of s.tiles){
+  if(Number.isInteger(y))(rows[y]??=[]).push([x,w]);
+  else extra.push(T('Another tile starts at ','另一張紙片的左上角在 ')+x+T(' across and ',' 格向右，')+y+T(' down from the top left.',' 格向下（從左上角起計）。'))
+ }
+ return T('Board ','底板 ')+s.vertices[2].join(' × ')+T('. Tiles are one unit high. Widths from the left, row by row. ','。每張紙片高一格。從左起各行紙片的闊度如下。')+Object.values(rows).map(row=>row.sort((a,b)=>a[0]-b[0]).map(([x,w])=>w).join(', ')).join(' / ')+' '+extra.join(' ')
+}if(s.style==='boundary')return T('Thick outline, empty centre','外框是粗線，內部空白');if(s.style==='fill'&&!s.dimensions&&!s.edgeLabels&&!q.grid&&!q.overlay)return s.label+T(' shaded rectangle, relative size ',' 塗色長方形，相對大小 ')+s.vertices[2].join(' × ');if(q.grid){const rows={};for(const[x,y]of cells(s))rows[y]=(rows[y]||0)+1;return s.label+': '+T('covered squares by row ','各行覆蓋的格數 ')+Object.values(rows).join(', ')}return s.label+': '+(s.dimensions?T('length ','長 ')+Math.max(...s.vertices.map(v=>v[0]))+' '+q.unit+'; '+T('width ','闊 ')+(s.hideHeight?'?':Math.max(...s.vertices.map(v=>v[1])))+' '+q.unit:T('vertices ','頂點 ')+s.vertices.map(v=>v.join(',')).join('; '))}).join(' / ');
+return `<svg class="ar-diagram" data-scale="${scale}" viewBox="0 0 400 310" role="img" aria-label="${E(desc+'; '+note)}"><title>${E(desc)}</title><text x="200" y="27" text-anchor="middle" font-size="21">${q.overlay?'A / B':E(group[0].label)}${q.unit?' · '+E(q.unit):''}</text>${body}<text x="200" y="295" text-anchor="middle" font-size="19">${E(note)}</text></svg>`}).join('')}</div>`}
+// Rehearse Together, then use new inputs for the demonstrations.
+const rect=(w,h,label='A',extra={})=>({label,style:'fill',vertices:[[0,0],[w,0],[w,h],[0,h]],...extra});
+const demo=(figure,prompt,feedback,extra={})=>({figure,prompt,feedback,...extra});
+const tiles=Array.from({length:8},(_,i)=>[i%4,Math.floor(i/4),1,1]);
+const cm={unit:'cm'},dim={dimensions:true};
+const demonstrations=[
+ [
+  demo([rect(7,4,'A',{style:'boundary'})],['Would you measure the thick line with string or square tiles?','量度粗線的長度，應用繩子還是正方形紙片？'],['Lay string along the four sides. Its length gives the perimeter.','用繩子沿四條邊圍一圈，繩長就是周界。']),
+  demo([rect(5,4),rect(5,2,'B')],['Which mat covers more floor?','哪張地墊覆蓋較多地面？'],['Both mats are equally wide. B covers only half of A, so A covers more.','兩張地墊左右一樣寬。B 只能蓋住 A 的一半，所以 A 的面積較大。'])
+ ],
+ [
+  demo([rect(6,5),rect(6,3,'B')],['Which sheet sticks out below the other?','哪張紙的下方有部分伸出來？'],['The solid outline extends lower. A covers all of B and has a strip left.','實線向下伸出。A 完全蓋住 B，還多出一條橫帶。'],{overlay:true}),
+  demo([rect(7,3),rect(4,5,'B')],['Can either sheet hide the other in this position?','這樣放，哪張紙能完全遮蓋另一張？'],['Neither. A sticks out on the right and B sticks out at the bottom.','兩張都不能。A 的右邊伸出來，B 的下方也伸出來。'],{overlay:true})
+ ],
+ [
+  demo([rect(4,2,'A',{tiles:tiles.filter((_,i)=>i!==2)})],['Where should the last tile go?','最後一塊紙片應放在哪裏？'],['Fill the third space from the left in the top row. Then both rows have four tiles.','填上第一行從左數第三格，這樣每行都有四塊紙片。']),
+  demo([rect(4,2,'A',{tiles:[...tiles,[2.5,.5,1,1]]})],['A pupil counted nine tiles. Is each spot covered just once?','同學數到九塊紙片。每個位置都只蓋了一次嗎？'],['The darker patch is covered twice. Remove the top tile to leave two rows of four.','較深色的部分蓋了兩次。拿走疊在上面的紙片，剩下兩行，每行四塊。'])
+ ],
+ [
+  demo([],['Which covers more, D or F?','D 和 F 哪個面積較大？'],['D is smaller than E. F matches E, so F is larger than D.','D 比 E 小，F 和 E 一樣大，所以 F 比 D 大。'],{kind:'indirect',clues:[['D','<','E'],['F','=','E']]}),
+  demo([],['Can we put D and F in order by area?','能否按面積大小排列 D 和 F？'],['Both are smaller than E. If E covers ten squares, D and F could cover six and eight, or eight and six.','兩者都比 E 小。假如 E 佔十格，D 和 F 可以分別佔六格和八格，也可以佔八格和六格。'],{kind:'indirect',clues:[['E','>','D'],['E','>','F']]})
+ ],
+ [
+  demo([],['Which square unit suits a postage stamp?','量度郵票的面積，哪個平方單位較合適？'],['Use cm². A square with 1 m sides would be far larger than the stamp.','用平方厘米。邊長 1 米的正方形比郵票大得多。']),
+  demo([],['Which square unit suits a basketball court?','量度籃球場的面積，哪個平方單位較合適？'],['Use m². It would take too many tiny 1 cm² squares to cover the court.','用平方米。要鋪滿球場，需要很多很多個 1 平方厘米的小方格。'])
+ ],
+ [
+  demo([rect(7,2),rect(5,4,'B')],['Which card covers more squares? How many more?','哪張卡紙覆蓋較多方格？多多少格？'],['A covers 7 × 2 = 14 squares. B covers 5 × 4 = 20, so B covers 6 more.','A 佔 7 × 2 = 14 格，B 佔 5 × 4 = 20 格，所以 B 多佔 6 格。'],{grid:true,...cm}),
+  demo([{label:'A',vertices:[[0,0],[7,0],[7,2],[3,2],[3,4],[0,4]]}],['How much floor is shaded?','塗色部分的地面面積是多少？'],['Read the rows from the top. 7 + 7 + 3 + 3 = 20 m². Leave out the blank corner.','從上往下逐行數。7 + 7 + 3 + 3 = 20 平方米。右下角的空白部分不用計算。'],{grid:true,unit:'m'})
+ ],
+ [
+  demo([rect(8,3,'A',{...dim,hideHeight:true})],['A label has area 24 cm² and length 8 cm. Find its width.','標籤面積是 24 平方厘米，長 8 厘米。求闊。'],['The width is 3 cm. The area is measured in square centimetres.','闊是 3 厘米。面積才用平方厘米表示。'],{...cm,kind:'missingside'}),
+  demo([rect(9,5,'A',dim)],['How many 1 cm² stickers fit in this rectangle without gaps?','無縫鋪滿這個長方形，需要多少張 1 平方厘米的正方形貼紙？'],['Each row takes 9 stickers. Five rows need 9 × 5 = 45 stickers.','每行貼 9 張，五行共需 9 × 5 = 45 張貼紙。'],cm)
+ ],
+ [
+  demo([{label:'A',vertices:[[0,0],[8,0],[8,3],[4,3],[4,5],[0,5]],parts:[[0,0,8,3],[0,3,4,2]],edgeLabels:true}],['How much paper covers this L shape?','鋪滿這個 L 形要用多少平方厘米的紙？'],['The top strip covers 8 × 3 = 24 cm². Add 4 × 2 = 8 cm² below it for 32 cm² in all.','上方長條佔 8 × 3 = 24 平方厘米，下方佔 4 × 2 = 8 平方厘米，共 32 平方厘米。'],{kind:'joined',...cm}),
+  demo([rect(7,4,'A',dim)],['How much card is inside? How much trim goes round it?','卡紙的面積是多少？沿邊圍一圈需要多長的花邊？'],['Area is 7 × 4 = 28 cm². Trim length is (7 + 4) × 2 = 22 cm.','面積是 7 × 4 = 28 平方厘米。花邊長（7 + 4）× 2 = 22 厘米。'],cm),
+  demo([rect(8,2,'A',dim),rect(5,5,'B',dim)],['Both frames use 20 cm of trim. Do they hold photos of equal area?','兩個相架各用 20 厘米花邊，相片的面積相等嗎？'],['A holds 8 × 2 = 16 cm² and B holds 5 × 5 = 25 cm². B has 9 cm² more space.','A 的面積是 8 × 2 = 16 平方厘米，B 是 5 × 5 = 25 平方厘米。B 多 9 平方厘米。'],cm)
+ ]
+];
+const examples=()=>window.MathQuizP4AreaData.lessons.map((l,i)=>[...l.together.slice(0,i>=1&&i<=4?2:1),...demonstrations[i]]);
 function pages(i,q,lang='en'){const T=(a,b)=>lang==='zh'?b:a,L=x=>x[lang==='zh'?1:0],out=[`<p>${E(L(q.prompt))}</p>`+diagram(q,lang)];
 if(i===0)out.push(`<p>${T('Touch the whole surface for area. Trace the edge for perimeter.','面積指整個表面，周界沿邊界走一圈。')}</p>`+diagram(q,lang));
 if(i===1)out.push(`<p>${T('Do not stretch or shrink either shape. Check every part, not just the overlap.','不要拉長或縮小圖形，檢查每個部分，不只看重疊處。')}</p>`+diagram(q,lang));
 if(i===2)out.push(`<p>${T('Check: same size? No gaps? No overlaps? Only then count.','檢查：大小相同嗎？沒有空隙？沒有重疊？然後才數。')}</p>`+diagram(q,lang));
 if(i===3)out.push(`<p>${T('Link the two clues through the shared shape. If a relation is missing, keep it unknown.','透過共同圖形連接兩條線索。欠缺的關係仍是未知。')}</p>`+diagram(q,lang));
 if(i===4)out.push(`<p>${T('A 1 cm square has four 1 cm sides and area 1 cm². A 1 m square has area 1 m².','邊長1厘米的正方形，面積是1平方厘米。邊長1米的正方形，面積是1平方米。')}</p><p>${T('Build both with a real ruler. These screen pictures are not actual size.','用真實直尺製作兩者，螢幕圖並非實際大小。')}</p>`);
-if(i===5){out.push(`<p>${T('Count covered squares row by row. Use the same square unit when comparing.','逐行數覆蓋的格數，比較時用相同平方單位。')}</p>`+diagram(q,lang));out.push(`<p>${T('First measure a familiar shape. Estimate a new shape before measuring it.','先量度熟悉的圖形。對新圖形先估計，再量度。')}</p>`)}
-if(i===6){const s=q.figure[0],w=Math.max(...s.vertices.map(v=>v[0])),h=Math.max(...s.vertices.map(v=>v[1]));out.push(`<p>${T(`${h} rows, ${w} squares per row.`,`${h}行，每行${w}格。`)}</p>`+diagram({...q,figure:q.figure.map(s=>({...s,hideHeight:false}))},lang,'grid'));out.push(`<strong>${T('Area = length × width','面積＝長 × 闊')}</strong>${w===h?`<p>${T('Square area = side × side','正方形面積＝邊長 × 邊長')}</p>`:''}<p>${w} × ${h} = ${area(s)} cm²</p>${q.kind==='missingside'?`<p>${T('Known area ÷ known side = missing side. The answer uses cm.','已知面積 ÷ 已知邊長＝未知邊長，答案用厘米。')}</p>`:''}`)}
+if(i===5){out.push(`<p>${T('Count covered squares row by row. Use the same square unit when comparing.','逐行數覆蓋的格數，比較時用相同平方單位。')}</p>`+diagram(q,lang));out.push(`<p>${T('Write down the number in each row. Add the rows and include the square unit.','寫下每行的格數，加起來，再寫上平方單位。')}</p>`)}
+if(i===6&&q.kind==='missingside'){
+ const s=q.figure[0],w=s.vertices[1][0],a=area(s);
+ out.push(`<p>${T('How many rows fit? Divide the area by the length.','可以排多少行？把面積除以長。')}</p><strong>${a} ÷ ${w} = ?</strong>`+diagram(q,lang));
+ out.push(`<p>${a} ÷ ${w} = ${a/w} cm</p><p>${T('Check by multiplying.','用乘法驗算。')} ${w} × ${a/w} = ${a} cm²</p>`+diagram({...q,figure:[{...s,hideHeight:false}]},lang,'grid'));
+}else if(i===6){const s=q.figure[0],w=Math.max(...s.vertices.map(v=>v[0])),h=Math.max(...s.vertices.map(v=>v[1]));out.push(`<p>${T(`${h} rows, ${w} squares per row.`,`${h}行，每行${w}格。`)}</p>`+diagram({...q,figure:q.figure.map(s=>({...s,hideHeight:false}))},lang,'grid'));out.push(`<strong>${T('Area = length × width','面積＝長 × 闊')}</strong>${w===h?`<p>${T('Square area = side × side','正方形面積＝邊長 × 邊長')}</p>`:''}<p>${w} × ${h} = ${area(s)} cm²</p>`)}
 if(i===7){out.push(`<p>${q.kind==='joined'?T('Split into rectangles without overlaps.','分成沒有重疊的長方形。'):T('Count square units for area. Add edge lengths for perimeter.','數平方單位求面積，加邊長求周界。')}</p>`+diagram(q,lang,q.kind==='joined'?'split':'grid'));if(q.kind==='joined')out.push(`<p>${T('Add the rectangle areas. Shared edges have no area.','把各長方形面積相加，接縫沒有面積。')}</p>`+diagram(q,lang,'grid'))}
 out.push(`<strong>${E(L(q.feedback))}</strong>`);return out}
 const coverCells=Array.from({length:4},(_,y)=>Array.from({length:y<2?6:3},(_,x)=>[x,y])).flat();

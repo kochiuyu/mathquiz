@@ -30,8 +30,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "outside",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Follow the long straight edge. Does your finger turn where the join meets it?",
+            "沿着長直邊走。到了接縫處，手指要轉彎嗎？"
           ],
           "source": [
             [
@@ -83,8 +83,8 @@ window.MathQuizP4CutbuildData={
             "外邊共有多少條邊？"
           ],
           "feedback": [
-            "Inside joins are not outside sides.",
-            "內部接縫不是外邊。"
+            "The two parts along the same straight line make one side. Count that side and the other two to get 3.",
+            "同一直線上的兩段合成一條邊，加上另外兩條，共有3條邊。"
           ]
         },
         {
@@ -94,8 +94,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "outside",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Follow the pointed end as well as the flat edges. Leave out the join.",
+            "沿外框走，尖角兩旁的邊也要數。不要數接縫。"
           ],
           "source": [
             [
@@ -159,8 +159,8 @@ window.MathQuizP4CutbuildData={
             "外邊共有多少條邊？"
           ],
           "feedback": [
-            "Inside joins are not outside sides.",
-            "內部接縫不是外邊。"
+            "The pointed end has 2 sloping sides. Add the other 3 outside sides to get 5.",
+            "尖端有2條斜邊，加上其餘3條外邊，共5條。"
           ]
         }
       ],
@@ -172,8 +172,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "outside",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Start at a corner. Count a new side only when you turn along the outside.",
+            "由一個頂點出發，沿外框走。每次轉彎才開始數新的一條邊。"
           ],
           "source": [
             [
@@ -237,8 +237,8 @@ window.MathQuizP4CutbuildData={
             "外邊共有多少條邊？"
           ],
           "feedback": [
-            "Inside joins are not outside sides.",
-            "內部接縫不是外邊。"
+            "The top, bottom, left and right edges make 4 sides. The join runs inside the shape.",
+            "上、下、左、右各有一條邊，共4條。接縫在圖形裏面，不計算在內。"
           ]
         },
         {
@@ -248,8 +248,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "closed",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Start at one end and trace the lines. Can you get back to the start without retracing a line?",
+            "從一端沿線走，不重走同一段線，能回到起點嗎？"
           ],
           "source": [
             [
@@ -272,12 +272,12 @@ window.MathQuizP4CutbuildData={
           "pieces": [],
           "answer": "no",
           "prompt": [
-            "Is this open outline a polygon?",
-            "這條未封閉的線是多邊形嗎？"
+            "Is the outline a polygon?",
+            "圖中的線條圍成多邊形嗎？"
           ],
           "feedback": [
-            "A polygon must close. Join the two open ends.",
-            "多邊形必須封閉，要把兩個開口端點連起來。"
+            "No. The two ends do not meet. Straight sides must form a closed shape to make a polygon.",
+            "不是。兩端沒有接起來。多邊形必須由直線段圍成封閉圖形。"
           ],
           "open": true,
           "options": [
@@ -304,8 +304,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "outside",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Trace the bend that goes inwards too. Count the horizontal and vertical sides separately.",
+            "凹進去的部分也要沿邊走。分開數橫邊和直邊。"
           ],
           "source": [
             [
@@ -340,8 +340,8 @@ window.MathQuizP4CutbuildData={
             "外邊共有多少條邊？"
           ],
           "feedback": [
-            "Inside joins are not outside sides.",
-            "內部接縫不是外邊。"
+            "The notch is part of the outside. There are 3 horizontal sides and 3 vertical sides, so 6 in all.",
+            "凹進去的邊也是外邊。橫邊有3條，直邊有3條，共6條。"
           ]
         }
       ],
@@ -353,8 +353,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "outside",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Follow the pointed end as well as the flat edges. Leave out the join.",
+            "沿外框走，尖角兩旁的邊也要數。不要數接縫。"
           ],
           "source": [
             [
@@ -418,8 +418,8 @@ window.MathQuizP4CutbuildData={
             "外邊共有多少條邊？"
           ],
           "feedback": [
-            "Inside joins are not outside sides.",
-            "內部接縫不是外邊。"
+            "The pointed end has 2 sloping sides. Add the other 3 outside sides to get 5.",
+            "尖端有2條斜邊，加上其餘3條外邊，共5條。"
           ]
         },
         {
@@ -429,8 +429,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "outside",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Start at a corner. Count a new side only when you turn along the outside.",
+            "由一個頂點出發，沿外框走。每次轉彎才開始數新的一條邊。"
           ],
           "source": [
             [
@@ -494,8 +494,8 @@ window.MathQuizP4CutbuildData={
             "外邊共有多少條邊？"
           ],
           "feedback": [
-            "Inside joins are not outside sides.",
-            "內部接縫不是外邊。"
+            "The top, bottom, left and right edges make 4 sides. The join runs inside the shape.",
+            "上、下、左、右各有一條邊，共4條。接縫在圖形裏面，不計算在內。"
           ]
         },
         {
@@ -505,8 +505,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "outside",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Start at a corner. Count a new side only when you turn along the outside.",
+            "由一個頂點出發，沿外框走。每次轉彎才開始數新的一條邊。"
           ],
           "source": [
             [
@@ -562,8 +562,8 @@ window.MathQuizP4CutbuildData={
             "外邊共有多少條邊？"
           ],
           "feedback": [
-            "Inside joins are not outside sides.",
-            "內部接縫不是外邊。"
+            "The top, bottom, left and right edges make 4 sides. The join runs inside the shape.",
+            "上、下、左、右各有一條邊，共4條。接縫在圖形裏面，不計算在內。"
           ]
         }
       ],
@@ -575,8 +575,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "closed",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Start at one end and trace the lines. Can you get back to the start without retracing a line?",
+            "從一端沿線走，不重走同一段線，能回到起點嗎？"
           ],
           "source": [
             [
@@ -595,12 +595,12 @@ window.MathQuizP4CutbuildData={
           "pieces": [],
           "answer": "no",
           "prompt": [
-            "Is this open outline a polygon?",
-            "這條未封閉的線是多邊形嗎？"
+            "Is the outline a polygon?",
+            "圖中的線條圍成多邊形嗎？"
           ],
           "feedback": [
-            "A polygon must close. Join the two open ends.",
-            "多邊形必須封閉，要把兩個開口端點連起來。"
+            "No. The two ends do not meet. Straight sides must form a closed shape to make a polygon.",
+            "不是。兩端沒有接起來。多邊形必須由直線段圍成封閉圖形。"
           ],
           "open": true,
           "options": [
@@ -627,8 +627,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "outside",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Trace the bend that goes inwards too. Count the horizontal and vertical sides separately.",
+            "凹進去的部分也要沿邊走。分開數橫邊和直邊。"
           ],
           "source": [
             [
@@ -663,8 +663,8 @@ window.MathQuizP4CutbuildData={
             "外邊共有多少條邊？"
           ],
           "feedback": [
-            "Inside joins are not outside sides.",
-            "內部接縫不是外邊。"
+            "The notch is part of the outside. There are 3 horizontal sides and 3 vertical sides, so 6 in all.",
+            "凹進去的邊也是外邊。橫邊有3條，直邊有3條，共6條。"
           ]
         },
         {
@@ -674,8 +674,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "outside",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Start at a corner. Count a new side only when you turn along the outside.",
+            "由一個頂點出發，沿外框走。每次轉彎才開始數新的一條邊。"
           ],
           "source": [
             [
@@ -739,8 +739,8 @@ window.MathQuizP4CutbuildData={
             "外邊共有多少條邊？"
           ],
           "feedback": [
-            "Inside joins are not outside sides.",
-            "內部接縫不是外邊。"
+            "The top, bottom, left and right edges make 4 sides. The join runs inside the shape.",
+            "上、下、左、右各有一條邊，共4條。接縫在圖形裏面，不計算在內。"
           ]
         }
       ]
@@ -770,8 +770,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "triangleproperties",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Look at each end of the diagonal. Which original corners stay whole? Read the lengths beside them.",
+            "看看對角線的兩端。哪些角保持完整？讀出這些角兩旁的邊長。"
           ],
           "source": [
             [
@@ -850,8 +850,8 @@ window.MathQuizP4CutbuildData={
             "兩塊小圖形都有甚麼特性？"
           ],
           "feedback": [
-            "Each keeps a right angle. A square also gives two equal short sides.",
-            "每塊保留一個直角，正方形剪出的每塊還有兩條等長短邊。"
+            "Each piece keeps one right angle. Its two shorter sides measure 4 and 6, so they are unequal.",
+            "每塊都保留了一個直角。兩條短邊分別長4和6，長度不同。"
           ]
         },
         {
@@ -861,8 +861,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "triangleproperties",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Find a corner untouched by the cut in each piece. Compare the sides that meet there.",
+            "在每塊找出沒有被剪開的角，比較組成這個角的兩條邊。"
           ],
           "source": [
             [
@@ -941,8 +941,8 @@ window.MathQuizP4CutbuildData={
             "兩塊小圖形都有甚麼特性？"
           ],
           "feedback": [
-            "Each keeps a right angle. A square also gives two equal short sides.",
-            "每塊保留一個直角，正方形剪出的每塊還有兩條等長短邊。"
+            "Each triangle keeps one right angle. The two sides meeting there both measure 6, so both triangles are isosceles and right-angled.",
+            "每個三角形都保留了一個直角，組成直角的兩條邊都長6，所以兩個都是等腰直角三角形。"
           ]
         }
       ],
@@ -954,8 +954,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "triangleproperties",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Look at each end of the diagonal. Which original corners stay whole? Read the lengths beside them.",
+            "看看對角線的兩端。哪些角保持完整？讀出這些角兩旁的邊長。"
           ],
           "source": [
             [
@@ -1034,8 +1034,8 @@ window.MathQuizP4CutbuildData={
             "兩塊小圖形都有甚麼特性？"
           ],
           "feedback": [
-            "Each keeps a right angle. A square also gives two equal short sides.",
-            "每塊保留一個直角，正方形剪出的每塊還有兩條等長短邊。"
+            "Each piece keeps one right angle. Its two shorter sides measure 4 and 6, so they are unequal.",
+            "每塊都保留了一個直角。兩條短邊分別長4和6，長度不同。"
           ]
         },
         {
@@ -1045,8 +1045,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "triangleproperties",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Find a corner untouched by the cut in each piece. Compare the sides that meet there.",
+            "在每塊找出沒有被剪開的角，比較組成這個角的兩條邊。"
           ],
           "source": [
             [
@@ -1125,8 +1125,8 @@ window.MathQuizP4CutbuildData={
             "兩塊小圖形都有甚麼特性？"
           ],
           "feedback": [
-            "Each keeps a right angle. A square also gives two equal short sides.",
-            "每塊保留一個直角，正方形剪出的每塊還有兩條等長短邊。"
+            "Each triangle keeps one right angle. The two sides meeting there both measure 4, so both triangles are isosceles and right-angled.",
+            "每個三角形都保留了一個直角，組成直角的兩條邊都長4，所以兩個都是等腰直角三角形。"
           ]
         },
         {
@@ -1136,8 +1136,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "triangleproperties",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Look at each end of the diagonal. Which original corners stay whole? Read the lengths beside them.",
+            "看看對角線的兩端。哪些角保持完整？讀出這些角兩旁的邊長。"
           ],
           "source": [
             [
@@ -1216,8 +1216,8 @@ window.MathQuizP4CutbuildData={
             "兩塊小圖形都有甚麼特性？"
           ],
           "feedback": [
-            "Each keeps a right angle. A square also gives two equal short sides.",
-            "每塊保留一個直角，正方形剪出的每塊還有兩條等長短邊。"
+            "Each piece keeps one right angle. Its two shorter sides measure 4 and 6, so they are unequal.",
+            "每塊都保留了一個直角。兩條短邊分別長4和6，長度不同。"
           ]
         }
       ],
@@ -1229,8 +1229,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "triangleproperties",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Find a corner untouched by the cut in each piece. Compare the sides that meet there.",
+            "在每塊找出沒有被剪開的角，比較組成這個角的兩條邊。"
           ],
           "source": [
             [
@@ -1309,8 +1309,8 @@ window.MathQuizP4CutbuildData={
             "兩塊小圖形都有甚麼特性？"
           ],
           "feedback": [
-            "Each keeps a right angle. A square also gives two equal short sides.",
-            "每塊保留一個直角，正方形剪出的每塊還有兩條等長短邊。"
+            "Each triangle keeps one right angle. The two sides meeting there both measure 8, so both triangles are isosceles and right-angled.",
+            "每個三角形都保留了一個直角，組成直角的兩條邊都長8，所以兩個都是等腰直角三角形。"
           ]
         },
         {
@@ -1320,8 +1320,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "triangleproperties",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Look at each end of the diagonal. Which original corners stay whole? Read the lengths beside them.",
+            "看看對角線的兩端。哪些角保持完整？讀出這些角兩旁的邊長。"
           ],
           "source": [
             [
@@ -1400,8 +1400,8 @@ window.MathQuizP4CutbuildData={
             "兩塊小圖形都有甚麼特性？"
           ],
           "feedback": [
-            "Each keeps a right angle. A square also gives two equal short sides.",
-            "每塊保留一個直角，正方形剪出的每塊還有兩條等長短邊。"
+            "Each piece keeps one right angle. Its two shorter sides measure 4 and 6, so they are unequal.",
+            "每塊都保留了一個直角。兩條短邊分別長4和6，長度不同。"
           ]
         },
         {
@@ -1411,8 +1411,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "triangleproperties",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Find a corner untouched by the cut in each piece. Compare the sides that meet there.",
+            "在每塊找出沒有被剪開的角，比較組成這個角的兩條邊。"
           ],
           "source": [
             [
@@ -1491,8 +1491,8 @@ window.MathQuizP4CutbuildData={
             "兩塊小圖形都有甚麼特性？"
           ],
           "feedback": [
-            "Each keeps a right angle. A square also gives two equal short sides.",
-            "每塊保留一個直角，正方形剪出的每塊還有兩條等長短邊。"
+            "Each triangle keeps one right angle. The two sides meeting there both measure 6, so both triangles are isosceles and right-angled.",
+            "每個三角形都保留了一個直角，組成直角的兩條邊都長6，所以兩個都是等腰直角三角形。"
           ]
         }
       ],
@@ -1504,8 +1504,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "triangleproperties",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Look at each end of the diagonal. Which original corners stay whole? Read the lengths beside them.",
+            "看看對角線的兩端。哪些角保持完整？讀出這些角兩旁的邊長。"
           ],
           "source": [
             [
@@ -1584,8 +1584,8 @@ window.MathQuizP4CutbuildData={
             "兩塊小圖形都有甚麼特性？"
           ],
           "feedback": [
-            "Each keeps a right angle. A square also gives two equal short sides.",
-            "每塊保留一個直角，正方形剪出的每塊還有兩條等長短邊。"
+            "Each piece keeps one right angle. Its two shorter sides measure 4 and 6, so they are unequal.",
+            "每塊都保留了一個直角。兩條短邊分別長4和6，長度不同。"
           ]
         },
         {
@@ -1595,8 +1595,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "triangleproperties",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Find a corner untouched by the cut in each piece. Compare the sides that meet there.",
+            "在每塊找出沒有被剪開的角，比較組成這個角的兩條邊。"
           ],
           "source": [
             [
@@ -1675,8 +1675,8 @@ window.MathQuizP4CutbuildData={
             "兩塊小圖形都有甚麼特性？"
           ],
           "feedback": [
-            "Each keeps a right angle. A square also gives two equal short sides.",
-            "每塊保留一個直角，正方形剪出的每塊還有兩條等長短邊。"
+            "Each triangle keeps one right angle. The two sides meeting there both measure 4, so both triangles are isosceles and right-angled.",
+            "每個三角形都保留了一個直角，組成直角的兩條邊都長4，所以兩個都是等腰直角三角形。"
           ]
         },
         {
@@ -1686,8 +1686,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "triangleproperties",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Look at each end of the diagonal. Which original corners stay whole? Read the lengths beside them.",
+            "看看對角線的兩端。哪些角保持完整？讀出這些角兩旁的邊長。"
           ],
           "source": [
             [
@@ -1766,8 +1766,8 @@ window.MathQuizP4CutbuildData={
             "兩塊小圖形都有甚麼特性？"
           ],
           "feedback": [
-            "Each keeps a right angle. A square also gives two equal short sides.",
-            "每塊保留一個直角，正方形剪出的每塊還有兩條等長短邊。"
+            "Each piece keeps one right angle. Its two shorter sides measure 4 and 6, so they are unequal.",
+            "每塊都保留了一個直角。兩條短邊分別長4和6，長度不同。"
           ]
         }
       ]
@@ -1797,8 +1797,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "piececount",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Imagine lifting each coloured part off the page. Count the parts you can pick up.",
+            "想像逐塊拿起有顏色的部分。你能拿起多少塊？"
           ],
           "source": [
             [
@@ -1862,8 +1862,8 @@ window.MathQuizP4CutbuildData={
             "沿這些線剪開，會得到多少塊？"
           ],
           "feedback": [
-            "Follow every cut to the boundary. Keep all the pieces.",
-            "沿每條剪線剪到邊界，保留全部小圖形。"
+            "One cut runs all the way across. It leaves one piece on each side, so there are 2 pieces.",
+            "一刀由一邊剪到另一邊，剪線兩旁各有一塊，共2塊。"
           ]
         },
         {
@@ -1873,8 +1873,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "pieceedges",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Imagine taking A out. Follow its own edge, including the cut.",
+            "想像把 A 塊拿出來，沿着它的邊走，也要數剪出來的邊。"
           ],
           "source": [
             [
@@ -1938,8 +1938,8 @@ window.MathQuizP4CutbuildData={
             "A塊有多少條邊？"
           ],
           "feedback": [
-            "Trace A, including its new cut edge.",
-            "沿A塊外邊走，也要數新剪出的邊。"
+            "A keeps 3 sides or parts of sides from the outline. The cut adds one more, giving 4 sides.",
+            "A 塊有3條邊來自原來的外框，加上剪出來的一條邊，共4條。"
           ]
         }
       ],
@@ -1951,8 +1951,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "piececount",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Start where the cuts meet. Sweep your finger across the regions in order.",
+            "由剪線相接的頂點開始，依次數出各個區域。"
           ],
           "source": [
             [
@@ -2026,8 +2026,8 @@ window.MathQuizP4CutbuildData={
             "沿這些線剪開，會得到多少塊？"
           ],
           "feedback": [
-            "Follow every cut to the boundary. Keep all the pieces.",
-            "沿每條剪線剪到邊界，保留全部小圖形。"
+            "The first cut makes two pieces. The next cut splits one of them again. That gives 3 triangles.",
+            "第一刀剪成兩塊，第二刀再把其中一塊剪開，結果有3塊三角形。"
           ]
         },
         {
@@ -2037,8 +2037,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "piececount",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Imagine lifting each coloured part off the page. Count the parts you can pick up.",
+            "想像逐塊拿起有顏色的部分。你能拿起多少塊？"
           ],
           "source": [
             [
@@ -2090,8 +2090,8 @@ window.MathQuizP4CutbuildData={
             "沿這些線剪開，會得到多少塊？"
           ],
           "feedback": [
-            "Follow every cut to the boundary. Keep all the pieces.",
-            "沿每條剪線剪到邊界，保留全部小圖形。"
+            "One cut runs all the way across. It leaves one piece on each side, so there are 2 pieces.",
+            "一刀由一邊剪到另一邊，剪線兩旁各有一塊，共2塊。"
           ]
         },
         {
@@ -2101,8 +2101,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "pieceedges",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Imagine taking A out. Follow its own edge, including the cut.",
+            "想像把 A 塊拿出來，沿着它的邊走，也要數剪出來的邊。"
           ],
           "source": [
             [
@@ -2166,8 +2166,8 @@ window.MathQuizP4CutbuildData={
             "A塊有多少條邊？"
           ],
           "feedback": [
-            "Trace A, including its new cut edge.",
-            "沿A塊外邊走，也要數新剪出的邊。"
+            "A keeps 3 sides or parts of sides from the outline. The cut adds one more, giving 4 sides.",
+            "A 塊有3條邊來自原來的外框，加上剪出來的一條邊，共4條。"
           ]
         }
       ],
@@ -2179,8 +2179,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "piececount",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Imagine lifting each coloured part off the page. Count the parts you can pick up.",
+            "想像逐塊拿起有顏色的部分。你能拿起多少塊？"
           ],
           "source": [
             [
@@ -2244,8 +2244,8 @@ window.MathQuizP4CutbuildData={
             "沿這些線剪開，會得到多少塊？"
           ],
           "feedback": [
-            "Follow every cut to the boundary. Keep all the pieces.",
-            "沿每條剪線剪到邊界，保留全部小圖形。"
+            "One cut runs all the way across. It leaves one piece on each side, so there are 2 pieces.",
+            "一刀由一邊剪到另一邊，剪線兩旁各有一塊，共2塊。"
           ]
         },
         {
@@ -2255,8 +2255,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "piececount",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Imagine lifting each coloured part off the page. Count the parts you can pick up.",
+            "想像逐塊拿起有顏色的部分。你能拿起多少塊？"
           ],
           "source": [
             [
@@ -2320,8 +2320,8 @@ window.MathQuizP4CutbuildData={
             "沿這些線剪開，會得到多少塊？"
           ],
           "feedback": [
-            "Follow every cut to the boundary. Keep all the pieces.",
-            "沿每條剪線剪到邊界，保留全部小圖形。"
+            "One cut runs all the way across. It leaves one piece on each side, so there are 2 pieces.",
+            "一刀由一邊剪到另一邊，剪線兩旁各有一塊，共2塊。"
           ]
         },
         {
@@ -2331,8 +2331,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "pieceedges",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Imagine taking A out. Follow its own edge, including the cut.",
+            "想像把 A 塊拿出來，沿着它的邊走，也要數剪出來的邊。"
           ],
           "source": [
             [
@@ -2406,8 +2406,8 @@ window.MathQuizP4CutbuildData={
             "A塊有多少條邊？"
           ],
           "feedback": [
-            "Trace A, including its new cut edge.",
-            "沿A塊外邊走，也要數新剪出的邊。"
+            "A keeps 2 sides or parts of sides from the outline. The cut adds one more, giving 3 sides.",
+            "A 塊有2條邊來自原來的外框，加上剪出來的一條邊，共3條。"
           ]
         }
       ],
@@ -2419,8 +2419,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "piececount",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Imagine lifting each coloured part off the page. Count the parts you can pick up.",
+            "想像逐塊拿起有顏色的部分。你能拿起多少塊？"
           ],
           "source": [
             [
@@ -2472,8 +2472,8 @@ window.MathQuizP4CutbuildData={
             "沿這些線剪開，會得到多少塊？"
           ],
           "feedback": [
-            "Follow every cut to the boundary. Keep all the pieces.",
-            "沿每條剪線剪到邊界，保留全部小圖形。"
+            "One cut runs all the way across. It leaves one piece on each side, so there are 2 pieces.",
+            "一刀由一邊剪到另一邊，剪線兩旁各有一塊，共2塊。"
           ]
         },
         {
@@ -2483,8 +2483,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "piececount",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Imagine lifting each coloured part off the page. Count the parts you can pick up.",
+            "想像逐塊拿起有顏色的部分。你能拿起多少塊？"
           ],
           "source": [
             [
@@ -2548,8 +2548,8 @@ window.MathQuizP4CutbuildData={
             "沿這些線剪開，會得到多少塊？"
           ],
           "feedback": [
-            "Follow every cut to the boundary. Keep all the pieces.",
-            "沿每條剪線剪到邊界，保留全部小圖形。"
+            "One cut runs all the way across. It leaves one piece on each side, so there are 2 pieces.",
+            "一刀由一邊剪到另一邊，剪線兩旁各有一塊，共2塊。"
           ]
         },
         {
@@ -2559,8 +2559,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "pieceedges",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Imagine taking A out. Follow its own edge, including the cut.",
+            "想像把 A 塊拿出來，沿着它的邊走，也要數剪出來的邊。"
           ],
           "source": [
             [
@@ -2624,8 +2624,8 @@ window.MathQuizP4CutbuildData={
             "A塊有多少條邊？"
           ],
           "feedback": [
-            "Trace A, including its new cut edge.",
-            "沿A塊外邊走，也要數新剪出的邊。"
+            "A keeps 3 sides or parts of sides from the outline. The cut adds one more, giving 4 sides.",
+            "A 塊有3條邊來自原來的外框，加上剪出來的一條邊，共4條。"
           ]
         }
       ]
@@ -2655,8 +2655,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "formed",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Look at the outside corner marks. Compare the lengths along the top and side.",
+            "看看外框的角記號，再比較上邊和側邊的長度。"
           ],
           "source": [
             [
@@ -2742,8 +2742,8 @@ window.MathQuizP4CutbuildData={
             "整個外邊圍成甚麼圖形？"
           ],
           "feedback": [
-            "Ignore the inside join. Check the whole outline.",
-            "不計內部接縫，檢查整個外邊。"
+            "Four equal sides and four right angles make a square. The diagonal is inside.",
+            "外框四邊等長，有四個直角，所以是正方形。對角線在圖形裏面。"
           ]
         },
         {
@@ -2753,8 +2753,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "formed",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Trace past the join. Compare neighbouring outside lengths and check the corners.",
+            "沿外框走過接縫，比較鄰邊的長度，再檢查各個角。"
           ],
           "source": [
             [
@@ -2840,8 +2840,8 @@ window.MathQuizP4CutbuildData={
             "整個外邊圍成甚麼圖形？"
           ],
           "feedback": [
-            "Ignore the inside join. Check the whole outline.",
-            "不計內部接縫，檢查整個外邊。"
+            "The outside has four right angles. The long and short sides differ, so this is a rectangle but not a square.",
+            "外框有四個直角，長邊和短邊不等長，所以是長方形，並非正方形。"
           ]
         }
       ],
@@ -2853,8 +2853,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "formed",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Trace the long straight side. Does the join make a turn there?",
+            "沿長直邊走，看看接縫處有沒有轉彎。"
           ],
           "source": [
             [
@@ -2936,8 +2936,8 @@ window.MathQuizP4CutbuildData={
             "整個外邊圍成甚麼圖形？"
           ],
           "feedback": [
-            "Ignore the inside join. Check the whole outline.",
-            "不計內部接縫，檢查整個外邊。"
+            "The two short edges line up to form one long side. With the two sloping sides, that makes a triangle.",
+            "兩段短邊連成一條長直邊，跟兩條斜邊圍成三角形。"
           ]
         },
         {
@@ -2947,8 +2947,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "formed",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Compare opposite sides in pairs. Then look for right angles on the outside.",
+            "逐對比較對邊，再看看外框有沒有直角。"
           ],
           "source": [
             [
@@ -3034,8 +3034,8 @@ window.MathQuizP4CutbuildData={
             "整個外邊圍成甚麼圖形？"
           ],
           "feedback": [
-            "Ignore the inside join. Check the whole outline.",
-            "不計內部接縫，檢查整個外邊。"
+            "The two upright sides are parallel. The two sloping sides are parallel too. There are no right angles, so choose parallelogram.",
+            "兩條直邊互相平行，兩條斜邊也互相平行。外框沒有直角，所以選平行四邊形。"
           ]
         },
         {
@@ -3045,8 +3045,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "formed",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Look at the outside corner marks. Compare the lengths along the top and side.",
+            "看看外框的角記號，再比較上邊和側邊的長度。"
           ],
           "source": [
             [
@@ -3132,8 +3132,8 @@ window.MathQuizP4CutbuildData={
             "整個外邊圍成甚麼圖形？"
           ],
           "feedback": [
-            "Ignore the inside join. Check the whole outline.",
-            "不計內部接縫，檢查整個外邊。"
+            "Four equal sides and four right angles make a square. The diagonal is inside.",
+            "外框四邊等長，有四個直角，所以是正方形。對角線在圖形裏面。"
           ]
         }
       ],
@@ -3705,8 +3705,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "formedcorners",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Follow the outside. At each turn, look for a small square mark.",
+            "沿外框走，在每個轉角找小方格記號。"
           ],
           "source": [
             [
@@ -3770,8 +3770,8 @@ window.MathQuizP4CutbuildData={
             "外邊共有多少個直角？"
           ],
           "feedback": [
-            "Each piece supplies two outside right angles: four altogether.",
-            "每塊提供兩個外邊直角，共有四個。"
+            "Each trapezium contributes 2 outside right angles. Together they give 2 + 2 = 4. The ends of the join are on straight sides.",
+            "每個梯形各有2個直角在外框上，共有 2 + 2 = 4 個。接縫的兩端在直邊上。"
           ]
         },
         {
@@ -3781,8 +3781,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "formed",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Trace past the join. Compare neighbouring outside lengths and check the corners.",
+            "沿外框走過接縫，比較鄰邊的長度，再檢查各個角。"
           ],
           "source": [
             [
@@ -3846,8 +3846,8 @@ window.MathQuizP4CutbuildData={
             "整個外邊圍成甚麼圖形？"
           ],
           "feedback": [
-            "Four outside right angles make a rectangle. The seam stays inside.",
-            "外邊有四個直角，拼成長方形，接縫留在裡面。"
+            "The outside has four right angles. The long and short sides differ, so this is a rectangle but not a square.",
+            "外框有四個直角，長邊和短邊不等長，所以是長方形，並非正方形。"
           ],
           "options": [
             [
@@ -3889,8 +3889,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "seam",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Imagine wrapping a ribbon around the whole shape. Where would the ribbon go?",
+            "想像用絲帶沿整個圖形圍一圈。絲帶會經過哪些邊？"
           ],
           "source": [
             [
@@ -3954,8 +3954,8 @@ window.MathQuizP4CutbuildData={
             "內部接縫是外邊嗎？"
           ],
           "feedback": [
-            "The two cut edges meet inside. Trace the outside only.",
-            "兩條剪邊在內部相接，只沿外邊走。"
+            "No. The two pieces touch along the sloping line. There is a piece on each side of it, so it is inside.",
+            "不是。兩塊沿斜線拼合，斜線兩旁都有紙，所以這條接縫在圖形裏面。"
           ],
           "options": [
             [
@@ -3981,8 +3981,8 @@ window.MathQuizP4CutbuildData={
           "type": "number",
           "kind": "formedcorners",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Follow the outside. At each turn, look for a small square mark.",
+            "沿外框走，在每個轉角找小方格記號。"
           ],
           "source": [
             [
@@ -4046,8 +4046,8 @@ window.MathQuizP4CutbuildData={
             "外邊共有多少個直角？"
           ],
           "feedback": [
-            "Each piece supplies two outside right angles: four altogether.",
-            "每塊提供兩個外邊直角，共有四個。"
+            "Each trapezium contributes 2 outside right angles. Together they give 2 + 2 = 4. The ends of the join are on straight sides.",
+            "每個梯形各有2個直角在外框上，共有 2 + 2 = 4 個。接縫的兩端在直邊上。"
           ]
         },
         {
@@ -4057,8 +4057,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "formed",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Trace past the join. Compare neighbouring outside lengths and check the corners.",
+            "沿外框走過接縫，比較鄰邊的長度，再檢查各個角。"
           ],
           "source": [
             [
@@ -4122,8 +4122,8 @@ window.MathQuizP4CutbuildData={
             "整個外邊圍成甚麼圖形？"
           ],
           "feedback": [
-            "Four outside right angles make a rectangle. The seam stays inside.",
-            "外邊有四個直角，拼成長方形，接縫留在裡面。"
+            "The outside has four right angles. The long and short sides differ, so this is a rectangle but not a square.",
+            "外框有四個直角，長邊和短邊不等長，所以是長方形，並非正方形。"
           ],
           "options": [
             [
@@ -4781,8 +4781,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "fits",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Check each corner of the frame. Then look along the shared edge for space or overlap.",
+            "逐個檢查外框的角，再沿接縫看看有沒有空隙或重疊。"
           ],
           "source": [
             [
@@ -4885,8 +4885,8 @@ window.MathQuizP4CutbuildData={
           "answer": "yes",
           "fault": "fit",
           "feedback": [
-            "Check every piece, the outside, gaps and overlaps. Equal total area alone is not enough.",
-            "檢查每塊、外邊、空隙及重疊，總面積相同並不足夠。"
+            "Yes. The sloping edges meet exactly. The pieces cover the whole frame once and stay inside it.",
+            "可以。兩條斜邊剛好拼合，框內每處都只蓋了一層，沒有紙塊伸出框外。"
           ]
         },
         {
@@ -4896,8 +4896,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "fits",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Look between the sloping edges. Then compare the right edge of B with the frame.",
+            "看看兩條斜邊之間，再把 B 塊的右邊和外框比較。"
           ],
           "source": [
             [
@@ -5016,8 +5016,8 @@ window.MathQuizP4CutbuildData={
           "answer": "no",
           "fault": "gap",
           "feedback": [
-            "Check every piece, the outside, gaps and overlaps. Equal total area alone is not enough.",
-            "檢查每塊、外邊、空隙及重疊，總面積相同並不足夠。"
+            "No. There is a gap between the sloping edges. Part of B sticks out on the right.",
+            "不可以。兩條斜邊之間有空隙，B 塊的一部分伸出了外框右邊。"
           ]
         }
       ],
@@ -5029,8 +5029,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "fits",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Check whether any spot is covered twice. Then look for an uncovered part of the frame.",
+            "檢查有沒有地方蓋了兩層，再看看框內有沒有空白的部分。"
           ],
           "source": [
             [
@@ -5133,8 +5133,8 @@ window.MathQuizP4CutbuildData={
           "answer": "no",
           "fault": "overlap",
           "feedback": [
-            "Check every piece, the outside, gaps and overlaps. Equal total area alone is not enough.",
-            "檢查每塊、外邊、空隙及重疊，總面積相同並不足夠。"
+            "No. A and B overlap. B sticks out on the left and the top right is empty.",
+            "不可以。A 塊和 B 塊有部分重疊。B 塊伸出外框左邊，框內右上方卻空了。"
           ]
         },
         {
@@ -5144,8 +5144,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "fits",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Follow the sloping edge of A. Look on both sides of that edge inside the frame.",
+            "沿 A 塊的斜邊看，檢查框內斜邊兩旁的部分。"
           ],
           "source": [
             [
@@ -5246,8 +5246,8 @@ window.MathQuizP4CutbuildData={
           "answer": "no",
           "fault": "missing",
           "feedback": [
-            "Check every piece, the outside, gaps and overlaps. Equal total area alone is not enough.",
-            "檢查每塊、外邊、空隙及重疊，總面積相同並不足夠。"
+            "No. A covers only half the frame. Another trapezium is needed to fill the empty part.",
+            "不可以。A 塊只蓋了外框的一半，還要一塊梯形才可填滿餘下的部分。"
           ]
         },
         {
@@ -5257,8 +5257,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "fits",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Compare the corners of A and B. How much of the frame do they cover together?",
+            "比較 A 塊和 B 塊的頂點。兩塊合起來蓋了框內多少地方？"
           ],
           "source": [
             [
@@ -5361,8 +5361,8 @@ window.MathQuizP4CutbuildData={
           "answer": "no",
           "fault": "duplicate",
           "feedback": [
-            "Check every piece, the outside, gaps and overlaps. Equal total area alone is not enough.",
-            "檢查每塊、外邊、空隙及重疊，總面積相同並不足夠。"
+            "No. B sits exactly on top of A. The same part is covered twice and the other half stays empty.",
+            "不可以。B 塊完全疊在 A 塊上，同一部分蓋了兩層，另一半仍是空的。"
           ]
         }
       ],
@@ -5374,8 +5374,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "fits",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Check each corner of the frame. Then look along the shared edge for space or overlap.",
+            "逐個檢查外框的角，再沿接縫看看有沒有空隙或重疊。"
           ],
           "source": [
             [
@@ -5494,8 +5494,8 @@ window.MathQuizP4CutbuildData={
           "answer": "yes",
           "fault": "fit",
           "feedback": [
-            "Check every piece, the outside, gaps and overlaps. Equal total area alone is not enough.",
-            "檢查每塊、外邊、空隙及重疊，總面積相同並不足夠。"
+            "Yes. The sloping edges meet exactly. The pieces cover the whole frame once and stay inside it.",
+            "可以。兩條斜邊剛好拼合，框內每處都只蓋了一層，沒有紙塊伸出框外。"
           ]
         },
         {
@@ -5505,8 +5505,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "fits",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Look between the sloping edges. Then compare the right edge of B with the frame.",
+            "看看兩條斜邊之間，再把 B 塊的右邊和外框比較。"
           ],
           "source": [
             [
@@ -5609,8 +5609,8 @@ window.MathQuizP4CutbuildData={
           "answer": "no",
           "fault": "gap",
           "feedback": [
-            "Check every piece, the outside, gaps and overlaps. Equal total area alone is not enough.",
-            "檢查每塊、外邊、空隙及重疊，總面積相同並不足夠。"
+            "No. There is a gap between the sloping edges. Part of B sticks out on the right.",
+            "不可以。兩條斜邊之間有空隙，B 塊的一部分伸出了外框右邊。"
           ]
         },
         {
@@ -5620,8 +5620,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "fits",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Check whether any spot is covered twice. Then look for an uncovered part of the frame.",
+            "檢查有沒有地方蓋了兩層，再看看框內有沒有空白的部分。"
           ],
           "source": [
             [
@@ -5740,8 +5740,8 @@ window.MathQuizP4CutbuildData={
           "answer": "no",
           "fault": "overlap",
           "feedback": [
-            "Check every piece, the outside, gaps and overlaps. Equal total area alone is not enough.",
-            "檢查每塊、外邊、空隙及重疊，總面積相同並不足夠。"
+            "No. A and B overlap. A strip on the right is still empty.",
+            "不可以。A 塊和 B 塊有部分重疊。框內右邊還有一條空隙。"
           ]
         }
       ],
@@ -5753,8 +5753,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "fits",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Follow the sloping edge of A. Look on both sides of that edge inside the frame.",
+            "沿 A 塊的斜邊看，檢查框內斜邊兩旁的部分。"
           ],
           "source": [
             [
@@ -5843,8 +5843,8 @@ window.MathQuizP4CutbuildData={
           "answer": "no",
           "fault": "missing",
           "feedback": [
-            "Check every piece, the outside, gaps and overlaps. Equal total area alone is not enough.",
-            "檢查每塊、外邊、空隙及重疊，總面積相同並不足夠。"
+            "No. A covers only half the frame. Another triangle is needed to fill the empty part.",
+            "不可以。A 塊只蓋了外框的一半，還要一塊三角形才可填滿餘下的部分。"
           ]
         },
         {
@@ -5854,8 +5854,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "fits",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Compare the corners of A and B. How much of the frame do they cover together?",
+            "比較 A 塊和 B 塊的頂點。兩塊合起來蓋了框內多少地方？"
           ],
           "source": [
             [
@@ -5974,8 +5974,8 @@ window.MathQuizP4CutbuildData={
           "answer": "no",
           "fault": "duplicate",
           "feedback": [
-            "Check every piece, the outside, gaps and overlaps. Equal total area alone is not enough.",
-            "檢查每塊、外邊、空隙及重疊，總面積相同並不足夠。"
+            "No. B sits exactly on top of A. The same part is covered twice and the other half stays empty.",
+            "不可以。B 塊完全疊在 A 塊上，同一部分蓋了兩層，另一半仍是空的。"
           ]
         },
         {
@@ -5985,8 +5985,8 @@ window.MathQuizP4CutbuildData={
           "type": "choice",
           "kind": "fits",
           "hint": [
-            "Trace the outside. Check straight edges and corner marks.",
-            "沿外邊走，檢查直邊及角的標記。"
+            "Check each corner of the frame. Then look along the shared edge for space or overlap.",
+            "逐個檢查外框的角，再沿接縫看看有沒有空隙或重疊。"
           ],
           "source": [
             [
@@ -6089,8 +6089,8 @@ window.MathQuizP4CutbuildData={
           "answer": "yes",
           "fault": "fit",
           "feedback": [
-            "Check every piece, the outside, gaps and overlaps. Equal total area alone is not enough.",
-            "檢查每塊、外邊、空隙及重疊，總面積相同並不足夠。"
+            "Yes. The sloping edges meet exactly. The pieces cover the whole frame once and stay inside it.",
+            "可以。兩條斜邊剛好拼合，框內每處都只蓋了一層，沒有紙塊伸出框外。"
           ]
         }
       ]
@@ -6104,8 +6104,8 @@ window.MathQuizP4CutbuildData={
       "type": "number",
       "kind": "outside",
       "hint": [
-        "Trace the outside. Check straight edges and corner marks.",
-        "沿外邊走，檢查直邊及角的標記。"
+        "Start at a corner. Count a new side only when you turn along the outside.",
+        "由一個頂點出發，沿外框走。每次轉彎才開始數新的一條邊。"
       ],
       "source": [
         [
@@ -6161,8 +6161,8 @@ window.MathQuizP4CutbuildData={
         "外邊共有多少條邊？"
       ],
       "feedback": [
-        "Inside joins are not outside sides.",
-        "內部接縫不是外邊。"
+        "The top, bottom, left and right edges make 4 sides. The join runs inside the shape.",
+        "上、下、左、右各有一條邊，共4條。接縫在圖形裏面，不計算在內。"
       ]
     },
     {
@@ -6172,8 +6172,8 @@ window.MathQuizP4CutbuildData={
       "type": "number",
       "kind": "outside",
       "hint": [
-        "Trace the outside. Check straight edges and corner marks.",
-        "沿外邊走，檢查直邊及角的標記。"
+        "Follow the long straight edge. Does your finger turn where the join meets it?",
+        "沿着長直邊走。到了接縫處，手指要轉彎嗎？"
       ],
       "source": [
         [
@@ -6225,8 +6225,8 @@ window.MathQuizP4CutbuildData={
         "外邊共有多少條邊？"
       ],
       "feedback": [
-        "Inside joins are not outside sides.",
-        "內部接縫不是外邊。"
+        "The two parts along the same straight line make one side. Count that side and the other two to get 3.",
+        "同一直線上的兩段合成一條邊，加上另外兩條，共有3條邊。"
       ]
     },
     {
@@ -6236,8 +6236,8 @@ window.MathQuizP4CutbuildData={
       "type": "choice",
       "kind": "triangleproperties",
       "hint": [
-        "Trace the outside. Check straight edges and corner marks.",
-        "沿外邊走，檢查直邊及角的標記。"
+        "Find a corner untouched by the cut in each piece. Compare the sides that meet there.",
+        "在每塊找出沒有被剪開的角，比較組成這個角的兩條邊。"
       ],
       "source": [
         [
@@ -6316,8 +6316,8 @@ window.MathQuizP4CutbuildData={
         "兩塊小圖形都有甚麼特性？"
       ],
       "feedback": [
-        "Each keeps a right angle. A square also gives two equal short sides.",
-        "每塊保留一個直角，正方形剪出的每塊還有兩條等長短邊。"
+        "Each triangle keeps one right angle. The two sides meeting there both measure 8, so both triangles are isosceles and right-angled.",
+        "每個三角形都保留了一個直角，組成直角的兩條邊都長8，所以兩個都是等腰直角三角形。"
       ]
     },
     {
@@ -6327,8 +6327,8 @@ window.MathQuizP4CutbuildData={
       "type": "choice",
       "kind": "triangleproperties",
       "hint": [
-        "Trace the outside. Check straight edges and corner marks.",
-        "沿外邊走，檢查直邊及角的標記。"
+        "Look at each end of the diagonal. Which original corners stay whole? Read the lengths beside them.",
+        "看看對角線的兩端。哪些角保持完整？讀出這些角兩旁的邊長。"
       ],
       "source": [
         [
@@ -6407,8 +6407,8 @@ window.MathQuizP4CutbuildData={
         "兩塊小圖形都有甚麼特性？"
       ],
       "feedback": [
-        "Each keeps a right angle. A square also gives two equal short sides.",
-        "每塊保留一個直角，正方形剪出的每塊還有兩條等長短邊。"
+        "Each piece keeps one right angle. Its two shorter sides measure 4 and 6, so they are unequal.",
+        "每塊都保留了一個直角。兩條短邊分別長4和6，長度不同。"
       ]
     },
     {
@@ -6418,8 +6418,8 @@ window.MathQuizP4CutbuildData={
       "type": "number",
       "kind": "piececount",
       "hint": [
-        "Trace the outside. Check straight edges and corner marks.",
-        "沿外邊走，檢查直邊及角的標記。"
+        "Imagine lifting each coloured part off the page. Count the parts you can pick up.",
+        "想像逐塊拿起有顏色的部分。你能拿起多少塊？"
       ],
       "source": [
         [
@@ -6483,8 +6483,8 @@ window.MathQuizP4CutbuildData={
         "沿這些線剪開，會得到多少塊？"
       ],
       "feedback": [
-        "Follow every cut to the boundary. Keep all the pieces.",
-        "沿每條剪線剪到邊界，保留全部小圖形。"
+        "One cut runs all the way across. It leaves one piece on each side, so there are 2 pieces.",
+        "一刀由一邊剪到另一邊，剪線兩旁各有一塊，共2塊。"
       ]
     },
     {
@@ -6494,8 +6494,8 @@ window.MathQuizP4CutbuildData={
       "type": "number",
       "kind": "piececount",
       "hint": [
-        "Trace the outside. Check straight edges and corner marks.",
-        "沿外邊走，檢查直邊及角的標記。"
+        "Start where the cuts meet. Sweep your finger across the regions in order.",
+        "由剪線相接的頂點開始，依次數出各個區域。"
       ],
       "source": [
         [
@@ -6569,8 +6569,8 @@ window.MathQuizP4CutbuildData={
         "沿這些線剪開，會得到多少塊？"
       ],
       "feedback": [
-        "Follow every cut to the boundary. Keep all the pieces.",
-        "沿每條剪線剪到邊界，保留全部小圖形。"
+        "The first cut makes two pieces. The next cut splits one of them again. That gives 3 triangles.",
+        "第一刀剪成兩塊，第二刀再把其中一塊剪開，結果有3塊三角形。"
       ]
     },
     {
@@ -6580,8 +6580,8 @@ window.MathQuizP4CutbuildData={
       "type": "choice",
       "kind": "formed",
       "hint": [
-        "Trace the outside. Check straight edges and corner marks.",
-        "沿外邊走，檢查直邊及角的標記。"
+        "Compare opposite sides in pairs. Then look for right angles on the outside.",
+        "逐對比較對邊，再看看外框有沒有直角。"
       ],
       "source": [
         [
@@ -6667,8 +6667,8 @@ window.MathQuizP4CutbuildData={
         "整個外邊圍成甚麼圖形？"
       ],
       "feedback": [
-        "Ignore the inside join. Check the whole outline.",
-        "不計內部接縫，檢查整個外邊。"
+        "The two upright sides are parallel. The two sloping sides are parallel too. There are no right angles, so choose parallelogram.",
+        "兩條直邊互相平行，兩條斜邊也互相平行。外框沒有直角，所以選平行四邊形。"
       ]
     },
     {
@@ -6678,8 +6678,8 @@ window.MathQuizP4CutbuildData={
       "type": "choice",
       "kind": "formed",
       "hint": [
-        "Trace the outside. Check straight edges and corner marks.",
-        "沿外邊走，檢查直邊及角的標記。"
+        "Look at the outside corner marks. Compare the lengths along the top and side.",
+        "看看外框的角記號，再比較上邊和側邊的長度。"
       ],
       "source": [
         [
@@ -6765,8 +6765,8 @@ window.MathQuizP4CutbuildData={
         "整個外邊圍成甚麼圖形？"
       ],
       "feedback": [
-        "Ignore the inside join. Check the whole outline.",
-        "不計內部接縫，檢查整個外邊。"
+        "Four equal sides and four right angles make a square. The diagonal is inside.",
+        "外框四邊等長，有四個直角，所以是正方形。對角線在圖形裏面。"
       ]
     },
     {
@@ -6776,8 +6776,8 @@ window.MathQuizP4CutbuildData={
       "type": "choice",
       "kind": "seam",
       "hint": [
-        "Trace the outside. Check straight edges and corner marks.",
-        "沿外邊走，檢查直邊及角的標記。"
+        "Imagine wrapping a ribbon around the whole shape. Where would the ribbon go?",
+        "想像用絲帶沿整個圖形圍一圈。絲帶會經過哪些邊？"
       ],
       "source": [
         [
@@ -6841,8 +6841,8 @@ window.MathQuizP4CutbuildData={
         "內部接縫是外邊嗎？"
       ],
       "feedback": [
-        "The two cut edges meet inside. Trace the outside only.",
-        "兩條剪邊在內部相接，只沿外邊走。"
+        "No. The two pieces touch along the sloping line. There is a piece on each side of it, so it is inside.",
+        "不是。兩塊沿斜線拼合，斜線兩旁都有紙，所以這條接縫在圖形裏面。"
       ],
       "options": [
         [
@@ -6868,8 +6868,8 @@ window.MathQuizP4CutbuildData={
       "type": "number",
       "kind": "formedcorners",
       "hint": [
-        "Trace the outside. Check straight edges and corner marks.",
-        "沿外邊走，檢查直邊及角的標記。"
+        "Follow the outside. At each turn, look for a small square mark.",
+        "沿外框走，在每個轉角找小方格記號。"
       ],
       "source": [
         [
@@ -6933,8 +6933,8 @@ window.MathQuizP4CutbuildData={
         "外邊共有多少個直角？"
       ],
       "feedback": [
-        "Each piece supplies two outside right angles: four altogether.",
-        "每塊提供兩個外邊直角，共有四個。"
+        "Each trapezium contributes 2 outside right angles. Together they give 2 + 2 = 4. The ends of the join are on straight sides.",
+        "每個梯形各有2個直角在外框上，共有 2 + 2 = 4 個。接縫的兩端在直邊上。"
       ]
     },
     {
@@ -6944,8 +6944,8 @@ window.MathQuizP4CutbuildData={
       "type": "choice",
       "kind": "fits",
       "hint": [
-        "Trace the outside. Check straight edges and corner marks.",
-        "沿外邊走，檢查直邊及角的標記。"
+        "Look between the sloping edges. Then compare the right edge of B with the frame.",
+        "看看兩條斜邊之間，再把 B 塊的右邊和外框比較。"
       ],
       "source": [
         [
@@ -7064,8 +7064,8 @@ window.MathQuizP4CutbuildData={
       "answer": "no",
       "fault": "gap",
       "feedback": [
-        "Check every piece, the outside, gaps and overlaps. Equal total area alone is not enough.",
-        "檢查每塊、外邊、空隙及重疊，總面積相同並不足夠。"
+        "No. There is a gap between the sloping edges. Part of B sticks out on the right.",
+        "不可以。兩條斜邊之間有空隙，B 塊的一部分伸出了外框右邊。"
       ]
     },
     {
@@ -7075,8 +7075,8 @@ window.MathQuizP4CutbuildData={
       "type": "choice",
       "kind": "fits",
       "hint": [
-        "Trace the outside. Check straight edges and corner marks.",
-        "沿外邊走，檢查直邊及角的標記。"
+        "Check whether any spot is covered twice. Then look for an uncovered part of the frame.",
+        "檢查有沒有地方蓋了兩層，再看看框內有沒有空白的部分。"
       ],
       "source": [
         [
@@ -7179,8 +7179,8 @@ window.MathQuizP4CutbuildData={
       "answer": "no",
       "fault": "overlap",
       "feedback": [
-        "Check every piece, the outside, gaps and overlaps. Equal total area alone is not enough.",
-        "檢查每塊、外邊、空隙及重疊，總面積相同並不足夠。"
+        "No. A and B overlap. B sticks out on the left and the top right is empty.",
+        "不可以。A 塊和 B 塊有部分重疊。B 塊伸出外框左邊，框內右上方卻空了。"
       ]
     }
   ],

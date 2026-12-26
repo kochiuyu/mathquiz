@@ -47,12 +47,12 @@ window.MathQuizP4DivisionData={
             "84 ÷ 12 = ？"
           ],
           "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
+            "Count up in 12s. Stop before the next jump would take you past 84.",
+            "每次加 12，如果再加一次便超過 84，就停下來。"
           ],
           "feedback": [
-            "84 = 12 × 7 + 0. The remainder 0 is smaller than 12.",
-            "84 = 12 × 7 + 0。餘數0小於12。"
+            "12 × 7 = 84. 84 − 84 = 0. The quotient is 7 with nothing left.",
+            "12 × 7 = 84，84 − 84 = 0。剛好分完，商是 7，餘數是 0。"
           ]
         },
         {
@@ -79,12 +79,12 @@ window.MathQuizP4DivisionData={
             "96 ÷ 16 = ？"
           ],
           "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
+            "Count up in 16s. Stop before the next jump would take you past 96.",
+            "每次加 16，如果再加一次便超過 96，就停下來。"
           ],
           "feedback": [
-            "96 = 16 × 6 + 0. The remainder 0 is smaller than 16.",
-            "96 = 16 × 6 + 0。餘數0小於16。"
+            "16 × 6 = 96. 96 − 96 = 0. The quotient is 6 with nothing left.",
+            "16 × 6 = 96，96 − 96 = 0。剛好分完，商是 6，餘數是 0。"
           ]
         }
       ],
@@ -113,12 +113,12 @@ window.MathQuizP4DivisionData={
             "66 ÷ 11 = ？"
           ],
           "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
+            "Count up in 11s. Stop before the next jump would take you past 66.",
+            "每次加 11，如果再加一次便超過 66，就停下來。"
           ],
           "feedback": [
-            "66 = 11 × 6 + 0. The remainder 0 is smaller than 11.",
-            "66 = 11 × 6 + 0。餘數0小於11。"
+            "11 × 6 = 66. 66 − 66 = 0. The quotient is 6 with nothing left.",
+            "11 × 6 = 66，66 − 66 = 0。剛好分完，商是 6，餘數是 0。"
           ]
         },
         {
@@ -145,12 +145,12 @@ window.MathQuizP4DivisionData={
             "88 ÷ 22 = ？"
           ],
           "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
+            "Split 22 into 20 and 2. Try the same digit with both parts and add the products.",
+            "把 22 分成 20 和 2。兩部分乘同一個試商，再把兩個積相加。"
           ],
           "feedback": [
-            "88 = 22 × 4 + 0. The remainder 0 is smaller than 22.",
-            "88 = 22 × 4 + 0。餘數0小於22。"
+            "22 × 4 = 88. 88 − 88 = 0. The quotient is 4 with nothing left.",
+            "22 × 4 = 88，88 − 88 = 0。剛好分完，商是 4，餘數是 0。"
           ]
         },
         {
@@ -177,12 +177,12 @@ window.MathQuizP4DivisionData={
             "78 ÷ 13 = ？"
           ],
           "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
+            "Count up in 13s. Stop before the next jump would take you past 78.",
+            "每次加 13，如果再加一次便超過 78，就停下來。"
           ],
           "feedback": [
-            "78 = 13 × 6 + 0. The remainder 0 is smaller than 13.",
-            "78 = 13 × 6 + 0。餘數0小於13。"
+            "13 × 6 = 78. 78 − 78 = 0. The quotient is 6 with nothing left.",
+            "13 × 6 = 78，78 − 78 = 0。剛好分完，商是 6，餘數是 0。"
           ]
         }
       ],
@@ -383,12 +383,12 @@ window.MathQuizP4DivisionData={
             "736 ÷ 23 = ？"
           ],
           "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
+            "How many 23s fit into 73? Put that digit in the tens place, then bring down the 6.",
+            "73 裏最多有多少個 23？把試商寫在十位，再移下個位的 6。"
           ],
           "feedback": [
-            "736 = 23 × 32 + 0. The remainder 0 is smaller than 23.",
-            "736 = 23 × 32 + 0。餘數0小於23。"
+            "73 − 23 × 3 = 4. Bring down the digit 6 to make 46. 46 = 23 × 2 + 0. The quotient is 32, remainder 0.",
+            "73 − 23 × 3 = 4。移下 6，得到 46。46 = 23 × 2 + 0。商是 32，餘數是 0。"
           ]
         },
         {
@@ -415,12 +415,12 @@ window.MathQuizP4DivisionData={
             "825 ÷ 24 = ？"
           ],
           "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
+            "How many 24s fit into 82? Put that digit in the tens place, then bring down the 5.",
+            "82 裏最多有多少個 24？把試商寫在十位，再移下個位的 5。"
           ],
           "feedback": [
-            "825 = 24 × 34 + 9. The remainder 9 is smaller than 24.",
-            "825 = 24 × 34 + 9。餘數9小於24。"
+            "82 − 24 × 3 = 10. Bring down the digit 5 to make 105. 105 = 24 × 4 + 9. The quotient is 34, remainder 9.",
+            "82 − 24 × 3 = 10。移下 5，得到 105。105 = 24 × 4 + 9。商是 34，餘數是 9。"
           ]
         }
       ],
@@ -449,12 +449,12 @@ window.MathQuizP4DivisionData={
             "144 ÷ 12 = ？"
           ],
           "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
+            "How many 12s fit into 14? Put that digit in the tens place, then bring down the 4.",
+            "14 裏最多有多少個 12？把試商寫在十位，再移下個位的 4。"
           ],
           "feedback": [
-            "144 = 12 × 12 + 0. The remainder 0 is smaller than 12.",
-            "144 = 12 × 12 + 0。餘數0小於12。"
+            "14 − 12 × 1 = 2. Bring down the digit 4 to make 24. 24 = 12 × 2 + 0. The quotient is 12, remainder 0.",
+            "14 − 12 × 1 = 2。移下 4，得到 24。24 = 12 × 2 + 0。商是 12，餘數是 0。"
           ]
         },
         {
@@ -481,12 +481,12 @@ window.MathQuizP4DivisionData={
             "168 ÷ 14 = ？"
           ],
           "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
+            "How many 14s fit into 16? Put that digit in the tens place, then bring down the 8.",
+            "16 裏最多有多少個 14？把試商寫在十位，再移下個位的 8。"
           ],
           "feedback": [
-            "168 = 14 × 12 + 0. The remainder 0 is smaller than 14.",
-            "168 = 14 × 12 + 0。餘數0小於14。"
+            "16 − 14 × 1 = 2. Bring down the digit 8 to make 28. 28 = 14 × 2 + 0. The quotient is 12, remainder 0.",
+            "16 − 14 × 1 = 2。移下 8，得到 28。28 = 14 × 2 + 0。商是 12，餘數是 0。"
           ]
         },
         {
@@ -513,12 +513,12 @@ window.MathQuizP4DivisionData={
             "252 ÷ 21 = ？"
           ],
           "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
+            "How many 21s fit into 25? Put that digit in the tens place, then bring down the 2.",
+            "25 裏最多有多少個 21？把試商寫在十位，再移下個位的 2。"
           ],
           "feedback": [
-            "252 = 21 × 12 + 0. The remainder 0 is smaller than 21.",
-            "252 = 21 × 12 + 0。餘數0小於21。"
+            "25 − 21 × 1 = 4. Bring down the digit 2 to make 42. 42 = 21 × 2 + 0. The quotient is 12, remainder 0.",
+            "25 − 21 × 1 = 4。移下 2，得到 42。42 = 21 × 2 + 0。商是 12，餘數是 0。"
           ]
         }
       ],
@@ -699,12 +699,12 @@ window.MathQuizP4DivisionData={
             "309 ÷ 15 = ？"
           ],
           "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
+            "Divide the tens by 15. Bring down the ones digit. Can it make another full group?",
+            "先用百位和十位組成的數除以 15，再移下個位數字。還能再分一組嗎？"
           ],
           "feedback": [
-            "309 = 15 × 20 + 9. The remainder 9 is smaller than 15.",
-            "309 = 15 × 20 + 9。餘數9小於15。"
+            "15 × 20 = 300. The 9 left cannot make a group of 15. Write 0 in the ones place, so the quotient is 20 and the remainder is 9.",
+            "15 × 20 = 300。餘下的 9 不足 15，所以商的個位要寫 0。商是 20，餘數是 9。"
           ]
         },
         {
@@ -731,12 +731,12 @@ window.MathQuizP4DivisionData={
             "999 ÷ 99 = ？"
           ],
           "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
+            "Divide the tens by 99. Bring down the ones digit. Can it make another full group?",
+            "先用百位和十位組成的數除以 99，再移下個位數字。還能再分一組嗎？"
           ],
           "feedback": [
-            "999 = 99 × 10 + 9. The remainder 9 is smaller than 99.",
-            "999 = 99 × 10 + 9。餘數9小於99。"
+            "99 × 10 = 990. The 9 left cannot make a group of 99. Write 0 in the ones place, so the quotient is 10 and the remainder is 9.",
+            "99 × 10 = 990。餘下的 9 不足 99，所以商的個位要寫 0。商是 10，餘數是 9。"
           ]
         }
       ],
@@ -765,12 +765,12 @@ window.MathQuizP4DivisionData={
             "120 ÷ 12 = ？"
           ],
           "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
+            "Divide the tens by 12. Bring down the ones digit. Can it make another full group?",
+            "先用百位和十位組成的數除以 12，再移下個位數字。還能再分一組嗎？"
           ],
           "feedback": [
-            "120 = 12 × 10 + 0. The remainder 0 is smaller than 12.",
-            "120 = 12 × 10 + 0。餘數0小於12。"
+            "12 × 10 = 120. The 0 left cannot make a group of 12. Write 0 in the ones place, so the quotient is 10 and the remainder is 0.",
+            "12 × 10 = 120。餘下的 0 不足 12，所以商的個位要寫 0。商是 10，餘數是 0。"
           ]
         },
         {
@@ -797,12 +797,12 @@ window.MathQuizP4DivisionData={
             "200 ÷ 20 = ？"
           ],
           "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
+            "Divide the tens by 20. Bring down the ones digit. Can it make another full group?",
+            "先用百位和十位組成的數除以 20，再移下個位數字。還能再分一組嗎？"
           ],
           "feedback": [
-            "200 = 20 × 10 + 0. The remainder 0 is smaller than 20.",
-            "200 = 20 × 10 + 0。餘數0小於20。"
+            "20 × 10 = 200. The 0 left cannot make a group of 20. Write 0 in the ones place, so the quotient is 10 and the remainder is 0.",
+            "20 × 10 = 200。餘下的 0 不足 20，所以商的個位要寫 0。商是 10，餘數是 0。"
           ]
         },
         {
@@ -829,12 +829,12 @@ window.MathQuizP4DivisionData={
             "303 ÷ 30 = ？"
           ],
           "hint": [
-            "Multiply your quotient by the divisor. Check what is left.",
-            "把商乘除數，核對餘下的數。"
+            "Divide the tens by 30. Bring down the ones digit. Can it make another full group?",
+            "先用百位和十位組成的數除以 30，再移下個位數字。還能再分一組嗎？"
           ],
           "feedback": [
-            "303 = 30 × 10 + 3. The remainder 3 is smaller than 30.",
-            "303 = 30 × 10 + 3。餘數3小於30。"
+            "30 × 10 = 300. The 3 left cannot make a group of 30. Write 0 in the ones place, so the quotient is 10 and the remainder is 3.",
+            "30 × 10 = 300。餘下的 3 不足 30，所以商的個位要寫 0。商是 10，餘數是 3。"
           ]
         }
       ],
@@ -1041,12 +1041,12 @@ window.MathQuizP4DivisionData={
           ],
           "answer": "yes",
           "hint": [
-            "Look at the last digit: 0.",
-            "看個位：0。"
+            "Look at the ones digit of 120. Are there any loose ones after grouping in tens?",
+            "看 120 的個位。每十個一組，會有餘下的嗎？"
           ],
           "feedback": [
-            "Look at the last digit: 0. 120 = 10 × 12 + 0.",
-            "看個位：0。 120 = 10 × 12 + 0。"
+            "To divide exactly by 10, the last digit must be 0. Here it is 0. 120 = 10 × 12 + 0, so the remainder is 0.",
+            "能被 10 整除的數，個位必須是0。120 的個位是 0。120 = 10 × 12 + 0，餘數是 0。"
           ]
         },
         {
@@ -1079,12 +1079,12 @@ window.MathQuizP4DivisionData={
           ],
           "answer": "no",
           "hint": [
-            "Look at the last digit: 0, 2, 4, 6 or 8.",
-            "看個位：0、2、4、6或8。"
+            "Look at the ones digit of 125. Can those ones make pairs?",
+            "看 125 的個位。個位的數能剛好兩個一組嗎？"
           ],
           "feedback": [
-            "Look at the last digit: 0, 2, 4, 6 or 8. 125 = 2 × 62 + 1.",
-            "看個位：0、2、4、6或8。 125 = 2 × 62 + 1。"
+            "To divide exactly by 2, the last digit must be even. Here it is 5. 125 = 2 × 62 + 1, so the remainder is 1.",
+            "能被 2 整除的數，個位必須是雙數。125 的個位是 5。125 = 2 × 62 + 1，餘數是 1。"
           ]
         }
       ],
@@ -1119,12 +1119,12 @@ window.MathQuizP4DivisionData={
           ],
           "answer": "yes",
           "hint": [
-            "Look at the last digit: 0, 2, 4, 6 or 8.",
-            "看個位：0、2、4、6或8。"
+            "Look at the ones digit of 46. Can those ones make pairs?",
+            "看 46 的個位。個位的數能剛好兩個一組嗎？"
           ],
           "feedback": [
-            "Look at the last digit: 0, 2, 4, 6 or 8. 46 = 2 × 23 + 0.",
-            "看個位：0、2、4、6或8。 46 = 2 × 23 + 0。"
+            "To divide exactly by 2, the last digit must be even. Here it is 6. 46 = 2 × 23 + 0, so the remainder is 0.",
+            "能被 2 整除的數，個位必須是雙數。46 的個位是 6。46 = 2 × 23 + 0，餘數是 0。"
           ]
         },
         {
@@ -1157,12 +1157,12 @@ window.MathQuizP4DivisionData={
           ],
           "answer": "yes",
           "hint": [
-            "Look at the last digit: 0 or 5.",
-            "看個位：0或5。"
+            "Look at the ones digit of 35. Can you group those ones in fives with none left?",
+            "看 35 的個位。個位的數能剛好五個一組嗎？"
           ],
           "feedback": [
-            "Look at the last digit: 0 or 5. 35 = 5 × 7 + 0.",
-            "看個位：0或5。 35 = 5 × 7 + 0。"
+            "To divide exactly by 5, the last digit must be 0 or 5. Here it is 5. 35 = 5 × 7 + 0, so the remainder is 0.",
+            "能被 5 整除的數，個位必須是0 或 5。35 的個位是 5。35 = 5 × 7 + 0，餘數是 0。"
           ]
         },
         {
@@ -1195,12 +1195,12 @@ window.MathQuizP4DivisionData={
           ],
           "answer": "yes",
           "hint": [
-            "Look at the last digit: 0.",
-            "看個位：0。"
+            "Look at the ones digit of 70. Are there any loose ones after grouping in tens?",
+            "看 70 的個位。每十個一組，會有餘下的嗎？"
           ],
           "feedback": [
-            "Look at the last digit: 0. 70 = 10 × 7 + 0.",
-            "看個位：0。 70 = 10 × 7 + 0。"
+            "To divide exactly by 10, the last digit must be 0. Here it is 0. 70 = 10 × 7 + 0, so the remainder is 0.",
+            "能被 10 整除的數，個位必須是0。70 的個位是 0。70 = 10 × 7 + 0，餘數是 0。"
           ]
         }
       ],
@@ -1377,12 +1377,12 @@ window.MathQuizP4DivisionData={
           ],
           "answer": "yes",
           "hint": [
-            "Add the digits, not just the last digit.",
-            "把各位數字相加，不是只看個位。"
+            "Add the digits of 111. Can you make groups of three with the sum?",
+            "把 111 的各位數字相加，所得的和能被 3 整除嗎？"
           ],
           "feedback": [
-            "The digit sum is 3. 111 = 3 × 37 + 0.",
-            "各位數字的和是3。 111 = 3 × 37 + 0。"
+            "1 + 1 + 1 = 3. This sum is a multiple of 3. Check with 111 = 3 × 37 + 0.",
+            "1 + 1 + 1 = 3，這個和是 3 的倍數。驗算得 3 × 37 + 0 = 111。"
           ]
         },
         {
@@ -1415,12 +1415,12 @@ window.MathQuizP4DivisionData={
           ],
           "answer": "no",
           "hint": [
-            "Add the digits, not just the last digit.",
-            "把各位數字相加，不是只看個位。"
+            "Add the digits of 112. Can you make groups of three with the sum?",
+            "把 112 的各位數字相加，所得的和能被 3 整除嗎？"
           ],
           "feedback": [
-            "The digit sum is 4. 112 = 3 × 37 + 1.",
-            "各位數字的和是4。 112 = 3 × 37 + 1。"
+            "1 + 1 + 2 = 4. This sum is not a multiple of 3. Check with 112 = 3 × 37 + 1.",
+            "1 + 1 + 2 = 4，這個和不是 3 的倍數。驗算得 3 × 37 + 1 = 112。"
           ]
         }
       ],
@@ -1455,12 +1455,12 @@ window.MathQuizP4DivisionData={
           ],
           "answer": "yes",
           "hint": [
-            "Add the digits, not just the last digit.",
-            "把各位數字相加，不是只看個位。"
+            "Add the digits of 21. Can you make groups of three with the sum?",
+            "把 21 的各位數字相加，所得的和能被 3 整除嗎？"
           ],
           "feedback": [
-            "The digit sum is 3. 21 = 3 × 7 + 0.",
-            "各位數字的和是3。 21 = 3 × 7 + 0。"
+            "2 + 1 = 3. This sum is a multiple of 3. Check with 21 = 3 × 7 + 0.",
+            "2 + 1 = 3，這個和是 3 的倍數。驗算得 3 × 7 + 0 = 21。"
           ]
         },
         {
@@ -1493,12 +1493,12 @@ window.MathQuizP4DivisionData={
           ],
           "answer": "no",
           "hint": [
-            "Add the digits, not just the last digit.",
-            "把各位數字相加，不是只看個位。"
+            "Add the digits of 22. Can you make groups of three with the sum?",
+            "把 22 的各位數字相加，所得的和能被 3 整除嗎？"
           ],
           "feedback": [
-            "The digit sum is 4. 22 = 3 × 7 + 1.",
-            "各位數字的和是4。 22 = 3 × 7 + 1。"
+            "2 + 2 = 4. This sum is not a multiple of 3. Check with 22 = 3 × 7 + 1.",
+            "2 + 2 = 4，這個和不是 3 的倍數。驗算得 3 × 7 + 1 = 22。"
           ]
         },
         {
@@ -1531,12 +1531,12 @@ window.MathQuizP4DivisionData={
           ],
           "answer": "yes",
           "hint": [
-            "Add the digits, not just the last digit.",
-            "把各位數字相加，不是只看個位。"
+            "What happens when you share no counters among three children?",
+            "把 0 粒棋子平均分給 3 個小朋友，會有餘數嗎？"
           ],
           "feedback": [
-            "The digit sum is 0. 0 = 3 × 0 + 0.",
-            "各位數字的和是0。 0 = 3 × 0 + 0。"
+            "Each child gets 0 and nothing is left. 0 ÷ 3 = 0 because 3 × 0 = 0. The divisor is 3.",
+            "每人分得 0 粒，沒有餘數。因為 3 × 0 = 0，所以 0 ÷ 3 = 0。這裏的除數是 3。"
           ]
         }
       ],
@@ -1707,12 +1707,12 @@ window.MathQuizP4DivisionData={
             "157張貼紙，每12張裝一包，有多少整包及餘下貼紙？"
           ],
           "hint": [
-            "A partly filled pack is not a full pack.",
-            "未裝滿的一包不算整包。"
+            "Find the largest multiple of 12 up to 157. Subtract it to count unpacked stickers.",
+            "列出 12 的倍數，選出不超過 157 的最大一個，再用 157 減去它，求未裝包的貼紙數。"
           ],
           "feedback": [
-            "157 = 12 × 13 + 1. The remainder 1 is smaller than 12.",
-            "157 = 12 × 13 + 1。餘數1小於12。"
+            "13 full packs use 12 × 13 = 156 stickers. 157 − 156 = 1. You need 11 more to fill another pack.",
+            "13 整包共有 12 × 13 = 156 張。157 − 156 = 1，還差 11 張才可再裝滿一包。"
           ]
         },
         {
@@ -1739,12 +1739,12 @@ window.MathQuizP4DivisionData={
             "156張貼紙，每12張裝一包，有多少整包及餘下貼紙？"
           ],
           "hint": [
-            "A partly filled pack is not a full pack.",
-            "未裝滿的一包不算整包。"
+            "Find the largest multiple of 12 up to 156. Subtract it to count unpacked stickers.",
+            "列出 12 的倍數，選出不超過 156 的最大一個，再用 156 減去它，求未裝包的貼紙數。"
           ],
           "feedback": [
-            "156 = 12 × 13 + 0. The remainder 0 is smaller than 12.",
-            "156 = 12 × 13 + 0。餘數0小於12。"
+            "13 full packs use 12 × 13 = 156 stickers. 156 − 156 = 0. All the stickers are packed.",
+            "13 整包共有 12 × 13 = 156 張。156 − 156 = 0，全部剛好裝完。"
           ]
         }
       ],
@@ -1773,12 +1773,12 @@ window.MathQuizP4DivisionData={
             "72張貼紙，每12張裝一包，有多少整包及餘下貼紙？"
           ],
           "hint": [
-            "A partly filled pack is not a full pack.",
-            "未裝滿的一包不算整包。"
+            "Find the largest multiple of 12 up to 72. Subtract it to count unpacked stickers.",
+            "列出 12 的倍數，選出不超過 72 的最大一個，再用 72 減去它，求未裝包的貼紙數。"
           ],
           "feedback": [
-            "72 = 12 × 6 + 0. The remainder 0 is smaller than 12.",
-            "72 = 12 × 6 + 0。餘數0小於12。"
+            "6 full packs use 12 × 6 = 72 stickers. 72 − 72 = 0. All the stickers are packed.",
+            "6 整包共有 12 × 6 = 72 張。72 − 72 = 0，全部剛好裝完。"
           ]
         },
         {
@@ -1805,12 +1805,12 @@ window.MathQuizP4DivisionData={
             "79張貼紙，每12張裝一包，有多少整包及餘下貼紙？"
           ],
           "hint": [
-            "A partly filled pack is not a full pack.",
-            "未裝滿的一包不算整包。"
+            "Find the largest multiple of 12 up to 79. Subtract it to count unpacked stickers.",
+            "列出 12 的倍數，選出不超過 79 的最大一個，再用 79 減去它，求未裝包的貼紙數。"
           ],
           "feedback": [
-            "79 = 12 × 6 + 7. The remainder 7 is smaller than 12.",
-            "79 = 12 × 6 + 7。餘數7小於12。"
+            "6 full packs use 12 × 6 = 72 stickers. 79 − 72 = 7. You need 5 more to fill another pack.",
+            "6 整包共有 12 × 6 = 72 張。79 − 72 = 7，還差 5 張才可再裝滿一包。"
           ]
         },
         {
@@ -1837,12 +1837,12 @@ window.MathQuizP4DivisionData={
             "96張貼紙，每24張裝一包，有多少整包及餘下貼紙？"
           ],
           "hint": [
-            "A partly filled pack is not a full pack.",
-            "未裝滿的一包不算整包。"
+            "Find the largest multiple of 24 up to 96. Subtract it to count unpacked stickers.",
+            "列出 24 的倍數，選出不超過 96 的最大一個，再用 96 減去它，求未裝包的貼紙數。"
           ],
           "feedback": [
-            "96 = 24 × 4 + 0. The remainder 0 is smaller than 24.",
-            "96 = 24 × 4 + 0。餘數0小於24。"
+            "4 full packs use 24 × 4 = 96 stickers. 96 − 96 = 0. All the stickers are packed.",
+            "4 整包共有 24 × 4 = 96 張。96 − 96 = 0，全部剛好裝完。"
           ]
         }
       ],
@@ -2033,12 +2033,12 @@ window.MathQuizP4DivisionData={
             "127人要乘車，每輛有24個座位，最少要多少輛？"
           ],
           "hint": [
-            "A leftover person still needs a seat. Add no vehicle when none is left.",
-            "餘下的人也要座位。沒有餘下就不用加車。"
+            "Divide 127 by 24. Who still needs a seat after you fill as many vehicles as possible?",
+            "用 127 除以 24，看看能坐滿多少輛車。還有人需要座位嗎？"
           ],
           "feedback": [
-            "5 full vehicles, 7 people left. Use 6 vehicles.",
-            "5輛滿座，餘下7人。要6輛。"
+            "5 × 24 = 120 seats. 127 − 120 = 7. 7 people need another vehicle, so use 5 + 1 = 6 vehicles.",
+            "5 × 24 = 120 個座位。127 − 120 = 7，餘下 7 人也要有座位，所以要 5 + 1 = 6 輛車。"
           ]
         },
         {
@@ -2055,12 +2055,12 @@ window.MathQuizP4DivisionData={
             "120人要乘車，每輛有24個座位，最少要多少輛？"
           ],
           "hint": [
-            "A leftover person still needs a seat. Add no vehicle when none is left.",
-            "餘下的人也要座位。沒有餘下就不用加車。"
+            "Divide 120 by 24. Who still needs a seat after you fill as many vehicles as possible?",
+            "用 120 除以 24，看看能坐滿多少輛車。還有人需要座位嗎？"
           ],
           "feedback": [
-            "5 full vehicles, 0 people left. 5 vehicles are enough.",
-            "5輛滿座，餘下0人。5輛已足夠。"
+            "5 × 24 = 120 seats. Everyone fits exactly in 5 vehicles.",
+            "5 × 24 = 120 個座位。5 輛車剛好坐滿，不用加車。"
           ]
         }
       ],
@@ -2079,12 +2079,12 @@ window.MathQuizP4DivisionData={
             "61人要乘車，每輛有15個座位，最少要多少輛？"
           ],
           "hint": [
-            "A leftover person still needs a seat. Add no vehicle when none is left.",
-            "餘下的人也要座位。沒有餘下就不用加車。"
+            "Divide 61 by 15. Who still needs a seat after you fill as many vehicles as possible?",
+            "用 61 除以 15，看看能坐滿多少輛車。還有人需要座位嗎？"
           ],
           "feedback": [
-            "4 full vehicles, 1 people left. Use 5 vehicles.",
-            "4輛滿座，餘下1人。要5輛。"
+            "4 × 15 = 60 seats. 61 − 60 = 1. One person needs another vehicle, so use 4 + 1 = 5 vehicles.",
+            "4 × 15 = 60 個座位。61 − 60 = 1，餘下 1 人也要有座位，所以要 4 + 1 = 5 輛車。"
           ]
         },
         {
@@ -2101,12 +2101,12 @@ window.MathQuizP4DivisionData={
             "60人要乘車，每輛有15個座位，最少要多少輛？"
           ],
           "hint": [
-            "A leftover person still needs a seat. Add no vehicle when none is left.",
-            "餘下的人也要座位。沒有餘下就不用加車。"
+            "Divide 60 by 15. Who still needs a seat after you fill as many vehicles as possible?",
+            "用 60 除以 15，看看能坐滿多少輛車。還有人需要座位嗎？"
           ],
           "feedback": [
-            "4 full vehicles, 0 people left. 4 vehicles are enough.",
-            "4輛滿座，餘下0人。4輛已足夠。"
+            "4 × 15 = 60 seats. Everyone fits exactly in 4 vehicles.",
+            "4 × 15 = 60 個座位。4 輛車剛好坐滿，不用加車。"
           ]
         },
         {
@@ -2123,12 +2123,12 @@ window.MathQuizP4DivisionData={
             "80人要乘車，每輛有20個座位，最少要多少輛？"
           ],
           "hint": [
-            "A leftover person still needs a seat. Add no vehicle when none is left.",
-            "餘下的人也要座位。沒有餘下就不用加車。"
+            "Divide 80 by 20. Who still needs a seat after you fill as many vehicles as possible?",
+            "用 80 除以 20，看看能坐滿多少輛車。還有人需要座位嗎？"
           ],
           "feedback": [
-            "4 full vehicles, 0 people left. 4 vehicles are enough.",
-            "4輛滿座，餘下0人。4輛已足夠。"
+            "4 × 20 = 80 seats. Everyone fits exactly in 4 vehicles.",
+            "4 × 20 = 80 個座位。4 輛車剛好坐滿，不用加車。"
           ]
         }
       ],
@@ -2283,12 +2283,12 @@ window.MathQuizP4DivisionData={
         "94 ÷ 13 = ？"
       ],
       "hint": [
-        "Multiply your quotient by the divisor. Check what is left.",
-        "把商乘除數，核對餘下的數。"
+        "Count up in 13s. Stop before the next jump would take you past 94.",
+        "每次加 13，如果再加一次便超過 94，就停下來。"
       ],
       "feedback": [
-        "94 = 13 × 7 + 3. The remainder 3 is smaller than 13.",
-        "94 = 13 × 7 + 3。餘數3小於13。"
+        "13 × 7 = 91. 94 − 91 = 3. 3 is less than 13, so another group will not fit.",
+        "13 × 7 = 91，94 − 91 = 3。3 小於 13，不足再分一組。"
       ]
     },
     {
@@ -2315,12 +2315,12 @@ window.MathQuizP4DivisionData={
         "171 ÷ 19 = ？"
       ],
       "hint": [
-        "Multiply your quotient by the divisor. Check what is left.",
-        "把商乘除數，核對餘下的數。"
+        "Estimate using 20. Then check your trial digit by multiplying it by 19.",
+        "先把 19 看作 20 來估算，再用試商乘 19 核對。"
       ],
       "feedback": [
-        "171 = 19 × 9 + 0. The remainder 0 is smaller than 19.",
-        "171 = 19 × 9 + 0。餘數0小於19。"
+        "19 × 9 = 171. 171 − 171 = 0. The quotient is 9 with nothing left.",
+        "19 × 9 = 171，171 − 171 = 0。剛好分完，商是 9，餘數是 0。"
       ]
     },
     {
@@ -2347,12 +2347,12 @@ window.MathQuizP4DivisionData={
         "716 ÷ 27 = ？"
       ],
       "hint": [
-        "Multiply your quotient by the divisor. Check what is left.",
-        "把商乘除數，核對餘下的數。"
+        "How many 27s fit into 71? Put that digit in the tens place, then bring down the 6.",
+        "71 裏最多有多少個 27？把試商寫在十位，再移下個位的 6。"
       ],
       "feedback": [
-        "716 = 27 × 26 + 14. The remainder 14 is smaller than 27.",
-        "716 = 27 × 26 + 14。餘數14小於27。"
+        "71 − 27 × 2 = 17. Bring down the digit 6 to make 176. 176 = 27 × 6 + 14. The quotient is 26, remainder 14.",
+        "71 − 27 × 2 = 17。移下 6，得到 176。176 = 27 × 6 + 14。商是 26，餘數是 14。"
       ]
     },
     {
@@ -2379,12 +2379,12 @@ window.MathQuizP4DivisionData={
         "893 ÷ 34 = ？"
       ],
       "hint": [
-        "Multiply your quotient by the divisor. Check what is left.",
-        "把商乘除數，核對餘下的數。"
+        "How many 34s fit into 89? Put that digit in the tens place, then bring down the 3.",
+        "89 裏最多有多少個 34？把試商寫在十位，再移下個位的 3。"
       ],
       "feedback": [
-        "893 = 34 × 26 + 9. The remainder 9 is smaller than 34.",
-        "893 = 34 × 26 + 9。餘數9小於34。"
+        "89 − 34 × 2 = 21. Bring down the digit 3 to make 213. 213 = 34 × 6 + 9. The quotient is 26, remainder 9.",
+        "89 − 34 × 2 = 21。移下 3，得到 213。213 = 34 × 6 + 9。商是 26，餘數是 9。"
       ]
     },
     {
@@ -2411,12 +2411,12 @@ window.MathQuizP4DivisionData={
         "807 ÷ 40，有人寫商19、餘47。改正商及餘數。"
       ],
       "hint": [
-        "Multiply your quotient by the divisor. Check what is left.",
-        "把商乘除數，核對餘下的數。"
+        "Compare the proposed remainder with 40. Could you still make another group?",
+        "把原來的餘數和 40 比較。還能再分一組嗎？"
       ],
       "feedback": [
-        "807 = 40 × 20 + 7. The remainder 7 is smaller than 40.",
-        "807 = 40 × 20 + 7。餘數7小於40。"
+        "47 = 40 + 7. Move one more group of 40 into the quotient. Now 19 + 1 = 20 and 807 = 40 × 20 + 7.",
+        "47 = 40 + 7，還能多分一組。商是 19 + 1 = 20，餘數是 7。驗算得 40 × 20 + 7 = 807。"
       ]
     },
     {
@@ -2443,12 +2443,12 @@ window.MathQuizP4DivisionData={
         "713 ÷ 71 = ？"
       ],
       "hint": [
-        "Multiply your quotient by the divisor. Check what is left.",
-        "把商乘除數，核對餘下的數。"
+        "Divide the tens by 71. Bring down the ones digit. Can it make another full group?",
+        "先用百位和十位組成的數除以 71，再移下個位數字。還能再分一組嗎？"
       ],
       "feedback": [
-        "713 = 71 × 10 + 3. The remainder 3 is smaller than 71.",
-        "713 = 71 × 10 + 3。餘數3小於71。"
+        "71 × 10 = 710. The 3 left cannot make a group of 71. Write 0 in the ones place, so the quotient is 10 and the remainder is 3.",
+        "71 × 10 = 710。餘下的 3 不足 71，所以商的個位要寫 0。商是 10，餘數是 3。"
       ]
     },
     {
@@ -2481,12 +2481,12 @@ window.MathQuizP4DivisionData={
       ],
       "answer": "yes",
       "hint": [
-        "Look at the last digit: 0, 2, 4, 6 or 8.",
-        "看個位：0、2、4、6或8。"
+        "Look at the ones digit of 246. Can those ones make pairs?",
+        "看 246 的個位。個位的數能剛好兩個一組嗎？"
       ],
       "feedback": [
-        "Look at the last digit: 0, 2, 4, 6 or 8. 246 = 2 × 123 + 0.",
-        "看個位：0、2、4、6或8。 246 = 2 × 123 + 0。"
+        "To divide exactly by 2, the last digit must be even. Here it is 6. 246 = 2 × 123 + 0, so the remainder is 0.",
+        "能被 2 整除的數，個位必須是雙數。246 的個位是 6。246 = 2 × 123 + 0，餘數是 0。"
       ]
     },
     {
@@ -2519,12 +2519,12 @@ window.MathQuizP4DivisionData={
       ],
       "answer": "no",
       "hint": [
-        "Look at the last digit: 0.",
-        "看個位：0。"
+        "Look at the ones digit of 235. Are there any loose ones after grouping in tens?",
+        "看 235 的個位。每十個一組，會有餘下的嗎？"
       ],
       "feedback": [
-        "Look at the last digit: 0. 235 = 10 × 23 + 5.",
-        "看個位：0。 235 = 10 × 23 + 5。"
+        "To divide exactly by 10, the last digit must be 0. Here it is 5. 235 = 10 × 23 + 5, so the remainder is 5.",
+        "能被 10 整除的數，個位必須是0。235 的個位是 5。235 = 10 × 23 + 5，餘數是 5。"
       ]
     },
     {
@@ -2557,12 +2557,12 @@ window.MathQuizP4DivisionData={
       ],
       "answer": "yes",
       "hint": [
-        "Add the digits, not just the last digit.",
-        "把各位數字相加，不是只看個位。"
+        "Add the digits of 243. Can you make groups of three with the sum?",
+        "把 243 的各位數字相加，所得的和能被 3 整除嗎？"
       ],
       "feedback": [
-        "The digit sum is 9. 243 = 3 × 81 + 0.",
-        "各位數字的和是9。 243 = 3 × 81 + 0。"
+        "2 + 4 + 3 = 9. This sum is a multiple of 3. Check with 243 = 3 × 81 + 0.",
+        "2 + 4 + 3 = 9，這個和是 3 的倍數。驗算得 3 × 81 + 0 = 243。"
       ]
     },
     {
@@ -2595,12 +2595,12 @@ window.MathQuizP4DivisionData={
       ],
       "answer": "no",
       "hint": [
-        "Add the digits, not just the last digit.",
-        "把各位數字相加，不是只看個位。"
+        "Add the digits of 413. Can you make groups of three with the sum?",
+        "把 413 的各位數字相加，所得的和能被 3 整除嗎？"
       ],
       "feedback": [
-        "The digit sum is 8. 413 = 3 × 137 + 2.",
-        "各位數字的和是8。 413 = 3 × 137 + 2。"
+        "4 + 1 + 3 = 8. This sum is not a multiple of 3. Check with 413 = 3 × 137 + 2.",
+        "4 + 1 + 3 = 8，這個和不是 3 的倍數。驗算得 3 × 137 + 2 = 413。"
       ]
     },
     {
@@ -2627,12 +2627,12 @@ window.MathQuizP4DivisionData={
         "581張貼紙，每26張裝一包，有多少整包及餘下貼紙？"
       ],
       "hint": [
-        "A partly filled pack is not a full pack.",
-        "未裝滿的一包不算整包。"
+        "Start with 20 packs of 26. How many more full packs can you make with what is left?",
+        "先裝 20 包，每包 26 張。餘下的還可裝滿多少包？"
       ],
       "feedback": [
-        "581 = 26 × 22 + 9. The remainder 9 is smaller than 26.",
-        "581 = 26 × 22 + 9。餘數9小於26。"
+        "22 full packs use 26 × 22 = 572 stickers. 581 − 572 = 9. You need 17 more to fill another pack.",
+        "22 整包共有 26 × 22 = 572 張。581 − 572 = 9，還差 17 張才可再裝滿一包。"
       ]
     },
     {
@@ -2659,12 +2659,12 @@ window.MathQuizP4DivisionData={
         "594張貼紙，每27張裝一包，有多少整包及餘下貼紙？"
       ],
       "hint": [
-        "A partly filled pack is not a full pack.",
-        "未裝滿的一包不算整包。"
+        "Start with 20 packs of 27. How many more full packs can you make with what is left?",
+        "先裝 20 包，每包 27 張。餘下的還可裝滿多少包？"
       ],
       "feedback": [
-        "594 = 27 × 22 + 0. The remainder 0 is smaller than 27.",
-        "594 = 27 × 22 + 0。餘數0小於27。"
+        "22 full packs use 27 × 22 = 594 stickers. 594 − 594 = 0. All the stickers are packed.",
+        "22 整包共有 27 × 22 = 594 張。594 − 594 = 0，全部剛好裝完。"
       ]
     },
     {
@@ -2681,12 +2681,12 @@ window.MathQuizP4DivisionData={
         "651人要乘車，每輛有25個座位，最少要多少輛？"
       ],
       "hint": [
-        "A leftover person still needs a seat. Add no vehicle when none is left.",
-        "餘下的人也要座位。沒有餘下就不用加車。"
+        "Divide 651 by 25. Who still needs a seat after you fill as many vehicles as possible?",
+        "用 651 除以 25，看看能坐滿多少輛車。還有人需要座位嗎？"
       ],
       "feedback": [
-        "26 full vehicles, 1 people left. Use 27 vehicles.",
-        "26輛滿座，餘下1人。要27輛。"
+        "26 × 25 = 650 seats. 651 − 650 = 1. One person needs another vehicle, so use 26 + 1 = 27 vehicles.",
+        "26 × 25 = 650 個座位。651 − 650 = 1，餘下 1 人也要有座位，所以要 26 + 1 = 27 輛車。"
       ]
     },
     {
@@ -2703,12 +2703,12 @@ window.MathQuizP4DivisionData={
         "650人要乘車，每輛有25個座位，最少要多少輛？"
       ],
       "hint": [
-        "A leftover person still needs a seat. Add no vehicle when none is left.",
-        "餘下的人也要座位。沒有餘下就不用加車。"
+        "Divide 650 by 25. Who still needs a seat after you fill as many vehicles as possible?",
+        "用 650 除以 25，看看能坐滿多少輛車。還有人需要座位嗎？"
       ],
       "feedback": [
-        "26 full vehicles, 0 people left. 26 vehicles are enough.",
-        "26輛滿座，餘下0人。26輛已足夠。"
+        "26 × 25 = 650 seats. Everyone fits exactly in 26 vehicles.",
+        "26 × 25 = 650 個座位。26 輛車剛好坐滿，不用加車。"
       ]
     },
     {
@@ -2741,12 +2741,12 @@ window.MathQuizP4DivisionData={
       ],
       "answer": "yes",
       "hint": [
-        "Look at the last digit: 0 or 5.",
-        "看個位：0或5。"
+        "Look at the ones digit of 735. Can you group those ones in fives with none left?",
+        "看 735 的個位。個位的數能剛好五個一組嗎？"
       ],
       "feedback": [
-        "735 = 5 × 147 + 0.",
-        "735 = 5 × 147 + 0。"
+        "To divide exactly by 5, the last digit must be 0 or 5. Here it is 5. 735 = 5 × 147 + 0, so the remainder is 0.",
+        "能被 5 整除的數，個位必須是0 或 5。735 的個位是 5。735 = 5 × 147 + 0，餘數是 0。"
       ]
     },
     {
@@ -2779,12 +2779,12 @@ window.MathQuizP4DivisionData={
       ],
       "answer": "no",
       "hint": [
-        "Look at the last digit: 0 or 5.",
-        "看個位：0或5。"
+        "Look at the ones digit of 318. Can you group those ones in fives with none left?",
+        "看 318 的個位。個位的數能剛好五個一組嗎？"
       ],
       "feedback": [
-        "318 = 5 × 63 + 3.",
-        "318 = 5 × 63 + 3。"
+        "To divide exactly by 5, the last digit must be 0 or 5. Here it is 8. 318 = 5 × 63 + 3, so the remainder is 3.",
+        "能被 5 整除的數，個位必須是0 或 5。318 的個位是 8。318 = 5 × 63 + 3，餘數是 3。"
       ]
     }
   ],

@@ -50,12 +50,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "4,8,12",
           "hint": [
-            "Start at the number, not at 0.",
-            "由該數開始，不是由0開始。"
+            "Count groups of 4. Start with one group and add a group each time.",
+            "每組有 4 個。從一組開始，每次多算一組。"
           ],
           "feedback": [
-            "4, 8, 12: add 4 each time.",
-            "4、8、12：每次加4。"
+            "One, two and three groups give 4 × 1 = 4, 4 × 2 = 8, 4 × 3 = 12.",
+            "一組、兩組和三組分別有 4 × 1 = 4, 4 × 2 = 8, 4 × 3 = 12。"
           ]
         },
         {
@@ -85,12 +85,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "6,12,18",
           "hint": [
-            "Start at the number, not at 0.",
-            "由該數開始，不是由0開始。"
+            "Count groups of 6. Start with one group and add a group each time.",
+            "每組有 6 個。從一組開始，每次多算一組。"
           ],
           "feedback": [
-            "6, 12, 18: add 6 each time.",
-            "6、12、18：每次加6。"
+            "One, two and three groups give 6 × 1 = 6, 6 × 2 = 12, 6 × 3 = 18.",
+            "一組、兩組和三組分別有 6 × 1 = 6, 6 × 2 = 12, 6 × 3 = 18。"
           ]
         }
       ],
@@ -122,12 +122,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "1,2,3",
           "hint": [
-            "Start at the number, not at 0.",
-            "由該數開始，不是由0開始。"
+            "Count groups of 1. Start with one group and add a group each time.",
+            "每組有 1 個。從一組開始，每次多算一組。"
           ],
           "feedback": [
-            "1, 2, 3: add 1 each time.",
-            "1、2、3：每次加1。"
+            "One, two and three groups give 1 × 1 = 1, 1 × 2 = 2, 1 × 3 = 3.",
+            "一組、兩組和三組分別有 1 × 1 = 1, 1 × 2 = 2, 1 × 3 = 3。"
           ]
         },
         {
@@ -157,12 +157,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "2,4,6",
           "hint": [
-            "Start at the number, not at 0.",
-            "由該數開始，不是由0開始。"
+            "Count groups of 2. Start with one group and add a group each time.",
+            "每組有 2 個。從一組開始，每次多算一組。"
           ],
           "feedback": [
-            "2, 4, 6: add 2 each time.",
-            "2、4、6：每次加2。"
+            "One, two and three groups give 2 × 1 = 2, 2 × 2 = 4, 2 × 3 = 6.",
+            "一組、兩組和三組分別有 2 × 1 = 2, 2 × 2 = 4, 2 × 3 = 6。"
           ]
         },
         {
@@ -192,12 +192,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "3,6,9",
           "hint": [
-            "Start at the number, not at 0.",
-            "由該數開始，不是由0開始。"
+            "Count groups of 3. Start with one group and add a group each time.",
+            "每組有 3 個。從一組開始，每次多算一組。"
           ],
           "feedback": [
-            "3, 6, 9: add 3 each time.",
-            "3、6、9：每次加3。"
+            "One, two and three groups give 3 × 1 = 3, 3 × 2 = 6, 3 × 3 = 9.",
+            "一組、兩組和三組分別有 3 × 1 = 3, 3 × 2 = 6, 3 × 3 = 9。"
           ]
         }
       ],
@@ -358,12 +358,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "9",
           "hint": [
-            "Make equal rows or divide exactly.",
-            "排成等長的行，或用整除。"
+            "Share 18 counters equally between 2 rows. How many go in each row?",
+            "把 18 粒圓片平均排成 2 行。每行有多少粒？"
           ],
           "feedback": [
-            "2 × 9 = 18. Both numbers are factors of 18.",
-            "2 × 9 = 18，這兩個數都是18的因數。"
+            "18 ÷ 2 = 9 counters per row. Check by multiplying. 2 × 9 = 18.",
+            "18 ÷ 2 = 9，每行有 9 粒。用乘法驗算，2 × 9 = 18。"
           ]
         },
         {
@@ -380,12 +380,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "12",
           "hint": [
-            "Make equal rows or divide exactly.",
-            "排成等長的行，或用整除。"
+            "Share 24 counters equally between 2 rows. How many go in each row?",
+            "把 24 粒圓片平均排成 2 行。每行有多少粒？"
           ],
           "feedback": [
-            "2 × 12 = 24. Both numbers are factors of 24.",
-            "2 × 12 = 24，這兩個數都是24的因數。"
+            "24 ÷ 2 = 12 counters per row. Check by multiplying. 2 × 12 = 24.",
+            "24 ÷ 2 = 12，每行有 12 粒。用乘法驗算，2 × 12 = 24。"
           ]
         }
       ],
@@ -404,12 +404,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "3",
           "hint": [
-            "Make equal rows or divide exactly.",
-            "排成等長的行，或用整除。"
+            "Share 6 counters equally between 2 rows. How many go in each row?",
+            "把 6 粒圓片平均排成 2 行。每行有多少粒？"
           ],
           "feedback": [
-            "2 × 3 = 6. Both numbers are factors of 6.",
-            "2 × 3 = 6，這兩個數都是6的因數。"
+            "6 ÷ 2 = 3 counters per row. Check by multiplying. 2 × 3 = 6.",
+            "6 ÷ 2 = 3，每行有 3 粒。用乘法驗算，2 × 3 = 6。"
           ]
         },
         {
@@ -426,12 +426,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "4",
           "hint": [
-            "Make equal rows or divide exactly.",
-            "排成等長的行，或用整除。"
+            "Share 8 counters equally between 2 rows. How many go in each row?",
+            "把 8 粒圓片平均排成 2 行。每行有多少粒？"
           ],
           "feedback": [
-            "2 × 4 = 8. Both numbers are factors of 8.",
-            "2 × 4 = 8，這兩個數都是8的因數。"
+            "8 ÷ 2 = 4 counters per row. Check by multiplying. 2 × 4 = 8.",
+            "8 ÷ 2 = 4，每行有 4 粒。用乘法驗算，2 × 4 = 8。"
           ]
         },
         {
@@ -448,12 +448,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "5",
           "hint": [
-            "Make equal rows or divide exactly.",
-            "排成等長的行，或用整除。"
+            "Share 10 counters equally between 2 rows. How many go in each row?",
+            "把 10 粒圓片平均排成 2 行。每行有多少粒？"
           ],
           "feedback": [
-            "2 × 5 = 10. Both numbers are factors of 10.",
-            "2 × 5 = 10，這兩個數都是10的因數。"
+            "10 ÷ 2 = 5 counters per row. Check by multiplying. 2 × 5 = 10.",
+            "10 ÷ 2 = 5，每行有 5 粒。用乘法驗算，2 × 5 = 10。"
           ]
         }
       ],
@@ -613,12 +613,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "1,2,3,4,6,9,12,18,36",
           "hint": [
-            "Pair small and large factors, starting at 1. List each once.",
-            "由1開始配大小因數，每個只寫一次。"
+            "Find pairs that multiply to 36. Write a number only once if it appears twice.",
+            "找出相乘得 36 的因數對。重複的數只寫一次。"
           ],
           "feedback": [
-            "Every factor: 1, 2, 3, 4, 6, 9, 12, 18, 36.",
-            "所有因數：1、2、3、4、6、9、12、18、36。"
+            "These pairs make 36 when multiplied together. 1 × 36, 2 × 18, 3 × 12, 4 × 9, 6 × 6. List each factor once to get 1, 2, 3, 4, 6, 9, 12, 18, 36.",
+            "相乘得 36 的因數對有 1 × 36, 2 × 18, 3 × 12, 4 × 9, 6 × 6。把每個因數只寫一次，得到 1, 2, 3, 4, 6, 9, 12, 18, 36。"
           ]
         },
         {
@@ -634,12 +634,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "1,5,25",
           "hint": [
-            "Pair small and large factors, starting at 1. List each once.",
-            "由1開始配大小因數，每個只寫一次。"
+            "Find pairs that multiply to 25. Write a number only once if it appears twice.",
+            "找出相乘得 25 的因數對。重複的數只寫一次。"
           ],
           "feedback": [
-            "Every factor: 1, 5, 25.",
-            "所有因數：1、5、25。"
+            "These pairs make 25 when multiplied together. 1 × 25, 5 × 5. List each factor once to get 1, 5, 25.",
+            "相乘得 25 的因數對有 1 × 25, 5 × 5。把每個因數只寫一次，得到 1, 5, 25。"
           ]
         }
       ],
@@ -657,12 +657,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "1",
           "hint": [
-            "Pair small and large factors, starting at 1. List each once.",
-            "由1開始配大小因數，每個只寫一次。"
+            "Find pairs that multiply to 1. Write a number only once if it appears twice.",
+            "找出相乘得 1 的因數對。重複的數只寫一次。"
           ],
           "feedback": [
-            "Every factor: 1.",
-            "所有因數：1。"
+            "1 × 1 = 1. Both factors are the same, so write 1 once.",
+            "相乘得 1 的因數對有 1 × 1。把每個因數只寫一次，得到 1。"
           ]
         },
         {
@@ -678,12 +678,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "1,7",
           "hint": [
-            "Pair small and large factors, starting at 1. List each once.",
-            "由1開始配大小因數，每個只寫一次。"
+            "Find pairs that multiply to 7. Write a number only once if it appears twice.",
+            "找出相乘得 7 的因數對。重複的數只寫一次。"
           ],
           "feedback": [
-            "Every factor: 1, 7.",
-            "所有因數：1、7。"
+            "These pairs make 7 when multiplied together. 1 × 7. List each factor once to get 1, 7.",
+            "相乘得 7 的因數對有 1 × 7。把每個因數只寫一次，得到 1, 7。"
           ]
         },
         {
@@ -699,12 +699,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "1,3,9",
           "hint": [
-            "Pair small and large factors, starting at 1. List each once.",
-            "由1開始配大小因數，每個只寫一次。"
+            "Find pairs that multiply to 9. Write a number only once if it appears twice.",
+            "找出相乘得 9 的因數對。重複的數只寫一次。"
           ],
           "feedback": [
-            "Every factor: 1, 3, 9.",
-            "所有因數：1、3、9。"
+            "These pairs make 9 when multiplied together. 1 × 9, 3 × 3. List each factor once to get 1, 3, 9.",
+            "相乘得 9 的因數對有 1 × 9, 3 × 3。把每個因數只寫一次，得到 1, 3, 9。"
           ]
         }
       ],
@@ -882,12 +882,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "true",
           "hint": [
-            "Use 4 × 6 = 24.",
-            "用4 × 6 = 24。"
+            "Test the first claim. Can you divide 24 by 4 exactly?",
+            "先檢查前半句。24 除以 4 能否整除？"
           ],
           "feedback": [
-            "24 ÷ 4 = 6, exactly. So 4 is a factor and 24 is its multiple.",
-            "24 ÷ 4 = 6，沒有餘數。所以4是因數，24是它的倍數。"
+            "Yes. 24 ÷ 4 = 6, so 4 is a factor of 24 and 24 is a multiple of 4.",
+            "正確。24 ÷ 4 = 6，所以 4 是 24 的因數，24 是 4 的倍數。"
           ]
         },
         {
@@ -921,12 +921,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "false",
           "hint": [
-            "Use 3 × 7 = 21.",
-            "用3 × 7 = 21。"
+            "Test the first claim. Can you divide 3 by 21 exactly?",
+            "先檢查前半句。3 除以 21 能否整除？"
           ],
           "feedback": [
-            "21 ÷ 3 = 7, exactly. So 3 is a factor and 21 is its multiple.",
-            "21 ÷ 3 = 7，沒有餘數。所以3是因數，21是它的倍數。"
+            "The numbers are the wrong way round. 21 ÷ 3 = 7, so 3 is a factor of 21 and 21 is a multiple of 3.",
+            "兩個數的位置倒轉了。21 ÷ 3 = 7，所以 3 是 21 的因數，21 是 3 的倍數。"
           ]
         }
       ],
@@ -962,12 +962,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "true",
           "hint": [
-            "Use 2 × 5 = 10.",
-            "用2 × 5 = 10。"
+            "Test the first claim. Can you divide 10 by 2 exactly?",
+            "先檢查前半句。10 除以 2 能否整除？"
           ],
           "feedback": [
-            "10 ÷ 2 = 5, exactly. So 2 is a factor and 10 is its multiple.",
-            "10 ÷ 2 = 5，沒有餘數。所以2是因數，10是它的倍數。"
+            "Yes. 10 ÷ 2 = 5, so 2 is a factor of 10 and 10 is a multiple of 2.",
+            "正確。10 ÷ 2 = 5，所以 2 是 10 的因數，10 是 2 的倍數。"
           ]
         },
         {
@@ -1001,12 +1001,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "false",
           "hint": [
-            "Use 5 × 6 = 30.",
-            "用5 × 6 = 30。"
+            "Test the first claim. Can you divide 5 by 30 exactly?",
+            "先檢查前半句。5 除以 30 能否整除？"
           ],
           "feedback": [
-            "30 ÷ 5 = 6, exactly. So 5 is a factor and 30 is its multiple.",
-            "30 ÷ 5 = 6，沒有餘數。所以5是因數，30是它的倍數。"
+            "The numbers are the wrong way round. 30 ÷ 5 = 6, so 5 is a factor of 30 and 30 is a multiple of 5.",
+            "兩個數的位置倒轉了。30 ÷ 5 = 6，所以 5 是 30 的因數，30 是 5 的倍數。"
           ]
         },
         {
@@ -1040,12 +1040,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "true",
           "hint": [
-            "Use 1 × 9 = 9.",
-            "用1 × 9 = 9。"
+            "Test the first claim. Can you divide 9 by 1 exactly?",
+            "先檢查前半句。9 除以 1 能否整除？"
           ],
           "feedback": [
-            "9 ÷ 1 = 9, exactly. So 1 is a factor and 9 is its multiple.",
-            "9 ÷ 1 = 9，沒有餘數。所以1是因數，9是它的倍數。"
+            "Yes. 9 ÷ 1 = 9, so 1 is a factor of 9 and 9 is a multiple of 1.",
+            "正確。9 ÷ 1 = 9，所以 1 是 9 的因數，9 是 1 的倍數。"
           ]
         }
       ],
@@ -1228,12 +1228,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "neither",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "List the different factors of 1. A prime has exactly two. A composite number has more.",
+            "列出 1 的不同因數。質數剛好有兩個因數，合成數有多於兩個。"
           ],
           "feedback": [
-            "Factors: 1. 1 has only one factor, so it is neither.",
-            "因數：1。1只有一個因數，所以兩者皆非。"
+            "1 × 1 gives just one different factor, so 1 is neither prime nor composite.",
+            "1 × 1 只有一個不同的因數，所以 1 既不是質數，也不是合成數。"
           ]
         },
         {
@@ -1272,12 +1272,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "prime",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "List the different factors of 2. A prime has exactly two. A composite number has more.",
+            "列出 2 的不同因數。質數剛好有兩個因數，合成數有多於兩個。"
           ],
           "feedback": [
-            "Factors: 1, 2. Exactly two factors.",
-            "因數：1、2。恰有兩個因數。"
+            "Only 1 × 2 works. The two different factors are 1 and 2, so 2 is prime.",
+            "只有 1 × 2 這一對因數。剛好有 1 和 2 兩個不同的因數，所以 2 是質數。"
           ]
         }
       ],
@@ -1318,12 +1318,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "prime",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "List the different factors of 3. A prime has exactly two. A composite number has more.",
+            "列出 3 的不同因數。質數剛好有兩個因數，合成數有多於兩個。"
           ],
           "feedback": [
-            "Factors: 1, 3. Exactly two factors.",
-            "因數：1、3。恰有兩個因數。"
+            "Only 1 × 3 works. The two different factors are 1 and 3, so 3 is prime.",
+            "只有 1 × 3 這一對因數。剛好有 1 和 3 兩個不同的因數，所以 3 是質數。"
           ]
         },
         {
@@ -1362,12 +1362,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "composite",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "List the different factors of 4. A prime has exactly two. A composite number has more.",
+            "列出 4 的不同因數。質數剛好有兩個因數，合成數有多於兩個。"
           ],
           "feedback": [
-            "Factors: 1, 2, 4. More than two factors.",
-            "因數：1、2、4。多於兩個因數。"
+            "2 × 2 = 4. Its factors are 1, 2, 4. More than two means composite.",
+            "2 × 2 = 4。因數有 1, 2, 4，多於兩個，所以是合成數。"
           ]
         },
         {
@@ -1406,12 +1406,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "prime",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "List the different factors of 5. A prime has exactly two. A composite number has more.",
+            "列出 5 的不同因數。質數剛好有兩個因數，合成數有多於兩個。"
           ],
           "feedback": [
-            "Factors: 1, 5. Exactly two factors.",
-            "因數：1、5。恰有兩個因數。"
+            "Only 1 × 5 works. The two different factors are 1 and 5, so 5 is prime.",
+            "只有 1 × 5 這一對因數。剛好有 1 和 5 兩個不同的因數，所以 5 是質數。"
           ]
         }
       ],
@@ -1594,12 +1594,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "prime",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "Would 2 be crossed out as a multiple of a smaller prime? Keep the prime itself.",
+            "篩選質數時，2 會因為是較小質數的倍數而被劃去嗎？要保留質數本身。"
           ],
           "feedback": [
-            "Factors: 1, 2. Exactly two factors.",
-            "因數：1、2。恰有兩個因數。"
+            "Only 1 × 2 works. The two different factors are 1 and 2, so 2 is prime.",
+            "只有 1 × 2 這一對因數。剛好有 1 和 2 兩個不同的因數，所以 2 是質數。"
           ]
         },
         {
@@ -1638,12 +1638,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "prime",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "Would 3 be crossed out as a multiple of a smaller prime? Keep the prime itself.",
+            "篩選質數時，3 會因為是較小質數的倍數而被劃去嗎？要保留質數本身。"
           ],
           "feedback": [
-            "Factors: 1, 3. Exactly two factors.",
-            "因數：1、3。恰有兩個因數。"
+            "Only 1 × 3 works. The two different factors are 1 and 3, so 3 is prime.",
+            "只有 1 × 3 這一對因數。剛好有 1 和 3 兩個不同的因數，所以 3 是質數。"
           ]
         }
       ],
@@ -1684,12 +1684,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "prime",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "Would 5 be crossed out as a multiple of a smaller prime? Keep the prime itself.",
+            "篩選質數時，5 會因為是較小質數的倍數而被劃去嗎？要保留質數本身。"
           ],
           "feedback": [
-            "Factors: 1, 5. Exactly two factors.",
-            "因數：1、5。恰有兩個因數。"
+            "Only 1 × 5 works. The two different factors are 1 and 5, so 5 is prime.",
+            "只有 1 × 5 這一對因數。剛好有 1 和 5 兩個不同的因數，所以 5 是質數。"
           ]
         },
         {
@@ -1728,12 +1728,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "prime",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "Would 7 be crossed out as a multiple of a smaller prime? Keep the prime itself.",
+            "篩選質數時，7 會因為是較小質數的倍數而被劃去嗎？要保留質數本身。"
           ],
           "feedback": [
-            "Factors: 1, 7. Exactly two factors.",
-            "因數：1、7。恰有兩個因數。"
+            "Only 1 × 7 works. The two different factors are 1 and 7, so 7 is prime.",
+            "只有 1 × 7 這一對因數。剛好有 1 和 7 兩個不同的因數，所以 7 是質數。"
           ]
         },
         {
@@ -1772,12 +1772,12 @@ window.MathQuizP4FactorsData={
           ],
           "answer": "prime",
           "hint": [
-            "Count all the factors. Odd does not always mean prime.",
-            "數所有因數，單數不一定是質數。"
+            "Try dividing 13 by each of these primes in turn. 2, 3. Does any divide it exactly?",
+            "試用 2, 3 逐一去除 13，看看有沒有一個能整除它。"
           ],
           "feedback": [
-            "Factors: 1, 13. Exactly two factors.",
-            "因數：1、13。恰有兩個因數。"
+            "None of 2, 3 divides 13 exactly. Larger primes multiplied by themselves exceed 13, so no new pair is possible. It is prime.",
+            "2, 3 都不能整除 13。更大的質數乘自己已超過 13，不會再有新的因數對，所以 13 是質數。"
           ]
         }
       ],
@@ -1935,12 +1935,12 @@ window.MathQuizP4FactorsData={
       ],
       "answer": "16,32,48",
       "hint": [
-        "Start at the number, not at 0.",
-        "由該數開始，不是由0開始。"
+        "Count groups of 16. Start with one group and add a group each time.",
+        "每組有 16 個。從一組開始，每次多算一組。"
       ],
       "feedback": [
-        "16, 32, 48: add 16 each time.",
-        "16、32、48：每次加16。"
+        "One, two and three groups give 16 × 1 = 16, 16 × 2 = 32, 16 × 3 = 48.",
+        "一組、兩組和三組分別有 16 × 1 = 16, 16 × 2 = 32, 16 × 3 = 48。"
       ]
     },
     {
@@ -1970,12 +1970,12 @@ window.MathQuizP4FactorsData={
       ],
       "answer": "22,44,66",
       "hint": [
-        "Start at the number, not at 0.",
-        "由該數開始，不是由0開始。"
+        "Count groups of 22. Start with one group and add a group each time.",
+        "每組有 22 個。從一組開始，每次多算一組。"
       ],
       "feedback": [
-        "22, 44, 66: add 22 each time.",
-        "22、44、66：每次加22。"
+        "One, two and three groups give 22 × 1 = 22, 22 × 2 = 44, 22 × 3 = 66.",
+        "一組、兩組和三組分別有 22 × 1 = 22, 22 × 2 = 44, 22 × 3 = 66。"
       ]
     },
     {
@@ -1992,12 +1992,12 @@ window.MathQuizP4FactorsData={
       ],
       "answer": "17",
       "hint": [
-        "Make equal rows or divide exactly.",
-        "排成等長的行，或用整除。"
+        "Share 34 counters equally between 2 rows. How many go in each row?",
+        "把 34 粒圓片平均排成 2 行。每行有多少粒？"
       ],
       "feedback": [
-        "2 × 17 = 34. Both numbers are factors of 34.",
-        "2 × 17 = 34，這兩個數都是34的因數。"
+        "34 ÷ 2 = 17 counters per row. Check by multiplying. 2 × 17 = 34.",
+        "34 ÷ 2 = 17，每行有 17 粒。用乘法驗算，2 × 17 = 34。"
       ]
     },
     {
@@ -2014,12 +2014,12 @@ window.MathQuizP4FactorsData={
       ],
       "answer": "23",
       "hint": [
-        "Make equal rows or divide exactly.",
-        "排成等長的行，或用整除。"
+        "Share 46 counters equally between 2 rows. How many go in each row?",
+        "把 46 粒圓片平均排成 2 行。每行有多少粒？"
       ],
       "feedback": [
-        "2 × 23 = 46. Both numbers are factors of 46.",
-        "2 × 23 = 46，這兩個數都是46的因數。"
+        "46 ÷ 2 = 23 counters per row. Check by multiplying. 2 × 23 = 46.",
+        "46 ÷ 2 = 23，每行有 23 粒。用乘法驗算，2 × 23 = 46。"
       ]
     },
     {
@@ -2035,12 +2035,12 @@ window.MathQuizP4FactorsData={
       ],
       "answer": "1,2,4,17,34,68",
       "hint": [
-        "Pair small and large factors, starting at 1. List each once.",
-        "由1開始配大小因數，每個只寫一次。"
+        "Find pairs that multiply to 68. Write a number only once if it appears twice.",
+        "找出相乘得 68 的因數對。重複的數只寫一次。"
       ],
       "feedback": [
-        "Every factor: 1, 2, 4, 17, 34, 68.",
-        "所有因數：1、2、4、17、34、68。"
+        "These pairs make 68 when multiplied together. 1 × 68, 2 × 34, 4 × 17. List each factor once to get 1, 2, 4, 17, 34, 68.",
+        "相乘得 68 的因數對有 1 × 68, 2 × 34, 4 × 17。把每個因數只寫一次，得到 1, 2, 4, 17, 34, 68。"
       ]
     },
     {
@@ -2056,12 +2056,12 @@ window.MathQuizP4FactorsData={
       ],
       "answer": "1,2,4,23,46,92",
       "hint": [
-        "Pair small and large factors, starting at 1. List each once.",
-        "由1開始配大小因數，每個只寫一次。"
+        "Find pairs that multiply to 92. Write a number only once if it appears twice.",
+        "找出相乘得 92 的因數對。重複的數只寫一次。"
       ],
       "feedback": [
-        "Every factor: 1, 2, 4, 23, 46, 92.",
-        "所有因數：1、2、4、23、46、92。"
+        "These pairs make 92 when multiplied together. 1 × 92, 2 × 46, 4 × 23. List each factor once to get 1, 2, 4, 23, 46, 92.",
+        "相乘得 92 的因數對有 1 × 92, 2 × 46, 4 × 23。把每個因數只寫一次，得到 1, 2, 4, 23, 46, 92。"
       ]
     },
     {
@@ -2095,12 +2095,12 @@ window.MathQuizP4FactorsData={
       ],
       "answer": "false",
       "hint": [
-        "Use 13 × 6 = 78.",
-        "用13 × 6 = 78。"
+        "Test the first claim. Can you divide 13 by 78 exactly?",
+        "先檢查前半句。13 除以 78 能否整除？"
       ],
       "feedback": [
-        "78 ÷ 13 = 6, exactly. So 13 is a factor and 78 is its multiple.",
-        "78 ÷ 13 = 6，沒有餘數。所以13是因數，78是它的倍數。"
+        "The numbers are the wrong way round. 78 ÷ 13 = 6, so 13 is a factor of 78 and 78 is a multiple of 13.",
+        "兩個數的位置倒轉了。78 ÷ 13 = 6，所以 13 是 78 的因數，78 是 13 的倍數。"
       ]
     },
     {
@@ -2134,12 +2134,12 @@ window.MathQuizP4FactorsData={
       ],
       "answer": "true",
       "hint": [
-        "Use 10 × 9 = 90.",
-        "用10 × 9 = 90。"
+        "Test the first claim. Can you divide 90 by 10 exactly?",
+        "先檢查前半句。90 除以 10 能否整除？"
       ],
       "feedback": [
-        "90 ÷ 10 = 9, exactly. So 10 is a factor and 90 is its multiple.",
-        "90 ÷ 10 = 9，沒有餘數。所以10是因數，90是它的倍數。"
+        "Yes. 90 ÷ 10 = 9, so 10 is a factor of 90 and 90 is a multiple of 10.",
+        "正確。90 ÷ 10 = 9，所以 10 是 90 的因數，90 是 10 的倍數。"
       ]
     },
     {
@@ -2178,12 +2178,12 @@ window.MathQuizP4FactorsData={
       ],
       "answer": "prime",
       "hint": [
-        "Count all the factors. Odd does not always mean prime.",
-        "數所有因數，單數不一定是質數。"
+        "List the different factors of 31. A prime has exactly two. A composite number has more.",
+        "列出 31 的不同因數。質數剛好有兩個因數，合成數有多於兩個。"
       ],
       "feedback": [
-        "Factors: 1, 31. Exactly two factors.",
-        "因數：1、31。恰有兩個因數。"
+        "Only 1 × 31 works. The two different factors are 1 and 31, so 31 is prime.",
+        "只有 1 × 31 這一對因數。剛好有 1 和 31 兩個不同的因數，所以 31 是質數。"
       ]
     },
     {
@@ -2222,12 +2222,12 @@ window.MathQuizP4FactorsData={
       ],
       "answer": "composite",
       "hint": [
-        "Count all the factors. Odd does not always mean prime.",
-        "數所有因數，單數不一定是質數。"
+        "List the different factors of 87. A prime has exactly two. A composite number has more.",
+        "列出 87 的不同因數。質數剛好有兩個因數，合成數有多於兩個。"
       ],
       "feedback": [
-        "Factors: 1, 3, 29, 87. More than two factors.",
-        "因數：1、3、29、87。多於兩個因數。"
+        "3 × 29 = 87. Its factors are 1, 3, 29, 87. More than two means composite.",
+        "3 × 29 = 87。因數有 1, 3, 29, 87，多於兩個，所以是合成數。"
       ]
     },
     {
@@ -2266,12 +2266,12 @@ window.MathQuizP4FactorsData={
       ],
       "answer": "prime",
       "hint": [
-        "Count all the factors. Odd does not always mean prime.",
-        "數所有因數，單數不一定是質數。"
+        "Try dividing 89 by each of these primes in turn. 2, 3, 5, 7. Does any divide it exactly?",
+        "試用 2, 3, 5, 7 逐一去除 89，看看有沒有一個能整除它。"
       ],
       "feedback": [
-        "Factors: 1, 89. Exactly two factors.",
-        "因數：1、89。恰有兩個因數。"
+        "None of 2, 3, 5, 7 divides 89 exactly. Larger primes multiplied by themselves exceed 89, so no new pair is possible. It is prime.",
+        "2, 3, 5, 7 都不能整除 89。更大的質數乘自己已超過 89，不會再有新的因數對，所以 89 是質數。"
       ]
     },
     {
@@ -2310,12 +2310,12 @@ window.MathQuizP4FactorsData={
       ],
       "answer": "composite",
       "hint": [
-        "Count all the factors. Odd does not always mean prime.",
-        "數所有因數，單數不一定是質數。"
+        "Try dividing 91 by each of these primes in turn. 2, 3, 5, 7. Does any divide it exactly?",
+        "試用 2, 3, 5, 7 逐一去除 91，看看有沒有一個能整除它。"
       ],
       "feedback": [
-        "Factors: 1, 7, 13, 91. More than two factors.",
-        "因數：1、7、13、91。多於兩個因數。"
+        "7 × 13 = 91. Its factors are 1, 7, 13, 91. More than two means composite.",
+        "7 × 13 = 91。因數有 1, 7, 13, 91，多於兩個，所以是合成數。"
       ]
     }
   ],

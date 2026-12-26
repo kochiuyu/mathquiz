@@ -35,12 +35,12 @@ window.MathQuizP4BarsData={
             "最多40。格紙有六格，哪個最小刻度放得下？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Try each scale in order. Can six steps reach at least 40?",
+            "由最小的選項試起。六格所表示的數量能否達到 40？"
           ],
           "feedback": [
-            "6 × 10 = 60; enough for 40.",
-            "6 × 10 = 60，放得下40。"
+            "Try the smallest choice. 6 × 10 = 60, so each interval can represent 10.",
+            "先試最小的選項。6 × 10 = 60，足夠表示 40，所以每格表示 10。"
           ],
           "maximum": 40,
           "intervals": 6,
@@ -80,12 +80,12 @@ window.MathQuizP4BarsData={
             "最多180。格紙有六格，哪個最小刻度放得下？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Try each scale in order. Can six steps reach at least 180?",
+            "由最小的選項試起。六格所表示的數量能否達到 180？"
           ],
           "feedback": [
-            "6 × 50 = 300; enough for 180.",
-            "6 × 50 = 300，放得下180。"
+            "6 × 10 = 60 is below 180. 6 × 50 = 300, so each interval can represent 50.",
+            "6 × 10 = 60，不足 180。6 × 50 = 300，足夠表示 180，所以每格表示 50。"
           ],
           "maximum": 180,
           "intervals": 6,
@@ -127,12 +127,12 @@ window.MathQuizP4BarsData={
             "最多420。格紙有六格，哪個最小刻度放得下？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Try the choices from smallest to largest. Can six equal steps reach 420 or more?",
+            "從最小的選項試起。由零起數六格，能否達到或超過 420？"
           ],
           "feedback": [
-            "6 × 100 = 600; enough for 420.",
-            "6 × 100 = 600，放得下420。"
+            "6 × 50 = 300, below 420. 6 × 100 = 600, so 100 per interval is enough.",
+            "6 × 50 = 300，不足 420。6 × 100 = 600，所以每格代表 100 就足夠。"
           ],
           "maximum": 420,
           "intervals": 6,
@@ -172,12 +172,12 @@ window.MathQuizP4BarsData={
             "最多60。格紙有六格，哪個最小刻度放得下？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Try the choices from smallest to largest. Can six equal steps reach 60 or more?",
+            "從最小的選項試起。由零起數六格，能否達到或超過 60？"
           ],
           "feedback": [
-            "6 × 10 = 60; enough for 60.",
-            "6 × 10 = 60，放得下60。"
+            "Start with the smallest choice. 6 × 10 = 60, so 10 per interval is enough.",
+            "先試最小的選項。6 × 10 = 60，所以每格代表 10 就足夠。"
           ],
           "maximum": 60,
           "intervals": 6,
@@ -217,12 +217,12 @@ window.MathQuizP4BarsData={
             "最多250。格紙有六格，哪個最小刻度放得下？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Try the choices from smallest to largest. Can six equal steps reach 250 or more?",
+            "從最小的選項試起。由零起數六格，能否達到或超過 250？"
           ],
           "feedback": [
-            "6 × 50 = 300; enough for 250.",
-            "6 × 50 = 300，放得下250。"
+            "6 × 10 = 60, below 250. 6 × 50 = 300, so 50 per interval is enough.",
+            "6 × 10 = 60，不足 250。6 × 50 = 300，所以每格代表 50 就足夠。"
           ],
           "maximum": 250,
           "intervals": 6,
@@ -544,12 +544,12 @@ window.MathQuizP4BarsData={
             "多少人選美術？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Find Art. Count the gaps from zero to the end of its bar.",
+            "找出代表美術的棒。從零開始數到棒的末端，共有多少格？"
           ],
           "feedback": [
-            "1 interval × 10 = 10 pupils.",
-            "1格 × 10 = 10人。"
+            "Each interval represents 10 pupils. For Art, 1 × 10 = 10 pupils.",
+            "每格代表 10 人。選美術的有 1 × 10 = 10 人。"
           ],
           "chart": {
             "scale": 10,
@@ -596,12 +596,12 @@ window.MathQuizP4BarsData={
             "多少人選音樂？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Find Music. Count the gaps from zero to the end of its bar.",
+            "找出代表音樂的棒。從零開始數到棒的末端，共有多少格？"
           ],
           "feedback": [
-            "5 intervals × 50 = 250 pupils.",
-            "5格 × 50 = 250人。"
+            "Each interval represents 50 pupils. For Music, 5 × 50 = 250 pupils.",
+            "每格代表 50 人。選音樂的有 5 × 50 = 250 人。"
           ],
           "chart": {
             "scale": 50,
@@ -650,8 +650,8 @@ window.MathQuizP4BarsData={
             "多少人選體育？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Find the Sport bar. Count the intervals from zero to its end. How many pupils does one interval represent?",
+            "找出「體育」的棒。由零數至棒的末端共有多少格？每格代表多少人？"
           ],
           "feedback": [
             "5 intervals × 100 = 500 pupils.",
@@ -702,8 +702,8 @@ window.MathQuizP4BarsData={
             "多少人選美術？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Find the Art bar. Count the intervals from zero to its end. How many pupils does one interval represent?",
+            "找出「美術」的棒。由零數至棒的末端共有多少格？每格代表多少人？"
           ],
           "feedback": [
             "2 intervals × 10 = 20 pupils.",
@@ -754,8 +754,8 @@ window.MathQuizP4BarsData={
             "多少人選音樂？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Find the Music bar. Count the intervals from zero to its end. How many pupils does one interval represent?",
+            "找出「音樂」的棒。由零數至棒的末端共有多少格？每格代表多少人？"
           ],
           "feedback": [
             "4 intervals × 50 = 200 pupils.",
@@ -1136,12 +1136,12 @@ window.MathQuizP4BarsData={
             "美術與音樂：相差多少人？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "How far apart are the ends of the two bars? Check the value of each interval.",
+            "兩條棒的末端相差多少格？看看每格代表多少人。"
           ],
           "feedback": [
-            "10 and 20: 10 pupils.",
-            "10和20：10人。"
+            "Find the gap between the two counts. 20 − 10 = 10 pupils.",
+            "用較大的人數減去較小的人數，20 − 10 = 10 人。"
           ],
           "chart": {
             "scale": 10,
@@ -1192,12 +1192,12 @@ window.MathQuizP4BarsData={
             "音樂與體育：共多少人？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Read each bar from zero. How can you combine both counts?",
+            "從零開始讀出兩條棒各自代表的人數。怎樣求總人數？"
           ],
           "feedback": [
-            "250 and 50: 300 pupils.",
-            "250和50：300人。"
+            "Add the two groups. 250 + 50 = 300 pupils.",
+            "把兩組人數相加，250 + 50 = 300 人。"
           ],
           "chart": {
             "scale": 50,
@@ -1250,12 +1250,12 @@ window.MathQuizP4BarsData={
             "體育與美術：相差多少人？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Compare the ends of the two bars. How many intervals apart are they?",
+            "比較兩條棒的末端。兩者相差多少格？"
           ],
           "feedback": [
-            "500 and 500: 0 pupils.",
-            "500和500：0人。"
+            "Sport and Art each have 500 pupils. 500 − 500 = 0 pupils.",
+            "體育和美術各有 500 人。500 − 500 = 0 人。"
           ],
           "chart": {
             "scale": 100,
@@ -1306,12 +1306,12 @@ window.MathQuizP4BarsData={
             "美術與音樂：共多少人？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Read both bars. Which operation combines the two groups?",
+            "讀出兩條棒的人數。要合計兩組人數，應用哪種運算？"
           ],
           "feedback": [
-            "20 and 60: 80 pupils.",
-            "20和60：80人。"
+            "Add the two counts. 60 + 20 = 80 pupils.",
+            "把兩組人數相加。60 + 20 = 80 人。"
           ],
           "chart": {
             "scale": 10,
@@ -1362,12 +1362,12 @@ window.MathQuizP4BarsData={
             "音樂與體育：相差多少人？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Compare the ends of the two bars. How many intervals apart are they?",
+            "比較兩條棒的末端。兩者相差多少格？"
           ],
           "feedback": [
-            "200 and 50: 150 pupils.",
-            "200和50：150人。"
+            "Subtract the smaller count from the larger. 200 − 50 = 150 pupils.",
+            "用較大的人數減去較小的人數。200 − 50 = 150 人。"
           ],
           "chart": {
             "scale": 50,
@@ -1748,12 +1748,12 @@ window.MathQuizP4BarsData={
             "143件，取十位近似值。"
           ],
           "hint": [
-            "Choose the nearer multiple. Halfway goes up.",
-            "選較接近的倍數，剛好在中間便向上取。"
+            "Find the two neighbouring tens. Which is closer?",
+            "找出前後兩個整十數。哪一個較接近？"
           ],
           "feedback": [
-            "Exact 143; about 140. Keep both values.",
-            "準確143，約140。兩個數都保留。"
+            "143 is 3 above 140 and 7 below 150. The nearer number is 140.",
+            "143 比 140 大 3，比 150 小 7。較接近 140。"
           ],
           "raw": 143,
           "place": 10
@@ -1770,12 +1770,12 @@ window.MathQuizP4BarsData={
             "265件，取百位近似值。"
           ],
           "hint": [
-            "Choose the nearer multiple. Halfway goes up.",
-            "選較接近的倍數，剛好在中間便向上取。"
+            "Find the neighbouring hundreds. Check the midpoint.",
+            "找出前後兩個整百數，再看看中點在哪裏。"
           ],
           "feedback": [
-            "Exact 265; about 300. Keep both values.",
-            "準確265，約300。兩個數都保留。"
+            "265 is 65 above 200 and 35 below 300. The nearer number is 300.",
+            "265 比 200 大 65，比 300 小 35。較接近 300。"
           ],
           "raw": 265,
           "place": 100
@@ -1794,12 +1794,12 @@ window.MathQuizP4BarsData={
             "124件，取十位近似值。"
           ],
           "hint": [
-            "Choose the nearer multiple. Halfway goes up.",
-            "選較接近的倍數，剛好在中間便向上取。"
+            "To round to tens, look at the ones digit. Is it at least 5?",
+            "取近似值至十位，先看個位數字。它是否達到 5？"
           ],
           "feedback": [
-            "Exact 124; about 120. Keep both values.",
-            "準確124，約120。兩個數都保留。"
+            "124 is 4 away from 120 and 6 away from 130. It is closer to 120.",
+            "124 與 120 相差 4，與 130 相差 6，所以較接近 120。"
           ],
           "raw": 124,
           "place": 10
@@ -1816,12 +1816,12 @@ window.MathQuizP4BarsData={
             "135件，取十位近似值。"
           ],
           "hint": [
-            "Choose the nearer multiple. Halfway goes up.",
-            "選較接近的倍數，剛好在中間便向上取。"
+            "To round to tens, look at the ones digit. Is it at least 5?",
+            "取近似值至十位，先看個位數字。它是否達到 5？"
           ],
           "feedback": [
-            "Exact 135; about 140. Keep both values.",
-            "準確135，約140。兩個數都保留。"
+            "135 is halfway between 130 and 140. The ones digit is 5, so round up to 140.",
+            "135 正好在 130 和 140 的中間。個位是 5，向上取至 140。"
           ],
           "raw": 135,
           "place": 10
@@ -1838,12 +1838,12 @@ window.MathQuizP4BarsData={
             "200件，取百位近似值。"
           ],
           "hint": [
-            "Choose the nearer multiple. Halfway goes up.",
-            "選較接近的倍數，剛好在中間便向上取。"
+            "To round to hundreds, check the tens digit.",
+            "取近似值至百位，先看十位數字。"
           ],
           "feedback": [
-            "Exact 200; about 200. Keep both values.",
-            "準確200，約200。兩個數都保留。"
+            "200 is already a whole number of hundreds. It stays at 200.",
+            "200 已是整百數，取近似值至百位仍是 200。"
           ],
           "raw": 200,
           "place": 100
@@ -2004,12 +2004,12 @@ window.MathQuizP4BarsData={
             "每包10粒籌碼，共有多少粒紅色籌碼？"
           ],
           "hint": [
-            "Count matching packets, then multiply by ten.",
-            "先數相同顏色的包數，再乘10。"
+            "Count only the packets marked Red. How many counters does each one hold?",
+            "只數標有「紅」的包。每包有多少粒籌碼？"
           ],
           "feedback": [
-            "1 packets × 10 = 10 counters.",
-            "1包 × 10 = 10粒籌碼。"
+            "1 red packet holds 1 × 10 = 10 counters.",
+            "紅色籌碼有 1 包，共有 1 × 10 = 10 粒。"
           ],
           "tokens": [
             0,
@@ -2046,12 +2046,12 @@ window.MathQuizP4BarsData={
             "每包10粒籌碼，共有多少粒藍色籌碼？"
           ],
           "hint": [
-            "Count matching packets, then multiply by ten.",
-            "先數相同顏色的包數，再乘10。"
+            "Count only the packets marked Blue. How many counters does each one hold?",
+            "只數標有「藍」的包。每包有多少粒籌碼？"
           ],
           "feedback": [
-            "4 packets × 10 = 40 counters.",
-            "4包 × 10 = 40粒籌碼。"
+            "4 blue packets hold 4 × 10 = 40 counters.",
+            "藍色籌碼有 4 包，共有 4 × 10 = 40 粒。"
           ],
           "tokens": [
             0,
@@ -2096,8 +2096,8 @@ window.MathQuizP4BarsData={
             "每包10粒籌碼，共有多少粒綠色籌碼？"
           ],
           "hint": [
-            "Count matching packets, then multiply by ten.",
-            "先數相同顏色的包數，再乘10。"
+            "Count only the green packets. Does each packet stand for one counter or a group?",
+            "只數綠色的包。每包代表一粒還是一組棋子？"
           ],
           "feedback": [
             "2 packets × 10 = 20 counters.",
@@ -2141,8 +2141,8 @@ window.MathQuizP4BarsData={
             "每包10粒籌碼，共有多少粒紅色籌碼？"
           ],
           "hint": [
-            "Count matching packets, then multiply by ten.",
-            "先數相同顏色的包數，再乘10。"
+            "Count only the red packets. Does each packet stand for one counter or a group?",
+            "只數紅色的包。每包代表一粒還是一組棋子？"
           ],
           "feedback": [
             "4 packets × 10 = 40 counters.",
@@ -2192,8 +2192,8 @@ window.MathQuizP4BarsData={
             "每包10粒籌碼，共有多少粒藍色籌碼？"
           ],
           "hint": [
-            "Count matching packets, then multiply by ten.",
-            "先數相同顏色的包數，再乘10。"
+            "Count only the blue packets. Does each packet stand for one counter or a group?",
+            "只數藍色的包。每包代表一粒還是一組棋子？"
           ],
           "feedback": [
             "2 packets × 10 = 20 counters.",
@@ -2531,12 +2531,12 @@ window.MathQuizP4BarsData={
             "20本書，每格10本，棒長多少格？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Start at zero. Count jumps of 10 books until you reach 20.",
+            "從零開始，每次跳 10 本，跳到 20 本要跳多少次？"
           ],
           "feedback": [
-            "20 ÷ 10 = 2 intervals from zero.",
-            "20 ÷ 10 = 2格，由零開始。"
+            "Each interval stands for 10 books. 20 ÷ 10 = 2 intervals.",
+            "每格代表 10 本書，所以要畫 20 ÷ 10 = 2 格。"
           ],
           "scale": 10,
           "count": 20
@@ -2553,12 +2553,12 @@ window.MathQuizP4BarsData={
             "200本書，每格50本，棒長多少格？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Start at zero. Count jumps of 50 books until you reach 200.",
+            "從零開始，每次跳 50 本，跳到 200 本要跳多少次？"
           ],
           "feedback": [
-            "200 ÷ 50 = 4 intervals from zero.",
-            "200 ÷ 50 = 4格，由零開始。"
+            "Each interval stands for 50 books. 200 ÷ 50 = 4 intervals.",
+            "每格代表 50 本書，所以要畫 200 ÷ 50 = 4 格。"
           ],
           "scale": 50,
           "count": 200
@@ -2577,8 +2577,8 @@ window.MathQuizP4BarsData={
             "500本書，每格100本，棒長多少格？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Start at zero. Count in steps of 100 until you reach 500. Count the jumps, including the first one from zero.",
+            "由零開始，每次加 100，直至 500。數一數共加了多少次。"
           ],
           "feedback": [
             "500 ÷ 100 = 5 intervals from zero.",
@@ -2599,8 +2599,8 @@ window.MathQuizP4BarsData={
             "60本書，每格10本，棒長多少格？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Start at zero. Count in steps of 10 until you reach 60. Count the jumps, including the first one from zero.",
+            "由零開始，每次加 10，直至 60。數一數共加了多少次。"
           ],
           "feedback": [
             "60 ÷ 10 = 6 intervals from zero.",
@@ -2621,8 +2621,8 @@ window.MathQuizP4BarsData={
             "150本書，每格50本，棒長多少格？"
           ],
           "hint": [
-            "Read the scale and unit.",
-            "先讀刻度及單位。"
+            "Start at zero. Count in steps of 50 until you reach 150. Count the jumps, including the first one from zero.",
+            "由零開始，每次加 50，直至 150。數一數共加了多少次。"
           ],
           "feedback": [
             "150 ÷ 50 = 3 intervals from zero.",
@@ -2771,12 +2771,12 @@ window.MathQuizP4BarsData={
         "最多510。格紙有六格，哪個最小刻度放得下？"
       ],
       "hint": [
-        "Read the scale and unit.",
-        "先讀刻度及單位。"
+        "Try each scale in order. Can six steps reach at least 510?",
+        "由最小的選項試起。六格所表示的數量能否達到 510？"
       ],
       "feedback": [
-        "6 × 100 = 600; enough for 510.",
-        "6 × 100 = 600，放得下510。"
+        "6 × 50 = 300 is below 510. 6 × 100 = 600, so each interval can represent 100.",
+        "6 × 50 = 300，不足 510。6 × 100 = 600，足夠表示 510，所以每格表示 100。"
       ],
       "maximum": 510,
       "intervals": 6,
@@ -2816,12 +2816,12 @@ window.MathQuizP4BarsData={
         "最多590。格紙有六格，哪個最小刻度放得下？"
       ],
       "hint": [
-        "Read the scale and unit.",
-        "先讀刻度及單位。"
+        "Try each scale in order. Can six steps reach at least 590?",
+        "由最小的選項試起。六格所表示的數量能否達到 590？"
       ],
       "feedback": [
-        "6 × 100 = 600; enough for 590.",
-        "6 × 100 = 600，放得下590。"
+        "6 × 50 = 300 is below 590. 6 × 100 = 600, so each interval can represent 100.",
+        "6 × 50 = 300，不足 590。6 × 100 = 600，足夠表示 590，所以每格表示 100。"
       ],
       "maximum": 590,
       "intervals": 6,
@@ -2861,12 +2861,12 @@ window.MathQuizP4BarsData={
         "多少人選體育？"
       ],
       "hint": [
-        "Read the scale and unit.",
-        "先讀刻度及單位。"
+        "Find Sport. Count the gaps from zero to the end of its bar.",
+        "找出代表體育的棒。從零開始數到棒的末端，共有多少格？"
       ],
       "feedback": [
-        "5 intervals × 100 = 500 pupils.",
-        "5格 × 100 = 500人。"
+        "Each interval represents 100 pupils. For Sport, 5 × 100 = 500 pupils.",
+        "每格代表 100 人。選體育的有 5 × 100 = 500 人。"
       ],
       "chart": {
         "scale": 100,
@@ -2913,12 +2913,12 @@ window.MathQuizP4BarsData={
         "多少人選美術？"
       ],
       "hint": [
-        "Read the scale and unit.",
-        "先讀刻度及單位。"
+        "Find Art. Count the gaps from zero to the end of its bar.",
+        "找出代表美術的棒。從零開始數到棒的末端，共有多少格？"
       ],
       "feedback": [
-        "5 intervals × 10 = 50 pupils.",
-        "5格 × 10 = 50人。"
+        "Each interval represents 10 pupils. For Art, 5 × 10 = 50 pupils.",
+        "每格代表 10 人。選美術的有 5 × 10 = 50 人。"
       ],
       "chart": {
         "scale": 10,
@@ -2965,12 +2965,12 @@ window.MathQuizP4BarsData={
         "體育與美術：共多少人？"
       ],
       "hint": [
-        "Read the scale and unit.",
-        "先讀刻度及單位。"
+        "Read each bar from zero. How can you combine both counts?",
+        "從零開始讀出兩條棒各自代表的人數。怎樣求總人數？"
       ],
       "feedback": [
-        "500 and 300: 800 pupils.",
-        "500和300：800人。"
+        "Add the two groups. 500 + 300 = 800 pupils.",
+        "把兩組人數相加，500 + 300 = 800 人。"
       ],
       "chart": {
         "scale": 100,
@@ -3021,12 +3021,12 @@ window.MathQuizP4BarsData={
         "美術與音樂：相差多少人？"
       ],
       "hint": [
-        "Read the scale and unit.",
-        "先讀刻度及單位。"
+        "How far apart are the ends of the two bars? Check the value of each interval.",
+        "兩條棒的末端相差多少格？看看每格代表多少人。"
       ],
       "feedback": [
-        "50 and 30: 20 pupils.",
-        "50和30：20人。"
+        "Find the gap between the two counts. 50 − 30 = 20 pupils.",
+        "用較大的人數減去較小的人數，50 − 30 = 20 人。"
       ],
       "chart": {
         "scale": 10,
@@ -3077,12 +3077,12 @@ window.MathQuizP4BarsData={
         "375件，取十位近似值。"
       ],
       "hint": [
-        "Choose the nearer multiple. Halfway goes up.",
-        "選較接近的倍數，剛好在中間便向上取。"
+        "Find the two neighbouring tens. Which is closer?",
+        "找出前後兩個整十數。哪一個較接近？"
       ],
       "feedback": [
-        "Exact 375; about 380. Keep both values.",
-        "準確375，約380。兩個數都保留。"
+        "375 is 5 above 370 and 5 below 380. Halfway rounds up to 380.",
+        "375 比 370 大 5，比 380 小 5。剛好在中間，向上取至 380。"
       ],
       "raw": 375,
       "place": 10
@@ -3099,12 +3099,12 @@ window.MathQuizP4BarsData={
         "850件，取百位近似值。"
       ],
       "hint": [
-        "Choose the nearer multiple. Halfway goes up.",
-        "選較接近的倍數，剛好在中間便向上取。"
+        "Find the neighbouring hundreds. Check the midpoint.",
+        "找出前後兩個整百數，再看看中點在哪裏。"
       ],
       "feedback": [
-        "Exact 850; about 900. Keep both values.",
-        "準確850，約900。兩個數都保留。"
+        "850 is 50 above 800 and 50 below 900. Halfway rounds up to 900.",
+        "850 比 800 大 50，比 900 小 50。剛好在中間，向上取至 900。"
       ],
       "raw": 850,
       "place": 100
@@ -3121,12 +3121,12 @@ window.MathQuizP4BarsData={
         "每包10粒籌碼，共有多少粒綠色籌碼？"
       ],
       "hint": [
-        "Count matching packets, then multiply by ten.",
-        "先數相同顏色的包數，再乘10。"
+        "Count only the packets marked Green. How many counters does each one hold?",
+        "只數標有「綠」的包。每包有多少粒籌碼？"
       ],
       "feedback": [
-        "4 packets × 10 = 40 counters.",
-        "4包 × 10 = 40粒籌碼。"
+        "4 green packets hold 4 × 10 = 40 counters.",
+        "綠色籌碼有 4 包，共有 4 × 10 = 40 粒。"
       ],
       "tokens": [
         0,
@@ -3171,12 +3171,12 @@ window.MathQuizP4BarsData={
         "每包10粒籌碼，共有多少粒紅色籌碼？"
       ],
       "hint": [
-        "Count matching packets, then multiply by ten.",
-        "先數相同顏色的包數，再乘10。"
+        "Count only the packets marked Red. How many counters does each one hold?",
+        "只數標有「紅」的包。每包有多少粒籌碼？"
       ],
       "feedback": [
-        "1 packets × 10 = 10 counters.",
-        "1包 × 10 = 10粒籌碼。"
+        "1 red packet holds 1 × 10 = 10 counters.",
+        "紅色籌碼有 1 包，共有 1 × 10 = 10 粒。"
       ],
       "tokens": [
         0,
@@ -3214,12 +3214,12 @@ window.MathQuizP4BarsData={
         "400本書，每格100本，棒長多少格？"
       ],
       "hint": [
-        "Read the scale and unit.",
-        "先讀刻度及單位。"
+        "Start at zero. Count jumps of 100 books until you reach 400.",
+        "從零開始，每次跳 100 本，跳到 400 本要跳多少次？"
       ],
       "feedback": [
-        "400 ÷ 100 = 4 intervals from zero.",
-        "400 ÷ 100 = 4格，由零開始。"
+        "Each interval stands for 100 books. 400 ÷ 100 = 4 intervals.",
+        "每格代表 100 本書，所以要畫 400 ÷ 100 = 4 格。"
       ],
       "scale": 100,
       "count": 400
@@ -3236,12 +3236,12 @@ window.MathQuizP4BarsData={
         "10本書，每格10本，棒長多少格？"
       ],
       "hint": [
-        "Read the scale and unit.",
-        "先讀刻度及單位。"
+        "Start at zero. Count jumps of 10 books until you reach 10.",
+        "從零開始，每次跳 10 本，跳到 10 本要跳多少次？"
       ],
       "feedback": [
-        "10 ÷ 10 = 1 interval from zero.",
-        "10 ÷ 10 = 1格，由零開始。"
+        "Each interval stands for 10 books. 10 ÷ 10 = 1 interval.",
+        "每格代表 10 本書，所以要畫 10 ÷ 10 = 1 格。"
       ],
       "scale": 10,
       "count": 10

@@ -98,12 +98,12 @@ window.MathQuizP4PerimeterData={
             "粗線表示甚麼？"
           ],
           "feedback": [
-            "Perimeter goes once around the whole boundary.",
-            "周界是沿整條邊界走一圈的長度。"
+            "The thick line goes round all four sides and returns to the start. It marks the whole boundary.",
+            "粗線沿四條邊繞回起點，表示整個圖形的邊界。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Follow the thick line. Where do you finish?",
+            "沿粗線走，最後停在哪裏？"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -185,12 +185,12 @@ window.MathQuizP4PerimeterData={
             "粗線表示甚麼？"
           ],
           "feedback": [
-            "Perimeter goes once around the whole boundary.",
-            "周界是沿整條邊界走一圈的長度。"
+            "Only the top edge is thick. The other three edges are also needed to go all the way round.",
+            "只有上邊是粗線。要圍一周，還要走其餘三邊。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Compare the top line with the other three. Where does the thickness change?",
+            "比較上邊和其餘三邊，線條在哪裏變幼？"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -274,12 +274,12 @@ window.MathQuizP4PerimeterData={
             "X表示周界嗎？"
           ],
           "feedback": [
-            "Perimeter goes once around the whole boundary.",
-            "周界是沿整條邊界走一圈的長度。"
+            "X is inside the card. The string follows the outside edge, so it misses X.",
+            "X 在卡紙裏面。線沿外邊繞一周，不會經過 X。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Imagine wrapping string round the card. Would it touch X?",
+            "想像用線圍着卡紙，線會碰到 X 嗎？"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -361,12 +361,12 @@ window.MathQuizP4PerimeterData={
             "這是完整邊界嗎？"
           ],
           "feedback": [
-            "Perimeter goes once around the whole boundary.",
-            "周界是沿整條邊界走一圈的長度。"
+            "The left side is missing. The two ends do not meet, so the boundary is incomplete.",
+            "圖形欠了左邊，兩端沒有相連，邊界並不完整。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Start at one end. Can you get back without turning round or jumping a gap?",
+            "由一端出發，不走回頭路，也不跳過空隙，能回到起點嗎？"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -441,12 +441,12 @@ window.MathQuizP4PerimeterData={
             "哪個單位用來量度周界？"
           ],
           "feedback": [
-            "Perimeter goes once around the whole boundary.",
-            "周界是沿整條邊界走一圈的長度。"
+            "Perimeter measures length around the card. Use cm for length and cm² for area.",
+            "周界是圍着卡紙一周的長度。長度可用厘米表示，面積才用平方厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Would you use a strip of tape along the edge or tiles to cover the card?",
+            "想想要沿邊貼膠紙，還是用方塊鋪滿卡紙？"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -928,12 +928,12 @@ window.MathQuizP4PerimeterData={
             "哪個圖形的周界較長？"
           ],
           "feedback": [
-            "A: 14 cm. B: 14 cm. Difference: 0 cm.",
-            "A：14厘米，B：14厘米，相差0厘米。"
+            "A: 3 + 4 + 3 + 4 = 14 cm. B: 4 + 1 + 2 + 2 + 2 + 3 = 14 cm. Both need the same length of string.",
+            "A: 3 + 4 + 3 + 4 = 14 厘米。B: 4 + 1 + 2 + 2 + 2 + 3 = 14 厘米。兩者所需的繩一樣長。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Add the lengths for each shape separately. More sides need not mean a longer outline.",
+            "分別把兩個圖形的邊長加起來。邊較多，周界不一定較長。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -1024,12 +1024,12 @@ window.MathQuizP4PerimeterData={
             "兩個周界相差多少厘米？"
           ],
           "feedback": [
-            "A: 14 cm. B: 18 cm. Difference: 4 cm.",
-            "A：14厘米，B：18厘米，相差4厘米。"
+            "A: 4 + 3 + 4 + 3 = 14 cm. B: 5 + 1 + 3 + 3 + 2 + 4 = 18 cm. The difference is 18 − 14 = 4 cm.",
+            "A: 4 + 3 + 4 + 3 = 14 厘米。B: 5 + 1 + 3 + 3 + 2 + 4 = 18 厘米。相差 18 − 14 = 4 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Trace the bend in B too. Find both totals before subtracting.",
+            "B 的轉角也要計算。先分別求出兩個周界，再相減。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -1122,12 +1122,12 @@ window.MathQuizP4PerimeterData={
             "兩個周界相差多少厘米？"
           ],
           "feedback": [
-            "A: 18 cm. B: 18 cm. Difference: 0 cm.",
-            "A：18厘米，B：18厘米，相差0厘米。"
+            "A: 5 + 4 + 5 + 4 = 18 cm. B: 6 + 1 + 4 + 2 + 2 + 3 = 18 cm. The difference is 18 − 18 = 0 cm.",
+            "A: 5 + 4 + 5 + 4 = 18 厘米。B: 6 + 1 + 4 + 2 + 2 + 3 = 18 厘米。相差 18 − 18 = 0 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Trace the bend in B too. Find both totals before subtracting.",
+            "B 的轉角也要計算。先分別求出兩個周界，再相減。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -1241,12 +1241,12 @@ window.MathQuizP4PerimeterData={
             "哪個圖形的周界較長？"
           ],
           "feedback": [
-            "A: 26 cm. B: 20 cm. Difference: 6 cm.",
-            "A：26厘米，B：20厘米，相差6厘米。"
+            "A: 9 + 4 + 9 + 4 = 26 cm. B: 7 + 1 + 5 + 2 + 2 + 3 = 20 cm. A has the longer perimeter.",
+            "A: 9 + 4 + 9 + 4 = 26 厘米。B: 7 + 1 + 5 + 2 + 2 + 3 = 20 厘米。A 的周界較長。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Add the lengths for each shape separately. More sides need not mean a longer outline.",
+            "分別把兩個圖形的邊長加起來。邊較多，周界不一定較長。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -1337,12 +1337,12 @@ window.MathQuizP4PerimeterData={
             "兩個周界相差多少厘米？"
           ],
           "feedback": [
-            "A: 20 cm. B: 22 cm. Difference: 2 cm.",
-            "A：20厘米，B：22厘米，相差2厘米。"
+            "A: 7 + 3 + 7 + 3 = 20 cm. B: 8 + 1 + 6 + 2 + 2 + 3 = 22 cm. The difference is 22 − 20 = 2 cm.",
+            "A: 7 + 3 + 7 + 3 = 20 厘米。B: 8 + 1 + 6 + 2 + 2 + 3 = 22 厘米。相差 22 − 20 = 2 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Trace the bend in B too. Find both totals before subtracting.",
+            "B 的轉角也要計算。先分別求出兩個周界，再相減。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -1994,12 +1994,12 @@ window.MathQuizP4PerimeterData={
             "求正方形周界，單位是厘米。"
           ],
           "feedback": [
-            "2 × 4 = 8 cm.",
-            "2 × 4 = 8厘米。"
+            "All four sides are 2 cm long. The perimeter is 2 × 4 = 8 cm.",
+            "四條邊每條長 2 厘米，周界是 2 × 4 = 8 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Start at one corner. How many equal sides take you back?",
+            "從一個頂點出發，走過多少條等長的邊才回到起點？"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -2051,12 +2051,12 @@ window.MathQuizP4PerimeterData={
             "求正方形周界，單位是厘米。"
           ],
           "feedback": [
-            "3 × 4 = 12 cm.",
-            "3 × 4 = 12厘米。"
+            "All four sides are 3 cm long. The perimeter is 3 × 4 = 12 cm.",
+            "四條邊每條長 3 厘米，周界是 3 × 4 = 12 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Start at one corner. How many equal sides take you back?",
+            "從一個頂點出發，走過多少條等長的邊才回到起點？"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -2110,12 +2110,12 @@ window.MathQuizP4PerimeterData={
             "求正方形周界，單位是厘米。"
           ],
           "feedback": [
-            "4 × 4 = 16 cm.",
-            "4 × 4 = 16厘米。"
+            "All four sides are 4 cm long. The perimeter is 4 × 4 = 16 cm.",
+            "四條邊每條長 4 厘米，周界是 4 × 4 = 16 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Start at one corner. How many equal sides take you back?",
+            "從一個頂點出發，走過多少條等長的邊才回到起點？"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -2172,12 +2172,12 @@ window.MathQuizP4PerimeterData={
             "正方形周界是20厘米，求邊長。"
           ],
           "feedback": [
-            "20 ÷ 4 = 5 cm.",
-            "20 ÷ 4 = 5厘米。"
+            "A square has four equal sides. Each is 20 ÷ 4 = 5 cm.",
+            "正方形四邊等長，每邊長 20 ÷ 4 = 5 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "The given length goes all the way round. Share it equally among the sides.",
+            "已知的是一整圈的長度。把它平均分給各邊。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -2229,12 +2229,12 @@ window.MathQuizP4PerimeterData={
             "求正方形周界，單位是厘米。"
           ],
           "feedback": [
-            "6 × 4 = 24 cm.",
-            "6 × 4 = 24厘米。"
+            "All four sides are 6 cm long. The perimeter is 6 × 4 = 24 cm.",
+            "四條邊每條長 6 厘米，周界是 6 × 4 = 24 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Start at one corner. How many equal sides take you back?",
+            "從一個頂點出發，走過多少條等長的邊才回到起點？"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -2657,12 +2657,12 @@ window.MathQuizP4PerimeterData={
             "求長方形周界，單位是厘米。"
           ],
           "feedback": [
-            "(5 + 2) × 2 = 14 cm.",
-            "（5＋2）× 2 = 14厘米。"
+            "Half a lap is 5 + 2 = 7 cm. Double it for a full lap. 7 × 2 = 14 cm.",
+            "半圈長 5 + 2 = 7 厘米。一圈是半圈的兩倍，即 7 × 2 = 14 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "After one length and one width, which sides are left?",
+            "走完一長和一闊後，還有哪兩條邊未走？"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -2714,12 +2714,12 @@ window.MathQuizP4PerimeterData={
             "求長方形周界，單位是厘米。"
           ],
           "feedback": [
-            "(6 + 3) × 2 = 18 cm.",
-            "（6＋3）× 2 = 18厘米。"
+            "Half a lap is 6 + 3 = 9 cm. Double it for a full lap. 9 × 2 = 18 cm.",
+            "半圈長 6 + 3 = 9 厘米。一圈是半圈的兩倍，即 9 × 2 = 18 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "After one length and one width, which sides are left?",
+            "走完一長和一闊後，還有哪兩條邊未走？"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -2773,12 +2773,12 @@ window.MathQuizP4PerimeterData={
             "求長方形周界，單位是厘米。"
           ],
           "feedback": [
-            "(7 + 4) × 2 = 22 cm.",
-            "（7＋4）× 2 = 22厘米。"
+            "Half a lap is 7 + 4 = 11 cm. Double it for a full lap. 11 × 2 = 22 cm.",
+            "半圈長 7 + 4 = 11 厘米。一圈是半圈的兩倍，即 11 × 2 = 22 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "After one length and one width, which sides are left?",
+            "走完一長和一闊後，還有哪兩條邊未走？"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -2833,12 +2833,12 @@ window.MathQuizP4PerimeterData={
             "周界是26厘米，求未知的闊。"
           ],
           "feedback": [
-            "26 ÷ 2 − 8 = 5 cm.",
-            "26 ÷ 2 − 8 = 5厘米。"
+            "One length and one width total 26 ÷ 2 = 13 cm. The width is 13 − 8 = 5 cm.",
+            "一長加一闊是 26 ÷ 2 = 13 厘米。闊是 13 − 8 = 5 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "What two sides make up half a lap?",
+            "走半圈會經過哪兩條相鄰的邊？"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -2890,12 +2890,12 @@ window.MathQuizP4PerimeterData={
             "求長方形周界，單位是厘米。"
           ],
           "feedback": [
-            "(9 + 6) × 2 = 30 cm.",
-            "（9＋6）× 2 = 30厘米。"
+            "Half a lap is 9 + 6 = 15 cm. Double it for a full lap. 15 × 2 = 30 cm.",
+            "半圈長 9 + 6 = 15 厘米。一圈是半圈的兩倍，即 15 × 2 = 30 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "After one length and one width, which sides are left?",
+            "走完一長和一闊後，還有哪兩條邊未走？"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -3336,12 +3336,12 @@ window.MathQuizP4PerimeterData={
             "求外邊界的周界，單位是厘米。"
           ],
           "feedback": [
-            "6 + 2 + 3 + 3 + 3 + 5 = 22 cm. Internal joins are not counted.",
-            "6＋2＋3＋3＋3＋5 = 22厘米。不計內部接縫。"
+            "The horizontal sides total 6 + 3 + 3 = 12 cm. The vertical sides total 2 + 3 + 5 = 10 cm. Together, 12 + 10 = 22 cm.",
+            "橫邊共長 6 + 3 + 3 = 12 厘米，直邊共長 2 + 3 + 5 = 10 厘米。周界是 12 + 10 = 22 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Imagine wrapping thread round the outside. Would it touch the dashed join?",
+            "沿外框圍一圈線，會經過內部的虛線嗎？"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -3416,12 +3416,12 @@ window.MathQuizP4PerimeterData={
             "求外邊界的周界，單位是厘米。"
           ],
           "feedback": [
-            "7 + 2 + 4 + 4 + 3 + 6 = 26 cm. Internal joins are not counted.",
-            "7＋2＋4＋4＋3＋6 = 26厘米。不計內部接縫。"
+            "The gaps are 10 − 3 = 7 cm and 6 − 2 = 4 cm. Add the outside edges. 10 + 2 + 7 + 4 + 3 + 6 = 32 cm.",
+            "未知的邊長是 10 − 3 = 7 厘米和 6 − 2 = 4 厘米。周界是 10 + 2 + 7 + 4 + 3 + 6 = 32 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Match the short horizontal sides to the top. Match the short vertical sides to the left.",
+            "用上邊對照兩段短橫邊，用左邊對照兩段短直邊。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -3495,12 +3495,12 @@ window.MathQuizP4PerimeterData={
             "求外邊界的周界，單位是厘米。"
           ],
           "feedback": [
-            "2 + 2 + 2 + 2 + 4 + 7 + 8 + 7 = 34 cm. Internal joins are not counted.",
-            "2＋2＋2＋2＋4＋7＋8＋7 = 34厘米。不計內部接縫。"
+            "The notch adds two vertical sides. 8 + 8 + 7 + 7 + 2 + 2 = 34 cm.",
+            "凹口多出兩條直邊，橫邊總長不變。8 + 8 + 7 + 7 + 2 + 2 = 34 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Follow the dip down, across and up. Do not jump over it.",
+            "沿凹口向下、橫過、再向上走，不要跨過凹口。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -3572,12 +3572,12 @@ window.MathQuizP4PerimeterData={
             "求外邊界的周界，單位是厘米。"
           ],
           "feedback": [
-            "9 + 2 + 6 + 3 + 3 + 5 = 28 cm. Internal joins are not counted.",
-            "9＋2＋6＋3＋3＋5 = 28厘米。不計內部接縫。"
+            "The horizontal sides total 9 + 6 + 3 = 18 cm. The vertical sides total 2 + 3 + 5 = 10 cm. Together, 18 + 10 = 28 cm.",
+            "橫邊共長 9 + 6 + 3 = 18 厘米，直邊共長 2 + 3 + 5 = 10 厘米。周界是 18 + 10 = 28 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Imagine wrapping thread round the outside. Would it touch the dashed join?",
+            "沿外框圍一圈線，會經過內部的虛線嗎？"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -3652,12 +3652,12 @@ window.MathQuizP4PerimeterData={
             "求外邊界的周界，單位是厘米。"
           ],
           "feedback": [
-            "10 + 2 + 7 + 4 + 3 + 6 = 32 cm. Internal joins are not counted.",
-            "10＋2＋7＋4＋3＋6 = 32厘米。不計內部接縫。"
+            "The gaps are 10 − 3 = 7 cm and 6 − 2 = 4 cm. Add the outside edges. 10 + 2 + 7 + 4 + 3 + 6 = 32 cm.",
+            "未知的邊長是 10 − 3 = 7 厘米和 6 − 2 = 4 厘米。周界是 10 + 2 + 7 + 4 + 3 + 6 = 32 厘米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Match the short horizontal sides to the top. Match the short vertical sides to the left.",
+            "用上邊對照兩段短橫邊，用左邊對照兩段短直邊。"
           ],
           "answerLabel": [
             "Answer (cm)",
@@ -4201,12 +4201,12 @@ window.MathQuizP4PerimeterData={
             "2米門口不用圍欄，需要多少米圍欄？"
           ],
           "feedback": [
-            "24 − 2 = 22 m of fencing.",
-            "24 − 2 = 22米圍欄。"
+            "The boundary is (9 + 3) × 2 = 24 m. Leave the gate open. 24 − 2 = 22 m of fence.",
+            "花園周界是（9 + 3）× 2 = 24 米。扣除門口，需要圍欄 24 − 2 = 22 米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Find the full distance round the garden. Which part needs no fence?",
+            "先求花園一圈的長度。哪一段不用裝圍欄？"
           ],
           "answerLabel": [
             "Answer (m)",
@@ -4258,12 +4258,12 @@ window.MathQuizP4PerimeterData={
             "沿這個花園走兩圈，共走多少米？"
           ],
           "feedback": [
-            "One lap: 28 m. Two laps: 56 m.",
-            "一圈28米，兩圈56米。"
+            "One lap is (10 + 4) × 2 = 28 m. Two laps cover 28 × 2 = 56 m.",
+            "一圈是（10 + 4）× 2 = 28 米。兩圈共走 28 × 2 = 56 米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Work out one lap first. How many times will you pass each corner?",
+            "先求一圈的長度。每個角會經過多少次？"
           ],
           "answerLabel": [
             "Answer (m)",
@@ -4317,12 +4317,12 @@ window.MathQuizP4PerimeterData={
             "絲帶沿展示板圍一圈，需要多少米？"
           ],
           "feedback": [
-            "(11 + 5) × 2 = 32 m.",
-            "（11＋5）× 2 = 32米。"
+            "Halfway round takes 11 + 5 = 16 m. All the way round takes 16 × 2 = 32 m.",
+            "半圈需要 11 + 5 = 16 米，一圈需要 16 × 2 = 32 米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "The ribbon covers the two long sides and both short sides.",
+            "絲帶要圍過兩條長邊和兩條短邊。"
           ],
           "answerLabel": [
             "Answer (m)",
@@ -4374,12 +4374,12 @@ window.MathQuizP4PerimeterData={
             "2米門口不用圍欄，需要多少米圍欄？"
           ],
           "feedback": [
-            "36 − 2 = 34 m of fencing.",
-            "36 − 2 = 34米圍欄。"
+            "The boundary is (12 + 6) × 2 = 36 m. Leave the gate open. 36 − 2 = 34 m of fence.",
+            "花園周界是（12 + 6）× 2 = 36 米。扣除門口，需要圍欄 36 − 2 = 34 米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Find the full distance round the garden. Which part needs no fence?",
+            "先求花園一圈的長度。哪一段不用裝圍欄？"
           ],
           "answerLabel": [
             "Answer (m)",
@@ -4431,12 +4431,12 @@ window.MathQuizP4PerimeterData={
             "沿這個花園走兩圈，共走多少米？"
           ],
           "feedback": [
-            "One lap: 32 m. Two laps: 64 m.",
-            "一圈32米，兩圈64米。"
+            "One lap is (13 + 3) × 2 = 32 m. Two laps cover 32 × 2 = 64 m.",
+            "一圈是（13 + 3）× 2 = 32 米。兩圈共走 32 × 2 = 64 米。"
           ],
           "hint": [
-            "Trace each outside edge once. Check the unit.",
-            "每條外邊界的邊計算一次，留意單位。"
+            "Work out one lap first. How many times will you pass each corner?",
+            "先求一圈的長度。每個角會經過多少次？"
           ],
           "answerLabel": [
             "Answer (m)",
@@ -4861,12 +4861,12 @@ window.MathQuizP4PerimeterData={
         "哪個單位用來量度周界？"
       ],
       "feedback": [
-        "Perimeter goes once around the whole boundary.",
-        "周界是沿整條邊界走一圈的長度。"
+        "A ruler measures the length of the string in centimetres. Counting corners cannot tell us that length.",
+        "用直尺量線的長度，可用厘米表示。數角的數目不能得出長度。"
       ],
       "hint": [
-        "Trace each outside edge once. Check the unit.",
-        "每條外邊界的邊計算一次，留意單位。"
+        "Think of the string needed to surround a picture. What would you measure with a ruler?",
+        "想想用線圍着一幅畫，再用直尺量度線的甚麼？"
       ],
       "answerLabel": [
         "Answer (cm)",
@@ -4941,12 +4941,12 @@ window.MathQuizP4PerimeterData={
         "每條邊界的邊須計算多少次？"
       ],
       "feedback": [
-        "Perimeter goes once around the whole boundary.",
-        "周界是沿整條邊界走一圈的長度。"
+        "Stop when you first return to the mark. Each edge counts once. Going round again would double the length.",
+        "第一次回到記號便停下，每條邊只計一次。再走一圈就會把長度算了兩倍。"
       ],
       "hint": [
-        "Trace each outside edge once. Check the unit.",
-        "每條外邊界的邊計算一次，留意單位。"
+        "Mark your starting corner. When should you stop tracing the outline?",
+        "在起點做個記號。沿外框走到哪裏便應停下？"
       ],
       "answerLabel": [
         "Answer (cm)",
@@ -5037,12 +5037,12 @@ window.MathQuizP4PerimeterData={
         "兩個周界相差多少厘米？"
       ],
       "feedback": [
-        "A: 36 cm. B: 38 cm. Difference: 2 cm.",
-        "A：36厘米，B：38厘米，相差2厘米。"
+        "A: 14 + 4 + 14 + 4 = 36 cm. B: 15 + 1 + 13 + 3 + 2 + 4 = 38 cm. The difference is 38 − 36 = 2 cm.",
+        "A: 14 + 4 + 14 + 4 = 36 厘米。B: 15 + 1 + 13 + 3 + 2 + 4 = 38 厘米。相差 38 − 36 = 2 厘米。"
       ],
       "hint": [
-        "Trace each outside edge once. Check the unit.",
-        "每條外邊界的邊計算一次，留意單位。"
+        "Trace the bend in B too. Find both totals before subtracting.",
+        "B 的轉角也要計算。先分別求出兩個周界，再相減。"
       ],
       "answerLabel": [
         "Answer (cm)",
@@ -5156,12 +5156,12 @@ window.MathQuizP4PerimeterData={
         "哪個圖形的周界較長？"
       ],
       "feedback": [
-        "A: 44 cm. B: 38 cm. Difference: 6 cm.",
-        "A：44厘米，B：38厘米，相差6厘米。"
+        "A: 18 + 4 + 18 + 4 = 44 cm. B: 16 + 1 + 14 + 2 + 2 + 3 = 38 cm. A has the longer perimeter.",
+        "A: 18 + 4 + 18 + 4 = 44 厘米。B: 16 + 1 + 14 + 2 + 2 + 3 = 38 厘米。A 的周界較長。"
       ],
       "hint": [
-        "Trace each outside edge once. Check the unit.",
-        "每條外邊界的邊計算一次，留意單位。"
+        "Add the lengths for each shape separately. More sides need not mean a longer outline.",
+        "分別把兩個圖形的邊長加起來。邊較多，周界不一定較長。"
       ],
       "answerLabel": [
         "Answer (cm)",
@@ -5218,12 +5218,12 @@ window.MathQuizP4PerimeterData={
         "正方形周界是52厘米，求邊長。"
       ],
       "feedback": [
-        "52 ÷ 4 = 13 cm.",
-        "52 ÷ 4 = 13厘米。"
+        "A square has four equal sides. Each is 52 ÷ 4 = 13 cm.",
+        "正方形四邊等長，每邊長 52 ÷ 4 = 13 厘米。"
       ],
       "hint": [
-        "Trace each outside edge once. Check the unit.",
-        "每條外邊界的邊計算一次，留意單位。"
+        "The given length goes all the way round. Share it equally among the sides.",
+        "已知的是一整圈的長度。把它平均分給各邊。"
       ],
       "answerLabel": [
         "Answer (cm)",
@@ -5275,12 +5275,12 @@ window.MathQuizP4PerimeterData={
         "求正方形周界，單位是厘米。"
       ],
       "feedback": [
-        "14 × 4 = 56 cm.",
-        "14 × 4 = 56厘米。"
+        "All four sides are 14 cm long. The perimeter is 14 × 4 = 56 cm.",
+        "四條邊每條長 14 厘米，周界是 14 × 4 = 56 厘米。"
       ],
       "hint": [
-        "Trace each outside edge once. Check the unit.",
-        "每條外邊界的邊計算一次，留意單位。"
+        "Start at one corner. How many equal sides take you back?",
+        "從一個頂點出發，走過多少條等長的邊才回到起點？"
       ],
       "answerLabel": [
         "Answer (cm)",
@@ -5335,12 +5335,12 @@ window.MathQuizP4PerimeterData={
         "周界是38厘米，求未知的闊。"
       ],
       "feedback": [
-        "38 ÷ 2 − 16 = 3 cm.",
-        "38 ÷ 2 − 16 = 3厘米。"
+        "One length and one width total 38 ÷ 2 = 19 cm. The width is 19 − 16 = 3 cm.",
+        "一長加一闊是 38 ÷ 2 = 19 厘米。闊是 19 − 16 = 3 厘米。"
       ],
       "hint": [
-        "Trace each outside edge once. Check the unit.",
-        "每條外邊界的邊計算一次，留意單位。"
+        "What two sides make up half a lap?",
+        "走半圈會經過哪兩條相鄰的邊？"
       ],
       "answerLabel": [
         "Answer (cm)",
@@ -5392,12 +5392,12 @@ window.MathQuizP4PerimeterData={
         "求長方形周界，單位是厘米。"
       ],
       "feedback": [
-        "(17 + 4) × 2 = 42 cm.",
-        "（17＋4）× 2 = 42厘米。"
+        "Half a lap is 17 + 4 = 21 cm. Double it for a full lap. 21 × 2 = 42 cm.",
+        "半圈長 17 + 4 = 21 厘米。一圈是半圈的兩倍，即 21 × 2 = 42 厘米。"
       ],
       "hint": [
-        "Trace each outside edge once. Check the unit.",
-        "每條外邊界的邊計算一次，留意單位。"
+        "After one length and one width, which sides are left?",
+        "走完一長和一闊後，還有哪兩條邊未走？"
       ],
       "answerLabel": [
         "Answer (cm)",
@@ -5469,12 +5469,12 @@ window.MathQuizP4PerimeterData={
         "求外邊界的周界，單位是厘米。"
       ],
       "feedback": [
-        "2 + 3 + 2 + 3 + 13 + 7 + 17 + 7 = 54 cm. Internal joins are not counted.",
-        "2＋3＋2＋3＋13＋7＋17＋7 = 54厘米。不計內部接縫。"
+        "The notch adds two vertical sides. 17 + 17 + 7 + 7 + 3 + 3 = 54 cm.",
+        "凹口多出兩條直邊，橫邊總長不變。17 + 17 + 7 + 7 + 3 + 3 = 54 厘米。"
       ],
       "hint": [
-        "Trace each outside edge once. Check the unit.",
-        "每條外邊界的邊計算一次，留意單位。"
+        "Follow the dip down, across and up. Do not jump over it.",
+        "沿凹口向下、橫過、再向上走，不要跨過凹口。"
       ],
       "answerLabel": [
         "Answer (cm)",
@@ -5546,12 +5546,12 @@ window.MathQuizP4PerimeterData={
         "求外邊界的周界，單位是厘米。"
       ],
       "feedback": [
-        "18 + 2 + 15 + 3 + 3 + 5 = 46 cm. Internal joins are not counted.",
-        "18＋2＋15＋3＋3＋5 = 46厘米。不計內部接縫。"
+        "The horizontal sides total 18 + 15 + 3 = 36 cm. The vertical sides total 2 + 3 + 5 = 10 cm. Together, 36 + 10 = 46 cm.",
+        "橫邊共長 18 + 15 + 3 = 36 厘米，直邊共長 2 + 3 + 5 = 10 厘米。周界是 36 + 10 = 46 厘米。"
       ],
       "hint": [
-        "Trace each outside edge once. Check the unit.",
-        "每條外邊界的邊計算一次，留意單位。"
+        "Imagine wrapping thread round the outside. Would it touch the dashed join?",
+        "沿外框圍一圈線，會經過內部的虛線嗎？"
       ],
       "answerLabel": [
         "Answer (cm)",
@@ -5603,12 +5603,12 @@ window.MathQuizP4PerimeterData={
         "絲帶沿展示板圍一圈，需要多少米？"
       ],
       "feedback": [
-        "(20 + 6) × 2 = 52 m.",
-        "（20＋6）× 2 = 52米。"
+        "Halfway round takes 20 + 6 = 26 m. All the way round takes 26 × 2 = 52 m.",
+        "半圈需要 20 + 6 = 26 米，一圈需要 26 × 2 = 52 米。"
       ],
       "hint": [
-        "Trace each outside edge once. Check the unit.",
-        "每條外邊界的邊計算一次，留意單位。"
+        "The ribbon covers the two long sides and both short sides.",
+        "絲帶要圍過兩條長邊和兩條短邊。"
       ],
       "answerLabel": [
         "Answer (m)",
@@ -5660,12 +5660,12 @@ window.MathQuizP4PerimeterData={
         "2米門口不用圍欄，需要多少米圍欄？"
       ],
       "feedback": [
-        "48 − 2 = 46 m of fencing.",
-        "48 − 2 = 46米圍欄。"
+        "The boundary is (21 + 3) × 2 = 48 m. Leave the gate open. 48 − 2 = 46 m of fence.",
+        "花園周界是（21 + 3）× 2 = 48 米。扣除門口，需要圍欄 48 − 2 = 46 米。"
       ],
       "hint": [
-        "Trace each outside edge once. Check the unit.",
-        "每條外邊界的邊計算一次，留意單位。"
+        "Find the full distance round the garden. Which part needs no fence?",
+        "先求花園一圈的長度。哪一段不用裝圍欄？"
       ],
       "answerLabel": [
         "Answer (m)",

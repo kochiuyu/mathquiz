@@ -68,12 +68,12 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "proper",
           "hint": [
-            "For a fraction, compare numerator and denominator. A mixed number has a whole part and a proper fraction.",
-            "分數要比較分子和分母；帶分數有整數部分和真分數。"
+            "Look at how the number is written. Is there a whole part beside a fraction? If not, compare the top and bottom numbers.",
+            "先看寫法。分數旁有整數部分嗎？若沒有，便比較分子和分母。"
           ],
           "feedback": [
-            "3/4: the numerator is smaller than the denominator.",
-            "3/4：分子小於分母。"
+            "3 < 4. We have fewer than 4 parts, so 3/4 is a proper fraction.",
+            "3 < 4，分子小於分母，所以 3/4 是真分數。"
           ]
         },
         {
@@ -121,12 +121,12 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "improper",
           "hint": [
-            "For a fraction, compare numerator and denominator. A mixed number has a whole part and a proper fraction.",
-            "分數要比較分子和分母；帶分數有整數部分和真分數。"
+            "Look at how the number is written. Is there a whole part beside a fraction? If not, compare the top and bottom numbers.",
+            "先看寫法。分數旁有整數部分嗎？若沒有，便比較分子和分母。"
           ],
           "feedback": [
-            "7/4: the numerator is at least the denominator, even when the value is a whole number.",
-            "7/4：分子不小於分母，即使數值是整數，這種寫法仍是假分數。"
+            "7 > 4. The numerator is larger than the denominator, so 7/4 is an improper fraction.",
+            "7 > 4，分子大於分母，所以 7/4 是假分數。"
           ]
         }
       ],
@@ -176,12 +176,12 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "proper",
           "hint": [
-            "For a fraction, compare numerator and denominator. A mixed number has a whole part and a proper fraction.",
-            "分數要比較分子和分母；帶分數有整數部分和真分數。"
+            "Look at how the number is written. Is there a whole part beside a fraction? If not, compare the top and bottom numbers.",
+            "先看寫法。分數旁有整數部分嗎？若沒有，便比較分子和分母。"
           ],
           "feedback": [
-            "1/2: the numerator is smaller than the denominator.",
-            "1/2：分子小於分母。"
+            "1 < 2. We have fewer than 2 parts, so 1/2 is a proper fraction.",
+            "1 < 2，分子小於分母，所以 1/2 是真分數。"
           ]
         },
         {
@@ -229,12 +229,12 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "improper",
           "hint": [
-            "For a fraction, compare numerator and denominator. A mixed number has a whole part and a proper fraction.",
-            "分數要比較分子和分母；帶分數有整數部分和真分數。"
+            "Classify the fraction as printed. What does the rule say when the top and bottom numbers match?",
+            "按題目的寫法分類。分子和分母相等時，應用哪一條規則？"
           ],
           "feedback": [
-            "4/4: the numerator is at least the denominator, even when the value is a whole number.",
-            "4/4：分子不小於分母，即使數值是整數，這種寫法仍是假分數。"
+            "4/4 equals one whole. It is written as an improper fraction because 4 = 4.",
+            "4/4 等於 1。分子和分母相等，所以這個寫法屬於假分數。"
           ]
         },
         {
@@ -282,12 +282,12 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "mixed",
           "hint": [
-            "For a fraction, compare numerator and denominator. A mixed number has a whole part and a proper fraction.",
-            "分數要比較分子和分母；帶分數有整數部分和真分數。"
+            "Look for two parts. Can you point to a whole number and a fraction smaller than one?",
+            "看看有沒有兩部分。你能指出一個整數和一個小於 1 的分數嗎？"
           ],
           "feedback": [
-            "1 2/3: a whole part with a proper fraction.",
-            "1 2/3：整數部分加上一個真分數。"
+            "1 2/3 has a whole part (1) and a proper fraction (2/3). It is a mixed number.",
+            "1 2/3 有整數部分 1 和真分數 2/3，所以是帶分數。"
           ]
         }
       ],
@@ -449,8 +449,8 @@ window.MathQuizP4FractionsData={
             "mode": "mixed"
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "Group the 7 pieces in sets of 3. Each full set makes one whole. Are any pieces left?",
+            "把 7 份每 3 份分成一組。每組是一個整體，還剩下多少份？"
           ],
           "prompt": [
             "Write 7/3 as a mixed number or whole number.",
@@ -458,8 +458,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "2 1/3",
           "feedback": [
-            "7 ÷ 3 = 2, remainder 1. 7/3 = 2 1/3.",
-            "7 ÷ 3 = 2，餘1。7/3 = 2 1/3。"
+            "7 ÷ 3 = 2 with 1 left. The leftover piece is 1/3. 7/3 = 2 1/3.",
+            "7 ÷ 3 = 2，餘 1。餘下的一份是 1/3。7/3 = 2 1/3。"
           ]
         },
         {
@@ -477,8 +477,8 @@ window.MathQuizP4FractionsData={
             "mode": "mixed"
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "Group the 9 pieces in sets of 4. Each full set makes one whole. Are any pieces left?",
+            "把 9 份每 4 份分成一組。每組是一個整體，還剩下多少份？"
           ],
           "prompt": [
             "Write 9/4 as a mixed number or whole number.",
@@ -486,8 +486,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "2 1/4",
           "feedback": [
-            "9 ÷ 4 = 2, remainder 1. 9/4 = 2 1/4.",
-            "9 ÷ 4 = 2，餘1。9/4 = 2 1/4。"
+            "9 ÷ 4 = 2 with 1 left. The leftover piece is 1/4. 9/4 = 2 1/4.",
+            "9 ÷ 4 = 2，餘 1。餘下的一份是 1/4。9/4 = 2 1/4。"
           ]
         }
       ],
@@ -507,8 +507,8 @@ window.MathQuizP4FractionsData={
             "mode": "mixed"
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "Group the 3 pieces in sets of 2. Each full set makes one whole. Are any pieces left?",
+            "把 3 份每 2 份分成一組。每組是一個整體，還剩下多少份？"
           ],
           "prompt": [
             "Write 3/2 as a mixed number or whole number.",
@@ -516,8 +516,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "1 1/2",
           "feedback": [
-            "3 ÷ 2 = 1, remainder 1. 3/2 = 1 1/2.",
-            "3 ÷ 2 = 1，餘1。3/2 = 1 1/2。"
+            "3 ÷ 2 = 1 with 1 left. The leftover piece is 1/2. 3/2 = 1 1/2.",
+            "3 ÷ 2 = 1，餘 1。餘下的一份是 1/2。3/2 = 1 1/2。"
           ]
         },
         {
@@ -535,8 +535,8 @@ window.MathQuizP4FractionsData={
             "mode": "mixed"
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "Group the 5 pieces in sets of 2. Each full set makes one whole. Are any pieces left?",
+            "把 5 份每 2 份分成一組。每組是一個整體，還剩下多少份？"
           ],
           "prompt": [
             "Write 5/2 as a mixed number or whole number.",
@@ -544,8 +544,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "2 1/2",
           "feedback": [
-            "5 ÷ 2 = 2, remainder 1. 5/2 = 2 1/2.",
-            "5 ÷ 2 = 2，餘1。5/2 = 2 1/2。"
+            "5 ÷ 2 = 2 with 1 left. The leftover piece is 1/2. 5/2 = 2 1/2.",
+            "5 ÷ 2 = 2，餘 1。餘下的一份是 1/2。5/2 = 2 1/2。"
           ]
         },
         {
@@ -563,8 +563,8 @@ window.MathQuizP4FractionsData={
             "mode": "mixed"
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "Group the 7 pieces in sets of 4. Each full set makes one whole. Are any pieces left?",
+            "把 7 份每 4 份分成一組。每組是一個整體，還剩下多少份？"
           ],
           "prompt": [
             "Write 7/4 as a mixed number or whole number.",
@@ -572,8 +572,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "1 3/4",
           "feedback": [
-            "7 ÷ 4 = 1, remainder 3. 7/4 = 1 3/4.",
-            "7 ÷ 4 = 1，餘3。7/4 = 1 3/4。"
+            "7 ÷ 4 = 1 with 3 left. The 3 pieces left make 3/4. So 7/4 = 1 3/4.",
+            "7 ÷ 4 = 1，餘 3。餘下的 3 份是 3/4，所以 7/4 = 1 3/4。"
           ]
         }
       ],
@@ -784,8 +784,8 @@ window.MathQuizP4FractionsData={
             "denominator": 3
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "Each whole has 3 equal parts. Count the parts in the wholes first. Then add the extra parts.",
+            "每個整體平均分成 3 份，先算整數部分共有多少份。再加上餘下的份數。"
           ],
           "written": "2 1/3",
           "prompt": [
@@ -794,8 +794,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "7/3",
           "feedback": [
-            "2 × 3 + 1 = 7. There are 7 parts of size 1/3.",
-            "2 × 3 + 1 = 7，共有7份1/3。"
+            "2 × 3 + 1 = 7. Each part is 1/3, so 2 1/3 = 7/3.",
+            "2 × 3 + 1 = 7。每份是 1/3，所以 2 1/3 = 7/3。"
           ]
         },
         {
@@ -814,8 +814,8 @@ window.MathQuizP4FractionsData={
             "denominator": 4
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "Each whole has 4 equal parts. Count the parts in the wholes first. Then add the extra parts.",
+            "每個整體平均分成 4 份，先算整數部分共有多少份。再加上餘下的份數。"
           ],
           "written": "2 1/4",
           "prompt": [
@@ -824,8 +824,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "9/4",
           "feedback": [
-            "2 × 4 + 1 = 9. There are 9 parts of size 1/4.",
-            "2 × 4 + 1 = 9，共有9份1/4。"
+            "2 × 4 + 1 = 9. Each part is 1/4, so 2 1/4 = 9/4.",
+            "2 × 4 + 1 = 9。每份是 1/4，所以 2 1/4 = 9/4。"
           ]
         }
       ],
@@ -846,8 +846,8 @@ window.MathQuizP4FractionsData={
             "denominator": 2
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "Each whole has 2 equal parts. Count the parts in the wholes first. Then add the extra parts.",
+            "每個整體平均分成 2 份，先算整數部分共有多少份。再加上餘下的份數。"
           ],
           "written": "1 1/2",
           "prompt": [
@@ -856,8 +856,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "3/2",
           "feedback": [
-            "1 × 2 + 1 = 3. There are 3 parts of size 1/2.",
-            "1 × 2 + 1 = 3，共有3份1/2。"
+            "1 × 2 + 1 = 3. Each part is 1/2, so 1 1/2 = 3/2.",
+            "1 × 2 + 1 = 3。每份是 1/2，所以 1 1/2 = 3/2。"
           ]
         },
         {
@@ -876,8 +876,8 @@ window.MathQuizP4FractionsData={
             "denominator": 3
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "Each whole has 3 equal parts. Count the parts in the wholes first. Then add the extra parts.",
+            "每個整體平均分成 3 份，先算整數部分共有多少份。再加上餘下的份數。"
           ],
           "written": "1 2/3",
           "prompt": [
@@ -886,8 +886,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "5/3",
           "feedback": [
-            "1 × 3 + 2 = 5. There are 5 parts of size 1/3.",
-            "1 × 3 + 2 = 5，共有5份1/3。"
+            "1 × 3 + 2 = 5. Each part is 1/3, so 1 2/3 = 5/3.",
+            "1 × 3 + 2 = 5。每份是 1/3，所以 1 2/3 = 5/3。"
           ]
         },
         {
@@ -906,8 +906,8 @@ window.MathQuizP4FractionsData={
             "denominator": 4
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "Each whole has 4 equal parts. Count the parts in the wholes first. Then add the extra parts.",
+            "每個整體平均分成 4 份，先算整數部分共有多少份。再加上餘下的份數。"
           ],
           "written": "1 3/4",
           "prompt": [
@@ -916,8 +916,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "7/4",
           "feedback": [
-            "1 × 4 + 3 = 7. There are 7 parts of size 1/4.",
-            "1 × 4 + 3 = 7，共有7份1/4。"
+            "1 × 4 + 3 = 7. Each part is 1/4, so 1 3/4 = 7/4.",
+            "1 × 4 + 3 = 7。每份是 1/4，所以 1 3/4 = 7/4。"
           ]
         }
       ],
@@ -1134,8 +1134,8 @@ window.MathQuizP4FractionsData={
             "denominator": 4
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "What turns 2 equal parts into 4 smaller equal parts? Split each part the same way.",
+            "要把 2 等份變成 4 等份，每份要再平均分成多少份？"
           ],
           "scale": 2,
           "prompt": [
@@ -1144,8 +1144,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "2/4",
           "feedback": [
-            "Multiply both by 2: 1/2 = 2/4.",
-            "分子和分母同乘2：1/2 = 2/4。"
+            "4 ÷ 2 = 2. Each old part becomes 2 smaller parts. We now count 1 × 2 = 2 parts. So 1/2 = 2/4.",
+            "4 ÷ 2 = 2。每份再平均分成 2 小份，原來的 1 份就有 1 × 2 = 2 小份。所以 1/2 = 2/4。"
           ]
         },
         {
@@ -1164,8 +1164,8 @@ window.MathQuizP4FractionsData={
             "denominator": 4
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "What turns 2 equal parts into 4 smaller equal parts? Split each part the same way.",
+            "要把 2 等份變成 4 等份，每份要再平均分成多少份？"
           ],
           "scale": 2,
           "prompt": [
@@ -1174,8 +1174,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "6/4",
           "feedback": [
-            "Multiply both by 2: 3/2 = 6/4.",
-            "分子和分母同乘2：3/2 = 6/4。"
+            "4 ÷ 2 = 2. Each old part becomes 2 smaller parts. We now count 3 × 2 = 6 parts. So 3/2 = 6/4.",
+            "4 ÷ 2 = 2。每份再平均分成 2 小份，原來的 3 份就有 3 × 2 = 6 小份。所以 3/2 = 6/4。"
           ]
         }
       ],
@@ -1196,8 +1196,8 @@ window.MathQuizP4FractionsData={
             "denominator": 6
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "What turns 3 equal parts into 6 smaller equal parts? Split each part the same way.",
+            "要把 3 等份變成 6 等份，每份要再平均分成多少份？"
           ],
           "scale": 2,
           "prompt": [
@@ -1206,8 +1206,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "4/6",
           "feedback": [
-            "Multiply both by 2: 2/3 = 4/6.",
-            "分子和分母同乘2：2/3 = 4/6。"
+            "6 ÷ 3 = 2. Each old part becomes 2 smaller parts. We now count 2 × 2 = 4 parts. So 2/3 = 4/6.",
+            "6 ÷ 3 = 2。每份再平均分成 2 小份，原來的 2 份就有 2 × 2 = 4 小份。所以 2/3 = 4/6。"
           ]
         },
         {
@@ -1226,8 +1226,8 @@ window.MathQuizP4FractionsData={
             "denominator": 8
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "What turns 4 equal parts into 8 smaller equal parts? Split each part the same way.",
+            "要把 4 等份變成 8 等份，每份要再平均分成多少份？"
           ],
           "scale": 2,
           "prompt": [
@@ -1236,8 +1236,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "6/8",
           "feedback": [
-            "Multiply both by 2: 3/4 = 6/8.",
-            "分子和分母同乘2：3/4 = 6/8。"
+            "8 ÷ 4 = 2. Each old part becomes 2 smaller parts. We now count 3 × 2 = 6 parts. So 3/4 = 6/8.",
+            "8 ÷ 4 = 2。每份再平均分成 2 小份，原來的 3 份就有 3 × 2 = 6 小份。所以 3/4 = 6/8。"
           ]
         },
         {
@@ -1256,8 +1256,8 @@ window.MathQuizP4FractionsData={
             "denominator": 6
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "What turns 3 equal parts into 6 smaller equal parts? Split each part the same way.",
+            "要把 3 等份變成 6 等份，每份要再平均分成多少份？"
           ],
           "scale": 2,
           "prompt": [
@@ -1266,8 +1266,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "10/6",
           "feedback": [
-            "Multiply both by 2: 5/3 = 10/6.",
-            "分子和分母同乘2：5/3 = 10/6。"
+            "6 ÷ 3 = 2. Each old part becomes 2 smaller parts. We now count 5 × 2 = 10 parts. So 5/3 = 10/6.",
+            "6 ÷ 3 = 2。每份再平均分成 2 小份，原來的 5 份就有 5 × 2 = 10 小份。所以 5/3 = 10/6。"
           ]
         }
       ],
@@ -1483,8 +1483,8 @@ window.MathQuizP4FractionsData={
             "mode": "general"
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "Find the greatest common factor of 6 and 4. Divide both numbers by it.",
+            "找出 6 和 4 的最大公因數，再把分子和分母同除以這個數。"
           ],
           "prompt": [
             "Reduce 6/4 to lowest terms.",
@@ -1492,8 +1492,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "3/2",
           "feedback": [
-            "Divide both by 2: 6/4 = 3/2.",
-            "分子和分母同除以2：6/4 = 3/2。"
+            "6 ÷ 2 = 3 and 4 ÷ 2 = 2. So 6/4 = 3/2. Only 1 divides both new numbers exactly.",
+            "6 ÷ 2 = 3，4 ÷ 2 = 2。所以 6/4 = 3/2。新的分子和分母只有一個公因數，就是 1。"
           ]
         },
         {
@@ -1511,8 +1511,8 @@ window.MathQuizP4FractionsData={
             "mode": "general"
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "Find the greatest common factor of 8 and 6. Divide both numbers by it.",
+            "找出 8 和 6 的最大公因數，再把分子和分母同除以這個數。"
           ],
           "prompt": [
             "Reduce 8/6 to lowest terms.",
@@ -1520,8 +1520,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "4/3",
           "feedback": [
-            "Divide both by 2: 8/6 = 4/3.",
-            "分子和分母同除以2：8/6 = 4/3。"
+            "8 ÷ 2 = 4 and 6 ÷ 2 = 3. So 8/6 = 4/3. Only 1 divides both new numbers exactly.",
+            "8 ÷ 2 = 4，6 ÷ 2 = 3。所以 8/6 = 4/3。新的分子和分母只有一個公因數，就是 1。"
           ]
         }
       ],
@@ -1541,8 +1541,8 @@ window.MathQuizP4FractionsData={
             "mode": "general"
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "Find the greatest common factor of 2 and 4. Divide both numbers by it.",
+            "找出 2 和 4 的最大公因數，再把分子和分母同除以這個數。"
           ],
           "prompt": [
             "Reduce 2/4 to lowest terms.",
@@ -1550,8 +1550,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "1/2",
           "feedback": [
-            "Divide both by 2: 2/4 = 1/2.",
-            "分子和分母同除以2：2/4 = 1/2。"
+            "2 ÷ 2 = 1 and 4 ÷ 2 = 2. So 2/4 = 1/2. Only 1 divides both new numbers exactly.",
+            "2 ÷ 2 = 1，4 ÷ 2 = 2。所以 2/4 = 1/2。新的分子和分母只有一個公因數，就是 1。"
           ]
         },
         {
@@ -1569,8 +1569,8 @@ window.MathQuizP4FractionsData={
             "mode": "general"
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "Find the greatest common factor of 3 and 6. Divide both numbers by it.",
+            "找出 3 和 6 的最大公因數，再把分子和分母同除以這個數。"
           ],
           "prompt": [
             "Reduce 3/6 to lowest terms.",
@@ -1578,8 +1578,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "1/2",
           "feedback": [
-            "Divide both by 3: 3/6 = 1/2.",
-            "分子和分母同除以3：3/6 = 1/2。"
+            "3 ÷ 3 = 1 and 6 ÷ 3 = 2. So 3/6 = 1/2. Only 1 divides both new numbers exactly.",
+            "3 ÷ 3 = 1，6 ÷ 3 = 2。所以 3/6 = 1/2。新的分子和分母只有一個公因數，就是 1。"
           ]
         },
         {
@@ -1597,8 +1597,8 @@ window.MathQuizP4FractionsData={
             "mode": "general"
           },
           "hint": [
-            "Keep the amount unchanged. Use equal-sized wholes.",
-            "保持數量不變，使用同樣大的整體。"
+            "Find the greatest common factor of 10 and 4. Divide both numbers by it.",
+            "找出 10 和 4 的最大公因數，再把分子和分母同除以這個數。"
           ],
           "prompt": [
             "Reduce 10/4 to lowest terms.",
@@ -1606,8 +1606,8 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "5/2",
           "feedback": [
-            "Divide both by 2: 10/4 = 5/2.",
-            "分子和分母同除以2：10/4 = 5/2。"
+            "10 ÷ 2 = 5 and 4 ÷ 2 = 2. So 10/4 = 5/2. Only 1 divides both new numbers exactly.",
+            "10 ÷ 2 = 5，4 ÷ 2 = 2。所以 10/4 = 5/2。新的分子和分母只有一個公因數，就是 1。"
           ]
         }
       ],
@@ -1844,12 +1844,12 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "<",
           "hint": [
-            "Count parts of the same size. A whole contains one denominator-full of parts.",
-            "數同樣大小的份，一個整體的小份數等於分母。"
+            "Both fractions count pieces of size 1/4. Compare the numbers of pieces.",
+            "每份都是 1/4。比較兩邊各有多少份。"
           ],
           "feedback": [
-            "Count parts of size 1/4: 3 < 5. So 3/4 < 5/4.",
-            "都用1/4計：3 < 5，所以3/4 < 5/4。"
+            "In pieces of size 1/4, 3/4 gives 3 pieces and 5/4 gives 5. Since 3 < 5, we have 3/4 < 5/4.",
+            "每份是 1/4。左邊有 3 份，右邊有 5 份。因為 3 < 5，所以 3/4 < 5/4。"
           ]
         },
         {
@@ -1894,12 +1894,12 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "<",
           "hint": [
-            "Count parts of the same size. A whole contains one denominator-full of parts.",
-            "數同樣大小的份，一個整體的小份數等於分母。"
+            "Use the same size whole. Count pieces of size 1/4 on each side. Each whole adds 4 pieces.",
+            "兩邊的整體要一樣大。每份是 1/4，每個整體有 4 份。兩邊各有多少份？"
           ],
           "feedback": [
-            "Count parts of size 1/4: 7 < 9. So 7/4 < 2 1/4.",
-            "都用1/4計：7 < 9，所以7/4 < 2 1/4。"
+            "In pieces of size 1/4, 7/4 gives 7 pieces and 2 1/4 gives 9. Since 7 < 9, we have 7/4 < 2 1/4.",
+            "每份是 1/4。左邊有 7 份，右邊有 9 份。因為 7 < 9，所以 7/4 < 2 1/4。"
           ]
         }
       ],
@@ -1946,12 +1946,12 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "<",
           "hint": [
-            "Count parts of the same size. A whole contains one denominator-full of parts.",
-            "數同樣大小的份，一個整體的小份數等於分母。"
+            "Both fractions count pieces of size 1/4. Compare the numbers of pieces.",
+            "每份都是 1/4。比較兩邊各有多少份。"
           ],
           "feedback": [
-            "Count parts of size 1/4: 2 < 3. So 2/4 < 3/4.",
-            "都用1/4計：2 < 3，所以2/4 < 3/4。"
+            "In pieces of size 1/4, 2/4 gives 2 pieces and 3/4 gives 3. Since 2 < 3, we have 2/4 < 3/4.",
+            "每份是 1/4。左邊有 2 份，右邊有 3 份。因為 2 < 3，所以 2/4 < 3/4。"
           ]
         },
         {
@@ -1996,12 +1996,12 @@ window.MathQuizP4FractionsData={
           ],
           "answer": ">",
           "hint": [
-            "Count parts of the same size. A whole contains one denominator-full of parts.",
-            "數同樣大小的份，一個整體的小份數等於分母。"
+            "Use the same size whole. Count pieces of size 1/4 on each side. Each whole adds 4 pieces.",
+            "兩邊的整體要一樣大。每份是 1/4，每個整體有 4 份。兩邊各有多少份？"
           ],
           "feedback": [
-            "Count parts of size 1/4: 5 > 4. So 5/4 > 1.",
-            "都用1/4計：5 > 4，所以5/4 > 1。"
+            "In pieces of size 1/4, 5/4 gives 5 pieces and 1 gives 4. Since 5 > 4, we have 5/4 > 1.",
+            "每份是 1/4。左邊有 5 份，右邊有 4 份。因為 5 > 4，所以 5/4 > 1。"
           ]
         },
         {
@@ -2046,12 +2046,12 @@ window.MathQuizP4FractionsData={
           ],
           "answer": "=",
           "hint": [
-            "Count parts of the same size. A whole contains one denominator-full of parts.",
-            "數同樣大小的份，一個整體的小份數等於分母。"
+            "Use the same size whole. Count pieces of size 1/4 on each side. Each whole adds 4 pieces.",
+            "兩邊的整體要一樣大。每份是 1/4，每個整體有 4 份。兩邊各有多少份？"
           ],
           "feedback": [
-            "Count parts of size 1/4: 8 = 8. So 8/4 = 2.",
-            "都用1/4計：8 = 8，所以8/4 = 2。"
+            "In pieces of size 1/4, 8/4 gives 8 pieces and 2 gives 8. Since 8 = 8, we have 8/4 = 2.",
+            "每份是 1/4。左邊有 8 份，右邊有 8 份。因為 8 = 8，所以 8/4 = 2。"
           ]
         }
       ],
@@ -2227,12 +2227,12 @@ window.MathQuizP4FractionsData={
       ],
       "answer": "improper",
       "hint": [
-        "For a fraction, compare numerator and denominator. A mixed number has a whole part and a proper fraction.",
-        "分數要比較分子和分母；帶分數有整數部分和真分數。"
+        "Classify the fraction as printed. What does the rule say when the top and bottom numbers match?",
+        "按題目的寫法分類。分子和分母相等時，應用哪一條規則？"
       ],
       "feedback": [
-        "8/8: the numerator is at least the denominator, even when the value is a whole number.",
-        "8/8：分子不小於分母，即使數值是整數，這種寫法仍是假分數。"
+        "8/8 equals one whole. It is written as an improper fraction because 8 = 8.",
+        "8/8 等於 1。分子和分母相等，所以這個寫法屬於假分數。"
       ]
     },
     {
@@ -2280,12 +2280,12 @@ window.MathQuizP4FractionsData={
       ],
       "answer": "mixed",
       "hint": [
-        "For a fraction, compare numerator and denominator. A mixed number has a whole part and a proper fraction.",
-        "分數要比較分子和分母；帶分數有整數部分和真分數。"
+        "Look for two parts. Can you point to a whole number and a fraction smaller than one?",
+        "看看有沒有兩部分。你能指出一個整數和一個小於 1 的分數嗎？"
       ],
       "feedback": [
-        "2 1/5: a whole part with a proper fraction.",
-        "2 1/5：整數部分加上一個真分數。"
+        "2 1/5 has a whole part (2) and a proper fraction (1/5). It is a mixed number.",
+        "2 1/5 有整數部分 2 和真分數 1/5，所以是帶分數。"
       ]
     },
     {
@@ -2303,8 +2303,8 @@ window.MathQuizP4FractionsData={
         "mode": "mixed"
       },
       "hint": [
-        "Keep the amount unchanged. Use equal-sized wholes.",
-        "保持數量不變，使用同樣大的整體。"
+        "Group the 13 pieces in sets of 4. Each full set makes one whole. Are any pieces left?",
+        "把 13 份每 4 份分成一組。每組是一個整體，還剩下多少份？"
       ],
       "prompt": [
         "Write 13/4 as a mixed number or whole number.",
@@ -2312,8 +2312,8 @@ window.MathQuizP4FractionsData={
       ],
       "answer": "3 1/4",
       "feedback": [
-        "13 ÷ 4 = 3, remainder 1. 13/4 = 3 1/4.",
-        "13 ÷ 4 = 3，餘1。13/4 = 3 1/4。"
+        "13 ÷ 4 = 3 with 1 left. The leftover piece is 1/4. 13/4 = 3 1/4.",
+        "13 ÷ 4 = 3，餘 1。餘下的一份是 1/4。13/4 = 3 1/4。"
       ]
     },
     {
@@ -2331,8 +2331,8 @@ window.MathQuizP4FractionsData={
         "mode": "mixed"
       },
       "hint": [
-        "Keep the amount unchanged. Use equal-sized wholes.",
-        "保持數量不變，使用同樣大的整體。"
+        "Group the 20 pieces in sets of 5. Each full set makes one whole. Are any pieces left?",
+        "把 20 份每 5 份分成一組。每組是一個整體，還剩下多少份？"
       ],
       "prompt": [
         "Write 20/5 as a mixed number or whole number.",
@@ -2340,8 +2340,8 @@ window.MathQuizP4FractionsData={
       ],
       "answer": "4",
       "feedback": [
-        "20 ÷ 5 = 4, remainder 0. 20/5 = 4.",
-        "20 ÷ 5 = 4，餘0。20/5 = 4。"
+        "20 ÷ 5 = 4 with 0 left. There are no pieces left. 20/5 = 4.",
+        "20 ÷ 5 = 4，剛好分完。20/5 = 4。"
       ]
     },
     {
@@ -2360,8 +2360,8 @@ window.MathQuizP4FractionsData={
         "denominator": 5
       },
       "hint": [
-        "Keep the amount unchanged. Use equal-sized wholes.",
-        "保持數量不變，使用同樣大的整體。"
+        "Each whole has 5 equal parts. Count the parts in the wholes first. Then add the extra parts.",
+        "每個整體平均分成 5 份，先算整數部分共有多少份。再加上餘下的份數。"
       ],
       "written": "3 1/5",
       "prompt": [
@@ -2370,8 +2370,8 @@ window.MathQuizP4FractionsData={
       ],
       "answer": "16/5",
       "feedback": [
-        "3 × 5 + 1 = 16. There are 16 parts of size 1/5.",
-        "3 × 5 + 1 = 16，共有16份1/5。"
+        "3 × 5 + 1 = 16. Each part is 1/5, so 3 1/5 = 16/5.",
+        "3 × 5 + 1 = 16。每份是 1/5，所以 3 1/5 = 16/5。"
       ]
     },
     {
@@ -2390,8 +2390,8 @@ window.MathQuizP4FractionsData={
         "denominator": 3
       },
       "hint": [
-        "Keep the amount unchanged. Use equal-sized wholes.",
-        "保持數量不變，使用同樣大的整體。"
+        "Each whole has 3 equal parts. Count the parts in the wholes first.",
+        "每個整體平均分成 3 份，先算整數部分共有多少份。"
       ],
       "written": "5",
       "prompt": [
@@ -2400,8 +2400,8 @@ window.MathQuizP4FractionsData={
       ],
       "answer": "15/3",
       "feedback": [
-        "5 × 3 + 0 = 15. There are 15 parts of size 1/3.",
-        "5 × 3 + 0 = 15，共有15份1/3。"
+        "5 × 3 = 15. Each part is 1/3, so 5 = 15/3.",
+        "5 × 3 = 15。每份是 1/3，所以 5 = 15/3。"
       ]
     },
     {
@@ -2420,8 +2420,8 @@ window.MathQuizP4FractionsData={
         "denominator": 10
       },
       "hint": [
-        "Keep the amount unchanged. Use equal-sized wholes.",
-        "保持數量不變，使用同樣大的整體。"
+        "What turns 5 equal parts into 10 smaller equal parts? Split each part the same way.",
+        "要把 5 等份變成 10 等份，每份要再平均分成多少份？"
       ],
       "scale": 2,
       "prompt": [
@@ -2430,8 +2430,8 @@ window.MathQuizP4FractionsData={
       ],
       "answer": "14/10",
       "feedback": [
-        "Multiply both by 2: 7/5 = 14/10.",
-        "分子和分母同乘2：7/5 = 14/10。"
+        "10 ÷ 5 = 2. Each old part becomes 2 smaller parts. We now count 7 × 2 = 14 parts. So 7/5 = 14/10.",
+        "10 ÷ 5 = 2。每份再平均分成 2 小份，原來的 7 份就有 7 × 2 = 14 小份。所以 7/5 = 14/10。"
       ]
     },
     {
@@ -2450,8 +2450,8 @@ window.MathQuizP4FractionsData={
         "denominator": 18
       },
       "hint": [
-        "Keep the amount unchanged. Use equal-sized wholes.",
-        "保持數量不變，使用同樣大的整體。"
+        "What turns 6 equal parts into 18 smaller equal parts? Split each part the same way.",
+        "要把 6 等份變成 18 等份，每份要再平均分成多少份？"
       ],
       "scale": 3,
       "prompt": [
@@ -2460,8 +2460,8 @@ window.MathQuizP4FractionsData={
       ],
       "answer": "33/18",
       "feedback": [
-        "Multiply both by 3: 11/6 = 33/18.",
-        "分子和分母同乘3：11/6 = 33/18。"
+        "18 ÷ 6 = 3. Each old part becomes 3 smaller parts. We now count 11 × 3 = 33 parts. So 11/6 = 33/18.",
+        "18 ÷ 6 = 3。每份再平均分成 3 小份，原來的 11 份就有 11 × 3 = 33 小份。所以 11/6 = 33/18。"
       ]
     },
     {
@@ -2479,8 +2479,8 @@ window.MathQuizP4FractionsData={
         "mode": "general"
       },
       "hint": [
-        "Keep the amount unchanged. Use equal-sized wholes.",
-        "保持數量不變，使用同樣大的整體。"
+        "Find the greatest common factor of 21 and 14. Divide both numbers by it.",
+        "找出 21 和 14 的最大公因數，再把分子和分母同除以這個數。"
       ],
       "prompt": [
         "Reduce 21/14 to lowest terms.",
@@ -2488,8 +2488,8 @@ window.MathQuizP4FractionsData={
       ],
       "answer": "3/2",
       "feedback": [
-        "Divide both by 7: 21/14 = 3/2.",
-        "分子和分母同除以7：21/14 = 3/2。"
+        "21 ÷ 7 = 3 and 14 ÷ 7 = 2. So 21/14 = 3/2. Only 1 divides both new numbers exactly.",
+        "21 ÷ 7 = 3，14 ÷ 7 = 2。所以 21/14 = 3/2。新的分子和分母只有一個公因數，就是 1。"
       ]
     },
     {
@@ -2507,8 +2507,8 @@ window.MathQuizP4FractionsData={
         "mode": "general"
       },
       "hint": [
-        "Keep the amount unchanged. Use equal-sized wholes.",
-        "保持數量不變，使用同樣大的整體。"
+        "Find the greatest common factor of 24 and 9. Divide both numbers by it.",
+        "找出 24 和 9 的最大公因數，再把分子和分母同除以這個數。"
       ],
       "prompt": [
         "Reduce 24/9 to lowest terms.",
@@ -2516,8 +2516,8 @@ window.MathQuizP4FractionsData={
       ],
       "answer": "8/3",
       "feedback": [
-        "Divide both by 3: 24/9 = 8/3.",
-        "分子和分母同除以3：24/9 = 8/3。"
+        "24 ÷ 3 = 8 and 9 ÷ 3 = 3. So 24/9 = 8/3. Only 1 divides both new numbers exactly.",
+        "24 ÷ 3 = 8，9 ÷ 3 = 3。所以 24/9 = 8/3。新的分子和分母只有一個公因數，就是 1。"
       ]
     },
     {
@@ -2562,12 +2562,12 @@ window.MathQuizP4FractionsData={
       ],
       "answer": "<",
       "hint": [
-        "Count parts of the same size. A whole contains one denominator-full of parts.",
-        "數同樣大小的份，一個整體的小份數等於分母。"
+        "Use the same size whole. Count pieces of size 1/7 on each side. Each whole adds 7 pieces.",
+        "兩邊的整體要一樣大。每份是 1/7，每個整體有 7 份。兩邊各有多少份？"
       ],
       "feedback": [
-        "Count parts of size 1/7: 18 < 19. So 2 4/7 < 2 5/7.",
-        "都用1/7計：18 < 19，所以2 4/7 < 2 5/7。"
+        "In pieces of size 1/7, 2 4/7 gives 18 pieces and 2 5/7 gives 19. Since 18 < 19, we have 2 4/7 < 2 5/7.",
+        "每份是 1/7。左邊有 18 份，右邊有 19 份。因為 18 < 19，所以 2 4/7 < 2 5/7。"
       ]
     },
     {
@@ -2612,12 +2612,12 @@ window.MathQuizP4FractionsData={
       ],
       "answer": "=",
       "hint": [
-        "Count parts of the same size. A whole contains one denominator-full of parts.",
-        "數同樣大小的份，一個整體的小份數等於分母。"
+        "Use the same size whole. Count pieces of size 1/7 on each side. Each whole adds 7 pieces.",
+        "兩邊的整體要一樣大。每份是 1/7，每個整體有 7 份。兩邊各有多少份？"
       ],
       "feedback": [
-        "Count parts of size 1/7: 21 = 21. So 21/7 = 3.",
-        "都用1/7計：21 = 21，所以21/7 = 3。"
+        "In pieces of size 1/7, 21/7 gives 21 pieces and 3 gives 21. Since 21 = 21, we have 21/7 = 3.",
+        "每份是 1/7。左邊有 21 份，右邊有 21 份。因為 21 = 21，所以 21/7 = 3。"
       ]
     }
   ],

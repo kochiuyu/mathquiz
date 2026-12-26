@@ -35,12 +35,12 @@ window.MathQuizP4DecimalsData={
             "寫出小數。"
           ],
           "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
+            "Each box is one tenth. Count only the shaded boxes.",
+            "每格代表十分之一。只數塗了色的格。"
           ],
           "feedback": [
-            "3/10 = 0.3. Each full frame is one whole.",
-            "3/10 = 0.3，每個完整框是一個整體。"
+            "The tenths digit is 3 because 3 out of 10 boxes are shaded. So 3/10 = 0.3.",
+            "十格中有 3 格塗了色，十分位便填 3。所以 3/10 = 0.3。"
           ],
           "n": 3,
           "den": 10,
@@ -62,12 +62,12 @@ window.MathQuizP4DecimalsData={
             "寫出小數。"
           ],
           "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
+            "Each box is one tenth. Count only the shaded boxes.",
+            "每格代表十分之一。只數塗了色的格。"
           ],
           "feedback": [
-            "7/10 = 0.7. Each full frame is one whole.",
-            "7/10 = 0.7，每個完整框是一個整體。"
+            "The tenths digit is 7 because 7 out of 10 boxes are shaded. So 7/10 = 0.7.",
+            "十格中有 7 格塗了色，十分位便填 7。所以 7/10 = 0.7。"
           ],
           "n": 7,
           "den": 10,
@@ -91,12 +91,12 @@ window.MathQuizP4DecimalsData={
             "寫出小數。"
           ],
           "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
+            "Each box is one tenth. Count only the shaded boxes.",
+            "每格代表十分之一。只數塗了色的格。"
           ],
           "feedback": [
-            "1/10 = 0.1. Each full frame is one whole.",
-            "1/10 = 0.1，每個完整框是一個整體。"
+            "The tenths digit is 1 because 1 out of 10 boxes are shaded. So 1/10 = 0.1.",
+            "十格中有 1 格塗了色，十分位便填 1。所以 1/10 = 0.1。"
           ],
           "n": 1,
           "den": 10,
@@ -118,12 +118,12 @@ window.MathQuizP4DecimalsData={
             "寫出小數。"
           ],
           "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
+            "Try counting the empty boxes. How many of the ten are shaded?",
+            "試數空白的格。十格中有多少格塗了色？"
           ],
           "feedback": [
-            "9/10 = 0.9. Each full frame is one whole.",
-            "9/10 = 0.9，每個完整框是一個整體。"
+            "The tenths digit is 9 because 9 out of 10 boxes are shaded. So 9/10 = 0.9.",
+            "十格中有 9 格塗了色，十分位便填 9。所以 9/10 = 0.9。"
           ],
           "n": 9,
           "den": 10,
@@ -145,12 +145,12 @@ window.MathQuizP4DecimalsData={
             "寫出小數。"
           ],
           "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
+            "Each box is one tenth. Count only the shaded boxes.",
+            "每格代表十分之一。只數塗了色的格。"
           ],
           "feedback": [
-            "0/10 = 0. Each full frame is one whole.",
-            "0/10 = 0，每個完整框是一個整體。"
+            "No boxes are shaded. The shaded amount is 0/10 = 0.",
+            "沒有格塗了色，所以塗色部分是 0/10 = 0。"
           ],
           "n": 0,
           "den": 10,
@@ -366,12 +366,12 @@ window.MathQuizP4DecimalsData={
             "寫出小數。"
           ],
           "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
+            "A full row makes one tenth. Count full shaded rows, then the extra squares.",
+            "一整行是十分之一。先數塗滿色的行，再數多出的塗色小格。"
           ],
           "feedback": [
-            "23/100 = 0.23. Each full frame is one whole.",
-            "23/100 = 0.23，每個完整框是一個整體。"
+            "23 hundredths give 2 tenths and 3 hundredths. So 23/100 = 0.23.",
+            "23 個百分之一可分成 2 個十分之一和 3 個百分之一。所以 23/100 = 0.23。"
           ],
           "n": 23,
           "den": 100,
@@ -393,12 +393,12 @@ window.MathQuizP4DecimalsData={
             "寫出小數。"
           ],
           "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
+            "Each square is one hundredth. Leave a place for tenths even if no row is full.",
+            "每小格是百分之一。即使沒有塗滿一行，也要保留十分位。"
           ],
           "feedback": [
-            "6/100 = 0.06. Each full frame is one whole.",
-            "6/100 = 0.06，每個完整框是一個整體。"
+            "6 hundredths give 0 tenths and 6 hundredths. So 6/100 = 0.06.",
+            "6 個百分之一可分成 0 個十分之一和 6 個百分之一。所以 6/100 = 0.06。"
           ],
           "n": 6,
           "den": 100,
@@ -422,12 +422,12 @@ window.MathQuizP4DecimalsData={
             "寫出小數。"
           ],
           "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
+            "A full row makes one tenth. Count full shaded rows, then the extra squares.",
+            "一整行是十分之一。先數塗滿色的行，再數多出的塗色小格。"
           ],
           "feedback": [
-            "42/100 = 0.42. Each full frame is one whole.",
-            "42/100 = 0.42，每個完整框是一個整體。"
+            "42 hundredths give 4 tenths and 2 hundredths. So 42/100 = 0.42.",
+            "42 個百分之一可分成 4 個十分之一和 2 個百分之一。所以 42/100 = 0.42。"
           ],
           "n": 42,
           "den": 100,
@@ -449,12 +449,12 @@ window.MathQuizP4DecimalsData={
             "寫出小數。"
           ],
           "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
+            "Each square is one hundredth. Leave a place for tenths even if no row is full.",
+            "每小格是百分之一。即使沒有塗滿一行，也要保留十分位。"
           ],
           "feedback": [
-            "9/100 = 0.09. Each full frame is one whole.",
-            "9/100 = 0.09，每個完整框是一個整體。"
+            "9 hundredths give 0 tenths and 9 hundredths. So 9/100 = 0.09.",
+            "9 個百分之一可分成 0 個十分之一和 9 個百分之一。所以 9/100 = 0.09。"
           ],
           "n": 9,
           "den": 100,
@@ -476,12 +476,12 @@ window.MathQuizP4DecimalsData={
             "寫出小數。"
           ],
           "hint": [
-            "Name the whole, then the equal parts.",
-            "先確定整體，再看等份。"
+            "A full row makes one tenth. Count full shaded rows, then the extra squares.",
+            "一整行是十分之一。先數塗滿色的行，再數多出的塗色小格。"
           ],
           "feedback": [
-            "70/100 = 0.7. Each full frame is one whole.",
-            "70/100 = 0.7，每個完整框是一個整體。"
+            "70 hundredths give 7 tenths and 0 hundredths. So 70/100 = 0.70 = 0.7.",
+            "70 個百分之一可分成 7 個十分之一和 0 個百分之一。所以 70/100 = 0.70 = 0.7。"
           ],
           "n": 70,
           "den": 100,
@@ -699,12 +699,12 @@ window.MathQuizP4DecimalsData={
             "十分位的數字是甚麼？"
           ],
           "hint": [
-            "Count places from the decimal point. Keep the zero places.",
-            "由小數點起數位，保留零的數位。"
+            "Count 1 place to the right of the point. Give just the digit you land on.",
+            "從小數點向右數 1 位。只寫出該位的數字。"
           ],
           "feedback": [
-            "The tenths digit is 4; its value is 0.4.",
-            "十分位數字是4，數值是0.4。"
+            "In 3.4072, digit 1 after the point is 4. Its value is 4/10 = 0.4.",
+            "3.4072 的小數點後第 1 位是 4，它代表 4/10 = 0.4。"
           ],
           "value": "3.4072",
           "place": 1,
@@ -726,12 +726,12 @@ window.MathQuizP4DecimalsData={
             "千分位數字的數值是多少？"
           ],
           "hint": [
-            "Count places from the decimal point. Keep the zero places.",
-            "由小數點起數位，保留零的數位。"
+            "Count 3 places to the right of the point. What amount does that digit stand for?",
+            "從小數點向右數 3 位。這個數字代表多少？"
           ],
           "feedback": [
-            "The thousandths digit is 1; its value is 0.001.",
-            "千分位數字是1，數值是0.001。"
+            "In 8.0516, digit 3 after the point is 1. Its value is 1/1000 = 0.001.",
+            "8.0516 的小數點後第 3 位是 1，它代表 1/1000 = 0.001。"
           ],
           "value": "8.0516",
           "place": 3,
@@ -755,12 +755,12 @@ window.MathQuizP4DecimalsData={
             "萬分位的數字是甚麼？"
           ],
           "hint": [
-            "Count places from the decimal point. Keep the zero places.",
-            "由小數點起數位，保留零的數位。"
+            "Count 4 places to the right of the point. Give just the digit you land on.",
+            "從小數點向右數 4 位。只寫出該位的數字。"
           ],
           "feedback": [
-            "The ten-thousandths digit is 8; its value is 0.0008.",
-            "萬分位數字是8，數值是0.0008。"
+            "In 0.3068, digit 4 after the point is 8. Its value is 8/10000 = 0.0008.",
+            "0.3068 的小數點後第 4 位是 8，它代表 8/10000 = 0.0008。"
           ],
           "value": "0.3068",
           "place": 4,
@@ -782,12 +782,12 @@ window.MathQuizP4DecimalsData={
             "百分位數字的數值是多少？"
           ],
           "hint": [
-            "Count places from the decimal point. Keep the zero places.",
-            "由小數點起數位，保留零的數位。"
+            "Count 2 places to the right of the point. What amount does that digit stand for?",
+            "從小數點向右數 2 位。這個數字代表多少？"
           ],
           "feedback": [
-            "The hundredths digit is 0; its value is 0.",
-            "百分位數字是0，數值是0。"
+            "In 2.8051, digit 2 after the point is 0. Its value is 0/100 = 0.",
+            "2.8051 的小數點後第 2 位是 0，它代表 0/100 = 0。"
           ],
           "value": "2.8051",
           "place": 2,
@@ -809,12 +809,12 @@ window.MathQuizP4DecimalsData={
             "十分位的數字是甚麼？"
           ],
           "hint": [
-            "Count places from the decimal point. Keep the zero places.",
-            "由小數點起數位，保留零的數位。"
+            "Count 1 place to the right of the point. Give just the digit you land on.",
+            "從小數點向右數 1 位。只寫出該位的數字。"
           ],
           "feedback": [
-            "The tenths digit is 0; its value is 0.",
-            "十分位數字是0，數值是0。"
+            "In 4.0193, digit 1 after the point is 0. Its value is 0/10 = 0.",
+            "4.0193 的小數點後第 1 位是 0，它代表 0/10 = 0。"
           ],
           "value": "4.0193",
           "place": 1,
@@ -1022,12 +1022,12 @@ window.MathQuizP4DecimalsData={
             "用四個小數位寫出相同數值。"
           ],
           "hint": [
-            "Only end zeros after the decimal point leave the value unchanged.",
-            "只有小數點後末端的零不改變數值。"
+            "Count the digits after the point. Add zeros only at the end until there are four.",
+            "數一數小數點後有多少位，只在末尾補零，直至有四位。"
           ],
           "feedback": [
-            "Keep the value. Add zeros at the end to show four decimal places.",
-            "數值不變，在末端加零，寫成四個小數位。"
+            "0.4 has 1 decimal place. Add 3 zeros at the end. The value stays the same: 0.4 = 0.4000.",
+            "0.4 有 1 個小數位，末尾補 3 個零，數值不變。所以 0.4 = 0.4000。"
           ],
           "value": "0.4",
           "places": 4,
@@ -1050,12 +1050,12 @@ window.MathQuizP4DecimalsData={
             "這個寫法有多少個小數位？"
           ],
           "hint": [
-            "Only end zeros after the decimal point leave the value unchanged.",
-            "只有小數點後末端的零不改變數值。"
+            "Count every digit written after the point, even a final zero.",
+            "數出小數點後寫了多少個數字，末尾的零也要數。"
           ],
           "feedback": [
-            "Count every written digit after the point, including zeros.",
-            "數小數點後所有寫出的數字，包括零。"
+            "After the point we see 7, 0. That makes 2 decimal places.",
+            "小數點後依次是7、0，所以有 2 個小數位。"
           ],
           "value": "2.70",
           "answer": "2",
@@ -1078,12 +1078,12 @@ window.MathQuizP4DecimalsData={
             "選擇<、=或>。"
           ],
           "hint": [
-            "Only end zeros after the decimal point leave the value unchanged.",
-            "只有小數點後末端的零不改變數值。"
+            "Line up the decimal points. Write both numbers with 3 decimal places. Compare from the left.",
+            "對齊小數點，把兩個數都寫成有 3 個小數位，再從左至右比較。"
           ],
           "feedback": [
-            "Compare place values. An inside zero cannot simply disappear.",
-            "比較數位的值，中間的零不能隨意刪去。"
+            "The whole parts match. Compare thousandths: 50 = 50. So 3.050 = 3.05.",
+            "整數部分相同。比較兩數各有多少個 1/1000：50 = 50。所以 3.050 = 3.05。"
           ],
           "value": "3.050",
           "a": "3.050",
@@ -1125,12 +1125,12 @@ window.MathQuizP4DecimalsData={
             "用四個小數位寫出相同數值。"
           ],
           "hint": [
-            "Only end zeros after the decimal point leave the value unchanged.",
-            "只有小數點後末端的零不改變數值。"
+            "Count the digits after the point. Add zeros only at the end until there are four.",
+            "數一數小數點後有多少位，只在末尾補零，直至有四位。"
           ],
           "feedback": [
-            "Keep the value. Add zeros at the end to show four decimal places.",
-            "數值不變，在末端加零，寫成四個小數位。"
+            "0.80 has 2 decimal places. Add 2 zeros at the end. The value stays the same: 0.80 = 0.8000.",
+            "0.80 有 2 個小數位，末尾補 2 個零，數值不變。所以 0.80 = 0.8000。"
           ],
           "value": "0.80",
           "places": 4,
@@ -1153,12 +1153,12 @@ window.MathQuizP4DecimalsData={
             "選擇<、=或>。"
           ],
           "hint": [
-            "Only end zeros after the decimal point leave the value unchanged.",
-            "只有小數點後末端的零不改變數值。"
+            "Line up the decimal points. Write both numbers with 3 decimal places. Compare from the left.",
+            "對齊小數點，把兩個數都寫成有 3 個小數位，再從左至右比較。"
           ],
           "feedback": [
-            "Compare place values. An inside zero cannot simply disappear.",
-            "比較數位的值，中間的零不能隨意刪去。"
+            "The whole parts match. Compare thousandths: 6 < 60. So 4.006 < 4.06.",
+            "整數部分相同。比較兩數各有多少個 1/1000：6 < 60。所以 4.006 < 4.06。"
           ],
           "value": "4.006",
           "a": "4.006",
@@ -1383,12 +1383,12 @@ window.MathQuizP4DecimalsData={
             "選擇<、=或>。"
           ],
           "hint": [
-            "Use equal place values or equal fractions of one whole.",
-            "使用相同數位，或把一個整體分成相同等份。"
+            "Line up the decimal points. Write both numbers with 2 decimal places. Compare from the left.",
+            "對齊小數點，把兩個數都寫成有 2 個小數位，再從左至右比較。"
           ],
           "feedback": [
-            "Start with the whole-number part. Then compare equal-sized parts.",
-            "先比整數部分，再比較同樣大小的份。"
+            "The whole parts match. Compare hundredths: 60 > 45. So 0.6 > 0.45.",
+            "整數部分相同。比較兩數各有多少個 1/100：60 > 45。所以 0.6 > 0.45。"
           ],
           "a": "0.6",
           "b": "0.45",
@@ -1429,12 +1429,12 @@ window.MathQuizP4DecimalsData={
             "選擇<、=或>。"
           ],
           "hint": [
-            "Use equal place values or equal fractions of one whole.",
-            "使用相同數位，或把一個整體分成相同等份。"
+            "Line up the decimal points. Write both numbers with 2 decimal places. Compare from the left.",
+            "對齊小數點，把兩個數都寫成有 2 個小數位，再從左至右比較。"
           ],
           "feedback": [
-            "Start with the whole-number part. Then compare equal-sized parts.",
-            "先比整數部分，再比較同樣大小的份。"
+            "The whole parts match. Compare hundredths: 8 < 80. So 2.08 < 2.8.",
+            "整數部分相同。比較兩數各有多少個 1/100：8 < 80。所以 2.08 < 2.8。"
           ],
           "a": "2.08",
           "b": "2.8",
@@ -1477,12 +1477,12 @@ window.MathQuizP4DecimalsData={
             "選擇<、=或>。"
           ],
           "hint": [
-            "Use equal place values or equal fractions of one whole.",
-            "使用相同數位，或把一個整體分成相同等份。"
+            "Line up the decimal points. Write both numbers with 2 decimal places. Compare from the left.",
+            "對齊小數點，把兩個數都寫成有 2 個小數位，再從左至右比較。"
           ],
           "feedback": [
-            "Start with the whole-number part. Then compare equal-sized parts.",
-            "先比整數部分，再比較同樣大小的份。"
+            "The whole parts match. Compare hundredths: 70 = 70. So 0.7 = 0.70.",
+            "整數部分相同。比較兩數各有多少個 1/100：70 = 70。所以 0.7 = 0.70。"
           ],
           "a": "0.7",
           "b": "0.70",
@@ -1523,12 +1523,12 @@ window.MathQuizP4DecimalsData={
             "選擇<、=或>。"
           ],
           "hint": [
-            "Use equal place values or equal fractions of one whole.",
-            "使用相同數位，或把一個整體分成相同等份。"
+            "Line up the decimal points. Write both numbers with 2 decimal places. Compare from the left.",
+            "對齊小數點，把兩個數都寫成有 2 個小數位，再從左至右比較。"
           ],
           "feedback": [
-            "Start with the whole-number part. Then compare equal-sized parts.",
-            "先比整數部分，再比較同樣大小的份。"
+            "The whole parts match. Compare hundredths: 9 < 10. So 3.09 < 3.1.",
+            "整數部分相同。比較兩數各有多少個 1/100：9 < 10。所以 3.09 < 3.1。"
           ],
           "a": "3.09",
           "b": "3.1",
@@ -1569,12 +1569,12 @@ window.MathQuizP4DecimalsData={
             "選擇<、=或>。"
           ],
           "hint": [
-            "Use equal place values or equal fractions of one whole.",
-            "使用相同數位，或把一個整體分成相同等份。"
+            "Line up the decimal points. Write both numbers with 1 decimal place. Compare from the left.",
+            "對齊小數點，把兩個數都寫成有 1 個小數位，再從左至右比較。"
           ],
           "feedback": [
-            "Start with the whole-number part. Then compare equal-sized parts.",
-            "先比整數部分，再比較同樣大小的份。"
+            "The whole parts match. Compare tenths: 2 > 0. So 4.2 > 4.",
+            "整數部分相同。比較兩數各有多少個 1/10：2 > 0。所以 4.2 > 4。"
           ],
           "a": "4.2",
           "b": "4",
@@ -1797,12 +1797,12 @@ window.MathQuizP4DecimalsData={
             "1.25米等於多少厘米？"
           ],
           "hint": [
-            "1 m = 100 cm.",
-            "1米=100厘米。"
+            "Count the whole metres in centimetres. Each hundredth of a metre adds 1 cm.",
+            "先把整米換成厘米。每百分之一米再加 1 厘米。"
           ],
           "feedback": [
-            "1.25 m = 125.00 cm.",
-            "1.25米=125.00厘米。"
+            "1 m is 100 cm and 0.25 m is 25 cm. Add them to get 125 cm.",
+            "1 米是 100 厘米，0.25 米是 25 厘米。合共 100 + 25 = 125 厘米。"
           ],
           "value": "1.25",
           "fromUnit": "m",
@@ -1830,12 +1830,12 @@ window.MathQuizP4DecimalsData={
             "236厘米等於多少米？"
           ],
           "hint": [
-            "1 m = 100 cm.",
-            "1米=100厘米。"
+            "Group the centimetres into hundreds. What part of a metre is left over?",
+            "每 100 厘米分成一組。餘下的厘米是百分之幾米？"
           ],
           "feedback": [
-            "236 cm = 2.36 m.",
-            "236厘米=2.36米。"
+            "236 cm is 2 m and 36 cm. The last 36 cm make 0.36 m, so the length is 2.36 m.",
+            "236 厘米是 2 米 36 厘米。36 厘米是 0.36 米，所以全長 2.36 米。"
           ],
           "value": "236",
           "fromUnit": "cm",
@@ -1865,12 +1865,12 @@ window.MathQuizP4DecimalsData={
             "4.07元等於多少仙？"
           ],
           "hint": [
-            "1 dollar = 100 cents.",
-            "1元=100仙。"
+            "Each dollar is 100 cents. Read both digits after the point together as cents.",
+            "1 元等於 100 仙。把小數點後兩位合起來讀，看看有多少仙。"
           ],
           "feedback": [
-            "4.07 dollars = 407.00 cents.",
-            "4.07元=407.00仙。"
+            "4 dollars make 400 cents. The 7 is in the hundredths place, so add 7 cents to get 407 cents.",
+            "4 元是 400 仙。7 在百分位，表示 7 仙。合共 400 + 7 = 407 仙。"
           ],
           "value": "4.07",
           "fromUnit": "dollars",
@@ -1898,12 +1898,12 @@ window.MathQuizP4DecimalsData={
             "85仙等於多少元？"
           ],
           "hint": [
-            "1 dollar = 100 cents.",
-            "1元=100仙。"
+            "Is this more or less than a dollar? Write the cents as hundredths of a dollar.",
+            "夠不夠 1 元？把仙寫成百分之幾元。"
           ],
           "feedback": [
-            "85 cents = 0.85 dollars.",
-            "85仙=0.85元。"
+            "100 cents make 1 dollar. So 85 cents is 85/100 of a dollar, or $0.85.",
+            "100 仙是 1 元。85 仙是 85/100 元，即 0.85 元。"
           ],
           "value": "85",
           "fromUnit": "cents",
@@ -1931,12 +1931,12 @@ window.MathQuizP4DecimalsData={
             "1.234升等於多少毫升？"
           ],
           "hint": [
-            "1 L = 1000 mL.",
-            "1升=1000毫升。"
+            "A litre holds 1000 mL. How many millilitres does each thousandth represent?",
+            "1 升等於 1000 毫升。千分之一升是多少毫升？"
           ],
           "feedback": [
-            "1.234 L = 1234.000 mL.",
-            "1.234升=1234.000毫升。"
+            "1 L is 1000 mL. Another 0.234 L adds 234 mL, giving 1234 mL in all.",
+            "1 升是 1000 毫升，0.234 升是 234 毫升。合共 1000 + 234 = 1234 毫升。"
           ],
           "value": "1.234",
           "fromUnit": "L",
@@ -2146,12 +2146,12 @@ window.MathQuizP4DecimalsData={
         "寫出小數。"
       ],
       "hint": [
-        "Name the whole, then the equal parts.",
-        "先確定整體，再看等份。"
+        "Count full shaded strips first. Each shaded box in the next strip adds one tenth.",
+        "先數塗滿色的長條，再數下一條中塗了色的格。每格代表十分之一。"
       ],
       "feedback": [
-        "17/10 = 1.7. Each full frame is one whole.",
-        "17/10 = 1.7，每個完整框是一個整體。"
+        "17 tenths make 1 whole and 7 tenths. So 17/10 = 1.7.",
+        "17 個十分之一合成 1 個整體和 7 個十分之一，所以 17/10 = 1.7。"
       ],
       "n": 17,
       "den": 10,
@@ -2173,12 +2173,12 @@ window.MathQuizP4DecimalsData={
         "把這個分數寫成小數。"
       ],
       "hint": [
-        "Name the whole, then the equal parts.",
-        "先確定整體，再看等份。"
+        "How many groups of 10 can you make? Write the leftover parts after the decimal point.",
+        "每 10 份合成一個整體。先找出有多少個整體，再把餘下的部分寫成小數。"
       ],
       "feedback": [
-        "28/10 = 2.8. Each full frame is one whole.",
-        "28/10 = 2.8，每個完整框是一個整體。"
+        "28 = 2 × 10 + 8. That gives 2 + 8/10 = 2.8.",
+        "28 = 2 × 10 + 8。所以有 2 個整體，再加 8/10，合共 2.8。"
       ],
       "n": 28,
       "den": 10,
@@ -2200,12 +2200,12 @@ window.MathQuizP4DecimalsData={
         "選出正確讀法。"
       ],
       "hint": [
-        "Name the whole, then the equal parts.",
-        "先確定整體，再看等份。"
+        "Read from left to right. Say each digit after the point, including any zero.",
+        "從左至右讀，小數點後的數字要逐個讀，遇到零也要讀。"
       ],
       "feedback": [
-        "Read the decimal digits one by one, including zeros.",
-        "逐一讀出小數數字，包括零。"
+        "Read 0.63 as “zero point six three”. The digits after the point stay in order: 6, 3.",
+        "0.63 讀作「零點六三」。小數點後依次讀出6、3。"
       ],
       "n": 138,
       "den": 100,
@@ -2247,12 +2247,12 @@ window.MathQuizP4DecimalsData={
         "把這個分數寫成小數。"
       ],
       "hint": [
-        "Name the whole, then the equal parts.",
-        "先確定整體，再看等份。"
+        "How many groups of 100 can you make? Write the leftover parts after the decimal point.",
+        "每 100 份合成一個整體。先找出有多少個整體，再把餘下的部分寫成小數。"
       ],
       "feedback": [
-        "163/100 = 1.63. Each full frame is one whole.",
-        "163/100 = 1.63，每個完整框是一個整體。"
+        "163 = 1 × 100 + 63. That gives 1 + 63/100 = 1.63.",
+        "163 = 1 × 100 + 63。所以有 1 個整體，再加 63/100，合共 1.63。"
       ],
       "n": 163,
       "den": 100,
@@ -2274,12 +2274,12 @@ window.MathQuizP4DecimalsData={
         "讀出四個小數數字。"
       ],
       "hint": [
-        "Count places from the decimal point. Keep the zero places.",
-        "由小數點起數位，保留零的數位。"
+        "Read from left to right. Say each digit after the point, including any zero.",
+        "從左至右讀，小數點後的數字要逐個讀，遇到零也要讀。"
       ],
       "feedback": [
-        "Read every decimal digit in order. A zero is spoken too.",
-        "順序讀每個小數數字，零也要讀出。"
+        "Read 4.7036 as “four point seven zero three six”. The digits after the point stay in order: 7, 0, 3, 6.",
+        "4.7036 讀作「四點七零三六」。小數點後依次讀出7、0、3、6。"
       ],
       "value": "4.7036",
       "place": 2,
@@ -2320,12 +2320,12 @@ window.MathQuizP4DecimalsData={
         "萬分位的數字是甚麼？"
       ],
       "hint": [
-        "Count places from the decimal point. Keep the zero places.",
-        "由小數點起數位，保留零的數位。"
+        "Count 4 places to the right of the point. Give just the digit you land on.",
+        "從小數點向右數 4 位。只寫出該位的數字。"
       ],
       "feedback": [
-        "The ten-thousandths digit is 9; its value is 0.0009.",
-        "萬分位數字是9，數值是0.0009。"
+        "In 15.0629, digit 4 after the point is 9. Its value is 9/10000 = 0.0009.",
+        "15.0629 的小數點後第 4 位是 9，它代表 9/10000 = 0.0009。"
       ],
       "value": "15.0629",
       "place": 4,
@@ -2347,12 +2347,12 @@ window.MathQuizP4DecimalsData={
         "這個寫法有多少個小數位？"
       ],
       "hint": [
-        "Only end zeros after the decimal point leave the value unchanged.",
-        "只有小數點後末端的零不改變數值。"
+        "Count every digit written after the point, even a final zero.",
+        "數出小數點後寫了多少個數字，末尾的零也要數。"
       ],
       "feedback": [
-        "Count every written digit after the point, including zeros.",
-        "數小數點後所有寫出的數字，包括零。"
+        "After the point we see 0, 6, 0. That makes 3 decimal places.",
+        "小數點後依次是0、6、0，所以有 3 個小數位。"
       ],
       "value": "8.060",
       "answer": "3",
@@ -2373,12 +2373,12 @@ window.MathQuizP4DecimalsData={
         "用四個小數位寫出相同數值。"
       ],
       "hint": [
-        "Only end zeros after the decimal point leave the value unchanged.",
-        "只有小數點後末端的零不改變數值。"
+        "Count the digits after the point. Add zeros only at the end until there are four.",
+        "數一數小數點後有多少位，只在末尾補零，直至有四位。"
       ],
       "feedback": [
-        "Keep the value. Add zeros at the end to show four decimal places.",
-        "數值不變，在末端加零，寫成四個小數位。"
+        "3.8 has 1 decimal place. Add 3 zeros at the end. The value stays the same: 3.8 = 3.8000.",
+        "3.8 有 1 個小數位，末尾補 3 個零，數值不變。所以 3.8 = 3.8000。"
       ],
       "value": "3.8",
       "places": 4,
@@ -2401,12 +2401,12 @@ window.MathQuizP4DecimalsData={
         "選擇<、=或>。"
       ],
       "hint": [
-        "Use equal place values or equal fractions of one whole.",
-        "使用相同數位，或把一個整體分成相同等份。"
+        "Line up the decimal points. Write both numbers with 3 decimal places. Compare from the left.",
+        "對齊小數點，把兩個數都寫成有 3 個小數位，再從左至右比較。"
       ],
       "feedback": [
-        "Start with the whole-number part. Then compare equal-sized parts.",
-        "先比整數部分，再比較同樣大小的份。"
+        "The whole parts match. Compare thousandths: 304 < 340. So 6.304 < 6.34.",
+        "整數部分相同。比較兩數各有多少個 1/1000：304 < 340。所以 6.304 < 6.34。"
       ],
       "a": "6.304",
       "b": "6.34",
@@ -2447,12 +2447,12 @@ window.MathQuizP4DecimalsData={
         "選擇<、=或>。"
       ],
       "hint": [
-        "Use equal place values or equal fractions of one whole.",
-        "使用相同數位，或把一個整體分成相同等份。"
+        "What can you multiply 25 by to get 100? Multiply the numerator by the same number.",
+        "25 乘多少才是 100？分子也要乘同一個數。"
       ],
       "feedback": [
-        "Start with the whole-number part. Then compare equal-sized parts.",
-        "先比整數部分，再比較同樣大小的份。"
+        "18/25 = (18 × 4)/(25 × 4) = 72/100 = 0.72. The values are equal.",
+        "18/25 = (18 × 4)/(25 × 4) = 72/100 = 0.72。兩個數相等。"
       ],
       "a": "0.72",
       "b": "18/25",
@@ -2493,12 +2493,12 @@ window.MathQuizP4DecimalsData={
         "162厘米等於多少米？"
       ],
       "hint": [
-        "1 m = 100 cm.",
-        "1米=100厘米。"
+        "Separate each full group of 100 cm. Write the rest as hundredths of a metre.",
+        "每 100 厘米分成一組，把餘下的厘米寫成百分之幾米。"
       ],
       "feedback": [
-        "162 cm = 1.62 m.",
-        "162厘米=1.62米。"
+        "162 cm is 100 cm plus 62 cm. That gives 1 m + 0.62 m = 1.62 m.",
+        "162 厘米是 100 厘米加 62 厘米，即 1 米 + 0.62 米 = 1.62 米。"
       ],
       "value": "162",
       "fromUnit": "cm",
@@ -2526,12 +2526,12 @@ window.MathQuizP4DecimalsData={
         "3.047升等於多少毫升？"
       ],
       "hint": [
-        "1 L = 1000 mL.",
-        "1升=1000毫升。"
+        "Count 1000 mL for each full litre. Keep all three decimal places as you read the extra millilitres.",
+        "每整升有 1000 毫升。讀出餘下的毫升數時，要看齊小數點後三位。"
       ],
       "feedback": [
-        "3.047 L = 3047.000 mL.",
-        "3.047升=3047.000毫升。"
+        "3 L is 3000 mL. The zero in the tenths place means 0.047 L adds just 47 mL. Total: 3047 mL.",
+        "3 升是 3000 毫升。十分位是 0，所以 0.047 升只多出 47 毫升。合共 3047 毫升。"
       ],
       "value": "3.047",
       "fromUnit": "L",
