@@ -165,3 +165,9 @@ dialog #world .journey44.simple77 #explore44 small{display:block}
 @media(prefers-reduced-motion:reduce){
   .trailUI button:active{transform:none}
 }
+.trailUI #joy{background-color:#18443772;touch-action:none;user-select:none;-webkit-user-select:none}
+.trailUI #joy[data-pace]{border-color:#fff3bb;background-color:#155649bb;box-shadow:0 4px 8px #123d3c47,inset 0 0 0 3px #0e503c}
+.trailUI #joy[data-pace=slow] #knob{background:radial-gradient(circle at 35% 25%,#fcffe8,#b6f7ca 65%);border-color:#195a49}
+.trailUI #joy[data-pace=full] #knob{box-shadow:0 0 0 3px #ffef92,0 4px 8px #19373277}
+.trailUI #knob:before,.trailUI #knob:after{content:"";position:absolute;top:46%;left:26%;width:48%;height:8%;border-radius:5px;background:#6d471ba8}
+.trailUI #knob:after{transform:rotate(90deg)}
