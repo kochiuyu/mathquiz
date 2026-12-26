@@ -127,5 +127,5 @@ window.VillageTrail=(()=>{
     }
     primary(saved?panel.querySelector('.go'):next)
   }
-  return {welcome,directory}
+  return {welcome,directory,icons:{honey,apple,books},postcard,preserveSeed}
 })()

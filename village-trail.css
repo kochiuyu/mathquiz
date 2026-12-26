@@ -65,3 +65,103 @@ dialog #world .journey44.simple77 #explore44 small{display:block}
 @media(prefers-reduced-motion:reduce){
   #world.enter15,#world.enter15>*{animation:none!important}
 }
+
+/* Map controls live in two predictable bands. Leave the centre clear for walking. */
+.trailUI{
+  --trail-left:max(10px,env(safe-area-inset-left));--trail-right:max(10px,env(safe-area-inset-right));
+  --trail-top:max(9px,env(safe-area-inset-top));--trail-bottom:max(14px,env(safe-area-inset-bottom));
+  --trail-ink:#493124;--trail-cream:#fffbed;--trail-jade:#115f51;
+}
+.trailUI>header,.trailUI #target{
+  gap:7px;left:var(--trail-left);right:var(--trail-right);
+  flex-wrap:nowrap;align-items:stretch;
+}
+.trailUI>header{top:var(--trail-top)}
+.trailUI>header :is(button,a,.chip),.trailUI #target button,.trailUI #missions{
+  font-size:15px;font-weight:800;line-height:1.12;min-height:44px;border:1.5px solid #744628;
+  box-shadow:0 2px 0 #533d298a,0 4px 12px #24362b26;border-radius:15px;
+  display:inline-flex;justify-content:center;align-items:center;min-width:44px;padding:8px 13px
+}
+.trailUI>header #rain11{position:static;background:#175f52;color:white;border-color:#123f38;max-width:none}
+.trailUI>header #brand{padding:3px 8px;gap:5px;background:var(--trail-cream);margin-right:auto}
+.trailUI>header #year{align-self:center;min-height:42px;min-width:44px;max-width:none;font-size:16px;font-weight:800}
+.trailUI>header #score{display:none}
+.trailUI>header #home,.trailUI>header :is(#lang,#help){color:#244f41;background:var(--trail-cream)}
+.trailUI>header #help{font-size:19px;border-radius:50%;padding:0;width:46px}
+.trailUI #target{top:calc(var(--trail-top) + 59px);right:auto}
+.trailUI #target #goal{
+  flex-direction:column;align-items:flex-start;gap:2px;text-align:left;position:relative;
+  padding:7px 12px;max-width:none;background:var(--trail-cream);color:#214c3d
+}
+.trailUI #goal:before{content:none}
+.trailUI #goal small{font-size:13px;color:#744623;line-height:1.1;font-weight:720}
+.trailUI #goal strong{font-size:16px;line-height:1.17}
+.trailUI #target #quick{background:linear-gradient(#ffdf71,#ffc74e);color:#523016;border-color:#71451e}
+.trailUI #target #quick[hidden]{display:none}
+.trailUI #target #town{position:static;max-width:none;background:var(--trail-jade);border-color:#144237}
+.trailUI #missions{
+  top:calc(var(--trail-top) + 59px);left:auto;right:var(--trail-right);
+  color:#254f43;background:var(--trail-cream);border-color:#645035;min-height:50px
+}
+.trailUI:not(.island12)>footer{
+  left:var(--trail-left);right:var(--trail-right);bottom:var(--trail-bottom);
+}
+.trailUI:not(.island12) #action{
+  padding:9px 15px;min-height:54px;min-width:94px;margin:0 0 4px;border-radius:20px;
+  border:2px solid #6b4a26;background:linear-gradient(#ffe788,#ffca45);
+  color:#583016;line-height:1.14;font-weight:820;overflow-wrap:anywhere
+}
+.trailUI #action[data-context=play],.trailUI #action[aria-pressed=true]{
+  background:linear-gradient(#218573,#0a6253);color:#fff;border-color:#f6ffdb;
+}
+.trailUI #action[data-context=talk],.trailUI #action[data-context=review]{background:var(--trail-cream);color:#185746}
+.trailUI #hint{bottom:calc(var(--trail-bottom) + 8px);max-width:calc(100vw - 300px);margin:auto;text-align:center;z-index:0}
+.trailUI #hint span{background:#153e36e8;padding:8px 12px;font-size:14px}
+.trailUI :is(header,footer,#target)>:is(button,select,a):focus-visible,.trailUI #year:focus-visible,.trailUI #missions:focus-visible{
+  outline:3px solid #0b5093;outline-offset:2px;box-shadow:0 0 0 2px white
+}
+@media(max-width:740px){
+  .trailUI>header #brand b{display:none}
+  .trailUI>header #brand span{display:inline-flex}
+  .trailUI>header :is(button,a,.chip),.trailUI #target button,.trailUI #missions{font-size:14px;padding:7px 10px}
+}
+@media(max-width:560px){
+  .trailUI{--trail-left:max(7px,env(safe-area-inset-left));--trail-right:max(7px,env(safe-area-inset-right))}
+  .trailUI>header{gap:5px;justify-content:space-between}
+  .trailUI>header #brand{padding:1px 5px;gap:3px}
+  .trailUI #target{top:calc(var(--trail-top) + 54px);right:var(--trail-right);gap:5px;justify-content:space-between}
+  .trailUI #target #goal{flex:1;padding:6px 9px}
+  .trailUI #target #quick,.trailUI #target #town{padding:6px 10px}
+  .trailUI #goal small{font-size:12px}
+  .trailUI #goal strong{font-size:15px}
+  .trailUI #missions{top:auto;bottom:calc(var(--trail-bottom) + 71px);min-height:44px}
+  .trailUI #hint{bottom:calc(var(--trail-bottom) + 129px);max-width:calc(100vw - 36px)}
+  .trailUI #hint span{font-size:13px;padding:6px 12px}
+}
+@media(max-width:384px){
+  .trailUI>header :is(button,a,.chip),.trailUI #target button{font-size:13px;padding:6px 8px}
+  .trailUI>header #brand{gap:2px;padding:0 3px}
+  .trailUI>header #year{font-size:15px}
+  .trailUI>header #rain11{padding-inline:7px}
+  .trailUI>header #help{width:44px}
+  .trailUI #target #goal{padding-inline:7px}
+  .trailUI #target #quick,.trailUI #target #town{padding-inline:7px}
+  .trailUI #goal strong{font-size:14px}
+}
+@media(max-width:345px){
+  .trailUI>header #brand span{display:none}
+  .trailUI #target #quick,.trailUI #target #town{font-size:12px;padding-inline:5px}
+  .trailUI #goal strong{font-size:13px}
+}
+@media(max-height:500px){
+  .trailUI{--trail-top:max(5px,env(safe-area-inset-top));--trail-bottom:max(7px,env(safe-area-inset-bottom))}
+  .trailUI #target{top:calc(var(--trail-top) + 55px)}
+  .trailUI #target #goal{padding:4px 8px}
+  .trailUI #missions{top:auto;bottom:calc(var(--trail-bottom) + 65px);min-height:44px}
+  .trailUI>header #brand{padding:0 6px}
+  .trailUI #hint{display:none}
+  .trailUI:not(.island12) #action{min-height:50px;max-width:180px}
+}
+@media(prefers-reduced-motion:reduce){
+  .trailUI button:active{transform:none}
+}
