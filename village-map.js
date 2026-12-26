@@ -127,9 +127,9 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
   function labelStop(i){
     const p=places[i],done=won.has(i),current=goal===i,[x,y]=point(p.x,p.y)
     if(x<28||x>width-28||y<10||y>height+285*scale)return
-    const text=p.name[+zh],cy=y-(i===2?259:i===1?315:293)*scale
+    const text=p.name[+zh],cy=y-(i===2?274:i===1?332:310)*scale-9
     const symbol=done?'✓':String(i+1)
-    for(const pos of [cy,y+38*scale+6,y-(i===2?198:231)*scale]){
+    for(const pos of [cy,y+38*scale+6]){
       if(placeLabel(x,pos,text,'stop',i,current,done,symbol))return
     }
   }
@@ -166,6 +166,16 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
     const [x,y]=point(P.x,P.y)
     const k=classic?1:height<490?1.18:width<700?1.48:1.32
     occupied.push(area(x,y-49*k*scale,104*k*scale,104*k*scale))
+    // Respect other interactive map symbols, even when they are painted below the labels.
+    for(const [u,v] of [[335,248],[2050,1000],[1784,665],[1103,504],[1435,589]]){
+      occupied.push(area(...point(u,v),62*scale,62*scale))
+    }
+    for(const [j,[u,v]] of sites56().entries())occupied.push(area(...point(u+(j===3?-79:80),v-9),66*scale,49*scale))
+    for(const [i,p] of places.entries()){
+      if(won.has(i)||nearby()===i)continue
+      const [a,b]=point(p.x,p.y-24)
+      occupied.push(area(a,b,46*scale,54*scale))
+    }
     const close=friendNear()
     const order=[]
     residents9.forEach(({x:a,y:b},i)=>{
@@ -177,9 +187,10 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
     if(goal>=0)labelStop(goal)
     if(window.VillageCraft){
       for(const [id,site] of VillageCraft.sites.entries()){
-        const [a,b]=site.at,[u,v]=point(a,b-site.box[1]-28)
-        if(u<32||u>width-32||v>height-10||v<-170)continue
-        for(const offset of [0,(site.box[1]+57)*scale]){
+        if(site.id==='read'&&state.rainbow?.[year]?.built?.includes(0))continue
+        const [a,b]=site.at,[u,v]=point(a,b-site.box[1]-40)
+        if(u<32||u>width-32||v>height-10||v<-(site.box[1]+70)*scale)continue
+        for(const offset of [0,(site.box[1]+70)*scale]){
           if(placeLabel(u,v+offset,site.name[+zh]+' ›','landmark',id))break
         }
       }

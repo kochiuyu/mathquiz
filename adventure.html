@@ -891,7 +891,7 @@ dialog #world .welcome138 b{display:block;color:#11634c;font-size:14px}
 #world .nav66 #walkVillage small{line-height:1.1;white-space:normal}
 #rain11,#missions{min-height:44px;max-width:45vw}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
-<link rel="stylesheet" href="village-trail.css?v=trail146">
+<link rel="stylesheet" href="village-trail.css?v=trail147">
 <canvas id="villageMap" aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
 <div id=target><button id=goal></button><button id=quick></button></div><div id=hint><span></span></div>
@@ -899,9 +899,9 @@ dialog #world .welcome138 b{display:block;color:#11634c;font-size:14px}
 <nav id=route12 hidden><strong id=location12></strong><button id=out12></button><button id=skip12></button><button id=list12></button></nav><section id=trip hidden><nav><button id=returnMap></button><strong id=tripTitle></strong></nav><iframe id=lessonHost title="MathQuiz"></iframe></section>
 <footer><div id=joy><div id=knob></div></div><button id=action></button></footer>
 <dialog aria-labelledby="villageTitle"><button id=close aria-label="Close">×</button><h2 id="villageTitle"></h2><section hidden id=world></section><div id=pic></div><canvas id=poses width=640 height=310 style="width:100%;height:auto;background:#e1efd5;border-radius:18px" hidden></canvas><p id=question></p><div id=choices></div><p id=msg aria-live=polite></p><button id=done></button><a id=lesson hidden></a></dialog>
-<script src="village-trail.js?v=trail146"></script>
-<script src="village-map.js?v=trail146"></script>
-<script src="village-craft.js?v=trail146"></script>
+<script src="village-trail.js?v=trail147"></script>
+<script src="village-map.js?v=trail147"></script>
+<script src="village-craft.js?v=trail147"></script>
 <script src="shared-progress.js?v=bear512-r1"></script><script src="learner-catalog.js?v=p6-statistics-r1"></script><script src="learner-graphics.js?v=classroom1"></script><script src="buddy-rewards-data.js?v=bear512-r1"></script><script src="buddy-rewards-store.js?v=bear512-r1"></script><script>
 const $=id=>document.querySelector(id),cv=$('canvas'),view=cv.getContext('2d'),map=document.createElement('canvas'),W=2240,H=1200,pi=Math.PI,TAU=pi*2,clamp=(v,a,b)=>Math.max(a,Math.min(v,b)),hyp=Math.hypot;
 const light19=(navigator.deviceMemory||8)<=4||(navigator.hardwareConcurrency||8)<=4,density19=light19?1:2
@@ -1100,16 +1100,16 @@ function signs56(){
  }
  const u=x+(i===3?-79:80),v=y-9
  line(u,v,u,v+33,wood,5)
- const caption=T(['Bake','Maps','Read','Visit'],['烘焙','地圖','閱讀','作客'])[i]
+ const caption=T(['Bake','Class','Read','Visit'],['烘焙','上課','閱讀','作客'])[i]
  rect(u-32,v-23,64,48,11,grad(v-23,48,'#fffbe7','#ffdc94'),'#704129',3)
- emoji11(u,v,21,['🥐','🗺️','📚','🏡'][i])
+ emoji11(u,v,21,['🥐','✏️','📚','🏡'][i])
  g.save();g.font='bold 16px system-ui';g.textAlign='center';g.fillStyle='#523423';g.fillText(caption,u,v+18);g.restore()
  })
 }
 function doorHit56(x,y){
  const i=sites56().findIndex(([a,b],k)=>Math.abs(x-a-(k===3?-79:80))<=32&&Math.abs(y-b+9)<25||Math.abs(x-a)<33&&y>b-79&&y<b+12||[0,2].includes(k)&&Math.abs(x-a)<100&&y>b-170&&y<b-20)
  if(i<0){
- if(Math.abs(x-445)<57&&y>140&&y<=211&&!book11().built.includes(0)){inside56(2);return true}
+ if(!window.VillageCraft?.bookshelf&&Math.abs(x-445)<57&&y>140&&y<=211&&!book11().built.includes(0)){inside56(2);return true}
  if(hyp(x-1103,y-504)<36){play11(4);return true}
  return false
  }
@@ -1142,16 +1142,18 @@ for(let j=0;j<26;j++)at(800,662,1,()=>{
  rect(-11,-7,22,16,5,'#c98a4d');rect(-11,-9,22,15,5,grad(-9,15,'#fff6c8',j%2?'#efb86c':'#f7ce8d'),'#d7964e',1)
 })
 for(let j=0;j<12;j++){let a=j*pi/6;oval(800+65*Math.cos(a),662+42*Math.sin(a),5,3,'#e4aa65')}
-for(let j=0;j<340;j++){let x=417+rnd()*910,y=320+rnd()*667;g.lineWidth=78;if(g.isPointInStroke(new Path2D(road),x*2,y*2))oval(x,y,1+rnd()*5,2,j%3?'#e9bf75':'#ffefb6')}
+const lanePaint147=new Path2D(road)
+for(let j=0;j<340;j++){let x=417+rnd()*910,y=320+rnd()*667;g.lineWidth=78;if(g.isPointInStroke(lanePaint147,x*density19,y*density19))oval(x,y,1+rnd()*5,2,j%3?'#e9bf75':'#ffefb6')}
 let river='M1120 -55C990 297 1235 380 1120 610S1070 955 1140 1255';
 for(let [w,c] of [[156,'#619948'],[144,'#b77c44'],[132,'#ffd488'],[122,'#85e4d9'],[110,'#4ec6cc'],[94,'#36b8c7'],[76,grad(0,H,'#2396b7','#29a8bf','#2b91b0')]])path(river,null,c,w)
-for(let j=0;j<550;j++){let x=950+280*rnd(),y=H*rnd();g.lineWidth=90;if(g.isPointInStroke(new Path2D(river),x*2,y*2))line(x,y,x+12*rnd(),y,'#b9fff7aa',2)}
+const streamPaint147=new Path2D(river)
+for(let j=0;j<550;j++){let x=950+280*rnd(),y=H*rnd();g.lineWidth=90;if(g.isPointInStroke(streamPaint147,x*density19,y*density19))line(x,y,x+12*rnd(),y,'#b9fff7aa',2)}
 function water(x,y){if(y>=619&&y<=705||y>=248&&y<=299)return false;let a=0,b=1;for(let j=0;j<12;j++){let t=(a+b)/2,u=1-t;let Y=y<610?-55*u**3+891*u*u*t+1140*u*t*t+610*t**3:610*u**3+2520*u*u*t+2865*u*t*t+1255*t**3;if(Y<y)a=t;else b=t}let t=a,u=1-t;return Math.abs(x-(y<610?1120*u**3+2970*u*u*t+3705*u*t*t+1120*t**3:1120*u**3+3015*u*u*t+3210*u*t*t+1140*t**3))<79}
 for(let j=0;j<15;j++){let x=973+j*16;rect(x,606,16,112,3,j%3?'#ce8545':'#e49d52',wood);line(x+4,613,x+4,710,'#f6bc75',2)}
 for(let y of [611,717]){line(971,y-11,1212,y-11,wood,9);line(971,y-14,1212,y-14,'#ffc477',4);for(let x=974;x<1220;x+=59){rect(x-6,y-24,13,29,3,'#a56537',wood);oval(x,y-23,7,4,'#ffce8e',wood)}}
 obj(460,487,1.14,()=>front56(3),180,103);obj(886,310,1.16,()=>front56(1),180,102);obj(1300,651,1.06,window.VillageCraft?.appleStand||stall,150,63)
 for(let [x,y,n] of [[293,512,2],[570,496,3],[664,352,3],[1312,849,4],[230,784,5],[681,960,2],[1250,497,5]])fence(x,y,n)
-for(let [x,y,k,t] of [[322,454,1.14,1],[606,421,.96,0],[727,282,1,2],[1005,389,.75,1],[624,810,1.12,2],[548,865,.91,0],[978,870,.86,1],[756,920,.9,0],[316,729,1,0],[940,531,.73,0],[660,567,.82,1],[1254,454,1,0],[1364,490,1.25,0],[1440,556,.9,0],[1419,813,1,0],[1214,866,.8,2],[471,966,1.3,0],[370,882,1,1]])obj(x,y,k,()=>tree(t),40,36,t)
+for(let [x,y,k,t] of [[261,450,1.07,1],[606,421,.96,0],[727,282,1,2],[1005,389,.75,1],[609,831,.91,2],[538,873,.92,0],[978,870,.86,1],[633,953,.81,0],[276,721,.91,0],[940,531,.73,0],[660,567,.82,1],[1254,454,1,0],[1364,490,1.25,0],[1440,556,.9,0],[1438,810,.96,0],[1214,866,.8,2],[471,966,1.3,0],[370,882,1,1]])obj(x,y,k,()=>{tree(t);if(x===261)window.VillageCraft?.oldOak?.()},40,36,x===261&&window.VillageCraft?.oldOak?null:t)
 for(let y=22;y<H+100;y+=65)for(let x=0;x<W+110;x+=75){if(x>190&&x<2100&&y>145&&y<1060||water(x,y))continue;let t=Math.floor(rnd()*2.18);obj(x+25*rnd(),y+30*rnd(),.85+rnd()*.56,()=>tree(t),0,0,t)}
 for(let [x,y,w,h] of [[389,365,150,65],[563,526,88,29],[704,385,81,36],[898,812,110,50],[533,767,112,42],[1253,797,72,40],[722,609,38,23],[450,834,90,36],[974,582,42,25]])for(let j=0;j<w*.43;j++)flower(x+rnd()*w,y+rnd()*h,.65+rnd()*.7)
 // The eastern path leads to an open-air market and the waterfront.
@@ -1166,7 +1168,7 @@ function quay(){
  for(let j=0;j<10;j++)rect(1891,955+j*11,109,13,3,j%2?'#e4a05f':'#ffc477',wood,2)
  for(let x of [1894,1997])for(let y of [961,1049]){rect(x-6,y-18,12,26,4,'#a06341',wood);oval(x,y-18,7,4,cream,wood)}
  for(let [x,y] of [[1540,328],[1770,332],[2023,350],[2035,719],[1523,804],[1557,1029],[1773,956],[1490,528]])obj(x,y,.87,()=>tree(1),38,31,1)
- for(let j=0;j<3;j++)for(let k=0;k<6;k++){let x=1220+k*33,y=959+j*30;oval(x,y,18,13,'#b57540');oval(x,y-4,10,4,'#804922')}
+ if(!window.VillageCraft?.grounds)for(let j=0;j<3;j++)for(let k=0;k<6;k++){let x=1220+k*33,y=959+j*30;oval(x,y,18,13,'#b57540');oval(x,y-4,10,4,'#804922')}
  for(let j=0;j<8;j++)rect(1140+j*17,229,17,92,3,j%2?'#eba864':'#d59347',wood)
  for(let x of [1160,1239])for(let y of [238,312])oval(x,y,9,6,cream,wood)
  function booth(x,y,c,sign){
@@ -1186,6 +1188,7 @@ function quay(){
  obj(1442,323,.98,()=>front56(2),180,83)
  if(window.VillageCraft)obj(1661,832,.92,VillageCraft.post,172,64);else booth(1661,832,'#5097ac','✉   ✉   ✉')
  for(let [x,y] of [[445,202],[386,666]]){
+  if(window.VillageCraft?.bookshelf&&x===445){obj(x,y,1,VillageCraft.bookshelf,104,33);continue}
   if(window.VillageCraft&&x===386){obj(x,y,1,VillageCraft.workshop,102,41);continue}
  rect(x-59,y-69,118,69,6,'#b16a43',wood,4)
  for(let j=0;j<8;j++)rect(x-51+13*j,y-54+(j%3)*5,12,44-(j%3)*5,3,['#fec552','#ec8769','#76cfbb'][j%3],wood,2)
@@ -1228,14 +1231,17 @@ function displayHosts(){
 
 quay();gardens56()
 if(window.VillageCraft){
- VillageCraft.harbour()
+ VillageCraft.harbour();VillageCraft.grounds?.()
  for(let j=items.length-1;j>=0;j--){
   const o=items[j]
-  if(o.type!=null&&VillageCraft.coastal(o.x,o.y)){items.splice(j,1);shadows.splice(j,1)}
+  if(o.type!=null&&(VillageCraft.coastal(o.x,o.y)||o.y>1055&&o.y<1185&&o.x>1162&&o.x<1520)){items.splice(j,1);shadows.splice(j,1)}
  }
 }
 for(let [x,y,k] of shadows){
- for(let j=0;j<4;j++)oval(x+9,y-3,k*(1.65-j*.24),17-j*3,'#124b3030',null,0,.16)
+ if(window.VillageCraft?.shade){
+  const r=k<60?1.94:1.25
+  VillageCraft.shade(x+14,y-2,r*k,k<60?16:28)
+ }else for(let j=0;j<4;j++)oval(x+9,y-3,k*(1.65-j*.24),17-j*3,'#124b3030',null,0,.16)
 }
 let trees=[];for(let it of items){if(trees[it.type]){it.tile=trees[it.type];continue}let tile=document.createElement('canvas');tile.width=560;tile.height=510;let bg=g;g=tile.getContext('2d');g.scale(2,2);at(140,230,1,it.draw);it.tile=tile;if(it.type!=null)trees[it.type]=tile;g=bg}
 items.sort((a,b)=>a.y-b.y)
@@ -1737,7 +1743,7 @@ function tripScene(i,step,win=false){
  if(win)for(let j=0;j<8;j++)star(70+j*26,10+j*19%42,6,'#ffdf64')
 }
 function tripPins(hitX,hitY){
- for(let [i,x,y] of [[0,2050,1000],[1,304,286],[season6(),1784,665]]){
+ for(let [i,x,y] of [[0,2050,1000],[1,335,248],[season6(),1784,665]]){
  if(hitX!==undefined){if(hyp(hitX-x,hitY-y)<38){goTrip(i);return true}continue}
  g.save();oval(x,y+6,30,30,'#77564380');oval(x,y,30,30,'#ffefb5',wood,3)
  g.font='31px system-ui';g.textAlign='center';g.fillText(trips6[i][0],x,y+11)
@@ -2235,7 +2241,7 @@ function scenery(){
  if(state.growing63.best)at(800,700,1.34,()=>beds70(state.growing63.best))
  for(let i=0;i<5;i++)plant(1160+i*39,819,i)
  if(state.total>=5)star(655,440,17+(!quiet?2*Math.sin(clock*3):0),'#ffe562')
- for(let i=0;i<3;i++){let id=(buddy+1+i+state.found)%10;if(id===buddy)id=(id+4)%10;at(710+i*93,879,.75,()=>bear(7+i,0,0,quiet?1:clock+i,false,id))}
+ for(let i=0;i<3;i++){let id=(buddy+1+i+state.found)%10;if(id===buddy)id=(id+4)%10;at(704+i*94,882,.75,()=>bear(7+i,0,0,quiet?1:clock+i,false,id))}
 }
 function interact(x,y){
  let j=sites17.findIndex(([a,b],i)=>Math.abs(x-a)<56&&y<b&&y>b-76&&state.rainbow?.[year]?.build17?.[i]?.stage)
@@ -2606,7 +2612,7 @@ function sky9(){
  g.setTransform(ratio,0,0,ratio,0,0)
  const t=dayClock,weather=state.sky9||0,phase=phase33()
  const colors=['#ffd481','#ffedaa','#e26443','#192458']
- g.globalAlpha=[.10,.025,.21,.43][phase];g.fillStyle=colors[phase];g.fillRect(0,0,width,height);g.globalAlpha=1
+ g.globalAlpha=[.062,.013,.18,.36][phase];g.fillStyle=colors[phase];g.fillRect(0,0,width,height);g.globalAlpha=1
  const rain=weather33(t)
  if(phase===3){
  for(let j=0;j<25;j++){let x=j*157%width,y=j*81%height
@@ -8000,6 +8006,7 @@ function rack97(full){
  for(let x of [-72,72])rect(x-6,-97,12,102,4,'#edaa5c',ink,3)
  for(let y of [-51,-9]){
  if(full)for(let x of [-45,0,45])at(x,y-12,.43,loaf88)
+ else if(window.VillageCraft?.grounds){for(let x of [-45,0,45]){g.save();g.setLineDash([4,5]);rect(x-19,y-21,38,17,9,'#f6cb8044','#ffd799bf',2.3);g.restore()}}
  rect(-80,y,160,11,4,grad(y,11,'#ffdf90','#c87b39'),ink,3)
  }
  rect(-83,-100,166,12,5,'#ffca74',ink,3)
@@ -9199,12 +9206,12 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-146a'))throw Error()
+ if(!await caches.has('mq-world-147a'))throw Error()
  msg.textContent='';offline.textContent=ready;offline.disabled=false
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
  if('caches' in window&&'serviceWorker' in navigator){
-  Promise.all([caches.has('mq-world-146a'),navigator.serviceWorker.getRegistration()]).then(([ok,reg])=>{
+  Promise.all([caches.has('mq-world-147a'),navigator.serviceWorker.getRegistration()]).then(([ok,reg])=>{
     if(ok&&reg?.active?.scriptURL===new URL('./world-worker.js',location.href).href)offline.textContent=ready
   }).catch(()=>{})
  }
@@ -14302,7 +14309,7 @@ function ground48(){
  if(!snow)steps.length=0
  if(!snow&&!rain)return
  g.save()
- rect(X,Y,width/scale,height/scale,0,snow?'#e4f5ffa6':'#274e702b')
+ rect(X,Y,width/scale,height/scale,0,snow?'#e4f5ff68':'#274e702b')
  if(rain){
  for(let j=0;j<52;j++){
  const x=215+j*359%1800,y=185+j*233%850
@@ -14352,11 +14359,11 @@ function air48(t,w,h,rain,phase,small){
  }else if(phase<3){
  const x=w*.8+Math.sin(t*.28)*w*.04
  const light=g.createRadialGradient(x,0,0,x,0,h*.77)
- light.addColorStop(0,'#fff8bd54');light.addColorStop(1,'#fff8bd00')
+ light.addColorStop(0,small?'#fff8bd54':'#fff8bd34');light.addColorStop(1,'#fff8bd00')
  rect(0,0,w,h,0,light)
  for(let j=0;j<4;j++){
  const a=x-w*.15*j
- g.beginPath();g.moveTo(a,0);g.lineTo(a+w*.045,0);g.lineTo(a-h*.35,h*.76);g.lineTo(a-h*.52,h*.76);g.closePath();g.fillStyle=grad(0,h*.76,'#fffacd41','#fffacd00');g.fill()
+ g.beginPath();g.moveTo(a,0);g.lineTo(a+w*.045,0);g.lineTo(a-h*.35,h*.76);g.lineTo(a-h*.52,h*.76);g.closePath();g.fillStyle=grad(0,h*.76,small?'#fffacd41':'#fffacd2a','#fffacd00');g.fill()
  }
  }
  g.restore()
@@ -14654,7 +14661,8 @@ function stroll(dt){
  }
 }
 residents9.forEach((r,i)=>{
- const [x,y]=place57(r.x,r.y)
+ const startSpot=window.VillageCraft?.homeAt?.(i)||[r.x,r.y]
+ const [x,y]=place57(...startSpot)
  Object.assign(r,{x,y,mode:'home',spot:[0,2,1,4,4,3,0,2,3,1][i],path:[],until:1+i*.58})
 })
 function game57(r){return r.mode==='play'?5+r.team:r.spot}
@@ -15758,7 +15766,7 @@ function steer(e){let r=joy.getBoundingClientRect(),dx=e.clientX-r.left-r.width/
 joy.onpointerdown=e=>{if(finger!==null)return;finger=e.pointerId;joy.setPointerCapture(finger);route=[];hideHint();steer(e)}
 joy.onpointermove=e=>{if(e.pointerId===finger)steer(e)}
 joy.onlostpointercapture=joy.onpointerup=joy.onpointercancel=e=>{if(e.pointerId===finger)resetStick()}
-cv.onpointerdown=e=>{if(trail12)return tap12(X+e.clientX/trail12.z,Y+e.clientY/trail12.z);if(window.VillageMap?.tap(e.clientX,e.clientY))return;let x=X+e.clientX/scale,y=Y+e.clientY/scale;if(Math.abs(x-322)<53&&y>=285&&y<=458&&(!window.VillageCraft||hyp(x-304,y-286)>=38)){room();return}if(guest57>=0&&friendNear()===guest57&&pickFriend(x,y)===guest57){meet(guest57);return}if(Math.abs(x-1435)<40&&y>=552&&y<=625&&pickFriend(x,y)<0){fair58();return}if(doorHit56(x,y)||window.VillageCraft?.hit?.(x,y)||interact(x,y))return;let i=places.findIndex(p=>Math.abs(x-p.x)<95&&y>p.y-290&&y<p.y+27);if(i===-1)go(x,y);else if(nearby()===i)openCard(i);else go(places[i].x,places[i].y)}
+cv.onpointerdown=e=>{if(trail12)return tap12(X+e.clientX/trail12.z,Y+e.clientY/trail12.z);if(window.VillageMap?.tap(e.clientX,e.clientY))return;let x=X+e.clientX/scale,y=Y+e.clientY/scale;if(Math.abs(x-261)<59&&y>=284&&y<=458){if(window.VillageCraft?.visitRoom)VillageCraft.visitRoom();else room();return}if(guest57>=0&&friendNear()===guest57&&pickFriend(x,y)===guest57){meet(guest57);return}if(Math.abs(x-1435)<40&&y>=552&&y<=625&&pickFriend(x,y)<0){fair58();return}if(doorHit56(x,y)||window.VillageCraft?.hit?.(x,y)||interact(x,y))return;let i=places.findIndex(p=>Math.abs(x-p.x)<95&&y>p.y-290&&y<p.y+27);if(i===-1)go(x,y);else if(nearby()===i)openCard(i);else go(places[i].x,places[i].y)}
 window.onkeydown=e=>{if(activeJob||e.target.tagName==='SELECT'||dlg.open||e.ctrlKey||e.metaKey||e.altKey)return;let k=e.key.toLowerCase();if(trail12&&(k===' '||k==='enter')&&document.activeElement.tagName!=='BUTTON'){e.preventDefault();$('#action').click();return}if(!trail12&&window.VillageMap&&[' ','enter'].includes(k)&&!e.target.closest('a,button,input,textarea,select,[contenteditable]')){e.preventDefault();if(!e.repeat)VillageMap.act();return}if(k===' '&&friendNear()>=0&&document.activeElement.tagName!=='BUTTON'){e.preventDefault();meet(friendNear());return}if(k===' '&&nearby()>=0&&document.activeElement.tagName!=='BUTTON'){e.preventDefault();openCard(nearby());return}if(['arrowdown','arrowleft','arrowright','arrowup','w','a','s','d','shift'].includes(k)){e.preventDefault();keys.add(k);route=[];hideHint();document.activeElement.blur()}}
 window.onkeyup=e=>keys.delete(e.key.toLowerCase())
 // Split long frames evenly. A near-zero final slice used to cancel a valid route.
@@ -15796,10 +15804,11 @@ ground48();river15();stream56();seasonArt15();scenery();let drawn=false;const ne
 function player(){shade15(P.x,P.y,1.15);at(P.x,P.y,!classic?(height<490?1.18:width<700?1.48:1.32):1,()=>bear(P.d,P.phase,P.moving?(P.running?2:1):0,quiet?1:clock,!quiet&&celebrate>0))}
 for(let o of items){
  if(o.type!=null&&state.rainbow?.[year]?.ferry99?.sailed&&o.x>1690&&o.y>1035&&o.y>1065-(o.x-1830)*.36)continue
+ if(o.draw===window.VillageCraft?.bookshelf&&state.rainbow?.[year]?.built?.includes(0))continue;
  if(o.x<X-145||o.x>X+width/scale+145||o.y<Y-40||o.y>Y+height/scale+230)continue
 if(!drawn&&o.y>P.y&&!near97&&!window.VillageCraft){player();drawn=true}
 g.globalAlpha=o.y>P.y&&o.y-P.y<135*o.k&&Math.abs(P.x-o.x)<70*o.k?.46:1;g.drawImage(o.tile,o.x-140*o.k,o.y-230*o.k,280*o.k,255*o.k);if(o.type!=null&&weather33(dayClock)===-1)cap48(o);g.globalAlpha=1}
-at(322,454,1.14,()=>{if(hyp(P.x-322,P.y-412)<65)g.globalAlpha=.5;oak(oakLevel())})
+at(261,450,1.07,()=>{if(hyp(P.x-261,P.y-412)<65)g.globalAlpha=.5;const n=oakLevel();if(!n&&window.VillageCraft?.plans)VillageCraft.plans();else oak(n)})
 town97(state.rainbow?.[year]?.order95?.step||0,X+width/scale/2,Y+height/scale/2,width/scale/2,height/scale/2);map11();district17();wildlife9();sky9();lamps33();street58();tripPins()
  if(window.VillageCraft){
   VillageCraft.motion?.();signs56();displayHosts();pass49();showPet();player()
