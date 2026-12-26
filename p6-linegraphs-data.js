@@ -80,8 +80,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
+            "Change over time. Put time in order. Join neighbouring observations.",
+            "隨時間的變化。時間依次排列，連接相鄰的觀測點。"
           ]
         },
         {
@@ -121,8 +121,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
+            "One plant’s height on different days. Put time in order. Join neighbouring observations.",
+            "同一植物不同天的高度。時間依次排列，連接相鄰的觀測點。"
           ]
         }
       ],
@@ -164,8 +164,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
+            "Neighbouring times in the same series. Put time in order. Join neighbouring observations.",
+            "同組相鄰時間的點。時間依次排列，連接相鄰的觀測點。"
           ]
         },
         {
@@ -205,8 +205,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
+            "The value increased. Put time in order. Join neighbouring observations.",
+            "數值增加。時間依次排列，連接相鄰的觀測點。"
           ]
         },
         {
@@ -246,8 +246,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
+            "The recorded values are equal. Put time in order. Join neighbouring observations.",
+            "兩次記錄數值相同。時間依次排列，連接相鄰的觀測點。"
           ]
         }
       ],
@@ -568,8 +568,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.2",
           "type": "decimal",
           "hint": [
-            "Read the axes and units before the points.",
-            "先看坐標軸及單位，再讀數據點。"
+            "Find 0 min. Trace upwards without moving left or right. Which readings line up here?",
+            "找第0分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -776,8 +776,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.2",
           "type": "decimal",
           "hint": [
-            "Read the axes and units before the points.",
-            "先看坐標軸及單位，再讀數據點。"
+            "Find 3 min. Trace upwards without moving left or right. Which readings line up here?",
+            "找第3分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1333,8 +1333,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.2",
           "type": "choice",
           "hint": [
-            "Use the key. Compare the same time.",
-            "先看圖例，比較同一時間。"
+            "Find 0 min. Trace upwards without moving left or right. Which readings line up here?",
+            "找第0分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1424,8 +1424,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.2",
           "type": "decimal",
           "hint": [
-            "Use the key. Compare the same time.",
-            "先看圖例，比較同一時間。"
+            "Find 1 min. Trace upwards without moving left or right. Which readings line up here?",
+            "找第1分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1505,8 +1505,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.2",
           "type": "decimal",
           "hint": [
-            "Use the key. Compare the same time.",
-            "先看圖例，比較同一時間。"
+            "Find 2 min. Trace upwards without moving left or right. Which readings line up here?",
+            "找第2分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1584,8 +1584,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.2",
           "type": "choice",
           "hint": [
-            "Use the key. Compare the same time.",
-            "先看圖例，比較同一時間。"
+            "Find 3 min. Trace upwards without moving left or right. Which readings line up here?",
+            "找第3分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1675,8 +1675,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.2",
           "type": "decimal",
           "hint": [
-            "Use the key. Compare the same time.",
-            "先看圖例，比較同一時間。"
+            "Find 0 min. Trace upwards without moving left or right. Which readings line up here?",
+            "找第0分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2273,8 +2273,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
+            "Time, in order. Use equal scale steps. Match each time and value.",
+            "時間，依次排列。刻度等距等量，標出每個時間及數值。"
           ]
         },
         {
@@ -2314,8 +2314,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
+            "Quantity and unit. Use equal scale steps. Match each time and value.",
+            "量及單位。刻度等距等量，標出每個時間及數值。"
           ]
         }
       ],
@@ -2357,8 +2357,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
+            "15. Use equal scale steps. Match each time and value.",
+            "15。刻度等距等量，標出每個時間及數值。"
           ]
         },
         {
@@ -2398,8 +2398,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
+            "Plant height over six days. Use equal scale steps. Match each time and value.",
+            "六天內的植物高度。刻度等距等量，標出每個時間及數值。"
           ]
         },
         {
@@ -2439,8 +2439,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
+            "0, 2, 4, 6. Use equal scale steps. Match each time and value.",
+            "0、2、4、6。刻度等距等量，標出每個時間及數值。"
           ]
         }
       ],
@@ -2761,8 +2761,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.3",
           "type": "decimal",
           "hint": [
-            "Join each series in time order. Check every point against the table.",
-            "每組數據依時間連線，逐點與表格核對。"
+            "Find 0 min. Trace upwards without moving left or right. Which readings line up here?",
+            "找第0分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2896,8 +2896,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "Join each series in time order. Check every point against the table.",
-            "每組數據依時間連線，逐點與表格核對。"
+            "In time order. Join each series in time order. Check every point against the table.",
+            "依時間次序。每組數據依時間連線，逐點與表格核對。"
           ]
         }
       ],
@@ -2908,8 +2908,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.3",
           "type": "decimal",
           "hint": [
-            "Join each series in time order. Check every point against the table.",
-            "每組數據依時間連線，逐點與表格核對。"
+            "Find 2 min. Trace upwards without moving left or right. Which readings line up here?",
+            "找第2分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3043,8 +3043,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "Join each series in time order. Check every point against the table.",
-            "每組數據依時間連線，逐點與表格核對。"
+            "Join each series separately. Join each series in time order. Check every point against the table.",
+            "每組獨立連接。每組數據依時間連線，逐點與表格核對。"
           ]
         },
         {
@@ -3084,8 +3084,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "Join each series in time order. Check every point against the table.",
-            "每組數據依時間連線，逐點與表格核對。"
+            "No: recover or mark the missing value. Join each series in time order. Check every point against the table.",
+            "不應，找回或註明缺數。每組數據依時間連線，逐點與表格核對。"
           ]
         }
       ],
@@ -3743,8 +3743,8 @@ window.MathQuizP6LineGraphsData={
         ]
       ],
       "feedback": [
-        "Put time in order. Join neighbouring observations.",
-        "時間依次排列，連接相鄰的觀測點。"
+        "Water temperature each minute. Put time in order. Join neighbouring observations.",
+        "水溫每分鐘的變化。時間依次排列，連接相鄰的觀測點。"
       ]
     },
     {
@@ -3784,8 +3784,8 @@ window.MathQuizP6LineGraphsData={
         ]
       ],
       "feedback": [
-        "Put time in order. Join neighbouring observations.",
-        "時間依次排列，連接相鄰的觀測點。"
+        "The two recorded endpoint values. Put time in order. Join neighbouring observations.",
+        "兩端點記錄的數值。時間依次排列，連接相鄰的觀測點。"
       ]
     },
     {
@@ -3863,8 +3863,8 @@ window.MathQuizP6LineGraphsData={
       "objective": "6D2.2",
       "type": "decimal",
       "hint": [
-        "Read the axes and units before the points.",
-        "先看坐標軸及單位，再讀數據點。"
+        "Find 0 min. Trace upwards without moving left or right. Which readings line up here?",
+        "找第0分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3931,8 +3931,8 @@ window.MathQuizP6LineGraphsData={
       "objective": "6D2.2",
       "type": "decimal",
       "hint": [
-        "Use the key. Compare the same time.",
-        "先看圖例，比較同一時間。"
+        "Find 3 min. Trace upwards without moving left or right. Which readings line up here?",
+        "找第3分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4010,8 +4010,8 @@ window.MathQuizP6LineGraphsData={
       "objective": "6D2.2",
       "type": "choice",
       "hint": [
-        "Use the key. Compare the same time.",
-        "先看圖例，比較同一時間。"
+        "Find 0 min. Trace upwards without moving left or right. Which readings line up here?",
+        "找第0分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4132,8 +4132,8 @@ window.MathQuizP6LineGraphsData={
         ]
       ],
       "feedback": [
-        "Use equal scale steps. Match each time and value.",
-        "刻度等距等量，標出每個時間及數值。"
+        "7.5. Use equal scale steps. Match each time and value.",
+        "7.5。刻度等距等量，標出每個時間及數值。"
       ]
     },
     {
@@ -4173,8 +4173,8 @@ window.MathQuizP6LineGraphsData={
         ]
       ],
       "feedback": [
-        "Use equal scale steps. Match each time and value.",
-        "刻度等距等量，標出每個時間及數值。"
+        "The different time intervals. Use equal scale steps. Match each time and value.",
+        "不同時間間距。刻度等距等量，標出每個時間及數值。"
       ]
     },
     {
@@ -4183,8 +4183,8 @@ window.MathQuizP6LineGraphsData={
       "objective": "6D2.3",
       "type": "decimal",
       "hint": [
-        "Join each series in time order. Check every point against the table.",
-        "每組數據依時間連線，逐點與表格核對。"
+        "Find 3 min. Trace upwards without moving left or right. Which readings line up here?",
+        "找第3分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4318,8 +4318,8 @@ window.MathQuizP6LineGraphsData={
         ]
       ],
       "feedback": [
-        "Join each series in time order. Check every point against the table.",
-        "每組數據依時間連線，逐點與表格核對。"
+        "Every plotted time-value pair with the source. Join each series in time order. Check every point against the table.",
+        "每個時間及數值與原始數據。每組數據依時間連線，逐點與表格核對。"
       ]
     }
   ]
