@@ -163,6 +163,7 @@ window.VillageCoach=window.VillageTrail&&(()=>{
     let finished=!!completed,tries=card.tries||0,phase=tries>=2?2:tries?1:0
     let wrong=Number.isFinite(card.lastPick)&&card.options.includes(card.lastPick)&&card.ans!==card.lastPick?card.lastPick:null
     const hints=model.tips
+    const bench=!completed&&model.kit&&window.VillageBench?.install(model,pic,help,draw)
     function correctText(){
       extra.replaceChildren()
       for(const t of model.solution)el('div',extra,t)
@@ -189,6 +190,7 @@ window.VillageCoach=window.VillageTrail&&(()=>{
     }
     function progress(){
       if(finished)return
+      if(bench)bench.close()
       if(phase>=3)return hide()
       phase++
       dlg.classList.remove('puzzleTry');dlg.classList.add('puzzleHint')
@@ -199,6 +201,7 @@ window.VillageCoach=window.VillageTrail&&(()=>{
       hintLabel();draw()
     }
     function wrongChoice(n){
+      if(bench)bench.close()
       wrong=n
       card.tries=++tries;card.lastPick=n
       if(miss)miss(card)
@@ -219,6 +222,7 @@ window.VillageCoach=window.VillageTrail&&(()=>{
       draw()
     }
     function finish(already){
+      if(bench)bench.close()
       finished=true;phase=3
       const retry=tries>0
       const summary=already?spec.review:commit(retry)

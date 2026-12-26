@@ -102,7 +102,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
             }
             text(step===3?'=':'?',149,53,27,teal)
           }
-        })
+        },{kit:{a,b}})
     }
     const n=y===2?r(2,5):r(y===4?4:3,5),each=y===2?r(3,8):y===3?r(12,24):y===4?r(3,8)*100:y===5?r(12,38)/10:r(5,15)*20
     const usable=rnd(n*each),unit=y<=2?T(' spoons',' 匙'):y===5?' L':' mL'
@@ -137,7 +137,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
           jar(x,63,1,step===3?1:step ? .58 : 0)
           text(step===3?each:'?',x,106,19,teal)
         }
-      },{step:y===5 ? .1 : 1})
+      },{kit:{n,extra,total,unit},step:y===5 ? .1 : 1})
   }
 
   function crate(x,y,w,h){
@@ -168,7 +168,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
           }
           if(step)bracket(15+dx*b,84,313,step===3?ans:'?',1,teal,20)
           else text(b+T(' apples',' 個蘋果'),164,102,18)
-        })
+        },{kit:{a,b}})
     }
     if(y<=4){
       const n=y===2?r(2,4):y===3?r(3,6):r(4,7),each=y===2?r(3,7):y===3?r(8,14):r(13,24)
@@ -185,7 +185,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
         ask=T('Pack '+total+' apples, '+n+' per basket. Fill as many baskets as possible. How many apples are left loose?','有 '+total+' 個蘋果，每籃裝 '+n+' 個。盡量裝滿後，還剩多少個蘋果？')
         tips=[T('We want loose apples. Find the last full basket first.','要求未入籃的蘋果。先求最多能裝滿多少籃。'),T(each+' baskets hold '+each*n+' apples. Subtract this from '+total+'.',each+' 籃有 '+each*n+' 個。從 '+total+' 減去已裝好的數量。')]
         errors=[[each,T('That counts full baskets. Use the remainder for loose apples.','這是滿籃數，餘數才是剩下的蘋果數。')],[n,T('That would fill one more basket. The remainder must be smaller than '+n+'.','這些可再裝滿一籃。餘數必須小於 '+n+'。')]]
-        solution=[total+' ÷ '+n+' = '+each+T(' remainder ',' 餘 ')+left,total+' − '+(n*each)+' = '+left+T(' loose apples',' 個（剩下）')]
+        solution=[total+' ÷ '+n+' = '+each+T(' remainder ',' 餘 ')+left,total+' − '+(n*each)+' = '+left+T(left===1?' loose apple':' loose apples',' 個（剩下）')]
       }else{
         ask=T('From '+total+' apples, keep '+saved+' for pies. Share the rest equally among '+n+' baskets. How many per basket?','共有 '+total+' 個蘋果，留起 '+saved+' 個做蘋果批。餘下平均放入 '+n+' 個籃，每籃有多少個？')
         tips=[T('Set the pie apples aside before packing.','先扣除做蘋果批的數量。'),T('Share '+n*each+' apples equally among '+n+' baskets.','把 '+n*each+' 個蘋果平均分到 '+n+' 個籃。')]
@@ -216,7 +216,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
           }
           text((step>=2?each*n:(saved?'?':total))+' ÷ '+n+' = '+(step===3?each:'?'),164,105,18,teal)
         }
-      })
+      },{kit:{n,total,saved}})
     }
     const denom=y===5?r(3,6):[4,5][r(0,1)],take=y===5?r(1,denom-1):1,per=r(3,11)
     const total=per*denom,given=take*per,rest=total-given,pct=100/denom
@@ -241,7 +241,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
         })
         bracket(15,89,edge,back?pct+'%':take+'/'+denom,1,red)
         bracket(edge,89,313,back||step===3?rest:'?',1,teal)
-      })
+      },{kit:{denom,take,total,rest}})
   }
 
   const money=n=>'$'+(Number.isInteger(n)?String(n):n.toFixed(2))
@@ -302,7 +302,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
       if(step===0)text(T('Pay ','付 ')+money(paid)+'   →   '+T('Change?','找續？'),164,102,19)
       else if(step===1&&prop)text(money(tag)+(fruit?' + '+money(fruit):y===6?' × 80%':' − '+money(reduction))+' = ?',164,102,19,teal)
       else text(money(paid)+' − '+money(cost)+' = '+(step===3?money(ans):'?'),164,102,20,teal)
-    },{label:money,step:y===5 ? .2 : 1})
+    },{kit:{count,price,fruit,reduction,paid},label:money,step:y===5 ? .2 : 1})
   }
 
   function clockLabel(n){
@@ -386,7 +386,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
           }else icon(boat,119,32,1)
           if(!step||step===3)text(y===4&&step!==3?T('Trip time?','需時？'):display(delta),step===3?164:226,15,16)
         }
-      },{label:y===4?String:clockLabel})
+      },{kit:{start,leg,wait},label:y===4?String:clockLabel})
     }
     const fast=y===6,rate=6*r(3,7),units=r(2,5),mins=units*10
     const a=r(13,45)/10,b=r(11,38)/10
@@ -417,7 +417,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
           text(b+' km',(x+301)/2,18,18,blue)
           bracket(27,83,301,step===3?ans+' km':step?a+' + '+b+' = ?':'?',1,ink)
         }
-      },{step:fast?1:.1})
+      },{kit:{rate,mins,a,b},step:fast?1:.1})
   }
 
   function sparkle(x,y,k,color='#ffd65d'){
@@ -449,7 +449,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
               text(step>=2||!j?unit:'?',x+30,110,16,teal)
             }
           }
-        },{alt:T('Lantern numbers. ','花燈上的數字。')+[start,start+gap,start+2*gap,'?',start+4*gap].join(', ')})
+        },{kit:{start,gap},alt:T('Lantern numbers. ','花燈上的數字。')+[start,start+gap,start+2*gap,'?',start+4*gap].join(', ')})
     }
     if(y===3){
       const each=r(3,6),count=r(3,5),extra=r(1,each-1),ans=count*each+extra
@@ -464,7 +464,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
           line(222,40,222,88,teal,1.5)
           for(let k=0;k<extra;k++)sparkle(241+k%3*27,extra>3?52+Math.floor(k/3)*26:65,.72)
           if(step)text((step===1?count+' × '+each:count*each)+' + '+extra+' = '+(step===3?ans:'?'),164,108,20)
-        },{alt:T(count+' lanterns and '+extra+(extra===1?' single star.':' single stars.'),count+' 盞花燈和 '+extra+' 顆單星。')})
+        },{kit:{each,count,extra},alt:T(count+' lanterns and '+extra+(extra===1?' single star.':' single stars.'),count+' 盞花燈和 '+extra+' 顆單星。')})
     }
     if(y===4){
       const [a,b]=[[3,4],[4,6],[3,5],[4,5],[6,8],[5,6]][r(0,5)]
@@ -491,7 +491,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
           }
           if(step===3)rect(toX(ans)-12,19,24,94,9,null,red,2)
           else if(!step)text('?',244,57,30,teal)
-        })
+        },{kit:{a,b}})
     }
     if(y===5){
       const a=r(2,5),b=r(1,a-1),mul=r(3,6),ans=b*mul,count=a*mul
@@ -508,7 +508,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
             line(x,39,x,94,teal,2.1)
           }
           text(b+'/'+a+' = '+(step===3?ans:'?')+'/'+count,164,109,18,teal)
-        })
+        },{kit:{a,b,count}})
     }
     const starVal=r(3,9),lampVal=starVal+r(2,6),sum=starVal+lampVal
     return job(4,y,T('Find the secret number on the lantern. Identical pictures have the same value.','找出花燈上的密碼。相同圖案代表相同的數。'),lampVal,
@@ -526,7 +526,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
           else sparkle(165,h,1.12)
           text('=',218,h,21);text(j?sum:2*starVal,273,h,24)
         }
-      },{alt:T('Two stars make '+2*starVal+'. A lantern plus a star makes '+sum+'. Find one lantern.','兩顆星等於 '+2*starVal+'。一盞花燈加一顆星等於 '+sum+'。求一盞花燈。')})
+      },{kit:{sum,starVal},alt:T('Two stars make '+2*starVal+'. A lantern plus a star makes '+sum+'. Find one lantern.','兩顆星等於 '+2*starVal+'。一盞花燈加一顆星等於 '+sum+'。求一盞花燈。')})
   }
 
   function plank(x,y,width,h){
@@ -553,7 +553,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
             if(step===3)text(j+1,x,h,18)
           })
           text((step===3?n:'?')+T(' blocks',' 個積木'),164,106,18)
-        },{alt:T('Count these equal blocks. ','數相同的積木。')+Array(n).fill(T('block','積木')).join(' · ')})
+        },{kit:{n},alt:T('Count these equal blocks. ','數相同的積木。')+Array(n).fill(T('block','積木')).join(' · ')})
     }
     if(y===2){
       const a=r(2,5),n=r(5,9),b=a+n
@@ -572,7 +572,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
           }
           for(let i of [a,b])line(x(i),40,x(i),82,step?red:ink,step?2.8:1)
           if(step===3)text(n+' cm',(x(a)+x(b))/2,27,18,ink)
-        })
+        },{kit:{a,b}})
     }
     if(y===3){
       const cm=r(41,68),mm=r(2,9),extra=r(13,29),total=cm*10+mm,ans=total-extra
@@ -588,7 +588,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
           line(edge+2,76,274,92,red,1.5)
           text(extra+' mm',268,104,16,red,80)
           text(step===3?ans+' mm':'? mm',119,97,19,teal)
-        })
+        },{kit:{total,extra}})
     }
     if(y===4){
       const a=r(7,10),b=r(4,6),c=r(2,3),d=r(2,3),ans=a*b-c*d
@@ -607,7 +607,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
           text(step===3?ans+' m²':'? m²',282,83,17,teal)
           rect(236,31,15,15,2,'#e7a057','#763b22',1.5)
           rect(236,76,15,15,2,'#bde8ce',teal,1.5)
-        })
+        },{kit:{a,b,c,d}})
     }
     if(y===5){
       const b=r(5,9)*2,h=r(5,9),ans=b*h/2
@@ -624,7 +624,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
           text(b+' cm',184,109,17)
           text(h+' cm',X-28,94-H/2,16,ink,47)
           text(step===3?ans+' cm²':step>=2?'½':'?',X+W*.33,94-H*.25,17,teal,W*.5)
-        })
+        },{kit:{b,h}})
     }
     const a=r(3,5),b=r(2,3),c=r(2,4),ans=a*b*c
     return job(5,y,T('The space under a table measures '+a*10+' × '+b*10+' × '+c*10+' cm. How many 10 cm cubes fill it exactly?','桌下空間長、闊、高為 '+a*10+'、'+b*10+'、'+c*10+' 厘米。剛好能放多少個邊長 10 厘米的正方體？'),ans,
@@ -647,7 +647,7 @@ window.VillageJobs=window.VillageCoach&&(()=>{
         text(step?a+' × '+b:a*10+' × '+b*10+' cm',234,28,18)
         text(step?c+T(' layers',' 層'):c*10+' cm ↕',234,61,18,teal)
         text(step===3?ans:step===2?a*b+' × '+c:'?',234,95,20)
-      })
+      },{kit:{a,b,c}})
   }
   function create(i,y,s){
     if(!Number.isInteger(y)||y<1||y>6||!Number.isInteger(i)||!ids[i])return null

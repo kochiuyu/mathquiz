@@ -1,0 +1,31 @@
+/* The picture stays beside its controls on short screens and above them on phones. */
+dialog.walkPuzzle .benchPanel{margin:6px 0 8px;color:#13433b}
+dialog.walkPuzzle .benchKeys{display:flex;gap:6px;align-items:stretch;margin:0}
+dialog.walkPuzzle .benchStatus{font-size:15px;font-weight:720;line-height:1.18;text-align:center;margin:7px 0}
+dialog.walkPuzzle .benchKeys button{
+  flex:0 0 auto;min-height:45px;min-width:46px;font-size:18px;font-weight:800;background:#fff9ed;
+  color:#154d4b;border-radius:13px;border:1.7px solid #397772;
+  box-shadow:0 2px #30736d;line-height:1.1;letter-spacing:0;padding:5px 8px;margin:0;
+  touch-action:manipulation;user-select:none
+}
+dialog.walkPuzzle #benchMore{flex:1 1 auto;background:#156057;color:white;box-shadow:0 2px #113c39;border-color:#123d38;font-size:16px}
+dialog.walkPuzzle #benchOpen{background:#e0f6ee;color:#0e5045}
+dialog.walkPuzzle #benchJump{min-width:48px;font-size:16px;font-variant-numeric:tabular-nums}
+dialog.walkPuzzle #benchOpen[aria-expanded=true]{background:#195e57;color:white}
+dialog.walkPuzzle .benchKeys button[aria-disabled=true],dialog.walkPuzzle #benchMore[aria-disabled=true]{
+  background:#e8ebe5;color:#526058;border-color:#80938d;box-shadow:none
+}
+dialog.walkPuzzle .benchKeys button:active:not([aria-disabled=true]){transform:translateY(2px);box-shadow:none}
+dialog.walkPuzzle:has(#benchOpen) .coachTools{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}
+dialog.walkPuzzle:has(#benchOpen) .coachTools button{padding:4px 5px;min-height:46px;white-space:normal;line-height:1.1}
+dialog.walkPuzzle:has(#benchOpen) .coachTools #coachStep:before{display:none}
+dialog.walkPuzzle .benchKeys button:focus-visible,dialog.walkPuzzle .coachTools button:focus-visible{outline:3px solid #2b539e;outline-offset:2px}
+@media(max-width:390px),(max-height:675px){
+ dialog.walkPuzzle .benchStatus{font-size:14px}
+ dialog.walkPuzzle .benchKeys button{padding:4px;min-width:44px}
+}
+@media(min-width:548px) and (max-height:515px){
+ dialog.walkPuzzle:has(.benchPanel:not([hidden])) #pic{grid-row:2/3}
+ dialog.walkPuzzle:has(.benchPanel:not([hidden])) .benchPanel{grid-column:1;grid-row:3/5;margin:0}
+ dialog.walkPuzzle:has(.benchPanel:not([hidden])) .benchStatus{margin:0 0 6px}
+}
