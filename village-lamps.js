@@ -84,6 +84,16 @@ window.VillageLamps=window.VillageNight&&(()=>{
         rect(d<0?-42:-9,-99,51,8,3,'#e89651','#4c3028',2.2)
         rect(-9,-105,18,6,3,'#276561','#412f2e',1.6)
         oval(0,-108,5,5,'#ffda79','#693724',1.8)
+        if(window.VillageParty?.flags(data)){
+          at(5*d,-93,1,()=>{
+            g.scale(d,1)
+            VillageParty.garland(0,0,36,11,4,t)
+          })
+          at(-1*d,-84,1,()=>{
+            g.scale(d,1)
+            VillageParty.garland(-31,0,30,14,3,t)
+          })
+        }
         at(d*31,-91,1,()=>{
           g.rotate(t?.09*Math.sin(t*1.66+i*2):0)
           if(night){

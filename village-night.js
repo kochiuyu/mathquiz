@@ -17,7 +17,7 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
   const lanterns=()=>title()+' · '+count(peek())+'/6'
   function fresh(old){
     const seed=1+Math.floor(Math.random()*2e9)
-    return {seed,stops:{},...(Array.isArray(old?.patterns)?{patterns:old.patterns.slice(0,6)}:{}),best:old?6:0,round:old?Math.min(9999,old.round+1):1}
+    return {seed,stops:{},...(Array.isArray(old?.patterns)?{patterns:old.patterns.slice(0,6)}:{}),...(old?.table&&window.VillageParty?.valid(old.table)?{table:old.table}:{}),best:old?6:0,round:old?Math.min(9999,old.round+1):1}
   }
   function get(){
     let data=peek()
@@ -263,6 +263,8 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
       const ending=button(T('Join the feast','參加晚宴')+' ›',()=>feast(data),sheet)
       ending.id='nightFeast'
       menu.before(ending)
+    }else if(data.best===6){
+      window.VillageParty?.invite(sheet,data,'board')
     }
     const h=$('#villageTitle')
     h.tabIndex=-1
@@ -286,6 +288,7 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
       art(tile,52,54,()=>window.VillageLamps?VillageLamps.show(26,23,1,i,data):lantern(26,24,1.1,colors[i],true))
       el('small',tile,prize(i))
     }
+    window.VillageParty?.invite(card,data,'feast')
     const ok=button(T('Walk in the village','回到村莊散步'),()=>{dlg.close();paint()},card)
     ok.id='nightLeave'
     ok.focus({preventScroll:true})
