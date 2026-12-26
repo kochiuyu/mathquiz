@@ -54,12 +54,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "Volume describes occupied space.",
-            "體積表示佔據的空間。"
+            "Each cube fills a small part of the block. Together they measure all the space the block occupies, including its interior.",
+            "每個小正方體佔去一小部分空間，合起來就量出整個木塊所佔的空間，包括內部。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Imagine filling the block with tiny cubes. What would counting them tell you?",
+            "想像把小正方體填滿整個木塊。數出它們的數量可以知道甚麼？"
           ],
           "requiredReason": false,
           "figure": {
@@ -108,12 +108,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "Reshaping the same material keeps its volume.",
-            "相同材料只改形狀，體積不變。"
+            "Flattening makes the clay thinner but spreads it wider. With no clay added or lost and no air pockets, its volume stays the same.",
+            "壓扁後泥膠變薄，但攤得更開。泥膠沒有增減，也沒有空隙，體積不變。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Picture rolling the clay back into its original shape. Would you need extra clay?",
+            "想像把泥膠搓回原狀，需要多加泥膠嗎？"
           ],
           "requiredReason": false,
           "figure": {
@@ -178,12 +178,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "We measure the space occupied, not weight or one length.",
-            "量度的是佔據的空間，不是重量或一條棱的長度。"
+            "A ruler along one edge gives length. A balance compares mass. Counting equal cubes measures the space occupied, which is volume.",
+            "用尺量一條棱得出長度，天平可比較質量。數出填滿木塊的單位正方體，量得所佔的空間，就是體積。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Would you use a balance, a ruler along one edge, or cubes to fill the block?",
+            "想想應該用天平、用尺量一條棱，還是用小正方體填滿木塊？"
           ],
           "requiredReason": false,
           "figure": {
@@ -225,12 +225,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The wooden block is a three-dimensional object.",
-            "木塊是立體物件。"
+            "The block extends backwards as well as across and up. A drawn outline marks a flat boundary and has no depth of its own.",
+            "木塊除了有長和高，還向後伸展。圖上的輪廓只標出平面邊界，本身沒有厚度。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Imagine picking up the block and turning it. What would you see behind its front face?",
+            "想像拿起木塊轉一轉。正面後方還有甚麼？"
           ],
           "requiredReason": false,
           "figure": {
@@ -272,12 +272,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "Turning a solid does not change its volume.",
-            "轉動立體不改變體積。"
+            "Turning swaps which dimension looks vertical. The same cubes still fill the block, so both volumes are equal.",
+            "轉動後，朝上的方向改變了。填滿木塊所需的單位正方體數目不變，所以體積相等。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Turn a book onto its side. What happens to the material inside it?",
+            "把書側放，書裏面的材料有甚麼改變？"
           ],
           "requiredReason": false,
           "figure": {
@@ -335,12 +335,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A flat face has area. The whole solid has volume.",
-            "平面有面積，整個立體有體積。"
+            "The paint covers one flat face. Count unit squares on that face to find its area. Cubes would measure the whole block.",
+            "只在一個平面上塗色。用單位正方形鋪滿這個面就可量出面積。量整個木塊的體積才用正方體。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Would a single layer of square stickers cover the painted part?",
+            "用一層正方形貼紙能蓋滿塗色部分嗎？"
           ],
           "requiredReason": false,
           "figure": {
@@ -382,12 +382,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "Hidden cubes occupy space too.",
-            "看不見的方塊也佔據空間。"
+            "A 3 × 3 × 3 block has 3 layers of 9 cubes. The centre cube takes up space too, so all 27 cubes count.",
+            "3 × 3 × 3的方塊有3層，每層9個。正中央的一個也佔空間，所以27個都要計算。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Imagine lifting off the top layer. What becomes visible?",
+            "想像揭開最上層，會看見甚麼？"
           ],
           "requiredReason": false,
           "figure": {
@@ -429,12 +429,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "All eight cubes are still present.",
-            "八個方塊仍然全部存在。"
+            "Each arrangement uses 8 equal cubes. Their positions change, but their combined volume is still 8 cube units.",
+            "兩種排法都用8個相同的方塊。位置改變了，總體積仍是8個方塊的體積。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Compare one layer of eight cubes with two layers of four.",
+            "比較排成一層的8個方塊和排成兩層、每層4個的方塊。"
           ],
           "requiredReason": false,
           "figure": {
@@ -492,12 +492,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "All three dimensions affect occupied space.",
-            "三個方向的長度都影響佔據的空間。"
+            "A tower of 4 single cubes is taller than a single 3 × 3 layer. Yet 4 is less than 9, so height alone cannot decide volume.",
+            "把4個方塊直疊，比只有一層的3 × 3平台高。但4小於9，可見單看高度不能判斷體積。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Compare a tall thin tower with a low wide platform. Count each layer.",
+            "比較幼高的塔和矮闊的平台。試數一數每層的方塊。"
           ],
           "requiredReason": true,
           "figure": {
@@ -553,12 +553,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "Cutting does not add or remove material.",
-            "切開不會增加或減少材料。"
+            "Every piece fills its original place. The number of pieces changes, but their volumes add up to the original volume.",
+            "每件都能填回原位。件數改變了，但各件的體積之和仍等於原來的體積。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Fit the pieces back together. What would fill the original cube?",
+            "把各件拼回去，甚麼可以剛好填滿原來的正方體？"
           ],
           "requiredReason": true,
           "figure": {
@@ -600,12 +600,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "Keep the two ideas separate; no capacity conversion is needed here.",
-            "兩個概念要分清，這裏不需換算容量。"
+            "The glass itself occupies space and has volume. The amount the jar can hold depends on the space inside its walls. That is its capacity.",
+            "玻璃本身佔有空間，有體積。瓶能盛多少水，取決於瓶內的空間，這就是它的容量。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Picture a thick glass jar. Which space can you fill with water?",
+            "想像一個厚玻璃瓶。哪部分可以注滿水？"
           ],
           "requiredReason": true,
           "rule": "capacity",
@@ -664,12 +664,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "A uses 8 equal cubes; B uses 27. Include hidden cubes.",
-            "A有8個相同的小方塊，B有27個。包括看不見的方塊。"
+            "A = 2 × 2 × 2 = 8 cm³, B = 3 × 3 × 3 = 27 cm³. B occupies more space.",
+            "A = 2 × 2 × 2 = 8 cm³, B = 3 × 3 × 3 = 27 cm³.B體積較大。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Compare a layer of 2 × 2 in A with 3 × 3 in B. How many layers does each have?",
+            "A每層有2 × 2個，B每層有3 × 3個。各有多少層？"
           ],
           "requiredReason": false,
           "figure": {
@@ -732,12 +732,12 @@
           ],
           "answer": "2",
           "feedback": [
-            "A uses 8 equal cubes; B uses 8. Include hidden cubes.",
-            "A有8個相同的小方塊，B有8個。包括看不見的方塊。"
+            "A = 4 × 2 × 1 = 8 cm³, B = 2 × 2 × 2 = 8 cm³. The volumes are equal.",
+            "A = 4 × 2 × 1 = 8 cm³, B = 2 × 2 × 2 = 8 cm³.兩者體積相等。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Compare a layer of 4 × 2 in A with 2 × 2 in B. How many layers does each have?",
+            "A每層有4 × 2個，B每層有2 × 2個。各有多少層？"
           ],
           "requiredReason": false,
           "figure": {
@@ -802,12 +802,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A uses 12 equal cubes; B uses 1. Include hidden cubes.",
-            "A有12個相同的小方塊，B有1個。包括看不見的方塊。"
+            "A = 3 × 2 × 2 = 12 cm³, B = 1 × 1 × 1 = 1 cm³. A occupies more space.",
+            "A = 3 × 2 × 2 = 12 cm³, B = 1 × 1 × 1 = 1 cm³.A體積較大。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Compare a layer of 3 × 2 in A with 1 × 1 in B. How many layers does each have?",
+            "A每層有3 × 2個，B每層有1 × 1個。各有多少層？"
           ],
           "requiredReason": false,
           "figure": {
@@ -870,12 +870,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "A uses 4 equal cubes; B uses 12. Include hidden cubes.",
-            "A有4個相同的小方塊，B有12個。包括看不見的方塊。"
+            "A = 1 × 2 × 2 = 4 cm³, B = 2 × 2 × 3 = 12 cm³. B occupies more space.",
+            "A = 1 × 2 × 2 = 4 cm³, B = 2 × 2 × 3 = 12 cm³.B體積較大。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Compare a layer of 1 × 2 in A with 2 × 2 in B. How many layers does each have?",
+            "A每層有1 × 2個，B每層有2 × 2個。各有多少層？"
           ],
           "requiredReason": false,
           "figure": {
@@ -938,12 +938,12 @@
           ],
           "answer": "2",
           "feedback": [
-            "A uses 4 equal cubes; B uses 4. Include hidden cubes.",
-            "A有4個相同的小方塊，B有4個。包括看不見的方塊。"
+            "A = 4 × 1 × 1 = 4 cm³, B = 2 × 2 × 1 = 4 cm³. The volumes are equal.",
+            "A = 4 × 1 × 1 = 4 cm³, B = 2 × 2 × 1 = 4 cm³.兩者體積相等。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Compare a layer of 4 × 1 in A with 2 × 2 in B. How many layers does each have?",
+            "A每層有4 × 1個，B每層有2 × 2個。各有多少層？"
           ],
           "requiredReason": false,
           "figure": {
@@ -985,12 +985,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "6 − 5 = 1. The taller solid has fewer cubes.",
-            "6 − 5 = 1。較高的立體反而有較少方塊。"
+            "A: 1 × 1 × 5 = 5. B: 3 × 2 × 1 = 6. 6 − 5 = 1. The taller solid has fewer cubes.",
+            "A: 1 × 1 × 5 = 5. B: 3 × 2 × 1 = 6. 6 − 5 = 1。較高的立體反而有較少方塊。"
           ],
           "hint": [
-            "Count each solid in layers. Track what changes.",
-            "分層數出每個立體的方塊，再看看有甚麼改變。"
+            "Count B in rows and A in layers. Which total do you subtract?",
+            "按行數B，按層數A。要減去哪一個總數？"
           ],
           "requiredReason": false,
           "figure": {
@@ -1030,12 +1030,12 @@
           ],
           "answer": "4",
           "feedback": [
-            "A has 16 cubes and B has 12. The gap is 4.",
-            "A有16個，B有12個，相差4個。"
+            "A: 4 × 2 × 2 = 16. B: 2 × 3 × 2 = 12. A has 16 cubes and B has 12. The gap is 4.",
+            "A: 4 × 2 × 2 = 16. B: 2 × 3 × 2 = 12. A有16個，B有12個，相差4個。"
           ],
           "hint": [
-            "Count each solid in layers. Track what changes.",
-            "分層數出每個立體的方塊，再看看有甚麼改變。"
+            "Imagine filling the gap between the two totals with spare cubes.",
+            "想像用備用方塊補足兩個總數的差距。"
           ],
           "requiredReason": false,
           "figure": {
@@ -1075,12 +1075,12 @@
           ],
           "answer": "18",
           "feedback": [
-            "A has 9 cubes in one layer. B has 3 layers of 3. Together they need 18.",
-            "A有一層9個，B有3層，每層3個，共需18個。"
+            "A: 3 × 3 × 1 = 9. B: 3 × 1 × 3 = 9. A has 9 cubes in one layer. B has 3 layers of 3. Together they need 18.",
+            "A: 3 × 3 × 1 = 9. B: 3 × 1 × 3 = 9. A有一層9個，B有3層，每層3個，共需18個。"
           ],
           "hint": [
-            "Count each solid in layers. Track what changes.",
-            "分層數出每個立體的方塊，再看看有甚麼改變。"
+            "Can a cube in A also be used in B at the same time?",
+            "同一個方塊能同時放在A和B嗎？"
           ],
           "requiredReason": false,
           "figure": {
@@ -1122,12 +1122,12 @@
           ],
           "answer": "2",
           "feedback": [
-            "A has 8 and B has 12. Moving 2 gives 10 each. Each move closes the gap by 2.",
-            "A有8個，B有12個。每移1個，相差便少2個。移2個後各有10個。"
+            "A: 1 × 2 × 4 = 8. B: 4 × 3 × 1 = 12. A has 8 and B has 12. Moving 2 gives 10 each. Each move closes the gap by 2.",
+            "A: 1 × 2 × 4 = 8. B: 4 × 3 × 1 = 12. A有8個，B有12個。每移1個，相差便少2個。移2個後各有10個。"
           ],
           "hint": [
-            "Count each solid in layers. Track what changes.",
-            "分層數出每個立體的方塊，再看看有甚麼改變。"
+            "Move just one cube. What happens to each total and to the gap?",
+            "先移一個方塊，兩邊的數量和相差的數目各有甚麼變化？"
           ],
           "requiredReason": true,
           "figure": {
@@ -1171,12 +1171,12 @@
           ],
           "answer": "6",
           "feedback": [
-            "B grows from 16 to 24. A has 18, so the difference is 6.",
-            "B由16個增至24個。A有18個，相差6個。"
+            "A: 3 × 2 × 3 = 18. B: 4 × 2 × 2 = 16. B grows from 16 to 24. A has 18, so the difference is 6.",
+            "A: 3 × 2 × 3 = 18. B: 4 × 2 × 2 = 16. B由16個增至24個。A有18個，相差6個。"
           ],
           "hint": [
-            "Count each solid in layers. Track what changes.",
-            "分層數出每個立體的方塊，再看看有甚麼改變。"
+            "How many cubes cover the 4 × 2 base once? Update B before comparing.",
+            "鋪滿4 × 2的底面一層要多少個？先更新B的數量再比較。"
           ],
           "requiredReason": true,
           "figure": {
@@ -1220,12 +1220,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A has 4 layers of 6. B has 2 layers of 12. Both use 24 cubes.",
-            "A有4層，每層6個。B有2層，每層12個。兩者各用24個。"
+            "A: 2 × 3 × 4 = 24. B: 4 × 3 × 2 = 24. A has 4 layers of 6. B has 2 layers of 12. Both use 24 cubes.",
+            "A: 2 × 3 × 4 = 24. B: 4 × 3 × 2 = 24. A有4層，每層6個。B有2層，每層12個。兩者各用24個。"
           ],
           "hint": [
-            "Count each solid in layers. Track what changes.",
-            "分層數出每個立體的方塊，再看看有甚麼改變。"
+            "Compare both the number per layer and the number of layers.",
+            "每層的數量和層數都要比較。"
           ],
           "requiredReason": true,
           "figure": {
@@ -1312,12 +1312,12 @@
           ],
           "answer": "2",
           "feedback": [
-            "Volume uses a cubic unit, with three perpendicular edge lengths.",
-            "體積用立方單位，有三個互相垂直方向的長度。"
+            "The base covers 1 cm². Extend it upwards by 1 cm to mark 1 cm × 1 cm × 1 cm = 1 cm³.",
+            "底面面積是1 cm²。向上伸展1 cm，圍出的空間是1 cm × 1 cm × 1 cm = 1 cm³。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Picture one edge of length 1 cm. Trace the other two directions from the same corner. How many lengths are multiplied?",
+            "從同一頂點沿三個方向摸一摸，每條棱長1 cm。要把多少個長度相乘？"
           ],
           "requiredReason": false,
           "figure": {
@@ -1354,12 +1354,12 @@
             "grid": true
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 4 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：4 cm³。"
+            "Each layer has 2 rows of 2 cubes, including any hidden ones. That gives 2 × 2 = 4 cubes per layer. The volume is 4 × 1 = 4 cm³.",
+            "每層有2行，每行2個，看不見的也要數。每層有2 × 2 = 4個，體積是4 × 1 = 4 cm³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Trace a row of 2 cubes. How many rows cover the base? Check whether another layer sits above it.",
+            "沿一行數出2個方塊。底面共有多少行？上面還有另一層嗎？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -1372,7 +1372,7 @@
         {
           "type": "choice",
           "prompt": [
-            "Which unit measures the space inside a cm-unit cube?",
+            "Which unit measures the volume of a cube with edges of 1 cm?",
             "邊長1厘米的正方體內的空間，用哪個單位表示？"
           ],
           "options": [
@@ -1400,12 +1400,12 @@
           ],
           "answer": "2",
           "feedback": [
-            "Volume uses a cubic unit, with three perpendicular edge lengths.",
-            "體積用立方單位，有三個互相垂直方向的長度。"
+            "The base covers 1 cm². Extend it upwards by 1 cm to mark 1 cm × 1 cm × 1 cm = 1 cm³.",
+            "底面面積是1 cm²。向上伸展1 cm，圍出的空間是1 cm × 1 cm × 1 cm = 1 cm³。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Picture one edge of length 1 cm. Trace the other two directions from the same corner. How many lengths are multiplied?",
+            "從同一頂點沿三個方向摸一摸，每條棱長1 cm。要把多少個長度相乘？"
           ],
           "requiredReason": false,
           "figure": {
@@ -1442,12 +1442,12 @@
             "grid": true
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 3 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：3 cm³。"
+            "Each layer has one row of 3 cubes, including any hidden ones. That gives 3 × 1 = 3 cubes per layer. The volume is 3 × 1 = 3 cm³.",
+            "每層有1行，每行3個，看不見的也要數。每層有3 × 1 = 3個，體積是3 × 1 = 3 cm³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Trace a row of 3 cubes. How many rows cover the base? Check whether another layer sits above it.",
+            "沿一行數出3個方塊。底面共有多少行？上面還有另一層嗎？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -1474,12 +1474,12 @@
             "grid": true
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 6 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：6 cm³。"
+            "Each layer has 3 rows of 2 cubes, including any hidden ones. That gives 2 × 3 = 6 cubes per layer. The volume is 6 × 1 = 6 cm³.",
+            "每層有3行，每行2個，看不見的也要數。每層有2 × 3 = 6個，體積是6 × 1 = 6 cm³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Trace a row of 2 cubes. How many rows cover the base? Check whether another layer sits above it.",
+            "沿一行數出2個方塊。底面共有多少行？上面還有另一層嗎？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -1508,12 +1508,12 @@
             "grid": true
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 8 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：8 cm³。"
+            "Each layer has 2 rows of 2 cubes, including any hidden ones. That gives 2 × 2 = 4 cubes per layer. The volume is 4 × 2 = 8 cm³.",
+            "每層有2行，每行2個，看不見的也要數。每層有2 × 2 = 4個，體積是4 × 2 = 8 cm³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Picture a layer 1 cm thick on the 2 × 2 base. How many such layers fill the block?",
+            "在2 × 2的底面上想像一層厚1 cm的方塊。要多少層才填滿？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -1540,12 +1540,12 @@
             "grid": true
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 12 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：12 cm³。"
+            "Each layer has 2 rows of 3 cubes, including any hidden ones. That gives 3 × 2 = 6 cubes per layer. The volume is 6 × 2 = 12 cm³.",
+            "每層有2行，每行3個，看不見的也要數。每層有3 × 2 = 6個，體積是6 × 2 = 12 cm³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Picture a layer 1 cm thick on the 3 × 2 base. How many such layers fill the block?",
+            "在3 × 2的底面上想像一層厚1 cm的方塊。要多少層才填滿？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -1584,12 +1584,12 @@
           ],
           "answer": "2",
           "feedback": [
-            "Volume uses a cubic unit, with three perpendicular edge lengths.",
-            "體積用立方單位，有三個互相垂直方向的長度。"
+            "The base covers 1 cm². Extend it upwards by 1 cm to mark 1 cm × 1 cm × 1 cm = 1 cm³.",
+            "底面面積是1 cm²。向上伸展1 cm，圍出的空間是1 cm × 1 cm × 1 cm = 1 cm³。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Picture one edge of length 1 cm. Trace the other two directions from the same corner. How many lengths are multiplied?",
+            "從同一頂點沿三個方向摸一摸，每條棱長1 cm。要把多少個長度相乘？"
           ],
           "requiredReason": false,
           "figure": {
@@ -1628,12 +1628,12 @@
             "grid": true
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 16 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：16 cm³。"
+            "Each layer has 2 rows of 4 cubes, including any hidden ones. That gives 4 × 2 = 8 cubes per layer. The volume is 8 × 2 = 16 cm³.",
+            "每層有2行，每行4個，看不見的也要數。每層有4 × 2 = 8個，體積是8 × 2 = 16 cm³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Picture a layer 1 cm thick on the 4 × 2 base. How many such layers fill the block?",
+            "在4 × 2的底面上想像一層厚1 cm的方塊。要多少層才填滿？"
           ],
           "requiredReason": true,
           "estimate": false,
@@ -1680,12 +1680,12 @@
             "unit": "cm"
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 8 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：8 cm³。"
+            "3 × 2 × 1 = 6 cm³. 1 × 2 × 1 = 2 cm³. Add the separate parts: 6 + 2 = 8 cm³. Check from the bottom up: 6 + 2 = 8 unit cubes.",
+            "3 × 2 × 1 = 6 cm³。 1 × 2 × 1 = 2 cm³。把兩部分相加：6 + 2 = 8 cm³。從下而上逐層驗算：6 + 2 = 8個單位正方體。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Find the join between the two blocks. Count the 3 × 2 × 1 block first. Which cubes have you still to count?",
+            "找出兩個方塊的接合處。先數3 × 2 × 1的部分，還有哪些方塊未數？"
           ],
           "requiredReason": true,
           "estimate": false,
@@ -1712,12 +1712,12 @@
             "grid": true
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 18 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：18 cm³。"
+            "Each layer has 3 rows of 3 cubes, including any hidden ones. That gives 3 × 3 = 9 cubes per layer. The volume is 9 × 2 = 18 cm³.",
+            "每層有3行，每行3個，看不見的也要數。每層有3 × 3 = 9個，體積是9 × 2 = 18 cm³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Picture a layer 1 cm thick on the 3 × 3 base. How many such layers fill the block?",
+            "在3 × 3的底面上想像一層厚1 cm的方塊。要多少層才填滿？"
           ],
           "requiredReason": true,
           "estimate": false,
@@ -1764,12 +1764,12 @@
             "grid": true
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 12 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：12 cm³。"
+            "Each layer has 2 rows of 3 cubes, including any hidden ones. That gives 3 × 2 = 6 cubes per layer. The volume is 6 × 2 = 12 cm³.",
+            "每層有2行，每行3個，看不見的也要數。每層有3 × 2 = 6個，體積是6 × 2 = 12 cm³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Picture a layer 1 cm thick on the 3 × 2 base. How many such layers fill the block?",
+            "在3 × 2的底面上想像一層厚1 cm的方塊。要多少層才填滿？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -1816,12 +1816,12 @@
             "unit": "cm"
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 10 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：10 cm³。"
+            "3 × 2 × 1 = 6 cm³. 2 × 2 × 1 = 4 cm³. Add the separate parts: 6 + 4 = 10 cm³. Check from the bottom up: 6 + 4 = 10 unit cubes.",
+            "3 × 2 × 1 = 6 cm³。 2 × 2 × 1 = 4 cm³。把兩部分相加：6 + 4 = 10 cm³。從下而上逐層驗算：6 + 4 = 10個單位正方體。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Find the join between the two blocks. Count the 3 × 2 × 1 block first. Which cubes have you still to count?",
+            "找出兩個方塊的接合處。先數3 × 2 × 1的部分，還有哪些方塊未數？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -1850,12 +1850,12 @@
             "grid": true
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 16 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：16 cm³。"
+            "Each layer has 2 rows of 4 cubes, including any hidden ones. That gives 4 × 2 = 8 cubes per layer. The volume is 8 × 2 = 16 cm³.",
+            "每層有2行，每行4個，看不見的也要數。每層有4 × 2 = 8個，體積是8 × 2 = 16 cm³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Picture a layer 1 cm thick on the 4 × 2 base. How many such layers fill the block?",
+            "在4 × 2的底面上想像一層厚1 cm的方塊。要多少層才填滿？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -1882,12 +1882,12 @@
             "grid": true
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 18 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：18 cm³。"
+            "Each layer has 3 rows of 2 cubes, including any hidden ones. That gives 2 × 3 = 6 cubes per layer. The volume is 6 × 3 = 18 cm³.",
+            "每層有3行，每行2個，看不見的也要數。每層有2 × 3 = 6個，體積是6 × 3 = 18 cm³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Picture a layer 1 cm thick on the 2 × 3 base. How many such layers fill the block?",
+            "在2 × 3的底面上想像一層厚1 cm的方塊。要多少層才填滿？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -1914,12 +1914,12 @@
             "grid": true
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 18 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：18 cm³。"
+            "Each layer has 3 rows of 3 cubes, including any hidden ones. That gives 3 × 3 = 9 cubes per layer. The volume is 9 × 2 = 18 cm³.",
+            "每層有3行，每行3個，看不見的也要數。每層有3 × 3 = 9個，體積是9 × 2 = 18 cm³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Picture a layer 1 cm thick on the 3 × 3 base. How many such layers fill the block?",
+            "在3 × 3的底面上想像一層厚1 cm的方塊。要多少層才填滿？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -1948,12 +1948,12 @@
             "grid": true
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 36 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：36 cm³。"
+            "Each layer has 3 rows of 4 cubes, including any hidden ones. That gives 4 × 3 = 12 cubes per layer. The volume is 12 × 3 = 36 cm³.",
+            "每層有3行，每行4個，看不見的也要數。每層有4 × 3 = 12個，體積是12 × 3 = 36 cm³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Picture a layer 1 cm thick on the 4 × 3 base. How many such layers fill the block?",
+            "在4 × 3的底面上想像一層厚1 cm的方塊。要多少層才填滿？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -2000,12 +2000,12 @@
             "unit": "cm"
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 16 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：16 cm³。"
+            "4 × 2 × 1 = 8 cm³. 2 × 2 × 2 = 8 cm³. Add the separate parts: 8 + 8 = 16 cm³. Check from the bottom up: 8 + 4 + 4 = 16 unit cubes.",
+            "4 × 2 × 1 = 8 cm³。 2 × 2 × 2 = 8 cm³。把兩部分相加：8 + 8 = 16 cm³。從下而上逐層驗算：8 + 4 + 4 = 16個單位正方體。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Find the join between the two blocks. Count the 4 × 2 × 1 block first. Which cubes have you still to count?",
+            "找出兩個方塊的接合處。先數4 × 2 × 1的部分，還有哪些方塊未數？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -2032,12 +2032,12 @@
             "grid": true
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 24 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：24 cm³。"
+            "Each layer has 2 rows of 3 cubes, including any hidden ones. That gives 3 × 2 = 6 cubes per layer. The volume is 6 × 4 = 24 cm³.",
+            "每層有2行，每行3個，看不見的也要數。每層有3 × 2 = 6個，體積是6 × 4 = 24 cm³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Picture a layer 1 cm thick on the 3 × 2 base. How many such layers fill the block?",
+            "在3 × 2的底面上想像一層厚1 cm的方塊。要多少層才填滿？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -2075,12 +2075,12 @@
             "unit": "cm"
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 30 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：30 cm³。"
+            "4 × 3 × 3 = 36 cm³. 2 × 3 × 1 = 6 cm³. Subtract the missing part: 36 − 6 = 30 cm³. Check from the bottom up: 12 + 12 + 6 = 30 unit cubes.",
+            "4 × 3 × 3 = 36 cm³。 2 × 3 × 1 = 6 cm³。減去缺角：36 − 6 = 30 cm³。從下而上逐層驗算：12 + 12 + 6 = 30個單位正方體。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Imagine replacing the missing 2 × 3 × 1 corner. Which dimensions belong to the complete cuboid?",
+            "想像補回2 × 3 × 1的缺角。完整長方體的長、闊、高各是多少？"
           ],
           "requiredReason": true,
           "estimate": false,
@@ -2127,12 +2127,12 @@
             "unit": "cm"
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 17 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：17 cm³。"
+            "3 × 3 × 1 = 9 cm³. 2 × 2 × 2 = 8 cm³. Add the separate parts: 9 + 8 = 17 cm³. Check from the bottom up: 9 + 4 + 4 = 17 unit cubes.",
+            "3 × 3 × 1 = 9 cm³。 2 × 2 × 2 = 8 cm³。把兩部分相加：9 + 8 = 17 cm³。從下而上逐層驗算：9 + 4 + 4 = 17個單位正方體。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Find the join between the two blocks. Count the 3 × 3 × 1 block first. Which cubes have you still to count?",
+            "找出兩個方塊的接合處。先數3 × 3 × 1的部分，還有哪些方塊未數？"
           ],
           "requiredReason": true,
           "estimate": false,
@@ -2159,12 +2159,12 @@
             "grid": true
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 18 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：18 cm³。"
+            "Each layer has 3 rows of 3 cubes, including any hidden ones. That gives 3 × 3 = 9 cubes per layer. The volume is 9 × 2 = 18 cm³.",
+            "每層有3行，每行3個，看不見的也要數。每層有3 × 3 = 9個，體積是9 × 2 = 18 cm³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Before counting, compare one layer with the 12 cm³ example. Record an estimate for the whole stack.",
+            "數之前，先把一層與12 cm³的例子比較，記下整疊的估計體積。"
           ],
           "requiredReason": true,
           "estimate": true,
@@ -2223,12 +2223,12 @@
           ],
           "answer": "2",
           "feedback": [
-            "Volume uses a cubic unit, with three perpendicular edge lengths.",
-            "體積用立方單位，有三個互相垂直方向的長度。"
+            "The base covers 1 m². Extend it upwards by 1 m to mark 1 m × 1 m × 1 m = 1 m³.",
+            "底面面積是1 m²。向上伸展1 m，圍出的空間是1 m × 1 m × 1 m = 1 m³。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Picture one edge of length 1 m. Trace the other two directions from the same corner. How many lengths are multiplied?",
+            "從同一頂點沿三個方向摸一摸，每條棱長1 m。要把多少個長度相乘？"
           ],
           "requiredReason": false,
           "figure": {
@@ -2277,12 +2277,12 @@
           ],
           "answer": "2",
           "feedback": [
-            "It marks 1 m³ of space. The thin rods themselves do not fill that volume.",
-            "框內標出1 m³的空間，幼杆本身沒有填滿這個體積。"
+            "The base covers 1 m². Extend it upwards by 1 m to mark 1 m × 1 m × 1 m = 1 m³.",
+            "底面面積是1 m²。向上伸展1 m，圍出的空間是1 m × 1 m × 1 m = 1 m³。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Picture one edge of length 1 m. Trace the other two directions from the same corner. How many lengths are multiplied?",
+            "從同一頂點沿三個方向摸一摸，每條棱長1 m。要把多少個長度相乘？"
           ],
           "requiredReason": false,
           "figure": {
@@ -2306,7 +2306,7 @@
         {
           "type": "choice",
           "prompt": [
-            "Which unit measures the space inside a m-unit cube?",
+            "Which unit measures the volume of a cube with edges of 1 m?",
             "邊長1米的正方體內的空間，用哪個單位表示？"
           ],
           "options": [
@@ -2334,12 +2334,12 @@
           ],
           "answer": "2",
           "feedback": [
-            "Volume uses a cubic unit, with three perpendicular edge lengths.",
-            "體積用立方單位，有三個互相垂直方向的長度。"
+            "The base covers 1 m². Extend it upwards by 1 m to mark 1 m × 1 m × 1 m = 1 m³.",
+            "底面面積是1 m²。向上伸展1 m，圍出的空間是1 m × 1 m × 1 m = 1 m³。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Picture one edge of length 1 m. Trace the other two directions from the same corner. How many lengths are multiplied?",
+            "從同一頂點沿三個方向摸一摸，每條棱長1 m。要把多少個長度相乘？"
           ],
           "requiredReason": false,
           "figure": {
@@ -2376,12 +2376,12 @@
             "grid": true
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 2 m³.",
-            "每個單位方塊只數一次，包括看不見的方塊：2 m³。"
+            "Each layer has one row of 2 cubes, including any hidden ones. That gives 2 × 1 = 2 cubes per layer. The volume is 2 × 1 = 2 m³.",
+            "每層有1行，每行2個，看不見的也要數。每層有2 × 1 = 2個，體積是2 × 1 = 2 m³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Trace a row of 2 cubes. How many rows cover the base? Check whether another layer sits above it.",
+            "沿一行數出2個方塊。底面共有多少行？上面還有另一層嗎？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -2413,12 +2413,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "Cubic metres suit large occupied spaces.",
-            "立方米適合表示較大的立體空間。"
+            "A centimetre measures length. For a large solid, count the space in cubes with 1 m edges. Each represents 1 m³.",
+            "厘米量度長度。量大型立體的體積可用棱長1米的正方體，每個代表1 m³。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Would you measure the entire stage block with a line or by packing it with equal cubes?",
+            "量整個舞台方塊時，應量一條線，還是用相同的正方體填滿它？"
           ],
           "requiredReason": false,
           "figure": {
@@ -2457,12 +2457,12 @@
             "grid": true
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 4 m³.",
-            "每個單位方塊只數一次，包括看不見的方塊：4 m³。"
+            "Each layer has 2 rows of 2 cubes, including any hidden ones. That gives 2 × 2 = 4 cubes per layer. The volume is 4 × 1 = 4 m³.",
+            "每層有2行，每行2個，看不見的也要數。每層有2 × 2 = 4個，體積是4 × 1 = 4 m³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Trace a row of 2 cubes. How many rows cover the base? Check whether another layer sits above it.",
+            "沿一行數出2個方塊。底面共有多少行？上面還有另一層嗎？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -2489,12 +2489,12 @@
             "grid": true
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 6 m³.",
-            "每個單位方塊只數一次，包括看不見的方塊：6 m³。"
+            "Each layer has one row of 3 cubes, including any hidden ones. That gives 3 × 1 = 3 cubes per layer. The volume is 3 × 2 = 6 m³.",
+            "每層有1行，每行3個，看不見的也要數。每層有3 × 1 = 3個，體積是3 × 2 = 6 m³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Picture a layer 1 m thick on the 3 × 1 base. How many such layers fill the block?",
+            "在3 × 1的底面上想像一層厚1 m的方塊。要多少層才填滿？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -2533,12 +2533,12 @@
           ],
           "answer": "2",
           "feedback": [
-            "Volume uses a cubic unit, with three perpendicular edge lengths.",
-            "體積用立方單位，有三個互相垂直方向的長度。"
+            "The base covers 1 m². Extend it upwards by 1 m to mark 1 m × 1 m × 1 m = 1 m³.",
+            "底面面積是1 m²。向上伸展1 m，圍出的空間是1 m × 1 m × 1 m = 1 m³。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Picture one edge of length 1 m. Trace the other two directions from the same corner. How many lengths are multiplied?",
+            "從同一頂點沿三個方向摸一摸，每條棱長1 m。要把多少個長度相乘？"
           ],
           "requiredReason": false,
           "figure": {
@@ -2577,12 +2577,12 @@
             "grid": true
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 12 m³.",
-            "每個單位方塊只數一次，包括看不見的方塊：12 m³。"
+            "Each layer has 2 rows of 3 cubes, including any hidden ones. That gives 3 × 2 = 6 cubes per layer. The volume is 6 × 2 = 12 m³.",
+            "每層有2行，每行3個，看不見的也要數。每層有3 × 2 = 6個，體積是6 × 2 = 12 m³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Picture a layer 1 m thick on the 3 × 2 base. How many such layers fill the block?",
+            "在3 × 2的底面上想像一層厚1 m的方塊。要多少層才填滿？"
           ],
           "requiredReason": true,
           "estimate": false,
@@ -2614,12 +2614,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "A reference frame marks a cubic metre; it is not a filled cube.",
-            "參考框架標示一立方米，它不是填滿的正方體。"
+            "The rods mark the edges of a 1 m³ region. Air fills most of it, so the rods themselves occupy less than 1 m³.",
+            "幼杆圍出1 m³的空間。大部分是空氣，所以幼杆本身所佔的體積小於1 m³。"
           ],
           "hint": [
-            "Use the same unit. Think about the space occupied.",
-            "用相同單位，想一想佔據的空間。"
+            "Could you put a ball between the rods? What occupies that part now?",
+            "杆與杆之間能放進一個球嗎？現在那部分是甚麼？"
           ],
           "requiredReason": true,
           "figure": {
@@ -2657,12 +2657,12 @@
             "grid": true
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 24 m³.",
-            "每個單位方塊只數一次，包括看不見的方塊：24 m³。"
+            "Each layer has 3 rows of 4 cubes, including any hidden ones. That gives 4 × 3 = 12 cubes per layer. The volume is 12 × 2 = 24 m³.",
+            "每層有3行，每行4個，看不見的也要數。每層有4 × 3 = 12個，體積是12 × 2 = 24 m³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Picture a layer 1 m thick on the 4 × 3 base. How many such layers fill the block?",
+            "在4 × 3的底面上想像一層厚1 m的方塊。要多少層才填滿？"
           ],
           "requiredReason": true,
           "estimate": false,
@@ -2713,12 +2713,12 @@
             "grid": false
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 27 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：27 cm³。"
+            "Each layer has 3 rows of 3 cubes, including any hidden ones. That gives 3 × 3 = 9 cubes per layer. The volume is 9 × 3 = 27 cm³.",
+            "每層有3行，每行3個，看不見的也要數。每層有3 × 3 = 9個，體積是9 × 3 = 27 cm³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Picture a layer 1 cm thick on the 3 × 3 base. How many such layers fill the block?",
+            "在3 × 3的底面上想像一層厚1 cm的方塊。要多少層才填滿？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -2745,12 +2745,12 @@
             "grid": false
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 24 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：24 cm³。"
+            "Each layer has 3 rows of 4 cubes, including any hidden ones. That gives 4 × 3 = 12 cubes per layer. The volume is 12 × 2 = 24 cm³.",
+            "每層有3行，每行4個，看不見的也要數。每層有4 × 3 = 12個，體積是12 × 2 = 24 cm³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Picture a layer 1 cm thick on the 4 × 3 base. How many such layers fill the block?",
+            "在4 × 3的底面上想像一層厚1 cm的方塊。要多少層才填滿？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -2779,12 +2779,12 @@
             "grid": false
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 8 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：8 cm³。"
+            "Each layer has 2 rows of 2 cubes, including any hidden ones. That gives 2 × 2 = 4 cubes per layer. The volume is 4 × 2 = 8 cm³.",
+            "每層有2行，每行2個，看不見的也要數。每層有2 × 2 = 4個，體積是4 × 2 = 8 cm³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Picture a layer 1 cm thick on the 2 × 2 base. How many such layers fill the block?",
+            "在2 × 2的底面上想像一層厚1 cm的方塊。要多少層才填滿？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -2811,12 +2811,12 @@
             "grid": false
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 30 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：30 cm³。"
+            "Each layer has 2 rows of 5 cubes, including any hidden ones. That gives 5 × 2 = 10 cubes per layer. The volume is 10 × 3 = 30 cm³.",
+            "每層有2行，每行5個，看不見的也要數。每層有5 × 2 = 10個，體積是10 × 3 = 30 cm³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Picture a layer 1 cm thick on the 5 × 2 base. How many such layers fill the block?",
+            "在5 × 2的底面上想像一層厚1 cm的方塊。要多少層才填滿？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -2843,12 +2843,12 @@
             "grid": false
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 64 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：64 cm³。"
+            "Each layer has 4 rows of 4 cubes, including any hidden ones. That gives 4 × 4 = 16 cubes per layer. The volume is 16 × 4 = 64 cm³.",
+            "每層有4行，每行4個，看不見的也要數。每層有4 × 4 = 16個，體積是16 × 4 = 64 cm³。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Picture a layer 1 cm thick on the 4 × 4 base. How many such layers fill the block?",
+            "在4 × 4的底面上想像一層厚1 cm的方塊。要多少層才填滿？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -2876,12 +2876,12 @@
             "grid": false
           },
           "feedback": [
-            "One layer has 3 rows of 6 cubes. The height counts layers.",
-            "一層有3行，每行6個。高度表示層數。"
+            "One row holds 6 cubes. Three rows fill one layer, so 6 × 3 = 18 cubes. Multiplying by 4 would count the entire block.",
+            "一行有6個，3行鋪滿一層，共6 × 3 = 18個。再乘4便會算出整個長方體的數量。"
           ],
           "hint": [
-            "Sketch one layer. How many layers do you need?",
-            "畫出一層，想想需要多少層。"
+            "Look down at the base. Does the height of the whole block matter for one layer?",
+            "從上面看底面。只數一層時，整個方塊的高度有用嗎？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -2907,12 +2907,12 @@
             "grid": false
           },
           "feedback": [
-            "Each block occupies 7 × 5 × 2 = 70 cm³. The blocks do not overlap.",
-            "每個長方體的體積是7 × 5 × 2 = 70立方厘米。兩個沒有重疊，共140立方厘米。"
+            "Each block occupies 7 × 5 × 2 = 70 cm³. The faces touch without overlap, so 70 + 70 = 140 cm³.",
+            "每個方塊的體積是7 × 5 × 2 = 70 cm³。兩個面緊貼，方塊沒有重疊，所以共70 + 70 = 140 cm³。"
           ],
           "hint": [
-            "Sketch one layer. How many layers do you need?",
-            "畫出一層，想想需要多少層。"
+            "The drawing shows one block. Sketch its twin. Do the blocks share any cubes?",
+            "圖中只有一個方塊。畫出另一個相同的方塊，它們有沒有共用任何小正方體？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -2943,8 +2943,8 @@
             "餘下4層，每層25立方厘米。5 × 5 × 4 = 100。"
           ],
           "hint": [
-            "Sketch one layer. How many layers do you need?",
-            "畫出一層，想想需要多少層。"
+            "Which dimension changes when the top layer comes off?",
+            "拿走最上層，長、闊、高中哪一項會改變？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -2977,8 +2977,8 @@
             "體積是8 × 6 × 4 = 192立方厘米。每層有32個方塊，192 ÷ 32 = 6層，所以高6厘米。"
           ],
           "hint": [
-            "Sketch one layer. How many layers do you need?",
-            "畫出一層，想想需要多少層。"
+            "Keep the total cube count. How many cubes fit in each new 8 by 4 layer?",
+            "保持方塊總數不變。新的一層排成8行，每行4個，可放多少個？"
           ],
           "requiredReason": true,
           "estimate": false,
@@ -3013,8 +3013,8 @@
             "18 × 2 × 3 = 108。長加倍而闊減半，底面面積不變。"
           ],
           "hint": [
-            "Sketch one layer. How many layers do you need?",
-            "畫出一層，想想需要多少層。"
+            "Compare the old and new base areas before using the height.",
+            "先比較改動前後的底面面積，再考慮高度。"
           ],
           "requiredReason": true,
           "estimate": false,
@@ -3045,12 +3045,12 @@
             "grid": false
           },
           "feedback": [
-            "Each layer holds 4 times as many cubes and there are twice as many layers. 4 × 2 = 8.",
-            "每層的方塊數變成4倍，層數變成2倍。4 × 2 = 8。"
+            "Double the length to fit two original cubes in a row. Double the width to make two rows, then double the height to make two layers. That gives 2 × 2 × 2 = 8 times the original volume.",
+            "長加倍，一行可放2個原來的正方體。闊加倍，可放2行。高再加倍，可放2層。因此新體積是原來的2 × 2 × 2 = 8倍。"
           ],
           "hint": [
-            "Sketch one layer. How many layers do you need?",
-            "畫出一層，想想需要多少層。"
+            "Imagine doubling one edge at a time. How many directions change?",
+            "想像逐一把長、闊、高加倍。共有多少個方向改變？"
           ],
           "requiredReason": true,
           "estimate": false,
@@ -3121,12 +3121,12 @@
             "unit": "cm"
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 24 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：24 cm³。"
+            "4 × 3 × 1 = 12 cm³. 2 × 3 × 2 = 12 cm³. Add the separate parts: 12 + 12 = 24 cm³. Check from the bottom up: 12 + 6 + 6 = 24 unit cubes.",
+            "4 × 3 × 1 = 12 cm³。 2 × 3 × 2 = 12 cm³。把兩部分相加：12 + 12 = 24 cm³。從下而上逐層驗算：12 + 6 + 6 = 24個單位正方體。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Find the join between the two blocks. Count the 4 × 3 × 1 block first. Which cubes have you still to count?",
+            "找出兩個方塊的接合處。先數4 × 3 × 1的部分，還有哪些方塊未數？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -3162,12 +3162,12 @@
             "unit": "cm"
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 33 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：33 cm³。"
+            "5 × 3 × 3 = 45 cm³. 2 × 3 × 2 = 12 cm³. Subtract the missing part: 45 − 12 = 33 cm³. Check from the bottom up: 15 + 9 + 9 = 33 unit cubes.",
+            "5 × 3 × 3 = 45 cm³。 2 × 3 × 2 = 12 cm³。減去缺角：45 − 12 = 33 cm³。從下而上逐層驗算：15 + 9 + 9 = 33個單位正方體。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Imagine replacing the missing 2 × 3 × 2 corner. Which dimensions belong to the complete cuboid?",
+            "想像補回2 × 3 × 2的缺角。完整長方體的長、闊、高各是多少？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -3216,12 +3216,12 @@
             "unit": "cm"
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 10 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：10 cm³。"
+            "3 × 2 × 1 = 6 cm³. 1 × 2 × 2 = 4 cm³. Add the separate parts: 6 + 4 = 10 cm³. Check from the bottom up: 6 + 2 + 2 = 10 unit cubes.",
+            "3 × 2 × 1 = 6 cm³。 1 × 2 × 2 = 4 cm³。把兩部分相加：6 + 4 = 10 cm³。從下而上逐層驗算：6 + 2 + 2 = 10個單位正方體。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Find the join between the two blocks. Count the 3 × 2 × 1 block first. Which cubes have you still to count?",
+            "找出兩個方塊的接合處。先數3 × 2 × 1的部分，還有哪些方塊未數？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -3268,12 +3268,12 @@
             "unit": "cm"
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 20 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：20 cm³。"
+            "4 × 2 × 2 = 16 cm³. 2 × 2 × 1 = 4 cm³. Add the separate parts: 16 + 4 = 20 cm³. Check from the bottom up: 12 + 8 = 20 unit cubes.",
+            "4 × 2 × 2 = 16 cm³。 2 × 2 × 1 = 4 cm³。把兩部分相加：16 + 4 = 20 cm³。從下而上逐層驗算：12 + 8 = 20個單位正方體。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Find the join between the two blocks. Count the 4 × 2 × 2 block first. Which cubes have you still to count?",
+            "找出兩個方塊的接合處。先數4 × 2 × 2的部分，還有哪些方塊未數？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -3309,12 +3309,12 @@
             "unit": "cm"
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 20 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：20 cm³。"
+            "4 × 2 × 3 = 24 cm³. 1 × 2 × 2 = 4 cm³. Subtract the missing part: 24 − 4 = 20 cm³. Check from the bottom up: 8 + 6 + 6 = 20 unit cubes.",
+            "4 × 2 × 3 = 24 cm³。 1 × 2 × 2 = 4 cm³。減去缺角：24 − 4 = 20 cm³。從下而上逐層驗算：8 + 6 + 6 = 20個單位正方體。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Imagine replacing the missing 1 × 2 × 2 corner. Which dimensions belong to the complete cuboid?",
+            "想像補回1 × 2 × 2的缺角。完整長方體的長、闊、高各是多少？"
           ],
           "requiredReason": false,
           "estimate": false,
@@ -3363,12 +3363,12 @@
             "unit": "cm"
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 54 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：54 cm³。"
+            "6 × 3 × 2 = 36 cm³. 2 × 3 × 3 = 18 cm³. Add the separate parts: 36 + 18 = 54 cm³. Check from the bottom up: 18 + 18 + 6 + 6 + 6 = 54 unit cubes.",
+            "6 × 3 × 2 = 36 cm³。 2 × 3 × 3 = 18 cm³。把兩部分相加：36 + 18 = 54 cm³。從下而上逐層驗算：18 + 18 + 6 + 6 + 6 = 54個單位正方體。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Find the join between the two blocks. Count the 6 × 3 × 2 block first. Which cubes have you still to count?",
+            "找出兩個方塊的接合處。先數6 × 3 × 2的部分，還有哪些方塊未數？"
           ],
           "requiredReason": true,
           "estimate": false,
@@ -3404,12 +3404,12 @@
             "unit": "cm"
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 80 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：80 cm³。"
+            "6 × 4 × 4 = 96 cm³. 2 × 4 × 2 = 16 cm³. Subtract the missing part: 96 − 16 = 80 cm³. Check from the bottom up: 24 + 24 + 16 + 16 = 80 unit cubes.",
+            "6 × 4 × 4 = 96 cm³。 2 × 4 × 2 = 16 cm³。減去缺角：96 − 16 = 80 cm³。從下而上逐層驗算：24 + 24 + 16 + 16 = 80個單位正方體。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Imagine replacing the missing 2 × 4 × 2 corner. Which dimensions belong to the complete cuboid?",
+            "想像補回2 × 4 × 2的缺角。完整長方體的長、闊、高各是多少？"
           ],
           "requiredReason": true,
           "estimate": false,
@@ -3456,12 +3456,12 @@
             "unit": "cm"
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 48 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：48 cm³。"
+            "5 × 3 × 2 = 30 cm³. 3 × 2 × 3 = 18 cm³. Add the separate parts: 30 + 18 = 48 cm³. Check from the bottom up: 15 + 15 + 6 + 6 + 6 = 48 unit cubes.",
+            "5 × 3 × 2 = 30 cm³。 3 × 2 × 3 = 18 cm³。把兩部分相加：30 + 18 = 48 cm³。從下而上逐層驗算：15 + 15 + 6 + 6 + 6 = 48個單位正方體。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Find the join between the two blocks. Count the 5 × 3 × 2 block first. Which cubes have you still to count?",
+            "找出兩個方塊的接合處。先數5 × 3 × 2的部分，還有哪些方塊未數？"
           ],
           "requiredReason": true,
           "estimate": false,
@@ -3499,12 +3499,12 @@
             "unit": "cm"
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 72 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：72 cm³。"
+            "7 × 4 × 3 = 84 cm³. 3 × 2 × 2 = 12 cm³. Subtract the missing part: 84 − 12 = 72 cm³. Check from the bottom up: 28 + 22 + 22 = 72 unit cubes.",
+            "7 × 4 × 3 = 84 cm³。 3 × 2 × 2 = 12 cm³。減去缺角：84 − 12 = 72 cm³。從下而上逐層驗算：28 + 22 + 22 = 72個單位正方體。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Imagine replacing the missing 3 × 2 × 2 corner. Which dimensions belong to the complete cuboid?",
+            "想像補回3 × 2 × 2的缺角。完整長方體的長、闊、高各是多少？"
           ],
           "requiredReason": true,
           "estimate": false,
@@ -3551,12 +3551,12 @@
             "unit": "cm"
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 72 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：72 cm³。"
+            "6 × 4 × 2 = 48 cm³. 2 × 3 × 4 = 24 cm³. Add the separate parts: 48 + 24 = 72 cm³. Check from the bottom up: 24 + 24 + 6 + 6 + 6 + 6 = 72 unit cubes.",
+            "6 × 4 × 2 = 48 cm³。 2 × 3 × 4 = 24 cm³。把兩部分相加：48 + 24 = 72 cm³。從下而上逐層驗算：24 + 24 + 6 + 6 + 6 + 6 = 72個單位正方體。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Find the join between the two blocks. Count the 6 × 4 × 2 block first. Which cubes have you still to count?",
+            "找出兩個方塊的接合處。先數6 × 4 × 2的部分，還有哪些方塊未數？"
           ],
           "requiredReason": true,
           "estimate": false,
@@ -3592,12 +3592,12 @@
             "unit": "cm"
           },
           "feedback": [
-            "Count every unit cube once, including hidden cubes: 148 cm³.",
-            "每個單位方塊只數一次，包括看不見的方塊：148 cm³。"
+            "8 × 5 × 4 = 160 cm³. 3 × 2 × 2 = 12 cm³. Subtract the missing part: 160 − 12 = 148 cm³. Check from the bottom up: 40 + 40 + 34 + 34 = 148 unit cubes.",
+            "8 × 5 × 4 = 160 cm³。 3 × 2 × 2 = 12 cm³。減去缺角：160 − 12 = 148 cm³。從下而上逐層驗算：40 + 40 + 34 + 34 = 148個單位正方體。"
           ],
           "hint": [
-            "Use the layer views. A filled layer has no missing cubes.",
-            "可查看分層圖，填滿的一層沒有缺少方塊。"
+            "Imagine replacing the missing 3 × 2 × 2 corner. Which dimensions belong to the complete cuboid?",
+            "想像補回3 × 2 × 2的缺角。完整長方體的長、闊、高各是多少？"
           ],
           "requiredReason": true,
           "estimate": false,
@@ -3633,12 +3633,12 @@
       ],
       "answer": "0",
       "feedback": [
-        "The same clay occupies the same volume.",
-        "同一塊泥膠的體積不變。"
+        "Flattening makes the clay thinner but spreads it wider. With no clay added or lost and no air pockets, its volume stays the same.",
+        "壓扁後泥膠變薄，但攤得更開。泥膠沒有增減，也沒有空隙，體積不變。"
       ],
       "hint": [
-        "Use the same unit. Think about the space occupied.",
-        "用相同單位，想一想佔據的空間。"
+        "Picture rolling the clay back into its original shape. Would you need extra clay?",
+        "想像把泥膠搓回原狀，需要多加泥膠嗎？"
       ],
       "requiredReason": true,
       "rule": "conserve",
@@ -3670,12 +3670,12 @@
       ],
       "answer": "0",
       "feedback": [
-        "All occupied space contributes to volume.",
-        "所有佔據的空間都包括在體積內。"
+        "Each cube fills a small part of the block. Together they measure all the space the block occupies, including its interior.",
+        "每個小正方體佔去一小部分空間，合起來就量出整個木塊所佔的空間，包括內部。"
       ],
       "hint": [
-        "Use the same unit. Think about the space occupied.",
-        "用相同單位，想一想佔據的空間。"
+        "Imagine filling the block with tiny cubes. What would counting them tell you?",
+        "想像把小正方體填滿整個木塊。數出它們的數量可以知道甚麼？"
       ],
       "requiredReason": false,
       "figure": {
@@ -3724,12 +3724,12 @@
       ],
       "answer": "1",
       "feedback": [
-        "A uses 20 equal cubes; B uses 24. Include hidden cubes.",
-        "A有20個相同的小方塊，B有24個。包括看不見的方塊。"
+        "A = 2 × 2 × 5 = 20 cm³, B = 4 × 3 × 2 = 24 cm³. B occupies more space.",
+        "A = 2 × 2 × 5 = 20 cm³, B = 4 × 3 × 2 = 24 cm³.B體積較大。"
       ],
       "hint": [
-        "Use the same unit. Think about the space occupied.",
-        "用相同單位，想一想佔據的空間。"
+        "Compare a layer of 2 × 2 in A with 4 × 3 in B. How many layers does each have?",
+        "A每層有2 × 2個，B每層有4 × 3個。各有多少層？"
       ],
       "requiredReason": false,
       "figure": {
@@ -3792,12 +3792,12 @@
       ],
       "answer": "2",
       "feedback": [
-        "A uses 20 equal cubes; B uses 20. Include hidden cubes.",
-        "A有20個相同的小方塊，B有20個。包括看不見的方塊。"
+        "A = 5 × 2 × 2 = 20 cm³, B = 2 × 2 × 5 = 20 cm³. The volumes are equal.",
+        "A = 5 × 2 × 2 = 20 cm³, B = 2 × 2 × 5 = 20 cm³.兩者體積相等。"
       ],
       "hint": [
-        "Use the same unit. Think about the space occupied.",
-        "用相同單位，想一想佔據的空間。"
+        "Compare a layer of 5 × 2 in A with 2 × 2 in B. How many layers does each have?",
+        "A每層有5 × 2個，B每層有2 × 2個。各有多少層？"
       ],
       "requiredReason": true,
       "figure": {
@@ -3853,12 +3853,12 @@
       ],
       "answer": "1",
       "feedback": [
-        "Three dimensions give a cubic-centimetre unit.",
-        "三個方向的長度形成一立方厘米單位。"
+        "The base covers 1 cm². Extend it upwards by 1 cm to mark 1 cm × 1 cm × 1 cm = 1 cm³.",
+        "底面面積是1 cm²。向上伸展1 cm，圍出的空間是1 cm × 1 cm × 1 cm = 1 cm³。"
       ],
       "hint": [
-        "Use the same unit. Think about the space occupied.",
-        "用相同單位，想一想佔據的空間。"
+        "Picture one edge of length 1 cm. Trace the other two directions from the same corner. How many lengths are multiplied?",
+        "從同一頂點沿三個方向摸一摸，每條棱長1 cm。要把多少個長度相乘？"
       ],
       "requiredReason": false,
       "figure": {
@@ -3895,12 +3895,12 @@
         "grid": true
       },
       "feedback": [
-        "Count every unit cube once, including hidden cubes: 12 cm³.",
-        "每個單位方塊只數一次，包括看不見的方塊：12 cm³。"
+        "Each layer has 3 rows of 4 cubes, including any hidden ones. That gives 4 × 3 = 12 cubes per layer. The volume is 12 × 1 = 12 cm³.",
+        "每層有3行，每行4個，看不見的也要數。每層有4 × 3 = 12個，體積是12 × 1 = 12 cm³。"
       ],
       "hint": [
-        "Use the layer views. A filled layer has no missing cubes.",
-        "可查看分層圖，填滿的一層沒有缺少方塊。"
+        "Trace a row of 4 cubes. How many rows cover the base? Check whether another layer sits above it.",
+        "沿一行數出4個方塊。底面共有多少行？上面還有另一層嗎？"
       ],
       "requiredReason": false,
       "estimate": false,
@@ -3947,12 +3947,12 @@
         "unit": "cm"
       },
       "feedback": [
-        "Count every unit cube once, including hidden cubes: 22 cm³.",
-        "每個單位方塊只數一次，包括看不見的方塊：22 cm³。"
+        "5 × 2 × 1 = 10 cm³. 3 × 2 × 2 = 12 cm³. Add the separate parts: 10 + 12 = 22 cm³. Check from the bottom up: 10 + 6 + 6 = 22 unit cubes.",
+        "5 × 2 × 1 = 10 cm³。 3 × 2 × 2 = 12 cm³。把兩部分相加：10 + 12 = 22 cm³。從下而上逐層驗算：10 + 6 + 6 = 22個單位正方體。"
       ],
       "hint": [
-        "Use the layer views. A filled layer has no missing cubes.",
-        "可查看分層圖，填滿的一層沒有缺少方塊。"
+        "Find the join between the two blocks. Count the 5 × 2 × 1 block first. Which cubes have you still to count?",
+        "找出兩個方塊的接合處。先數5 × 2 × 1的部分，還有哪些方塊未數？"
       ],
       "requiredReason": false,
       "estimate": false,
@@ -3979,12 +3979,12 @@
         "grid": true
       },
       "feedback": [
-        "Count every unit cube once, including hidden cubes: 24 cm³.",
-        "每個單位方塊只數一次，包括看不見的方塊：24 cm³。"
+        "Each layer has 3 rows of 4 cubes, including any hidden ones. That gives 4 × 3 = 12 cubes per layer. The volume is 12 × 2 = 24 cm³.",
+        "每層有3行，每行4個，看不見的也要數。每層有4 × 3 = 12個，體積是12 × 2 = 24 cm³。"
       ],
       "hint": [
-        "Use the layer views. A filled layer has no missing cubes.",
-        "可查看分層圖，填滿的一層沒有缺少方塊。"
+        "Before counting, compare one layer with the 12 cm³ example. Record an estimate for the whole stack.",
+        "數之前，先把一層與12 cm³的例子比較，記下整疊的估計體積。"
       ],
       "requiredReason": true,
       "estimate": true,
@@ -4016,12 +4016,12 @@
       ],
       "answer": "0",
       "feedback": [
-        "The marked cube encloses one cubic metre of space.",
-        "所標正方體內的空間是一立方米。"
+        "The base covers 1 m². Extend it upwards by 1 m to mark 1 m × 1 m × 1 m = 1 m³.",
+        "底面面積是1 m²。向上伸展1 m，圍出的空間是1 m × 1 m × 1 m = 1 m³。"
       ],
       "hint": [
-        "Use the same unit. Think about the space occupied.",
-        "用相同單位，想一想佔據的空間。"
+        "Picture one edge of length 1 m. Trace the other two directions from the same corner. How many lengths are multiplied?",
+        "從同一頂點沿三個方向摸一摸，每條棱長1 m。要把多少個長度相乘？"
       ],
       "requiredReason": false,
       "figure": {
@@ -4059,12 +4059,12 @@
         "grid": true
       },
       "feedback": [
-        "Count every unit cube once, including hidden cubes: 20 m³.",
-        "每個單位方塊只數一次，包括看不見的方塊：20 m³。"
+        "Each layer has 2 rows of 5 cubes, including any hidden ones. That gives 5 × 2 = 10 cubes per layer. The volume is 10 × 2 = 20 m³.",
+        "每層有2行，每行5個，看不見的也要數。每層有5 × 2 = 10個，體積是10 × 2 = 20 m³。"
       ],
       "hint": [
-        "Use the layer views. A filled layer has no missing cubes.",
-        "可查看分層圖，填滿的一層沒有缺少方塊。"
+        "Picture a layer 1 m thick on the 5 × 2 base. How many such layers fill the block?",
+        "在5 × 2的底面上想像一層厚1 m的方塊。要多少層才填滿？"
       ],
       "requiredReason": false,
       "estimate": false,
@@ -4091,12 +4091,12 @@
         "grid": false
       },
       "feedback": [
-        "Count every unit cube once, including hidden cubes: 343 cm³.",
-        "每個單位方塊只數一次，包括看不見的方塊：343 cm³。"
+        "Each layer has 7 rows of 7 cubes, including any hidden ones. That gives 7 × 7 = 49 cubes per layer. The volume is 49 × 7 = 343 cm³.",
+        "每層有7行，每行7個，看不見的也要數。每層有7 × 7 = 49個，體積是49 × 7 = 343 cm³。"
       ],
       "hint": [
-        "Use the layer views. A filled layer has no missing cubes.",
-        "可查看分層圖，填滿的一層沒有缺少方塊。"
+        "Picture a layer 1 cm thick on the 7 × 7 base. How many such layers fill the block?",
+        "在7 × 7的底面上想像一層厚1 cm的方塊。要多少層才填滿？"
       ],
       "requiredReason": false,
       "estimate": false,
@@ -4123,12 +4123,12 @@
         "grid": false
       },
       "feedback": [
-        "Count every unit cube once, including hidden cubes: 180 cm³.",
-        "每個單位方塊只數一次，包括看不見的方塊：180 cm³。"
+        "Each layer has 5 rows of 9 cubes, including any hidden ones. That gives 9 × 5 = 45 cubes per layer. The volume is 45 × 4 = 180 cm³.",
+        "每層有5行，每行9個，看不見的也要數。每層有9 × 5 = 45個，體積是45 × 4 = 180 cm³。"
       ],
       "hint": [
-        "Use the layer views. A filled layer has no missing cubes.",
-        "可查看分層圖，填滿的一層沒有缺少方塊。"
+        "Picture a layer 1 cm thick on the 9 × 5 base. How many such layers fill the block?",
+        "在9 × 5的底面上想像一層厚1 cm的方塊。要多少層才填滿？"
       ],
       "requiredReason": false,
       "estimate": false,
@@ -4175,12 +4175,12 @@
         "unit": "cm"
       },
       "feedback": [
-        "Count every unit cube once, including hidden cubes: 66 cm³.",
-        "每個單位方塊只數一次，包括看不見的方塊：66 cm³。"
+        "7 × 3 × 2 = 42 cm³. 2 × 3 × 4 = 24 cm³. Add the separate parts: 42 + 24 = 66 cm³. Check from the bottom up: 21 + 21 + 6 + 6 + 6 + 6 = 66 unit cubes.",
+        "7 × 3 × 2 = 42 cm³。 2 × 3 × 4 = 24 cm³。把兩部分相加：42 + 24 = 66 cm³。從下而上逐層驗算：21 + 21 + 6 + 6 + 6 + 6 = 66個單位正方體。"
       ],
       "hint": [
-        "Use the layer views. A filled layer has no missing cubes.",
-        "可查看分層圖，填滿的一層沒有缺少方塊。"
+        "Find the join between the two blocks. Count the 7 × 3 × 2 block first. Which cubes have you still to count?",
+        "找出兩個方塊的接合處。先數7 × 3 × 2的部分，還有哪些方塊未數？"
       ],
       "requiredReason": true,
       "estimate": false,
@@ -4216,12 +4216,12 @@
         "unit": "cm"
       },
       "feedback": [
-        "Count every unit cube once, including hidden cubes: 156 cm³.",
-        "每個單位方塊只數一次，包括看不見的方塊：156 cm³。"
+        "9 × 5 × 4 = 180 cm³. 4 × 2 × 3 = 24 cm³. Subtract the missing part: 180 − 24 = 156 cm³. Check from the bottom up: 45 + 37 + 37 + 37 = 156 unit cubes.",
+        "9 × 5 × 4 = 180 cm³。 4 × 2 × 3 = 24 cm³。減去缺角：180 − 24 = 156 cm³。從下而上逐層驗算：45 + 37 + 37 + 37 = 156個單位正方體。"
       ],
       "hint": [
-        "Use the layer views. A filled layer has no missing cubes.",
-        "可查看分層圖，填滿的一層沒有缺少方塊。"
+        "Imagine replacing the missing 4 × 2 × 3 corner. Which dimensions belong to the complete cuboid?",
+        "想像補回4 × 2 × 3的缺角。完整長方體的長、闊、高各是多少？"
       ],
       "requiredReason": true,
       "estimate": false,

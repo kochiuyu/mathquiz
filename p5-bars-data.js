@@ -111,12 +111,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Find the pair for North. What changes between A and B? What stays the same?",
+            "找出北館的一對棒。A和B代表的資料有甚麼不同？甚麼相同？"
           ],
           "feedback": [
-            "Use the same zero and scale to compare the two series.",
-            "兩組資料由同一個零點起，用相同刻度比較。"
+            "At North, A shows 1,000 visits in 2024 and B shows 3,000 in 2025. With a shared scale we can compare the two years at the same museum.",
+            "北館的A棒是2024年的1,000人次，B棒是2025年的3,000人次。兩棒共用同一刻度，可直接比較同一館兩年的入場人次。"
           ],
           "id": "p5-twoseries-together-1",
           "lesson": "p5-twoseries",
@@ -204,12 +204,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Look at East. Is there a separate mark for each year, or a single bar for both?",
+            "看看東館。兩年各有一條棒，還是共用一條？"
           ],
           "feedback": [
-            "The same total can come from different splits. Keep the two years separate.",
-            "同一總數可以有不同分法，要分開保留兩年資料。"
+            "East has 140,000 visits in total. Swapping the two yearly counts would leave the same total. We need the separate 2024 figures to rank the museums.",
+            "東館兩年合共140,000人次。即使把兩年的數目對調，總數也不變。要排序，還要知道各館2024年的入場人次。"
           ],
           "id": "p5-twoseries-together-2",
           "lesson": "p5-twoseries",
@@ -305,12 +305,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Find A in the key above the chart. Which year is beside it?",
+            "在圖上方的圖例找出A，旁邊是哪一年？"
           ],
           "feedback": [
-            "Use the same zero and scale to compare the two series.",
-            "兩組資料由同一個零點起，用相同刻度比較。"
+            "The key links A to 2024. At North, for example, A represents 500,000 visits that year. The label keeps its meaning at every museum.",
+            "圖例標示A代表2024年。例如北館的A棒代表該年500,000人次。各館的A棒都代表同一年。"
           ],
           "id": "p5-twoseries-easy-1",
           "lesson": "p5-twoseries",
@@ -404,12 +404,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Find the pair for North. What changes between A and B? What stays the same?",
+            "找出北館的一對棒。A和B代表的資料有甚麼不同？甚麼相同？"
           ],
           "feedback": [
-            "Use the same zero and scale to compare the two series.",
-            "兩組資料由同一個零點起，用相同刻度比較。"
+            "At North, A shows 7,000 visits in 2024 and B shows 3,000 in 2025. With a shared scale we can compare the two years at the same museum.",
+            "北館的A棒是2024年的7,000人次，B棒是2025年的3,000人次。兩棒共用同一刻度，可直接比較同一館兩年的入場人次。"
           ],
           "id": "p5-twoseries-easy-2",
           "lesson": "p5-twoseries",
@@ -497,12 +497,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Look at East. Is there a separate mark for each year, or a single bar for both?",
+            "看看東館。兩年各有一條棒，還是共用一條？"
           ],
           "feedback": [
-            "The same total can come from different splits. Keep the two years separate.",
-            "同一總數可以有不同分法，要分開保留兩年資料。"
+            "East has 120,000 visits in total. Swapping the two yearly counts would leave the same total. We need the separate 2024 figures to rank the museums.",
+            "東館兩年合共120,000人次。即使把兩年的數目對調，總數也不變。要排序，還要知道各館2024年的入場人次。"
           ],
           "id": "p5-twoseries-easy-3",
           "lesson": "p5-twoseries",
@@ -598,12 +598,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Find B in the key above the chart. Which year is beside it?",
+            "在圖上方的圖例找出B，旁邊是哪一年？"
           ],
           "feedback": [
-            "Use the same zero and scale to compare the two series.",
-            "兩組資料由同一個零點起，用相同刻度比較。"
+            "The key links B to 2025. At North, for example, B represents 900,000 visits that year. The label keeps its meaning at every museum.",
+            "圖例標示B代表2025年。例如北館的B棒代表該年900,000人次。各館的B棒都代表同一年。"
           ],
           "id": "p5-twoseries-normal-1",
           "lesson": "p5-twoseries",
@@ -697,12 +697,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Find the pair for North. What changes between A and B? What stays the same?",
+            "找出北館的一對棒。A和B代表的資料有甚麼不同？甚麼相同？"
           ],
           "feedback": [
-            "Use the same zero and scale to compare the two series.",
-            "兩組資料由同一個零點起，用相同刻度比較。"
+            "At North, A shows 5,000 visits in 2024 and B shows 3,000 in 2025. With a shared scale we can compare the two years at the same museum.",
+            "北館的A棒是2024年的5,000人次，B棒是2025年的3,000人次。兩棒共用同一刻度，可直接比較同一館兩年的入場人次。"
           ],
           "id": "p5-twoseries-normal-2",
           "lesson": "p5-twoseries",
@@ -790,12 +790,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Look at East. Is there a separate mark for each year, or a single bar for both?",
+            "看看東館。兩年各有一條棒，還是共用一條？"
           ],
           "feedback": [
-            "The same total can come from different splits. Keep the two years separate.",
-            "同一總數可以有不同分法，要分開保留兩年資料。"
+            "East has 100,000 visits in total. Swapping the two yearly counts would leave the same total. We need the separate 2024 figures to rank the museums.",
+            "東館兩年合共100,000人次。即使把兩年的數目對調，總數也不變。要排序，還要知道各館2024年的入場人次。"
           ],
           "id": "p5-twoseries-normal-3",
           "lesson": "p5-twoseries",
@@ -891,12 +891,12 @@
           },
           "requiredReason": true,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Find A in the key above the chart. Which year is beside it?",
+            "在圖上方的圖例找出A，旁邊是哪一年？"
           ],
           "feedback": [
-            "Use the same zero and scale to compare the two series.",
-            "兩組資料由同一個零點起，用相同刻度比較。"
+            "The key links A to 2024. At North, for example, A represents 100,000 visits that year. The label keeps its meaning at every museum.",
+            "圖例標示A代表2024年。例如北館的A棒代表該年100,000人次。各館的A棒都代表同一年。"
           ],
           "id": "p5-twoseries-difficult-1",
           "lesson": "p5-twoseries",
@@ -990,12 +990,12 @@
           },
           "requiredReason": true,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Find the pair for North. What changes between A and B? What stays the same?",
+            "找出北館的一對棒。A和B代表的資料有甚麼不同？甚麼相同？"
           ],
           "feedback": [
-            "Use the same zero and scale to compare the two series.",
-            "兩組資料由同一個零點起，用相同刻度比較。"
+            "At North, A shows 3,000 visits in 2024 and B shows 3,000 in 2025. With a shared scale we can compare the two years at the same museum.",
+            "北館的A棒是2024年的3,000人次，B棒是2025年的3,000人次。兩棒共用同一刻度，可直接比較同一館兩年的入場人次。"
           ],
           "id": "p5-twoseries-difficult-2",
           "lesson": "p5-twoseries",
@@ -1083,12 +1083,12 @@
           },
           "requiredReason": true,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Look at East. Is there a separate mark for each year, or a single bar for both?",
+            "看看東館。兩年各有一條棒，還是共用一條？"
           ],
           "feedback": [
-            "The same total can come from different splits. Keep the two years separate.",
-            "同一總數可以有不同分法，要分開保留兩年資料。"
+            "East has 160,000 visits in total. Swapping the two yearly counts would leave the same total. We need the separate 2024 figures to rank the museums.",
+            "東館兩年合共160,000人次。即使把兩年的數目對調，總數也不變。要排序，還要知道各館2024年的入場人次。"
           ],
           "id": "p5-twoseries-difficult-3",
           "lesson": "p5-twoseries",
@@ -1180,12 +1180,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Find B at West. Count the spaces from zero to the bar end. What is each space worth?",
+            "找出西館的B棒，從零起數到棒的末端。每格代表多少人次？"
           ],
           "feedback": [
-            "The result is 4,000. Check which group the question asks for.",
-            "答案是4,000，核對題目問哪一組。"
+            "At West, B stands for 2025. 4 × 1,000 = 4,000 visits.",
+            "西館的B棒代表2025年。4 × 1,000 = 4,000人次。"
           ],
           "id": "p5-readpaired-together-1",
           "lesson": "p5-readpaired",
@@ -1257,12 +1257,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Find A at North. Count the spaces from zero to the bar end. Stop at the number of spaces.",
+            "找出北館的A棒，從零起數到棒的末端。只需數格，不用換算成人次。"
           ],
           "feedback": [
-            "The result is 1. Check which group the question asks for.",
-            "答案是1，核對題目問哪一組。"
+            "At North, A stands for 2024. 10,000 visits ÷ 10,000 visits per interval = 1 intervals.",
+            "北館的A棒代表2024年。共有10,000人次，每格代表10,000人次，所以有10,000 ÷ 10,000 = 1格。"
           ],
           "id": "p5-readpaired-together-2",
           "lesson": "p5-readpaired",
@@ -1336,12 +1336,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Find B at East. Count the spaces from zero to the bar end. What is each space worth?",
+            "找出東館的B棒，從零起數到棒的末端。每格代表多少人次？"
           ],
           "feedback": [
-            "The result is 800,000. Check which group the question asks for.",
-            "答案是800,000，核對題目問哪一組。"
+            "At East, B stands for 2025. 8 × 100,000 = 800,000 visits.",
+            "東館的B棒代表2025年。8 × 100,000 = 800,000人次。"
           ],
           "id": "p5-readpaired-easy-1",
           "lesson": "p5-readpaired",
@@ -1413,12 +1413,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Find A at West. Count the spaces from zero to the bar end. What is each space worth?",
+            "找出西館的A棒，從零起數到棒的末端。每格代表多少人次？"
           ],
           "feedback": [
-            "The result is 3,000. Check which group the question asks for.",
-            "答案是3,000，核對題目問哪一組。"
+            "At West, A stands for 2024. 3 × 1,000 = 3,000 visits.",
+            "西館的A棒代表2024年。3 × 1,000 = 3,000人次。"
           ],
           "id": "p5-readpaired-easy-2",
           "lesson": "p5-readpaired",
@@ -1490,12 +1490,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Find B at North. Count the spaces from zero to the bar end. Stop at the number of spaces.",
+            "找出北館的B棒，從零起數到棒的末端。只需數格，不用換算成人次。"
           ],
           "feedback": [
-            "The result is 3. Check which group the question asks for.",
-            "答案是3，核對題目問哪一組。"
+            "At North, B stands for 2025. 30,000 visits ÷ 10,000 visits per interval = 3 intervals.",
+            "北館的B棒代表2025年。共有30,000人次，每格代表10,000人次，所以有30,000 ÷ 10,000 = 3格。"
           ],
           "id": "p5-readpaired-easy-3",
           "lesson": "p5-readpaired",
@@ -1566,8 +1566,8 @@
           ],
           "answer": "400000",
           "hint": [
-            "Check the year in the key before comparing the bars.",
-            "比較棒形前，先按圖例核對年份。"
+            "Compare the two East bars. Count only the extra length of B.",
+            "比較東館兩棒，只數B棒多出的格數。"
           ],
           "feedback": [
             "East rose from 400,000 to 800,000. The difference is 400,000.",
@@ -1638,8 +1638,8 @@
           ],
           "answer": "13000",
           "hint": [
-            "Check the year in the key before comparing the bars.",
-            "比較棒形前，先按圖例核對年份。"
+            "Mark B at North and West. Should East be included?",
+            "標出北館和西館的B棒。東館要計算嗎？"
           ],
           "feedback": [
             "Read the two 2025 bars. 9,000 + 4,000 = 13,000.",
@@ -1710,12 +1710,12 @@
           ],
           "answer": "130000",
           "hint": [
-            "Check the year in the key before comparing the bars.",
-            "比較棒形前，先按圖例核對年份。"
+            "Stay at East and combine the two interval counts before converting to visits.",
+            "只看東館，把兩棒的格數相加後再換算成人次。"
           ],
           "feedback": [
-            "Each interval represents 10,000. East has 8 + 5 = 13 intervals in total.",
-            "每格代表10,000人次。東館兩年共有8 + 5 = 13格，即130,000人次。"
+            "Each interval represents 10,000. East has 8 + 5 = 13 intervals in total. 13 × 10,000 = 130,000 visits.",
+            "每格代表10,000人次。東館兩年共有8 + 5 = 13格，即130,000人次。13 × 10,000 = 130,000人次。"
           ],
           "requiredReason": false
         }
@@ -1784,8 +1784,8 @@
           ],
           "answer": "300000",
           "hint": [
-            "Check the year in the key before comparing the bars.",
-            "比較棒形前，先按圖例核對年份。"
+            "List each museum’s change with a plus or minus sign. Which gain offsets the two falls?",
+            "用正負號記下每館的變化。哪個增幅可抵消兩個跌幅？"
           ],
           "feedback": [
             "East gained 800,000. North lost 100,000 and West lost 400,000. The net gain is 300,000.",
@@ -1860,12 +1860,12 @@
           ],
           "answer": "3000",
           "hint": [
-            "Check the year in the key before comparing the bars.",
-            "比較棒形前，先按圖例核對年份。"
+            "Find the two losses separately. Compare their sum with the gain at North.",
+            "先分別求出兩館減少的人次，再把總跌幅與北館的增幅比較。"
           ],
           "feedback": [
-            "North gained 8,000. The losses were 2,000 and 3,000. Subtract 5,000 from 8,000.",
-            "北館增加8,000，東館和西館分別減少2,000和3,000。8,000 − 5,000 = 3,000人次。"
+            "North gained 8,000. The losses were 2,000 and 3,000. Subtract 5,000 from 8,000. 8,000 − (2,000 + 3,000) = 3,000 visits.",
+            "北館增加8,000，東館和西館分別減少2,000和3,000。8,000 − 5,000 = 3,000人次。8,000 − (2,000 + 3,000) = 3,000人次。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1936,12 +1936,12 @@
           ],
           "answer": "10000",
           "hint": [
-            "Check the year in the key before comparing the bars.",
-            "比較棒形前，先按圖例核對年份。"
+            "Cover the 2025 West bar and copy its 2024 value. Which museum still changes?",
+            "遮着西館2025年的棒，改用2024年的數值。哪個館仍有變化？"
           ],
           "feedback": [
-            "North stayed level. With West unchanged too, only the drop at East from 60,000 to 50,000 counts.",
-            "北館不變。假如西館也不變，就只計東館由60,000跌至50,000的差額，即10,000人次。"
+            "North stayed level. With West unchanged too, only the drop at East from 60,000 to 50,000 counts. 60,000 − 50,000 = 10,000 visits.",
+            "北館不變。假如西館也不變，就只計東館由60,000跌至50,000的差額，即10,000人次。60,000 − 50,000 = 10,000人次。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2034,12 +2034,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Stay at West. Count the gap between the ends of A and B. What does one interval represent?",
+            "只看西館，數出A和B棒末端相差的格數。每格代表多少人次？"
           ],
           "feedback": [
-            "The result is 1,000. Check which group the question asks for.",
-            "答案是1,000，核對題目問哪一組。"
+            "West: 2024 had 5,000 visits and 2025 had 4,000. The gap is 5,000 − 4,000 = 1,000 visits.",
+            "西館在2024年有5,000人次，2025年有4,000人次。相差5,000 − 4,000 = 1,000人次。"
           ],
           "id": "p5-comparepaired-together-1",
           "lesson": "p5-comparepaired",
@@ -2110,12 +2110,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Choose one A bar per museum. How can you check you used all three exactly once?",
+            "每館只取一條A棒。怎樣確保三館都計了一次？"
           ],
           "feedback": [
-            "The result is 120,000. Check which group the question asks for.",
-            "答案是120,000，核對題目問哪一組。"
+            "For 2024, add North, East and West in order: 10,000 + 40,000 + 70,000 = 120,000 visits. Check by counting 12 intervals of 10,000.",
+            "按北館、東館、西館的次序相加，2024年共有10,000 + 40,000 + 70,000 = 120,000人次。驗算：共12格，每格10,000人次。"
           ],
           "id": "p5-comparepaired-together-2",
           "lesson": "p5-comparepaired",
@@ -2190,12 +2190,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Use only the B bars at East and West. How far apart are their ends on the scale?",
+            "只看東館和西館的B棒。兩棒的末端在刻度上相差多少？"
           ],
           "feedback": [
-            "The result is 700,000. Check which group the question asks for.",
-            "答案是700,000，核對題目問哪一組。"
+            "2025: East 800,000, West 100,000. The gap is 800,000 − 100,000 = 700,000 visits.",
+            "2025年，東館有800,000人次，西館有100,000人次。相差800,000 − 100,000 = 700,000人次。"
           ],
           "id": "p5-comparepaired-easy-1",
           "lesson": "p5-comparepaired",
@@ -2296,12 +2296,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Follow only the A bars. Which reaches furthest from zero? Check for a tie.",
+            "只看A棒。哪條離零最遠？有沒有並列第一？"
           ],
           "feedback": [
-            "Use the same zero and scale to compare the two series.",
-            "兩組資料由同一個零點起，用相同刻度比較。"
+            "North 5,000, East 0, West 3,000. The largest count is 5,000 visits. North ranks first.",
+            "北館5,000、東館0、西館3,000人次。最高是5,000人次，北館排第一。"
           ],
           "id": "p5-comparepaired-easy-2",
           "lesson": "p5-comparepaired",
@@ -2372,12 +2372,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Stay at North. Count the gap between the ends of A and B. What does one interval represent?",
+            "只看北館，數出A和B棒末端相差的格數。每格代表多少人次？"
           ],
           "feedback": [
-            "The result is 40,000. Check which group the question asks for.",
-            "答案是40,000，核對題目問哪一組。"
+            "North: 2024 had 70,000 visits and 2025 had 30,000. The gap is 70,000 − 30,000 = 40,000 visits.",
+            "北館在2024年有70,000人次，2025年有30,000人次。相差70,000 − 30,000 = 40,000人次。"
           ],
           "id": "p5-comparepaired-easy-3",
           "lesson": "p5-comparepaired",
@@ -2450,12 +2450,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Choose one A bar per museum. How can you check you used all three exactly once?",
+            "每館只取一條A棒。怎樣確保三館都計了一次？"
           ],
           "feedback": [
-            "The result is 1,200,000. Check which group the question asks for.",
-            "答案是1,200,000，核對題目問哪一組。"
+            "For 2024, add North, East and West in order: 100,000 + 400,000 + 700,000 = 1,200,000 visits. Check by counting 12 intervals of 100,000.",
+            "按北館、東館、西館的次序相加，2024年共有100,000 + 400,000 + 700,000 = 1,200,000人次。驗算：共12格，每格100,000人次。"
           ],
           "id": "p5-comparepaired-normal-1",
           "lesson": "p5-comparepaired",
@@ -2528,12 +2528,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Use only the B bars at West and North. How far apart are their ends on the scale?",
+            "只看西館和北館的B棒。兩棒的末端在刻度上相差多少？"
           ],
           "feedback": [
-            "The result is 5,000. Check which group the question asks for.",
-            "答案是5,000，核對題目問哪一組。"
+            "2025: West 4,000, North 9,000. The gap is 9,000 − 4,000 = 5,000 visits.",
+            "2025年，西館有4,000人次，北館有9,000人次。相差9,000 − 4,000 = 5,000人次。"
           ],
           "id": "p5-comparepaired-normal-2",
           "lesson": "p5-comparepaired",
@@ -2634,12 +2634,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Follow only the A bars. Which reaches furthest from zero? Check for a tie.",
+            "只看A棒。哪條離零最遠？有沒有並列第一？"
           ],
           "feedback": [
-            "Use the same zero and scale to compare the two series.",
-            "兩組資料由同一個零點起，用相同刻度比較。"
+            "North 50,000, East 80,000, West 30,000. The largest count is 80,000 visits. East ranks first.",
+            "北館50,000、東館80,000、西館30,000人次。最高是80,000人次，東館排第一。"
           ],
           "id": "p5-comparepaired-normal-3",
           "lesson": "p5-comparepaired",
@@ -2712,12 +2712,12 @@
           },
           "requiredReason": true,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Stay at East. Count the gap between the ends of A and B. What does one interval represent?",
+            "只看東館，數出A和B棒末端相差的格數。每格代表多少人次？"
           ],
           "feedback": [
-            "The result is 600,000. Check which group the question asks for.",
-            "答案是600,000，核對題目問哪一組。"
+            "East: 2024 had 200,000 visits and 2025 had 800,000. The gap is 800,000 − 200,000 = 600,000 visits.",
+            "東館在2024年有200,000人次，2025年有800,000人次。相差800,000 − 200,000 = 600,000人次。"
           ],
           "id": "p5-comparepaired-difficult-1",
           "lesson": "p5-comparepaired",
@@ -2788,12 +2788,12 @@
           },
           "requiredReason": true,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Choose one A bar per museum. How can you check you used all three exactly once?",
+            "每館只取一條A棒。怎樣確保三館都計了一次？"
           ],
           "feedback": [
-            "The result is 12,000. Check which group the question asks for.",
-            "答案是12,000，核對題目問哪一組。"
+            "For 2024, add North, East and West in order: 1,000 + 4,000 + 7,000 = 12,000 visits. Check by counting 12 intervals of 1,000.",
+            "按北館、東館、西館的次序相加，2024年共有1,000 + 4,000 + 7,000 = 12,000人次。驗算：共12格，每格1,000人次。"
           ],
           "id": "p5-comparepaired-difficult-2",
           "lesson": "p5-comparepaired",
@@ -2866,12 +2866,12 @@
           },
           "requiredReason": true,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Use only the B bars at North and East. How far apart are their ends on the scale?",
+            "只看北館和東館的B棒。兩棒的末端在刻度上相差多少？"
           ],
           "feedback": [
-            "The result is 20,000. Check which group the question asks for.",
-            "答案是20,000，核對題目問哪一組。"
+            "2025: North 30,000, East 50,000. The gap is 50,000 − 30,000 = 20,000 visits.",
+            "2025年，北館有30,000人次，東館有50,000人次。相差50,000 − 30,000 = 20,000人次。"
           ],
           "id": "p5-comparepaired-difficult-3",
           "lesson": "p5-comparepaired",
@@ -2984,12 +2984,12 @@
           "meta": {},
           "requiredReason": false,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Find the largest entry in the table. Multiply each proposed step by ten. Which grids can hold that entry?",
+            "先找表中最大的數。把各選項的每格數值乘10，哪些刻度能容納最大數？"
           ],
           "feedback": [
-            "Choose the smallest listed step that fits the greatest count in ten intervals.",
-            "選可把最大數量放進十格的最小列出刻度。"
+            "The highest count is 9,000. Each interval must cover at least 9,000 ÷ 10 = 900 visits. The smallest suitable choice is 1,000, using 9 intervals.",
+            "最多有9,000人次。每格至少代表9,000 ÷ 10 = 900人次。合適選項中最小的是每格1,000人次，最高的一棒佔9格。"
           ],
           "id": "p5-chartscale-together-1",
           "lesson": "p5-chartscale",
@@ -3063,12 +3063,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Mark multiples of 1,000 on a number line. Is 14,500 on a mark, below halfway or at least halfway to the next mark?",
+            "在數線上每隔1,000作記號。14,500剛好在記號上，還是在兩個記號的中間或附近？"
           ],
           "feedback": [
-            "Keep 14,500 as the exact count. Plot about 15,000; halfway rounds up.",
-            "保留準確數量14,500，圖上約為15,000；剛好一半時向上取。"
+            "14,500 is exactly halfway between 14,000 and 15,000. Round halfway up to 15,000 visits.",
+            "14,500剛好在14,000和15,000的正中間。按四捨五入法進一，得15,000人次。"
           ],
           "id": "p5-chartscale-together-2",
           "lesson": "p5-chartscale",
@@ -3163,12 +3163,12 @@
           "meta": {},
           "requiredReason": false,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Find the largest entry in the table. Multiply each proposed step by ten. Which grids can hold that entry?",
+            "先找表中最大的數。把各選項的每格數值乘10，哪些刻度能容納最大數？"
           ],
           "feedback": [
-            "Choose the smallest listed step that fits the greatest count in ten intervals.",
-            "選可把最大數量放進十格的最小列出刻度。"
+            "The highest count is 70,000. Each interval must cover at least 70,000 ÷ 10 = 7,000 visits. The smallest suitable choice is 10,000, using 7 intervals.",
+            "最多有70,000人次。每格至少代表70,000 ÷ 10 = 7,000人次。合適選項中最小的是每格10,000人次，最高的一棒佔7格。"
           ],
           "id": "p5-chartscale-easy-1",
           "lesson": "p5-chartscale",
@@ -3242,12 +3242,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Mark multiples of 1,000 on a number line. Is 76,500 on a mark, below halfway or at least halfway to the next mark?",
+            "在數線上每隔1,000作記號。76,500剛好在記號上，還是在兩個記號的中間或附近？"
           ],
           "feedback": [
-            "Keep 76,500 as the exact count. Plot about 77,000; halfway rounds up.",
-            "保留準確數量76,500，圖上約為77,000；剛好一半時向上取。"
+            "76,500 is exactly halfway between 76,000 and 77,000. Round halfway up to 77,000 visits.",
+            "76,500剛好在76,000和77,000的正中間。按四捨五入法進一，得77,000人次。"
           ],
           "id": "p5-chartscale-easy-2",
           "lesson": "p5-chartscale",
@@ -3321,12 +3321,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Mark multiples of 10,000 on a number line. Is 245,000 on a mark, below halfway or at least halfway to the next mark?",
+            "在數線上每隔10,000作記號。245,000剛好在記號上，還是在兩個記號的中間或附近？"
           ],
           "feedback": [
-            "Keep 245,000 as the exact count. Plot about 250,000; halfway rounds up.",
-            "保留準確數量245,000，圖上約為250,000；剛好一半時向上取。"
+            "245,000 is exactly halfway between 240,000 and 250,000. Round halfway up to 250,000 visits.",
+            "245,000剛好在240,000和250,000的正中間。按四捨五入法進一，得250,000人次。"
           ],
           "id": "p5-chartscale-easy-3",
           "lesson": "p5-chartscale",
@@ -3421,12 +3421,12 @@
           "meta": {},
           "requiredReason": false,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Find the largest entry in the table. Multiply each proposed step by ten. Which grids can hold that entry?",
+            "先找表中最大的數。把各選項的每格數值乘10，哪些刻度能容納最大數？"
           ],
           "feedback": [
-            "Choose the smallest listed step that fits the greatest count in ten intervals.",
-            "選可把最大數量放進十格的最小列出刻度。"
+            "The highest count is 800,000. Each interval must cover at least 800,000 ÷ 10 = 80,000 visits. The smallest suitable choice is 100,000, using 8 intervals.",
+            "最多有800,000人次。每格至少代表800,000 ÷ 10 = 80,000人次。合適選項中最小的是每格100,000人次，最高的一棒佔8格。"
           ],
           "id": "p5-chartscale-normal-1",
           "lesson": "p5-chartscale",
@@ -3500,12 +3500,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Mark multiples of 100,000 on a number line. Is 650,000 on a mark, below halfway or at least halfway to the next mark?",
+            "在數線上每隔100,000作記號。650,000剛好在記號上，還是在兩個記號的中間或附近？"
           ],
           "feedback": [
-            "Keep 650,000 as the exact count. Plot about 700,000; halfway rounds up.",
-            "保留準確數量650,000，圖上約為700,000；剛好一半時向上取。"
+            "650,000 is exactly halfway between 600,000 and 700,000. Round halfway up to 700,000 visits.",
+            "650,000剛好在600,000和700,000的正中間。按四捨五入法進一，得700,000人次。"
           ],
           "id": "p5-chartscale-normal-2",
           "lesson": "p5-chartscale",
@@ -3530,12 +3530,12 @@
           "meta": {},
           "requiredReason": false,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Split 2.5 million into two millions and half a million. How many zeros are in one million?",
+            "先想一想一萬有幾個零，再把250萬寫成250個一萬。"
           ],
           "feedback": [
-            "The result is 2,500,000. Check which group the question asks for.",
-            "答案是2,500,000，核對題目問哪一組。"
+            "One million is 1,000,000. Half is 500,000. Add 2,000,000 + 500,000 = 2,500,000.",
+            "一萬是10,000。250萬 = 250 × 10,000 = 2,500,000。"
           ],
           "id": "p5-chartscale-normal-3",
           "lesson": "p5-chartscale",
@@ -3611,12 +3611,12 @@
           },
           "requiredReason": true,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Mark multiples of 1,000 on a number line. Is 1,495,000 on a mark, below halfway or at least halfway to the next mark?",
+            "在數線上每隔1,000作記號。1,495,000剛好在記號上，還是在兩個記號的中間或附近？"
           ],
           "feedback": [
-            "Keep 1,495,000 as the exact count. Plot about 1,495,000; halfway rounds up.",
-            "保留準確數量1,495,000，圖上約為1,495,000；剛好一半時向上取。"
+            "1,495,000 is already 1,495 groups of 1,000. Nothing is left over, so it stays 1,495,000 visits.",
+            "1,495,000剛好是1,495個1,000，沒有餘數，所以仍是1,495,000人次。"
           ],
           "id": "p5-chartscale-difficult-1",
           "lesson": "p5-chartscale",
@@ -3690,12 +3690,12 @@
           },
           "requiredReason": true,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Mark multiples of 100,000 on a number line. Is 1,250,000 on a mark, below halfway or at least halfway to the next mark?",
+            "在數線上每隔100,000作記號。1,250,000剛好在記號上，還是在兩個記號的中間或附近？"
           ],
           "feedback": [
-            "Keep 1,250,000 as the exact count. Plot about 1,300,000; halfway rounds up.",
-            "保留準確數量1,250,000，圖上約為1,300,000；剛好一半時向上取。"
+            "1,250,000 is exactly halfway between 1,200,000 and 1,300,000. Round halfway up to 1,300,000 visits.",
+            "1,250,000剛好在1,200,000和1,300,000的正中間。按四捨五入法進一，得1,300,000人次。"
           ],
           "id": "p5-chartscale-difficult-2",
           "lesson": "p5-chartscale",
@@ -3788,12 +3788,12 @@
           "meta": {},
           "requiredReason": true,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Find the largest entry in the table. Multiply each proposed step by ten. Which grids can hold that entry?",
+            "先找表中最大的數。把各選項的每格數值乘10，哪些刻度能容納最大數？"
           ],
           "feedback": [
-            "Choose the smallest listed step that fits the greatest count in ten intervals.",
-            "選可把最大數量放進十格的最小列出刻度。"
+            "The highest count is 90,000. Each interval must cover at least 90,000 ÷ 10 = 9,000 visits. The smallest suitable choice is 10,000, using 9 intervals.",
+            "最多有90,000人次。每格至少代表90,000 ÷ 10 = 9,000人次。合適選項中最小的是每格10,000人次，最高的一棒佔9格。"
           ],
           "id": "p5-chartscale-difficult-3",
           "lesson": "p5-chartscale",
@@ -3885,12 +3885,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Find A at East. Count the spaces from zero to the bar end. Stop at the number of spaces.",
+            "找出東館的A棒，從零起數到棒的末端。只需數格，不用換算成人次。"
           ],
           "feedback": [
-            "The result is 0. Check which group the question asks for.",
-            "答案是0，核對題目問哪一組。"
+            "At East, A stands for 2024. 0 visits ÷ 1,000 visits per interval = 0 intervals.",
+            "東館的A棒代表2024年。共有0人次，每格代表1,000人次，所以有0 ÷ 1,000 = 0格。"
           ],
           "id": "p5-buildpaired-together-1",
           "lesson": "p5-buildpaired",
@@ -3982,12 +3982,12 @@
           "meta": {},
           "requiredReason": false,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Choose one museum and follow its A bar. What should you still read after rotating the chart?",
+            "選一個館，跟着它的A棒看。轉向後應該仍讀到甚麼？"
           ],
           "feedback": [
-            "Use the same zero and scale to compare the two series.",
-            "兩組資料由同一個零點起，用相同刻度比較。"
+            "North recorded 30,000 visits in 2024. Its A bar must still show 30,000 visits after turning. Keep each museum, year and value together.",
+            "北館2024年有30,000人次。轉向後，北館的A棒仍要表示30,000人次。館名、年份和數值要一一對應。"
           ],
           "id": "p5-buildpaired-together-2",
           "lesson": "p5-buildpaired",
@@ -4074,12 +4074,12 @@
           "meta": {},
           "requiredReason": false,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Could two different counts round to the same bar length? What would you need for an exact total?",
+            "兩個不同數量會否捨入成相同棒長？要算準確總數需要甚麼？"
           ],
           "feedback": [
-            "Rounded bars are approximate. Keep the exact source data too.",
-            "近似值棒形只表示約數，也須保留準確來源資料。"
+            "For example, 1,020 and 1,040 both round to 1,000 to the nearest thousand. Keep the original counts for calculations and the rounded counts for drawing.",
+            "例如1,020和1,040取近似值至千位都得1,000。原數用來準確計算，近似值用來繪圖，兩者要分開記錄。"
           ],
           "id": "p5-buildpaired-easy-1",
           "lesson": "p5-buildpaired",
@@ -4151,12 +4151,12 @@
           },
           "requiredReason": false,
           "hint": [
-            "Read the key. Count intervals from zero.",
-            "看圖例，從零起數格。"
+            "Find B at East. Count the spaces from zero to the bar end. Stop at the number of spaces.",
+            "找出東館的B棒，從零起數到棒的末端。只需數格，不用換算成人次。"
           ],
           "feedback": [
-            "The result is 8. Check which group the question asks for.",
-            "答案是8，核對題目問哪一組。"
+            "At East, B stands for 2025. 8,000 visits ÷ 1,000 visits per interval = 8 intervals.",
+            "東館的B棒代表2025年。共有8,000人次，每格代表1,000人次，所以有8,000 ÷ 1,000 = 8格。"
           ],
           "id": "p5-buildpaired-easy-2",
           "lesson": "p5-buildpaired",
@@ -4248,12 +4248,12 @@
           "meta": {},
           "requiredReason": false,
           "hint": [
-            "Check the key, category and scale.",
-            "核對圖例、類別及刻度。"
+            "Choose one museum and follow its A bar. What should you still read after rotating the chart?",
+            "選一個館，跟着它的A棒看。轉向後應該仍讀到甚麼？"
           ],
           "feedback": [
-            "Use the same zero and scale to compare the two series.",
-            "兩組資料由同一個零點起，用相同刻度比較。"
+            "North recorded 10,000 visits in 2024. Its A bar must still show 10,000 visits after turning. Keep each museum, year and value together.",
+            "北館2024年有10,000人次。轉向後，北館的A棒仍要表示10,000人次。館名、年份和數值要一一對應。"
           ],
           "id": "p5-buildpaired-easy-3",
           "lesson": "p5-buildpaired",
@@ -4324,8 +4324,8 @@
           ],
           "answer": "14",
           "hint": [
-            "Compare the number of intervals with the value each represents.",
-            "對照格數和每格代表的數值。"
+            "Read the West B bar using the old scale. How many groups of 50,000 fit in that count?",
+            "用原刻度讀出西館B棒的人次，再想想有多少組50,000。"
           ],
           "feedback": [
             "West has 700,000 visits. Divide by the new scale of 50,000 to get 14 intervals.",
@@ -4396,8 +4396,8 @@
           ],
           "answer": "4",
           "hint": [
-            "Compare the number of intervals with the value each represents.",
-            "對照格數和每格代表的數值。"
+            "Read each East bar first. How many groups of 2,000 does each represent?",
+            "先讀東館兩棒，每棒各有多少組2,000？"
           ],
           "feedback": [
             "Both East bars represent 8,000. Each spans 8,000 ÷ 2,000 = 4 intervals.",
@@ -4468,8 +4468,8 @@
           ],
           "answer": "1",
           "hint": [
-            "Compare the number of intervals with the value each represents.",
-            "對照格數和每格代表的數值。"
+            "How can you distinguish a recorded zero from an omitted museum?",
+            "怎樣分辨已記錄的零和漏掉的館？"
           ],
           "feedback": [
             "The value is zero. Keep the year and museum identifiable so zero is distinct from missing data.",
@@ -4565,8 +4565,8 @@
           ],
           "answer": "2",
           "hint": [
-            "Compare the number of intervals with the value each represents.",
-            "對照格數和每格代表的數值。"
+            "Find the halfway points on either side of the West value. Test both numbers in each option.",
+            "找出西館數值兩旁的中點，再逐一檢查每組的兩個數。"
           ],
           "feedback": [
             "Both 681,000 and 729,000 round to 700,000. Equal rounded bars can hide a difference.",
@@ -4664,8 +4664,8 @@
           ],
           "answer": "0",
           "hint": [
-            "Compare the number of intervals with the value each represents.",
-            "對照格數和每格代表的數值。"
+            "Multiply each proposed scale by five. Compare the end marks with the largest count.",
+            "各刻度乘5，再把終點數值和最大人次比較。"
           ],
           "feedback": [
             "The largest value is 8,000. At 1,000 it needs eight intervals. At 2,000 it needs four, compared with two at 4,000.",
@@ -4763,8 +4763,8 @@
           ],
           "answer": "45000",
           "hint": [
-            "Compare the number of intervals with the value each represents.",
-            "對照格數和每格代表的數值。"
+            "Keep the North B bar length fixed. Count its intervals and apply the replacement label.",
+            "北館B棒長度不變。數出格數，再用新標籤換算。"
           ],
           "feedback": [
             "The bar spans nine intervals. The wrong label implies 9 × 5,000 = 45,000 instead of 90,000.",
@@ -4862,12 +4862,12 @@
       },
       "requiredReason": true,
       "hint": [
-        "Check the key, category and scale.",
-        "核對圖例、類別及刻度。"
+        "Look at East. Is there a separate mark for each year, or a single bar for both?",
+        "看看東館。兩年各有一條棒，還是共用一條？"
       ],
       "feedback": [
-        "The same total can come from different splits. Keep the two years separate.",
-        "同一總數可以有不同分法，要分開保留兩年資料。"
+        "East has 110,000 visits in total. Swapping the two yearly counts would leave the same total. We need the separate 2024 figures to rank the museums.",
+        "東館兩年合共110,000人次。即使把兩年的數目對調，總數也不變。要排序，還要知道各館2024年的入場人次。"
       ],
       "id": "p5-bcheck-1",
       "lesson": "p5-twoseries",
@@ -4961,12 +4961,12 @@
       },
       "requiredReason": false,
       "hint": [
-        "Check the key, category and scale.",
-        "核對圖例、類別及刻度。"
+        "Find A in the key above the chart. Which year is beside it?",
+        "在圖上方的圖例找出A，旁邊是哪一年？"
       ],
       "feedback": [
-        "Use the same zero and scale to compare the two series.",
-        "兩組資料由同一個零點起，用相同刻度比較。"
+        "The key links A to 2024. At North, for example, A represents 0 visits that year. The label keeps its meaning at every museum.",
+        "圖例標示A代表2024年。例如北館的A棒代表該年0人次。各館的A棒都代表同一年。"
       ],
       "id": "p5-bcheck-2",
       "lesson": "p5-twoseries",
@@ -5038,12 +5038,12 @@
       },
       "requiredReason": false,
       "hint": [
-        "Read the key. Count intervals from zero.",
-        "看圖例，從零起數格。"
+        "Find B at North. Count the spaces from zero to the bar end. What is each space worth?",
+        "找出北館的B棒，從零起數到棒的末端。每格代表多少人次？"
       ],
       "feedback": [
-        "The result is 200,000. Check the series and scale.",
-        "答案是200,000，核對組別及刻度。"
+        "At North, B stands for 2025. 2 × 100,000 = 200,000 visits.",
+        "北館的B棒代表2025年。2 × 100,000 = 200,000人次。"
       ],
       "id": "p5-bcheck-3",
       "lesson": "p5-readpaired",
@@ -5115,12 +5115,12 @@
       },
       "requiredReason": false,
       "hint": [
-        "Read the key. Count intervals from zero.",
-        "看圖例，從零起數格。"
+        "Find A at East. Count the spaces from zero to the bar end. Stop at the number of spaces.",
+        "找出東館的A棒，從零起數到棒的末端。只需數格，不用換算成人次。"
       ],
       "feedback": [
-        "The result is 8. Check the series and scale.",
-        "答案是8，核對組別及刻度。"
+        "At East, A stands for 2024. 80,000 visits ÷ 10,000 visits per interval = 8 intervals.",
+        "東館的A棒代表2024年。共有80,000人次，每格代表10,000人次，所以有80,000 ÷ 10,000 = 8格。"
       ],
       "id": "p5-bcheck-4",
       "lesson": "p5-readpaired",
@@ -5193,12 +5193,12 @@
       },
       "requiredReason": true,
       "hint": [
-        "Read the key. Count intervals from zero.",
-        "看圖例，從零起數格。"
+        "Use only the B bars at West and North. How far apart are their ends on the scale?",
+        "只看西館和北館的B棒。兩棒的末端在刻度上相差多少？"
       ],
       "feedback": [
-        "The result is 3,000. Check the series and scale.",
-        "答案是3,000，核對組別及刻度。"
+        "2025: West 5,000, North 2,000. The gap is 5,000 − 2,000 = 3,000 visits.",
+        "2025年，西館有5,000人次，北館有2,000人次。相差5,000 − 2,000 = 3,000人次。"
       ],
       "id": "p5-bcheck-5",
       "lesson": "p5-comparepaired",
@@ -5269,12 +5269,12 @@
       },
       "requiredReason": true,
       "hint": [
-        "Read the key. Count intervals from zero.",
-        "看圖例，從零起數格。"
+        "Choose one A bar per museum. How can you check you used all three exactly once?",
+        "每館只取一條A棒。怎樣確保三館都計了一次？"
       ],
       "feedback": [
-        "The result is 1,800,000. Check the series and scale.",
-        "答案是1,800,000，核對組別及刻度。"
+        "For 2024, add North, East and West in order: 0 + 800,000 + 1,000,000 = 1,800,000 visits. Check by counting 18 intervals of 100,000.",
+        "按北館、東館、西館的次序相加，2024年共有0 + 800,000 + 1,000,000 = 1,800,000人次。驗算：共18格，每格100,000人次。"
       ],
       "id": "p5-bcheck-6",
       "lesson": "p5-comparepaired",
@@ -5348,12 +5348,12 @@
       },
       "requiredReason": true,
       "hint": [
-        "Read the key. Count intervals from zero.",
-        "看圖例，從零起數格。"
+        "Mark multiples of 100,000 on a number line. Is 1,750,000 on a mark, below halfway or at least halfway to the next mark?",
+        "在數線上每隔100,000作記號。1,750,000剛好在記號上，還是在兩個記號的中間或附近？"
       ],
       "feedback": [
-        "Keep 1,750,000 as the exact count. Plot about 1,800,000; halfway rounds up.",
-        "保留準確數量1,750,000，圖上約為1,800,000；剛好一半時向上取。"
+        "1,750,000 is exactly halfway between 1,700,000 and 1,800,000. Round halfway up to 1,800,000 visits.",
+        "1,750,000剛好在1,700,000和1,800,000的正中間。按四捨五入法進一，得1,800,000人次。"
       ],
       "id": "p5-bcheck-7",
       "lesson": "p5-chartscale",
@@ -5446,12 +5446,12 @@
       "meta": {},
       "requiredReason": true,
       "hint": [
-        "Check the key, category and scale.",
-        "核對圖例、類別及刻度。"
+        "Find the largest entry in the table. Multiply each proposed step by ten. Which grids can hold that entry?",
+        "先找表中最大的數。把各選項的每格數值乘10，哪些刻度能容納最大數？"
       ],
       "feedback": [
-        "Choose the smallest listed step that fits the greatest count in ten intervals.",
-        "選可把最大數量放進十格的最小列出刻度。"
+        "The highest count is 100,000. Each interval must cover at least 100,000 ÷ 10 = 10,000 visits. The smallest suitable choice is 10,000, using 10 intervals.",
+        "最多有100,000人次。每格至少代表100,000 ÷ 10 = 10,000人次。合適選項中最小的是每格10,000人次，最高的一棒佔10格。"
       ],
       "id": "p5-bcheck-8",
       "lesson": "p5-chartscale",
@@ -5523,12 +5523,12 @@
       },
       "requiredReason": true,
       "hint": [
-        "Read the key. Count intervals from zero.",
-        "看圖例，從零起數格。"
+        "Find B at North. Count the spaces from zero to the bar end. Stop at the number of spaces.",
+        "找出北館的B棒，從零起數到棒的末端。只需數格，不用換算成人次。"
       ],
       "feedback": [
-        "The result is 2. Check the series and scale.",
-        "答案是2，核對組別及刻度。"
+        "At North, B stands for 2025. 200,000 visits ÷ 100,000 visits per interval = 2 intervals.",
+        "北館的B棒代表2025年。共有200,000人次，每格代表100,000人次，所以有200,000 ÷ 100,000 = 2格。"
       ],
       "id": "p5-bcheck-9",
       "lesson": "p5-buildpaired",
@@ -5620,12 +5620,12 @@
       "meta": {},
       "requiredReason": true,
       "hint": [
-        "Check the key, category and scale.",
-        "核對圖例、類別及刻度。"
+        "Choose one museum and follow its A bar. What should you still read after rotating the chart?",
+        "選一個館，跟着它的A棒看。轉向後應該仍讀到甚麼？"
       ],
       "feedback": [
-        "Use the same zero and scale to compare the two series.",
-        "兩組資料由同一個零點起，用相同刻度比較。"
+        "North recorded 0 visits in 2024. Its A bar must still show 0 visits after turning. Keep each museum, year and value together.",
+        "北館2024年有0人次。轉向後，北館的A棒仍要表示0人次。館名、年份和數值要一一對應。"
       ],
       "id": "p5-bcheck-10",
       "lesson": "p5-buildpaired",
