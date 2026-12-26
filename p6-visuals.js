@@ -1136,7 +1136,7 @@ if(q.pieFigure){
  let xx=150+89*(j-(p.parts.length-1)/2);
  b+=text(xx,y+61,tr(name),c,12)+text(xx,y+80,v+u+(p.total?' → '+ +(v*p.total/base).toFixed(2):''),c,14)
  })
- });cap=charts.every(p=>!p.total)?T('A share needs a group size to give a count.','?????????????????'):T('Each strip is one whole. Arrows give pupil counts.','每條代表一個整體。箭嘴指向相應人數。');
+ });cap=charts.every(p=>!p.total)?T('To find the number of pupils, you also need the group size.','要算出這部分有多少人，還要知道全組的人數。'):T('Each strip is one whole. Arrows give pupil counts.','每條代表一個整體。箭嘴指向相應人數。');
 }else if(q.statsFigure){
  let d=q.statsFigure[0].data,v=d.values;
  if(d.times){title=T('Same readings · °C','同一組讀數 · °C');plot(d.times,v,12,'°C',green);b+=text(150,118,T('Time (min)','時間（分鐘）'))+text(150,155,v.at(-1)+' − '+v[0]+' = '+(v.at(-1)-v[0])+' °C',green,19);cap=T('Compare the last reading with the first.','把最後讀數與最初讀數比較。')}
@@ -1171,12 +1171,12 @@ else{
  'barslines-difficult-2':[[1,2,3],[15,25,20],T('Day · umbrellas','天 · 雨傘數量')],
  'barslines-easy-2':[[1,2],[3,6],T('Example · Mon → Tue','例子 · 星期一至二')],
  'barslines-easy-3':[[1,2],[5,5],T('Example · equal values','例子 · 相同數值')],
- 'plotpoints-easy-2':[[1,2,3,4,5,6],[2,3,5,6,8,9],T('Plant height (cm) ? day','???????? ? ?')],
- 'plotpoints-together-2':[[1,2,3],[3,5,6],T('Example ? height (cm) by day','?? ? ????????')],
+ 'plotpoints-easy-2':[[1,2,3,4,5,6],[2,3,5,6,8,9],T('Plant height (cm) over six days','六天內的植物高度（厘米）')],
+ 'plotpoints-together-2':[[1,2,3],[3,5,6],T('Example · Daily height (cm)','例子 · 每天的高度（厘米）')],
  'lgcheck-2':[[9,11],[6,10],T('Example · hours','例子 · 時刻')]
  })[id]||[[0,1,2,3],[2,6,4,8],T('Example · time →','例子 · 時間 →')];
- title=unit;plot(x,y,15,'A',green);
- if(id==='checklines-easy-3'){title=T('Example ? missing reading','?? ? ????');b=text(150,54,'2     ?     6            ?            8')+text(150,120,T('Missing ? zero','???? ? ?'),amber)}else if(id==='checklines-easy-2')plot(x,[6,4,7,3],96,'B',amber);
+ title=unit;const heightExample=['plotpoints-together-2','plotpoints-easy-2'].includes(id);plot(x,y,15,heightExample?T('cm','厘米'):'A',green);if(heightExample)cap=T('Read the day along the bottom. The vertical axis gives height in centimetres.','橫軸表示第幾天，縱軸表示高度，單位是厘米。');
+ if(id==='checklines-easy-3'){title=T('Example · Missing reading','例子 · 缺少讀數');b=[2,6,'?',8].map((v,i)=>text(45+70*i,50,v,i===2?amber:blue,19)+text(45+70*i,76,T('Day '+(i+1),'第'+(i+1)+'天'),blue,13)).join('')+text(150,124,T('Missing ≠ zero','缺少讀數 ≠ 零'),amber);cap=T('Day 3 has no reading. Check the record before joining the dots.','第 3 天沒有讀數。連線前，先核對紀錄。')}else if(id==='checklines-easy-2')plot(x,[6,4,7,3],96,'B',amber);
  else if(['barslines-difficult-1','lgcheck-2','checklines-easy-3'].includes(id))b+=text(150,145,T('Between dots ≠ observed','兩點之間並非實測數值'),amber);
  else b+=text(150,145,y.join('  →  '),blue,16)
  }
