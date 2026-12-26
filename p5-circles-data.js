@@ -54,12 +54,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The centre is equally far from every point on the circle.",
-            "圓心至圓上每一點的距離相同。"
+            "From A, the distance to the boundary stays the same in every direction. Moving towards either other point shortens the gap on one side and lengthens it on the other.",
+            "從A向各方向量到圓周，距離都相等。若移向其餘任何一點，一邊的距離就會縮短，另一邊則會增加。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Compare each point’s nearest and farthest distances to the edge. Which point gives equal distances?",
+            "比較各點到圓周的最短和最長距離。哪一點的兩個距離相等？"
           ],
           "rule": "centre",
           "requiredReason": false,
@@ -106,8 +106,8 @@
             "A上每一點與圓心距離相同。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Compare the width and height through the middle.",
+            "比較經過中心的橫向和縱向長度。"
           ],
           "rule": "circle",
           "requiredReason": false,
@@ -151,12 +151,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "The centre is equally far from every point on the circle.",
-            "圓心至圓上每一點的距離相同。"
+            "From Q, the distance to the boundary stays the same in every direction. Moving towards either other point shortens the gap on one side and lengthens it on the other.",
+            "從Q向各方向量到圓周，距離都相等。若移向其餘任何一點，一邊的距離就會縮短，另一邊則會增加。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Compare each point’s nearest and farthest distances to the edge. Which point gives equal distances?",
+            "比較各點到圓周的最短和最長距離。哪一點的兩個距離相等？"
           ],
           "rule": "centre",
           "requiredReason": false,
@@ -206,12 +206,12 @@
           ],
           "answer": "2",
           "feedback": [
-            "The centre is equally far from every point on the circle.",
-            "圓心至圓上每一點的距離相同。"
+            "From F, the distance to the boundary stays the same in every direction. Moving towards either other point shortens the gap on one side and lengthens it on the other.",
+            "從F向各方向量到圓周，距離都相等。若移向其餘任何一點，一邊的距離就會縮短，另一邊則會增加。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Compare each point’s nearest and farthest distances to the edge. Which point gives equal distances?",
+            "比較各點到圓周的最短和最長距離。哪一點的兩個距離相等？"
           ],
           "rule": "centre",
           "requiredReason": false,
@@ -265,8 +265,8 @@
             "圓心在圓內。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Where would you place the compass needle?",
+            "畫圓時，針尖放在哪裏？"
           ],
           "rule": "concept",
           "requiredReason": false,
@@ -307,12 +307,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The centre is equally far from every point on the circle.",
-            "圓心至圓上每一點的距離相同。"
+            "From J, the distance to the boundary stays the same in every direction. Moving towards either other point shortens the gap on one side and lengthens it on the other.",
+            "從J向各方向量到圓周，距離都相等。若移向其餘任何一點，一邊的距離就會縮短，另一邊則會增加。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Compare each point’s nearest and farthest distances to the edge. Which point gives equal distances?",
+            "比較各點到圓周的最短和最長距離。哪一點的兩個距離相等？"
           ],
           "rule": "centre",
           "requiredReason": false,
@@ -362,12 +362,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "The centre is equally far from every point on the circle.",
-            "圓心至圓上每一點的距離相同。"
+            "From B, the distance to the boundary stays the same in every direction. Moving towards either other point shortens the gap on one side and lengthens it on the other.",
+            "從B向各方向量到圓周，距離都相等。若移向其餘任何一點，一邊的距離就會縮短，另一邊則會增加。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Compare each point’s nearest and farthest distances to the edge. Which point gives equal distances?",
+            "比較各點到圓周的最短和最長距離。哪一點的兩個距離相等？"
           ],
           "rule": "centre",
           "requiredReason": false,
@@ -414,8 +414,8 @@
             "轉動不改變圓心或大小。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Imagine turning the paper with the centre marked. What happens to the radii?",
+            "在紙上標出圓心再轉動紙張。半徑會怎樣變化？"
           ],
           "rule": "concept",
           "requiredReason": false,
@@ -456,12 +456,12 @@
           ],
           "answer": "2",
           "feedback": [
-            "The centre is equally far from every point on the circle.",
-            "圓心至圓上每一點的距離相同。"
+            "From R, the distance to the boundary stays the same in every direction. Moving towards either other point shortens the gap on one side and lengthens it on the other.",
+            "從R向各方向量到圓周，距離都相等。若移向其餘任何一點，一邊的距離就會縮短，另一邊則會增加。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Compare each point’s nearest and farthest distances to the edge. Which point gives equal distances?",
+            "比較各點到圓周的最短和最長距離。哪一點的兩個距離相等？"
           ],
           "rule": "centre",
           "requiredReason": true,
@@ -508,8 +508,8 @@
             "把兩半完全重合，摺痕才通過圓心，再用另一條不同摺痕找出圓心。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Imagine folding just a tiny flap near the edge.",
+            "想像只在圓邊摺起一小角。"
           ],
           "rule": "fold",
           "requiredReason": true,
@@ -545,8 +545,8 @@
             "幾個不同的距離可以否定所標的圓心。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Try measuring towards the nearest edge and then the opposite edge.",
+            "試量到最近的圓邊和另一邊的距離。"
           ],
           "rule": "testCentre",
           "requiredReason": true,
@@ -612,12 +612,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A radius joins the centre to the circle.",
-            "半徑連接圓心及圓上一點。"
+            "A radius joins the centre to the circle. A diameter continues through O to the opposite edge.",
+            "半徑連接圓心及圓上一點。直徑則穿過O，伸到另一邊的圓周。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Trace the bold mark. Is it curved or straight? If straight, does it end at O, pass through O or miss O?",
+            "沿粗線看。它是曲線還是直線段？若是線段，O是端點、在中間，還是不在線段上？"
           ],
           "rule": "identify",
           "requiredReason": false,
@@ -668,12 +668,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "A diameter joins two points on the circle through its centre.",
-            "直徑通過圓心，連接圓上兩點。"
+            "A diameter joins two points on the circle through its centre. O divides it into two equal radii.",
+            "直徑通過圓心，連接圓上兩點。O把它分成兩條等長的半徑。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Trace the bold mark. Is it curved or straight? If straight, does it end at O, pass through O or miss O?",
+            "沿粗線看。它是曲線還是直線段？若是線段，O是端點、在中間，還是不在線段上？"
           ],
           "rule": "identify",
           "requiredReason": false,
@@ -726,12 +726,12 @@
           ],
           "answer": "2",
           "feedback": [
-            "The circumference is the circle’s boundary.",
-            "圓周是圓的邊界。"
+            "The circumference is the circle’s boundary. A radius would be a straight segment from O.",
+            "圓周是圓的邊界。半徑則是從O到圓周的直線段。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Trace the bold mark. Is it curved or straight? If straight, does it end at O, pass through O or miss O?",
+            "沿粗線看。它是曲線還是直線段？若是線段，O是端點、在中間，還是不在線段上？"
           ],
           "rule": "identify",
           "requiredReason": false,
@@ -782,12 +782,12 @@
           ],
           "answer": "3",
           "feedback": [
-            "This joins two points on the circle but misses the centre.",
-            "此線段連接圓上兩點，但不通過圓心。"
+            "This joins two points on the circle but misses the centre. This chord is shorter than a diameter.",
+            "此線段連接圓上兩點，但不通過圓心。這條弦比直徑短。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Trace the bold mark. Is it curved or straight? If straight, does it end at O, pass through O or miss O?",
+            "沿粗線看。它是曲線還是直線段？若是線段，O是端點、在中間，還是不在線段上？"
           ],
           "rule": "identify",
           "requiredReason": false,
@@ -818,12 +818,12 @@
           "given": "3",
           "rule": "diameter",
           "feedback": [
-            "The diameter is two radii; the compass opening is one radius. Answer: 6 cm.",
-            "直徑是半徑的兩倍，圓規張開的長度是一條半徑。答案：6厘米。"
+            "The diameter runs from edge to centre to opposite edge. Its length is 3 + 3 = 6 cm. Half of 6 cm gives the original radius.",
+            "直徑穿過圓心，兩端都在圓周上。兩條半徑合起來長3 + 3 = 6厘米。把6厘米平分就得到原來的半徑。"
           ],
           "hint": [
-            "Use one radius from the centre to the circle.",
-            "從圓心至圓上用一條半徑。"
+            "Extend the 3 cm radius backwards through the centre. How far is the opposite edge from the centre?",
+            "把3厘米的半徑向圓心另一邊延長。另一端的圓周離圓心多遠？"
           ],
           "requiredReason": false,
           "id": "p5-circleparts-easy-3",
@@ -850,12 +850,12 @@
           "given": "10",
           "rule": "radius",
           "feedback": [
-            "The diameter is two radii; the compass opening is one radius. Answer: 5 cm.",
-            "直徑是半徑的兩倍，圓規張開的長度是一條半徑。答案：5厘米。"
+            "The centre splits the diameter into two equal radii. 10 ÷ 2 = 5 cm. Check 5 + 5 = 10 cm.",
+            "圓心把直徑分成兩條等長的半徑。10 ÷ 2 = 5厘米。驗算：5 + 5 = 10厘米。"
           ],
           "hint": [
-            "Use one radius from the centre to the circle.",
-            "從圓心至圓上用一條半徑。"
+            "Mark the midpoint of the 10 cm diameter. Which part runs from the centre to the edge?",
+            "在10厘米的直徑上標出中點。哪一段由圓心伸到圓周？"
           ],
           "requiredReason": false,
           "id": "p5-circleparts-normal-1",
@@ -900,12 +900,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "A diameter joins two points on the circle through its centre.",
-            "直徑通過圓心，連接圓上兩點。"
+            "A diameter joins two points on the circle through its centre. O divides it into two equal radii.",
+            "直徑通過圓心，連接圓上兩點。O把它分成兩條等長的半徑。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Trace the bold mark. Is it curved or straight? If straight, does it end at O, pass through O or miss O?",
+            "沿粗線看。它是曲線還是直線段？若是線段，O是端點、在中間，還是不在線段上？"
           ],
           "rule": "identify",
           "requiredReason": false,
@@ -936,12 +936,12 @@
           "given": "3.5",
           "rule": "diameter",
           "feedback": [
-            "The diameter is two radii; the compass opening is one radius. Answer: 7 cm.",
-            "直徑是半徑的兩倍，圓規張開的長度是一條半徑。答案：7厘米。"
+            "The diameter runs from edge to centre to opposite edge. Its length is 3.5 + 3.5 = 7 cm. Half of 7 cm gives the original radius.",
+            "直徑穿過圓心，兩端都在圓周上。兩條半徑合起來長3.5 + 3.5 = 7厘米。把7厘米平分就得到原來的半徑。"
           ],
           "hint": [
-            "Use one radius from the centre to the circle.",
-            "從圓心至圓上用一條半徑。"
+            "Extend the 3.5 cm radius backwards through the centre. How far is the opposite edge from the centre?",
+            "把3.5厘米的半徑向圓心另一邊延長。另一端的圓周離圓心多遠？"
           ],
           "requiredReason": false,
           "id": "p5-circleparts-normal-3",
@@ -981,12 +981,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "AB passes through O. A diameter is the longest joining segment.",
-            "AB通過圓心O，直徑是連接圓上兩點的最長線段。"
+            "AB spans two radii through O. CD misses O, so it is shorter. Turning the diagram preserves both lengths.",
+            "AB穿過O，長度等於兩條半徑的和。CD沒有穿過O，所以較短。轉動圖形不會改變長度。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Which segment goes all the way across through O?",
+            "哪一條線段從一邊穿過O到達另一邊？"
           ],
           "rule": "longest",
           "requiredReason": true,
@@ -1017,12 +1017,12 @@
           "given": "9",
           "rule": "radius",
           "feedback": [
-            "The diameter is two radii; the compass opening is one radius. Answer: 4.5 cm.",
-            "直徑是半徑的兩倍，圓規張開的長度是一條半徑。答案：4.5厘米。"
+            "The centre splits the diameter into two equal radii. 9 ÷ 2 = 4.5 cm. Check 4.5 + 4.5 = 9 cm.",
+            "圓心把直徑分成兩條等長的半徑。9 ÷ 2 = 4.5厘米。驗算：4.5 + 4.5 = 9厘米。"
           ],
           "hint": [
-            "Use one radius from the centre to the circle.",
-            "從圓心至圓上用一條半徑。"
+            "Mark the midpoint of the 9 cm diameter. Which part runs from the centre to the edge?",
+            "在9厘米的直徑上標出中點。哪一段由圓心伸到圓周？"
           ],
           "requiredReason": true,
           "id": "p5-circleparts-difficult-2",
@@ -1057,8 +1057,8 @@
             "通過圓心，連接圓上兩點的直線段都是直徑。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Rotate a ruler around O. Where do its ends meet the circle?",
+            "把尺繞O轉動，看看尺邊在哪裏與圓相交。"
           ],
           "rule": "manyDiameters",
           "requiredReason": true,
@@ -1109,12 +1109,12 @@
           "given": "4",
           "rule": "equal",
           "feedback": [
-            "The diameter is two radii; the compass opening is one radius. Answer: 4 cm.",
-            "直徑是半徑的兩倍，圓規張開的長度是一條半徑。答案：4厘米。"
+            "O is the centre. A and B lie on the same circle, so both segments are radii. OB = OA = 4 cm, even when the directions differ.",
+            "O是圓心，A和B在同一個圓上。OA和OB都是半徑，方向雖不同，長度卻相等，所以OB = OA = 4厘米。"
           ],
           "hint": [
-            "Use one radius from the centre to the circle.",
-            "從圓心至圓上用一條半徑。"
+            "Trace OA and OB. Where does each segment start and finish?",
+            "沿着OA和OB看。兩條線段各從哪裏開始，到哪裏結束？"
           ],
           "requiredReason": false,
           "id": "p5-circledistances-together-1",
@@ -1152,12 +1152,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "A point on this circle is 3 cm from O.",
-            "圓上的點離圓心O都是3厘米。"
+            "OA = 2, OB = 3, OC = 4 (cm). Only B is exactly one radius from O, so it lies on the circle.",
+            "OA = 2、OB = 3、OC = 4（厘米）。只有B到O的距離剛好等於半徑，所以它在圓周上。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Compare each distance from O with 3 cm. A shorter distance puts a point inside. Where would a longer one put it?",
+            "把各點到O的距離和3厘米比較。較短的在圓內，較長的又在哪裏？"
           ],
           "rule": "distance",
           "requiredReason": false,
@@ -1208,12 +1208,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A point on this circle is 4 cm from O.",
-            "圓上的點離圓心O都是4厘米。"
+            "OA = 4, OB = 5, OC = 3 (cm). Only A is exactly one radius from O, so it lies on the circle.",
+            "OA = 4、OB = 5、OC = 3（厘米）。只有A到O的距離剛好等於半徑，所以它在圓周上。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Compare each distance from O with 4 cm. A shorter distance puts a point inside. Where would a longer one put it?",
+            "把各點到O的距離和4厘米比較。較短的在圓內，較長的又在哪裏？"
           ],
           "rule": "distance",
           "requiredReason": false,
@@ -1249,12 +1249,12 @@
           "given": "2.5",
           "rule": "equal",
           "feedback": [
-            "The diameter is two radii; the compass opening is one radius. Answer: 2.5 cm.",
-            "直徑是半徑的兩倍，圓規張開的長度是一條半徑。答案：2.5厘米。"
+            "O is the centre. A and B lie on the same circle, so both segments are radii. OB = OA = 2.5 cm, even when the directions differ.",
+            "O是圓心，A和B在同一個圓上。OA和OB都是半徑，方向雖不同，長度卻相等，所以OB = OA = 2.5厘米。"
           ],
           "hint": [
-            "Use one radius from the centre to the circle.",
-            "從圓心至圓上用一條半徑。"
+            "Trace OA and OB. Where does each segment start and finish?",
+            "沿着OA和OB看。兩條線段各從哪裏開始，到哪裏結束？"
           ],
           "requiredReason": false,
           "id": "p5-circledistances-easy-2",
@@ -1292,12 +1292,12 @@
           ],
           "answer": "2",
           "feedback": [
-            "A point on this circle is 5 cm from O.",
-            "圓上的點離圓心O都是5厘米。"
+            "OA = 6, OB = 4, OC = 5 (cm). Only C is exactly one radius from O, so it lies on the circle.",
+            "OA = 6、OB = 4、OC = 5（厘米）。只有C到O的距離剛好等於半徑，所以它在圓周上。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Compare each distance from O with 5 cm. A shorter distance puts a point inside. Where would a longer one put it?",
+            "把各點到O的距離和5厘米比較。較短的在圓內，較長的又在哪裏？"
           ],
           "rule": "distance",
           "requiredReason": false,
@@ -1348,12 +1348,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "A point on this circle is 6 cm from O.",
-            "圓上的點離圓心O都是6厘米。"
+            "OA = 5, OB = 6, OC = 7 (cm). Only B is exactly one radius from O, so it lies on the circle.",
+            "OA = 5、OB = 6、OC = 7（厘米）。只有B到O的距離剛好等於半徑，所以它在圓周上。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Compare each distance from O with 6 cm. A shorter distance puts a point inside. Where would a longer one put it?",
+            "把各點到O的距離和6厘米比較。較短的在圓內，較長的又在哪裏？"
           ],
           "rule": "distance",
           "requiredReason": false,
@@ -1389,12 +1389,12 @@
           "given": "6",
           "rule": "equal",
           "feedback": [
-            "The diameter is two radii; the compass opening is one radius. Answer: 6 cm.",
-            "直徑是半徑的兩倍，圓規張開的長度是一條半徑。答案：6厘米。"
+            "O is the centre. A and B lie on the same circle, so both segments are radii. OB = OA = 6 cm, even when the directions differ.",
+            "O是圓心，A和B在同一個圓上。OA和OB都是半徑，方向雖不同，長度卻相等，所以OB = OA = 6厘米。"
           ],
           "hint": [
-            "Use one radius from the centre to the circle.",
-            "從圓心至圓上用一條半徑。"
+            "Trace OA and OB. Where does each segment start and finish?",
+            "沿着OA和OB看。兩條線段各從哪裏開始，到哪裏結束？"
           ],
           "requiredReason": false,
           "id": "p5-circledistances-normal-2",
@@ -1432,12 +1432,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "AB passes through O. A diameter is the longest joining segment.",
-            "AB通過圓心O，直徑是連接圓上兩點的最長線段。"
+            "AB spans two radii through O. CD misses O, so it is shorter. Turning the diagram preserves both lengths.",
+            "AB穿過O，長度等於兩條半徑的和。CD沒有穿過O，所以較短。轉動圖形不會改變長度。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Which segment goes all the way across through O?",
+            "哪一條線段從一邊穿過O到達另一邊？"
           ],
           "rule": "longest",
           "requiredReason": true,
@@ -1483,12 +1483,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A point on this circle is 10 cm from O.",
-            "圓上的點離圓心O都是10厘米。"
+            "OA = 10, OB = 11, OC = 9 (cm). Only A is exactly one radius from O, so it lies on the circle.",
+            "OA = 10、OB = 11、OC = 9（厘米）。只有A到O的距離剛好等於半徑，所以它在圓周上。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Compare each distance from O with 10 cm. A shorter distance puts a point inside. Where would a longer one put it?",
+            "把各點到O的距離和10厘米比較。較短的在圓內，較長的又在哪裏？"
           ],
           "rule": "distance",
           "requiredReason": true,
@@ -1534,8 +1534,8 @@
             "應比較同一圓，或已知大小相同的圓的半徑。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Imagine drawing two circles with different compass openings.",
+            "想像用不同的圓規開口畫兩個圓。"
           ],
           "rule": "sameCircle",
           "requiredReason": true,
@@ -1564,12 +1564,12 @@
           "given": "7.5",
           "rule": "equal",
           "feedback": [
-            "The diameter is two radii; the compass opening is one radius. Answer: 7.5 cm.",
-            "直徑是半徑的兩倍，圓規張開的長度是一條半徑。答案：7.5厘米。"
+            "O is the centre. A and B lie on the same circle, so both segments are radii. OB = OA = 7.5 cm, even when the directions differ.",
+            "O是圓心，A和B在同一個圓上。OA和OB都是半徑，方向雖不同，長度卻相等，所以OB = OA = 7.5厘米。"
           ],
           "hint": [
-            "Use one radius from the centre to the circle.",
-            "從圓心至圓上用一條半徑。"
+            "Trace OA and OB. Where does each segment start and finish?",
+            "沿着OA和OB看。兩條線段各從哪裏開始，到哪裏結束？"
           ],
           "requiredReason": true,
           "id": "p5-circledistances-difficult-3",
@@ -1614,12 +1614,12 @@
           "given": "3",
           "rule": "openingRadius",
           "feedback": [
-            "The diameter is two radii; the compass opening is one radius. Answer: 3 cm.",
-            "直徑是半徑的兩倍，圓規張開的長度是一條半徑。答案：3厘米。"
+            "The gap is one radius. Set the tips 3 cm apart on a ruler and keep the opening fixed. The full diameter will be 6 cm.",
+            "兩尖相距一條半徑。在尺上量好3厘米，畫圓時保持開口不變。畫出的圓的直徑是6厘米。"
           ],
           "hint": [
-            "Use one radius from the centre to the circle.",
-            "從圓心至圓上用一條半徑。"
+            "Picture the needle at the centre and the pencil on the circle. What does the gap measure?",
+            "想像針尖在圓心，筆尖在圓周上。兩尖之間的距離代表甚麼？"
           ],
           "requiredReason": false,
           "id": "p5-drawcircles-together-1",
@@ -1644,12 +1644,12 @@
           "given": "8",
           "rule": "openingDiameter",
           "feedback": [
-            "The diameter is two radii; the compass opening is one radius. Answer: 4 cm.",
-            "直徑是半徑的兩倍，圓規張開的長度是一條半徑。答案：4厘米。"
+            "The centre splits the diameter into two equal radii. 8 ÷ 2 = 4 cm. Set the compass to 4 cm. Check 4 + 4 = 8 cm.",
+            "圓心把直徑分成兩條等長的半徑。8 ÷ 2 = 4厘米。把圓規張開至4厘米。驗算：4 + 4 = 8厘米。"
           ],
           "hint": [
-            "Use one radius from the centre to the circle.",
-            "從圓心至圓上用一條半徑。"
+            "Mark the midpoint of the 8 cm diameter. Where do the compass point and pencil go?",
+            "在8厘米的直徑上標出中點。圓規的針尖和筆尖分別放在哪裏？"
           ],
           "requiredReason": false,
           "id": "p5-drawcircles-together-2",
@@ -1676,12 +1676,12 @@
           "given": "2",
           "rule": "openingRadius",
           "feedback": [
-            "The diameter is two radii; the compass opening is one radius. Answer: 2 cm.",
-            "直徑是半徑的兩倍，圓規張開的長度是一條半徑。答案：2厘米。"
+            "The gap is one radius. Set the tips 2 cm apart on a ruler and keep the opening fixed. The full diameter will be 4 cm.",
+            "兩尖相距一條半徑。在尺上量好2厘米，畫圓時保持開口不變。畫出的圓的直徑是4厘米。"
           ],
           "hint": [
-            "Use one radius from the centre to the circle.",
-            "從圓心至圓上用一條半徑。"
+            "Picture the needle at the centre and the pencil on the circle. What does the gap measure?",
+            "想像針尖在圓心，筆尖在圓周上。兩尖之間的距離代表甚麼？"
           ],
           "requiredReason": false,
           "id": "p5-drawcircles-easy-1",
@@ -1706,12 +1706,12 @@
           "given": "6",
           "rule": "openingDiameter",
           "feedback": [
-            "The diameter is two radii; the compass opening is one radius. Answer: 3 cm.",
-            "直徑是半徑的兩倍，圓規張開的長度是一條半徑。答案：3厘米。"
+            "The centre splits the diameter into two equal radii. 6 ÷ 2 = 3 cm. Set the compass to 3 cm. Check 3 + 3 = 6 cm.",
+            "圓心把直徑分成兩條等長的半徑。6 ÷ 2 = 3厘米。把圓規張開至3厘米。驗算：3 + 3 = 6厘米。"
           ],
           "hint": [
-            "Use one radius from the centre to the circle.",
-            "從圓心至圓上用一條半徑。"
+            "Mark the midpoint of the 6 cm diameter. Where do the compass point and pencil go?",
+            "在6厘米的直徑上標出中點。圓規的針尖和筆尖分別放在哪裏？"
           ],
           "requiredReason": false,
           "id": "p5-drawcircles-easy-2",
@@ -1746,8 +1746,8 @@
             "針尖固定，張開長度不變，轉完整一圈。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "What controls the position and size of the circle?",
+            "甚麼決定圓的位置和大小？"
           ],
           "rule": "construction",
           "requiredReason": false,
@@ -1775,12 +1775,12 @@
           "given": "4.5",
           "rule": "openingRadius",
           "feedback": [
-            "The diameter is two radii; the compass opening is one radius. Answer: 4.5 cm.",
-            "直徑是半徑的兩倍，圓規張開的長度是一條半徑。答案：4.5厘米。"
+            "The gap is one radius. Set the tips 4.5 cm apart on a ruler and keep the opening fixed. The full diameter will be 9 cm.",
+            "兩尖相距一條半徑。在尺上量好4.5厘米，畫圓時保持開口不變。畫出的圓的直徑是9厘米。"
           ],
           "hint": [
-            "Use one radius from the centre to the circle.",
-            "從圓心至圓上用一條半徑。"
+            "Picture the needle at the centre and the pencil on the circle. What does the gap measure?",
+            "想像針尖在圓心，筆尖在圓周上。兩尖之間的距離代表甚麼？"
           ],
           "requiredReason": false,
           "id": "p5-drawcircles-normal-1",
@@ -1805,12 +1805,12 @@
           "given": "11",
           "rule": "openingDiameter",
           "feedback": [
-            "The diameter is two radii; the compass opening is one radius. Answer: 5.5 cm.",
-            "直徑是半徑的兩倍，圓規張開的長度是一條半徑。答案：5.5厘米。"
+            "The centre splits the diameter into two equal radii. 11 ÷ 2 = 5.5 cm. Set the compass to 5.5 cm. Check 5.5 + 5.5 = 11 cm.",
+            "圓心把直徑分成兩條等長的半徑。11 ÷ 2 = 5.5厘米。把圓規張開至5.5厘米。驗算：5.5 + 5.5 = 11厘米。"
           ],
           "hint": [
-            "Use one radius from the centre to the circle.",
-            "從圓心至圓上用一條半徑。"
+            "Mark the midpoint of the 11 cm diameter. Where do the compass point and pencil go?",
+            "在11厘米的直徑上標出中點。圓規的針尖和筆尖分別放在哪裏？"
           ],
           "requiredReason": false,
           "id": "p5-drawcircles-normal-2",
@@ -1845,8 +1845,8 @@
             "張開長度應是半徑，即直徑的一半。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Try a target diameter of 6 cm. How far would the pencil be from the needle?",
+            "假設要畫直徑6厘米的圓，筆尖應離針尖多遠？"
           ],
           "rule": "diameterError",
           "requiredReason": false,
@@ -1874,12 +1874,12 @@
           "given": "7",
           "rule": "openingDiameter",
           "feedback": [
-            "The diameter is two radii; the compass opening is one radius. Answer: 3.5 cm.",
-            "直徑是半徑的兩倍，圓規張開的長度是一條半徑。答案：3.5厘米。"
+            "The centre splits the diameter into two equal radii. 7 ÷ 2 = 3.5 cm. Set the compass to 3.5 cm. Check 3.5 + 3.5 = 7 cm.",
+            "圓心把直徑分成兩條等長的半徑。7 ÷ 2 = 3.5厘米。把圓規張開至3.5厘米。驗算：3.5 + 3.5 = 7厘米。"
           ],
           "hint": [
-            "Use one radius from the centre to the circle.",
-            "從圓心至圓上用一條半徑。"
+            "Mark the midpoint of the 7 cm diameter. Where do the compass point and pencil go?",
+            "在7厘米的直徑上標出中點。圓規的針尖和筆尖分別放在哪裏？"
           ],
           "requiredReason": true,
           "id": "p5-drawcircles-difficult-1",
@@ -1914,8 +1914,8 @@
             "完整的圓是一條封閉曲線。"
           ],
           "hint": [
-            "Check the centre and the two endpoints.",
-            "查看圓心及兩個端點。"
+            "Compare the end of the arc with its starting point.",
+            "比較弧的終點和起點。"
           ],
           "rule": "fullTurn",
           "requiredReason": true,
@@ -1944,12 +1944,12 @@
           "given": "5.5",
           "rule": "openingRadius",
           "feedback": [
-            "The diameter is two radii; the compass opening is one radius. Answer: 5.5 cm.",
-            "直徑是半徑的兩倍，圓規張開的長度是一條半徑。答案：5.5厘米。"
+            "The gap is one radius. Set the tips 5.5 cm apart on a ruler and keep the opening fixed. The full diameter will be 11 cm.",
+            "兩尖相距一條半徑。在尺上量好5.5厘米，畫圓時保持開口不變。畫出的圓的直徑是11厘米。"
           ],
           "hint": [
-            "Use one radius from the centre to the circle.",
-            "從圓心至圓上用一條半徑。"
+            "Picture the needle at the centre and the pencil on the circle. What does the gap measure?",
+            "想像針尖在圓心，筆尖在圓周上。兩尖之間的距離代表甚麼？"
           ],
           "requiredReason": true,
           "id": "p5-drawcircles-difficult-3",
@@ -1991,12 +1991,12 @@
       ],
       "answer": "2",
       "feedback": [
-        "The centre is equally far from every point on the circle.",
-        "圓心至圓上每一點的距離相同。"
+        "From L, the distance to the boundary stays the same in every direction. Moving towards either other point shortens the gap on one side and lengthens it on the other.",
+        "從L向各方向量到圓周，距離都相等。若移向其餘任何一點，一邊的距離就會縮短，另一邊則會增加。"
       ],
       "hint": [
-        "Check the centre and the two endpoints.",
-        "查看圓心及兩個端點。"
+        "Compare each point’s nearest and farthest distances to the edge. Which point gives equal distances?",
+        "比較各點到圓周的最短和最長距離。哪一點的兩個距離相等？"
       ],
       "rule": "centre",
       "requiredReason": true,
@@ -2043,8 +2043,8 @@
         "沒有角，不一定就是圓。"
       ],
       "hint": [
-        "Check the centre and the two endpoints.",
-        "查看圓心及兩個端點。"
+        "Measure from the middle in two perpendicular directions.",
+        "從中心沿兩個互相垂直的方向量度。"
       ],
       "rule": "circle",
       "requiredReason": true,
@@ -2073,12 +2073,12 @@
       "given": "12.5",
       "rule": "radius",
       "feedback": [
-        "The diameter is two radii; the compass opening is one radius. Answer: 6.25 cm.",
-        "直徑是半徑的兩倍，圓規張開的長度是一條半徑。答案：6.25厘米。"
+        "The centre splits the diameter into two equal radii. 12.5 ÷ 2 = 6.25 cm. Check 6.25 + 6.25 = 12.5 cm.",
+        "圓心把直徑分成兩條等長的半徑。12.5 ÷ 2 = 6.25厘米。驗算：6.25 + 6.25 = 12.5厘米。"
       ],
       "hint": [
-        "Use one radius from the centre to the circle.",
-        "從圓心至圓上用一條半徑。"
+        "Mark the midpoint of the 12.5 cm diameter. Which part runs from the centre to the edge?",
+        "在12.5厘米的直徑上標出中點。哪一段由圓心伸到圓周？"
       ],
       "requiredReason": true,
       "id": "p5-ccheck-3",
@@ -2116,12 +2116,12 @@
       ],
       "answer": "0",
       "feedback": [
-        "AB passes through O. A diameter is the longest joining segment.",
-        "AB通過圓心O，直徑是連接圓上兩點的最長線段。"
+        "AB spans two radii through O. CD misses O, so it is shorter. Turning the diagram preserves both lengths.",
+        "AB穿過O，長度等於兩條半徑的和。CD沒有穿過O，所以較短。轉動圖形不會改變長度。"
       ],
       "hint": [
-        "Check the centre and the two endpoints.",
-        "查看圓心及兩個端點。"
+        "Which segment goes all the way across through O?",
+        "哪一條線段從一邊穿過O到達另一邊？"
       ],
       "rule": "longest",
       "requiredReason": true,
@@ -2165,12 +2165,12 @@
       ],
       "answer": "2",
       "feedback": [
-        "A point on this circle is 14 cm from O.",
-        "圓上的點離圓心O都是14厘米。"
+        "OA = 15, OB = 13, OC = 14 (cm). Only C is exactly one radius from O, so it lies on the circle.",
+        "OA = 15、OB = 13、OC = 14（厘米）。只有C到O的距離剛好等於半徑，所以它在圓周上。"
       ],
       "hint": [
-        "Check the centre and the two endpoints.",
-        "查看圓心及兩個端點。"
+        "Compare each distance from O with 14 cm. A shorter distance puts a point inside. Where would a longer one put it?",
+        "把各點到O的距離和14厘米比較。較短的在圓內，較長的又在哪裏？"
       ],
       "rule": "distance",
       "requiredReason": true,
@@ -2206,12 +2206,12 @@
       "given": "8.5",
       "rule": "equal",
       "feedback": [
-        "The diameter is two radii; the compass opening is one radius. Answer: 8.5 cm.",
-        "直徑是半徑的兩倍，圓規張開的長度是一條半徑。答案：8.5厘米。"
+        "O is the centre. A and B lie on the same circle, so both segments are radii. OB = OA = 8.5 cm, even when the directions differ.",
+        "O是圓心，A和B在同一個圓上。OA和OB都是半徑，方向雖不同，長度卻相等，所以OB = OA = 8.5厘米。"
       ],
       "hint": [
-        "Use one radius from the centre to the circle.",
-        "從圓心至圓上用一條半徑。"
+        "Trace OA and OB. Where does each segment start and finish?",
+        "沿着OA和OB看。兩條線段各從哪裏開始，到哪裏結束？"
       ],
       "requiredReason": true,
       "id": "p5-ccheck-6",
@@ -2236,12 +2236,12 @@
       "given": "13",
       "rule": "openingDiameter",
       "feedback": [
-        "The diameter is two radii; the compass opening is one radius. Answer: 6.5 cm.",
-        "直徑是半徑的兩倍，圓規張開的長度是一條半徑。答案：6.5厘米。"
+        "The centre splits the diameter into two equal radii. 13 ÷ 2 = 6.5 cm. Set the compass to 6.5 cm. Check 6.5 + 6.5 = 13 cm.",
+        "圓心把直徑分成兩條等長的半徑。13 ÷ 2 = 6.5厘米。把圓規張開至6.5厘米。驗算：6.5 + 6.5 = 13厘米。"
       ],
       "hint": [
-        "Use one radius from the centre to the circle.",
-        "從圓心至圓上用一條半徑。"
+        "Mark the midpoint of the 13 cm diameter. Where do the compass point and pencil go?",
+        "在13厘米的直徑上標出中點。圓規的針尖和筆尖分別放在哪裏？"
       ],
       "requiredReason": true,
       "id": "p5-ccheck-7",
@@ -2276,8 +2276,8 @@
         "保留首次作圖，固定圓心及半徑，再轉完整一圈。"
       ],
       "hint": [
-        "Check the centre and the two endpoints.",
-        "查看圓心及兩個端點。"
+        "After the slip, which point is the pencil turning around?",
+        "針尖滑動後，筆尖繞着哪一點轉動？"
       ],
       "rule": "construction",
       "requiredReason": true,
