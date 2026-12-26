@@ -36,12 +36,12 @@
           ],
           "exact": "24.6",
           "feedback": [
-            "2.46 × 10 = 24.6. Use place values to check the size.",
-            "2.46 × 10 = 24.6。用數位檢查大小。"
+            "Move each digit 1 place left. Fill empty places with zeros. 2.46 × 10 = 24.6. Check: 24.6 ÷ 10 = 2.46.",
+            "把數字向左移 1 位，空位補零。2.46 × 10 = 24.6。驗算：24.6 ÷ 10 = 2.46。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "On a place-value chart, what happens to each digit of 2.46 when you multiply by 10?",
+            "在數位表上，2.46 乘以 10 後，各數字會移到哪個數位？"
           ],
           "scaling": true,
           "id": "p5-decscaleup-together-1",
@@ -61,12 +61,12 @@
           ],
           "exact": "308",
           "feedback": [
-            "3.08 × 100 = 308. Use place values to check the size.",
-            "3.08 × 100 = 308。用數位檢查大小。"
+            "Move each digit 2 places left. Fill empty places with zeros. 3.08 × 100 = 308. Check: 308 ÷ 100 = 3.08.",
+            "把數字向左移 2 位，空位補零。3.08 × 100 = 308。驗算：308 ÷ 100 = 3.08。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "On a place-value chart, what happens to each digit of 3.08 when you multiply by 100?",
+            "在數位表上，3.08 乘以 100 後，各數字會移到哪個數位？"
           ],
           "scaling": true,
           "id": "p5-decscaleup-together-2",
@@ -88,12 +88,12 @@
           ],
           "exact": "240",
           "feedback": [
-            "24 × 10 = 240. Use place values to check the size.",
-            "24 × 10 = 240。用數位檢查大小。"
+            "Move each digit 1 place left. Fill empty places with zeros. 24 × 10 = 240. Check: 240 ÷ 10 = 24.",
+            "把數字向左移 1 位，空位補零。24 × 10 = 240。驗算：240 ÷ 10 = 24。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "On a place-value chart, what happens to each digit of 24 when you multiply by 10?",
+            "在數位表上，24 乘以 10 後，各數字會移到哪個數位？"
           ],
           "scaling": true,
           "id": "p5-decscaleup-easy-1",
@@ -113,12 +113,12 @@
           ],
           "exact": "57",
           "feedback": [
-            "0.57 × 100 = 57. Use place values to check the size.",
-            "0.57 × 100 = 57。用數位檢查大小。"
+            "Move each digit 2 places left. Fill empty places with zeros. 0.57 × 100 = 57. Check: 57 ÷ 100 = 0.57.",
+            "把數字向左移 2 位，空位補零。0.57 × 100 = 57。驗算：57 ÷ 100 = 0.57。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "On a place-value chart, what happens to each digit of 0.57 when you multiply by 100?",
+            "在數位表上，0.57 乘以 100 後，各數字會移到哪個數位？"
           ],
           "scaling": true,
           "id": "p5-decscaleup-easy-2",
@@ -138,12 +138,12 @@
           ],
           "exact": "6200",
           "feedback": [
-            "6.2 × 1000 = 6200. Use place values to check the size.",
-            "6.2 × 1000 = 6200。用數位檢查大小。"
+            "Move each digit 3 places left. Fill empty places with zeros. 6.2 × 1000 = 6200. Check: 6200 ÷ 1000 = 6.2.",
+            "把數字向左移 3 位，空位補零。6.2 × 1000 = 6200。驗算：6200 ÷ 1000 = 6.2。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "On a place-value chart, what happens to each digit of 6.2 when you multiply by 1000?",
+            "在數位表上，6.2 乘以 1000 後，各數字會移到哪個數位？"
           ],
           "scaling": true,
           "id": "p5-decscaleup-easy-3",
@@ -165,12 +165,12 @@
           ],
           "exact": "1230.5",
           "feedback": [
-            "12.305 × 100 = 1230.5. Use place values to check the size.",
-            "12.305 × 100 = 1230.5。用數位檢查大小。"
+            "Move each digit 2 places left. Fill empty places with zeros. 12.305 × 100 = 1230.5. Check: 1230.5 ÷ 100 = 12.305.",
+            "把數字向左移 2 位，空位補零。12.305 × 100 = 1230.5。驗算：1230.5 ÷ 100 = 12.305。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "On a place-value chart, what happens to each digit of 12.305 when you multiply by 100?",
+            "在數位表上，12.305 乘以 100 後，各數字會移到哪個數位？"
           ],
           "scaling": true,
           "id": "p5-decscaleup-normal-1",
@@ -190,12 +190,12 @@
           ],
           "exact": "36",
           "feedback": [
-            "0.036 × 1000 = 36. Use place values to check the size.",
-            "0.036 × 1000 = 36。用數位檢查大小。"
+            "Move each digit 3 places left. Fill empty places with zeros. 0.036 × 1000 = 36. Check: 36 ÷ 1000 = 0.036.",
+            "把數字向左移 3 位，空位補零。0.036 × 1000 = 36。驗算：36 ÷ 1000 = 0.036。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "On a place-value chart, what happens to each digit of 0.036 when you multiply by 1000?",
+            "在數位表上，0.036 乘以 1000 後，各數字會移到哪個數位？"
           ],
           "scaling": true,
           "id": "p5-decscaleup-normal-2",
@@ -215,12 +215,12 @@
           ],
           "exact": "40000",
           "feedback": [
-            "40 × 1000 = 40000. Use place values to check the size.",
-            "40 × 1000 = 40000。用數位檢查大小。"
+            "Move each digit 3 places left. Fill empty places with zeros. 40 × 1000 = 40000. Check: 40000 ÷ 1000 = 40.",
+            "把數字向左移 3 位，空位補零。40 × 1000 = 40000。驗算：40000 ÷ 1000 = 40。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "On a place-value chart, what happens to each digit of 40 when you multiply by 1000?",
+            "在數位表上，40 乘以 1000 後，各數字會移到哪個數位？"
           ],
           "scaling": true,
           "id": "p5-decscaleup-normal-3",
@@ -242,12 +242,12 @@
           ],
           "exact": "700.9",
           "feedback": [
-            "7.009 × 100 = 700.9. Use place values to check the size.",
-            "7.009 × 100 = 700.9。用數位檢查大小。"
+            "Move each digit 2 places left. Fill empty places with zeros. 7.009 × 100 = 700.9. Check: 700.9 ÷ 100 = 7.009.",
+            "把數字向左移 2 位，空位補零。7.009 × 100 = 700.9。驗算：700.9 ÷ 100 = 7.009。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "On a place-value chart, what happens to each digit of 7.009 when you multiply by 100?",
+            "在數位表上，7.009 乘以 100 後，各數字會移到哪個數位？"
           ],
           "scaling": true,
           "id": "p5-decscaleup-difficult-1",
@@ -267,12 +267,12 @@
           ],
           "exact": "104",
           "feedback": [
-            "0.104 × 1000 = 104. Use place values to check the size.",
-            "0.104 × 1000 = 104。用數位檢查大小。"
+            "Move each digit 3 places left. Fill empty places with zeros. 0.104 × 1000 = 104. Check: 104 ÷ 1000 = 0.104.",
+            "把數字向左移 3 位，空位補零。0.104 × 1000 = 104。驗算：104 ÷ 1000 = 0.104。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "On a place-value chart, what happens to each digit of 0.104 when you multiply by 1000?",
+            "在數位表上，0.104 乘以 1000 後，各數字會移到哪個數位？"
           ],
           "scaling": true,
           "id": "p5-decscaleup-difficult-2",
@@ -303,12 +303,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "No. Those zeros hold integer places: 300 is three hundreds.",
-            "不可以。整數部分的0佔數位，300表示三個百。"
+            "300 has 3 hundreds. Removing the zeros leaves 3 ones. Only trailing zeros after a decimal point can be dropped, as in 300.00 = 300.",
+            "300 表示 3 個百，刪去兩個零後只剩 3 個一。小數部分末尾的零才可以刪去，例如 300.00 = 300。"
           ],
           "hint": [
-            "Check the value, not only the digits.",
-            "檢查數值，不只看數字。"
+            "What is the place value of 3 in 300? Where would it be in 3?",
+            "300 中的 3 在哪一位？刪去兩個零後呢？"
           ],
           "requiredReason": true,
           "id": "p5-decscaleup-difficult-3",
@@ -348,12 +348,12 @@
           ],
           "exact": "3.5",
           "feedback": [
-            "35 × 0.1 = 3.5. Use place values to check the size.",
-            "35 × 0.1 = 3.5。用數位檢查大小。"
+            "Move each digit 1 place right. Fill empty places with zeros. 35 × 0.1 = 3.5. Check: 3.5 × 10 = 35.",
+            "把數字向右移 1 位，空位補零。35 × 0.1 = 3.5。驗算：3.5 × 10 = 35。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "On a place-value chart, what happens to each digit of 35 when you divide by 10?",
+            "在數位表上，35 除以 10 後，各數字會移到哪個數位？"
           ],
           "scaling": true,
           "id": "p5-decscaledown-together-1",
@@ -373,12 +373,12 @@
           ],
           "exact": "0.064",
           "feedback": [
-            "6.4 × 0.01 = 0.064. Use place values to check the size.",
-            "6.4 × 0.01 = 0.064。用數位檢查大小。"
+            "Move each digit 2 places right. Fill empty places with zeros. 6.4 × 0.01 = 0.064. Check: 0.064 × 100 = 6.4.",
+            "把數字向右移 2 位，空位補零。6.4 × 0.01 = 0.064。驗算：0.064 × 100 = 6.4。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "On a place-value chart, what happens to each digit of 6.4 when you divide by 100?",
+            "在數位表上，6.4 除以 100 後，各數字會移到哪個數位？"
           ],
           "scaling": true,
           "id": "p5-decscaledown-together-2",
@@ -400,12 +400,12 @@
           ],
           "exact": "4.8",
           "feedback": [
-            "48 × 0.1 = 4.8. Use place values to check the size.",
-            "48 × 0.1 = 4.8。用數位檢查大小。"
+            "Move each digit 1 place right. Fill empty places with zeros. 48 × 0.1 = 4.8. Check: 4.8 × 10 = 48.",
+            "把數字向右移 1 位，空位補零。48 × 0.1 = 4.8。驗算：4.8 × 10 = 48。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "On a place-value chart, what happens to each digit of 48 when you divide by 10?",
+            "在數位表上，48 除以 10 後，各數字會移到哪個數位？"
           ],
           "scaling": true,
           "id": "p5-decscaledown-easy-1",
@@ -425,12 +425,12 @@
           ],
           "exact": "0.72",
           "feedback": [
-            "72 × 0.01 = 0.72. Use place values to check the size.",
-            "72 × 0.01 = 0.72。用數位檢查大小。"
+            "Move each digit 2 places right. Fill empty places with zeros. 72 × 0.01 = 0.72. Check: 0.72 × 100 = 72.",
+            "把數字向右移 2 位，空位補零。72 × 0.01 = 0.72。驗算：0.72 × 100 = 72。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "On a place-value chart, what happens to each digit of 72 when you divide by 100?",
+            "在數位表上，72 除以 100 後，各數字會移到哪個數位？"
           ],
           "scaling": true,
           "id": "p5-decscaledown-easy-2",
@@ -450,12 +450,12 @@
           ],
           "exact": "0.009",
           "feedback": [
-            "9 × 0.001 = 0.009. Use place values to check the size.",
-            "9 × 0.001 = 0.009。用數位檢查大小。"
+            "Move each digit 3 places right. Fill empty places with zeros. 9 × 0.001 = 0.009. Check: 0.009 × 1000 = 9.",
+            "把數字向右移 3 位，空位補零。9 × 0.001 = 0.009。驗算：0.009 × 1000 = 9。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "On a place-value chart, what happens to each digit of 9 when you divide by 1000?",
+            "在數位表上，9 除以 1000 後，各數字會移到哪個數位？"
           ],
           "scaling": true,
           "id": "p5-decscaledown-easy-3",
@@ -475,12 +475,12 @@
           ],
           "answer": "0.52",
           "hint": [
-            "Track the value of one digit as the amount changes.",
-            "留意數量改變時，同一數字的數值怎樣改變。"
+            "What fraction of the real train does 0.1 represent?",
+            "0.1 相當於真車長度的幾分之幾？"
           ],
           "feedback": [
-            "One tenth of 5.2 m is 0.52 m.",
-            "5.2米的十分之一是0.52米。"
+            "5.2 ÷ 10 = 0.52 m. Ten models placed end to end span 5.2 m.",
+            "5.2 ÷ 10 = 0.52 米。把十架模型首尾相接，全長就是 5.2 米。"
           ],
           "requiredReason": false,
           "exact": "0.52"
@@ -496,12 +496,12 @@
           ],
           "answer": "0.006",
           "hint": [
-            "Track the value of one digit as the amount changes.",
-            "留意數量改變時，同一數字的數值怎樣改變。"
+            "Express 0.6 kg in grams before finding one hundredth.",
+            "先把 0.6 公斤化成克，再求它的百分之一。"
           ],
           "feedback": [
-            "Six tenths become six thousandths when multiplied by 0.01.",
-            "6個十分之一乘0.01得6個千分之一，即0.006。"
+            "0.6 kg is 600 g. Divide by 100 to get 6 g, or 0.006 kg.",
+            "0.6 公斤是 600 克。600 ÷ 100 = 6，樣本重 6 克，即 0.006 公斤。"
           ],
           "requiredReason": false,
           "exact": "0.006"
@@ -517,12 +517,12 @@
           ],
           "answer": "0.204",
           "hint": [
-            "Track the value of one digit as the amount changes.",
-            "留意數量改變時，同一數字的數值怎樣改變。"
+            "How many grams does one bead weigh? Convert the total back to kilograms.",
+            "一粒珠重多少克？先求總重量，再換算成公斤。"
           ],
           "feedback": [
-            "204 thousandths make 0.204 kg.",
-            "204個千分之一是0.204公斤。"
+            "0.001 kg is 1 g. The 204 beads weigh 204 g. Divide by 1,000 to get 0.204 kg.",
+            "0.001 公斤是 1 克。204 粒珠共重 204 克，除以 1000 得 0.204 公斤。"
           ],
           "requiredReason": false,
           "exact": "0.204"
@@ -540,12 +540,12 @@
           ],
           "answer": "0.00004",
           "hint": [
-            "Track the value of one digit as the amount changes.",
-            "留意數量改變時，同一數字的數值怎樣改變。"
+            "How many times did Kai divide by ten? How many times does 0.01 require?",
+            "小佳把原數除以 10 多少次？乘以 0.01 要除以 10 多少次？"
           ],
           "feedback": [
-            "Kai found one tenth. Take one tenth again to get one hundredth of 0.004.",
-            "小啟只求了十分之一。再取十分之一，才是0.004的百分之一，即0.00004。"
+            "0.004 ÷ 10 = 0.0004. Divide by 10 again to get 0.00004. Check: 0.00004 × 100 = 0.004.",
+            "0.004 ÷ 10 = 0.0004，再除以 10 得 0.00004。驗算：0.00004 × 100 = 0.004。"
           ],
           "requiredReason": true,
           "exact": "0.00004",
@@ -565,12 +565,12 @@
           ],
           "answer": "0.01825",
           "hint": [
-            "Track the value of one digit as the amount changes.",
-            "留意數量改變時，同一數字的數值怎樣改變。"
+            "Apply the two scale factors in order. Keep all digits between steps.",
+            "依次乘以兩個倍數，中途保留所有數字。"
           ],
           "feedback": [
-            "The combined factor is 0.1 × 0.01 = 0.001. One thousandth of 18.25 is 0.01825.",
-            "兩次合共縮至原長的0.1 × 0.01 = 0.001倍，長0.01825米。"
+            "18.25 × 0.1 = 1.825 m. Then 1.825 ÷ 100 = 0.01825 m. The final length is one thousandth of the original.",
+            "18.25 × 0.1 = 1.825 米，再算 1.825 ÷ 100 = 0.01825 米，最後長度是原來的千分之一。"
           ],
           "requiredReason": true,
           "exact": "0.01825",
@@ -590,12 +590,12 @@
           ],
           "answer": "0.01",
           "hint": [
-            "Track the value of one digit as the amount changes.",
-            "留意數量改變時，同一數字的數值怎樣改變。"
+            "Work out the right side first. How does it compare with 36?",
+            "先計算右方的積，再跟 36 比較。"
           ],
           "feedback": [
-            "The target is 0.36. It is one hundredth of 36, so the factor is 0.01.",
-            "右方的積是0.36，是36的百分之一，所以填0.01。"
+            "3.6 × 0.1 = 0.36. Divide the target by 36 to get 0.01. Check: 36 × 0.01 = 0.36.",
+            "3.6 × 0.1 = 0.36。把 0.36 除以 36 得 0.01。驗算：36 × 0.01 = 0.36。"
           ],
           "requiredReason": true,
           "exact": "0.01",
@@ -637,12 +637,12 @@
           ],
           "exact": "7.68",
           "feedback": [
-            "1.28 × 6 = 7.68. Use place values to check the size.",
-            "1.28 × 6 = 7.68。用數位檢查大小。"
+            "128 × 6 = 768. The whole-number product is 100 times the actual product. 768 ÷ 100 = 7.68. Check: 7.68 ÷ 1.28 = 6.",
+            "128 × 6 = 768。整數的積是原來的積的 100 倍，所以 768 ÷ 100 = 7.68。 驗算：7.68 ÷ 1.28 = 6。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 128 × 6. How many decimal places do 1.28 and 6 have altogether?",
+            "先算 128 × 6。1.28 和 6 合共有多少位小數？"
           ],
           "id": "p5-decwhole-together-1",
           "lesson": "p5-decwhole",
@@ -661,12 +661,12 @@
           ],
           "exact": "9.4",
           "feedback": [
-            "4 × 2.35 = 9.4. Use place values to check the size.",
-            "4 × 2.35 = 9.4。用數位檢查大小。"
+            "4 × 235 = 940. The whole-number product is 100 times the actual product. 940 ÷ 100 = 9.4. Check: 9.4 ÷ 4 = 2.35.",
+            "4 × 235 = 940。整數的積是原來的積的 100 倍，所以 940 ÷ 100 = 9.4。 驗算：9.4 ÷ 4 = 2.35。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 4 × 235. How many decimal places do 4 and 2.35 have altogether?",
+            "先算 4 × 235。4 和 2.35 合共有多少位小數？"
           ],
           "id": "p5-decwhole-together-2",
           "lesson": "p5-decwhole",
@@ -687,12 +687,12 @@
           ],
           "exact": "2.1",
           "feedback": [
-            "0.7 × 3 = 2.1. Use place values to check the size.",
-            "0.7 × 3 = 2.1。用數位檢查大小。"
+            "7 × 3 = 21. The whole-number product is 10 times the actual product. 21 ÷ 10 = 2.1. Check: 2.1 ÷ 0.7 = 3.",
+            "7 × 3 = 21。整數的積是原來的積的 10 倍，所以 21 ÷ 10 = 2.1。 驗算：2.1 ÷ 0.7 = 3。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 7 × 3. How many decimal places do 0.7 and 3 have altogether?",
+            "先算 7 × 3。0.7 和 3 合共有多少位小數？"
           ],
           "id": "p5-decwhole-easy-1",
           "lesson": "p5-decwhole",
@@ -711,12 +711,12 @@
           ],
           "exact": "0.8",
           "feedback": [
-            "5 × 0.16 = 0.8. Use place values to check the size.",
-            "5 × 0.16 = 0.8。用數位檢查大小。"
+            "5 × 16 = 80. The whole-number product is 100 times the actual product. 80 ÷ 100 = 0.8. Check: 0.8 ÷ 5 = 0.16.",
+            "5 × 16 = 80。整數的積是原來的積的 100 倍，所以 80 ÷ 100 = 0.8。 驗算：0.8 ÷ 5 = 0.16。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 5 × 16. How many decimal places do 5 and 0.16 have altogether?",
+            "先算 5 × 16。5 和 0.16 合共有多少位小數？"
           ],
           "id": "p5-decwhole-easy-2",
           "lesson": "p5-decwhole",
@@ -735,12 +735,12 @@
           ],
           "exact": "6.08",
           "feedback": [
-            "3.04 × 2 = 6.08. Use place values to check the size.",
-            "3.04 × 2 = 6.08。用數位檢查大小。"
+            "304 × 2 = 608. The whole-number product is 100 times the actual product. 608 ÷ 100 = 6.08. Check: 6.08 ÷ 3.04 = 2.",
+            "304 × 2 = 608。整數的積是原來的積的 100 倍，所以 608 ÷ 100 = 6.08。 驗算：6.08 ÷ 3.04 = 2。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 304 × 2. How many decimal places do 3.04 and 2 have altogether?",
+            "先算 304 × 2。3.04 和 2 合共有多少位小數？"
           ],
           "id": "p5-decwhole-easy-3",
           "lesson": "p5-decwhole",
@@ -759,12 +759,12 @@
           ],
           "answer": "50",
           "hint": [
-            "Which groups count towards the amount you need?",
-            "哪些組別要計入所求的數量？"
+            "Find the cost of four notebooks, then double it.",
+            "先求四本的價錢，再把結果加倍。"
           ],
           "feedback": [
-            "Eight lots of $6 make $48. Eight lots of $0.25 add $2.",
-            "8份6元共48元，另加8份0.25元，共50元。"
+            "4 × $6.25 = $25. Two groups of four cost $50. Check: $50 ÷ 8 = $6.25.",
+            "4 × 6.25 = 25，四本售 25 元，八本售 50 元。驗算：50 ÷ 8 = 6.25。"
           ],
           "requiredReason": false,
           "exact": "50"
@@ -780,12 +780,12 @@
           ],
           "answer": "14.56",
           "hint": [
-            "Which groups count towards the amount you need?",
-            "哪些組別要計入所求的數量？"
+            "Split each lap into 2 km and 0.08 km. Count both parts seven times.",
+            "每圈分成 2 公里和 0.08 公里，兩部分各計七次。"
           ],
           "feedback": [
-            "7 × 2 = 14 and 7 × 0.08 = 0.56. Add to get 14.56 km.",
-            "7 × 2 = 14，7 × 0.08 = 0.56，合共14.56公里。"
+            "7 × 2 = 14 km and 7 × 0.08 = 0.56 km. Together that is 14.56 km, just over 14 km.",
+            "7 × 2 = 14 公里，7 × 0.08 = 0.56 公里。合共 14.56 公里，比 14 公里多一點。"
           ],
           "requiredReason": false,
           "exact": "14.56"
@@ -801,12 +801,12 @@
           ],
           "answer": "176.4",
           "hint": [
-            "Which groups count towards the amount you need?",
-            "哪些組別要計入所求的數量？"
+            "Split 14 boxes into 10 boxes and 4 boxes.",
+            "把 14 箱分成 10 箱和 4 箱。"
           ],
           "feedback": [
-            "Ten boxes weigh 126 kg and four weigh 50.4 kg. Together they weigh 176.4 kg.",
-            "10箱重126公斤，4箱重50.4公斤，共重176.4公斤。"
+            "10 × 12.6 = 126 kg. Another 4 × 12.6 = 50.4 kg. Total mass is 126 + 50.4 = 176.4 kg.",
+            "10 箱重 126 公斤，另 4 箱重 4 × 12.6 = 50.4 公斤。合共 126 + 50.4 = 176.4 公斤。"
           ],
           "requiredReason": false,
           "exact": "176.4"
@@ -824,12 +824,12 @@
           ],
           "answer": "88.2",
           "hint": [
-            "Which groups count towards the amount you need?",
-            "哪些組別要計入所求的數量？"
+            "Count the ropes that arrive before multiplying by the length of one rope.",
+            "先求收到多少條繩，再乘以每條的長度。"
           ],
           "feedback": [
-            "Ten ropes would give 98 m. Subtract one length of 9.8 m to get 88.2 m.",
-            "10條長98米。少了一條，餘下98 − 9.8 = 88.2米。"
+            "10 − 1 = 9 ropes arrive. Their length is 9 × 9.8 = 88.2 m. Adding back 9.8 m gives 98 m for all ten.",
+            "收到 10 − 1 = 9 條繩，共長 9 × 9.8 = 88.2 米。加回 9.8 米，正好是十條的總長 98 米。"
           ],
           "requiredReason": true,
           "exact": "88.2",
@@ -849,12 +849,12 @@
           ],
           "answer": "6",
           "hint": [
-            "Which groups count towards the amount you need?",
-            "哪些組別要計入所求的數量？"
+            "Find the cost of 24 tickets, then compare it with the budget.",
+            "先求 24 張票的總價，再與預算比較。"
           ],
           "feedback": [
-            "Four tickets cost $11. Six groups of four cost $66, which is $6 over budget.",
-            "4張票售11元，6組4張共售66元，比預算多6元。"
+            "Four tickets cost 4 × $2.75 = $11. Six groups cost $66. The shortfall is $66 − $60 = $6.",
+            "四張票售 4 × 2.75 = 11 元。六組共售 66 元，還欠 66 − 60 = 6 元。"
           ],
           "requiredReason": true,
           "exact": "6",
@@ -874,12 +874,12 @@
           ],
           "answer": "12.4",
           "hint": [
-            "Which groups count towards the amount you need?",
-            "哪些組別要計入所求的數量？"
+            "Match one bottle from each set until the smaller set runs out.",
+            "把兩組瓶子逐一配對，看看多出多少瓶。"
           ],
           "feedback": [
-            "The extra 10 bottles hold 10 × 1.24 = 12.4 L. There is no need to find both totals.",
-            "相差10瓶，水量相差10 × 1.24 = 12.4公升，毋須分別求總量。"
+            "36 − 26 = 10 extra bottles. Each holds 1.24 L, so the difference is 10 × 1.24 = 12.4 L.",
+            "多了 36 − 26 = 10 瓶。每瓶有 1.24 升，相差 10 × 1.24 = 12.4 升。"
           ],
           "requiredReason": true,
           "exact": "12.4",
@@ -921,12 +921,12 @@
           ],
           "exact": "0.24",
           "feedback": [
-            "0.6 × 0.4 = 0.24. Use place values to check the size.",
-            "0.6 × 0.4 = 0.24。用數位檢查大小。"
+            "6 × 4 = 24. The whole-number product is 100 times the actual product. 24 ÷ 100 = 0.24. Check: 0.24 ÷ 0.6 = 0.4.",
+            "6 × 4 = 24。整數的積是原來的積的 100 倍，所以 24 ÷ 100 = 0.24。 驗算：0.24 ÷ 0.6 = 0.4。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 6 × 4. How many decimal places do 0.6 and 0.4 have altogether?",
+            "先算 6 × 4。0.6 和 0.4 合共有多少位小數？"
           ],
           "id": "p5-decbydecimal-together-1",
           "lesson": "p5-decbydecimal",
@@ -945,12 +945,12 @@
           ],
           "exact": "3.12",
           "feedback": [
-            "2.4 × 1.3 = 3.12. Use place values to check the size.",
-            "2.4 × 1.3 = 3.12。用數位檢查大小。"
+            "24 × 13 = 312. The whole-number product is 100 times the actual product. 312 ÷ 100 = 3.12. Check: 3.12 ÷ 2.4 = 1.3.",
+            "24 × 13 = 312。整數的積是原來的積的 100 倍，所以 312 ÷ 100 = 3.12。 驗算：3.12 ÷ 2.4 = 1.3。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 24 × 13. How many decimal places do 2.4 and 1.3 have altogether?",
+            "先算 24 × 13。2.4 和 1.3 合共有多少位小數？"
           ],
           "id": "p5-decbydecimal-together-2",
           "lesson": "p5-decbydecimal",
@@ -971,12 +971,12 @@
           ],
           "exact": "0.24",
           "feedback": [
-            "0.3 × 0.8 = 0.24. Use place values to check the size.",
-            "0.3 × 0.8 = 0.24。用數位檢查大小。"
+            "3 × 8 = 24. The whole-number product is 100 times the actual product. 24 ÷ 100 = 0.24. Check: 0.24 ÷ 0.3 = 0.8.",
+            "3 × 8 = 24。整數的積是原來的積的 100 倍，所以 24 ÷ 100 = 0.24。 驗算：0.24 ÷ 0.3 = 0.8。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 3 × 8. How many decimal places do 0.3 and 0.8 have altogether?",
+            "先算 3 × 8。0.3 和 0.8 合共有多少位小數？"
           ],
           "id": "p5-decbydecimal-easy-1",
           "lesson": "p5-decbydecimal",
@@ -995,12 +995,12 @@
           ],
           "exact": "0.35",
           "feedback": [
-            "0.7 × 0.5 = 0.35. Use place values to check the size.",
-            "0.7 × 0.5 = 0.35。用數位檢查大小。"
+            "7 × 5 = 35. The whole-number product is 100 times the actual product. 35 ÷ 100 = 0.35. Check: 0.35 ÷ 0.7 = 0.5.",
+            "7 × 5 = 35。整數的積是原來的積的 100 倍，所以 35 ÷ 100 = 0.35。 驗算：0.35 ÷ 0.7 = 0.5。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 7 × 5. How many decimal places do 0.7 and 0.5 have altogether?",
+            "先算 7 × 5。0.7 和 0.5 合共有多少位小數？"
           ],
           "id": "p5-decbydecimal-easy-2",
           "lesson": "p5-decbydecimal",
@@ -1019,12 +1019,12 @@
           ],
           "exact": "1.08",
           "feedback": [
-            "1.2 × 0.9 = 1.08. Use place values to check the size.",
-            "1.2 × 0.9 = 1.08。用數位檢查大小。"
+            "12 × 9 = 108. The whole-number product is 100 times the actual product. 108 ÷ 100 = 1.08. Check: 1.08 ÷ 1.2 = 0.9.",
+            "12 × 9 = 108。整數的積是原來的積的 100 倍，所以 108 ÷ 100 = 1.08。 驗算：1.08 ÷ 1.2 = 0.9。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 12 × 9. How many decimal places do 1.2 and 0.9 have altogether?",
+            "先算 12 × 9。1.2 和 0.9 合共有多少位小數？"
           ],
           "id": "p5-decbydecimal-easy-3",
           "lesson": "p5-decbydecimal",
@@ -1045,12 +1045,12 @@
           ],
           "exact": "8.64",
           "feedback": [
-            "3.6 × 2.4 = 8.64. Use place values to check the size.",
-            "3.6 × 2.4 = 8.64。用數位檢查大小。"
+            "36 × 24 = 864. The whole-number product is 100 times the actual product. 864 ÷ 100 = 8.64. Check: 8.64 ÷ 3.6 = 2.4.",
+            "36 × 24 = 864。整數的積是原來的積的 100 倍，所以 864 ÷ 100 = 8.64。 驗算：8.64 ÷ 3.6 = 2.4。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 36 × 24. How many decimal places do 3.6 and 2.4 have altogether?",
+            "先算 36 × 24。3.6 和 2.4 合共有多少位小數？"
           ],
           "id": "p5-decbydecimal-normal-1",
           "lesson": "p5-decbydecimal",
@@ -1069,12 +1069,12 @@
           ],
           "exact": "0.063",
           "feedback": [
-            "0.09 × 0.7 = 0.063. Use place values to check the size.",
-            "0.09 × 0.7 = 0.063。用數位檢查大小。"
+            "9 × 7 = 63. The whole-number product is 1000 times the actual product. 63 ÷ 1000 = 0.063. Check: 0.063 ÷ 0.09 = 0.7.",
+            "9 × 7 = 63。整數的積是原來的積的 1000 倍，所以 63 ÷ 1000 = 0.063。 驗算：0.063 ÷ 0.09 = 0.7。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 9 × 7. How many decimal places do 0.09 and 0.7 have altogether?",
+            "先算 9 × 7。0.09 和 0.7 合共有多少位小數？"
           ],
           "id": "p5-decbydecimal-normal-2",
           "lesson": "p5-decbydecimal",
@@ -1093,12 +1093,12 @@
           ],
           "exact": "2.46",
           "feedback": [
-            "1 × 2.46 = 2.46. Use place values to check the size.",
-            "1 × 2.46 = 2.46。用數位檢查大小。"
+            "1 × 246 = 246. The whole-number product is 100 times the actual product. 246 ÷ 100 = 2.46. Check: 2.46 ÷ 1 = 2.46.",
+            "1 × 246 = 246。整數的積是原來的積的 100 倍，所以 246 ÷ 100 = 2.46。 驗算：2.46 ÷ 1 = 2.46。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 1 × 246. How many decimal places do 1 and 2.46 have altogether?",
+            "先算 1 × 246。1 和 2.46 合共有多少位小數？"
           ],
           "id": "p5-decbydecimal-normal-3",
           "lesson": "p5-decbydecimal",
@@ -1119,12 +1119,12 @@
           ],
           "exact": "32.24",
           "feedback": [
-            "12.4 × 2.6 = 32.24. Use place values to check the size.",
-            "12.4 × 2.6 = 32.24。用數位檢查大小。"
+            "124 × 26 = 3224. The whole-number product is 100 times the actual product. 3224 ÷ 100 = 32.24. Check: 32.24 ÷ 12.4 = 2.6.",
+            "124 × 26 = 3224。整數的積是原來的積的 100 倍，所以 3224 ÷ 100 = 32.24。 驗算：32.24 ÷ 12.4 = 2.6。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 124 × 26. How many decimal places do 12.4 and 2.6 have altogether?",
+            "先算 124 × 26。12.4 和 2.6 合共有多少位小數？"
           ],
           "id": "p5-decbydecimal-difficult-1",
           "lesson": "p5-decbydecimal",
@@ -1143,12 +1143,12 @@
           ],
           "exact": "0.6",
           "feedback": [
-            "1.25 × 0.48 = 0.6. Use place values to check the size.",
-            "1.25 × 0.48 = 0.6。用數位檢查大小。"
+            "125 × 48 = 6000. The whole-number product is 10000 times the actual product. 6000 ÷ 10000 = 0.6. Check: 0.6 ÷ 1.25 = 0.48.",
+            "125 × 48 = 6000。整數的積是原來的積的 10000 倍，所以 6000 ÷ 10000 = 0.6。 驗算：0.6 ÷ 1.25 = 0.48。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 125 × 48. How many decimal places do 1.25 and 0.48 have altogether?",
+            "先算 125 × 48。1.25 和 0.48 合共有多少位小數？"
           ],
           "id": "p5-decbydecimal-difficult-2",
           "lesson": "p5-decbydecimal",
@@ -1185,12 +1185,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "Multiplying a positive amount by 0.5 halves it. A zero starting amount stays zero.",
-            "正數乘0.5變成一半；起始量為0時仍為0。"
+            "8 × 0.5 = 4, 8 × 1 = 8 and 8 × 2 = 16. Multiplying any positive number by 0.5 halves it.",
+            "8 × 0.5 = 4，8 × 1 = 8，8 × 2 = 16。任何正數乘以 0.5 都會變成原來的一半。"
           ],
           "hint": [
-            "Check the value, not only the digits.",
-            "檢查數值，不只看數字。"
+            "Try each multiplier on 8. Which result is below 8?",
+            "試把 8 分別乘以各選項，哪個積小於 8？"
           ],
           "requiredReason": true,
           "id": "p5-decbydecimal-difficult-3",
@@ -1230,12 +1230,12 @@
           ],
           "exact": "0.325",
           "feedback": [
-            "0.65 × 0.5 = 0.325; 0.325 ≈ 0.33. Use place values to check the size.",
-            "0.65 × 0.5 = 0.325；0.325 ≈ 0.33。用數位檢查大小。"
+            "65 × 5 = 325. The whole-number product is 1000 times the actual product. 325 ÷ 1000 = 0.325. The next digit is 5. Round up: 0.325 ≈ 0.33.",
+            "65 × 5 = 325。整數的積是原來的積的 1000 倍，所以 325 ÷ 1000 = 0.325。下一位是 5，要進位，0.325 ≈ 0.33。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 65 × 5. How many decimal places do 0.65 and 0.5 have altogether? Round only the final product to 2 places.",
+            "先算 65 × 5。0.65 和 0.5 合共有多少位小數？最後才把積四捨五入至小數點後 2 位。"
           ],
           "roundTo": 2,
           "id": "p5-decround-together-1",
@@ -1255,12 +1255,12 @@
           ],
           "exact": "0.995",
           "feedback": [
-            "1.99 × 0.5 = 0.995; 0.995 ≈ 1.00. Use place values to check the size.",
-            "1.99 × 0.5 = 0.995；0.995 ≈ 1.00。用數位檢查大小。"
+            "199 × 5 = 995. The whole-number product is 1000 times the actual product. 995 ÷ 1000 = 0.995. The next digit is 5. Round up: 0.995 ≈ 1.00.",
+            "199 × 5 = 995。整數的積是原來的積的 1000 倍，所以 995 ÷ 1000 = 0.995。下一位是 5，要進位，0.995 ≈ 1.00。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 199 × 5. How many decimal places do 1.99 and 0.5 have altogether? Round only the final product to 2 places.",
+            "先算 199 × 5。1.99 和 0.5 合共有多少位小數？最後才把積四捨五入至小數點後 2 位。"
           ],
           "roundTo": 2,
           "id": "p5-decround-together-2",
@@ -1282,12 +1282,12 @@
           ],
           "exact": "7.08",
           "feedback": [
-            "2.36 × 3 = 7.08; 7.08 ≈ 7.1. Use place values to check the size.",
-            "2.36 × 3 = 7.08；7.08 ≈ 7.1。用數位檢查大小。"
+            "236 × 3 = 708. The whole-number product is 100 times the actual product. 708 ÷ 100 = 7.08. The next digit is 8. Round up: 7.08 ≈ 7.1.",
+            "236 × 3 = 708。整數的積是原來的積的 100 倍，所以 708 ÷ 100 = 7.08。下一位是 8，要進位，7.08 ≈ 7.1。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 236 × 3. How many decimal places do 2.36 and 3 have altogether? Round only the final product to 1 place.",
+            "先算 236 × 3。2.36 和 3 合共有多少位小數？最後才把積四捨五入至小數點後 1 位。"
           ],
           "roundTo": 1,
           "id": "p5-decround-easy-1",
@@ -1307,12 +1307,12 @@
           ],
           "exact": "0.049",
           "feedback": [
-            "0.07 × 0.7 = 0.049; 0.049 ≈ 0.0. Use place values to check the size.",
-            "0.07 × 0.7 = 0.049；0.049 ≈ 0.0。用數位檢查大小。"
+            "7 × 7 = 49. The whole-number product is 1000 times the actual product. 49 ÷ 1000 = 0.049. The next digit is 4. Keep the last required digit: 0.049 ≈ 0.0.",
+            "7 × 7 = 49。整數的積是原來的積的 1000 倍，所以 49 ÷ 1000 = 0.049。下一位是 4，不用進位，0.049 ≈ 0.0。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 7 × 7. How many decimal places do 0.07 and 0.7 have altogether? Round only the final product to 1 place.",
+            "先算 7 × 7。0.07 和 0.7 合共有多少位小數？最後才把積四捨五入至小數點後 1 位。"
           ],
           "roundTo": 1,
           "id": "p5-decround-easy-2",
@@ -1332,12 +1332,12 @@
           ],
           "exact": "1",
           "feedback": [
-            "1.25 × 0.8 = 1; 1 ≈ 1.00. Use place values to check the size.",
-            "1.25 × 0.8 = 1；1 ≈ 1.00。用數位檢查大小。"
+            "125 × 8 = 1000. The whole-number product is 1000 times the actual product. 1000 ÷ 1000 = 1. The next digit is 0. Keep the last required digit: 1 = 1.00.",
+            "125 × 8 = 1000。整數的積是原來的積的 1000 倍，所以 1000 ÷ 1000 = 1。下一位是 0，不用進位，1 = 1.00。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 125 × 8. How many decimal places do 1.25 and 0.8 have altogether? Round only the final product to 2 places.",
+            "先算 125 × 8。1.25 和 0.8 合共有多少位小數？最後才把積四捨五入至小數點後 2 位。"
           ],
           "roundTo": 2,
           "id": "p5-decround-easy-3",
@@ -1359,12 +1359,12 @@
           ],
           "exact": "1.995",
           "feedback": [
-            "1.33 × 1.5 = 1.995; 1.995 ≈ 2.00. Use place values to check the size.",
-            "1.33 × 1.5 = 1.995；1.995 ≈ 2.00。用數位檢查大小。"
+            "133 × 15 = 1995. The whole-number product is 1000 times the actual product. 1995 ÷ 1000 = 1.995. The next digit is 5. Round up: 1.995 ≈ 2.00.",
+            "133 × 15 = 1995。整數的積是原來的積的 1000 倍，所以 1995 ÷ 1000 = 1.995。下一位是 5，要進位，1.995 ≈ 2.00。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 133 × 15. How many decimal places do 1.33 and 1.5 have altogether? Round only the final product to 2 places.",
+            "先算 133 × 15。1.33 和 1.5 合共有多少位小數？最後才把積四捨五入至小數點後 2 位。"
           ],
           "roundTo": 2,
           "id": "p5-decround-normal-1",
@@ -1384,12 +1384,12 @@
           ],
           "exact": "0.315",
           "feedback": [
-            "0.63 × 0.5 = 0.315; 0.315 ≈ 0.32. Use place values to check the size.",
-            "0.63 × 0.5 = 0.315；0.315 ≈ 0.32。用數位檢查大小。"
+            "63 × 5 = 315. The whole-number product is 1000 times the actual product. 315 ÷ 1000 = 0.315. The next digit is 5. Round up: 0.315 ≈ 0.32.",
+            "63 × 5 = 315。整數的積是原來的積的 1000 倍，所以 315 ÷ 1000 = 0.315。下一位是 5，要進位，0.315 ≈ 0.32。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 63 × 5. How many decimal places do 0.63 and 0.5 have altogether? Round only the final product to 2 places.",
+            "先算 63 × 5。0.63 和 0.5 合共有多少位小數？最後才把積四捨五入至小數點後 2 位。"
           ],
           "roundTo": 2,
           "id": "p5-decround-normal-2",
@@ -1409,12 +1409,12 @@
           ],
           "exact": "2.964",
           "feedback": [
-            "2.47 × 1.2 = 2.964; 2.964 ≈ 3.0. Use place values to check the size.",
-            "2.47 × 1.2 = 2.964；2.964 ≈ 3.0。用數位檢查大小。"
+            "247 × 12 = 2964. The whole-number product is 1000 times the actual product. 2964 ÷ 1000 = 2.964. The next digit is 6. Round up: 2.964 ≈ 3.0.",
+            "247 × 12 = 2964。整數的積是原來的積的 1000 倍，所以 2964 ÷ 1000 = 2.964。下一位是 6，要進位，2.964 ≈ 3.0。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 247 × 12. How many decimal places do 2.47 and 1.2 have altogether? Round only the final product to 1 place.",
+            "先算 247 × 12。2.47 和 1.2 合共有多少位小數？最後才把積四捨五入至小數點後 1 位。"
           ],
           "roundTo": 1,
           "id": "p5-decround-normal-3",
@@ -1436,12 +1436,12 @@
           ],
           "exact": "3.328",
           "feedback": [
-            "4.16 × 0.8 = 3.328; 3.328 ≈ 3.33. Use place values to check the size.",
-            "4.16 × 0.8 = 3.328；3.328 ≈ 3.33。用數位檢查大小。"
+            "416 × 8 = 3328. The whole-number product is 1000 times the actual product. 3328 ÷ 1000 = 3.328. The next digit is 8. Round up: 3.328 ≈ 3.33.",
+            "416 × 8 = 3328。整數的積是原來的積的 1000 倍，所以 3328 ÷ 1000 = 3.328。下一位是 8，要進位，3.328 ≈ 3.33。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 416 × 8. How many decimal places do 4.16 and 0.8 have altogether? Round only the final product to 2 places.",
+            "先算 416 × 8。4.16 和 0.8 合共有多少位小數？最後才把積四捨五入至小數點後 2 位。"
           ],
           "roundTo": 2,
           "id": "p5-decround-difficult-1",
@@ -1472,12 +1472,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "The exact values differ. Use ≈ for this rounded answer.",
-            "兩個準確值不同，用≈表示此近似值。"
+            "0.330 − 0.325 = 0.005. The exact values differ. Rounding to hundredths gives 0.325 ≈ 0.33.",
+            "0.330 − 0.325 = 0.005，兩數並不相等。四捨五入至百分位後，寫成 0.325 ≈ 0.33。"
           ],
           "hint": [
-            "Check the value, not only the digits.",
-            "檢查數值，不只看數字。"
+            "Write 0.33 in thousandths. Are the two values exactly the same?",
+            "把 0.33 改寫成三位小數，兩個數完全相等嗎？"
           ],
           "requiredReason": true,
           "id": "p5-decround-difficult-2",
@@ -1497,12 +1497,12 @@
           ],
           "exact": "2.03",
           "feedback": [
-            "1.45 × 1.4 = 2.03; 2.03 ≈ 2.03. Use place values to check the size.",
-            "1.45 × 1.4 = 2.03；2.03 ≈ 2.03。用數位檢查大小。"
+            "145 × 14 = 2030. The whole-number product is 1000 times the actual product. 2030 ÷ 1000 = 2.03. The next digit is 0. Keep the last required digit: 2.03 = 2.03.",
+            "145 × 14 = 2030。整數的積是原來的積的 1000 倍，所以 2030 ÷ 1000 = 2.03。下一位是 0，不用進位，2.03 = 2.03。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 145 × 14. How many decimal places do 1.45 and 1.4 have altogether? Round only the final product to 2 places.",
+            "先算 145 × 14。1.45 和 1.4 合共有多少位小數？最後才把積四捨五入至小數點後 2 位。"
           ],
           "writtenPlaces": 2,
           "roundTo": 2,
@@ -1543,12 +1543,12 @@
           ],
           "exact": "6.6",
           "feedback": [
-            "4 × 1.65 = 6.6. Use place values to check the size.",
-            "4 × 1.65 = 6.6。用數位檢查大小。"
+            "4 × 165 = 660. The whole-number product is 100 times the actual product. 660 ÷ 100 = 6.6 m. Check: 6.6 ÷ 4 = 1.65.",
+            "4 × 165 = 660。整數的積是原來的積的 100 倍，所以 660 ÷ 100 = 6.6米。 驗算：6.6 ÷ 4 = 1.65。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 4 × 165. How many decimal places do 4 and 1.65 have altogether?",
+            "先算 4 × 165。4 和 1.65 合共有多少位小數？"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1573,12 +1573,12 @@
           ],
           "exact": "4.995",
           "feedback": [
-            "2.7 × 1.85 = 4.995; 4.995 ≈ 5.00. Use place values to check the size.",
-            "2.7 × 1.85 = 4.995；4.995 ≈ 5.00。用數位檢查大小。"
+            "27 × 185 = 4995. The whole-number product is 1000 times the actual product. 4995 ÷ 1000 = 4.995 dollars. The next digit is 5. Round up: 4.995 ≈ 5.00 dollars.",
+            "27 × 185 = 4995。整數的積是原來的積的 1000 倍，所以 4995 ÷ 1000 = 4.995元。下一位是 5，要進位，4.995 ≈ 5.00元。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 27 × 185. How many decimal places do 2.7 and 1.85 have altogether? Round only the final product to 2 places.",
+            "先算 27 × 185。2.7 和 1.85 合共有多少位小數？最後才把積四捨五入至小數點後 2 位。"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1606,12 +1606,12 @@
           ],
           "exact": "2.7",
           "feedback": [
-            "6 × 0.45 = 2.7. Use place values to check the size.",
-            "6 × 0.45 = 2.7。用數位檢查大小。"
+            "6 × 45 = 270. The whole-number product is 100 times the actual product. 270 ÷ 100 = 2.7 L. Check: 2.7 ÷ 6 = 0.45.",
+            "6 × 45 = 270。整數的積是原來的積的 100 倍，所以 270 ÷ 100 = 2.7升。 驗算：2.7 ÷ 6 = 0.45。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 6 × 45. How many decimal places do 6 and 0.45 have altogether?",
+            "先算 6 × 45。6 和 0.45 合共有多少位小數？"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1636,12 +1636,12 @@
           ],
           "exact": "1.6",
           "feedback": [
-            "3.2 × 0.5 = 1.6. Use place values to check the size.",
-            "3.2 × 0.5 = 1.6。用數位檢查大小。"
+            "32 × 5 = 160. The whole-number product is 100 times the actual product. 160 ÷ 100 = 1.6 m. Check: 1.6 ÷ 3.2 = 0.5.",
+            "32 × 5 = 160。整數的積是原來的積的 100 倍，所以 160 ÷ 100 = 1.6米。 驗算：1.6 ÷ 3.2 = 0.5。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 32 × 5. How many decimal places do 3.2 and 0.5 have altogether?",
+            "先算 32 × 5。3.2 和 0.5 合共有多少位小數？"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1666,12 +1666,12 @@
           ],
           "exact": "10",
           "feedback": [
-            "8 × 1.25 = 10. Use place values to check the size.",
-            "8 × 1.25 = 10。用數位檢查大小。"
+            "8 × 125 = 1000. The whole-number product is 100 times the actual product. 1000 ÷ 100 = 10 dollars. Check: 10 ÷ 8 = 1.25.",
+            "8 × 125 = 1000。整數的積是原來的積的 100 倍，所以 1000 ÷ 100 = 10元。 驗算：10 ÷ 8 = 1.25。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 8 × 125. How many decimal places do 8 and 1.25 have altogether?",
+            "先算 8 × 125。8 和 1.25 合共有多少位小數？"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1698,12 +1698,12 @@
           ],
           "exact": "12.48",
           "feedback": [
-            "4.8 × 2.6 = 12.48. Use place values to check the size.",
-            "4.8 × 2.6 = 12.48。用數位檢查大小。"
+            "48 × 26 = 1248. The whole-number product is 100 times the actual product. 1248 ÷ 100 = 12.48 dollars. Check: 12.48 ÷ 4.8 = 2.6.",
+            "48 × 26 = 1248。整數的積是原來的積的 100 倍，所以 1248 ÷ 100 = 12.48元。 驗算：12.48 ÷ 4.8 = 2.6。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 48 × 26. How many decimal places do 4.8 and 2.6 have altogether?",
+            "先算 48 × 26。4.8 和 2.6 合共有多少位小數？"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1728,12 +1728,12 @@
           ],
           "exact": "1.2",
           "feedback": [
-            "0.75 × 1.6 = 1.2. Use place values to check the size.",
-            "0.75 × 1.6 = 1.2。用數位檢查大小。"
+            "75 × 16 = 1200. The whole-number product is 1000 times the actual product. 1200 ÷ 1000 = 1.2 L. Check: 1.2 ÷ 0.75 = 1.6.",
+            "75 × 16 = 1200。整數的積是原來的積的 1000 倍，所以 1200 ÷ 1000 = 1.2升。 驗算：1.2 ÷ 0.75 = 1.6。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 75 × 16. How many decimal places do 0.75 and 1.6 have altogether?",
+            "先算 75 × 16。0.75 和 1.6 合共有多少位小數？"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1758,12 +1758,12 @@
           ],
           "exact": "6.21",
           "feedback": [
-            "3.45 × 1.8 = 6.21; 6.21 ≈ 6.2. Use place values to check the size.",
-            "3.45 × 1.8 = 6.21；6.21 ≈ 6.2。用數位檢查大小。"
+            "345 × 18 = 6210. The whole-number product is 1000 times the actual product. 6210 ÷ 1000 = 6.21 km. The next digit is 1. Keep the last required digit: 6.21 ≈ 6.2 km.",
+            "345 × 18 = 6210。整數的積是原來的積的 1000 倍，所以 6210 ÷ 1000 = 6.21公里。下一位是 1，不用進位，6.21 ≈ 6.2公里。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 345 × 18. How many decimal places do 3.45 and 1.8 have altogether? Round only the final product to 1 place.",
+            "先算 345 × 18。3.45 和 1.8 合共有多少位小數？最後才把積四捨五入至小數點後 1 位。"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1791,12 +1791,12 @@
           ],
           "exact": "0.63",
           "feedback": [
-            "0.84 × 0.75 = 0.63. Use place values to check the size.",
-            "0.84 × 0.75 = 0.63。用數位檢查大小。"
+            "84 × 75 = 6300. The whole-number product is 10000 times the actual product. 6300 ÷ 10000 = 0.63 m. Check: 0.63 ÷ 0.84 = 0.75.",
+            "84 × 75 = 6300。整數的積是原來的積的 10000 倍，所以 6300 ÷ 10000 = 0.63米。 驗算：0.63 ÷ 0.84 = 0.75。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 84 × 75. How many decimal places do 0.84 and 0.75 have altogether?",
+            "先算 84 × 75。0.84 和 0.75 合共有多少位小數？"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1821,12 +1821,12 @@
           ],
           "exact": "10.15",
           "feedback": [
-            "7.25 × 1.4 = 10.15; 10.15 ≈ 10.15. Use place values to check the size.",
-            "7.25 × 1.4 = 10.15；10.15 ≈ 10.15。用數位檢查大小。"
+            "725 × 14 = 10150. The whole-number product is 1000 times the actual product. 10150 ÷ 1000 = 10.15 dollars. The next digit is 0. Keep the last required digit: 10.15 = 10.15 dollars.",
+            "725 × 14 = 10150。整數的積是原來的積的 1000 倍，所以 10150 ÷ 1000 = 10.15元。下一位是 0，不用進位，10.15 = 10.15元。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 725 × 14. How many decimal places do 7.25 and 1.4 have altogether? Round only the final product to 2 places.",
+            "先算 725 × 14。7.25 和 1.4 合共有多少位小數？最後才把積四捨五入至小數點後 2 位。"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1852,12 +1852,12 @@
           ],
           "exact": "7.28",
           "feedback": [
-            "2.08 × 3.5 = 7.28. Use place values to check the size.",
-            "2.08 × 3.5 = 7.28。用數位檢查大小。"
+            "208 × 35 = 7280. The whole-number product is 1000 times the actual product. 7280 ÷ 1000 = 7.28 L. Check: 7.28 ÷ 2.08 = 3.5.",
+            "208 × 35 = 7280。整數的積是原來的積的 1000 倍，所以 7280 ÷ 1000 = 7.28升。 驗算：7.28 ÷ 2.08 = 3.5。"
           ],
           "hint": [
-            "Use whole-number multiplication, then check the value of each place.",
-            "先用整數乘法，再檢查各數位的值。"
+            "Start with 208 × 35. How many decimal places do 2.08 and 3.5 have altogether?",
+            "先算 208 × 35。2.08 和 3.5 合共有多少位小數？"
           ],
           "estimate": true,
           "requiredReason": true,
@@ -1886,12 +1886,12 @@
       ],
       "exact": "407.3",
       "feedback": [
-        "4.073 × 100 = 407.3. Use place values to check the size.",
-        "4.073 × 100 = 407.3。用數位檢查大小。"
+        "Move each digit 2 places left. Fill empty places with zeros. 4.073 × 100 = 407.3. Check: 407.3 ÷ 100 = 4.073.",
+        "把數字向左移 2 位，空位補零。4.073 × 100 = 407.3。驗算：407.3 ÷ 100 = 4.073。"
       ],
       "hint": [
-        "Use whole-number multiplication, then check the value of each place.",
-        "先用整數乘法，再檢查各數位的值。"
+        "On a place-value chart, what happens to each digit of 4.073 when you multiply by 100?",
+        "在數位表上，4.073 乘以 100 後，各數字會移到哪個數位？"
       ],
       "scaling": true,
       "id": "p5-dpcheck-1",
@@ -1911,12 +1911,12 @@
       ],
       "exact": "82",
       "feedback": [
-        "0.082 × 1000 = 82. Use place values to check the size.",
-        "0.082 × 1000 = 82。用數位檢查大小。"
+        "Move each digit 3 places left. Fill empty places with zeros. 0.082 × 1000 = 82. Check: 82 ÷ 1000 = 0.082.",
+        "把數字向左移 3 位，空位補零。0.082 × 1000 = 82。驗算：82 ÷ 1000 = 0.082。"
       ],
       "hint": [
-        "Use whole-number multiplication, then check the value of each place.",
-        "先用整數乘法，再檢查各數位的值。"
+        "On a place-value chart, what happens to each digit of 0.082 when you multiply by 1000?",
+        "在數位表上，0.082 乘以 1000 後，各數字會移到哪個數位？"
       ],
       "scaling": true,
       "id": "p5-dpcheck-2",
@@ -1936,12 +1936,12 @@
       ],
       "exact": "0.935",
       "feedback": [
-        "93.5 × 0.01 = 0.935. Use place values to check the size.",
-        "93.5 × 0.01 = 0.935。用數位檢查大小。"
+        "Move each digit 2 places right. Fill empty places with zeros. 93.5 × 0.01 = 0.935. Check: 0.935 × 100 = 93.5.",
+        "把數字向右移 2 位，空位補零。93.5 × 0.01 = 0.935。驗算：0.935 × 100 = 93.5。"
       ],
       "hint": [
-        "Use whole-number multiplication, then check the value of each place.",
-        "先用整數乘法，再檢查各數位的值。"
+        "On a place-value chart, what happens to each digit of 93.5 when you divide by 100?",
+        "在數位表上，93.5 除以 100 後，各數字會移到哪個數位？"
       ],
       "scaling": true,
       "id": "p5-dpcheck-3",
@@ -1961,12 +1961,12 @@
       ],
       "exact": "0.00276",
       "feedback": [
-        "2.76 × 0.001 = 0.00276. Use place values to check the size.",
-        "2.76 × 0.001 = 0.00276。用數位檢查大小。"
+        "Move each digit 3 places right. Fill empty places with zeros. 2.76 × 0.001 = 0.00276. Check: 0.00276 × 1000 = 2.76.",
+        "把數字向右移 3 位，空位補零。2.76 × 0.001 = 0.00276。驗算：0.00276 × 1000 = 2.76。"
       ],
       "hint": [
-        "Use whole-number multiplication, then check the value of each place.",
-        "先用整數乘法，再檢查各數位的值。"
+        "On a place-value chart, what happens to each digit of 2.76 when you divide by 1000?",
+        "在數位表上，2.76 除以 1000 後，各數字會移到哪個數位？"
       ],
       "scaling": true,
       "id": "p5-dpcheck-4",
@@ -1986,12 +1986,12 @@
       ],
       "exact": "25.36",
       "feedback": [
-        "3.17 × 8 = 25.36. Use place values to check the size.",
-        "3.17 × 8 = 25.36。用數位檢查大小。"
+        "317 × 8 = 2536. The whole-number product is 100 times the actual product. 2536 ÷ 100 = 25.36. Check: 25.36 ÷ 3.17 = 8.",
+        "317 × 8 = 2536。整數的積是原來的積的 100 倍，所以 2536 ÷ 100 = 25.36。 驗算：25.36 ÷ 3.17 = 8。"
       ],
       "hint": [
-        "Use whole-number multiplication, then check the value of each place.",
-        "先用整數乘法，再檢查各數位的值。"
+        "Start with 317 × 8. How many decimal places do 3.17 and 8 have altogether?",
+        "先算 317 × 8。3.17 和 8 合共有多少位小數？"
       ],
       "id": "p5-dpcheck-5",
       "lesson": "p5-decwhole",
@@ -2010,12 +2010,12 @@
       ],
       "exact": "31.28",
       "feedback": [
-        "23 × 1.36 = 31.28. Use place values to check the size.",
-        "23 × 1.36 = 31.28。用數位檢查大小。"
+        "23 × 136 = 3128. The whole-number product is 100 times the actual product. 3128 ÷ 100 = 31.28. Check: 31.28 ÷ 23 = 1.36.",
+        "23 × 136 = 3128。整數的積是原來的積的 100 倍，所以 3128 ÷ 100 = 31.28。 驗算：31.28 ÷ 23 = 1.36。"
       ],
       "hint": [
-        "Use whole-number multiplication, then check the value of each place.",
-        "先用整數乘法，再檢查各數位的值。"
+        "Start with 23 × 136. How many decimal places do 23 and 1.36 have altogether?",
+        "先算 23 × 136。23 和 1.36 合共有多少位小數？"
       ],
       "id": "p5-dpcheck-6",
       "lesson": "p5-decwhole",
@@ -2034,12 +2034,12 @@
       ],
       "exact": "10.36",
       "feedback": [
-        "2.8 × 3.7 = 10.36. Use place values to check the size.",
-        "2.8 × 3.7 = 10.36。用數位檢查大小。"
+        "28 × 37 = 1036. The whole-number product is 100 times the actual product. 1036 ÷ 100 = 10.36. Check: 10.36 ÷ 2.8 = 3.7.",
+        "28 × 37 = 1036。整數的積是原來的積的 100 倍，所以 1036 ÷ 100 = 10.36。 驗算：10.36 ÷ 2.8 = 3.7。"
       ],
       "hint": [
-        "Use whole-number multiplication, then check the value of each place.",
-        "先用整數乘法，再檢查各數位的值。"
+        "Start with 28 × 37. How many decimal places do 2.8 and 3.7 have altogether?",
+        "先算 28 × 37。2.8 和 3.7 合共有多少位小數？"
       ],
       "id": "p5-dpcheck-7",
       "lesson": "p5-decbydecimal",
@@ -2058,12 +2058,12 @@
       ],
       "exact": "0.091",
       "feedback": [
-        "0.26 × 0.35 = 0.091. Use place values to check the size.",
-        "0.26 × 0.35 = 0.091。用數位檢查大小。"
+        "26 × 35 = 910. The whole-number product is 10000 times the actual product. 910 ÷ 10000 = 0.091. Check: 0.091 ÷ 0.26 = 0.35.",
+        "26 × 35 = 910。整數的積是原來的積的 10000 倍，所以 910 ÷ 10000 = 0.091。 驗算：0.091 ÷ 0.26 = 0.35。"
       ],
       "hint": [
-        "Use whole-number multiplication, then check the value of each place.",
-        "先用整數乘法，再檢查各數位的值。"
+        "Start with 26 × 35. How many decimal places do 0.26 and 0.35 have altogether?",
+        "先算 26 × 35。0.26 和 0.35 合共有多少位小數？"
       ],
       "id": "p5-dpcheck-8",
       "lesson": "p5-decbydecimal",
@@ -2082,12 +2082,12 @@
       ],
       "exact": "2.205",
       "feedback": [
-        "1.47 × 1.5 = 2.205; 2.205 ≈ 2.21. Use place values to check the size.",
-        "1.47 × 1.5 = 2.205；2.205 ≈ 2.21。用數位檢查大小。"
+        "147 × 15 = 2205. The whole-number product is 1000 times the actual product. 2205 ÷ 1000 = 2.205. The next digit is 5. Round up: 2.205 ≈ 2.21.",
+        "147 × 15 = 2205。整數的積是原來的積的 1000 倍，所以 2205 ÷ 1000 = 2.205。下一位是 5，要進位，2.205 ≈ 2.21。"
       ],
       "hint": [
-        "Use whole-number multiplication, then check the value of each place.",
-        "先用整數乘法，再檢查各數位的值。"
+        "Start with 147 × 15. How many decimal places do 1.47 and 1.5 have altogether? Round only the final product to 2 places.",
+        "先算 147 × 15。1.47 和 1.5 合共有多少位小數？最後才把積四捨五入至小數點後 2 位。"
       ],
       "roundTo": 2,
       "id": "p5-dpcheck-9",
@@ -2107,12 +2107,12 @@
       ],
       "exact": "2.912",
       "feedback": [
-        "3.64 × 0.8 = 2.912; 2.912 ≈ 2.9. Use place values to check the size.",
-        "3.64 × 0.8 = 2.912；2.912 ≈ 2.9。用數位檢查大小。"
+        "364 × 8 = 2912. The whole-number product is 1000 times the actual product. 2912 ÷ 1000 = 2.912. The next digit is 1. Keep the last required digit: 2.912 ≈ 2.9.",
+        "364 × 8 = 2912。整數的積是原來的積的 1000 倍，所以 2912 ÷ 1000 = 2.912。下一位是 1，不用進位，2.912 ≈ 2.9。"
       ],
       "hint": [
-        "Use whole-number multiplication, then check the value of each place.",
-        "先用整數乘法，再檢查各數位的值。"
+        "Start with 364 × 8. How many decimal places do 3.64 and 0.8 have altogether? Round only the final product to 1 place.",
+        "先算 364 × 8。3.64 和 0.8 合共有多少位小數？最後才把積四捨五入至小數點後 1 位。"
       ],
       "roundTo": 1,
       "id": "p5-dpcheck-10",
@@ -2132,12 +2132,12 @@
       ],
       "exact": "10.81",
       "feedback": [
-        "2.35 × 4.6 = 10.81. Use place values to check the size.",
-        "2.35 × 4.6 = 10.81。用數位檢查大小。"
+        "235 × 46 = 10810. The whole-number product is 1000 times the actual product. 10810 ÷ 1000 = 10.81 L. Check: 10.81 ÷ 2.35 = 4.6.",
+        "235 × 46 = 10810。整數的積是原來的積的 1000 倍，所以 10810 ÷ 1000 = 10.81升。 驗算：10.81 ÷ 2.35 = 4.6。"
       ],
       "hint": [
-        "Use whole-number multiplication, then check the value of each place.",
-        "先用整數乘法，再檢查各數位的值。"
+        "Start with 235 × 46. How many decimal places do 2.35 and 4.6 have altogether?",
+        "先算 235 × 46。2.35 和 4.6 合共有多少位小數？"
       ],
       "id": "p5-dpcheck-11",
       "lesson": "p5-decstories",
@@ -2162,12 +2162,12 @@
       ],
       "exact": "10.665",
       "feedback": [
-        "3.95 × 2.7 = 10.665; 10.665 ≈ 10.67. Use place values to check the size.",
-        "3.95 × 2.7 = 10.665；10.665 ≈ 10.67。用數位檢查大小。"
+        "395 × 27 = 10665. The whole-number product is 1000 times the actual product. 10665 ÷ 1000 = 10.665 dollars. The next digit is 5. Round up: 10.665 ≈ 10.67 dollars.",
+        "395 × 27 = 10665。整數的積是原來的積的 1000 倍，所以 10665 ÷ 1000 = 10.665元。下一位是 5，要進位，10.665 ≈ 10.67元。"
       ],
       "hint": [
-        "Use whole-number multiplication, then check the value of each place.",
-        "先用整數乘法，再檢查各數位的值。"
+        "Start with 395 × 27. How many decimal places do 3.95 and 2.7 have altogether? Round only the final product to 2 places.",
+        "先算 395 × 27。3.95 和 2.7 合共有多少位小數？最後才把積四捨五入至小數點後 2 位。"
       ],
       "roundTo": 2,
       "id": "p5-dpcheck-12",

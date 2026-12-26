@@ -26,18 +26,18 @@
         {
           "type": "fraction",
           "prompt": [
-            "Share 2 equal loaves among 3 people. Loaves each?",
+            "Share 2 equal-sized loaves equally among 3 people. How many loaves does each person get?",
             "2個相同麵包平均分給3人，每人多少個麵包？"
           ],
           "expression": "2 ÷ 3",
           "answer": "2/3",
           "feedback": [
-            "2 ÷ 3 = 2/3. Check: 2/3 × 3 = 2.",
-            "2 ÷ 3 = 2/3。檢查：2/3 × 3 = 2。"
+            "Each person gets 2 pieces of size 1/3 loaf. 2 ÷ 3 = 2/3. Check: 2/3 × 3 = 2.",
+            "每人分得 2 份，每份是 1/3 個麵包。2 ÷ 3 = 2/3。驗算：2/3 × 3 = 2。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Cut each of the 2 loaves into 3 equal pieces. How many pieces does each person collect?",
+            "畫出 2 個麵包和 3 隻碟。每個麵包平分成 3 份，每人各取一份。"
           ],
           "meaning": [
             2,
@@ -58,12 +58,12 @@
           "expression": "3 ÷ 5",
           "answer": "3/5",
           "feedback": [
-            "Compare with the 5 blue counters: 3/5 = 3/5. The fraction of all counters is 3/8; that asks a different question.",
-            "以5粒藍珠比較：3/5 = 3/5。佔全部珠的分數是3/8，那是另一個問題。"
+            "Use blue as the reference: 3 ÷ 5 = 3/5. Check: 3/5 × 5 = 3 red counters. Using all 8 counters would give 3/8 instead.",
+            "以藍珠數為標準：3 ÷ 5 = 3/5。驗算：3/5 × 5 = 3 粒紅珠。若以全部 8 粒為標準，才會得 3/8。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "You have 3 red counters. Is the comparison with the 5 blue counters or with all the counters?",
+            "有 3 粒紅珠。題目要跟 5 粒藍珠比較，還是跟全部珠比較？"
           ],
           "meaning": [
             3,
@@ -80,18 +80,18 @@
         {
           "type": "fraction",
           "prompt": [
-            "Share 1 equal loaves among 4 people. Loaves each?",
+            "Share 1 loaf equally among 4 people. How many loaves does each person get?",
             "1個相同麵包平均分給4人，每人多少個麵包？"
           ],
           "expression": "1 ÷ 4",
           "answer": "1/4",
           "feedback": [
-            "1 ÷ 4 = 1/4. Check: 1/4 × 4 = 1.",
-            "1 ÷ 4 = 1/4。檢查：1/4 × 4 = 1。"
+            "Each person gets 1 piece of size 1/4 loaf. 1 ÷ 4 = 1/4. Check: 1/4 × 4 = 1.",
+            "每人分得 1 份，每份是 1/4 個麵包。1 ÷ 4 = 1/4。驗算：1/4 × 4 = 1。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Draw 1 loaf and 4 plates. Share equally.",
+            "畫出 1 個麵包和 4 隻碟。每個麵包平分成 4 份，每人各取一份。"
           ],
           "meaning": [
             1,
@@ -106,18 +106,18 @@
         {
           "type": "fraction",
           "prompt": [
-            "Share 3 equal loaves among 4 people. Loaves each?",
+            "Share 3 equal-sized loaves equally among 4 people. How many loaves does each person get?",
             "3個相同麵包平均分給4人，每人多少個麵包？"
           ],
           "expression": "3 ÷ 4",
           "answer": "3/4",
           "feedback": [
-            "3 ÷ 4 = 3/4. Check: 3/4 × 4 = 3.",
-            "3 ÷ 4 = 3/4。檢查：3/4 × 4 = 3。"
+            "Each person gets 3 pieces of size 1/4 loaf. 3 ÷ 4 = 3/4. Check: 3/4 × 4 = 3.",
+            "每人分得 3 份，每份是 1/4 個麵包。3 ÷ 4 = 3/4。驗算：3/4 × 4 = 3。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Cut each of the 3 loaves into 4 equal pieces. How many pieces does each person collect?",
+            "畫出 3 個麵包和 4 隻碟。每個麵包平分成 4 份，每人各取一份。"
           ],
           "meaning": [
             3,
@@ -138,12 +138,12 @@
           "expression": "2 ÷ 5",
           "answer": "2/5",
           "feedback": [
-            "Compare with the 5 blue counters: 2/5 = 2/5. The fraction of all counters is 2/7; that asks a different question.",
-            "以5粒藍珠比較：2/5 = 2/5。佔全部珠的分數是2/7，那是另一個問題。"
+            "Use blue as the reference: 2 ÷ 5 = 2/5. Check: 2/5 × 5 = 2 red counters. Using all 7 counters would give 2/7 instead.",
+            "以藍珠數為標準：2 ÷ 5 = 2/5。驗算：2/5 × 5 = 2 粒紅珠。若以全部 7 粒為標準，才會得 2/7。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "You have 2 red counters. Is the comparison with the 5 blue counters or with all the counters?",
+            "有 2 粒紅珠。題目要跟 5 粒藍珠比較，還是跟全部珠比較？"
           ],
           "meaning": [
             2,
@@ -160,18 +160,18 @@
         {
           "type": "fraction",
           "prompt": [
-            "Share 5 equal loaves among 3 people. Loaves each?",
+            "Share 5 equal-sized loaves equally among 3 people. How many loaves does each person get?",
             "5個相同麵包平均分給3人，每人多少個麵包？"
           ],
           "expression": "5 ÷ 3",
           "answer": "5/3",
           "feedback": [
-            "5 ÷ 3 = 5/3. Check: 5/3 × 3 = 5.",
-            "5 ÷ 3 = 5/3。檢查：5/3 × 3 = 5。"
+            "Each person gets 5 pieces of size 1/3 loaf. 5 ÷ 3 = 5/3. Check: 5/3 × 3 = 5.",
+            "每人分得 5 份，每份是 1/3 個麵包。5 ÷ 3 = 5/3。驗算：5/3 × 3 = 5。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Cut each of the 5 loaves into 3 equal pieces. How many pieces does each person collect?",
+            "畫出 5 個麵包和 3 隻碟。每個麵包平分成 3 份，每人各取一份。"
           ],
           "meaning": [
             5,
@@ -192,12 +192,12 @@
           "expression": "6 ÷ 4",
           "answer": "3/2",
           "feedback": [
-            "Compare with the 4 blue counters: 6/4 = 3/2. The fraction of all counters is 6/10; that asks a different question.",
-            "以4粒藍珠比較：6/4 = 3/2。佔全部珠的分數是6/10，那是另一個問題。"
+            "Use blue as the reference: 6 ÷ 4 = 3/2. Check: 3/2 × 4 = 6 red counters. Using all 10 counters would give 3/5 instead.",
+            "以藍珠數為標準：6 ÷ 4 = 3/2。驗算：3/2 × 4 = 6 粒紅珠。若以全部 10 粒為標準，才會得 3/5。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "You have 6 red counters. Is the comparison with the 4 blue counters or with all the counters?",
+            "有 6 粒紅珠。題目要跟 4 粒藍珠比較，還是跟全部珠比較？"
           ],
           "meaning": [
             6,
@@ -218,12 +218,12 @@
           "expression": "4 ÷ 7",
           "answer": "4/7",
           "feedback": [
-            "Compare with the 7 blue counters: 4/7 = 4/7. The fraction of all counters is 4/11; that asks a different question.",
-            "以7粒藍珠比較：4/7 = 4/7。佔全部珠的分數是4/11，那是另一個問題。"
+            "Use blue as the reference: 4 ÷ 7 = 4/7. Check: 4/7 × 7 = 4 red counters. Using all 11 counters would give 4/11 instead.",
+            "以藍珠數為標準：4 ÷ 7 = 4/7。驗算：4/7 × 7 = 4 粒紅珠。若以全部 11 粒為標準，才會得 4/11。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "You have 4 red counters. Is the comparison with the 7 blue counters or with all the counters?",
+            "有 4 粒紅珠。題目要跟 7 粒藍珠比較，還是跟全部珠比較？"
           ],
           "meaning": [
             4,
@@ -240,18 +240,18 @@
         {
           "type": "fraction",
           "prompt": [
-            "Share 7 equal loaves among 4 people. Loaves each?",
+            "Share 7 equal-sized loaves equally among 4 people. How many loaves does each person get?",
             "7個相同麵包平均分給4人，每人多少個麵包？"
           ],
           "expression": "7 ÷ 4",
           "answer": "7/4",
           "feedback": [
-            "7 ÷ 4 = 7/4. Check: 7/4 × 4 = 7.",
-            "7 ÷ 4 = 7/4。檢查：7/4 × 4 = 7。"
+            "Each person gets 7 pieces of size 1/4 loaf. 7 ÷ 4 = 7/4. Check: 7/4 × 4 = 7.",
+            "每人分得 7 份，每份是 1/4 個麵包。7 ÷ 4 = 7/4。驗算：7/4 × 4 = 7。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Cut each of the 7 loaves into 4 equal pieces. How many pieces does each person collect?",
+            "畫出 7 個麵包和 4 隻碟。每個麵包平分成 4 份，每人各取一份。"
           ],
           "meaning": [
             7,
@@ -266,18 +266,18 @@
         {
           "type": "fraction",
           "prompt": [
-            "Share 0 equal loaves among 5 people. Loaves each?",
+            "Five people share a basket containing no bread. How many loaves does each person get?",
             "0個相同麵包平均分給5人，每人多少個麵包？"
           ],
           "expression": "0 ÷ 5",
           "answer": "0",
           "feedback": [
-            "0 ÷ 5 = 0. Check: 0 × 5 = 0.",
-            "0 ÷ 5 = 0。檢查：0 × 5 = 0。"
+            "Each person gets 0 pieces of size 1/5 loaf. 0 ÷ 5 = 0. Check: 0 × 5 = 0.",
+            "每人分得 0 份，每份是 1/5 個麵包。0 ÷ 5 = 0。驗算：0 × 5 = 0。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Five people are waiting. Is there any bread to put on their plates?",
+            "有五個人在等候，有麵包可分給他們嗎？"
           ],
           "meaning": [
             0,
@@ -298,12 +298,12 @@
           "expression": "9 ÷ 6",
           "answer": "3/2",
           "feedback": [
-            "Compare with the 6 blue counters: 9/6 = 3/2. The fraction of all counters is 9/15; that asks a different question.",
-            "以6粒藍珠比較：9/6 = 3/2。佔全部珠的分數是9/15，那是另一個問題。"
+            "Use blue as the reference: 9 ÷ 6 = 3/2. Check: 3/2 × 6 = 9 red counters. Using all 15 counters would give 3/5 instead.",
+            "以藍珠數為標準：9 ÷ 6 = 3/2。驗算：3/2 × 6 = 9 粒紅珠。若以全部 15 粒為標準，才會得 3/5。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "You have 9 red counters. Is the comparison with the 6 blue counters or with all the counters?",
+            "有 9 粒紅珠。題目要跟 6 粒藍珠比較，還是跟全部珠比較？"
           ],
           "meaning": [
             9,
@@ -344,12 +344,12 @@
           "expression": "3/4 ÷ 3",
           "answer": "1/4",
           "feedback": [
-            "3/4 ÷ 3 = 1/4. Check: 1/4 × 3 = 3/4.",
-            "3/4 ÷ 3 = 1/4。檢查：1/4 × 3 = 3/4。"
+            "One share is 1/3 of 3/4. 3/4 ÷ 3 = 3/4 × 1/3 = 1/4. Check: 1/4 × 3 = 3/4.",
+            "每份是 3/4 的 1/3。3/4 ÷ 3 = 3/4 × 1/3 = 1/4。驗算：1/4 × 3 = 3/4。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Share 3/4 among 3 people. What fraction of the starting amount does one person get?",
+            "把 3/4 平分給 3 人，每人佔原來數量的幾分之幾？"
           ],
           "id": "p5-sharefraction-together-1",
           "lesson": "p5-sharefraction",
@@ -364,12 +364,12 @@
           "expression": "2/3 ÷ 4",
           "answer": "1/6",
           "feedback": [
-            "2/3 ÷ 4 = 1/6. Check: 1/6 × 4 = 2/3.",
-            "2/3 ÷ 4 = 1/6。檢查：1/6 × 4 = 2/3。"
+            "One share is 1/4 of 2/3. 2/3 ÷ 4 = 2/3 × 1/4 = 1/6. Check: 1/6 × 4 = 2/3.",
+            "每份是 2/3 的 1/4。2/3 ÷ 4 = 2/3 × 1/4 = 1/6。驗算：1/6 × 4 = 2/3。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Share 2/3 among 4 people. What fraction of the starting amount does one person get?",
+            "把 2/3 平分給 4 人，每人佔原來數量的幾分之幾？"
           ],
           "id": "p5-sharefraction-together-2",
           "lesson": "p5-sharefraction",
@@ -386,12 +386,12 @@
           "expression": "1/2 ÷ 2",
           "answer": "1/4",
           "feedback": [
-            "1/2 ÷ 2 = 1/4. Check: 1/4 × 2 = 1/2.",
-            "1/2 ÷ 2 = 1/4。檢查：1/4 × 2 = 1/2。"
+            "One share is 1/2 of 1/2. 1/2 ÷ 2 = 1/2 × 1/2 = 1/4. Check: 1/4 × 2 = 1/2.",
+            "每份是 1/2 的 1/2。1/2 ÷ 2 = 1/2 × 1/2 = 1/4。驗算：1/4 × 2 = 1/2。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Share 1/2 among 2 people. What fraction of the starting amount does one person get?",
+            "把 1/2 平分給 2 人，每人佔原來數量的幾分之幾？"
           ],
           "id": "p5-sharefraction-easy-1",
           "lesson": "p5-sharefraction",
@@ -406,12 +406,12 @@
           "expression": "3/5 ÷ 3",
           "answer": "1/5",
           "feedback": [
-            "3/5 ÷ 3 = 1/5. Check: 1/5 × 3 = 3/5.",
-            "3/5 ÷ 3 = 1/5。檢查：1/5 × 3 = 3/5。"
+            "One share is 1/3 of 3/5. 3/5 ÷ 3 = 3/5 × 1/3 = 1/5. Check: 1/5 × 3 = 3/5.",
+            "每份是 3/5 的 1/3。3/5 ÷ 3 = 3/5 × 1/3 = 1/5。驗算：1/5 × 3 = 3/5。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Share 3/5 among 3 people. What fraction of the starting amount does one person get?",
+            "把 3/5 平分給 3 人，每人佔原來數量的幾分之幾？"
           ],
           "id": "p5-sharefraction-easy-2",
           "lesson": "p5-sharefraction",
@@ -426,12 +426,12 @@
           "expression": "4/5 ÷ 2",
           "answer": "2/5",
           "feedback": [
-            "4/5 ÷ 2 = 2/5. Check: 2/5 × 2 = 4/5.",
-            "4/5 ÷ 2 = 2/5。檢查：2/5 × 2 = 4/5。"
+            "One share is 1/2 of 4/5. 4/5 ÷ 2 = 4/5 × 1/2 = 2/5. Check: 2/5 × 2 = 4/5.",
+            "每份是 4/5 的 1/2。4/5 ÷ 2 = 4/5 × 1/2 = 2/5。驗算：2/5 × 2 = 4/5。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Share 4/5 among 2 people. What fraction of the starting amount does one person get?",
+            "把 4/5 平分給 2 人，每人佔原來數量的幾分之幾？"
           ],
           "id": "p5-sharefraction-easy-3",
           "lesson": "p5-sharefraction",
@@ -448,12 +448,12 @@
           "expression": "5/6 ÷ 5",
           "answer": "1/6",
           "feedback": [
-            "5/6 ÷ 5 = 1/6. Check: 1/6 × 5 = 5/6.",
-            "5/6 ÷ 5 = 1/6。檢查：1/6 × 5 = 5/6。"
+            "One share is 1/5 of 5/6. 5/6 ÷ 5 = 5/6 × 1/5 = 1/6. Check: 1/6 × 5 = 5/6.",
+            "每份是 5/6 的 1/5。5/6 ÷ 5 = 5/6 × 1/5 = 1/6。驗算：1/6 × 5 = 5/6。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Share 5/6 among 5 people. What fraction of the starting amount does one person get?",
+            "把 5/6 平分給 5 人，每人佔原來數量的幾分之幾？"
           ],
           "id": "p5-sharefraction-normal-1",
           "lesson": "p5-sharefraction",
@@ -468,12 +468,12 @@
           "expression": "7/8 ÷ 2",
           "answer": "7/16",
           "feedback": [
-            "7/8 ÷ 2 = 7/16. Check: 7/16 × 2 = 7/8.",
-            "7/8 ÷ 2 = 7/16。檢查：7/16 × 2 = 7/8。"
+            "One share is 1/2 of 7/8. 7/8 ÷ 2 = 7/8 × 1/2 = 7/16. Check: 7/16 × 2 = 7/8.",
+            "每份是 7/8 的 1/2。7/8 ÷ 2 = 7/8 × 1/2 = 7/16。驗算：7/16 × 2 = 7/8。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Share 7/8 among 2 people. What fraction of the starting amount does one person get?",
+            "把 7/8 平分給 2 人，每人佔原來數量的幾分之幾？"
           ],
           "id": "p5-sharefraction-normal-2",
           "lesson": "p5-sharefraction",
@@ -488,12 +488,12 @@
           "expression": "2 ÷ 3",
           "answer": "2/3",
           "feedback": [
-            "2 ÷ 3 = 2/3. Check: 2/3 × 3 = 2.",
-            "2 ÷ 3 = 2/3。檢查：2/3 × 3 = 2。"
+            "One share is 1/3 of 2. 2 ÷ 3 = 2 × 1/3 = 2/3. Check: 2/3 × 3 = 2.",
+            "每份是 2 的 1/3。2 ÷ 3 = 2 × 1/3 = 2/3。驗算：2/3 × 3 = 2。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Share 2 among 3 people. What fraction of the starting amount does one person get?",
+            "把 2 平分給 3 人，每人佔原來數量的幾分之幾？"
           ],
           "id": "p5-sharefraction-normal-3",
           "lesson": "p5-sharefraction",
@@ -510,12 +510,12 @@
           "expression": "1 1/2 ÷ 3",
           "answer": "1/2",
           "feedback": [
-            "1 1/2 ÷ 3 = 1/2. Check: 1/2 × 3 = 3/2.",
-            "1 1/2 ÷ 3 = 1/2。檢查：1/2 × 3 = 3/2。"
+            "1 1/2 = 3/2. One share is 1/3 of 3/2. 3/2 ÷ 3 = 3/2 × 1/3 = 1/2. Check: 1/2 × 3 = 3/2.",
+            "1 1/2 = 3/2。每份是 3/2 的 1/3。3/2 ÷ 3 = 3/2 × 1/3 = 1/2。驗算：1/2 × 3 = 3/2。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Share 1 1/2 among 3 people. What fraction of the starting amount does one person get?",
+            "把 1 1/2 平分給 3 人，每人佔原來數量的幾分之幾？"
           ],
           "id": "p5-sharefraction-difficult-1",
           "lesson": "p5-sharefraction",
@@ -530,12 +530,12 @@
           "expression": "2 1/4 ÷ 6",
           "answer": "3/8",
           "feedback": [
-            "2 1/4 ÷ 6 = 3/8. Check: 3/8 × 6 = 9/4.",
-            "2 1/4 ÷ 6 = 3/8。檢查：3/8 × 6 = 9/4。"
+            "2 1/4 = 9/4. One share is 1/6 of 9/4. 9/4 ÷ 6 = 9/4 × 1/6 = 3/8. Check: 3/8 × 6 = 9/4.",
+            "2 1/4 = 9/4。每份是 9/4 的 1/6。9/4 ÷ 6 = 9/4 × 1/6 = 3/8。驗算：3/8 × 6 = 9/4。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Share 2 1/4 among 6 people. What fraction of the starting amount does one person get?",
+            "把 2 1/4 平分給 6 人，每人佔原來數量的幾分之幾？"
           ],
           "id": "p5-sharefraction-difficult-2",
           "lesson": "p5-sharefraction",
@@ -550,12 +550,12 @@
           "expression": "0 ÷ 4",
           "answer": "0",
           "feedback": [
-            "0 ÷ 4 = 0. Check: 0 × 4 = 0.",
-            "0 ÷ 4 = 0。檢查：0 × 4 = 0。"
+            "One share is 1/4 of 0. 0 ÷ 4 = 0 × 1/4 = 0. Check: 0 × 4 = 0.",
+            "每份是 0 的 1/4。0 ÷ 4 = 0 × 1/4 = 0。驗算：0 × 4 = 0。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Share 0 among 4 people. What fraction of the starting amount does one person get?",
+            "把 0 平分給 4 人，每人佔原來數量的幾分之幾？"
           ],
           "id": "p5-sharefraction-difficult-3",
           "lesson": "p5-sharefraction",
@@ -590,12 +590,12 @@
           "expression": "3/4 ÷ 1/8",
           "answer": "6",
           "feedback": [
-            "3/4 ÷ 1/8 = 6. Check: 6 × 1/8 = 3/4.",
-            "3/4 ÷ 1/8 = 6。檢查：6 × 1/8 = 3/4。"
+            "There are 6 units of 1/8. Each group needs 1 unit. 6 ÷ 1 = 6. Check: 6 × 1/8 = 3/4.",
+            "共有 6 個 1/8，每組用 1 個。6 ÷ 1 = 6。驗算：6 × 1/8 = 3/4。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "How many groups of 1/8 fit in 3/4? Measure both in units of 1/8.",
+            "3/4 包含多少個 1/8？把兩個數都改用 1/8 作單位。"
           ],
           "id": "p5-fractiongroupsdiv-together-1",
           "lesson": "p5-fractiongroupsdiv",
@@ -610,12 +610,12 @@
           "expression": "1 ÷ 2/5",
           "answer": "5/2",
           "feedback": [
-            "1 ÷ 2/5 = 5/2. Check: 5/2 × 2/5 = 1.",
-            "1 ÷ 2/5 = 5/2。檢查：5/2 × 2/5 = 1。"
+            "There are 5 units of 1/5. Each group needs 2 units. 5 ÷ 2 = 5/2. Check: 5/2 × 2/5 = 1.",
+            "共有 5 個 1/5，每組用 2 個。5 ÷ 2 = 5/2。驗算：5/2 × 2/5 = 1。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "How many groups of 2/5 fit in 1? Measure both in units of 1/5.",
+            "1 包含多少個 2/5？把兩個數都改用 1/5 作單位。"
           ],
           "id": "p5-fractiongroupsdiv-together-2",
           "lesson": "p5-fractiongroupsdiv",
@@ -632,12 +632,12 @@
           "expression": "2 ÷ 1/2",
           "answer": "4",
           "feedback": [
-            "2 ÷ 1/2 = 4. Check: 4 × 1/2 = 2.",
-            "2 ÷ 1/2 = 4。檢查：4 × 1/2 = 2。"
+            "There are 4 units of 1/2. Each group needs 1 unit. 4 ÷ 1 = 4. Check: 4 × 1/2 = 2.",
+            "共有 4 個 1/2，每組用 1 個。4 ÷ 1 = 4。驗算：4 × 1/2 = 2。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "How many groups of 1/2 fit in 2? Measure both in units of 1/2.",
+            "2 包含多少個 1/2？把兩個數都改用 1/2 作單位。"
           ],
           "id": "p5-fractiongroupsdiv-easy-1",
           "lesson": "p5-fractiongroupsdiv",
@@ -652,12 +652,12 @@
           "expression": "3/5 ÷ 1/5",
           "answer": "3",
           "feedback": [
-            "3/5 ÷ 1/5 = 3. Check: 3 × 1/5 = 3/5.",
-            "3/5 ÷ 1/5 = 3。檢查：3 × 1/5 = 3/5。"
+            "There are 3 units of 1/5. Each group needs 1 unit. 3 ÷ 1 = 3. Check: 3 × 1/5 = 3/5.",
+            "共有 3 個 1/5，每組用 1 個。3 ÷ 1 = 3。驗算：3 × 1/5 = 3/5。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "How many groups of 1/5 fit in 3/5? Measure both in units of 1/5.",
+            "3/5 包含多少個 1/5？把兩個數都改用 1/5 作單位。"
           ],
           "id": "p5-fractiongroupsdiv-easy-2",
           "lesson": "p5-fractiongroupsdiv",
@@ -672,12 +672,12 @@
           "expression": "5/6 ÷ 1/6",
           "answer": "5",
           "feedback": [
-            "5/6 ÷ 1/6 = 5. Check: 5 × 1/6 = 5/6.",
-            "5/6 ÷ 1/6 = 5。檢查：5 × 1/6 = 5/6。"
+            "There are 5 units of 1/6. Each group needs 1 unit. 5 ÷ 1 = 5. Check: 5 × 1/6 = 5/6.",
+            "共有 5 個 1/6，每組用 1 個。5 ÷ 1 = 5。驗算：5 × 1/6 = 5/6。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "How many groups of 1/6 fit in 5/6? Measure both in units of 1/6.",
+            "5/6 包含多少個 1/6？把兩個數都改用 1/6 作單位。"
           ],
           "id": "p5-fractiongroupsdiv-easy-3",
           "lesson": "p5-fractiongroupsdiv",
@@ -694,12 +694,12 @@
           "expression": "3/4 ÷ 1/2",
           "answer": "3/2",
           "feedback": [
-            "3/4 ÷ 1/2 = 3/2. Check: 3/2 × 1/2 = 3/4.",
-            "3/4 ÷ 1/2 = 3/2。檢查：3/2 × 1/2 = 3/4。"
+            "There are 3 units of 1/4. Each group needs 2 units. 3 ÷ 2 = 3/2. Check: 3/2 × 1/2 = 3/4.",
+            "共有 3 個 1/4，每組用 2 個。3 ÷ 2 = 3/2。驗算：3/2 × 1/2 = 3/4。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "How many groups of 1/2 fit in 3/4? Measure both in units of 1/4.",
+            "3/4 包含多少個 1/2？把兩個數都改用 1/4 作單位。"
           ],
           "id": "p5-fractiongroupsdiv-normal-1",
           "lesson": "p5-fractiongroupsdiv",
@@ -714,12 +714,12 @@
           "expression": "5/6 ÷ 1/3",
           "answer": "5/2",
           "feedback": [
-            "5/6 ÷ 1/3 = 5/2. Check: 5/2 × 1/3 = 5/6.",
-            "5/6 ÷ 1/3 = 5/2。檢查：5/2 × 1/3 = 5/6。"
+            "There are 5 units of 1/6. Each group needs 2 units. 5 ÷ 2 = 5/2. Check: 5/2 × 1/3 = 5/6.",
+            "共有 5 個 1/6，每組用 2 個。5 ÷ 2 = 5/2。驗算：5/2 × 1/3 = 5/6。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "How many groups of 1/3 fit in 5/6? Measure both in units of 1/6.",
+            "5/6 包含多少個 1/3？把兩個數都改用 1/6 作單位。"
           ],
           "id": "p5-fractiongroupsdiv-normal-2",
           "lesson": "p5-fractiongroupsdiv",
@@ -734,12 +734,12 @@
           "expression": "2/3 ÷ 1/4",
           "answer": "8/3",
           "feedback": [
-            "2/3 ÷ 1/4 = 8/3. Check: 8/3 × 1/4 = 2/3.",
-            "2/3 ÷ 1/4 = 8/3。檢查：8/3 × 1/4 = 2/3。"
+            "There are 8 units of 1/12. Each group needs 3 units. 8 ÷ 3 = 8/3. Check: 8/3 × 1/4 = 2/3.",
+            "共有 8 個 1/12，每組用 3 個。8 ÷ 3 = 8/3。驗算：8/3 × 1/4 = 2/3。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "How many groups of 1/4 fit in 2/3? Measure both in units of 1/12.",
+            "2/3 包含多少個 1/4？把兩個數都改用 1/12 作單位。"
           ],
           "id": "p5-fractiongroupsdiv-normal-3",
           "lesson": "p5-fractiongroupsdiv",
@@ -756,12 +756,12 @@
           "expression": "1 1/2 ÷ 2/3",
           "answer": "9/4",
           "feedback": [
-            "1 1/2 ÷ 2/3 = 9/4. Check: 9/4 × 2/3 = 3/2.",
-            "1 1/2 ÷ 2/3 = 9/4。檢查：9/4 × 2/3 = 3/2。"
+            "1 1/2 = 3/2. There are 9 units of 1/6. Each group needs 4 units. 9 ÷ 4 = 9/4. Check: 9/4 × 2/3 = 3/2.",
+            "1 1/2 = 3/2。共有 9 個 1/6，每組用 4 個。9 ÷ 4 = 9/4。驗算：9/4 × 2/3 = 3/2。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "How many groups of 2/3 fit in 1 1/2? Measure both in units of 1/6.",
+            "1 1/2 包含多少個 2/3？把兩個數都改用 1/6 作單位。"
           ],
           "id": "p5-fractiongroupsdiv-difficult-1",
           "lesson": "p5-fractiongroupsdiv",
@@ -776,12 +776,12 @@
           "expression": "7/8 ÷ 3/4",
           "answer": "7/6",
           "feedback": [
-            "7/8 ÷ 3/4 = 7/6. Check: 7/6 × 3/4 = 7/8.",
-            "7/8 ÷ 3/4 = 7/6。檢查：7/6 × 3/4 = 7/8。"
+            "There are 7 units of 1/8. Each group needs 6 units. 7 ÷ 6 = 7/6. Check: 7/6 × 3/4 = 7/8.",
+            "共有 7 個 1/8，每組用 6 個。7 ÷ 6 = 7/6。驗算：7/6 × 3/4 = 7/8。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "How many groups of 3/4 fit in 7/8? Measure both in units of 1/8.",
+            "7/8 包含多少個 3/4？把兩個數都改用 1/8 作單位。"
           ],
           "id": "p5-fractiongroupsdiv-difficult-2",
           "lesson": "p5-fractiongroupsdiv",
@@ -796,12 +796,12 @@
           "expression": "1/3 ÷ 2/3",
           "answer": "1/2",
           "feedback": [
-            "1/3 ÷ 2/3 = 1/2. Check: 1/2 × 2/3 = 1/3.",
-            "1/3 ÷ 2/3 = 1/2。檢查：1/2 × 2/3 = 1/3。"
+            "There is 1 unit of 1/3. Each group needs 2 units. 1 ÷ 2 = 1/2. Check: 1/2 × 2/3 = 1/3.",
+            "共有 1 個 1/3，每組用 2 個。1 ÷ 2 = 1/2。驗算：1/2 × 2/3 = 1/3。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "How many groups of 2/3 fit in 1/3? Measure both in units of 1/3.",
+            "1/3 包含多少個 2/3？把兩個數都改用 1/3 作單位。"
           ],
           "id": "p5-fractiongroupsdiv-difficult-3",
           "lesson": "p5-fractiongroupsdiv",
@@ -836,12 +836,12 @@
           "expression": "2/3 ÷ 4/5",
           "answer": "5/6",
           "feedback": [
-            "2/3 ÷ 4/5 = 5/6. Check: 5/6 × 4/5 = 2/3.",
-            "2/3 ÷ 4/5 = 5/6。檢查：5/6 × 4/5 = 2/3。"
+            "The reciprocal of 4/5 is 5/4. 2/3 ÷ 4/5 = 2/3 × 5/4 = 5/6. Check: 5/6 × 4/5 = 2/3.",
+            "4/5 的倒數是 5/4。2/3 ÷ 4/5 = 2/3 × 5/4 = 5/6。驗算：5/6 × 4/5 = 2/3。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Keep 2/3 unchanged. What number multiplies 4/5 to give 1?",
+            "保留被除數 2/3。4/5 乘以甚麼數會得 1？"
           ],
           "id": "p5-reciprocal-together-1",
           "lesson": "p5-reciprocal",
@@ -856,12 +856,12 @@
           "expression": "1 1/2 ÷ 5/6",
           "answer": "9/5",
           "feedback": [
-            "1 1/2 ÷ 5/6 = 9/5. Check: 9/5 × 5/6 = 3/2.",
-            "1 1/2 ÷ 5/6 = 9/5。檢查：9/5 × 5/6 = 3/2。"
+            "1 1/2 = 3/2. The reciprocal of 5/6 is 6/5. 3/2 ÷ 5/6 = 3/2 × 6/5 = 9/5. Check: 9/5 × 5/6 = 3/2.",
+            "1 1/2 = 3/2。5/6 的倒數是 6/5。3/2 ÷ 5/6 = 3/2 × 6/5 = 9/5。驗算：9/5 × 5/6 = 3/2。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Keep 1 1/2 unchanged. What number multiplies 5/6 to give 1?",
+            "保留被除數 1 1/2。5/6 乘以甚麼數會得 1？"
           ],
           "id": "p5-reciprocal-together-2",
           "lesson": "p5-reciprocal",
@@ -878,12 +878,12 @@
           "expression": "3/5 ÷ 2/3",
           "answer": "9/10",
           "feedback": [
-            "3/5 ÷ 2/3 = 9/10. Check: 9/10 × 2/3 = 3/5.",
-            "3/5 ÷ 2/3 = 9/10。檢查：9/10 × 2/3 = 3/5。"
+            "The reciprocal of 2/3 is 3/2. 3/5 ÷ 2/3 = 3/5 × 3/2 = 9/10. Check: 9/10 × 2/3 = 3/5.",
+            "2/3 的倒數是 3/2。3/5 ÷ 2/3 = 3/5 × 3/2 = 9/10。驗算：9/10 × 2/3 = 3/5。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Keep 3/5 unchanged. What number multiplies 2/3 to give 1?",
+            "保留被除數 3/5。2/3 乘以甚麼數會得 1？"
           ],
           "id": "p5-reciprocal-easy-1",
           "lesson": "p5-reciprocal",
@@ -898,12 +898,12 @@
           "expression": "4/7 ÷ 2/7",
           "answer": "2",
           "feedback": [
-            "4/7 ÷ 2/7 = 2. Check: 2 × 2/7 = 4/7.",
-            "4/7 ÷ 2/7 = 2。檢查：2 × 2/7 = 4/7。"
+            "The reciprocal of 2/7 is 7/2. 4/7 ÷ 2/7 = 4/7 × 7/2 = 2. Check: 2 × 2/7 = 4/7.",
+            "2/7 的倒數是 7/2。4/7 ÷ 2/7 = 4/7 × 7/2 = 2。驗算：2 × 2/7 = 4/7。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Keep 4/7 unchanged. What number multiplies 2/7 to give 1?",
+            "保留被除數 4/7。2/7 乘以甚麼數會得 1？"
           ],
           "id": "p5-reciprocal-easy-2",
           "lesson": "p5-reciprocal",
@@ -918,12 +918,12 @@
           "expression": "2/5 ÷ 1",
           "answer": "2/5",
           "feedback": [
-            "2/5 ÷ 1 = 2/5. Check: 2/5 × 1 = 2/5.",
-            "2/5 ÷ 1 = 2/5。檢查：2/5 × 1 = 2/5。"
+            "The reciprocal of 1 is 1. 2/5 ÷ 1 = 2/5. Check: 2/5 × 1 = 2/5.",
+            "1 的倒數是 1。2/5 ÷ 1 = 2/5。驗算：2/5 × 1 = 2/5。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Keep 2/5 unchanged. What number multiplies 1 to give 1?",
+            "保留被除數 2/5。1 乘以甚麼數會得 1？"
           ],
           "id": "p5-reciprocal-easy-3",
           "lesson": "p5-reciprocal",
@@ -940,12 +940,12 @@
           "expression": "3/8 ÷ 5/6",
           "answer": "9/20",
           "feedback": [
-            "3/8 ÷ 5/6 = 9/20. Check: 9/20 × 5/6 = 3/8.",
-            "3/8 ÷ 5/6 = 9/20。檢查：9/20 × 5/6 = 3/8。"
+            "The reciprocal of 5/6 is 6/5. 3/8 ÷ 5/6 = 3/8 × 6/5 = 9/20. Check: 9/20 × 5/6 = 3/8.",
+            "5/6 的倒數是 6/5。3/8 ÷ 5/6 = 3/8 × 6/5 = 9/20。驗算：9/20 × 5/6 = 3/8。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Keep 3/8 unchanged. What number multiplies 5/6 to give 1?",
+            "保留被除數 3/8。5/6 乘以甚麼數會得 1？"
           ],
           "id": "p5-reciprocal-normal-1",
           "lesson": "p5-reciprocal",
@@ -960,12 +960,12 @@
           "expression": "5/9 ÷ 2/3",
           "answer": "5/6",
           "feedback": [
-            "5/9 ÷ 2/3 = 5/6. Check: 5/6 × 2/3 = 5/9.",
-            "5/9 ÷ 2/3 = 5/6。檢查：5/6 × 2/3 = 5/9。"
+            "The reciprocal of 2/3 is 3/2. 5/9 ÷ 2/3 = 5/9 × 3/2 = 5/6. Check: 5/6 × 2/3 = 5/9.",
+            "2/3 的倒數是 3/2。5/9 ÷ 2/3 = 5/9 × 3/2 = 5/6。驗算：5/6 × 2/3 = 5/9。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Keep 5/9 unchanged. What number multiplies 2/3 to give 1?",
+            "保留被除數 5/9。2/3 乘以甚麼數會得 1？"
           ],
           "id": "p5-reciprocal-normal-2",
           "lesson": "p5-reciprocal",
@@ -980,12 +980,12 @@
           "expression": "0 ÷ 3/7",
           "answer": "0",
           "feedback": [
-            "0 ÷ 3/7 = 0. Check: 0 × 3/7 = 0.",
-            "0 ÷ 3/7 = 0。檢查：0 × 3/7 = 0。"
+            "The reciprocal of 3/7 is 7/3. 0 ÷ 3/7 = 0 × 7/3 = 0. Check: 0 × 3/7 = 0.",
+            "3/7 的倒數是 7/3。0 ÷ 3/7 = 0 × 7/3 = 0。驗算：0 × 3/7 = 0。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Keep 0 unchanged. What number multiplies 3/7 to give 1?",
+            "保留被除數 0。3/7 乘以甚麼數會得 1？"
           ],
           "id": "p5-reciprocal-normal-3",
           "lesson": "p5-reciprocal",
@@ -1002,12 +1002,12 @@
           "expression": "7/10 ÷ 1 2/5",
           "answer": "1/2",
           "feedback": [
-            "7/10 ÷ 1 2/5 = 1/2. Check: 1/2 × 1 2/5 = 7/10.",
-            "7/10 ÷ 1 2/5 = 1/2。檢查：1/2 × 1 2/5 = 7/10。"
+            "1 2/5 = 7/5. The reciprocal of 7/5 is 5/7. 7/10 ÷ 7/5 = 7/10 × 5/7 = 1/2. Check: 1/2 × 7/5 = 7/10.",
+            "1 2/5 = 7/5。7/5 的倒數是 5/7。7/10 ÷ 7/5 = 7/10 × 5/7 = 1/2。驗算：1/2 × 7/5 = 7/10。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Keep 7/10 unchanged. What number multiplies 1 2/5 to give 1?",
+            "保留被除數 7/10。1 2/5 乘以甚麼數會得 1？"
           ],
           "id": "p5-reciprocal-difficult-1",
           "lesson": "p5-reciprocal",
@@ -1022,12 +1022,12 @@
           "expression": "2 1/3 ÷ 7/8",
           "answer": "8/3",
           "feedback": [
-            "2 1/3 ÷ 7/8 = 8/3. Check: 8/3 × 7/8 = 7/3.",
-            "2 1/3 ÷ 7/8 = 8/3。檢查：8/3 × 7/8 = 7/3。"
+            "2 1/3 = 7/3. The reciprocal of 7/8 is 8/7. 7/3 ÷ 7/8 = 7/3 × 8/7 = 8/3. Check: 8/3 × 7/8 = 7/3.",
+            "2 1/3 = 7/3。7/8 的倒數是 8/7。7/3 ÷ 7/8 = 7/3 × 8/7 = 8/3。驗算：8/3 × 7/8 = 7/3。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Keep 2 1/3 unchanged. What number multiplies 7/8 to give 1?",
+            "保留被除數 2 1/3。7/8 乘以甚麼數會得 1？"
           ],
           "id": "p5-reciprocal-difficult-2",
           "lesson": "p5-reciprocal",
@@ -1042,12 +1042,12 @@
           "expression": "9/4 ÷ 3/2",
           "answer": "3/2",
           "feedback": [
-            "9/4 ÷ 3/2 = 3/2. Check: 3/2 × 3/2 = 9/4.",
-            "9/4 ÷ 3/2 = 3/2。檢查：3/2 × 3/2 = 9/4。"
+            "The reciprocal of 3/2 is 2/3. 9/4 ÷ 3/2 = 9/4 × 2/3 = 3/2. Check: 3/2 × 3/2 = 9/4.",
+            "3/2 的倒數是 2/3。9/4 ÷ 3/2 = 9/4 × 2/3 = 3/2。驗算：3/2 × 3/2 = 9/4。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Keep 9/4 unchanged. What number multiplies 3/2 to give 1?",
+            "保留被除數 9/4。3/2 乘以甚麼數會得 1？"
           ],
           "id": "p5-reciprocal-difficult-3",
           "lesson": "p5-reciprocal",
@@ -1082,12 +1082,12 @@
           "expression": "3/4 ÷ 1/2 ÷ 3",
           "answer": "1/2",
           "feedback": [
-            "3/4 ÷ 1/2 ÷ 3 = 1/2. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "3/4 ÷ 1/2 ÷ 3 = 1/2。先括號，再由左至右乘除，最後加減。"
+            "First: 3/4 ÷ 1/2 = 3/4 × 2 = 3/2. Then: 3/2 ÷ 3 = 3/2 × 1/3 = 1/2.",
+            "第一步：3/4 ÷ 1/2 = 3/4 × 2 = 3/2。第二步：3/2 ÷ 3 = 3/2 × 1/3 = 1/2。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Work from left to right. Start with 3/4 ÷ 1/2. Keep the other number for the next step.",
+            "乘除同級，由左至右計算。先計算 3/4 ÷ 1/2，另一個數留待下一步。"
           ],
           "id": "p5-threedivisions-together-1",
           "lesson": "p5-threedivisions",
@@ -1102,12 +1102,12 @@
           "expression": "3/4 ÷ (1/2 ÷ 3)",
           "answer": "9/2",
           "feedback": [
-            "3/4 ÷ (1/2 ÷ 3) = 9/2. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "3/4 ÷ (1/2 ÷ 3) = 9/2。先括號，再由左至右乘除，最後加減。"
+            "First: 1/2 ÷ 3 = 1/2 × 1/3 = 1/6. Then: 3/4 ÷ 1/6 = 3/4 × 6 = 9/2.",
+            "第一步：1/2 ÷ 3 = 1/2 × 1/3 = 1/6。第二步：3/4 ÷ 1/6 = 3/4 × 6 = 9/2。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Brackets come first. Start with 1/2 ÷ 3. Keep the other number for the next step.",
+            "先算括號內的部分。先計算 1/2 ÷ 3，另一個數留待下一步。"
           ],
           "id": "p5-threedivisions-together-2",
           "lesson": "p5-threedivisions",
@@ -1124,12 +1124,12 @@
           "expression": "1 ÷ 1/2 ÷ 2",
           "answer": "1",
           "feedback": [
-            "1 ÷ 1/2 ÷ 2 = 1. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "1 ÷ 1/2 ÷ 2 = 1。先括號，再由左至右乘除，最後加減。"
+            "First: 1 ÷ 1/2 = 1 × 2 = 2. Then: 2 ÷ 2 = 2 × 1/2 = 1.",
+            "第一步：1 ÷ 1/2 = 1 × 2 = 2。第二步：2 ÷ 2 = 2 × 1/2 = 1。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Work from left to right. Start with 1 ÷ 1/2. Keep the other number for the next step.",
+            "乘除同級，由左至右計算。先計算 1 ÷ 1/2，另一個數留待下一步。"
           ],
           "id": "p5-threedivisions-easy-1",
           "lesson": "p5-threedivisions",
@@ -1144,12 +1144,12 @@
           "expression": "2/3 ÷ 2 ÷ 1/3",
           "answer": "1",
           "feedback": [
-            "2/3 ÷ 2 ÷ 1/3 = 1. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "2/3 ÷ 2 ÷ 1/3 = 1。先括號，再由左至右乘除，最後加減。"
+            "First: 2/3 ÷ 2 = 2/3 × 1/2 = 1/3. Then: 1/3 ÷ 1/3 = 1/3 × 3 = 1.",
+            "第一步：2/3 ÷ 2 = 2/3 × 1/2 = 1/3。第二步：1/3 ÷ 1/3 = 1/3 × 3 = 1。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Work from left to right. Start with 2/3 ÷ 2. Keep the other number for the next step.",
+            "乘除同級，由左至右計算。先計算 2/3 ÷ 2，另一個數留待下一步。"
           ],
           "id": "p5-threedivisions-easy-2",
           "lesson": "p5-threedivisions",
@@ -1164,12 +1164,12 @@
           "expression": "3/5 ÷ 3/5 ÷ 2",
           "answer": "1/2",
           "feedback": [
-            "3/5 ÷ 3/5 ÷ 2 = 1/2. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "3/5 ÷ 3/5 ÷ 2 = 1/2。先括號，再由左至右乘除，最後加減。"
+            "First: 3/5 ÷ 3/5 = 3/5 × 5/3 = 1. Then: 1 ÷ 2 = 1 × 1/2 = 1/2.",
+            "第一步：3/5 ÷ 3/5 = 3/5 × 5/3 = 1。第二步：1 ÷ 2 = 1 × 1/2 = 1/2。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Work from left to right. Start with 3/5 ÷ 3/5. Keep the other number for the next step.",
+            "乘除同級，由左至右計算。先計算 3/5 ÷ 3/5，另一個數留待下一步。"
           ],
           "id": "p5-threedivisions-easy-3",
           "lesson": "p5-threedivisions",
@@ -1186,12 +1186,12 @@
           "expression": "1 1/2 ÷ 3/4 ÷ 2/3",
           "answer": "3",
           "feedback": [
-            "1 1/2 ÷ 3/4 ÷ 2/3 = 3. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "1 1/2 ÷ 3/4 ÷ 2/3 = 3。先括號，再由左至右乘除，最後加減。"
+            "1 1/2 = 3/2. First: 3/2 ÷ 3/4 = 3/2 × 4/3 = 2. Then: 2 ÷ 2/3 = 2 × 3/2 = 3.",
+            "1 1/2 = 3/2。第一步：3/2 ÷ 3/4 = 3/2 × 4/3 = 2。第二步：2 ÷ 2/3 = 2 × 3/2 = 3。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Work from left to right. Start with 1 1/2 ÷ 3/4. Keep the other number for the next step.",
+            "乘除同級，由左至右計算。先計算 1 1/2 ÷ 3/4，另一個數留待下一步。"
           ],
           "id": "p5-threedivisions-normal-1",
           "lesson": "p5-threedivisions",
@@ -1206,12 +1206,12 @@
           "expression": "4/5 ÷ 2/3 ÷ 3/5",
           "answer": "2",
           "feedback": [
-            "4/5 ÷ 2/3 ÷ 3/5 = 2. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "4/5 ÷ 2/3 ÷ 3/5 = 2。先括號，再由左至右乘除，最後加減。"
+            "First: 4/5 ÷ 2/3 = 4/5 × 3/2 = 6/5. Then: 6/5 ÷ 3/5 = 6/5 × 5/3 = 2.",
+            "第一步：4/5 ÷ 2/3 = 4/5 × 3/2 = 6/5。第二步：6/5 ÷ 3/5 = 6/5 × 5/3 = 2。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Work from left to right. Start with 4/5 ÷ 2/3. Keep the other number for the next step.",
+            "乘除同級，由左至右計算。先計算 4/5 ÷ 2/3，另一個數留待下一步。"
           ],
           "id": "p5-threedivisions-normal-2",
           "lesson": "p5-threedivisions",
@@ -1226,12 +1226,12 @@
           "expression": "4/5 ÷ (2/3 ÷ 3/5)",
           "answer": "18/25",
           "feedback": [
-            "4/5 ÷ (2/3 ÷ 3/5) = 18/25. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "4/5 ÷ (2/3 ÷ 3/5) = 18/25。先括號，再由左至右乘除，最後加減。"
+            "First: 2/3 ÷ 3/5 = 2/3 × 5/3 = 10/9. Then: 4/5 ÷ 10/9 = 4/5 × 9/10 = 18/25.",
+            "第一步：2/3 ÷ 3/5 = 2/3 × 5/3 = 10/9。第二步：4/5 ÷ 10/9 = 4/5 × 9/10 = 18/25。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Brackets come first. Start with 2/3 ÷ 3/5. Keep the other number for the next step.",
+            "先算括號內的部分。先計算 2/3 ÷ 3/5，另一個數留待下一步。"
           ],
           "id": "p5-threedivisions-normal-3",
           "lesson": "p5-threedivisions",
@@ -1248,12 +1248,12 @@
           "expression": "0 ÷ 2/3 ÷ 5/7",
           "answer": "0",
           "feedback": [
-            "0 ÷ 2/3 ÷ 5/7 = 0. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "0 ÷ 2/3 ÷ 5/7 = 0。先括號，再由左至右乘除，最後加減。"
+            "First: 0 ÷ 2/3 = 0 × 3/2 = 0. Then: 0 ÷ 5/7 = 0 × 7/5 = 0.",
+            "第一步：0 ÷ 2/3 = 0 × 3/2 = 0。第二步：0 ÷ 5/7 = 0 × 7/5 = 0。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Work from left to right. Start with 0 ÷ 2/3. Keep the other number for the next step.",
+            "乘除同級，由左至右計算。先計算 0 ÷ 2/3，另一個數留待下一步。"
           ],
           "id": "p5-threedivisions-difficult-1",
           "lesson": "p5-threedivisions",
@@ -1268,12 +1268,12 @@
           "expression": "5/6 ÷ 1 2/3 ÷ 3/4",
           "answer": "2/3",
           "feedback": [
-            "5/6 ÷ 1 2/3 ÷ 3/4 = 2/3. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "5/6 ÷ 1 2/3 ÷ 3/4 = 2/3。先括號，再由左至右乘除，最後加減。"
+            "1 2/3 = 5/3. First: 5/6 ÷ 5/3 = 5/6 × 3/5 = 1/2. Then: 1/2 ÷ 3/4 = 1/2 × 4/3 = 2/3.",
+            "1 2/3 = 5/3。第一步：5/6 ÷ 5/3 = 5/6 × 3/5 = 1/2。第二步：1/2 ÷ 3/4 = 1/2 × 4/3 = 2/3。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Work from left to right. Start with 5/6 ÷ 1 2/3. Keep the other number for the next step.",
+            "乘除同級，由左至右計算。先計算 5/6 ÷ 1 2/3，另一個數留待下一步。"
           ],
           "id": "p5-threedivisions-difficult-2",
           "lesson": "p5-threedivisions",
@@ -1288,12 +1288,12 @@
           "expression": "7/8 ÷ (1/4 ÷ 2)",
           "answer": "7",
           "feedback": [
-            "7/8 ÷ (1/4 ÷ 2) = 7. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "7/8 ÷ (1/4 ÷ 2) = 7。先括號，再由左至右乘除，最後加減。"
+            "First: 1/4 ÷ 2 = 1/4 × 1/2 = 1/8. Then: 7/8 ÷ 1/8 = 7/8 × 8 = 7.",
+            "第一步：1/4 ÷ 2 = 1/4 × 1/2 = 1/8。第二步：7/8 ÷ 1/8 = 7/8 × 8 = 7。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Brackets come first. Start with 1/4 ÷ 2. Keep the other number for the next step.",
+            "先算括號內的部分。先計算 1/4 ÷ 2，另一個數留待下一步。"
           ],
           "id": "p5-threedivisions-difficult-3",
           "lesson": "p5-threedivisions",
@@ -1328,12 +1328,12 @@
           "expression": "1/2 + 3/4 ÷ 3",
           "answer": "3/4",
           "feedback": [
-            "1/2 + 3/4 ÷ 3 = 3/4. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "1/2 + 3/4 ÷ 3 = 3/4。先括號，再由左至右乘除，最後加減。"
+            "First: 3/4 ÷ 3 = 3/4 × 1/3 = 1/4. Then: 1/2 + 1/4 = 3/4.",
+            "第一步：3/4 ÷ 3 = 3/4 × 1/3 = 1/4。第二步：1/2 + 1/4 = 3/4。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Multiply or divide before adding or subtracting. Start with 3/4 ÷ 3. Keep the other number for the next step.",
+            "先乘除，後加減。先計算 3/4 ÷ 3，另一個數留待下一步。"
           ],
           "id": "p5-fractionmixed-together-1",
           "lesson": "p5-fractionmixed",
@@ -1348,12 +1348,12 @@
           "expression": "(1/2 + 3/4) ÷ 3",
           "answer": "5/12",
           "feedback": [
-            "(1/2 + 3/4) ÷ 3 = 5/12. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "(1/2 + 3/4) ÷ 3 = 5/12。先括號，再由左至右乘除，最後加減。"
+            "First: 1/2 + 3/4 = 5/4. Then: 5/4 ÷ 3 = 5/4 × 1/3 = 5/12.",
+            "第一步：1/2 + 3/4 = 5/4。第二步：5/4 ÷ 3 = 5/4 × 1/3 = 5/12。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Brackets come first. Start with 1/2 + 3/4. Keep the other number for the next step.",
+            "先算括號內的部分。先計算 1/2 + 3/4，另一個數留待下一步。"
           ],
           "id": "p5-fractionmixed-together-2",
           "lesson": "p5-fractionmixed",
@@ -1370,12 +1370,12 @@
           "expression": "3/4 − 1/2 × 1/2",
           "answer": "1/2",
           "feedback": [
-            "3/4 − 1/2 × 1/2 = 1/2. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "3/4 − 1/2 × 1/2 = 1/2。先括號，再由左至右乘除，最後加減。"
+            "First: 1/2 × 1/2 = 1/4. Then: 3/4 − 1/4 = 1/2.",
+            "第一步：1/2 × 1/2 = 1/4。第二步：3/4 − 1/4 = 1/2。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Multiply or divide before adding or subtracting. Start with 1/2 × 1/2. Keep the other number for the next step.",
+            "先乘除，後加減。先計算 1/2 × 1/2，另一個數留待下一步。"
           ],
           "id": "p5-fractionmixed-easy-1",
           "lesson": "p5-fractionmixed",
@@ -1390,12 +1390,12 @@
           "expression": "2 × 1/3 + 1/6",
           "answer": "5/6",
           "feedback": [
-            "2 × 1/3 + 1/6 = 5/6. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "2 × 1/3 + 1/6 = 5/6。先括號，再由左至右乘除，最後加減。"
+            "First: 2 × 1/3 = 2/3. Then: 2/3 + 1/6 = 5/6.",
+            "第一步：2 × 1/3 = 2/3。第二步：2/3 + 1/6 = 5/6。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Multiply or divide before adding or subtracting. Start with 2 × 1/3. Keep the other number for the next step.",
+            "先乘除，後加減。先計算 2 × 1/3，另一個數留待下一步。"
           ],
           "id": "p5-fractionmixed-easy-2",
           "lesson": "p5-fractionmixed",
@@ -1410,12 +1410,12 @@
           "expression": "5/6 − 1/3 ÷ 2",
           "answer": "2/3",
           "feedback": [
-            "5/6 − 1/3 ÷ 2 = 2/3. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "5/6 − 1/3 ÷ 2 = 2/3。先括號，再由左至右乘除，最後加減。"
+            "First: 1/3 ÷ 2 = 1/3 × 1/2 = 1/6. Then: 5/6 − 1/6 = 2/3.",
+            "第一步：1/3 ÷ 2 = 1/3 × 1/2 = 1/6。第二步：5/6 − 1/6 = 2/3。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Multiply or divide before adding or subtracting. Start with 1/3 ÷ 2. Keep the other number for the next step.",
+            "先乘除，後加減。先計算 1/3 ÷ 2，另一個數留待下一步。"
           ],
           "id": "p5-fractionmixed-easy-3",
           "lesson": "p5-fractionmixed",
@@ -1432,12 +1432,12 @@
           "expression": "3/4 ÷ 1/2 × 2/3",
           "answer": "1",
           "feedback": [
-            "3/4 ÷ 1/2 × 2/3 = 1. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "3/4 ÷ 1/2 × 2/3 = 1。先括號，再由左至右乘除，最後加減。"
+            "First: 3/4 ÷ 1/2 = 3/4 × 2 = 3/2. Then: 3/2 × 2/3 = 1.",
+            "第一步：3/4 ÷ 1/2 = 3/4 × 2 = 3/2。第二步：3/2 × 2/3 = 1。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Division and multiplication have equal priority. Divide first here, then multiply the result by 2/3.",
+            "乘除同級。這裏先做左邊的除法，再把商乘以 2/3。"
           ],
           "id": "p5-fractionmixed-normal-1",
           "lesson": "p5-fractionmixed",
@@ -1452,12 +1452,12 @@
           "expression": "3/4 × 1/2 ÷ 2/3",
           "answer": "9/16",
           "feedback": [
-            "3/4 × 1/2 ÷ 2/3 = 9/16. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "3/4 × 1/2 ÷ 2/3 = 9/16。先括號，再由左至右乘除，最後加減。"
+            "First: 3/4 × 1/2 = 3/8. Then: 3/8 ÷ 2/3 = 3/8 × 3/2 = 9/16.",
+            "第一步：3/4 × 1/2 = 3/8。第二步：3/8 ÷ 2/3 = 3/8 × 3/2 = 9/16。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Work from left to right. Start with 3/4 × 1/2. Keep the other number for the next step.",
+            "乘除同級，由左至右計算。先計算 3/4 × 1/2，另一個數留待下一步。"
           ],
           "id": "p5-fractionmixed-normal-2",
           "lesson": "p5-fractionmixed",
@@ -1472,12 +1472,12 @@
           "expression": "2 ÷ (1/2 + 1/3)",
           "answer": "12/5",
           "feedback": [
-            "2 ÷ (1/2 + 1/3) = 12/5. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "2 ÷ (1/2 + 1/3) = 12/5。先括號，再由左至右乘除，最後加減。"
+            "First: 1/2 + 1/3 = 5/6. Then: 2 ÷ 5/6 = 2 × 6/5 = 12/5.",
+            "第一步：1/2 + 1/3 = 5/6。第二步：2 ÷ 5/6 = 2 × 6/5 = 12/5。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Brackets come first. Start with 1/2 + 1/3. Keep the other number for the next step.",
+            "先算括號內的部分。先計算 1/2 + 1/3，另一個數留待下一步。"
           ],
           "id": "p5-fractionmixed-normal-3",
           "lesson": "p5-fractionmixed",
@@ -1494,12 +1494,12 @@
           "expression": "1 1/2 − 2/3 × 3/4",
           "answer": "1",
           "feedback": [
-            "1 1/2 − 2/3 × 3/4 = 1. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "1 1/2 − 2/3 × 3/4 = 1。先括號，再由左至右乘除，最後加減。"
+            "1 1/2 = 3/2. First: 2/3 × 3/4 = 1/2. Then: 3/2 − 1/2 = 1.",
+            "1 1/2 = 3/2。第一步：2/3 × 3/4 = 1/2。第二步：3/2 − 1/2 = 1。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Multiply or divide before adding or subtracting. Start with 2/3 × 3/4. Keep the other number for the next step.",
+            "先乘除，後加減。先計算 2/3 × 3/4，另一個數留待下一步。"
           ],
           "id": "p5-fractionmixed-difficult-1",
           "lesson": "p5-fractionmixed",
@@ -1514,12 +1514,12 @@
           "expression": "(5/6 − 1/2) ÷ 2/3",
           "answer": "1/2",
           "feedback": [
-            "(5/6 − 1/2) ÷ 2/3 = 1/2. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "(5/6 − 1/2) ÷ 2/3 = 1/2。先括號，再由左至右乘除，最後加減。"
+            "First: 5/6 − 1/2 = 1/3. Then: 1/3 ÷ 2/3 = 1/3 × 3/2 = 1/2.",
+            "第一步：5/6 − 1/2 = 1/3。第二步：1/3 ÷ 2/3 = 1/3 × 3/2 = 1/2。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Brackets come first. Start with 5/6 − 1/2. Keep the other number for the next step.",
+            "先算括號內的部分。先計算 5/6 − 1/2，另一個數留待下一步。"
           ],
           "id": "p5-fractionmixed-difficult-2",
           "lesson": "p5-fractionmixed",
@@ -1534,12 +1534,12 @@
           "expression": "5/4 ÷ 1 1/2 + 1/6",
           "answer": "1",
           "feedback": [
-            "5/4 ÷ 1 1/2 + 1/6 = 1. Do brackets first, then × and ÷ from left to right, then + and −.",
-            "5/4 ÷ 1 1/2 + 1/6 = 1。先括號，再由左至右乘除，最後加減。"
+            "1 1/2 = 3/2. First: 5/4 ÷ 3/2 = 5/4 × 2/3 = 5/6. Then: 5/6 + 1/6 = 1.",
+            "1 1/2 = 3/2。第一步：5/4 ÷ 3/2 = 5/4 × 2/3 = 5/6。第二步：5/6 + 1/6 = 1。"
           ],
           "hint": [
-            "Use equal-sized parts. Check by multiplication.",
-            "用相同大小的份，並用乘法檢查。"
+            "Multiply or divide before adding or subtracting. Start with 5/4 ÷ 1 1/2. Keep the other number for the next step.",
+            "先乘除，後加減。先計算 5/4 ÷ 1 1/2，另一個數留待下一步。"
           ],
           "id": "p5-fractionmixed-difficult-3",
           "lesson": "p5-fractionmixed",
@@ -1578,12 +1578,12 @@
             "count"
           ],
           "hint": [
-            "Count complete pieces. Subtract the length used.",
-            "只數完整段，再減去已用長度。"
+            "Measure 5 m and 3/4 m in units of 1/4 m. Count only full groups.",
+            "把 5 米和 3/4 米都改用 1/4 米作單位。只數完整的組。"
           ],
           "feedback": [
-            "6 complete pieces; 1/2 m left. 5 = 6 × 3/4 + 1/2. The leftover is shorter than one piece.",
-            "6完整段，餘1/2米。5 = 6 × 3/4 + 1/2；餘下長度不足一段。"
+            "Each piece needs 3 of the 20 units. 20 = 6 × 3 + 2. This gives 6 complete pieces and 1/2 m left. Check: 6 × 3/4 + 1/2 = 5 m.",
+            "共有 20 個單位，每段用 3 個。20 = 6 × 3 + 2，所以可剪 6 段，餘下 1/2 米。驗算：6 × 3/4 + 1/2 = 5 米。"
           ],
           "id": "p5-quotientstories-together-1",
           "lesson": "p5-quotientstories",
@@ -1608,12 +1608,12 @@
             "left"
           ],
           "hint": [
-            "Count complete pieces. Subtract the length used.",
-            "只數完整段，再減去已用長度。"
+            "Measure 5 m and 3/4 m in units of 1/4 m. Convert unused units back to metres.",
+            "把 5 米和 3/4 米都改用 1/4 米作單位。把剩下的單位換算成米。"
           ],
           "feedback": [
-            "6 complete pieces; 1/2 m left. 5 = 6 × 3/4 + 1/2. The leftover is shorter than one piece.",
-            "6完整段，餘1/2米。5 = 6 × 3/4 + 1/2；餘下長度不足一段。"
+            "Each piece needs 3 of the 20 units. 20 = 6 × 3 + 2. This gives 6 complete pieces and 1/2 m left. Check: 6 × 3/4 + 1/2 = 5 m.",
+            "共有 20 個單位，每段用 3 個。20 = 6 × 3 + 2，所以可剪 6 段，餘下 1/2 米。驗算：6 × 3/4 + 1/2 = 5 米。"
           ],
           "id": "p5-quotientstories-together-2",
           "lesson": "p5-quotientstories",
@@ -1640,12 +1640,12 @@
             "count"
           ],
           "hint": [
-            "Count complete pieces. Subtract the length used.",
-            "只數完整段，再減去已用長度。"
+            "Measure 3 m and 1/2 m in units of 1/2 m. Count only full groups.",
+            "把 3 米和 1/2 米都改用 1/2 米作單位。只數完整的組。"
           ],
           "feedback": [
-            "6 complete pieces; 0 m left. 3 = 6 × 1/2 + 0. The leftover is shorter than one piece.",
-            "6完整段，餘0米。3 = 6 × 1/2 + 0；餘下長度不足一段。"
+            "Each piece needs 1 of the 6 units. 6 = 6 × 1 + 0. This gives 6 complete pieces and 0 m left. Check: 6 × 1/2 + 0 = 3 m.",
+            "共有 6 個單位，每段用 1 個。6 = 6 × 1 + 0，所以可剪 6 段，餘下 0 米。驗算：6 × 1/2 + 0 = 3 米。"
           ],
           "id": "p5-quotientstories-easy-1",
           "lesson": "p5-quotientstories",
@@ -1670,12 +1670,12 @@
             "count"
           ],
           "hint": [
-            "Count complete pieces. Subtract the length used.",
-            "只數完整段，再減去已用長度。"
+            "Measure 1/3 m and 1/2 m in units of 1/6 m. Count only full groups.",
+            "把 1/3 米和 1/2 米都改用 1/6 米作單位。只數完整的組。"
           ],
           "feedback": [
-            "0 complete pieces; 1/3 m left. 1/3 = 0 × 1/2 + 1/3. The leftover is shorter than one piece.",
-            "0完整段，餘1/3米。1/3 = 0 × 1/2 + 1/3；餘下長度不足一段。"
+            "Each piece needs 3 of the 2 units. 2 = 0 × 3 + 2. This gives 0 complete pieces and 1/3 m left. Check: 0 × 1/2 + 1/3 = 1/3 m.",
+            "共有 2 個單位，每段用 3 個。2 = 0 × 3 + 2，所以可剪 0 段，餘下 1/3 米。驗算：0 × 1/2 + 1/3 = 1/3 米。"
           ],
           "id": "p5-quotientstories-easy-2",
           "lesson": "p5-quotientstories",
@@ -1700,12 +1700,12 @@
             "left"
           ],
           "hint": [
-            "Count complete pieces. Subtract the length used.",
-            "只數完整段，再減去已用長度。"
+            "Measure 1/3 m and 1/2 m in units of 1/6 m. Convert unused units back to metres.",
+            "把 1/3 米和 1/2 米都改用 1/6 米作單位。把剩下的單位換算成米。"
           ],
           "feedback": [
-            "0 complete pieces; 1/3 m left. 1/3 = 0 × 1/2 + 1/3. The leftover is shorter than one piece.",
-            "0完整段，餘1/3米。1/3 = 0 × 1/2 + 1/3；餘下長度不足一段。"
+            "Each piece needs 3 of the 2 units. 2 = 0 × 3 + 2. This gives 0 complete pieces and 1/3 m left. Check: 0 × 1/2 + 1/3 = 1/3 m.",
+            "共有 2 個單位，每段用 3 個。2 = 0 × 3 + 2，所以可剪 0 段，餘下 1/3 米。驗算：0 × 1/2 + 1/3 = 1/3 米。"
           ],
           "id": "p5-quotientstories-easy-3",
           "lesson": "p5-quotientstories",
@@ -1732,12 +1732,12 @@
             6
           ],
           "hint": [
-            "Find the price of one first.",
-            "先求一本的價錢。"
+            "Share the cost of 4 notebooks equally. Keep the exact price before scaling to 6 notebooks.",
+            "把 4 本的總價平分，保留單價的準確分數，再求 6 本的總價。"
           ],
           "feedback": [
-            "One costs 7 ÷ 4 = $7/4. 6 cost 7/4 × 6 = $21/2.",
-            "一本：7 ÷ 4 = 7/4元；6本：7/4 × 6 = 21/2元。"
+            "One notebook costs 7 ÷ 4 = 7/4 dollars. For 6 notebooks, 7/4 × 6 = 21/2 dollars. Check: 21/2 ÷ 6 = 7/4.",
+            "每本售 7 ÷ 4 = 7/4 元。6 本共售 7/4 × 6 = 21/2 元。驗算：21/2 ÷ 6 = 7/4。"
           ],
           "id": "p5-quotientstories-normal-1",
           "lesson": "p5-quotientstories",
@@ -1762,12 +1762,12 @@
             5
           ],
           "hint": [
-            "Find the price of one first.",
-            "先求一本的價錢。"
+            "Share the cost of 3 notebooks equally. Keep the exact price before scaling to 5 notebooks.",
+            "把 3 本的總價平分，保留單價的準確分數，再求 5 本的總價。"
           ],
           "feedback": [
-            "One costs 9/2 ÷ 3 = $3/2. 5 cost 3/2 × 5 = $15/2.",
-            "一本：9/2 ÷ 3 = 3/2元；5本：3/2 × 5 = 15/2元。"
+            "One notebook costs 9/2 ÷ 3 = 3/2 dollars. For 5 notebooks, 3/2 × 5 = 15/2 dollars. Check: 15/2 ÷ 5 = 3/2.",
+            "每本售 9/2 ÷ 3 = 3/2 元。5 本共售 3/2 × 5 = 15/2 元。驗算：15/2 ÷ 5 = 3/2。"
           ],
           "id": "p5-quotientstories-normal-2",
           "lesson": "p5-quotientstories",
@@ -1792,12 +1792,12 @@
             "left"
           ],
           "hint": [
-            "Count complete pieces. Subtract the length used.",
-            "只數完整段，再減去已用長度。"
+            "Measure 4 1/2 m and 2/3 m in units of 1/6 m. Convert unused units back to metres.",
+            "把 4 1/2 米和 2/3 米都改用 1/6 米作單位。把剩下的單位換算成米。"
           ],
           "feedback": [
-            "6 complete pieces; 1/2 m left. 4 1/2 = 6 × 2/3 + 1/2. The leftover is shorter than one piece.",
-            "6完整段，餘1/2米。4 1/2 = 6 × 2/3 + 1/2；餘下長度不足一段。"
+            "Each piece needs 4 of the 27 units. 27 = 6 × 4 + 3. This gives 6 complete pieces and 1/2 m left. Check: 6 × 2/3 + 1/2 = 4 1/2 m.",
+            "共有 27 個單位，每段用 4 個。27 = 6 × 4 + 3，所以可剪 6 段，餘下 1/2 米。驗算：6 × 2/3 + 1/2 = 4 1/2 米。"
           ],
           "id": "p5-quotientstories-normal-3",
           "lesson": "p5-quotientstories",
@@ -1824,12 +1824,12 @@
             9
           ],
           "hint": [
-            "Find the price of one first.",
-            "先求一本的價錢。"
+            "Share the cost of 6 notebooks equally. Keep the exact price before scaling to 9 notebooks.",
+            "把 6 本的總價平分，保留單價的準確分數，再求 9 本的總價。"
           ],
           "feedback": [
-            "One costs 11 ÷ 6 = $11/6. 9 cost 11/6 × 9 = $33/2.",
-            "一本：11 ÷ 6 = 11/6元；9本：11/6 × 9 = 33/2元。"
+            "One notebook costs 11 ÷ 6 = 11/6 dollars. For 9 notebooks, 11/6 × 9 = 33/2 dollars. Check: 33/2 ÷ 9 = 11/6.",
+            "每本售 11 ÷ 6 = 11/6 元。9 本共售 11/6 × 9 = 33/2 元。驗算：33/2 ÷ 9 = 11/6。"
           ],
           "id": "p5-quotientstories-difficult-1",
           "lesson": "p5-quotientstories",
@@ -1854,12 +1854,12 @@
             "count"
           ],
           "hint": [
-            "Count complete pieces. Subtract the length used.",
-            "只數完整段，再減去已用長度。"
+            "Measure 3 1/4 m and 3/5 m in units of 1/20 m. Count only full groups.",
+            "把 3 1/4 米和 3/5 米都改用 1/20 米作單位。只數完整的組。"
           ],
           "feedback": [
-            "5 complete pieces; 1/4 m left. 3 1/4 = 5 × 3/5 + 1/4. The leftover is shorter than one piece.",
-            "5完整段，餘1/4米。3 1/4 = 5 × 3/5 + 1/4；餘下長度不足一段。"
+            "Each piece needs 12 of the 65 units. 65 = 5 × 12 + 5. This gives 5 complete pieces and 1/4 m left. Check: 5 × 3/5 + 1/4 = 3 1/4 m.",
+            "共有 65 個單位，每段用 12 個。65 = 5 × 12 + 5，所以可剪 5 段，餘下 1/4 米。驗算：5 × 3/5 + 1/4 = 3 1/4 米。"
           ],
           "id": "p5-quotientstories-difficult-2",
           "lesson": "p5-quotientstories",
@@ -1884,12 +1884,12 @@
             "left"
           ],
           "hint": [
-            "Count complete pieces. Subtract the length used.",
-            "只數完整段，再減去已用長度。"
+            "Measure 3 1/4 m and 3/5 m in units of 1/20 m. Convert unused units back to metres.",
+            "把 3 1/4 米和 3/5 米都改用 1/20 米作單位。把剩下的單位換算成米。"
           ],
           "feedback": [
-            "5 complete pieces; 1/4 m left. 3 1/4 = 5 × 3/5 + 1/4. The leftover is shorter than one piece.",
-            "5完整段，餘1/4米。3 1/4 = 5 × 3/5 + 1/4；餘下長度不足一段。"
+            "Each piece needs 12 of the 65 units. 65 = 5 × 12 + 5. This gives 5 complete pieces and 1/4 m left. Check: 5 × 3/5 + 1/4 = 3 1/4 m.",
+            "共有 65 個單位，每段用 12 個。65 = 5 × 12 + 5，所以可剪 5 段，餘下 1/4 米。驗算：5 × 3/5 + 1/4 = 3 1/4 米。"
           ],
           "id": "p5-quotientstories-difficult-3",
           "lesson": "p5-quotientstories",
@@ -1908,18 +1908,18 @@
     {
       "type": "fraction",
       "prompt": [
-        "Share 7 equal loaves among 5 people. Loaves each?",
+        "Share 7 equal-sized loaves equally among 5 people. How many loaves does each person get?",
         "7個相同麵包平均分給5人，每人多少個麵包？"
       ],
       "expression": "7 ÷ 5",
       "answer": "7/5",
       "feedback": [
-        "7 ÷ 5 = 7/5. Check: 7/5 × 5 = 7.",
-        "7 ÷ 5 = 7/5。檢查：7/5 × 5 = 7。"
+        "Each person gets 7 pieces of size 1/5 loaf. 7 ÷ 5 = 7/5. Check: 7/5 × 5 = 7.",
+        "每人分得 7 份，每份是 1/5 個麵包。7 ÷ 5 = 7/5。驗算：7/5 × 5 = 7。"
       ],
       "hint": [
-        "Use equal-sized parts. Check by multiplication.",
-        "用相同大小的份，並用乘法檢查。"
+        "Cut each of the 7 loaves into 5 equal pieces. How many pieces does each person collect?",
+        "畫出 7 個麵包和 5 隻碟。每個麵包平分成 5 份，每人各取一份。"
       ],
       "meaning": [
         7,
@@ -1940,12 +1940,12 @@
       "expression": "8 ÷ 3",
       "answer": "8/3",
       "feedback": [
-        "Compare with the 3 blue counters: 8/3 = 8/3. The fraction of all counters is 8/11; that asks a different question.",
-        "以3粒藍珠比較：8/3 = 8/3。佔全部珠的分數是8/11，那是另一個問題。"
+        "Use blue as the reference: 8 ÷ 3 = 8/3. Check: 8/3 × 3 = 8 red counters. Using all 11 counters would give 8/11 instead.",
+        "以藍珠數為標準：8 ÷ 3 = 8/3。驗算：8/3 × 3 = 8 粒紅珠。若以全部 11 粒為標準，才會得 8/11。"
       ],
       "hint": [
-        "Use equal-sized parts. Check by multiplication.",
-        "用相同大小的份，並用乘法檢查。"
+        "You have 8 red counters. Is the comparison with the 3 blue counters or with all the counters?",
+        "有 8 粒紅珠。題目要跟 3 粒藍珠比較，還是跟全部珠比較？"
       ],
       "meaning": [
         8,
@@ -1966,12 +1966,12 @@
       "expression": "7/9 ÷ 7",
       "answer": "1/9",
       "feedback": [
-        "7/9 ÷ 7 = 1/9. Check: 1/9 × 7 = 7/9.",
-        "7/9 ÷ 7 = 1/9。檢查：1/9 × 7 = 7/9。"
+        "One share is 1/7 of 7/9. 7/9 ÷ 7 = 7/9 × 1/7 = 1/9. Check: 1/9 × 7 = 7/9.",
+        "每份是 7/9 的 1/7。7/9 ÷ 7 = 7/9 × 1/7 = 1/9。驗算：1/9 × 7 = 7/9。"
       ],
       "hint": [
-        "Use equal-sized parts. Check by multiplication.",
-        "用相同大小的份，並用乘法檢查。"
+        "Share 7/9 among 7 people. What fraction of the starting amount does one person get?",
+        "把 7/9 平分給 7 人，每人佔原來數量的幾分之幾？"
       ],
       "id": "p5-qcheck-3",
       "lesson": "p5-sharefraction",
@@ -1986,12 +1986,12 @@
       "expression": "2 2/5 ÷ 8",
       "answer": "3/10",
       "feedback": [
-        "2 2/5 ÷ 8 = 3/10. Check: 3/10 × 8 = 12/5.",
-        "2 2/5 ÷ 8 = 3/10。檢查：3/10 × 8 = 12/5。"
+        "2 2/5 = 12/5. One share is 1/8 of 12/5. 12/5 ÷ 8 = 12/5 × 1/8 = 3/10. Check: 3/10 × 8 = 12/5.",
+        "2 2/5 = 12/5。每份是 12/5 的 1/8。12/5 ÷ 8 = 12/5 × 1/8 = 3/10。驗算：3/10 × 8 = 12/5。"
       ],
       "hint": [
-        "Use equal-sized parts. Check by multiplication.",
-        "用相同大小的份，並用乘法檢查。"
+        "Share 2 2/5 among 8 people. What fraction of the starting amount does one person get?",
+        "把 2 2/5 平分給 8 人，每人佔原來數量的幾分之幾？"
       ],
       "id": "p5-qcheck-4",
       "lesson": "p5-sharefraction",
@@ -2006,12 +2006,12 @@
       "expression": "4/3 ÷ 2/9",
       "answer": "6",
       "feedback": [
-        "4/3 ÷ 2/9 = 6. Check: 6 × 2/9 = 4/3.",
-        "4/3 ÷ 2/9 = 6。檢查：6 × 2/9 = 4/3。"
+        "There are 12 units of 1/9. Each group needs 2 units. 12 ÷ 2 = 6. Check: 6 × 2/9 = 4/3.",
+        "共有 12 個 1/9，每組用 2 個。12 ÷ 2 = 6。驗算：6 × 2/9 = 4/3。"
       ],
       "hint": [
-        "Use equal-sized parts. Check by multiplication.",
-        "用相同大小的份，並用乘法檢查。"
+        "How many groups of 2/9 fit in 4/3? Measure both in units of 1/9.",
+        "4/3 包含多少個 2/9？把兩個數都改用 1/9 作單位。"
       ],
       "id": "p5-qcheck-5",
       "lesson": "p5-fractiongroupsdiv",
@@ -2026,12 +2026,12 @@
       "expression": "7/10 ÷ 1/4",
       "answer": "14/5",
       "feedback": [
-        "7/10 ÷ 1/4 = 14/5. Check: 14/5 × 1/4 = 7/10.",
-        "7/10 ÷ 1/4 = 14/5。檢查：14/5 × 1/4 = 7/10。"
+        "There are 14 units of 1/20. Each group needs 5 units. 14 ÷ 5 = 14/5. Check: 14/5 × 1/4 = 7/10.",
+        "共有 14 個 1/20，每組用 5 個。14 ÷ 5 = 14/5。驗算：14/5 × 1/4 = 7/10。"
       ],
       "hint": [
-        "Use equal-sized parts. Check by multiplication.",
-        "用相同大小的份，並用乘法檢查。"
+        "How many groups of 1/4 fit in 7/10? Measure both in units of 1/20.",
+        "7/10 包含多少個 1/4？把兩個數都改用 1/20 作單位。"
       ],
       "id": "p5-qcheck-6",
       "lesson": "p5-fractiongroupsdiv",
@@ -2046,12 +2046,12 @@
       "expression": "8/9 ÷ 4/7",
       "answer": "14/9",
       "feedback": [
-        "8/9 ÷ 4/7 = 14/9. Check: 14/9 × 4/7 = 8/9.",
-        "8/9 ÷ 4/7 = 14/9。檢查：14/9 × 4/7 = 8/9。"
+        "The reciprocal of 4/7 is 7/4. 8/9 ÷ 4/7 = 8/9 × 7/4 = 14/9. Check: 14/9 × 4/7 = 8/9.",
+        "4/7 的倒數是 7/4。8/9 ÷ 4/7 = 8/9 × 7/4 = 14/9。驗算：14/9 × 4/7 = 8/9。"
       ],
       "hint": [
-        "Use equal-sized parts. Check by multiplication.",
-        "用相同大小的份，並用乘法檢查。"
+        "Keep 8/9 unchanged. What number multiplies 4/7 to give 1?",
+        "保留被除數 8/9。4/7 乘以甚麼數會得 1？"
       ],
       "id": "p5-qcheck-7",
       "lesson": "p5-reciprocal",
@@ -2066,12 +2066,12 @@
       "expression": "1 3/5 ÷ 6/7",
       "answer": "28/15",
       "feedback": [
-        "1 3/5 ÷ 6/7 = 28/15. Check: 28/15 × 6/7 = 8/5.",
-        "1 3/5 ÷ 6/7 = 28/15。檢查：28/15 × 6/7 = 8/5。"
+        "1 3/5 = 8/5. The reciprocal of 6/7 is 7/6. 8/5 ÷ 6/7 = 8/5 × 7/6 = 28/15. Check: 28/15 × 6/7 = 8/5.",
+        "1 3/5 = 8/5。6/7 的倒數是 7/6。8/5 ÷ 6/7 = 8/5 × 7/6 = 28/15。驗算：28/15 × 6/7 = 8/5。"
       ],
       "hint": [
-        "Use equal-sized parts. Check by multiplication.",
-        "用相同大小的份，並用乘法檢查。"
+        "Keep 1 3/5 unchanged. What number multiplies 6/7 to give 1?",
+        "保留被除數 1 3/5。6/7 乘以甚麼數會得 1？"
       ],
       "id": "p5-qcheck-8",
       "lesson": "p5-reciprocal",
@@ -2086,12 +2086,12 @@
       "expression": "7/9 ÷ 2/3 ÷ 7/8",
       "answer": "4/3",
       "feedback": [
-        "7/9 ÷ 2/3 ÷ 7/8 = 4/3. Do brackets first, then × and ÷ from left to right, then + and −.",
-        "7/9 ÷ 2/3 ÷ 7/8 = 4/3。先括號，再由左至右乘除，最後加減。"
+        "First: 7/9 ÷ 2/3 = 7/9 × 3/2 = 7/6. Then: 7/6 ÷ 7/8 = 7/6 × 8/7 = 4/3.",
+        "第一步：7/9 ÷ 2/3 = 7/9 × 3/2 = 7/6。第二步：7/6 ÷ 7/8 = 7/6 × 8/7 = 4/3。"
       ],
       "hint": [
-        "Use equal-sized parts. Check by multiplication.",
-        "用相同大小的份，並用乘法檢查。"
+        "Work from left to right. Start with 7/9 ÷ 2/3. Keep the other number for the next step.",
+        "乘除同級，由左至右計算。先計算 7/9 ÷ 2/3，另一個數留待下一步。"
       ],
       "id": "p5-qcheck-9",
       "lesson": "p5-threedivisions",
@@ -2106,12 +2106,12 @@
       "expression": "5/8 ÷ (3/4 ÷ 2)",
       "answer": "5/3",
       "feedback": [
-        "5/8 ÷ (3/4 ÷ 2) = 5/3. Do brackets first, then × and ÷ from left to right, then + and −.",
-        "5/8 ÷ (3/4 ÷ 2) = 5/3。先括號，再由左至右乘除，最後加減。"
+        "First: 3/4 ÷ 2 = 3/4 × 1/2 = 3/8. Then: 5/8 ÷ 3/8 = 5/8 × 8/3 = 5/3.",
+        "第一步：3/4 ÷ 2 = 3/4 × 1/2 = 3/8。第二步：5/8 ÷ 3/8 = 5/8 × 8/3 = 5/3。"
       ],
       "hint": [
-        "Use equal-sized parts. Check by multiplication.",
-        "用相同大小的份，並用乘法檢查。"
+        "Brackets come first. Start with 3/4 ÷ 2. Keep the other number for the next step.",
+        "先算括號內的部分。先計算 3/4 ÷ 2，另一個數留待下一步。"
       ],
       "id": "p5-qcheck-10",
       "lesson": "p5-threedivisions",
@@ -2126,12 +2126,12 @@
       "expression": "2/5 + 3/4 ÷ 5",
       "answer": "11/20",
       "feedback": [
-        "2/5 + 3/4 ÷ 5 = 11/20. Do brackets first, then × and ÷ from left to right, then + and −.",
-        "2/5 + 3/4 ÷ 5 = 11/20。先括號，再由左至右乘除，最後加減。"
+        "First: 3/4 ÷ 5 = 3/4 × 1/5 = 3/20. Then: 2/5 + 3/20 = 11/20.",
+        "第一步：3/4 ÷ 5 = 3/4 × 1/5 = 3/20。第二步：2/5 + 3/20 = 11/20。"
       ],
       "hint": [
-        "Use equal-sized parts. Check by multiplication.",
-        "用相同大小的份，並用乘法檢查。"
+        "Multiply or divide before adding or subtracting. Start with 3/4 ÷ 5. Keep the other number for the next step.",
+        "先乘除，後加減。先計算 3/4 ÷ 5，另一個數留待下一步。"
       ],
       "id": "p5-qcheck-11",
       "lesson": "p5-fractionmixed",
@@ -2146,12 +2146,12 @@
       "expression": "(7/8 − 1/2) × 2/3",
       "answer": "1/4",
       "feedback": [
-        "(7/8 − 1/2) × 2/3 = 1/4. Do brackets first, then × and ÷ from left to right, then + and −.",
-        "(7/8 − 1/2) × 2/3 = 1/4。先括號，再由左至右乘除，最後加減。"
+        "First: 7/8 − 1/2 = 3/8. Then: 3/8 × 2/3 = 1/4.",
+        "第一步：7/8 − 1/2 = 3/8。第二步：3/8 × 2/3 = 1/4。"
       ],
       "hint": [
-        "Use equal-sized parts. Check by multiplication.",
-        "用相同大小的份，並用乘法檢查。"
+        "Brackets come first. Start with 7/8 − 1/2. Keep the other number for the next step.",
+        "先算括號內的部分。先計算 7/8 − 1/2，另一個數留待下一步。"
       ],
       "id": "p5-qcheck-12",
       "lesson": "p5-fractionmixed",
@@ -2170,12 +2170,12 @@
         "left"
       ],
       "hint": [
-        "Count complete pieces. Subtract the length used.",
-        "只數完整段，再減去已用長度。"
+        "Measure 6 1/4 m and 2/3 m in units of 1/12 m. Convert unused units back to metres.",
+        "把 6 1/4 米和 2/3 米都改用 1/12 米作單位。把剩下的單位換算成米。"
       ],
       "feedback": [
-        "9 complete pieces; 1/4 m left. 6 1/4 = 9 × 2/3 + 1/4. The leftover is shorter than one piece.",
-        "9完整段，餘1/4米。6 1/4 = 9 × 2/3 + 1/4；餘下長度不足一段。"
+        "Each piece needs 8 of the 75 units. 75 = 9 × 8 + 3. This gives 9 complete pieces and 1/4 m left. Check: 9 × 2/3 + 1/4 = 6 1/4 m.",
+        "共有 75 個單位，每段用 8 個。75 = 9 × 8 + 3，所以可剪 9 段，餘下 1/4 米。驗算：9 × 2/3 + 1/4 = 6 1/4 米。"
       ],
       "id": "p5-qcheck-13",
       "lesson": "p5-quotientstories",
@@ -2200,12 +2200,12 @@
         6
       ],
       "hint": [
-        "Find the price of one first.",
-        "先求一本的價錢。"
+        "Share the cost of 8 notebooks equally. Keep the exact price before scaling to 6 notebooks.",
+        "把 8 本的總價平分，保留單價的準確分數，再求 6 本的總價。"
       ],
       "feedback": [
-        "One costs 13 ÷ 8 = $13/8. 6 cost 13/8 × 6 = $39/4.",
-        "一本：13 ÷ 8 = 13/8元；6本：13/8 × 6 = 39/4元。"
+        "One notebook costs 13 ÷ 8 = 13/8 dollars. For 6 notebooks, 13/8 × 6 = 39/4 dollars. Check: 39/4 ÷ 6 = 13/8.",
+        "每本售 13 ÷ 8 = 13/8 元。6 本共售 13/8 × 6 = 39/4 元。驗算：39/4 ÷ 6 = 13/8。"
       ],
       "id": "p5-qcheck-14",
       "lesson": "p5-quotientstories",
