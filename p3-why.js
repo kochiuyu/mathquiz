@@ -3,7 +3,7 @@
 function parallel(q,T,answer){
  const v=q.quadVisual;
  if(!v||!['lines','gridLines'].includes(v.kind))return '';
- let body='',caption='',alt='',heading='',intersects=false;
+ let body='',caption='',alt='',heading='',intersects=false,height=222;
  const ink='#204566',mark='#a44313',green='#087358';
  function line(a,b,color=ink,w=3,dash=''){
  body+='<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+b[0]+'" y2="'+b[1]+'" stroke="'+color+'" stroke-width="'+w+'" stroke-dasharray="'+(dash||'none')+'"/>';
@@ -25,7 +25,26 @@ function parallel(q,T,answer){
  body+='<text x="117" y="'+(y+5)+'" fill="'+c+'">'+T('Right 6','向右 6 格')+' · '+(d===0?T('level','水平'):T(d>0?'down ':'up ',d>0?'向下 ':'向上 ')+Math.abs(d))+'</text>';
  });
  caption=pair.join(T(' and ',' 和 '))+T(' move the same way over six squares. They are parallel.',' 向右走六格時，上下變化相同，所以平行。');
- if(wrong)caption+=' '+T('Your boxed lines change height by different amounts or in different directions.','你選的兩條線已用方框標出。它們上落的格數或方向不同。');
+ if(wrong){
+  height=364;
+  // Translate the chosen segments to one origin without changing their slopes.
+  const steps=selected.map(letter=>v.steps['ABCD'.indexOf(letter)]);
+  const [a,b]=steps;
+  const reason=a*b===0?T('One stays level while the other slopes.','一條水平，另一條傾斜。'):
+   a*b<0?T('One goes up and the other goes down.','一條向上，另一條向下。'):
+   T('Both slope the same way, but one is steeper.','兩條線傾斜的方向相同，但其中一條較斜。');
+  const choice=selected.join(T(' and ',' 和 '));
+  caption=T('Start ','把 ')+choice+T(' at the same dot. After six squares to the right, their ends are ',' 的起點移到同一個黑點。向右走六格後，兩個終點上下相差 ')+Math.abs(a-b)+T(Math.abs(a-b)===1?' square apart. ':' squares apart. ',' 格。')+reason+' '+caption;
+  body+='<g data-choice="'+selected.join('')+'"><text x="150" y="241" text-anchor="middle" fill="'+ink+'">'+T('Your pair · same start','你選的兩線・同一起點')+'</text>';
+  for(let j=0;j<=6;j++)line([66+j*24,254],[66+j*24,350],'#d5e1df',1);
+  for(let j=-2;j<=2;j++)line([66,302+j*24],[210,302+j*24],'#d5e1df',1);
+  steps.forEach((step,i)=>{
+   const y=302+step*24;
+   line([66,302],[210,y],i?mark:ink,3,i?'7 4':'');
+   body+='<circle cx="210" cy="'+y+'" r="4" fill="'+(i?mark:ink)+'"/><text x="220" y="'+(y+6)+'" fill="'+ink+'">'+selected[i]+'</text>';
+  });
+  body+='<circle cx="66" cy="302" r="5" fill="#111"/></g>';
+ }
  alt=T('Over six squares to the right: ','向右走六格時，')+(wrong?T('Your choice was ','你選了 ')+selected.join(T(' and ',' 和 '))+'. ':'')+v.steps.map((d,i)=>'ABCD'[i]+' '+(d===0?T('level','水平'):T(d>0?'down ':'up ',d>0?'向下 ':'向上 ')+Math.abs(d))).join(', ');
  }else{
  const [[a,b],[c,d]]=v.points;
@@ -73,7 +92,7 @@ function parallel(q,T,answer){
   }
   body='<text x="150" y="23" text-anchor="middle" font-weight="bold" fill="'+ink+'">'+heading+'</text><g transform="translate(0 32)">'+body+'</g>';
  }
- return '<figure class="p3-why" style="margin:10px 0"><svg style="display:block;width:100%;max-width:340px;margin:auto;background:white;border-radius:12px;font-size:18px" viewBox="0 0 300 222" role="img" aria-label="'+alt+'">'+body+'</svg><figcaption>'+caption+'</figcaption></figure>';
+ return '<figure class="p3-why" style="margin:10px 0"><svg style="display:block;width:100%;max-width:340px;margin:auto;background:white;border-radius:12px;font-size:18px" viewBox="0 0 300 '+height+'" role="img" aria-label="'+alt+'">'+body+'</svg><figcaption>'+caption+'</figcaption></figure>';
 };
 
 function construction(q,T){
