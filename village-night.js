@@ -13,6 +13,8 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
   const peek=()=>state.rainbow?.[year]?.night157
   const earned=()=>Math.max(count(peek()),Number.isInteger(peek()?.best)?Math.min(6,peek().best):0)
   const next=data=>ids.findIndex(id=>data?.stops?.[id]?.lit!==true)
+  let source='nightPlaces'
+  const lanterns=()=>title()+' · '+count(peek())+'/6'
   function fresh(old){
     const seed=1+Math.floor(Math.random()*2e9)
     return {seed,stops:{},best:old?6:0,round:old?Math.min(9999,old.round+1):1}
@@ -118,6 +120,15 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
     // Buddy retains the clothes chosen by the pupil.
     oval(108,146,22,5,'#25375068')
     at(108,147,.5,()=>bear(0,0,0,t,all,buddy))
+    if(done(3)){
+      // The ferry brings a friend. The last lantern brings everyone to the table.
+      oval(285,148,16,4,'#27383b81')
+      at(285,148,.43,()=>bear(0,0,0,t,true,(buddy+3)%10))
+    }
+    if(all){
+      oval(57,144,17,4,'#27383b81')
+      at(57,144,.4,()=>bear(0,0,0,t+.2,true,(buddy+5)%10))
+    }
     for(let side of [-1,1])at(side<0?4:383,155,1,()=>{
       for(let i=0;i<7;i++){
         const x=-side*i*9
@@ -158,7 +169,7 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
   }
   function link(where){
     const n=count(peek())
-    const chip=button('',()=>show(),where)
+    const chip=button('',()=>begin('nightPlaces'),where)
     chip.id='nightStart'
     const emblem=el('span',chip);emblem.ariaHidden='true'
     art(emblem,62,56,()=>{
@@ -177,7 +188,7 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
     const i=ids.indexOf(id)
     if(i<0)return
     const lit=peek()?.stops?.[id]?.lit===true
-    const btn=button((lit?'✓ ':'✦ ')+title()+' · '+word(i)+' ›',()=>show(i),info)
+    const btn=button((lit?'✓ ':'✦ ')+title()+' · '+word(i)+' ›',()=>begin('nightAtlas',i),info)
     btn.id='nightInvite'
     info.querySelector('#atlasBack')?.before(btn)
   }
@@ -190,7 +201,10 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
     const data=get(),n=count(data),all=n===6
     const initial=ids[index]?index:all?0:next(data)
     head11(title())
-    back('nightPlaces',T('Places','地點'),T('Back to Places','返回地點'))
+    if(source==='nightMenu')back('nightMenu',T('Menu','選單'),T('Back to the village menu','返回村莊選單'))
+    else if(source==='nightPicnic')back('nightPicnic',T('Picnic','野餐'),T('Back to the picnic','返回野餐'))
+    else if(source==='nightAtlas')back('nightAtlas',T('Places','地點'),T('Back to the village map','返回村莊地圖'))
+    else back('nightPlaces',T('Places','地點'),T('Back to Places','返回地點'))
     const sheet=el('section');sheet.className='nightSheet'
     const artBox=el('div',sheet);artBox.className='nightStage'
     artBox.setAttribute('role','img')
@@ -320,12 +334,129 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
     back('nightBoard',T('Lanterns','花燈'),T('Back to Lantern Night','返回花燈之夜'))
   }
   function leave(dest){
-    if(dest==='nightPlaces'){
+    if(dest==='nightMenu'){
+      source='nightPlaces'
+      villageStart()
+      $('#nightMenu')?.focus()
+    }else if(dest==='nightPicnic'){
+      source='nightPlaces'
+      openCard(-2)
+      $('#nightPicnic')?.focus()
+    }else if(dest==='nightAtlas'){
+      const id=$('.nightGrid [aria-pressed=true]')?.dataset.task
+      source='nightPlaces'
+      VillageAtlas.show(id)
+      $('#nightInvite')?.focus()
+    }else if(dest==='nightPlaces'){
       mapList();$('#nightStart')?.focus()
     }else if(dest==='nightBoard'){
       const i=ids.findIndex(id=>dlg.dataset.villageProblem?.startsWith('lantern-'+id+'-'))
       show(i>=0?i:undefined)
     }
   }
-  return {has,show,play,atlas,link,leave,stage,peek,count,earned,feast}
+  function begin(origin,index){
+    if(origin==='nightMenu'){
+      growingVisit=active63?year:false
+      active63=false
+      hideHint()
+    }
+    source=origin
+    show(index)
+  }
+  function welcome(box){
+    const data=peek()
+    const n=count(data),i=next(data)
+    const b=button('',()=>begin('nightMenu'),box)
+    b.id='nightMenu'
+    const badge=el('span',b)
+    badge.ariaHidden='true'
+    art(badge,56,48,()=>{
+      line(28,0,28,23,'#ffe495',1.9)
+      star(6,10,3,'#fff0aa');star(49,31,3,'#ffe4bd')
+      lantern(28,22,.9,colors[i<0?0:i],true)
+    })
+    const body=el('span',b)
+    el('strong',body,title())
+    el('small',body,(i<0?T('Join the feast','參加晚宴'):T('Next · ','下一站 · ')+where(i)))
+    const progress=el('span',b,n+'/6 ›')
+    progress.ariaHidden='true'
+    b.ariaLabel=lanterns()+' · '+body.lastChild.textContent
+    const after=box.querySelector('.nav66,#explore44,#walkVillage')
+    if(after)after.after(b)
+    else box.querySelector('nav')?.before(b)
+  }
+  function picnic(){
+    if(won.size!==3)return false
+    stop();discard();exit79();active=-2
+    panel.hidden=true
+    $('#lesson').hidden=$('#poses').hidden=true
+    const done=$('#done'),opts=$('#choices'),pic=$('#pic')
+    opts.replaceChildren();pic.replaceChildren()
+    pic.className='villagePicnic'
+    const caption=T('Three honey jars, apples and buns on a picnic blanket.','野餐布上放了三罐蜜糖、蘋果和麵包。')
+    const title=$('#villageTitle')
+    title.textContent=T('Honey picnic!','蜜糖野餐！')
+    title.tabIndex=-1
+    const picture=el('div',pic)
+    picture.setAttribute('role','img');picture.ariaLabel=caption
+    art(picture,352,147,()=>VillageTrail.preserveSeed(()=>{
+      rect(0,0,352,147,0,grad(0,108,'#76cbe7','#f8f9d6'))
+      oval(60,30,24,24,'#ffed9e')
+      for(let [x,y] of [[18,19],[270,28],[152,24]]){
+        oval(x,y,32,7,'#fffde8');oval(x-12,y-6,12,7,'#fffde8');oval(x+4,y-9,11,10,'#fffde8')
+      }
+      path('M-10 69Q60 21 118 59Q244 20 357 55V147H-10Z','#77b680')
+      path('M-10 81Q120 55 215 77Q290 60 359 77V147H-10Z',grad(67,80,'#bae17e','#9cca61','#6dab5b'))
+      for(let i=0;i<30;i++)icon(i%3?'yellow':'red',(i*71)%363,81+(i*71)%54,.26+(i%4)/20)
+      for(let i of [-1,1]){
+        const x=i===-1?6:343
+        rect(x-12,10,22,91,7,'#936141','#5f442d',2)
+        for(let j=0;j<4;j++){
+          const u=x-i*(j*20-12)
+          oval(u,28-j*9,30,25,'#2c7855')
+          oval(u,21-j*9,31,22,j%2?'#79bd5a':'#53a956')
+          if(j>=1)icon('apple',u,35-j*10,.48)
+        }
+      }
+      oval(78,112,35,6,'#35503645')
+      oval(280,112,32,6,'#35503645')
+      at(77,113,.88,()=>bear(0,0,0,1,true,buddy))
+      at(278,113,.8,()=>bear(0,0,0,1,true,(buddy+3)%10))
+      path('M97 90H255L306 139H46Z','#ffdea6','#85533b',2)
+      g.save()
+      g.clip(new Path2D('M97 90H255L306 139H46Z'))
+      for(let z=0;z<4;z++)for(let j=0;j<12;j++){
+        const x=176+(j-6)*(16+z*3)
+        if((j+z)%2)rect(x,90+z*13,16+z*3,13,0,'#df6851')
+      }
+      g.restore()
+      oval(174,115,65,10,'#73291a33')
+      for(let j=0;j<3;j++)jar(137+j*39,91,.82,1,0)
+      for(let x of [93,252])oval(x,120,24,7,'#fff6dc','#886842',1.3)
+      for(let x of [84,102])icon('apple',x,111,.58)
+      for(let x of [246,261])icon(bun,x,114,.56)
+      icon(bun,252,105,.55)
+      for(let x of [114,161,230])sparkle(x,x===161?42:58,.64)
+    }))
+    $('#question').textContent=T('You and '+nameOf(buddy)+' collected all three jars!','你和'+nameOf(buddy)+'集齊三罐蜜糖了！')
+    const lights=count(peek())
+    $('#msg').textContent=lights===6?T('All six lanterns are lit. The feast is ready!','六盞花燈都亮了。晚宴準備好了！'):
+      T('After the picnic, help light the village for a feast.','野餐後，一起點亮村莊，準備晚宴吧。')
+    const invite=button('✦ '+lanterns()+' ›',()=>begin('nightPicnic'),opts)
+    invite.id='nightPicnic'
+    const replay=button(T('Play Honey Trail again','再玩蜂蜜小徑'),()=>{
+      if(!replay.isConnected||won.size!==3)return
+      won.clear();cards=round();save()
+      Object.assign(P,{x:800,y:674,d:0})
+      snap19=true;ui();dlg.close()
+    },opts)
+    replay.id='picnicReplay'
+    done.hidden=false
+    done.textContent=T('Keep exploring','繼續探索')
+    done.onclick=()=>dlg.close()
+    if(!dlg.open)dlg.showModal()
+    title.focus({preventScroll:true});dlg.scrollTop=0
+    return true
+  }
+  return {has,show,play,atlas,link,leave,stage,peek,count,earned,feast,welcome,picnic}
 })()

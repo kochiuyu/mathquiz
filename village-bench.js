@@ -377,7 +377,7 @@ window.VillageBench=window.VillageJobs&&(()=>{
       if(!tools.hidden){close();redraw();return}
       tools.hidden=false
       toggle.setAttribute('aria-expanded','true')
-      toggle.textContent=T('See question','回到題目')
+      toggle.textContent=T('Hide tool','收起工具')
       update()
       ;(value<play.limit?more:less).focus({preventScroll:true})
       dlg.scrollTop=0
@@ -399,7 +399,7 @@ window.VillageBench=window.VillageJobs&&(()=>{
     const more=button(/^[0-9]/.test(play.step)?'+ '+play.step:play.step,()=>press(1),pad)
     more.id='benchMore'
     more.ariaLabel=play.verb+' · '+more.textContent
-    const extra=i===0?(year===5?'0.5 L':year===6?'100 mL':'5 mL'):i===3?'15 min':i===4&&year===4?play.fast+' s':i===5?'10 mm':String(play.fast)
+    const extra=i===0?(year===5?'0.5 L':year===6?'100 mL':'5 mL'):i===3?T('15 min','15 分鐘'):i===4&&year===4?play.fast+T(' s',' 秒'):i===5?'10 mm':String(play.fast)
     const jump=play.fast&&button('+'+extra,()=>{if(value+play.fast<=play.limit)press(play.fast)},pad)
     if(jump){
       jump.id='benchJump'

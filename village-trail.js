@@ -17,6 +17,7 @@ window.VillageTrail=(()=>{
       }
       window.VillagePause?.label(link)
     }
+    window.VillageNight?.welcome(box)
     // The modal's first DOM control is Home, which navigates out of the game.
     const main=box.querySelector('.river122, #continue44')
     if(main&&main.offsetTop+main.offsetHeight<dlg.clientHeight+16)primary(main)

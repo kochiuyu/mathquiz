@@ -144,3 +144,70 @@ dialog[data-village-problem^=lantern-] #choices button.tryAgain::after{
  #world.rain11 .nightSheet .nightGrid button{min-height:58px}
  #world .nightRoute div>span{margin-left:4px}
 }
+/* Discover the festival from the village welcome and at the end of the honey round. */
+dialog #world.rain11 :is(.journey44,.seed63) button#nightMenu{
+ grid-column:1/-1;display:grid;grid-template-columns:48px minmax(0,1fr) auto;align-items:center;
+ width:100%;text-align:left;gap:5px;border:1.8px solid #262b55;box-shadow:0 3px #25234f;
+ padding:3px 13px 4px 4px;color:white;font-size:17px;font-weight:760;line-height:1.1;
+ margin:0;min-height:55px;border-radius:17px;background:linear-gradient(120deg,#333761,#524288 66%,#47417d)
+}
+dialog #world.rain11 #nightMenu span{display:block;min-width:0;margin:0}
+dialog #world.rain11 #nightMenu span:last-child{font-size:18px;color:#ffe9ae;white-space:nowrap}
+dialog #world.rain11 #nightMenu canvas{width:46px;height:auto;margin:0;display:block}
+dialog #world.rain11 #nightMenu strong{display:block;color:white;font-size:17px;letter-spacing:0}
+dialog #world.rain11 #nightMenu small{display:block;font-weight:670;color:#fff6d9;font-size:14px;margin:3px 0 0;line-height:1.12;letter-spacing:0}
+dialog #world .seed63>nav:last-child button{min-height:44px;min-width:44px}
+dialog:has(#world[hidden]~.villagePicnic){
+ width:min(95vw,452px);max-height:calc(100dvh - 14px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+ padding:11px 13px 14px;background:#fffae8;overscroll-behavior:contain
+}
+dialog:has(#world[hidden]~.villagePicnic) #villageTitle{
+ display:flex;align-items:center;min-height:44px;color:#26392c;font-size:21px;line-height:1.1;margin:0 0 6px;text-align:left
+}
+#world[hidden]~#pic.villagePicnic{
+ display:block;clear:both;font-size:16px;background:none;letter-spacing:0;line-height:1.16;padding:0;margin:0
+}
+#world[hidden]~#pic.villagePicnic canvas{
+ display:block;height:auto;width:100%;margin:0;border:1.7px solid #305e44;border-radius:17px;max-height:none
+}
+.villagePicnic~#question{margin:12px 0 6px;text-align:center;color:#204639;font-size:19px;font-weight:810;line-height:1.21}
+.villagePicnic~#msg{margin:9px 0;min-height:0;color:#344d3c;font-size:16px;line-height:1.21;text-align:center;font-weight:680}
+.villagePicnic~#choices{display:grid;grid-template-columns:1fr;gap:9px;margin:9px 0}
+.villagePicnic~#choices button,.villagePicnic~#done{
+ display:block;margin:0;padding:8px;width:100%;min-height:46px;font-size:17px;line-height:1.13;color:#28432e;
+ border:1.6px solid #6c5737;box-shadow:0 3px #77583a;background:#fff3c5;border-radius:14px
+}
+.villagePicnic~#choices #nightPicnic{background:#494781;color:white;border-color:#302654;box-shadow:0 3px #232d4f}
+.villagePicnic~#done{background:#166453;color:white;border-color:#153935;box-shadow:0 3px #153935}
+@media(max-width:350px){
+ dialog #world.rain11 :is(.journey44,.seed63) button#nightMenu{grid-template-columns:36px minmax(0,1fr) auto;gap:4px;padding-right:8px}
+ dialog #world.rain11 #nightMenu strong{font-size:16px}
+ dialog #world.rain11 #nightMenu small{font-size:13px}
+ dialog #world.rain11 #nightMenu canvas{width:34px}
+}
+@media(min-width:540px) and (max-height:506px){
+ dialog[open]:has(#world[hidden]~.villagePicnic){width:min(94vw,811px);display:grid;grid-template-columns:1fr 1fr;gap:7px 13px;align-items:center;padding:6px 10px 12px}
+ dialog:has(#world[hidden]~.villagePicnic) #villageTitle{grid-row:1;grid-column:1;font-size:19px;margin:0}
+ dialog:has(#world[hidden]~.villagePicnic) #close{grid-column:2;grid-row:1;justify-self:end}
+ #world[hidden]~#pic.villagePicnic{grid-column:1;grid-row:2/4}
+ .villagePicnic~#question{grid-column:2;grid-row:2;font-size:17px;margin:0}
+ .villagePicnic~#choices{grid-column:2;grid-row:3;gap:7px;margin:0}
+ .villagePicnic~#msg{grid-row:4;grid-column:1;font-size:15px;margin:0}
+ .villagePicnic~#done{grid-row:4;grid-column:2}
+ .villagePicnic~#choices button,.villagePicnic~#done{font-size:16px}
+}
+/* Keep the name tag to the right of the buddy's face. */
+dialog #world .seed63 .sky63 strong.count74{max-width:calc(100% - 110px);line-height:1.15}
+@media(max-width:380px){
+ dialog #world .seed63 .sky63 strong.count74{max-width:calc(100% - 91px);font-size:14px;padding:5px 6px}
+ dialog #world .seed63 .sky63>canvas:not(.strip92){left:2%;transform:scale(.78);transform-origin:bottom left}
+}
+@media(max-height:600px) and (min-height:480px) and (max-width:450px){
+ dialog #world .seed63{gap:7px}
+ dialog #world .seed63 .sky63{height:95px}
+ dialog #world .seed63 .sky63>canvas:not(.strip92){transform:scale(.82);transform-origin:bottom left}
+ dialog #world .seed63 .target63{font-size:15px;padding:6px 9px}
+ dialog #world .seed63 .target63 progress{height:7px;margin-top:3px}
+ dialog #world .seed63 button#continue44{padding:6px}
+ dialog #world .seed63>nav:last-child button{padding:6px 0}
+}

@@ -1,12 +1,12 @@
-const name19='mq-world-158a'
-const files19=['adventure.html','village-trail.css?v=trail158','village-trail.js?v=trail158','village-map.js?v=trail158','village-craft.js?v=trail158','village-atlas.js?v=trail158','village-atlas.css?v=trail158','village-rooms.js?v=trail158','village-rooms.css?v=trail158','village-works.js?v=trail158','village-walk.js?v=trail158','village-guide.js?v=trail158','village-coach.css?v=trail158','village-coach.js?v=trail158','village-maths.js?v=trail158','village-jobs.js?v=trail158','village-night.js?v=trail158','village-night.css?v=trail158','village-bench.js?v=trail158','village-bench.css?v=trail158','shared-progress.js?v=bear512-r1','learner-catalog.js?v=p6-statistics-r1','learner-graphics.js?v=classroom1','buddy-rewards-data.js?v=bear512-r1','buddy-rewards-store.js?v=bear512-r1','scratch-paper.css?v=lab18','scratch-paper.js?v=lab18','world.webmanifest','world192.svg','world512.svg']
+const name19='mq-world-159a'
+const files19=['adventure.html','village-trail.css?v=trail159','village-trail.js?v=trail159','village-map.js?v=trail159','village-craft.js?v=trail159','village-atlas.js?v=trail159','village-atlas.css?v=trail159','village-rooms.js?v=trail159','village-rooms.css?v=trail159','village-works.js?v=trail159','village-walk.js?v=trail159','village-guide.js?v=trail159','village-coach.css?v=trail159','village-coach.js?v=trail159','village-maths.js?v=trail159','village-jobs.js?v=trail159','village-night.js?v=trail159','village-night.css?v=trail159','village-bench.js?v=trail159','village-bench.css?v=trail159','shared-progress.js?v=bear512-r1','learner-catalog.js?v=p6-statistics-r1','learner-graphics.js?v=classroom1','buddy-rewards-data.js?v=bear512-r1','buddy-rewards-store.js?v=bear512-r1','scratch-paper.css?v=lab18','scratch-paper.js?v=lab18','world.webmanifest','world192.svg','world512.svg']
 const urls19=files19.map(x=>new URL(x,self.registration.scope).href)
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(name19)
  try{await cache.addAll(urls19.map(u=>new Request(u,{cache:'reload'})))}catch(e){await caches.delete(name19);throw e}
  await self.skipWaiting()
 })()))
-self.addEventListener('activate',event=>event.waitUntil((async()=>{await self.clients.claim();await caches.delete('mq-world-157a')})()))
+self.addEventListener('activate',event=>event.waitUntil((async()=>{await self.clients.claim();await caches.delete('mq-world-158a')})()))
 self.addEventListener('fetch',event=>{
  const req=event.request
  if(req.method!=='GET')return
