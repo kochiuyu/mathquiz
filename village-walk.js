@@ -171,8 +171,13 @@ window.VillageWalk=window.VillageMap&&(()=>{
     if(joy.dataset.pace!==pace)joy.dataset.pace=pace
     $('#knob').style.transform='translate('+a*m+'px,'+b*m+'px)'
   }
-  function face(x,y){
-    if(x||y)P.d=(Math.round(Math.atan2(x,y)*4/pi)+8)%8
+  function face(x,y,wasMoving=P.moving){
+    if(!x&&!y)return
+    const angle=Math.atan2(x,y)*4/pi
+    // A tiny sideways wobble at the edge of a sector should not alternate poses.
+    // Leave the sector at 28 degrees. Keep all deliberate 45 degree changes immediate.
+    if(wasMoving&&Math.abs((angle-P.d+20)%8-4)<28/45)return
+    P.d=(Math.round(angle)+8)%8
   }
   function walking(dt){
     const speed=fast||keys.has('shift')?340:305
@@ -207,6 +212,7 @@ window.VillageWalk=window.VillageMap&&(()=>{
     let dx=has('d','arrowright')-has('a','arrowleft')+stick[0]
     let dy=has('s','arrowdown')-has('w','arrowup')+stick[1]
     const dist=hyp(dx,dy)
+    const wasMoving=P.moving
     P.moving=P.running=false
     if(dist<1e-6){stuck=0;return}
     const speed=(fast||keys.has('shift')?340:222)*Math.min(dist,1)
@@ -220,7 +226,7 @@ window.VillageWalk=window.VillageMap&&(()=>{
     P.moving=moved>1e-6
     if(P.moving){
       stuck=0;P.phase+=moved/(!classic?16:10)
-      P.running=speed>250;face(P.x-px,P.y-py)
+      P.running=speed>250;face(P.x-px,P.y-py,wasMoving)
     }else{
       stuck+=dt
       face(dx,dy)

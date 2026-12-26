@@ -15,6 +15,7 @@ window.VillageTrail=(()=>{
         sub.className='trailResume'
         sub.setAttribute('aria-label',label)
       }
+      window.VillagePause?.label(link)
     }
     // The modal's first DOM control is Home, which navigates out of the game.
     const main=box.querySelector('.river122, #continue44')

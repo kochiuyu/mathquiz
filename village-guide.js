@@ -8,7 +8,11 @@ window.VillageGuide=window.VillageAtlas&&(()=>{
       exit.textContent=T('Exit ↗','離開 ↗')
       exit.ariaLabel=T('Exit Adventure to MathQuiz','離開探險，返回 MathQuiz')
       exit.title=exit.ariaLabel
-    }else if(!active63&&!trail12){
+    }else if(active63&&!trail12){
+      exit.textContent=T('‹ Menu','‹ 選單')
+      exit.ariaLabel=T('Back to the village menu','返回村莊選單')
+      exit.title=''
+    }else if(!trail12){
       exit.textContent=T('‹ Walk','‹ 散步')
       exit.ariaLabel=T('Back to walking in the village','返回村莊散步')
       exit.title=''
@@ -137,4 +141,60 @@ window.VillageGuide=window.VillageAtlas&&(()=>{
     dlg.scrollTop=0
   }
   return {open,title,menu}
+})()
+
+/* Pause only a village walk. The menu stays in charge of whether to continue.
+   No permanent learner data or lesson progress is touched here. */
+window.VillagePause=window.VillageGuide&&(()=>{
+  'use strict'
+  const name=()=>key+'.walk.'+year+'.'+buddy
+  const roundName=()=>cards.map(c=>c.work).join('|')+'#'+won.size
+  const valid=(x,y)=>Number.isFinite(x)&&Number.isFinite(y)&&safe(x,y)
+  function drop(){
+    try{sessionStorage.removeItem(name())}catch{}
+  }
+  function mark(){
+    if(dlg.open||trail12||activeJob)return
+    const {x,y,d}=P
+    const target=VillageAtlas.aim()
+    const to=route[route.length-1]
+    if(!valid(x,y)||(!target&&!to&&hyp(x-800,y-674)<14))return drop()
+    const value={x,y,d,id:target?.id||'',to:to?.slice(0,2),round:roundName()}
+    try{sessionStorage.setItem(name(),JSON.stringify(value))}catch{}
+  }
+  function load(){
+    if(trail12)return
+    try{
+      const a=JSON.parse(sessionStorage.getItem(name()))
+      if(!a||!valid(a.x,a.y)||!Number.isInteger(a.d)||a.d<0||a.d>7||a.round!==roundName())return
+      if(a.id&&!VillageAtlas.groups.some(row=>row.includes(a.id)))return
+      if(a.to&&!(Array.isArray(a.to)&&a.to.length===2&&valid(...a.to)))return
+      return a
+    }catch{}
+  }
+  function label(link){
+    const a=load()
+    if(!a)return
+    const words=T('Resume walk','繼續散步')
+    if(link.id==='explore44'){
+      link.querySelector('strong').textContent=words
+      if(a.id)link.querySelector('small').textContent=VillageAtlas.destination(a.id).name[+zh]
+    }else if(link.querySelector('small'))link.querySelector('small').textContent=words
+    else link.firstChild.textContent='🗺️ '+words
+    link.dataset.paused='walk'
+  }
+  function resume(){
+    const a=load()
+    if(!a)return
+    drop()
+    stop()
+    Object.assign(P,{x:a.x,y:a.y,d:a.d})
+    snap19=true
+    if(a.id)VillageAtlas.walk(a.id)
+    else if(a.to)go(...a.to)
+    ui();paint()
+  }
+  window.addEventListener('pagehide',mark)
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)mark()})
+  return {label,mark,resume}
 })()
