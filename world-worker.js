@@ -1,12 +1,12 @@
-const name19='mq-world-155a'
-const files19=['adventure.html','village-trail.css?v=trail155','village-trail.js?v=trail155','village-map.js?v=trail155','village-craft.js?v=trail155','village-atlas.js?v=trail155','village-atlas.css?v=trail155','village-rooms.js?v=trail155','village-rooms.css?v=trail155','village-works.js?v=trail155','village-walk.js?v=trail155','village-guide.js?v=trail155','shared-progress.js?v=bear512-r1','learner-catalog.js?v=p6-statistics-r1','learner-graphics.js?v=classroom1','buddy-rewards-data.js?v=bear512-r1','buddy-rewards-store.js?v=bear512-r1','scratch-paper.css?v=lab18','scratch-paper.js?v=lab18','world.webmanifest','world192.svg','world512.svg']
+const name19='mq-world-156a'
+const files19=['adventure.html','village-trail.css?v=trail156','village-trail.js?v=trail156','village-map.js?v=trail156','village-craft.js?v=trail156','village-atlas.js?v=trail156','village-atlas.css?v=trail156','village-rooms.js?v=trail156','village-rooms.css?v=trail156','village-works.js?v=trail156','village-walk.js?v=trail156','village-guide.js?v=trail156','village-coach.css?v=trail156','village-coach.js?v=trail156','village-maths.js?v=trail156','shared-progress.js?v=bear512-r1','learner-catalog.js?v=p6-statistics-r1','learner-graphics.js?v=classroom1','buddy-rewards-data.js?v=bear512-r1','buddy-rewards-store.js?v=bear512-r1','scratch-paper.css?v=lab18','scratch-paper.js?v=lab18','world.webmanifest','world192.svg','world512.svg']
 const urls19=files19.map(x=>new URL(x,self.registration.scope).href)
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(name19)
  try{await cache.addAll(urls19.map(u=>new Request(u,{cache:'reload'})))}catch(e){await caches.delete(name19);throw e}
  await self.skipWaiting()
 })()))
-self.addEventListener('activate',event=>event.waitUntil((async()=>{await self.clients.claim();await caches.delete('mq-world-154a')})()))
+self.addEventListener('activate',event=>event.waitUntil((async()=>{await self.clients.claim();await caches.delete('mq-world-155a')})()))
 self.addEventListener('fetch',event=>{
  const req=event.request
  if(req.method!=='GET')return
