@@ -34,12 +34,12 @@ window.MathQuizP5Data={
           ],
           "answer": "100000",
           "feedback": [
-            "10 groups of 10,000 make 100,000.",
-            "10組10,000是100,000。"
+            "Ten groups of 10,000 move the 1 one place left. It now has 5 zeros after it. Check by dividing back: 100,000 ÷ 10 = 10,000.",
+            "10 個 10,000 可換成左邊一位的 1 個單位。1 右邊有 5 個零。驗算：100,000 ÷ 10 = 10,000。"
           ],
           "hint": [
-            "Ten of one place make one of the next.",
-            "十個同一數位的單位可換成下一數位的一個單位。"
+            "Find the 1 in 10,000. When you multiply by ten, which way does it move on a place-value chart?",
+            "找出 10,000 中的 1。乘以 10 後，1 在數位表上向哪邊移一位？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -59,12 +59,12 @@ window.MathQuizP5Data={
           ],
           "answer": "1000000",
           "feedback": [
-            "10 groups of 100,000 make 1,000,000.",
-            "10組100,000是1,000,000。"
+            "Ten groups of 100,000 move the 1 one place left. It now has 6 zeros after it. Check by dividing back: 1,000,000 ÷ 10 = 100,000.",
+            "10 個 100,000 可換成左邊一位的 1 個單位。1 右邊有 6 個零。驗算：1,000,000 ÷ 10 = 100,000。"
           ],
           "hint": [
-            "Ten of one place make one of the next.",
-            "十個同一數位的單位可換成下一數位的一個單位。"
+            "Find the 1 in 100,000. When you multiply by ten, which way does it move on a place-value chart?",
+            "找出 100,000 中的 1。乘以 10 後，1 在數位表上向哪邊移一位？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -86,12 +86,12 @@ window.MathQuizP5Data={
           ],
           "answer": "10000000",
           "feedback": [
-            "10 groups of 1,000,000 make 10,000,000.",
-            "10組1,000,000是10,000,000。"
+            "Ten groups of 1,000,000 move the 1 one place left. It now has 7 zeros after it. Check by dividing back: 10,000,000 ÷ 10 = 1,000,000.",
+            "10 個 1,000,000 可換成左邊一位的 1 個單位。1 右邊有 7 個零。驗算：10,000,000 ÷ 10 = 1,000,000。"
           ],
           "hint": [
-            "Ten of one place make one of the next.",
-            "十個同一數位的單位可換成下一數位的一個單位。"
+            "Find the 1 in 1,000,000. When you multiply by ten, which way does it move on a place-value chart?",
+            "找出 1,000,000 中的 1。乘以 10 後，1 在數位表上向哪邊移一位？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -111,12 +111,12 @@ window.MathQuizP5Data={
           ],
           "answer": "100000000",
           "feedback": [
-            "10 groups of 10,000,000 make 100,000,000.",
-            "10組10,000,000是100,000,000。"
+            "Ten groups of 10,000,000 move the 1 one place left. It now has 8 zeros after it. Check by dividing back: 100,000,000 ÷ 10 = 10,000,000.",
+            "10 個 10,000,000 可換成左邊一位的 1 個單位。1 右邊有 8 個零。驗算：100,000,000 ÷ 10 = 10,000,000。"
           ],
           "hint": [
-            "Ten of one place make one of the next.",
-            "十個同一數位的單位可換成下一數位的一個單位。"
+            "Find the 1 in 10,000,000. When you multiply by ten, which way does it move on a place-value chart?",
+            "找出 10,000,000 中的 1。乘以 10 後，1 在數位表上向哪邊移一位？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -136,12 +136,12 @@ window.MathQuizP5Data={
           ],
           "answer": "600000",
           "feedback": [
-            "6 groups of 100,000 make 600,000.",
-            "6組100,000是600,000。"
+            "Each group is worth 100,000. Write 6 followed by 5 zeros to get 600,000. Check the group count: 600,000 ÷ 100,000 = 6.",
+            "每組有 100,000，共 6 組。在 6 右邊寫 5 個零，得 600,000。驗算組數：600,000 ÷ 100,000 = 6。"
           ],
           "hint": [
-            "Ten of one place make one of the next.",
-            "十個同一數位的單位可換成下一數位的一個單位。"
+            "Which place holds the 1 in 100,000? Put 6 in that place. What goes in the empty places?",
+            "100,000 的 1 在哪個數位？在該位填上 6，其餘各位應填甚麼？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -350,12 +350,12 @@ window.MathQuizP5Data={
           ],
           "answer": "204006030",
           "feedback": [
-            "two hundred and four million, six thousand and thirty: 204,006,030.",
-            "二億零四百萬六千零三十：204,006,030。"
+            "Group the digits in threes from the right. Fill empty places with zeros: 204 | 006 | 030. Read back the parts: 204,000,000 + 6,000 + 30 = 204,006,030.",
+            "由右至左，每四位分一組，空位補零：2 | 0400 | 6030。按數值相加：200,000,000 + 4,000,000 + 6,030 = 204,006,030。"
           ],
           "hint": [
-            "Zeros keep the empty places. Read in groups.",
-            "零保留空的數位。分組讀數。"
+            "Where does the 6 in six thousand belong? Leave room for the tens digit too.",
+            "六千和三十分別佔哪兩位？中間空了哪一位？"
           ],
           "maxAnswer": 1000000000,
           "named": [
@@ -374,12 +374,12 @@ window.MathQuizP5Data={
           ],
           "answer": "500070008",
           "feedback": [
-            "five hundred million, seventy thousand and eight: 500,070,008.",
-            "五億零七萬零八：500,070,008。"
+            "Group the digits in threes from the right. Fill empty places with zeros: 500 | 070 | 008. Read back the parts: 500,000,000 + 70,000 + 8 = 500,070,008.",
+            "由右至左，每四位分一組，空位補零：5 | 0007 | 0008。按數值相加：500,000,000 + 70,000 + 8 = 500,070,008。"
           ],
           "hint": [
-            "Zeros keep the empty places. Read in groups.",
-            "零保留空的數位。分組讀數。"
+            "Which place holds the 7 in seventy thousand? Leave the 8 in the ones place.",
+            "七萬的 7 與個位的 8 之間隔了多少個數位？"
           ],
           "maxAnswer": 1000000000,
           "named": [
@@ -400,12 +400,12 @@ window.MathQuizP5Data={
           ],
           "answer": "630004",
           "feedback": [
-            "six hundred and thirty thousand and four: 630,004.",
-            "六十三萬零四：630,004。"
+            "Group the digits in threes from the right. Fill empty places with zeros: 630 | 004. Read back the parts: 630,000 + 4 = 630,004.",
+            "由右至左，每四位分一組，空位補零：63 | 0004。按數值相加：630,000 + 4 = 630,004。"
           ],
           "hint": [
-            "Zeros keep the empty places. Read in groups.",
-            "零保留空的數位。分組讀數。"
+            "Write the thousands first. How many places must follow them, even for just four ones?",
+            "先寫六十三萬。萬位右邊要留多少位，才能把 4 放在個位？"
           ],
           "maxAnswer": 1000000000,
           "named": [
@@ -424,12 +424,12 @@ window.MathQuizP5Data={
           ],
           "answer": "2000050",
           "feedback": [
-            "two million and fifty: 2,000,050.",
-            "二百萬零五十：2,000,050。"
+            "Group the digits in threes from the right. Fill empty places with zeros: 2 | 000 | 050. Read back the parts: 2,000,000 + 50 = 2,000,050.",
+            "由右至左，每四位分一組，空位補零：200 | 0050。按數值相加：2,000,000 + 50 = 2,000,050。"
           ],
           "hint": [
-            "Zeros keep the empty places. Read in groups.",
-            "零保留空的數位。分組讀數。"
+            "No thousands are named. Where does the 5 in fifty go?",
+            "五十的 5 應放在哪一位？由百萬位到該位，中間空了哪些位？"
           ],
           "maxAnswer": 1000000000,
           "named": [
@@ -448,12 +448,12 @@ window.MathQuizP5Data={
           ],
           "answer": "7060000",
           "feedback": [
-            "seven million and sixty thousand: 7,060,000.",
-            "七百零六萬：7,060,000。"
+            "Group the digits in threes from the right. Fill empty places with zeros: 7 | 060 | 000. Read back the parts: 7,000,000 + 60,000 = 7,060,000.",
+            "由右至左，每四位分一組，空位補零：706 | 0000。按數值相加：7,060,000 = 7,060,000。"
           ],
           "hint": [
-            "Zeros keep the empty places. Read in groups.",
-            "零保留空的數位。分組讀數。"
+            "The last words are sixty thousand. Are there any hundreds, tens or ones?",
+            "七百零六萬中的「零」在哪個數位？萬位右邊還有多少位？"
           ],
           "maxAnswer": 1000000000,
           "named": [
@@ -655,12 +655,12 @@ window.MathQuizP5Data={
           ],
           "answer": "1000000",
           "feedback": [
-            "999,999 + 1 = 1,000,000.",
-            "999,999 + 1 = 1,000,000。"
+            "9 + 1 makes 10. Write 0 and carry 1 through all six places. The new 1 is in the millions place, giving 1,000,000.",
+            "9 加 1 得 10，寫 0 進 1。六個數位都要進位，最後在百萬位寫 1，得 1,000,000。"
           ],
           "hint": [
-            "Compare from the highest place. The ones digit tells odd or even.",
-            "從最高位比較。個位數可判斷奇偶。"
+            "What happens each time a 9 receives a carry of 1?",
+            "每次向左進 1 時，遇到 9 會怎樣？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -680,12 +680,12 @@ window.MathQuizP5Data={
           ],
           "answer": "99999999",
           "feedback": [
-            "100,000,000 − 1 = 99,999,999.",
-            "100,000,000 − 1 = 99,999,999。"
+            "Regroup across all eight zeros to take away 1. Eight nines remain. Check: 99,999,999 + 1 = 100,000,000.",
+            "從億位逐位退位後減 1，八個數位都剩下 9。驗算：99,999,999 + 1 = 100,000,000。"
           ],
           "hint": [
-            "Compare from the highest place. The ones digit tells odd or even.",
-            "從最高位比較。個位數可判斷奇偶。"
+            "Try 100 minus one. How does the same pattern work with eight zeros?",
+            "先試算 100 減 1。若 1 的右邊有八個零，規律如何？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -707,12 +707,12 @@ window.MathQuizP5Data={
           ],
           "answer": ">",
           "feedback": [
-            "6,800,001 > 6,799,999. Compare the highest differing place.",
-            "6,800,001 > 6,799,999。比較最高的不同數位。"
+            "In the hundred thousands place, 8 > 7. The later digits cannot reverse that order. So 6,800,001 > 6,799,999.",
+            "十萬位的 8 大於 7，右邊的數字不會改變大小次序，所以 6,800,001 > 6,799,999。"
           ],
           "hint": [
-            "Compare from the highest place. The ones digit tells odd or even.",
-            "從最高位比較。個位數可判斷奇偶。"
+            "Both numbers start with 6. Which digits should you compare next?",
+            "兩數的百萬位都是 6，接着要比較哪個數位？"
           ],
           "maxAnswer": 1000000000,
           "options": [
@@ -755,12 +755,12 @@ window.MathQuizP5Data={
           ],
           "answer": "even",
           "feedback": [
-            "The ones digit is 8. The number is even.",
-            "個位是8，所以是偶數。"
+            "Each ten splits into 5 pairs. The final 8 ones make 4 pairs with none left, so 73,000,008 is even.",
+            "每個十可分成 5 對，餘下的 8 個一剛好分成 4 對，沒有剩餘，所以 73,000,008 是偶數。"
           ],
           "hint": [
-            "Compare from the highest place. The ones digit tells odd or even.",
-            "從最高位比較。個位數可判斷奇偶。"
+            "Pair up the 8 ones. Does one remain on its own?",
+            "把個位的 8 個一每兩個配成一對，有剩下的嗎？"
           ],
           "maxAnswer": 1000000000,
           "options": [
@@ -795,12 +795,12 @@ window.MathQuizP5Data={
           ],
           "answer": "1000000",
           "feedback": [
-            "999,000 + 1,000 = 1,000,000.",
-            "999,000 + 1,000 = 1,000,000。"
+            "999 thousands + 1 thousand = 1,000 thousands. Multiply back: 1,000 × 1,000 = 1,000,000.",
+            "999 個一千加 1 個一千，得 1,000 個一千。換算：1,000 × 1,000 = 1,000,000。"
           ],
           "hint": [
-            "Compare from the highest place. The ones digit tells odd or even.",
-            "從最高位比較。個位數可判斷奇偶。"
+            "Count in thousands. What comes after 999 groups of a thousand?",
+            "以一千為單位，999 個一千再多 1 個一千是多少？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1009,12 +1009,12 @@ window.MathQuizP5Data={
           ],
           "answer": "123460000",
           "feedback": [
-            "Neighbours: 123,450,000, 123,460,000. 123,456,789 ≈ 123,460,000.",
-            "相鄰倍數：123,450,000、123,460,000。123,456,789 ≈ 123,460,000。"
+            "Halfway between 123,450,000 and 123,460,000 is 123,455,000. 123,456,789 is above this point. Round to 123,460,000.",
+            "123,450,000 和 123,460,000 的中點是 123,455,000。123,456,789 高於中點，所以取 123,460,000。"
           ],
           "hint": [
-            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
-            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
+            "Find the multiple of 10,000 just below 123,456,789. Add 5,000 to locate the halfway point. Which side is the number on, or is it halfway?",
+            "先找出比 123,456,789 小而最接近它的 10,000 的倍數，再加 5,000 找中點。原數在中點哪一邊，還是剛好在中點？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1034,12 +1034,12 @@ window.MathQuizP5Data={
           ],
           "answer": "1000000000",
           "feedback": [
-            "Neighbours: 900,000,000, 1,000,000,000. 950,000,000 ≈ 1,000,000,000.",
-            "相鄰倍數：900,000,000、1,000,000,000。950,000,000 ≈ 1,000,000,000。"
+            "Halfway between 900,000,000 and 1,000,000,000 is 950,000,000. 950,000,000 is exactly at this point. At halfway, choose the larger number. Round to 1,000,000,000.",
+            "900,000,000 和 1,000,000,000 的中點是 950,000,000。950,000,000 剛好等於中點，剛好一半時取較大的數，所以取 1,000,000,000。"
           ],
           "hint": [
-            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
-            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
+            "Find the multiple of 100,000,000 just below 950,000,000. Add 50,000,000 to locate the halfway point. Which side is the number on, or is it halfway?",
+            "先找出比 950,000,000 小而最接近它的 100,000,000 的倍數，再加 50,000,000 找中點。原數在中點哪一邊，還是剛好在中點？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1061,12 +1061,12 @@ window.MathQuizP5Data={
           ],
           "answer": "273000",
           "feedback": [
-            "Neighbours: 273,000, 274,000. 273,499 ≈ 273,000.",
-            "相鄰倍數：273,000、274,000。273,499 ≈ 273,000。"
+            "Halfway between 273,000 and 274,000 is 273,500. 273,499 is below this point. Round to 273,000.",
+            "273,000 和 274,000 的中點是 273,500。273,499 低於中點，所以取 273,000。"
           ],
           "hint": [
-            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
-            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
+            "Find the multiple of 1,000 just below 273,499. Add 500 to locate the halfway point. Which side is the number on, or is it halfway?",
+            "先找出比 273,499 小而最接近它的 1,000 的倍數，再加 500 找中點。原數在中點哪一邊，還是剛好在中點？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1086,12 +1086,12 @@ window.MathQuizP5Data={
           ],
           "answer": "274000",
           "feedback": [
-            "Neighbours: 273,000, 274,000. 273,500 ≈ 274,000.",
-            "相鄰倍數：273,000、274,000。273,500 ≈ 274,000。"
+            "Halfway between 273,000 and 274,000 is 273,500. 273,500 is exactly at this point. At halfway, choose the larger number. Round to 274,000.",
+            "273,000 和 274,000 的中點是 273,500。273,500 剛好等於中點，剛好一半時取較大的數，所以取 274,000。"
           ],
           "hint": [
-            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
-            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
+            "Find the multiple of 1,000 just below 273,500. Add 500 to locate the halfway point. Which side is the number on, or is it halfway?",
+            "先找出比 273,500 小而最接近它的 1,000 的倍數，再加 500 找中點。原數在中點哪一邊，還是剛好在中點？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -1111,12 +1111,12 @@ window.MathQuizP5Data={
           ],
           "answer": "630000",
           "feedback": [
-            "Neighbours: 630,000, 640,000. 634,999 ≈ 630,000.",
-            "相鄰倍數：630,000、640,000。634,999 ≈ 630,000。"
+            "Halfway between 630,000 and 640,000 is 635,000. 634,999 is below this point. Round to 630,000.",
+            "630,000 和 640,000 的中點是 635,000。634,999 低於中點，所以取 630,000。"
           ],
           "hint": [
-            "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
-            "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
+            "Find the multiple of 10,000 just below 634,999. Add 5,000 to locate the halfway point. Which side is the number on, or is it halfway?",
+            "先找出比 634,999 小而最接近它的 10,000 的倍數，再加 5,000 找中點。原數在中點哪一邊，還是剛好在中點？"
           ],
           "maxAnswer": 1000000000,
           "calc": [
@@ -2001,12 +2001,12 @@ window.MathQuizP5Data={
       ],
       "answer": "200000000",
       "feedback": [
-        "2 groups of 100,000,000 make 200,000,000.",
-        "2組100,000,000是200,000,000。"
+        "Each group is worth 100,000,000. Write 2 followed by 8 zeros to get 200,000,000. Check the group count: 200,000,000 ÷ 100,000,000 = 2.",
+        "每組有 100,000,000，共 2 組。在 2 右邊寫 8 個零，得 200,000,000。驗算組數：200,000,000 ÷ 100,000,000 = 2。"
       ],
       "hint": [
-        "Ten of one place make one of the next.",
-        "十個同一數位的單位可換成下一數位的一個單位。"
+        "Which place holds the 1 in 100,000,000? Put 2 in that place. What goes in the empty places?",
+        "100,000,000 的 1 在哪個數位？在該位填上 2，其餘各位應填甚麼？"
       ],
       "maxAnswer": 1000000000,
       "calc": [
@@ -2026,12 +2026,12 @@ window.MathQuizP5Data={
       ],
       "answer": "70000000",
       "feedback": [
-        "7 groups of 10,000,000 make 70,000,000.",
-        "7組10,000,000是70,000,000。"
+        "Each group is worth 10,000,000. Write 7 followed by 7 zeros to get 70,000,000. Check the group count: 70,000,000 ÷ 10,000,000 = 7.",
+        "每組有 10,000,000，共 7 組。在 7 右邊寫 7 個零，得 70,000,000。驗算組數：70,000,000 ÷ 10,000,000 = 7。"
       ],
       "hint": [
-        "Ten of one place make one of the next.",
-        "十個同一數位的單位可換成下一數位的一個單位。"
+        "Which place holds the 1 in 10,000,000? Put 7 in that place. What goes in the empty places?",
+        "10,000,000 的 1 在哪個數位？在該位填上 7，其餘各位應填甚麼？"
       ],
       "maxAnswer": 1000000000,
       "calc": [
@@ -2051,12 +2051,12 @@ window.MathQuizP5Data={
       ],
       "answer": "605030040",
       "feedback": [
-        "six hundred and five million, thirty thousand and forty: 605,030,040.",
-        "六億零五百零三萬零四十：605,030,040。"
+        "Group the digits in threes from the right. Fill empty places with zeros: 605 | 030 | 040. Read back the parts: 605,000,000 + 30,000 + 40 = 605,030,040.",
+        "由右至左，每四位分一組，空位補零：6 | 0503 | 0040。按數值相加：600,000,000 + 5,030,000 + 40 = 605,030,040。"
       ],
       "hint": [
-        "Zeros keep the empty places. Read in groups.",
-        "零保留空的數位。分組讀數。"
+        "Mark the tens of thousands and the tens before filling empty places.",
+        "先找出五百零三萬的 3 和四十的 4 各在哪一位。"
       ],
       "maxAnswer": 1000000000,
       "named": [
@@ -2075,12 +2075,12 @@ window.MathQuizP5Data={
       ],
       "answer": "900060007",
       "feedback": [
-        "nine hundred million, sixty thousand and seven: 900,060,007.",
-        "九億零六萬零七：900,060,007。"
+        "Group the digits in threes from the right. Fill empty places with zeros: 900 | 060 | 007. Read back the parts: 900,000,000 + 60,000 + 7 = 900,060,007.",
+        "由右至左，每四位分一組，空位補零：9 | 0006 | 0007。按數值相加：900,000,000 + 60,000 + 7 = 900,060,007。"
       ],
       "hint": [
-        "Zeros keep the empty places. Read in groups.",
-        "零保留空的數位。分組讀數。"
+        "Separate millions, thousands and ones. Which group contains sixty?",
+        "由億位開始，先找出六萬的 6，再把 7 放在個位。"
       ],
       "maxAnswer": 1000000000,
       "named": [
@@ -2099,12 +2099,12 @@ window.MathQuizP5Data={
       ],
       "answer": "69999000",
       "feedback": [
-        "70,000,000 − 1,000 = 69,999,000.",
-        "70,000,000 − 1,000 = 69,999,000。"
+        "70,000 thousands minus 1 thousand leaves 69,999 thousands. Check: 69,999,000 + 1,000 = 70,000,000.",
+        "70,000 個一千減去 1 個一千，剩下 69,999 個一千。驗算：69,999,000 + 1,000 = 70,000,000。"
       ],
       "hint": [
-        "Compare from the highest place. The ones digit tells odd or even.",
-        "從最高位比較。個位數可判斷奇偶。"
+        "Write 70 million as a number of thousands. Take away one group.",
+        "把七千萬改寫成以一千為單位的數，再減去一組。"
       ],
       "maxAnswer": 1000000000,
       "calc": [
@@ -2124,12 +2124,12 @@ window.MathQuizP5Data={
       ],
       "answer": ">",
       "feedback": [
-        "508,040,009 > 508,004,900. Compare the highest differing place.",
-        "508,040,009 > 508,004,900。比較最高的不同數位。"
+        "The first difference is in the ten thousands place: 4 > 0. So 508,040,009 > 508,004,900.",
+        "由左起，最先不同的是萬位。4 大於 0，所以 508,040,009 > 508,004,900。"
       ],
       "hint": [
-        "Compare from the highest place. The ones digit tells odd or even.",
-        "從最高位比較。個位數可判斷奇偶。"
+        "The millions match. Compare the groups 040 and 004 before looking at the last three digits.",
+        "兩數的百萬部分相同。先比較中間的 040 和 004，哪一位最先不同？"
       ],
       "maxAnswer": 1000000000,
       "options": [
@@ -2172,12 +2172,12 @@ window.MathQuizP5Data={
       ],
       "answer": "876500000",
       "feedback": [
-        "Neighbours: 876,500,000, 876,600,000. 876,543,210 ≈ 876,500,000.",
-        "相鄰倍數：876,500,000、876,600,000。876,543,210 ≈ 876,500,000。"
+        "Halfway between 876,500,000 and 876,600,000 is 876,550,000. 876,543,210 is below this point. Round to 876,500,000.",
+        "876,500,000 和 876,600,000 的中點是 876,550,000。876,543,210 低於中點，所以取 876,500,000。"
       ],
       "hint": [
-        "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
-        "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
+        "Find the multiple of 100,000 just below 876,543,210. Add 50,000 to locate the halfway point. Which side is the number on, or is it halfway?",
+        "先找出比 876,543,210 小而最接近它的 100,000 的倍數，再加 50,000 找中點。原數在中點哪一邊，還是剛好在中點？"
       ],
       "maxAnswer": 1000000000,
       "calc": [
@@ -2197,12 +2197,12 @@ window.MathQuizP5Data={
       ],
       "answer": "65000000",
       "feedback": [
-        "Neighbours: 64,000,000, 65,000,000. 64,500,000 ≈ 65,000,000.",
-        "相鄰倍數：64,000,000、65,000,000。64,500,000 ≈ 65,000,000。"
+        "Halfway between 64,000,000 and 65,000,000 is 64,500,000. 64,500,000 is exactly at this point. At halfway, choose the larger number. Round to 65,000,000.",
+        "64,000,000 和 65,000,000 的中點是 64,500,000。64,500,000 剛好等於中點，剛好一半時取較大的數，所以取 65,000,000。"
       ],
       "hint": [
-        "Find the two possible rounded numbers. Pick the closer one. If it is exactly halfway, pick the larger one.",
-        "找出前後兩個可以取的近似數。選較接近的那個。剛好在中間，就選較大的。"
+        "Find the multiple of 1,000,000 just below 64,500,000. Add 500,000 to locate the halfway point. Which side is the number on, or is it halfway?",
+        "先找出比 64,500,000 小而最接近它的 1,000,000 的倍數，再加 500,000 找中點。原數在中點哪一邊，還是剛好在中點？"
       ],
       "maxAnswer": 1000000000,
       "calc": [
