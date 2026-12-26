@@ -49,8 +49,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.1",
           "type": "choice",
           "hint": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
+            "Read the graph from left to right. What do the slopes tell you?",
+            "從左至右看，線段的斜度告訴你甚麼？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -80,8 +80,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "Change over time. Put time in order. Join neighbouring observations.",
-            "隨時間的變化。時間依次排列，連接相鄰的觀測點。"
+            "Change over time. Rising and falling segments show when a reading went up or down.",
+            "隨時間的變化。上斜和下斜的線段顯示讀數何時上升或下降。"
           ]
         },
         {
@@ -90,8 +90,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.1",
           "type": "choice",
           "hint": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
+            "Would joining the observations in order tell a meaningful story?",
+            "把記錄依次連起來，能否看出有意義的變化？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -121,8 +121,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "One plant’s height on different days. Put time in order. Join neighbouring observations.",
-            "同一植物不同天的高度。時間依次排列，連接相鄰的觀測點。"
+            "One plant’s height on different days. Measuring the same plant each day lets you track its growth.",
+            "同一植物不同天的高度。每天量度同一株植物的高度，便能追蹤它的生長情況。"
           ]
         }
       ],
@@ -133,8 +133,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.1",
           "type": "choice",
           "hint": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
+            "Follow one set of readings. Which time comes immediately after each point?",
+            "只看同一組讀數。每個點之後緊接的是哪個時刻？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -164,8 +164,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "Neighbouring times in the same series. Put time in order. Join neighbouring observations.",
-            "同組相鄰時間的點。時間依次排列，連接相鄰的觀測點。"
+            "Neighbouring times in the same series. Skipping a point hides a recorded change.",
+            "同組相鄰時間的點。跳過一點，便看不到該次記錄的變化。"
           ]
         },
         {
@@ -174,8 +174,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.1",
           "type": "choice",
           "hint": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
+            "Compare the heights of the two dots using the vertical scale.",
+            "按縱軸刻度比較兩點的高度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -205,8 +205,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "The value increased. Put time in order. Join neighbouring observations.",
-            "數值增加。時間依次排列，連接相鄰的觀測點。"
+            "The value increased. Tuesday’s dot is higher, so its reading is larger.",
+            "數值增加。星期二的點較高，所以讀數較大。"
           ]
         },
         {
@@ -215,8 +215,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.1",
           "type": "choice",
           "hint": [
-            "Put time in order. Join neighbouring observations.",
-            "時間依次排列，連接相鄰的觀測點。"
+            "Trace each end back to the vertical axis. Where do you land?",
+            "從兩端分別向左平移到縱軸。會到達哪個刻度？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -246,8 +246,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "The recorded values are equal. Put time in order. Join neighbouring observations.",
-            "兩次記錄數值相同。時間依次排列，連接相鄰的觀測點。"
+            "The recorded values are equal. Both ends meet the same mark. A flat line need not mean zero.",
+            "兩次記錄數值相同。兩端對應同一刻度。水平線並不一定代表零。"
           ]
         }
       ],
@@ -568,8 +568,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.2",
           "type": "decimal",
           "hint": [
-            "Find 0 min. Trace upwards without moving left or right. Which readings line up here?",
-            "找第0分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
+            "Go up from 0 min to the dot, then left to the °C scale. Check how much one interval means.",
+            "由第 0 分鐘向上找到該點，再向左看溫度刻度。先看清楚每格代表多少度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -636,8 +636,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.2",
           "type": "decimal",
           "hint": [
-            "Read the axes and units before the points.",
-            "先看坐標軸及單位，再讀數據點。"
+            "Read both temperatures. Subtract the reading at 0 min from the one at 3 min.",
+            "先讀出兩個溫度。用第 3 分鐘的讀數減去第 0 分鐘的讀數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -707,8 +707,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.2",
           "type": "decimal",
           "hint": [
-            "Read the axes and units before the points.",
-            "先看坐標軸及單位，再讀數據點。"
+            "Read both temperatures. Subtract the reading at 2 min from the one at 1 min.",
+            "先讀出兩個溫度。用第 1 分鐘的讀數減去第 2 分鐘的讀數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -776,8 +776,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.2",
           "type": "decimal",
           "hint": [
-            "Find 3 min. Trace upwards without moving left or right. Which readings line up here?",
-            "找第3分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
+            "Go up from 3 min to the dot, then left to the °C scale. Check how much one interval means.",
+            "由第 3 分鐘向上找到該點，再向左看溫度刻度。先看清楚每格代表多少度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -844,8 +844,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.2",
           "type": "decimal",
           "hint": [
-            "Read the axes and units before the points.",
-            "先看坐標軸及單位，再讀數據點。"
+            "Read both temperatures. Subtract the reading at 0 min from the one at 3 min.",
+            "先讀出兩個溫度。用第 3 分鐘的讀數減去第 0 分鐘的讀數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1333,8 +1333,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.2",
           "type": "choice",
           "hint": [
-            "Find 0 min. Trace upwards without moving left or right. Which readings line up here?",
-            "找第0分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
+            "Compare only the two dots above 0 min. Use the key to identify each one.",
+            "只比較第 0 分鐘上方的兩點。按圖例辨認各點所屬的組別。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1584,8 +1584,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.2",
           "type": "choice",
           "hint": [
-            "Find 3 min. Trace upwards without moving left or right. Which readings line up here?",
-            "找第3分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
+            "Compare only the two dots above 3 min. Use the key to identify each one.",
+            "只比較第 3 分鐘上方的兩點。按圖例辨認各點所屬的組別。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1675,8 +1675,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.2",
           "type": "decimal",
           "hint": [
-            "Find 0 min. Trace upwards without moving left or right. Which readings line up here?",
-            "找第0分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
+            "At 0 min, read A and B on the same vertical line. Subtract the lower reading from the higher one.",
+            "在第 0 分鐘沿同一條垂直線讀出 A 和 B 的溫度。用較高的溫度減去較低的溫度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2242,8 +2242,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.3",
           "type": "choice",
           "hint": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
+            "Which labels tell you when each reading was taken?",
+            "哪些標示告訴你每次記錄的時間？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2273,8 +2273,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "Time, in order. Use equal scale steps. Match each time and value.",
-            "時間，依次排列。刻度等距等量，標出每個時間及數值。"
+            "Time, in order. Reading from left to right puts earlier observations before later ones.",
+            "時間，依次排列。由左至右按時間先後排列，便能看出變化。"
           ]
         },
         {
@@ -2283,8 +2283,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.3",
           "type": "choice",
           "hint": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
+            "If the point is at 6, how would a reader know what the 6 measures?",
+            "如果某點的讀數是 6，讀者怎樣知道 6 代表甚麼？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2314,8 +2314,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "Quantity and unit. Use equal scale steps. Match each time and value.",
-            "量及單位。刻度等距等量，標出每個時間及數值。"
+            "Quantity and unit. A label such as height (cm) explains what each number measures.",
+            "量及單位。例如「高度（厘米）」說明每個數值代表甚麼。"
           ]
         }
       ],
@@ -2326,8 +2326,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.3",
           "type": "choice",
           "hint": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
+            "Subtract neighbouring labels twice. What step repeats?",
+            "把相鄰的刻度值相減兩次。每次相差多少？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2357,8 +2357,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "15. Use equal scale steps. Match each time and value.",
-            "15。刻度等距等量，標出每個時間及數值。"
+            "15. Each step adds 5, so 10 + 5 = 15.",
+            "15。每格增加 5，所以 10 + 5 = 15。"
           ]
         },
         {
@@ -2367,8 +2367,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.3",
           "type": "choice",
           "hint": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
+            "Which title tells a reader what was measured and for how long?",
+            "哪個標題說明量度了甚麼和記錄了多久？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2398,8 +2398,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "Plant height over six days. Use equal scale steps. Match each time and value.",
-            "六天內的植物高度。刻度等距等量，標出每個時間及數值。"
+            "Plant height over six days. A useful title names both the measurement and the time span.",
+            "六天內的植物高度。好標題會指出量度的項目和記錄的時段。"
           ]
         },
         {
@@ -2408,8 +2408,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.3",
           "type": "choice",
           "hint": [
-            "Use equal scale steps. Match each time and value.",
-            "刻度等距等量，標出每個時間及數值。"
+            "Check every gap by subtraction, including the last one.",
+            "逐一用減法核對相鄰刻度的差，別漏掉最後一格。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2439,8 +2439,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "0, 2, 4, 6. Use equal scale steps. Match each time and value.",
-            "0、2、4、6。刻度等距等量，標出每個時間及數值。"
+            "0, 2, 4, 6. All three differences are 2, so equal spaces mean equal amounts.",
+            "0、2、4、6。三個差都是 2，所以相同的距離代表相同的增幅。"
           ]
         }
       ],
@@ -2761,8 +2761,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.3",
           "type": "decimal",
           "hint": [
-            "Find 0 min. Trace upwards without moving left or right. Which readings line up here?",
-            "找第0分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
+            "Find 0 min in the original table. Which height should that row give the dot?",
+            "在原表找出第 0 分鐘的記錄。該點應標在甚麼高度？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2865,8 +2865,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.3",
           "type": "choice",
           "hint": [
-            "Join each series in time order. Check every point against the table.",
-            "每組數據依時間連線，逐點與表格核對。"
+            "Start at the earliest reading and find the next time on the axis.",
+            "從最早的讀數開始，在橫軸找下一個時刻。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2896,8 +2896,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "In time order. Join each series in time order. Check every point against the table.",
-            "依時間次序。每組數據依時間連線，逐點與表格核對。"
+            "In time order. Joining by height instead would rearrange the observations.",
+            "依時間次序。若按高低連線，記錄的時間先後次序便可能被打亂。"
           ]
         }
       ],
@@ -3012,8 +3012,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.3",
           "type": "choice",
           "hint": [
-            "Join each series in time order. Check every point against the table.",
-            "每組數據依時間連線，逐點與表格核對。"
+            "Check the key. Would both ends of your segment have the same label?",
+            "先看圖例。線段兩端的點是否屬於同一組？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3043,8 +3043,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "Join each series separately. Join each series in time order. Check every point against the table.",
-            "每組獨立連接。每組數據依時間連線，逐點與表格核對。"
+            "Join each series separately. A link from A to B would mix two different sets of readings.",
+            "每組獨立連接。把 A 組的點連到 B 組會混淆兩組讀數。"
           ]
         },
         {
@@ -3053,8 +3053,8 @@ window.MathQuizP6LineGraphsData={
           "objective": "6D2.3",
           "type": "choice",
           "hint": [
-            "Join each series in time order. Check every point against the table.",
-            "每組數據依時間連線，逐點與表格核對。"
+            "How is an empty box different from a measured value of zero?",
+            "空白的一格和實際量得零有甚麼分別？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3084,8 +3084,8 @@ window.MathQuizP6LineGraphsData={
             ]
           ],
           "feedback": [
-            "No: recover or mark the missing value. Join each series in time order. Check every point against the table.",
-            "不應，找回或註明缺數。每組數據依時間連線，逐點與表格核對。"
+            "No: recover or mark the missing value. Zero is a measurement. A blank means the reading is unknown.",
+            "不應，找回或註明缺數。零是量度結果。空白表示讀數未知。"
           ]
         }
       ],
@@ -3712,8 +3712,8 @@ window.MathQuizP6LineGraphsData={
       "objective": "6D2.1",
       "type": "choice",
       "hint": [
-        "Put time in order. Join neighbouring observations.",
-        "時間依次排列，連接相鄰的觀測點。"
+        "Which investigation repeats the same measurement at different times?",
+        "哪項探究在不同時刻重複量度同一項目？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3743,8 +3743,8 @@ window.MathQuizP6LineGraphsData={
         ]
       ],
       "feedback": [
-        "Water temperature each minute. Put time in order. Join neighbouring observations.",
-        "水溫每分鐘的變化。時間依次排列，連接相鄰的觀測點。"
+        "Water temperature each minute. A reading every minute lets you follow the temperature as time passes.",
+        "水溫每分鐘的變化。每分鐘記錄一次水溫，便可看出水溫隨時間的變化。"
       ]
     },
     {
@@ -3753,8 +3753,8 @@ window.MathQuizP6LineGraphsData={
       "objective": "6D2.1",
       "type": "choice",
       "hint": [
-        "Put time in order. Join neighbouring observations.",
-        "時間依次排列，連接相鄰的觀測點。"
+        "Was a reading actually taken at 10 o’clock?",
+        "10 時有沒有實際量度的記錄？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3784,8 +3784,8 @@ window.MathQuizP6LineGraphsData={
         ]
       ],
       "feedback": [
-        "The two recorded endpoint values. Put time in order. Join neighbouring observations.",
-        "兩端點記錄的數值。時間依次排列，連接相鄰的觀測點。"
+        "The two recorded endpoint values. The line between the two dots cannot confirm the exact reading at 10.",
+        "兩端點記錄的數值。兩點之間的線段不能證實 10 時的準確讀數。"
       ]
     },
     {
@@ -3794,8 +3794,8 @@ window.MathQuizP6LineGraphsData={
       "objective": "6D2.2",
       "type": "decimal",
       "hint": [
-        "Read the axes and units before the points.",
-        "先看坐標軸及單位，再讀數據點。"
+        "Read both temperatures. Subtract the reading at 2 min from the one at 1 min.",
+        "先讀出兩個溫度。用第 1 分鐘的讀數減去第 2 分鐘的讀數。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3863,8 +3863,8 @@ window.MathQuizP6LineGraphsData={
       "objective": "6D2.2",
       "type": "decimal",
       "hint": [
-        "Find 0 min. Trace upwards without moving left or right. Which readings line up here?",
-        "找第0分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
+        "Go up from 0 min to the dot, then left to the °C scale. Check how much one interval means.",
+        "由第 0 分鐘向上找到該點，再向左看溫度刻度。先看清楚每格代表多少度。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -3931,8 +3931,8 @@ window.MathQuizP6LineGraphsData={
       "objective": "6D2.2",
       "type": "decimal",
       "hint": [
-        "Find 3 min. Trace upwards without moving left or right. Which readings line up here?",
-        "找第3分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
+        "At 3 min, read A and B on the same vertical line. Subtract the lower reading from the higher one.",
+        "在第 3 分鐘沿同一條垂直線讀出 A 和 B 的溫度。用較高的溫度減去較低的溫度。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4010,8 +4010,8 @@ window.MathQuizP6LineGraphsData={
       "objective": "6D2.2",
       "type": "choice",
       "hint": [
-        "Find 0 min. Trace upwards without moving left or right. Which readings line up here?",
-        "找第0分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
+        "Compare only the two dots above 0 min. Use the key to identify each one.",
+        "只比較第 0 分鐘上方的兩點。按圖例辨認各點所屬的組別。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4101,8 +4101,8 @@ window.MathQuizP6LineGraphsData={
       "objective": "6D2.3",
       "type": "choice",
       "hint": [
-        "Use equal scale steps. Match each time and value.",
-        "刻度等距等量，標出每個時間及數值。"
+        "Compare the jumps from 0 to 2.5 and from 2.5 to 5.",
+        "比較由 0 到 2.5 和由 2.5 到 5 的增幅。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4132,8 +4132,8 @@ window.MathQuizP6LineGraphsData={
         ]
       ],
       "feedback": [
-        "7.5. Use equal scale steps. Match each time and value.",
-        "7.5。刻度等距等量，標出每個時間及數值。"
+        "7.5. Each step adds 2.5, so 5 + 2.5 = 7.5.",
+        "7.5。每格增加 2.5，所以 5 + 2.5 = 7.5。"
       ]
     },
     {
@@ -4142,8 +4142,8 @@ window.MathQuizP6LineGraphsData={
       "objective": "6D2.3",
       "type": "choice",
       "hint": [
-        "Use equal scale steps. Match each time and value.",
-        "刻度等距等量，標出每個時間及數值。"
+        "Compare 3 − 1 with 7 − 3. Should the gaps look alike?",
+        "比較 3 − 1 和 7 − 3。兩段距離應該一樣嗎？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4173,8 +4173,8 @@ window.MathQuizP6LineGraphsData={
         ]
       ],
       "feedback": [
-        "The different time intervals. Use equal scale steps. Match each time and value.",
-        "不同時間間距。刻度等距等量，標出每個時間及數值。"
+        "The different time intervals. The gaps are 2 days and 4 days. The second space must be twice as wide.",
+        "不同時間間距。相隔的日數分別是 2 天和 4 天，第二段距離應是第一段的兩倍。"
       ]
     },
     {
@@ -4183,8 +4183,8 @@ window.MathQuizP6LineGraphsData={
       "objective": "6D2.3",
       "type": "decimal",
       "hint": [
-        "Find 3 min. Trace upwards without moving left or right. Which readings line up here?",
-        "找第3分鐘，沿直線向上看，不要左右移動。哪些讀數對準這個時刻？"
+        "Find 3 min in the original table. Which height should that row give the dot?",
+        "在原表找出第 3 分鐘的記錄。該點應標在甚麼高度？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4287,8 +4287,8 @@ window.MathQuizP6LineGraphsData={
       "objective": "6D2.3",
       "type": "choice",
       "hint": [
-        "Join each series in time order. Check every point against the table.",
-        "每組數據依時間連線，逐點與表格核對。"
+        "For each dot, check both its position along the bottom and its height.",
+        "逐點核對橫軸上的位置和點的高度。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -4318,8 +4318,8 @@ window.MathQuizP6LineGraphsData={
         ]
       ],
       "feedback": [
-        "Every plotted time-value pair with the source. Join each series in time order. Check every point against the table.",
-        "每個時間及數值與原始數據。每組數據依時間連線，逐點與表格核對。"
+        "Every plotted time-value pair with the source. A correct height at the wrong time still gives a wrong point.",
+        "每個時間及數值與原始數據。即使高度正確，時間錯了，點的位置仍然不對。"
       ]
     }
   ]
