@@ -26,8 +26,8 @@
         {
           "type": "choice",
           "prompt": [
-            "x is the number of marbles in a box. What does x represent?",
-            "x代表盒內彈珠的數目。x代表甚麼？"
+            "A box holds x marbles. What does x represent?",
+            "盒內有 x 粒彈珠。x 代表甚麼？"
           ],
           "options": [
             [
@@ -54,12 +54,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The letter represents a number, not the object. Its value is not given yet.",
-            "字母代表數目，不是物件；這裏尚未知道它的數值。"
+            "With 5 marbles you would write x = 5. With 9 you would write x = 9. The box stays the same but the marble count can change.",
+            "有5粒彈珠時，寫 x = 5。有9粒時，寫 x = 9。盒子沒變，x 代表的彈珠數目卻可以改變。"
           ],
           "hint": [
-            "Read what the letter represents.",
-            "先看字母代表甚麼。"
+            "Imagine counting aloud as you take the marbles out. What would you record?",
+            "想像逐粒取出彈珠，一邊取一邊數。你會記下甚麼？"
           ],
           "id": "p5-letternumber-together-1",
           "lesson": "p5-letternumber",
@@ -73,12 +73,12 @@
           ],
           "answer": "8",
           "feedback": [
-            "x represents a number. Here that number is 8.",
-            "x代表一個數，這裏是8。"
+            "The bag holds x counters. Putting 8 in place of x gives 8 counters. You can check by counting two groups of 4.",
+            "袋中有 x 粒珠。把8代入 x，便是8粒珠。分成兩組，每組4粒，4 + 4 = 8。"
           ],
           "hint": [
-            "Replace the letter with the given number.",
-            "用指定的數代替字母。"
+            "Read “x counters” again, putting the given number in place of x.",
+            "再讀一次「x 粒珠」，把 x 換成已知的數。"
           ],
           "meaning": [
             "x",
@@ -93,8 +93,8 @@
         {
           "type": "choice",
           "prompt": [
-            "n is the number of pencils in a box. What does n represent?",
-            "n代表盒內鉛筆的數目。n代表甚麼？"
+            "A box holds n pencils. What does n represent?",
+            "盒內有 n 枝鉛筆。n 代表甚麼？"
           ],
           "options": [
             [
@@ -121,12 +121,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The letter represents a number, not the object. Its value is not given yet.",
-            "字母代表數目，不是物件；這裏尚未知道它的數值。"
+            "With 3 pencils, n = 3. Add a pencil and n becomes 4. There is still just one box, so n counts pencils.",
+            "原有3枝鉛筆，n = 3。再放入一枝，n 便變成4。盒子仍只有一個，所以 n 代表鉛筆的數目。"
           ],
           "hint": [
-            "Read what the letter represents.",
-            "先看字母代表甚麼。"
+            "Picture one box with several pencils. Which number changes if you add a pencil?",
+            "想像盒內有幾枝鉛筆。多放入一枝，哪個數目會改變？"
           ],
           "id": "p5-letternumber-easy-1",
           "lesson": "p5-letternumber",
@@ -140,12 +140,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "n represents a number. Here that number is 0.",
-            "n代表一個數，這裏是0。"
+            "Replace n with 0. The bag is empty, so it holds 0 counters. The bag itself does not count as a counter.",
+            "把0代入 n。袋子是空的，裏面有0粒珠。袋子本身不算一粒珠。"
           ],
           "hint": [
-            "Replace the letter with the given number.",
-            "用指定的數代替字母。"
+            "Can a bag still exist when there is nothing inside? Count only its contents.",
+            "袋子空了，袋子還在嗎？只數袋內的珠。"
           ],
           "meaning": [
             "n",
@@ -163,12 +163,12 @@
           ],
           "answer": "6",
           "feedback": [
-            "k represents a number. Here that number is 6.",
-            "k代表一個數，這裏是6。"
+            "Here k = 6, so the bag holds 6 counters. Picture 3 pairs and check that 2 + 2 + 2 = 6.",
+            "這裏 k = 6，所以袋中有6粒珠。想像把珠排成3對，2 + 2 + 2 = 6。"
           ],
           "hint": [
-            "Replace the letter with the given number.",
-            "用指定的數代替字母。"
+            "Say “the bag holds k counters” with a number where you hear k.",
+            "讀出「袋中有 k 粒珠」，讀到 k 時換上題目給的數。"
           ],
           "meaning": [
             "k",
@@ -183,8 +183,8 @@
         {
           "type": "choice",
           "prompt": [
-            "k is the number of cards in a box. What does k represent?",
-            "k代表盒內卡片的數目。k代表甚麼？"
+            "A box holds k cards. One more card goes in. What does k represent before the extra card goes in?",
+            "盒內原有 k 張卡片，再放入一張。放入前，k 代表甚麼？"
           ],
           "options": [
             [
@@ -211,12 +211,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The letter represents a number, not the object. Its value is not given yet.",
-            "字母代表數目，不是物件；這裏尚未知道它的數值。"
+            "If there were 5 cards at first, k would be 5. After adding one there would be k + 1 cards. So k counts the original cards.",
+            "假設原有5張卡片，k 就是5。加入一張後才有 k + 1 張，所以 k 代表原有的卡片數目。"
           ],
           "hint": [
-            "Read what the letter represents.",
-            "先看字母代表甚麼。"
+            "Draw the original box first. Keep the extra card outside for now.",
+            "先畫出原來的盒子，暫時把多出的一張卡片放在盒外。"
           ],
           "id": "p5-letternumber-normal-1",
           "lesson": "p5-letternumber",
@@ -225,17 +225,17 @@
         {
           "type": "number",
           "prompt": [
-            "x is the number of counters in a bag. If x is 12, how many counters are in the bag?",
-            "x代表袋中珠子的數目。若x是12，袋中有多少粒珠？"
+            "Two bags each hold x counters. If x = 12, how many counters are in just one bag?",
+            "兩袋各有 x 粒珠。若 x = 12，其中一袋有多少粒珠？"
           ],
           "answer": "12",
           "feedback": [
-            "x represents a number. Here that number is 12.",
-            "x代表一個數，這裏是12。"
+            "Each bag holds x counters. Substitute 12 for x to get 12 counters in one bag. Adding 12 + 12 would count both bags.",
+            "每袋有 x 粒珠。把12代入 x，得一袋有12粒。計算12 + 12 才是求兩袋的總數。"
           ],
           "hint": [
-            "Replace the letter with the given number.",
-            "用指定的數代替字母。"
+            "Underline “each”. Are you counting one bag or combining both?",
+            "圈出「各」字。要數一袋，還是合計兩袋？"
           ],
           "meaning": [
             "x",
@@ -269,12 +269,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A new problem can give the letter a different value. Within one problem, keep the same stated meaning.",
-            "新題目的字母可有不同數值；同一題要保持指定的意思。"
+            "Yes. In one problem x may count 4 books. In another it may count 7 balls. Each problem gives x its own meaning.",
+            "可以。第一題的 x 可代表4本書的數目，另一題的 x 可代表7個球的數目。每題都可重新定義 x。"
           ],
           "hint": [
-            "Read what the letter represents.",
-            "先看字母代表甚麼。"
+            "Look for the words that tell you where one problem ends and a new one begins.",
+            "找出哪些字眼表示這是兩道獨立的題目。"
           ],
           "id": "p5-letternumber-normal-3",
           "lesson": "p5-letternumber",
@@ -306,12 +306,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "Each bag has the same stated count n.",
-            "每袋都有相同的指定數目n。"
+            "Yes. Both labels read n. If n = 5, each bag has 5 counters. Two different counts, such as 5 and 6, could not both equal this n.",
+            "相同。兩袋都標上 n。若 n = 5，每袋都有5粒珠。5和6兩個不同的數不可能同時等於這個 n。"
           ],
           "hint": [
-            "Read what the letter represents.",
-            "先看字母代表甚麼。"
+            "Try replacing n with 5 wherever it appears in this problem. Compare the two labels.",
+            "試把這題中每個 n 都換成5，再比較兩袋的標記。"
           ],
           "id": "p5-letternumber-difficult-1",
           "lesson": "p5-letternumber",
@@ -320,17 +320,17 @@
         {
           "type": "number",
           "prompt": [
-            "k is the number of counters in a bag. If k is 23, how many counters are in the bag?",
-            "k代表袋中珠子的數目。若k是23，袋中有多少粒珠？"
+            "Two bags each hold k counters. Together they hold 46. How many counters are in one bag?",
+            "兩袋各有 k 粒珠，合共有46粒。一袋有多少粒珠？"
           ],
           "answer": "23",
           "feedback": [
-            "k represents a number. Here that number is 23.",
-            "k代表一個數，這裏是23。"
+            "The two bags give k + k = 46. Half of 40 is 20 and half of 6 is 3. Each bag has 20 + 3 = 23 counters. Check 23 + 23 = 46.",
+            "兩袋合共 k + k = 46。40的一半是20，6的一半是3。每袋有20 + 3 = 23粒珠。驗算 23 + 23 = 46。"
           ],
           "hint": [
-            "Replace the letter with the given number.",
-            "用指定的數代替字母。"
+            "Sketch two equal parts under a total of 46. Split the tens and the ones equally.",
+            "畫兩個相等的部分，合共46粒。把整十的部分和餘下的個位數分別平分。"
           ],
           "meaning": [
             "k",
@@ -343,8 +343,8 @@
         {
           "type": "choice",
           "prompt": [
-            "n is the number of shells in a box. What does n represent?",
-            "n代表盒內貝殼的數目。n代表甚麼？"
+            "An empty box is filled with n shells. The shells are then shared equally among 3 pupils. What does n represent?",
+            "把 n 枚貝殼放入空盒，再平均分給3名同學。n 代表甚麼？"
           ],
           "options": [
             [
@@ -371,12 +371,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The letter represents a number, not the object. Its value is not given yet.",
-            "字母代表數目，不是物件；這裏尚未知道它的數值。"
+            "For example, if n = 12, the box starts with 12 shells and each pupil gets 4. The original shell count is n. Each share is n ÷ 3.",
+            "例如 n = 12，盒內原有12枚貝殼，每人分得4枚。n 代表貝殼的總數，每人分得 n ÷ 3 枚。"
           ],
           "hint": [
-            "Read what the letter represents.",
-            "先看字母代表甚麼。"
+            "Think about what goes into the box before anyone takes a share.",
+            "想想還沒分給同學前，盒內放了甚麼。"
           ],
           "id": "p5-letternumber-difficult-3",
           "lesson": "p5-letternumber",
@@ -1298,12 +1298,12 @@
       ],
       "answer": "0",
       "feedback": [
-        "Each k is the button count in one box. Add the same count twice to get the total.",
-        "每個k代表一盒鈕扣的數目，把相同數目加兩次便得總數。"
+        "If each box holds 6 buttons, the total is 6 + 6 = 12. Compare this with k + k. Each k counts the buttons in one box.",
+        "假設每盒有6顆鈕扣，合共有6 + 6 = 12顆。對照 k + k，每個 k 都代表一盒鈕扣的數目。"
       ],
       "hint": [
-        "Each term stands for one of the equal groups.",
-        "每一項表示其中一組的數目。"
+        "Draw two boxes and write k + k below them. Match each part of the sum to the drawing.",
+        "畫兩個盒子，在下面寫 k + k。把算式的每一項連到圖中相應的位置。"
       ],
       "id": "p5-lcheck-1",
       "lesson": "p5-letternumber",
@@ -1312,17 +1312,17 @@
     {
       "type": "number",
       "prompt": [
-        "n is the number of counters in a bag. If n is 17, how many counters are in the bag?",
-        "n代表袋中珠子的數目。若n是17，袋中有多少粒珠？"
+        "A bag holds n counters. After adding 3 counters there are 20. How many were in the bag at the start?",
+        "袋中原有 n 粒珠，加入3粒後有20粒。袋中原有多少粒珠？"
       ],
       "answer": "17",
       "feedback": [
-        "n represents a number. Here that number is 17.",
-        "n代表一個數，這裏是17。"
+        "The starting count satisfies n + 3 = 20. Take away the extra 3 to get n = 20 − 3 = 17 counters. Check 17 + 3 = 20.",
+        "原有的數目符合 n + 3 = 20。取走後加的3粒，得 n = 20 − 3 = 17。原有17粒珠。驗算 17 + 3 = 20。"
       ],
       "hint": [
-        "Replace the letter with the given number.",
-        "用指定的數代替字母。"
+        "Start with the final count. Undo the step that added 3.",
+        "由最後的數目開始，倒過來想怎樣還原加入3粒之前的情況。"
       ],
       "meaning": [
         "n",
