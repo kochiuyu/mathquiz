@@ -15,6 +15,11 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
   const next=data=>ids.findIndex(id=>data?.stops?.[id]?.lit!==true)
   let source='nightPlaces'
   const lanterns=()=>title()+' · '+count(peek())+'/6'
+  function supperHint(data){
+    const guests=window.VillageParty?.valid(data?.table)?data.table.count:0
+    if(guests===10)return T('Flags earned!','已獲得彩旗！')
+    return guests?T('Feast · '+guests+'/10 seated','晚宴 · '+guests+'/10 已入座'):T('Join the feast','參加晚宴')
+  }
   function fresh(old){
     const seed=1+Math.floor(Math.random()*2e9)
     return {seed,stops:{},...(Array.isArray(old?.patterns)?{patterns:old.patterns.slice(0,6)}:{}),...(old?.table&&window.VillageParty?.valid(old.table)?{table:old.table}:{}),best:old?6:0,round:old?Math.min(9999,old.round+1):1}
@@ -260,7 +265,7 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
     })
     choose(initial)
     if(all){
-      const ending=button(T('Join the feast','參加晚宴')+' ›',()=>feast(data),sheet)
+      const ending=button((data.table?.count===10?T('Visit the feast','重訪晚宴'):supperHint(data))+' ›',()=>feast(data),sheet)
       ending.id='nightFeast'
       menu.before(ending)
     }else if(data.best===6){
@@ -279,7 +284,10 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
     const picture=el('div',card);picture.className='nightStage'
     paintStage(picture,data)
     el('strong',card,T('Six lights, one village!','六盞花燈，照亮村莊！'))
-    el('p',card,T('You helped '+nameOf(buddy)+' get everyone to the table. The lanterns are yours to keep.','你幫'+nameOf(buddy)+'和朋友們準備好晚宴。六盞花燈都會保留下來。'))
+    const seated=window.VillageParty?.valid(data.table)?data.table.count:0
+    el('p',card,seated===10?
+      T('Everyone has a seat! Look for flags beside your six lanterns.','大家都入座了！找找六盞花燈旁的彩旗吧。'):
+      T('Help '+nameOf(buddy)+' match each guest to a seat and win flags for the village.','幫'+nameOf(buddy)+'為賓客找座位，贏取村莊彩旗。'))
     const row=el('div',card);row.className='nightKeeps'
     for(let i=0;i<6;i++){
       const tile=window.VillageLamps?button('',()=>VillageLamps.open(i,'feast'),row):el('div',row)
@@ -291,7 +299,8 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
     window.VillageParty?.invite(card,data,'feast')
     const ok=button(T('Walk in the village','回到村莊散步'),()=>{dlg.close();paint()},card)
     ok.id='nightLeave'
-    ok.focus({preventScroll:true})
+    if(seated===10||!$('#partyInvite'))ok.focus({preventScroll:true})
+    else $('#partyInvite').focus({preventScroll:true})
     const next=button(T('New set · keep my lights','新一輪 · 保留花燈'),()=>{
       if(!card.isConnected||peek()!==data||count(data)!==6||stale)return
       book11().night157=fresh(data)
@@ -385,7 +394,7 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
     })
     const body=el('span',b)
     el('strong',body,title())
-    el('small',body,(i<0?T('Join the feast','參加晚宴'):T('Next · ','下一站 · ')+where(i)))
+    el('small',body,(i<0?supperHint(data):T('Next · ','下一站 · ')+where(i)))
     const progress=el('span',b,n+'/6 ›')
     progress.ariaHidden='true'
     b.ariaLabel=lanterns()+' · '+body.lastChild.textContent

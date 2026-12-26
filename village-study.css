@@ -59,3 +59,29 @@ dialog.walkPuzzle #studyLink:focus-visible{outline:3px solid #0a4a8a;outline-off
  dialog.walkPuzzle.puzzleDone #done{margin-top:6px}
  dialog.walkPuzzle.puzzleDone button#studyLink{min-height:51px;padding:4px 6px;margin:8px 0 0}
 }
+/* The way back stays above the notice, even on a sideways phone. */
+#trip #lessonHost[inert]{visibility:hidden}
+#trip #lessonNotice{
+ display:grid;flex:1;min-height:0;overflow:auto;padding:10px;align-items:center;
+ justify-items:center;background:linear-gradient(#d9f4ed,#fff4cb);color:#20453c
+}
+#trip #lessonNotice:not([hidden])+#lessonHost{height:0;flex:0;visibility:hidden}
+#lessonNotice section{
+ width:min(100%,355px);border:2px solid #785334;border-radius:24px;padding:16px 14px;
+ text-align:center;background:#fffaf0;box-shadow:0 4px #81593847;box-sizing:border-box
+}
+#lessonNotice canvas{display:block;width:130px;height:72px;margin:0 auto 12px}
+#lessonNotice strong{display:block;font-size:20px;line-height:1.22}
+#lessonNotice p{font-size:16px;font-weight:600;line-height:1.4;margin:8px 0}
+#lessonNotice #lessonRetry{
+ display:block;min-height:48px;width:min(100%,260px);margin:14px auto 0;
+ padding:7px 14px;font:inherit;font-size:17px;font-weight:800;
+ color:#fff;background:#076350;border:2px solid #094837;border-radius:14px;box-shadow:0 3px #063c33
+}
+#lessonRetry:focus-visible{outline:3px solid #154d94;outline-offset:2px}
+@media (max-height:410px){
+ #lessonNotice section{padding:10px 16px;width:min(100%,500px)}
+ #lessonNotice canvas{width:86px;height:auto;margin:0 auto 5px}
+ #lessonNotice #lessonRetry{margin:7px auto 0}
+ #lessonNotice p{margin:4px 0;font-size:15px}
+}

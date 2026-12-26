@@ -48,7 +48,13 @@ window.VillageStudy=window.VillageLamps&&(()=>{
     const complete=finished(j)
     const btn=button('',()=>{
       if(!dlg.open||!btn.isConnected||activeJob||j.year!==year)return
-      if(!navigator.onLine){btn.hidden=true;return}
+      if(navigator.onLine===false){
+        btn.querySelector('strong').textContent=T('Practice needs internet','練習需要網絡')
+        btn.querySelector('small').textContent=T('Reconnect and tap again.','請連接網絡後再按一次。')
+        btn.ariaLabel=btn.innerText
+        btn.setAttribute('aria-live','polite')
+        return
+      }
       const target={index,night,year}
       // Leave the player's current long-term school quest intact.
       openMission(j,'easy',target)
@@ -107,5 +113,96 @@ window.VillageStudy=window.VillageLamps&&(()=>{
     b.focus({preventScroll:true})
     b.scrollIntoView({block:'nearest',behavior:'instant'})
   }
-  return {match,earned,back,badge,mark,offer,enter,resume}
+  // School practice uses the network. Keep the solved puzzle intact even
+  // when an embedded lesson fails to open. Never reload a lesson in progress.
+  let cleanup=null
+  function endLoad(){
+    if(cleanup)cleanup()
+  }
+  function startLoad(job){
+    endLoad()
+    if(offline||!job)return
+    let timer,confirm,slow,watch
+    const box=el('div',trip)
+    box.id='lessonNotice'
+    frameHost.before(box)
+    box.hidden=true
+    const card=el('section',box)
+    const cover=el('div',card)
+    cover.ariaHidden='true'
+    art(cover,130,72,()=>{
+      oval(64,61,55,7,'#3e654d24')
+      for(let side of [-1,1]){
+        g.save();g.translate(65,0);g.scale(side,1)
+        path('M0 20 Q16 10 51 19 L56 58 Q26 52 0 64Z','#137669','#22483f',2)
+        path('M0 15 Q17 4 46 13 L51 52 Q25 45 0 59Z','#fff2cd','#7b582f',2)
+        for(let k=0;k<3;k++)line(10,24+k*9,37,21+k*9,'#a57841',2.5)
+        g.restore()
+      }
+      line(65,15,65,58,'#82522f',2)
+      path('M75 10H85V41L80 36L75 42Z','#e65b42','#802d28',1.4)
+    })
+    const words=el('div',card)
+    words.setAttribute('role','status')
+    const title=el('strong',words),note=el('p',words)
+    const retry=button(T('Try again','再試一次'),()=>{
+      if(activeJob!==job||!box.isConnected||retry.hidden)return
+      if(usable()){endLoad();return}
+      $('#returnMap').focus()
+      begin()
+      frameHost.src=lessonUrl(job.j,job.stage)
+    },card)
+    retry.id='lessonRetry'
+    function usable(){
+      try{
+        const doc=frameHost.contentDocument,main=doc?.querySelector('main#learn-app,main[id^="p"][id$="-app"]')
+        return !!main&&!!main.querySelector('button,input,select,textarea,[role="button"],a[href]')
+      }catch{return false}
+    }
+    function explain(failed){
+      if(activeJob!==job||!box.isConnected)return
+      if(usable()){endLoad();return}
+      box.hidden=false
+      title.textContent=failed?T('The lesson didn’t open.','未能開啟課堂。'):T('Opening your lesson…','正在開啟課堂⋯')
+      retry.hidden=!failed
+      note.textContent=failed?
+        (job.trail?T('Your puzzle is solved. Check your connection, or go back to the puzzle.','你已解開謎題。請檢查網絡連線，或返回謎題。'):
+                   T('Check your connection or go back to the village.','請檢查網絡連線，或返回村莊。')):
+        T('You can go back at any time.','你可以隨時返回。')
+      frameHost.inert=true
+    }
+    function begin(){
+      clearTimeout(timer);clearTimeout(confirm);clearTimeout(slow)
+      watch?.disconnect()
+      box.hidden=true;retry.hidden=true;frameHost.inert=true
+      timer=setTimeout(()=>explain(false),430)
+      slow=setTimeout(()=>explain(true),9000)
+    }
+    function arrived(){
+      if(activeJob!==job)return
+      if(usable()){endLoad();return}
+      // A failed request can also send a load event. Allow late startup scripts to finish.
+      clearTimeout(timer);clearTimeout(confirm)
+      const body=frameHost.contentDocument?.body
+      watch?.disconnect()
+      if(body){
+        watch=new MutationObserver(()=>{if(usable())endLoad()})
+        watch.observe(body,{childList:true,subtree:true})
+      }
+      confirm=setTimeout(()=>explain(true),400)
+    }
+    cleanup=()=>{
+      clearTimeout(timer);clearTimeout(confirm);clearTimeout(slow)
+      watch?.disconnect()
+      frameHost.removeEventListener('load',arrived)
+      frameHost.inert=false
+      const hadFocus=box.contains(document.activeElement)
+      box.remove()
+      cleanup=null
+      if(hadFocus&&!trip.hidden)$('#returnMap').focus()
+    }
+    frameHost.addEventListener('load',arrived)
+    begin()
+  }
+  return {match,earned,back,badge,mark,offer,enter,resume,startLoad,endLoad}
 })()
