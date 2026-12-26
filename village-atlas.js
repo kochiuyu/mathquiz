@@ -24,6 +24,13 @@ window.VillageAtlas=window.VillageCraft&&window.VillageMap&&(()=>{
     return {...site,text:site.cue[+zh]}
   }
   function distance(s){return hyp(s.door[0]-P.x,s.door[1]-P.y)}
+  let entrances
+  function door(){
+    if(target||route.length||trail12)return null
+    if(!entrances)entrances=groups.flat().map(destination).filter(s=>s.stop==null).map(s=>[s.id,...s.door])
+    for(const [id,x,y] of entrances)if((P.x-x)**2+(P.y-y)**2<=46*46)return id
+    return null
+  }
   function nearest(){
     return groups.flat().map(destination).sort((a,b)=>distance(a)-distance(b))[0].id
   }
@@ -301,5 +308,5 @@ window.VillageAtlas=window.VillageCraft&&window.VillageMap&&(()=>{
     })
     zone(z,id);dlg.scrollTop=0
   }
-  return {destination,groups,show,link,aim,walk,enter,clear,follow,customHUD,tapGoal,caption,drawSpot}
+  return {destination,groups,show,link,aim,walk,enter,clear,follow,customHUD,tapGoal,caption,drawSpot,door}
 })()

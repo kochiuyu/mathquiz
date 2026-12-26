@@ -171,3 +171,53 @@ dialog #world .journey44.simple77 #explore44 small{display:block}
 .trailUI #joy[data-pace=full] #knob{box-shadow:0 0 0 3px #ffef92,0 4px 8px #19373277}
 .trailUI #knob:before,.trailUI #knob:after{content:"";position:absolute;top:46%;left:26%;width:48%;height:8%;border-radius:5px;background:#6d471ba8}
 .trailUI #knob:after{transform:rotate(90deg)}
+/* Field guide and arrival actions */
+.trailUI #home{white-space:nowrap}
+.trailUI>header #home,.trailUI dialog #close[data-dest=home]{color:#563b31;background:#fff7e7;border-color:#8a6a4e;font-weight:750}
+.trailUI dialog #close[data-dest=map]{background:#effaf3;color:#125441;border-color:#6aa68b}
+.trailUI:not(.island12) #action[data-context=door],.trailUI:not(.island12) #action[data-context=arrived]{
+ background:linear-gradient(#22796c,#115849);color:#fff;border-color:#fff1b2
+}
+.trailUI:not(.island12) #action[data-context=door]{
+ display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+ font-size:14px;max-width:min(146px,44vw);padding:7px 11px;min-height:52px
+}
+.trailUI #action[data-context=door] small{font-size:12px;line-height:1.1;color:#fff4be;margin:0}
+#world.rain11 .walkGuide{display:grid;text-align:left;gap:9px;max-width:470px;margin:0 auto;clear:both;line-height:1.34;color:#193c35}
+#world.rain11 .walkGuide>#tryWalk{
+ width:100%;display:grid;grid-template-columns:minmax(0,1fr);overflow:hidden;
+ border-radius:16px;box-shadow:0 2px 0 #47916e55;background:#13594d;color:white;
+ border:1px solid #13594d;margin:0;padding:0;text-align:center;
+}
+#world .walkGuide #tryWalk canvas,#world .walkGuide details canvas{width:100%;border:none;max-width:100%;height:auto;border-radius:0;margin:0;display:block}
+#world .walkGuide #tryWalk span{padding:6px 9px;line-height:1.2;font-size:16px;font-weight:850}
+#world .walkGuide p{margin:0;font-size:15px;font-weight:650;line-height:1.36}
+#world .walkGuide #guideCue{font-weight:780;color:#155446;text-align:center;padding:0 3px}
+#world .guideLessons{padding:10px 11px;display:grid;gap:10px;background:#fffef6;border:1px solid #d5c193;border-radius:16px}
+#world .guideLessons>div{display:grid;grid-template-columns:42px minmax(0,1fr);gap:9px;align-items:center}
+#world .guideLessons>div>canvas{width:100%;height:auto;border:none;margin:0;border-radius:0}
+#world .guideLessons b,#world .guideLessons span{display:block}
+#world .guideLessons b{color:#724424;font-size:15px;font-weight:840}
+#world .guideLessons span{font-weight:630;font-size:14px}
+#world .guideActions{display:grid;align-content:stretch;gap:7px;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+#world .guideActions button{margin:0;padding:7px 8px;min-height:47px;line-height:1.2;border:2px solid #634d29;border-radius:13px;font-weight:820;font-size:15px}
+#world .guideActions #guideWalk{background:#ffdc74;color:#503216}
+#world .guideActions #guideMap{background:#fffef5;color:#1d5147}
+#world .walkGuide summary{cursor:pointer;min-height:44px;padding:10px 8px;text-align:center;color:#264b65;font-size:15px;line-height:1.25}
+#world .walkGuide details[open]{background:#f0f7df;border-radius:14px;padding:0 7px 6px}
+#world .walkGuide details[open] canvas{background:transparent;max-width:360px;margin:auto}
+@media(max-width:360px),(max-height:650px){
+ #world.rain11 .walkGuide{gap:6px}
+ #world .guideLessons{gap:7px;padding:7px}
+ #world .guideLessons>div{grid-template-columns:35px minmax(0,1fr);gap:7px}
+ #world .guideActions button,#world .guideLessons span{font-size:13px}
+ #world .guideLessons b,#world .walkGuide p,#world .walkGuide #tryWalk span{font-size:14px}
+}
+@media(min-width:550px) and (max-height:520px){
+ #world.rain11 .walkGuide{max-width:780px;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:start;column-gap:10px}
+ #world .walkGuide #tryWalk{grid-column:1;grid-row:1}
+ #world .walkGuide #guideCue{grid-column:1;grid-row:2}
+ #world .walkGuide .guideLessons{grid-column:2;grid-row:1}
+ #world .walkGuide .guideActions{grid-column:2;grid-row:2}
+ #world .walkGuide details{grid-column:1/-1}
+}

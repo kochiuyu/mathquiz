@@ -1,0 +1,140 @@
+
+// A short rehearsal inside Help. It never changes the real walk, score, outfit or answer.
+window.VillageGuide=window.VillageAtlas&&(()=>{
+  'use strict'
+  function title(home){
+    const exit=$('#close')
+    if(home){
+      exit.textContent=T('Exit ↗','離開 ↗')
+      exit.ariaLabel=T('Exit Adventure to MathQuiz','離開探險，返回 MathQuiz')
+      exit.title=exit.ariaLabel
+    }else if(!active63&&!trail12){
+      exit.textContent=T('‹ Walk','‹ 散步')
+      exit.ariaLabel=T('Back to walking in the village','返回村莊散步')
+      exit.title=''
+    }else exit.title=''
+  }
+  function menu(){
+    const exit=$('#home')
+    exit.textContent=T('Exit ↗','離開 ↗')
+    exit.ariaLabel=T('Exit Adventure to MathQuiz','離開探險，返回 MathQuiz')
+    exit.title=exit.ariaLabel
+    const nav=$('#rain11')
+    nav.textContent='‹ '+T('Menu','選單')
+    nav.ariaLabel=T('Village menu','村莊選單')
+    $('#help').ariaLabel=T('How to play · try walking','玩法 · 試試散步')
+  }
+  function scene(i,j){
+    // The marks on the rehearsal path fill in one by one.
+    const ink='#583723'
+    g.clearRect(0,0,336,120)
+    rect(0,0,336,120,0,grad(0,120,'#77c8d8','#dbf6ed','#b9e576'))
+    oval(68,33,16,16,'#fff6ba')
+    for(let [x,y,k] of [[19,19,1],[119,25,.7],[206,17,.85]])at(x,y,k,()=>{
+      oval(-8,0,14,6,'#fffef0');oval(0,-3,10,9,'#fffef0');oval(11,0,10,6,'#fffef0')
+    })
+    oval(6,95,152,56,grad(36,52,'#69af8a','#82c272'))
+    oval(281,85,179,49,'#58ad78')
+    oval(168,130,338,76,grad(50,74,'#d5ef87','#80c45c'))
+    for(let [x,y,s,t] of [[-1,63,.55,0],[17,66,.44,1],[189,66,.43,0],[205,68,.32,1],[329,63,.51,0]])
+      at(x,y,s,()=>tree(t))
+    const road='M-15 124Q17 84 70 94T152 92Q180 80 211 83L283 90'
+    for(const [width,c] of [[34,'#8daf46'],[31,'#d49d5d'],[28,'#ffdd91'],[22,'#fceab1']])path(road,null,c,width)
+    if(i===2){
+      at(246,72,.61,()=>tree(0));at(315,73,.6,()=>tree(1))
+      at(282,82,.5,window.VillageCraft?.appleStand||stall)
+    }else at(281,81,.335,()=>front56(i===0?3:1))
+    for(let x of [14,23,30,101,113,127,216,227,316,326])flower(x,x%2?x%3+112:x%3+72,.65)
+    for(let s=1;s<8;s++){
+      const x=46+s*29,y=95-Math.sin((s-3)*.7)*6
+      oval(x,y+1,6,5,'#76451365')
+      oval(x,y,5.5,4.2,j>=s/7?'#156552':'#fffada','#7c522f',1.2)
+    }
+    const x=42+203*j,y=96-9*j+Math.sin(j*6.28)*4
+    oval(x,y,29,7,'#39503161')
+    at(x,y,.76,()=>bear(j===1||j===0?0:2,j*22,0<j&&j<1?1:0,1+j*.9,j===1,buddy))
+    const tilt=0<j&&j<1?Math.sin(j*12)*2:0
+    at(282,88+tilt,1,()=>{
+      oval(0,1,22,21,'#62391650')
+      oval(0,0,22,21,j===1?'#166958':'#fffaf0','#89542f',2)
+      if(j===1)path('M-10 0L-2 9L11 -8',null,'#fff9db',5)
+      else at(0,0,.9,window.VillageTrail.icons.honey)
+    })
+  }
+  function open(){
+    const id=goal>=0?goal:0,name=places[id].name[+zh]
+    const key=['honey','school','apple'][id]
+    head11(T('How to play','玩法'))
+    const sheet=el('section');sheet.className='walkGuide'
+    const demo=button('',animate,sheet);demo.id='tryWalk'
+    const preview=art(demo,336,120,()=>VillageTrail.preserveSeed(()=>scene(id,0)))
+    const label=el('span',demo,T('Tap to try a walk','按這裏試試散步')+' ›')
+    const status=el('p',sheet,T('Follow the dots. At the door, tap Play.','沿着圓點走。到達門口後，按「挑戰」。'))
+    status.id='guideCue';status.setAttribute('aria-live','polite')
+    demo.setAttribute('aria-describedby','guideCue')
+    let running=false
+    function motion(j){
+      const old=g;g=preview.getContext('2d')
+      g.save()
+      try{VillageTrail.preserveSeed(()=>scene(id,j))}
+      finally{g.restore();g=old}
+    }
+    function animate(){
+      if(running)return
+      const t=performance.now()
+      running=true
+      label.textContent=T('Walking to ','前往')+name+'…'
+      function step(now){
+        if(!dlg.open||!demo.isConnected)return
+        const j=lively()?clamp((now-t)/1160,0,1):1
+        motion(j)
+        if(j<1){requestAnimationFrame(step);return}
+        running=false
+        label.textContent=T('Watch again','再看一次')+' ↻'
+        status.textContent=T('You reached ','到達')+name+T('! Solve a puzzle to earn a jar.','！解開謎題，收集一瓶蜂蜜。')
+      }
+      step(t)
+    }
+    const instructions=el('div',sheet)
+    instructions.className='guideLessons'
+    const row=(heading,text,illustration)=>{
+      const item=el('div',instructions)
+      art(item,48,48,()=>at(24,24,1,illustration))
+      const words=el('div',item)
+      el('b',words,heading)
+      el('span',words,text)
+    }
+    row(T('Choose a path','選擇小徑'),T('Tap the ground or drag the stick. Push further to go faster.','點地面或拖動搖桿。推得越遠，走得越快。'),()=>{
+      oval(0,1,21,21,'#c7e6d0','#205849',1.6)
+      for(let j=0;j<8;j++)at(0,0,1,()=>{g.rotate(j*pi/4);line(0,-15,0,-18,'#347464',2.3)})
+      oval(6,-4,11,11,grad(-14,18,'#fffbc5','#f4ac31'),'#70452c',1.8)
+      line(1,-4,11,-4,'#724723',2);line(6,-9,6,1,'#724723',2)
+    })
+    row(T('Find three jars','集齊三瓶蜂蜜'),T('One puzzle at each stop opens the picnic. Play now skips the walk.','每站解開一道謎題，就可去野餐。「立即挑戰」可跳過步行。'),()=>at(0,1,1.18,VillageTrail.icons.honey))
+    const actions=el('div',sheet);actions.className='guideActions'
+    const start=button(goal<0?T('Picnic time','去野餐'):T('Walk to ','步行到')+name,()=>{
+      if(goal<0)return openCard(-2)
+      VillageAtlas.walk(key)
+    },actions)
+    start.id='guideWalk'
+    const map=button(T('Village map','村莊地圖'),()=>VillageAtlas.show(key),actions);map.id='guideMap'
+    const keys=el('details',sheet)
+    el('summary',keys,T('Keys and directions','按鍵和方向'))
+    keys.ontoggle=()=>{
+      if(!keys.open||keys.querySelector('canvas'))return
+      el('p',keys,T('Arrows or WASD move. Hold Shift to run. Space or Enter uses the action button.','用方向鍵或 WASD 移動。按住 Shift 跑步。按空白鍵或 Enter 使用行動按鈕。'))
+      art(keys,336,170,()=>{
+        const arrows=['↓','↘','→','↗','↑','↖','←','↙']
+        for(let i=0;i<8;i++){
+          const x=42+i%4*84,y=62+Math.floor(i/4)*84
+          at(x,y,.61,()=>bear(i,1,0,1,false))
+          g.fillStyle='#195746';g.font='900 20px system-ui';g.textAlign='center';g.fillText(arrows[i],x,y+17)
+        }
+      })
+    }
+    menu()
+    if(dlg.open)demo.focus({preventScroll:true})
+    dlg.scrollTop=0
+  }
+  return {open,title,menu}
+})()

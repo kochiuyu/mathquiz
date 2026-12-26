@@ -40,13 +40,15 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
     if(aim?.arrived)return ['arrived',aim.id]
     const stop=nearby(),friend=friendNear()
     if(stop>=0&&!won.has(stop))return ['play',stop]
+    const door=window.VillageAtlas?.door?.()
+    if(door)return ['door',door]
     if(friend>=0)return ['talk',friend]
     if(stop>=0)return ['review',stop]
     return ['run',-1]
   }
   function act(){
     const [mode,i]=context()
-    if(mode==='arrived')return VillageAtlas.enter(i)
+    if(mode==='arrived'||mode==='door')return VillageAtlas.enter(i)
     if(mode==='talk')return meet(i)
     if(mode==='run'){fast=!fast;ui();return}
     openCard(i)
@@ -77,6 +79,11 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
       const cmd=mode==='play'?T('Play','挑戰'):T('Review','重溫')
       btn.textContent=places[i].icon+' '+cmd
       btn.ariaLabel=cmd+' · '+places[i].name[+zh]
+    }else if(mode==='door'){
+      const s=VillageAtlas.destination(i)
+      btn.textContent=T('Enter','進入')+' ›'
+      el('small',btn,s.name[+zh])
+      btn.ariaLabel=T('Enter ','進入')+s.name[+zh]
     }else if(mode==='talk'){
       btn.textContent=T('Talk to ','找')+nameOf(i)
     }else{
@@ -84,6 +91,7 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
       btn.setAttribute('aria-pressed',String(fast))
     }
     window.VillageAtlas?.customHUD()
+    window.VillageGuide?.menu()
   }
   function pick(x,y){
     // Hit the visible buddy, not an invisible box reaching several lines above its head.

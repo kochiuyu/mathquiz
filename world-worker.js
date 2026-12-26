@@ -1,12 +1,12 @@
-const name19='mq-world-153a'
-const files19=['adventure.html','village-trail.css?v=trail153','village-trail.js?v=trail153','village-map.js?v=trail153','village-craft.js?v=trail153','village-atlas.js?v=trail153','village-atlas.css?v=trail153','village-rooms.js?v=trail153','village-rooms.css?v=trail153','village-works.js?v=trail153','village-walk.js?v=trail153','shared-progress.js?v=bear512-r1','learner-catalog.js?v=p6-statistics-r1','learner-graphics.js?v=classroom1','buddy-rewards-data.js?v=bear512-r1','buddy-rewards-store.js?v=bear512-r1','scratch-paper.css?v=lab18','scratch-paper.js?v=lab18','world.webmanifest','world192.svg','world512.svg']
+const name19='mq-world-154a'
+const files19=['adventure.html','village-trail.css?v=trail154','village-trail.js?v=trail154','village-map.js?v=trail154','village-craft.js?v=trail154','village-atlas.js?v=trail154','village-atlas.css?v=trail154','village-rooms.js?v=trail154','village-rooms.css?v=trail154','village-works.js?v=trail154','village-walk.js?v=trail154','village-guide.js?v=trail154','shared-progress.js?v=bear512-r1','learner-catalog.js?v=p6-statistics-r1','learner-graphics.js?v=classroom1','buddy-rewards-data.js?v=bear512-r1','buddy-rewards-store.js?v=bear512-r1','scratch-paper.css?v=lab18','scratch-paper.js?v=lab18','world.webmanifest','world192.svg','world512.svg']
 const urls19=files19.map(x=>new URL(x,self.registration.scope).href)
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(name19)
  try{await cache.addAll(urls19.map(u=>new Request(u,{cache:'reload'})))}catch(e){await caches.delete(name19);throw e}
  await self.skipWaiting()
 })()))
-self.addEventListener('activate',event=>event.waitUntil((async()=>{await self.clients.claim();await caches.delete('mq-world-152a')})()))
+self.addEventListener('activate',event=>event.waitUntil((async()=>{await self.clients.claim();await caches.delete('mq-world-153a')})()))
 self.addEventListener('fetch',event=>{
  const req=event.request
  if(req.method!=='GET')return
