@@ -148,8 +148,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Which display keeps the readings in time order and shows longer waits with wider gaps?",
+            "哪種圖能依次顯示讀數，並用較闊的間距表示較長的時間？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -437,8 +437,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Which display keeps the readings in time order and shows longer waits with wider gaps?",
+            "哪種圖能依次顯示讀數，並用較闊的間距表示較長的時間？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -726,8 +726,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Subtract the last two times. Use the horizontal scale to turn minutes into centimetres.",
+            "把最後兩次記錄的時間相減，再按橫軸的比例把分鐘換算成厘米。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1015,8 +1015,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Work out the three time gaps. Which gaps should be equally wide?",
+            "先算出三段相隔的時間。哪些間距應該一樣闊？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1229,8 +1229,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Compare how easily you can read each temperature and follow its changes over time.",
+            "比較兩種圖表，哪種方便讀出各次溫度？哪種方便看出溫度的變化？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1515,8 +1515,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Compare how easily you can read each temperature and follow its changes over time.",
+            "比較兩種圖表，哪種方便讀出各次溫度？哪種方便看出溫度的變化？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1801,8 +1801,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Start at minute 5 on the horizontal axis. Trace up to the point, then across to the temperature scale.",
+            "從橫軸的第5分鐘向上找到該點，再水平移到縱軸讀出溫度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2087,8 +2087,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Cover the middle two points. Which changes can you no longer see?",
+            "遮住中間兩點。現在看不到哪些變化？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2209,8 +2209,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Read the temperatures at minutes 0 and 8. Subtract the starting temperature from the final one.",
+            "讀出第0和第8分鐘的溫度，用最後的溫度減去開始時的溫度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2344,8 +2344,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Pick the same minute on both graphs. Compare the temperature labels at the two points.",
+            "在兩幅圖選同一分鐘，按各自的刻度讀出溫度，再比較。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2500,8 +2500,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Read the temperatures at minutes 0 and 8. Subtract the starting temperature from the final one.",
+            "讀出第0和第8分鐘的溫度，用最後的溫度減去開始時的溫度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2635,8 +2635,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Pick the same minute on both graphs. Compare the temperature labels at the two points.",
+            "在兩幅圖選同一分鐘，按各自的刻度讀出溫度，再比較。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2789,8 +2789,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Read the temperatures at minutes 0 and 8. Subtract the starting temperature from the final one.",
+            "讀出第0和第8分鐘的溫度，用最後的溫度減去開始時的溫度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2926,8 +2926,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Subtract two neighbouring labels on each vertical axis. How many degrees does one interval represent?",
+            "分別把兩幅圖縱軸上相鄰兩個刻度的數值相減。每格代表多少度？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3080,8 +3080,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Read the heights at minutes 2 and 5. For a fall, subtract the later temperature from the earlier one.",
+            "讀出第2和第5分鐘的溫度。求下降幅度時，用較早的溫度減去較後的溫度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3234,8 +3234,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Divide the temperature rise by the number of degrees per grid interval on the second graph.",
+            "先求溫度上升了多少度，再除以第二幅圖每格代表的度數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3390,8 +3390,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "For each graph, calculate the change in degrees from start to finish. Compare those two changes.",
+            "按兩幅圖各自的刻度，分別算出溫度由開始到最後的變化，再比較。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -3544,8 +3544,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Follow the bottom grid line to the vertical axis. What number is printed there?",
+            "沿最下面的橫線移到縱軸。那裏標示甚麼數值？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -3698,8 +3698,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "For each rising section, divide the rise in degrees by the elapsed minutes. Compare the rates.",
+            "每段上升的度數除以該段所用的分鐘數，再比較每分鐘的平均升幅。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -4997,8 +4997,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Check each claim against a recorded point. Which claims need information beyond the graph?",
+            "逐一核對各說法和圖上的記錄。哪些說法需要圖以外的資料？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -5283,8 +5283,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Check each claim against a recorded point. Which claims need information beyond the graph?",
+            "逐一核對各說法和圖上的記錄。哪些說法需要圖以外的資料？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -5569,8 +5569,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Read from left to right. Find two neighbouring points where the second is lower, then read both times.",
+            "從左到右找出後一點較低的兩個相鄰點，再讀出兩個時間。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -5855,8 +5855,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+            "Compare the readings at minutes 5 and 8. What evidence would you need to explain the cause?",
+            "比較第5和第8分鐘的讀數。要解釋變化的原因，還需要甚麼證據？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -6327,8 +6327,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartscales",
       "objective": "6D4.2",
       "hint": [
-        "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-        "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+        "Pick the same minute on both graphs. Compare the temperature labels at the two points.",
+        "在兩幅圖選同一分鐘，按各自的刻度讀出溫度，再比較。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -6481,8 +6481,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartscales",
       "objective": "6D4.2",
       "hint": [
-        "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
-        "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
+        "Read the temperatures at minutes 0 and 8. Subtract the starting temperature from the final one.",
+        "讀出第0和第8分鐘的溫度，用最後的溫度減去開始時的溫度。"
       ],
       "requiredReason": true,
       "reasonLabel": [
