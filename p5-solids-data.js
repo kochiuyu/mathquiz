@@ -47,12 +47,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A cut parallel to the base keeps the base shape.",
-            "與底面平行的切面，形狀與底面相同。"
+            "The base is a triangle. The sides stay the same distance apart. A parallel slice fits exactly over the base.",
+            "底面是三角形。兩邊的距離不變，把平行於底面的切面移到底面，兩者剛好重合。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Follow each edge of the base up its side face. How many sides do you trace on the slice?",
+            "沿底面每條棱的側面向上看，切面有多少條邊？"
           ],
           "rule": "sectionShape",
           "requiredReason": false,
@@ -97,12 +97,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "Prisms and cylinders keep the base size; pyramids and cones narrow towards the tip.",
-            "柱體和圓柱體保持底面大小，錐體和圓錐體向頂部收窄。"
+            "The base is a circle. The sides stay the same distance apart. A parallel slice fits exactly over the base.",
+            "底面是圓形。兩邊的距離不變，把平行於底面的切面移到底面，兩者剛好重合。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Follow the sides of the cylinder up from its base. Does the gap between them change?",
+            "由底面沿兩旁向上看，兩邊的距離有沒有改變？"
           ],
           "rule": "sectionSize",
           "requiredReason": false,
@@ -149,12 +149,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "Prisms and cylinders keep the base size; pyramids and cones narrow towards the tip.",
-            "柱體和圓柱體保持底面大小，錐體和圓錐體向頂部收窄。"
+            "The base is a square. The sides stay the same distance apart. A parallel slice fits exactly over the base.",
+            "底面是正方形。兩邊的距離不變，把平行於底面的切面移到底面，兩者剛好重合。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Follow the sides of the prism up from its base. Does the gap between them change?",
+            "由底面沿兩旁向上看，兩邊的距離有沒有改變？"
           ],
           "rule": "sectionSize",
           "requiredReason": false,
@@ -192,12 +192,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A cut parallel to the base keeps the base shape.",
-            "與底面平行的切面，形狀與底面相同。"
+            "The base is a pentagon. The sides stay the same distance apart. A parallel slice fits exactly over the base.",
+            "底面是五邊形。兩邊的距離不變，把平行於底面的切面移到底面，兩者剛好重合。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Follow each edge of the base up its side face. How many sides do you trace on the slice?",
+            "沿底面每條棱的側面向上看，切面有多少條邊？"
           ],
           "rule": "sectionShape",
           "requiredReason": false,
@@ -235,12 +235,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A cut parallel to the base keeps the base shape.",
-            "與底面平行的切面，形狀與底面相同。"
+            "The base is a circle. The sides stay the same distance apart. A parallel slice fits exactly over the base.",
+            "底面是圓形。兩邊的距離不變，把平行於底面的切面移到底面，兩者剛好重合。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Look straight at the cut face. Would its outline have corners?",
+            "正對切面看，輪廓有角嗎？"
           ],
           "rule": "sectionShape",
           "requiredReason": false,
@@ -273,8 +273,8 @@
           ],
           "answer": "6",
           "hint": [
-            "Trace the outline of the base and compare it with the cut.",
-            "沿底面描邊，再與切面比較。"
+            "Trace the six base edges. Follow each side face up to the slice.",
+            "沿底面的六條棱走一圈，再沿每個側面向上找到切面。"
           ],
           "feedback": [
             "The cut follows the hexagonal base, so it has six sides.",
@@ -299,8 +299,8 @@
           ],
           "answer": "15",
           "hint": [
-            "Trace the outline of the base and compare it with the cut.",
-            "沿底面描邊，再與切面比較。"
+            "Trace one lap around the triangular slice. Which three lengths do you need?",
+            "沿三角形切面走一圈。要把哪三段長度相加？"
           ],
           "feedback": [
             "The three lengths stay the same. Add 5 + 5 + 5 = 15 cm.",
@@ -325,8 +325,8 @@
           ],
           "answer": "4",
           "hint": [
-            "Trace the outline of the base and compare it with the cut.",
-            "沿底面描邊，再與切面比較。"
+            "Mark the centre of the circular slice. Which part of the 8 cm span is a radius?",
+            "標出圓形切面的圓心。8厘米的直徑中，哪一段是半徑？"
           ],
           "feedback": [
             "The diameter stays 8 cm. The radius is half of 8 cm.",
@@ -353,8 +353,8 @@
           ],
           "answer": "4",
           "hint": [
-            "Trace the outline of the base and compare it with the cut.",
-            "沿底面描邊，再與切面比較。"
+            "Pull the pieces apart after one cut. Which surfaces were hidden before? Now imagine the second cut.",
+            "切一刀後把兩件分開，哪些面原來看不見？再想像切第二刀。"
           ],
           "feedback": [
             "Each cut exposes a pentagon on each side. Two cuts give four new faces. Exclude the original ends.",
@@ -383,8 +383,8 @@
           ],
           "answer": "25",
           "hint": [
-            "Trace the outline of the base and compare it with the cut.",
-            "沿底面描邊，再與切面比較。"
+            "Imagine sliding the cut down to halfway. Do the side faces slope inwards as you move it?",
+            "想像把圖中的切面移到高度一半處。移動時，側面會向內收窄嗎？"
           ],
           "feedback": [
             "Only the height halves. The section still measures 5 cm by 5 cm, so its area is 25 cm².",
@@ -413,8 +413,8 @@
           ],
           "answer": "0",
           "hint": [
-            "Trace the outline of the base and compare it with the cut.",
-            "沿底面描邊，再與切面比較。"
+            "Imagine a second slice below the one shown. Compare the widths through the two centres.",
+            "想像在圖示切面下方再切一刀。比較兩個切面通過圓心的闊度。"
           ],
           "feedback": [
             "Both sections match the base, so the diameters are 10 cm and 10 cm. Height makes no difference.",
@@ -470,12 +470,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A cut parallel to the base keeps the base shape.",
-            "與底面平行的切面，形狀與底面相同。"
+            "The base is a square. The sides draw closer towards the tip, so a parallel slice gives a smaller square.",
+            "底面是正方形。愈近頂點愈窄，所以平行於底面的切面是較小的正方形。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Follow each edge of the base up its side face. How many sides do you trace on the slice?",
+            "沿底面每條棱的側面向上看，切面有多少條邊？"
           ],
           "rule": "sectionShape",
           "requiredReason": false,
@@ -520,12 +520,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "Prisms and cylinders keep the base size; pyramids and cones narrow towards the tip.",
-            "柱體和圓柱體保持底面大小，錐體和圓錐體向頂部收窄。"
+            "The base is a circle. The sides draw closer towards the tip, so a parallel slice gives a smaller circle.",
+            "底面是圓形。愈近頂點愈窄，所以平行於底面的切面是較小的圓形。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Follow the sides of the cone up from its base. Does the gap between them change?",
+            "由底面沿兩旁向上看，兩邊的距離有沒有改變？"
           ],
           "rule": "sectionSize",
           "requiredReason": false,
@@ -572,12 +572,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "Prisms and cylinders keep the base size; pyramids and cones narrow towards the tip.",
-            "柱體和圓柱體保持底面大小，錐體和圓錐體向頂部收窄。"
+            "The base is a triangle. The sides draw closer towards the tip, so a parallel slice gives a smaller triangle.",
+            "底面是三角形。愈近頂點愈窄，所以平行於底面的切面是較小的三角形。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Follow the sides of the pyramid up from its base. Does the gap between them change?",
+            "由底面沿兩旁向上看，兩邊的距離有沒有改變？"
           ],
           "rule": "sectionSize",
           "requiredReason": false,
@@ -615,12 +615,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A cut parallel to the base keeps the base shape.",
-            "與底面平行的切面，形狀與底面相同。"
+            "The base is a circle. The sides draw closer towards the tip, so a parallel slice gives a smaller circle.",
+            "底面是圓形。愈近頂點愈窄，所以平行於底面的切面是較小的圓形。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Look straight at the cut face. Would its outline have corners?",
+            "正對切面看，輪廓有角嗎？"
           ],
           "rule": "sectionShape",
           "requiredReason": false,
@@ -658,12 +658,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A cut parallel to the base keeps the base shape.",
-            "與底面平行的切面，形狀與底面相同。"
+            "The base is a pentagon. The sides draw closer towards the tip, so a parallel slice gives a smaller pentagon.",
+            "底面是五邊形。愈近頂點愈窄，所以平行於底面的切面是較小的五邊形。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Follow each edge of the base up its side face. How many sides do you trace on the slice?",
+            "沿底面每條棱的側面向上看，切面有多少條邊？"
           ],
           "rule": "sectionShape",
           "requiredReason": false,
@@ -710,12 +710,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "Prisms and cylinders keep the base size; pyramids and cones narrow towards the tip.",
-            "柱體和圓柱體保持底面大小，錐體和圓錐體向頂部收窄。"
+            "The base is a square. The sides draw closer towards the tip, so a parallel slice gives a smaller square.",
+            "底面是正方形。愈近頂點愈窄，所以平行於底面的切面是較小的正方形。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Follow the sides of the pyramid up from its base. Does the gap between them change?",
+            "由底面沿兩旁向上看，兩邊的距離有沒有改變？"
           ],
           "rule": "sectionSize",
           "requiredReason": false,
@@ -760,12 +760,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "Prisms and cylinders keep the base size; pyramids and cones narrow towards the tip.",
-            "柱體和圓柱體保持底面大小，錐體和圓錐體向頂部收窄。"
+            "The base is a circle. The sides draw closer towards the tip, so a parallel slice gives a smaller circle.",
+            "底面是圓形。愈近頂點愈窄，所以平行於底面的切面是較小的圓形。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Follow the sides of the cone up from its base. Does the gap between them change?",
+            "由底面沿兩旁向上看，兩邊的距離有沒有改變？"
           ],
           "rule": "sectionSize",
           "requiredReason": false,
@@ -810,12 +810,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "Prisms and cylinders keep the base size; pyramids and cones narrow towards the tip.",
-            "柱體和圓柱體保持底面大小，錐體和圓錐體向頂部收窄。"
+            "The base is a hexagon. The sides draw closer towards the tip, so a parallel slice gives a smaller hexagon.",
+            "底面是六邊形。愈近頂點愈窄，所以平行於底面的切面是較小的六邊形。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Follow the sides of the pyramid up from its base. Does the gap between them change?",
+            "由底面沿兩旁向上看，兩邊的距離有沒有改變？"
           ],
           "rule": "sectionSize",
           "requiredReason": false,
@@ -862,12 +862,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "Prisms and cylinders keep the base size; pyramids and cones narrow towards the tip.",
-            "柱體和圓柱體保持底面大小，錐體和圓錐體向頂部收窄。"
+            "The base is a triangle. The sides draw closer towards the tip, so a parallel slice gives a smaller triangle.",
+            "底面是三角形。愈近頂點愈窄，所以平行於底面的切面是較小的三角形。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Follow the sides of the pyramid up from its base. Does the gap between them change?",
+            "由底面沿兩旁向上看，兩邊的距離有沒有改變？"
           ],
           "rule": "sectionSize",
           "requiredReason": true,
@@ -912,12 +912,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "Prisms and cylinders keep the base size; pyramids and cones narrow towards the tip.",
-            "柱體和圓柱體保持底面大小，錐體和圓錐體向頂部收窄。"
+            "The base is a circle. The sides draw closer towards the tip, so a parallel slice gives a smaller circle.",
+            "底面是圓形。愈近頂點愈窄，所以平行於底面的切面是較小的圓形。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Follow the sides of the cone up from its base. Does the gap between them change?",
+            "由底面沿兩旁向上看，兩邊的距離有沒有改變？"
           ],
           "rule": "sectionSize",
           "requiredReason": true,
@@ -962,12 +962,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "Prisms and cylinders keep the base size; pyramids and cones narrow towards the tip.",
-            "柱體和圓柱體保持底面大小，錐體和圓錐體向頂部收窄。"
+            "The base is a pentagon. The sides draw closer towards the tip, so a parallel slice gives a smaller pentagon.",
+            "底面是五邊形。愈近頂點愈窄，所以平行於底面的切面是較小的五邊形。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Follow the sides of the pyramid up from its base. Does the gap between them change?",
+            "由底面沿兩旁向上看，兩邊的距離有沒有改變？"
           ],
           "rule": "sectionSize",
           "requiredReason": true,
@@ -1016,12 +1016,12 @@
           },
           "rule": "vertices",
           "feedback": [
-            "The count or length is 6. Include the hidden parts.",
-            "數目或長度是6，也要包括看不見的部分。"
+            "The base has 3 corners. The other base has 3 more, so 3 + 3 = 6 vertices.",
+            "底面有3個頂點。另一個底面也有3個，共3 + 3 = 6個頂點。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Mark each corner on the lower base once. What is directly above that base?",
+            "逐一標記下底面的頂點。底面上方還有哪些頂點？"
           ],
           "requiredReason": false,
           "id": "p5-verticesedges-together-1",
@@ -1043,12 +1043,12 @@
           },
           "rule": "edges",
           "feedback": [
-            "The count or length is 8. Include the hidden parts.",
-            "數目或長度是8，也要包括看不見的部分。"
+            "There are 4 base edges and 4 edges rising from the corners. They meet at one tip, so there is no top rim. Total: 4 + 4 = 8 edges.",
+            "底面有4條棱，從底面頂點向上的有4條。向上的棱交於一點，頂部沒有另一圈，共4 + 4 = 8條棱。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Trace the lower rim first. Then count the edges leading upwards, including dashed ones. Is there another rim?",
+            "先沿下底面數一圈，再數向上的棱，包括虛線。上方還有一圈嗎？"
           ],
           "requiredReason": false,
           "id": "p5-verticesedges-together-2",
@@ -1072,12 +1072,12 @@
           },
           "rule": "vertices",
           "feedback": [
-            "The count or length is 8. Include the hidden parts.",
-            "數目或長度是8，也要包括看不見的部分。"
+            "The base has 4 corners. The other base has 4 more, so 4 + 4 = 8 vertices.",
+            "底面有4個頂點。另一個底面也有4個，共4 + 4 = 8個頂點。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Mark each corner on the lower base once. What is directly above that base?",
+            "逐一標記下底面的頂點。底面上方還有哪些頂點？"
           ],
           "requiredReason": false,
           "id": "p5-verticesedges-easy-1",
@@ -1099,12 +1099,12 @@
           },
           "rule": "vertices",
           "feedback": [
-            "The count or length is 4. Include the hidden parts.",
-            "數目或長度是4，也要包括看不見的部分。"
+            "The base has 3 corners. All the sloping edges meet at just one tip. Count it once: 3 + 1 = 4 vertices.",
+            "底面有3個頂點。所有斜棱交於同一個頂點，只數一次，共3 + 1 = 4個頂點。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Mark each corner on the lower base once. What is directly above that base?",
+            "逐一標記下底面的頂點。底面上方還有哪些頂點？"
           ],
           "requiredReason": false,
           "id": "p5-verticesedges-easy-2",
@@ -1126,12 +1126,12 @@
           },
           "rule": "edges",
           "feedback": [
-            "The count or length is 9. Include the hidden parts.",
-            "數目或長度是9，也要包括看不見的部分。"
+            "There are 3 base edges and 3 edges rising from the corners. Add 3 at the top: 3 × 3 = 9 edges.",
+            "底面有3條棱，從底面頂點向上的有3條。上底面還有3條，共3 × 3 = 9條棱。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Trace the lower rim first. Then count the edges leading upwards, including dashed ones. Is there another rim?",
+            "先沿下底面數一圈，再數向上的棱，包括虛線。上方還有一圈嗎？"
           ],
           "requiredReason": false,
           "id": "p5-verticesedges-easy-3",
@@ -1155,12 +1155,12 @@
           },
           "rule": "edges",
           "feedback": [
-            "The count or length is 15. Include the hidden parts.",
-            "數目或長度是15，也要包括看不見的部分。"
+            "There are 5 base edges and 5 edges rising from the corners. Add 5 at the top: 3 × 5 = 15 edges.",
+            "底面有5條棱，從底面頂點向上的有5條。上底面還有5條，共3 × 5 = 15條棱。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Trace the lower rim first. Then count the edges leading upwards, including dashed ones. Is there another rim?",
+            "先沿下底面數一圈，再數向上的棱，包括虛線。上方還有一圈嗎？"
           ],
           "requiredReason": false,
           "id": "p5-verticesedges-normal-1",
@@ -1182,12 +1182,12 @@
           },
           "rule": "vertices",
           "feedback": [
-            "The count or length is 6. Include the hidden parts.",
-            "數目或長度是6，也要包括看不見的部分。"
+            "The base has 5 corners. All the sloping edges meet at just one tip. Count it once: 5 + 1 = 6 vertices.",
+            "底面有5個頂點。所有斜棱交於同一個頂點，只數一次，共5 + 1 = 6個頂點。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Mark each corner on the lower base once. What is directly above that base?",
+            "逐一標記下底面的頂點。底面上方還有哪些頂點？"
           ],
           "requiredReason": false,
           "id": "p5-verticesedges-normal-2",
@@ -1209,12 +1209,12 @@
           },
           "rule": "vertices",
           "feedback": [
-            "The count or length is 12. Include the hidden parts.",
-            "數目或長度是12，也要包括看不見的部分。"
+            "The base has 6 corners. The other base has 6 more, so 6 + 6 = 12 vertices.",
+            "底面有6個頂點。另一個底面也有6個，共6 + 6 = 12個頂點。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Mark each corner on the lower base once. What is directly above that base?",
+            "逐一標記下底面的頂點。底面上方還有哪些頂點？"
           ],
           "requiredReason": false,
           "id": "p5-verticesedges-normal-3",
@@ -1238,12 +1238,12 @@
           },
           "rule": "edges",
           "feedback": [
-            "The count or length is 12. Include the hidden parts.",
-            "數目或長度是12，也要包括看不見的部分。"
+            "There are 6 base edges and 6 edges rising from the corners. They meet at one tip, so there is no top rim. Total: 6 + 6 = 12 edges.",
+            "底面有6條棱，從底面頂點向上的有6條。向上的棱交於一點，頂部沒有另一圈，共6 + 6 = 12條棱。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Trace the lower rim first. Then count the edges leading upwards, including dashed ones. Is there another rim?",
+            "先沿下底面數一圈，再數向上的棱，包括虛線。上方還有一圈嗎？"
           ],
           "requiredReason": true,
           "id": "p5-verticesedges-difficult-1",
@@ -1265,12 +1265,12 @@
           },
           "rule": "vertices",
           "feedback": [
-            "The count or length is 10. Include the hidden parts.",
-            "數目或長度是10，也要包括看不見的部分。"
+            "The base has 5 corners. The other base has 5 more, so 5 + 5 = 10 vertices.",
+            "底面有5個頂點。另一個底面也有5個，共5 + 5 = 10個頂點。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Mark each corner on the lower base once. What is directly above that base?",
+            "逐一標記下底面的頂點。底面上方還有哪些頂點？"
           ],
           "requiredReason": true,
           "id": "p5-verticesedges-difficult-2",
@@ -1292,12 +1292,12 @@
           },
           "rule": "vertices",
           "feedback": [
-            "The count or length is 5. Include the hidden parts.",
-            "數目或長度是5，也要包括看不見的部分。"
+            "The base has 4 corners. All the sloping edges meet at just one tip. Count it once: 4 + 1 = 5 vertices.",
+            "底面有4個頂點。所有斜棱交於同一個頂點，只數一次，共4 + 1 = 5個頂點。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Mark each corner on the lower base once. What is directly above that base?",
+            "逐一標記下底面的頂點。底面上方還有哪些頂點？"
           ],
           "requiredReason": true,
           "id": "p5-verticesedges-difficult-3",
@@ -1348,12 +1348,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A cube has equal edge lengths and six equal square faces.",
-            "正方體各棱等長，有六個相同正方形面。"
+            "The lengths are 2, 2, 2 cm. All twelve rods match, so every face is a square. This is a cube.",
+            "三根幼杆分別長2、2、2厘米。十二根杆一樣長，六個面都是正方形，所以是正方體。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Compare the three rods meeting at one corner. Use their labels even if a rod looks shorter in the picture.",
+            "比較同一頂點的三根幼杆。看標示的長度，圖中較短的杆實際上未必較短。"
           ],
           "rule": "frameShape",
           "requiredReason": false,
@@ -1386,12 +1386,12 @@
           },
           "rule": "frameEqual",
           "feedback": [
-            "The count or length is 4. Include the hidden parts.",
-            "數目或長度是4，也要包括看不見的部分。"
+            "Each direction uses four rods. 1 of the three directions use 4 cm rods, so you need 1 × 4 = 4 rods.",
+            "每個方向有4根杆，三個方向中有1個方向用4厘米的杆，共需1 × 4 = 4根。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Find a 4 cm rod and trace all its parallel partners. Are any rods in another direction also 4 cm long?",
+            "找出一根4厘米的杆，再找與它平行的杆。其他方向也有4厘米的杆嗎？"
           ],
           "requiredReason": false,
           "id": "p5-buildframes-together-2",
@@ -1417,12 +1417,12 @@
           },
           "rule": "frameEqual",
           "feedback": [
-            "The count or length is 12. Include the hidden parts.",
-            "數目或長度是12，也要包括看不見的部分。"
+            "Each direction uses four rods. 3 of the three directions use 3 cm rods, so you need 3 × 4 = 12 rods.",
+            "每個方向有4根杆，三個方向中有3個方向用3厘米的杆，共需3 × 4 = 12根。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Find a 3 cm rod and trace all its parallel partners. Are any rods in another direction also 3 cm long?",
+            "找出一根3厘米的杆，再找與它平行的杆。其他方向也有3厘米的杆嗎？"
           ],
           "requiredReason": false,
           "id": "p5-buildframes-easy-1",
@@ -1453,12 +1453,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "A cube has equal edge lengths and six equal square faces.",
-            "正方體各棱等長，有六個相同正方形面。"
+            "The lengths are 5, 3, 2 cm. The lengths differ, so some faces are not squares. This is a cuboid with unequal dimensions.",
+            "三根幼杆分別長5、3、2厘米。杆長不同，部分面不是正方形，所以是長、闊、高不全相等的長方體。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Compare the three rods meeting at one corner. Use their labels even if a rod looks shorter in the picture.",
+            "比較同一頂點的三根幼杆。看標示的長度，圖中較短的杆實際上未必較短。"
           ],
           "rule": "frameShape",
           "requiredReason": false,
@@ -1491,12 +1491,12 @@
           },
           "rule": "frameLength",
           "feedback": [
-            "The count or length is 24. Include the hidden parts.",
-            "數目或長度是24，也要包括看不見的部分。"
+            "One rod in each direction gives 2 + 2 + 2 = 6 cm. Four such groups use all 12 rods: 4 × 6 = 24 cm.",
+            "每個方向各取一根，共長2 + 2 + 2 = 6厘米。12根分成4組，總長4 × 6 = 24厘米。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Group the rods by direction. How often do the lengths 2, 2, 2 cm repeat around the frame?",
+            "按方向分組。長2、2、2厘米的三根杆為一組，共有多少組？"
           ],
           "requiredReason": false,
           "id": "p5-buildframes-easy-3",
@@ -1522,12 +1522,12 @@
           },
           "rule": "frameEqual",
           "feedback": [
-            "The count or length is 4. Include the hidden parts.",
-            "數目或長度是4，也要包括看不見的部分。"
+            "Each direction uses four rods. 1 of the three directions use 6 cm rods, so you need 1 × 4 = 4 rods.",
+            "每個方向有4根杆，三個方向中有1個方向用6厘米的杆，共需1 × 4 = 4根。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Find a 6 cm rod and trace all its parallel partners. Are any rods in another direction also 6 cm long?",
+            "找出一根6厘米的杆，再找與它平行的杆。其他方向也有6厘米的杆嗎？"
           ],
           "requiredReason": false,
           "id": "p5-buildframes-normal-1",
@@ -1551,12 +1551,12 @@
           },
           "rule": "frameLength",
           "feedback": [
-            "The count or length is 48. Include the hidden parts.",
-            "數目或長度是48，也要包括看不見的部分。"
+            "One rod in each direction gives 4 + 4 + 4 = 12 cm. Four such groups use all 12 rods: 4 × 12 = 48 cm.",
+            "每個方向各取一根，共長4 + 4 + 4 = 12厘米。12根分成4組，總長4 × 12 = 48厘米。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Group the rods by direction. How often do the lengths 4, 4, 4 cm repeat around the frame?",
+            "按方向分組。長4、4、4厘米的三根杆為一組，共有多少組？"
           ],
           "requiredReason": false,
           "id": "p5-buildframes-normal-2",
@@ -1580,12 +1580,12 @@
           },
           "rule": "frameLength",
           "feedback": [
-            "The count or length is 44. Include the hidden parts.",
-            "數目或長度是44，也要包括看不見的部分。"
+            "One rod in each direction gives 5 + 4 + 2 = 11 cm. Four such groups use all 12 rods: 4 × 11 = 44 cm.",
+            "每個方向各取一根，共長5 + 4 + 2 = 11厘米。12根分成4組，總長4 × 11 = 44厘米。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Group the rods by direction. How often do the lengths 5, 4, 2 cm repeat around the frame?",
+            "按方向分組。長5、4、2厘米的三根杆為一組，共有多少組？"
           ],
           "requiredReason": false,
           "id": "p5-buildframes-normal-3",
@@ -1611,12 +1611,12 @@
           },
           "rule": "frameLength",
           "feedback": [
-            "The count or length is 48. Include the hidden parts.",
-            "數目或長度是48，也要包括看不見的部分。"
+            "One rod in each direction gives 7 + 3 + 2 = 12 cm. Four such groups use all 12 rods: 4 × 12 = 48 cm.",
+            "每個方向各取一根，共長7 + 3 + 2 = 12厘米。12根分成4組，總長4 × 12 = 48厘米。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Group the rods by direction. How often do the lengths 7, 3, 2 cm repeat around the frame?",
+            "按方向分組。長7、3、2厘米的三根杆為一組，共有多少組？"
           ],
           "requiredReason": true,
           "id": "p5-buildframes-difficult-1",
@@ -1647,12 +1647,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A cube has equal edge lengths and six equal square faces.",
-            "正方體各棱等長，有六個相同正方形面。"
+            "The lengths are 6, 6, 6 cm. All twelve rods match, so every face is a square. This is a cube.",
+            "三根幼杆分別長6、6、6厘米。十二根杆一樣長，六個面都是正方形，所以是正方體。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Compare the three rods meeting at one corner. Use their labels even if a rod looks shorter in the picture.",
+            "比較同一頂點的三根幼杆。看標示的長度，圖中較短的杆實際上未必較短。"
           ],
           "rule": "frameShape",
           "requiredReason": true,
@@ -1685,12 +1685,12 @@
           },
           "rule": "frameLength",
           "feedback": [
-            "The count or length is 64. Include the hidden parts.",
-            "數目或長度是64，也要包括看不見的部分。"
+            "One rod in each direction gives 8 + 5 + 3 = 16 cm. Four such groups use all 12 rods: 4 × 16 = 64 cm.",
+            "每個方向各取一根，共長8 + 5 + 3 = 16厘米。12根分成4組，總長4 × 16 = 64厘米。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Group the rods by direction. How often do the lengths 8, 5, 3 cm repeat around the frame?",
+            "按方向分組。長8、5、3厘米的三根杆為一組，共有多少組？"
           ],
           "requiredReason": true,
           "id": "p5-buildframes-difficult-3",
@@ -1741,12 +1741,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The faces must meet along matching edges and cover six different sides.",
-            "各面須沿相配的棱連接，覆蓋六個不同方向的面。"
+            "The four neighbours form separate walls. The last 2 × 2 face matches the central face and closes the opposite opening. All six sides are covered once.",
+            "四周的面摺起成為四面牆。最後的2 × 2面與中央的面一樣大，剛好蓋住對面的開口。六個面都沒有重疊。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Hold the central 2 × 2 face still. Lift its neighbours. Where will the remaining flap go?",
+            "固定中央的2 × 2面，摺起四周的面。剩下的一面會蓋在哪裏？"
           ],
           "rule": "net",
           "requiredReason": false,
@@ -1825,12 +1825,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The faces must meet along matching edges and cover six different sides.",
-            "各面須沿相配的棱連接，覆蓋六個不同方向的面。"
+            "The four neighbours form separate walls. The last 4 × 3 face matches the central face and closes the opposite opening. All six sides are covered once.",
+            "四周的面摺起成為四面牆。最後的4 × 3面與中央的面一樣大，剛好蓋住對面的開口。六個面都沒有重疊。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Hold the central 4 × 3 face still. Lift its neighbours. Where will the remaining flap go?",
+            "固定中央的4 × 3面，摺起四周的面。剩下的一面會蓋在哪裏？"
           ],
           "rule": "net",
           "requiredReason": false,
@@ -1911,12 +1911,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "The faces must meet along matching edges and cover six different sides.",
-            "各面須沿相配的棱連接，覆蓋六個不同方向的面。"
+            "Square five folds over square one. The strip doubles back around the walls and leaves both ends open.",
+            "第五個正方形與第一個重疊。長條繞着四面牆再摺，兩端仍然沒有封好。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Wrap the strip around four walls. Where does square five land?",
+            "把長條圍成四面牆。第五個正方形會落在哪裏？"
           ],
           "rule": "net",
           "requiredReason": false,
@@ -1995,12 +1995,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The faces must meet along matching edges and cover six different sides.",
-            "各面須沿相配的棱連接，覆蓋六個不同方向的面。"
+            "The four neighbours form separate walls. The last 3 × 3 face matches the central face and closes the opposite opening. All six sides are covered once.",
+            "四周的面摺起成為四面牆。最後的3 × 3面與中央的面一樣大，剛好蓋住對面的開口。六個面都沒有重疊。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Hold the central 3 × 3 face still. Lift its neighbours. Where will the remaining flap go?",
+            "固定中央的3 × 3面，摺起四周的面。剩下的一面會蓋在哪裏？"
           ],
           "rule": "net",
           "requiredReason": false,
@@ -2079,12 +2079,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "The faces must meet along matching edges and cover six different sides.",
-            "各面須沿相配的棱連接，覆蓋六個不同方向的面。"
+            "Only three cube faces meet at a vertex. Four squares meet inside this grid, so they cannot fold into distinct faces there.",
+            "正方體每個頂點只有三個面相交。圖中有四個正方形共用一個頂點，摺起時不能各佔不同的面。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Find a corner shared by four squares. How many faces meet at a cube vertex?",
+            "找出四個正方形共用的頂點。正方體每個頂點有多少個面相交？"
           ],
           "rule": "net",
           "requiredReason": false,
@@ -2199,8 +2199,8 @@
           ],
           "answer": "2",
           "hint": [
-            "Choose a base. Fold the neighbouring faces up in your mind.",
-            "選定一個底面，想像把相鄰的面向上摺。"
+            "Raise the four flaps touching the middle. Which face can still swing over the opening?",
+            "把緊貼中央的四個面摺起。哪個面還能翻過來蓋住開口？"
           ],
           "feedback": [
             "The two narrow faces fold up as walls. The far right face folds over the centre.",
@@ -2289,8 +2289,8 @@
           ],
           "answer": "0",
           "hint": [
-            "Choose a base. Fold the neighbouring faces up in your mind.",
-            "選定一個底面，想像把相鄰的面向上摺。"
+            "Pair opposite faces by their two measurements. Which one has no partner?",
+            "按長和闊把相對的面配對。哪個面找不到配對？"
           ],
           "feedback": [
             "A 4 × 3 × 2 cuboid needs two 4 × 3 faces. The bottom face is one centimetre too wide.",
@@ -2379,8 +2379,8 @@
           ],
           "answer": "4",
           "hint": [
-            "Choose a base. Fold the neighbouring faces up in your mind.",
-            "選定一個底面，想像把相鄰的面向上摺。"
+            "Trace the boundary of the central square. Each edge acts like a hinge.",
+            "沿中央正方形的邊走一圈，每條邊都像一道門鉸。"
           ],
           "feedback": [
             "Each of the four edges meets one neighbour. The sixth face is opposite.",
@@ -2448,8 +2448,8 @@
           ],
           "answer": "1",
           "hint": [
-            "Choose a base. Fold the neighbouring faces up in your mind.",
-            "選定一個底面，想像把相鄰的面向上摺。"
+            "Compare the left endpoints of the two edges that should meet. Measure the shift.",
+            "比較兩條應該重合的邊的左端點，量出錯開的距離。"
           ],
           "feedback": [
             "Its left edge starts 1 cm too far right. Align both ends of the shared 4 cm edge.",
@@ -2542,8 +2542,8 @@
           ],
           "answer": "2",
           "hint": [
-            "Choose a base. Fold the neighbouring faces up in your mind.",
-            "選定一個底面，想像把相鄰的面向上摺。"
+            "Keep the central face flat. Which free edge lets the lid fold over the opening?",
+            "保持中央的面平放。沿哪條空出的邊摺，才能蓋好開口？"
           ],
           "feedback": [
             "The top flap folds up as a wall. Its outer 6 cm edge can carry the lid opposite the centre.",
@@ -2636,8 +2636,8 @@
           ],
           "answer": "0",
           "hint": [
-            "Choose a base. Fold the neighbouring faces up in your mind.",
-            "選定一個底面，想像把相鄰的面向上摺。"
+            "Imagine two faces covering the same spot. How many different sides can they cover?",
+            "想像兩個面疊在同一位置。它們能蓋住多少個不同的面？"
           ],
           "feedback": [
             "The two rectangles now cover the same side. No face remains to close the opposite side.",
@@ -2710,12 +2710,12 @@
           },
           "rule": "wrapLength",
           "feedback": [
-            "The count or length is 18. Include the hidden parts.",
-            "數目或長度是18，也要包括看不見的部分。"
+            "The string and the wrapping edge both go once around the base. Both measure 18 cm. A shorter strip would leave a gap.",
+            "繩和長方形圍着底面的邊都剛好繞一圈，所以同樣長18厘米。短一點就會留下空隙。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Straighten the string without stretching it. Which rectangle edge follows its path?",
+            "把繩拉直但不要拉長。長方形哪條邊沿着繩的路線？"
           ],
           "requiredReason": false,
           "id": "p5-wrapcylinder-together-1",
@@ -2746,12 +2746,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "Use two equal circles at opposite ends. The rectangle matches the measured wrap and height.",
-            "兩個相同圓形蓋住兩端，長方形配合量得的一圈長度及高度。"
+            "The 20 cm edge wraps once and the 7 cm edge matches the height. One circle closes each end.",
+            "長方形一邊長20厘米，剛好圍一圈，另一邊長7厘米，等於柱高。兩端各有一個圓封好。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Check the 20 cm wrap and 7 cm height separately. Then follow each circle as you roll the strip.",
+            "分別核對一圈的20厘米和柱高7厘米。捲起長方形時，每個圓會到哪一端？"
           ],
           "rule": "wrapValid",
           "requiredReason": false,
@@ -2788,12 +2788,12 @@
           },
           "rule": "wrapHeight",
           "feedback": [
-            "The count or length is 5. Include the hidden parts.",
-            "數目或長度是5，也要包括看不見的部分。"
+            "The vertical seam is 5 cm long. Unrolling keeps that length, so the rectangle must be 5 cm high.",
+            "直立的接縫長5厘米。攤開後長度不變，所以長方形高5厘米。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Trace the seam straight from the bottom to the top. What happens when you unroll it?",
+            "沿接縫由底部直達頂部。攤開後，接縫的長度有改變嗎？"
           ],
           "requiredReason": false,
           "id": "p5-wrapcylinder-easy-1",
@@ -2824,12 +2824,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "Use two equal circles at opposite ends. The rectangle matches the measured wrap and height.",
-            "兩個相同圓形蓋住兩端，長方形配合量得的一圈長度及高度。"
+            "The strip is 26 cm long but one turn is 24 cm. The extra 2 cm overlaps.",
+            "長方形長26厘米，一圈只需24厘米，多出的2厘米會重疊。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Check the 24 cm wrap and 8 cm height separately. Then follow each circle as you roll the strip.",
+            "分別核對一圈的24厘米和柱高8厘米。捲起長方形時，每個圓會到哪一端？"
           ],
           "rule": "wrapValid",
           "requiredReason": false,
@@ -2870,12 +2870,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "Use two equal circles at opposite ends. The rectangle matches the measured wrap and height.",
-            "兩個相同圓形蓋住兩端，長方形配合量得的一圈長度及高度。"
+            "One circle closes only one end. The other end is left open.",
+            "一個圓只能封住一端，另一端仍然打開。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Check the 21 cm wrap and 6 cm height separately. Then follow each circle as you roll the strip.",
+            "分別核對一圈的21厘米和柱高6厘米。捲起長方形時，每個圓會到哪一端？"
           ],
           "rule": "wrapValid",
           "requiredReason": false,
@@ -2918,12 +2918,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "Use two equal circles at opposite ends. The rectangle matches the measured wrap and height.",
-            "兩個相同圓形蓋住兩端，長方形配合量得的一圈長度及高度。"
+            "The wrap length matches, but the strip is 10 cm tall. It extends 1 cm past the 9 cm cylinder.",
+            "一圈的長度合適，但長方形高10厘米，比圓柱體的高度9厘米多了1厘米。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Check the 25 cm wrap and 9 cm height separately. Then follow each circle as you roll the strip.",
+            "分別核對一圈的25厘米和柱高9厘米。捲起長方形時，每個圓會到哪一端？"
           ],
           "rule": "wrapValid",
           "requiredReason": false,
@@ -2958,12 +2958,12 @@
           },
           "rule": "wrapLength",
           "feedback": [
-            "The count or length is 30. Include the hidden parts.",
-            "數目或長度是30，也要包括看不見的部分。"
+            "The string and the wrapping edge both go once around the base. Both measure 30 cm. A shorter strip would leave a gap.",
+            "繩和長方形圍着底面的邊都剛好繞一圈，所以同樣長30厘米。短一點就會留下空隙。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Straighten the string without stretching it. Which rectangle edge follows its path?",
+            "把繩拉直但不要拉長。長方形哪條邊沿着繩的路線？"
           ],
           "requiredReason": false,
           "id": "p5-wrapcylinder-normal-2",
@@ -2994,12 +2994,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "Use two equal circles at opposite ends. The rectangle matches the measured wrap and height.",
-            "兩個相同圓形蓋住兩端，長方形配合量得的一圈長度及高度。"
+            "Both circles are on the same edge. They fold onto the same end and leave the other end open.",
+            "兩個圓接在同一條邊上，摺起時都蓋在同一端，另一端沒有蓋好。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Check the 22 cm wrap and 7 cm height separately. Then follow each circle as you roll the strip.",
+            "分別核對一圈的22厘米和柱高7厘米。捲起長方形時，每個圓會到哪一端？"
           ],
           "rule": "wrapValid",
           "requiredReason": false,
@@ -3042,12 +3042,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "Use two equal circles at opposite ends. The rectangle matches the measured wrap and height.",
-            "兩個相同圓形蓋住兩端，長方形配合量得的一圈長度及高度。"
+            "The 28 cm edge wraps once and the 9 cm edge matches the height. One circle closes each end.",
+            "長方形一邊長28厘米，剛好圍一圈，另一邊長9厘米，等於柱高。兩端各有一個圓封好。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Check the 28 cm wrap and 9 cm height separately. Then follow each circle as you roll the strip.",
+            "分別核對一圈的28厘米和柱高9厘米。捲起長方形時，每個圓會到哪一端？"
           ],
           "rule": "wrapValid",
           "requiredReason": true,
@@ -3082,12 +3082,12 @@
           },
           "rule": "wrapHeight",
           "feedback": [
-            "The count or length is 8. Include the hidden parts.",
-            "數目或長度是8，也要包括看不見的部分。"
+            "The vertical seam is 8 cm long. Unrolling keeps that length, so the rectangle must be 8 cm high.",
+            "直立的接縫長8厘米。攤開後長度不變，所以長方形高8厘米。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Trace the seam straight from the bottom to the top. What happens when you unroll it?",
+            "沿接縫由底部直達頂部。攤開後，接縫的長度有改變嗎？"
           ],
           "requiredReason": true,
           "id": "p5-wrapcylinder-difficult-2",
@@ -3118,12 +3118,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "Use two equal circles at opposite ends. The rectangle matches the measured wrap and height.",
-            "兩個相同圓形蓋住兩端，長方形配合量得的一圈長度及高度。"
+            "The strip is 34 cm long but one turn is 32 cm. The extra 2 cm overlaps.",
+            "長方形長34厘米，一圈只需32厘米，多出的2厘米會重疊。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Check the 32 cm wrap and 10 cm height separately. Then follow each circle as you roll the strip.",
+            "分別核對一圈的32厘米和柱高10厘米。捲起長方形時，每個圓會到哪一端？"
           ],
           "rule": "wrapValid",
           "requiredReason": true,
@@ -3174,12 +3174,12 @@
           },
           "rule": "sphereRadius",
           "feedback": [
-            "The count or length is 4. Include the hidden parts.",
-            "數目或長度是4，也要包括看不見的部分。"
+            "Every point on this sphere is 4 cm from its centre. Both segments are radii, so the second also measures 4 cm.",
+            "球面上每點到球心的距離都是4厘米。兩條線段都是半徑，所以另一條也長4厘米。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Imagine turning a stick about the centre with its other end touching the surface. Must it stretch?",
+            "想像把一根棒繞球心轉動，另一端貼着球面。棒需要伸長嗎？"
           ],
           "requiredReason": false,
           "id": "p5-spheres-together-1",
@@ -3217,12 +3217,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A plane cutting the interior of a sphere makes a circular face, even when tilted.",
-            "平面切過球體內部，切面是圓形，斜切也是。"
+            "Every point on the rim is equally far from the middle of the slice. The face is a circle even when it looks oval from the side.",
+            "切面邊緣各點到切面中心的距離相等。切面是圓形，從側面斜看才像橢圓形。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Look straight at the cut face. Imagine turning it around its middle. Would its outline change?",
+            "正對切面看，想像把它繞中心轉動，輪廓會改變嗎？"
           ],
           "rule": "sphereSection",
           "requiredReason": false,
@@ -3268,12 +3268,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A plane cutting the interior of a sphere makes a circular face, even when tilted.",
-            "平面切過球體內部，切面是圓形，斜切也是。"
+            "Every point on the rim is equally far from the middle of the slice. The face is a circle even when it looks oval from the side.",
+            "切面邊緣各點到切面中心的距離相等。切面是圓形，從側面斜看才像橢圓形。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Look straight at the cut face. Imagine turning it around its middle. Would its outline change?",
+            "正對切面看，想像把它繞中心轉動，輪廓會改變嗎？"
           ],
           "rule": "sphereSection",
           "requiredReason": false,
@@ -3300,12 +3300,12 @@
           },
           "rule": "sphereRadius",
           "feedback": [
-            "The count or length is 6. Include the hidden parts.",
-            "數目或長度是6，也要包括看不見的部分。"
+            "Every point on this sphere is 6 cm from its centre. Both segments are radii, so the second also measures 6 cm.",
+            "球面上每點到球心的距離都是6厘米。兩條線段都是半徑，所以另一條也長6厘米。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Imagine turning a stick about the centre with its other end touching the surface. Must it stretch?",
+            "想像把一根棒繞球心轉動，另一端貼着球面。棒需要伸長嗎？"
           ],
           "requiredReason": false,
           "id": "p5-spheres-easy-2",
@@ -3343,12 +3343,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A plane cutting the interior of a sphere makes a circular face, even when tilted.",
-            "平面切過球體內部，切面是圓形，斜切也是。"
+            "Every point on the rim is equally far from the middle of the slice. The face is a circle even when it looks oval from the side.",
+            "切面邊緣各點到切面中心的距離相等。切面是圓形，從側面斜看才像橢圓形。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Look straight at the cut face. Imagine turning it around its middle. Would its outline change?",
+            "正對切面看，想像把它繞中心轉動，輪廓會改變嗎？"
           ],
           "rule": "sphereSection",
           "requiredReason": false,
@@ -3394,12 +3394,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The shape stays circular; its size can change.",
-            "形狀仍是圓形，大小可以改變。"
+            "The widest cut passes through the centre and has diameter 14 cm. Moving away shortens the diameter while the outline stays circular.",
+            "經過球心的切面最大，直徑是14厘米。離球心愈遠，切面的直徑愈短，但仍是圓形。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Compare a slice through the middle of an orange with one near its end.",
+            "比較橙正中央的切面和靠近頂端的切面。"
           ],
           "rule": "sphereSize",
           "requiredReason": false,
@@ -3426,12 +3426,12 @@
           },
           "rule": "sphereRadius",
           "feedback": [
-            "The count or length is 9. Include the hidden parts.",
-            "數目或長度是9，也要包括看不見的部分。"
+            "Every point on this sphere is 9 cm from its centre. Both segments are radii, so the second also measures 9 cm.",
+            "球面上每點到球心的距離都是9厘米。兩條線段都是半徑，所以另一條也長9厘米。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Imagine turning a stick about the centre with its other end touching the surface. Must it stretch?",
+            "想像把一根棒繞球心轉動，另一端貼着球面。棒需要伸長嗎？"
           ],
           "requiredReason": false,
           "id": "p5-spheres-normal-2",
@@ -3469,12 +3469,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A plane cutting the interior of a sphere makes a circular face, even when tilted.",
-            "平面切過球體內部，切面是圓形，斜切也是。"
+            "Every point on the rim is equally far from the middle of the slice. The face is a circle even when it looks oval from the side.",
+            "切面邊緣各點到切面中心的距離相等。切面是圓形，從側面斜看才像橢圓形。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Look straight at the cut face. Imagine turning it around its middle. Would its outline change?",
+            "正對切面看，想像把它繞中心轉動，輪廓會改變嗎？"
           ],
           "rule": "sphereSection",
           "requiredReason": false,
@@ -3520,12 +3520,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The shape stays circular; its size can change.",
-            "形狀仍是圓形，大小可以改變。"
+            "The widest cut passes through the centre and has diameter 24 cm. Moving away shortens the diameter while the outline stays circular.",
+            "經過球心的切面最大，直徑是24厘米。離球心愈遠，切面的直徑愈短，但仍是圓形。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Compare a slice through the middle of an orange with one near its end.",
+            "比較橙正中央的切面和靠近頂端的切面。"
           ],
           "rule": "sphereSize",
           "requiredReason": true,
@@ -3552,12 +3552,12 @@
           },
           "rule": "sphereRadius",
           "feedback": [
-            "The count or length is 11. Include the hidden parts.",
-            "數目或長度是11，也要包括看不見的部分。"
+            "Every point on this sphere is 11 cm from its centre. Both segments are radii, so the second also measures 11 cm.",
+            "球面上每點到球心的距離都是11厘米。兩條線段都是半徑，所以另一條也長11厘米。"
           ],
           "hint": [
-            "Count each part once. Check hidden parts too.",
-            "每部分只數一次，也要檢查隱藏部分。"
+            "Imagine turning a stick about the centre with its other end touching the surface. Must it stretch?",
+            "想像把一根棒繞球心轉動，另一端貼着球面。棒需要伸長嗎？"
           ],
           "requiredReason": true,
           "id": "p5-spheres-difficult-2",
@@ -3595,12 +3595,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "A plane cutting the interior of a sphere makes a circular face, even when tilted.",
-            "平面切過球體內部，切面是圓形，斜切也是。"
+            "Every point on the rim is equally far from the middle of the slice. The face is a circle even when it looks oval from the side.",
+            "切面邊緣各點到切面中心的距離相等。切面是圓形，從側面斜看才像橢圓形。"
           ],
           "hint": [
-            "Look at the model. Explain what stays the same.",
-            "看看模型，說出甚麼保持不變。"
+            "Look straight at the cut face. Imagine turning it around its middle. Would its outline change?",
+            "正對切面看，想像把它繞中心轉動，輪廓會改變嗎？"
           ],
           "rule": "sphereSection",
           "requiredReason": true,
@@ -3641,12 +3641,12 @@
       ],
       "answer": "0",
       "feedback": [
-        "A cut parallel to the base keeps the base shape.",
-        "與底面平行的切面，形狀與底面相同。"
+        "The base is a hexagon. The sides stay the same distance apart. A parallel slice fits exactly over the base.",
+        "底面是六邊形。兩邊的距離不變，把平行於底面的切面移到底面，兩者剛好重合。"
       ],
       "hint": [
-        "Look at the model. Explain what stays the same.",
-        "看看模型，說出甚麼保持不變。"
+        "Follow each edge of the base up its side face. How many sides do you trace on the slice?",
+        "沿底面每條棱的側面向上看，切面有多少條邊？"
       ],
       "rule": "sectionShape",
       "requiredReason": true,
@@ -3691,12 +3691,12 @@
       ],
       "answer": "0",
       "feedback": [
-        "Prisms and cylinders keep the base size; pyramids and cones narrow towards the tip.",
-        "柱體和圓柱體保持底面大小，錐體和圓錐體向頂部收窄。"
+        "The base is a circle. The sides stay the same distance apart. A parallel slice fits exactly over the base.",
+        "底面是圓形。兩邊的距離不變，把平行於底面的切面移到底面，兩者剛好重合。"
       ],
       "hint": [
-        "Look at the model. Explain what stays the same.",
-        "看看模型，說出甚麼保持不變。"
+        "Follow the sides of the cylinder up from its base. Does the gap between them change?",
+        "由底面沿兩旁向上看，兩邊的距離有沒有改變？"
       ],
       "rule": "sectionSize",
       "requiredReason": false,
@@ -3741,12 +3741,12 @@
       ],
       "answer": "1",
       "feedback": [
-        "Prisms and cylinders keep the base size; pyramids and cones narrow towards the tip.",
-        "柱體和圓柱體保持底面大小，錐體和圓錐體向頂部收窄。"
+        "The base is a pentagon. The sides draw closer towards the tip, so a parallel slice gives a smaller pentagon.",
+        "底面是五邊形。愈近頂點愈窄，所以平行於底面的切面是較小的五邊形。"
       ],
       "hint": [
-        "Look at the model. Explain what stays the same.",
-        "看看模型，說出甚麼保持不變。"
+        "Follow the sides of the pyramid up from its base. Does the gap between them change?",
+        "由底面沿兩旁向上看，兩邊的距離有沒有改變？"
       ],
       "rule": "sectionSize",
       "requiredReason": true,
@@ -3784,12 +3784,12 @@
       ],
       "answer": "0",
       "feedback": [
-        "A cut parallel to the base keeps the base shape.",
-        "與底面平行的切面，形狀與底面相同。"
+        "The base is a circle. The sides draw closer towards the tip, so a parallel slice gives a smaller circle.",
+        "底面是圓形。愈近頂點愈窄，所以平行於底面的切面是較小的圓形。"
       ],
       "hint": [
-        "Look at the model. Explain what stays the same.",
-        "看看模型，說出甚麼保持不變。"
+        "Look straight at the cut face. Would its outline have corners?",
+        "正對切面看，輪廓有角嗎？"
       ],
       "rule": "sectionShape",
       "requiredReason": false,
@@ -3818,12 +3818,12 @@
       },
       "rule": "edges",
       "feedback": [
-        "The count or length is 18. Include the hidden parts.",
-        "數目或長度是18，也要包括看不見的部分。"
+        "There are 6 base edges and 6 edges rising from the corners. Add 6 at the top: 3 × 6 = 18 edges.",
+        "底面有6條棱，從底面頂點向上的有6條。上底面還有6條，共3 × 6 = 18條棱。"
       ],
       "hint": [
-        "Count each part once. Check hidden parts too.",
-        "每部分只數一次，也要檢查隱藏部分。"
+        "Trace the lower rim first. Then count the edges leading upwards, including dashed ones. Is there another rim?",
+        "先沿下底面數一圈，再數向上的棱，包括虛線。上方還有一圈嗎？"
       ],
       "requiredReason": false,
       "id": "p5-scheck-5",
@@ -3845,12 +3845,12 @@
       },
       "rule": "edges",
       "feedback": [
-        "The count or length is 10. Include the hidden parts.",
-        "數目或長度是10，也要包括看不見的部分。"
+        "There are 5 base edges and 5 edges rising from the corners. They meet at one tip, so there is no top rim. Total: 5 + 5 = 10 edges.",
+        "底面有5條棱，從底面頂點向上的有5條。向上的棱交於一點，頂部沒有另一圈，共5 + 5 = 10條棱。"
       ],
       "hint": [
-        "Count each part once. Check hidden parts too.",
-        "每部分只數一次，也要檢查隱藏部分。"
+        "Trace the lower rim first. Then count the edges leading upwards, including dashed ones. Is there another rim?",
+        "先沿下底面數一圈，再數向上的棱，包括虛線。上方還有一圈嗎？"
       ],
       "requiredReason": true,
       "id": "p5-scheck-6",
@@ -3874,12 +3874,12 @@
       },
       "rule": "frameLength",
       "feedback": [
-        "The count or length is 60. Include the hidden parts.",
-        "數目或長度是60，也要包括看不見的部分。"
+        "One rod in each direction gives 9 + 4 + 2 = 15 cm. Four such groups use all 12 rods: 4 × 15 = 60 cm.",
+        "每個方向各取一根，共長9 + 4 + 2 = 15厘米。12根分成4組，總長4 × 15 = 60厘米。"
       ],
       "hint": [
-        "Count each part once. Check hidden parts too.",
-        "每部分只數一次，也要檢查隱藏部分。"
+        "Group the rods by direction. How often do the lengths 9, 4, 2 cm repeat around the frame?",
+        "按方向分組。長9、4、2厘米的三根杆為一組，共有多少組？"
       ],
       "requiredReason": true,
       "id": "p5-scheck-7",
@@ -3903,12 +3903,12 @@
       },
       "rule": "frameEqual",
       "feedback": [
-        "The count or length is 12. Include the hidden parts.",
-        "數目或長度是12，也要包括看不見的部分。"
+        "Each direction uses four rods. 3 of the three directions use 7 cm rods, so you need 3 × 4 = 12 rods.",
+        "每個方向有4根杆，三個方向中有3個方向用7厘米的杆，共需3 × 4 = 12根。"
       ],
       "hint": [
-        "Count each part once. Check hidden parts too.",
-        "每部分只數一次，也要檢查隱藏部分。"
+        "Find a 7 cm rod and trace all its parallel partners. Are any rods in another direction also 7 cm long?",
+        "找出一根7厘米的杆，再找與它平行的杆。其他方向也有7厘米的杆嗎？"
       ],
       "requiredReason": false,
       "id": "p5-scheck-8",
@@ -3939,12 +3939,12 @@
       ],
       "answer": "0",
       "feedback": [
-        "The faces must meet along matching edges and cover six different sides.",
-        "各面須沿相配的棱連接，覆蓋六個不同方向的面。"
+        "The four neighbours form separate walls. The last 4 × 7 face matches the central face and closes the opposite opening. All six sides are covered once.",
+        "四周的面摺起成為四面牆。最後的4 × 7面與中央的面一樣大，剛好蓋住對面的開口。六個面都沒有重疊。"
       ],
       "hint": [
-        "Look at the model. Explain what stays the same.",
-        "看看模型，說出甚麼保持不變。"
+        "Hold the central 4 × 7 face still. Lift its neighbours. Where will the remaining flap go?",
+        "固定中央的4 × 7面，摺起四周的面。剩下的一面會蓋在哪裏？"
       ],
       "rule": "net",
       "requiredReason": true,
@@ -4023,12 +4023,12 @@
       ],
       "answer": "1",
       "feedback": [
-        "The faces must meet along matching edges and cover six different sides.",
-        "各面須沿相配的棱連接，覆蓋六個不同方向的面。"
+        "The lid measures 7 × 3 cm but the opening measures 6 × 3 cm. It overhangs by 1 cm.",
+        "蓋面是7 × 3厘米，開口是6 × 3厘米。蓋面多出1厘米。"
       ],
       "hint": [
-        "Look at the model. Explain what stays the same.",
-        "看看模型，說出甚麼保持不變。"
+        "Compare the bottom flap with the central rectangle. Will their edges line up?",
+        "比較最下面和中央的長方形。摺起後邊長能配合嗎？"
       ],
       "rule": "net",
       "requiredReason": true,
@@ -4101,12 +4101,12 @@
       },
       "rule": "wrapLength",
       "feedback": [
-        "The count or length is 35. Include the hidden parts.",
-        "數目或長度是35，也要包括看不見的部分。"
+        "The string and the wrapping edge both go once around the base. Both measure 35 cm. A shorter strip would leave a gap.",
+        "繩和長方形圍着底面的邊都剛好繞一圈，所以同樣長35厘米。短一點就會留下空隙。"
       ],
       "hint": [
-        "Count each part once. Check hidden parts too.",
-        "每部分只數一次，也要檢查隱藏部分。"
+        "Straighten the string without stretching it. Which rectangle edge follows its path?",
+        "把繩拉直但不要拉長。長方形哪條邊沿着繩的路線？"
       ],
       "requiredReason": true,
       "id": "p5-scheck-11",
@@ -4137,12 +4137,12 @@
       ],
       "answer": "1",
       "feedback": [
-        "Use two equal circles at opposite ends. The rectangle matches the measured wrap and height.",
-        "兩個相同圓形蓋住兩端，長方形配合量得的一圈長度及高度。"
+        "Both circles are on the same edge. They fold onto the same end and leave the other end open.",
+        "兩個圓接在同一條邊上，摺起時都蓋在同一端，另一端沒有蓋好。"
       ],
       "hint": [
-        "Look at the model. Explain what stays the same.",
-        "看看模型，說出甚麼保持不變。"
+        "Check the 36 cm wrap and 12 cm height separately. Then follow each circle as you roll the strip.",
+        "分別核對一圈的36厘米和柱高12厘米。捲起長方形時，每個圓會到哪一端？"
       ],
       "rule": "wrapValid",
       "requiredReason": true,
@@ -4173,12 +4173,12 @@
       },
       "rule": "sphereRadius",
       "feedback": [
-        "The count or length is 13. Include the hidden parts.",
-        "數目或長度是13，也要包括看不見的部分。"
+        "Every point on this sphere is 13 cm from its centre. Both segments are radii, so the second also measures 13 cm.",
+        "球面上每點到球心的距離都是13厘米。兩條線段都是半徑，所以另一條也長13厘米。"
       ],
       "hint": [
-        "Count each part once. Check hidden parts too.",
-        "每部分只數一次，也要檢查隱藏部分。"
+        "Imagine turning a stick about the centre with its other end touching the surface. Must it stretch?",
+        "想像把一根棒繞球心轉動，另一端貼着球面。棒需要伸長嗎？"
       ],
       "requiredReason": false,
       "id": "p5-scheck-13",
@@ -4216,12 +4216,12 @@
       ],
       "answer": "0",
       "feedback": [
-        "A plane cutting the interior of a sphere makes a circular face, even when tilted.",
-        "平面切過球體內部，切面是圓形，斜切也是。"
+        "Every point on the rim is equally far from the middle of the slice. The face is a circle even when it looks oval from the side.",
+        "切面邊緣各點到切面中心的距離相等。切面是圓形，從側面斜看才像橢圓形。"
       ],
       "hint": [
-        "Look at the model. Explain what stays the same.",
-        "看看模型，說出甚麼保持不變。"
+        "Look straight at the cut face. Imagine turning it around its middle. Would its outline change?",
+        "正對切面看，想像把它繞中心轉動，輪廓會改變嗎？"
       ],
       "rule": "sphereSection",
       "requiredReason": true,
