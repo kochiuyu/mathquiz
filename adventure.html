@@ -891,7 +891,7 @@ dialog #world .welcome138 b{display:block;color:#11634c;font-size:14px}
 #world .nav66 #walkVillage small{line-height:1.1;white-space:normal}
 #rain11,#missions{min-height:44px;max-width:45vw}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
-<link rel="stylesheet" href="village-trail.css?v=trail148"><link rel="stylesheet" href="village-atlas.css?v=trail148">
+<link rel="stylesheet" href="village-trail.css?v=trail149"><link rel="stylesheet" href="village-atlas.css?v=trail149"><link rel="stylesheet" href="village-rooms.css?v=trail149">
 <canvas id="villageMap" aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
 <div id=target><button id=goal></button><button id=quick></button></div><div id=hint><span></span></div>
@@ -899,10 +899,11 @@ dialog #world .welcome138 b{display:block;color:#11634c;font-size:14px}
 <nav id=route12 hidden><strong id=location12></strong><button id=out12></button><button id=skip12></button><button id=list12></button></nav><section id=trip hidden><nav><button id=returnMap></button><strong id=tripTitle></strong></nav><iframe id=lessonHost title="MathQuiz"></iframe></section>
 <footer><div id=joy><div id=knob></div></div><button id=action></button></footer>
 <dialog aria-labelledby="villageTitle"><button id=close aria-label="Close">×</button><h2 id="villageTitle"></h2><section hidden id=world></section><div id=pic></div><canvas id=poses width=640 height=310 style="width:100%;height:auto;background:#e1efd5;border-radius:18px" hidden></canvas><p id=question></p><div id=choices></div><p id=msg aria-live=polite></p><button id=done></button><a id=lesson hidden></a></dialog>
-<script src="village-trail.js?v=trail148"></script>
-<script src="village-map.js?v=trail148"></script>
-<script src="village-craft.js?v=trail148"></script>
-<script src="village-atlas.js?v=trail148"></script>
+<script src="village-trail.js?v=trail149"></script>
+<script src="village-map.js?v=trail149"></script>
+<script src="village-craft.js?v=trail149"></script>
+<script src="village-atlas.js?v=trail149"></script>
+<script src="village-rooms.js?v=trail149"></script>
 <script src="shared-progress.js?v=bear512-r1"></script><script src="learner-catalog.js?v=p6-statistics-r1"></script><script src="learner-graphics.js?v=classroom1"></script><script src="buddy-rewards-data.js?v=bear512-r1"></script><script src="buddy-rewards-store.js?v=bear512-r1"></script><script>
 const $=id=>document.querySelector(id),cv=$('canvas'),view=cv.getContext('2d'),map=document.createElement('canvas'),W=2240,H=1200,pi=Math.PI,TAU=pi*2,clamp=(v,a,b)=>Math.max(a,Math.min(v,b)),hyp=Math.hypot;
 const light19=(navigator.deviceMemory||8)<=4||(navigator.hardwareConcurrency||8)<=4,density19=light19?1:2
@@ -3559,7 +3560,7 @@ $('#missions').onclick=()=>{const task=savedVisit();if(task)task.open();else boa
 
 
 syncVillage()
-function discard(){sceneToken15++;panel.classList.remove('enter15','rain11','learn-question','farm14');delete panel.dataset.questionId;draft=null;tryId=-1;dlg.querySelector('.petPop10')?.remove()}
+function discard(){if(window.VillageRooms)$('#villageTitle').onkeydown=null;sceneToken15++;panel.classList.remove('enter15','rain11','learn-question','farm14');delete panel.dataset.questionId;draft=null;tryId=-1;dlg.querySelector('.petPop10')?.remove()}
 dlg.addEventListener('close',()=>{if(dlg.open)return;discard();if($('#close').dataset.dest==='practice122'&&!active63)journey44();else if(active63&&!activeJob)start63()})
 // A separate chapter book for each school year. No changes to lesson scores.
 const colours11=['#f65358','#ff9232','#ffcf2c','#51c977','#40adf7','#5763c7','#ab62dc']
@@ -9208,12 +9209,12 @@ function controls19(){
  msg.textContent=T('Saving…','儲存中…')
  let sw=await navigator.serviceWorker.register('./world-worker.js');let installing=sw.installing;if(installing)await new Promise((resolve,reject)=>{let check=()=>{if(installing.state==='activated')resolve();if(installing.state==='redundant')reject(Error())};installing.addEventListener('statechange',check);check()})
  let reg=await navigator.serviceWorker.ready
- if(!await caches.has('mq-world-148a'))throw Error()
+ if(!await caches.has('mq-world-149a'))throw Error()
  msg.textContent='';offline.textContent=ready;offline.disabled=false
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
  if('caches' in window&&'serviceWorker' in navigator){
-  Promise.all([caches.has('mq-world-148a'),navigator.serviceWorker.getRegistration()]).then(([ok,reg])=>{
+  Promise.all([caches.has('mq-world-149a'),navigator.serviceWorker.getRegistration()]).then(([ok,reg])=>{
     if(ok&&reg?.active?.scriptURL===new URL('./world-worker.js',location.href).href)offline.textContent=ready
   }).catch(()=>{})
  }
@@ -12488,9 +12489,12 @@ function interior56(i,h){
  }
  rect(5,126,410,14,3,timber,ink,2);rect(5,5,410,10,4,trim)
  for(let x of [20,387])rect(x,11,13,127,3,timber,ink,2)
+ if(window.VillageRooms)VillageRooms.rug(i,trim);else{
  oval(214,246,153,46,'#67362247');oval(210,241,150,44,grad(197,88,trim,trim,'#693737'),ink,3);oval(210,241,142,38,null,'#ffe197',3)
  for(let x=110;x<=310;x+=25)path('M'+x+' 234l6 6 -6 6 -6 -6Z','#ffe8a47a')
+ }
  function windowAt(x){
+ if(window.VillageRooms)return VillageRooms.windowScene(x,trim)
  rect(x-41,27,82,88,25,ink)
  rect(x-36,33,72,75,20,grad(30,70,'#64c9ee','#fff8bc'))
  oval(x+11,53,11,11,'#fff1a6')
@@ -12521,6 +12525,7 @@ function interior56(i,h){
  path('M'+(x-20)+' 40l12 -15h16l12 15Z',trim,ink,2)
  }
  function bun(x,y){
+ if(window.VillageRooms)return VillageRooms.loaf(x,y)
  oval(x,y,18,11,grad(y-11,22,'#fff0ab','#ce6424'),ink,1.8)
  for(let j=-1;j<2;j++)line(x+j*7-2,y-6,x+j*7+2,y-1,'#ae581e',2)
  }
@@ -12529,8 +12534,10 @@ function interior56(i,h){
  rect(33,28,111,121,16,'#bf6351',ink,3)
  for(let j=0;j<4;j++)for(let a=0;a<4;a++)rect(36+a*26,38+j*22,25,20,4,'#df8761',ink,1)
  rect(44,61,90,77,28,ink,paper,5)
+ if(window.VillageRooms)VillageRooms.fire();else{
  rect(53,87,72,41,12,grad(87,41,'#8f302a','#ffa82f'))
  emoji11(88,120,32,'🔥')
+ }
  rect(30,129,118,13,4,'#ffc279',ink,2)
  for(let x of [54,90,126])bun(x,123)
  rect(277,30,107,106,9,'#82492e',ink,2)
@@ -12539,7 +12546,7 @@ function interior56(i,h){
  rect(271,y,117,7,2,'#ffc173',ink,1.5)
  }
  for(let j=0;j<7;j++)rect(271+j*17,17,17,25,7,j%2?paper:trim,ink,1)
- desk(208,147,121,trim);emoji11(177,141,32,'⚖️');emoji11(232,142,35,'🍎');emoji11(328,99,51,'📋')
+ desk(208,147,121,trim);if(!window.VillageRooms){emoji11(177,141,32,'⚖️');emoji11(232,142,35,'🍎');emoji11(328,99,51,'📋')}
  lamp(146);lamp(268)
  }else if(i===1){
  windowAt(74);windowAt(346)
@@ -12548,24 +12555,25 @@ function interior56(i,h){
  for(let j=0;j<9;j++)oval(153+j*13,84+Math.sin(j*.75)*7,3,3,'#fff4bd');star(268,78,10,'#ffcf43')
  rect(124,105,172,8,2,'#db9a59',ink,1)
  for(let x of [78,210,342])desk(x,148,92,trim)
- emoji11(76,140,54,'✏️');emoji11(340,141,56,'🏆')
+ if(!window.VillageRooms){emoji11(76,140,54,'✏️');emoji11(340,141,56,'🏆')}
  }else if(i===2){
  shelf(86);shelf(334);windowAt(210)
- desk(210,146,112,trim);emoji11(209,141,54,'🪧');emoji11(86,112,55,'📖');emoji11(334,112,58,'🔎')
+ desk(210,146,112,trim);if(!window.VillageRooms){emoji11(209,141,54,'🪧');emoji11(86,112,55,'📖');emoji11(334,112,58,'🔎')}
  lamp(151);lamp(269)
  }else{
  windowAt(210);shelf(338)
  rect(40,28,90,73,5,trim,ink,3);rect(45,33,80,63,4,paper)
- emoji11(85,82,45,'💬');emoji11(338,107,52,'🏠')
+ if(!window.VillageRooms){emoji11(85,82,45,'💬');emoji11(338,107,52,'🏠')}
  rect(33,108,114,54,15,trim,ink,3)
  rect(40,119,100,34,12,paper,ink,2);rect(31,139,119,29,12,trim,ink,3)
  for(let x of [40,140])rect(x-10,125,20,48,9,'#ffcb7c',ink,2)
- desk(210,145,96,trim);emoji11(210,140,49,'🎲');lamp(159);lamp(261)
+ desk(210,145,96,trim);if(!window.VillageRooms){emoji11(210,140,49,'🎲')};lamp(159);lamp(261)
  }
  for(let x of [27,393]){
  path('M'+(x-17)+' 246h34l-5 28h-24Z','#d77850',ink,2)
  for(let j=-1;j<2;j++)oval(x+10*j,230+7*j*j,8,18,j?'#399868':'#8bc559',ink,1,-j*.68)
  }
+ window.VillageRooms?.details(i)
 }
 function room90(i,h){
  const back=()=>inside56(i,h)
@@ -12662,7 +12670,7 @@ function actions56(i,h){
  return [
  [[T('Pack buns','分麵包'),()=>room90(i,h)],[T('Take orders','接訂單'),()=>counter24(0)],[T('Pay for fruit','買水果'),()=>play11(2)]],
  [[T('Find treasure','找寶藏'),()=>room90(i,h)],[T('Take a class','上課'),campus24],[T('Maths Cup','數學盃'),cup53]],
- [[T('Storybook','故事書'),()=>quest91(2,h)],[T('Choose a path','選擇路線'),shelf54],[T('Find clues','找線索'),()=>quest91(2,h,1)]],
+ [[T('Read story','讀故事'),()=>quest91(2,h)],[T('Choose a path','選擇路線'),shelf54],[T('Find clues','找線索'),()=>quest91(2,h,1)]],
  [[T('Team puzzle','合作解謎'),()=>quest91(3,h)],[T('Chat','聊天'),()=>meet(h)],[T('My home','我的家'),()=>room()]]
  ][i]
 }
@@ -12693,23 +12701,34 @@ function inside56(i,h=host56(i)){
  art(stage,420,304,()=>interior56(i,h))
  const fg=art(stage,420,304,()=>{})
  let x=210,y=277,token=0
+ let lastFacing=0,walking=false
  function paintRoom(d=0,t=0,m=0){
  const old=g;g=fg.getContext('2d');g.clearRect(0,0,420,304)
  try{
+ if(window.VillageRooms){
+  const now=lively()?performance.now()/1000:1
+  lastFacing=d
+  VillageRooms.ambient(i,now)
+  const greet=()=>{oval(314,214,30,6,'#51394355');at(314,214,.71,()=>bear(0,0,0,now,true,h))}
+  const avatar=()=>{oval(x,y,35,8,'#54254755');at(x,y,.85,()=>bear(d,t,m,now,false,buddy))}
+  if(y<214){avatar();greet()}else{greet();avatar()}
+ }else{
  oval(277,184,31,6,'#51394355')
  at(277,184,.69,()=>bear(0,0,0,1,true,h))
  oval(x,y,33,7,'#54254755')
  at(x,y,.81,()=>bear(d,t,m,1,false,buddy))
+ }
  }finally{g=old}
  }
  function walk(u,v,next){
  const a=x,b=y,k=++token,start=performance.now(),dist=Math.hypot(u-a,v-b)
+ walking=true
  const dir=(Math.round(Math.atan2(u-a,v-b)*4/Math.PI)+8)%8
  function frame(){
  if(!stage.isConnected||!dlg.open||k!==token)return
  const f=lively()?Math.min(1,(performance.now()-start)/Math.max(70,dist*1.2)):1
  x=a+(u-a)*f;y=b+(v-b)*f;paintRoom(f===1?0:dir,f*10,f===1?0:1)
- if(f<1)setTimeout(frame,24);else if(next)next()
+ if(f<1)setTimeout(frame,24);else{walking=false;if(next)next()}
  }
  frame()
  }
@@ -12741,7 +12760,7 @@ function inside56(i,h=host56(i)){
  }
  if(i<3)invite93(()=>inside56(i,h),shell,i===0?0:1)
  if(i===0||i===1)orderLink95(()=>inside56(i,h),shell)
- if(i===0){link106(()=>inside56(0,h),shell);link92(()=>inside56(0,h))}
+ if(i===0){link106(()=>inside56(0,h),shell);link92(()=>inside56(0,h),shell)}
  if(i===3)button('💛 '+T('Buddy time','伙伴時光'),()=>activity15(h),shell)
  const nav=el('div',shell);nav.className='nav56'
  button('← '+title56(),doors56,nav)
@@ -12755,6 +12774,10 @@ function inside56(i,h=host56(i)){
  }
  dlg.close()
  },nav)
+ if(window.VillageRooms){
+  VillageRooms.setup(shell,stage,row,nav,i,h)
+  VillageRooms.animate(stage,()=>{if(!walking)paintRoom(lastFacing)})
+ }
 }
 
 
