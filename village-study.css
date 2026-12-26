@@ -23,3 +23,39 @@ dialog.walkPuzzle #studyLink:focus-visible{outline:3px solid #0a4a8a;outline-off
  #studyLink.freshRibbon canvas{animation:earnRibbon .9s ease-in-out}
  @keyframes earnRibbon{30%{transform:scale(1.28) rotate(10deg)}60%{transform:scale(1.1) rotate(-8deg)}}
 }
+/* Pair each picture with its steps, keeping both choices on the same row. */
+@media(min-width:548px) and (max-height:515px){
+ dialog.walkPuzzle.puzzleDone[open]{
+   grid-template-rows:auto auto auto auto;align-items:center;row-gap:5px;
+   grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)
+ }
+ dialog.walkPuzzle.puzzleDone #pic{grid-area:2/1}
+ dialog.walkPuzzle.puzzleDone .coachMath{grid-area:3/1;line-height:1.23;gap:2px}
+ dialog.walkPuzzle.puzzleDone #msg{align-self:center}
+ dialog.walkPuzzle.puzzleDone #done{grid-area:4/2;margin:0;align-self:stretch}
+ dialog.walkPuzzle.puzzleDone button#studyLink{
+   grid-area:4/1;margin:0;min-height:47px;grid-template-columns:29px minmax(0,1fr) 10px;
+   padding:4px;gap:4px;line-height:1.12
+ }
+ dialog.walkPuzzle.puzzleDone #studyLink canvas{width:29px;height:29px}
+ dialog.walkPuzzle.puzzleDone #studyLink small{font-size:13px}
+ dialog.walkPuzzle.puzzleDone #studyLink strong{font-size:14px}
+}
+@media(min-width:548px) and (max-height:355px){
+ dialog.walkPuzzle.puzzleDone[open]{gap:4px 8px;padding:4px 9px 9px}
+ dialog.walkPuzzle.puzzleDone #pic canvas{max-width:221px}
+ dialog.walkPuzzle.puzzleDone #question{line-height:1.18;font-size:15px}
+ dialog.walkPuzzle.puzzleDone .coachMath{font-size:14px;line-height:1.15}
+ dialog.walkPuzzle.puzzleDone #msg{line-height:1.18;padding:4px 6px}
+ dialog.walkPuzzle.puzzleDone #studyLink strong{font-size:14px}
+ dialog.walkPuzzle.puzzleDone button#studyLink{min-height:45px}
+}
+@media(max-width:547px) and (max-height:616px){
+ dialog.walkPuzzle.puzzleDone{padding:6px 10px 10px}
+ dialog.walkPuzzle.puzzleDone #pic canvas{max-width:260px}
+ dialog.walkPuzzle.puzzleDone #question{margin:7px 0;line-height:1.21}
+ dialog.walkPuzzle.puzzleDone #msg{padding:6px;font-size:14px;line-height:1.21}
+ dialog.walkPuzzle.puzzleDone .coachMath{font-size:15px;line-height:1.2;gap:1px;margin:6px auto}
+ dialog.walkPuzzle.puzzleDone #done{margin-top:6px}
+ dialog.walkPuzzle.puzzleDone button#studyLink{min-height:51px;padding:4px 6px;margin:8px 0 0}
+}
