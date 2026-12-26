@@ -811,3 +811,52 @@ window.p6Review=(q,T,answer,S)=>{
   return {id:'demo-'+q.lesson,lesson:q.lesson,type:q.type,unit:q.unit,prompt,answer,feedback,...props};
  };
 })();
+
+(()=>{
+ const lessons=['p6-partpercent','p6-percentamount','p6-percentincrease','p6-percentdecrease','p6-percentestimate'];
+ const why=window.p6Why,demo=window.p6SeparateExample,review=window.p6Review;
+ window.p6Why=(q,T)=>{
+  if(!lessons.includes(q.lesson))return why(q,T);
+  const b=Number(q.base),v=Number(q.value),[a,last]=q.answer.split(',').map(Number);
+  const rel=q.operation==='relation',up=q.operation==='increase',down=q.operation==='decrease',two=up||down;
+  const u=rel?q.prompt[0].split(' ')[1]:q.unit,unit=T(' '+u,{kg:'公斤',cm:'厘米',L:'升'}[u]);
+  const r=rel?a:v,rate=two?100+(up?r:-r):r,total=two?last:rel?v:a;
+  const full=260*100/Math.max(100,rate),end=full*rate/100;
+  const original=T('Original','原數')+' 100% = '+b+unit;
+  const result=(two?T('New','新數量'):T('Share','所佔數量'))+' '+rate+'% = '+total+unit;
+  const note=two?(up?T('Added','增加'):T('Removed','減少'))+' '+r+'% = '+a+unit:
+    rate>100?T('Beyond the dashed line','超出虛線')+' +'+(rate-100)+'%':T('Dashed line','虛線')+' = 100%';
+  const label=[original,result,note].join(' · ');
+  const text=(y,s)=>'<text x="150" y="'+y+'" text-anchor="middle" font-size="16" fill="#143852">'+s+'</text>';
+  const bar=(x,y,w,fill,extra='')=>w>0?'<rect x="'+(20+x)+'" y="'+y+'" width="'+w+'" height="24" stroke="#153950" stroke-width="1.5" fill="'+fill+'" '+extra+'/>':'';
+  let svg=text(21,original)+bar(0,31,full,'#dce9f7')+bar(0,78,Math.min(full,end),'#10735e');
+  if(end>full)svg+=bar(full,78,end-full,'#f7b548');
+  if(down){
+   svg+=bar(end,78,full-end,'#ffe5c4');
+   for(let x=end+3;x<full-3;x+=8)svg+='<path stroke="#893810" stroke-width="2" d="M'+(20+x)+' 81l-2 18"/>';
+  }
+  svg+='<path d="M'+(20+full)+' 27v84" stroke="#14283c" stroke-width="2.5" stroke-dasharray="5 3"/>'+text(129,result)+text(156,note);
+  const tip=down?T('The striped part was removed. The rest is the new amount.','斜紋部分是減少量，餘下的是新數量。'):
+   up?T('The part past the dashed line is the increase. The full lower bar is the new amount.','虛線右邊是增加量，整條下方長條代表新數量。'):
+   rel?T('Compare the lower bar with the whole above. Dividing in reverse changes the whole.','以上方長條為整體。若把兩數倒轉相除，所用的整體便不同了。'):
+   T('The lower bar starts at the same point as the original. Compare their lengths.','兩條長條的起點相同，試比較它們的長度。');
+  return '<figure style="margin:10px 0;padding:4px;background:white;color:#143852;text-align:center"><svg viewBox="0 0 300 170" role="img" aria-label="'+label+'" style="display:block;width:100%;max-width:340px;margin:auto">'+svg+'</svg><figcaption>'+tip+'</figcaption></figure>';
+ };
+ window.p6Review=(q,T,raw,S)=>{
+  if(lessons.includes(q.lesson)&&q.type==='fields'&&Array.isArray(raw)&&raw.length===2&&raw.every(x=>String(x).trim()!=='')&&raw.map(Number).reverse().join(',')===q.answer&&raw.map(Number).join(',')!==q.answer)
+   return '<p>'+T('You found both amounts. Swap their order. Enter the change first and the new amount second.','兩個數量都算對了，但次序相反。第一格填改變量，第二格填新數量。')+'</p>';
+  return review?.(q,T,raw,S)||'';
+ };
+ window.p6SeparateExample=q=>{
+  const i=lessons.indexOf(q.lesson);
+  if(i<0)return demo(q);
+  const [operation,value,answer,prompt,feedback]=[
+   ['relation','16','40',['16 cm is what percentage of 40 cm?','16厘米是40厘米的百分之幾？'],['16 ÷ 40 × 100% = 40%.','16 ÷ 40 × 100% ＝ 40%。']],
+   ['amount','30','12',['Find 30% of 40 cm.','求40厘米的30%。'],['40 × 30 ÷ 100 = 12 cm.','40 × 30 ÷ 100 ＝ 12厘米。']],
+   ['increase','20','8,48',['Increase 40 cm by 20%. Find the change and new length.','40厘米增加20%，求改變量及新長度。'],['40 × 20% = 8 cm. Add 8 to 40 to get 48 cm.','40 × 20% ＝ 8厘米。40 ＋ 8 ＝ 48厘米。']],
+   ['decrease','15','6,34',['Decrease 40 cm by 15%. Find the change and new length.','40厘米減少15%，求改變量及新長度。'],['40 × 15% = 6 cm. Take 6 from 40 to get 34 cm.','40 × 15% ＝ 6厘米。40 − 6 ＝ 34厘米。']],
+   ['amount','26','10.4',['Estimate, then find 26% of 40 cm.','先估算，再求40厘米的26%。'],['25% gives about 10 cm. Exactly 40 × 26% = 10.4 cm.','用25%估算，約為10厘米。準確計算得 40 × 26% ＝ 10.4厘米。']]
+  ][i];
+  return {id:'demo-'+q.lesson,lesson:q.lesson,type:q.type,fields:q.fields,unit:q.unit,base:'40',value,operation,prompt,answer,feedback};
+ };
+})();

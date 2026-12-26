@@ -55,15 +55,15 @@ window.MathQuizP6PercentUseData={
             "6厘米是24厘米的百分之幾？"
           ],
           "feedback": [
-            "100% is 24 cm. 6 ÷ 24 × 100% = 25%.",
-            "100%是24厘米。6 ÷ 24 × 100% = 25%。"
+            "24 cm represents 100%. The share is 6 ÷ 24 = 1/4. Multiply this fraction by 100% to get 25%.",
+            "24厘米 代表 100%。所佔的份數是 6 ÷ 24 ＝ 1/4。把這個分數乘以 100%，得 25%。"
           ],
           "id": "p6-partpercent-together-1",
           "lesson": "p6-partpercent",
           "objective": "6N4.1",
           "hint": [
-            "Name the whole. Divide the part by the whole, then multiply by 100%.",
-            "先指出整體，再用部分除以整體，乘100%。"
+            "Put 24 cm on the bottom of the fraction. What share does 6 cm take up?",
+            "把整體 24厘米 寫在分母。6厘米 佔整體的幾分之幾？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -83,15 +83,15 @@ window.MathQuizP6PercentUseData={
             "18升是60升的百分之幾？"
           ],
           "feedback": [
-            "100% is 60 L. 18 ÷ 60 × 100% = 30%.",
-            "100%是60升。18 ÷ 60 × 100% = 30%。"
+            "60 L represents 100%. The share is 18 ÷ 60 = 3/10. Multiply this fraction by 100% to get 30%.",
+            "60升 代表 100%。所佔的份數是 18 ÷ 60 ＝ 3/10。把這個分數乘以 100%，得 30%。"
           ],
           "id": "p6-partpercent-together-2",
           "lesson": "p6-partpercent",
           "objective": "6N4.1",
           "hint": [
-            "Name the whole. Divide the part by the whole, then multiply by 100%.",
-            "先指出整體，再用部分除以整體，乘100%。"
+            "Put 60 L on the bottom of the fraction. What share does 18 L take up?",
+            "把整體 60升 寫在分母。18升 佔整體的幾分之幾？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -113,15 +113,15 @@ window.MathQuizP6PercentUseData={
             "10公斤是20公斤的百分之幾？先指出整體，再用部分除以整體，乘100%。"
           ],
           "feedback": [
-            "100% is 20 kg. 10 ÷ 20 × 100% = 50%.",
-            "100%是20公斤。10 ÷ 20 × 100% = 50%。"
+            "20 kg represents 100%. The share is 10 ÷ 20 = 1/2. Multiply this fraction by 100% to get 50%.",
+            "20公斤 代表 100%。所佔的份數是 10 ÷ 20 ＝ 1/2。把這個分數乘以 100%，得 50%。"
           ],
           "id": "p6-partpercent-easy-1",
           "lesson": "p6-partpercent",
           "objective": "6N4.1",
           "hint": [
-            "Name the whole. Divide the part by the whole, then multiply by 100%.",
-            "先指出整體，再用部分除以整體，乘100%。"
+            "Put 20 kg on the bottom of the fraction. What share does 10 kg take up?",
+            "把整體 20公斤 寫在分母。10公斤 佔整體的幾分之幾？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -141,15 +141,15 @@ window.MathQuizP6PercentUseData={
             "5厘米是50厘米的百分之幾？先指出整體，再用部分除以整體，乘100%。"
           ],
           "feedback": [
-            "100% is 50 cm. 5 ÷ 50 × 100% = 10%.",
-            "100%是50厘米。5 ÷ 50 × 100% = 10%。"
+            "50 cm represents 100%. The share is 5 ÷ 50 = 1/10. Multiply this fraction by 100% to get 10%.",
+            "50厘米 代表 100%。所佔的份數是 5 ÷ 50 ＝ 1/10。把這個分數乘以 100%，得 10%。"
           ],
           "id": "p6-partpercent-easy-2",
           "lesson": "p6-partpercent",
           "objective": "6N4.1",
           "hint": [
-            "Name the whole. Divide the part by the whole, then multiply by 100%.",
-            "先指出整體，再用部分除以整體，乘100%。"
+            "Put 50 cm on the bottom of the fraction. What share does 5 cm take up?",
+            "把整體 50厘米 寫在分母。5厘米 佔整體的幾分之幾？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -169,15 +169,15 @@ window.MathQuizP6PercentUseData={
             "20升是80升的百分之幾？先指出整體，再用部分除以整體，乘100%。"
           ],
           "feedback": [
-            "100% is 80 L. 20 ÷ 80 × 100% = 25%.",
-            "100%是80升。20 ÷ 80 × 100% = 25%。"
+            "80 L represents 100%. The share is 20 ÷ 80 = 1/4. Multiply this fraction by 100% to get 25%.",
+            "80升 代表 100%。所佔的份數是 20 ÷ 80 ＝ 1/4。把這個分數乘以 100%，得 25%。"
           ],
           "id": "p6-partpercent-easy-3",
           "lesson": "p6-partpercent",
           "objective": "6N4.1",
           "hint": [
-            "Name the whole. Divide the part by the whole, then multiply by 100%.",
-            "先指出整體，再用部分除以整體，乘100%。"
+            "Put 80 L on the bottom of the fraction. What share does 20 L take up?",
+            "把整體 80升 寫在分母。20升 佔整體的幾分之幾？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -199,15 +199,15 @@ window.MathQuizP6PercentUseData={
             "24公斤是64公斤的百分之幾？"
           ],
           "feedback": [
-            "100% is 64 kg. 24 ÷ 64 × 100% = 37.5%.",
-            "100%是64公斤。24 ÷ 64 × 100% = 37.5%。"
+            "64 kg represents 100%. The share is 24 ÷ 64 = 3/8. Multiply this fraction by 100% to get 37.5%.",
+            "64公斤 代表 100%。所佔的份數是 24 ÷ 64 ＝ 3/8。把這個分數乘以 100%，得 37.5%。"
           ],
           "id": "p6-partpercent-normal-1",
           "lesson": "p6-partpercent",
           "objective": "6N4.1",
           "hint": [
-            "Name the whole. Divide the part by the whole, then multiply by 100%.",
-            "先指出整體，再用部分除以整體，乘100%。"
+            "Put 64 kg on the bottom of the fraction. What share does 24 kg take up?",
+            "把整體 64公斤 寫在分母。24公斤 佔整體的幾分之幾？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -227,15 +227,15 @@ window.MathQuizP6PercentUseData={
             "45厘米是75厘米的百分之幾？"
           ],
           "feedback": [
-            "100% is 75 cm. 45 ÷ 75 × 100% = 60%.",
-            "100%是75厘米。45 ÷ 75 × 100% = 60%。"
+            "75 cm represents 100%. The share is 45 ÷ 75 = 3/5. Multiply this fraction by 100% to get 60%.",
+            "75厘米 代表 100%。所佔的份數是 45 ÷ 75 ＝ 3/5。把這個分數乘以 100%，得 60%。"
           ],
           "id": "p6-partpercent-normal-2",
           "lesson": "p6-partpercent",
           "objective": "6N4.1",
           "hint": [
-            "Name the whole. Divide the part by the whole, then multiply by 100%.",
-            "先指出整體，再用部分除以整體，乘100%。"
+            "Put 75 cm on the bottom of the fraction. What share does 45 cm take up?",
+            "把整體 75厘米 寫在分母。45厘米 佔整體的幾分之幾？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -255,15 +255,15 @@ window.MathQuizP6PercentUseData={
             "28升是160升的百分之幾？"
           ],
           "feedback": [
-            "100% is 160 L. 28 ÷ 160 × 100% = 17.5%.",
-            "100%是160升。28 ÷ 160 × 100% = 17.5%。"
+            "160 L represents 100%. The share is 28 ÷ 160 = 7/40. Multiply this fraction by 100% to get 17.5%.",
+            "160升 代表 100%。所佔的份數是 28 ÷ 160 ＝ 7/40。把這個分數乘以 100%，得 17.5%。"
           ],
           "id": "p6-partpercent-normal-3",
           "lesson": "p6-partpercent",
           "objective": "6N4.1",
           "hint": [
-            "Name the whole. Divide the part by the whole, then multiply by 100%.",
-            "先指出整體，再用部分除以整體，乘100%。"
+            "Put 160 L on the bottom of the fraction. What share does 28 L take up?",
+            "把整體 160升 寫在分母。28升 佔整體的幾分之幾？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -285,15 +285,15 @@ window.MathQuizP6PercentUseData={
             "42公斤是48公斤的百分之幾？"
           ],
           "feedback": [
-            "100% is 48 kg. 42 ÷ 48 × 100% = 87.5%.",
-            "100%是48公斤。42 ÷ 48 × 100% = 87.5%。"
+            "48 kg represents 100%. The share is 42 ÷ 48 = 7/8. Multiply this fraction by 100% to get 87.5%.",
+            "48公斤 代表 100%。所佔的份數是 42 ÷ 48 ＝ 7/8。把這個分數乘以 100%，得 87.5%。"
           ],
           "id": "p6-partpercent-difficult-1",
           "lesson": "p6-partpercent",
           "objective": "6N4.1",
           "hint": [
-            "Name the whole. Divide the part by the whole, then multiply by 100%.",
-            "先指出整體，再用部分除以整體，乘100%。"
+            "Put 48 kg on the bottom of the fraction. What share does 42 kg take up?",
+            "把整體 48公斤 寫在分母。42公斤 佔整體的幾分之幾？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -313,15 +313,15 @@ window.MathQuizP6PercentUseData={
             "4厘米是32厘米的百分之幾？"
           ],
           "feedback": [
-            "100% is 32 cm. 4 ÷ 32 × 100% = 12.5%.",
-            "100%是32厘米。4 ÷ 32 × 100% = 12.5%。"
+            "32 cm represents 100%. The share is 4 ÷ 32 = 1/8. Multiply this fraction by 100% to get 12.5%.",
+            "32厘米 代表 100%。所佔的份數是 4 ÷ 32 ＝ 1/8。把這個分數乘以 100%，得 12.5%。"
           ],
           "id": "p6-partpercent-difficult-2",
           "lesson": "p6-partpercent",
           "objective": "6N4.1",
           "hint": [
-            "Name the whole. Divide the part by the whole, then multiply by 100%.",
-            "先指出整體，再用部分除以整體，乘100%。"
+            "Put 32 cm on the bottom of the fraction. What share does 4 cm take up?",
+            "把整體 32厘米 寫在分母。4厘米 佔整體的幾分之幾？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -341,15 +341,15 @@ window.MathQuizP6PercentUseData={
             "2.5升是125升的百分之幾？"
           ],
           "feedback": [
-            "100% is 125 L. 2.5 ÷ 125 × 100% = 2%.",
-            "100%是125升。2.5 ÷ 125 × 100% = 2%。"
+            "125 L represents 100%. The share is 2.5 ÷ 125 = 1/50. Multiply this fraction by 100% to get 2%.",
+            "125升 代表 100%。所佔的份數是 2.5 ÷ 125 ＝ 1/50。把這個分數乘以 100%，得 2%。"
           ],
           "id": "p6-partpercent-difficult-3",
           "lesson": "p6-partpercent",
           "objective": "6N4.1",
           "hint": [
-            "Name the whole. Divide the part by the whole, then multiply by 100%.",
-            "先指出整體，再用部分除以整體，乘100%。"
+            "Put 125 L on the bottom of the fraction. What share does 2.5 L take up?",
+            "把整體 125升 寫在分母。2.5升 佔整體的幾分之幾？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -389,15 +389,15 @@ window.MathQuizP6PercentUseData={
             "參考絲帶長度是48厘米，求它的25%。"
           ],
           "feedback": [
-            "100% is 48 cm. 48 × 25/100 = 12 cm.",
-            "100%是48厘米。48 × 25/100 = 12厘米。"
+            "48 cm represents 100%. 25% = 1/4, so 48 × 1/4 = 12 cm.",
+            "48厘米 代表 100%。25% ＝ 1/4，所以 48 × 1/4 ＝ 12厘米。"
           ],
           "id": "p6-percentamount-together-1",
           "lesson": "p6-percentamount",
           "objective": "6N4.1",
           "hint": [
-            "Multiply the whole by the percentage.",
-            "用整體乘指定的百分數。"
+            "Start with 48 cm. Write 25% as a fraction of the original.",
+            "以 48厘米 為整體，把 25% 化成分數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -417,15 +417,15 @@ window.MathQuizP6PercentUseData={
             "參考水量是90升，求它的40%。"
           ],
           "feedback": [
-            "100% is 90 L. 90 × 40/100 = 36 L.",
-            "100%是90升。90 × 40/100 = 36升。"
+            "90 L represents 100%. 40% = 2/5, so 90 × 2/5 = 36 L.",
+            "90升 代表 100%。40% ＝ 2/5，所以 90 × 2/5 ＝ 36升。"
           ],
           "id": "p6-percentamount-together-2",
           "lesson": "p6-percentamount",
           "objective": "6N4.1",
           "hint": [
-            "Multiply the whole by the percentage.",
-            "用整體乘指定的百分數。"
+            "Start with 90 L. Write 40% as a fraction of the original.",
+            "以 90升 為整體，把 40% 化成分數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -447,15 +447,15 @@ window.MathQuizP6PercentUseData={
             "參考黏土重量是30公斤，求它的10%。用整體乘指定的百分數。"
           ],
           "feedback": [
-            "100% is 30 kg. 30 × 10/100 = 3 kg.",
-            "100%是30公斤。30 × 10/100 = 3公斤。"
+            "30 kg represents 100%. 10% = 1/10, so 30 × 1/10 = 3 kg.",
+            "30公斤 代表 100%。10% ＝ 1/10，所以 30 × 1/10 ＝ 3公斤。"
           ],
           "id": "p6-percentamount-easy-1",
           "lesson": "p6-percentamount",
           "objective": "6N4.1",
           "hint": [
-            "Multiply the whole by the percentage.",
-            "用整體乘指定的百分數。"
+            "Start with 30 kg. Write 10% as a fraction of the original.",
+            "以 30公斤 為整體，把 10% 化成分數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -475,15 +475,15 @@ window.MathQuizP6PercentUseData={
             "參考絲帶長度是44厘米，求它的50%。用整體乘指定的百分數。"
           ],
           "feedback": [
-            "100% is 44 cm. 44 × 50/100 = 22 cm.",
-            "100%是44厘米。44 × 50/100 = 22厘米。"
+            "44 cm represents 100%. 50% = 1/2, so 44 × 1/2 = 22 cm.",
+            "44厘米 代表 100%。50% ＝ 1/2，所以 44 × 1/2 ＝ 22厘米。"
           ],
           "id": "p6-percentamount-easy-2",
           "lesson": "p6-percentamount",
           "objective": "6N4.1",
           "hint": [
-            "Multiply the whole by the percentage.",
-            "用整體乘指定的百分數。"
+            "Start with 44 cm. Write 50% as a fraction of the original.",
+            "以 44厘米 為整體，把 50% 化成分數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -503,15 +503,15 @@ window.MathQuizP6PercentUseData={
             "參考水量是80升，求它的25%。用整體乘指定的百分數。"
           ],
           "feedback": [
-            "100% is 80 L. 80 × 25/100 = 20 L.",
-            "100%是80升。80 × 25/100 = 20升。"
+            "80 L represents 100%. 25% = 1/4, so 80 × 1/4 = 20 L.",
+            "80升 代表 100%。25% ＝ 1/4，所以 80 × 1/4 ＝ 20升。"
           ],
           "id": "p6-percentamount-easy-3",
           "lesson": "p6-percentamount",
           "objective": "6N4.1",
           "hint": [
-            "Multiply the whole by the percentage.",
-            "用整體乘指定的百分數。"
+            "Start with 80 L. Write 25% as a fraction of the original.",
+            "以 80升 為整體，把 25% 化成分數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -533,15 +533,15 @@ window.MathQuizP6PercentUseData={
             "參考黏土重量是72公斤，求它的75%。"
           ],
           "feedback": [
-            "100% is 72 kg. 72 × 75/100 = 54 kg.",
-            "100%是72公斤。72 × 75/100 = 54公斤。"
+            "72 kg represents 100%. 75% = 3/4, so 72 × 3/4 = 54 kg.",
+            "72公斤 代表 100%。75% ＝ 3/4，所以 72 × 3/4 ＝ 54公斤。"
           ],
           "id": "p6-percentamount-normal-1",
           "lesson": "p6-percentamount",
           "objective": "6N4.1",
           "hint": [
-            "Multiply the whole by the percentage.",
-            "用整體乘指定的百分數。"
+            "Start with 72 kg. Write 75% as a fraction of the original.",
+            "以 72公斤 為整體，把 75% 化成分數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -561,15 +561,15 @@ window.MathQuizP6PercentUseData={
             "參考絲帶長度是96厘米，求它的12.5%。"
           ],
           "feedback": [
-            "100% is 96 cm. 96 × 12.5/100 = 12 cm.",
-            "100%是96厘米。96 × 12.5/100 = 12厘米。"
+            "96 cm represents 100%. 12.5% = 1/8, so 96 × 1/8 = 12 cm.",
+            "96厘米 代表 100%。12.5% ＝ 1/8，所以 96 × 1/8 ＝ 12厘米。"
           ],
           "id": "p6-percentamount-normal-2",
           "lesson": "p6-percentamount",
           "objective": "6N4.1",
           "hint": [
-            "Multiply the whole by the percentage.",
-            "用整體乘指定的百分數。"
+            "Start with 96 cm. Write 12.5% as a fraction of the original.",
+            "以 96厘米 為整體，把 12.5% 化成分數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -589,15 +589,15 @@ window.MathQuizP6PercentUseData={
             "參考水量是56升，求它的125%。"
           ],
           "feedback": [
-            "100% is 56 L. 56 × 125/100 = 70 L.",
-            "100%是56升。56 × 125/100 = 70升。"
+            "56 L represents 100%. 125% = 5/4, so 56 × 5/4 = 70 L. The extra length of the bar represents the part above 100%.",
+            "56升 代表 100%。125% ＝ 5/4，所以 56 × 5/4 ＝ 70升。長條超出整體的一段代表多於 100% 的部分。"
           ],
           "id": "p6-percentamount-normal-3",
           "lesson": "p6-percentamount",
           "objective": "6N4.1",
           "hint": [
-            "Multiply the whole by the percentage.",
-            "用整體乘指定的百分數。"
+            "Start with 56 L. Write 125% as a fraction of the original. Compare the rate with 100% to predict the size.",
+            "以 56升 為整體，把 125% 化成分數。跟 100% 比較，想想結果應比整體大還是小。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -619,15 +619,15 @@ window.MathQuizP6PercentUseData={
             "參考黏土重量是24公斤，求它的150%。"
           ],
           "feedback": [
-            "100% is 24 kg. 24 × 150/100 = 36 kg.",
-            "100%是24公斤。24 × 150/100 = 36公斤。"
+            "24 kg represents 100%. 150% = 3/2, so 24 × 3/2 = 36 kg. The extra length of the bar represents the part above 100%.",
+            "24公斤 代表 100%。150% ＝ 3/2，所以 24 × 3/2 ＝ 36公斤。長條超出整體的一段代表多於 100% 的部分。"
           ],
           "id": "p6-percentamount-difficult-1",
           "lesson": "p6-percentamount",
           "objective": "6N4.1",
           "hint": [
-            "Multiply the whole by the percentage.",
-            "用整體乘指定的百分數。"
+            "Start with 24 kg. Write 150% as a fraction of the original. Compare the rate with 100% to predict the size.",
+            "以 24公斤 為整體，把 150% 化成分數。跟 100% 比較，想想結果應比整體大還是小。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -647,15 +647,15 @@ window.MathQuizP6PercentUseData={
             "參考絲帶長度是125厘米，求它的2.4%。"
           ],
           "feedback": [
-            "100% is 125 cm. 125 × 2.4/100 = 3 cm.",
-            "100%是125厘米。125 × 2.4/100 = 3厘米。"
+            "125 cm represents 100%. 2.4% = 3/125, so 125 × 3/125 = 3 cm.",
+            "125厘米 代表 100%。2.4% ＝ 3/125，所以 125 × 3/125 ＝ 3厘米。"
           ],
           "id": "p6-percentamount-difficult-2",
           "lesson": "p6-percentamount",
           "objective": "6N4.1",
           "hint": [
-            "Multiply the whole by the percentage.",
-            "用整體乘指定的百分數。"
+            "Start with 125 cm. Write 2.4% as a fraction of the original.",
+            "以 125厘米 為整體，把 2.4% 化成分數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -675,15 +675,15 @@ window.MathQuizP6PercentUseData={
             "參考水量是6.4升，求它的37.5%。"
           ],
           "feedback": [
-            "100% is 6.4 L. 6.4 × 37.5/100 = 2.4 L.",
-            "100%是6.4升。6.4 × 37.5/100 = 2.4升。"
+            "6.4 L represents 100%. 37.5% = 3/8, so 6.4 × 3/8 = 2.4 L.",
+            "6.4升 代表 100%。37.5% ＝ 3/8，所以 6.4 × 3/8 ＝ 2.4升。"
           ],
           "id": "p6-percentamount-difficult-3",
           "lesson": "p6-percentamount",
           "objective": "6N4.1",
           "hint": [
-            "Multiply the whole by the percentage.",
-            "用整體乘指定的百分數。"
+            "Start with 6.4 L. Write 37.5% as a fraction of the original.",
+            "以 6.4升 為整體，把 37.5% 化成分數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -723,8 +723,8 @@ window.MathQuizP6PercentUseData={
             "絲帶長度原有60厘米，增加15%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 60 cm. Change: 60 × 15/100 = 9 cm. New amount: 60 + 9 = 69 cm.",
-            "100%是原來的60厘米。改變量：60 × 15/100 = 9厘米。新數量：60 + 9 = 69厘米。"
+            "60 cm represents 100%. 15% = 3/20, so 60 × 3/20 = 9 cm. This is the change. The new amount is 60 + 9 = 69 cm.",
+            "60厘米 代表 100%。15% ＝ 3/20，所以 60 × 3/20 ＝ 9厘米。這是改變量。新數量是 60 + 9 ＝ 69厘米。"
           ],
           "fields": [
             [
@@ -740,8 +740,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentincrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the increase from the original amount. Add it to the original.",
-            "用原數求增加量，再加回原數。"
+            "Start with 60 cm. Write 15% as a fraction of the original. Find the extra amount before adding it.",
+            "以 60厘米 為整體，把 15% 化成分數。先求增加量，再加回原數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -761,8 +761,8 @@ window.MathQuizP6PercentUseData={
             "水量原有32升，增加25%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 32 L. Change: 32 × 25/100 = 8 L. New amount: 32 + 8 = 40 L.",
-            "100%是原來的32升。改變量：32 × 25/100 = 8升。新數量：32 + 8 = 40升。"
+            "32 L represents 100%. 25% = 1/4, so 32 × 1/4 = 8 L. This is the change. The new amount is 32 + 8 = 40 L.",
+            "32升 代表 100%。25% ＝ 1/4，所以 32 × 1/4 ＝ 8升。這是改變量。新數量是 32 + 8 ＝ 40升。"
           ],
           "fields": [
             [
@@ -778,8 +778,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentincrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the increase from the original amount. Add it to the original.",
-            "用原數求增加量，再加回原數。"
+            "Start with 32 L. Write 25% as a fraction of the original. Find the extra amount before adding it.",
+            "以 32升 為整體，把 25% 化成分數。先求增加量，再加回原數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -801,8 +801,8 @@ window.MathQuizP6PercentUseData={
             "黏土重量原有50公斤，增加10%。求改變量及新數量。用原數求增加量，再加回原數。"
           ],
           "feedback": [
-            "100% is the original 50 kg. Change: 50 × 10/100 = 5 kg. New amount: 50 + 5 = 55 kg.",
-            "100%是原來的50公斤。改變量：50 × 10/100 = 5公斤。新數量：50 + 5 = 55公斤。"
+            "50 kg represents 100%. 10% = 1/10, so 50 × 1/10 = 5 kg. This is the change. The new amount is 50 + 5 = 55 kg.",
+            "50公斤 代表 100%。10% ＝ 1/10，所以 50 × 1/10 ＝ 5公斤。這是改變量。新數量是 50 + 5 ＝ 55公斤。"
           ],
           "fields": [
             [
@@ -818,8 +818,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentincrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the increase from the original amount. Add it to the original.",
-            "用原數求增加量，再加回原數。"
+            "Start with 50 kg. Write 10% as a fraction of the original. Find the extra amount before adding it.",
+            "以 50公斤 為整體，把 10% 化成分數。先求增加量，再加回原數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -839,8 +839,8 @@ window.MathQuizP6PercentUseData={
             "絲帶長度原有80厘米，增加20%。求改變量及新數量。用原數求增加量，再加回原數。"
           ],
           "feedback": [
-            "100% is the original 80 cm. Change: 80 × 20/100 = 16 cm. New amount: 80 + 16 = 96 cm.",
-            "100%是原來的80厘米。改變量：80 × 20/100 = 16厘米。新數量：80 + 16 = 96厘米。"
+            "80 cm represents 100%. 20% = 1/5, so 80 × 1/5 = 16 cm. This is the change. The new amount is 80 + 16 = 96 cm.",
+            "80厘米 代表 100%。20% ＝ 1/5，所以 80 × 1/5 ＝ 16厘米。這是改變量。新數量是 80 + 16 ＝ 96厘米。"
           ],
           "fields": [
             [
@@ -856,8 +856,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentincrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the increase from the original amount. Add it to the original.",
-            "用原數求增加量，再加回原數。"
+            "Start with 80 cm. Write 20% as a fraction of the original. Find the extra amount before adding it.",
+            "以 80厘米 為整體，把 20% 化成分數。先求增加量，再加回原數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -877,8 +877,8 @@ window.MathQuizP6PercentUseData={
             "水量原有24升，增加50%。求改變量及新數量。用原數求增加量，再加回原數。"
           ],
           "feedback": [
-            "100% is the original 24 L. Change: 24 × 50/100 = 12 L. New amount: 24 + 12 = 36 L.",
-            "100%是原來的24升。改變量：24 × 50/100 = 12升。新數量：24 + 12 = 36升。"
+            "24 L represents 100%. 50% = 1/2, so 24 × 1/2 = 12 L. This is the change. The new amount is 24 + 12 = 36 L.",
+            "24升 代表 100%。50% ＝ 1/2，所以 24 × 1/2 ＝ 12升。這是改變量。新數量是 24 + 12 ＝ 36升。"
           ],
           "fields": [
             [
@@ -894,8 +894,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentincrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the increase from the original amount. Add it to the original.",
-            "用原數求增加量，再加回原數。"
+            "Start with 24 L. Write 50% as a fraction of the original. Find the extra amount before adding it.",
+            "以 24升 為整體，把 50% 化成分數。先求增加量，再加回原數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -917,8 +917,8 @@ window.MathQuizP6PercentUseData={
             "黏土重量原有64公斤，增加12.5%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 64 kg. Change: 64 × 12.5/100 = 8 kg. New amount: 64 + 8 = 72 kg.",
-            "100%是原來的64公斤。改變量：64 × 12.5/100 = 8公斤。新數量：64 + 8 = 72公斤。"
+            "64 kg represents 100%. 12.5% = 1/8, so 64 × 1/8 = 8 kg. This is the change. The new amount is 64 + 8 = 72 kg.",
+            "64公斤 代表 100%。12.5% ＝ 1/8，所以 64 × 1/8 ＝ 8公斤。這是改變量。新數量是 64 + 8 ＝ 72公斤。"
           ],
           "fields": [
             [
@@ -934,8 +934,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentincrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the increase from the original amount. Add it to the original.",
-            "用原數求增加量，再加回原數。"
+            "Start with 64 kg. Write 12.5% as a fraction of the original. Find the extra amount before adding it.",
+            "以 64公斤 為整體，把 12.5% 化成分數。先求增加量，再加回原數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -955,8 +955,8 @@ window.MathQuizP6PercentUseData={
             "絲帶長度原有45厘米，增加40%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 45 cm. Change: 45 × 40/100 = 18 cm. New amount: 45 + 18 = 63 cm.",
-            "100%是原來的45厘米。改變量：45 × 40/100 = 18厘米。新數量：45 + 18 = 63厘米。"
+            "45 cm represents 100%. 40% = 2/5, so 45 × 2/5 = 18 cm. This is the change. The new amount is 45 + 18 = 63 cm.",
+            "45厘米 代表 100%。40% ＝ 2/5，所以 45 × 2/5 ＝ 18厘米。這是改變量。新數量是 45 + 18 ＝ 63厘米。"
           ],
           "fields": [
             [
@@ -972,8 +972,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentincrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the increase from the original amount. Add it to the original.",
-            "用原數求增加量，再加回原數。"
+            "Start with 45 cm. Write 40% as a fraction of the original. Find the extra amount before adding it.",
+            "以 45厘米 為整體，把 40% 化成分數。先求增加量，再加回原數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -993,8 +993,8 @@ window.MathQuizP6PercentUseData={
             "水量原有120升，增加35%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 120 L. Change: 120 × 35/100 = 42 L. New amount: 120 + 42 = 162 L.",
-            "100%是原來的120升。改變量：120 × 35/100 = 42升。新數量：120 + 42 = 162升。"
+            "120 L represents 100%. 35% = 7/20, so 120 × 7/20 = 42 L. This is the change. The new amount is 120 + 42 = 162 L.",
+            "120升 代表 100%。35% ＝ 7/20，所以 120 × 7/20 ＝ 42升。這是改變量。新數量是 120 + 42 ＝ 162升。"
           ],
           "fields": [
             [
@@ -1010,8 +1010,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentincrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the increase from the original amount. Add it to the original.",
-            "用原數求增加量，再加回原數。"
+            "Start with 120 L. Write 35% as a fraction of the original. Find the extra amount before adding it.",
+            "以 120升 為整體，把 35% 化成分數。先求增加量，再加回原數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1033,8 +1033,8 @@ window.MathQuizP6PercentUseData={
             "黏土重量原有7.5公斤，增加16%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 7.5 kg. Change: 7.5 × 16/100 = 1.2 kg. New amount: 7.5 + 1.2 = 8.7 kg.",
-            "100%是原來的7.5公斤。改變量：7.5 × 16/100 = 1.2公斤。新數量：7.5 + 1.2 = 8.7公斤。"
+            "7.5 kg represents 100%. 16% = 4/25, so 7.5 × 4/25 = 1.2 kg. This is the change. The new amount is 7.5 + 1.2 = 8.7 kg.",
+            "7.5公斤 代表 100%。16% ＝ 4/25，所以 7.5 × 4/25 ＝ 1.2公斤。這是改變量。新數量是 7.5 + 1.2 ＝ 8.7公斤。"
           ],
           "fields": [
             [
@@ -1050,8 +1050,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentincrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the increase from the original amount. Add it to the original.",
-            "用原數求增加量，再加回原數。"
+            "Start with 7.5 kg. Write 16% as a fraction of the original. Find the extra amount before adding it.",
+            "以 7.5公斤 為整體，把 16% 化成分數。先求增加量，再加回原數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1071,8 +1071,8 @@ window.MathQuizP6PercentUseData={
             "絲帶長度原有48厘米，增加62.5%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 48 cm. Change: 48 × 62.5/100 = 30 cm. New amount: 48 + 30 = 78 cm.",
-            "100%是原來的48厘米。改變量：48 × 62.5/100 = 30厘米。新數量：48 + 30 = 78厘米。"
+            "48 cm represents 100%. 62.5% = 5/8, so 48 × 5/8 = 30 cm. This is the change. The new amount is 48 + 30 = 78 cm.",
+            "48厘米 代表 100%。62.5% ＝ 5/8，所以 48 × 5/8 ＝ 30厘米。這是改變量。新數量是 48 + 30 ＝ 78厘米。"
           ],
           "fields": [
             [
@@ -1088,8 +1088,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentincrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the increase from the original amount. Add it to the original.",
-            "用原數求增加量，再加回原數。"
+            "Start with 48 cm. Write 62.5% as a fraction of the original. Find the extra amount before adding it.",
+            "以 48厘米 為整體，把 62.5% 化成分數。先求增加量，再加回原數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1109,8 +1109,8 @@ window.MathQuizP6PercentUseData={
             "水量原有18.4升，增加25%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 18.4 L. Change: 18.4 × 25/100 = 4.6 L. New amount: 18.4 + 4.6 = 23 L.",
-            "100%是原來的18.4升。改變量：18.4 × 25/100 = 4.6升。新數量：18.4 + 4.6 = 23升。"
+            "18.4 L represents 100%. 25% = 1/4, so 18.4 × 1/4 = 4.6 L. This is the change. The new amount is 18.4 + 4.6 = 23 L.",
+            "18.4升 代表 100%。25% ＝ 1/4，所以 18.4 × 1/4 ＝ 4.6升。這是改變量。新數量是 18.4 + 4.6 ＝ 23升。"
           ],
           "fields": [
             [
@@ -1126,8 +1126,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentincrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the increase from the original amount. Add it to the original.",
-            "用原數求增加量，再加回原數。"
+            "Start with 18.4 L. Write 25% as a fraction of the original. Find the extra amount before adding it.",
+            "以 18.4升 為整體，把 25% 化成分數。先求增加量，再加回原數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1167,8 +1167,8 @@ window.MathQuizP6PercentUseData={
             "絲帶長度原有90厘米，減少20%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 90 cm. Change: 90 × 20/100 = 18 cm. New amount: 90 − 18 = 72 cm.",
-            "100%是原來的90厘米。改變量：90 × 20/100 = 18厘米。新數量：90 − 18 = 72厘米。"
+            "90 cm represents 100%. 20% = 1/5, so 90 × 1/5 = 18 cm. This is the change. The new amount is 90 − 18 = 72 cm.",
+            "90厘米 代表 100%。20% ＝ 1/5，所以 90 × 1/5 ＝ 18厘米。這是改變量。新數量是 90 − 18 ＝ 72厘米。"
           ],
           "fields": [
             [
@@ -1184,8 +1184,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentdecrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the decrease from the original amount. Subtract it from the original.",
-            "用原數求減少量，再從原數減去。"
+            "Start with 90 cm. Write 20% as a fraction of the original. Find the amount removed before subtracting it.",
+            "以 90厘米 為整體，把 20% 化成分數。先求減少量，再從原數減去。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1205,8 +1205,8 @@ window.MathQuizP6PercentUseData={
             "水量原有48升，減少25%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 48 L. Change: 48 × 25/100 = 12 L. New amount: 48 − 12 = 36 L.",
-            "100%是原來的48升。改變量：48 × 25/100 = 12升。新數量：48 − 12 = 36升。"
+            "48 L represents 100%. 25% = 1/4, so 48 × 1/4 = 12 L. This is the change. The new amount is 48 − 12 = 36 L.",
+            "48升 代表 100%。25% ＝ 1/4，所以 48 × 1/4 ＝ 12升。這是改變量。新數量是 48 − 12 ＝ 36升。"
           ],
           "fields": [
             [
@@ -1222,8 +1222,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentdecrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the decrease from the original amount. Subtract it from the original.",
-            "用原數求減少量，再從原數減去。"
+            "Start with 48 L. Write 25% as a fraction of the original. Find the amount removed before subtracting it.",
+            "以 48升 為整體，把 25% 化成分數。先求減少量，再從原數減去。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1245,8 +1245,8 @@ window.MathQuizP6PercentUseData={
             "黏土重量原有60公斤，減少10%。求改變量及新數量。用原數求減少量，再從原數減去。"
           ],
           "feedback": [
-            "100% is the original 60 kg. Change: 60 × 10/100 = 6 kg. New amount: 60 − 6 = 54 kg.",
-            "100%是原來的60公斤。改變量：60 × 10/100 = 6公斤。新數量：60 − 6 = 54公斤。"
+            "60 kg represents 100%. 10% = 1/10, so 60 × 1/10 = 6 kg. This is the change. The new amount is 60 − 6 = 54 kg.",
+            "60公斤 代表 100%。10% ＝ 1/10，所以 60 × 1/10 ＝ 6公斤。這是改變量。新數量是 60 − 6 ＝ 54公斤。"
           ],
           "fields": [
             [
@@ -1262,8 +1262,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentdecrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the decrease from the original amount. Subtract it from the original.",
-            "用原數求減少量，再從原數減去。"
+            "Start with 60 kg. Write 10% as a fraction of the original. Find the amount removed before subtracting it.",
+            "以 60公斤 為整體，把 10% 化成分數。先求減少量，再從原數減去。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1283,8 +1283,8 @@ window.MathQuizP6PercentUseData={
             "絲帶長度原有100厘米，減少30%。求改變量及新數量。用原數求減少量，再從原數減去。"
           ],
           "feedback": [
-            "100% is the original 100 cm. Change: 100 × 30/100 = 30 cm. New amount: 100 − 30 = 70 cm.",
-            "100%是原來的100厘米。改變量：100 × 30/100 = 30厘米。新數量：100 − 30 = 70厘米。"
+            "100 cm represents 100%. 30% = 3/10, so 100 × 3/10 = 30 cm. This is the change. The new amount is 100 − 30 = 70 cm.",
+            "100厘米 代表 100%。30% ＝ 3/10，所以 100 × 3/10 ＝ 30厘米。這是改變量。新數量是 100 − 30 ＝ 70厘米。"
           ],
           "fields": [
             [
@@ -1300,8 +1300,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentdecrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the decrease from the original amount. Subtract it from the original.",
-            "用原數求減少量，再從原數減去。"
+            "Start with 100 cm. Write 30% as a fraction of the original. Find the amount removed before subtracting it.",
+            "以 100厘米 為整體，把 30% 化成分數。先求減少量，再從原數減去。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1321,8 +1321,8 @@ window.MathQuizP6PercentUseData={
             "水量原有36升，減少50%。求改變量及新數量。用原數求減少量，再從原數減去。"
           ],
           "feedback": [
-            "100% is the original 36 L. Change: 36 × 50/100 = 18 L. New amount: 36 − 18 = 18 L.",
-            "100%是原來的36升。改變量：36 × 50/100 = 18升。新數量：36 − 18 = 18升。"
+            "36 L represents 100%. 50% = 1/2, so 36 × 1/2 = 18 L. This is the change. The new amount is 36 − 18 = 18 L.",
+            "36升 代表 100%。50% ＝ 1/2，所以 36 × 1/2 ＝ 18升。這是改變量。新數量是 36 − 18 ＝ 18升。"
           ],
           "fields": [
             [
@@ -1338,8 +1338,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentdecrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the decrease from the original amount. Subtract it from the original.",
-            "用原數求減少量，再從原數減去。"
+            "Start with 36 L. Write 50% as a fraction of the original. Find the amount removed before subtracting it.",
+            "以 36升 為整體，把 50% 化成分數。先求減少量，再從原數減去。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1361,8 +1361,8 @@ window.MathQuizP6PercentUseData={
             "黏土重量原有72公斤，減少12.5%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 72 kg. Change: 72 × 12.5/100 = 9 kg. New amount: 72 − 9 = 63 kg.",
-            "100%是原來的72公斤。改變量：72 × 12.5/100 = 9公斤。新數量：72 − 9 = 63公斤。"
+            "72 kg represents 100%. 12.5% = 1/8, so 72 × 1/8 = 9 kg. This is the change. The new amount is 72 − 9 = 63 kg.",
+            "72公斤 代表 100%。12.5% ＝ 1/8，所以 72 × 1/8 ＝ 9公斤。這是改變量。新數量是 72 − 9 ＝ 63公斤。"
           ],
           "fields": [
             [
@@ -1378,8 +1378,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentdecrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the decrease from the original amount. Subtract it from the original.",
-            "用原數求減少量，再從原數減去。"
+            "Start with 72 kg. Write 12.5% as a fraction of the original. Find the amount removed before subtracting it.",
+            "以 72公斤 為整體，把 12.5% 化成分數。先求減少量，再從原數減去。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1399,8 +1399,8 @@ window.MathQuizP6PercentUseData={
             "絲帶長度原有125厘米，減少16%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 125 cm. Change: 125 × 16/100 = 20 cm. New amount: 125 − 20 = 105 cm.",
-            "100%是原來的125厘米。改變量：125 × 16/100 = 20厘米。新數量：125 − 20 = 105厘米。"
+            "125 cm represents 100%. 16% = 4/25, so 125 × 4/25 = 20 cm. This is the change. The new amount is 125 − 20 = 105 cm.",
+            "125厘米 代表 100%。16% ＝ 4/25，所以 125 × 4/25 ＝ 20厘米。這是改變量。新數量是 125 − 20 ＝ 105厘米。"
           ],
           "fields": [
             [
@@ -1416,8 +1416,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentdecrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the decrease from the original amount. Subtract it from the original.",
-            "用原數求減少量，再從原數減去。"
+            "Start with 125 cm. Write 16% as a fraction of the original. Find the amount removed before subtracting it.",
+            "以 125厘米 為整體，把 16% 化成分數。先求減少量，再從原數減去。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1437,8 +1437,8 @@ window.MathQuizP6PercentUseData={
             "水量原有84升，減少75%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 84 L. Change: 84 × 75/100 = 63 L. New amount: 84 − 63 = 21 L.",
-            "100%是原來的84升。改變量：84 × 75/100 = 63升。新數量：84 − 63 = 21升。"
+            "84 L represents 100%. 75% = 3/4, so 84 × 3/4 = 63 L. This is the change. The new amount is 84 − 63 = 21 L.",
+            "84升 代表 100%。75% ＝ 3/4，所以 84 × 3/4 ＝ 63升。這是改變量。新數量是 84 − 63 ＝ 21升。"
           ],
           "fields": [
             [
@@ -1454,8 +1454,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentdecrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the decrease from the original amount. Subtract it from the original.",
-            "用原數求減少量，再從原數減去。"
+            "Start with 84 L. Write 75% as a fraction of the original. Find the amount removed before subtracting it.",
+            "以 84升 為整體，把 75% 化成分數。先求減少量，再從原數減去。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1477,8 +1477,8 @@ window.MathQuizP6PercentUseData={
             "黏土重量原有6.4公斤，減少37.5%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 6.4 kg. Change: 6.4 × 37.5/100 = 2.4 kg. New amount: 6.4 − 2.4 = 4 kg.",
-            "100%是原來的6.4公斤。改變量：6.4 × 37.5/100 = 2.4公斤。新數量：6.4 − 2.4 = 4公斤。"
+            "6.4 kg represents 100%. 37.5% = 3/8, so 6.4 × 3/8 = 2.4 kg. This is the change. The new amount is 6.4 − 2.4 = 4 kg.",
+            "6.4公斤 代表 100%。37.5% ＝ 3/8，所以 6.4 × 3/8 ＝ 2.4公斤。這是改變量。新數量是 6.4 − 2.4 ＝ 4公斤。"
           ],
           "fields": [
             [
@@ -1494,8 +1494,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentdecrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the decrease from the original amount. Subtract it from the original.",
-            "用原數求減少量，再從原數減去。"
+            "Start with 6.4 kg. Write 37.5% as a fraction of the original. Find the amount removed before subtracting it.",
+            "以 6.4公斤 為整體，把 37.5% 化成分數。先求減少量，再從原數減去。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1515,8 +1515,8 @@ window.MathQuizP6PercentUseData={
             "絲帶長度原有55厘米，減少40%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 55 cm. Change: 55 × 40/100 = 22 cm. New amount: 55 − 22 = 33 cm.",
-            "100%是原來的55厘米。改變量：55 × 40/100 = 22厘米。新數量：55 − 22 = 33厘米。"
+            "55 cm represents 100%. 40% = 2/5, so 55 × 2/5 = 22 cm. This is the change. The new amount is 55 − 22 = 33 cm.",
+            "55厘米 代表 100%。40% ＝ 2/5，所以 55 × 2/5 ＝ 22厘米。這是改變量。新數量是 55 − 22 ＝ 33厘米。"
           ],
           "fields": [
             [
@@ -1532,8 +1532,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentdecrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the decrease from the original amount. Subtract it from the original.",
-            "用原數求減少量，再從原數減去。"
+            "Start with 55 cm. Write 40% as a fraction of the original. Find the amount removed before subtracting it.",
+            "以 55厘米 為整體，把 40% 化成分數。先求減少量，再從原數減去。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1553,8 +1553,8 @@ window.MathQuizP6PercentUseData={
             "水量原有32升，減少100%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 32 L. Change: 32 × 100/100 = 32 L. New amount: 32 − 32 = 0 L.",
-            "100%是原來的32升。改變量：32 × 100/100 = 32升。新數量：32 − 32 = 0升。"
+            "32 L represents 100%. 100% = 1, so 32 × 1 = 32 L. This is the change. The new amount is 32 − 32 = 0 L.",
+            "32升 代表 100%。100% ＝ 1，所以 32 × 1 ＝ 32升。這是改變量。新數量是 32 − 32 ＝ 0升。"
           ],
           "fields": [
             [
@@ -1570,8 +1570,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentdecrease",
           "objective": "6N4.1",
           "hint": [
-            "Find the decrease from the original amount. Subtract it from the original.",
-            "用原數求減少量，再從原數減去。"
+            "Start with 32 L. Write 100% as a fraction of the original. Find the amount removed before subtracting it.",
+            "以 32升 為整體，把 100% 化成分數。先求減少量，再從原數減去。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1611,15 +1611,15 @@ window.MathQuizP6PercentUseData={
             "參考絲帶長度是49厘米，求它的21%。"
           ],
           "feedback": [
-            "100% is 49 cm. 49 × 21/100 = 10.29 cm.",
-            "100%是49厘米。49 × 21/100 = 10.29厘米。"
+            "Estimate using 50 × 20% = 10 cm. Exact calculation follows. 49 cm represents 100%. 21% = 21/100, so 49 × 21/100 = 10.29 cm.",
+            "估算用 50 × 20% = 10厘米。再用原數計算。49厘米 代表 100%。21% ＝ 21/100，所以 49 × 21/100 ＝ 10.29厘米。"
           ],
           "id": "p6-percentestimate-together-1",
           "lesson": "p6-percentestimate",
           "objective": "6N4.1",
           "hint": [
-            "Keep an estimate first. Then calculate using the original whole.",
-            "先保留估算，再用原來整體計算。"
+            "Estimate first. Round 49 cm to 50 cm and use a nearby easy number for 21%. Keep the original numbers for the exact calculation.",
+            "先估算。把 49厘米 看作 50厘米，再把 21% 看作接近而容易計算的數。準確計算時要用原數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1640,8 +1640,8 @@ window.MathQuizP6PercentUseData={
             "水量原有81升，增加19%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 81 L. Change: 81 × 19/100 = 15.39 L. New amount: 81 + 15.39 = 96.39 L.",
-            "100%是原來的81升。改變量：81 × 19/100 = 15.39升。新數量：81 + 15.39 = 96.39升。"
+            "Estimate the change using 80 × 20% = 16 L. Exact calculation follows. 81 L represents 100%. 19% = 19/100, so 81 × 19/100 = 15.39 L. This is the change. The new amount is 81 + 15.39 = 96.39 L.",
+            "估算改變量用 80 × 20% = 16升。再用原數計算。81升 代表 100%。19% ＝ 19/100，所以 81 × 19/100 ＝ 15.39升。這是改變量。新數量是 81 + 15.39 ＝ 96.39升。"
           ],
           "fields": [
             [
@@ -1657,8 +1657,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentestimate",
           "objective": "6N4.1",
           "hint": [
-            "Keep an estimate first. Then calculate using the original whole.",
-            "先保留估算，再用原來整體計算。"
+            "Estimate first. Round 81 L to 80 L and use a nearby easy number for 19%. Keep the original numbers for the exact calculation.",
+            "先估算。把 81升 看作 80升，再把 19% 看作接近而容易計算的數。準確計算時要用原數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1681,15 +1681,15 @@ window.MathQuizP6PercentUseData={
             "參考黏土重量是98公斤，求它的49%。先保留估算，再用原來整體計算。"
           ],
           "feedback": [
-            "100% is 98 kg. 98 × 49/100 = 48.02 kg.",
-            "100%是98公斤。98 × 49/100 = 48.02公斤。"
+            "Estimate using 100 × 50% = 50 kg. Exact calculation follows. 98 kg represents 100%. 49% = 49/100, so 98 × 49/100 = 48.02 kg.",
+            "估算用 100 × 50% = 50公斤。再用原數計算。98公斤 代表 100%。49% ＝ 49/100，所以 98 × 49/100 ＝ 48.02公斤。"
           ],
           "id": "p6-percentestimate-easy-1",
           "lesson": "p6-percentestimate",
           "objective": "6N4.1",
           "hint": [
-            "Keep an estimate first. Then calculate using the original whole.",
-            "先保留估算，再用原來整體計算。"
+            "Estimate first. Round 98 kg to 100 kg and use a nearby easy number for 49%. Keep the original numbers for the exact calculation.",
+            "先估算。把 98公斤 看作 100公斤，再把 49% 看作接近而容易計算的數。準確計算時要用原數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1710,8 +1710,8 @@ window.MathQuizP6PercentUseData={
             "絲帶長度原有61厘米，減少9%。求改變量及新數量。先保留估算，再用原來整體計算。"
           ],
           "feedback": [
-            "100% is the original 61 cm. Change: 61 × 9/100 = 5.49 cm. New amount: 61 − 5.49 = 55.51 cm.",
-            "100%是原來的61厘米。改變量：61 × 9/100 = 5.49厘米。新數量：61 − 5.49 = 55.51厘米。"
+            "Estimate the change using 60 × 10% = 6 cm. Exact calculation follows. 61 cm represents 100%. 9% = 9/100, so 61 × 9/100 = 5.49 cm. This is the change. The new amount is 61 − 5.49 = 55.51 cm.",
+            "估算改變量用 60 × 10% = 6厘米。再用原數計算。61厘米 代表 100%。9% ＝ 9/100，所以 61 × 9/100 ＝ 5.49厘米。這是改變量。新數量是 61 − 5.49 ＝ 55.51厘米。"
           ],
           "fields": [
             [
@@ -1727,8 +1727,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentestimate",
           "objective": "6N4.1",
           "hint": [
-            "Keep an estimate first. Then calculate using the original whole.",
-            "先保留估算，再用原來整體計算。"
+            "Estimate first. Round 61 cm to 60 cm and use a nearby easy number for 9%. Keep the original numbers for the exact calculation.",
+            "先估算。把 61厘米 看作 60厘米，再把 9% 看作接近而容易計算的數。準確計算時要用原數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1749,8 +1749,8 @@ window.MathQuizP6PercentUseData={
             "水量原有39升，增加11%。求改變量及新數量。先保留估算，再用原來整體計算。"
           ],
           "feedback": [
-            "100% is the original 39 L. Change: 39 × 11/100 = 4.29 L. New amount: 39 + 4.29 = 43.29 L.",
-            "100%是原來的39升。改變量：39 × 11/100 = 4.29升。新數量：39 + 4.29 = 43.29升。"
+            "Estimate the change using 40 × 10% = 4 L. Exact calculation follows. 39 L represents 100%. 11% = 11/100, so 39 × 11/100 = 4.29 L. This is the change. The new amount is 39 + 4.29 = 43.29 L.",
+            "估算改變量用 40 × 10% = 4升。再用原數計算。39升 代表 100%。11% ＝ 11/100，所以 39 × 11/100 ＝ 4.29升。這是改變量。新數量是 39 + 4.29 ＝ 43.29升。"
           ],
           "fields": [
             [
@@ -1766,8 +1766,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentestimate",
           "objective": "6N4.1",
           "hint": [
-            "Keep an estimate first. Then calculate using the original whole.",
-            "先保留估算，再用原來整體計算。"
+            "Estimate first. Round 39 L to 40 L and use a nearby easy number for 11%. Keep the original numbers for the exact calculation.",
+            "先估算。把 39升 看作 40升，再把 11% 看作接近而容易計算的數。準確計算時要用原數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1790,15 +1790,15 @@ window.MathQuizP6PercentUseData={
             "48.51公斤是99公斤的百分之幾？"
           ],
           "feedback": [
-            "100% is 99 kg. 48.51 ÷ 99 × 100% = 49%.",
-            "100%是99公斤。48.51 ÷ 99 × 100% = 49%。"
+            "Estimate using 50 ÷ 100 × 100% = 50%. Exact calculation follows. 99 kg represents 100%. The share is 48.51 ÷ 99 = 49/100. Multiply this fraction by 100% to get 49%.",
+            "估算用 50 ÷ 100 × 100% = 50%。再用原數計算。99公斤 代表 100%。所佔的份數是 48.51 ÷ 99 ＝ 49/100。把這個分數乘以 100%，得 49%。"
           ],
           "id": "p6-percentestimate-normal-1",
           "lesson": "p6-percentestimate",
           "objective": "6N4.1",
           "hint": [
-            "Keep an estimate first. Then calculate using the original whole.",
-            "先保留估算，再用原來整體計算。"
+            "Estimate first. Round 99 kg to 100 kg and use a nearby easy number for 48.51 kg. Keep the original numbers for the exact calculation.",
+            "先估算。把 99公斤 看作 100公斤，再把 48.51公斤 看作接近而容易計算的數。準確計算時要用原數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1819,15 +1819,15 @@ window.MathQuizP6PercentUseData={
             "參考絲帶長度是51厘米，求它的24%。"
           ],
           "feedback": [
-            "100% is 51 cm. 51 × 24/100 = 12.24 cm.",
-            "100%是51厘米。51 × 24/100 = 12.24厘米。"
+            "Estimate using 50 × 25% = 12.5 cm. Exact calculation follows. 51 cm represents 100%. 24% = 6/25, so 51 × 6/25 = 12.24 cm.",
+            "估算用 50 × 25% = 12.5厘米。再用原數計算。51厘米 代表 100%。24% ＝ 6/25，所以 51 × 6/25 ＝ 12.24厘米。"
           ],
           "id": "p6-percentestimate-normal-2",
           "lesson": "p6-percentestimate",
           "objective": "6N4.1",
           "hint": [
-            "Keep an estimate first. Then calculate using the original whole.",
-            "先保留估算，再用原來整體計算。"
+            "Estimate first. Round 51 cm to 50 cm and use a nearby easy number for 24%. Keep the original numbers for the exact calculation.",
+            "先估算。把 51厘米 看作 50厘米，再把 24% 看作接近而容易計算的數。準確計算時要用原數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1848,8 +1848,8 @@ window.MathQuizP6PercentUseData={
             "水量原有79升，減少21%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 79 L. Change: 79 × 21/100 = 16.59 L. New amount: 79 − 16.59 = 62.41 L.",
-            "100%是原來的79升。改變量：79 × 21/100 = 16.59升。新數量：79 − 16.59 = 62.41升。"
+            "Estimate the change using 80 × 20% = 16 L. Exact calculation follows. 79 L represents 100%. 21% = 21/100, so 79 × 21/100 = 16.59 L. This is the change. The new amount is 79 − 16.59 = 62.41 L.",
+            "估算改變量用 80 × 20% = 16升。再用原數計算。79升 代表 100%。21% ＝ 21/100，所以 79 × 21/100 ＝ 16.59升。這是改變量。新數量是 79 − 16.59 ＝ 62.41升。"
           ],
           "fields": [
             [
@@ -1865,8 +1865,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentestimate",
           "objective": "6N4.1",
           "hint": [
-            "Keep an estimate first. Then calculate using the original whole.",
-            "先保留估算，再用原來整體計算。"
+            "Estimate first. Round 79 L to 80 L and use a nearby easy number for 21%. Keep the original numbers for the exact calculation.",
+            "先估算。把 79升 看作 80升，再把 21% 看作接近而容易計算的數。準確計算時要用原數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1889,8 +1889,8 @@ window.MathQuizP6PercentUseData={
             "黏土重量原有49.5公斤，增加18%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 49.5 kg. Change: 49.5 × 18/100 = 8.91 kg. New amount: 49.5 + 8.91 = 58.41 kg.",
-            "100%是原來的49.5公斤。改變量：49.5 × 18/100 = 8.91公斤。新數量：49.5 + 8.91 = 58.41公斤。"
+            "Estimate the change using 50 × 20% = 10 kg. Exact calculation follows. 49.5 kg represents 100%. 18% = 9/50, so 49.5 × 9/50 = 8.91 kg. This is the change. The new amount is 49.5 + 8.91 = 58.41 kg.",
+            "估算改變量用 50 × 20% = 10公斤。再用原數計算。49.5公斤 代表 100%。18% ＝ 9/50，所以 49.5 × 9/50 ＝ 8.91公斤。這是改變量。新數量是 49.5 + 8.91 ＝ 58.41公斤。"
           ],
           "fields": [
             [
@@ -1906,8 +1906,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentestimate",
           "objective": "6N4.1",
           "hint": [
-            "Keep an estimate first. Then calculate using the original whole.",
-            "先保留估算，再用原來整體計算。"
+            "Estimate first. Round 49.5 kg to 50 kg and use a nearby easy number for 18%. Keep the original numbers for the exact calculation.",
+            "先估算。把 49.5公斤 看作 50公斤，再把 18% 看作接近而容易計算的數。準確計算時要用原數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1928,15 +1928,15 @@ window.MathQuizP6PercentUseData={
             "參考絲帶長度是201厘米，求它的12.5%。"
           ],
           "feedback": [
-            "100% is 201 cm. 201 × 12.5/100 = 25.125 cm.",
-            "100%是201厘米。201 × 12.5/100 = 25.125厘米。"
+            "Estimate using 200 × 12.5% = 25 cm. Exact calculation follows. 201 cm represents 100%. 12.5% = 1/8, so 201 × 1/8 = 25.125 cm.",
+            "估算用 200 × 12.5% = 25厘米。再用原數計算。201厘米 代表 100%。12.5% ＝ 1/8，所以 201 × 1/8 ＝ 25.125厘米。"
           ],
           "id": "p6-percentestimate-difficult-2",
           "lesson": "p6-percentestimate",
           "objective": "6N4.1",
           "hint": [
-            "Keep an estimate first. Then calculate using the original whole.",
-            "先保留估算，再用原來整體計算。"
+            "Estimate first. Round 201 cm to 200 cm and use a nearby easy number for 12.5%. Keep the original numbers for the exact calculation.",
+            "先估算。把 201厘米 看作 200厘米，再把 12.5% 看作接近而容易計算的數。準確計算時要用原數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1957,8 +1957,8 @@ window.MathQuizP6PercentUseData={
             "水量原有120.5升，減少19%。求改變量及新數量。"
           ],
           "feedback": [
-            "100% is the original 120.5 L. Change: 120.5 × 19/100 = 22.895 L. New amount: 120.5 − 22.895 = 97.605 L.",
-            "100%是原來的120.5升。改變量：120.5 × 19/100 = 22.895升。新數量：120.5 − 22.895 = 97.605升。"
+            "Estimate the change using 120 × 20% = 24 L. Exact calculation follows. 120.5 L represents 100%. 19% = 19/100, so 120.5 × 19/100 = 22.895 L. This is the change. The new amount is 120.5 − 22.895 = 97.605 L.",
+            "估算改變量用 120 × 20% = 24升。再用原數計算。120.5升 代表 100%。19% ＝ 19/100，所以 120.5 × 19/100 ＝ 22.895升。這是改變量。新數量是 120.5 − 22.895 ＝ 97.605升。"
           ],
           "fields": [
             [
@@ -1974,8 +1974,8 @@ window.MathQuizP6PercentUseData={
           "lesson": "p6-percentestimate",
           "objective": "6N4.1",
           "hint": [
-            "Keep an estimate first. Then calculate using the original whole.",
-            "先保留估算，再用原來整體計算。"
+            "Estimate first. Round 120.5 L to 120 L and use a nearby easy number for 19%. Keep the original numbers for the exact calculation.",
+            "先估算。把 120.5升 看作 120升，再把 19% 看作接近而容易計算的數。準確計算時要用原數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2000,15 +2000,15 @@ window.MathQuizP6PercentUseData={
         "27公斤是72公斤的百分之幾？"
       ],
       "feedback": [
-        "100% is 72 kg. 27 ÷ 72 × 100% = 37.5%.",
-        "100%是72公斤。27 ÷ 72 × 100% = 37.5%。"
+        "72 kg represents 100%. The share is 27 ÷ 72 = 3/8. Multiply this fraction by 100% to get 37.5%.",
+        "72公斤 代表 100%。所佔的份數是 27 ÷ 72 ＝ 3/8。把這個分數乘以 100%，得 37.5%。"
       ],
       "id": "p6-pucheck-1",
       "lesson": "p6-partpercent",
       "objective": "6N4.1",
       "hint": [
-        "Name the whole. Divide the part by the whole, then multiply by 100%.",
-        "先指出整體，再用部分除以整體，乘100%。"
+        "Put 72 kg on the bottom of the fraction. What share does 27 kg take up?",
+        "把整體 72公斤 寫在分母。27公斤 佔整體的幾分之幾？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2028,15 +2028,15 @@ window.MathQuizP6PercentUseData={
         "66厘米是96厘米的百分之幾？"
       ],
       "feedback": [
-        "100% is 96 cm. 66 ÷ 96 × 100% = 68.75%.",
-        "100%是96厘米。66 ÷ 96 × 100% = 68.75%。"
+        "96 cm represents 100%. The share is 66 ÷ 96 = 11/16. Multiply this fraction by 100% to get 68.75%.",
+        "96厘米 代表 100%。所佔的份數是 66 ÷ 96 ＝ 11/16。把這個分數乘以 100%，得 68.75%。"
       ],
       "id": "p6-pucheck-2",
       "lesson": "p6-partpercent",
       "objective": "6N4.1",
       "hint": [
-        "Name the whole. Divide the part by the whole, then multiply by 100%.",
-        "先指出整體，再用部分除以整體，乘100%。"
+        "Put 96 cm on the bottom of the fraction. What share does 66 cm take up?",
+        "把整體 96厘米 寫在分母。66厘米 佔整體的幾分之幾？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2056,15 +2056,15 @@ window.MathQuizP6PercentUseData={
         "參考黏土重量是84公斤，求它的65%。"
       ],
       "feedback": [
-        "100% is 84 kg. 84 × 65/100 = 54.6 kg.",
-        "100%是84公斤。84 × 65/100 = 54.6公斤。"
+        "84 kg represents 100%. 65% = 13/20, so 84 × 13/20 = 54.6 kg.",
+        "84公斤 代表 100%。65% ＝ 13/20，所以 84 × 13/20 ＝ 54.6公斤。"
       ],
       "id": "p6-pucheck-3",
       "lesson": "p6-percentamount",
       "objective": "6N4.1",
       "hint": [
-        "Multiply the whole by the percentage.",
-        "用整體乘指定的百分數。"
+        "Start with 84 kg. Write 65% as a fraction of the original.",
+        "以 84公斤 為整體，把 65% 化成分數。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2084,15 +2084,15 @@ window.MathQuizP6PercentUseData={
         "參考絲帶長度是144厘米，求它的87.5%。"
       ],
       "feedback": [
-        "100% is 144 cm. 144 × 87.5/100 = 126 cm.",
-        "100%是144厘米。144 × 87.5/100 = 126厘米。"
+        "144 cm represents 100%. 87.5% = 7/8, so 144 × 7/8 = 126 cm.",
+        "144厘米 代表 100%。87.5% ＝ 7/8，所以 144 × 7/8 ＝ 126厘米。"
       ],
       "id": "p6-pucheck-4",
       "lesson": "p6-percentamount",
       "objective": "6N4.1",
       "hint": [
-        "Multiply the whole by the percentage.",
-        "用整體乘指定的百分數。"
+        "Start with 144 cm. Write 87.5% as a fraction of the original.",
+        "以 144厘米 為整體，把 87.5% 化成分數。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2112,8 +2112,8 @@ window.MathQuizP6PercentUseData={
         "黏土重量原有78公斤，增加15%。求改變量及新數量。"
       ],
       "feedback": [
-        "100% is the original 78 kg. Change: 78 × 15/100 = 11.7 kg. New amount: 78 + 11.7 = 89.7 kg.",
-        "100%是原來的78公斤。改變量：78 × 15/100 = 11.7公斤。新數量：78 + 11.7 = 89.7公斤。"
+        "78 kg represents 100%. 15% = 3/20, so 78 × 3/20 = 11.7 kg. This is the change. The new amount is 78 + 11.7 = 89.7 kg.",
+        "78公斤 代表 100%。15% ＝ 3/20，所以 78 × 3/20 ＝ 11.7公斤。這是改變量。新數量是 78 + 11.7 ＝ 89.7公斤。"
       ],
       "fields": [
         [
@@ -2129,8 +2129,8 @@ window.MathQuizP6PercentUseData={
       "lesson": "p6-percentincrease",
       "objective": "6N4.1",
       "hint": [
-        "Find the increase from the original amount. Add it to the original.",
-        "用原數求增加量，再加回原數。"
+        "Start with 78 kg. Write 15% as a fraction of the original. Find the extra amount before adding it.",
+        "以 78公斤 為整體，把 15% 化成分數。先求增加量，再加回原數。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2150,8 +2150,8 @@ window.MathQuizP6PercentUseData={
         "絲帶長度原有225厘米，增加12%。求改變量及新數量。"
       ],
       "feedback": [
-        "100% is the original 225 cm. Change: 225 × 12/100 = 27 cm. New amount: 225 + 27 = 252 cm.",
-        "100%是原來的225厘米。改變量：225 × 12/100 = 27厘米。新數量：225 + 27 = 252厘米。"
+        "225 cm represents 100%. 12% = 3/25, so 225 × 3/25 = 27 cm. This is the change. The new amount is 225 + 27 = 252 cm.",
+        "225厘米 代表 100%。12% ＝ 3/25，所以 225 × 3/25 ＝ 27厘米。這是改變量。新數量是 225 + 27 ＝ 252厘米。"
       ],
       "fields": [
         [
@@ -2167,8 +2167,8 @@ window.MathQuizP6PercentUseData={
       "lesson": "p6-percentincrease",
       "objective": "6N4.1",
       "hint": [
-        "Find the increase from the original amount. Add it to the original.",
-        "用原數求增加量，再加回原數。"
+        "Start with 225 cm. Write 12% as a fraction of the original. Find the extra amount before adding it.",
+        "以 225厘米 為整體，把 12% 化成分數。先求增加量，再加回原數。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2188,8 +2188,8 @@ window.MathQuizP6PercentUseData={
         "黏土重量原有156公斤，減少35%。求改變量及新數量。"
       ],
       "feedback": [
-        "100% is the original 156 kg. Change: 156 × 35/100 = 54.6 kg. New amount: 156 − 54.6 = 101.4 kg.",
-        "100%是原來的156公斤。改變量：156 × 35/100 = 54.6公斤。新數量：156 − 54.6 = 101.4公斤。"
+        "156 kg represents 100%. 35% = 7/20, so 156 × 7/20 = 54.6 kg. This is the change. The new amount is 156 − 54.6 = 101.4 kg.",
+        "156公斤 代表 100%。35% ＝ 7/20，所以 156 × 7/20 ＝ 54.6公斤。這是改變量。新數量是 156 − 54.6 ＝ 101.4公斤。"
       ],
       "fields": [
         [
@@ -2205,8 +2205,8 @@ window.MathQuizP6PercentUseData={
       "lesson": "p6-percentdecrease",
       "objective": "6N4.1",
       "hint": [
-        "Find the decrease from the original amount. Subtract it from the original.",
-        "用原數求減少量，再從原數減去。"
+        "Start with 156 kg. Write 35% as a fraction of the original. Find the amount removed before subtracting it.",
+        "以 156公斤 為整體，把 35% 化成分數。先求減少量，再從原數減去。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2226,8 +2226,8 @@ window.MathQuizP6PercentUseData={
         "絲帶長度原有175厘米，減少12%。求改變量及新數量。"
       ],
       "feedback": [
-        "100% is the original 175 cm. Change: 175 × 12/100 = 21 cm. New amount: 175 − 21 = 154 cm.",
-        "100%是原來的175厘米。改變量：175 × 12/100 = 21厘米。新數量：175 − 21 = 154厘米。"
+        "175 cm represents 100%. 12% = 3/25, so 175 × 3/25 = 21 cm. This is the change. The new amount is 175 − 21 = 154 cm.",
+        "175厘米 代表 100%。12% ＝ 3/25，所以 175 × 3/25 ＝ 21厘米。這是改變量。新數量是 175 − 21 ＝ 154厘米。"
       ],
       "fields": [
         [
@@ -2243,8 +2243,8 @@ window.MathQuizP6PercentUseData={
       "lesson": "p6-percentdecrease",
       "objective": "6N4.1",
       "hint": [
-        "Find the decrease from the original amount. Subtract it from the original.",
-        "用原數求減少量，再從原數減去。"
+        "Start with 175 cm. Write 12% as a fraction of the original. Find the amount removed before subtracting it.",
+        "以 175厘米 為整體，把 12% 化成分數。先求減少量，再從原數減去。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2264,8 +2264,8 @@ window.MathQuizP6PercentUseData={
         "黏土重量原有97公斤，增加22%。求改變量及新數量。"
       ],
       "feedback": [
-        "100% is the original 97 kg. Change: 97 × 22/100 = 21.34 kg. New amount: 97 + 21.34 = 118.34 kg.",
-        "100%是原來的97公斤。改變量：97 × 22/100 = 21.34公斤。新數量：97 + 21.34 = 118.34公斤。"
+        "Estimate the change using 100 × 20% = 20 kg. Exact calculation follows. 97 kg represents 100%. 22% = 11/50, so 97 × 11/50 = 21.34 kg. This is the change. The new amount is 97 + 21.34 = 118.34 kg.",
+        "估算改變量用 100 × 20% = 20公斤。再用原數計算。97公斤 代表 100%。22% ＝ 11/50，所以 97 × 11/50 ＝ 21.34公斤。這是改變量。新數量是 97 + 21.34 ＝ 118.34公斤。"
       ],
       "fields": [
         [
@@ -2281,8 +2281,8 @@ window.MathQuizP6PercentUseData={
       "lesson": "p6-percentestimate",
       "objective": "6N4.1",
       "hint": [
-        "Keep an estimate first. Then calculate using the original whole.",
-        "先保留估算，再用原來整體計算。"
+        "Estimate first. Round 97 kg to 100 kg and use a nearby easy number for 22%. Keep the original numbers for the exact calculation.",
+        "先估算。把 97公斤 看作 100公斤，再把 22% 看作接近而容易計算的數。準確計算時要用原數。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -2303,15 +2303,15 @@ window.MathQuizP6PercentUseData={
         "參考絲帶長度是203厘米，求它的14%。"
       ],
       "feedback": [
-        "100% is 203 cm. 203 × 14/100 = 28.42 cm.",
-        "100%是203厘米。203 × 14/100 = 28.42厘米。"
+        "Estimate using 200 × 15% = 30 cm. Exact calculation follows. 203 cm represents 100%. 14% = 7/50, so 203 × 7/50 = 28.42 cm.",
+        "估算用 200 × 15% = 30厘米。再用原數計算。203厘米 代表 100%。14% ＝ 7/50，所以 203 × 7/50 ＝ 28.42厘米。"
       ],
       "id": "p6-pucheck-10",
       "lesson": "p6-percentestimate",
       "objective": "6N4.1",
       "hint": [
-        "Keep an estimate first. Then calculate using the original whole.",
-        "先保留估算，再用原來整體計算。"
+        "Estimate first. Round 203 cm to 200 cm and use a nearby easy number for 14%. Keep the original numbers for the exact calculation.",
+        "先估算。把 203厘米 看作 200厘米，再把 14% 看作接近而容易計算的數。準確計算時要用原數。"
       ],
       "requiredReason": true,
       "reasonLabel": [
