@@ -54,12 +54,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "An equation states that two expressions are equal.",
-            "方程表示兩個式子相等。"
+            "5 + 3 = 8 and 8 = 5 + 3 are both true. The sign compares the values on its two sides.",
+            "5 + 3 = 8和8 = 5 + 3都正確。等號表示左右兩邊的值相等。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Try reading 8 = 5 + 3 from either end.",
+            "試從左至右和從右至左讀8 = 5 + 3。"
           ],
           "id": "p5-equality-together-1",
           "lesson": "p5-equality",
@@ -96,12 +96,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "Both sides must equal 9; the missing number is 3.",
-            "兩邊都要等於9，所以缺少的數是3。"
+            "4 + 5 = 9. The box fills the gap from 6 to 9, so □ = 9 − 6 = 3. Check 6 + 3 = 9.",
+            "4 + 5 = 9。由6到9相差9 − 6 = 3，所以□填3。驗算：6 + 3 = 9。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Find 4 + 5. Start at 6 and count on to that total. How many steps did you take?",
+            "先算4 + 5。從6開始數到這個總和，共向前數了多少步？"
           ],
           "balance": [
             4,
@@ -145,12 +145,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "Both sides must equal 10; the missing number is 6.",
-            "兩邊都要等於10，所以缺少的數是6。"
+            "3 + 7 = 10. The box fills the gap from 4 to 10, so □ = 10 − 4 = 6. Check 4 + 6 = 10.",
+            "3 + 7 = 10。由4到10相差10 − 4 = 6，所以□填6。驗算：4 + 6 = 10。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Find 3 + 7. Start at 4 and count on to that total. How many steps did you take?",
+            "先算3 + 7。從4開始數到這個總和，共向前數了多少步？"
           ],
           "balance": [
             3,
@@ -192,12 +192,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "Both sides must equal 10; the missing number is 3.",
-            "兩邊都要等於10，所以缺少的數是3。"
+            "8 + 2 = 10. The box fills the gap from 7 to 10, so □ = 10 − 7 = 3. Check 7 + 3 = 10.",
+            "8 + 2 = 10。由7到10相差10 − 7 = 3，所以□填3。驗算：7 + 3 = 10。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Find 8 + 2. Start at 7 and count on to that total. How many steps did you take?",
+            "先算8 + 2。從7開始數到這個總和，共向前數了多少步？"
           ],
           "balance": [
             8,
@@ -232,12 +232,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The left side is 9; the right side is 9. They are equal.",
-            "左邊是9，右邊是9，兩邊相等。"
+            "6 + 3 = 9. Both sides equal 9, so 6 works.",
+            "6 + 3 = 9。兩邊都等於9，所以6符合方程。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Replace x with 6 in x+3. Work out the left side before comparing it with 9.",
+            "把6代入x+3中的x。先計算左邊，再與9比較。"
           ],
           "equation": "x+3=9",
           "params": [
@@ -285,12 +285,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "Both sides must equal 12; the missing number is 4.",
-            "兩邊都要等於12，所以缺少的數是4。"
+            "7 + 5 = 12. The box fills the gap from 8 to 12, so □ = 12 − 8 = 4. Check 8 + 4 = 12.",
+            "7 + 5 = 12。由8到12相差12 − 8 = 4，所以□填4。驗算：8 + 4 = 12。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Find 7 + 5. Start at 8 and count on to that total. How many steps did you take?",
+            "先算7 + 5。從8開始數到這個總和，共向前數了多少步？"
           ],
           "balance": [
             7,
@@ -325,12 +325,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "The left side is 11; the right side is 10. They are not equal.",
-            "左邊是11，右邊是10，兩邊不相等。"
+            "7 + 4 = 11. The right side is 10, so 7 does not work.",
+            "7 + 4 = 11。右邊是10，兩邊不相等，所以7不符合方程。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Replace x with 7 in x+4. Work out the left side before comparing it with 10.",
+            "把7代入x+4中的x。先計算左邊，再與10比較。"
           ],
           "equation": "x+4=10",
           "params": [
@@ -369,12 +369,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "Equal amounts plus the same amount stay equal.",
-            "相等的量各加相同的量，仍然相等。"
+            "For example, 5 + 2 = 7 on each side. Both sides gain the same weight, so the balance stays level.",
+            "例如兩邊各有5 + 2 = 7粒珠。兩邊增加的重量一樣，所以仍然平衡。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Imagine 5 identical counters on each pan. What changes on each pan?",
+            "想像天平兩邊各有5粒相同的珠。兩邊各有甚麼改變？"
           ],
           "id": "p5-equality-normal-3",
           "lesson": "p5-equality",
@@ -413,12 +413,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "Both sides must equal 15; the missing number is 7.",
-            "兩邊都要等於15，所以缺少的數是7。"
+            "9 + 6 = 15. The box fills the gap from 8 to 15, so □ = 15 − 8 = 7. Check 8 + 7 = 15.",
+            "9 + 6 = 15。由8到15相差15 − 8 = 7，所以□填7。驗算：8 + 7 = 15。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Find 9 + 6. Start at 8 and count on to that total. How many steps did you take?",
+            "先算9 + 6。從8開始數到這個總和，共向前數了多少步？"
           ],
           "balance": [
             9,
@@ -453,12 +453,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "Only the left side became lighter.",
-            "只有左邊變輕。"
+            "For example, the left pan has 5 − 1 = 4 counters and the right still has 5. The right side is heavier.",
+            "例如左邊餘下5 − 1 = 4粒，右邊仍有5粒，所以右邊較重。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Imagine 5 counters on each pan. Which pan loses weight?",
+            "想像兩邊各有5粒珠。哪邊的重量減少了？"
           ],
           "id": "p5-equality-difficult-2",
           "lesson": "p5-equality",
@@ -488,12 +488,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The left side is 4; the right side is 4. They are equal.",
-            "左邊是4，右邊是4，兩邊相等。"
+            "7 − 3 = 4. Both sides equal 4, so 7 works.",
+            "7 − 3 = 4。兩邊都等於4，所以7符合方程。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Replace x with 7 in x-3. Work out the left side before comparing it with 4.",
+            "把7代入x-3中的x。先計算左邊，再與4比較。"
           ],
           "equation": "x-3=4",
           "params": [
@@ -536,12 +536,12 @@
           ],
           "answer": "6",
           "feedback": [
-            "Subtract 4 on both sides. x = 6. Substitute into the original equation to check.",
-            "兩邊同時減4。x = 6。代入原方程檢查。"
+            "x = 10 − 4 = 6. Check 6 + 4 = 10.",
+            "x = 10 − 4 = 6。驗算：6 + 4 = 10。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Which operation cancels the final + 4 on the left? Apply it to both sides.",
+            "左邊最後一步是加4。兩邊要同時做甚麼運算才能抵消這一步？"
           ],
           "equation": "x+4=10",
           "params": [
@@ -564,12 +564,12 @@
           ],
           "answer": "11",
           "feedback": [
-            "Add 3 on both sides. x = 11. Substitute into the original equation to check.",
-            "兩邊同時加3。x = 11。代入原方程檢查。"
+            "x = 8 + 3 = 11. Check 11 − 3 = 8.",
+            "x = 8 + 3 = 11。驗算：11 − 3 = 8。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Which operation cancels the final − 3 on the left? Apply it to both sides.",
+            "左邊最後一步是減3。兩邊要同時做甚麼運算才能抵消這一步？"
           ],
           "equation": "x-3=8",
           "params": [
@@ -594,12 +594,12 @@
           ],
           "answer": "5",
           "feedback": [
-            "Subtract 2 on both sides. n = 5. Substitute into the original equation to check.",
-            "兩邊同時減2。n = 5。代入原方程檢查。"
+            "n = 7 − 2 = 5. Check 5 + 2 = 7.",
+            "n = 7 − 2 = 5。驗算：5 + 2 = 7。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Which operation cancels the final + 2 on the left? Apply it to both sides.",
+            "左邊最後一步是加2。兩邊要同時做甚麼運算才能抵消這一步？"
           ],
           "equation": "n+2=7",
           "params": [
@@ -622,12 +622,12 @@
           ],
           "answer": "11",
           "feedback": [
-            "Add 5 on both sides. k = 11. Substitute into the original equation to check.",
-            "兩邊同時加5。k = 11。代入原方程檢查。"
+            "k = 6 + 5 = 11. Check 11 − 5 = 6.",
+            "k = 6 + 5 = 11。驗算：11 − 5 = 6。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Which operation cancels the final − 5 on the left? Apply it to both sides.",
+            "左邊最後一步是減5。兩邊要同時做甚麼運算才能抵消這一步？"
           ],
           "equation": "k-5=6",
           "params": [
@@ -650,12 +650,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "Subtract 6 on both sides. x = 0. Substitute into the original equation to check.",
-            "兩邊同時減6。x = 0。代入原方程檢查。"
+            "x = 6 − 6 = 0. Check 0 + 6 = 6.",
+            "x = 6 − 6 = 0。驗算：0 + 6 = 6。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Which operation cancels the final + 6 on the left? Apply it to both sides.",
+            "左邊最後一步是加6。兩邊要同時做甚麼運算才能抵消這一步？"
           ],
           "equation": "x+6=6",
           "params": [
@@ -882,12 +882,12 @@
           ],
           "answer": "4",
           "feedback": [
-            "Divide by 3 on both sides. x = 4. Substitute into the original equation to check.",
-            "兩邊同時除以3。x = 4。代入原方程檢查。"
+            "x = 12 ÷ 3 = 4. Check 3 × 4 = 12.",
+            "x = 12 ÷ 3 = 4。驗算：3 × 4 = 12。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Picture 3 equal groups. Is 12 the size of one group or the total?",
+            "想像有3個相同的組別。12是每組的數量還是總數？"
           ],
           "equation": "3x=12",
           "params": [
@@ -910,12 +910,12 @@
           ],
           "answer": "12",
           "feedback": [
-            "Multiply by 4 on both sides. x = 12. Substitute into the original equation to check.",
-            "兩邊同時乘4。x = 12。代入原方程檢查。"
+            "x = 3 × 4 = 12. Check 12 ÷ 4 = 3.",
+            "x = 3 × 4 = 12。驗算：12 ÷ 4 = 3。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Picture 4 equal groups. Is 3 the size of one group or the total?",
+            "想像有4個相同的組別。3是每組的數量還是總數？"
           ],
           "equation": "x/4=3",
           "params": [
@@ -940,12 +940,12 @@
           ],
           "answer": "5",
           "feedback": [
-            "Divide by 2 on both sides. n = 5. Substitute into the original equation to check.",
-            "兩邊同時除以2。n = 5。代入原方程檢查。"
+            "n = 10 ÷ 2 = 5. Check 2 × 5 = 10.",
+            "n = 10 ÷ 2 = 5。驗算：2 × 5 = 10。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Picture 2 equal groups. Is 10 the size of one group or the total?",
+            "想像有2個相同的組別。10是每組的數量還是總數？"
           ],
           "equation": "2n=10",
           "params": [
@@ -968,12 +968,12 @@
           ],
           "answer": "15",
           "feedback": [
-            "Multiply by 3 on both sides. k = 15. Substitute into the original equation to check.",
-            "兩邊同時乘3。k = 15。代入原方程檢查。"
+            "k = 5 × 3 = 15. Check 15 ÷ 3 = 5.",
+            "k = 5 × 3 = 15。驗算：15 ÷ 3 = 5。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Picture 3 equal groups. Is 5 the size of one group or the total?",
+            "想像有3個相同的組別。5是每組的數量還是總數？"
           ],
           "equation": "k/3=5",
           "params": [
@@ -996,12 +996,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "Divide by 5 on both sides. x = 0. Substitute into the original equation to check.",
-            "兩邊同時除以5。x = 0。代入原方程檢查。"
+            "x = 0 ÷ 5 = 0. Check 5 × 0 = 0.",
+            "x = 0 ÷ 5 = 0。驗算：5 × 0 = 0。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Picture 5 equal groups. Is 0 the size of one group or the total?",
+            "想像有5個相同的組別。0是每組的數量還是總數？"
           ],
           "equation": "5x=0",
           "params": [
@@ -1228,12 +1228,12 @@
           ],
           "answer": "4",
           "feedback": [
-            "Subtract 3, then divide by 2 on both sides. x = 4. Substitute into the original equation to check.",
-            "兩邊同時減3，再除以2。x = 4。代入原方程檢查。"
+            "2x = 11 − 3 = 8. x = 8 ÷ 2 = 4. Check 2 × 4 + 3 = 11.",
+            "2x = 11 − 3 = 8。x = 8 ÷ 2 = 4。驗算：2 × 4 + 3 = 11。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Which operation cancels the final + 3 on the left? Apply it to both sides.",
+            "左邊最後一步是加3。兩邊要同時做甚麼運算才能抵消這一步？"
           ],
           "equation": "2x+3=11",
           "params": [
@@ -1256,12 +1256,12 @@
           ],
           "answer": "18",
           "feedback": [
-            "Add 2, then multiply by 3 on both sides. x = 18. Substitute into the original equation to check.",
-            "兩邊同時加2，再乘3。x = 18。代入原方程檢查。"
+            "x/3 = 4 + 2 = 6. x = 6 × 3 = 18. Check 18 ÷ 3 − 2 = 4.",
+            "x/3 = 4 + 2 = 6。x = 6 × 3 = 18。驗算：18 ÷ 3 − 2 = 4。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Which operation cancels the final − 2 on the left? Apply it to both sides.",
+            "左邊最後一步是減2。兩邊要同時做甚麼運算才能抵消這一步？"
           ],
           "equation": "x/3-2=4",
           "params": [
@@ -1286,12 +1286,12 @@
           ],
           "answer": "5",
           "feedback": [
-            "Subtract 2, then divide by 3 on both sides. n = 5. Substitute into the original equation to check.",
-            "兩邊同時減2，再除以3。n = 5。代入原方程檢查。"
+            "3n = 17 − 2 = 15. n = 15 ÷ 3 = 5. Check 3 × 5 + 2 = 17.",
+            "3n = 17 − 2 = 15。n = 15 ÷ 3 = 5。驗算：3 × 5 + 2 = 17。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Which operation cancels the final + 2 on the left? Apply it to both sides.",
+            "左邊最後一步是加2。兩邊要同時做甚麼運算才能抵消這一步？"
           ],
           "equation": "3n+2=17",
           "params": [
@@ -1314,12 +1314,12 @@
           ],
           "answer": "7",
           "feedback": [
-            "Add 4, then divide by 2 on both sides. k = 7. Substitute into the original equation to check.",
-            "兩邊同時加4，再除以2。k = 7。代入原方程檢查。"
+            "2k = 10 + 4 = 14. k = 14 ÷ 2 = 7. Check 2 × 7 − 4 = 10.",
+            "2k = 10 + 4 = 14。k = 14 ÷ 2 = 7。驗算：2 × 7 − 4 = 10。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Which operation cancels the final − 4 on the left? Apply it to both sides.",
+            "左邊最後一步是減4。兩邊要同時做甚麼運算才能抵消這一步？"
           ],
           "equation": "2k-4=10",
           "params": [
@@ -1342,12 +1342,12 @@
           ],
           "answer": "10",
           "feedback": [
-            "Subtract 3, then multiply by 2 on both sides. x = 10. Substitute into the original equation to check.",
-            "兩邊同時減3，再乘2。x = 10。代入原方程檢查。"
+            "x/2 = 8 − 3 = 5. x = 5 × 2 = 10. Check 10 ÷ 2 + 3 = 8.",
+            "x/2 = 8 − 3 = 5。x = 5 × 2 = 10。驗算：10 ÷ 2 + 3 = 8。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Which operation cancels the final + 3 on the left? Apply it to both sides.",
+            "左邊最後一步是加3。兩邊要同時做甚麼運算才能抵消這一步？"
           ],
           "equation": "x/2+3=8",
           "params": [
@@ -1582,12 +1582,12 @@
             17
           ],
           "feedback": [
-            "The two sides describe the same total or length: 3x+2=17. Keep the stated relation, then solve and check.",
-            "兩邊表示同一總數或長度：3x+2=17。先列出題目的關係，再求解及檢查。"
+            "The 3 ribbons together measure 3x m. Add 2 m just once. So 3x+2=17.",
+            "3條絲帶共長3x米。只加上2米一次。因此3x+2=17。"
           ],
           "hint": [
-            "Write the described amount = its given value.",
-            "寫出：題目描述的量＝已知值。"
+            "Sketch 3 strips of length x. Does the 2 m change happen once or on every strip?",
+            "畫出3段長x米的絲帶。2米的變化只計一次，還是每段都要計？"
           ],
           "id": "p5-equationstories-together-1",
           "lesson": "p5-equationstories",
@@ -1596,17 +1596,17 @@
         {
           "type": "fraction",
           "prompt": [
-            "A x m ribbon is cut into 4 equal pieces. Each is 6 m. Find x.",
+            "A ribbon x metres long is cut into 4 equal pieces of 6 m each. Find x.",
             "x米絲帶分成4等份，每份長6米。求x。"
           ],
           "answer": "24",
           "feedback": [
-            "Multiply by 4 on both sides. x = 24. Substitute into the original equation to check.",
-            "兩邊同時乘4。x = 24。代入原方程檢查。"
+            "Each share starts at x/4 m. So x/4=6. x = 6 × 4 = 24 m. Check 24 ÷ 4 = 6.",
+            "每份原長x/4米。因此x/4=6。x = 6 × 4 = 24米。驗算：24 ÷ 4 = 6。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Imagine 4 equal pieces. What does 6 m measure for one person or piece?",
+            "想像分成4等份。6米表示每份的哪個長度？"
           ],
           "equation": "x/4=6",
           "params": [
@@ -1639,12 +1639,12 @@
             14
           ],
           "feedback": [
-            "The two sides describe the same total or length: n+5=14. Keep the stated relation, then solve and check.",
-            "兩邊表示同一總數或長度：n+5=14。先列出題目的關係，再求解及檢查。"
+            "With 5 counters added, the bag holds n+5 counters. The final count is 14, so n+5=14.",
+            "原有n粒，加入5粒後有n+5粒。最後有14粒，所以n+5=14。"
           ],
           "hint": [
-            "Write the described amount = its given value.",
-            "寫出：題目描述的量＝已知值。"
+            "The bag starts with n counters. Does the count rise or fall when 5 are added?",
+            "原有n粒珠，加入5粒後，數量增加還是減少？"
           ],
           "id": "p5-equationstories-easy-1",
           "lesson": "p5-equationstories",
@@ -1666,12 +1666,12 @@
             9
           ],
           "feedback": [
-            "The two sides describe the same total or length: k-7=9. Keep the stated relation, then solve and check.",
-            "兩邊表示同一總數或長度：k-7=9。先列出題目的關係，再求解及檢查。"
+            "With 7 counters removed, the bag holds k-7 counters. The final count is 9, so k-7=9.",
+            "原有k粒，取走7粒後有k-7粒。最後有9粒，所以k-7=9。"
           ],
           "hint": [
-            "Write the described amount = its given value.",
-            "寫出：題目描述的量＝已知值。"
+            "The bag starts with k counters. Does the count rise or fall when 7 are removed?",
+            "原有k粒珠，取走7粒後，數量增加還是減少？"
           ],
           "id": "p5-equationstories-easy-2",
           "lesson": "p5-equationstories",
@@ -1685,12 +1685,12 @@
           ],
           "answer": "5/2",
           "feedback": [
-            "Divide by 4 on both sides. x = 5/2. Substitute into the original equation to check.",
-            "兩邊同時除以4。x = 5/2。代入原方程檢查。"
+            "The 4 ribbons together measure 4x m. So 4x=10. x = 10 ÷ 4 = 5/2 m. Check 4 × (5 ÷ 2) = 10.",
+            "4條絲帶共長4x米。因此4x=10。x = 10 ÷ 4 = 5/2米。驗算：4 × (5 ÷ 2) = 10。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Sketch 4 strips of length x. Where would you label the total of 10 m?",
+            "畫出4段長x米的絲帶。總長10米應標在哪裏？"
           ],
           "equation": "4x=10",
           "params": [
@@ -1723,12 +1723,12 @@
             14
           ],
           "feedback": [
-            "The two sides describe the same total or length: 2x+3=14. Keep the stated relation, then solve and check.",
-            "兩邊表示同一總數或長度：2x+3=14。先列出題目的關係，再求解及檢查。"
+            "The 2 ribbons together measure 2x m. Add 3 m just once. So 2x+3=14.",
+            "2條絲帶共長2x米。只加上3米一次。因此2x+3=14。"
           ],
           "hint": [
-            "Write the described amount = its given value.",
-            "寫出：題目描述的量＝已知值。"
+            "Sketch 2 strips of length x. Does the 3 m change happen once or on every strip?",
+            "畫出2段長x米的絲帶。3米的變化只計一次，還是每段都要計？"
           ],
           "id": "p5-equationstories-normal-1",
           "lesson": "p5-equationstories",
@@ -1750,12 +1750,12 @@
             7
           ],
           "feedback": [
-            "The two sides describe the same total or length: n/3+2=7. Keep the stated relation, then solve and check.",
-            "兩邊表示同一總數或長度：n/3+2=7。先列出題目的關係，再求解及檢查。"
+            "Each share starts at n/3 m. Each person then gets 2 m extra. So n/3+2=7.",
+            "每份原長n/3米。每人再獲2米。因此n/3+2=7。"
           ],
           "hint": [
-            "Write the described amount = its given value.",
-            "寫出：題目描述的量＝已知值。"
+            "After sharing among 3 people, does the 2 m change apply to each person or to the whole ribbon?",
+            "3人平分後，2米的變化是指每人所得的長度，還是整條絲帶的長度？"
           ],
           "id": "p5-equationstories-normal-2",
           "lesson": "p5-equationstories",
@@ -1769,12 +1769,12 @@
           ],
           "answer": "5",
           "feedback": [
-            "Add 4, then divide by 3 on both sides. k = 5. Substitute into the original equation to check.",
-            "兩邊同時加4，再除以3。k = 5。代入原方程檢查。"
+            "The 3 ribbons together measure 3k m. Subtract 4 m just once. So 3k-4=11. 3k = 11 + 4 = 15. k = 15 ÷ 3 = 5 m. Check 3 × 5 − 4 = 11.",
+            "3條絲帶共長3k米。只減去4米一次。因此3k-4=11。3k = 11 + 4 = 15。k = 15 ÷ 3 = 5米。驗算：3 × 5 − 4 = 11。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "Sketch 3 strips of length k. Does the 4 m change happen once or on every strip?",
+            "畫出3段長k米的絲帶。4米的變化只計一次，還是每段都要計？"
           ],
           "equation": "3k-4=11",
           "params": [
@@ -1807,12 +1807,12 @@
             8
           ],
           "feedback": [
-            "The two sides describe the same total or length: n/4-3=8. Keep the stated relation, then solve and check.",
-            "兩邊表示同一總數或長度：n/4-3=8。先列出題目的關係，再求解及檢查。"
+            "Each share starts at n/4 m. Each person then uses 3 m. So n/4-3=8.",
+            "每份原長n/4米。每人用去3米。因此n/4-3=8。"
           ],
           "hint": [
-            "Write the described amount = its given value.",
-            "寫出：題目描述的量＝已知值。"
+            "After sharing among 4 people, does the 3 m change apply to each person or to the whole ribbon?",
+            "4人平分後，3米的變化是指每人所得的長度，還是整條絲帶的長度？"
           ],
           "id": "p5-equationstories-difficult-1",
           "lesson": "p5-equationstories",
@@ -1834,12 +1834,12 @@
             12
           ],
           "feedback": [
-            "The two sides describe the same total or length: 4k-3=12. Keep the stated relation, then solve and check.",
-            "兩邊表示同一總數或長度：4k-3=12。先列出題目的關係，再求解及檢查。"
+            "The 4 ribbons together measure 4k m. Subtract 3 m just once. So 4k-3=12.",
+            "4條絲帶共長4k米。只減去3米一次。因此4k-3=12。"
           ],
           "hint": [
-            "Write the described amount = its given value.",
-            "寫出：題目描述的量＝已知值。"
+            "Sketch 4 strips of length k. Does the 3 m change happen once or on every strip?",
+            "畫出4段長k米的絲帶。3米的變化只計一次，還是每段都要計？"
           ],
           "id": "p5-equationstories-difficult-2",
           "lesson": "p5-equationstories",
@@ -1853,12 +1853,12 @@
           ],
           "answer": "30",
           "feedback": [
-            "Subtract 4, then multiply by 5 on both sides. x = 30. Substitute into the original equation to check.",
-            "兩邊同時減4，再乘5。x = 30。代入原方程檢查。"
+            "Each share starts at x/5 m. Each person then gets 4 m extra. So x/5+4=10. x/5 = 10 − 4 = 6. x = 6 × 5 = 30 m. Check 30 ÷ 5 + 4 = 10.",
+            "每份原長x/5米。每人再獲4米。因此x/5+4=10。x/5 = 10 − 4 = 6。x = 6 × 5 = 30米。驗算：30 ÷ 5 + 4 = 10。"
           ],
           "hint": [
-            "Undo the last operation first. Do the same to both sides.",
-            "先撤銷最後的運算，兩邊做相同運算。"
+            "After sharing among 5 people, does the 4 m change apply to each person or to the whole ribbon?",
+            "5人平分後，4米的變化是指每人所得的長度，還是整條絲帶的長度？"
           ],
           "equation": "x/5+4=10",
           "params": [
@@ -1917,12 +1917,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The left side is 11; the right side is 11. They are equal.",
-            "左邊是11，右邊是11，兩邊相等。"
+            "2 × 4 + 3 = 11. Both sides equal 11, so 4 works.",
+            "2 × 4 + 3 = 11。兩邊都等於11，所以4符合方程。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Replace x with 4 in 2x+3. Work out the left side before comparing it with 11.",
+            "把4代入2x+3中的x。先計算左邊，再與11比較。"
           ],
           "equation": "2x+3=11",
           "params": [
@@ -1961,12 +1961,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "The left side is 2; the right side is 4. They are not equal.",
-            "左邊是2，右邊是4，兩邊不相等。"
+            "12 ÷ 3 − 2 = 2. The right side is 4, so 12 does not work.",
+            "12 ÷ 3 − 2 = 2。右邊是4，兩邊不相等，所以12不符合方程。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Replace x with 12 in x/3-2. Work out the left side before comparing it with 4.",
+            "把12代入x/3-2中的x。先計算左邊，再與4比較。"
           ],
           "equation": "x/3-2=4",
           "params": [
@@ -2007,12 +2007,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The left side is 12; the right side is 12. They are equal.",
-            "左邊是12，右邊是12，兩邊相等。"
+            "7 + 5 = 12. Both sides equal 12, so 7 works.",
+            "7 + 5 = 12。兩邊都等於12，所以7符合方程。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Replace x with 7 in x+5. Work out the left side before comparing it with 12.",
+            "把7代入x+5中的x。先計算左邊，再與12比較。"
           ],
           "equation": "x+5=12",
           "params": [
@@ -2051,12 +2051,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "The left side is 1; the right side is 9. They are not equal.",
-            "左邊是1，右邊是9，兩邊不相等。"
+            "5 − 4 = 1. The right side is 9, so 5 does not work.",
+            "5 − 4 = 1。右邊是9，兩邊不相等，所以5不符合方程。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Replace x with 5 in x-4. Work out the left side before comparing it with 9.",
+            "把5代入x-4中的x。先計算左邊，再與9比較。"
           ],
           "equation": "x-4=9",
           "params": [
@@ -2095,12 +2095,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The left side is 10; the right side is 10. They are equal.",
-            "左邊是10，右邊是10，兩邊相等。"
+            "4 × (5 ÷ 2) = 10. Both sides equal 10, so 5/2 works.",
+            "4 × (5 ÷ 2) = 10。兩邊都等於10，所以5/2符合方程。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Replace x with 5/2 in 4x. Work out the left side before comparing it with 10.",
+            "把5/2代入4x中的x。先計算左邊，再與10比較。"
           ],
           "equation": "4x=10",
           "params": [
@@ -2141,12 +2141,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The left side is 7; the right side is 7. They are equal.",
-            "左邊是7，右邊是7，兩邊相等。"
+            "28 ÷ 4 = 7. Both sides equal 7, so 28 works.",
+            "28 ÷ 4 = 7。兩邊都等於7，所以28符合方程。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Replace x with 28 in x/4. Work out the left side before comparing it with 7.",
+            "把28代入x/4中的x。先計算左邊，再與7比較。"
           ],
           "equation": "x/4=7",
           "params": [
@@ -2185,12 +2185,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The left side is 11; the right side is 11. They are equal.",
-            "左邊是11，右邊是11，兩邊相等。"
+            "3 × 5 − 4 = 11. Both sides equal 11, so 5 works.",
+            "3 × 5 − 4 = 11。兩邊都等於11，所以5符合方程。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Replace x with 5 in 3x-4. Work out the left side before comparing it with 11.",
+            "把5代入3x-4中的x。先計算左邊，再與11比較。"
           ],
           "equation": "3x-4=11",
           "params": [
@@ -2229,12 +2229,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "The left side is 9; the right side is 7. They are not equal.",
-            "左邊是9，右邊是7，兩邊不相等。"
+            "21 ÷ 3 + 2 = 9. The right side is 7, so 21 does not work.",
+            "21 ÷ 3 + 2 = 9。右邊是7，兩邊不相等，所以21不符合方程。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Replace x with 21 in x/3+2. Work out the left side before comparing it with 7.",
+            "把21代入x/3+2中的x。先計算左邊，再與7比較。"
           ],
           "equation": "x/3+2=7",
           "params": [
@@ -2275,12 +2275,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The left side is 13; the right side is 13. They are equal.",
-            "左邊是13，右邊是13，兩邊相等。"
+            "4 × (5 ÷ 2) + 3 = 13. Both sides equal 13, so 5/2 works.",
+            "4 × (5 ÷ 2) + 3 = 13。兩邊都等於13，所以5/2符合方程。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Replace x with 5/2 in 4x+3. Work out the left side before comparing it with 13.",
+            "把5/2代入4x+3中的x。先計算左邊，再與13比較。"
           ],
           "equation": "4x+3=13",
           "params": [
@@ -2319,12 +2319,12 @@
           ],
           "answer": "0",
           "feedback": [
-            "The left side is 8; the right side is 8. They are equal.",
-            "左邊是8，右邊是8，兩邊相等。"
+            "44 ÷ 4 − 3 = 8. Both sides equal 8, so 44 works.",
+            "44 ÷ 4 − 3 = 8。兩邊都等於8，所以44符合方程。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Replace x with 44 in x/4-3. Work out the left side before comparing it with 8.",
+            "把44代入x/4-3中的x。先計算左邊，再與8比較。"
           ],
           "equation": "x/4-3=8",
           "params": [
@@ -2363,12 +2363,12 @@
           ],
           "answer": "1",
           "feedback": [
-            "The left side is 9; the right side is 12. They are not equal.",
-            "左邊是9，右邊是12，兩邊不相等。"
+            "4 × 3 − 3 = 9. The right side is 12, so 3 does not work.",
+            "4 × 3 − 3 = 9。右邊是12，兩邊不相等，所以3不符合方程。"
           ],
           "hint": [
-            "Compare both sides. They must have the same value.",
-            "比較兩邊，兩邊的值必須相同。"
+            "Replace x with 3 in 4x-3. Work out the left side before comparing it with 12.",
+            "把3代入4x-3中的x。先計算左邊，再與12比較。"
           ],
           "equation": "4x-3=12",
           "params": [
@@ -2418,12 +2418,12 @@
       ],
       "answer": "0",
       "feedback": [
-        "Both sides must equal 17; the missing number is 8.",
-        "兩邊都要等於17，所以缺少的數是8。"
+        "11 + 6 = 17. The box fills the gap from 9 to 17, so □ = 17 − 9 = 8. Check 9 + 8 = 17.",
+        "11 + 6 = 17。由9到17相差17 − 9 = 8，所以□填8。驗算：9 + 8 = 17。"
       ],
       "hint": [
-        "Compare both sides. They must have the same value.",
-        "比較兩邊，兩邊的值必須相同。"
+        "Find 11 + 6. Start at 9 and count on to that total. How many steps did you take?",
+        "先算11 + 6。從9開始數到這個總和，共向前數了多少步？"
       ],
       "balance": [
         11,
@@ -2458,12 +2458,12 @@
       ],
       "answer": "0",
       "feedback": [
-        "Both equal amounts are reduced by 5.",
-        "兩個相等的量都減5。"
+        "Remove 5 from each pan. The left becomes x and the right becomes 14 − 5 = 9. Removing 5 on the left alone would leave a gap of 5.",
+        "兩邊各取走5，左邊剩下x，右邊剩下14 − 5 = 9。若只從左邊取走5，兩邊便相差5。"
       ],
       "hint": [
-        "Compare both sides. They must have the same value.",
-        "比較兩邊，兩邊的值必須相同。"
+        "What happens to the difference if only one pan gets lighter?",
+        "如果只有一邊變輕，兩邊的重量相差多少？"
       ],
       "id": "p5-echeck-2",
       "lesson": "p5-equality",
@@ -2477,12 +2477,12 @@
       ],
       "answer": "29",
       "feedback": [
-        "Subtract 17 on both sides. n = 29. Substitute into the original equation to check.",
-        "兩邊同時減17。n = 29。代入原方程檢查。"
+        "n = 46 − 17 = 29. Check 29 + 17 = 46.",
+        "n = 46 − 17 = 29。驗算：29 + 17 = 46。"
       ],
       "hint": [
-        "Undo the last operation first. Do the same to both sides.",
-        "先撤銷最後的運算，兩邊做相同運算。"
+        "Which operation cancels the final + 17 on the left? Apply it to both sides.",
+        "左邊最後一步是加17。兩邊要同時做甚麼運算才能抵消這一步？"
       ],
       "equation": "n+17=46",
       "params": [
@@ -2505,12 +2505,12 @@
       ],
       "answer": "53",
       "feedback": [
-        "Add 19 on both sides. k = 53. Substitute into the original equation to check.",
-        "兩邊同時加19。k = 53。代入原方程檢查。"
+        "k = 34 + 19 = 53. Check 53 − 19 = 34.",
+        "k = 34 + 19 = 53。驗算：53 − 19 = 34。"
       ],
       "hint": [
-        "Undo the last operation first. Do the same to both sides.",
-        "先撤銷最後的運算，兩邊做相同運算。"
+        "Which operation cancels the final − 19 on the left? Apply it to both sides.",
+        "左邊最後一步是減19。兩邊要同時做甚麼運算才能抵消這一步？"
       ],
       "equation": "k-19=34",
       "params": [
@@ -2533,12 +2533,12 @@
       ],
       "answer": "24/7",
       "feedback": [
-        "Divide by 7 on both sides. n = 24/7. Substitute into the original equation to check.",
-        "兩邊同時除以7。n = 24/7。代入原方程檢查。"
+        "n = 24 ÷ 7 = 24/7. Check 7 × (24 ÷ 7) = 24.",
+        "n = 24 ÷ 7 = 24/7。驗算：7 × (24 ÷ 7) = 24。"
       ],
       "hint": [
-        "Undo the last operation first. Do the same to both sides.",
-        "先撤銷最後的運算，兩邊做相同運算。"
+        "Picture 7 equal groups. Is 24 the size of one group or the total?",
+        "想像有7個相同的組別。24是每組的數量還是總數？"
       ],
       "equation": "7n=24",
       "params": [
@@ -2561,12 +2561,12 @@
       ],
       "answer": "99",
       "feedback": [
-        "Multiply by 9 on both sides. k = 99. Substitute into the original equation to check.",
-        "兩邊同時乘9。k = 99。代入原方程檢查。"
+        "k = 11 × 9 = 99. Check 99 ÷ 9 = 11.",
+        "k = 11 × 9 = 99。驗算：99 ÷ 9 = 11。"
       ],
       "hint": [
-        "Undo the last operation first. Do the same to both sides.",
-        "先撤銷最後的運算，兩邊做相同運算。"
+        "Picture 9 equal groups. Is 11 the size of one group or the total?",
+        "想像有9個相同的組別。11是每組的數量還是總數？"
       ],
       "equation": "k/9=11",
       "params": [
@@ -2589,12 +2589,12 @@
       ],
       "answer": "23/5",
       "feedback": [
-        "Add 7, then divide by 5 on both sides. x = 23/5. Substitute into the original equation to check.",
-        "兩邊同時加7，再除以5。x = 23/5。代入原方程檢查。"
+        "5x = 16 + 7 = 23. x = 23 ÷ 5 = 23/5. Check 5 × (23 ÷ 5) − 7 = 16.",
+        "5x = 16 + 7 = 23。x = 23 ÷ 5 = 23/5。驗算：5 × (23 ÷ 5) − 7 = 16。"
       ],
       "hint": [
-        "Undo the last operation first. Do the same to both sides.",
-        "先撤銷最後的運算，兩邊做相同運算。"
+        "Which operation cancels the final − 7 on the left? Apply it to both sides.",
+        "左邊最後一步是減7。兩邊要同時做甚麼運算才能抵消這一步？"
       ],
       "equation": "5x-7=16",
       "params": [
@@ -2617,12 +2617,12 @@
       ],
       "answer": "63",
       "feedback": [
-        "Subtract 3, then multiply by 7 on both sides. n = 63. Substitute into the original equation to check.",
-        "兩邊同時減3，再乘7。n = 63。代入原方程檢查。"
+        "n/7 = 12 − 3 = 9. n = 9 × 7 = 63. Check 63 ÷ 7 + 3 = 12.",
+        "n/7 = 12 − 3 = 9。n = 9 × 7 = 63。驗算：63 ÷ 7 + 3 = 12。"
       ],
       "hint": [
-        "Undo the last operation first. Do the same to both sides.",
-        "先撤銷最後的運算，兩邊做相同運算。"
+        "Which operation cancels the final + 3 on the left? Apply it to both sides.",
+        "左邊最後一步是加3。兩邊要同時做甚麼運算才能抵消這一步？"
       ],
       "equation": "n/7+3=12",
       "params": [
@@ -2653,12 +2653,12 @@
         24
       ],
       "feedback": [
-        "The two sides describe the same total or length: 5k+4=24. Keep the stated relation, then solve and check.",
-        "兩邊表示同一總數或長度：5k+4=24。先列出題目的關係，再求解及檢查。"
+        "The 5 ribbons together measure 5k m. Add 4 m just once. So 5k+4=24.",
+        "5條絲帶共長5k米。只加上4米一次。因此5k+4=24。"
       ],
       "hint": [
-        "Write the described amount = its given value.",
-        "寫出：題目描述的量＝已知值。"
+        "Sketch 5 strips of length k. Does the 4 m change happen once or on every strip?",
+        "畫出5段長k米的絲帶。4米的變化只計一次，還是每段都要計？"
       ],
       "id": "p5-echeck-9",
       "lesson": "p5-equationstories",
@@ -2672,12 +2672,12 @@
       ],
       "answer": "66",
       "feedback": [
-        "Add 2, then multiply by 6 on both sides. n = 66. Substitute into the original equation to check.",
-        "兩邊同時加2，再乘6。n = 66。代入原方程檢查。"
+        "Each share starts at n/6 m. Each person then uses 2 m. So n/6-2=9. n/6 = 9 + 2 = 11. n = 11 × 6 = 66 m. Check 66 ÷ 6 − 2 = 9.",
+        "每份原長n/6米。每人用去2米。因此n/6-2=9。n/6 = 9 + 2 = 11。n = 11 × 6 = 66米。驗算：66 ÷ 6 − 2 = 9。"
       ],
       "hint": [
-        "Undo the last operation first. Do the same to both sides.",
-        "先撤銷最後的運算，兩邊做相同運算。"
+        "After sharing among 6 people, does the 2 m change apply to each person or to the whole ribbon?",
+        "6人平分後，2米的變化是指每人所得的長度，還是整條絲帶的長度？"
       ],
       "equation": "n/6-2=9",
       "params": [
@@ -2716,12 +2716,12 @@
       ],
       "answer": "1",
       "feedback": [
-        "The left side is 19; the right side is 17. They are not equal.",
-        "左邊是19，右邊是17，兩邊不相等。"
+        "3 × 5 + 4 = 19. The right side is 17, so 5 does not work.",
+        "3 × 5 + 4 = 19。右邊是17，兩邊不相等，所以5不符合方程。"
       ],
       "hint": [
-        "Compare both sides. They must have the same value.",
-        "比較兩邊，兩邊的值必須相同。"
+        "Replace x with 5 in 3x+4. Work out the left side before comparing it with 17.",
+        "把5代入3x+4中的x。先計算左邊，再與17比較。"
       ],
       "equation": "3x+4=17",
       "params": [
@@ -2760,12 +2760,12 @@
       ],
       "answer": "0",
       "feedback": [
-        "The left side is 16; the right side is 16. They are equal.",
-        "左邊是16，右邊是16，兩邊相等。"
+        "6 × (7 ÷ 2) − 5 = 16. Both sides equal 16, so 7/2 works.",
+        "6 × (7 ÷ 2) − 5 = 16。兩邊都等於16，所以7/2符合方程。"
       ],
       "hint": [
-        "Compare both sides. They must have the same value.",
-        "比較兩邊，兩邊的值必須相同。"
+        "Replace x with 7/2 in 6x-5. Work out the left side before comparing it with 16.",
+        "把7/2代入6x-5中的x。先計算左邊，再與16比較。"
       ],
       "equation": "6x-5=16",
       "params": [
