@@ -182,6 +182,9 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
       occupied.push(area(a,b,46*scale,54*scale))
     }
     const close=friendNear()
+    if(window.VillageWorks)for(const [u,v,a,b] of VillageWorks.occupied()){
+      occupied.push(area(...point(u,v),a*scale,b*scale))
+    }
     const order=[]
     residents9.forEach(({x:a,y:b},i)=>{
       const [cx,cy]=point(a,b)
@@ -192,7 +195,7 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
     if(goal>=0)labelStop(goal)
     if(window.VillageCraft){
       for(const [id,site] of VillageCraft.sites.entries()){
-        if(site.id==='read'&&state.rainbow?.[year]?.built?.includes(0))continue
+        if(!window.VillageWorks&&site.id==='read'&&state.rainbow?.[year]?.built?.includes(0))continue
         const [a,b]=site.at,[u,v]=point(a,b-site.box[1]-40)
         if(u<32||u>width-32||v>height-10||v<-(site.box[1]+70)*scale)continue
         for(const offset of [0,(site.box[1]+70)*scale]){

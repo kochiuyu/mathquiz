@@ -371,7 +371,7 @@ window.VillageCraft = window.VillageTrail?.icons && (()=>{
   function open(i){sites[i].open()}
   function hit(x,y){
     if(hyp(x-335,y-248)<38||hyp(x-2050,y-1000)<38||Math.abs(x-1784)<38&&Math.abs(y-665)<38)return false
-    if(Math.abs(x-445)<58&&y>=115&&y<=212&&state.rainbow?.[year]?.built?.includes(0))return false
+    if(!window.VillageWorks&&Math.abs(x-445)<58&&y>=115&&y<=212&&state.rainbow?.[year]?.built?.includes(0))return false
     if(window.VillageMap?.pick(x,y)>=0&&hyp(x-P.x,y-P.y)>34)return false
     if(hyp(x-1165,y-332)<22){open(4);return true}
     if(Math.abs(x-1828)<49&&y>380&&y<448||Math.abs(x-1450)<52&&y>904&&y<=962){order95(()=>mapList());return true}
