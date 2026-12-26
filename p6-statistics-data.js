@@ -56,8 +56,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Match the labels to the counts 4, 6, 10. Does the display keep every count and its unit?",
-            "把標籤與人數4、6、10逐一配對。圖中有沒有保留各項人數和單位？"
+            "You need a count for each choice. Which plan lets you read the number of pupils directly?",
+            "要知道每個選項有多少人，哪個方案能直接讀出人數？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -253,8 +253,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Match the labels to the counts 8, 10, 14. Does the display keep every count and its unit?",
-            "把標籤與人數8、10、14逐一配對。圖中有沒有保留各項人數和單位？"
+            "What does the whole group represent? Look for a display that divides one whole into parts.",
+            "先想想全組代表甚麼，再找能把整體分成幾部分的圖。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -345,8 +345,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Match the labels to the counts 10, 12, 16. Does the display keep every count and its unit?",
-            "把標籤與人數10、12、16逐一配對。圖中有沒有保留各項人數和單位？"
+            "You need a count for each choice. Which plan lets you read the number of pupils directly?",
+            "要知道每個選項有多少人，哪個方案能直接讀出人數？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -542,8 +542,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Match the labels to the counts 14, 16, 20. Does the display keep every count and its unit?",
-            "把標籤與人數14、16、20逐一配對。圖中有沒有保留各項人數和單位？"
+            "Add all three counts. What fraction of that total chose Music? Convert it to a percentage.",
+            "把三項人數相加。選音樂的人數佔總人數幾分之幾？再化成百分數。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -634,8 +634,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Match the labels to the counts 16, 18, 22. Does the display keep every count and its unit?",
-            "把標籤與人數16、18、22逐一配對。圖中有沒有保留各項人數和單位？"
+            "Start at zero. Try each step size and check whether all three counts land on marks.",
+            "從零開始，試用各個刻度間距，看看三個人數能否全部落在刻度線上。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -831,8 +831,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Match the labels to the counts 20, 22, 26. Does the display keep every count and its unit?",
-            "把標籤與人數20、22、26逐一配對。圖中有沒有保留各項人數和單位？"
+            "Compare the total shown with the number of pupils who made a choice. Who is missing?",
+            "比較圖中總人數和所有作出選擇的人數。漏了哪一組？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -923,8 +923,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Match the labels to the counts 22, 24, 28. Does the display keep every count and its unit?",
-            "把標籤與人數22、24、28逐一配對。圖中有沒有保留各項人數和單位？"
+            "Would changing the order of the animals change the counts? What would happen to the slope?",
+            "調換動物的次序，人數會改變嗎？連線的斜度又會怎樣？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1138,8 +1138,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Match the labels to the counts 4, 6, 10. Does the display keep every count and its unit?",
-            "把標籤與人數4、6、10逐一配對。圖中有沒有保留各項人數和單位？"
+            "Imagine replacing the bars with rows of pictures. What must readers know to recover the counts?",
+            "想像把棒換成一行行圖案。讀者要知道甚麼才能算回人數？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1333,8 +1333,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Match the labels to the counts 8, 10, 14. Does the display keep every count and its unit?",
-            "把標籤與人數8、10、14逐一配對。圖中有沒有保留各項人數和單位？"
+            "Use the group total to turn each share back into a count. How else could you compare the counts?",
+            "用全組人數把各部分的比例還原成人數。還可以怎樣比較這些人數？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1424,8 +1424,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Match the labels to the counts 10, 12, 16. Does the display keep every count and its unit?",
-            "把標籤與人數10、12、16逐一配對。圖中有沒有保留各項人數和單位？"
+            "Imagine replacing the bars with rows of pictures. What must readers know to recover the counts?",
+            "想像把棒換成一行行圖案。讀者要知道甚麼才能算回人數？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1619,8 +1619,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Match the labels to the counts 14, 16, 20. Does the display keep every count and its unit?",
-            "把標籤與人數14、16、20逐一配對。圖中有沒有保留各項人數和單位？"
+            "Find the Art count and group those pupils in pairs. How many pairs are there?",
+            "找出選美術的人數，每兩人一組，可以分成多少組？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1710,8 +1710,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Match the labels to the counts 16, 18, 22. Does the display keep every count and its unit?",
-            "把標籤與人數16、18、22逐一配對。圖中有沒有保留各項人數和單位？"
+            "Use the Blue count as the numerator. Which choices belong in the denominator?",
+            "分子用選藍色的人數。計算分母時，應包括哪些選項？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1905,8 +1905,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Match the labels to the counts 20, 22, 26. Does the display keep every count and its unit?",
-            "把標籤與人數20、22、26逐一配對。圖中有沒有保留各項人數和單位？"
+            "Divide the Park count by its number of symbols. Check the same rule against Museum.",
+            "用選公園的人數除以相應的圖案數目，再用博物館的資料核對。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1996,8 +1996,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Match the labels to the counts 22, 24, 28. Does the display keep every count and its unit?",
-            "把標籤與人數22、24、28逐一配對。圖中有沒有保留各項人數和單位？"
+            "Divide each count by four. Does every division leave no remainder?",
+            "把每項人數除以 4。每次都能整除嗎？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -3872,8 +3872,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Match the labels to the counts 4, 6, 10. Does the display keep every count and its unit?",
-            "把標籤與人數4、6、10逐一配對。圖中有沒有保留各項人數和單位？"
+            "Check the number at the bottom of the bars. Would a different starting point change the counts?",
+            "看看棒的底部對應哪個數。改變起點會改變原來的人數嗎？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3963,8 +3963,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Match the labels to the counts 6, 8, 12. Does the display keep every count and its unit?",
-            "把標籤與人數6、8、12逐一配對。圖中有沒有保留各項人數和單位？"
+            "Look at the table heading. What do the numbers beside the bars measure?",
+            "看看表格的欄目名稱。棒旁的數字表示甚麼？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -4057,8 +4057,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Match the labels to the counts 8, 10, 14. Does the display keep every count and its unit?",
-            "把標籤與人數8、10、14逐一配對。圖中有沒有保留各項人數和單位？"
+            "Count the symbols in one row. Compare with the table to work out what each symbol means.",
+            "數一行的圖案，再對照表格，想想每個圖案代表多少人。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -4149,8 +4149,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Match the labels to the counts 10, 12, 16. Does the display keep every count and its unit?",
-            "把標籤與人數10、12、16逐一配對。圖中有沒有保留各項人數和單位？"
+            "Check the number at the bottom of the bars. Would a different starting point change the counts?",
+            "看看棒的底部對應哪個數。改變起點會改變原來的人數嗎？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -4240,8 +4240,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Match the labels to the counts 12, 14, 18. Does the display keep every count and its unit?",
-            "把標籤與人數12、14、18逐一配對。圖中有沒有保留各項人數和單位？"
+            "Look at the table heading. What do the numbers beside the bars measure?",
+            "看看表格的欄目名稱。棒旁的數字表示甚麼？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -4334,8 +4334,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Match the labels to the counts 14, 16, 20. Does the display keep every count and its unit?",
-            "把標籤與人數14、16、20逐一配對。圖中有沒有保留各項人數和單位？"
+            "Match the Music row to its symbols. Share that count equally among the symbols.",
+            "把音樂一行的人數平均分給該行的圖案。每個圖案代表多少人？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -4426,8 +4426,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Match the labels to the counts 16, 18, 22. Does the display keep every count and its unit?",
-            "把標籤與人數16、18、22逐一配對。圖中有沒有保留各項人數和單位？"
+            "Compare the original Blue and Red counts. How many more pupils chose Blue?",
+            "比較原來選藍色和紅色的人數。選藍色的多多少人？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -4517,8 +4517,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Match the labels to the counts 18, 20, 24. Does the display keep every count and its unit?",
-            "把標籤與人數18、20、24逐一配對。圖中有沒有保留各項人數和單位？"
+            "The foods are already named along the bottom. What does the height of each bar tell you?",
+            "橫軸已有食物名稱。每一棒的高度表示甚麼？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -4611,8 +4611,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Match the labels to the counts 20, 22, 26. Does the display keep every count and its unit?",
-            "把標籤與人數20、22、26逐一配對。圖中有沒有保留各項人數和單位？"
+            "Multiply the number of Park symbols by the new key. Compare with the original table.",
+            "把公園一行的圖案數目乘以新圖例中每個圖案代表的人數，再跟原表比較。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -4703,8 +4703,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Match the labels to the counts 22, 24, 28. Does the display keep every count and its unit?",
-            "把標籤與人數22、24、28逐一配對。圖中有沒有保留各項人數和單位？"
+            "Read the starting mark. Compare the two actual counts as well as the visible lengths.",
+            "先讀起點的刻度。除了比較兩棒可見的長度，也比較實際人數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -4794,8 +4794,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Match the labels to the counts 24, 26, 30. Does the display keep every count and its unit?",
-            "把標籤與人數24、26、30逐一配對。圖中有沒有保留各項人數和單位？"
+            "Which number represents 100%? Divide the Science count by that total before converting to a percentage.",
+            "哪個數代表 100%？先用選科學的人數除以總人數，再化成百分數。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -4906,8 +4906,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Match the labels to the counts 4, 6, 10. Does the display keep every count and its unit?",
-            "把標籤與人數4、6、10逐一配對。圖中有沒有保留各項人數和單位？"
+            "Rank the three counts. Check that the claim refers only to the pupils surveyed.",
+            "把三項人數按大小排列，再核對說法是否只涉及受訪的學生。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -5101,8 +5101,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Match the labels to the counts 8, 10, 14. Does the display keep every count and its unit?",
-            "把標籤與人數8、10、14逐一配對。圖中有沒有保留各項人數和單位？"
+            "Rank the three counts. Check that the claim refers only to the pupils surveyed.",
+            "把三項人數按大小排列，再核對說法是否只涉及受訪的學生。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -5192,8 +5192,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Match the labels to the counts 10, 12, 16. Does the display keep every count and its unit?",
-            "把標籤與人數10、12、16逐一配對。圖中有沒有保留各項人數和單位？"
+            "Rank the three counts. Check that the claim refers only to the pupils surveyed.",
+            "把三項人數按大小排列，再核對說法是否只涉及受訪的學生。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -5387,8 +5387,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Match the labels to the counts 14, 16, 20. Does the display keep every count and its unit?",
-            "把標籤與人數14、16、20逐一配對。圖中有沒有保留各項人數和單位？"
+            "Compare Art with Music. For a claim about half the group, first halve the total.",
+            "比較美術和音樂的人數。若說法涉及全組的一半，先把總人數除以 2。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -5478,8 +5478,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Match the labels to the counts 16, 18, 22. Does the display keep every count and its unit?",
-            "把標籤與人數16、18、22逐一配對。圖中有沒有保留各項人數和單位？"
+            "Each pupil chose once. Which two categories include everyone outside Blue?",
+            "每人只選一項。沒有選藍色的人分屬哪兩項？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -5673,8 +5673,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Match the labels to the counts 20, 22, 26. Does the display keep every count and its unit?",
-            "把標籤與人數20、22、26逐一配對。圖中有沒有保留各項人數和單位？"
+            "Add all three counts and halve the total. Compare Other with that halfway mark.",
+            "把三項人數相加，再除以 2。把「其他」的人數跟這個數比較。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -5764,8 +5764,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Match the labels to the counts 22, 24, 28. Does the display keep every count and its unit?",
-            "把標籤與人數22、24、28逐一配對。圖中有沒有保留各項人數和單位？"
+            "Who took part in the survey? Which statements would need data from other groups or years?",
+            "誰參與了調查？哪些說法需要其他組別或年份的資料？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -5961,8 +5961,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartpurpose",
       "objective": "6D4.1",
       "hint": [
-        "Match the labels to the counts 26, 28, 32. Does the display keep every count and its unit?",
-        "把標籤與人數26、28、32逐一配對。圖中有沒有保留各項人數和單位？"
+        "What does the whole group represent? Look for a display that divides one whole into parts.",
+        "先想想全組代表甚麼，再找能把整體分成幾部分的圖。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -6053,8 +6053,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartpurpose",
       "objective": "6D4.1",
       "hint": [
-        "Match the labels to the counts 28, 30, 34. Does the display keep every count and its unit?",
-        "把標籤與人數28、30、34逐一配對。圖中有沒有保留各項人數和單位？"
+        "You need a count for each choice. Which plan lets you read the number of pupils directly?",
+        "要知道每個選項有多少人，哪個方案能直接讀出人數？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -6145,8 +6145,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartalternatives",
       "objective": "6D4.1",
       "hint": [
-        "Match the labels to the counts 26, 28, 32. Does the display keep every count and its unit?",
-        "把標籤與人數26、28、32逐一配對。圖中有沒有保留各項人數和單位？"
+        "Use the group total to turn each share back into a count. How else could you compare the counts?",
+        "用全組人數把各部分的比例還原成人數。還可以怎樣比較這些人數？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -6236,8 +6236,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartalternatives",
       "objective": "6D4.1",
       "hint": [
-        "Match the labels to the counts 28, 30, 34. Does the display keep every count and its unit?",
-        "把標籤與人數28、30、34逐一配對。圖中有沒有保留各項人數和單位？"
+        "Imagine replacing the bars with rows of pictures. What must readers know to recover the counts?",
+        "想像把棒換成一行行圖案。讀者要知道甚麼才能算回人數？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -6616,8 +6616,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartrepair",
       "objective": "6D4.2",
       "hint": [
-        "Match the labels to the counts 26, 28, 32. Does the display keep every count and its unit?",
-        "把標籤與人數26、28、32逐一配對。圖中有沒有保留各項人數和單位？"
+        "Count the symbols in one row. Compare with the table to work out what each symbol means.",
+        "數一行的圖案，再對照表格，想想每個圖案代表多少人。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -6708,8 +6708,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartrepair",
       "objective": "6D4.2",
       "hint": [
-        "Match the labels to the counts 28, 30, 34. Does the display keep every count and its unit?",
-        "把標籤與人數28、30、34逐一配對。圖中有沒有保留各項人數和單位？"
+        "Check the number at the bottom of the bars. Would a different starting point change the counts?",
+        "看看棒的底部對應哪個數。改變起點會改變原來的人數嗎？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -6799,8 +6799,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartclaims",
       "objective": "6D4.2",
       "hint": [
-        "Match the labels to the counts 26, 28, 32. Does the display keep every count and its unit?",
-        "把標籤與人數26、28、32逐一配對。圖中有沒有保留各項人數和單位？"
+        "Rank the three counts. Check that the claim refers only to the pupils surveyed.",
+        "把三項人數按大小排列，再核對說法是否只涉及受訪的學生。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -6890,8 +6890,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartclaims",
       "objective": "6D4.2",
       "hint": [
-        "Match the labels to the counts 28, 30, 34. Does the display keep every count and its unit?",
-        "把標籤與人數28、30、34逐一配對。圖中有沒有保留各項人數和單位？"
+        "Rank the three counts. Check that the claim refers only to the pupils surveyed.",
+        "把三項人數按大小排列，再核對說法是否只涉及受訪的學生。"
       ],
       "requiredReason": true,
       "reasonLabel": [
