@@ -56,8 +56,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-piewhole",
           "objective": "6D3.1",
           "hint": [
-            "A pie shows parts of one whole. All its parts make 100%.",
-            "圓形圖顯示同一整體的各部分，合共100%。"
+            "The group has 40 pupils. Does each pupil appear exactly once?",
+            "全組有40人。每人是否只計算一次？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -141,8 +141,8 @@ window.MathQuizP6PieChartsData={
             "整個圓代表甚麼？"
           ],
           "feedback": [
-            "The whole is named below the chart title. Each pupil belongs to one part.",
-            "圖題下已說明整體，每名學生屬於一個部分。"
+            "50% + 30% + 20% = 100%. All 40 pupils are included. ",
+            "50% + 30% + 20% = 100%。合共包括全部40人。"
           ]
         },
         {
@@ -150,8 +150,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-piewhole",
           "objective": "6D3.1",
           "hint": [
-            "A pie shows parts of one whole. All its parts make 100%.",
-            "圓形圖顯示同一整體的各部分，合共100%。"
+            "The group has 60 pupils. Does each pupil appear exactly once?",
+            "全組有60人。每人是否只計算一次？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -212,8 +212,8 @@ window.MathQuizP6PieChartsData={
             "所有部分合共佔百分之幾？"
           ],
           "feedback": [
-            "All parts together make one whole: 100%.",
-            "所有部分合成一個整體，即100%。"
+            "25% + 35% + 40% = 100%. All 60 pupils are included. ",
+            "25% + 35% + 40% = 100%。合共包括全部60人。"
           ]
         }
       ],
@@ -223,8 +223,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-piewhole",
           "objective": "6D3.1",
           "hint": [
-            "A pie shows parts of one whole. All its parts make 100%.",
-            "圓形圖顯示同一整體的各部分，合共100%。"
+            "The group has 80 pupils. Does each pupil appear exactly once?",
+            "全組有80人。每人是否只計算一次？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -308,8 +308,8 @@ window.MathQuizP6PieChartsData={
             "哪一項所佔比例最大？"
           ],
           "feedback": [
-            "Compare the labelled percentages of this same whole.",
-            "比較同一整體各項標示的百分數。"
+            "20% + 30% + 50% = 100%. All 80 pupils are included. The largest share is 50% (Other).",
+            "20% + 30% + 50% = 100%。合共包括全部80人。最大的一份是其他，佔50%。"
           ]
         },
         {
@@ -317,8 +317,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-piewhole",
           "objective": "6D3.1",
           "hint": [
-            "A pie shows parts of one whole. All its parts make 100%.",
-            "圓形圖顯示同一整體的各部分，合共100%。"
+            "The group has 100 pupils. Does each pupil appear exactly once?",
+            "全組有100人。每人是否只計算一次？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -402,8 +402,8 @@ window.MathQuizP6PieChartsData={
             "整個圓代表甚麼？"
           ],
           "feedback": [
-            "The whole is named below the chart title. Each pupil belongs to one part.",
-            "圖題下已說明整體，每名學生屬於一個部分。"
+            "40% + 35% + 25% = 100%. All 100 pupils are included. ",
+            "40% + 35% + 25% = 100%。合共包括全部100人。"
           ]
         },
         {
@@ -411,8 +411,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-piewhole",
           "objective": "6D3.1",
           "hint": [
-            "A pie shows parts of one whole. All its parts make 100%.",
-            "圓形圖顯示同一整體的各部分，合共100%。"
+            "The group has 120 pupils. Does each pupil appear exactly once?",
+            "全組有120人。每人是否只計算一次？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -473,8 +473,8 @@ window.MathQuizP6PieChartsData={
             "所有部分合共佔百分之幾？"
           ],
           "feedback": [
-            "All parts together make one whole: 100%.",
-            "所有部分合成一個整體，即100%。"
+            "60% + 25% + 15% = 100%. All 120 pupils are included. ",
+            "60% + 25% + 15% = 100%。合共包括全部120人。"
           ]
         }
       ],
@@ -933,8 +933,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-piepercent",
           "objective": "6D3.2",
           "hint": [
-            "Find the whole, then calculate the part.",
-            "先認清整體，再計算部分。"
+            "What fraction of the full 100% does the named sector cover? Apply it to 40 pupils.",
+            "該扇形佔100%的幾分之幾？再乘以40人。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -995,8 +995,8 @@ window.MathQuizP6PieChartsData={
             "多少名學生選閱讀？"
           ],
           "feedback": [
-            "Answer: 20. Use the labelled share of 40 pupils, or subtract from 100%.",
-            "答案：20。用40人的標示比例計算，或由100%減去已知部分。"
+            "40 × 50 ÷ 100 = 20 pupils.",
+            "40 × 50 ÷ 100 = 20人。"
           ]
         },
         {
@@ -1004,8 +1004,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-piepercent",
           "objective": "6D3.2",
           "hint": [
-            "Find the whole, then calculate the part.",
-            "先認清整體，再計算部分。"
+            "What fraction of the full 100% does the named sector cover? Apply it to 60 pupils.",
+            "該扇形佔100%的幾分之幾？再乘以60人。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1066,8 +1066,8 @@ window.MathQuizP6PieChartsData={
             "多少名學生選步行？"
           ],
           "feedback": [
-            "Answer: 15. Use the labelled share of 60 pupils, or subtract from 100%.",
-            "答案：15。用60人的標示比例計算，或由100%減去已知部分。"
+            "60 × 25 ÷ 100 = 15 pupils.",
+            "60 × 25 ÷ 100 = 15人。"
           ]
         }
       ],
@@ -1077,8 +1077,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-piepercent",
           "objective": "6D3.2",
           "hint": [
-            "Find the whole, then calculate the part.",
-            "先認清整體，再計算部分。"
+            "What fraction of the full 100% does the named sector cover? Apply it to 80 pupils.",
+            "該扇形佔100%的幾分之幾？再乘以80人。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1139,8 +1139,8 @@ window.MathQuizP6PieChartsData={
             "多少名學生選水果？"
           ],
           "feedback": [
-            "Answer: 16. Use the labelled share of 80 pupils, or subtract from 100%.",
-            "答案：16。用80人的標示比例計算，或由100%減去已知部分。"
+            "80 × 20 ÷ 100 = 16 pupils.",
+            "80 × 20 ÷ 100 = 16人。"
           ]
         },
         {
@@ -1148,8 +1148,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-piepercent",
           "objective": "6D3.2",
           "hint": [
-            "Find the whole, then calculate the part.",
-            "先認清整體，再計算部分。"
+            "What fraction of the full 100% does the named sector cover? Apply it to 100 pupils.",
+            "該扇形佔100%的幾分之幾？再乘以100人。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1210,8 +1210,8 @@ window.MathQuizP6PieChartsData={
             "多少名學生選足球？"
           ],
           "feedback": [
-            "Answer: 40. Use the labelled share of 100 pupils, or subtract from 100%.",
-            "答案：40。用100人的標示比例計算，或由100%減去已知部分。"
+            "100 × 40 ÷ 100 = 40 pupils.",
+            "100 × 40 ÷ 100 = 40人。"
           ]
         },
         {
@@ -1219,8 +1219,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-piepercent",
           "objective": "6D3.2",
           "hint": [
-            "Find the whole, then calculate the part.",
-            "先認清整體，再計算部分。"
+            "Both shares use 120 pupils. Find the gap between their percentages first.",
+            "兩部分都以120人為整體。先求百分比相差多少。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1281,8 +1281,8 @@ window.MathQuizP6PieChartsData={
             "故事和漫畫的人數相差多少？"
           ],
           "feedback": [
-            "Answer: 42. Use the labelled share of 120 pupils, or subtract from 100%.",
-            "答案：42。用120人的標示比例計算，或由100%減去已知部分。"
+            "60% − 25% = 35%. 120 × 35 ÷ 100 = 42 pupils.",
+            "60% − 25% = 35%. 120 × 35 ÷ 100 = 42人。"
           ]
         }
       ],
@@ -1744,8 +1744,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-pieangle",
           "objective": "6D3.2",
           "hint": [
-            "Use the labelled angle out of 360°. Do not measure it.",
-            "用標示角度除以360°，不用量角。"
+            "What fraction of the full 360° does the named sector cover? Apply it to 48 pupils.",
+            "該扇形佔360°的幾分之幾？再乘以48人。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1806,8 +1806,8 @@ window.MathQuizP6PieChartsData={
             "多少名學生選閱讀？用標示角度計算。"
           ],
           "feedback": [
-            "Answer: 24. The whole circle is 360°; use the labelled angle, not a measurement.",
-            "答案：24。整個圓為360°，用標示角度計算，不用量角。"
+            "48 × 180 ÷ 360 = 24 pupils.",
+            "48 × 180 ÷ 360 = 24人。"
           ]
         },
         {
@@ -1815,8 +1815,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-pieangle",
           "objective": "6D3.2",
           "hint": [
-            "Use the labelled angle out of 360°. Do not measure it.",
-            "用標示角度除以360°，不用量角。"
+            "Write 90° over the full angle. Which common factor can you cancel?",
+            "把90°寫成整周角的幾分之幾，再約簡。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1877,8 +1877,8 @@ window.MathQuizP6PieChartsData={
             "選步行的佔整體幾分之幾？"
           ],
           "feedback": [
-            "Answer: 1/4. The whole circle is 360°; use the labelled angle, not a measurement.",
-            "答案：1/4。整個圓為360°，用標示角度計算，不用量角。"
+            "90° ÷ 360° = 1/4.",
+            "90° ÷ 360° = 1/4。"
           ]
         }
       ],
@@ -1888,8 +1888,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-pieangle",
           "objective": "6D3.2",
           "hint": [
-            "Use the labelled angle out of 360°. Do not measure it.",
-            "用標示角度除以360°，不用量角。"
+            "What fraction of the full 360° does the named sector cover? Apply it to 96 pupils.",
+            "該扇形佔360°的幾分之幾？再乘以96人。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1950,8 +1950,8 @@ window.MathQuizP6PieChartsData={
             "多少名學生選水果？用標示角度計算。"
           ],
           "feedback": [
-            "Answer: 32. The whole circle is 360°; use the labelled angle, not a measurement.",
-            "答案：32。整個圓為360°，用標示角度計算，不用量角。"
+            "96 × 120 ÷ 360 = 32 pupils.",
+            "96 × 120 ÷ 360 = 32人。"
           ]
         },
         {
@@ -1959,8 +1959,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-pieangle",
           "objective": "6D3.2",
           "hint": [
-            "Use the labelled angle out of 360°. Do not measure it.",
-            "用標示角度除以360°，不用量角。"
+            "What fraction of the full 360° does the named sector cover? Apply it to 120 pupils.",
+            "該扇形佔360°的幾分之幾？再乘以120人。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2021,8 +2021,8 @@ window.MathQuizP6PieChartsData={
             "多少名學生選足球？用標示角度計算。"
           ],
           "feedback": [
-            "Answer: 20. The whole circle is 360°; use the labelled angle, not a measurement.",
-            "答案：20。整個圓為360°，用標示角度計算，不用量角。"
+            "120 × 60 ÷ 360 = 20 pupils.",
+            "120 × 60 ÷ 360 = 20人。"
           ]
         },
         {
@@ -2030,8 +2030,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-pieangle",
           "objective": "6D3.2",
           "hint": [
-            "Use the labelled angle out of 360°. Do not measure it.",
-            "用標示角度除以360°，不用量角。"
+            "Write 45° over the full angle. Which common factor can you cancel?",
+            "把45°寫成整周角的幾分之幾，再約簡。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2092,8 +2092,8 @@ window.MathQuizP6PieChartsData={
             "選故事的佔整體幾分之幾？"
           ],
           "feedback": [
-            "Answer: 1/8. The whole circle is 360°; use the labelled angle, not a measurement.",
-            "答案：1/8。整個圓為360°，用標示角度計算，不用量角。"
+            "45° ÷ 360° = 1/8.",
+            "45° ÷ 360° = 1/8。"
           ]
         }
       ],
@@ -2556,8 +2556,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-piecompare",
           "objective": "6D3.2",
           "hint": [
-            "Compare the numbers of pupils, using each group’s own total.",
-            "用各組自己的總數，計算並比較人數。"
+            "You see 40% and 60%. Are you comparing shares or actual numbers of pupils?",
+            "圖中有40%和60%。要比較比例，還是實際人數？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2675,8 +2675,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-piecompare",
           "objective": "6D3.2",
           "hint": [
-            "Compare the numbers of pupils, using each group’s own total.",
-            "用各組自己的總數，計算並比較人數。"
+            "You see 25% and 50%. Are you comparing shares or actual numbers of pupils?",
+            "圖中有25%和50%。要比較比例，還是實際人數？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2796,8 +2796,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-piecompare",
           "objective": "6D3.2",
           "hint": [
-            "Compare the numbers of pupils, using each group’s own total.",
-            "用各組自己的總數，計算並比較人數。"
+            "You see 20% and 40%. Are you comparing shares or actual numbers of pupils?",
+            "圖中有20%和40%。要比較比例，還是實際人數？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2915,8 +2915,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-piecompare",
           "objective": "6D3.2",
           "hint": [
-            "Compare the numbers of pupils, using each group’s own total.",
-            "用各組自己的總數，計算並比較人數。"
+            "You see 60% and 30%. Are you comparing shares or actual numbers of pupils?",
+            "圖中有60%和30%。要比較比例，還是實際人數？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3034,8 +3034,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-piecompare",
           "objective": "6D3.2",
           "hint": [
-            "Compare the numbers of pupils, using each group’s own total.",
-            "用各組自己的總數，計算並比較人數。"
+            "You see 50% and 25%. Are you comparing shares or actual numbers of pupils?",
+            "圖中有50%和25%。要比較比例，還是實際人數？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3753,8 +3753,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-pielimits",
           "objective": "6D3.2",
           "hint": [
-            "A larger percentage need not mean more pupils. Check the totals.",
-            "百分比較大，不一定人數較多，要看總數。"
+            "You see 50% and 25%. Are you comparing shares or actual numbers of pupils?",
+            "圖中有50%和25%。要比較比例，還是實際人數？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3870,8 +3870,8 @@ window.MathQuizP6PieChartsData={
             "哪組選閱讀的人數較多？"
           ],
           "feedback": [
-            "The percentages describe shares. Counts require each group’s total.",
-            "百分數說明比例，要計算人數，需知道各組總數。"
+            "A 50%, B 25%. Compare percentages directly. To get counts, multiply each share by its own group size.",
+            "甲組50%，乙組25%。百分比可直接比較。要算人數，須分別乘以各組總人數。"
           ]
         },
         {
@@ -3879,8 +3879,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-pielimits",
           "objective": "6D3.2",
           "hint": [
-            "A larger percentage need not mean more pupils. Check the totals.",
-            "百分比較大，不一定人數較多，要看總數。"
+            "You see 30% and 20%. Are you comparing shares or actual numbers of pupils?",
+            "圖中有30%和20%。要比較比例，還是實際人數？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3989,8 +3989,8 @@ window.MathQuizP6PieChartsData={
             "哪組選步行的百分比較大？"
           ],
           "feedback": [
-            "The percentages describe shares. Counts require each group’s total.",
-            "百分數說明比例，要計算人數，需知道各組總數。"
+            "A 30%, B 20%. Compare percentages directly. To get counts, multiply each share by its own group size.",
+            "甲組30%，乙組20%。百分比可直接比較。要算人數，須分別乘以各組總人數。"
           ]
         }
       ],
@@ -4000,8 +4000,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-pielimits",
           "objective": "6D3.2",
           "hint": [
-            "A larger percentage need not mean more pupils. Check the totals.",
-            "百分比較大，不一定人數較多，要看總數。"
+            "You see 10% and 40%. Are you comparing shares or actual numbers of pupils?",
+            "圖中有10%和40%。要比較比例，還是實際人數？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -4110,8 +4110,8 @@ window.MathQuizP6PieChartsData={
             "要計算各組選水果的人數，還需要甚麼資料？"
           ],
           "feedback": [
-            "The percentages describe shares. Counts require each group’s total.",
-            "百分數說明比例，要計算人數，需知道各組總數。"
+            "A 10%, B 40%. Compare percentages directly. To get counts, multiply each share by its own group size.",
+            "甲組10%，乙組40%。百分比可直接比較。要算人數，須分別乘以各組總人數。"
           ]
         },
         {
@@ -4119,8 +4119,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-pielimits",
           "objective": "6D3.2",
           "hint": [
-            "A larger percentage need not mean more pupils. Check the totals.",
-            "百分比較大，不一定人數較多，要看總數。"
+            "You see 75% and 25%. Are you comparing shares or actual numbers of pupils?",
+            "圖中有75%和25%。要比較比例，還是實際人數？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -4236,8 +4236,8 @@ window.MathQuizP6PieChartsData={
             "哪組選足球的人數較多？"
           ],
           "feedback": [
-            "The percentages describe shares. Counts require each group’s total.",
-            "百分數說明比例，要計算人數，需知道各組總數。"
+            "A 75%, B 25%. Compare percentages directly. To get counts, multiply each share by its own group size.",
+            "甲組75%，乙組25%。百分比可直接比較。要算人數，須分別乘以各組總人數。"
           ]
         },
         {
@@ -4245,8 +4245,8 @@ window.MathQuizP6PieChartsData={
           "lesson": "p6-pielimits",
           "objective": "6D3.2",
           "hint": [
-            "A larger percentage need not mean more pupils. Check the totals.",
-            "百分比較大，不一定人數較多，要看總數。"
+            "You see 35% and 70%. Are you comparing shares or actual numbers of pupils?",
+            "圖中有35%和70%。要比較比例，還是實際人數？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -4355,8 +4355,8 @@ window.MathQuizP6PieChartsData={
             "哪組選故事的百分比較大？"
           ],
           "feedback": [
-            "The percentages describe shares. Counts require each group’s total.",
-            "百分數說明比例，要計算人數，需知道各組總數。"
+            "A 35%, B 70%. Compare percentages directly. To get counts, multiply each share by its own group size.",
+            "甲組35%，乙組70%。百分比可直接比較。要算人數，須分別乘以各組總人數。"
           ]
         }
       ],
@@ -5047,8 +5047,8 @@ window.MathQuizP6PieChartsData={
       "lesson": "p6-piewhole",
       "objective": "6D3.1",
       "hint": [
-        "A pie shows parts of one whole. All its parts make 100%.",
-        "圓形圖顯示同一整體的各部分，合共100%。"
+        "The group has 260 pupils. Does each pupil appear exactly once?",
+        "全組有260人。每人是否只計算一次？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -5132,8 +5132,8 @@ window.MathQuizP6PieChartsData={
         "哪一項所佔比例最大？"
       ],
       "feedback": [
-        "Compare the labelled percentages of this same whole.",
-        "比較同一整體各項標示的百分數。"
+        "65% + 15% + 20% = 100%. All 260 pupils are included. The largest share is 65% (Dance).",
+        "65% + 15% + 20% = 100%。合共包括全部260人。最大的一份是舞蹈，佔65%。"
       ]
     },
     {
@@ -5141,8 +5141,8 @@ window.MathQuizP6PieChartsData={
       "lesson": "p6-piewhole",
       "objective": "6D3.1",
       "hint": [
-        "A pie shows parts of one whole. All its parts make 100%.",
-        "圓形圖顯示同一整體的各部分，合共100%。"
+        "The group has 280 pupils. Does each pupil appear exactly once?",
+        "全組有280人。每人是否只計算一次？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -5226,8 +5226,8 @@ window.MathQuizP6PieChartsData={
         "整個圓代表甚麼？"
       ],
       "feedback": [
-        "The whole is named below the chart title. Each pupil belongs to one part.",
-        "圖題下已說明整體，每名學生屬於一個部分。"
+        "75% + 10% + 15% = 100%. All 280 pupils are included. ",
+        "75% + 10% + 15% = 100%。合共包括全部280人。"
       ]
     },
     {
@@ -5235,8 +5235,8 @@ window.MathQuizP6PieChartsData={
       "lesson": "p6-piepercent",
       "objective": "6D3.2",
       "hint": [
-        "Find the whole, then calculate the part.",
-        "先認清整體，再計算部分。"
+        "Add the two known percentages first. What remains of the whole?",
+        "把兩個已知百分比相加，還欠整體的多少？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -5300,8 +5300,8 @@ window.MathQuizP6PieChartsData={
         "求標示「？」的百分數。"
       ],
       "feedback": [
-        "Answer: 65. Use the labelled share of 260 pupils, or subtract from 100%.",
-        "答案：65。用260人的標示比例計算，或由100%減去已知部分。"
+        "100% − 15% − 20% = 65%.",
+        "100% − 15% − 20% = 65%。"
       ]
     },
     {
@@ -5309,8 +5309,8 @@ window.MathQuizP6PieChartsData={
       "lesson": "p6-piepercent",
       "objective": "6D3.2",
       "hint": [
-        "Find the whole, then calculate the part.",
-        "先認清整體，再計算部分。"
+        "Both shares use 280 pupils. Find the gap between their percentages first.",
+        "兩部分都以280人為整體。先求百分比相差多少。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -5371,8 +5371,8 @@ window.MathQuizP6PieChartsData={
         "羽毛球和籃球的人數相差多少？"
       ],
       "feedback": [
-        "Answer: 182. Use the labelled share of 280 pupils, or subtract from 100%.",
-        "答案：182。用280人的標示比例計算，或由100%減去已知部分。"
+        "75% − 10% = 65%. 280 × 65 ÷ 100 = 182 pupils.",
+        "75% − 10% = 65%. 280 × 65 ÷ 100 = 182人。"
       ]
     },
     {
@@ -5380,8 +5380,8 @@ window.MathQuizP6PieChartsData={
       "lesson": "p6-pieangle",
       "objective": "6D3.2",
       "hint": [
-        "Use the labelled angle out of 360°. Do not measure it.",
-        "用標示角度除以360°，不用量角。"
+        "Cover the unknown sector. Subtract the two visible labels from one full turn.",
+        "把整周角減去兩個已知角度。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -5445,8 +5445,8 @@ window.MathQuizP6PieChartsData={
         "求標示「？」的角度。"
       ],
       "feedback": [
-        "Answer: 270. The whole circle is 360°; use the labelled angle, not a measurement.",
-        "答案：270。整個圓為360°，用標示角度計算，不用量角。"
+        "360° − 45° − 45° = 270°.",
+        "360° − 45° − 45° = 270°。"
       ]
     },
     {
@@ -5454,8 +5454,8 @@ window.MathQuizP6PieChartsData={
       "lesson": "p6-pieangle",
       "objective": "6D3.2",
       "hint": [
-        "Use the labelled angle out of 360°. Do not measure it.",
-        "用標示角度除以360°，不用量角。"
+        "Write 225° over the full angle. Which common factor can you cancel?",
+        "把225°寫成整周角的幾分之幾，再約簡。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -5516,8 +5516,8 @@ window.MathQuizP6PieChartsData={
         "選羽毛球的佔整體幾分之幾？"
       ],
       "feedback": [
-        "Answer: 5/8. The whole circle is 360°; use the labelled angle, not a measurement.",
-        "答案：5/8。整個圓為360°，用標示角度計算，不用量角。"
+        "225° ÷ 360° = 5/8.",
+        "225° ÷ 360° = 5/8。"
       ]
     },
     {
@@ -5525,8 +5525,8 @@ window.MathQuizP6PieChartsData={
       "lesson": "p6-piecompare",
       "objective": "6D3.2",
       "hint": [
-        "Compare the numbers of pupils, using each group’s own total.",
-        "用各組自己的總數，計算並比較人數。"
+        "You see 65% and 40%. Are you comparing shares or actual numbers of pupils?",
+        "圖中有65%和40%。要比較比例，還是實際人數？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -5644,8 +5644,8 @@ window.MathQuizP6PieChartsData={
       "lesson": "p6-piecompare",
       "objective": "6D3.2",
       "hint": [
-        "Compare the numbers of pupils, using each group’s own total.",
-        "用各組自己的總數，計算並比較人數。"
+        "You see 15% and 60%. Are you comparing shares or actual numbers of pupils?",
+        "圖中有15%和60%。要比較比例，還是實際人數？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -5763,8 +5763,8 @@ window.MathQuizP6PieChartsData={
       "lesson": "p6-pielimits",
       "objective": "6D3.2",
       "hint": [
-        "A larger percentage need not mean more pupils. Check the totals.",
-        "百分比較大，不一定人數較多，要看總數。"
+        "You see 20% and 40%. Are you comparing shares or actual numbers of pupils?",
+        "圖中有20%和40%。要比較比例，還是實際人數？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -5873,8 +5873,8 @@ window.MathQuizP6PieChartsData={
         "要計算各組選舞蹈的人數，還需要甚麼資料？"
       ],
       "feedback": [
-        "The percentages describe shares. Counts require each group’s total.",
-        "百分數說明比例，要計算人數，需知道各組總數。"
+        "A 20%, B 40%. Compare percentages directly. To get counts, multiply each share by its own group size.",
+        "甲組20%，乙組40%。百分比可直接比較。要算人數，須分別乘以各組總人數。"
       ]
     },
     {
@@ -5882,8 +5882,8 @@ window.MathQuizP6PieChartsData={
       "lesson": "p6-pielimits",
       "objective": "6D3.2",
       "hint": [
-        "A larger percentage need not mean more pupils. Check the totals.",
-        "百分比較大，不一定人數較多，要看總數。"
+        "You see 60% and 30%. Are you comparing shares or actual numbers of pupils?",
+        "圖中有60%和30%。要比較比例，還是實際人數？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -5999,8 +5999,8 @@ window.MathQuizP6PieChartsData={
         "哪組選羽毛球的人數較多？"
       ],
       "feedback": [
-        "The percentages describe shares. Counts require each group’s total.",
-        "百分數說明比例，要計算人數，需知道各組總數。"
+        "A 60%, B 30%. Compare percentages directly. To get counts, multiply each share by its own group size.",
+        "甲組60%，乙組30%。百分比可直接比較。要算人數，須分別乘以各組總人數。"
       ]
     }
   ]

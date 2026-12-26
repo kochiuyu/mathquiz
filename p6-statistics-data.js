@@ -56,8 +56,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Start with the question and the data. More than one chart may work.",
-            "先看問題和數據，有時不只一種圖適合。"
+            "Match the labels to the counts 4, 6, 10. Does the display keep every count and its unit?",
+            "把標籤與人數4、6、10逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -139,8 +139,8 @@ window.MathQuizP6StatisticsData={
           ],
           "sourceOnly": true,
           "feedback": [
-            "Choose a display that answers the stated question and keeps the data. Other justified choices may also work.",
-            "選能回答問題並保留數據的圖；有理據的其他選擇也可能合適。"
+            "4 + 6 + 10 = 20 pupils. Bars with a pupil-number axis",
+            "4 + 6 + 10 = 20人。有標示人數軸的棒形圖"
           ]
         },
         {
@@ -148,8 +148,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Start with the question and the data. More than one chart may work.",
-            "先看問題和數據，有時不只一種圖適合。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -242,8 +242,8 @@ window.MathQuizP6StatisticsData={
           ],
           "sourceOnly": true,
           "feedback": [
-            "Choose a display that answers the stated question and keeps the data. Other justified choices may also work.",
-            "選能回答問題並保留數據的圖；有理據的其他選擇也可能合適。"
+            "15 − 11 = 4°C. A line graph with correctly spaced times",
+            "15 − 11 = 4°C。時間間距正確的折線圖"
           ]
         }
       ],
@@ -253,8 +253,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Start with the question and the data. More than one chart may work.",
-            "先看問題和數據，有時不只一種圖適合。"
+            "Match the labels to the counts 8, 10, 14. Does the display keep every count and its unit?",
+            "把標籤與人數8、10、14逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -336,8 +336,8 @@ window.MathQuizP6StatisticsData={
           ],
           "sourceOnly": true,
           "feedback": [
-            "Choose a display that answers the stated question and keeps the data. Other justified choices may also work.",
-            "選能回答問題並保留數據的圖；有理據的其他選擇也可能合適。"
+            "8 + 10 + 14 = 32 pupils. A pie labelled with the whole and shares",
+            "8 + 10 + 14 = 32人。標明整體及比例的圓形圖"
           ]
         },
         {
@@ -345,8 +345,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Start with the question and the data. More than one chart may work.",
-            "先看問題和數據，有時不只一種圖適合。"
+            "Match the labels to the counts 10, 12, 16. Does the display keep every count and its unit?",
+            "把標籤與人數10、12、16逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -428,8 +428,8 @@ window.MathQuizP6StatisticsData={
           ],
           "sourceOnly": true,
           "feedback": [
-            "Choose a display that answers the stated question and keeps the data. Other justified choices may also work.",
-            "選能回答問題並保留數據的圖；有理據的其他選擇也可能合適。"
+            "10 + 12 + 16 = 38 pupils. Bars with a pupil-number axis",
+            "10 + 12 + 16 = 38人。有標示人數軸的棒形圖"
           ]
         },
         {
@@ -437,8 +437,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Start with the question and the data. More than one chart may work.",
-            "先看問題和數據，有時不只一種圖適合。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -531,8 +531,8 @@ window.MathQuizP6StatisticsData={
           ],
           "sourceOnly": true,
           "feedback": [
-            "Choose a display that answers the stated question and keeps the data. Other justified choices may also work.",
-            "選能回答問題並保留數據的圖；有理據的其他選擇也可能合適。"
+            "18 − 14 = 4°C. A line graph with correctly spaced times",
+            "18 − 14 = 4°C。時間間距正確的折線圖"
           ]
         }
       ],
@@ -542,8 +542,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Start with the question and the data. More than one chart may work.",
-            "先看問題和數據，有時不只一種圖適合。"
+            "Match the labels to the counts 14, 16, 20. Does the display keep every count and its unit?",
+            "把標籤與人數14、16、20逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -634,8 +634,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Start with the question and the data. More than one chart may work.",
-            "先看問題和數據，有時不只一種圖適合。"
+            "Match the labels to the counts 16, 18, 22. Does the display keep every count and its unit?",
+            "把標籤與人數16、18、22逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -726,8 +726,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Start with the question and the data. More than one chart may work.",
-            "先看問題和數據，有時不只一種圖適合。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -831,8 +831,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Start with the question and the data. More than one chart may work.",
-            "先看問題和數據，有時不只一種圖適合。"
+            "Match the labels to the counts 20, 22, 26. Does the display keep every count and its unit?",
+            "把標籤與人數20、22、26逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -923,8 +923,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Start with the question and the data. More than one chart may work.",
-            "先看問題和數據，有時不只一種圖適合。"
+            "Match the labels to the counts 22, 24, 28. Does the display keep every count and its unit?",
+            "把標籤與人數22、24、28逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1015,8 +1015,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartpurpose",
           "objective": "6D4.1",
           "hint": [
-            "Start with the question and the data. More than one chart may work.",
-            "先看問題和數據，有時不只一種圖適合。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1138,8 +1138,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Explain what your chart makes easy to compare.",
-            "說明你的圖方便比較甚麼。"
+            "Match the labels to the counts 4, 6, 10. Does the display keep every count and its unit?",
+            "把標籤與人數4、6、10逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1220,8 +1220,8 @@ window.MathQuizP6StatisticsData={
             ]
           ],
           "feedback": [
-            "A chart choice needs a purpose and clear labels. Explain the advantage of each valid choice.",
-            "選圖要配合目的並有清楚標籤，說明各合適選擇的優點。"
+            "4 + 6 + 10 = 20 pupils. A pictogram can compare these counts if its key is clear.",
+            "4 + 6 + 10 = 20人。圖例清楚的象形圖也可以比較這些數量。"
           ]
         },
         {
@@ -1229,8 +1229,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Explain what your chart makes easy to compare.",
-            "說明你的圖方便比較甚麼。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1322,8 +1322,8 @@ window.MathQuizP6StatisticsData={
             ]
           ],
           "feedback": [
-            "A chart choice needs a purpose and clear labels. Explain the advantage of each valid choice.",
-            "選圖要配合目的並有清楚標籤，說明各合適選擇的優點。"
+            "15 − 11 = 4°C. Bars can compare the observed temperatures; a line makes the time pattern easier to follow.",
+            "15 − 11 = 4°C。棒形圖可比較觀測到的溫度，折線圖則較易看出時間變化。"
           ]
         }
       ],
@@ -1333,8 +1333,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Explain what your chart makes easy to compare.",
-            "說明你的圖方便比較甚麼。"
+            "Match the labels to the counts 8, 10, 14. Does the display keep every count and its unit?",
+            "把標籤與人數8、10、14逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1415,8 +1415,8 @@ window.MathQuizP6StatisticsData={
             ]
           ],
           "feedback": [
-            "A chart choice needs a purpose and clear labels. Explain the advantage of each valid choice.",
-            "選圖要配合目的並有清楚標籤，說明各合適選擇的優點。"
+            "8 + 10 + 14 = 32 pupils. Bars can also compare the counts behind these shares.",
+            "8 + 10 + 14 = 32人。棒形圖也可比較這些比例所代表的人數。"
           ]
         },
         {
@@ -1424,8 +1424,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Explain what your chart makes easy to compare.",
-            "說明你的圖方便比較甚麼。"
+            "Match the labels to the counts 10, 12, 16. Does the display keep every count and its unit?",
+            "把標籤與人數10、12、16逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1506,8 +1506,8 @@ window.MathQuizP6StatisticsData={
             ]
           ],
           "feedback": [
-            "A chart choice needs a purpose and clear labels. Explain the advantage of each valid choice.",
-            "選圖要配合目的並有清楚標籤，說明各合適選擇的優點。"
+            "10 + 12 + 16 = 38 pupils. A pictogram can compare these counts if its key is clear.",
+            "10 + 12 + 16 = 38人。圖例清楚的象形圖也可以比較這些數量。"
           ]
         },
         {
@@ -1515,8 +1515,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Explain what your chart makes easy to compare.",
-            "說明你的圖方便比較甚麼。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1608,8 +1608,8 @@ window.MathQuizP6StatisticsData={
             ]
           ],
           "feedback": [
-            "A chart choice needs a purpose and clear labels. Explain the advantage of each valid choice.",
-            "選圖要配合目的並有清楚標籤，說明各合適選擇的優點。"
+            "18 − 14 = 4°C. Bars can compare the observed temperatures; a line makes the time pattern easier to follow.",
+            "18 − 14 = 4°C。棒形圖可比較觀測到的溫度，折線圖則較易看出時間變化。"
           ]
         }
       ],
@@ -1619,8 +1619,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Explain what your chart makes easy to compare.",
-            "說明你的圖方便比較甚麼。"
+            "Match the labels to the counts 14, 16, 20. Does the display keep every count and its unit?",
+            "把標籤與人數14、16、20逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1710,8 +1710,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Explain what your chart makes easy to compare.",
-            "說明你的圖方便比較甚麼。"
+            "Match the labels to the counts 16, 18, 22. Does the display keep every count and its unit?",
+            "把標籤與人數16、18、22逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1801,8 +1801,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Explain what your chart makes easy to compare.",
-            "說明你的圖方便比較甚麼。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -1905,8 +1905,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Explain what your chart makes easy to compare.",
-            "說明你的圖方便比較甚麼。"
+            "Match the labels to the counts 20, 22, 26. Does the display keep every count and its unit?",
+            "把標籤與人數20、22、26逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -1996,8 +1996,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Explain what your chart makes easy to compare.",
-            "說明你的圖方便比較甚麼。"
+            "Match the labels to the counts 22, 24, 28. Does the display keep every count and its unit?",
+            "把標籤與人數22、24、28逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2087,8 +2087,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartalternatives",
           "objective": "6D4.1",
           "hint": [
-            "Explain what your chart makes easy to compare.",
-            "說明你的圖方便比較甚麼。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -2209,8 +2209,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Read the scale. A steeper-looking line can show the same change.",
-            "讀清刻度，看來較陡的線可以表示相同變化。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2335,8 +2335,8 @@ window.MathQuizP6StatisticsData={
             "由首次至最後一次觀測，溫度上升多少？"
           ],
           "feedback": [
-            "Both show the same observations. A narrower vertical range makes the change look steeper; read the actual difference.",
-            "兩圖的觀測相同，較窄的縱軸範圍令變化看來較陡，要讀實際差值。"
+            "14 − 10 = 4°C. Both scales give this same rise.",
+            "14 − 10 = 4°C。兩種刻度得出的升幅相同。"
           ]
         },
         {
@@ -2344,8 +2344,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Read the scale. A steeper-looking line can show the same change.",
-            "讀清刻度，看來較陡的線可以表示相同變化。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2489,8 +2489,8 @@ window.MathQuizP6StatisticsData={
             ]
           ],
           "feedback": [
-            "Both show the same observations. A narrower vertical range makes the change look steeper; read the actual difference.",
-            "兩圖的觀測相同，較窄的縱軸範圍令變化看來較陡，要讀實際差值。"
+            "15 − 11 = 4°C. Both scales give this same rise.",
+            "15 − 11 = 4°C。兩種刻度得出的升幅相同。"
           ]
         }
       ],
@@ -2500,8 +2500,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Read the scale. A steeper-looking line can show the same change.",
-            "讀清刻度，看來較陡的線可以表示相同變化。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2626,8 +2626,8 @@ window.MathQuizP6StatisticsData={
             "由首次至最後一次觀測，溫度上升多少？"
           ],
           "feedback": [
-            "Both show the same observations. A narrower vertical range makes the change look steeper; read the actual difference.",
-            "兩圖的觀測相同，較窄的縱軸範圍令變化看來較陡，要讀實際差值。"
+            "16 − 12 = 4°C. Both scales give this same rise.",
+            "16 − 12 = 4°C。兩種刻度得出的升幅相同。"
           ]
         },
         {
@@ -2635,8 +2635,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Read the scale. A steeper-looking line can show the same change.",
-            "讀清刻度，看來較陡的線可以表示相同變化。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2780,8 +2780,8 @@ window.MathQuizP6StatisticsData={
             ]
           ],
           "feedback": [
-            "Both show the same observations. A narrower vertical range makes the change look steeper; read the actual difference.",
-            "兩圖的觀測相同，較窄的縱軸範圍令變化看來較陡，要讀實際差值。"
+            "17 − 13 = 4°C. Both scales give this same rise.",
+            "17 − 13 = 4°C。兩種刻度得出的升幅相同。"
           ]
         },
         {
@@ -2789,8 +2789,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Read the scale. A steeper-looking line can show the same change.",
-            "讀清刻度，看來較陡的線可以表示相同變化。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -2915,8 +2915,8 @@ window.MathQuizP6StatisticsData={
             "由首次至最後一次觀測，溫度上升多少？"
           ],
           "feedback": [
-            "Both show the same observations. A narrower vertical range makes the change look steeper; read the actual difference.",
-            "兩圖的觀測相同，較窄的縱軸範圍令變化看來較陡，要讀實際差值。"
+            "18 − 14 = 4°C. Both scales give this same rise.",
+            "18 − 14 = 4°C。兩種刻度得出的升幅相同。"
           ]
         }
       ],
@@ -2926,8 +2926,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Read the scale. A steeper-looking line can show the same change.",
-            "讀清刻度，看來較陡的線可以表示相同變化。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3080,8 +3080,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Read the scale. A steeper-looking line can show the same change.",
-            "讀清刻度，看來較陡的線可以表示相同變化。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3234,8 +3234,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Read the scale. A steeper-looking line can show the same change.",
-            "讀清刻度，看來較陡的線可以表示相同變化。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3390,8 +3390,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Read the scale. A steeper-looking line can show the same change.",
-            "讀清刻度，看來較陡的線可以表示相同變化。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -3544,8 +3544,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Read the scale. A steeper-looking line can show the same change.",
-            "讀清刻度，看來較陡的線可以表示相同變化。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -3698,8 +3698,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartscales",
           "objective": "6D4.2",
           "hint": [
-            "Read the scale. A steeper-looking line can show the same change.",
-            "讀清刻度，看來較陡的線可以表示相同變化。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -3872,8 +3872,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Keep the raw values. Repair the labels, key or scale.",
-            "保留原始數值，修正標籤、圖例或刻度。"
+            "Match the labels to the counts 4, 6, 10. Does the display keep every count and its unit?",
+            "把標籤與人數4、6、10逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -3963,8 +3963,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Keep the raw values. Repair the labels, key or scale.",
-            "保留原始數值，修正標籤、圖例或刻度。"
+            "Match the labels to the counts 6, 8, 12. Does the display keep every count and its unit?",
+            "把標籤與人數6、8、12逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -4057,8 +4057,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Keep the raw values. Repair the labels, key or scale.",
-            "保留原始數值，修正標籤、圖例或刻度。"
+            "Match the labels to the counts 8, 10, 14. Does the display keep every count and its unit?",
+            "把標籤與人數8、10、14逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -4149,8 +4149,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Keep the raw values. Repair the labels, key or scale.",
-            "保留原始數值，修正標籤、圖例或刻度。"
+            "Match the labels to the counts 10, 12, 16. Does the display keep every count and its unit?",
+            "把標籤與人數10、12、16逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -4240,8 +4240,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Keep the raw values. Repair the labels, key or scale.",
-            "保留原始數值，修正標籤、圖例或刻度。"
+            "Match the labels to the counts 12, 14, 18. Does the display keep every count and its unit?",
+            "把標籤與人數12、14、18逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -4334,8 +4334,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Keep the raw values. Repair the labels, key or scale.",
-            "保留原始數值，修正標籤、圖例或刻度。"
+            "Match the labels to the counts 14, 16, 20. Does the display keep every count and its unit?",
+            "把標籤與人數14、16、20逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -4426,8 +4426,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Keep the raw values. Repair the labels, key or scale.",
-            "保留原始數值，修正標籤、圖例或刻度。"
+            "Match the labels to the counts 16, 18, 22. Does the display keep every count and its unit?",
+            "把標籤與人數16、18、22逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -4517,8 +4517,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Keep the raw values. Repair the labels, key or scale.",
-            "保留原始數值，修正標籤、圖例或刻度。"
+            "Match the labels to the counts 18, 20, 24. Does the display keep every count and its unit?",
+            "把標籤與人數18、20、24逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -4611,8 +4611,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Keep the raw values. Repair the labels, key or scale.",
-            "保留原始數值，修正標籤、圖例或刻度。"
+            "Match the labels to the counts 20, 22, 26. Does the display keep every count and its unit?",
+            "把標籤與人數20、22、26逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -4703,8 +4703,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Keep the raw values. Repair the labels, key or scale.",
-            "保留原始數值，修正標籤、圖例或刻度。"
+            "Match the labels to the counts 22, 24, 28. Does the display keep every count and its unit?",
+            "把標籤與人數22、24、28逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -4794,8 +4794,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartrepair",
           "objective": "6D4.2",
           "hint": [
-            "Keep the raw values. Repair the labels, key or scale.",
-            "保留原始數值，修正標籤、圖例或刻度。"
+            "Match the labels to the counts 24, 26, 30. Does the display keep every count and its unit?",
+            "把標籤與人數24、26、30逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -4906,8 +4906,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Say what these data show. Do not invent causes or missing information.",
-            "說明這些數據顯示甚麼，不要猜測原因或欠缺的資料。"
+            "Match the labels to the counts 4, 6, 10. Does the display keep every count and its unit?",
+            "把標籤與人數4、6、10逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -4988,8 +4988,8 @@ window.MathQuizP6StatisticsData={
             ]
           ],
           "feedback": [
-            "Describe the recorded group or times only. A chart alone does not prove a cause or represent everyone.",
-            "只描述已記錄的組別或時間，單憑圖表不能證明原因或代表所有人。"
+            "4 + 6 + 10 = 20 pupils. In this group, Games has the most choices.",
+            "4 + 6 + 10 = 20人。在這組中，遊戲獲選人數最多。"
           ]
         },
         {
@@ -4997,8 +4997,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Say what these data show. Do not invent causes or missing information.",
-            "說明這些數據顯示甚麼，不要猜測原因或欠缺的資料。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -5090,8 +5090,8 @@ window.MathQuizP6StatisticsData={
             ]
           ],
           "feedback": [
-            "Describe the recorded group or times only. A chart alone does not prove a cause or represent everyone.",
-            "只描述已記錄的組別或時間，單憑圖表不能證明原因或代表所有人。"
+            "15 − 11 = 4°C. The last recorded temperature is 15°C.",
+            "15 − 11 = 4°C。最後記錄的溫度是15°C。"
           ]
         }
       ],
@@ -5101,8 +5101,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Say what these data show. Do not invent causes or missing information.",
-            "說明這些數據顯示甚麼，不要猜測原因或欠缺的資料。"
+            "Match the labels to the counts 8, 10, 14. Does the display keep every count and its unit?",
+            "把標籤與人數8、10、14逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -5183,8 +5183,8 @@ window.MathQuizP6StatisticsData={
             ]
           ],
           "feedback": [
-            "Describe the recorded group or times only. A chart alone does not prove a cause or represent everyone.",
-            "只描述已記錄的組別或時間，單憑圖表不能證明原因或代表所有人。"
+            "8 + 10 + 14 = 32 pupils. In this group, Other has the most choices.",
+            "8 + 10 + 14 = 32人。在這組中，其他獲選人數最多。"
           ]
         },
         {
@@ -5192,8 +5192,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Say what these data show. Do not invent causes or missing information.",
-            "說明這些數據顯示甚麼，不要猜測原因或欠缺的資料。"
+            "Match the labels to the counts 10, 12, 16. Does the display keep every count and its unit?",
+            "把標籤與人數10、12、16逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -5274,8 +5274,8 @@ window.MathQuizP6StatisticsData={
             ]
           ],
           "feedback": [
-            "Describe the recorded group or times only. A chart alone does not prove a cause or represent everyone.",
-            "只描述已記錄的組別或時間，單憑圖表不能證明原因或代表所有人。"
+            "10 + 12 + 16 = 38 pupils. In this group, Other has the most choices.",
+            "10 + 12 + 16 = 38人。在這組中，其他獲選人數最多。"
           ]
         },
         {
@@ -5283,8 +5283,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Say what these data show. Do not invent causes or missing information.",
-            "說明這些數據顯示甚麼，不要猜測原因或欠缺的資料。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -5376,8 +5376,8 @@ window.MathQuizP6StatisticsData={
             ]
           ],
           "feedback": [
-            "Describe the recorded group or times only. A chart alone does not prove a cause or represent everyone.",
-            "只描述已記錄的組別或時間，單憑圖表不能證明原因或代表所有人。"
+            "18 − 14 = 4°C. The last recorded temperature is 18°C.",
+            "18 − 14 = 4°C。最後記錄的溫度是18°C。"
           ]
         }
       ],
@@ -5387,8 +5387,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Say what these data show. Do not invent causes or missing information.",
-            "說明這些數據顯示甚麼，不要猜測原因或欠缺的資料。"
+            "Match the labels to the counts 14, 16, 20. Does the display keep every count and its unit?",
+            "把標籤與人數14、16、20逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -5478,8 +5478,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Say what these data show. Do not invent causes or missing information.",
-            "說明這些數據顯示甚麼，不要猜測原因或欠缺的資料。"
+            "Match the labels to the counts 16, 18, 22. Does the display keep every count and its unit?",
+            "把標籤與人數16、18、22逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -5569,8 +5569,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Say what these data show. Do not invent causes or missing information.",
-            "說明這些數據顯示甚麼，不要猜測原因或欠缺的資料。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": false,
           "reasonLabel": [
@@ -5673,8 +5673,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Say what these data show. Do not invent causes or missing information.",
-            "說明這些數據顯示甚麼，不要猜測原因或欠缺的資料。"
+            "Match the labels to the counts 20, 22, 26. Does the display keep every count and its unit?",
+            "把標籤與人數20、22、26逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -5764,8 +5764,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Say what these data show. Do not invent causes or missing information.",
-            "說明這些數據顯示甚麼，不要猜測原因或欠缺的資料。"
+            "Match the labels to the counts 22, 24, 28. Does the display keep every count and its unit?",
+            "把標籤與人數22、24、28逐一配對。圖中有沒有保留各項人數和單位？"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -5855,8 +5855,8 @@ window.MathQuizP6StatisticsData={
           "lesson": "p6-chartclaims",
           "objective": "6D4.2",
           "hint": [
-            "Say what these data show. Do not invent causes or missing information.",
-            "說明這些數據顯示甚麼，不要猜測原因或欠缺的資料。"
+            "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+            "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
           ],
           "requiredReason": true,
           "reasonLabel": [
@@ -5961,8 +5961,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartpurpose",
       "objective": "6D4.1",
       "hint": [
-        "Start with the question and the data. More than one chart may work.",
-        "先看問題和數據，有時不只一種圖適合。"
+        "Match the labels to the counts 26, 28, 32. Does the display keep every count and its unit?",
+        "把標籤與人數26、28、32逐一配對。圖中有沒有保留各項人數和單位？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -6044,8 +6044,8 @@ window.MathQuizP6StatisticsData={
       ],
       "sourceOnly": true,
       "feedback": [
-        "Choose a display that answers the stated question and keeps the data. Other justified choices may also work.",
-        "選能回答問題並保留數據的圖；有理據的其他選擇也可能合適。"
+        "26 + 28 + 32 = 86 pupils. A pie labelled with the whole and shares",
+        "26 + 28 + 32 = 86人。標明整體及比例的圓形圖"
       ]
     },
     {
@@ -6053,8 +6053,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartpurpose",
       "objective": "6D4.1",
       "hint": [
-        "Start with the question and the data. More than one chart may work.",
-        "先看問題和數據，有時不只一種圖適合。"
+        "Match the labels to the counts 28, 30, 34. Does the display keep every count and its unit?",
+        "把標籤與人數28、30、34逐一配對。圖中有沒有保留各項人數和單位？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -6136,8 +6136,8 @@ window.MathQuizP6StatisticsData={
       ],
       "sourceOnly": true,
       "feedback": [
-        "Choose a display that answers the stated question and keeps the data. Other justified choices may also work.",
-        "選能回答問題並保留數據的圖；有理據的其他選擇也可能合適。"
+        "28 + 30 + 34 = 92 pupils. Bars with a pupil-number axis",
+        "28 + 30 + 34 = 92人。有標示人數軸的棒形圖"
       ]
     },
     {
@@ -6145,8 +6145,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartalternatives",
       "objective": "6D4.1",
       "hint": [
-        "Explain what your chart makes easy to compare.",
-        "說明你的圖方便比較甚麼。"
+        "Match the labels to the counts 26, 28, 32. Does the display keep every count and its unit?",
+        "把標籤與人數26、28、32逐一配對。圖中有沒有保留各項人數和單位？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -6227,8 +6227,8 @@ window.MathQuizP6StatisticsData={
         ]
       ],
       "feedback": [
-        "A chart choice needs a purpose and clear labels. Explain the advantage of each valid choice.",
-        "選圖要配合目的並有清楚標籤，說明各合適選擇的優點。"
+        "26 + 28 + 32 = 86 pupils. Bars can also compare the counts behind these shares.",
+        "26 + 28 + 32 = 86人。棒形圖也可比較這些比例所代表的人數。"
       ]
     },
     {
@@ -6236,8 +6236,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartalternatives",
       "objective": "6D4.1",
       "hint": [
-        "Explain what your chart makes easy to compare.",
-        "說明你的圖方便比較甚麼。"
+        "Match the labels to the counts 28, 30, 34. Does the display keep every count and its unit?",
+        "把標籤與人數28、30、34逐一配對。圖中有沒有保留各項人數和單位？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -6318,8 +6318,8 @@ window.MathQuizP6StatisticsData={
         ]
       ],
       "feedback": [
-        "A chart choice needs a purpose and clear labels. Explain the advantage of each valid choice.",
-        "選圖要配合目的並有清楚標籤，說明各合適選擇的優點。"
+        "28 + 30 + 34 = 92 pupils. A pictogram can compare these counts if its key is clear.",
+        "28 + 30 + 34 = 92人。圖例清楚的象形圖也可以比較這些數量。"
       ]
     },
     {
@@ -6327,8 +6327,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartscales",
       "objective": "6D4.2",
       "hint": [
-        "Read the scale. A steeper-looking line can show the same change.",
-        "讀清刻度，看來較陡的線可以表示相同變化。"
+        "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+        "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -6472,8 +6472,8 @@ window.MathQuizP6StatisticsData={
         ]
       ],
       "feedback": [
-        "Both show the same observations. A narrower vertical range makes the change look steeper; read the actual difference.",
-        "兩圖的觀測相同，較窄的縱軸範圍令變化看來較陡，要讀實際差值。"
+        "25 − 21 = 4°C. Both scales give this same rise.",
+        "25 − 21 = 4°C。兩種刻度得出的升幅相同。"
       ]
     },
     {
@@ -6481,8 +6481,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartscales",
       "objective": "6D4.2",
       "hint": [
-        "Read the scale. A steeper-looking line can show the same change.",
-        "讀清刻度，看來較陡的線可以表示相同變化。"
+        "Follow the minutes from 0 to 8. Read the °C labels at both ends before comparing heights.",
+        "由第0分鐘看到第8分鐘。先讀首尾的°C數值，再比較高度。"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -6607,8 +6607,8 @@ window.MathQuizP6StatisticsData={
         "由首次至最後一次觀測，溫度上升多少？"
       ],
       "feedback": [
-        "Both show the same observations. A narrower vertical range makes the change look steeper; read the actual difference.",
-        "兩圖的觀測相同，較窄的縱軸範圍令變化看來較陡，要讀實際差值。"
+        "26 − 22 = 4°C. Both scales give this same rise.",
+        "26 − 22 = 4°C。兩種刻度得出的升幅相同。"
       ]
     },
     {
@@ -6616,8 +6616,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartrepair",
       "objective": "6D4.2",
       "hint": [
-        "Keep the raw values. Repair the labels, key or scale.",
-        "保留原始數值，修正標籤、圖例或刻度。"
+        "Match the labels to the counts 26, 28, 32. Does the display keep every count and its unit?",
+        "把標籤與人數26、28、32逐一配對。圖中有沒有保留各項人數和單位？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -6708,8 +6708,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartrepair",
       "objective": "6D4.2",
       "hint": [
-        "Keep the raw values. Repair the labels, key or scale.",
-        "保留原始數值，修正標籤、圖例或刻度。"
+        "Match the labels to the counts 28, 30, 34. Does the display keep every count and its unit?",
+        "把標籤與人數28、30、34逐一配對。圖中有沒有保留各項人數和單位？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -6799,8 +6799,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartclaims",
       "objective": "6D4.2",
       "hint": [
-        "Say what these data show. Do not invent causes or missing information.",
-        "說明這些數據顯示甚麼，不要猜測原因或欠缺的資料。"
+        "Match the labels to the counts 26, 28, 32. Does the display keep every count and its unit?",
+        "把標籤與人數26、28、32逐一配對。圖中有沒有保留各項人數和單位？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -6881,8 +6881,8 @@ window.MathQuizP6StatisticsData={
         ]
       ],
       "feedback": [
-        "Describe the recorded group or times only. A chart alone does not prove a cause or represent everyone.",
-        "只描述已記錄的組別或時間，單憑圖表不能證明原因或代表所有人。"
+        "26 + 28 + 32 = 86 pupils. In this group, Other has the most choices.",
+        "26 + 28 + 32 = 86人。在這組中，其他獲選人數最多。"
       ]
     },
     {
@@ -6890,8 +6890,8 @@ window.MathQuizP6StatisticsData={
       "lesson": "p6-chartclaims",
       "objective": "6D4.2",
       "hint": [
-        "Say what these data show. Do not invent causes or missing information.",
-        "說明這些數據顯示甚麼，不要猜測原因或欠缺的資料。"
+        "Match the labels to the counts 28, 30, 34. Does the display keep every count and its unit?",
+        "把標籤與人數28、30、34逐一配對。圖中有沒有保留各項人數和單位？"
       ],
       "requiredReason": true,
       "reasonLabel": [
@@ -6972,8 +6972,8 @@ window.MathQuizP6StatisticsData={
         ]
       ],
       "feedback": [
-        "Describe the recorded group or times only. A chart alone does not prove a cause or represent everyone.",
-        "只描述已記錄的組別或時間，單憑圖表不能證明原因或代表所有人。"
+        "28 + 30 + 34 = 92 pupils. In this group, Other has the most choices.",
+        "28 + 30 + 34 = 92人。在這組中，其他獲選人數最多。"
       ]
     }
   ],

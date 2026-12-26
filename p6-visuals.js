@@ -843,7 +843,8 @@ window.p6Review=(q,T,answer,S)=>{
   return '<figure style="margin:10px 0;padding:4px;background:white;color:#143852;text-align:center"><svg viewBox="0 0 300 170" role="img" aria-label="'+label+'" style="display:block;width:100%;max-width:340px;margin:auto">'+svg+'</svg><figcaption>'+tip+'</figcaption></figure>';
  };
  window.p6Review=(q,T,raw,S)=>{
-  if(lessons.includes(q.lesson)&&q.type==='fields'&&Array.isArray(raw)&&raw.length===2&&raw.every(x=>String(x).trim()!=='')&&raw.map(Number).reverse().join(',')===q.answer&&raw.map(Number).join(',')!==q.answer)
+  const pair=Array.isArray(raw)?raw:typeof raw==='string'?raw.split(','):[];
+  if(lessons.includes(q.lesson)&&q.type==='fields'&&pair.length===2&&pair.every(x=>String(x).trim()!=='')&&pair.map(Number).reverse().join(',')===q.answer&&pair.map(Number).join(',')!==q.answer)
    return '<p>'+T('You found both amounts. Swap their order. Enter the change first and the new amount second.','兩個數量都算對了，但次序相反。第一格填改變量，第二格填新數量。')+'</p>';
   return review?.(q,T,raw,S)||'';
  };
@@ -1030,4 +1031,156 @@ window.p6Review=(q,T,answer,S)=>{
   ][i];
   return {id:'demo-'+q.lesson,lesson:q.lesson,type:q.type,operation:q.operation,options:q.options,unitLabel:q.unitLabel,prompt,feedback,answer,...props};
  };
+})();
+
+(()=>{
+ const ids=['p6-travelread','p6-travelreturn','p6-findspeed','p6-finddistance','p6-findtime','p6-journeyproblems'],why=window.p6Why,demo=window.p6SeparateExample;
+ window.p6Why=(q,T)=>{
+  if(!ids.includes(q.lesson))return why(q,T);
+  let svg='',alt=[],tip;
+  const label=(x,y,s,size=16)=>{alt.push(s);svg+='<text text-anchor="middle" font-size="'+size+'" fill="#143852" x="'+x+'" y="'+y+'">'+s+'</text>'};
+  const path=(d,c='#234366',w=2,dash='')=>{svg+='<path stroke="'+c+'" fill="none" stroke-width="'+w+'" stroke-dasharray="'+(dash||'none')+'" d="'+d+'"/>'};
+  const g=q.travelFigure,o=q.operation;
+  if(g){
+   const t=g.times,v=g.series[0].values,top=Math.max(...v),x=i=>42+218*t[i]/t[3],y=i=>146-95*v[i]/top;
+   label(150,19,g.kind==='total'?T('Total distance (m)','總路程（米）'):T('Distance from start (m)','離起點距離（米）'));
+   path('M42 35V146H279');label(20,151,'0',14);label(20,56,top,14);
+   if(v[3]>v[1])label(20,y(1)+5,v[1],14);
+   for(let i=0;i<4;i++){
+    label(x(i),166,t[i]+' s',14);
+    if(i>0){
+     path('M42 '+y(i)+'H'+x(i)+'V146','#526879',1.3,'4 4');
+     const hot=q.first!=null?i>q.first&&i<=q.last:['movingTime','movingAverage','extraDistance','comparesegments'].includes(o)?i!==2:o==='newStop'?i===2:false;
+     path('M'+x(i-1)+' '+y(i-1)+'L'+x(i)+' '+y(i),hot?'#944107':'#096456',hot?6:3);
+    }
+   }
+   t.forEach((n,i)=>{
+    svg+='<circle cx="'+x(i)+'" cy="'+y(i)+'" r="'+(q.index===i?7:4)+'" stroke="#132d46" stroke-width="2" fill="'+(q.index===i?'#ffcf66':'white')+'"/>';
+    alt.push(n+' s → '+v[i]+' m');
+   });
+   tip=g.kind==='fromstart'?T('The line falls on the way back. The toy still travels distance.','折線下降表示正在折返，玩具仍然有走過路程。'):T('A flat line means time passes without adding distance.','水平線段表示時間過去，路程沒有增加。');
+   if(o==='newStop')tip=T('This is the original graph. Replace just the flat section with a 1 s stop.','這是原圖。只把水平的一段改成停留 1 秒。');
+   if(o==='comparesegments')tip=T('Compare metres per second. The steeper section is faster.','比較每秒走的米數。較陡的一段速率較高。');
+  }else{
+   const [d,t]=q.unit.split('/'),s=q.speed,b=q.time,v=q.distance;
+   const data=[[T('Time','時間')+' ('+t+')',T('Distance','距離')+' ('+d+')'],['1',s],[b,v]];
+   data.forEach(([a,b],i)=>{
+    svg+='<rect x="6" y="'+(5+40*i)+'" width="288" height="38" fill="'+['#dfebf8','#e1f3ec','#ffedcd'][i]+'"/>';
+    label(78,30+40*i,a);label(220,30+40*i,b);
+   });
+   path('M150 5V123');
+   label(150,150,o==='time'?v+' ÷ ('+s+') = '+b+' '+t:o==='distance'?s+' × ('+b+') = '+v+' '+d:v+' ÷ ('+b+') = '+s+' '+q.unit);
+   tip=q.convertTime||q.answerTimeUnit==='min'||q.givenTimeUnit==='min'?q.givenTime+' min = '+b+' '+t:T('The two rows have the same distance-to-time ratio.','兩行的距離與時間的比相同。');
+   if(q.id==='p6-finddistance-difficult-3-r2')tip=T('The gap grows by 4 + 3 = 7 m each second.','兩人每秒相距多 4 ＋ 3 ＝ 7 米。');
+   if(q.id==='p6-findtime-difficult-3-r2')tip=T('The gap closes by 7 − 4 = 3 m each second.','兩車的距離每秒縮短 7 − 4 ＝ 3 米。');
+  }
+  return '<figure style="margin:8px 0;background:white;color:#143852;text-align:center"><svg viewBox="0 0 300 178" style="display:block;width:100%;max-width:340px;margin:auto" role="img" aria-label="'+alt.join(' · ')+'">'+svg+'</svg><figcaption>'+tip+'</figcaption></figure>';
+ };
+ window.p6SeparateExample=q=>{
+  const i=ids.indexOf(q.lesson);
+  if(i<0)return demo(q);
+  const [prompt,answer,feedback]=[
+   [['How far has the toy travelled by 2 s?','第2秒時共走了多遠？'],'4',['Read the first bend at 2 s. It is 4 m high.','第2秒的轉折點高度是4米。']],
+   [['What happens in the first 3 s?','最初3秒發生甚麼事？'],'away',['The distance from the start goes from 0 to 6 m.','離起點距離從0米增加至6米。']],
+   [['A toy moves 24 m in 4 s. Find its speed in m/s.','玩具4秒走24米，速率是多少米／秒？'],'6',['24 ÷ 4 = 6 m/s.','24 ÷ 4 ＝ 6 米／秒。']],
+   [['At 6 m/s, how far in 4 s?','以每秒6米走4秒，共走多遠？'],'24',['6 × 4 = 24 m.','6 × 4 ＝ 24 米。']],
+   [['How long to travel 24 m at 6 m/s?','以每秒6米走24米需時多久？'],'4',['24 ÷ 6 = 4 s.','24 ÷ 6 ＝ 4 秒。']],
+   [['Find the speed from 0 to 2 s in m/s.','求最初2秒的速率，以米／秒表示。'],'2',['4 ÷ 2 = 2 m/s.','4 ÷ 2 ＝ 2 米／秒。']]
+  ][i];
+  const props=q.travelFigure?{travelFigure:{...q.travelFigure,max:10,tick:5,series:[{...q.travelFigure.series[0],values:i===1?[0,6,6,0]:[0,4,4,10]}]},index:1,first:0,last:1}:{speed:'6',time:'4',distance:'24',unit:'m/s',givenTime:'4',givenTimeUnit:'s'};
+  return {id:'demo-'+q.lesson,lesson:q.lesson,type:q.type,operation:q.operation,options:q.options,unitLabel:q.unitLabel,prompt,feedback,answer,...props};
+ };
+})();
+
+;(()=>{
+const previous=window.p6Why,demo=window.p6SeparateExample;
+const lessons='barslines readchange twolines plotpoints checklines piewhole piepercent pieangle piecompare pielimits chartpurpose chartalternatives chartscales chartrepair chartclaims'.split(' ').map(s=>'p6-'+s);
+const examples=[
+['How many intervals link 4 consecutive days?','連續四天之間有多少個時段？',3,'Day 1 → 2 → 3 → 4 makes three gaps.','第1天到第4天之間有三段。'],
+['A tank goes from 9 L to 14 L to 12 L. Find the net gain in L.','水量由9升升至14升，再降至12升。淨增加多少升？',3,'Use the endpoints. 12 − 9 = 3 L.','比較首尾。12 − 9 = 3升。'],
+['At noon A is 23°C and B is 17°C. Find the gap in °C.','正午甲23°C，乙17°C。相差多少°C？',6,'Compare at noon only. 23 − 17 = 6.','只比較正午的讀數。23 − 17 = 6。'],
+['Three equal gaps span 6 to 24. How big is one step?','由6至24分為三等格。每格是多少？',6,'Divide the span by the number of gaps. (24 − 6) ÷ 3 = 6.','把差除以格數。(24 − 6) ÷ 3 = 6。'],
+['Table 13, plot 17. How far down should the point move in units?','表中是13，圖中是17。點應下移多少單位？',4,'Keep the time fixed. 17 − 13 = 4.','時間不變。17 − 13 = 4。'],
+['Two sectors cover 65% and 12%. What percentage remains?','兩部分佔65%和12%。餘下百分之幾？',23,'100 − 65 − 12 = 23.','100 − 65 − 12 = 23。'],
+['How many of 90 pupils make up 20%?','90人的20%是多少人？',18,'One fifth of 90 is 18.','90的五分之一是18。'],
+['A 72° sector represents how many of 45 pupils?','72°的扇形代表45人中的多少人？',9,'72 ÷ 360 = 1/5. Divide 45 by 5.','72 ÷ 360 = 1/5。把45除以5。'],
+['Compare 50% of 30 and 25% of 80. Find the gap.','比較30的50%和80的25%。相差多少？',5,'20 − 15 = 5. The smaller percentage gave more.','20 − 15 = 5。百分比較小的一組反而較多。'],
+['If 40% means 12 votes, how many votes were cast?','若40%是12票，共有多少票？',30,'10% is 3 votes. Ten such parts give 30.','10%是3票，十份共30票。'],
+['One vote each. Cats get 8, dogs 7. How many pupils voted?','每人一票。貓8票，狗7票。多少人投票？',15,'Count both groups once. 8 + 7 = 15.','每組只計一次。8 + 7 = 15。'],
+['A symbol stands for 3 votes. How many symbols show 21 votes?','一個圖案代表3票。21票要畫多少個圖案？',7,'21 ÷ 3 = 7. Check 7 × 3 = 21.','21 ÷ 3 = 7。驗算7 × 3 = 21。'],
+['A line rises 3 squares of 4°C each. Find the rise in °C.','折線上升3格，每格4°C。升了多少°C？',12,'3 × 4 = 12, whatever the axis starts at.','不論縱軸起點是多少，3 × 4 = 12。'],
+['A bar from 8 to 20 is redrawn from zero. What is its new height in units if the count is 20?','棒從8畫至20。若人數為20，改從零畫起後棒高多少單位？',20,'Keep the count. 20 − 0 = 20.','人數不變。20 − 0 = 20。'],
+['How many votes are needed for more than half of 26? Give the minimum.','26票中，最少多少票才過半數？',14,'Half is 13. One more makes 14.','一半是13，再加1就是14。']
+];
+window.p6SeparateExample=q=>{let i=lessons.indexOf(q.lesson);if(i<0)return demo(q);const [a,b,n,c,d]=examples[i];return {id:'demo-'+q.lesson,lesson:q.lesson,type:'decimal',answer:String(n),prompt:[a,b],hint:[c,d],feedback:[c,d]}};
+window.p6Why=(q,T)=>{
+if(!lessons.includes(q.lesson)||q.id.startsWith('demo-'))return previous(q,T);
+const blue='#194968',green='#006d59',amber='#a13d12',text=(x,y,v,c=blue,s=15)=>'<text x="'+x+'" y="'+y+'" text-anchor="middle" fill="'+c+'" font-size="'+s+'" font-weight="bold">'+v+'</text>',line=(x,y,X,Y,c=blue,w=2)=>'<line x1="'+x+'" x2="'+X+'" y1="'+y+'" y2="'+Y+'" stroke="'+c+'" stroke-width="'+w+'"/>',dot=(x,y,c)=>'<circle cx="'+x+'" cy="'+y+'" r="4" fill="'+c+'"/>',tr=a=>T(a[0],a[1]),sum=a=>a.reduce((x,y)=>x+y,0);
+let title='',b='',cap='',f=q.lineFigure,op=q.operation;
+function plot(times,values,top,tag,color,unit='min'){
+ const all=f?[...f.series,...(q.sourceFigure?.series||[])].flatMap(r=>r.values):values;const X=i=>42+228*(times[i]-times[0])/(times.at(-1)-times[0]),Y=i=>top+53-31*(values[i]-Math.min(...all))/(Math.max(...all)-Math.min(...all)||1);
+ b+=text(15,top+39,tag,color,13)+line(36,top+61,281,top+61);
+ values.forEach((v,i)=>{if(i)b+=line(X(i-1),Y(i-1),X(i),Y(i),color,3);b+=dot(X(i),Y(i),color)+text(X(i),Y(i)-8,v,color)+text(X(i),top+78,times[i],blue,13)});
+}
+function bars(vals,names){
+ let max=Math.max(...vals);
+ vals.forEach((v,i)=>{let y=30+i*53;b+=text(61,y+5,names[i],blue,13)+line(125,y,125+127*v/max,y,green,21)+text(275,y+5,v)});
+ b+=line(125,7,125,156)+text(125,173,0)
+}
+if(q.pieFigure){
+ title=T('Original shares','原來的比例');let charts=q.pieFigure;
+ charts.forEach((p,i)=>{
+ let base=p.mode==='angle'?360:100,u=base===360?'°':'%',x=20,y=charts.length===1?32:8+91*i;
+ b+=text(150,y+12,'AB'[i]+'  ·  '+base+u+'  ↔  '+(p.total??'?')+T(' pupils','人'));
+ p.parts.forEach(({value:v,name},j)=>{let w=260*v/base,c=[green,amber,blue][j];b+=line(x,y+34,x+w,y+34,c,20);x+=w;
+ let xx=150+89*(j-(p.parts.length-1)/2);
+ b+=text(xx,y+61,tr(name),c,12)+text(xx,y+80,v+u+(p.total?' → '+ +(v*p.total/base).toFixed(2):''),c,14)
+ })
+ });cap=charts.every(p=>!p.total)?T('A share needs a group size to give a count.','?????????????????'):T('Each strip is one whole. Arrows give pupil counts.','每條代表一個整體。箭嘴指向相應人數。');
+}else if(q.statsFigure){
+ let d=q.statsFigure[0].data,v=d.values;
+ if(d.times){title=T('Same readings · °C','同一組讀數 · °C');plot(d.times,v,12,'°C',green);b+=text(150,118,T('Time (min)','時間（分鐘）'))+text(150,155,v.at(-1)+' − '+v[0]+' = '+(v.at(-1)-v[0])+' °C',green,19);cap=T('Compare the last reading with the first.','把最後讀數與最初讀數比較。')}
+ else{title=T('Pupil counts from zero','從零起計的人數');bars(v,d.labels.map(tr));cap=op==='repair-key'?v.map(x=>x+' ÷ 2 = '+x/2).join('   ·   '):v.join(' + ')+' = '+sum(v)+T(' pupils','人')}
+}else if(f){
+ let s=q.sourceFigure||f,rows=s.series;
+ title=q.sourceFigure?T('Plot → table · °C','圖中讀數 → 表中讀數 · °C'):T('Readings · °C','讀數 · °C');
+ if(q.sourceFigure){plot(f.times,f.series[0].values,2,'×',amber);plot(s.times,rows[0].values,94,'✓',green)}
+ else{rows.forEach((r,i)=>plot(s.times,r.values,2+i*92,'AB'[i],i?amber:green));
+ if(rows.length===1){let v=rows[0].values;b+=text(150,116,T('Change each minute','每分鐘的變化'));v.slice(1).forEach((z,i)=>{let n=z-v[i];b+=text(50+100*i,153,(n>0?'+':'')+n+'°C',n<0?amber:green,18)})}}
+ cap=T('Time in minutes. Compare the numbers at each dot.','時間以分鐘計。比較各點標出的數值。')
+}
+else{
+ let id=q.id.replace(/^p6-/,'').replace(/-r2$/,'');
+ let scale={
+ 'plotpoints-easy-1':[0,5,10,15],'plotpoints-easy-3':[0,2,4,6],
+ 'plotpoints-normal-1':[0,5,10,15,20,25,30],'plotpoints-normal-2':[0,2,4,6],'plotpoints-normal-3':[10,15,20,25,30],
+ 'plotpoints-difficult-1':[0,2,5,7],'plotpoints-difficult-2':[0,5,10,15,20],'lgcheck-7':[0,2.5,5,7.5],'lgcheck-8':[1,3,7]
+ }[id];
+ if(scale){title=T('Space marks by value','按數值間距標記');lineScale();
+ function lineScale(){let x=v=>24+(v-scale[0])*252/(scale.at(-1)-scale[0]);b=line(24,86,276,86);
+ scale.forEach((v,i)=>{let a=x(v);b+=line(a,74,a,98)+text(a,122,v);if(i)b+=text((a+x(scale[i-1]))/2,55,'+'+(v-scale[i-1]),green,13)})}
+ if(id==='plotpoints-normal-2'||id==='plotpoints-difficult-1')cap=scale.map(n=>n*(scale.length===4&&scale[2]===4?1.5:2)).join(' → ')+' cm';
+ }else if(id==='barslines-normal-2'){title=T('Pupils by meal','各餐點的人數');bars([12,18,9],[T('Rice','飯'),T('Noodles','麵'),T('Bread','麵包')])}
+ else if(id==='plotpoints-difficult-3'||id==='barslines-difficult-3'){
+ let plant=id.startsWith('bars');title=plant?T('Average growth · cm/day','平均生長量 · 厘米／天'):T('Rise in °C','上升度數 · °C');bars(plant?[1,2]:[8,10],plant?['A  4 ÷ 4','B  4 ÷ 2']:['X  4 × 2','Y  2 × 5'])
+ }else{
+ let [x,y,unit]=({
+ 'barslines-normal-1':[[1,2,3,4,5,6],[6,9,7,5,7,11],T('Example · weeks','例子 · 星期')],
+ 'barslines-normal-3':[[9,10,11],[30,20,25],T('Hour · litres','時刻 · 升')],
+ 'barslines-difficult-1':[[10,12],[8,16],T('Hour · buses','時刻 · 巴士數量')],
+ 'barslines-difficult-2':[[1,2,3],[15,25,20],T('Day · umbrellas','天 · 雨傘數量')],
+ 'barslines-easy-2':[[1,2],[3,6],T('Example · Mon → Tue','例子 · 星期一至二')],
+ 'barslines-easy-3':[[1,2],[5,5],T('Example · equal values','例子 · 相同數值')],
+ 'plotpoints-easy-2':[[1,2,3,4,5,6],[2,3,5,6,8,9],T('Plant height (cm) ? day','???????? ? ?')],
+ 'plotpoints-together-2':[[1,2,3],[3,5,6],T('Example ? height (cm) by day','?? ? ????????')],
+ 'lgcheck-2':[[9,11],[6,10],T('Example · hours','例子 · 時刻')]
+ })[id]||[[0,1,2,3],[2,6,4,8],T('Example · time →','例子 · 時間 →')];
+ title=unit;plot(x,y,15,'A',green);
+ if(id==='checklines-easy-3'){title=T('Example ? missing reading','?? ? ????');b=text(150,54,'2     ?     6            ?            8')+text(150,120,T('Missing ? zero','???? ? ?'),amber)}else if(id==='checklines-easy-2')plot(x,[6,4,7,3],96,'B',amber);
+ else if(['barslines-difficult-1','lgcheck-2','checklines-easy-3'].includes(id))b+=text(150,145,T('Between dots ≠ observed','兩點之間並非實測數值'),amber);
+ else b+=text(150,145,y.join('  →  '),blue,16)
+ }
+}
+return '<figure style="margin:10px 0;text-align:center;background:white;color:#15364e"><b>'+title+'</b><svg role="img" aria-label="'+title+' '+cap+'" viewBox="0 0 300 184" style="display:block;width:100%;max-width:360px;margin:auto">'+b+'</svg><figcaption>'+cap+'</figcaption></figure>';
+};
 })();
