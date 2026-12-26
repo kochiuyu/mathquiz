@@ -49,8 +49,35 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
       T('Storage is full or unavailable. This visit only.','儲存空間不足或無法使用，只能在本次遊玩中保留。')
   }
   // Every awarded item belongs to the same little scene. Leave its place empty until earned.
-  function stage(data,frame=0){
-    const done=k=>data?.stops?.[ids[k]]?.lit===true
+  function friends(plan,row){
+    plan.slice(row*5,row*5+5).forEach((person,j)=>{
+      const x=200+(j-2)*(row?44:34),y=row?152:101
+      if(row)oval(x,y-1,16,4,'#17244166')
+      at(x,y,row?.415:.365,()=>bear(0,0,0,.34,true,person))
+    })
+  }
+  // Render the ten detailed costumes just once. Only the lights, water
+  // and flags need to move while this picture stays on screen.
+  function cast(data){
+    if(count(data)!==6||!window.VillageParty?.valid(data.table)||data.table.count!==10)return null
+    const plan=VillageParty.deck(data.table).sort((a,b)=>a.n-b.n).map(p=>p.person)
+    return {layers:[0,1].map(row=>{
+      const c=document.createElement('canvas'),old=g
+      c.width=768;c.height=316
+      try{
+        g=c.getContext('2d');g.scale(2,2)
+        g.lineJoin=g.lineCap='round'
+        friends(plan,row)
+      }finally{g=old}
+      return c
+    })}
+  }
+  function drawRow(group,row){
+    if(group.layers)g.drawImage(group.layers[row],0,0,384,158)
+    else friends(group,row)
+  }
+  function stage(data,frame=0,party=null){
+    const done=k=>Array.isArray(party)||data?.stops?.[ids[k]]?.lit===true
     const all=count(data)===6
     const dim='#233353',t=frame
     rect(0,0,384,158,0,grad(0,142,'#192751','#454984','#8e6d9e','#df9c89'))
@@ -102,6 +129,16 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
     for(let i=0;i<5;i++)rect(48+i*14,108,10,10,1,'#e48354')
     line(82,48,82,64,dim,2);oval(82,48,3,3,'#ffd264')
     if(done(4))sparkle(82,81,1.18)
+    if(party){
+      // A little wooden jetty supports the row beside the water.
+      for(const x of [118,272])rect(x,104,9,13,2,'#875038','#553142',1.4)
+      path('M116 97H284L289 106H111Z','#d78954','#603c32',1.3)
+      for(let i=1;i<8;i++)line(116+i*21,97,111+i*22.25,106,'#964a38',.9)
+      rect(111,105,178,6,2,'#a4533d','#57343b',1.2)
+      line(113,106,287,106,'#ffcb78',1.5)
+      for(let i=-2;i<=2;i++)oval(200+i*34,101,13,3,'#572c4170')
+      drawRow(party,0)
+    }
     const top=done(5)?114:131
     oval(197,149,77,6,'#27383b71')
     if(done(5)){
@@ -122,17 +159,23 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
       oval(235,top-3,16,5,'#fff6d8',ink,1.1)
       icon(bun,228,top-9,.52);icon(bun,241,top-9,.53);icon(bun,235,top-15,.5)
     }
-    // Buddy retains the clothes chosen by the pupil.
-    oval(108,146,22,5,'#25375068')
-    at(108,147,.5,()=>bear(0,0,0,t,all,buddy))
-    if(done(3)){
-      // The ferry brings a friend. The last lantern brings everyone to the table.
-      oval(285,148,16,4,'#27383b81')
-      at(285,148,.43,()=>bear(0,0,0,t,true,(buddy+3)%10))
-    }
-    if(all){
-      oval(57,144,17,4,'#27383b81')
-      at(57,144,.4,()=>bear(0,0,0,t+.2,true,(buddy+5)%10))
+    if(party){
+      drawRow(party,1)
+      VillageParty.garland(12,53,58,17,5,t)
+      VillageParty.garland(274,38,104,13,8,t)
+    }else{
+      // Buddy retains the clothes chosen by the pupil.
+      oval(108,146,22,5,'#25375068')
+      at(108,147,.5,()=>bear(0,0,0,t,all,buddy))
+      if(done(3)){
+        // The ferry brings a friend. The last lantern brings everyone to the table.
+        oval(285,148,16,4,'#27383b81')
+        at(285,148,.43,()=>bear(0,0,0,t,true,(buddy+3)%10))
+      }
+      if(all){
+        oval(57,144,17,4,'#27383b81')
+        at(57,144,.4,()=>bear(0,0,0,t+.2,true,(buddy+5)%10))
+      }
     }
     for(let side of [-1,1])at(side<0?4:383,155,1,()=>{
       for(let i=0;i<7;i++){
@@ -161,14 +204,20 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
   }
 
   function paintStage(host,data){
-    const c=art(host,384,158,()=>VillageTrail.preserveSeed(()=>stage(data)))
+    let group
+    VillageTrail.preserveSeed(()=>{group=cast(data)})
+    if(group){
+      host.setAttribute('role','img')
+      host.ariaLabel=T('Six lanterns light the table for all ten friends.','六盞花燈照亮餐桌，十位好友都入座了。')
+    }
+    const c=art(host,384,158,()=>VillageTrail.preserveSeed(()=>stage(data,0,group)))
     if(!lively()||!window.VillageRooms)return
     const draw=()=>{
       if(!host.offsetWidth||host.hidden)return
       const prev=g
       try{
         g=c.getContext('2d')
-        VillageTrail.preserveSeed(()=>stage(data,performance.now()/525))
+        VillageTrail.preserveSeed(()=>stage(data,performance.now()/525,group))
       }finally{g=prev}
     }
     VillageRooms.animate(host,draw)
@@ -410,9 +459,9 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
     const done=$('#done'),opts=$('#choices'),pic=$('#pic')
     opts.replaceChildren();pic.replaceChildren()
     pic.className='villagePicnic'
-    const caption=T('Three honey jars, apples and buns on a picnic blanket.','野餐布上放了三罐蜜糖、蘋果和麵包。')
+    const caption=T('Three honey jars, apples and buns on a picnic blanket.','野餐布上放了三罐蜂蜜、蘋果和麵包。')
     const title=$('#villageTitle')
-    title.textContent=T('Honey picnic!','蜜糖野餐！')
+    title.textContent=T('Honey picnic!','蜂蜜野餐！')
     title.tabIndex=-1
     const picture=el('div',pic)
     picture.setAttribute('role','img');picture.ariaLabel=caption
@@ -455,7 +504,7 @@ window.VillageNight=window.VillageJobs&&window.VillageAtlas&&(()=>{
       icon(bun,252,105,.55)
       for(let x of [114,161,230])sparkle(x,x===161?42:58,.64)
     }))
-    $('#question').textContent=T('You and '+nameOf(buddy)+' collected all three jars!','你和'+nameOf(buddy)+'集齊三罐蜜糖了！')
+    $('#question').textContent=T('You and '+nameOf(buddy)+' collected all three jars!','你和'+nameOf(buddy)+'集齊三罐蜂蜜了！')
     const lights=count(peek())
     $('#msg').textContent=lights===6?T('All six lanterns are lit. The feast is ready!','六盞花燈都亮了。晚宴準備好了！'):
       T('After the picnic, help light the village for a feast.','野餐後，一起點亮村莊，準備晚宴吧。')

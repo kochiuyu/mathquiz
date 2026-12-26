@@ -18,7 +18,7 @@ window.VillageStudy=window.VillageLamps&&(()=>{
     return entries.get(id)
   }
   const earned=i=>{const j=match(i);return !!j&&finished(j)}
-  const back=({night},ok=false)=>(ok?'✓ ':'‹ ')+(night?T('Lanterns','花燈'):T('Honey Trail','蜜糖小徑'))
+  const back=({night},ok=false)=>(ok?'✓ ':'‹ ')+(night?T('Lanterns','花燈'):T('Honey Trail','蜂蜜小徑'))
   function badge(x,y,size,full){
     at(x,y,size,()=>{
       const edge=full?'#7f4418':'#48606a'
@@ -153,19 +153,24 @@ window.VillageStudy=window.VillageLamps&&(()=>{
       frameHost.src=lessonUrl(job.j,job.stage)
     },card)
     retry.id='lessonRetry'
+    function lessonMain(){
+      return frameHost.contentDocument?.querySelector('main#learn-app,main[id^="p"][id$="-app"]')
+    }
     function usable(){
       try{
-        const doc=frameHost.contentDocument,main=doc?.querySelector('main#learn-app,main[id^="p"][id$="-app"]')
+        const main=lessonMain()
         return !!main&&!!main.querySelector('button,input,select,textarea,[role="button"],a[href]')
       }catch{return false}
     }
-    function explain(failed){
+    function explain(failed,waiting=false){
       if(activeJob!==job||!box.isConnected)return
       if(usable()){endLoad();return}
       box.hidden=false
-      title.textContent=failed?T('The lesson didn’t open.','未能開啟課堂。'):T('Opening your lesson…','正在開啟課堂⋯')
+      title.textContent=waiting?T('The lesson is still loading…','課堂仍在載入⋯'):failed?T('The lesson didn’t open.','未能開啟課堂。'):T('Opening your lesson…','正在開啟課堂⋯')
       retry.hidden=!failed
-      note.textContent=failed?
+      note.textContent=waiting?
+        (job.trail?T('Wait or go back. Your puzzle is still solved.','你可以等待或返回。你已解開的謎題會保留。'):
+                   T('Wait or go back to the village.','你可以等待或返回村莊。')):failed?
         (job.trail?T('Your puzzle is solved. Check your connection, or go back to the puzzle.','你已解開謎題。請檢查網絡連線，或返回謎題。'):
                    T('Check your connection or go back to the village.','請檢查網絡連線，或返回村莊。')):
         T('You can go back at any time.','你可以隨時返回。')
@@ -176,15 +181,20 @@ window.VillageStudy=window.VillageLamps&&(()=>{
       watch?.disconnect()
       box.hidden=true;retry.hidden=true;frameHost.inert=true
       timer=setTimeout(()=>explain(false),430)
-      slow=setTimeout(()=>explain(true),9000)
+      slow=setTimeout(()=>explain(true,true),9000)
     }
     function arrived(){
       if(activeJob!==job)return
       if(usable()){endLoad();return}
-      // A failed request can also send a load event. Allow late startup scripts to finish.
+      // All six lesson pages ship their main element in the HTML. An error
+      // response does not. Offer an immediate retry even in a background tab.
+      if(frameHost.contentDocument?.URL==='about:blank')return
       clearTimeout(timer);clearTimeout(confirm)
+      clearTimeout(slow)
       const body=frameHost.contentDocument?.body
       watch?.disconnect()
+      if(!lessonMain()){explain(true);return}
+      // A real lesson may still be starting its scripts.
       if(body){
         watch=new MutationObserver(()=>{if(usable())endLoad()})
         watch.observe(body,{childList:true,subtree:true})

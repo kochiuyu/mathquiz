@@ -115,3 +115,41 @@ dialog:has(#world:not([hidden]) .guestGame) #villageTitle{
  #world.rain11 .nightFeast #partyInvite{min-height:45px}
  #world.rain11 .nightFeast #partyInvite small{display:none}
 }
+#world.rain11 .guestGame #guestPhotoOpen{
+ min-height:44px;margin:0 auto;padding:4px 8px;display:flex;gap:6px;
+ width:100%;align-items:center;justify-content:center;box-shadow:none;
+ color:#382653;border:1.7px solid #a16f3e;border-radius:14px;
+ background:#fff2c6;font-size:16px;font-weight:850;line-height:1.15
+}
+#world.rain11 #guestPhotoOpen canvas{width:40px;height:21px;flex-shrink:1;margin:0}
+dialog#feastPhoto{
+ width:min(95vw,870px);max-width:calc(100vw - 10px);border:3px solid #6c4335;
+ padding:14px;background:#fff9ed;box-sizing:border-box;text-align:center;
+ color:#282040;border-radius:23px;overflow:auto;margin:auto;
+ max-height:calc(100dvh - 12px - env(safe-area-inset-top) - env(safe-area-inset-bottom))
+}
+#feastPhoto::backdrop{background:#171a36a0}
+#feastPhoto[open]{display:grid;gap:12px;align-items:center}
+#feastPhoto>div{display:flex;justify-content:space-between;align-items:center;gap:6px}
+#feastPhoto #feastPhotoName{margin:0;line-height:1.12;font-size:clamp(17px,4.7vw,24px);color:#25243e;text-align:left}
+#feastPhoto #friendScene{display:block;width:100%;height:auto;max-height:none;margin:auto;border:0;border-radius:9px;aspect-ratio:16 / 9}
+#feastPhoto #savePhoto,#feastPhoto #closePhoto{
+ display:flex;align-items:center;justify-content:center;font:inherit;
+ line-height:1.2;font-weight:820;color:#fff;background:#096254;
+ box-sizing:border-box;margin:0 auto;min-height:45px;border:2px solid #174337;
+ text-decoration:none;border-radius:14px;padding:6px 14px;box-shadow:0 2px #174337;
+ font-size:17px;min-width:min(250px,100%);cursor:pointer
+}
+#feastPhoto #closePhoto{font-size:16px;background:white;color:#25243e;min-width:65px;margin:0;border-color:#393558;box-shadow:none}
+#feastPhoto :is(button,a):focus-visible,#world #guestPhotoOpen:focus-visible{outline:3px solid #0173bd;outline-offset:2px}
+@media(max-width:425px),(max-height:530px){
+ dialog#feastPhoto{padding:10px}
+ #feastPhoto[open]{gap:9px}
+}
+@media(min-width:510px) and (max-height:530px){
+ dialog#feastPhoto[open]{grid-template-columns:minmax(0,1fr) 130px;grid-template-rows:1fr auto}
+ #feastPhoto #friendScene{grid-column:1;grid-row:1/-1;max-width:calc((100dvh - 54px)*1.777)}
+ #feastPhoto>div{flex-direction:column-reverse;gap:15px;align-self:stretch;justify-content:start}
+ #feastPhoto #feastPhotoName{text-align:center;font-size:19px}
+ #feastPhoto #savePhoto,#feastPhoto #closePhoto{width:100%;min-width:0;padding:6px}
+}

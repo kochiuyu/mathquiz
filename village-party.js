@@ -224,6 +224,86 @@ window.VillageParty=window.VillageLamps&&(()=>{
     else VillageNight.show()
     $('#partyInvite')?.focus({preventScroll:true})
   }
+  // The portrait uses this round's actual seating plan, not a second shuffle.
+  function groupPicture(data,plan){
+    const poster=document.createElement('canvas')
+    poster.width=1600;poster.height=900
+    poster.id='friendScene'
+    const old=g
+    try{
+      g=poster.getContext('2d')
+      g.scale(4,4);g.lineJoin=g.lineCap='round'
+      VillageTrail.preserveSeed(()=>{
+        rect(0,0,400,225,0,'#fff1cf')
+        rect(2,2,396,221,9,null,'#bd702e',1)
+        rect(7,29,386,160,4,'#632f44')
+        g.save()
+        g.translate(8,30)
+        g.beginPath();g.rect(0,0,384,158);g.clip()
+        // Use a view of the finished set after a replay. This never awards lights.
+        VillageNight.stage(data,0,plan)
+        g.restore()
+        for(const side of [0,1]){
+          const x=side?332:9
+          garland(x,7,59,14,5)
+          star(side?315:85,15,4,'#d6852d')
+          star(side?306:94,17,2.3,'#eaa039')
+          for(let i=0;i<3;i++){
+            const k=side?5-i:i
+            VillageLamps.show(side?378-i*23:22+i*23,204,.54,k,data)
+          }
+        }
+        text(T('Lantern Night','花燈之夜'),200,15,17,'#472c4e',196,910)
+        text(T('Ten friends at one table','十位好友，共聚一堂'),200,203,13,'#25493c',216,820)
+        text('M A T H Q U I Z',200,216,6.2,'#824530',120,800)
+      })
+    }finally{g=old}
+    return poster
+  }
+  function photo(data,order,trigger){
+    if(!trigger.isConnected||!valid(data.table)||data.table.count!==10||document.getElementById('feastPhoto'))return
+    const plan=order.slice().sort((a,b)=>a.n-b.n).map(a=>a.person)
+    const poster=groupPicture(data,plan)
+    const dialog=el('dialog',document.body)
+    dialog.id='feastPhoto'
+    dialog.setAttribute('aria-labelledby','feastPhotoName')
+    const head=el('div',dialog)
+    const title=el('h2',head,T('Our village photo','我們的村莊合照'))
+    title.id='feastPhotoName'
+    const finish=button(T('Back','返回'),dismiss,head)
+    finish.id='closePhoto'
+    const describe=row=>row.map(i=>nameOf(i)).join(T(', ','、'))
+    poster.setAttribute('role','img')
+    poster.ariaLabel=T('Seats 1 to 5, from the left. ','後排座位 1 至 5，由左至右是 ')+describe(plan.slice(0,5))+
+      T('. Seats 6 to 10 in front. ','。前排座位 6 至 10 是 ')+describe(plan.slice(5))
+    dialog.append(poster)
+    const saveLink=el('a',dialog,T('Save picture','儲存圖片'))
+    saveLink.id='savePhoto'
+    saveLink.download='MathQuiz-Lantern-Night.png'
+    saveLink.href=poster.toDataURL('image/png')
+    // Only an explicit tap on the link saves a picture. No profile data or upload.
+    // Native close events run on the next animation frame. A background tab
+    // may have no frames, so release a closed photo as soon as open clears.
+    const opened=new MutationObserver(()=>{if(!dialog.open)restore()})
+    function restore(){
+      opened.disconnect()
+      if(!dialog.isConnected)return
+      dialog.remove()
+      if(trigger.isConnected)trigger.focus({preventScroll:true})
+    }
+    function dismiss(){
+      dialog.close()
+      restore()
+    }
+    dialog.addEventListener('cancel',e=>{e.preventDefault();dismiss()},{once:true})
+    dialog.addEventListener('close',restore,{once:true})
+    // Establish the native return target even on touch browsers that do not
+    // focus a button on tap. Native close events can arrive a frame later.
+    trigger.focus({preventScroll:true})
+    dialog.showModal()
+    opened.observe(dialog,{attributes:true,attributeFilter:['open']})
+    finish.focus({preventScroll:true})
+  }
   function open(from){
     const data=peek()
     if(!data||data.best!==6)return VillageNight.show()
@@ -373,7 +453,12 @@ window.VillageParty=window.VillageLamps&&(()=>{
       redraw()
       if(!newly)words.textContent=T('Your flags hang beside all six lanterns.','六盞花燈旁已掛上彩旗。')
       paper.hidden=false;paper.replaceChildren()
-      art(paper,302,40,()=>garland(5,3,292,32,11))
+      paper.removeAttribute('aria-hidden')
+      const show=button('',()=>{if(!lock())photo(data,order,show)},paper)
+      show.id='guestPhotoOpen'
+      art(show,40,21,()=>garland(1,1,38,16,4))
+      show.append(T('Group photo','好友合照'))
+      art(show,40,21,()=>garland(1,1,38,16,4))
       guide.hidden=true;next.hidden=false;preview.hidden=false
       next.textContent=T('Play again','再玩一次')
       preview.focus({preventScroll:true})
