@@ -2,7 +2,7 @@
 window.VillageMap=window.VillageTrail?.icons&&(()=>{
   'use strict'
   let ready=false,dirty=true,blocked=[],pins=[],occupied=[],lastLayout=0
-  const invalidate=()=>{dirty=true}
+  const invalidate=()=>{dirty=true;window.VillageActors?.wake()}
   const point=(x,y)=>[(x-X)*scale,(y-Y)*scale]
   const hit=(box,x,y,pad=0)=>x>=box.left-pad&&x<=box.right+pad&&y>=box.top-pad&&y<=box.bottom+pad
   function area(x,y,w,h){

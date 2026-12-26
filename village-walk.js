@@ -358,3 +358,43 @@ window.VillageCamera=window.VillageWalk&&(()=>{
   }
   return {follow,border}
 })()
+
+// Keep a single, full-resolution drawing per resident on the map. The
+// walking position is updated at the display rate. Only the drawings of
+// distant residents are reused for a fraction of a second.
+window.VillageActors=window.VillageCamera&&(()=>{
+  'use strict'
+  let awake=true,lastStill=-1
+  const cache=new Map()
+  const wake=()=>{awake=true}
+  function needed(t){
+    if(trail12||lively())return true
+    if(!awake&&t>=lastStill&&t-lastStill<1250&&!P.moving&&!route.length&&!keys.size&&!stick[0]&&!stick[1]&&!snap19&&factor19===zoom19&&celebrate<=0)return false
+    awake=false;lastStill=t
+    return true
+  }
+  function resident(id,d,phase,pace,t,joy){
+    const hat=trailHat(id),outfit=layerSet(id)
+    const frame=lively()?Math.floor(t*(pace||joy?15:pose15!==-1?10:5)):0
+    const blink=lively()&&t%4.4<.14
+    const key=[+lively(),d,pose15,hat,...outfit,pace,+joy,+blink,frame].join('|')
+    let entry=cache.get(id)
+    if(!entry){
+      const sheet=document.createElement('canvas')
+      sheet.width=sheet.height=512
+      entry={key:null,sheet,brush:sheet.getContext('2d')}
+      cache.set(id,entry)
+    }
+    if(entry.key!==key){
+      renderBear(d%8,phase,pace,t,joy,hat,id)
+      entry.brush.clearRect(0,0,512,512)
+      entry.brush.drawImage(tile,0,0)
+      entry.key=key
+    }
+    g.drawImage(entry.sheet,-64,-110,128,128)
+  }
+  for(let event of ['resize','focus','pageshow','blur','pointerdown','pointerup','keydown','keyup','change'])window.addEventListener(event,wake,true)
+  document.addEventListener('close',wake,true)
+  document.addEventListener('visibilitychange',wake)
+  return {needed,wake,resident}
+})()
