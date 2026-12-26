@@ -246,6 +246,119 @@ function extraQuad(q,T){
  return p?quadrilateral({quadVisual:{kind:'shape',points:p}},T).replace('<figcaption>','<figcaption>'+T('Example: ','例子：')):'';
 }
 
+
+
+function quadReview(q,T,answer){
+ const model=parallel(q,T,answer)||construction(q,T)||quadrilateral(q,T)||extraQuad(q,T);
+ const v=q.quadVisual,id=q.id;
+ if(!model||v?.kind==='gridLines'||String(answer)===String(q.answer))return model;
+ const opt=k=>q.options?.find(o=>o[0]===k);
+ if(q.kind==='opposite'){
+  const {AB,BC}=v.given;
+  if(![AB,BC,AB+BC].map(String).includes(String(answer)))return model;
+ }else if(!opt(answer))return model;
+ const label=k=>q.kind==='opposite'?String(k):T(...opt(k)[1]).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+ let a=label(answer),b=label(q.answer),tip='',extra='';
+ const bar=(x,max)=>'<span aria-hidden="true" style="display:block;height:10px;margin:5px 0;background:currentColor;width:'+95*x/max+'%"></span>';
+ const measure=(x,y)=>{
+  const max=Math.max(x,y,1);
+  a+=' cm'+bar(x,max);b+=' cm'+bar(y,max);
+ };
+ if(v?.given){
+  const da=q.prompt[0].includes('DA');
+  measure(+a,+b);
+  tip=(da?'DA = BC':'CD = AB')+' = '+(da?v.given.BC:v.given.AB)+' cm. '+T('Match opposite sides, skipping the neighbour.','隔一條邊，找出對邊。');
+ }else if(v?.kind==='tracks'){
+  measure(+a,+b);
+  tip=T('Find the change in the gap. ','求兩個距離的差。')+Math.max(v.start,v.end)+' − '+Math.min(v.start,v.end)+' = '+Math.abs(v.start-v.end)+' cm';
+ }else if(id.startsWith('p3-parallelogramproperties-difficult')){
+  const [total,n]=q.prompt[0].match(/\d+/g).map(Number),x=+a,y=+b;
+  const max=2*(n+Math.max(x,y));
+  const tape=t=>'<span aria-hidden="true" style="display:flex;margin:5px 0;height:14px">'+[n,t,n,t].map((z,i)=>'<span style="background:'+(i%2?'currentColor':'#344963')+';box-sizing:border-box;border-right:1px solid white;width:'+z*100/max+'%"></span>').join('')+'</span>'+[n,t,n,t].join(' + ')+' = '+2*(n+t)+' cm';
+  a+=' cm'+tape(x);b+=' cm'+tape(y);
+  tip=T('Match the '+total+' cm ribbon. Count each length twice.','核對 '+total+' 厘米的絲帶總長。每種邊長都要計兩次。');
+ }else if(v?.kind==='shape'){
+  const e=v.points.map(([x,y],i)=>[v.points[(i+1)%4][0]-x,v.points[(i+1)%4][1]-y]);
+  const same=[0,1].map(i=>e[i][0]*e[i+2][1]===e[i][1]*e[i+2][0]);
+  const n=same.filter(Boolean).length;
+  extra=same.map((ok,i)=>'<span style="display:block;margin-top:4px">'+(i?'BC':'AB')+(ok?' ∥ ':' ∦ ')+(i?'DA':'CD')+' · '+(ok?T('Parallel','平行'):T('Not parallel','不平行'))+'</span>').join('');
+  if(q.kind==='pairs')tip=T('Count the parallel rows. ','數出平行的組數。')+same.map(Number).join(' + ')+' = '+n;
+  else if(q.lesson==='p3-trapeziumbases')tip=T('A trapezium has exactly one parallel pair. Those sides are its bases.','梯形只有一組對邊平行，這兩邊就是底。');
+  else if(id.startsWith('p3-constructquads-normal'))tip=n===2?T('Keep AB parallel to CD. Tilt BC or DA so the second pair stops being parallel.','保持 AB 和 CD 平行。改變 BC 或 DA 的方向，使這兩邊不再平行。'):T('Change only the non-parallel pair.','只改動不平行的那一組對邊。');
+  else if(q.prompt[0].includes('NO right')){
+   const count=e.filter(([x,y],i)=>x*e[(i+1)%4][0]+y*e[(i+1)%4][1]===0).length;
+   extra+='<br>'+T('Right angles · ','直角數目 · ')+count;
+   tip=T('Check both conditions. Two parallel pairs and zero right angles.','核對兩個條件。兩組對邊平行，而且沒有直角。');
+  }else tip=q.prompt[0].includes('trapezium')?T('Keep only shapes with one parallel pair.','只選有一組對邊平行的圖形。'):T('Check both opposite pairs, even on a tilted card.','即使圖形傾斜，也要核對兩組對邊。');
+ }else if(v?.kind==='lines'){
+  const turns=v.points.map(([[x,y],[u,w]])=>w-y);
+  extra=turns.map((z,i)=>'<span style="display:block">'+(i+1)+' · → 10 '+(z>0?'↓':z<0?'↑':'·')+' '+Math.abs(z)+'</span>').join('');
+  tip=turns[0]===turns[1]?T('Both lines move the same way over 10 steps.','向右走 10 步，兩條線的升降相同。'):T('The directions differ. Follow the dashed extensions to the crossing.','方向不同。沿虛線延長，找出交點。');
+ }else if(q.lesson==='p3-inclusivenames'){
+  tip=id.includes('difficult-1')?T('Find a card with two parallel pairs but no square corner.','找有兩組對邊平行而沒有直角的圖形。'):T('Count opposite parallel pairs. Two make a parallelogram, exactly one makes a trapezium.','數平行的對邊。兩組是平行四邊形，只有一組是梯形。');
+ }else if(q.lesson==='p3-makeparallels'){
+  tip=q.args?.[0]==='fresh2'?T('Watch the actual drawing and record each step.','觀察實際繪畫過程，記錄每一步。'):T('Trace both directions. Check the perpendicular gap twice.','沿兩條線比較方向，再在兩處量度垂直距離。');
+ }else tip=id.includes('difficult-1')?T('Copy the arrow from A to B, starting at D.','從 D 出發，照着 A 到 B 的箭嘴走。'):T('Keep both pairs parallel. Change the corner angle.','保持兩組對邊平行，改變角的大小。');
+ const card=(own,body)=>'<span style="display:block;margin:6px 0;padding:6px;background:white;border-radius:6px;overflow-wrap:anywhere;border:2px '+(own?'dashed #923711;color:#823210':'solid #00634b;color:#005943')+'"><strong>'+(own?T('Your answer','你的答案'):T('Check','核對'))+'</strong> · '+body+'</span>';
+ return model.replace('</figcaption>','<span class="p3-quad-retry" style="display:block">'+card(true,a)+card(false,b+extra)+tip+'</span></figcaption>');
+}
+function triangleReview(q,T,answer){
+ const model=triangle(q,T);
+ if(!model||answer===q.answer)return model;
+ const choice=q.options.find(o=>o[0]===answer);
+ if(!choice)return model;
+ const id=q.id,correct=q.options.find(o=>o[0]===q.answer);
+ const label=o=>T(...o[1]).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+ const card=(own,body)=>'<span style="display:block;margin:6px 0;padding:6px;background:white;border-radius:6px;overflow-wrap:anywhere;border:2px '+(own?'dashed #923711;color:#823210':'solid #00634b;color:#005943')+'"><strong>'+(own?T('Your answer','你的答案'):T('Check','核對'))+'</strong> · '+body+'</span>';
+ const nums=q.prompt[0].match(/\d+/g)?.map(Number)||[];
+ const part=id.split('-').slice(1,-1).join('-');
+ let mine=label(choice),goal=label(correct),tip='';
+ let commonScale=0;
+ const lengths=(arr,join)=>{
+  const [a,b,c]=[...arr].sort((x,y)=>x-y);
+  const bar=(n,color)=>'<span style="display:inline-block;box-sizing:border-box;vertical-align:middle;height:10px;border-right:2px solid white;background:'+color+';width:'+95*n/Math.max(commonScale,c,join?a+b:c)+'%"></span>';
+  const line=bars=>'<span aria-hidden="true" style="display:block;line-height:15px">'+bars+'</span>';
+  if(!join)return '<br>'+arr.join(' · ')+' cm'+arr.map(n=>line(bar(n,'currentColor'))).join('');
+  return '<br>'+a+' + '+b+(a+b>c?' &gt; ':a+b<c?' &lt; ':' = ')+c+line(bar(a,'currentColor')+bar(b,'#354967'))+line(bar(c,'#354967'));
+ };
+ if(q.lesson==='p3-trianglefeasibility'||part==='maketriangles-difficult-3'){
+  const data=o=>{
+   const x=parseInt(o[1][0],10);
+   if(q.kind==='feasible')return q.args;
+   if(id.includes('normal'))return [...nums,x];
+   if(part==='maketriangles-difficult-3')return {a:[2,3,6],b:[2,2,5],c:[2,3,4]}[o[0]];
+   if(part==='trianglefeasibility-difficult-2')return [3,6,10-x];
+   if(part==='trianglefeasibility-difficult-3')return [4,7,o[0]==='a'?3:o[0]==='c'?11:10];
+   return [4,5,9];
+  };
+  commonScale=Math.max(...[choice,correct].map(o=>{const [a,b,c]=data(o).slice().sort((x,y)=>x-y);return Math.max(a+b,c)}));
+  if(!q.kind&&part!=='trianglefeasibility-difficult-1')mine+=lengths(data(choice),true);
+  goal+=lengths(data(correct),true);
+  tip=part==='trianglefeasibility-difficult-2'?T('Try the smallest cut first. A flat line cannot close.','先試剪去最少的長度。排成直線就不能圍成三角形。'):part==='trianglefeasibility-difficult-3'?T('Both 3 and 11 give a straight line. Keep only 4 and 10.','選 3 或 11 都會排成直線，只保留 4 和 10。'):T('Compare the ends. The two short strips together must reach past the longest.','比較右端。兩條短紙條合起來要比最長的一條長。');
+  if(part==='trianglefeasibility-difficult-2'&&answer==='c')tip=T('Cutting 3 works, but cutting just 2 already works. Try 1 first.','剪去 3 厘米可以圍成，但只剪去 2 厘米已足夠。先試剪去 1 厘米。');
+ }else if(part.startsWith('trianglesides-difficult')||part==='maketriangles-difficult-2'){
+  const data=o=>q.lesson==='p3-trianglesides'?[...nums.slice(0,2),Number(o[1][0])]:{a:[5,5,7],b:[5,5,5],c:[5,6,6]}[o[0]];
+  commonScale=Math.max(...data(choice),...data(correct));
+  mine+=lengths(data(choice),false);goal+=lengths(data(correct),false);
+  tip=nums[2]?T('Exclude the forbidden length. Match the other strip.','排除不能選的長度，再配對另一條紙條。'):T('Line up all three ends. All three lengths must match.','把左端對齊，三條紙條的右端也要對齊。');
+  if(part==='maketriangles-difficult-2')tip=T('Match both 5 cm sticks.','要跟兩條 5 厘米的棒一樣長。');
+ }else if(part==='trianglenames-difficult-1'){
+  tip=T('Scalene means no equal pair. Isosceles needs a pair.','不等邊三角形沒有等長的邊，等腰三角形則至少有兩邊等長。');
+ }else{
+  const g=window.MathQuizP3Triangles.geometry(q.triangleVisual||{kind:part==='trianglenames-difficult-3'?'equilateral':'isoRight'});
+  const equal=g.eq.filter(n=>n>1).length,right=g.right.some(Boolean);
+  const fact=(yes,t)=>'<span style="display:block"><b>'+(yes?'✓ ':'✗ ')+'</b>'+t+' · '+(yes?T('Yes','有'):T('No','沒有'))+'</span>';
+  goal+=fact(equal>=2,T('Equal pair','兩邊等長'))+fact(equal===3,T('All equal','三邊等長'))+fact(right,T('Right angle','直角'));
+  tip=equal===3?T('Any two of the three equal sides make a matching pair.','三邊等長，任選兩邊也一樣長。'):equal&&right?T('Check both marks. The equal sides meet at a square corner.','核對兩種記號。兩條等長的邊相交成直角。'):right?T('Find the square corner. Then compare the three different lengths.','找出直角，再比較三條不同長度的邊。'):T('Compare the side marks first. There is no square corner.','先比較邊上的刻痕。圖中沒有直角。');
+  if(q.kind==='names'){
+   const selected=answer.split('+'),actual=q.answer.split('+');
+   const names=k=>label(q.options.find(o=>o[0]===k)||['',['isosceles right-angled','等腰直角三角形']]);
+   const diff=(keys,other,title)=>keys.filter(k=>!other.includes(k)).map(k=>'<br>'+title+names(k)).join('');
+   mine+=diff(selected,actual,T('Remove · ','刪去 · '))+diff(actual,selected,T('Add · ','補上 · '));
+  }
+ }
+ return model.replace('</figcaption>','<span class="p3-tri-retry" style="display:block">'+card(true,mine)+card(false,goal)+tip+'</span></figcaption>');
+}
 function triangle(q,T){
  if(!['p3-trianglesides','p3-triangleright','p3-trianglenames','p3-trianglefeasibility','p3-maketriangles'].includes(q.lesson))return '';
  const id=q.id, model=window.MathQuizP3Triangles;
@@ -326,6 +439,56 @@ function triangle(q,T){
   if(v.lengths)body+=text(256,y+6,n+T(' cm',' 厘米'));
  });
  return diagram(body,sideText+'. '+corner+(v.lengths?' AB, BC, CA: '+bars.join(', ')+' cm':''),pre+sideText+T('. ', '。')+corner,293);
+}
+
+function numberReview(q,T,answer){
+ const model=numbers(q,T);
+ if(!model||answer==null||String(answer)===String(q.answer))return model;
+ const [n,d,pos]=q.args||[],a=String(answer),k=String(q.answer);
+ let mine=a,goal=k,tip='',digits=false;
+ const numeric=/^\d{1,5}$/.test(a);
+ if(q.kind==='value'||q.kind==='digit'){
+  const head=Math.floor(n/10000);
+  if(!numeric||Number(a)===Number(k)||![head,head*10,head*100,head*1000,head*10000].includes(Number(a)))return model;
+  tip=T('First digit','首位數字')+' = '+head+T('. Its value','。它的數值')+' = '+head+' × 10000 = '+head*10000+T('. ','。')+(q.kind==='value'?T('Enter the value.','填寫數值。'):T('Enter just the digit.','只填一個數字。'));
+ }else if(q.kind==='compose'||q.kind==='repair'||/^p3-readfive-(normal-[123]|difficult-1)-r2$/.test(q.id)){
+  if(!numeric||Number(a)===Number(k)||a.replace(/0/g,'')!==k.replace(/0/g,''))return model;
+  digits=true;
+  const padded=a.padStart(5,'0');
+  const i=[...k].findIndex((v,j)=>v!==padded[j]);
+  const place=T(['Ten-thousands','Thousands','Hundreds','Tens','Ones'],['萬位','千位','百位','十位','個位'])[i];
+  const unit=10**(4-i);
+  tip=place+' · '+padded[i]*unit+' → '+Number(k[i])*unit+T('. Check the underlined places from right to left.','。從右至左核對有深色底線的數位。');
+ }else if(q.kind==='sequence'){
+  if(!numeric||Math.abs(Number(a)-Number(k))!==Math.abs(d))return model;
+  const delta=Number(k)-Number(a);
+  tip=T('Move one step from your answer. ','從你的答案移動一步。')+Number(a)+(delta>0?' + ':' − ')+Math.abs(delta)+' = '+k;
+ }else if(q.kind==='parity'||q.kind==='parityreason'){
+  if(!q.options.some(o=>o[0]===a))return model;
+  const odd=n%2===1;
+  mine=a==='first'?T('First digit','首位數字'):a==='size'?T('All five-digit numbers are even','所有五位數都是雙數'):a==='even'?T('Even','雙數'):T('Odd','單數');
+  goal=(q.kind==='parityreason'?T('Ones digit ','個位數字 ')+n%10+' → ':'')+(odd?T('Odd','單數'):T('Even','雙數'));
+  tip=T('Pair the ones. ','把個位的數兩個一組。')+n%10+' = 2 × '+Math.floor(n%10/2)+' + '+n%2+(odd?T('. One left.','。剩下 1。'):T('. None left.','。沒有剩餘。'));
+ }else if(q.kind==='compare'){
+  if(!['<','=','>'].includes(a))return model;
+  const idx=[...String(n)].findIndex((v,i)=>v!==String(d)[i]);
+  const label=s=>n+' '+(s==='<'?'&lt;':s==='>'?'&gt;':'=')+' '+d;
+  mine=label(a);goal=label(k);
+  tip=idx<0?T('All five digits match. Use =.','五個數位都相同，用等號。'):T('First difference from the left','從左起首個不同的數位')+' → '+String(n)[idx]+' '+(n<d?'&lt;':'&gt;')+' '+String(d)[idx];
+ }else if(q.kind==='order'){
+  const parts=a.split(',');
+  if(parts.slice().sort().join(',')!==k||d!==false)return model;
+  const i=parts.findIndex((v,j)=>j>0&&Number(v)<Number(parts[j-1]));
+  if(i<1)return model;
+  mine=parts.join(' → ');goal=k.split(',').join(' → ');
+  tip=T('Put ','把 ')+parts[i]+T(' before ',' 放在 ')+parts[i-1]+T('. Then check each pair.',' 前面，再逐對檢查。');
+ }else return model;
+ const row=(label,text,style,col)=>{
+  const content=digits?'<span style="display:grid;grid-template-columns:repeat(5,1fr)">'+[...text.padStart(5,' ')].map((ch,i)=>'<b style="border-bottom:3px '+(ch===k[i]&&ch===a.padStart(5,' ')[i]?'solid #ddd':style+' '+col)+';margin:0 2px">'+(ch===' '?'·':ch)+'</b>').join('')+'</span>':text;
+  return '<span style="display:block;border:2px '+style+' '+col+';color:'+col+';background:white;padding:5px;margin:5px 0;border-radius:8px;text-align:center;overflow-wrap:anywhere">'+label+'<strong style="display:block">'+content+'</strong></span>';
+ };
+ const box='<span class="p3-num-retry" style="display:block;margin:6px 0">'+row(T('Your answer','你的答案'),mine,'dashed','#903913')+row(T('Correct','正確答案'),goal,'solid','#00634b')+tip+'</span>';
+ return model.replace('<figcaption>','<figcaption>'+box);
 }
 
 function numbers(q,T){
@@ -421,6 +584,43 @@ function numbers(q,T){
  return '';
 }
 
+function productRetry(q,T,answer){
+ if(!['p3-splitproduct','p3-carryproduct','p3-threeproduct'].includes(q.lesson)||!/^\d{1,5}$/.test(String(answer)))return '';
+ const stories={
+  'p3-splitproduct':[[21,3],null,[32,3]],
+  'p3-carryproduct':[[36,4],null,[38,6]],
+  'p3-threeproduct':[[407,3],[526,4],[208,6]]
+ };
+ const slot=q.id.match(/-normal-([123])-r2$/);
+ const pair=q.args||(slot&&stories[q.lesson][Number(slot[1])-1]);
+ if(!pair)return '';
+ const [n,m]=pair,total=n*m,ones=n%10*m,rest=total-ones,carry=ones-ones%10;
+ const value=Number(answer),key=Number(q.answer);
+ if(value===key)return '';
+ let note='';
+ if(key===total){
+  if(carry&&value===total-carry)
+   note=T('Exchange ','把 ')+ones+T(' ones for ',' 個一換成 ')+carry/10+T(' tens and ',' 個十和 ')+ones%10+T(' ones. Add the extra ',' 個一。記得加回 ')+carry+T('.','。');
+  else if(value===rest)
+   note=T('Include the ones in every group. ','每組的個位也要算。')+n%10+' × '+m+' = '+ones+T('. Add ','。把 ')+ones+T(' to ',' 加到 ')+rest+T('.','。');
+  else if(value===ones)
+   note=T('That covers only the ones. Add the other places too. ','這只是個位的積。還要加上其餘數位的積。')+(n-n%10)+' × '+m+' = '+rest;
+  else if(value===rest+n%10)
+   note=T('That counts the ones once. Count them in all ','這只算了一組的個位。要算齊 ')+m+T(' groups. ',' 組。')+n%10+' × '+m+' = '+ones;
+  else return '';
+ }else if(key===carry/10&&carry&&[ones,ones%10,carry,total].includes(value)){
+  note=T('Count complete tens from the ones only. ','只數個位的積可換成多少個十。')+ones+' = '+key+' × 10 + '+ones%10;
+ }else return '';
+ const tile=(label,num,style,color)=>'<span style="min-width:0;text-align:center;padding:5px;border:2px '+style+' '+color+';border-radius:8px;color:'+color+';background:white;overflow-wrap:anywhere">'+label+'<strong style="display:block;font-size:1.25em">'+num+'</strong></span>';
+ return '<span class="p3-product-retry" style="display:block;margin:8px 0"><span style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:6px">'+tile(T('Your answer','你的答案'),value,'dashed','#903913')+tile(T('Correct','正確答案'),key,'solid','#00634b')+'</span>'+note+'</span>';
+}
+
+function workedProduct(q,T,answer){
+ const model=multiply(q,T);
+ if(!model)return '';
+ const extra=productRetry(q,T,answer);
+ return extra?model.replace('<figcaption>','<figcaption>'+extra):model;
+}
 function multiply(q,T){
  const lessons=['p3-splitproduct','p3-carryproduct','p3-threeproduct','p3-groupfactors','p3-productstories','p3-estimateproducts'];
  const l=lessons.indexOf(q.lesson);
@@ -529,6 +729,50 @@ function multiply(q,T){
  return '';
 }
 
+function divisionReview(q,T,answer){
+ const model=division(q,T);
+ if(!model||answer==null)return model;
+ const pair=q.args||({
+  'p3-divisionremainders-normal-1-r2':[218,3],
+  'p3-divisionremainders-normal-2-r2':[439,6],
+  'p3-divisionremainders-normal-3-r2':[567,8],
+  'p3-divisionremainders-difficult-1-r2':[907,9]
+ })[q.id];
+ if(!pair)return model;
+ const [n,d,e]=pair;
+ let mine,goal,note;
+ if(q.type==='fields'&&/^\d{1,4},\d{1,4}$/.test(String(answer))){
+  const [a,b]=String(answer).split(',').map(Number),[x,y]=q.answer.split(',').map(Number);
+  if(a===x&&b===y)return model;
+  if(e){
+   if(x*d!==n||y*e!==x)return model;
+   if(a===x&&b===x)note=T('Use the first result again. ','把第一步的商再除。')+x+' ÷ '+e+' = '+y;
+   else if(a===y&&b===x)note=T('Start on the left. ','先從左邊算起。')+n+' ÷ '+d+' = '+x;
+   else return model;
+   mine=n+' → '+a+' → '+b;
+   goal=n+' → '+x+' → '+y;
+  }else{
+   if(x*d+y!==n||y>=d)return model;
+   const total=a*d+b;
+   if(total===n&&b>=d)note=T('The total fits, but the remainder must be less than ','總數正確，但餘數必須小於 ')+d+T('. For every ','。每滿 ')+d+T(' left over, add 1 to the quotient.',' 個，商便加 1。');
+   else if(a===x&&b!==y)note=T('Keep the quotient. Find what is left. ','保留商，減去已分的數量。')+n+' − '+x*d+' = '+y;
+   else if(b===y&&Math.abs(a-x)===1)note=T('The total is ','總數')+(a<x?T('short by ','少了 '):T('over by ','多了 '))+d+T('. Change the quotient by one.','。把商調整 1。');
+   else if(a===y&&b===x)note=T('Put the quotient first. The remainder must be less than ','先填商，再填餘數。餘數必須小於 ')+d+T('.','。');
+   else return model;
+   const row=(u,v)=>d+' × '+u+' + '+v+' = '+(d*u+v);
+   mine=row(a,b);goal=row(x,y);
+  }
+ }else if(['p3-divisionstories-easy-1','p3-dcheck-10'].includes(q.id)&&/^\d+$/.test(String(answer))&&Number(answer)===Math.floor(n/d)){
+  const full=Number(answer);
+  mine=full+' × '+d+' = '+full*d+T(' seats',' 個座位');
+  goal=(full+1)+' × '+d+' = '+(full+1)*d+T(' seats',' 個座位');
+  note=T('People still waiting','仍在等候的人數')+' = '+(n-full*d)+T('. Add one more minibus.','。還要多一輛小巴。');
+ }else return model;
+ const row=(label,text,border,colour)=>'<span style="display:block;margin:5px 0;padding:5px;border:2px '+border+' '+colour+';color:'+colour+';background:white;border-radius:8px;overflow-wrap:anywhere">'+label+'<strong style="display:block">'+text+'</strong></span>';
+ const block='<span class="p3-div-retry">'+row(T('Your check','你的驗算'),mine,'dashed','#903913')+row(T('Correct check','正確驗算'),goal,'solid','#00634b')+note+'<br></span>';
+ return model.replace('<figcaption>','<figcaption>'+block);
+}
+
 function division(q,T){
  const l=['p3-shareplaces','p3-exchangequotient','p3-divisionremainders','p3-divisionchain','p3-divisionstories','p3-estimatedivision'].indexOf(q.lesson);
  if(l<0)return '';
@@ -628,6 +872,35 @@ function division(q,T){
  if(j===5)return parts(562,7,'pack','80 + 1 = 81',T('Two books still need a box.','餘下兩本書還需要一個箱。'));
  return estimate(...[[278,7,280],[448,9,450],[421,6,420],[638,8,640,'640 − 638 = 2']][j]);
 }
+
+function mixedReview(q,T,answer){
+ const model=mixed(q,T);
+ if(!model||q.type!=='fields'||!/^\d{1,5},\d{1,5}$/.test(String(answer)))return model;
+ const [x,y]=q.answer.split(',').map(Number),[a,b]=String(answer).split(',').map(Number);
+ if(a===x&&b===y)return model;
+ let hint='';
+ if(a===y&&b===x)hint=T('Swap the two entries. ','把兩個答案對調。');
+ else if(a===x&&b===x)hint=T('The first part is right. Finish the second step. ','第一步正確。再做第二步。');
+ if(q.kind==='comparison'){
+  const k=q.known;
+  if(a===2*k-x&&b===a+k)hint=q.knownMore?T('Kai has more. Draw a shorter bar for Mei. ','啟的卡較多。美的棒應較短。'):T('Kai has fewer. Draw a longer bar for Mei. ','啟的卡較少。美的棒應較長。');
+  if(!hint)return model;
+  hint+=k+(q.knownMore?' − ':' + ')+q.difference+' = '+x;
+ }else if(q.expr){
+  const match=q.expr.match(/^(\d+)([+-])(\d+)\*(\d+)$/);
+  if(match){
+   const left=Number(match[1])+(match[2]==='+'?1:-1)*Number(match[3]);
+   if((a===left||a===x)&&b===left*Number(match[4]))hint=T('Multiply before adding or subtracting. ','先乘後加減。')+match[3]+' × '+match[4]+' = '+x+T('. ','。');
+  }
+  if(!hint)return model;
+  const delta=y-x;
+  hint+=match?match[1]+(match[2]==='+'?' + ':' − ')+x+' = '+y:delta>0?x+' + '+delta+' = '+y:x+' − '+(-delta)+' = '+y;
+ }else return model;
+ const cell=(u,v,i)=>'<span style="display:block;margin:6px 0">'+T(...q.fields[i])+'<span style="display:flex;align-items:center;gap:4px"><b style="flex:1;border:2px dashed #903913;color:#903913">'+u+'</b> → <b style="flex:1;border:2px solid #00634b;color:#00634b">'+v+'</b></span></span>';
+ const box='<span class="p3-mix-retry" style="display:block;background:white;color:#204566;text-align:center;margin:6px 0">'+T('Your answer → Correct','你的答案 → 正確答案')+cell(a,x,0)+cell(b,y,1)+'</span>'+hint+'<br>';
+ return model.replace('<figcaption>','<figcaption>'+box);
+}
+
 
 function mixed(q,T){
  const l=['p3-fouradd','p3-brackets','p3-mixedpriority','p3-concreterelations','p3-comparetotals','p3-estimatemixed'].indexOf(q.lesson);
@@ -737,6 +1010,89 @@ function fractionBoard(T){
  function done(cap){return diagram(svg,alt.join(' · '),cap,y+3)}
  return {note,row,guide,done};
 }
+ const fractionStrip=(n,d,label,color,edge)=>{
+  let cells='';
+  if(n<=d){
+   for(let j=0;j<d;j++)cells+='<span style="background:'+(j<n?color:'white')+';color:white;box-shadow:inset 0 0 0 1px #374c63;text-align:center;font:bold 12px/22px system-ui">'+(j<n?'×':'')+'</span>';
+   cells='<span aria-hidden="true" style="display:grid;grid-template-columns:repeat('+d+',minmax(0,1fr));height:22px">'+cells+'</span>';
+  }
+  return '<span style="display:block;border:2px '+edge+' '+color+';border-radius:6px;padding:5px;margin:5px 0;background:white;color:'+color+'">'+label+' <strong>'+n+'/'+d+'</strong>'+cells+'</span>';
+ };
+
+function compareParts(q,T,answer,model){
+ const a=String(answer),b=String(q.answer);
+ if(a===b||!model)return model;
+ const mine=T('Your answer','你的答案'),target=T('Check','核對');
+ const row=(n,d,label,own)=>fractionStrip(n,d,label,own?'#923711':'#00634b',own?'dashed':'solid');
+ let body='',tip='';
+ if(q.options){
+  if(!q.options.some(o=>o[0]===a))return model;
+  if(q.kind==='equal'||q.kind==='equivalent'){
+   const equal=q.kind==='equal',words=val=>val==='yes'?T('Same','相同'):T('Different','不同');
+   body='<strong>'+mine+' · '+words(a)+'</strong>';
+   if(equal){
+    const x=Math.min(...q.args),y=Math.max(...q.args);
+    const piece=(n,i)=>'<span style="display:block;margin:6px 0">'+T('Piece ','第 ')+(i+1)+T('',' 段')+'<span aria-hidden="true" style="display:block;box-sizing:border-box;width:'+(100*n/y)+'%;height:16px;background:#00634b;border:1px solid #18344e"></span></span>';
+    body+=piece(x,q.args.indexOf(x))+piece(y,q.args.lastIndexOf(y));
+    tip=T('Line up the left ends. Compare the right ends. ','把左端對齊，再比較右端。')+words(b);
+   }else{
+    const [x,y,z,w]=q.args;
+    body+=row(x,y,T('Top','上方'),false)+row(z,w,T('Bottom','下方'),false);
+    tip=T('Compare where the marks end. ','比較兩排記號的終點。')+words(b);
+   }
+  }else{
+   const pair=v=>q.kind==='bounds'?[v==='one'?q.args[1]:0,q.args[1]]:v.split('/').map(Number);
+   body=row(...pair(a),mine,true)+row(...pair(b),target,false);
+   tip=q.lesson==='p3-equalparts'?T('Split the strip into equal units. Count the units in X.','把紙條分成相等的小格，再數 X 佔多少格。'):
+    q.id==='p3-fractionbounds-difficult-2-r2'?T('Remove one counter first. Count the nine left.','先取走一個圓片，再數餘下的九個。'):
+    T('Check the final group. Count how many parts the question asks for.','看看最後的一組，再數題目所求的部分。');
+  }
+ }else{
+  if(!/^\d{1,2}$/.test(a))return model;
+  const rules={
+   'equalparts-normal-2':[4,T('Leave out the first child. 4 − 1 = 3','不計第一個小朋友。4 − 1 = 3')],
+   'equalparts-difficult-2':[6,T('Split the wide piece in two. 4 + 2 = 6','把最闊的一段平分成兩份。4 + 2 = 6')],
+   'fractionbounds-difficult-1':[9,T('Include both rounds. 7 + 2 = 9','兩次都要計算。7 + 2 = 9')],
+   'modelequivalence-normal-1':[8,T('Count only the extra eighths. 4 − 3 = 1','只數新增的八分之一。4 − 3 = 1')],
+   'modelequivalence-normal-2':[8,T('Count the eighths to erase. 1/4 = 2/8','數要擦去多少個八分之一。1/4 = 2/8')],
+   'modelequivalence-normal-3':[6,T('Count all marked sixths. 2/3 = 4/6','數全部有記號的六分之一。2/3 = 4/6')],
+   'modelequivalence-difficult-1':[10,T('Count blank tenths below. 10 − (4 + 1) = 5','數下方的空格。10 − (4 + 1) = 5')],
+   'modelequivalence-difficult-2':[10,T('Find the gap in tenths. 6 − 5 = 1','數相差多少個十分之一。6 − 5 = 1')],
+   'modelequivalence-difficult-3':[18,T('Count the smaller marked pieces. 2 × 3 = 3 × 2 = 6','數有記號的小格。2 × 3 = 3 × 2 = 6')]
+  };
+  const rule=rules[q.id.slice(3,-3)];
+  if(!rule||+a>rule[0]||+a===+b)return model;
+  tip=rule[1];
+  const counts=(n,label,own)=>row(+n,rule[0],label,own).replace(/×/g,'•').replace('/'+rule[0]+'</strong>','</strong>');
+  body=counts(a,mine,true)+counts(b,target,false);
+ }
+ return model.replace('</figcaption>','<span class="p3-eq-retry" style="display:block;margin:8px 0">'+body+tip+'</span></figcaption>');
+}
+function fractionReview(q,T,answer){
+ const model=fractions(q,T);
+ if(["p3-equalparts","p3-fractionbounds","p3-modelequivalence"].includes(q.lesson))return compareParts(q,T,answer,model);
+ if(!model||!['p3-objectfractions','p3-setfractions'].includes(q.lesson)||!/^\d{1,2},\d{1,2}$/.test(String(answer)))return model;
+ const [a,b]=String(answer).split(',').map(Number),[x,y]=q.answer.split(',').map(Number);
+ const v=q.fractionVisual,whole=v.widths.length,marked=v.selected;
+ if(!b||a===x&&b===y)return model;
+ let tip='';
+ if(a===y&&b===x)tip=T('The counts are reversed. Write the requested count above the total.','兩個數的位置倒轉了。把題目所求的數量寫在上面，總數寫在下面。');
+ else if(a*y===b*x&&b<y)tip=T('Same fraction! Here you need the actual counts. Use ','兩個分數的大小相同！這題要用實際數量。分母應是 ')+y+T(' as the denominator.','。');
+ else if(a===x&&b===whole&&whole!==y)tip=T('Count only the counters still inside. ','只數仍在框內的圓片。')+whole+' − '+(whole-y)+' = '+y;
+ else if(a===x&&(b===y-x||b===x))tip=T('Count both groups for the denominator. ','把兩組的數量相加，得出分母。')+x+' + '+(y-x)+' = '+y;
+ else if(b===y&&a===marked&&x!==marked){
+  const diff=x-marked;
+  if(/-difficult-2-r2$/.test(q.id))tip=T('Find the change needed to reach half. ','求出變成一半所需的改變。')+Math.max(marked,y/2)+' − '+Math.min(marked,y/2)+' = '+x;
+  else if(/-normal-1-r2$|objectfractions-difficult-1-r2$/.test(q.id))tip=T('Count the blanks. ','數一數空白的部分。')+y+' − '+marked+' = '+x;
+  else tip=T('Update the marked count. ','重新計算有記號的數量。')+marked+(diff>0?' + ':' − ')+Math.abs(diff)+' = '+x;
+ }
+ else if(b===y&&a===y-x)tip=T('That counts the other part. Subtract it from the whole. ','這是另一部分的數量。用總數減去它。')+y+' − '+a+' = '+x;
+ else return model;
+ const strip=fractionStrip;
+ const box='<span class="p3-fr-retry" style="display:block;margin:8px 0">'+strip(a,b,T('Your answer','你的答案'),'#923711','dashed')+strip(x,y,T('Requested counts','題目所求'),'#00634b','solid')+tip+'</span>';
+ return model.replace('</figcaption>',box+'</figcaption>');
+}
+
 function fractions(q,T){
  const l=['p3-equalparts','p3-objectfractions','p3-setfractions','p3-fractionbounds','p3-modelequivalence'].indexOf(q.lesson);
  if(l<0||!q.fractionVisual)return '';
@@ -795,6 +1151,47 @@ function fractions(q,T){
  return done(caption);
 }
 
+
+function operationReview(q,T,answer){
+ const model=fractionops(q,T),v=String(answer);
+ if(!model||v===q.answer)return model;
+ const mine=T('Your answer','你的答案'),goal=T('Check','核對');
+ const row=(n,d,label,own)=>fractionStrip(n,d,label,own?'#923711':'#00634b',own?'dashed':'solid');
+ let body='',tip='';
+ if(q.type==='number'){
+  const d=q.fractionCompare.a[1];
+  if(!/^\d{1,2}$/.test(v)||+v>d||+v===+q.answer)return model;
+  const count=(n,label,own)=>row(+n,d,label,own).replace(/×/g,'•').replace('/'+d+'</strong>','</strong>');
+  body=count(v,mine,true)+count(q.answer,goal,false);
+  tip={
+   'samedenominator-normal-1':T('Count only the gap. 6 − 2 = 4','只數相差的格數。6 − 2 = 4'),
+   'samedenominator-normal-2':T('Compare unsold buns. 6 − 4 = 2','比較未售出的麵包數量。6 − 4 = 2'),
+   'samedenominator-normal-3':T('Half of six is three. Compare 3 with 2.','六的一半是三。比較 3 和 2。'),
+   'samedenominator-difficult-1':T('Move one mark. 7 + 1 = 9 − 1','移動一個記號。7 + 1 = 9 − 1'),
+   'samedenominator-difficult-2':T('After one move, 10 > 9. After two, 9 < 10.','移一次後，10 > 9。移兩次後，9 < 10。'),
+   'samedenominator-difficult-3':T('Pass six, not just reach it. 7 − 4 = 3','要超過六格。7 − 4 = 3'),
+   'samenumerator-normal-3':T('Both already show 1/8. Add nothing.','兩條已同樣是 1/8，無須增加。')
+  }[q.id.slice(3,-3)];
+ }else{
+  if(!q.options?.some(o=>o[0]===v))return model;
+  if(q.kind==='compare'){
+   const [a,b,c,d]=q.args,sign={lt:'&lt;',eq:'=',gt:'&gt;'};
+   body='<strong>'+mine+' · '+a+'/'+b+' '+sign[v]+' '+c+'/'+d+'</strong>'+row(a,b,T('First','第一個'),false)+row(c,d,T('Second','第二個'),false);
+   tip=T('Compare the ends. ','比較終點。')+a+'/'+b+' '+sign[q.answer]+' '+c+'/'+d;
+  }else{
+   const pair=x=>x.includes('/')?x.split('/').map(Number):[+x,q.operationVisual.d];
+   const [a,b]=pair(v),[c,d]=pair(q.answer);
+   body=row(a,b,mine,true)+row(c,d,goal,false);
+   if(q.fractionCompare){
+    const {a:x,b:y}=q.fractionCompare;
+    tip=![x[1],y[1]].includes(b)?T('Use only the two strips shown. Count their parts.','只比較題目中的兩條紙帶，數一數各有多少等份。'):T('The same number of smaller pieces covers less.','份數相同時，每份越小，所佔的部分越少。');
+   }else if(b!==d)tip=T('Count the parts in one whole. Keep ','數一個整體的等份，保留分母 ')+d+T(' below the line.','。');
+   else tip=T('Your answer has ','你的答案比所求')+(a>c?T('too many parts','多'):T('too few parts','少'))+T(' by ',' ')+Math.abs(a-c)+T('. Count the difference between the ends.',' 份。數一數兩個終點相差多少格。');
+  }
+ }
+ if(!tip)return model;
+ return model.replace('</figcaption>','<span class="p3-ops-retry" style="display:block;margin:8px 0">'+body+tip+'</span></figcaption>');
+}
 function fractionops(q,T){
  const l=['p3-samedenominator','p3-samenumerator','p3-pictureadd','p3-picturesubtract','p3-threefractions'].indexOf(q.lesson);
  if(l<0)return '';
@@ -968,6 +1365,44 @@ function bars(q,T){
  return finish(caption);
 }
 
+
+function dayReview(q,T,answer){
+ const model=clock24(q,T);
+ if(!model||answer==null||answer===q.answer)return model;
+ const option=k=>q.options?.find(o=>o[0]===k);
+ const label=k=>T(...option(k)[1]).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+ const card=(mine,body)=>'<span style="display:block;padding:6px;margin:6px 0;background:white;overflow-wrap:anywhere;border-radius:8px;border:2px '+(mine?'dashed #923711;color:#823210':'solid #00634b;color:#005943')+'"><strong>'+ (mine?T('Your answer','你的答案'):T('Check','核對'))+'</strong> · '+body+'</span>';
+ let cards,tip;
+ if(q.type==='choice'&&!option(answer))return model;
+ if(q.lesson==='p3-daycontext'){
+  const id=q.id;
+  cards=card(true,label(answer))+card(false,label(q.answer));
+  if(id.includes('difficult-2'))tip=T('Follow the date change. Friday 24:00 = Saturday 00:00.','留意日期轉換。星期五 24:00 就是星期六 00:00。');
+  else if(id.includes('normal-1')||id.includes('normal-2'))tip=T('Match the weekday first. Then check morning or evening.','先核對星期幾，再看是上午還是晚上。');
+  else if(id.includes('difficult-1')||q.args&&q.kind==='context-date')tip=T('Circle both dates. The readings match but the dates differ.','圈出兩個日期。鐘面相同，日期不同。');
+  else if(q.args&&q.kind==='context-pair')tip=T('Compare the hours. The second is 12 hours later.','比較小時。第二個時間遲了 12 小時。');
+  else tip=T('Both readings fit the clock. Ask which half of the day.','兩個時間都符合鐘面。問清楚是上午還是下午。');
+ }else{
+  const choice=q.kind==='to12';
+  if(!choice&&!/^(?:(?:[01]\d|2[0-3]):[0-5]\d|24:00)$/.test(String(answer)))return model;
+  const minutes=k=>choice?Number(k):60*Number(k.slice(0,2))+Number(k.slice(3));
+  const x=minutes(String(answer)),y=minutes(q.answer);
+  if(x===y||![x,y].every(n=>Number.isInteger(n)&&n>=0&&n<=1440))return model;
+  const row=(n,k,mine)=>{
+   const digits=[Math.floor(n/60),n%60].map((d,i)=>'<span style="display:inline-block;padding:0 4px;border-bottom:3px '+((i?x%60!==y%60:Math.floor(x/60)!==Math.floor(y/60))?'double currentColor':'solid transparent')+'">'+String(d).padStart(2,'0')+'</span>').join(':');
+   const axis='<span aria-hidden="true" style="display:block;margin:11px 9px 6px;position:relative;height:4px;background:#c6d4dc"><span style="position:absolute;left:50%;top:-3px;height:10px;border-left:1px solid #324558"></span><span data-stamp="'+n+'" style="position:absolute;left:'+n*100/1440+'%;width:12px;height:12px;top:-4px;margin-left:-6px;background:currentColor;'+(mine?'transform:rotate(45deg)':'border-radius:50%')+'"></span></span><span aria-hidden="true" style="display:flex;justify-content:space-between;font-size:13px"><span>00</span><span>12</span><span>24</span></span>';
+   return card(mine,(choice?label(k)+'<br>':'')+'<b style="white-space:nowrap;font:700 19px monospace">'+digits+'</b>'+axis);
+  };
+  cards=row(x,answer,true)+row(y,q.answer,false);
+  if(q.lesson==='p3-dayends')tip=T('Use the given date. 00 starts the day, 12 is noon and 24 ends the day.','按指定日期看。00 時是一天的開始，12 時是正午，24 時是一天的結束。');
+  else if(x===1440)tip=T('24:00 marks the end of the day. Check the requested hour.','24:00 是一天的結束。再核對題目的小時。');
+  else if(Math.abs(x-y)===720)tip=T('Same minutes, 12 hours apart. Check a.m. or p.m.','分鐘相同，相差 12 小時。核對是上午還是下午。');
+  else if(Math.floor(x/60)===y%60&&Math.floor(y/60)===x%60)tip=T('The pairs are reversed. Put hours on the left and minutes on the right.','兩組數字倒轉了。左邊寫小時，右邊寫分鐘。');
+  else if(x%60!==y%60)tip=T('Check the underlined digits. Keep the minute pair on the right when converting.','核對有底線的數字。轉換時，右邊的分鐘要保持不變。');
+  else tip=T('The minutes match. Count the hours from midnight on the strip.','分鐘相同。在時間線上從午夜開始數小時。');
+ }
+ return model.replace('</figcaption>','<span class="p3-day-retry" style="display:block">'+cards+tip+'</span></figcaption>');
+}
 function clock24(q,T){
  const l=['p3-daycontext','p3-hourminutepairs','p3-twelve24','p3-twentyfour12','p3-dayends'].indexOf(q.lesson);
  if(l<0)return '';
@@ -1049,6 +1484,472 @@ function clock24(q,T){
  return finish(182,cap);
 }
 
+
+
+const retryCard=T=>(mine,body)=>'<span style="display:block;padding:6px;margin:6px 0;background:white;overflow-wrap:anywhere;border-radius:8px;border:2px '+(mine?'dashed #923711;color:#823210':'solid #00634b;color:#005943')+'"><strong>'+(mine?T('Your answer','你的答案'):T('Check','核對'))+'</strong> · '+body+'</span>';
+function barReview(q,T,answer){
+ const model=bars(q,T);
+ if(!model||answer==null||String(answer)===String(q.answer))return model;
+ const card=retryCard(T),[x,y]=q.args||[],k=q.kind;
+ let mine,check,tip;
+ if(q.type==='choice'){
+  const label=v=>q.options.find(o=>o[0]===v)?.[1];
+  if(!label(answer))return model;
+  mine=T(...label(answer));check=T(...label(q.answer));
+  if(k==='fit'||k==='fit-only'){
+   const end=v=>'<br>6 × '+v+' = '+6*v+(6*v<x?' &lt; ':' ≥ ')+x;
+   mine+=end(answer);check+=end(q.answer);
+   tip=k==='fit'?T('Your scale fits. Find the grid that stops short of ','這個刻度放得下。找出最大值不足以下數目的格紙：')+x+T('.','。'):T('Your grid ends too soon. Reach at least ','格紙的最大值不足。最少要達到 ')+x+T('.','。');
+  }else tip=k==='unit'?T('Look at what is counted. Each pupil makes one choice.','看看統計的是甚麼。每人選一項。'):T('Trace the bar from zero to its end. Changing the width or colour leaves the end in place.','由零看到棒的末端。改變闊度或顏色不會改變末端的位置。');
+ }else{
+  const n=Number(answer),g=Number(q.answer);
+  if(!/^\d{1,4}$/.test(String(answer))||n===g)return model;
+  const bar=v=>v+'<span aria-hidden="true" style="display:block;background:#e7edf1;margin:5px 0;height:11px"><span data-amount="'+v+'" style="display:block;height:100%;background:currentColor;width:'+100*v/Math.max(n,g)+'%"></span></span>';
+  mine=bar(n);check=bar(g);
+  const d=Math.abs(n-g),v=q.barVisual,values=v?.values||[0,1,2].map(i=>q.rawCards?.filter(c=>c===i).length);
+  tip=T(d+(n>g?' too high. ':' too low. '),(n>g?'多了 ':'少了 ')+d+'。');
+  if(k==='read'||k==='zero'||k==='tally'){
+   const names=[T('Walk','步行'),T('Bus','巴士'),T('Train','鐵路')];
+   const other=values.indexOf(n);
+   if(k==='read'&&v.scale>1&&n===g/v.scale)tip+=T('That counts gaps. Multiply by the scale. ','這是格數。乘以每格代表的人數。');
+   else if(other>=0)tip+=T('That matches '+names[other]+'. Check '+names[x]+'. ','這是「'+names[other]+'」的數目。再看「'+names[x]+'」。');
+   if(k==='tally')tip+=T('Mark each matching card once.','把每張符合的卡逐一標記。');
+   else if(!g)tip+=T('The bar ends at zero.','棒的末端在零。');
+   else if(k==='zero')tip+=T('Draw one picture per pupil.','每人畫一個圖案。');
+   else tip+=names[x]+' · '+g/v.scale+' × '+v.scale+' = '+g;
+  }else if(k==='total')tip+=T('Add all three counts. ','把三項人數相加。')+values.join(' + ')+' = '+g;
+  else if(k==='difference')tip+=T('Compare the two ends. ','比較兩棒末端的差距。')+Math.max(values[x],values[y])+' − '+Math.min(values[x],values[y])+' = '+g;
+  else{
+   const j=Number(q.id.split('-')[3])-1+3*Number(q.id.includes('-difficult-'));
+   const steps={
+    parts:['4 + 3 + 0','6 = 6 > 5','Train · 3','5 = 2 × 2 + 1','10 − 5','3 − 2'],
+    one:['4 + 3','6 − 5','2 + 3','(5 − 3) ÷ 2','6 + 1 − 5','4 − (4 − 2)'],
+    scales:['20 − 15','12 + 10','5 + 10','5 × 2 − 5','30 ÷ 2','(8 − 6) × 2'],
+    compare:['20 − (15 + 0)','6 + 6 − 5','6 ÷ 2','(25 − 5) ÷ 2','(5 − 4) + (6 − 4)','3 + 3 > 8 − 3'],
+    tally:['6 = 5 + 1','5 − (1 + 1)','2 ≥ 2 · 3 ≥ 2','5 − 4','4 + 4','1 + 1'],
+    build:['10 ÷ 2','12 ÷ 6','25 − 5','6 × 5 ≥ 25','3 × (4 − 2)','12 ÷ 6']
+   };
+   const l=q.lesson.slice(6);
+   if(l==='parts')tip+=[T('Include every category.','包括全部類別。'),T('Count both bars tied for first.','兩棒並列第一，都要數。'),T('Read Train only.','只看鐵路。'),T('Count pairs. Leave out the half picture.','每兩人一組，半個圖案不計。'),T('Width cannot change the count.','闊度不影響人數。'),T('Keep the zero category.','保留人數為零的類別。')][j];
+   else if(l==='build'||l==='scales')tip+=T('Check how much each gap represents.','先看每格代表多少。');
+   else if(l==='tally')tip+=T('Sort the cards by choice first.','先按選項把卡分類。');
+   else if(j>=3)tip+=l==='one'&&j===4?T('Beat the highest count by one.','要比最高人數多一人。'):T('Subtract from one group and add to the other.','一組減少，另一組加回相同人數。');
+   else tip+=T('Read the named bars against the scale.','按刻度讀出題目指定的棒。');
+   const expression=steps[l]?.[j]?.replace('Train',T('Train','鐵路'));
+   if(expression)tip+='<b style="display:block">'+expression+(/[=≥>·]/.test(expression)?'':' = '+g)+'</b>';
+  }
+ }
+ return model.replace('</figcaption>','<span class="p3-bar-retry" style="display:block">'+card(true,mine)+card(false,check)+tip+'</span></figcaption>');
+}
+
+const mdChoices={
+ "p3-estimateproducts-together-1": [
+  291,
+  300,
+  3
+ ],
+ "p3-estimateproducts-easy-1": [
+  48,
+  50,
+  3
+ ],
+ "p3-estimateproducts-easy-3": [
+  189,
+  200,
+  4
+ ],
+ "p3-mcheck-11": [
+  493,
+  500,
+  4
+ ]
+};
+const mdSteps={
+ "p3-shareplaces-normal-1-r2": "63 ÷ 3",
+ "p3-shareplaces-normal-2-r2": "93 ÷ 3",
+ "p3-shareplaces-normal-3-r2": "82 ÷ 2",
+ "p3-shareplaces-difficult-1-r2": "66 ÷ 6",
+ "p3-shareplaces-difficult-2-r2": "(21 × 4 − 4) ÷ 10",
+ "p3-shareplaces-difficult-3-r2": "(96 − 66) ÷ 3",
+ "p3-exchangequotient-normal-1-r2": "408 ÷ 4",
+ "p3-exchangequotient-normal-2-r2": "515 ÷ 5",
+ "p3-exchangequotient-normal-3-r2": "735 ÷ 5",
+ "p3-exchangequotient-difficult-1-r2": "816 ÷ 8",
+ "p3-exchangequotient-difficult-2-r2": "(211 × 4 − 804) ÷ 10",
+ "p3-exchangequotient-difficult-3-r2": "625 − 120 × 5",
+ "p3-divisionremainders-difficult-2-r2": "118 × 6 − 704",
+ "p3-divisionremainders-difficult-3-r2": "150 × 4 + 3",
+ "p3-divisionchain-normal-1-r2": "144 ÷ (3 × 4)",
+ "p3-divisionchain-normal-2-r2": "168 ÷ (4 × 3)",
+ "p3-divisionchain-normal-3-r2": "216 ÷ (6 × 3)",
+ "p3-divisionchain-difficult-1-r2": "360 ÷ (5 × 8)",
+ "p3-divisionchain-difficult-2-r2": "432 ÷ 8 ÷ 9",
+ "p3-divisionchain-difficult-3-r2": "864 ÷ (8 × 9)",
+ "p3-divisionstories-normal-1-r2": "24 + 1",
+ "p3-divisionstories-normal-2-r2": "(169 − 1) ÷ 8",
+ "p3-divisionstories-normal-3-r2": "24 × 8 − 185",
+ "p3-divisionstories-difficult-1-r2": "35 × 7 − 239",
+ "p3-divisionstories-difficult-2-r2": "31 × 9 − 275",
+ "p3-divisionstories-difficult-3-r2": "168 ÷ 7 − 168 ÷ 8",
+ "p3-estimatedivision-together-1": "400 ÷ 4",
+ "p3-estimatedivision-together-2": "180 ÷ 6",
+ "p3-estimatedivision-easy-1": "120 ÷ 3",
+ "p3-estimatedivision-easy-2": "160 ÷ 4",
+ "p3-estimatedivision-easy-3": "200 ÷ 5",
+ "p3-estimatedivision-normal-1-r2": "280 ÷ 7",
+ "p3-estimatedivision-normal-2-r2": "450 ÷ 9",
+ "p3-estimatedivision-normal-3-r2": "420 ÷ 6",
+ "p3-estimatedivision-difficult-1-r2": "640 − 638",
+ "p3-estimatedivision-difficult-2-r2": "(719 − 8) ÷ 9",
+ "p3-estimatedivision-difficult-3-r2": "80 + 1",
+ "p3-dcheck-11": "480 ÷ 6",
+ "p3-dcheck-12": "240 ÷ 8",
+ "p3-splitproduct-normal-2-r2": "2 × 40",
+ "p3-splitproduct-difficult-1-r2": "23 × 3 − 63",
+ "p3-splitproduct-difficult-2-r2": "(84 ÷ 2 − 2) ÷ 10",
+ "p3-splitproduct-difficult-3-r2": "2 × (41 − 32)",
+ "p3-carryproduct-normal-2-r2": "(5 × 7 − 5) ÷ 10",
+ "p3-carryproduct-difficult-1-r2": "36 × 4 − 124",
+ "p3-carryproduct-difficult-2-r2": "141 ÷ 3 − 40",
+ "p3-carryproduct-difficult-3-r2": "30 ÷ 6",
+ "p3-threeproduct-difficult-1-r2": "(340 − 304) × 5",
+ "p3-threeproduct-difficult-2-r2": "(1224 ÷ 4 − 306) ÷ 10",
+ "p3-threeproduct-difficult-3-r2": "3 + 1",
+ "p3-groupfactors-together-1": "2 × 12 × 3",
+ "p3-groupfactors-together-2": "3 × 14 × 2",
+ "p3-groupfactors-easy-1": "2 × 11 × 4",
+ "p3-groupfactors-easy-2": "3 × 10 × 5",
+ "p3-groupfactors-easy-3": "4 × 12 × 2",
+ "p3-groupfactors-normal-1-r2": "5 × 2 × 13",
+ "p3-groupfactors-normal-2-r2": "2 × 4 × 16",
+ "p3-groupfactors-normal-3-r2": "3 × 2 × 22",
+ "p3-groupfactors-difficult-1-r2": "4 × 3",
+ "p3-groupfactors-difficult-2-r2": "(5 × 4 × 8) ÷ (2 × 10)",
+ "p3-groupfactors-difficult-3-r2": "2 × 18",
+ "p3-productstories-together-1": "4 × 18",
+ "p3-productstories-together-2": "5 × 23",
+ "p3-productstories-easy-1": "3 × 16",
+ "p3-productstories-easy-2": "4 × 25",
+ "p3-productstories-easy-3": "6 × 32",
+ "p3-productstories-normal-1-r2": "4 × 108 − 16",
+ "p3-productstories-normal-2-r2": "3 × 205 + 30",
+ "p3-productstories-normal-3-r2": "(5 − 1) × 136",
+ "p3-productstories-difficult-1-r2": "1500 − 6 × 247",
+ "p3-productstories-difficult-2-r2": "(3 × 3 + 2) × 26",
+ "p3-productstories-difficult-3-r2": "7 × 42 − 6 × 47",
+ "p3-estimateproducts-together-1": "",
+ "p3-estimateproducts-together-2": "2 × 412",
+ "p3-estimateproducts-easy-1": "",
+ "p3-estimateproducts-easy-2": "62 × 4",
+ "p3-estimateproducts-easy-3": "",
+ "p3-estimateproducts-normal-1-r2": "3 × 300",
+ "p3-estimateproducts-normal-2-r2": "5 × (100 − 97)",
+ "p3-estimateproducts-normal-3-r2": "200 × 4",
+ "p3-estimateproducts-difficult-1-r2": "6 × (400 − 398)",
+ "p3-estimateproducts-difficult-2-r2": "(607 − 600) × 3",
+ "p3-estimateproducts-difficult-3-r2": "80 − 14 ÷ 7",
+ "p3-mcheck-7": "3 × 17 × 4",
+ "p3-mcheck-8": "4 × 23 × 2",
+ "p3-mcheck-9": "6 × 127",
+ "p3-mcheck-10": "3 × 4 × 19",
+ "p3-mcheck-11": "",
+ "p3-mcheck-12": "602 × 3"
+};
+const arithSteps={...mdSteps,
+ "p3-fouradd-normal-1-r2": "8002 − 3456 − 1789",
+ "p3-fouradd-normal-2-r2": "4207 + 1865 − 2988",
+ "p3-fouradd-normal-3-r2": "7001 − (3658 − 1209)",
+ "p3-fouradd-difficult-1-r2": "7293 − 2468 − 3579",
+ "p3-fouradd-difficult-2-r2": "4758 + 2687 + 1555",
+ "p3-fouradd-difficult-3-r2": "3968 − 3768",
+ "p3-brackets-normal-1-r2": "2 × (26 + 14)",
+ "p3-brackets-normal-2-r2": "3 × (25 + 19)",
+ "p3-brackets-normal-3-r2": "(8 − 3) × (6 + 2)",
+ "p3-brackets-difficult-1-r2": "(3 − 1) × 16",
+ "p3-brackets-difficult-2-r2": "84 − 96 ÷ 2",
+ "p3-brackets-difficult-3-r2": "9 × 2",
+ "p3-mixedpriority-normal-1-r2": "96 − 18 × 5",
+ "p3-mixedpriority-normal-2-r2": "4 × 16 + 3 × 23",
+ "p3-mixedpriority-normal-3-r2": "5 × 32 − 4 × 27",
+ "p3-mixedpriority-difficult-1-r2": "205 × (3 − 1)",
+ "p3-mixedpriority-difficult-2-r2": "(809 − 167) ÷ 107",
+ "p3-mixedpriority-difficult-3-r2": "35 × (4 − 2)",
+ "p3-concreterelations-normal-1-r2": "4 × (5 + 2)",
+ "p3-concreterelations-normal-2-r2": "2 × (6 − 1)",
+ "p3-concreterelations-normal-3-r2": "3 × (6 − 2)",
+ "p3-concreterelations-difficult-1-r2": "4 × (6 + 1)",
+ "p3-concreterelations-difficult-2-r2": "2 × (7 + 2)",
+ "p3-concreterelations-difficult-3-r2": "3 × (7 − 1)",
+ "p3-comparetotals-normal-1-r2": "205 + (205 + 48)",
+ "p3-comparetotals-normal-2-r2": "314 + (314 − 67)",
+ "p3-comparetotals-normal-3-r2": "889 − 402 − 402",
+ "p3-comparetotals-difficult-1-r2": "94 ÷ 2",
+ "p3-comparetotals-difficult-2-r2": "128 + 128",
+ "p3-comparetotals-difficult-3-r2": "(1491 + 157) ÷ 2",
+ "p3-estimatemixed-normal-1-r2": "900 − 200 − 200",
+ "p3-estimatemixed-normal-2-r2": "400 + 6 × 50",
+ "p3-estimatemixed-normal-3-r2": "3 × 200 − 2 × 100",
+ "p3-estimatemixed-difficult-1-r2": "4205 − 1998 + 803 − 3000",
+ "p3-estimatemixed-difficult-2-r2": "693 − 98 × 5",
+ "p3-estimatemixed-difficult-3-r2": "1000 − (197 × 4 + 208)",
+ "p3-tenthousand-normal-1-r2": "13 × 1000 + 4 × 100",
+ "p3-tenthousand-normal-2-r2": "40830 + 10000",
+ "p3-tenthousand-normal-3-r2": "57204 − 50204",
+ "p3-tenthousand-difficult-1-r2": "20000 + 14000 + 200",
+ "p3-tenthousand-difficult-2-r2": "10000 − 1000",
+ "p3-tenthousand-difficult-3-r2": "(50000 − 10 × 100) ÷ 1000",
+ "p3-readfive-difficult-2-r2": "50700 − 50070",
+ "p3-readfive-difficult-3-r2": "90000 + 9",
+ "p3-crossfive-normal-1-r2": "9830 + 2 × 100",
+ "p3-crossfive-normal-2-r2": "20010 − 3 × 10",
+ "p3-crossfive-normal-3-r2": "29240 + 2 × 1000",
+ "p3-crossfive-difficult-1-r2": "10100 − 3 × 100",
+ "p3-crossfive-difficult-2-r2": "(10250 − 9750) ÷ 2",
+ "p3-crossfive-difficult-3-r2": "29990 − 10",
+ "p3-oddevenfive-normal-1-r2": "94025 − 47012 × 2",
+ "p3-oddevenfive-normal-2-r2": "31078 + 1",
+ "p3-oddevenfive-normal-3-r2": "43012, 43014, 43016",
+ "p3-oddevenfive-difficult-1-r2": "88030 + 1",
+ "p3-oddevenfive-difficult-2-r2": "18, 20, 22, 24, 26",
+ "p3-oddevenfive-difficult-3-r2": "2 × 3",
+ "p3-comparefive-normal-1-r2": "67009 > 66999",
+ "p3-comparefive-normal-2-r2": "24605 > 24560 > 24065",
+ "p3-comparefive-normal-3-r2": "81023 < 81030",
+ "p3-comparefive-difficult-1-r2": "70780 > 70689",
+ "p3-comparefive-difficult-2-r2": "10002 − 9998 − 1",
+ "p3-comparefive-difficult-3-r2": "30049 > 30040",
+ "p3-brackets-together-1": "",
+ "p3-brackets-together-2": "48 − (16 + 8)",
+ "p3-brackets-easy-1": "(14 − 6) × 4",
+ "p3-brackets-easy-2": "",
+ "p3-brackets-easy-3": "5 × (18 − 7)",
+ "p3-concreterelations-together-1": "2 × (4 + 1)",
+ "p3-concreterelations-together-2": "(4 + 2) × 3",
+ "p3-concreterelations-easy-1": "4 × (4 − 1)",
+ "p3-concreterelations-easy-2": "(5 − 2) × 2",
+ "p3-concreterelations-easy-3": "3 × (5 + 1)",
+ "p3-estimatemixed-together-1": "297 + 198 − 96",
+ "p3-estimatemixed-together-2": "48 + 102 × 3",
+ "p3-estimatemixed-easy-1": "599 − 98 × 4",
+ "p3-estimatemixed-easy-2": "1204 + 2795 − 998",
+ "p3-estimatemixed-easy-3": "72 × 4 + 29 × 3",
+ "p3-mixedcheck-3": "(6 + 3) × (7 − 2)",
+ "p3-mixedcheck-4": "",
+ "p3-mixedcheck-7": "(7 − 2) × 4",
+ "p3-mixedcheck-8": "2 × (8 + 1)",
+ "p3-mixedcheck-11": "1503 + 2498 − 996",
+ "p3-mixedcheck-12": "806 − 102 × 5"
+};
+function arithmeticReview(q,T,answer){
+ if(!Object.prototype.hasOwnProperty.call(arithSteps,q.id))return '';
+ const md=Object.prototype.hasOwnProperty.call(mdSteps,q.id);
+ const model=md?(multiply(q,T)||division(q,T)):q.lesson==='p3-tenthousand'||q.lesson.endsWith('five')?numbers(q,T):mixed(q,T);
+ if(!model||answer==null||String(answer)===String(q.answer))return model;
+ const card=retryCard(T),step=arithSteps[q.id],a=String(answer),b=String(q.answer);
+ let mine,goal,tip;
+ if(md&&!step){
+  if(!['below','equal'].includes(a))return model;
+  const [x,y,n]=mdChoices[q.id],label=v=>T(...q.options.find(o=>o[0]===v)[1]);
+  mine=label(a);goal=label(b);
+  const bar=(z,dash)=>'<span style="display:block">'+z+' × '+n+' = '+z*n+'<span style="display:block;height:10px;box-sizing:border-box;background:#d8efeb;border:2px '+(dash?'dashed':'solid')+' #165360;width:'+100*z/y+'%"></span></span>';
+  tip=T('Exact','準確值')+bar(x,false)+T('Estimate','估算值')+bar(y,true)+T('Each group has '+(y-x)+' more. The estimate is '+(y-x)*n+' higher.','每組多了 '+(y-x)+'，估算值就大了 '+(y-x)*n+'。');
+ }else if(!step){
+  if(a!=='plain')return model;
+  const label=v=>T(...q.options.find(o=>o[0]===v)[1]);
+  mine=label(a);goal=label(b).replace(/\([^()]+\)/g,x=>'<u>'+x+'</u>');
+  tip=T('Without brackets the multiplication comes first. Find each underlined amount first.','沒有括號時要先乘。先算每個有底線的部分。');
+ }else{
+  if(!/^\d{1,6}$/.test(a)||+a===+b)return model;
+  const size=Math.max(a.length,b.length),left=a.padStart(size),right=b.padStart(size);
+  const row=(v,m)=>'<span style="display:block;white-space:nowrap;text-align:right;font: bold 18px monospace">'+[...v].map((d,i)=>'<span style="display:inline-block;text-align:center;width:1.2em;margin:0 1px;border-bottom:3px '+(left[i]===right[i]?'solid #ccd6dc':m?'dashed currentColor':'solid currentColor')+'">'+(d===' '?'&nbsp;':d)+'</span>').join('')+'</span>';
+  mine=row(left,true);goal=row(right,false);
+  const d=Math.abs(+a- +b);
+  tip=T(d+(+a>+b?' too high. ':' too low. '),(+a>+b?'多了 ':'少了 ')+d+'。');
+  const l=q.lesson.slice(3),id=q.id;
+  if(md){
+   const key=id.replace('p3-','').replace('-r2','');
+   const hints={
+    'shareplaces-difficult-1':['Keep the tens and ones separate. 10 + 1 = 11.','1 個十和 1 個一合起來是 11。'],
+    'exchangequotient-difficult-1':['Keep the zero in the tens place.','十位要寫 0 佔位。'],
+    'exchangequotient-difficult-3':['Exchange the two tens left for 20 ones.','把餘下的 2 個十換成 20 個一。'],
+    'divisionremainders-difficult-2':['Two beads are in the last bag. Count the empty spaces.','最後一袋有 2 粒珠，數數還欠多少粒。'],
+    'divisionremainders-difficult-3':['The remainder must be less than 4.','餘數必須小於 4。'],
+    'divisionstories-normal-1':['24 tables seat 144. One pupil still needs a seat.','24 張桌子可坐 144 人，還有一人要坐。'],
+    'estimatedivision-difficult-2':['80 each would need 720 marbles. Give each friend one fewer.','每人 80 粒要 720 粒，每人少分一粒。'],
+    'estimatedivision-difficult-3':['80 boxes hold 560. Pack the last two books too.','80 箱可放 560 本，餘下兩本也要裝箱。'],
+    'groupfactors-difficult-1':['Count packs. 144 counts stickers.','題目問包數，144 是貼紙張數。'],
+    'groupfactors-difficult-3':['Count only the extra shelf.','只計算新增一層的球。'],
+    'threeproduct-difficult-3':['325 × 3 = 975, but 425 × 3 = 1275. Raise the hundreds digit by one.','325 × 3 = 975，425 × 3 = 1275。百位數字增加 1。'],
+    'carryproduct-difficult-3':['Three tens are 30. Try 4 × 6 and 5 × 6. Which reaches 30 first?','3 個十是 30。試算 4 × 6 和 5 × 6，哪個先達到 30？'],
+    'divisionstories-normal-3':['23 full cartons hold 184 eggs. Only one egg goes into the last carton.','23 盒裝滿了 184 隻蛋，最後一盒只放了 1 隻。'],
+    'divisionchain-difficult-1':['Count players by multiplying 5 teams by 8 players each.','每隊有 8 人，先算 5 隊共有多少人。'],
+    'groupfactors-difficult-2':['Both arrangements have 20 rows. The number per row stays the same.','兩種排法都是 20 行，每行的數量相同。'],
+    'productstories-normal-3':['Take away one whole box before counting the buttons.','先扣除退回的一整盒，再計算鈕扣的總數。'],
+    'carryproduct-normal-2':['35 beads make 3 full tens with 5 left.','35 粒珠可串成 3 串，每串 10 粒，餘下 5 粒。'],
+    'carryproduct-difficult-1':['Carry 2 tens from 6 × 4. Find the change from 124.','6 × 4 要進 2 個十，算算 124 還差多少。'],
+    'splitproduct-difficult-1':['Compare 63 with the product. Find the difference.','把 63 和正確的積比較，求出差額。']
+   };
+   tip+=hints[key]?T(...hints[key]):l==='groupfactors'?T('Count all groups, then check how many in each.','先數組數，再核對每組的數量。'):step.includes('÷')?T('Multiply back to check each division.','用乘法驗算每一步除法。'):step.includes('−')?T('Check which amount to take away.','核對要減去哪個數量。'):T('Check the factors and their place values.','核對各因數和數位。');
+  }else if(q.relationVisual&&+a===q.relationVisual.a*q.relationVisual.b+(q.relationVisual.subtract?-1:1)*q.relationVisual.c)
+   tip+=T('That changes just one group. Change all '+q.relationVisual.a+' groups.','這個數只改了一組。全部 '+q.relationVisual.a+' 組都要改。');
+  else if(id==='p3-comparetotals-difficult-1-r2'&&+a===94)tip+=T('94 is the full gap. Each card moved reduces the gap by 2.','94 是兩人相差的張數。每轉送一張，差距便少 2 張。');
+  else if(id==='p3-tenthousand-difficult-1-r2')tip+=T('Split 14 thousands into 10 and 4. Carry 1 to the ten-thousands column.','把 14 個千分成 10 個千和 4 個千，再向萬位進 1。');
+  else if(id==='p3-brackets-easy-3'&&+a===83)tip+=T('5 × 18 − 7 gives 83. Subtract 7 in each of the five groups.','5 × 18 − 7 得 83。五組中每組都要減 7。');
+  else if(id==='p3-estimatemixed-easy-1'&&+a===200)tip+=T('600 − 100 × 4 gives the estimate. Use 599 and 98 for the exact result.','600 − 100 × 4 得到估算值。用 599 和 98 求準確答案。');
+  else if(id==='p3-crossfive-difficult-3-r2'&&+a===29890)tip+=T('That jump is 100. Move back just one ten.','這一步退了 100。只需退一個十。');
+  else if(l==='brackets')tip+=step.includes('(')?T('Find the amount in each bracket first.','先算括號內的數。'):T('Count the change in every group.','各組的變化都要計算。');
+  else if(l==='concreterelations')tip+=T('Count one group first. Repeat the change in every group.','先算一組，每組都要加上或減去相同的數量。');
+  else if(l==='fouradd')tip+=id.includes('difficult-3')?T('Compare the two amounts taken away.','比較兩次減去的數。'):T('Line up the ones and work from the right.','個位對齊，由右向左算。');
+  else if(l==='comparetotals')tip+=id.includes('difficult-1')?T('A transfer closes the gap from both ends.','一邊減，另一邊加，所以把差額平分。'):T('Mark the larger amount before calculating.','先標出較大的數量再計算。');
+  else if(l==='estimatemixed'&&id.includes('normal'))tip+=T('Round only the counts named in the question.','只按題意把指定的數取近似值。');
+  else if(l==='estimatemixed'&&id.includes('difficult')&&!id.includes('difficult-2'))tip+=T('Find the gap between the estimate and the exact result.','求估算值和準確值的差。');
+  else if(l==='estimatemixed')tip+=T('Use the original numbers for the exact answer.','用原來的數求準確答案。');
+  else if(l==='mixedpriority')tip+=id.includes('difficult-2')?T('Find how many were sold before dividing.','先算售出的數量，再除。'):T('Calculate each product before adding or subtracting.','先求各個積，再加減。');
+  else if(l==='oddevenfive')tip+=id.includes('difficult-3')?T('End in 0. Choose 5 or 7 first, then place the other digit in one of three slots.','末位是 0。首位選 5 或 7，另一個非零數字有三個位置可選。'):id.includes('difficult-2')?T('Check the last two digits. Adding 2 keeps the number even.','看末兩位。偶數加 2 仍是偶數。'):T('Check the ones digit for odd or even.','看個位數字判斷奇偶。');
+  else if(l==='crossfive')tip+=T('Count jumps between marks, not the marks themselves.','數兩個刻度之間的間隔。');
+  else if(l==='comparefive')tip+=id.includes('difficult-2')?T('Leave out both endpoints.','不要計算兩端的數。'):T('Compare digits from the left. Stop at the first difference.','從左向右比較，找出第一個不同的數位。');
+  else tip+=T('Check each digit by its place value.','按數位核對每個數字的值。');
+  tip+='<b style="display:block">'+step.replace(/</g,'&lt;')+(/[<>,]/.test(step)?'':' = '+b)+'</b>';
+ }
+ return model.replace('</figcaption>','<span class="p3-arith-retry" style="display:block">'+card(true,mine)+card(false,goal)+tip+'</span></figcaption>');
+}
+function measureReview(q,T,answer){
+ const cap=q.lesson?.startsWith("p3-capacity");
+ const model=lengths(q,T,answer)||scales(q,T,answer)||weights(q,T)||capacity(q,T,answer);
+ const lesson=(q.lesson||'').slice(3),weight=lesson.startsWith('weight');
+ if(!model||(!cap&&!weight&&!['kilometre','comparekm','millimetre','measuremm','lengthrecords'].includes(lesson))||answer==null||String(answer)===q.answer)return model;
+ const card=retryCard(T);
+ const k=q.kind,id=q.id,[x,y,same]=q.args||[],j=['normal-1','normal-2','normal-3','difficult-1','difficult-2','difficult-3'].findIndex(t=>id.includes('-'+t+'-'));
+ let a,b,tip;
+ if(q.type==='number'){
+  const n=Number(answer),goal=Number(q.answer);
+  if(!/^\d{1,4}$/.test(String(answer))||n===goal)return model;
+  let unit=weight?'g':'mm';
+  if(k==='gramsback')unit='kg';
+  if(lesson==='kilometre')unit=j===2?T('laps','圈'):j===5?T('signs','個路牌'):'m';
+  if(lesson==='comparekm')unit=[1,4].includes(j)?'m':'km';
+  if(lesson==='weightunits')unit=[0,4].includes(j)?T('blocks','個積木'):T('cubes','個正方體');
+  if(cap)unit=k==='litresback'?'L':lesson!=='capacityunits'?'mL':j===5?T('scoops','勺'):j===4?T('large cupfuls','大杯'):[1,3].includes(j)?T('small cupfuls','小杯'):T('cupfuls','杯');
+  const amount=v=>v+' '+(v===1?unit.replace(/^(lap|sign|block|cube|scoop|(?:large |small )?cupful)s$/,'$1'):unit);
+  const bar=value=>amount(value)+'<span aria-hidden="true" style="display:block;background:#e7edf1;margin:5px 0;height:11px"><span data-amount="'+value+'" style="display:block;height:100%;background:currentColor;width:'+100*value/Math.max(n,goal)+'%"></span></span>';
+  a=bar(n);b=bar(goal);
+  const d=Math.abs(goal-n);
+  tip=T(amount(d)+(n>goal?' too high. ':' too low. '),(n>goal?'多了 ':'少了 ')+amount(d)+'。');
+  const steps={
+   capacitymeaning:['600 − 250','150 + 550','750 − 270','500 − 200 + 500','(400 + 350) − (600 + 50)','800 − (250 + 500 − 100)'],
+   capacitypour:['120','450 + 200','900 − 480','150 − 100','650 + 50','80'],
+   capacityunits:['10 − 8','4 × 3','12 − 3 − 4','8 × 2 − 13','(14 − 2) ÷ 2','(15 − 3) ÷ 3'],
+   capacitylitres:['1000 − 350','2000 + 250','1000 − 2 × 400','3 × 350 − 1000','(2000 − 650) ÷ 3','3000 ÷ 2 − 1250'],
+   capacityscales:['1000 − 600','140 − 40','400 ÷ 2','900 − 100','40 + 80','150 + 400 − 500'],
+   capacityrecords:['1200 + 350','2080 − 2005','1050 − 250','3300 − 3030','3000 − 2040','2100 − 950 − 800'],
+   kilometre:['1000 − 650','2 × 1000 + 400','1000 ÷ 200','1000 − 3 × 300','1500 ÷ 2','1000 ÷ 200 + 1'],
+   comparekm:['15 − 12','2000 − 1750','4 + 6 − 9','2 × (25 − 21)','2100 − 2050','15 − 3 − 5'],
+   millimetre:['23 + 5','40 − 34','16 × 3','80 − 75','84 ÷ 7','54 − (99 − 54)'],
+   measuremm:['19 − 3','28 − 7 + 3','33 − 11 − 20','37 − (37 − 13)','35 − 8 + 5','(39 − 17) ÷ 2'],
+   lengthrecords:['58 × 2','70 − 63','100 − 65','60 − 6','75 + 57 − 126','(73 − 57) ÷ 2'],
+   weightmeaning:['145 − 130','210 + 70','165 − 40','420 − (190 + 210)','(240 − 180) ÷ 2','(260 − 35) − (300 − 100)'],
+   weightunits:['10 − 8','5 × 3','9 − 2','(11 − 3) ÷ 2','5 × 3 − 12','5 + 1'],
+   weightgrams:['1000 − 750','1000 + 350','2000 − 3 × 600','1000 − 4 × 225','(2000 − 200) ÷ 4','2000 + 850 + 200 − 3000'],
+   weightscales:['600 − 100','200 − 140','400 ÷ 4','100 − 10','(200 − 40) ÷ 4','(150 − 50) ÷ 4'],
+   weightrecords:['2150 + 250','1110 − 1025','2300 − 400','4050 − 4005','3000 − 2 × 1425','1080 − 3 × 320']
+  };
+  if(cap){
+   if(k==='maximum')tip+=T('Use the full amount, even when some water is missing.','容量是盛滿時的水量。');
+   else if(k==='scale')tip+=T('Count gaps from zero.','從零開始數格。')+' '+y+' × '+x+' = '+goal+' mL';
+   else if(k==='mixed')tip+=T('Keep three places for mL.','毫升部分要保留三位數。')+' '+x+' | '+String(y).padStart(3,'0');
+   else if(q.capacityVisual)tip+=T('Read the level first.','先讀水位。')+' '+q.capacityVisual.index+' × '+q.capacityVisual.step+' = '+q.capacityVisual.index*q.capacityVisual.step+' mL';
+   else if(lesson==='capacityunits')tip+=j===5?T('Divide the space left by 3 cupfuls per scoop.','用餘下的杯數除以每勺的杯數 3。'):T('Count in cups of the same size.','用相同大小的杯量度。');
+   else if(lesson==='capacitypour')tip+=T(['The water left in A is the difference.','Add the extra water needed to fill B.','Subtract the amount poured out.','Allow for the water already in B.','Include the water in the tray.','The empty space in A is the difference.'][j],['A 剩下的水量就是容量之差。','加上盛滿 B 所需的水量。','減去倒出的水量。','要扣除 B 原有的水量。','記得加上盤中的水量。','A 還可盛的水量就是容量之差。'][j]);
+   else if(lesson==='capacitymeaning')tip+=j===5?T('Subtract the spill before comparing.','先扣除溢出的水量再比較。'):T('Water inside + space left = capacity.','已有水量 + 還可盛的水量 = 容量。');
+   else tip+=T('Use 1 L = 1000 mL.','用 1 升 = 1000 毫升換算。');
+  }else if(q.ruler)tip+=T('Subtract the starting mark first.','先減去起點讀數。');
+  else if(k==='scale')tip+=T('Each gap is '+x+' g. Count '+y+' gaps.', '每格 '+x+' 克，數出 '+y+' 格。');
+  else if(k==='mixed')tip+=T('Write three digits for the grams after the kilograms.','公斤後的克數要寫足三位。')+' '+x+' | '+String(y).padStart(3,'0');
+  else if(k==='cm')tip+=T('Count 10 mm per cm.','每厘米有 10 毫米。')+' '+x+' × 10 + '+y;
+  else if(k==='sections')tip+=T('Multiply the section count by its length.','用段數乘每段的長度。')+' '+x+' × '+y;
+  else if(k==='km')tip+=T('Use 1 km = 1000 m.','用 1 公里 = 1000 米換算。');
+  else if(k==='kilograms'||k==='gramsback')tip+=T('Use 1 kg = 1000 g.','用 1 公斤 = 1000 克換算。');
+  else if(lesson==='kilometre'&&j===5)tip+=T('Include the sign at the start.','別漏了起點的路牌。');
+  else if(lesson==='weightscales')tip+=T('Read the pointer before calculating.','先讀指針的讀數，再計算。');
+  else if(lesson==='weightunits'&&j===5)tip+=T('Five cubes are too light. Try the next whole number.','五個太輕，試下一個整數。');
+  else if((lesson==='weightmeaning'&&j===4)||(lesson==='lengthrecords'&&j===5))tip+=T('Move half the difference.','移動差額的一半。');
+  else tip+=T('Trace the steps above.','跟着上圖逐步計算。');
+  if(j>=0&&steps[lesson]&&steps[lesson][j]!==String(goal))tip+='<b style="display:block">'+steps[lesson][j]+' = '+goal+'</b>';
+ }else{
+  const opt=v=>q.options.find(o=>o[0]===v);
+  if(!opt(answer))return model;
+  const label=v=>T(...opt(v)[1]).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  a=label(answer);b=label(q.answer);
+  if(cap){
+   if(k==='cups')tip=same?T('Compare counts using the same cup.','杯子大小相同，可直接比較杯數。')+' '+x+' &lt; '+y:T('Use one cup size for both. Different cups make counts unreliable.','杯子大小不同，不能只比較杯數。改用同一隻杯。');
+   else if(k==='height')tip=T('Check the width too. Measure both with the same cup.','闊度也會影響容量。用同一隻杯量度兩者。');
+   else if(k==='symbol')tip=T('The m means milli. 1000 mL make 1 L.','m 代表毫，1000 毫升等於 1 升。');
+   else if(k==='unit')tip=x?T('Think of a large bucket. Each litre holds 1000 mL.','想想大水桶。每升有 1000 毫升。'):T('Think of a small amount. One litre is 1000 mL.','想想少量液體。1 升有 1000 毫升。');
+   else tip=({space:T('B has room even after taking all of A.','B 盛了整個 A 的水，仍有空位。'),equal:T('All of A fits exactly. Neither has water left over.','A 的水剛好盛滿 B，沒有剩餘。'),left:T('B is full and A still has water.','B 已滿，A 仍有水。'),spill:T('Some water was lost. Repeat without spilling.','有水濺出。再試一次，不要濺出水。'),partial:T('Fill A to the top before pouring.','先把 A 盛滿才倒水。'),notempty:T('Empty B first so only water from A is measured.','先倒空 B，才可只量度來自 A 的水。')})[x];
+  }else if(k==='unit'){
+   const scale=weight?{g:1,kg:1000}:{mm:1,cm:10,m:1000,km:1000000};
+   const ratio=scale[answer]/scale[q.answer];
+   if(!weight){a=x+' '+a;b=x+' '+b}
+   tip=ratio>1?T('Your unit is '+ratio+' times as large.','你選的單位是正確單位的 '+ratio+' 倍。'):T('The required unit is '+Math.round(1/ratio)+' times as large.','正確單位是你選的單位的 '+Math.round(1/ratio)+' 倍。');
+   tip+=T(' Compare with a familiar object.','跟熟悉的物件比較。');
+  }else if(k==='size')tip=T('Weigh both objects. Size alone cannot settle this.','量度兩件物件的重量，單看大小不能判斷。');
+  else if(k==='range')tip=T('The weight lies between the marks. Do not choose either endpoint.','重量在兩個刻度之間，不能當作其中一個讀數。');
+  else if(lesson==='weightbalance'){
+   if(j===4)tip=T('Compare the added key with the gap. Its weight is missing.','要比較鎖匙的重量和兩邊的重量差，但鎖匙的重量未知。');
+   else if(q.answer==='unknown')tip=T('Check the empty balance first. It must be level and move freely.','先檢查空天平，兩端要平衡並能自由擺動。');
+   else if(j===1||j===5)tip=T('Start level. Follow which pan gains weight.','原本平衡，找出哪邊增加了重量。');
+   else if(j===3)tip=T('Equal additions leave the difference unchanged.','兩邊加上相同重量，重量差不變。');
+   else tip=T('Follow the object labels. The heavier side goes down. Level means equal.','看清物件的標記。較重的一邊下降，平衡代表一樣重。');
+  }else if(k==='units'&&!same)tip=T('Use identical units before comparing counts.','先用相同的單位，才比較數量。');
+  else{
+   const u=k==='unitcompare'?x*1000:x;
+   const symbol=u===y?'=':u>y?'&gt;':'&lt;';
+   if(!weight)a+='<br>'+x+' '+(answer==='<'?'&lt;':answer)+' '+y;
+   b+='<br>'+u+' '+symbol+' '+y;
+   tip=k==='unitcompare'?T('Convert both to grams.','先把兩者換算成克。'):T('Compare A on the left with B on the right.','比較左邊的 A 和右邊的 B。');
+  }
+ }
+ return model.replace('</figcaption>','<span class="p3-measure-retry" style="display:block">'+card(true,a)+card(false,b)+tip+'</span></figcaption>');
+}
+function spanReview(q,T,answer){
+ const model=time(q,T);
+ if(!model||answer==null||String(answer)===q.answer)return model;
+ const card=(mine,body)=>'<span style="display:block;padding:6px;margin:6px 0;background:white;overflow-wrap:anywhere;border-radius:8px;border:2px '+(mine?'dashed #923711;color:#823210':'solid #00634b;color:#005943')+'"><strong>'+(mine?T('Your answer','你的答案'):T('Check','核對'))+'</strong> · '+body+'</span>';
+ const k=q.kind,id=q.id;
+ let a,b,tip;
+ if(q.type==='number'){
+  if(!/^\d{1,3}$/.test(String(answer))||+answer>180||+answer===+q.answer)return model;
+  const x=+answer,y=+q.answer;
+  const unit=k==='hours-elapsed'?T(' h',' 小時'):k==='elapsed'||q.args?T(' min',' 分鐘'):id.includes('secondsense-difficult-1')?T(' (flash number)','（閃光次序）'):id.includes('secondsense-difficult-3')?T(' plays',' 次'):T(' s',' 秒');
+  const bar=n=>n+unit+'<span aria-hidden="true" style="display:block;background:#e7edf1;margin:5px 0;height:10px"><span data-amount="'+n+'" style="display:block;height:100%;background:currentColor;width:'+100*n/Math.max(x,y)+'%"></span></span>';
+  a=bar(x);b=bar(y);
+  const diff=Math.abs(x-y);
+  tip=(x>y?T('Too high by ','多了 '):T('Too low by ','少了 '))+diff+'. ';
+  if(q.lesson==='p3-secondsense')tip+=k==='zero'?T('Start at zero. Count gaps between signals.','從零開始，數訊號之間的間隔。'):T('Use 60 seconds for one minute.','用 60 秒換算 1 分鐘。');
+  else if(q.lesson==='p3-realtiming')tip+=id.includes('difficult-3')?T('Remove both extra intervals.','扣除前後兩段多計的時間。'):id.includes('difficult')?T('Add the missed seconds first.','先加回漏計的秒數。'):T('Subtract the smaller reading from the larger one.','用較大的讀數減去較小的讀數。');
+  else if(id.includes('difficult-1'))tip+=T('Subtract the break from the full interval.','從整段時間扣除休息時間。');
+  else if(id.includes('elapsedtime-difficult-3'))tip+=T('Find trip A first, then subtract 18 minutes.','先算出甲程的時間，再減去 18 分鐘。');
+  else tip+=k==='hours-elapsed'?T('Count the gaps between hour marks.','數整點之間的間隔。'):T('Count forward in minutes. Restart at 00 after 59.','逐分鐘向前數，59 分後由 00 分再數。');
+ }else{
+  const opt=v=>q.options.find(o=>o[0]===v);
+  if(!opt(answer))return model;
+  const label=v=>T(...opt(v)[1]).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  a=label(answer);b=label(q.answer);
+  if(/^(hours-)?(start|finish)$/.test(k)){
+   const x=+answer,y=+q.answer;
+   const track=n=>'<span aria-hidden="true" style="display:block;position:relative;height:4px;margin:11px 7px 6px;background:#c6d4dc"><span style="position:absolute;left:50%;height:10px;top:-3px;border-left:1px solid #334455"></span><span style="position:absolute;width:12px;height:12px;margin-left:-6px;top:-4px;background:currentColor;left:'+100*n/1440+'%;'+(n===x?'transform:rotate(45deg)':'border-radius:50%')+'"></span></span><span style="display:flex;justify-content:space-between;font-size:13px"><span>00</span><span>12</span><span>24</span></span>';
+   a+=track(x);b+=track(y);
+   const delta=Math.abs(x-y);
+   tip=(x<y?T('Earlier by ','早了 '):T('Later by ','遲了 '))+(delta%60?delta+T(' min. ',' 分鐘。'):delta/60+T(' h. ',' 小時。'));
+   if(id==='p3-hourproblems-together-1'&&x===1380)tip=T('11 p.m. to 1 a.m. takes two hours. ','晚上 11 時到凌晨 1 時相隔兩小時。');
+   tip+=k.endsWith('start')?T('Count back from the end.','從結束時間往回數。'):T('Follow the time steps forward.','沿時間線向前數。');
+  }else if(k==='measuredcompare')tip=T('Compare the bars. The shorter time is ','比較兩條棒。較短的時間是 ')+Math.min(...q.args)+T(' s.',' 秒。');
+  else if(k==='symbol')tip=T('Match the units. 1 min = 60 s.','核對單位。1 分鐘 = 60 秒（s）。');
+  else if(k==='zero')tip=T('The first signal is zero. Wait for the second signal to count one second.','第一次訊號是零秒，到第二次訊號才過了 1 秒。');
+  else tip=T('Mark the actual start. A late timer misses the first part.','標出真正的起點。遲了開始計時，便漏計了開頭的一段。');
+ }
+ return model.replace('</figcaption>','<span class="p3-span-retry" style="display:block">'+card(true,a)+card(false,b)+tip+'</span></figcaption>');
+}
 function time(q,T){
  const l=['p3-secondsense','p3-realtiming','p3-finishtime','p3-elapsedtime','p3-starttime','p3-hourproblems'].indexOf(q.lesson);
  if(l<0)return '';
@@ -1622,5 +2523,5 @@ function capacity(q,T,answer){
 }
 
 
-window.MathQuizP3Why = (q,T,answer) => parallel(q,T,answer) || construction(q,T) || quadrilateral(q,T) || extraQuad(q,T) || triangle(q,T) || numbers(q,T) || multiply(q,T) || division(q,T) || mixed(q,T) || fractions(q,T) || fractionops(q,T) || bars(q,T) || clock24(q,T) || time(q,T) || lengths(q,T,answer) || scales(q,T,answer) || weights(q,T) || capacity(q,T,answer);
+window.MathQuizP3Why = (q,T,answer) => quadReview(q,T,answer) || triangleReview(q,T,answer) || arithmeticReview(q,T,answer) || numberReview(q,T,answer) || workedProduct(q,T,answer) || divisionReview(q,T,answer) || mixedReview(q,T,answer) || fractionReview(q,T,answer) || operationReview(q,T,answer) || barReview(q,T,answer) || dayReview(q,T,answer) || spanReview(q,T,answer) || measureReview(q,T,answer) ;
 })();
