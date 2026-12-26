@@ -1,0 +1,67 @@
+/* Shared village entry. Keep the main action ahead of optional choices. */
+dialog :is(button,a,select,summary,input):focus-visible,
+dialog #close:focus-visible{
+  outline:3px solid #105c9c;
+  outline-offset:2px;
+  box-shadow:0 0 0 2px #fffdf2;
+}
+dialog #villageTitle[tabindex="-1"]:focus{outline:none}
+#world .journey44>div:first-child>canvas{
+  width:clamp(64px,22vw,86px);flex:none;height:auto;
+}
+#world .journey44>div:first-child>div:not(.portrait70){min-width:0;overflow-wrap:anywhere}
+dialog #world .journey44>:is(button#explore44,button#practice44,button#continue44){
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr) auto;
+  width:100%;align-items:center;gap:10px;text-align:left;
+  margin:0;padding:11px 12px;
+}
+dialog #world .journey44.simple77 #explore44 small{display:block}
+#world .journey44.simple77 #explore44>span:first-child{font-size:24px}
+#world .journey44.simple77 :is(button#school77,button#toggle77){margin:0;min-height:46px}
+#world .journey44.simple77 :is(button#continue44){min-height:68px}
+#world .journey44>nav>:is(button,select){min-height:44px;min-width:0}
+#world :is(.journey44,.seed63)>nav:last-child select{
+  font:inherit;font-size:16px;color:#254538;text-align:center;
+  border:2px solid #98734e;border-radius:14px;background:#fffef6;cursor:pointer;
+  min-height:44px;max-width:100%;
+}
+#world .go+.trailStops{margin-top:9px}
+#world .seed63 .trailResume{display:inline-flex;padding:3px 6px;border-radius:9px;background:#ffebb5;color:#654421;line-height:1.2;font-size:13px;margin-left:5px}
+#world .nav66 #walkVillage:has(.trailResume){flex-wrap:wrap;gap:3px}
+#world .nav66 #walkVillage .trailResume{margin:0}
+#world.rain11 .trailStops{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin:2px 0 14px;text-align:left}
+.trailHeading{display:flex;gap:6px;align-items:center;justify-content:space-between;font-size:15px;color:#574226}
+.trailHeading span{color:#71411c;background:#ffe9ad;padding:2px 10px;border-radius:14px;font-weight:800}
+#world.rain11 .trailStops .trailStop{
+  display:grid;width:100%;margin:0;gap:9px;padding:5px 8px 5px 5px;text-align:left;
+  grid-template-columns:clamp(74px,21vw,94px) minmax(0,1fr) 23px;
+  align-items:center;min-height:66px;background:#fffdf6;color:#273f39;
+  border:1.5px solid #a98957;box-shadow:0 2px #c6b28f;border-radius:16px
+}
+#world .trailStop:is(:hover,:focus-visible){filter:brightness(1.04)}
+#world.rain11 .trailStops .upNext,#world.rain11 .trailFeast{background:#116254;color:white;border-color:#104e45;box-shadow:0 3px #09463b}
+#world.rain11 .trailStops .collected{background:#e8f6e4;border-color:#719b6c;box-shadow:0 2px #accca1}
+#world.rain11 .trailStops canvas{width:100%;height:auto;pointer-events:none;border-radius:11px}
+#world.rain11 .trailStop b{font-size:24px;text-align:center;color:#825030;line-height:1}
+#world.rain11 .upNext b{color:#ffe396;font-size:17px}
+#world.rain11 .collected b{color:#166648}
+#world.rain11 .trailStops strong{font-size:16px;line-height:1.2;display:block}
+#world.rain11 .trailStops small{
+  display:block;line-height:1.25;margin:3px 0 0;font-size:14px;
+  font-weight:650;color:#446452;word-break:normal;overflow-wrap:break-word
+}
+#world.rain11 .upNext small{color:#e3f8e4}
+#world .trailStops+.grid button{min-height:44px}
+@media(max-height:630px),(max-width:350px){
+  #world .journey44{gap:7px}
+  #world .journey44>div:first-child{gap:8px}
+  #world .journey44>div:first-child>canvas{max-width:64px}
+  dialog #world .journey44>:is(button#explore44,button#practice44,button#continue44){padding:8px;gap:6px}
+  #world.rain11 .trailStops .trailStop{gap:7px;grid-template-columns:67px minmax(0,1fr) 18px}
+  #world.rain11 .trailStops strong{font-size:15px}
+  #world.rain11 .trailStops small{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){
+  #world.enter15,#world.enter15>*{animation:none!important}
+}
