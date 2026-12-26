@@ -1588,7 +1588,7 @@ window.MathQuizP6EquationsData={
           ],
           "prompt": [
             "A walker has covered 18 m of a path and has one third left. The path is x m long. Write an equation and find x.",
-            "小明已走了18米，還餘全程的三分之一。全程長x米。?????x?"
+            "小明已走了18米，還餘全程的三分之一。全程長x米。列出方程並求出 x 的值。"
           ],
           "feedback": [
             "Two thirds have been walked. (2/3)x = 18, so one third is 9 m and the path is 27 m.",
@@ -1629,7 +1629,7 @@ window.MathQuizP6EquationsData={
           ],
           "prompt": [
             "A cable is x m long. A 6.5 m offcut is 12.5% of it. Write an equation and find x.",
-            "一條電線長x米，剪下的6.5米佔全長的12.5%。?????x?"
+            "一條電線長x米，剪下的6.5米佔全長的12.5%。列出方程並求出 x 的值。"
           ],
           "feedback": [
             "0.125x = 6.5. There are eight equal parts, so x = 8 × 6.5 = 52 m.",
@@ -1670,7 +1670,7 @@ window.MathQuizP6EquationsData={
           ],
           "prompt": [
             "A mural is x m wide. Two sections, 2 m and 3.6 m wide, together cover 35% of its width. Write an equation and find x.",
-            "壁畫闊x米。兩部分分別闊2米和3.6米，合共佔全闊的35%。?????x?"
+            "壁畫闊x米。兩部分分別闊2米和3.6米，合共佔全闊的35%。列出方程並求出 x 的值。"
           ],
           "feedback": [
             "0.35x = 5.6 (2 + 3.6). Divide by 0.35 to get 16 m.",
@@ -1713,7 +1713,7 @@ window.MathQuizP6EquationsData={
           ],
           "prompt": [
             "After 3/8 of a rope is cut off, 17.5 m remains. Yan says (3/8)x = 17.5 for the original length x m. Explain the error. Write an equation and find x.",
-            "剪去繩子全長的3/8後，餘下17.5米。小欣設原長為x米，列出(3/8)x = 17.5。解釋錯處。?????x?"
+            "剪去繩子全長的3/8後，餘下17.5米。小欣設原長為x米，列出(3/8)x = 17.5。解釋錯處。列出方程並求出 x 的值。"
           ],
           "feedback": [
             "The 17.5 m is the remaining 5/8. (5/8)x = 17.5, so x = 17.5 ÷ 5 × 8 = 28 m.",
@@ -1759,7 +1759,7 @@ window.MathQuizP6EquationsData={
           ],
           "prompt": [
             "A team paints 40% of a fence on Monday and another 30% of the whole on Tuesday. The unpainted part is 13.5 m. Explain how to find the full length x m. Write an equation and find x.",
-            "工程隊星期一髹了圍欄全長的40%，星期二再髹全長的30%，還餘13.5米未髹。說明怎樣求全長x米。?????x?"
+            "工程隊星期一髹了圍欄全長的40%，星期二再髹全長的30%，還餘13.5米未髹。說明怎樣求全長x米。列出方程並求出 x 的值。"
           ],
           "feedback": [
             "100% − 40% − 30% = 30%. Thus 0.3x = 13.5 and x = 45 m. Both days use the same whole.",
@@ -1805,7 +1805,7 @@ window.MathQuizP6EquationsData={
           ],
           "prompt": [
             "A pipe is x m long. After 30% is removed, the rest is cut into 20 m and 18.5 m lengths. Explain why adding 30% to their sum fails. Write an equation and find x.",
-            "水管原長x米。切去30%後，餘下的分成20米和18.5米兩段。解釋為甚麼把兩段的總長增加30%不能求出原長。?????x?"
+            "水管原長x米。切去30%後，餘下的分成20米和18.5米兩段。解釋為甚麼把兩段的總長增加30%不能求出原長。列出方程並求出 x 的值。"
           ],
           "feedback": [
             "0.7x = 38.5, so x = 38.5 ÷ 0.7 = 55 m. Adding 30% of 38.5 uses the smaller remaining length as the base.",
@@ -2098,7 +2098,7 @@ window.MathQuizP6EquationsData={
           ],
           "prompt": [
             "A trapezium tile has area 16.875 cm². Its parallel sides are x cm and 2.5 cm, 4.5 cm apart. Write an equation and find x.",
-            "梯形地磚面積是16.875平方厘米。兩條平行邊長x厘米和2.5厘米，相距4.5厘米。?????x?"
+            "梯形地磚面積是16.875平方厘米。兩條平行邊長x厘米和2.5厘米，相距4.5厘米。列出方程並求出 x 的值。"
           ],
           "feedback": [
             "4.5(x + 2.5) ÷ 2 = 16.875. The parallel sides total 7.5 cm, so x = 7.5 − 2.5 = 5 cm.",
@@ -2142,7 +2142,7 @@ window.MathQuizP6EquationsData={
           ],
           "prompt": [
             "A 16 cm wire forms a rectangle with no overlap. Its width is 2.5 cm and its length is x cm. Write an equation and find x.",
-            "用16厘米長的鐵線圍成長方形，沒有重疊。長方形闊2.5厘米，長x厘米。?????x?"
+            "用16厘米長的鐵線圍成長方形，沒有重疊。長方形闊2.5厘米，長x厘米。列出方程並求出 x 的值。"
           ],
           "feedback": [
             "2(x + 2.5) = 16. Half the perimeter is 8 cm, so x = 8 − 2.5 = 5.5 cm.",
@@ -2186,7 +2186,7 @@ window.MathQuizP6EquationsData={
           ],
           "prompt": [
             "Two identical rectangular labels cover 18 cm² in total without overlap. Each is 1.5 cm wide and x cm long. Write an equation and find x.",
-            "兩張相同的長方形標籤沒有重疊，共覆蓋18平方厘米。每張闊1.5厘米，長x厘米。?????x?"
+            "兩張相同的長方形標籤沒有重疊，共覆蓋18平方厘米。每張闊1.5厘米，長x厘米。列出方程並求出 x 的值。"
           ],
           "feedback": [
             "Each covers 18 ÷ 2 = 9 cm². Thus 1.5x = 9, so x = 6 cm.",
@@ -2232,7 +2232,7 @@ window.MathQuizP6EquationsData={
           ],
           "prompt": [
             "A triangle has area 11.375 cm², base 3.5 cm and corresponding height x cm. Lee writes 3.5x = 11.375. Explain the error. Write an equation and find x.",
-            "三角形面積是11.375平方厘米，底長3.5厘米，高x厘米。小李列出3.5x = 11.375。解釋錯處。?????x?"
+            "三角形面積是11.375平方厘米，底長3.5厘米，高x厘米。小李列出3.5x = 11.375。解釋錯處。列出方程並求出 x 的值。"
           ],
           "feedback": [
             "3.5x is the area of two copies. 3.5x ÷ 2 = 11.375, so x = 22.75 ÷ 3.5 = 6.5 cm.",
@@ -2281,7 +2281,7 @@ window.MathQuizP6EquationsData={
           ],
           "prompt": [
             "A trapezium has area 21.375 cm², height 4.5 cm and parallel sides x cm and 2.5 cm. What does 21.375 ÷ 4.5 measure? Explain. Write an equation and find x.",
-            "梯形面積是21.375平方厘米，高4.5厘米，兩底長x厘米和2.5厘米。解釋21.375 ÷ 4.5表示甚麼。?????x?"
+            "梯形面積是21.375平方厘米，高4.5厘米，兩底長x厘米和2.5厘米。解釋21.375 ÷ 4.5表示甚麼。列出方程並求出 x 的值。"
           ],
           "feedback": [
             "4.5(x + 2.5) ÷ 2 = 21.375. The quotient 4.75 cm is the mean of the two bases. Hence x = 2 × 4.75 − 2.5 = 7 cm.",
@@ -2330,7 +2330,7 @@ window.MathQuizP6EquationsData={
           ],
           "prompt": [
             "A rectangle is x cm long and 2.5 cm wide. Its perimeter equals that of a square of side 5 cm. Explain whether the areas are also equal. Write an equation and find x.",
-            "長方形長x厘米，闊2.5厘米，周界與邊長5厘米的正方形相同。說明兩者的面積是否也相等。?????x?"
+            "長方形長x厘米，闊2.5厘米，周界與邊長5厘米的正方形相同。說明兩者的面積是否也相等。列出方程並求出 x 的值。"
           ],
           "feedback": [
             "2(x + 2.5) = 4 × 5 = 20, so x = 7.5 cm. The areas differ because 7.5 × 2.5 = 18.75 cm² while 5 × 5 = 25 cm².",
@@ -2639,7 +2639,7 @@ window.MathQuizP6EquationsData={
           ],
           "prompt": [
             "A trapezium has area 279/16 cm², height 4.5 cm and bases x cm and 2.5 cm. Check whether x = 5 works. Write an equation and find x.",
-            "梯形面積是279/16平方厘米，高4.5厘米，兩底長x厘米和2.5厘米。檢查x = 5是否正確。?????x?"
+            "梯形面積是279/16平方厘米，高4.5厘米，兩底長x厘米和2.5厘米。檢查x = 5是否正確。列出方程並求出 x 的值。"
           ],
           "feedback": [
             "2.25(x + 2.5) = 279/16. Using 5 gives 270/16. Divide by 2.25 then subtract 2.5 to get 5.25 cm. Check 2.25 × 7.75 = 279/16 cm².",
@@ -2685,7 +2685,7 @@ window.MathQuizP6EquationsData={
           ],
           "prompt": [
             "A ribbon is x m long. A 12.5% sample measures 111/16 m. Check the length by finding one eighth of it. Write an equation and find x.",
-            "絲帶全長x米，取出全長的12.5%作樣本，樣本長111/16米。用全長的八分之一驗算。?????x?"
+            "絲帶全長x米，取出全長的12.5%作樣本，樣本長111/16米。用全長的八分之一驗算。列出方程並求出 x 的值。"
           ],
           "feedback": [
             "0.125x = 111/16. Multiply by 8 to get 55.5 m. Check 55.5 ÷ 8 = 6.9375 = 111/16 m.",
@@ -2734,7 +2734,7 @@ window.MathQuizP6EquationsData={
           ],
           "prompt": [
             "A rectangle is 1.5 cm wide and x cm long. Its area is 75/8 cm². Check which length fits, 6.25 cm or 6.5 cm. Write an equation and find x.",
-            "長方形闊1.5厘米，長x厘米，面積是75/8平方厘米。驗算長度是6.25厘米還是6.5厘米。?????x?"
+            "長方形闊1.5厘米，長x厘米，面積是75/8平方厘米。驗算長度是6.25厘米還是6.5厘米。列出方程並求出 x 的值。"
           ],
           "feedback": [
             "1.5x = 75/8. Since 1.5 × 6.25 = 9.375 = 75/8 cm² and 1.5 × 6.5 = 9.75 cm², x = 6.25 cm.",
@@ -2782,7 +2782,7 @@ window.MathQuizP6EquationsData={
           ],
           "prompt": [
             "After 3/8 of a ribbon is used, 315/16 m remains. Its original length is x m. Sam checks by taking 3/8 of x and comparing it with the remainder. Correct the check. Write an equation and find x.",
-            "絲帶原長x米，用去3/8後餘下315/16米。小森把x的3/8與餘長比較來驗算。改正他的驗算方法。?????x?"
+            "絲帶原長x米，用去3/8後餘下315/16米。小森把x的3/8與餘長比較來驗算。改正他的驗算方法。列出方程並求出 x 的值。"
           ],
           "feedback": [
             "3/8 is used. (5/8)x = 315/16 gives x = 315/16 × 8/5 = 31.5 m. Check 31.5 × 5/8 = 315/16 m.",
@@ -2831,7 +2831,7 @@ window.MathQuizP6EquationsData={
           ],
           "prompt": [
             "A trapezium has bases x cm and 2.5 cm, height 4.5 cm and area 351/16 cm². A pupil doubles the area and divides by the height, then stops. Explain what is missing and check x. Write an equation and find x.",
-            "梯形兩底長x厘米和2.5厘米，高4.5厘米，面積是351/16平方厘米。同學把面積乘2再除以高就停下來。說明欠缺的步驟並驗算x。?????x?"
+            "梯形兩底長x厘米和2.5厘米，高4.5厘米，面積是351/16平方厘米。同學把面積乘2再除以高就停下來。說明欠缺的步驟並驗算x。列出方程並求出 x 的值。"
           ],
           "feedback": [
             "2.25(x + 2.5) = 351/16. The pupil found the sum of the bases, 9.75 cm. Subtract 2.5 to get 7.25 cm. Check 2.25 × (7.25 + 2.5) = 351/16 cm².",
@@ -2877,7 +2877,7 @@ window.MathQuizP6EquationsData={
           ],
           "prompt": [
             "A rope is x m long. After 30% is cut off, 819/20 m remains. Ming rounds the remainder to 41 m and claims the rope was exactly 59 m. Test the claim and check the exact length. Write an equation and find x.",
-            "繩子原長x米，剪去30%後餘下819/20米。小明把餘長取近似值為41米，便說原長恰好是59米。判斷他的說法並驗算準確的原長。?????x?"
+            "繩子原長x米，剪去30%後餘下819/20米。小明把餘長取近似值為41米，便說原長恰好是59米。判斷他的說法並驗算準確的原長。列出方程並求出 x 的值。"
           ],
           "feedback": [
             "0.7x = 40.95. But 0.7 × 59 = 41.3 m. Divide 40.95 by 0.7 to get 58.5 m. Check 0.7 × 58.5 = 40.95 m.",
