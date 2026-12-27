@@ -13,8 +13,8 @@ window.VillageWalk=window.VillageMap&&(()=>{
   const near=(a,b)=>square(a[0]-b[0],a[1]-b[1])<1e-10
   let blocks=[],count=-1,destination=null,repairs=0,stuck=0
   function prepare(){
-    if(count===ob.length)return
-    valid.fill(0);count=ob.length
+    if(count===VillageDepth.revision)return
+    valid.fill(0);count=VillageDepth.revision
     blocks=ob.map(([x,y,u,v])=>[x-18,y-10,u+18,v+10])
     blocks.push([1800,947,2300,1250])
   }
@@ -133,7 +133,7 @@ window.VillageWalk=window.VillageMap&&(()=>{
         if(a&&b&&(!free(A,row)||!free(col,B)))continue
         const u=xs[A],v=ys[B],next=scores[i]+Math.sqrt(square(xx-u,yy-v))
         if(next>=scores[j])continue
-        if(u>900&&u<1320&&!clear([xx,yy],[u,v]))continue
+        if(!clear([xx,yy],[u,v]))continue
         scores[j]=next;back[j]=i
         push(j,next+estimate(u,v))
       }
@@ -189,7 +189,7 @@ window.VillageWalk=window.VillageMap&&(()=>{
       if(dist<1e-7){route.shift();continue}
       const step=Math.min(left,dist)
       const x=left>=dist?u:P.x+dx*step/dist,y=left>=dist?v:P.y+dy*step/dist
-      if(!safe(x,y)){
+      if(!safe(x,y)||!clear([P.x,P.y],[x,y])){
         if(destination&&repairs++<1){
           const next=find(...destination)
           if(next?.length){route=next;continue}

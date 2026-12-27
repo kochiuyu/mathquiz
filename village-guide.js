@@ -172,13 +172,18 @@ window.VillagePause=window.VillageGuide&&(()=>{
     const value={x,y,d,id:target?.id||'',festival:!!target?.festival,to:to?.slice(0,2),round:roundName()}
     try{sessionStorage.setItem(name(),JSON.stringify(value))}catch{}
   }
+  const ground=(x,y)=>Number.isFinite(x)&&Number.isFinite(y)&&villageGround187(x,y)
   function load(){
     if(trail12)return
     try{
       const a=JSON.parse(sessionStorage.getItem(name()))
-      if(!a||!valid(a.x,a.y)||!Number.isInteger(a.d)||a.d<0||a.d>7||a.round!==roundName())return
-      if(a.id&&!VillageAtlas.groups.some(row=>row.includes(a.id)))return
-      if(a.to&&!(Array.isArray(a.to)&&a.to.length===2&&valid(...a.to)))return
+      if(!a||!ground(a.x,a.y)||!Number.isInteger(a.d)||a.d<0||a.d>7||a.round!==roundName())return
+      if(a.id!==undefined&&(typeof a.id!=='string'||a.id&&!VillageAtlas.destination(a.id)))return
+      if(!valid(a.x,a.y))[a.x,a.y]=VillageDepth.near(a.x,a.y)
+      if(a.to!==undefined){
+        if(!Array.isArray(a.to)||a.to.length!==2||!ground(...a.to))return
+        if(!valid(...a.to))a.to=VillageDepth.near(...a.to)
+      }
       return a
     }catch{}
   }

@@ -18,7 +18,7 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
   function measure(){
     if(!dirty)return
     dirty=false
-    blocked=Array.from(document.querySelectorAll('body>header>*,#target>*,#hint span,footer>*,#missions'),n=>n.getBoundingClientRect()).filter(b=>b.width>0&&b.height>0)
+    blocked=Array.from(document.querySelectorAll('body>header>*,#target>*,#hint span,footer>*,#missions,#cottage187'),n=>n.getBoundingClientRect()).filter(b=>b.width>0&&b.height>0)
     lastLayout++
   }
   function mount(){
@@ -28,7 +28,7 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
     document.body.classList.add('trailUI')
     if('ResizeObserver' in window){
       const watch=new ResizeObserver(invalidate)
-      for(const node of document.querySelectorAll('body>header,body>header>*,#target,#target>*,#hint span,footer>*,#missions'))watch.observe(node)
+      for(const node of document.querySelectorAll('body>header,body>header>*,#target,#target>*,#hint span,footer>*,#missions,#cottage187'))watch.observe(node)
     }
     if(document.fonts?.ready)document.fonts.ready.then(invalidate)
   }
@@ -106,6 +106,7 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
       where.ariaLabel=[btn.ariaLabel,line].join(' · ')
     }
     window.VillageGuide?.menu()
+    VillageHome.hud()
   }
   function pick(x,y){
     // Hit the visible buddy, not an invisible box reaching several lines above its head.

@@ -27,7 +27,7 @@ window.VillageAtlas=window.VillageCraft&&window.VillageMap&&(()=>{
   let entrances
   function door(){
     if(target||route.length||trail12)return null
-    if(!entrances)entrances=groups.flat().map(destination).filter(s=>s.stop==null).map(s=>[s.id,...s.door])
+    if(!entrances)entrances=groups.flat().concat('cottage','dragon').map(destination).filter(s=>s.stop==null).map(s=>[s.id,...s.door])
     for(const [id,x,y] of entrances)if((P.x-x)**2+(P.y-y)**2<=46*46)return id
     return null
   }
@@ -168,6 +168,8 @@ window.VillageAtlas=window.VillageCraft&&window.VillageMap&&(()=>{
     }
   }
   function drawSpot(id){
+    if(id==='cottage')return at(0,0,.54,VillageMythArt.cottage)
+    if(id==='dragon')return at(0,-42,.47,()=>VillageMythArt.dragon(0,0))
     const V=VillageCraft
     const obj=(k,fn)=>at(0,0,k,fn)
     if(id==='honey'||id==='school'||id==='library'||id==='bakery'){
@@ -279,6 +281,7 @@ window.VillageAtlas=window.VillageCraft&&window.VillageMap&&(()=>{
     routeButton.id='atlasWalk';jump.id='atlasJump'
     const placesBtn=button(T('Back to walking','返回村莊散步'),()=>dlg.close(),info)
     placesBtn.id='atlasBack'
+    VillageHome.links(panel,true)
     function pick(sid,first=false){
       const s=destination(sid);selected=sid
       const canvas=art(board,400,300,()=>illustrate(z,sid))

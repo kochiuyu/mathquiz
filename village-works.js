@@ -149,11 +149,7 @@ window.VillageWorks = window.VillageCraft && (()=>{
   function draw(b){
     if(!b?.built)return
     const night=phase33()>1,t=lively()?dayClock:0
-    for(const i of b.built){
-      if(!sites[i])continue
-      const [x,y]=sites[i]
-      if(screen(x,y,61,116))at(x,y,1,()=>lot(i,t,night))
-    }
+    // Buildings are drawn with the other village objects in foot order.
     if(b.step===7&&screen(1096,503,127,123)){
       // Place the prize across open water. Leave the fishing button in the arch.
       at(1096,486,1,()=>{
