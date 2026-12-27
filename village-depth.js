@@ -2,7 +2,7 @@
 window.VillageDepth=(()=>{
   'use strict'
   const locations=[
-    {id:'cottage',at:[490,835],box:[88,155],door:[490,898],name:['My Home','我的家'],cue:['Change outfits or visit your treasures','換衣服或欣賞寶藏'],open:()=>VillageHome.open()},
+    {id:'cottage',at:[490,835],box:[88,155],door:[490,898],name:['My Home','我的家'],cue:['Check My Status and play with pictures','查看我的狀態，玩圖畫遊戲'],open:()=>VillageHome.open()},
     {id:'dragon',at:[1940,664],box:[87,150],door:[1937,731],name:['Dragon Myth','元素龍的試煉'],cue:['Meet an elemental dragon','迎接元素龍'],open:()=>VillageMyth.hall()}
   ]
   const gates=new Map([[460,'honey'],[886,'school'],[1300,'apple'],[1928,'bakery'],[1442,'library'],[1650,'market'],[1661,'post'],[386,'workshop'],[445,'read'],[261,'oak'],[490,'cottage'],[1940,'dragon']])

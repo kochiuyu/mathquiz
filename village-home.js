@@ -7,6 +7,8 @@ window.VillageHome=(()=>{
   const myth=()=>T('Dragon Myth','元素龍的試煉')
   const treasure=()=>T('Treasure Room','寶藏室')
   function cleanup(){
+    window.VillageStudio?.release()
+    window.VillageStatus?.release()
     if(!scene)return
     leave=null;scene=''
     delete dlg.dataset.village187
@@ -26,6 +28,7 @@ window.VillageHome=(()=>{
     if(typeof caption==='function')caption=caption()
     if(parent&&caption){
       close.dataset.dest='village187'
+      close.title=''
       close.textContent='‹ '+caption
       close.ariaLabel=T('Back to ','返回')+caption
     }
@@ -63,7 +66,7 @@ window.VillageHome=(()=>{
     const target=alone?()=>mapList():()=>active63?start63():journey44()
     const from=()=>alone?T('Places','地點'):T('Menu','選單')
     const visitor=VillageMyth.visitor()
-    artButton(row,'homeEntry187',label(),walking?T('Walk home','步行回家'):T('Outfits & buddies','服裝與伙伴'),()=>walking?VillageAtlas.walk('cottage'):open(null,target,from),()=>at(0,26,.34,A.cottage))
+    artButton(row,'homeEntry187',label(),walking?T('Walk home','步行回家'):VillageStatus.label(),()=>walking?VillageAtlas.walk('cottage'):open(null,target,from),()=>at(0,26,.34,A.cottage))
     artButton(row,'dragonEntry187',myth(),walking?T('Walk to the square','步行往廣場'):VillageMyth.summary(visitor),()=>walking?VillageAtlas.walk('dragon'):VillageMyth.hall(visitor,target,from),()=>at(0,4,.345,()=>A.dragon(visitor)))
   }
   function hud(){
@@ -141,27 +144,13 @@ window.VillageHome=(()=>{
     if(parent!==undefined||!inside())returnHome=parent?{fn:parent,label:caption}:null
     const root=page187(label(),'house',returnHome?.fn,returnHome?.label)
     const stones=VillageMyth.collection(),medals=awards()
-    const n=stones.filter(Boolean).length
-    art(root,360,165,()=>interior(stones,medals.list.length)).className='vMural187'
-    const row=el('div',root);row.className='vGreeting187'
-    el('strong',row,T('Welcome home, ','歡迎回家，')+nameOf(buddy)+'!')
-    el('span',row,grade())
-    if(note||!saved)message(root,note||T('Your changes will only last while this page is open.','更改只能保留至關閉此頁為止。'))
-    const grid=el('div',root);grid.className='vGrid187'
-    artButton(grid,'closet187',T('Wardrobe','衣櫃'),T('Try an outfit','試穿服裝'),dress,cupboard)
-    artButton(grid,'friends187',T('Buddies','伙伴'),T('Choose a friend','選擇同行伙伴'),friends,()=>at(0,27,.53,()=>bear(0,0,0,1,true,(buddy+1)%10)))
-    artButton(grid,'treasure187',treasure(),T(n+'/5 stones · '+medals.list.length+(medals.list.length===1?' badge':' badges'),n+'/5 顆寶石 · '+medals.list.length+' 枚徽章'),()=>display(),chest)
-    artButton(grid,'rooms187',T('My rooms','我的房間'),T('Decorate & invite','佈置與邀請'),()=>{room();frame('rooms',()=>open(),label())},()=>at(0,26,.355,A.cottage))
-    const v=VillageMyth.visitor()
-    artButton(root,'story187',myth(),VillageMyth.summary(v),()=>VillageMyth.hall(v,()=>open(null,returnHome?.fn,returnHome?.label),label),()=>at(0,4,.35,()=>A.dragon(v)))
-    const leave=button(T('Return to the village','返回村莊'),()=>dlg.close(),root)
-    leave.className='vPlain187'
+    VillageStudio.paintHome({root,note,stones,medals,artButton,cupboard,chest,interior,dress,frame,resume})
   }
   function message(root,str){
     const box=el('p',root,str);box.setAttribute('role','status');box.className='vMsg187'
     return box
   }
-  function inside(){return ['house','friends','treasures','wardrobe','rooms','dressing'].includes(scene)}
+  function inside(){return ['house','friends','treasures','wardrobe','rooms','dressing','status','artroom','picture','playroom','album','gallery','postcard','charms','activity188','visit188','guest188','snack188','seek188','memories188','keepsake188','decor188','points188','find188','keystamp188','pin188','portrait188'].includes(scene)}
   let fitting=null
   const coats=[
     ['My usual outfit','原來的服裝'],
@@ -400,5 +389,8 @@ window.VillageHome=(()=>{
     }
     button(label(),()=>open(),root).className='vPlain187'
   }
-  return {links,hud,open,layer,outfit,display,friends,cleanup,back,inside,wrapCloset,awards,page:page187,message,label,myth,treasure}
+  function resume(){
+    open(null,returnHome?.fn,returnHome?.label)
+  }
+  return {frame,resume,artButton,links,hud,open,layer,outfit,display,friends,cleanup,back,inside,wrapCloset,awards,page:page187,message,label,myth,treasure}
 })()

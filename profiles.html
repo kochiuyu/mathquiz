@@ -22,7 +22,94 @@ function error(msg){status.textContent=msg;status.scrollIntoView({block:'nearest
 const failure=T('Could not save. Check browser storage or space, then reload. Your original profile is unchanged.','未能儲存。請檢查瀏覽器的儲存設定或空間，再重新載入。原有紀錄沒有變更。')
 function prefix(id){return id?'mq.user.'+id+'.':''}
 function validName(n){return typeof n==='string'&&n.trim().length>0&&n.length<=22&&!/[<>\u0000-\u001f\u202a-\u202e]/.test(n)}
+// Include only the Adventure records that My Home and Dragon Myth recognise.
+// Each pupil still receives a new, separate slot on restore. Never copy a profile
+// index, someone else's prefix, a file name, image data or arbitrary storage keys.
+const album188=(()=>{
+  const own='mq.honey.v1'+(test?'.test':'')+'.'
+  function type(k){
+    if(typeof k!=='string'||!k.startsWith(own))return ''
+    const rest=k.slice(own.length)
+    return /^(?:myth187\.(?:visitor|stone\.[0-4]|p[1-6]\.e[0-4])|home188\.(?:[0-9](?:\.album)?|visits\.[0-9]|detective|puzzles))$/.test(rest)?rest:''
+  }
+  const num=(x,max,min=0)=>Number.isInteger(x)&&x>=min&&x<=max
+  const year=n=>num(n,6,1)
+  const object=x=>!!x&&typeof x==='object'&&!Array.isArray(x)
+  const exact=(x,names)=>object(x)&&Object.keys(x).every(k=>names.includes(k))
+  const list=(x,n)=>Array.isArray(x)&&x.length===n
+  const values=(x,f)=>object(x)&&Object.entries(x).every(([k,v])=>f(k,v))
+  const index=(k,max,min=0)=>String(+k)===k&&num(+k,max,min)
+  const scene=k=>['falls','harbour','hill','reef','camp'].includes(k)
+  const stickers=a=>Array.isArray(a)&&a.length<=20&&a.every(p=>list(p,5)&&num(p[0],37)&&num(p[1],360)&&num(p[2],240)&&num(p[3],2)&&num(p[4],1))
+  const validBoard=(id,a)=>{
+    if(!exact(a,['won','round'])||typeof a.won!=='boolean')return false
+    if(a.round===null)return a.won
+    if(!exact(a.round,['grid','mask']))return false
+    const n=[4,6,12,20][id%4],{grid,mask}=a.round
+    if(!list(grid,n)||!num(mask,(1<<n)-1))return false
+    if(!(id&4))return mask===0&&new Set(grid).size===n&&grid.every(v=>num(v,n-1))&&grid.some((v,i)=>v!==i)
+    const faces=[[33,0,8,9,2,10,17,11,16,7],[34,2,1,4,3,12,14,6,17,19],[35,0,9,8,3,15,19,1,16,2],[36,4,2,6,5,12,13,1,11,15],[37,7,6,5,8,11,16,1,0,18]]
+    return mask!==(1<<n)-1&&faces[Math.floor(id/8)].slice(0,n/2).every(v=>{
+      const i=grid.indexOf(v),j=grid.lastIndexOf(v)
+      return i>=0&&j!==i&&((mask>>i)&1)===((mask>>j)&1)
+    })
+  }
+  function friends(id,o){
+    const guest=k=>index(k,9)&&+k!==id
+    const atTable=k=>index(k,69,10)&&(+k)%10!==id
+    const snack=a=>list(a,3)&&year(a[0])&&num(a[1],5)&&num(a[2],2)
+    const order=a=>list(a,3)&&a.every(n=>num(n,5))&&new Set(a).size===3
+    const plate=(k,p)=>{
+      if(!atTable(k)||!exact(p,['f','id','l','r','tries'])||!num(p.id,5)||!num(p.f,2)||!num(p.tries,2))return false
+      const trays=[[5,6,7,8,10,12],[8,7,12,10,12,15],[14,9,12,12,15,16],[12,18,15,18,16,20],[14,18,16,18,20,20],[12,15,16,20,20,18]]
+      const n=trays[Math.floor(k/10)-1][p.id]
+      return num(p.l,n)&&num(p.r,n-p.l)
+    }
+    return exact(o,['v','guests','snacks','plates','shelf','seeks'])&&
+      values(o.guests,(k,g)=>guest(k)&&exact(g,['tea','search'])&&Object.keys(g).length>0&&
+        (!('tea' in g)||snack(g.tea))&&(!('search' in g)||g.search===true))&&
+      values(o.snacks,(k,n)=>index(k,6,1)&&num(n,63))&&
+      values(o.plates,plate)&&
+      values(o.seeks,(k,a)=>guest(k)&&exact(a,['found','order'])&&num(a.found,2)&&order(a.order))&&
+      (!('shelf' in o)||values(o.shelf,(k,c)=>atTable(k)&&values(c,(i,p)=>index(i,5)&&plate(k,p)&&p.id===+i&&p.id!==o.plates[k]?.id)))
+  }
+  function valid(k,value){
+    const kind=type(k)
+    if(!kind||typeof value!=='string'||value.length>32768)return false
+    let o
+    try{o=JSON.parse(value)}catch{return false}
+    if(kind==='myth187.visitor')return num(o,4)
+    if(!object(o))return false
+    if(kind.startsWith('myth187.')){
+      if(o.element!==+kind.at(-1)||!year(o.year)||!num(o.seed,4294967295))return false
+      if(kind.includes('.stone.'))return exact(o,['element','year','seed'])
+      return exact(o,['year','element','seed','schema','best','picks'])&&o.schema===1&&
+        kind==='myth187.p'+o.year+'.e'+o.element&&num(o.best,10)&&Array.isArray(o.picks)&&num(o.picks.length,10,1)&&
+        o.picks.every((turn,j)=>Array.isArray(turn)&&turn.length<=4&&(turn.length>0||j+1===o.picks.length)&&
+          turn.every(v=>num(v,Number.MAX_SAFE_INTEGER))&&new Set(turn).size===turn.length)
+    }
+    if(o.v!==1)return false
+    if(kind==='home188.puzzles')return value.length<=24576&&exact(o,['v','books','recent'])&&
+      values(o.books,(k,p)=>index(k,39)&&validBoard(+k,p))&&values(o.recent,(k,n)=>index(k,6,1)&&num(n,39)&&!!o.books[n])
+    if(kind==='home188.detective')return value.length<=1024&&exact(o,['v','marks','last'])&&
+      list(o.marks,12)&&o.marks.every(m=>num(m,7))&&num(o.last,11)
+    if(kind.startsWith('home188.visits.'))return value.length<=24576&&friends(+kind.at(-1),o)
+    if(kind.endsWith('.album'))return value.length<=16384&&exact(o,['v','last','pages'])&&
+      (o.last===null||scene(o.last))&&values(o.pages,(k,p)=>scene(k)&&stickers(p))
+    return exact(o,['v','night','style','trim','picture','frame','post','puzzleArt','pin','portrait','quiet'])&&typeof o.night==='boolean'&&
+      (!('pin' in o)||["daily","jars","lanterns","rooms","garden","lessons","dragon0","dragon1","dragon2","dragon3","dragon4","stones","cards","charms","stickers","kitchen","peek","photos","art","board0","board1","spy"].includes(o.pin))&&
+      (!('quiet' in o)||typeof o.quiet==='boolean')&&
+      (!('portrait' in o)||exact(o.portrait,['code','pose','guest','frame'])&&scene(o.portrait.code)&&
+        num(o.portrait.guest,9,-1)&&o.portrait.guest!==+kind.at(-1)&&[7,2,6,3].includes(o.portrait.pose)&&stickers(o.portrait.frame))&&
+      (!('puzzleArt' in o)||values(o.puzzleArt,(k,n)=>scene(k)&&(num(n,2)||n===3&&o.portrait?.code===k)))&&
+      (!('style' in o)||num(o.style,2))&&(!('trim' in o)||num(o.trim,3))&&scene(o.picture)&&stickers(o.frame)&&
+      (!('post' in o)||exact(o.post,['card','pose'])&&num(o.post.card,11)&&[7,2,6,3].includes(o.post.pose))
+  }
+  return {type,valid}
+})()
+
 function safeKey(k){
+ if(album188.type(k))return true
  return /^(?:mq\.honey\.v1(?:\.test)?|mq\.rainbow\.(?:test\.)?[1-6]|mathquiz-(?:p[1-6]-|learning-|badges-|buddy-(?:rewards|pin|visible)-|pupil-navigation-|answer-sound-)[a-zA-Z0-9_.:-]{1,190})$/.test(k)&&test===/(?:[.-])test(?:[.-]|$)/.test(k)
 }
 function recent(p){
@@ -32,14 +119,24 @@ function recent(p){
  }catch{}
  return p.year
 }
-function getRows(id){
+function getRows(id,ignored=[]){
  const p=prefix(id),out=[]
- for(let k of Object.keys(db()).sort())if(k.startsWith(p)&&safeKey(k.slice(p.length)))out.push([k.slice(p.length),db().getItem(k)])
+ for(let k of Object.keys(db()).sort())if(k.startsWith(p)&&safeKey(k.slice(p.length))){
+ const key=k.slice(p.length),v=db().getItem(k)
+ if(album188.type(key)&&!album188.valid(key,v)){ignored.push(key);continue}
+ out.push([key,v])
+ }
  return out
 }
 async function digest(s){let h=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return Array.from(new Uint8Array(h),x=>x.toString(16).padStart(2,'0')).join('')}
 function summary67(parent,rows){
- const h=rows.find(([k])=>k.startsWith('mq.honey.'))
+ const h=rows.find(([k])=>k==='mq.honey.v1'+(test?'.test':''))
+ const home=rows.some(([k])=>album188.type(k).startsWith('home188.'))
+ const dragon=rows.some(([k])=>album188.type(k).startsWith('myth187.')&&!k.endsWith('.visitor'))
+ if(home||dragon){
+ const shown=[home&&T('My Home','我的家'),dragon&&T('Dragon Myth','元素龍的試煉')].filter(Boolean).join(T(' and ','」和「'))
+ el('p',T('Includes saved progress in '+shown+'.','包括「'+shown+'」的已儲存進度。'),parent,'homeFiles188')
+ }
  let a={}
  try{if(h)a=JSON.parse(h[1])}catch{}
  const wins=Object.values(a?.rainbow||{}).flatMap(b=>Object.values(b?.records||{})).reduce((sum,r)=>sum+(Number.isSafeInteger(r?.wins)?r.wins:0),0)
@@ -48,8 +145,8 @@ function summary67(parent,rows){
  el('p',rewards?T('Includes buddy reward records.','包括伙伴獎勵紀錄。'):T('No buddy reward record in this copy.','此副本沒有伙伴獎勵紀錄。'),parent)
 }
 
-async function backup(){
- let payload={format:'MathQuiz-pupil-1',name:active.name,year:active.year,avatar:active.avatar,rows:getRows(active.id)}
+async function backup(skipped=[]){
+ let payload={format:'MathQuiz-pupil-1',name:active.name,year:active.year,avatar:active.avatar,rows:getRows(active.id,skipped)}
  return JSON.stringify({payload,checksum:await digest(JSON.stringify(payload))})
 }
 async function decode(text){
@@ -59,6 +156,10 @@ async function decode(text){
  for(let row of p.rows){
  if(!Array.isArray(row)||row.length!==2||typeof row[0]!=='string'||typeof row[1]!=='string'||!safeKey(row[0])||seen.has(row[0]))throw Error()
  const [k,v]=row;seen.add(k)
+ if(album188.type(k)){
+ if(!album188.valid(k,v))throw Error()
+ continue
+ }
  if((k.startsWith('mathquiz-pupil-navigation-')&&k.includes(':question:'))||k.startsWith('mathquiz-buddy-pin-')||k.startsWith('mathquiz-buddy-visible-')||k.startsWith('mathquiz-answer-sound-')){if(!/^[\w.:/-]{1,180}$/.test(v))throw Error();continue}
  const obj=JSON.parse(v,(key,x)=>{if(['__proto__','constructor','prototype'].includes(key)||/[<>]/.test(key)||typeof x==='string'&&/<\s*[a-z!\/]|javascript\s*:/i.test(x))throw Error();return x})
  if(!obj||typeof obj!=='object'||Array.isArray(obj))throw Error()
@@ -124,11 +225,18 @@ function init(){
  const add=el('details');el('summary',T('＋ Add a pupil','＋ 新增學生'),add);form(add)
  const tools=el('details');tools.open=q.has('backup');el('summary',T('Backup & restore','備份與還原'),tools)
  el('p',T('Save a private copy of this pupil’s records. Only open backups you trust. Restoring creates a new pupil.','儲存這位學生的私人紀錄副本。只開啟可信的備份。還原時會建立新學生。'),tools)
- summary67(tools,getRows(active.id))
+ const ignored=[]
+ const notify=el('p','',tools,'skipped188')
+ const explainSkip=items=>{
+ notify.hidden=!items.length
+ notify.textContent=items.length?T('Some Adventure records could not be read and will be left out of the backup. The original records stay on this device.','部分冒險紀錄未能讀取，不會包括在備份內。這部裝置上的原有紀錄會保留。'):''
+ }
+ summary67(tools,getRows(active.id,ignored))
+ explainSkip(ignored)
  let down=el('button',T('Save backup · ','儲存備份 · ')+active.name,tools,'go')
  down.onclick=async()=>{try{
  if(db().getItem(reg)!==stamp)return location.reload()
- const raw=await backup();await decode(raw);const blob=new Blob([raw],{type:'application/json'});if(blob.size>16000000)throw Error();let href=URL.createObjectURL(blob)
+ const skipped=[];const raw=await backup(skipped);explainSkip(skipped);await decode(raw);if(db().getItem(reg)!==stamp)return location.reload();const blob=new Blob([raw],{type:'application/json'});if(blob.size>16000000)throw Error();let href=URL.createObjectURL(blob)
  let a=link('Backup',href,tools);a.download='MathQuiz-'+new Date().toISOString().slice(0,10)+'.json';a.click();a.remove();status.textContent=T('Download requested. Keep the file somewhere private.','已要求下載。請把檔案存放在安全的地方。');setTimeout(()=>URL.revokeObjectURL(href),60000)
  }catch{error(T('Could not create this backup.','未能建立備份。'))}}
  const label=el('label',T('Restore a backup','還原備份'),tools);label.htmlFor='file'
@@ -138,6 +246,7 @@ function init(){
  const f=input.files[0];if(!f)return
  try{if(f.size>16000000)throw Error()
  const p=await decode(await f.text());if(f!==input.files[0])return
+ if(db().getItem(reg)!==stamp)return location.reload()
  el('p',T('Choose a new nickname to keep both copies.','選擇新暱稱，保留兩份紀錄。'),preview);summary67(preview,p.rows);form(preview,p)
  }catch{error(T('This backup is incomplete or invalid. No records changed.','備份不完整或無效，沒有變更任何紀錄。'))}}
  el('p',T('Saved in this browser only. Anyone using it can switch pupils. Switch after finishing a lesson. Back up before clearing browser data.','只儲存在此瀏覽器，使用者均可切換學生。請完成課堂後才切換，清除瀏覽資料前先備份。'),main,'info')

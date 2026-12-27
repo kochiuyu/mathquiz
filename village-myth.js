@@ -369,5 +369,17 @@ window.VillageMyth=(()=>{
     })
     pic.className='vModel187'
   }
-  return {visitor,summary,name,short,stone,collection,hall}
+  function record(i){
+    if(!validId(i))return null
+    const row=restored(i),award=prize(i)
+    const s=row?stats(row):null
+    return {
+      i,started:!!row,finished:!!s?.finished,lit:s?.lit||0,score:s?.score||0,
+      question:row&&!s.finished?s.idx+1:0,
+      best:Math.max(row?.best||0,s?.finished?s.score:0),
+      stoneYear:award?.year||0,
+      local:dirty.has(qid(i))||dirty.has(k('stone.'+i))
+    }
+  }
+  return {visitor,summary,name,short,stone,collection,hall,record}
 })()

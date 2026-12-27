@@ -131,10 +131,11 @@ window.VillageTrail=(()=>{
     show(false)
   }
   // A single shipment travels from the nursery to two reading gardens.
-  function storybook(record){
+  function storybook(record,route){
     const school=record.water.first===1
     const spot=school?'school':'library'
     head11(T('Owl’s bookmark','貓頭鷹的書籤'))
+    route?.attach()
     const page=el('section',panel);page.className='readingGarden'
     page.id='owlStory'
     preserveSeed(()=>art(page,310,122,()=>{
@@ -155,13 +156,15 @@ window.VillageTrail=(()=>{
     el('p',page,school?T('The school bell rang. A tiny bell rang back. Owl bent down to listen. A raindrop had tapped the edge of a flowerpot!','學校的鐘響了。另一個小鐘也響了一聲。貓頭鷹彎腰細聽，原來是一滴雨水敲在花盆邊上！'):T('A breeze stole the last page of Owl’s book. Rabbit found it under a flowerpot. On the back, a snail had drawn a silver road home.','一陣風吹走了貓頭鷹書裏的最後一頁。兔子在花盆下找到了它。紙背上，蝸牛畫了一條銀色的回家路。'))
     const go=button(school?T('Walk to school','步行到學校'):T('Walk to the library','步行到圖書館'),()=>VillageAtlas.walk(spot),page)
     go.id='owlWalk'
-    button(T('Reading gardens','閱讀花園'),()=>{garden();primary($('#waterLink'))},page).id='owlGarden'
-    button(T('‹ Places','‹ 地點'),()=>{mapList();primary($('#owlBookmark'))},page).id='owlBack'
+    button(T('Reading gardens','閱讀花園'),()=>{garden(route);primary($('#waterLink'))},page).id='owlGarden'
+    button(route?.label||T('‹ Places','‹ 地點'),route?.back||(()=>{mapList();primary($('#owlBookmark'))}),page).id='owlBack'
     primary(go)
   }
-  function garden(){
+  function garden(route,watering=false){
+    if(!route?.attach)route=null
     const title=T('Reading gardens','閱讀花園')
     head11(title)
+    route?.attach()
     const book=state.gardens180??={}
     const data=book[year]??={step:0,miss:0}
     const [a,b,taken,boxes,share]=[[3,3,2,2],[14,10,9,3],[4,6,6,3],[6,8,12,6,'¼'],[9,8,27,5,'⅜'],[12,10,42,6,'35%']][year-1]
@@ -202,12 +205,12 @@ window.VillageTrail=(()=>{
       box.prepend(c)
     }
     preserveSeed(picture)
-    const back=()=>{mapList();primary($('#gardenLink'))}
+    const back=route?.back||(()=>{mapList();primary($('#gardenLink'))})
     const add=(id,label,act,parent=box)=>{const b=button(label,act,parent);b.id=id;return b}
     if(data.flower==null){
       el('p',box,T('Owl wants a place to read outdoors. Pick flowers for the library and school.','貓頭鷹想在戶外看書。為圖書館和學校挑選花朵吧！'))
       const row=el('div',box)
-      for(let j=0;j<2;j++)add('flower'+j,j?T('🌸 Pink','🌸 粉紅色'):T('🌼 Gold','🌼 金黃色'),()=>{data.flower=j;save();garden()},row)
+      for(let j=0;j<2;j++)add('flower'+j,j?T('🌸 Pink','🌸 粉紅色'):T('🌼 Gold','🌼 金黃色'),()=>{data.flower=j;save();garden(route)},row)
       primary($('#flower0'))
     }else if(k===3){
       el('strong',box,T('Both gardens are blooming!','兩個花園都開花了！'))
@@ -246,8 +249,10 @@ window.VillageTrail=(()=>{
         return {n,amount,unit,value,expression}
       }
       const launch=add('waterLink','💧 '+T('Water the gardens','為花園澆水')+' · '+water.done+'/2',waterPage)
+      if(route&&watering){waterPage();return}
       function waterPage(){
         head11(T('Water the gardens','為花園澆水'))
+        route?.attach()
         const page=el('section',panel);page.className='readingGarden waterRoute'
         const action=(id,label,fn)=>add(id,label,fn,page)
         const step=water.done
@@ -324,8 +329,8 @@ window.VillageTrail=(()=>{
           }
           if(water.miss)guideWater()
         }
-        if(step===2)focus=action('readNow',T('Read Owl’s story','讀貓頭鷹的故事')+' ›',()=>storybook(data))
-        const back=action('waterBack',T('‹ Reading gardens','‹ 閱讀花園'),()=>{garden();primary($('#waterLink'))})
+        if(step===2)focus=action('readNow',T('Read Owl’s story','讀貓頭鷹的故事')+' ›',()=>storybook(data,route))
+        const back=action('waterBack',T('‹ Reading gardens','‹ 閱讀花園'),()=>{garden(route);primary($('#waterLink'))})
         primary(focus||back)
         if(step===2)focus.scrollIntoView({block:"nearest"})
       }
@@ -371,7 +376,7 @@ window.VillageTrail=(()=>{
         data.step++;data.miss=0;delete data.guess;save()
         picks.remove();hint.remove();box.querySelector('.potGroups')?.remove()
         el('b',note,eq+' = '+ans)
-        primary(add('gardenNext',[T('Deliver to library','送到圖書館'),T('Go to school','前往學校'),T('See both gardens','看看兩個花園')][k]+' ›',garden))
+        primary(add('gardenNext',[T('Deliver to library','送到圖書館'),T('Go to school','前往學校'),T('See both gardens','看看兩個花園')][k]+' ›',()=>garden(route)))
       }
       const alternatives=[
         [[5,7],[14,20],[10,20],[14,42],[17,63],[22,110]],
@@ -402,7 +407,7 @@ window.VillageTrail=(()=>{
       if(data.miss){guide();checkGuess()}
       primary(picks.firstChild)
     }
-    const exit=add('gardenBack',T('‹ Places','‹ 地點'),back)
+    const exit=add('gardenBack',route?.label||T('‹ Places','‹ 地點'),back)
     if(k===3){
       const next=$('#waterLink')||exit
       primary(next)
@@ -454,5 +459,10 @@ window.VillageTrail=(()=>{
     window.VillageNight?.link(card)
     primary(saved?panel.querySelector('.go'):next)
   }
-  return {welcome,directory,icons:{honey,apple,books},postcard,goalText,preserveSeed}
+  function reading(back,title,start){
+    const route={back,label:'‹ '+title(),attach:()=>VillageHome.frame('activity188',back,title,false)}
+    if(start===5){storybook(state.gardens180[year],route);return}
+    garden(route,start>=3)
+  }
+  return {reading,welcome,directory,icons:{honey,apple,books},postcard,goalText,preserveSeed}
 })()
