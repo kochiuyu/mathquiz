@@ -432,9 +432,29 @@ window.VillageParty=window.VillageLamps&&(()=>{
     function advance(){
       if(lock()||!won)return
       if(s.count===10){
-        data.table=fresh(s)
-        persist()
-        return open(origin)
+        // A new plan replaces the group picture. Keep the picture available
+        // and put Cancel under the original tap to absorb double taps.
+        if(next.hidden)return
+        const last=[...words.childNodes]
+        words.textContent=T('New seats replace this photo. Your flags stay.','重新排座會更換合照，彩旗會保留。')
+        next.hidden=preview.hidden=true
+        const cancel=button(T('Cancel','取消'),()=>{
+          if(lock()||!cancel.isConnected)return
+          cancel.remove();start.remove()
+          next.hidden=preview.hidden=false
+          words.replaceChildren(...last)
+          next.focus()
+        },nav)
+        cancel.id='keepTable'
+        const start=button(T('New seats','重新排座'),()=>{
+          if(lock()||!start.isConnected)return
+          data.table=fresh(s)
+          persist()
+          open(origin)
+        },nav)
+        start.id='newSeats'
+        cancel.focus()
+        return
       }
       begin()
     }
