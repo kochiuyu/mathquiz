@@ -106,6 +106,11 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
   function tap(x,y){
     const mark=pins.find(p=>hit(p,x,y,5))
     if(!mark)return false
+    if(mark.kind==='welcome'){
+      const site=arrival()
+      if(site?.id===mark.i)act()
+      return true
+    }
     if(mark.kind==='landmark'){VillageCraft.open(mark.i);return true}
     if(mark.kind==='friend'){meet(mark.i);return true}
     if(mark.kind==='stop'){
@@ -170,6 +175,61 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
       at(0,-1,.9,VillageTrail.icons.honey)
     })
   }
+  // Offer the same activity as Enter, only when the visitor has stopped.
+  function arrival(){
+    if(!window.VillageAtlas||route.length||P.moving||dlg.open)return null
+    const [mode,id]=context()
+    if(mode==='arrived')return VillageAtlas.aim()
+    if(mode==='door')return VillageAtlas.destination(id)
+    if(mode==='play'||mode==='review')return VillageAtlas.destination(['honey','school','apple'][id])
+    return null
+  }
+  let token,mini
+  function picture(id){
+    if(token===id)return mini
+    const old=g,c=document.createElement('canvas')
+    c.width=c.height=112
+    try{
+      g=c.getContext('2d')
+      g.translate(56,94);g.lineCap=g.lineJoin='round'
+      VillageTrail.preserveSeed(()=>VillageAtlas.drawSpot(id))
+    }finally{g=old}
+    token=id;mini=c
+    return c
+  }
+  function welcome(){
+    const site=arrival()
+    if(!site)return
+    const name=site.name[+zh]
+    const line=site.festival?T('Lantern Night','花燈之夜'):site.text
+    const player=occupied[0],gap=36
+    g.font='800 15px system-ui'
+    const a=g.measureText(name).width
+    g.font='700 14px system-ui'
+    const w=Math.min(width-14,Math.max(165,Math.ceil(Math.max(a,g.measureText(line).width))+84))
+    const cx=Math.max(w/2+7,Math.min(width-w/2-7,(player.left+player.right)/2))
+    for(const y of [player.bottom+gap,player.top-gap,player.bottom+gap+55,player.top-gap-55]){
+      for(const x of [cx,cx-48,cx+48]){
+        const b=area(x,y,w,52)
+        if(!free(b))continue
+        const l=b.left,r=b.right
+        const wave=lively()?Math.sin(dayClock*3):0
+        rect(l,b.top+3,w,52,17,'#43241355')
+        rect(l,b.top,w,52,17,'#144d46','#ffdc87',2)
+        rect(l+4,y-21,44,42,13,'#fff0bb')
+        g.drawImage(picture(site.id),l+4,y-22-wave*1.6,44,44)
+        g.textAlign='left';g.textBaseline='middle'
+        g.font='800 15px system-ui';g.fillStyle='#ffeaab'
+        g.fillText(name,l+55,y-10,w-81)
+        g.font='700 14px system-ui';g.fillStyle='#ffffff'
+        g.fillText(line,l+55,y+10,w-81)
+        const tip=r-12+wave*1.5
+        path('M'+(tip-6)+' '+(y-6)+'l6 6 -6 6',null,'#ffdf8d',3)
+        pins.push({...b,kind:'welcome',i:site.id});occupied.push(b)
+        return site.id
+      }
+    }
+  }
   function overlay(){
     if(!ready||trail12)return
     measure()
@@ -200,9 +260,12 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
       occupied.push(area(cx,cy-38*scale,68*scale,80*scale))
       order.push([i,Math.hypot(a-P.x,b-P.y)])
     })
-    if(goal>=0)labelStop(goal)
+    const invited=welcome()
+    const featured=invited?['honey','school','apple'].indexOf(invited):-1
+    if(goal>=0&&goal!==featured)labelStop(goal)
     if(window.VillageCraft){
       for(const [id,site] of VillageCraft.sites.entries()){
+        if(site.id===invited)continue
         if(!window.VillageWorks&&site.id==='read'&&state.rainbow?.[year]?.built?.includes(0))continue
         const [a,b]=site.at,[u,v]=point(a,b-site.box[1]-40)
         if(u<32||u>width-32||v>height-10||v<-(site.box[1]+70)*scale)continue
@@ -212,7 +275,7 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
       }
     }
     if(close>=0)labelFriend(close,true)
-    for(let i=0;i<3;i++)if(goal!==i)labelStop(i)
+    for(let i=0;i<3;i++)if(goal!==i&&featured!==i)labelStop(i)
     const limit=width<540?2:width<900?4:7
     order.sort((a,b)=>a[1]-b[1])
     let shown=0
