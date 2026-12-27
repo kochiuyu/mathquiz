@@ -61,6 +61,7 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
     back.ariaLabel=T('Back to my village','返回我的村莊')
     $('#home').ariaLabel=T('Home · MathQuiz','主頁 · MathQuiz')
     const where=$('#goal'),progress=$('#score').textContent
+    where.classList.remove('atLandmark','arrivalMotion')
     delete where.dataset.to
     where.replaceChildren()
     const action=destination?(here?T('Play here','在這裏挑戰'):T('Walk to','前往')):T('All jars found','集齊蜂蜜')
@@ -91,6 +92,19 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
       btn.setAttribute('aria-pressed',String(fast))
     }
     window.VillageAtlas?.customHUD()
+    // Anchor the entire arrival target in the route button, away from passing friends.
+    const destinationHere=window.VillageAtlas?.aim()
+    if(destinationHere?.arrived){
+      const site=destinationHere
+      const line=site.festival?T('Lantern Night','花燈之夜'):site.text
+      const art=picture(site.id)
+      art.setAttribute('aria-hidden','true')
+      where.classList.add('atLandmark')
+      where.classList.toggle('arrivalMotion',lively())
+      where.prepend(art)
+      where.querySelector('small').textContent=line
+      where.ariaLabel=[btn.ariaLabel,line].join(' · ')
+    }
     window.VillageGuide?.menu()
   }
   function pick(x,y){
@@ -179,7 +193,7 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
   function arrival(){
     if(!window.VillageAtlas||route.length||P.moving||dlg.open)return null
     const [mode,id]=context()
-    if(mode==='arrived')return VillageAtlas.aim()
+    if(mode==='arrived')return null
     if(mode==='door')return VillageAtlas.destination(id)
     if(mode==='play'||mode==='review')return VillageAtlas.destination(['honey','school','apple'][id])
     return null
@@ -260,7 +274,8 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
       occupied.push(area(cx,cy-38*scale,68*scale,80*scale))
       order.push([i,Math.hypot(a-P.x,b-P.y)])
     })
-    const invited=welcome()
+    const target=window.VillageAtlas?.aim()
+    const invited=target?.arrived?target.id:welcome()
     const featured=invited?['honey','school','apple'].indexOf(invited):-1
     if(goal>=0&&goal!==featured)labelStop(goal)
     if(window.VillageCraft){

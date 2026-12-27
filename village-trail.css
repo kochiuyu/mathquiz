@@ -221,3 +221,22 @@ dialog #world .journey44.simple77 #explore44 small{display:block}
  #world .walkGuide .guideActions{grid-column:2;grid-row:2}
  #world .walkGuide details{grid-column:1/-1}
 }
+
+/* Keep the illustrated route button still while friends walk past. */
+.trailUI #target #goal.atLandmark{
+  background:#144d46;color:#ffeaab;border-color:#ffdc87;padding:6px 10px 6px 55px;
+  min-height:52px;justify-content:center;white-space:normal;
+}
+.trailUI #goal.atLandmark canvas{
+  position:absolute;left:5px;top:50%;margin-top:-21px;width:42px;height:42px;
+  background:#fff0bb;border-radius:13px;pointer-events:none
+}
+.trailUI #goal.atLandmark strong{order:-1}
+.trailUI #goal.atLandmark small{color:white;font-size:14px}
+@media(max-width:400px){
+  .trailUI #goal.atLandmark small{font-size:12px}
+}
+@media(prefers-reduced-motion:no-preference){
+  .trailUI #goal.arrivalMotion canvas{animation:landmarkHello 2.2s ease-in-out infinite}
+}
+@keyframes landmarkHello{50%{transform:translateY(-2px)}}
