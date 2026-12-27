@@ -44,7 +44,14 @@ window.VillageGuide=window.VillageAtlas&&(()=>{
       at(x,y,s,()=>tree(t))
     const road='M-15 124Q17 84 70 94T152 92Q180 80 211 83L283 90'
     for(const [width,c] of [[34,'#8daf46'],[31,'#d49d5d'],[28,'#ffdd91'],[22,'#fceab1']])path(road,null,c,width)
-    if(i===2){
+    if(i<0){
+      // Three jars on the picnic blanket, one for each completed stop.
+      at(245,65,.54,()=>tree(0));at(319,66,.52,()=>tree(1))
+      oval(284,92,44,11,'#36593860')
+      for(let col=0;col<8;col++)for(let row=0;row<3;row++)
+        rect(250+col*9,75+row*8,9,8,0,(col+row)%2?'#d55848':'#fff4cd')
+      for(let x of [264,286,308])at(x,70,.67,VillageTrail.icons.honey)
+    }else if(i===2){
       at(246,72,.61,()=>tree(0));at(315,73,.6,()=>tree(1))
       at(282,82,.5,window.VillageCraft?.appleStand||stall)
     }else at(281,81,.335,()=>front56(i===0?3:1))
@@ -58,22 +65,24 @@ window.VillageGuide=window.VillageAtlas&&(()=>{
     oval(x,y,29,7,'#39503161')
     at(x,y,.76,()=>bear(j===1||j===0?0:2,j*22,0<j&&j<1?1:0,1+j*.9,j===1,buddy))
     const tilt=0<j&&j<1?Math.sin(j*12)*2:0
-    at(282,88+tilt,1,()=>{
+    at(282,i<0?29+tilt:88+tilt,1,()=>{
       oval(0,1,22,21,'#62391650')
       oval(0,0,22,21,j===1?'#166958':'#fffaf0','#89542f',2)
       if(j===1)path('M-10 0L-2 9L11 -8',null,'#fff9db',5)
-      else at(0,0,.9,window.VillageTrail.icons.honey)
+      else if(i<0){
+        g.fillStyle='#583723';g.font='900 16px system-ui';g.textAlign='center';g.fillText('3/3',0,6)
+      }else at(0,0,.9,window.VillageTrail.icons.honey)
     })
   }
   function open(){
-    const id=goal>=0?goal:0,name=places[id].name[+zh]
+    const id=goal,ready=id<0,name=ready?T('the picnic','野餐地點'):places[id].name[+zh]
     const key=['honey','school','apple'][id]
     head11(T('How to play','玩法'))
     const sheet=el('section');sheet.className='walkGuide'
     const demo=button('',animate,sheet);demo.id='tryWalk'
     const preview=art(demo,336,120,()=>VillageTrail.preserveSeed(()=>scene(id,0)))
     const label=el('span',demo,T('Tap to try a walk','按這裏試試散步')+' ›')
-    const status=el('p',sheet,T('Follow the dots. At the door, tap Play.','沿着圓點走。到達門口後，按「挑戰」。'))
+    const status=el('p',sheet,ready?T('All three jars are yours! Tap Picnic time to join your friends.','三瓶蜂蜜都集齊了！按「去野餐」找朋友吧。'):T('Follow the dots. At the door, tap Play.','沿着圓點走。到達門口後，按「挑戰」。'))
     status.id='guideCue';status.setAttribute('aria-live','polite')
     demo.setAttribute('aria-describedby','guideCue')
     let running=false
@@ -95,7 +104,7 @@ window.VillageGuide=window.VillageAtlas&&(()=>{
         if(j<1){requestAnimationFrame(step);return}
         running=false
         label.textContent=T('Watch again','再看一次')+' ↻'
-        status.textContent=T('You reached ','到達')+name+T('! Solve a puzzle to earn a jar.','！解開謎題，收集一瓶蜂蜜。')
+        status.textContent=ready?T('Three jars, three stops! Tap Picnic time to join your friends.','三站都完成了！按「去野餐」找朋友吧。'):T('You reached ','到達')+name+T('! Solve a puzzle to earn a jar.','！解開謎題，收集一瓶蜂蜜。')
       }
       step(t)
     }
@@ -114,7 +123,8 @@ window.VillageGuide=window.VillageAtlas&&(()=>{
       oval(6,-4,11,11,grad(-14,18,'#fffbc5','#f4ac31'),'#70452c',1.8)
       line(1,-4,11,-4,'#724723',2);line(6,-9,6,1,'#724723',2)
     })
-    row(T('Find three jars','集齊三瓶蜂蜜'),T('One puzzle at each stop opens the picnic. Play now skips the walk.','每站解開一道謎題，就可去野餐。「立即挑戰」可跳過步行。'),()=>at(0,1,1.18,VillageTrail.icons.honey))
+    if(ready)row(T('Picnic ready','可以野餐了'),places.map(p=>p.name[+zh]+' ✓').join(' · '),()=>at(0,1,1.18,VillageTrail.icons.honey))
+    else row(T('Find three jars','集齊三瓶蜂蜜'),T('One puzzle at each stop opens the picnic. Play now skips the walk.','每站解開一道謎題，就可去野餐。「立即挑戰」可跳過步行。'),()=>at(0,1,1.18,VillageTrail.icons.honey))
     const actions=el('div',sheet);actions.className='guideActions'
     const start=button(goal<0?T('Picnic time','去野餐'):T('Walk to ','步行到')+name,()=>{
       if(goal<0)return openCard(-2)
