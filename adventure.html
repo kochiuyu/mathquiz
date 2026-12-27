@@ -891,14 +891,14 @@ dialog #world .welcome138 b{display:block;color:#11634c;font-size:14px}
 #world .nav66 #walkVillage small{line-height:1.1;white-space:normal}
 #rain11,#missions{min-height:44px;max-width:45vw}
 </style><link rel="stylesheet" href="scratch-paper.css?v=lab18">
-<link rel="stylesheet" href="village-trail.css?v=trail181">
-<link rel="stylesheet" href="village-coach.css?v=trail181">
-<link rel="stylesheet" href="village-night.css?v=trail181">
-<link rel="stylesheet" href="village-bench.css?v=trail181">
-<link rel="stylesheet" href="village-example.css?v=trail181">
-<link rel="stylesheet" href="village-lamps.css?v=trail181">
-<link rel="stylesheet" href="village-study.css?v=trail181">
-<link rel="stylesheet" href="village-party.css?v=trail181"><link rel="stylesheet" href="village-atlas.css?v=trail181"><link rel="stylesheet" href="village-rooms.css?v=trail181">
+<link rel="stylesheet" href="village-trail.css?v=trail184">
+<link rel="stylesheet" href="village-coach.css?v=trail184">
+<link rel="stylesheet" href="village-night.css?v=trail184">
+<link rel="stylesheet" href="village-bench.css?v=trail184">
+<link rel="stylesheet" href="village-example.css?v=trail184">
+<link rel="stylesheet" href="village-lamps.css?v=trail184">
+<link rel="stylesheet" href="village-study.css?v=trail184">
+<link rel="stylesheet" href="village-party.css?v=trail184"><link rel="stylesheet" href="village-atlas.css?v=trail184"><link rel="stylesheet" href="village-rooms.css?v=trail184">
 <canvas id="villageMap" aria-label="Honey Trail"></canvas>
 <header><div id=brand class=chip><span>🐻</span><b></b><select id=year aria-label="Year"></select></div><div id=score class=chip></div><a id=home></a><button id=lang></button><button id=help aria-label="Help">?</button></header>
 <div id=target><button id=goal></button><button id=quick></button></div><div id=hint><span></span></div>
@@ -906,23 +906,23 @@ dialog #world .welcome138 b{display:block;color:#11634c;font-size:14px}
 <nav id=route12 hidden><strong id=location12></strong><button id=out12></button><button id=skip12></button><button id=list12></button></nav><section id=trip hidden><nav><button id=returnMap></button><strong id=tripTitle></strong></nav><iframe id=lessonHost title="MathQuiz"></iframe></section>
 <footer><div id=joy><div id=knob></div></div><button id=action></button></footer>
 <dialog aria-labelledby="villageTitle"><button id=close aria-label="Close">×</button><h2 id="villageTitle"></h2><section hidden id=world></section><div id=pic></div><canvas id=poses width=640 height=310 style="width:100%;height:auto;background:#e1efd5;border-radius:18px" hidden></canvas><p id=question></p><div id=choices></div><p id=msg aria-live=polite></p><button id=done></button><a id=lesson hidden></a></dialog>
-<script src="village-trail.js?v=trail181"></script>
-<script src="village-map.js?v=trail181"></script>
-<script src="village-craft.js?v=trail181"></script>
-<script src="village-atlas.js?v=trail181"></script>
-<script src="village-rooms.js?v=trail181"></script>
-<script src="village-works.js?v=trail181"></script>
-<script src="village-walk.js?v=trail181"></script>
-<script src="village-guide.js?v=trail181"></script>
-<script src="village-coach.js?v=trail181"></script>
-<script src="village-maths.js?v=trail181"></script>
-<script src="village-jobs.js?v=trail181"></script>
-<script src="village-night.js?v=trail181"></script>
-<script src="village-bench.js?v=trail181"></script>
-<script src="village-example.js?v=trail181"></script>
-<script src="village-lamps.js?v=trail181"></script>
-<script src="village-study.js?v=trail181"></script>
-<script src="village-party.js?v=trail181"></script>
+<script src="village-trail.js?v=trail184"></script>
+<script src="village-map.js?v=trail184"></script>
+<script src="village-craft.js?v=trail184"></script>
+<script src="village-atlas.js?v=trail184"></script>
+<script src="village-rooms.js?v=trail184"></script>
+<script src="village-works.js?v=trail184"></script>
+<script src="village-walk.js?v=trail184"></script>
+<script src="village-guide.js?v=trail184"></script>
+<script src="village-coach.js?v=trail184"></script>
+<script src="village-maths.js?v=trail184"></script>
+<script src="village-jobs.js?v=trail184"></script>
+<script src="village-night.js?v=trail184"></script>
+<script src="village-bench.js?v=trail184"></script>
+<script src="village-example.js?v=trail184"></script>
+<script src="village-lamps.js?v=trail184"></script>
+<script src="village-study.js?v=trail184"></script>
+<script src="village-party.js?v=trail184"></script>
 <script src="shared-progress.js?v=bear512-r1"></script><script src="learner-catalog.js?v=p6-statistics-r1"></script><script src="learner-graphics.js?v=classroom1"></script><script src="buddy-rewards-data.js?v=bear512-r1"></script><script src="buddy-rewards-store.js?v=bear512-r1"></script><script>
 const $=id=>document.querySelector(id),cv=$('canvas'),view=cv.getContext('2d'),map=document.createElement('canvas'),W=2240,H=1200,pi=Math.PI,TAU=pi*2,clamp=(v,a,b)=>Math.max(a,Math.min(v,b)),hyp=Math.hypot;
 const light19=(navigator.deviceMemory||8)<=4||(navigator.hardwareConcurrency||8)<=4,density19=light19?1:2
@@ -8985,7 +8985,7 @@ function offlineReady19(reg,repair=false){
     }
     const limit=setTimeout(()=>settle(false),repair?30000:4500)
     channel.port1.onmessage=e=>settle(e.data?.ready)
-    try{worker.postMessage({action:repair?'repair':'check',version:'mq-world-181a'},[channel.port2])}catch{settle(false)}
+    try{worker.postMessage({action:repair?'repair':'check',version:'mq-world-184a'},[channel.port2])}catch{settle(false)}
   })
 }
 function hub19(){
@@ -9270,7 +9270,7 @@ function controls19(){
  }catch{msg.textContent=T('Connect to the internet and try again in a supported browser.','請連接網絡並使用支援的瀏覽器再試。');offline.disabled=false}
  })
  if('caches' in window&&'serviceWorker' in navigator){
-  Promise.all([caches.has('mq-world-181a'),navigator.serviceWorker.getRegistration()]).then(([ok,reg])=>{
+  Promise.all([caches.has('mq-world-184a'),navigator.serviceWorker.getRegistration()]).then(([ok,reg])=>{
     if(ok)return Promise.resolve(offlineReady19(reg)).then(full=>{
        if(!started&&full&&offline.isConnected)offline.textContent=ready
     })

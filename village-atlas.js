@@ -172,6 +172,19 @@ window.VillageAtlas=window.VillageCraft&&window.VillageMap&&(()=>{
     const obj=(k,fn)=>at(0,0,k,fn)
     if(id==='honey'||id==='school'||id==='library'||id==='bakery'){
       obj(.347,()=>front56(['bakery','school','library','honey'].indexOf(id)))
+        const garden=state.gardens180?.[year]
+        if(garden?.step===3&&garden.water?.done===2&&(id==='library'||id==='school')){
+          const x=id==='school'?26:-26
+          oval(x,1,20,5,'#21554755')
+          rect(x-17,-10,34,12,3,'#c97345','#743e2e',1.5)
+          rect(x-19,-13,38,6,2,'#ffbb74','#743e2e',1.5)
+          for(const dx of [-11,0,11]){
+            const y=dx?-18:-23
+            line(x+dx,-13,x+dx,y,'#266142',2)
+            for(let j=0;j<5;j++)oval(x+dx+4*Math.cos(j*1.257),y+4*Math.sin(j*1.257),3.5,3.5,garden.flower?'#fe70a5':'#ffce35','#893d31',.6)
+            oval(x+dx,y,2.6,2.6,'#fff9ce')
+          }
+        }
     }else if(id==='apple'){
       forestEdge(-27,-13,.93)
       obj(.42,V.appleStand)

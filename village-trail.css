@@ -275,3 +275,21 @@ dialog #world .journey44.simple77 #explore44 small{display:block}
 #world #flowerBeds>div{display:grid;gap:3px;max-width:240px;margin:4px auto}
 #world #flowerBeds>div>div{display:grid;grid-template-columns:repeat(10,1fr);background:#e6efd8;border-radius:6px;line-height:1.2;font-size:18px}
 #world #flowerBeds span:nth-child(5){border-right:1px dashed #87976a}
+
+#world #owlBookmark{display:flex;align-items:center;gap:12px;background:#fff3cc;padding:0 12px 6px;text-align:left;color:#4c361d}
+#world #owlBookmark.rose{background:#ffe6ee}
+#world #owlBookmark>span{align-self:flex-start;background:#145d59;padding:6px 5px 14px;font-size:24px;clip-path:polygon(0 0,100% 0,100% 100%,50% 80%,0 100%)}
+#world #owlBookmark small{display:block;font-size:14px}
+#world #owlBookmark b{margin-left:auto;font-size:22px}
+#world .readingGarden .owlPrize{display:grid;grid-template-columns:auto 1fr;gap:3px 8px;align-items:center;background:#fff1c3;border:2px solid #b48135;border-radius:14px;padding:8px;text-align:left}
+#world .owlPrize span{grid-row:span 2;font-size:26px}
+#world #waterLink,#world #waterNext{background:#125f83;color:white}
+#world .waterRoute>div>section{flex:1;min-width:0;border-radius:14px;background:#fff1cd;padding:4px}
+#world .waterRoute>div>section.watered{background:#c4efeb}
+#world .waterRoute small{display:block;font-size:15px}
+#world .waterModel div{display:flex;gap:2px}
+#world .waterModel span{background:#c8edff;border:1px solid #217195;border-radius:6px;flex-basis:0;padding:5px 0}
+
+#world #owlStory strong{font: bold 21px Georgia,serif;color:#713620}
+#world #owlStory p{background:#fff4d7;text-align:left;line-height:1.45;padding:10px 14px;border-radius:12px}
+#world #owlWalk{background:#146754;color:white}
