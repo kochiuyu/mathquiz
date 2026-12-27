@@ -131,6 +131,34 @@ window.VillageTrail=(()=>{
     show(false)
   }
   // A single shipment travels from the nursery to two reading gardens.
+  function storybook(record){
+    const school=record.water.first===1
+    const spot=school?'school':'library'
+    head11(T('Owl’s bookmark','貓頭鷹的書籤'))
+    const page=el('section',panel);page.className='readingGarden'
+    page.id='owlStory'
+    preserveSeed(()=>art(page,310,122,()=>{
+      rect(0,0,310,122,16,grad(0,122,'#acdff9','#fff1be'))
+      oval(263,25,16,16,'#ffdb77')
+      oval(154,116,205,44,'#a7da82')
+      at(199,96,1.19,()=>VillageAtlas.drawSpot(spot))
+      at(65,106,.9,()=>bear(0,0,0,1,false,1))
+      path('M34 78Q50 75 65 83Q80 75 96 78L96 98Q79 96 65 104Q47 96 34 98Z','#fffadd','#714427',2)
+      line(65,83,65,103,'#714427',2)
+      for(let j=0;j<3;j++){
+        line(40,83+j*5,59,87+j*5,'#ad8864',1.5)
+        line(71,87+j*5,90,83+j*5,'#ad8864',1.5)
+      }
+      path('M80 80l7 -1v18l-3 -3 -4 4Z',record.flower?'#ca386b':'#eea324')
+    }))
+    el('strong',page,school?T('The smallest bell','最小的鐘'):T('The missing page','不見了的一頁'))
+    el('p',page,school?T('The school bell rang. A tiny bell rang back. Owl bent down to listen. A raindrop had tapped the edge of a flowerpot!','學校的鐘響了。另一個小鐘也響了一聲。貓頭鷹彎腰細聽，原來是一滴雨水敲在花盆邊上！'):T('A breeze stole the last page of Owl’s book. Rabbit found it under a flowerpot. On the back, a snail had drawn a silver road home.','一陣風吹走了貓頭鷹書裏的最後一頁。兔子在花盆下找到了它。紙背上，蝸牛畫了一條銀色的回家路。'))
+    const go=button(school?T('Walk to school','步行到學校'):T('Walk to the library','步行到圖書館'),()=>VillageAtlas.walk(spot),page)
+    go.id='owlWalk'
+    button(T('Reading gardens','閱讀花園'),()=>{garden();primary($('#waterLink'))},page).id='owlGarden'
+    button(T('‹ Places','‹ 地點'),()=>{mapList();primary($('#owlBookmark'))},page).id='owlBack'
+    primary(go)
+  }
   function garden(){
     const title=T('Reading gardens','閱讀花園')
     head11(title)
@@ -296,8 +324,10 @@ window.VillageTrail=(()=>{
           }
           if(water.miss)guideWater()
         }
+        if(step===2)focus=action('readNow',T('Read Owl’s story','讀貓頭鷹的故事')+' ›',()=>storybook(data))
         const back=action('waterBack',T('‹ Reading gardens','‹ 閱讀花園'),()=>{garden();primary($('#waterLink'))})
         primary(focus||back)
+        if(step===2)focus.scrollIntoView({block:"nearest"})
       }
     }else{
       const rows=year<3
@@ -373,7 +403,11 @@ window.VillageTrail=(()=>{
       primary(picks.firstChild)
     }
     const exit=add('gardenBack',T('‹ Places','‹ 地點'),back)
-    if(k===3)primary(exit)
+    if(k===3){
+      const next=$('#waterLink')||exit
+      primary(next)
+      next.scrollIntoView({block:'nearest'})
+    }
   }
   function directory(saved){
     const card=el('section',panel);card.className='trailStops'
@@ -385,35 +419,7 @@ window.VillageTrail=(()=>{
     story.id='gardenLink'
     const record=state.gardens180?.[year]
     if(record?.step===3&&record.water?.done===2){
-      function storybook(){
-        const school=record.water.first===1
-        const spot=school?'school':'library'
-        head11(T('Owl’s bookmark','貓頭鷹的書籤'))
-        const page=el('section',panel);page.className='readingGarden'
-        page.id='owlStory'
-        preserveSeed(()=>art(page,310,122,()=>{
-          rect(0,0,310,122,16,grad(0,122,'#acdff9','#fff1be'))
-          oval(263,25,16,16,'#ffdb77')
-          oval(154,116,205,44,'#a7da82')
-          at(199,96,1.19,()=>VillageAtlas.drawSpot(spot))
-          at(65,106,.9,()=>bear(0,0,0,1,false,1))
-          path('M34 78Q50 75 65 83Q80 75 96 78L96 98Q79 96 65 104Q47 96 34 98Z','#fffadd','#714427',2)
-          line(65,83,65,103,'#714427',2)
-          for(let j=0;j<3;j++){
-            line(40,83+j*5,59,87+j*5,'#ad8864',1.5)
-            line(71,87+j*5,90,83+j*5,'#ad8864',1.5)
-          }
-          path('M80 80l7 -1v18l-3 -3 -4 4Z',record.flower?'#ca386b':'#eea324')
-        }))
-        el('strong',page,school?T('The smallest bell','最小的鐘'):T('The missing page','不見了的一頁'))
-        el('p',page,school?T('The school bell rang. A tiny bell rang back. Owl bent down to listen. A raindrop had tapped the edge of a flowerpot!','學校的鐘響了。另一個小鐘也響了一聲。貓頭鷹彎腰細聽，原來是一滴雨水敲在花盆邊上！'):T('A breeze stole the last page of Owl’s book. Rabbit found it under a flowerpot. On the back, a snail had drawn a silver road home.','一陣風吹走了貓頭鷹書裏的最後一頁。兔子在花盆下找到了它。紙背上，蝸牛畫了一條銀色的回家路。'))
-        const go=button(school?T('Walk to school','步行到學校'):T('Walk to the library','步行到圖書館'),()=>VillageAtlas.walk(spot),page)
-        go.id='owlWalk'
-        button(T('Reading gardens','閱讀花園'),()=>{garden();primary($('#waterLink'))},page).id='owlGarden'
-        button(T('‹ Places','‹ 地點'),()=>{mapList();primary($('#owlBookmark'))},page).id='owlBack'
-        primary(go)
-      }
-      const mark=button('',storybook,card)
+      const mark=button('',()=>storybook(record),card)
       mark.id='owlBookmark'
       mark.className=record.flower?'rose':'gold'
       el('span',mark,record.flower?'🌸':'🌼').ariaHidden='true'
