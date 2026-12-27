@@ -27,8 +27,67 @@ window.VillageCoach=window.VillageTrail&&(()=>{
       ['That extra try worked!','再試一次，成功了！'],['You fixed it. High five!','你改對了，擊掌！']
     ]
   ]
-  function react(outcome){
-    return {outcome,pose:drawFrom('trailPose'+outcome,outcome,poses[outcome]),message:drawFrom('trailSays'+outcome,outcome,praise[outcome].map(pair=>pair[+zh]))}
+  // Each buddy alternates a personal line with quiet, direct encouragement.
+  // Keep this rotation separate from attempts and from the guest at the feast.
+  const voices=[
+    [ // Fox, trail detective
+      ['Let’s sniff out a clue.','一起嗅嗅線索吧。','Which clue fits?','哪條線索合適呢？','Let’s follow one clue.','先跟着一條線索吧。','Let’s retrace our steps.','一起沿路找找吧。'],
+      ['Case solved!','破案了！','Sharp eyes, detective!','小偵探真眼利！','You found the trail!','你找到路了！','The clues fit!','線索都吻合了！'],
+      ['Back on track!','再試就找對路了！','You cracked the case!','再試就破案了！','You found a new trail!','你找到新路了！','You caught that clue!','再看就找到線索了！']
+    ],[ // Owl, careful reader
+      ['Let’s reread one line.','一起重讀一句吧。','Which word helps?','哪個詞能幫忙呢？','Let’s look closely.','一起細看吧。','What are we finding?','我們要求甚麼呢？'],
+      ['A wise answer!','答案正確，真有智慧！','Hoot! Exactly right!','咕咕！答對了！','A page to remember!','這一頁值得記住！','A neat solution!','解得真漂亮！'],
+      ['A wise second look!','再細看，答對了！','Hoot! You fixed it!','咕咕！你改對了！','A tricky page solved!','這一頁難不倒你！','You solved it at last!','繼續試，成功了！']
+    ],[ // Otter, river explorer
+      ['Let’s float a moment.','先漂一會，慢慢想。','One paddle at a time.','慢慢划，一步一步來。','Let’s dive in again.','再潛下去找找吧。','Which way next?','下一步往哪裏划呢？'],
+      ['Splash! That’s right!','撲通！答對了！','Smooth paddling!','划得真順利！','A perfect dive!','漂亮的跳水！','Right on course!','方向正確！'],
+      ['You swam back and won!','游回來再試就成功了！','Over the waves at last!','終於越過浪花了！','You paddled through!','你堅持划過去了！','A splashy comeback!','再試成功，水花四濺！']
+    ],[ // Platypus, tinkerer
+      ['Let’s test one part.','一起試試其中一部分。','Which piece fits?','哪一塊合適呢？','Let’s check the pieces.','一起檢查每一塊吧。','Try a small change.','試試改一小步。'],
+      ['Click! It fits!','咔嚓！合起來了！','It works perfectly!','運作正常，答對了！','All parts in place!','每一塊都放對了！','Built just right!','砌得剛剛好！'],
+      ['That change worked!','改一改就成功了！','You made it work!','終於試成功了！','Fixed and ready!','修好了，出發吧！','The pieces fit now!','這次拼對了！']
+    ],[ // Panda, bamboo gardener
+      ['Let’s take a bamboo break.','歇一歇，吃口竹子吧。','One leaf at a time.','一片一片葉，慢慢來。','Let’s start small.','先從小處着手吧。','Let’s give it time.','給自己一點時間吧。'],
+      ['Fresh bamboo for us!','一起吃新鮮竹子吧！','A bright new shoot!','新竹筍冒出來了！','That idea bloomed!','好主意開花了！','Look how you grow!','你又進步了！'],
+      ['Your patience paid off!','耐心再試，成功了！','You grew a new idea!','你想出新辦法了！','You helped it bloom!','繼續努力，開花了！','Up like bamboo again!','再試，像竹子般長高了！']
+    ],[ // Tortoise
+      ['Slow steps are fine.','慢慢走也可以。','No race here.','不用比快呀。','Let’s pause and think.','停一停，想一想吧。','Take one tiny step.','先走一小步吧。'],
+      ['Steady and right!','穩穩答對了！','A solid answer!','答案很穩妥！','One good step!','這一步走對了！','Shell high! Correct!','挺起龜殼！答對了！'],
+      ['Step by step, you did it!','一步一步，你做到了！','You stayed the course!','你堅持到底了！','Worth that extra step!','多走一步就成功了！','You got there in the end!','你終於到達終點了！']
+    ],[ // Rabbit
+      ['Try a smaller hop.','試試跳一小步。','Ears up. Let’s check.','豎起耳朵，檢查一下。','Where shall we land?','我們要跳到哪裏呢？','Pause before we hop.','先停一停再跳吧。'],
+      ['Hop! Right there!','跳！正是這裏！','A perfect landing!','落點正確！','Two ears up!','兩隻耳朵都豎起來了！','A happy hop for you!','為你開心跳一跳！'],
+      ['You bounced back!','你再接再厲，成功了！','That next hop worked!','再跳一次就對了！','You landed it this time!','這次跳對了！','Another hop did it!','多跳一步就成功了！']
+    ],[ // Kangaroo
+      ['Let’s plan our jump.','先想好怎樣跳吧。','Check the landing spot.','看看要跳到哪裏吧。','What’s in our pouch?','看看袋裏有甚麼吧。','Bend your knees. Ready?','屈一屈膝，準備好了嗎？'],
+      ['A champion jump!','冠軍級的跳躍！','You nailed the landing!','你準確落地了！','Up and over!','一躍而過！','A big leap forward!','向前躍進一大步！'],
+      ['You cleared the hurdle!','終於跨過難關了！','That leap got you there!','再跳一次就到了！','You sprang back up!','你又跳起來了！','You jumped again and won!','再跳一次，成功了！']
+    ],[ // Koala
+      ['Let’s rest on this branch.','在樹枝上歇一歇吧。','Take a slow breath.','慢慢吸一口氣。','One branch at a time.','逐枝爬，慢慢來。','Let’s look from up here.','一起從樹上看看吧。'],
+      ['Top of the tree!','爬到樹頂了！','A cosy high five!','輕輕擊個掌！','A leafy cheer for you!','樹葉為你歡呼！','What a fine climb!','爬得真好！'],
+      ['You kept climbing!','你一直努力向上爬！','You reached the top!','終於爬到頂了！','Another branch conquered!','再試就爬上去了！','Your next reach worked!','再伸手就抓到了！']
+    ],[ // Bear
+      ['I’m here beside you.','我在你身邊。','Let’s try paw in paw.','手牽手，一起試吧。','A bear breath first.','先跟小熊深呼吸吧。','We’ll work as a team.','我們合力想辦法吧。'],
+      ['Paws up for you!','舉起熊掌為你喝彩！','Sweet as honey!','像蜂蜜一樣甜！','A big bear cheer!','小熊為你歡呼！','A high paw for you!','舉起熊掌擊掌吧！'],
+      ['You didn’t give up!','你沒有放棄，答對了！','A bear hug for trying again!','你肯再試，給你一個熊抱！','That was a brave retry!','勇敢再試，成功了！','Sweet success at last!','終於嘗到成功的甜味！']
+    ]
+  ]
+  const turns=new Map(),recent=new Map()
+  function react(outcome,speaker){
+    const pose=drawFrom('trailPose'+outcome,outcome,poses[outcome])
+    const common=praise[outcome].map(pair=>pair[+zh])
+    if(!voices[speaker])return {outcome,pose,message:drawFrom('trailSays'+outcome,outcome,common)}
+    const group=outcome+'_'+zh,key=speaker+'_'+group
+    const personal=!turns.get(key)
+    turns.set(key,personal)
+    const history=recent.get(group)||[]
+    // A personal line occurs at most every other turn for this speaker.
+    // Four personal and eight common choices always leave a fresh line.
+    const pool=personal?voices[speaker][outcome].filter((_,i)=>i%2===+zh):common
+    const choices=pool.filter(line=>!history.includes(line))
+    const message=choices[Math.floor(Math.random()*choices.length)]
+    recent.set(group,[...history.slice(-6),message])
+    return {outcome,pose,message}
   }
   function text(s,x,y,size=17,c=ink,max=320,weight=800){
     g.fillStyle=c;g.textAlign='center';g.textBaseline='middle';g.font=weight+' '+size+'px system-ui,sans-serif'
@@ -211,7 +270,7 @@ window.VillageCoach=window.VillageTrail&&(()=>{
       dlg.classList.remove('puzzleHint')
       dlg.classList.add('puzzleTry')
       const detail=model.correct(n,phase)||hints[phase-1]
-      const words=showBuddy(msg,react(0),detail)
+      const words=showBuddy(msg,react(0,buddy),detail)
       window.VillageExample?.link(spec,words)
       for(const b of answers.children){
         const picked=Number(b.dataset.value)===n
@@ -236,7 +295,7 @@ window.VillageCoach=window.VillageTrail&&(()=>{
       dlg.classList.remove('puzzleTry','puzzleHint')
       dlg.classList.add('puzzleDone')
       draw()
-      showBuddy(msg,already?null:react(retry?2:1),summary)
+      showBuddy(msg,already?null:react(retry?2:1,buddy),summary)
       correctText();extra.hidden=false
       done.hidden=false
       after(done,extra,already)
