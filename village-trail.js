@@ -151,16 +151,26 @@ window.VillageTrail=(()=>{
           if(j<2)path('M'+(x+40)+' 43h18l-5 -5m5 5l-5 5',null,'#226855',3)
           if(j===k)oval(x,94,14,4,'#127365')
           if(data.flower!=null&&((j===0&&k<2)||(j>0&&k>j))){
-            for(const dx of [-30,-10,10,30]){
-              const xx=x+dx
-              rect(xx-6,85,12,10,3,'#c56438','#813f26',1)
-              line(xx,86,xx,76,'#33714c',2)
-              for(let n=0;n<6;n++)oval(xx+4*Math.cos(n*Math.PI/3),76+4*Math.sin(n*Math.PI/3),3,3,data.flower?'#df528c':'#ffbf1a')
-              oval(xx,76,3,3,'#723e21')
-            }
+            const xx=x-26
+            rect(x-39,69,78,30,11,'#fffbe6','#377761',2)
+            rect(xx-6,85,12,10,3,'#c56438','#813f26',1)
+            line(xx,86,xx,78,'#33714c',2)
+            for(let n=0;n<6;n++)oval(xx+4*Math.cos(n*Math.PI/3),78+4*Math.sin(n*Math.PI/3),3,3,data.flower?'#df528c':'#ffbf1a')
+            oval(xx,78,3,3,'#723e21')
+            g.save()
+            g.font='bold 19px system-ui';g.textAlign='center';g.textBaseline='middle';g.fillStyle='#124e42'
+            g.fillText('× '+[k?total:'?',taken,left][j],x+8,84)
+            g.restore()
           }
         }
       })
+      c.removeAttribute('aria-hidden');c.setAttribute('role','img')
+      c.setAttribute('aria-label',[
+        T('Nursery → Library → School','花圃 → 圖書館 → 學校'),
+        T('Nursery','花圃')+' × '+total,
+        T('Library','圖書館')+' × '+taken,
+        T('Library','圖書館')+' × '+taken+' · '+T('School','學校')+' × '+left
+      ][k])
       box.prepend(c)
     }
     preserveSeed(picture)
@@ -175,10 +185,32 @@ window.VillageTrail=(()=>{
       el('strong',box,T('Both gardens are blooming!','兩個花園都開花了！'))
       el('p',box,T('Owl opens a book among '+taken+' pots at the library. The school has '+left+' pots.','貓頭鷹在圖書館的 '+taken+' 盆花旁打開書本。學校有 '+left+' 盆花。'))
       el('b',box,taken+' + '+left+' = '+total)
+      const show=add('countPots','',()=>display(beds.hidden))
+      const beds=el('section',box)
+      beds.id='flowerBeds'
+      show.setAttribute('aria-controls',beds.id)
+      function display(open){
+        beds.hidden=!open
+        show.setAttribute('aria-expanded',String(open))
+        show.textContent=open?T('Hide flower beds','收起花圃圖'):T('Count the flowers','數數花朵')
+        if(!open||beds.childElementCount)return
+        for(const [name,count] of [[T('Library','圖書館'),taken],[T('School','學校'),left]]){
+          el('strong',beds,name+' · '+count)
+          const bed=el('div',beds)
+          bed.setAttribute('aria-hidden','true')
+          bed.style.color=data.flower?'#c83372':'#ad5a06'
+          let row
+          for(let i=0;i<count;i++){
+            if(i%10===0)row=el('div',bed)
+            el('span',row,'✿')
+          }
+        }
+      }
+      display(false)
     }else{
       const rows=year<3
-      const ans=[total,left,year===1?left+2:left/boxes][k]
-      const eq=[a+(rows?' + ':' × ')+b,total+' − '+taken,year===1?left+' + 2':left+' ÷ '+boxes][k]
+      const ans=[total,left,year===1?left+taken:left/boxes][k]
+      const eq=[a+(rows?' + ':' × ')+b,total+' − '+taken,year===1?left+' + '+taken:left+' ÷ '+boxes][k]
       const part=share||String(taken)
       const questions=[
         rows?T('Rabbit packs '+a+' pots and finds '+b+' more. How many pots in all?','兔子裝好 '+a+' 盆花，又找到 '+b+' 盆。共有多少盆？'):T('Rabbit fills '+a+' trays with '+b+' pots each. How many pots in all?','兔子裝滿 '+a+' 盤花，每盤 '+b+' 盆。共有多少盆？'),
@@ -208,12 +240,13 @@ window.VillageTrail=(()=>{
         const response=VillageCoach.react(ok?(data.miss?2:1):0,buddy)
         note.textContent=response.message
         if(!ok){
-          data.miss++;save()
+          data.miss++;data.guess=n;save()
           if(!hint.hidden)guide()
           el('span',note,' '+n+' '+(n<ans?T('is too small.','太小了。'):T('is too big.','太大了。')))
+          checkGuess()
           return
         }
-        data.step++;data.miss=0;save()
+        data.step++;data.miss=0;delete data.guess;save()
         picks.remove();hint.remove();box.querySelector('.potGroups')?.remove()
         el('b',note,eq+' = '+ans)
         primary(add('gardenNext',[T('Deliver to library','送到圖書館'),T('Go to school','前往學校'),T('See both gardens','看看兩個花園')][k]+' ›',garden))
@@ -226,7 +259,25 @@ window.VillageTrail=(()=>{
       const options=alternatives[k][year-1]
       options.splice((year+2*k)%3,0,ans)
       for(const n of options)add('pots'+n,String(n),()=>choose(n),picks)
-      if(data.miss)guide()
+      function checkGuess(){
+        const n=data.guess
+        if(data.miss<2||!options.includes(n)||n===ans)return
+        const compare=(v,target)=>v+(v<target?' < ':' > ')+target
+        let why
+        if(k===1){
+          why=T('Add the library pots back.','把圖書館的花盆加回去。')+' '+n+' + '+taken+' = '+compare(n+taken,total)
+        }else if(k===2&&year>1){
+          why=T('Check all the windows.','算算所有窗台的總數。')+' '+boxes+' × '+n+' = '+compare(boxes*n,left)
+        }else if(k===0&&!rows){
+          const part=Math.floor(a/2)
+          why=T('Split the trays into two sets.','把托盤分成兩組。')+' '+part+' × '+b+' = '+part*b+' · '+(a-part)+' × '+b+' = '+(a-part)*b+' · '+part*b+' + '+(a-part)*b+' = ?'
+        }else{
+          const first=k?left:a,second=k?taken:b
+          why=T('Start at ','從 ')+first+T(' and count on.',' 開始順數。')+' '+Array.from({length:second},(_,i)=>first+i+1).join(' › ')
+        }
+        el('small',note,why).className='gardenCheck'
+      }
+      if(data.miss){guide();checkGuess()}
       primary(picks.firstChild)
     }
     const exit=add('gardenBack',T('‹ Places','‹ 地點'),back)
