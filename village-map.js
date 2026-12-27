@@ -303,6 +303,26 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
     }
     g.restore()
   }
-  return {sync,act,context,overlay,tap,pick,invalidate,
+  // Use the existing visit counter, never the animation clock. A greeting
+  // stays readable until the pupil actually talks to this resident.
+  const greetings=[
+    ['Track the jars?','追蹤蜜罐嗎？','One jar spotted!','找到一罐了！','One last clue!','最後一條線索！','Picnic case solved!','野餐謎題解開了！','Count my oranges?','幫我數橙嗎？','See a pattern?','看出規律嗎？'],
+    ['A jar riddle?','猜猜蜜罐謎語？','One down, two left!','有一罐，還差兩罐！','Two plus one?','二加一呢？','Three jars! Hoot!','三罐了！咕咕！','Read with me?','一起看書嗎？','Check the clock!','看看時鐘吧！'],
+    ['Dive for clues?','潛水找線索嗎？','A splash for jar 1!','第一罐！水花四濺！','Two jars afloat!','兩罐一起漂！','Riverside picnic?','去河邊野餐嗎？','Count the fish?','一起數魚嗎？','Spot a ripple?','看見水波嗎？'],
+    ['Build a jar rack?','造個蜜罐架嗎？','One slot filled!','放好一罐了！','One slot left!','還有一個空位！','Full rack! Click!','咔嚓！放滿了！','Test my boat?','試試我的船嗎？','How does it work?','它怎樣運作呢？'],
+    ['Honey buns today?','今天做蜜糖包嗎？','One jar for buns!','一罐做蜜糖包！','Two jars of honey!','有兩罐蜜糖了！','Buns for our picnic?','帶麵包去野餐嗎？','Count my trays?','幫我數焗盤嗎？','Smell fresh bread?','聞到麵包香嗎？'],
+    ['One small step?','先走一小步？','A steady start!','穩穩拿到第一罐！','One to go. No rush.','還差一罐，慢慢來。','Picnic at last!','終於可以野餐了！','Cross my bridge?','一起過橋嗎？','Count each plank?','數數有幾塊木板？'],
+    ['Hop to a jar?','跳去找蜜罐嗎？','Hop! First jar!','跳！第一罐！','One more hop!','再跳一步！','Hop to the picnic!','跳去野餐吧！','Race to the trees?','跑到樹下嗎？','Count my hops?','幫我數跳了幾下？'],
+    ['Ready, set, jump!','預備，跳！','First jar in!','第一罐到手！','Last hurdle ahead!','還差最後一關！','Three! Finish line!','三罐！到終點了！','Up the hill?','一起上山嗎？','Try a long jump?','試試跳遠嗎？'],
+    ['Sketch a jar?','畫個蜜罐嗎？','One golden jar!','一罐金黃的蜜糖！','A pair of jars!','一對蜜罐！','Paint our picnic?','畫下我們的野餐嗎？','Pick a colour?','選個顏色嗎？','Draw a butterfly?','畫隻蝴蝶嗎？'],
+    ['Map out our trail?','一起畫路線嗎？','Our first jar!','我們的第一罐！','Two in our pack!','背包裏有兩罐了！','Picnic for us all!','大家一起野餐吧！','Share a snack?','一起吃茶點嗎？','Which way next?','接着走哪邊？']
+  ]
+  function greeting(i){
+    const visit=(state.met9?.[i]||0)%4
+    if(visit===3)return pals15[i][2+Number(zh)]
+    const slot=visit===0?Math.min(3,won.size):visit+3
+    return greetings[i][2*slot+Number(zh)]
+  }
+  return {greeting,sync,act,context,overlay,tap,pick,invalidate,
     layout:()=>({blocked:blocked.map(b=>({left:b.left,top:b.top,right:b.right,bottom:b.bottom})),pins:pins.map(p=>({...p})),occupied:occupied.map(p=>({...p})),lastLayout})}
 })()
