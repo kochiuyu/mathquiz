@@ -102,12 +102,145 @@ window.VillageTrail=(()=>{
     ]
     return T(en,cn)[year-1][i]
   }
+  function friends(card){
+    if(!closet?.available||!jobs[year-1]?.length)return
+    const toggle=button('',()=>show(list.hidden),card)
+    toggle.id='meetFriends'
+    const list=el('div',card)
+    list.id='friendChoices'
+    list.hidden=true
+    toggle.setAttribute('aria-controls',list.id)
+    function show(open){
+      toggle.setAttribute('aria-expanded',String(open))
+      toggle.textContent='🐾 '+T('Meet friends','找朋友')+' · 10 '+(open?'▴':'▾')
+      list.hidden=!open
+      if(!open)return
+      if(!list.childElementCount)residents.slice(0,10).forEach((r,i)=>{
+        const b=button('',()=>{jumpTo(i);meet(i)},list)
+        b.dataset.friend=i
+        const line=greet9(i)
+        b.ariaLabel=[T('Meet ','找')+nameOf(i),placeName(i),line].join(' · ')
+        preserveSeed(()=>art(b,76,84,()=>at(38,78,.68,()=>bear(0,0,0,1,false,i))))
+        const words=el('span',b)
+        el('strong',words,nameOf(i))
+        el('small',words,placeName(i))
+        el('span',b,line).className='friendHello'
+      })
+      toggle.scrollIntoView({block:'start'})
+    }
+    show(false)
+  }
+  // A single shipment travels from the nursery to two reading gardens.
+  function garden(){
+    const title=T('Reading gardens','閱讀花園')
+    head11(title)
+    const book=state.gardens180??={}
+    const data=book[year]??={step:0,miss:0}
+    const [a,b,taken,boxes,share]=[[3,3,2,2],[14,10,9,3],[4,6,6,3],[6,8,12,6,'¼'],[9,8,27,5,'⅜'],[12,10,42,6,'35%']][year-1]
+    const total=year<3?a+b:a*b,left=total-taken
+    const k=data.step
+    const box=el('section',panel);box.className='readingGarden'
+    const picture=()=>{
+      box.querySelector('canvas')?.remove()
+      const c=art(box,310,106,()=>{
+        rect(0,0,310,106,15,grad(0,106,'#bce9fa','#fff4c9'))
+        oval(155,112,224,52,'#9fd580')
+        for(const [j,id] of ['farm','library','school'].entries()){
+          const x=52+j*103
+          at(x,75,.75,()=>VillageAtlas.drawSpot(id))
+          if(j<2)path('M'+(x+40)+' 43h18l-5 -5m5 5l-5 5',null,'#226855',3)
+          if(j===k)oval(x,94,14,4,'#127365')
+          if(data.flower!=null&&((j===0&&k<2)||(j>0&&k>j))){
+            for(const dx of [-30,-10,10,30]){
+              const xx=x+dx
+              rect(xx-6,85,12,10,3,'#c56438','#813f26',1)
+              line(xx,86,xx,76,'#33714c',2)
+              for(let n=0;n<6;n++)oval(xx+4*Math.cos(n*Math.PI/3),76+4*Math.sin(n*Math.PI/3),3,3,data.flower?'#df528c':'#ffbf1a')
+              oval(xx,76,3,3,'#723e21')
+            }
+          }
+        }
+      })
+      box.prepend(c)
+    }
+    preserveSeed(picture)
+    const back=()=>{mapList();primary($('#gardenLink'))}
+    const add=(id,label,act,parent=box)=>{const b=button(label,act,parent);b.id=id;return b}
+    if(data.flower==null){
+      el('p',box,T('Owl wants a place to read outdoors. Pick flowers for the library and school.','貓頭鷹想在戶外看書。為圖書館和學校挑選花朵吧！'))
+      const row=el('div',box)
+      for(let j=0;j<2;j++)add('flower'+j,j?T('🌸 Pink','🌸 粉紅色'):T('🌼 Gold','🌼 金黃色'),()=>{data.flower=j;save();garden()},row)
+      primary($('#flower0'))
+    }else if(k===3){
+      el('strong',box,T('Both gardens are blooming!','兩個花園都開花了！'))
+      el('p',box,T('Owl opens a book among '+taken+' pots at the library. The school has '+left+' pots.','貓頭鷹在圖書館的 '+taken+' 盆花旁打開書本。學校有 '+left+' 盆花。'))
+      el('b',box,taken+' + '+left+' = '+total)
+    }else{
+      const rows=year<3
+      const ans=[total,left,year===1?left+2:left/boxes][k]
+      const eq=[a+(rows?' + ':' × ')+b,total+' − '+taken,year===1?left+' + 2':left+' ÷ '+boxes][k]
+      const part=share||String(taken)
+      const questions=[
+        rows?T('Rabbit packs '+a+' pots and finds '+b+' more. How many pots in all?','兔子裝好 '+a+' 盆花，又找到 '+b+' 盆。共有多少盆？'):T('Rabbit fills '+a+' trays with '+b+' pots each. How many pots in all?','兔子裝滿 '+a+' 盤花，每盤 '+b+' 盆。共有多少盆？'),
+        T('The library takes '+(share?part+' of the '+total+' pots':taken+' of the '+total+' pots')+'. How many are left for school?','共有 '+total+' 盆花，圖書館取了'+(share?'全部的 '+part:' '+taken+' 盆')+'。還有多少盆給學校？'),
+        year===1?T('School gets '+left+' pots. With the '+taken+' at the library, how many did we deliver?','學校收到 '+left+' 盆，加上圖書館的 '+taken+' 盆，共送了多少盆？'):T('Share '+left+' pots equally among '+boxes+' school windows. How many pots per window?','把 '+left+' 盆花平均分放在學校的 '+boxes+' 個窗台，每個窗台有多少盆？')
+      ]
+      el('strong',box,(k+1)+'/3 · '+[T('Nursery','花圃'),T('Library','圖書館'),T('School','學校')][k])
+      el('p',box,questions[k])
+      const picks=el('div',box)
+      const hint=add('gardenHint',T('Show a hint','顯示提示'),guide)
+      const note=el('aside',box);note.setAttribute('aria-live','polite')
+      function guide(){
+        if(document.activeElement===hint)primary(picks.firstChild)
+        hint.hidden=true
+        const groups=k===0?(rows?2:a):k===1?2:year===1?2:boxes
+        const bar=el('div',box);bar.className='potGroups'
+        box.insertBefore(bar,note)
+        for(let j=0;j<groups;j++){
+          const piece=el('span',bar,k===0?(rows?[a,b][j]:b):k===1?(j?'?':taken):year===1?[left,taken][j]:'?')
+          if(k===1)piece.style.flexGrow=j?left:taken
+        }
+        el('small',bar,k===1&&share?total+' × '+share+' = '+taken+'   ·   '+eq+' = ?':eq+' = ?')
+      }
+      function choose(n){
+        if(data.step!==k)return
+        const ok=n===ans
+        const response=VillageCoach.react(ok?(data.miss?2:1):0,buddy)
+        note.textContent=response.message
+        if(!ok){
+          data.miss++;save()
+          if(!hint.hidden)guide()
+          el('span',note,' '+n+' '+(n<ans?T('is too small.','太小了。'):T('is too big.','太大了。')))
+          return
+        }
+        data.step++;data.miss=0;save()
+        picks.remove();hint.remove();box.querySelector('.potGroups')?.remove()
+        el('b',note,eq+' = '+ans)
+        primary(add('gardenNext',[T('Deliver to library','送到圖書館'),T('Go to school','前往學校'),T('See both gardens','看看兩個花園')][k]+' ›',garden))
+      }
+      const alternatives=[
+        [[5,7],[14,20],[10,20],[14,42],[17,63],[22,110]],
+        [[2,5],[9,16],[6,12],[12,24],[27,54],[42,85]],
+        [[4,5],[3,6],[3,9],[5,12],[8,10],[12,18]]
+      ]
+      const options=alternatives[k][year-1]
+      options.splice((year+2*k)%3,0,ans)
+      for(const n of options)add('pots'+n,String(n),()=>choose(n),picks)
+      if(data.miss)guide()
+      primary(picks.firstChild)
+    }
+    const exit=add('gardenBack',T('‹ Places','‹ 地點'),back)
+    if(k===3)primary(exit)
+  }
   function directory(saved){
     const card=el('section',panel);card.className='trailStops'
     const cap=el('div',card);cap.className='trailHeading'
     el('strong',cap,T('Honey Trail','蜂蜜小徑'))
     el('span',cap,'🍯 '+won.size+'/3')
     window.VillageAtlas?.link(card,cap)
+    const story=button('🌱 '+T('Reading gardens','閱讀花園')+' · '+(state.gardens180?.[year]?.step||0)+'/3 ›',garden,card)
+    story.id='gardenLink'
+    friends(card)
     let next
     for(const [i,p] of places.entries()){
       const done=won.has(i)
