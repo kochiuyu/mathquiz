@@ -199,7 +199,66 @@ window.VillageRooms=window.VillageCraft&&(()=>{
       for(let i=0;i<4;i++)V.pip((d===1?391:26)+Math.sin(i*2.4)*12,213+i*5,.66+i*.04)
     }
   }
-  function ambient(i,t){
+  const redrawRoom=new WeakMap()
+  function preview(i,j,t){
+    // Draw on the foreground layer, behind the buddies and the numbered controls.
+    const motion=lively(),u=motion?(t%3)/3:1
+    const lift=motion?3*Math.sin(u*2*pi):0
+    const gold='#ffe578',green='#0e604e',red='#c04936'
+    function badge(x,y,str,w=54){
+      rect(x-w/2,y-12,w,24,10,green,paper,2)
+      label(x,y+1,16,str)
+    }
+    if(i===0){
+      if(j===0){
+        for(let k=0;k<3;k++){
+          const hot=!motion||k===Math.min(2,Math.floor(u*3))
+          oval(54+k*36,100,11,11,hot?gold:paper,ink,1.6)
+          label(54+k*36,101,16,k+1,ink)
+        }
+      }else if(j===1){
+        V.turned(333,85,1,.09,()=>{
+          const f=Math.min(1,u*2)
+          path('M-17 17l4 4 '+(10*f)+' '+(-12*f),null,green,3)
+        })
+      }else{
+        for(let k=0;k<2;k++){
+          oval(162+k*32,119+(k?lift:-lift),8,8,gold,ink,1.5)
+          label(162+k*32,120+(k?lift:-lift),12,'$',ink)
+        }
+      }
+    }else if(i===1){
+      if(j===0){
+        for(let k=0;k<12;k++)if(k<=u*14)oval(156+k*9,79+7*Math.cos(k*.62),3.6,3.6,gold)
+        const k=Math.min(12.6,u*15)
+        star(156+k*9,79+7*Math.cos(k*.62),9,gold,ink,1.2)
+      }else if(j===1)badge(79,85+lift,'2 + 3',64)
+      else for(let d of [-1,1])star(342+d*27,77+d*lift,8,gold,ink,1)
+    }else if(i===2){
+      if(j===0){
+        const x=86+30*Math.cos(pi*u)
+        path('M86 87Q'+x+' 69 '+x+' 81L'+x+' 112L86 117Z',paper,ink,1.4)
+        line(86,87,86,117,ink,1)
+      }else if(j===1){
+        for(let d of [-1,1]){
+          const x=210+d*(42+lift),y=d===1?97:120
+          path('M'+x+' '+y+'l'+(-d*10)+' -8v16Z',gold,ink,1.6)
+        }
+      }else{
+        oval(330,88,16,16,'#e9fff9')
+        star(330+lift,88,12,gold,ink,1.5)
+      }
+    }else if(j===0){
+      badge(209,81+lift,'5 + 2',62)
+    }else if(j===1){
+      rect(65,53,40,17,6,'#92e5d9')
+      for(let k=0;k<3;k++)oval(72+13*k,62-(motion&&Math.floor(u*3)===k?5:0),4,4,teal)
+    }else{
+      for(let d of [-1,1])rect(338+d*14-4,94,8,10,2,gold,ink,1)
+      path('M338 58v-22l20 6 -20 7',red,ink,1.6)
+    }
+  }
+  function ambient(i,t,stage){
     g.save()
     if(i===0){
       for(let d of [-1,0,1]){
@@ -210,6 +269,10 @@ window.VillageRooms=window.VillageCraft&&(()=>{
         g.restore()
       }
     }
+    const selected=Number(stage?.dataset.preview)
+    if(selected>=0)preview(i,selected,t)
+    else if(i===1||i===2)preview(i,0,t)
+    else if(i===3)preview(i,1,t)
     const [x,y]=[[229,109],[356,91],[318,84],[360,58]][i]
     const r=1.7+Math.cos(t*3)*2.5
     if(r>0)star(x,y,r,'#fffbd2')
@@ -238,7 +301,13 @@ window.VillageRooms=window.VillageCraft&&(()=>{
     const base=T('Choose a number to play. Tap the rug to walk.','選擇數字開始。點地毯可走動。')
     clue.className='roomGuide'
     const intro=el('div',shell);intro.className='roomIntro'
-    el('strong',intro,nameOf(h))
+    let step=-1
+    const tour=button(T('Preview ›','預覽 ›'),()=>{
+      step=(step+1)%3
+      set(step)
+    },intro)
+    tour.className='roomTour'
+    tour.ariaLabel=T('Preview activities with '+nameOf(h),'和'+nameOf(h)+'一起預覽活動')
     const line=el('span',intro,base)
     intro.setAttribute('aria-live','polite')
     shell.replaceChild(intro,clue)
@@ -250,8 +319,14 @@ window.VillageRooms=window.VillageCraft&&(()=>{
         pins[k].classList.toggle('lit',j===k)
         controls[k].classList.toggle('lit',j===k)
       }
-      line.textContent=j<0?base:notes[j]
+      line.textContent=j<0?base:(j+1)+' · '+notes[j]
+      stage.dataset.preview=String(j)
+      redrawRoom.get(stage)?.()
     }
+    tour.addEventListener('blur',()=>{
+      step=-1
+      set(-1)
+    })
     for(let [j,b] of controls.entries()){
       const name=b.textContent.split(' · ').at(-1)
       b.replaceChildren()
@@ -294,6 +369,7 @@ window.VillageRooms=window.VillageCraft&&(()=>{
     $('#villageTitle').onkeydown=onKey
   }
   function animate(stage,redraw){
+    redrawRoom.set(stage,redraw)
     if(!lively())return
     const tick=()=>{
       if(!stage.isConnected||!dlg.open||panel.hidden||!lively())return

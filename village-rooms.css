@@ -82,3 +82,10 @@ dialog:has(#world:not([hidden]) .illustratedRoom){width:min(94vw,500px);padding:
 @media (prefers-reduced-motion:reduce){
  #world .illustratedRoom .object89{transition:none}
 }
+
+#world.rain11 .illustratedRoom .roomIntro button.roomTour{
+  flex:0 0 auto;min-height:44px;width:auto;min-width:62px;margin:0;padding:5px 8px;
+  background:#ffe5b0;border:1.5px solid #ac6c27;color:#61391a;box-shadow:0 2px #aa713a;
+  border-radius:12px;font-size:14px;line-height:1.1
+}
+#world.rain11 .roomTour:focus-visible{outline:3px solid #155e62;outline-offset:2px}
