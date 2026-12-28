@@ -1,20 +1,44 @@
-const name19='mq-world-188a'
-const files19=['adventure.html','village-my-home.js?v=trail188','village-my-home.css?v=trail188','village-sunroom.js?v=trail188','village-moonroom.js?v=trail188','village-seaside.js?v=trail188','village-beacon.js?v=trail188','village-snow.js?v=trail188','village-aurora.js?v=trail188','village-paintings.js?v=trail188','village-falls.js?v=trail188','village-kitchen.js?v=trail188','village-postone.js?v=trail188','village-posttwo.js?v=trail188','village-postthree.js?v=trail188','village-myth-art.js?v=trail188','village-depth.js?v=trail188','village-myth-maths.js?v=trail188','village-myth.js?v=trail188','village-home.js?v=trail188','village-home.css?v=trail188','village-trail.css?v=trail188','village-trail.js?v=trail188','village-map.js?v=trail188','village-craft.js?v=trail188','village-atlas.js?v=trail188','village-atlas.css?v=trail188','village-rooms.js?v=trail188','village-rooms.css?v=trail188','village-works.js?v=trail188','village-walk.js?v=trail188','village-guide.js?v=trail188','village-coach.css?v=trail188','village-coach.js?v=trail188','village-maths.js?v=trail188','village-jobs.js?v=trail188','village-night.js?v=trail188','village-night.css?v=trail188','village-bench.js?v=trail188','village-bench.css?v=trail188','village-example.js?v=trail188','village-example.css?v=trail188','village-lamps.js?v=trail188','village-lamps.css?v=trail188','village-study.js?v=trail188','village-study.css?v=trail188','village-party.js?v=trail188','village-party.css?v=trail188','shared-progress.js?v=bear512-r1','badges-data.js?v=badge-colour-r1','badges-store.js?v=bear512-r1','learner-catalog.js?v=p6-statistics-r1','learner-graphics.js?v=classroom1','buddy-rewards-data.js?v=bear512-r1','buddy-rewards-store.js?v=bear512-r1','scratch-paper.css?v=lab18','scratch-paper.js?v=lab18','world.webmanifest','world192.svg','world512.svg']
+const name19='mq-world-189a'
+const files19=['adventure.html','village-phoenix-maths.js?v=trail189','village-phoenix.js?v=trail189','village-phoenix.css?v=trail189','village-my-home.js?v=trail189','village-my-home.css?v=trail189','village-sunroom.js?v=trail189','village-moonroom.js?v=trail189','village-seaside.js?v=trail189','village-beacon.js?v=trail189','village-snow.js?v=trail189','village-aurora.js?v=trail189','village-paintings.js?v=trail189','village-falls.js?v=trail189','village-kitchen.js?v=trail189','village-postone.js?v=trail189','village-posttwo.js?v=trail189','village-postthree.js?v=trail189','village-myth-art.js?v=trail189','village-depth.js?v=trail189','village-myth-maths.js?v=trail189','village-myth.js?v=trail189','village-home.js?v=trail189','village-home.css?v=trail189','village-trail.css?v=trail189','village-trail.js?v=trail189','village-map.js?v=trail189','village-craft.js?v=trail189','village-atlas.js?v=trail189','village-atlas.css?v=trail189','village-rooms.js?v=trail189','village-rooms.css?v=trail189','village-works.js?v=trail189','village-walk.js?v=trail189','village-guide.js?v=trail189','village-coach.css?v=trail189','village-coach.js?v=trail189','village-maths.js?v=trail189','village-jobs.js?v=trail189','village-night.js?v=trail189','village-night.css?v=trail189','village-bench.js?v=trail189','village-bench.css?v=trail189','village-example.js?v=trail189','village-example.css?v=trail189','village-lamps.js?v=trail189','village-lamps.css?v=trail189','village-study.js?v=trail189','village-study.css?v=trail189','village-party.js?v=trail189','village-party.css?v=trail189','shared-progress.js?v=bear512-r1','badges-data.js?v=badge-colour-r1','badges-store.js?v=bear512-r1','learner-catalog.js?v=p6-statistics-r1','learner-graphics.js?v=classroom1','buddy-rewards-data.js?v=bear512-r1','buddy-rewards-store.js?v=bear512-r1','scratch-paper.css?v=lab18','village-paper.js?v=trail189','world.webmanifest','world192.svg','world512.svg']
 // Only files on this list belong to the installed Adventure. Never store a pupil's URL.
 const urls19=files19.map(x=>new URL(x,self.registration.scope).href)
 const front19=urls19[0]
 const tag19=new URL(urls19[1]).searchParams.get('v')
 let preparing19
+// Verify complete, same-edition game files before replacing a working copy.
+// The catalogue and other tools shared with lessons are independently released.
+const filesSHA19=["gYQSnpH24v6hcaOYd1xorSXhDSEqDn4NAnFv4zcP3Eg=","bi40X3mGj5WcDderJBwIK8P4pbAYyJ8Qs5fbnumJyjM=","aU4fKb0regvPZe5TVp9F5QJKutInCHdd+49tZhD5ppY=","ULJKJyuPTR668Use5VHrzTmIyBa4FP/ntXeTbwZPTsA=","cJ0UVbpp1fM4RGufopmPWFDS9rWS9GtFIWIiX+CeVBs=","opMslVo/t/mFLL0rX6ZUOhbxDuvLf7k8jAtrxRbymAI=","0aPQgeUuAxU4CZTZVz6Km6SS6oYItq/U511rnaKrLRQ=","lhnm3A+TpsH0YTM1OOrE1Yr/0vC93oIDYsHEY2jz3kA=","TmmcW9dxsRjqcjWXdfSzCpwMJYD0Sfjt1LMBnHWBt6k=","oUwHgBAp7j/amJXV+oMIjGIQa7e94SbyYyB8iaFRg4I=","PT1lmF/8os0Tz1nwZbXk6d9eZA5gW78s6j+xrafQYEM=","IhFAqAQGJJICMYJ0+2/fSOJXB4V7sW/FcmNWYFfX+tc=","cythsS8OiCcJ5m/KWD/uRFYRPelbaJy/pXwYO8A0hkU=","UnA4DKbljxDiAH+zEguac1aoi6uE2BDflC4WCd/onRo=","rDC/kxHtcW6PFTSEnY8FafYnqPBhTpXq+XMtZyZAjMw=","p1dQKJx8qR7bgnM4sCsMCo1g4YMOmHt73VS0UTZpBNQ=","eVD/ORJbBodrKElhGObxYm6euTg12mFEFvK81dZXcDg=","CMEpNcs6NMEuLILCVx7+tL4CbjFZLMqxQkS/g0YL4oI=","mjehxKbZEgP59Xtxn5RjhihUhm+hQFH1cC/RpYUIWmw=","XR977FW/To7+NkzlReS60TwcbFOtrdHi4MFKG7Pfym0=","HoP8QIf00cxcatsIc9Wj6r+pPafUR37nPKzaxW3hgj0=","d1KSmhocqC7JxbG6D6ZRBHv5Ky1wHg8RrFsuQ46i7w0=","HxrylwkCt8n9DtLVWG51nUDLJX99PPiimpC+wHqG5LI=","C8+LWskWmRs6kOVU9Hpl58XD51hnvkOF2fA0QLKNGYU=","fLbNDcfWZL7pn3YcDp/Ib5R1wAXo2fL6lDwxQZQaTDk=","TFdlW4OjghQQs6GroLAuC2tBw/RWqHFZaQybiLa6jhs=","57JlTlE0iNX42ADIH6Af8b+T0aEM/GX+BzKQ386vOlQ=","L/H2gx1yRQvmpZyGUW50v3ZdAg7mXgspVRz+xom6QCk=","wm63eCt8GPkFSekIOokbsU6e1i+isWF08t/kVvTXdfk=","JC1suG6bp5JAAnCnlHJ1nbGa0VekhBocmzNLgN+g+Bo=","Ua/8W+sQKpISNSSgEFLkX+pZ92+BAb9PjGXpLBpOfgU=","h6cY3QM/n62bhjuKK6wejoOU0idQYA289WLgp4bCp3c=","iWGFyF0Ej5QMVixWqxdkn0UX/3+vfP836hlb9pRGpok=","Lg3Gwcv5n0kQPPr5hczfe2DMSt1ihp83cyBiLTAXgao=","27HqE36vr2568Bgw0LJInaVRQT/JIbj/ftX8mh9Y490=","1Xo03cUS35+M0SMC7LXakSEaVM/HOH8W5610+sdgkg4=","xe45WmvJuVkCbEsUPEjjRmSlJ8KhIkVJkOINopX9mdM=","rYI5pwnlrhHJIfP64RamiQDHLHnE74eHwuyiuTs7rtA=","UMOAsxqnOv9mVAMZZHsAGU9ERqcU+De4Qmvilvqkbnc=","WfT7HrSg3glpjLcEuKjEfD//DKMAh1712XVxRZgIKP4=","+Soak7cH98NjS3nNg/y29CtzHW049SFKZqiCvolocKg=","9zRzibOyLLe6M1I+Wi3q89XKx1QHIKSs8wwcFlg8AMY=","nkeoLyaygPC4/bGrNXn7E8dSfmuxbiWVAz/FEkKJX5c=","Lhn0/pRLenEV+0MLjE39g3k6YiD1784PQcb24IIqSxw=","3eoNCT3H2p92wD0rjrErvbm5xXsDv39jph3DGd62qyQ=","1J6eGhmJWr4VvP0olQmm81z/0rnlqQIMuwSp04lfZTc=","dFFIKeIrY0PhAGDc0Uv1IMLiCvaDgj/544iaoiJOPy0=","Z1+Q+e/DQ8wwhDtgodf9e+1dTYsykvqtEqEqG6q87nQ=","kw+Kjw1NSqp0HoQ4XVUyH+PTdYLQ9xpL/5pK2XI1hhw=","hJcVhQcwCoR1a8XWZ0YTBhQFJ0sKPaAASOGbpS/uZSM=","Dm6PqpBgsRKlAQ4yKDrn9Aqjk0nY11EmrtX8OWM+i0Q=",null,null,null,null,null,null,null,null,"HVmKu0zerbl/+q3T+yx4iiubg8//ONIJhy3eKX5/TGE=",null,null,null]
+async function matches19(response,index){
+ if(!response?.ok)return false
+ const expected=filesSHA19[index]
+ if(!expected)return true
+ const bytes=await response.arrayBuffer()
+ const hash=new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))
+ return btoa(String.fromCharCode(...hash))===expected
+}
 async function check19(repair=false){
  const cache=await caches.open(name19)
  const saved=new Set((await cache.keys()).map(r=>r.url))
- const missing=urls19.filter(u=>!saved.has(u))
- if(missing.length){
-   if(!repair)return false
-   await cache.addAll(missing.map(url=>new Request(url,{cache:'reload'})))
+ const needed=[]
+ for(let pos=0;pos<urls19.length;pos+=6){
+  const group=urls19.slice(pos,pos+6)
+  await Promise.all(group.map(async(url,n)=>{
+   if(!saved.has(url)||filesSHA19[n+pos]&&!await matches19(await cache.match(url),n+pos))needed.push(n+pos)
+  }))
+  if(needed.length&&!repair)return false
+ }
+ if(needed.length){
+  // addAll commits the batch together. A file from an older rollout fails the
+  // browser's integrity check, so it cannot replace a previously good response.
+  const requests=needed.map(index=>new Request(urls19[index],{
+   cache:'reload',integrity:filesSHA19[index]?'sha256-'+filesSHA19[index]:''
+  }))
+  await cache.addAll(requests)
  }
  const entry=await cache.match(front19)
- return !!entry&&entry.ok&&(await entry.text()).includes('village-trail.js?v='+tag19+'"')
+ if(!entry?.ok)return false
+ const html=await entry.text()
+ return ['village-trail.js','village-my-home.js','village-phoenix-maths.js','village-phoenix.js','village-phoenix.css','village-paper.js'].every(file=>html.includes(file+'?v='+tag19+'"'))&&html.includes(name19)
 }
 function prepare19(){
  if(!preparing19){
@@ -39,7 +63,7 @@ self.addEventListener('activate',event=>event.waitUntil((async()=>{
   const prior=await caches.open(k)
   const saved=(await prior.keys()).map(r=>r.url)
   const localFiles=new Set(urls19.map(u=>new URL(u).pathname))
-  if(saved.includes(front19)&&saved.every(u=>u.startsWith(self.registration.scope)&&localFiles.has(new URL(u).pathname)))await caches.delete(k)
+  if(saved.includes(front19)&&saved.every(u=>u.startsWith(self.registration.scope)&&(localFiles.has(new URL(u).pathname)||u===new URL('scratch-paper.js?v=lab18',self.registration.scope).href)))await caches.delete(k)
  }
 })()))
 self.addEventListener('message',e=>{

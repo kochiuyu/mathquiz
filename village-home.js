@@ -8,6 +8,7 @@ window.VillageHome=(()=>{
   const treasure=()=>T('Treasure Room','寶藏室')
   function cleanup(){
     window.VillageStudio?.release()
+    window.VillagePhoenix?.release()
     window.VillageStatus?.release()
     if(!scene)return
     leave=null;scene=''
@@ -68,6 +69,8 @@ window.VillageHome=(()=>{
     const visitor=VillageMyth.visitor()
     artButton(row,'homeEntry187',label(),walking?T('Walk home','步行回家'):VillageStatus.label(),()=>walking?VillageAtlas.walk('cottage'):open(null,target,from),()=>at(0,26,.34,A.cottage))
     artButton(row,'dragonEntry187',myth(),walking?T('Walk to the square','步行往廣場'):VillageMyth.summary(visitor),()=>walking?VillageAtlas.walk('dragon'):VillageMyth.hall(visitor,target,from),()=>at(0,4,.345,()=>A.dragon(visitor)))
+    VillagePhoenix.portalAction(row,'phoenixEntry189',()=>walking?VillageAtlas.walk('phoenix'):VillagePhoenix.hall(VillagePhoenix.visitor(),target,from),
+      walking?T('Walk to Phoenix Perch','步行往鳳凰臺'):VillagePhoenix.summary())
   }
   function hud(){
     let b=$('#cottage187')
@@ -361,6 +364,7 @@ window.VillageHome=(()=>{
       el('span',b,VillageMyth.short(i))
     }
     show(pick??Math.max(0,gems.findIndex(Boolean)))
+    VillagePhoenix.shelf(root,i=>VillagePhoenix.gallery(i,{fn:()=>display(pick,parent,caption),label:treasure},()=>display(pick,parent,caption),treasure),false,{fn:()=>display(pick,parent,caption),label:treasure})
     const title=el('div',root);title.className='vGreeting187'
     el('strong',title,T('My badges','我的徽章'));el('span',title,String(list.length))
     if(!available)message(root,T('Lesson badges could not be read here. Your saved badges are unchanged.','目前無法讀取課堂徽章，已儲存的徽章不受影響。'))

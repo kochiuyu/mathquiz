@@ -194,6 +194,11 @@ window.VillageStatus=(()=>{
     boxProgress(list,'jars','honey',T('Honey Trail','蜂蜜小徑'),
       first===undefined?T('All jars found. Picnic time!','集齊蜂蜜，去野餐吧！'):T('Next jar · ','下一罐 · ')+places[first].name[+zh],
       s.jars,3,()=>visit(()=>openCard(first??-2)))
+    const phoenix=VillagePhoenix,flights=phoenix.statsFor()
+    const revisit=()=>open(0,'flightStatus189')
+    boxProgress(list,'phoenix',()=>at(0,0,.225,()=>PhoenixArt.bird(phoenix.visitor(),.4)),
+      phoenix.title(),flights.info,flights.n,7,
+      ()=>phoenix.flights({fn:revisit,label},revisit,label,year,false)).id='flightStatus189'
     boxProgress(list,'lanterns','night',T('Lantern Night','花燈之夜'),
       s.lanterns===6?T('Feast seats · ','晚宴座位 · ')+s.guests+'/10':T('Light a lantern in each place','在每個地點點亮一盞花燈'),
       s.lanterns,6,()=>visit(()=>VillageNight.show()))
@@ -235,6 +240,7 @@ window.VillageStatus=(()=>{
   function collection(box,s){
     heading(box,T('My treasures','我的珍藏'),allLabel())
     const launch=()=>VillageHome.display(undefined,()=>open(2),label)
+    VillagePhoenix.shelf(box,i=>VillagePhoenix.gallery(i,{fn:()=>open(2),label},()=>open(2),label),true)
     const gems=button('',launch,box);gems.className='vsCabinet188';gems.id='cabinet188'
     const top=el('span',gems);top.className='vsCabinetTop188'
     el('strong',top,T('Dragon stones','元素龍寶石'))
@@ -396,7 +402,7 @@ window.VillageStatus=(()=>{
       prior?.scrollIntoView({block:'nearest',behavior:'instant'})
     }
     const changed=e=>{
-      if(!e.key||e.key===window.VillageVisits?.own()||e.key===key+'.home188.detective'||e.key===key+'.home188.puzzles'||e.key===key+'.home188.'+buddy+'.album'||e.key===key+'.home188.'+buddy||e.key?.startsWith(key+'.myth187.')||e.key===closet?.key||e.key?.includes('mathquiz-badges-'))refresh()
+      if(!e.key||e.key===window.VillageVisits?.own()||e.key===key+'.home188.detective'||e.key===key+'.home188.puzzles'||e.key===key+'.home188.'+buddy+'.album'||e.key===key+'.home188.'+buddy||e.key?.startsWith(key+'.myth187.')||e.key?.includes(key+'.phoenix189.')||e.key===closet?.key||e.key?.includes('mathquiz-badges-'))refresh()
     }
     let timer
     function schedule(){
@@ -440,6 +446,7 @@ window.VillageStudio=(()=>{
     const scene=asText(item.picture,18)
     const post=window.VillagePostcards?.validate(item.post)
     const portrait=window.VillagePortrait?.clean(item.portrait,owner)
+    const phoenixShot=window.VillagePhoenix?.cleanShot(item.phoenixShot)
     // Only remember which version of an illustration a buddy chose. Tile
     // positions and prizes stay in their existing, shared puzzle record.
     const puzzleArt={}
@@ -448,7 +455,7 @@ window.VillageStudio=(()=>{
       if(id===0||id===1||id===2||id===3&&portrait?.code===code)puzzleArt[code]=id
     }
     const pin=window.VillagePin?.valid(item.pin)?item.pin:null
-    return {...(item.quiet===true?{quiet:true}:{}),...(portrait?{portrait}:{}),...(pin?{pin}:{}),...(post?{post}:{}),...(Object.keys(puzzleArt).length?{puzzleArt}:{}),v:1,night:item.night===true,style:inRange(item.style,roomImages.length),trim:inRange(item.trim,4),picture:sceneKeys.includes(scene)?scene:'falls',
+    return {...(phoenixShot?{phoenixShot}:{}),...(item.quiet===true?{quiet:true}:{}),...(portrait?{portrait}:{}),...(pin?{pin}:{}),...(post?{post}:{}),...(Object.keys(puzzleArt).length?{puzzleArt}:{}),v:1,night:item.night===true,style:inRange(item.style,roomImages.length),trim:inRange(item.trim,4),picture:sceneKeys.includes(scene)?scene:'falls',
       frame:sceneKeys.includes(scene)&&Array.isArray(item.frame)?VillageMake.clean(item.frame):[]}
   }
   function read(id=buddy){
@@ -472,7 +479,8 @@ window.VillageStudio=(()=>{
     const k=own(id)
     // A portrait covers, but never erases, the previous wall picture.
     const hide='picture' in patch||'post' in patch
-    const next=safeCopy({...read(id),...(hide?{portrait:null}:{}),...('picture' in patch?{post:null}:{}),...patch},id)
+    const freshWall=hide||'portrait' in patch
+    const next=safeCopy({...read(id),...(freshWall?{phoenixShot:null}:{}),...(hide?{portrait:null}:{}),...('picture' in patch?{post:null}:{}),...patch},id)
     memory.set(k,next)
     if(unsaved.has(k))return false
     try{localStorage.setItem(k,JSON.stringify(next));return true}
@@ -599,12 +607,13 @@ window.VillageStudio=(()=>{
     }
     return true
   }
-  const wallArt=st=>st.portrait?artwork(st.portrait.code):st.post?VillagePostcards.sheet(st.post.card):st.picture==='falls'&&!st.frame?.length?'':artwork(st.picture)
-  const wallName=st=>st.portrait?VillagePortrait.label()+' · '+VillagePortrait.who(st.portrait):st.post?VillagePostcards.name(st.post.card):st.frame?.length?T('My artwork','我的作品'):nameFor(st.picture)
-  const sameWall=(a,b)=>a.picture===b.picture&&JSON.stringify(a.frame)===JSON.stringify(b.frame)&&JSON.stringify(a.post)===JSON.stringify(b.post)&&JSON.stringify(a.portrait)===JSON.stringify(b.portrait)
+  const wallArt=st=>VillagePhoenix.onWall(st)?'':st.portrait?artwork(st.portrait.code):st.post?VillagePostcards.sheet(st.post.card):st.picture==='falls'&&!st.frame?.length?'':artwork(st.picture)
+  const wallName=st=>VillagePhoenix.onWall(st)?VillagePhoenix.wallTitle(st):st.portrait?VillagePortrait.label()+' · '+VillagePortrait.who(st.portrait):st.post?VillagePostcards.name(st.post.card):st.frame?.length?T('My artwork','我的作品'):nameFor(st.picture)
+  const sameWall=(a,b)=>JSON.stringify(a.phoenixShot)===JSON.stringify(b.phoenixShot)&&a.picture===b.picture&&JSON.stringify(a.frame)===JSON.stringify(b.frame)&&JSON.stringify(a.post)===JSON.stringify(b.post)&&JSON.stringify(a.portrait)===JSON.stringify(b.portrait)
   function framePicture(st){
-    if(!wallArt(st))return
-    if(!image(wallArt(st))){
+    const shot=VillagePhoenix.onWall(st)
+    if(!shot&&!wallArt(st))return
+    if(!shot&&!image(wallArt(st))){
       at(305,77,1.05,frameIcon)
       return
     }
@@ -612,13 +621,14 @@ window.VillageStudio=(()=>{
     g.save()
     try{
       g.clip(new Path2D('M279.6 60.1L331.6 56.9L331.6 95.7L279.6 95.1Z'))
-      if(st.portrait||st.post){
+      if(shot||st.portrait||st.post){
         g.save();g.translate(279,56);g.scale(53.5/360,40/240)
-        if(st.portrait)VillagePortrait.draw(st.portrait)
+        if(shot)VillagePhoenix.wallPicture(st)
+        else if(st.portrait)VillagePortrait.draw(st.portrait)
         else VillagePostcards.draw(st.post.card,st.post.pose)
         g.restore()
       }else paintScene(st.picture,279,56,53.5,40)
-      if(!st.portrait&&!st.post&&st.frame?.length){
+      if(!shot&&!st.portrait&&!st.post&&st.frame?.length){
         g.save();g.translate(280,59);g.scale(51/360,36/240)
         VillageMake.paint(st.frame)
         g.restore()
@@ -675,6 +685,7 @@ window.VillageStudio=(()=>{
     if(img){framePicture(st);jewels(stones);if(!glass)VillageWindow.show(st)}
     if(st.trim)window.VillageDecor?.hang(st.trim,st.night)
     VillageCharms.hungAt(77,29,1)
+    VillagePhoenix.standCup()
   }
   function pals(guest,pose,t=1.12,phase=1){
     if(guest>=0){
@@ -845,6 +856,7 @@ window.VillageStudio=(()=>{
     window.VillagePlaydate?.add(menu)
     const visitor=VillageMyth.visitor()
     artButton(menu,'story187',H.myth(),VillageMyth.summary(visitor),()=>VillageMyth.hall(visitor,resume,H.label),()=>at(0,4,.35,()=>A.dragon(visitor)))
+    VillagePhoenix.portalAction(menu,'phoenix189',()=>VillagePhoenix.hall(VillagePhoenix.visitor(),resume,H.label))
     const leave=button(T('Return to the village','返回村莊'),()=>dlg.close(),menu)
     leave.className='vPlain187'
     let st=read(),guest=invited(),pose=7,turn=0,token=0,alive=true
@@ -900,8 +912,9 @@ window.VillageStudio=(()=>{
       roomBox.dataset.room=backgroundName(st)
       roomBox.ariaLabel=(st.night?T('Moonlit room','月夜小屋'):T('Sunny room','陽光小屋'))+' · '+nameOf(buddy)+(guest>=0?T(' and ','和')+nameOf(guest):'')+' · '+wallName(st)
       if(window.VillageDecor)roomBox.ariaLabel+=' · '+VillageDecor.describe(st)
+      if(shownCup&&!shownCup.hidden)roomBox.ariaLabel+=' · '+shownCup.ariaLabel
       windowButton.ariaLabel=windowButton.title=lightLabel()
-      pictureButton.ariaLabel=pictureButton.title=(st.portrait?wallName(st):st.post?T('My postcard · ','我的明信片・')+wallName(st):(st.frame?.length?T('My artwork · ','我的作品・'):T('Change wall picture · ','更換掛畫・'))+nameFor(st.picture))
+      pictureButton.ariaLabel=pictureButton.title=(VillagePhoenix.onWall(st)||st.portrait?wallName(st):st.post?T('My postcard · ','我的明信片・')+wallName(st):(st.frame?.length?T('My artwork · ','我的作品・'):T('Change wall picture · ','更換掛畫・'))+nameFor(st.picture))
       roomBox.classList.toggle('vhGuest188',guest>=0)
     }
     function loadBackground(again=false){
@@ -967,7 +980,7 @@ window.VillageStudio=(()=>{
     }
     const bookButton=spot('Books',T('Bookshelf · My Status','書架・我的狀態'),goStatus)
     const windowButton=spot('Window',lightLabel(),switchSky)
-    const pictureButton=spot('Picture',picturesName(),()=>st.portrait?VillagePortrait.open():st.post?VillagePostcards.open(H.resume,H.label,st.post.card,st.post.pose):paintBook())
+    const pictureButton=spot('Picture',picturesName(),()=>VillagePhoenix.onWall(st)?VillagePhoenix.wallLink(st):st.portrait?VillagePortrait.open():st.post?VillagePostcards.open(H.resume,H.label,st.post.card,st.post.pose):paintBook())
     const closetButton=spot('Mirror',T('Mirror · Try on an outfit','鏡子・試穿服裝'),dress)
     const chestButton=spot('Chest',T('Chest · Open Treasure Room','寶箱・打開寶藏室'),()=>H.display())
     const buddyButton=spot('Pal',T('Play with ','和')+nameOf(buddy)+T('','一起玩'),act)
@@ -977,12 +990,23 @@ window.VillageStudio=(()=>{
     const trinket=VillageCharms.current()
     const hook=trinket>=0?spot('Charm',VillageCharms.label()+' · '+VillageCharms.name(trinket),()=>VillageCharms.open('home',trinket)):null
     if(hook)roomBox.classList.add('vhHung188')
+    let shownCup
+    function inRoom(){
+      const label=VillagePhoenix.standLabel()
+      if(label&&!shownCup)shownCup=spot('Cup',label,VillagePhoenix.standAction)
+      roomBox.classList.toggle('hasCup189',!!label)
+      if(shownCup){
+        shownCup.hidden=!label
+        shownCup.ariaLabel=shownCup.title=label
+      }
+    }
+    inRoom()
     let tip=0
     function unmark(){for(const b of targets)b.classList.remove('vhPoint188')}
     function showTip(){
       const choices=[
         [windowButton,st.quiet?T('Tap the window to change the light.','點窗戶，切換白天和夜晚。'):T('Tap the window. Who will visit next?','點一下窗戶，看看下一位訪客是誰。')],
-        [pictureButton,st.portrait?T('Tap the portrait. Try another pose or a puzzle.','點相片來換姿勢或玩拼圖。'):T('Tap the picture. Choose a new view for the wall.','點掛畫，換上喜歡的風景。')],
+        [pictureButton,VillagePhoenix.onWall(st)?T('Tap your trophy picture to invite a different friend.','點紀念照可以換個朋友合照。'):st.portrait?T('Tap the portrait. Try another pose or a puzzle.','點相片來換姿勢或玩拼圖。'):T('Tap the picture. Choose a new view for the wall.','點掛畫，換上喜歡的風景。')],
         [buddyButton,T('Tap ','點一下')+nameOf(buddy)+T(' to play. Try it a few times!','一起玩。試試多點幾次！')],
         [inviteButton,guest<0?T('Tap the envelope to invite a friend.','點信封，請朋友來玩。'):
           T('Tap '+nameOf(guest)+' to share a snack or play hide and seek.','點'+nameOf(guest)+'，一起分茶點或玩捉迷藏。')],
@@ -991,6 +1015,7 @@ window.VillageStudio=(()=>{
         [chestButton,T('The chest holds your stones and badges.','寶箱裡放著你的寶石和徽章。')]
       ]
       if(hook)choices.push([hook,T('Tap your decoration to see the whole collection.','點裝飾，看看你的收藏。')])
+      if(shownCup&&!shownCup.hidden)choices.push([shownCup,VillagePhoenix.standHint()])
       unmark()
       const [b,message]=choices[tip++%choices.length]
       b.classList.add('vhPoint188')
@@ -998,6 +1023,9 @@ window.VillageStudio=(()=>{
     }
     const changed=e=>{
       if(!alive||!root.isConnected)return
+      if(!e.key||e.key.includes(key+'.phoenix189.')){
+        PhoenixKeep.reload();inRoom();loadBackground();actor.still()
+      }
       if(e.key===own(buddy)||!e.key){st=read();loadBackground();actor.still()}
     }
     window.addEventListener('storage',changed)
@@ -1164,7 +1192,7 @@ window.VillagePictures=(()=>{
         details.textContent=T('The picture changed on another page. Reopen the picture book first.','另一頁更換了掛畫，請重新打開圖畫冊。')
         return
       }
-      if(!st.portrait&&!st.post&&code===st.picture&&(!ours()||drawn())){H.resume();return}
+      if(!VillagePhoenix.onWall(st)&&!st.portrait&&!st.post&&code===st.picture&&(!ours()||drawn())){H.resume();return}
       const ok=S.change({picture:code,frame:drawn()?st.frame:[]})
       H.open(ok?T('Look! '+label(code)+' is on the wall.','看！「'+label(code)+'」已掛在牆上。'):S.warning())
     }
@@ -1183,7 +1211,7 @@ window.VillagePictures=(()=>{
       update(code)
       place.textContent=label(code)
       line.textContent=lineFor(code)
-      const same=!st.portrait&&!st.post&&st.picture===code&&(!ours()||drawn())
+      const same=!VillagePhoenix.onWall(st)&&!st.portrait&&!st.post&&st.picture===code&&(!ours()||drawn())
       const custom=drawn()
       toggle.hidden=!ours()
       toggle.textContent=custom?T('See the original','看看原畫'):T('See my artwork','看看我的作品')
@@ -3262,7 +3290,7 @@ window.VillageMake=(()=>{
       el('strong',caption,S.nameFor(code))
       el('span',caption,items.length+T(items.length===1?' sticker':' stickers',' 張貼紙'))
       const choices=el('div',page);choices.className='vpChoices188'
-      const same=!st.portrait&&!st.post&&st.picture===code&&alike(st.frame,items)
+      const same=!VillagePhoenix.onWall(st)&&!st.portrait&&!st.post&&st.picture===code&&alike(st.frame,items)
       const prompt=el('p',choices,same?T('Already on your wall!','已經掛在你的牆上了！'):T('A picture for your wall?','掛在牆上好嗎？'))
       prompt.className='vpPrompt188'
       const hang=button(T('Hang in My Home','掛在我的家'),()=>{
@@ -5238,7 +5266,7 @@ window.VillagePostcards=(()=>{
       alert.hidden=true
       spy()
       const on=reached(card,s.points)
-      const thisOne=!st.portrait&&st.post?.card===card&&st.post?.pose===pose
+      const thisOne=!VillagePhoenix.onWall(st)&&!st.portrait&&st.post?.card===card&&st.post?.pose===pose
       keys.forEach((b,i)=>P.mark(b,card===i))
       caption.dataset.owned=on?'yes':'no'
       place.textContent=name(card)
@@ -5274,7 +5302,7 @@ window.VillagePostcards=(()=>{
         alert.textContent=T('The picture changed on another page. Reopen My postcards first.','另一頁更換了掛畫，請重新打開明信片。')
         return
       }
-      const remove=!st.portrait&&st.post?.card===card&&st.post?.pose===pose
+      const remove=!VillagePhoenix.onWall(st)&&!st.portrait&&st.post?.card===card&&st.post?.pose===pose
       const done=S.change({post:remove?null:{card,pose}},host)
       H.open(!done?S.warning():remove?T('Your picture is back on the wall.','原來的圖畫又掛在牆上了。'):
         T(name(card)+' is on your wall!','「'+name(card)+'」已掛在牆上！'))
@@ -5799,6 +5827,7 @@ window.VillageProgress=(()=>{
     }else if(tab===2){
       const C=VillageCharms,prizes=C.awards().all
       add('stones',T('Dragon stones','元素龍寶石'),s.stones,5,stir('stone',s.dragons.find(d=>d.stoneYear)?.i||0))
+      VillagePhoenix.prizeEntries(add,S.read().pin)
       add('cards',VillagePostcards.title(),VillagePostcards.number(s.points),12,tiny)
       add('charms',T('Decorations','裝飾'),prizes.length,13,()=>C.draw(prizes[0]??0))
       add('stickers',T('Puzzle stickers','拼圖貼紙'),VillagePuzzles.awards().length,5,VillageStamps.stickerIcon)
@@ -5842,7 +5871,8 @@ window.VillageProgress=(()=>{
     if(code==='home'){
       S.baseScene(setting,stones)
       P.decorate('home',pose,S.invited())
-    }else if(setting.portrait)VillagePortrait.draw(setting.portrait,pose)
+    }else if(code==='trophy'&&VillagePhoenix.onWall(setting))VillagePhoenix.wallPicture(setting,pose)
+    else if(setting.portrait)VillagePortrait.draw(setting.portrait,pose)
     else if(Number.isInteger(code))VillagePostcards.draw(code,pose)
     else{
       S.paintScene(code,0,0,360,240)
@@ -5950,13 +5980,16 @@ window.VillageProgress=(()=>{
     function paint(){
       if(!root.isConnected)return
       const st=S.read(),data=information(tab),pose=poses[stance]
-      const code=bg===0?'home':st.portrait?.code??st.post?.card??st.picture
+      const framed=bg===1&&VillagePhoenix.onWall(st)
+      const code=bg===0?'home':framed?'trophy':st.portrait?.code??st.post?.card??st.picture
+      change.hidden=!!framed&&framed.guest!==-1
       const context=bg===0?H.label():S.wallName(st)
-      const spoken=context+' · '+expressions()[stance]+' · '+data.description
+      const spoken=context+(change.hidden?'':' · '+expressions()[stance])+' · '+data.description
       // A file picker or another tab may hide the page in the middle of a save.
       // Keep a finished image and its download link until something really changed.
       const guest=bg===1&&st.portrait?st.portrait.guest:S.invited()
-      const requested=JSON.stringify([spoken,tab,code,pose,st,data.stones,guest,VillageCharms.current(),layerSet(buddy),guest>=0?layerSet(guest):null,st.portrait?.guest>=0?layerSet(st.portrait.guest):null])
+      const prizes=PhoenixKeep.count()
+      const requested=JSON.stringify([prizes.mask,prizes.perfect,prizes.display,prizes.cups.map(c=>c.perfect),spoken,tab,code,pose,st,data.stones,guest,VillageCharms.current(),layerSet(buddy),guest>=0?layerSet(guest):null,st.portrait?.guest>=0?layerSet(st.portrait.guest):null])
       if(shown===requested&&['yes','pending'].includes(picture.dataset.ready))return
       const mark=++serial,current=()=>root.isConnected&&mark===serial
       shown=requested
@@ -5976,7 +6009,7 @@ window.VillageProgress=(()=>{
         photo.hidden=true
         message.textContent=T('This picture didn’t load. You can change the background or try again.','未能載入這幅圖。請換個背景或再試一次。')
       }
-      P.fetchArt(code,st).then(()=>{
+      ;(framed?Promise.resolve():P.fetchArt(code,st)).then(()=>{
         if(!current())return
         S.still(canvas,360,576,()=>draw(data,st,code,pose))
         let uri
@@ -6003,7 +6036,7 @@ window.VillageProgress=(()=>{
     }
     const update=e=>{
       const k=e.key
-      if(!k||k.startsWith(key+'.home188.')||k.startsWith(key+'.myth187.')||k===closet?.key||k.includes('mathquiz-badges-'))paint()
+      if(!k||k.startsWith(key+'.home188.')||k.startsWith(key+'.myth187.')||k.includes(key+'.phoenix189.')||k===closet?.key||k.includes('mathquiz-badges-'))paint()
     }
     const visible=()=>{if(!document.hidden)paint()}
     let next
@@ -6032,7 +6065,7 @@ window.VillageProgress=(()=>{
 window.VillagePin=(()=>{
   'use strict'
   const V=VillageStatus,S=VillageStudio,H=VillageHome,C=VillageProgress,A=VillageMythArt
-  const groups=[["daily","jars","lanterns","rooms","garden","lessons"],["dragon0","dragon1","dragon2","dragon3","dragon4"],["stones","cards","charms","stickers"],["kitchen","peek","photos","art","board0","board1","spy"]]
+  const groups=[["daily","jars","lanterns","rooms","garden","lessons"],["dragon0","dragon1","dragon2","dragon3","dragon4"],["stones","phoenix","parade","cards","charms","stickers"],["kitchen","peek","photos","art","board0","board1","spy"]]
   const section=id=>groups.findIndex(row=>row.includes(id))
   const valid=id=>section(id)!==-1
   const title=()=>T('Pin to home','在家顯示')
@@ -6072,7 +6105,7 @@ window.VillagePin=(()=>{
     const pin=S.read().pin
     root.querySelectorAll('[data-shown188]').forEach(n=>{delete n.dataset.shown188;n.removeAttribute('aria-description')})
     if(section(pin)!==active)return
-    const query=active===1?'[data-visit188="'+pin.slice(-1)+'"]':active===2?{cards:'#pointBook188',stones:'#cabinet188',charms:'#charms188',stickers:'#gameShelf188'}[pin]:'[data-stat188="'+pin+'"]'
+    const query=active===1?'[data-visit188="'+pin.slice(-1)+'"]':active===2?{phoenix:'#pxCase189',parade:'#pxParadeStatus',cards:'#pointBook188',stones:'#cabinet188',charms:'#charms188',stickers:'#gameShelf188'}[pin]:'[data-stat188="'+pin+'"]'
     const selected=root.querySelector(query)
     if(selected){
       selected.dataset.shown188=pin
@@ -6088,7 +6121,7 @@ window.VillagePin=(()=>{
     b.title=T('Choose progress to show in My Home','選擇在我的家顯示的進度')
   }
   function relevant(k){
-    return !k||k===closet?.key||k.startsWith(key+'.home188.')||k.startsWith(key+'.myth187.')||k.includes('mathquiz-badges-')
+    return !k||k===closet?.key||k.startsWith(key+'.home188.')||k.startsWith(key+'.myth187.')||k.includes(key+'.phoenix189.')||k.includes('mathquiz-badges-')
   }
   function follow(root,refresh){
     let timer

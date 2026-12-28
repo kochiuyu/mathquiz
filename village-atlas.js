@@ -21,13 +21,14 @@ window.VillageAtlas=window.VillageCraft&&window.VillageMap&&(()=>{
     if(id==='bakery')return {id,name:['Bakery','麵包店'],text:T('Pack buns or take orders','分麵包或接訂單'),door:[1928,486],open:()=>inside56(0)}
     const site=VillageCraft.sites.find(s=>s.id===id)
     if(!site)return null
-    return {...site,text:site.cue[+zh]}
+    return {...site,text:id==='phoenix'?PhoenixPerch.cue():site.cue[+zh]}
   }
   function distance(s){return hyp(s.door[0]-P.x,s.door[1]-P.y)}
   let entrances
   function door(){
     if(target||route.length||trail12)return null
-    if(!entrances)entrances=groups.flat().concat('cottage','dragon').map(destination).filter(s=>s.stop==null).map(s=>[s.id,...s.door])
+    if(PhoenixPerch.onSteps(P.x,P.y))return 'phoenix'
+    if(!entrances)entrances=groups.flat().concat('cottage','dragon','phoenix').map(destination).filter(s=>s.stop==null).map(s=>[s.id,...s.door])
     for(const [id,x,y] of entrances)if((P.x-x)**2+(P.y-y)**2<=46*46)return id
     return null
   }
@@ -51,6 +52,7 @@ window.VillageAtlas=window.VillageCraft&&window.VillageMap&&(()=>{
   function follow(){
     if(!target)return
     const next=distance(destination(target))<36
+    if(next&&target==='phoenix'&&!route.length&&!P.moving)P.d=6
     if(next!==atDoor){
       atDoor=next;ui()
     }
@@ -73,6 +75,7 @@ window.VillageAtlas=window.VillageCraft&&window.VillageMap&&(()=>{
     hideHint();stop()
     const [x,y]=s.door
     if(distance(s)>36)Object.assign(P,{x,y,d:0})
+    if(id==='phoenix')P.d=6
     snap19=true
     ui();paint()
     if(night)VillageNight.play(id)
@@ -170,6 +173,7 @@ window.VillageAtlas=window.VillageCraft&&window.VillageMap&&(()=>{
   function drawSpot(id){
     if(id==='cottage')return at(0,0,.54,VillageMythArt.cottage)
     if(id==='dragon')return at(0,-42,.47,()=>VillageMythArt.dragon(0,0))
+    if(id==='phoenix')return PhoenixPerch.stamp()
     const V=VillageCraft
     const obj=(k,fn)=>at(0,0,k,fn)
     if(id==='honey'||id==='school'||id==='library'||id==='bakery'){

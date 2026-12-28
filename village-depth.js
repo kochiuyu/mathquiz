@@ -3,9 +3,10 @@ window.VillageDepth=(()=>{
   'use strict'
   const locations=[
     {id:'cottage',at:[490,835],box:[88,155],door:[490,898],name:['My Home','我的家'],cue:['Check My Status and play with pictures','查看我的狀態，玩圖畫遊戲'],open:()=>VillageHome.open()},
-    {id:'dragon',at:[1940,664],box:[87,150],door:[1937,731],name:['Dragon Myth','元素龍的試煉'],cue:['Meet an elemental dragon','迎接元素龍'],open:()=>VillageMyth.hall()}
+    {id:'dragon',at:[1940,664],box:[87,150],door:[1937,731],name:['Dragon Myth','元素龍的試煉'],cue:['Meet an elemental dragon','迎接元素龍'],open:()=>VillageMyth.hall()},
+    {id:'phoenix',at:[1554,612],box:[78,148],door:[1656,666],name:['Phoenix Perch','鳳凰臺'],cue:['Solve 10 to win a cup','解開 10 題贏獎盃'],open:()=>VillagePhoenix.hall()}
   ]
-  const gates=new Map([[460,'honey'],[886,'school'],[1300,'apple'],[1928,'bakery'],[1442,'library'],[1650,'market'],[1661,'post'],[386,'workshop'],[445,'read'],[261,'oak'],[490,'cottage'],[1940,'dragon']])
+  const gates=new Map([[460,'honey'],[886,'school'],[1300,'apple'],[1928,'bakery'],[1442,'library'],[1650,'market'],[1661,'post'],[386,'workshop'],[445,'read'],[261,'oak'],[490,'cottage'],[1940,'dragon'],[1554,'phoenix']])
   let fixed=0,revision=0,stamp='',cover=null,extra=[]
   const solid=(x,y,w,h)=>block(x,y-h*.35,w,h)
   function install(){
@@ -20,6 +21,7 @@ window.VillageDepth=(()=>{
     }
     obj(490,835,1,VillageMythArt.cottage,141,65)
     obj(1940,664,1,VillageMythArt.dais,110,28)
+    PhoenixPerch.install()
     for(const o of items){
       if(o.type!=null){
         // Also protect the outer rim of trees whose trunks extend onto clear ground.
@@ -86,7 +88,7 @@ window.VillageDepth=(()=>{
       if(o===P){player();continue}
       if(o.resident!=null){displayHosts(o.resident);continue}
       const {x,y,k}=o,dx=Math.abs(P.x-x),dy=y-P.y
-      const h=o.rail?34:o.gate==='dragon'?124:o.lot!=null||o.project!=null?79:o.gate?143:106
+      const h=o.rail?34:o.gate==='phoenix'?165:o.gate==='dragon'?124:o.lot!=null||o.project!=null?79:o.gate?143:106
       const w=o.rail?o.w*.5:o.gate?o.w*.49:o.lot!=null||o.project!=null?41:44
       const inFront=dy>0&&dy<h*k&&dx<w*k
       if(inFront&&!o.rail&&o.gate!=='dragon')cover=o
@@ -96,6 +98,7 @@ window.VillageDepth=(()=>{
       if(o.type!=null&&weather33(dayClock)===-1)cap48(o)
       if(o.gate==='oak')at(x,y,k,()=>{const n=oakLevel();if(n)oak(n);else VillageCraft.plans()})
       if(o.gate==='cottage')at(x,y,1,()=>VillageMythArt.homelight(night,t))
+      if(o.gate==='phoenix')at(x,y,k,()=>PhoenixPerch.show(night,t))
       if(o.gate==='dragon'){
         const element=VillageMyth.visitor()
         at(x,y-86+Math.sin(t*1.9)*4,.72,()=>VillageMythArt.dragon(element,t))
@@ -117,12 +120,12 @@ window.VillageDepth=(()=>{
       const o=items[i],dx=x-o.x,dy=o.y-y
       if(o.rail||dy<0)continue
       if(o.gate){
-        const limit=o.gate==='oak'?166:o.gate==='cottage'||o.gate==='dragon'?156:o.gate==='workshop'||o.gate==='read'?104:192
+        const limit=o.gate==='phoenix'?180:o.gate==='oak'?166:o.gate==='cottage'||o.gate==='dragon'?156:o.gate==='workshop'||o.gate==='read'?104:192
         if(Math.abs(dx)>o.w*o.k*.54||dy>limit*o.k)continue
         // Preserve the original door, sign and counter interactions.
-        if(!['cottage','dragon'].includes(o.gate)&&dy<o.h*o.k*.7)return false
+        if(!['cottage','dragon','phoenix'].includes(o.gate)&&dy<o.h*o.k*.7)return false
         const site=VillageAtlas.destination(o.gate)
-        if(hyp(site.door[0]-P.x,site.door[1]-P.y)<46)VillageAtlas.enter(o.gate)
+        if(hyp(site.door[0]-P.x,site.door[1]-P.y)<46||o.gate==='phoenix'&&PhoenixPerch.onSteps(P.x,P.y))VillageAtlas.enter(o.gate)
         else VillageAtlas.walk(o.gate)
         return true
       }

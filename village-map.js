@@ -201,7 +201,8 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
   }
   let token,mini
   function picture(id){
-    if(token===id)return mini
+    const now=id==='phoenix'?id+PhoenixKeep.count().visitor:id
+    if(token===now)return mini
     const old=g,c=document.createElement('canvas')
     c.width=c.height=112
     try{
@@ -209,7 +210,7 @@ window.VillageMap=window.VillageTrail?.icons&&(()=>{
       g.translate(56,94);g.lineCap=g.lineJoin='round'
       VillageTrail.preserveSeed(()=>VillageAtlas.drawSpot(id))
     }finally{g=old}
-    token=id;mini=c
+    token=now;mini=c
     return c
   }
   function welcome(){

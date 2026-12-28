@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Profiles · MathQuiz</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f8f6ec;color:#143f40;font:16px/1.48 system-ui,sans-serif}main{max-width:620px;margin:auto;padding:16px}nav,.row{display:flex;align-items:center;gap:10px;justify-content:space-between}nav{padding:8px 0}a{color:#12655a;font-weight:750}h1{font-size:clamp(26px,6vw,36px);margin:12px 0 4px;letter-spacing:-1px}p{margin:5px 0 12px}section,details{background:white;border:1px solid #d7e1d7;box-shadow:0 3px #d7e1d7;margin:14px 0;padding:16px;border-radius:20px}summary{font-weight:750;cursor:pointer}button,input,select,.download{font:inherit;color:inherit;max-width:100%;border-radius:14px;border:2px solid #b2c6bd;background:white;min-height:46px;padding:9px 12px}button,.download{font-weight:700;cursor:pointer}.go,.download{background:#126b59;color:white;border-color:#126b59}.download{display:block;text-decoration:none;text-align:center;margin-top:10px}button:disabled{opacity:.55}.who{display:flex;gap:13px;width:100%;align-items:center;text-align:left;margin:9px 0;border-radius:18px}.who span:first-child{font-size:31px}.who b{flex:1;overflow-wrap:anywhere}.who[aria-current=true]{border-color:#188067;background:#e2f5e8}.who small{display:block;color:#536568;font-weight:500}.info{background:#fff1c2;border-radius:14px;padding:12px;margin:12px 0;font-size:14px}label{display:block;margin:10px 0 4px;font-weight:650}input{width:100%}select{flex:1}form button{margin-top:15px;width:100%}#status:empty{display:none}#status{color:#872e21;background:#ffecd7;padding:14px;border-radius:14px;overflow-wrap:anywhere}small{color:#425e5a}#preview{overflow-wrap:anywhere}.row{flex-wrap:wrap}details p{margin-top:12px}button:hover{border-color:#147760}:focus-visible{outline:3px solid #db7700;outline-offset:2px}
-</style><main></main><script>
+</style><main></main><script src="village-phoenix-maths.js?v=trail189"></script><script src="village-myth-maths.js?v=trail189"></script><script>
 'use strict'
 const q=new URLSearchParams(location.search),test=q.has('learnTest')||q.has('badgeTest'),reg='mq.people.1'+(test?'.test':''),zh=q.get('lang')==='zh',T=(a,b)=>zh?b:a,main=document.querySelector('main')
 document.documentElement.lang=zh?'zh-HK':'en'
@@ -30,7 +30,7 @@ const album188=(()=>{
   function type(k){
     if(typeof k!=='string'||!k.startsWith(own))return ''
     const rest=k.slice(own.length)
-    return /^(?:myth187\.(?:visitor|stone\.[0-4]|p[1-6]\.e[0-4])|home188\.(?:[0-9](?:\.album)?|visits\.[0-9]|detective|puzzles))$/.test(rest)?rest:''
+    return /^(?:phoenix189\.(?:visitor|display|shelf|lights[1-6]\.[0-2]|parade[1-6]|p[1-6]\.c[0-6])|myth187\.(?:visitor|stone\.[0-4]|p[1-6]\.e[0-4])|home188\.(?:[0-9](?:\.album)?|visits\.[0-9]|detective|puzzles))$/.test(rest)?rest:''
   }
   const num=(x,max,min=0)=>Number.isInteger(x)&&x>=min&&x<=max
   const year=n=>num(n,6,1)
@@ -78,12 +78,27 @@ const album188=(()=>{
     if(!kind||typeof value!=='string'||value.length>32768)return false
     let o
     try{o=JSON.parse(value)}catch{return false}
+    if(kind==='phoenix189.visitor')return value.length<10&&num(o,6)
+    if(kind==='phoenix189.display')return value.length<10&&num(o,7,-1)
+    if(kind==='phoenix189.shelf')return value.length<10&&num(o,2)
+    if(kind.startsWith('phoenix189.lights')){
+      if(value.length>2048||!object(o)||!year(o.y)||!num(o.sky,2)||kind!=='phoenix189.lights'+o.y+'.'+o.sky)return false
+      try{return !!window.PhoenixMath?.lights.valid(o,o.y,o.sky)}catch{return false}
+    }
+    if(kind.startsWith('phoenix189.parade')){
+      if(value.length>2048||!object(o)||!year(o.y)||kind!=='phoenix189.parade'+o.y)return false
+      try{return !!window.PhoenixMath?.parade.valid(o,o.y)}catch{return false}
+    }
+    if(kind.startsWith('phoenix189.')){
+      if(!object(o)||value.length>2048||!year(o.y)||!num(o.c,6)||kind!=='phoenix189.p'+o.y+'.c'+o.c)return false
+      try{return !!window.PhoenixMath?.inspect(o,o.y,o.c)}catch{return false}
+    }
     if(kind==='myth187.visitor')return num(o,4)
     if(!object(o))return false
     if(kind.startsWith('myth187.')){
       if(o.element!==+kind.at(-1)||!year(o.year)||!num(o.seed,4294967295))return false
       if(kind.includes('.stone.'))return exact(o,['element','year','seed'])
-      return exact(o,['year','element','seed','schema','best','picks'])&&o.schema===1&&
+      return value.length<=2048&&window.VillageMythMath?.inspect(o,o.year,o.element)&&exact(o,['year','element','seed','schema','best','picks'])&&o.schema===1&&
         kind==='myth187.p'+o.year+'.e'+o.element&&num(o.best,10)&&Array.isArray(o.picks)&&num(o.picks.length,10,1)&&
         o.picks.every((turn,j)=>Array.isArray(turn)&&turn.length<=4&&(turn.length>0||j+1===o.picks.length)&&
           turn.every(v=>num(v,Number.MAX_SAFE_INTEGER))&&new Set(turn).size===turn.length)
@@ -96,9 +111,10 @@ const album188=(()=>{
     if(kind.startsWith('home188.visits.'))return value.length<=24576&&friends(+kind.at(-1),o)
     if(kind.endsWith('.album'))return value.length<=16384&&exact(o,['v','last','pages'])&&
       (o.last===null||scene(o.last))&&values(o.pages,(k,p)=>scene(k)&&stickers(p))
-    return exact(o,['v','night','style','trim','picture','frame','post','puzzleArt','pin','portrait','quiet'])&&typeof o.night==='boolean'&&
-      (!('pin' in o)||["daily","jars","lanterns","rooms","garden","lessons","dragon0","dragon1","dragon2","dragon3","dragon4","stones","cards","charms","stickers","kitchen","peek","photos","art","board0","board1","spy"].includes(o.pin))&&
+    return exact(o,['v','night','style','trim','picture','frame','post','puzzleArt','pin','portrait','quiet','phoenixShot'])&&typeof o.night==='boolean'&&
+      (!('pin' in o)||["daily","jars","lanterns","rooms","garden","lessons","dragon0","dragon1","dragon2","dragon3","dragon4","stones","phoenix","parade","cards","charms","stickers","kitchen","peek","photos","art","board0","board1","spy"].includes(o.pin))&&
       (!('quiet' in o)||typeof o.quiet==='boolean')&&
+      (!('phoenixShot' in o)||exact(o.phoenixShot,['cup','guest','decor'])&&num(o.phoenixShot.cup,7)&&num(o.phoenixShot.guest,4,-2)&&(!('decor' in o.phoenixShot)||num(o.phoenixShot.decor,196607)))&&
       (!('portrait' in o)||exact(o.portrait,['code','pose','guest','frame'])&&scene(o.portrait.code)&&
         num(o.portrait.guest,9,-1)&&o.portrait.guest!==+kind.at(-1)&&[7,2,6,3].includes(o.portrait.pose)&&stickers(o.portrait.frame))&&
       (!('puzzleArt' in o)||values(o.puzzleArt,(k,n)=>scene(k)&&(num(n,2)||n===3&&o.portrait?.code===k)))&&
@@ -133,8 +149,9 @@ function summary67(parent,rows){
  const h=rows.find(([k])=>k==='mq.honey.v1'+(test?'.test':''))
  const home=rows.some(([k])=>album188.type(k).startsWith('home188.'))
  const dragon=rows.some(([k])=>album188.type(k).startsWith('myth187.')&&!k.endsWith('.visitor'))
- if(home||dragon){
- const shown=[home&&T('My Home','我的家'),dragon&&T('Dragon Myth','元素龍的試煉')].filter(Boolean).join(T(' and ','」和「'))
+ const phoenix=rows.some(([k])=>album188.type(k).startsWith('phoenix189.'))
+ if(home||dragon||phoenix){
+ const shown=[home&&T('My Home','我的家'),dragon&&T('Dragon Myth','元素龍的試煉'),phoenix&&T('Phoenix Challenge','七彩鳳凰挑戰')].filter(Boolean).join(T(', ','」、「'))
  el('p',T('Includes saved progress in '+shown+'.','包括「'+shown+'」的已儲存進度。'),parent,'homeFiles188')
  }
  let a={}
