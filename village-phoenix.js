@@ -3032,7 +3032,8 @@ window.PhoenixKeep=(()=>{
         const value={y,i,first:stat.first,best:stat.best,done:stat.done,feathers:stat.feathers,at:best?.at||0}
         grades.push(value)
         if(!stat.done){paused.push(value);started++}
-        if(best){wins.push(value);complete++;high+=stat.best}
+        if(best){complete++;high+=stat.best}
+        if(M.hasCup(rec.body))wins.push(value)
       }
       wins.sort((a,b)=>a.at-b.at||a.y-b.y)
       const best=wins.reduce((best,item)=>Math.max(best,item.best),-1)
@@ -3124,7 +3125,7 @@ window.PhoenixPerch=(()=>{
     if(grade)return T('Continue · '+grade.feathers+'/10 feathers','繼續 · '+grade.feathers+'/10 根羽毛')
     if(s.full)return T('Your Rainbow Cup','你的彩虹盃')
     if(s.earned)return T(s.earned+'/7 cups · Meet a bird',s.earned+'/7 座獎盃 · 找鳳凰')
-    return T('Solve 10 to win a cup','解開 10 題贏獎盃')
+    return T('10 in a row for a cup','10 題一次答對贏獎盃')
   }
   const onSteps=(x,y)=>x>=1503&&x<=1626&&y>=622&&y<=698
   function install(){
@@ -3846,7 +3847,7 @@ window.VillagePhoenix=(()=>{
     const root=page(title(),'Lobby',route,i,message)
     const world=K.count(),slot=K.record(i),s=slot.progress,ongoing=s&&!s.done
     const artArea=item(root,'pxScene')
-    picture(artArea,480,220,t=>A.scene(i,t,s?.feathers||0,s?.done?'win':'rest'),'pxMural',name(i)+T(' at ','在')+place(i),true)
+    picture(artArea,480,220,t=>A.scene(i,t,s?.feathers||0,s?.won?'win':'rest'),'pxMural',name(i)+T(' at ','在')+place(i),true)
     const cap=item(artArea,'pxCaption')
     put(cap,'strong','',place(i))
     word(cap,'',T((s?.feathers||0)+'/10 feathers',(s?.feathers||0)+'/10 根羽毛'))
@@ -3857,14 +3858,18 @@ window.VillagePhoenix=(()=>{
     const mission=item(root,'pxMission')
     put(mission,'p','pxLine',colours[i][(s?.done?8:6)+(+zh)])
     const help=item(mission,'pxGoal')
+    help.id='pxWinRule'
     icon(help,i,true,true,world.cups[i].perfect)
     const block=item(help,'pxGoalWords')
     put(block,'strong','',!world.cups[i].has?trophy(i):trophy(i)+T(' · Earned',' · 已獲得'))
-    put(block,'span','',s?.done?
-      T(`Best in ${grade()} · ${s.best}/10 on the first try`,`${grade()}最佳成績 · ${s.best}/10 題一次答對`):
-      T('Solve 10 questions. Retries count.','解開 10 題即可得獎，答錯可以再試。'))
-    if(!world.cups[i].perfect)put(block,'small','',T('★ Get all 10 right on your first try to add a star.','★ 10 題全部一次答對，獎盃會多一顆金星。'))
-    else put(block,'small','',T('★ Gold star earned. Replays keep it safe.','★ 已獲金星，重玩也會保留。'))
+    const missed=ongoing&&slot.body.picks.some((p,k)=>p.length>1||k===s.idx&&!s.solved&&p.length>0)
+    put(block,'span','',missed?T('Finish for practice. Try a new round for 10/10.','這輪可繼續練習。再開一輪，挑戰 10/10。'):
+      world.cups[i].has?T('Get all 10 right on your first try in one round.','一輪內連續 10 題全部一次答對。'):
+      T('To win, get all 10 right on your first try in one round.','一輪內連續 10 題全部一次答對，才能贏得獎盃。'))
+    const hint=world.cups[i].perfect?T('★ Replays keep your cup and star safe.','★ 重玩也會保留獎盃和金星。'):
+      world.cups[i].has?T('★ A perfect round adds a gold star.','★ 一輪全對可添上金星。'):
+      T('Retries earn feathers only.','重試答對可獲羽毛，但不計入得分。')
+    put(block,'small','',s?.done?T(`Best in ${grade()} · ${s.best}/10 on the first try`,`${grade()}最佳成績 · ${s.best}/10 題一次答對`):hint)
     const action=ongoing?T('Continue','繼續'):s?.done?T('Fly again','再玩一次'):T('Start','開始')
     const position=s?.solved?s.idx+2:(s?.idx||0)+1
     const label=action+' · '+(ongoing?T('Question '+position+'/10','第 '+position+'/10 題'):T('10 questions','10 題'))
@@ -3881,7 +3886,7 @@ window.VillagePhoenix=(()=>{
       if(start)question(start,route)
       else moved(i,route)
     }
-    control(actions,'pxStart','pxGo',label,go)
+    control(actions,'pxStart','pxGo',label,go).setAttribute('aria-describedby','pxWinRule')
     if(s?.done)control(actions,'pxReview','pxQuiet',T('My 10 answers','我的 10 題'),()=>review(slot,route,again,title))
     if(world.full){
       control(actions,'pxRainbow','pxPrize',T('See the rainbow','欣賞彩虹'),()=>rainbow(i,route,again,title))
@@ -4011,7 +4016,7 @@ window.VillagePhoenix=(()=>{
       const cheer=B.react(right?(first?1:2):0,buddy,!!lesson)
       if(right)chime15(first?3:4)
       if(!lesson&&slot.progress.done){
-        const fresh=!was.has,shine=!was.perfect&&slot.progress.first===10
+        const fresh=slot.progress.won&&!was.has,shine=slot.progress.won&&!was.perfect
         return result(slot,route,{fresh,shine,cheer,newBest:before.progress.best!==after.progress.best})
       }
       if(!right)helpOpen=true
@@ -4108,6 +4113,9 @@ window.VillagePhoenix=(()=>{
         const copy=ok?q.work:B.clue(q,last)
         const prefix=ok?T('✓ ','✓ '):T('Try again. ','再試一次。')
         VillageCoach.showBuddy(talk,reaction||null,prefix+copy)
+        if(!lesson&&!ok&&first===idx){
+          put(talk.querySelector('.coachCopy'),'small','pxRetryRule',T('Try again for a feather. You’ll need a new round for 10/10.','再試一次可獲羽毛。想得 10/10，要另開一輪。'))
+        }
         if(!reaction&&ok)put(talk.querySelector('.coachCopy'),'strong','',lesson?T('A flower opened!','花開了！'):T('Feather earned!','拿到羽毛了！'))
       }
       next.hidden=!ok
@@ -4316,7 +4324,7 @@ window.VillagePhoenix=(()=>{
       const done=!!s?.done,busy=!!s&&!s.done,has=!!slot.body?.best
       const row=item(list,'pxLogRow')
       row.setAttribute('role','listitem')
-      row.dataset.flight=key;row.dataset.state=busy?'busy':done?'won':'meet'
+      row.dataset.flight=key;row.dataset.state=busy?'busy':s?.won?'won':done?'finished':'meet'
       paint(row,i)
       const open=()=>{
         if(!here(root))return
@@ -4343,7 +4351,7 @@ window.VillagePhoenix=(()=>{
       line.ariaHidden='true'
       for(let k=0;k<10;k++)word(line,k<(s?.feathers??0)?'pxLit':'')
       const n=s?.feathers??0
-      const action=busy?T('Continue','繼續'):done?T('Visit','再訪'):T('Meet','出發')
+      const action=busy?T('Continue','繼續'):done&&!s.won?T('Try again','再挑戰'):done?T('Visit','再訪'):T('Meet','出發')
       const foot=word(b,'pxLogSide')
       const count=n+'/10'
       const star=has&&s.best===10?'★ ':''
@@ -4354,7 +4362,7 @@ window.VillagePhoenix=(()=>{
         const reviewId='pxBest'+key
         const returnToList=()=>{reload();focusId(reviewId)}
         const best=slot.body.best
-        const proof={v:1,y:grade,c:i,seed:best.seed,picks:best.picks,best}
+        const proof={v:slot.body.v,y:grade,c:i,seed:best.seed,picks:best.picks,best}
         const bestRun={body:proof,progress:M.status(proof)}
         const entry=control(row,reviewId,'pxLookBack','',()=>{
           if(!here(root))return
@@ -6315,7 +6323,7 @@ window.VillagePhoenix=(()=>{
   // progress picture. A pin is only a choice of what to look at, never a score.
   function prizeEntries(add,pinned){
     const world=K.count()
-    const present=world.started||world.earned||pinned==='phoenix'||pinned==='parade'
+    const present=world.started||world.complete||world.earned||pinned==='phoenix'||pinned==='parade'
     if(!present)return
     const friend=world.full?7:world.display>=0?world.display:world.latest
     add('phoenix',T('Phoenix cups','鳳凰獎盃'),world.earned,7,()=>{
@@ -6912,23 +6920,26 @@ window.VillagePhoenix=(()=>{
   function result(slot,route,news){
     const row=slot.body
     if(!row||!slot.progress.done)return lobby(activeFlight(),route)
-    const i=row.c,world=K.count(),award=world.cups[i],rain=world.full&&news?.fresh
+    const {best,first,won}=slot.progress
+    const i=row.c,world=K.count(),award=world.cups[i],rain=won&&world.full&&news?.fresh
     const again=()=>result(slot,route)
-    const root=page(T('All 10 solved!','全部 10 題都解開了！'),'Finish',{fn:()=>lobby(i,route),label:title},i)
+    const root=page(won?T('10/10 on the first try!','10 題全部一次答對！'):T('Round complete','完成這一輪'),'Finish',{fn:()=>lobby(i,route),label:title},i)
+    root.dataset.result=won?'won':'practice'
     const column=item(root,'pxScene')
-    picture(column,440,222,t=>A.trophyScene(i,true,award.perfect,t),'pxMural',trophy(i),true)
+    if(won)picture(column,440,222,t=>A.trophyScene(i,true,award.perfect,t),'pxMural',trophy(i),true)
+    else picture(column,480,220,t=>A.scene(i,t,10,'rest'),'pxMural',name(i)+T(' at ','在')+place(i),true)
     const cap=item(column,'pxCaption')
-    put(cap,'strong','',trophy(i))
-    word(cap,'',earnedLabel())
+    put(cap,'strong','',won?trophy(i):place(i))
+    word(cap,'',won?earnedLabel():T('10 feathers','10 根羽毛'))
     const story=item(root,'pxStory')
-    const best=slot.progress.best,first=slot.progress.first,perfect=first===10
-    const heading=rain?T('Seven colours together!','七色齊集！'):news?.fresh?T('You won the ','你贏得了')+trophy(i)+T('!','！'):
-      news?.shine?T('Gold star added!','添上金星了！'):news?.newBest?T('New personal best!','刷新最佳成績！'):T('Ten feathers returned!','集齊十根羽毛了！')
+    const heading=!won?T(first+'/10 on the first try',first+'/10 題一次答對'):
+      rain?T('Seven colours together!','七色齊集！'):news?.fresh?T('You won the ','你贏得了')+trophy(i)+T('!','！'):
+      news?.shine?T('Gold star added!','添上金星了！'):T('A perfect round!','這一輪滿分！')
     greeting(story,heading,i,again)
     put(story,'p','pxLine',colours[i][8+(+zh)])
     const score=item(root,'pxResults')
     const stats=item(score,'pxStats')
-    for(const [label,value] of [[T('Solved','解開'),'10/10'],[T('First try','一次答對'),first+'/10'],[gradeName(row.y)+T(' best','最佳'),best+'/10']]){
+    for(const [label,value] of [[T('Solved','已解開'),'10'],[T('First try','一次答對'),first+'/10'],[gradeName(row.y)+T(' best','最佳'),best+'/10']]){
       const card=item(stats,'pxStat')
       put(card,'strong','',value)
       word(card,'',label)
@@ -6937,15 +6948,28 @@ window.VillagePhoenix=(()=>{
     const comment=item(score,'pxTalk pxSuccess')
     comment.role='status'
     VillageCoach.showBuddy(comment,news?.cheer||null,'✓ '+q.work)
-    const note=perfect?T('★ Ten right on the first try. Your cup has a gold star.','★ 10 題一次答對，獎盃上有金星了。'):award.perfect?
-      T('Your gold star and your cup are safe.','你的金星和獎盃都會保留。'):
-      T('The cup is yours to keep. Answer all 10 on the first try to add a gold star.','獎盃屬於你。10 題全部一次答對，還可獲得金星。')
+    const note=won?T('★ Ten right on the first try. Your cup has a gold star.','★ 10 題一次答對，獎盃上有金星了。'):award.has?
+      T('Your earlier prize is safe. Aim for 10 first tries in a new round.','已獲得的獎品會保留。再開一輪，挑戰連續 10 題一次答對。'):
+      T('No cup this round. To win, get all 10 right on your first try in a new round.','這輪未能獲得獎盃。再開一輪，連續 10 題全部一次答對就能贏！')
     put(score,'p','pxFine',note)
     const actions=item(root,'pxActions')
+    const checkAnswers=()=>review(slot,route,again,()=>T('My result','我的成績'))
+    if(!won){
+      control(actions,'pxRetryRound','pxGo',T('Try 10 new questions','再試 10 道新題目'),()=>{
+        if(!here(root)||document.getElementById('changed16'))return
+        if(K.retry().conflicts||row.y!==year||K.record(i,row.y).raw!==slot.raw)return moved(i,route)
+        const attempt=K.start(slot,i,row.y)
+        if(attempt)question(attempt,route)
+        else moved(i,route)
+      })
+      control(actions,'pxReview','pxQuiet',T('Review my answers','重溫答案'),checkAnswers)
+      control(actions,'pxChooseBird','pxQuiet',T('Choose a bird','選鳳凰'),()=>lobby(i,route))
+      return
+    }
     const toCup=()=>gallery(i,route,again,()=>T('My result','我的成績'))
     if(rain)control(actions,'pxRainbow','pxGo',T('See the rainbow','欣賞彩虹'),()=>rainbow(i,route,again,()=>T('My result','我的成績')))
     control(actions,'pxSeeCup',rain?'pxQuiet':'pxGo',T('See my trophy','欣賞我的獎盃'),toCup)
-    control(actions,'pxReview','pxQuiet',T('My 10 answers','我的 10 題'),()=>review(slot,route,again,()=>T('My result','我的成績')))
+    control(actions,'pxReview','pxQuiet',T('My 10 answers','我的 10 題'),checkAnswers)
     const next=nextColour(i,world)
     control(actions,'pxNextBird','pxQuiet',T('Meet ','去找')+name(next),()=>lobby(next,route))
     const displayed=world.display===i
@@ -7098,7 +7122,7 @@ window.VillagePhoenix=(()=>{
       }else{
         put(mission,'p','pxLine',award.has?
           T('The Rainbow Cup is yours! To add its star, get all 10 right on your first try with each bird listed here.','你贏得了彩虹盃！和下方的鳳凰逐一挑戰，每輪十題都一次答對，就能為彩虹盃添上金星。'):
-          T('Win a cup with each of these birds to unlock the Rainbow Cup. Retries count.','與每隻列出的鳳凰各贏一座獎盃，就能獲得彩虹盃。答錯可以再試。'))
+          T('Get 10/10 on your first tries with each bird below to unlock the Rainbow Cup.','和下方每隻鳳凰各挑戰一輪，每輪 10 題全部一次答對，就能贏得彩虹盃。'))
         rainbowGoals(award.has?mission:actions,world,{fn:again,label:()=>trophy(7)})
       }
     }else if(award.has){
@@ -7109,7 +7133,7 @@ window.VillagePhoenix=(()=>{
       }
       put(mission,'small','pxSmallText',T('Best first tries for each year','各年級一次答對題數的最高紀錄'))
     }else{
-      put(mission,'p','pxLine',T(`Solve 10 questions with the ${name(i)} to earn this cup. You can try again.`,`與${name(i)}解開 10 題即可獲得這座獎盃。答錯可以再試。`))
+      put(mission,'p','pxLine',T(`To win this cup with the ${name(i)}, get all 10 right on your first try in one round.`,`與${name(i)}挑戰，一輪內連續 10 題全部一次答對，即可獲得這座獎盃。`))
     }
     if(award.has){
       const display=world.display===i

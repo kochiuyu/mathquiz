@@ -225,6 +225,12 @@ dialog[data-village187=phoenix189] #world{margin:0;padding:0;clear:both;width:10
   #world .px189 .pxRoute .pxIcon{width:32px;height:32px}
 }
 
+/* The first-answer score is the only win condition. Keep practice feedback nearby. */
+#world .px189 .pxRetryRule{display:block;margin-top:5px;line-height:1.35;font-size:14px;font-weight:700;color:#633c20}
+#world .px189 .pxStat:nth-child(2){box-shadow:inset 0 0 0 1px var(--px-dark);background:#fffdf6}
+#world .px189.pxFinish[data-result=practice] .pxResults .pxFine{background:#fff4d9;color:#663c17;text-align:left;padding:10px 12px;border-radius:12px;font-size:15px}
+#world .px189.pxFinish[data-result=practice] #pxRetryRound{flex-basis:100%}
+
 /* The visible stand and its touch target are separate from the Treasure Room chest. */
 #world .vhHome188 .vhRoom188.hasCup189 .vhChest188{height:20.5%;--sy:45%}
 #world .vhHome188 .vhRoom188 .vhCup188{top:70%;left:72.8%;width:22.8%;height:29.6%;--sx:72%;--sy:27%}

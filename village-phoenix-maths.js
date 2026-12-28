@@ -1223,14 +1223,20 @@ window.PhoenixMath=(()=>{
   }
   const lights=Object.freeze({deal:lightDeck,start:newLights,choose:lightPick,state:lightState,valid:lightOK})
 
-  // A single atomic record per pupil, grade and colour. A valid completed flight is the trophy.
-  // A best run stays in that same record when a fresh flight starts. No second award write.
+  // A best flight is a review record. New cups require ten first answers in one flight.
+  // Earlier editions already awarded a cup for any completed best. Carry that proof
+  // through replays, but move unfinished first visits to the new rule on their next turn.
+  const priorCup=row=>row?.v===1&&!!row.best
+  const recordVersion=row=>priorCup(row)?1:2
+  function hasCup(row){
+    return !!row?.best&&(priorCup(row)||score(row.best.picks)===10)
+  }
   const exact=(row,keys)=>!!row&&typeof row==='object'&&!Array.isArray(row)
     &&Object.keys(row).length===keys.length&&keys.every(k=>Object.prototype.hasOwnProperty.call(row,k))
   function start(seed,y,c,last=null){
     if(!seedOK(seed)||!gradeOK(y)||!colourOK(c))throw RangeError('Bad flight')
     if(last&&(last.y!==y||last.c!==c||!status(last).done))throw Error('Finish the current flight first')
-    return {v:1,y,c,seed,picks:[[]],best:last?.best||null}
+    return {v:recordVersion(last),y,c,seed,picks:[[]],best:last?.best||null}
   }
   function score(picks){return picks.filter(p=>p.length===1).length}
   function status(row,deck=pack(row.seed,row.y,row.c)){
@@ -1238,7 +1244,7 @@ window.PhoenixMath=(()=>{
     const solved=turn.at(-1)===deck[idx].answer
     const feathers=idx+Number(solved)
     const first=score(row.picks.slice(0,feathers))
-    return {idx,feathers,first,solved,done:feathers===10,best:row.best?score(row.best.picks):null}
+    return {idx,feathers,first,solved,done:feathers===10,won:first===10,best:row.best?score(row.best.picks):null}
   }
   function advance(row,answer,when=Date.now()){
     const deck=pack(row.seed,row.y,row.c)
@@ -1252,14 +1258,16 @@ window.PhoenixMath=(()=>{
       if(!deck[idx].options.includes(answer)||turn.includes(answer))return null
       picks[idx]=[...turn,answer]
     }
-    const next={...row,picks}
+    const next={...row,v:recordVersion(row),picks}
     if(idx===9&&answer===deck[idx].answer&&(!row.best||score(picks)>score(row.best.picks))){
-      next.best={seed:row.seed,picks,at:row.best?.at||when}
+      // Use the actual win time for display order, even after earlier practice.
+      const firstCup=score(picks)===10&&!hasCup(row)
+      next.best={seed:row.seed,picks,at:firstCup?when:row.best?.at||when}
     }
     return next
   }
   function inspect(row,y,c){
-    if(!gradeOK(y)||!colourOK(c)||!exact(row,['v','y','c','seed','picks','best'])||row.v!==1||row.y!==y||row.c!==c)return false
+    if(!gradeOK(y)||!colourOK(c)||!exact(row,['v','y','c','seed','picks','best'])||![1,2].includes(row.v)||row.y!==y||row.c!==c)return false
     function read({seed,picks}){
       if(!seedOK(seed)||!Array.isArray(picks)||!int(picks.length,1,10))return null
       const deck=pack(seed,y,c)
@@ -1280,5 +1288,5 @@ window.PhoenixMath=(()=>{
     if(row.seed===row.best.seed&&JSON.stringify(row.picks)!==JSON.stringify(row.best.picks))return false
     return true
   }
-  return Object.freeze({pack,format,gradeOK,colourOK,start,status,advance,inspect,drill,garden:gardenMix,parade,lights})
+  return Object.freeze({pack,format,gradeOK,colourOK,start,status,advance,inspect,hasCup,drill,garden:gardenMix,parade,lights})
 })()
