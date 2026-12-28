@@ -1,3 +1,131 @@
+// The current challenges record one actual choice per question. Older visits
+// could contain several attempts. Read those as saved and count each wrong pick.
+window.VillageRound=(()=>{
+  function measure(picks,deck,modern){
+    const idx=picks.length-1,hit=[],n=deck.length
+    let first=0,misses=0,corrected=0,answered=0
+    for(let j=0;j<=idx;j++){
+      const turn=picks[j],answer=deck[j].answer
+      hit.push(turn[0]===answer)
+      if(hit[j])first++
+      if(turn.length)answered++
+      if(turn.at(-1)===answer)corrected++
+      for(const pick of turn)if(pick!==answer)misses++
+    }
+    const done=modern?answered===n&&misses<=1:corrected===n
+    const ended=!done&&misses>=2
+    const won=done&&(modern?misses<=1:first===n)
+    const solved=picks[idx].at(-1)===deck[idx].answer
+    const locked=!!picks[idx].length
+    return {idx,hit,first,misses,answered,locked,solved,done,won,ended,
+      clean:misses===0,perfect:first===n,feathers:answered,score:first,lit:first,finished:done}
+  }
+  function read(picks,deck,modern){
+    if(!Array.isArray(picks)||!picks.length||picks.length>deck.length)return null
+    let misses=0
+    for(let j=0;j<picks.length;j++){
+      const turn=picks[j],q=deck[j],last=j===picks.length-1
+      if(!Array.isArray(turn)||turn.length>4||(!last&&!turn.length)||
+         new Set(turn).size!==turn.length||turn.some(v=>!q.options.includes(v)))return null
+      const pos=turn.indexOf(q.answer)
+      if(pos>=0&&pos!==turn.length-1)return null
+      if(!modern){
+        if(pos<0&&!last)return null
+        continue
+      }
+      // A single corrected pair can be present when a legacy visit is resumed.
+      if(turn.length>1&&(turn.length!==2||pos!==1))return null
+      misses+=turn.length-Number(pos>=0)
+      if(misses>=2&&(!last||misses!==2||pos>=0))return null
+    }
+    return measure(picks,deck,modern)
+  }
+  function move(row,deck,state,choice){
+    if(state.done||state.ended)return null
+    const picks=row.picks.slice(),j=state.idx
+    if(state.locked){
+      if(choice!==null)return null
+      // An older unfinished round can contain an unanswered correction at
+      // the last question. Finish with the original score on explicit Next.
+      if(j+1<deck.length)picks.push([])
+    }else{
+      if(!deck[j].options.includes(choice))return null
+      picks[j]=[choice]
+    }
+    return picks
+  }
+  // Both kinds of bird records and the surprise dragon use the same replay
+  // logic. Keep earlier proof of a cup even while a new flight is unfinished.
+  function recordBook({kind,version,deckFor,validId,validSeed}){
+    const bird=kind==='c'
+    const same=(o,fields)=>!!o&&typeof o==='object'&&!Array.isArray(o)&&Object.keys(o).length===fields.length&&fields.every(k=>Object.hasOwn(o,k))
+    const modern=row=>row.v===version
+    const currentProof=row=>row.best&&row.best.seed===row.seed&&row.best.legacy!=null
+    const raw=(row,deck)=>measure(row.picks,deck,modern(row)&&!currentProof(row))
+    function bestOf(row){
+      if(!row.best)return null
+      const best=row.best,deck=deckFor(best.seed,row.y,row[kind])
+      const v=best.legacy??row.v,s=measure(best.picks,deck,v===version)
+      return {score:s.first,has:s.won||bird&&v===1&&s.done}
+    }
+    function status(row,deck=deckFor(row.seed,row.y,row[kind])){
+      const s=raw(row,deck),best=bestOf(row)
+      if(bird)s.feathers=s.first
+      return {...s,best:best?.score??null,has:!!best?.has}
+    }
+    function inspect(row,y,id){
+      if(!validId(y,id)||!same(row,['v','y',kind,'seed','picks','best'])||
+         !Number.isInteger(row.v)||row.v<1||row.v>version||row.y!==y||row[kind]!==id||!validSeed(row.seed))return false
+      const best=row.best
+      if(best!==null){
+        const shape=bird?['seed','picks','at']:['seed','picks']
+        if(best?.legacy!==undefined){
+          if(!modern(row)||!Number.isInteger(best.legacy)||best.legacy<1||best.legacy>=version)return false
+          shape.push('legacy')
+        }
+        if(!same(best,shape)||!validSeed(best.seed)||bird&&(!Number.isSafeInteger(best.at)||best.at<1))return false
+        const full=read(best.picks,deckFor(best.seed,y,id),(best.legacy??row.v)===version)
+        if(!full?.done)return false
+        if(best.seed===row.seed&&JSON.stringify(row.picks)!==JSON.stringify(best.picks))return false
+      }
+      const current=read(row.picks,deckFor(row.seed,y,id),modern(row)&&!currentProof(row))
+      if(!current)return false
+      if(!current.done)return true
+      const prior=bestOf(row)
+      return !!prior&&current.first<=prior.score&&(!current.won||prior.has)
+    }
+    function retained(row){
+      return !row?.best?null:modern(row)?row.best:{...row.best,legacy:row.v}
+    }
+    function start(seed,y,id,previous=null,restart=false){
+      if(!validId(y,id)||!validSeed(seed))throw RangeError('Invalid challenge')
+      if(previous){
+        if(!inspect(previous,y,id)||seed===previous.seed||seed===previous.best?.seed)return null
+        const s=status(previous)
+        if(restart?!s.ended:!s.done)return null
+      }else if(restart)return null
+      return {v:version,y,[kind]:id,seed,picks:[[]],best:retained(previous)}
+    }
+    function advance(row,choice,when=Date.now()){
+      const deck=deckFor(row.seed,row.y,row[kind]),s=raw(row,deck)
+      const picks=move(row,deck,s,choice)
+      if(!picks)return null
+      const next={...row,v:version,picks,best:retained(row)}
+      const after=measure(picks,deck,true)
+      if(after.won){
+        const prior=bestOf(row)
+        if(!prior?.has||after.first>prior.score){
+          next.best={seed:row.seed,picks}
+          if(bird)next.best.at=prior?.has?row.best.at:when
+        }
+      }
+      return next
+    }
+    return {status,inspect,start,advance,hasCup:row=>!!row?.best&&!!bestOf(row)?.has}
+  }
+  return Object.freeze({measure,read,move,recordBook})
+})()
+;
 // The deck is bilingual and deterministic. Keep seed, slot order and numeric choices stable.
 // No effort in a flight, including a second guess, creates a lesson mark.
 window.PhoenixMath=(()=>{
@@ -898,7 +1026,7 @@ window.PhoenixMath=(()=>{
       const deck=pack(row.seed,y,row.c)
       const group={row,deck,used:[]}
       byColour.set(row.c,group)
-      for(let j=0;j<10;j++)pool.push({group,j,retries:row.picks[j].length-1,code:deck[j].code,tie:r(0,4294967295)})
+      for(let j=0;j<10;j++)pool.push({group,j,retries:Number(row.picks[j][0]!==deck[j].answer),code:deck[j].code,tie:r(0,4294967295)})
     }
     const chosen=[],skills=new Set()
     while(chosen.length<3){
@@ -1223,70 +1351,303 @@ window.PhoenixMath=(()=>{
   }
   const lights=Object.freeze({deal:lightDeck,start:newLights,choose:lightPick,state:lightState,valid:lightOK})
 
-  // A best flight is a review record. New cups require ten first answers in one flight.
-  // Earlier editions already awarded a cup for any completed best. Carry that proof
-  // through replays, but move unfinished first visits to the new rule on their next turn.
-  const priorCup=row=>row?.v===1&&!!row.best
-  const recordVersion=row=>priorCup(row)?1:2
-  function hasCup(row){
-    return !!row?.best&&(priorCup(row)||score(row.best.picks)===10)
-  }
   const exact=(row,keys)=>!!row&&typeof row==='object'&&!Array.isArray(row)
     &&Object.keys(row).length===keys.length&&keys.every(k=>Object.prototype.hasOwnProperty.call(row,k))
-  function start(seed,y,c,last=null){
-    if(!seedOK(seed)||!gradeOK(y)||!colourOK(c))throw RangeError('Bad flight')
-    if(last&&(last.y!==y||last.c!==c||!status(last).done))throw Error('Finish the current flight first')
-    return {v:recordVersion(last),y,c,seed,picks:[[]],best:last?.best||null}
-  }
-  function score(picks){return picks.filter(p=>p.length===1).length}
-  function status(row,deck=pack(row.seed,row.y,row.c)){
-    const idx=row.picks.length-1,turn=row.picks[idx]
-    const solved=turn.at(-1)===deck[idx].answer
-    const feathers=idx+Number(solved)
-    const first=score(row.picks.slice(0,feathers))
-    return {idx,feathers,first,solved,done:feathers===10,won:first===10,best:row.best?score(row.best.picks):null}
-  }
-  function advance(row,answer,when=Date.now()){
-    const deck=pack(row.seed,row.y,row.c)
-    const {done,solved,idx}=status(row,deck)
-    if(done)return null
-    const picks=row.picks.slice(),turn=picks[idx]
-    if(solved){
-      if(answer!==null)return null
-      picks.push([])
-    }else{
-      if(!deck[idx].options.includes(answer)||turn.includes(answer))return null
-      picks[idx]=[...turn,answer]
-    }
-    const next={...row,v:recordVersion(row),picks}
-    if(idx===9&&answer===deck[idx].answer&&(!row.best||score(picks)>score(row.best.picks))){
-      // Use the actual win time for display order, even after earlier practice.
-      const firstCup=score(picks)===10&&!hasCup(row)
-      next.best={seed:row.seed,picks,at:firstCup?when:row.best?.at||when}
-    }
-    return next
-  }
-  function inspect(row,y,c){
-    if(!gradeOK(y)||!colourOK(c)||!exact(row,['v','y','c','seed','picks','best'])||![1,2].includes(row.v)||row.y!==y||row.c!==c)return false
-    function read({seed,picks}){
-      if(!seedOK(seed)||!Array.isArray(picks)||!int(picks.length,1,10))return null
-      const deck=pack(seed,y,c)
-      for(let j=0;j<picks.length;j++){
-        const t=picks[j],item=deck[j]
-        if(!Array.isArray(t)||t.length>4||new Set(t).size!==t.length||t.some(v=>!item.options.includes(v)))return null
-        const hit=t.indexOf(item.answer)
-        if(hit<0?j!==picks.length-1:hit!==t.length-1)return null
-      }
-      return status({picks},deck)
-    }
-    const current=read(row)
-    if(!current)return false
-    if(row.best===null)return !current.done
-    if(!exact(row.best,['seed','picks','at'])||!int(row.best.at,1))return false
-    const prev=read(row.best)
-    if(!prev?.done||current.done&&current.first>prev.first)return false
-    if(row.seed===row.best.seed&&JSON.stringify(row.picks)!==JSON.stringify(row.best.picks))return false
-    return true
-  }
+  const {status,inspect,start,advance,hasCup}=window.VillageRound.recordBook({
+    kind:'c',version:3,deckFor:pack,validId:(y,c)=>gradeOK(y)&&colourOK(c),validSeed:seedOK
+  })
   return Object.freeze({pack,format,gradeOK,colourOK,start,status,advance,inspect,hasCup,drill,garden:gardenMix,parade,lights})
+})()
+
+;
+// The two hidden journeys share a rules engine, not save records. All choices
+// and first answers are recomputed from the seed, including for profile imports.
+window.SkyMath=(()=>{
+  'use strict'
+  const size=20
+  const grade=y=>Number.isInteger(y)&&y>=1&&y<=6
+  const valid=k=>k==='d'||k==='p'
+  const seedOK=n=>Number.isInteger(n)&&n>=0&&n<=4294967295
+  function stream(seed){
+    let x=seed>>>0
+    const pick=(lo,hi)=>{
+      x=(Math.imul(x,1664525)+1013904223)>>>0
+      return lo+Math.floor(x/4294967296*(1+hi-lo))
+    }
+    const shuffle=arr=>{
+      const out=arr.slice()
+      for(let j=out.length-1;j>0;j--){
+        const k=pick(0,j);[out[j],out[k]]=[out[k],out[j]]
+      }
+      return out
+    }
+    return {pick,shuffle}
+  }
+
+  // Every fifth question is a new piece of the visitor's story. The same
+  // numbers drive the picture, the calculation and the steps in either language.
+  function chapter(seed,y,k,ch,hk){
+    const {pick:r,shuffle}=stream(seed)
+    const t=(en,tc)=>hk?tc:en
+    const day=k==='d'
+    const light=day?t('lamps','燈'):t('stars','星星')
+    const small=day?'盞':'顆'
+    const home=day?t('lighthouse','燈塔'):t('sky bridge','星光橋')
+    const place=day?t('quay','碼頭'):t('pier','棧橋')
+    const who=day?t('The Light Dragon','光龍'):t('The Aurora Phoenix','極光鳳凰')
+    const oneOf=arr=>arr[r(0,arr.length-1)]
+    const steps=[]
+    let unit='',scheme=[],prompt,hint,work,result,wrong=[]
+    const step=(a,b,w)=>steps.push({label:t(a,b),work:w})
+    const output=(a,b,h,j,eq,n,model,alts,suffix='')=>{
+      prompt=t(a,b);hint=t(h,j);work=eq;result=n;scheme=model;wrong=alts;unit=suffix
+    }
+    const stamp=n=>Math.floor(n/60)+':'+String(n%60).padStart(2,'0')
+    let a,b,c,d,n,m
+    const name=['plus','gap','unlit','missing','sets','share','extra','clock','spare','cable','rim','sent','part','span','rest','sail','mean','tank','percent','travel','case','whole'][[
+      [0,1,2,3],[0,4,1,5],[6,7,8,9],[10,11,12,13],[14,15,16,17],[18,19,20,21]
+    ][y-1][ch]]
+    switch(name){
+    case 'plus':
+      a=y===1?r(4,9):r(17,43);b=y===1?r(3,9):r(14,48);n=a+b
+      output('At the '+place+', '+a+' gold '+light+' and '+b+' blue '+light+' shine. How many shine in all?',
+        place+'上有 '+a+' '+small+'金色的'+light+'和 '+b+' '+small+'藍色的'+light+'在發光。共有多少'+small+'？',
+        'Count the gold group and the blue group together.','把金色和藍色的兩組合起來數。',a+' + '+b,n,['plus',a,b],[Math.abs(a-b),n-1,n+2])
+      step('Combine the two groups','把兩組合起來',a+' + '+b+' = '+n);break
+    case 'gap':
+      a=y===1?r(4,11):r(23,52);b=y===1?r(2,8):r(12,37);n=a+b
+      output('The lower deck has '+a+' '+light+'. The upper deck has '+n+'. How many more are on the upper deck?',
+        '下層有 '+a+' '+small+light+'，上層有 '+n+' '+small+'。上層比下層多多少'+small+'？',
+        'Match the two rows. How many have no partner?','把兩排一一配對，還有多少沒有配對？',n+' − '+a,b,['gap',n,a],[n+a,b-1,b+1])
+      step('Subtract the shorter row','減去較短的一排',n+' − '+a+' = '+b);break
+    case 'unlit':
+      a=r(12,19);b=r(3,a-3)
+      output('There are '+a+' '+light+' by the '+home+'. '+b+' go dark. How many are still shining?',
+        home+'旁共有 '+a+' '+small+light+'。其中 '+b+' '+small+'熄滅了，還有多少'+small+'在發光？',
+        'Start with all of them. Cross out the ones that go dark.','先看總數，再劃去熄滅的。',a+' − '+b,a-b,['take',a,b],[a+b,a-b+1,a-b-1])
+      step('Take away the dark ones','減去熄滅的數量',a+' − '+b+' = '+(a-b));break
+    case 'missing':
+      a=r(5,10);n=r(a+3,20)
+      output(who+' needs '+n+' '+light+' for the arch. There are '+a+' in place. How many more are needed?',
+        who+'要用 '+n+' '+small+light+'裝飾拱門，已裝好 '+a+' '+small+'。還欠多少'+small+'？',
+        'Count up from the number in place to the number needed.','從已裝好的數量開始，向上數到所需的總數。',n+' − '+a,n-a,['missing',n,a],[n-a-1,n-a+1,n+a])
+      step('Find the missing part','求未裝好的數量',n+' − '+a+' = '+(n-a))
+      step('Check the total','核對總數',a+' + '+(n-a)+' = '+n);break
+    case 'sets':
+      a=r(3,7);b=r(2,8)
+      output('Each of '+a+' strings holds '+b+' '+light+'. How many '+light+' are on the strings?',
+        '共有 '+a+' 串'+light+'，每串有 '+b+' '+small+'。合共有多少'+small+'？',
+        'Count equal groups. Each string has the same number.','每串的數量相同，按組數一數。',a+' × '+b,a*b,['sets',a,b,0],[a+b,(a-1)*b,a*(b+1)])
+      step('Multiply the number of strings by the number on each','串數乘以每串的數量',a+' × '+b+' = '+(a*b));break
+    case 'share':
+      a=r(3,8);b=r(3,8);n=a*b
+      output(who+' shares '+n+' '+light+' equally among '+a+' boats. How many does each boat get?',
+        who+'把 '+n+' '+small+light+'平均分給 '+a+' 艘船。每艘船分到多少'+small+'？',
+        'Share one at a time until every boat has the same number.','逐一分配，讓每艘船分到相同的數量。',n+' ÷ '+a,b,['share',n,a,0],[a,b+1,b-1])
+      step('Divide by the number of boats','除以船的數目',n+' ÷ '+a+' = '+b)
+      step('Check by multiplying','用乘法核對',b+' × '+a+' = '+n);break
+    case 'extra':
+      a=r(3,7);b=r(6,13);c=r(2,5);n=a*b+c
+      output('There are '+a+' boxes of '+b+' '+light+' and '+c+' loose '+light+'. How many '+light+' are there altogether?',
+        '每盒有 '+b+' '+small+light+'。共有 '+a+' 盒，另有 '+c+' '+small+light+'散放在旁邊。合共有多少'+small+'？',
+        'Count the full boxes first. Include the loose ones too.','先算整盒的數量，再加上散放的。',a+' × '+b+' + '+c,n,['sets',a,b,c],[a*b,n-2*c,a+b+c])
+      step('In the boxes','盒內的數量',a+' × '+b+' = '+a*b)
+      step('Add the loose ones','加上散放的數量',a*b+' + '+c+' = '+n);break
+    case 'clock':
+    case 'span':
+      a=day?r(6,9):r(17,20);b=5*r(5,11);c=5*r(1,5);d=y===4?r(1,2):0
+      m=a*60+b;n=(a+1+d)*60+c
+      output('The '+home+' shines from '+stamp(m)+' to '+stamp(n)+' on the same day. How many minutes is that?',
+        home+'由 '+stamp(m)+' 亮起，至同日 '+stamp(n)+' 熄滅，共亮了多少分鐘？',
+        'Count to the next full hour, then add the remaining time.','先算到下一個整點，再加上餘下的時間。',
+        '(60 − '+b+')'+(d?' + '+(60*d):'')+' + '+c,n-m,['clock',m,n],[n-m+40,n-m-5,n-m+5],'min')
+      step('To '+(a+1)+':00','到 '+(a+1)+':00','60 − '+b+' = '+(60-b))
+      if(d)step('Whole hours in minutes','整小時換算成分鐘',d+' × 60 = '+d*60)
+      step('Total minutes','總分鐘數',(60-b)+(d?' + '+60*d:'')+' + '+c+' = '+(n-m));break
+    case 'spare':
+      a=r(3,9);b=r(4,12);c=r(2,9);n=a*b+c
+      output('Of '+n+' '+light+', '+c+' stay at the '+place+'. Share the rest equally among '+a+' boats. How many per boat?',
+        '共有 '+n+' '+small+light+'，留 '+c+' '+small+'在'+place+'，其餘平均分給 '+a+' 艘船。每艘船有多少'+small+'？',
+        'First set aside the ones that stay. Then share equally.','先減去留在岸上的，再平均分。',
+        '('+n+' − '+c+') ÷ '+a,b,['share',n,a,c],[a,b+c,b-1])
+      step('To share','可以分配的數量',n+' − '+c+' = '+a*b)
+      step('Each boat','每艘船',a*b+' ÷ '+a+' = '+b);break
+    case 'cable':
+      a=r(3,9);b=r(1,4)*10+5;c=r(5,29);n=a*100+b-c
+      output('A rope on the '+home+' is '+a+' m '+b+' cm long. '+c+' cm is cut off. How many centimetres remain?',
+        home+'有一條長 '+a+' 米 '+b+' 厘米的繩。剪去 '+c+' 厘米，還餘多少厘米？',
+        'Change metres to centimetres before cutting.','先把米換算成厘米，再減去剪掉的長度。',
+        a+' × 100 + '+b+' − '+c,n,['cable',a,b,c],[n+c,n+2*c,n-100],'cm')
+      step('All in centimetres','全部換算成厘米',a+' × 100 + '+b+' = '+(100*a+b))
+      step('Length left','餘下長度',(a*100+b)+' − '+c+' = '+n);break
+    case 'rim':
+      a=r(14,31);b=r(5,13)
+      output('A rectangular window on the '+home+' is '+a+' cm by '+b+' cm. How long is a strip that goes around it once?',
+        home+'有一扇長 '+a+' 厘米、闊 '+b+' 厘米的長方形窗。圍着窗邊一周的飾帶有多長？',
+        'There are two long sides and two short sides.','兩條長邊和兩條短邊都要計算。',
+        '('+a+' + '+b+') × 2',2*(a+b),['rim',a,b],[a+b,a*b,2*a+b],'cm')
+      step('A length and a width','一長一闊',a+' + '+b+' = '+(a+b))
+      step('Two pairs','兩對邊',(a+b)+' × 2 = '+(2*(a+b)));break
+    case 'sent':
+      a=r(12,25);b=r(8,16);c=r(18,49)
+      output(who+' fills '+a+' trays with '+b+' '+light+' each. Then '+c+' '+light+' are sent to the '+place+'. How many are left?',
+        who+'裝滿了 '+a+' 盤'+light+'，每盤有 '+b+' '+small+'。送了 '+c+' '+small+'到'+place+'後，還有多少'+small+'？',
+        'Multiply to find the whole amount before the delivery.','先用乘法求出送貨前的總數。',
+        a+' × '+b+' − '+c,a*b-c,['sent',a,b,c],[a*b,a*b+c,a*b-c+b])
+      step('All the trays','所有盤子的總數',a+' × '+b+' = '+a*b)
+      step('After delivery','送貨後',a*b+' − '+c+' = '+(a*b-c));break
+    case 'part':
+    case 'rest':
+    case 'whole':{
+      a=oneOf([4,5,7,8]);b=r(1,a-2);if(a===4)b=1
+      if(a===8)b=oneOf([1,3,5])
+      c=r(6,14);n=a*c;d=(a-b)*c
+      const ratio=b+'/'+a,base=name==='whole'?d:n
+      output(name==='whole'?who+' hangs '+ratio+' of the '+light+'. There are '+d+' left. How many were there to start with?':
+        'Of '+n+' '+light+', '+ratio+' are on the arch. How many '+(name==='part'?'are on the arch?':'are elsewhere?'),
+        name==='whole'?who+'掛上全部'+light+'的 '+ratio+'，還餘 '+d+' '+small+'。原有多少'+small+'？':
+        '共有 '+n+' '+small+light+'，其中 '+ratio+' 掛在拱門上。'+(name==='part'?'拱門上有多少'+small+'？':'其餘地方有多少'+small+'？'),
+        name==='whole'?'How many equal parts are left? Find the size of one.':'Find one equal part first, then count the parts you need.',
+        name==='whole'?'還餘多少份？先求一份的數量。':'先算一份，再算所需的份數。',
+        base+' ÷ '+(name==='whole'?a-b:a)+' × '+(name==='part'?b:name==='rest'?a-b:a),name==='part'?b*c:name==='rest'?d:n,
+        [name,a,b,base],[c,d,b*c,n,c*(b+1)])
+      if(name!=='part')step('Parts left','餘下份數',a+' − '+b+' = '+(a-b))
+      step('One part','每份數量',base+' ÷ '+(name==='whole'?a-b:a)+' = '+c)
+      step(name==='whole'?'Original total':name==='rest'?'Elsewhere':'On the arch',name==='whole'?'原有總數':name==='rest'?'其餘地方':'拱門上的數量',c+' × '+(result/c)+' = '+result)
+      break}
+    case 'sail':
+      a=r(9,21);b=2*r(4,11);n=a*b/2
+      output('A triangular sail on a boat at the '+place+' has a base of '+a+' cm and a perpendicular height of '+b+' cm. Find its area.',
+        place+'有一艘小船，三角形船帆的底是 '+a+' 厘米，高是 '+b+' 厘米。帆面面積是多少？',
+        'Two matching sails can make a parallelogram.','兩幅相同的船帆可拼成一個平行四邊形。',
+        a+' × '+b+' ÷ 2',n,['sail',a,b],[a*b,a+b,n+b],'sqcm')
+      step('Two matching sails','兩幅相同船帆',a+' × '+b+' = '+(a*b))
+      step('One sail','一幅船帆',a*b+' ÷ 2 = '+n);break
+    case 'mean':
+      n=r(12,34);a=n-r(1,6);b=n+r(8,12);c=3*n-a-b
+      output('Three boats carry '+a+', '+b+' and '+c+' '+light+'. What is the mean number on a boat?',
+        '三艘船分別載有 '+a+'、'+b+' 和 '+c+' '+small+light+'。平均每艘船有多少'+small+'？',
+        'Imagine sharing all of them equally among three boats.','把總數平均分給三艘船。',
+        '('+a+' + '+b+' + '+c+') ÷ 3',n,['mean',a,b,c],[3*n,n+1,a])
+      step('On all three boats','三艘船的總數',a+' + '+b+' + '+c+' = '+(3*n))
+      step('Mean per boat','平均每艘船的數量',3*n+' ÷ 3 = '+n);break
+    case 'tank':
+      a=5*r(3,8);b=2*r(4,9);c=r(3,9);n=a*b*c
+      output('A rectangular tank at the '+home+' is '+a+' cm long and '+b+' cm wide inside. Water is '+c+' cm deep. How many mL of water are in it?',
+        home+'的長方體水箱內長 '+a+' 厘米，闊 '+b+' 厘米。水深 '+c+' 厘米。箱內有多少毫升的水？',
+        'Find the volume up to the water line. Each cubic centimetre holds 1 mL.','算出水面以下的體積。1 立方厘米相等於 1 毫升。',
+        a+' × '+b+' × '+c,n,['tank',a,b,c],[a*b,a*(b+c),a*b*(c+1)],'cap')
+      step('Area of the base','底面積',a+' × '+b+' = '+a*b+' cm²')
+      step('Volume of water','水的體積',a*b+' × '+c+' = '+n+' cm³')
+      step('Convert to millilitres','換算成毫升',n+' cm³ = '+n+' mL');break
+    case 'percent':
+      a=r(4,15)*20;b=oneOf([15,20,25,30,35,40,45,55,60,65,70,75,80]);n=a*b/100
+      output('The '+place+' has '+a+' '+light+'. '+b+'% are gold. How many are gold?',
+        place+'上共有 '+a+' '+small+light+'，其中 '+b+'% 是金色的。金色的有多少'+small+'？',
+        'The total represents 100%. Which part represents the gold group?','總數代表 100%。金色的佔哪一部分？',
+        a+' × '+b+'%',n,['percent',a,b],[a-n,a-b,b,n+5])
+      step('Write the percentage as a fraction','把百分數化為分數',b+'% = '+b+'/100')
+      step('Number in the gold group','金色的數量',a+' × '+b+' ÷ 100 = '+n);break
+    case 'travel':
+      a=r(4,12)*6;b=oneOf([10,20,30,40,50,70,80,90]);n=a*b/60
+      output('A boat heads for the '+home+' at '+a+' km/h for '+b+' minutes. How far does it travel in km?',
+        '小船以每小時 '+a+' 公里的速率駛向'+home+'，航行了 '+b+' 分鐘。共行了多少公里？',
+        'Convert the travel time to hours before multiplying by the speed.','先把分鐘換算成小時，再乘以速率。',
+        a+' × '+b+' ÷ 60',n,['travel',a,b],[a*b,a,a*60/b,n+6],'km')
+      step('Time in hours','以小時計算',b+' min = '+b+'/60 h')
+      step('Speed × time','速率乘以時間',a+' × '+b+' ÷ 60 = '+n+' km');break
+    case 'case':
+      a=r(3,8);b=r(2,5);c=r(2,5);d=r(2,5);n=a*b*c
+      output('A crate measures '+(a*d)+' cm by '+(b*d)+' cm by '+(c*d)+' cm inside. How many cubes of side '+d+' cm fit exactly?',
+        '長方體木箱的內長、闊和高分別是 '+(a*d)+'、'+(b*d)+' 和 '+(c*d)+' 厘米。剛好可以放滿多少個邊長 '+d+' 厘米的正方體？',
+        'Count the cubes along each edge. How many layers fit?','先看每邊能放多少個正方體，再看看可以疊多少層。',
+        a+' × '+b+' × '+c,n,['case',a*d,b*d,c*d,d],[a*b,n*d,n+d])
+      step('Along each side of the base','沿底面兩邊的數量',a*d+' ÷ '+d+' = '+a+' ,  '+b*d+' ÷ '+d+' = '+b)
+      step('Number of layers','層數',c*d+' ÷ '+d+' = '+c)
+      step('Cubes in all','正方體總數',a+' × '+b+' × '+c+' = '+n);break
+    default:throw Error('Invalid chapter')
+    }
+    const show=v=>window.PhoenixMath.format(v,unit,hk)
+    const values=[result],max=y===1?20:y===2?100:Number.MAX_SAFE_INTEGER
+    for(const v of [...wrong,result-1,result+1,result-2,result+2,result+3]){
+      if(v>0&&Number.isSafeInteger(v)&&v<=max&&!values.includes(v))values.push(v)
+      if(values.length===4)break
+    }
+    if(values.length!==4||!steps.length||!Number.isSafeInteger(result)||result<1||result>max)throw Error('Bad chapter')
+    return {code:'sky-'+k+'-'+name,year:y,kind:k,chapter:ch,prompt,work:work+' = '+show(result),answer:result,unit,options:shuffle(values),hint,model:['sky/'+scheme[0],...scheme.slice(1)],steps,visible:true,show}
+  }
+
+  // Generate both languages together. The option order and all twenty question
+  // indices are independent of the active language, pupil and calendar.
+  const decks=new Map()
+  function pack(seed,y,k,hk=false){
+    if(!valid(k)||!grade(y)||!seedOK(seed))throw RangeError('Unknown sky journey')
+    const tag=k+'/'+y+'/'+seed
+    if(decks.has(tag))return decks.get(tag)[+!!hk]
+    const {pick,shuffle}=stream((seed^Math.imul(y,0x91d5c91)^(k==='d'?0x940cf:0xb18217))>>>0)
+    const seedOf=()=>pick(0,4294967295)
+    const pair=[[],[]],seen=[new Set(),new Set()],codes=new Set()
+    const dragon=k==='d',width=dragon?5:7
+    const cycle=shuffle(Array.from({length:width},(_,i)=>i))
+    const indices=shuffle([0,1,2,3,4,5,6,7,8,9])
+    const source=dragon?window.VillageMythMath:window.PhoenixMath
+    const prepared=new Map()
+    function alternatives(i,round){
+      const id=i+'-'+round
+      if(!prepared.has(id)){
+        const s=seedOf()
+        prepared.set(id,[source.pack(s,y,i,false),source.pack(s,y,i,true)])
+      }
+      return prepared.get(id)
+    }
+    function normal(q,i){
+      if(!dragon)return {...q,origin:i}
+      return {...q,code:q.kind,model:['myth/'+q.kind,...q.facts],prompt:q.q,work:q.work+' = '+q.show(q.answer),myth:q,origin:i,visible:false}
+    }
+    function accept(both){
+      for(let j=0;j<2;j++){
+        const q=both[j]
+        seen[j].add(q.prompt)
+        pair[j].push(q)
+      }
+      codes.add(both[0].code)
+    }
+    for(let pos=0,ordinary=0;pos<size;pos++){
+      if(pos%5===4){
+        const s=seedOf()
+        accept([chapter(s,y,k,Math.floor(pos/5),false),chapter(s,y,k,Math.floor(pos/5),true)])
+        continue
+      }
+      const i=cycle[ordinary%width]
+      let selected=null
+      for(let round=0;round<10&&!selected;round++){
+        const options=alternatives(i,round)
+        const order=dragon?[indices[ordinary%10]]:shuffle(indices)
+        for(const j of order){
+          const [en,tc]=[options[0][j],options[1][j]]
+          if(!dragon&&round<2&&codes.has(en.code))continue
+          if(seen[0].has(en.prompt??en.q)||seen[1].has(tc.prompt??tc.q))continue
+          selected=[normal(en,i),normal(tc,i)]
+          break
+        }
+      }
+      if(!selected){
+        // Some picture questions have identical wording for different drawings.
+        // In that case use an unseen drawing with its own data and alternatives.
+        const base=alternatives(i,0)
+        const j=indices.find(ix=>!pair[0].some(q=>JSON.stringify(q.model)===JSON.stringify(normal(base[0][ix],i).model)))
+        if(j===undefined)throw Error('No distinct question')
+        selected=base.map(deck=>normal(deck[j],i))
+      }
+      accept(selected)
+      ordinary++
+    }
+    if(decks.size>=32)decks.delete(decks.keys().next().value)
+    decks.set(tag,pair)
+    return pair[+!!hk]
+  }
+  const {status,inspect,start,advance}=window.VillageRound.recordBook({
+    kind:'k',version:2,deckFor:pack,validId:(y,k)=>grade(y)&&valid(k),validSeed:seedOK
+  })
+  return Object.freeze({pack,inspect,valid,grade,status,start,advance,size})
 })()

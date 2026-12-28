@@ -213,6 +213,7 @@ window.VillageStatus=(()=>{
   }
   function dragons(box,s){
     heading(box,grade()+' · '+VillageHome.myth(),T('This grade','這個年級'))
+    VillagePhoenix.skyLink(box,'d',()=>open(1),label)
     const intro=el('p',box,T('Every solved puzzle lights a lantern. Only first answers count for your score.','答對就能點亮花燈。分數只計每題第一次作答。'))
     intro.className='vsTip188'
     const list=el('div',box);list.className='vsList188 vDragons188'
@@ -232,7 +233,7 @@ window.VillageStatus=(()=>{
       for(let j=0;j<10;j++)el('i',lights).className=j<d.lit?'light188':''
       const score=d.started?T('First try ','一次答對 ')+d.score+'/10':''
       const best=d.finished||d.best?T('Best ','最佳 ')+d.best+'/10':''
-      const seek=d.finished?T('Review','重溫'):d.started?T('Resume','繼續'):T('Meet this dragon','去見元素龍')
+      const seek=d.finished?T('Review','重溫'):d.ended?T('Restart from Q1','從第 1 題重來'):d.started?T('Resume','繼續'):T('Meet this dragon','去見元素龍')
       el('small',info,[score,best,seek].filter(Boolean).join(' · '))
       el('span',b,'›').ariaHidden='true'
     }
@@ -240,6 +241,7 @@ window.VillageStatus=(()=>{
   function collection(box,s){
     heading(box,T('My treasures','我的珍藏'),allLabel())
     const launch=()=>VillageHome.display(undefined,()=>open(2),label)
+    VillagePhoenix.skyTreasures(box,()=>open(2),label)
     VillagePhoenix.shelf(box,i=>VillagePhoenix.gallery(i,{fn:()=>open(2),label},()=>open(2),label),true)
     const gems=button('',launch,box);gems.className='vsCabinet188';gems.id='cabinet188'
     const top=el('span',gems);top.className='vsCabinetTop188'
@@ -252,7 +254,7 @@ window.VillageStatus=(()=>{
       el('small',item,d.stoneYear?'✓ '+gradeLabel(d.stoneYear):VillageMyth.short(d.i))
       item.ariaLabel=VillageMyth.stone(d.i)+' · '+(d.stoneYear?T('Earned in ','獲得於')+gradeLabel(d.stoneYear):T('Not yet earned','尚未獲得'))
     }
-    const brief=el('p',box,T('Ten correct first answers in one visit earn a stone. Keep your stones across grades.','同一輪十題都一次答對，便可獲得寶石。轉換年級仍保留寶石。'))
+    const brief=el('p',box,T('Score at least 9/10 to earn a stone. Keep your stones across grades.','每輪答對至少 9 題，即可獲得寶石。轉換年級仍保留寶石。'))
     brief.className='vsTip188'
     const badges=button('',launch,box);badges.className='vsTrail188';badges.id='badges188'
     const round=el('span',badges);round.className='vsRound188';icon(round,'badge')
@@ -857,6 +859,7 @@ window.VillageStudio=(()=>{
     const visitor=VillageMyth.visitor()
     artButton(menu,'story187',H.myth(),VillageMyth.summary(visitor),()=>VillageMyth.hall(visitor,resume,H.label),()=>at(0,4,.35,()=>A.dragon(visitor)))
     VillagePhoenix.portalAction(menu,'phoenix189',()=>VillagePhoenix.hall(VillagePhoenix.visitor(),resume,H.label))
+    VillagePhoenix.skyTreasures(menu,H.resume,H.label,true)
     const leave=button(T('Return to the village','返回村莊'),()=>dlg.close(),menu)
     leave.className='vPlain187'
     let st=read(),guest=invited(),pose=7,turn=0,token=0,alive=true

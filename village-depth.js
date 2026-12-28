@@ -4,7 +4,7 @@ window.VillageDepth=(()=>{
   const locations=[
     {id:'cottage',at:[490,835],box:[88,155],door:[490,898],name:['My Home','我的家'],cue:['Check My Status and play with pictures','查看我的狀態，玩圖畫遊戲'],open:()=>VillageHome.open()},
     {id:'dragon',at:[1940,664],box:[87,150],door:[1937,731],name:['Dragon Myth','元素龍的試煉'],cue:['Meet an elemental dragon','迎接元素龍'],open:()=>VillageMyth.hall()},
-    {id:'phoenix',at:[1554,612],box:[78,148],door:[1656,666],name:['Phoenix Perch','鳳凰臺'],cue:['10 in a row for a cup','10 題一次答對贏獎盃'],open:()=>VillagePhoenix.hall()}
+    {id:'phoenix',at:[1554,612],box:[78,148],door:[1656,666],name:['Phoenix Perch','鳳凰臺'],cue:['9/10 or better wins a cup','答對至少 9 題贏獎盃'],open:()=>VillagePhoenix.hall()}
   ]
   const gates=new Map([[460,'honey'],[886,'school'],[1300,'apple'],[1928,'bakery'],[1442,'library'],[1650,'market'],[1661,'post'],[386,'workshop'],[445,'read'],[261,'oak'],[490,'cottage'],[1940,'dragon'],[1554,'phoenix']])
   let fixed=0,revision=0,stamp='',cover=null,extra=[]

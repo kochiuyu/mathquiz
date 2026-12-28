@@ -16,6 +16,32 @@ panel.innerHTML=`<div class="paper-top"><strong id="paper-title">${pencil}${pape
 <span>${T('Write here','在這裏書寫')}</span></div>
 <div class="paper-bottom"><small>${T('One sheet per question. Leaving or refreshing clears it.','每題一張。離開或重新載入頁面後會清除。')}</small><button type="button" data-tool="done">${T('Done','完成')} ✓</button></div>`;
 document.body.append(panel);
+// The canvas used to be the only part protected from iPad text selection.
+// Keep the question scrollable. Do not interfere with the lesson outside the sheet.
+function clearPaperSelection(){
+ if(!panel.open)return;
+ const s=window.getSelection?.();
+ if(s&&!s.isCollapsed&&(panel.contains(s.anchorNode)||panel.contains(s.focusNode)))s.removeAllRanges();
+}
+function preventPaperSelection(e){
+ if(!panel.open)return;
+ if(e.cancelable)e.preventDefault();
+ clearPaperSelection();
+}
+for(const type of ['selectstart','dragstart','contextmenu']){
+ panel.addEventListener(type,preventPaperSelection,true);
+}
+panel.addEventListener('pointerdown',e=>{
+ clearPaperSelection();
+ if(e.pointerType==='pen'&&!e.target.closest('button,input,textarea,select,a,[contenteditable]')&&e.cancelable)e.preventDefault();
+},true);
+document.addEventListener('selectionchange',clearPaperSelection);
+// A long stroke can cross a label or the edge of the pad. Retain pointer capture,
+// and suppress native drawing-area gestures without blocking tools or scrolling.
+const pad=panel.querySelector('.paper-pad');
+for(const type of ['touchstart','touchmove']){
+ pad.addEventListener(type,e=>{if(panel.open&&e.cancelable)e.preventDefault()},{passive:false});
+}
 const canvas=panel.querySelector('canvas'),ctx=canvas.getContext('2d'),question=panel.querySelector('.paper-question');
 const bar=panel.querySelector('.paper-tools'),hint=panel.querySelector('.paper-pad span'),tools={};
 const ink={blue:'#17457e',red:'#bb364c'};

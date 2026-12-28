@@ -47,3 +47,13 @@
 #mq-paper #paper-lab{background:#ffedba;color:#175e55;margin-left:auto;flex:none}
 @media(max-width:350px),(max-height:520px){#mq-paper #paper-title svg{display:none}#mq-paper strong#paper-title{font-size:14px}#mq-paper #paper-lab{padding:4px}}
 @media(orientation:landscape) and (max-height:520px){#mq-paper[open]{grid-template-columns:minmax(225px,37%) minmax(0,1fr)}#mq-paper .paper-tools button{min-width:32px}#mq-paper .paper-tools{gap:2px}}
+
+/* Limit Pencil and long-press selection protection to the open sheet. */
+@media screen {
+ #mq-paper[open],#mq-paper[open] *{
+  -webkit-user-select:none!important;user-select:none!important;
+  -webkit-touch-callout:none;-webkit-user-drag:none
+ }
+ #mq-paper[open] .paper-pad,#mq-paper[open] .paper-pad canvas{touch-action:none}
+ #mq-paper[open] .paper-question{touch-action:pan-x pan-y pinch-zoom}
+}

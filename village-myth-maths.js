@@ -137,16 +137,10 @@ window.VillageMythMath=(()=>{
   function inspect(row,y,e){
     const exact=(obj,fields)=>obj&&typeof obj==='object'&&!Array.isArray(obj)&&Object.keys(obj).length===fields.length&&fields.every(k=>Object.prototype.hasOwnProperty.call(obj,k))
     const num=(n,lo,hi)=>Number.isInteger(n)&&n>=lo&&n<=hi
-    if(!exact(row,['schema','year','element','seed','best','picks'])||row.schema!==1||!num(y,1,6)||!num(e,0,4)||row.year!==y||row.element!==e||!num(row.seed,0,4294967295)||!num(row.best,0,10))return false
-    if(!Array.isArray(row.picks)||!num(row.picks.length,1,10))return false
+    if(!exact(row,['schema','year','element','seed','best','picks'])||![1,2].includes(row.schema)||!num(y,1,6)||!num(e,0,4)||row.year!==y||row.element!==e||!num(row.seed,0,4294967295)||!num(row.best,0,10))return false
     const deck=pack(row.seed,y,e,false)
-    for(let j=0;j<row.picks.length;j++){
-      const turn=row.picks[j]
-      if(!Array.isArray(turn)||turn.length>4||new Set(turn).size!==turn.length||turn.some(v=>!deck[j].options.includes(v)))return false
-      const right=turn.indexOf(deck[j].answer)
-      if(right>=0?right!==turn.length-1:j+1!==row.picks.length)return false
-    }
-    return true
+    const state=window.VillageRound.read(row.picks,deck,row.schema===2)
+    return !!state&&(row.schema===1||!state.done||row.best>=state.first)
   }
   return {pack,inspect}
 })()

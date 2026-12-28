@@ -329,14 +329,14 @@ window.VillageMyth=(()=>{
       const item=held.get(id)
       if(item&&!item.protect){
         const data=JSON.parse(item.next)
-        const protect=data?.picks&&dirty.has(k('stone.'+data.element))&&data.best===10&&!stats(data).perfect
+        const protect=data?.picks&&dirty.has(k('stone.'+data.element))&&data.best>=9&&!stats(data).won
         put(id,data,protect)
       }
     }
   }
-  const setVisit=row=>put(qid(row.element,row.year),row,dirty.has(k('stone.'+row.element))&&row.best===10&&!stats(row).perfect)
+  const setVisit=row=>put(qid(row.element,row.year),row,dirty.has(k('stone.'+row.element))&&row.best>=9&&!stats(row).won)
   const restored=(i,y=year)=>validId(i)&&Number.isInteger(y)&&y>=1&&y<=6?get(qid(i,y)):null
-  const sameVisit=(left,right)=>left===null&&right===null||!!left&&!!right&&left.year===right.year&&left.element===right.element&&left.seed===right.seed&&left.best===right.best&&JSON.stringify(left.picks)===JSON.stringify(right.picks)
+  const sameVisit=(left,right)=>left===null&&right===null||!!left&&!!right&&left.schema===right.schema&&left.year===right.year&&left.element===right.element&&left.seed===right.seed&&left.best===right.best&&JSON.stringify(left.picks)===JSON.stringify(right.picks)
   const changedVisit=()=>T('Your visit changed in another tab. Continue from the latest answer.','另一個分頁已更新進度，請從最新一題繼續。')
   function returnToSaved(i){hall(i,origin,source,changedVisit())}
   let visiting=-1,origin=null,source='',live=null
@@ -350,9 +350,7 @@ window.VillageMyth=(()=>{
   }
   const cards=row=>VillageMythMath.pack(row.seed,row.year,row.element,zh)
   function stats(row,deck=cards(row)){
-    const score=row.picks.filter((t,j)=>t[0]===deck[j].answer).length
-    const lit=row.picks.filter((t,j)=>t.at(-1)===deck[j].answer).length
-    return {score,lit,finished:lit===10,perfect:score===10,idx:row.picks.length-1}
+    return window.VillageRound.measure(row.picks,deck,row.schema===2)
   }
   function prize(i){
     const p=get(k('stone.'+i))
@@ -377,7 +375,7 @@ window.VillageMyth=(()=>{
       // Recover an interrupted write between the last answer and the award.
       for(let y=1;y<=6;y++){
         const row=restored(i,y)
-        if(row&&row.picks.length===10&&stats(row).perfect)return collect(row)
+        if(row&&row.picks.length===10&&stats(row).won)return collect(row)
       }
       return null
     })
@@ -386,6 +384,7 @@ window.VillageMyth=(()=>{
     const row=restored(i)
     if(row){
       const s=stats(row)
+      if(!s.finished&&s.ended)return name(i)+' · '+T('Restart from Q1','從第 1 題重來')
       if(!s.finished)return T('Resume · ','繼續 · ')+name(i)+' '+(s.idx+1)+'/10'
     }
     return name(i)+' · '+T('10 questions','10 題')
@@ -400,16 +399,21 @@ window.VillageMyth=(()=>{
   function note(root,i){
     if(dirty.has(qid(i))||dirty.has(k('stone.'+i)))h().message(root,T('Saving is unavailable. Keep this page open to keep your progress.','未能儲存。請保持此頁開啟以保留進度。'))
   }
-  function begin(i,planned){
+  function begin(i,planned,restart=false){
     retryStored()
     const latest=restored(i)
     if(planned!==undefined&&!sameVisit(latest,planned))return returnToSaved(i)
-    if(latest&&!stats(latest).finished){render(latest);return}
-    if(latest&&stats(latest).perfect)collect(latest)
+    if(restart){
+      if(!planned||planned.year!==year||!latest||stats(latest).finished||!stats(latest).ended)return
+    }else if(latest&&!stats(latest).finished){
+      if(stats(latest).ended)return hall(i,origin,source)
+      render(latest);return
+    }
+    if(latest&&stats(latest).won)collect(latest)
     const previous=latest?stats(latest):null
     let seed=Math.floor(Math.random()*4294967296)>>>0
     if(latest&&latest.seed===seed)seed=(seed+587)>>>0
-    const row={schema:1,year,element:i,seed,picks:[[]],best:Math.max(latest?.best||0,previous?.finished?previous.score:0)}
+    const row={schema:2,year,element:i,seed,picks:[[]],best:Math.max(latest?.best||0,previous?.finished?previous.score:0)}
     if(setVisit(row))render(row)
     else returnToSaved(i)
   }
@@ -449,15 +453,19 @@ window.VillageMyth=(()=>{
     const cap=el('div',root);cap.className='vGreeting187'
     el('strong',cap,name(i))
     switchLoc(cap,lobby)
-    el('p',root,guests[i][(s?.finished?8:6)+(+zh)])
+    if(gems.every(Boolean))VillagePhoenix.skyLink(root,'d',()=>hall(i,prev,caption),h().myth)
+    el('p',root,guests[i][(s?.perfect?8:6)+(+zh)])
     const promise=el('div',root);promise.className='vPromise187'
     art(promise,60,64,()=>at(30,32,.95,()=>A.stone(i)))
     const words=el('div',promise)
     el('strong',words,stone(i)+(gems[i]?T(' · In your collection',' · 已收藏'):''))
-    el('p',words,T('Get 10/10 on your first answers to earn this stone. Retries light the lanterns but do not change your score.','10 題全部一次答對，即可贏得寶石。重試可點亮花燈，分數只計每題第一次作答。'))
+    el('p',words,paused&&s.ended?T('Two misses. Restart to try for the stone.','已答錯兩題。重新挑戰，贏取寶石。'):
+      paused&&s.misses===1?T('One miss so far. Get the rest right to win.','已答錯一題。餘下全答對就能得獎。'):
+      T('Score at least 9/10 to win the stone. A second miss ends the round.','答對至少 9 題即可贏得寶石。答錯兩題，本輪便會結束。'))
     if(msg)h().message(root,msg)
     note(root,i)
-    const start=button(paused?T('Continue at ','從第 ')+(s.idx+1)+T(' of 10',' 題繼續，共 10 題'):s?.finished?T('Try 10 new questions','再試 10 道新題目'):T('Accept the challenge','接受試煉'),()=>begin(i,row),root)
+    const stopped=!!(paused&&s.ended)
+    const start=button(stopped?T('Restart from Q1','從第 1 題重來'):paused?T('Continue at ','從第 ')+(s.idx+1)+T(' of 10',' 題繼續，共 10 題'):s?.finished?T('Try 10 new questions','再試 10 道新題目'):T('Accept the challenge','接受試煉'),()=>{if(here(root))begin(i,row,stopped)},root)
     start.id='accept187';start.className='vGo187'
     if(s?.finished){
       const view=button(T('Review last visit','重溫上次試煉')+' · '+s.score+'/10',()=>{
@@ -614,10 +622,14 @@ window.VillageMyth=(()=>{
     root.dataset.index=idx
     root.dataset.mode=lesson?'practice':'visit'
     root.dataset.original=sourceIndex
+    const ended=!lesson&&s.ended
+    const compared=!lesson&&s.locked&&!ok
+    const ready=!ended&&(ok||compared)
+    if(!lesson)root.dataset.misses=String(s.misses)
     const active=()=>here(root)&&guard(row)
     const band=el('div',root);band.className='vProgress187'
     el('strong',band,(lesson?T('Practice ','練習 '):T('Question ','第 '))+(idx+1)+' / '+total+T('',' 題'))
-    el('span',band,lesson?T('No score','不計分'):T('First try ','一次答對 ')+s.score+'/10')
+    el('span',band,lesson?T('No score','不計分'):VillagePhoenix.chanceLine(s.score,s.misses,10))
     switchLoc(band,()=>{if(active())render(row,null,lesson,view)})
     const stage=art(root,360,69,()=>{
       const [shade,base,,light,,ink]=A.colours[i]
@@ -627,7 +639,11 @@ window.VillageMyth=(()=>{
       for(let j=0;j<total;j++){
         const x=96+j*27+(10-total)*13.5,y=28+6*Math.sin(j*Math.PI/Math.max(1,total-1))
         line(x,0,x,y,'#ffe097',1.6)
-        at(x,y,.95,()=>A.lantern(j<lit))
+        at(x,y,.95,()=>A.lantern(lesson?j<lit:!!s.hit[j]))
+        if(!lesson&&row.picks[j]?.length&&!s.hit[j]){
+          line(x-4,y-4,x+4,y+4,'#ffebbc',2.7)
+          line(x-4,y+4,x+4,y-4,'#ffebbc',2.7)
+        }
         if(j===idx)path('M'+(x-5)+' 57l5 -5l5 5Z','#ffe17b')
       }
     })
@@ -637,35 +653,41 @@ window.VillageMyth=(()=>{
     prompt.id='ask187';prompt.tabIndex=-1
     const box=el('div',root);box.className='vAnswers187';box.role='group';box.setAttribute('aria-labelledby','ask187')
     function choose(v){
-      if(turn.includes(v)||ok||!active())return
+      if(ended||compared||turn.includes(v)||ok||!active())return
       turn.push(v)
       if(!lesson){
+        row.schema=2
         const st=stats(row,deck)
         if(st.finished)row.best=Math.max(row.best,st.score)
         if(!setVisit(row))return returnToSaved(i)
-        if(st.perfect)collect(row)
+        if(st.won)collect(row)
       }
       const outcome=v===q.answer?(turn.length>1?2:1):0
       render(row,VillageCoach.react(outcome,buddy),lesson,{open:!outcome,steps:!outcome&&view.steps,n:view.n})
     }
     const buttons=q.options.map((v,k)=>{
-      const chosen=turn.includes(v)
+      const chosen=turn.includes(v)||compared&&v===q.answer
       const b=button((chosen?v===q.answer?'✓ ':'✕ ':'')+q.show(v),()=>choose(v),box)
       b.dataset.choice187=v;b.dataset.position=k+1
       b.setAttribute('aria-keyshortcuts',String(k+1))
       if(chosen)b.dataset.mark=v===q.answer?'yes':'no'
-      b.disabled=chosen||ok
+      b.disabled=ended||compared||chosen||ok
       return b
     })
     const remaining=buttons.find(b=>!b.disabled),missed=turn.length&&!ok
+    box.hidden=ended||compared
+    if(box.hidden)root.dataset.outcome=ended?'ended':'miss'
     if(missed)view.open=true
     const info=el('div',root);info.className='vHelp187 '+(ok?'dmRight':missed?'vMiss187':'dmNeutral')
+    const bar=(ended||compared)&&VillagePhoenix.restartRow(root,info,10,()=>{
+      if(active())begin(i,row,true)
+    },q.show(turn.find(v=>v!==q.answer)??last),q.show(q.answer),s.score,ended?'ended':'miss')
     const top=el('div',info);top.role='status';top.ariaAtomic='true';top.className='dmResponse'
     if(turn.length){
       const copy=el('div',top);copy.className='vComment187'
       const line1=ok?T('Lantern lit! ','花燈亮了！ ')+q.work+' = '+q.show(q.answer):q.hint
-      VillageCoach.showBuddy(copy,feedback,line1)
-      if(!ok)compareChoice(top,q,last)
+      VillageCoach.showBuddy(copy,bar?null:feedback,bar?q.work+' = '+q.show(q.answer):line1)
+      if(!ok&&!bar)compareChoice(top,q,last)
     }else el('p',top,q.hint)
     const extra=el('div',info);extra.className='dmDrawing'
     const actions=el('div',root);actions.className='dmActions'
@@ -676,7 +698,9 @@ window.VillageMyth=(()=>{
       else view.open=!view.open
       change()
       if(view.steps)inView(extra.querySelector('.dmSteps'))
-      else if(view.open)scrollToChoice(root,extra,box)
+      else if(view.open&&!bar)scrollToChoice(root,extra,box)
+      else if(compared&&!ended)dragonFocus(next)
+      else if(ended)dragonFocus(root.querySelector('#restartRound192'))
       else dragonFocus(remaining||prompt)
     },actions)
     hint.id=turn.length?'steps187':'hintDragon189'
@@ -693,26 +717,35 @@ window.VillageMyth=(()=>{
     }
     change()
     let next
-    if(ok){
-      next=button(lesson&&idx+1===total?T('Finish practice','完成練習'):T('Next question →','下一題 →'),()=>{
+    if(ready){
+      next=button(!lesson&&idx+1===total?T('See my result','查看成績'):lesson&&idx+1===total?T('Finish practice','完成練習'):T('Next question →','下一題 →'),()=>{
         if(!active())return
         if(lesson&&idx+1===total)return rehearsalEnd(row,lesson)
-        turns.push([])
+        if(lesson)turns.push([])
+        else{
+          const picks=window.VillageRound.move(row,deck,s,null)
+          if(!picks)return
+          row.picks=picks
+          row.schema=2
+          const st=stats(row,deck)
+          if(st.finished)row.best=Math.max(row.best,st.score)
+        }
         if(lesson||setVisit(row))render(row,null,lesson)
         else returnToSaved(i)
       },actions)
       next.id='next187';next.className='vGo187'
+      if(bar){bar.append(next);next.setAttribute('aria-describedby','roundSummary193')}
     }
     if(!ok)VillagePaper.add(actions,{
       id:'dragonPaper189',key:[lesson?'rehearsal':'dragon',row.year,i,lesson?lesson.seeds[idx]:row.seed,sourceIndex],
       prompt:q.q,area:box,
       diagram:()=>view.open?extra.querySelector('svg.vModel187'):null,
-      answer:prev=>prev&&!prev.disabled?prev:remaining
+      answer:prev=>ended?root.querySelector('#restartRound192'):compared?next:prev&&!prev.disabled?prev:remaining
     })
     if(!lesson)note(root,i)
-    button(lesson?T('Back to my answers','回到我的答案'):T('Pause & return','暫停並返回'),back,ok?root:actions).id='pause187'
+    button(lesson?T('Back to my answers','回到我的答案'):ended?T('Back to dragons','返回選龍'):T('Pause & return','暫停並返回'),back,ok?root:actions).id='pause187'
     root.onkeydown=e=>{
-      if(e.repeat||e.defaultPrevented||e.metaKey||e.altKey||e.ctrlKey||e.shiftKey||e.isComposing||!here(root))return
+      if(ended||e.repeat||e.defaultPrevented||e.metaKey||e.altKey||e.ctrlKey||e.shiftKey||e.isComposing||!here(root))return
       if(e.target.closest('select,input,textarea,[contenteditable=true]'))return
       if(/^[1-4]$/.test(e.key)){
         const btn=buttons[+e.key-1]
@@ -727,7 +760,8 @@ window.VillageMyth=(()=>{
         if(!candidate.disabled){dragonFocus(candidate);break}
       }
     }
-    if(ok)dragonFocus(next)
+    if(ended)dragonFocus(root.querySelector('#restartRound192'))
+    else if(ready)dragonFocus(next)
     else if(!turn.length)dragonFocus(prompt)
     else{
       remaining?.focus({preventScroll:true})
@@ -753,7 +787,7 @@ window.VillageMyth=(()=>{
       const row=restored(e,y)
       if(!row||y===year&&i===e)continue
       const state=stats(row)
-      if(!state.finished)snapshots.push({e,y,row,state})
+      if(!state.finished&&!state.ended)snapshots.push({e,y,row,state})
     }
     if(!snapshots.length)return
     const heldVisits=el('details',root)
@@ -782,14 +816,14 @@ window.VillageMyth=(()=>{
         ()=>{if(here(root))rehearsal(row,retried)},card).id='practiseDragons189'
     }
     const review=el('details',root);review.className='vReview187 dmReview'
-    review.open=!s.perfect
-    el('summary',review,T('My answers','我的答案')+' · '+T((10-s.score)+' retried','重試了 '+(10-s.score)+' 題'))
+    review.open=s.score<10
+    el('summary',review,T('My answers','我的答案')+' · '+T((10-s.score)+' missed','答錯 '+(10-s.score)+' 題'))
     for(let j=0;j<deck.length;j++){
       const q=deck[j],first=row.picks[j][0],hit=first===q.answer
       const item=el('details',review);item.dataset.first187=hit?'yes':'no'
       const head=el('summary',item)
-      el('strong',head,(hit?'✓ ':'↻ ')+(j+1)+'. '+q.q)
-      el('small',head,hit?T('Right first time','一次答對'):T('Solved on retry','重試成功'))
+      el('strong',head,(hit?'✓ ':'✕ ')+(j+1)+'. '+q.q)
+      el('small',head,hit?T('Right first time','一次答對'):T('Missed','答錯'))
       item.ontoggle=()=>{
         if(!item.open||!here(root)||item.querySelector('.dmLesson'))return
         fill()
@@ -812,35 +846,42 @@ window.VillageMyth=(()=>{
   function result(row,feedback){
     live=row
     const s=stats(row),i=row.element,deck=cards(row)
-    const win=s.perfect?collect(row):prize(i)
-    const fresh=feedback&&s.perfect&&win.seed===row.seed&&win.year===year
-    const root=h().page(T('Ten lights restored','十盞花燈亮起了'),'finish',lobby,h().myth())
+    const win=s.won?collect(row):prize(i)
+    const fresh=feedback&&s.won&&win.seed===row.seed&&win.year===year
+    const root=h().page(s.perfect?T('Ten lights restored','十盞花燈亮起了'):s.won?T('9/10 · You won!','9/10 · 你贏了！'):T('Round complete','完成這一輪'),'finish',lobby,h().myth())
     root.classList.add('dmPage')
-    const pic=art(root,360,156,()=>A.scene(i,10,true));pic.className='vMural187'
+    const pic=art(root,360,156,()=>A.scene(i,s.lit,true));pic.className='vMural187'
     const score=el('div',root);score.className='vGreeting187'
-    el('strong',score,T('First try ','一次答對 ')+s.score+'/10').id='score187'
+    el('strong',score,T('Correct ','答對 ')+s.score+'/10').id='score187'
     el('span',score,T('Best · ','最佳 · ')+Math.max(row.best,s.score)+'/10')
     switchLoc(score,()=>{if(here(root)&&guard(row))result(row)})
     const story=el('div',root);story.className='vPromise187'
     art(story,72,84,()=>{
-      if(s.perfect){
+      if(s.won){
         oval(36,42,34,39,A.colours[i][3])
         at(36,42,1.2,()=>A.stone(i));A.spark(62,19,.85)
       }else at(36,73,.68,()=>bear(0,0,0,1,true,buddy))
     })
     const copy=el('div',story)
-    el('strong',copy,s.perfect?stone(i)+(fresh?T(' earned!','到手了！'):T(' · Already displayed',' · 已在寶藏室')):T('All ten lanterns shine!','十盞花燈都亮了！'))
-    el('p',copy,s.perfect?guests[i][8+(+zh)]:win?T('Your stone is safe. Try a fresh set to beat your score.','寶石仍在。再挑戰新題目，刷新紀錄吧！'):T('You solved every question. For the stone, get all ten right the first time in a new round.','你已完成所有題目。再試新一輪，10 題都一次答對便可獲得寶石。'))
-    if(feedback&&s.perfect&&lively())story.classList.add('vShine187')
+    el('strong',copy,s.won?stone(i)+(fresh?T(' earned!','到手了！'):T(' · Already displayed',' · 已在寶藏室')):T('Round complete','完成這一輪'))
+    el('p',copy,s.perfect?guests[i][8+(+zh)]:s.won?T('Nine lights shine! Your stone is in the Treasure Room.','九盞花燈亮起了！寶石已放在寶藏室。'):
+      win?T('Your stone is safe. Try a fresh set to beat your score.','寶石仍在。再挑戰新題目，刷新紀錄吧！'):T('Score 9/10 or more in a new round to win the stone.','再挑戰一輪，答對至少 9 題便可贏得寶石。'))
+    if(s.won&&!s.hit[9]){
+      const q=deck[9]
+      VillagePhoenix.restartRow(root,null,10,null,q.show(row.picks[9][0]),q.show(q.answer),s.score,'win')
+      el('p',root,q.work+' = '+q.show(q.answer))
+    }
+    if(feedback&&s.won&&lively())story.classList.add('vShine187')
     note(root,i)
-    const primary=button(s.perfect?T('See my stone at home','回家看看寶石'):T('Try 10 new questions','再試 10 道新題目'),()=>{
+    const primary=button(s.won?T('See my stone at home','回家看看寶石'):T('Try 10 new questions','再試 10 道新題目'),()=>{
       if(!root.isConnected)return
-      if(s.perfect)goTreasure(i)
+      if(s.won)goTreasure(i)
       else if(guard(row))begin(i,row)
     },root)
     primary.id='result187';primary.className='vGo187'
+    if(s.won)VillagePhoenix.skyLink(root,'d',()=>year===row.year&&sameVisit(row,restored(i))?result(row):lobby(),()=>T('My result','我的成績'))
     const again=el('div',root);again.className='vGrid187'
-    if(s.perfect)button(T('Play again','再玩一次'),()=>{if(root.isConnected&&guard(row))begin(i,row)},again).id='again187'
+    if(s.won)button(T('Play again','再玩一次'),()=>{if(root.isConnected&&guard(row))begin(i,row)},again).id='again187'
     else button(h().treasure(),()=>goTreasure(i),again).id='treasureFrom187'
     button(T('Other dragons','其他元素龍'),lobby,again).id='others187'
     answerBook(root,row,deck,s)
@@ -852,7 +893,7 @@ window.VillageMyth=(()=>{
     const s=row?stats(row):null
     return {
       i,started:!!row,finished:!!s?.finished,lit:s?.lit||0,score:s?.score||0,
-      question:row&&!s.finished?s.idx+1:0,
+      ended:!!row&&!s.finished&&s.ended,question:row&&!s.finished&&!s.ended?s.idx+1:0,
       best:Math.max(row?.best||0,s?.finished?s.score:0),
       stoneYear:award?.year||0,
       local:dirty.has(qid(i))||dirty.has(k('stone.'+i))

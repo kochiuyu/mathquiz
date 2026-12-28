@@ -321,6 +321,7 @@ window.VillageHome=(()=>{
   function display(pick,parent,caption){
     const root=page187(treasure(),'treasures',parent||(()=>open()),caption||label())
     const gems=VillageMyth.collection(),{list,available}=awards()
+    VillagePhoenix.skyTreasures(root,()=>display(pick,parent,caption),treasure)
     const head=el('div',root);head.className='vGreeting187'
     el('strong',head,T('Dragon stones','元素龍寶石'))
     el('span',head,gems.filter(Boolean).length+' / 5')
@@ -337,8 +338,8 @@ window.VillageHome=(()=>{
       const words=el('div',info)
       el('strong',words,title)
       el('p',words,record?
-        T('Earned with 10/10 in P'+record.year+'. Your stone stays here on every replay.','在小'+'一二三四五六'[record.year-1]+'取得滿分 10 分。重玩後寶石仍會保留。'):
-        T('Answer all 10 correctly on your first try with the '+host+'.','接受'+host+'的試煉，10 題全部一次答對。'))
+        T('Earned in P'+record.year+'. Your stone stays here on every replay.','在小'+'一二三四五六'[record.year-1]+'獲得。重玩後寶石仍會保留。'):
+        T('Score at least 9/10 with the '+host+'.','接受'+host+'的試煉，答對至少 9 題。'))
       const play=button(T('Meet the ','迎接')+host,()=>parent?parent(i):VillageMyth.hall(i,()=>display(i),treasure),words)
       play.id='meet187'
     }

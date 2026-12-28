@@ -1,5 +1,428 @@
 // Scalable phoenixes in the village's native canvas style. Every bird carries a different
 // silhouette and emblem so a colour name is never the only way to recognise a flight.
+// Original drawings for the two hidden visitors. All scenes share the game's
+// canvas and reduced-motion clock. The portraits also work as small static seals.
+window.SkyArt=(()=>{
+  'use strict'
+  const tau=Math.PI*2,ink='#342948',cocoa='#653447',cream='#fffbd8'
+  const cache=new Map()
+  function inked(fill,edge,weight,p){
+    if(fill){g.fillStyle=fill;g.fill(p)}
+    if(edge&&weight){g.lineWidth=weight;g.strokeStyle=edge;g.stroke(p)}
+  }
+  function curve(d,fill=null,edge=ink,w=2.3){
+    let p=cache.get(d)
+    if(!p){p=new Path2D(d);if(cache.size<550)cache.set(d,p)}
+    inked(fill,edge,w,p)
+  }
+  function oval(x,y,rx,ry,fill,edge=null,w=2,rot=0){
+    const p=new Path2D();p.ellipse(x,y,rx,ry,rot,0,tau);inked(fill,edge,w,p)
+  }
+  function segment(x,y,X,Y,col,w=2){
+    g.beginPath();g.moveTo(x,y);g.lineTo(X,Y);g.strokeStyle=col;g.lineWidth=w;g.stroke()
+  }
+  function chip(x,y,w,h,r,c,s,sw=2){
+    const p=new Path2D();p.roundRect(x,y,w,h,r);inked(c,s,sw,p)
+  }
+  function grad(x,y,a,b,...cs){
+    const z=g.createLinearGradient(x,y,a,b)
+    cs.forEach((c,i)=>z.addColorStop(i/(cs.length-1),c))
+    return z
+  }
+  function fill(x,y,w,h,color){g.fillStyle=color;g.fillRect(x,y,w,h)}
+  function halo(x,y,r,color){
+    const z=g.createRadialGradient(x,y,0,x,y,r)
+    z.addColorStop(0,color);z.addColorStop(1,color.slice(0,7)+'00')
+    oval(x,y,r,r,z)
+  }
+  function place(x,y,scale,paint,angle=0,flip=false){
+    g.save()
+    try{g.translate(x,y);g.rotate(angle);g.scale(flip?-scale:scale,scale);paint()}finally{g.restore()}
+  }
+  const mirror=paint=>{for(let i of [-1,1])place(0,0,1,()=>paint(i),0,i<0)}
+  const sparkle=(x,y,r,c=cream)=>place(x,y,r*.1,()=>curve('M0 -14Q1 -1 10 0Q1 1 0 14Q-1 1 -10 0Q-1 -1 0 -14Z',c,null))
+  function star(x,y,r,a='#ffdd53',s='#62334b'){
+    place(x,y,r*.05,()=>curve('M0 -20Q2 -20 7 -8L19 -6Q22 -5 13 4L16 17Q16 20 0 12Q-16 20 -16 17L-13 4Q-22 -5 -19 -6L-7 -8Q-2 -20 0 -20Z',a,s,2.5))
+  }
+  function eye(x,y,t,happy,dragon=false){
+    const blink=Math.cos(t*1.53+1.6)>.994
+    if(blink||happy){
+      curve('M13 -21Q20 -33 29 -22',null,ink,4.1)
+      return
+    }
+    oval(x,y,9.8,13.2,'#fffefd',ink,2.15)
+    oval(x-.8,y-1,8.3,11.3,dragon?'#138c8c':'#675bc3',null)
+    oval(x-1.6,y-2.6,7.1,9,ink)
+    oval(x-3,y-7,3.1,3.4,'white')
+    oval(x+1.5,y+4.5,1.8,2,cream)
+  }
+  function crystal(x,y,s=1,light=false){
+    place(x,y,s,()=>{
+      const rim=light?'#843745':'#362b6e'
+      curve('M0 -19L15 -7 12 7 0 19 -12 7 -15 -7Z',light?'#fe963b':'#836aff',rim,2.6)
+      curve('M0 -18L14 -7 7 -3 0 -9 -7 -3 -14 -7Z',cream,null)
+      curve('M0 -9L7 -3 0 16 -7 -3Z',light?'#ffeb55':'#60fbeb',null)
+      curve('M14 -5L11 6 1 17 7 -3Z',light?'#e66134':'#b346c1',null)
+      sparkle(-3,-5,4,'white')
+    })
+  }
+  function dragon(t=0,joy=false){
+    const wave=Math.sin(t*3.1),bob=Math.sin(t*2.4)
+    const amber=grad(0,-55,10,43,'#fff59a','#ffcf46','#f7872f')
+    const horn=grad(0,-87,0,-52,'#fffbd6','#ffb77b','#f07b48')
+    const flame=grad(0,-70,0,2,'#ffb352','#fd7841','#e33948')
+    const fin=grad(70,-32,89,37,'#fff18d','#ffc747','#ed6545')
+    // A curled, light-bearing tail.
+    curve('M15 48Q32 82 77 64C105 51 88 20 74 34C68 39 76 48 83 42Q82 58 60 52L46 38Z',amber,cocoa,3.3)
+    place(80,33,1,()=>{
+      curve('M-8 4C-24 -10 -8 -18 -11 -28Q-3 -24 0 -17Q8 -25 11 -33Q18 -16 11 -10Q18 -11 19 -18Q21 5 4 10Z',flame,cocoa)
+      curve('M-4 3Q-7 -3 3 -14Q3 -6 9 -5Q9 1 2 5Z','#fff5a3',null)
+    },.11*wave)
+    mirror(()=>{
+      place(32,-3,1,()=>{
+        curve('M0 8Q33 -64 78 -55Q61 -42 70 -22Q47 -23 52 1Q30 -7 32 24Q10 17 5 36Z',fin,cocoa,3.3)
+        curve('M3 12Q41 -40 78 -55Q43 -27 52 1M3 12Q27 -1 32 24M35 -28Q53 -30 70 -22',null,cocoa,2)
+        curve('M4 11Q32 -58 74 -54Q44 -44 4 11Z',cream,null)
+        crystal(77,-55,.45,true)
+      },wave*.07+.02)
+    })
+    oval(0,37,42,44,amber,cocoa,3.4)
+    oval(0,46,29,32,cream,cocoa,2.2)
+    curve('M-24 50Q0 60 24 50M-21 61Q0 70 21 61',null,'#e6a454',2.3)
+    mirror(()=>{
+      oval(31,67,19,13,amber,cocoa,3,.06)
+      for(let j=0;j<3;j++)oval(23+j*8,73,3.4,5,cream,cocoa,1.35,.18)
+      place(32,34,1,()=>{
+        oval(4,-2,13,18,amber,cocoa,2.8,-.35)
+        oval(0,4,13,10,'#ffda5b',cocoa,2)
+        for(let j=0;j<3;j++)oval(-6+j*6,9,2.6,4,cream,cocoa,1.1)
+      },joy?-.23*wave:.12*wave)
+    })
+    place(0,bob*1.5,1,()=>{
+      mirror(()=>{
+        curve('M33 -40Q61 -42 73 -58Q80 -46 68 -35L79 -36Q71 -22 60 -19L73 -15Q63 -5 55 -4L65 4Q50 8 33 -2Z',flame,cocoa,2.8)
+        curve('M32 -41Q59 -64 76 -52Q69 -36 42 -26Z',amber,cocoa,2.8)
+        curve('M42 -37Q55 -46 67 -49Q62 -40 42 -34Z','#e87a56',null)
+        curve('M14 -52Q26 -62 29 -79Q30 -84 35 -79L39 -69Q50 -73 53 -87Q59 -91 59 -80Q56 -60 46 -56Q44 -43 30 -40Z',horn,cocoa,2.8)
+        curve('M39 -58Q54 -64 55 -81',null,cream,2.3)
+      })
+      curve('M-38 -48Q-72 -43 -55 -11C-58 9 -33 22 0 17C33 22 58 9 55 -11Q72 -43 38 -48Q27 -64 0 -64Q-27 -64 -38 -48Z',amber,cocoa,3)
+      curve('M-46 -39Q-29 -58 -6 -49M46 -39Q29 -58 6 -49',null,'#fff8c9',4)
+      curve('M-8 -56Q-26 -75 -10 -83L-6 -73L4 -94Q16 -85 12 -73Q22 -77 21 -85Q32 -73 11 -55Z',flame,cocoa,2.5)
+      curve('M-3 -61L3 -81L9 -61Z',cream,null)
+      crystal(0,-48,.69,true)
+      mirror(()=>{
+        eye(23,-21,t,joy,true)
+        curve('M18 -39Q26 -44 34 -38',null,cocoa,2.4)
+        oval(39,-6,9.8,5.8,'#fd9065')
+        segment(35,-5,37,-8,'#ffcfac',1.65)
+        segment(40,-4,42,-7,'#ffcfac',1.65)
+      })
+      curve('M-31 4C-35 -10 -14 -13 0 -10C14 -13 35 -10 31 4C30 26 9 27 0 27C-9 27 -30 26 -31 4Z',cream,cocoa,2.5)
+      mirror(()=>{
+        oval(9,-2,2.6,2.1,cocoa)
+        curve('M28 5Q51 22 66 9Q76 -1 82 6',null,cocoa,4)
+        curve('M28 5Q51 22 66 9Q76 -1 82 6',null,'#ffda6d',1.9)
+        sparkle(82,6,5.5)
+      })
+      curve('M-11 8Q0 13 11 8Q8 20 0 20Q-8 20 -11 8Z','#ad3949',cocoa,2)
+      oval(0,16,5,2.3,'#ff9291')
+    },.03*Math.sin(t*1.9))
+    curve('M-16 27Q0 39 16 27Q16 43 0 47Q-16 43 -16 27Z','#138989',cocoa,2)
+    star(0,39,10)
+  }
+
+  function plume(x,y,s,a,shades,edge='#382e72'){
+    place(x,y,s,()=>{
+      curve('M0 0C-7 -29 -25 -48 -8 -76Q2 -88 0 -99C24 -77 18 -48 8 -21Q3 -8 0 0Z',grad(0,-92,0,-8,...shades),edge,2.8)
+      curve('M0 -7Q-1 -34 2 -75',null,cream,1.8)
+      curve('M0 -39C-14 -59 -4 -71 0 -77Q15 -60 0 -39Z','#ffe697',edge,1.9)
+      curve('M0 -47C-6 -55 -3 -62 0 -67Q8 -57 0 -47Z','#5752ae',null)
+      sparkle(2,-61,3)
+    },a)
+  }
+  function bird(t=0,joy=false){
+    const rise=Math.sin(2.1*t),wave=Math.sin(3*t),dark='#362564'
+    const mint=['#fff9bb','#65ffe2','#22bdbd','#5753bc']
+    const rose=['#ffe5c2','#ff9dcc','#dc4fa4','#7744c7']
+    const ice=['#b7ffff','#76ccff','#6656cb','#614299']
+    const fleece=grad(-10,-50,3,38,'#ffffff','#fff9ec','#ceeeff','#96aafb')
+    mirror(()=>{
+      plume(2,18,.88,2.15+.08*rise,rose)
+      plume(0,13,1.03,2.61+.11*wave,mint)
+    })
+    plume(0,9,1.085,Math.PI+.06*rise,ice)
+    mirror(()=>{
+      place(21,3,1,()=>{
+        curve('M0 -12Q43 -2 93 -60C91 -36 79 -29 75 -25Q87 -30 96 -38Q88 -14 73 -12L92 -17Q84 0 66 2L84 2Q75 16 52 14L69 20Q55 33 34 21Q31 46 2 25Z',grad(0,-54,28,36,'#71ffe1','#91b6ff','#8170e5','#ee76ca'),dark,3)
+        for(let j=0;j<4;j++){
+          place(12,-2,1-.098*j,()=>{
+            curve('M0 0Q47 -13 78 -47Q71 -12 0 13Z',[mint[1],ice[1],'#ab90fe','#f69ccf'][j],dark,2.2)
+            curve('M19 -1Q44 -9 65 -29',null,'#fff7ec',2.3)
+          },.29*j)
+        }
+        curve('M-1 -9Q23 -15 37 -22Q38 -15 33 -9Q42 -13 47 -12Q43 -4 34 1Q41 0 45 4Q33 15 12 11L4 22Q-7 13 -1 -9Z',fleece,dark,2.4)
+        oval(16,-1,6,5,'#fff8b5',dark,1.3)
+        sparkle(54,-19,4.2)
+      },.105*wave-.06)
+      place(15,51,.93,()=>{
+        oval(0,0,9,7,'#ffb359',dark,2)
+        curve('M-6 4l-2 5M0 4v5M6 3l3 5',null,dark,2.7)
+      })
+    })
+    curve('M-33 -5C-49 38 -18 64 0 74C18 64 49 38 33 -5Z',fleece,dark,3.2)
+    curve('M-34 7Q-38 24 -23 31L-29 42Q-12 43 0 58Q12 43 29 42L23 31Q38 24 34 7Z',grad(0,8,0,51,'#8b6ad1','#5f73cf','#4ffcdc'),dark,2.5)
+    crystal(0,37,.69)
+    mirror(()=>{
+      curve('M20 -42Q50 -43 63 -64Q76 -35 53 -22Q62 -24 70 -28Q64 -8 43 -8L50 0L31 -4Z',grad(31,-60,51,-9,'#fff7eb','#81f4f0','#8b67e5'),dark,2.6)
+    })
+    place(0,1.5*rise,1,()=>{
+      curve('M0 -65Q-54 -62 -51 -17L-58 -12L-49 -5L-54 1Q-44 15 -25 16Q-17 18 0 27Q17 18 25 16Q44 15 54 1L49 -5L58 -12L51 -17Q54 -62 0 -65Z',fleece,dark,3.1)
+      curve('M-48 -26Q-21 -53 0 -15Q21 -53 48 -26Q41 -65 0 -64Q-41 -65 -48 -26Z',grad(0,-57,0,-14,'#91ffe6','#90c4ff','#977deb'),dark,2.3)
+      mirror(()=>{
+        plume(5,-53,.5,.63+.07*rise,rose)
+        eye(21,-19,t,joy)
+        oval(35,-3,9.5,5,'#fca5b9')
+        sparkle(37,-5,3.2)
+        curve('M14 -36Q21 -42 28 -37',null,dark,2)
+      })
+      plume(0,-49,.65,.08*wave,mint)
+      star(0,-42,13,'#ffdd61',dark)
+      curve('M-12 -4Q0 -14 12 -4Q9 6 0 12Q-9 6 -12 -4Z','#ed9250',dark,2.4)
+      curve('M-12 -4Q0 -17 12 -4L0 2Z','#ffdd79',dark,2.2)
+      if(joy)curve('M-6 3Q0 8 6 3L0 10Z','#9a395f',null)
+    },.04*Math.cos(2*t))
+  }
+  function prize(k,t=0){
+    const dawn=k==='d'
+    const brass=grad(-33,0,33,0,'#f69b38','#ffe88a','#fff6bc','#ffc443','#ed7953')
+    const gleam=grad(-25,-28,25,31,'#eefcff','#9ff7ed','#4fbbdf','#5c4ad1','#ea62bf')
+    const rim=dawn?cocoa:'#342660'
+    oval(0,42,45,6,'#240f532e')
+    chip(-34,30,68,12,5,grad(0,27,0,42,'#a37690','#57395f','#402751'),rim,2.7)
+    chip(-38,34,76,8,3,brass,rim,2.2)
+    chip(-27,23,54,9,4,dawn?'#ea7758':'#797bec',rim,2.2)
+    if(dawn){
+      for(let i=0;i<12;i++)place(0,-11,1,()=>curve('M-4 -27L0 -40 4 -27Z','#fff489','#efa642',1.9),i*tau/12+t*.2)
+      crystal(0,-9,1.79,true)
+      oval(0,-9,15,15,'#fb7343','#863c46',2.5)
+      oval(0,-9,11,11,brass,null)
+      sparkle(0,-9,8.5,'#fffff1')
+      mirror(()=>curve('M20 24Q31 9 48 8Q45 17 38 18Q39 21 43 21Q34 29 20 24Z',brass,rim,2.4))
+    }else{
+      curve('M-7 2Q-5 19 -22 25H22Q5 19 7 2Z',brass,rim,2.7)
+      mirror(()=>{
+        curve('M11 -25Q38 -25 50 -43Q54 -30 46 -23L54 -28Q53 -15 41 -13L49 -11Q44 -1 28 -3L34 2Q24 9 15 1Z',gleam,rim,2.6)
+        curve('M23 -15Q34 -17 43 -26M24 -9Q31 -9 37 -12',null,cream,2.4)
+      })
+      curve('M-30 -28Q-30 2 0 13Q30 2 30 -28Z',gleam,rim,2.8)
+      chip(-33,-35,66,10,4,brass,rim,2.6)
+      star(0,-12,13,brass,rim)
+      crystal(0,-47,.68)
+      sparkle(17,-46,5)
+      sparkle(-19,-41,3.8)
+    }
+    oval(0,35,18,6.8,'#444070',rim,1.5)
+    for(let j=-1;j<=1;j++)star(j*9.5,35,4.7,'#fff49c',null)
+    sparkle(-27,-28,5+Math.sin(t*2.4)*1.8)
+  }
+
+  function landscape(k,t=0,lit=0,special=false){
+    const sun=k==='d',f=Math.sin(t*.64)
+    const sky=sun?['#658fe7','#ffafa0','#ffcf8c','#ffefae']:['#191740','#372575','#2366a1','#96e7ec']
+    fill(0,0,480,186,grad(0,0,0,186,...sky))
+    if(sun){
+      halo(174,137,182,'#fffab0e6')
+      for(let i=0;i<19;i++)place(174,137,1,()=>curve('M-4 1L-22 -339 8 -345 0 0Z','#fffdb82e',null),i*.33+.045*t)
+      oval(174,137,62,62,'#fffdd2')
+      oval(174,137,68,68,null,'#fffad494',1.8)
+      for(let [x,y,s] of [[33,47,.69],[175,74,.55],[401,42,.7],[472,115,.96],[126,129,.43]]){
+        place(x+f*5,y,s,()=>curve('M-82 0Q-82 -17 -55 -14Q-51 -34 -28 -29C-17 -75 42 -59 40 -30Q64 -32 65 -12Q89 -13 93 0Z','#fff4cfb6',null))
+      }
+      for(let j=0;j<4;j++){
+        place(139+27*j,33+Math.abs(2-j)*10+Math.sin(t*2+j)*2,.76-j*.065,()=>curve('M-12 0Q-6 -3 0 5Q4 -4 13 -2',null,'#82495c',3))
+      }
+    }else{
+      const aurora=grad(0,0,0,130,'#6ef7ff11','#56f8eb9c','#59ffe690','#bc7bf800')
+      const wash=grad(0,0,0,114,'#da6aff00','#d280ffcb','#f9b4fbbc','#faccff00')
+      for(let j=0;j<3;j++){
+        place(-50+j*22,-28+j*18+f*5,1,()=>{
+          curve('M-10 0H540V103C387 -10 385 175 195 82Q81 33 -10 125Z',j===1?wash:aurora,null)
+          curve('M-10 125Q81 33 195 82C385 175 387 -10 540 103',null,['#bcf9eb','#ffb7f5','#aafffa'][j],1.8)
+        },.02*Math.sin(t*.71+j))
+      }
+      for(let j=0;j<68;j++){
+        const x=(123*j+37)%481,y=12+(j*37+5)%123
+        oval(x,y,.9+j%3*.34,.9+j%3*.34,j%5?'#fff6e9cc':'#d9f7ff')
+      }
+      halo(399,49,61,'#fdf2ff7a')
+      place(400,43,.81,()=>curve('M6 -34A35 35 0 1 0 35 9A30 30 0 0 1 6 -34Z','#ffffdd','#fff5aa',2))
+      star(415,32,7,'#ffed99','#916082')
+    }
+    curve('M-1 173L-1 126L32 114L66 129L128 103L182 155L251 108L313 138L385 109L447 146L481 122V205H-1Z',sun?'#c2787a':'#524990',null)
+    curve('M-1 182V147L42 143L79 134L119 150L144 144L219 176L324 155L388 150L431 127L481 105V190Z',sun?'#965c6c':'#33316d',null)
+    fill(0,170,480,70,grad(0,169,0,240,...(sun?['#ffcc93','#5bc3c9','#317dac']:['#4fcdd5','#4e78cd','#302269'])))
+    const reflX=sun?163:378
+    for(let j=0;j<29;j++){
+      const dx=Math.sin(t*.6+j*6)*4+(j*17%49)-24
+      const r=(sun?17:9)+j%8*2,y=170+j*2.3
+      segment(reflX+dx-r,y,reflX+dx+r,y,sun?'#fffcc8aa':'#abffe98a',2)
+    }
+    for(let j=0;j<54;j++){
+      const x=(j*73+21)%470+Math.sin(t+j)*2,y=173+(j*17+9)%68
+      segment(x,y,x+5+j%12,y,'#fff5e45e',1.8)
+    }
+    // Islands, with every lamp on a house or the bridge tethered to a stage.
+    if(sun){
+      curve('M0 177V135Q37 121 56 141Q101 115 138 160L154 175Z','#734762',null)
+      curve('M0 157V136Q38 116 59 138Q110 122 137 159L106 145Q30 132 0 157Z','#398886',null)
+      place(78,147,.95,()=>{
+        curve('M-26 0L-14 -79H14L26 0Z','#fff6db',cocoa,3)
+        curve('M-18 -60H18L20 -44H-20ZM-22 -28H22L25 -11H-25Z','#eb7050',null)
+        curve('M6 -78H14L26 0H10Z','#73495f33',null)
+        chip(-5,-17,10,19,4,'#513651',cocoa,2)
+        chip(-4,-55,8,12,3,'#424569','#fff5df',1.5)
+        chip(-13,-102,26,21,3,grad(0,-101,0,-81,'#ffffd3','#ffcb68'),cocoa,2.6)
+        segment(0,-112,0,-126,cocoa,2.4)
+        curve('M-19 -102L0 -118L19 -102Z','#ee6948',cocoa,2.6)
+        chip(-22,-81,44,7,2,'#e67b60',cocoa,2.8)
+        segment(-18,-91,-18,-81,cocoa,2)
+        segment(18,-91,18,-81,cocoa,2)
+        segment(-18,-91,18,-91,cocoa,2)
+        if(lit>0||special){
+          place(0,-92,1,()=>curve('M0 -5L225 -33V36L0 6Z',grad(0,0,216,0,'#ffffccdd','#fffcbe15'),null),-.1+.15*Math.sin(t*.87))
+          halo(0,-91,38,'#ffffbae5')
+        }
+        oval(0,-92,5,7,'#fffbd0')
+      })
+      curve('M0 179L39 155L70 166L98 160L118 180Z','#47355b',null)
+      curve('M480 180V149L450 140L421 157L391 181Z','#624263',null)
+      for(let n=0;n<4;n++){
+        const x=10+13*n
+        place(x,154+(n%2)*6,.72,()=>{
+          chip(-9,-14,18,14,2,'#ffc49b','#6b4256',1.4)
+          curve('M-12 -14L0 -24L12 -14Z','#b94f54',cocoa,1.5)
+          fill(-3,-10,6,6,lit>=5*(n+1)||special?'#ffffb3':'#5f536c')
+        })
+      }
+      place(143+Math.sin(t)*4,201+f*2,1,()=>{
+        curve('M-23 -6H23L12 3H-14Z','#ce5b4a',cocoa,2)
+        curve('M0 -8V-45L-17 -10ZM4 -33V-11H17Z','#fffae4',cocoa,1.8)
+        curve('M1 -44L15 -39L1 -35Z','#e55348',cocoa,1.4)
+      },.03*wave(t))
+    }else{
+      curve('M480 182V132L447 128L415 150L375 147L362 160L326 167L308 181Z','#272959',null)
+      curve('M480 182V166Q419 161 375 179Z','#684795',null)
+      place(390,141,.94,()=>{
+        chip(-31,-34,62,52,4,'#7960a7','#26285a',3)
+        curve('M-35 -33A35 35 0 0 1 35 -33Z',grad(0,-67,0,-33,'#d3fbff','#57cacf','#4b7aba'),'#302659',3)
+        curve('M-7 -65Q-22 -57 -22 -33M5 -64Q20 -59 21 -33',null,'#285788',2)
+        chip(-40,-37,80,7,4,'#ffa485','#31265c',2.5)
+        place(4,-56,1,()=>{
+          chip(0,-5,45,10,3,'#a9c6ff','#302559',2)
+          chip(34,-9,13,18,3,'#efbb7e','#302559',2.6)
+        },-.52)
+        for(let j=0;j<3;j++)chip(-22+j*18,-21,9,17,4,lit>=5*(j+1)||special?'#fff386':'#34285a',ink,1.7)
+      })
+      curve('M243 172Q343 154 374 132L383 138Q335 162 249 181Z','#b599d7',ink,2)
+      for(let j=0;j<9;j++){
+        const x=259+j*14.2,y=169-29*(j/8)**1.6
+        segment(x,y,x,y-15,'#322450',2.4)
+        if(lit/20>=1-j/9||special){halo(x,y-17,12,'#ffe1abd0');oval(x,y-17,3,3,'#fff5ac')}
+        else oval(x,y-17,3,3,'#8ed3ef')
+      }
+      curve('M0 178V113L22 125L33 153L79 167L90 181Z','#262252',null)
+      place(332+Math.sin(t)*3,208+wave(t)*2,.85,()=>{
+        curve('M-31 -4Q-4 6 31 -4L18 10H-18Z','#915eac',ink,2)
+        for(let j=-1;j<=1;j++){
+          const y=-14-Math.cos(t+j)*3
+          halo(j*16,y,16,'#ffb871a2')
+          star(j*16,y,8,'#fffaa0','#734463')
+        }
+      })
+    }
+    for(let j=0;j<12;j++){
+      const x=(j*89+35)%454+12,y=14+(j*47%193)
+      sparkle(x,y,(3+j%6)*(.82+.22*Math.cos(t*2+j)),j%3?'#fffde5':'#fffb97')
+    }
+  }
+  const wave=t=>Math.sin(2.8*t)
+  function visitor(k,t,joy){if(k==='d')dragon(t,joy);else bird(t,joy)}
+  function scene(k,t=0,lit=0,won=false,perk=false){
+    const dawn=k==='d',x=dawn?289:182
+    landscape(k,t,lit,won)
+    const y=(dawn?126:122)+3*Math.sin(2.3*t)
+    halo(x,y,139,dawn?'#fff4abb8':'#a5fffdaa')
+    if(dawn){
+      oval(x,216,100,9,'#23618366')
+      oval(x,205,90,15,'#7c4570',cocoa,2.5)
+      oval(x,199,90,15,grad(0,183,0,210,'#eee9b1','#9190c0'),cocoa,2.5)
+      oval(x,198,79,11,null,'#fff3be',2)
+      for(let j=0;j<5;j++){
+        const a=(j-2)*.38
+        place(x+84*Math.sin(a),207+8*Math.cos(a),.56,()=>{
+          curve('M0 -10L10 0L0 10L-10 0Z',['#87edfd','#ff9467','#99e872','#f0adfe','#edfaff'][j],ink,2.9)
+        })
+      }
+    }else{
+      for(let i=0;i<7;i++){
+        const a=i*tau/7+Math.sin(.7*t)*.06
+        const px=x+133*Math.cos(a),py=y+97*Math.sin(a)
+        halo(px,py,21,'#ddc7ffa2')
+        star(px,py,7+i%3,['#ff717c','#ffa866','#ffeb71','#80f68b','#62c8ff','#9997ff','#ff92f7'][i],ink)
+      }
+    }
+    place(x,y,dawn?.985:.945,()=>visitor(k,t,won||perk),.015*wave(t))
+    if(won){
+      const px=dawn?139:335
+      halo(px,141,78,'#fffcc6eb')
+      place(px,142+Math.sin(2*t)*2,1.16,()=>prize(k,t))
+    }
+  }
+  // There is no guest portrait on the invitation until it is opened.
+  function seal(k,earned=false,met=false){
+    const day=k==='d'
+    oval(45,45,42,42,grad(0,5,0,86,...day?['#e56050','#ffdc78']:['#38367a','#798eff']),'#402955',2.6)
+    oval(45,45,37,37,null,'#fff7cb',1.8)
+    if(earned)place(45,46,.73,()=>prize(k))
+    else if(met)place(45,43,day?.365:.337,()=>visitor(k,0,false))
+    else{
+      halo(45,45,38,'#fef6b2ab')
+      if(day)place(45,48,1,()=>{
+        for(let j=0;j<8;j++)place(0,0,1,()=>curve('M-3 -21L0 -31L3 -21Z',cream,cocoa,1.6),j*tau/8)
+        crystal(0,0,1.17,true)
+      })
+      else plume(26,68,.64,.61,[cream,'#80fff1','#966cfe','#ed91cc'])
+      sparkle(66,27,7);sparkle(20,54,4.5)
+    }
+  }
+  // A progress ribbon distinguishes correct answers from missed questions.
+  function track(k,picks,s,t=0){
+    const day=k==='d',n=s.feathers
+    fill(0,0,450,78,grad(0,0,450,66,...(day?['#813144','#993e39','#573051']:['#242557','#503981','#253966'])))
+    halo(52,36,56,day?'#fff2a3b8':'#9cfff4b5')
+    place(51,39+Math.sin(2*t)*1.25,day?.373:.319,()=>visitor(k,t,s.solved))
+    for(let j=0;j<20;j++){
+      const x=111+33*(j%10)+(j%10>=5?11:0),y=j<10?22:56
+      const active=j===s.idx&&!s.locked
+      if(j%5>0)segment(x-26,y,x-9,y,'#ffffff61',2)
+      if(j<n){
+        if(s.hit[j]){
+          halo(x,y,16,'#ffdd789e');star(x,y,12.5,'#ffdf62','#fff3bc')
+        }else{
+          oval(x,y,10,10,'#ffe2bf',cream,1.7)
+          place(x,y,1,()=>curve('M-4 -4L4 4M4 -4L-4 4',null,'#8b3e20',2.6))
+        }
+      }else{
+        oval(x,y,active?12:8.4,active?12:8.4,active?'#fffbd9':'#19224869',active?'#fcd15c':'#fff6da9f',active?3:1.5)
+        if(active)oval(x,y,5,5,day?'#ab3e2c':'#563cab')
+      }
+    }
+  }
+  return Object.freeze({scene,seal,prize,track,visitor,landscape})
+})()
+;
+
 window.PhoenixArt=(()=>{
   'use strict'
   // Outline, deep shadow, body, light, feather edge, gem, sky, paper.
@@ -171,7 +594,6 @@ window.PhoenixArt=(()=>{
           path(looking?'M12 -13Q18 -19 28 -17':'M14 -13Q20 -17 28 -13',null,edge,2.4)
         }
         oval(41,-11,2.4,3,top);oval(36,-16,1.5,1.8,top)
-        if(i===1||i===6)path('M27 -4Q33 -6 33 -9M29 0Q35 -1 36 -4',null,ink,1.85)
         if(joy)line(33,12,37,10,'#fff2cb',1.7)
       })
       if(happy){
@@ -597,7 +1019,7 @@ window.PhoenixArt=(()=>{
     }
     at(0,-99+Math.sin(t*2)*4,.695,()=>bird(i,t,mask===127?'win':'rest'))
   }
-  function header(i,n,t=0,action='rest',phase=0){
+  function header(i,n,t=0,action='rest',phase=0,hits=null){
     const [edge,shade,base,,top]=shades(i)
     rect(0,0,450,90,0,blend(0,0,450,46,shade,edge,'#242849'))
     halo(48,40,63,base+'b4')
@@ -605,6 +1027,11 @@ window.PhoenixArt=(()=>{
     at(47,42,.414,()=>bird(i,t,action,phase))
     for(let j=0;j<10;j++){
       const x=111+34*j,y=42+Math.cos((j+.5)*.628)*6
+      if(j<n&&hits&&!hits[j]){
+        oval(x,y,12,12,'#ffe7c6',ivory,1.6)
+        at(x,y,1,()=>path('M-5 -5L5 5M5 -5L-5 5',null,'#813613',3.2))
+        continue
+      }
       let complete=j<n
       if(complete){
         halo(x,y,24,top+'80')
@@ -2605,12 +3032,22 @@ window.PhoenixCoach=(()=>{
     [voices[6][2],['A happy hop for that flower!','小花開了，開心跳一跳！']],
     [voices[7][3],['A petal for my pouch!','小袋裏多了一片花瓣！']]
   ])
+  const bright=new Map([
+    [general[0][1],['Let’s look at the steps.','一起看看解題步驟。']],
+    [general[1][0],['A star on your first try!','一次答對，星星亮了！']],
+    [general[1][3],['You lit the way!','你照亮了前路！']],
+    [general[1][5],['The sky is getting brighter!','天空愈來愈亮了！']],
+    [general[2][3],['You fixed it. The light is back!','改對了，燈又亮了！']],
+    [voices[3][5],['I can see the lights in the water!','看，水裏映着點點燈光！']],
+    [voices[6][2],['One hop closer to the sky!','再跳一步，離天空更近了！']],
+    [voices[7][3],['A little starlight for my pouch!','小袋裏多了一點星光！']]
+  ])
   function react(outcome,speaker,training=false){
     const pose=draw('pose'+outcome,'lastPose',poses[outcome])
     const choices=[...(voices[speaker]||[]).slice(outcome*2,outcome*2+2),...general[outcome]]
     const id='voice'+outcome+'_'+speaker
     const pair=draw(id,'last'+outcome,choices)
-    return {outcome,pose,message:(training&&garden.get(pair)||pair)[+zh]}
+    return {outcome,pose,message:((training==='sky'?bright.get(pair):training&&garden.get(pair))||pair)[+zh]}
   }
   // An equality that pupils can check themselves, using the value they actually chose.
   // Do not assume which mistake they made or mark a re-opened question a second time.
@@ -2903,6 +3340,42 @@ window.PhoenixKeep=(()=>{
     const raw=hold?hold.raw:readDisk(id)
     return cached(id,raw,check)
   }
+  // A journey is inside the active pupil's namespace. The five and seven
+  // collections are both permanent and grade-independent. Journeys are per grade.
+  const journeyId=(k,y)=>'sky.'+k+'.'+y
+  function eligible(k,refresh=false){
+    if(!SkyMath.valid(k))return false
+    if(k==='d'){
+      const stones=VillageMyth.collection()
+      return stones.length===5&&stones.every((s,i)=>s&&s.element===i)
+    }
+    if(refresh)invalidate()
+    return count().full
+  }
+  function journey(k,y=year){
+    if(!SkyMath.valid(k)||!M.gradeOK(y))throw RangeError('Unknown sky')
+    const slot=known(journeyId(k,y),value=>SkyMath.inspect(value,y,k))
+    if(slot.body&&!slot.progress)slot.progress=SkyMath.status(slot.body)
+    return slot
+  }
+  function skyProgress(k){
+    if(!eligible(k))return null
+    const grades=Array.from({length:6},(_,i)=>journey(k,i+1))
+    const wins=grades.filter(r=>r.progress?.has).map(r=>r.body.y)
+    const paused=grades.filter(r=>r.body&&!r.progress.done&&!r.progress.ended).map(r=>r.body.y)
+    return {slot:grades[year-1],wins,has:wins.length>0,grades,paused,started:grades.some(r=>r.body)}
+  }
+  function steer(slot,k,y,choice,restart=false){
+    if(document.getElementById('changed16')||y!==year||!M.gradeOK(y)||!eligible(k,true))return null
+    if(!slot||slot.id!==journeyId(k,y)||slot.raw!==journey(k,y).raw)return null
+    let next
+    if(choice==='start'){
+      let seed=(Math.random()*4294967296)>>>0
+      while(seed===slot.body?.seed||seed===slot.body?.best?.seed)seed=(seed+547)>>>0
+      next=SkyMath.start(seed,y,k,slot.body,restart)
+    }else if(slot.body&&!slot.progress.ended)next=SkyMath.advance(slot.body,choice)
+    return next&&save(slot,next)?journey(k,y):null
+  }
   function record(c,y=year){
     if(!M.gradeOK(y)||!M.colourOK(c))throw RangeError('Unknown colour or year')
     const slot=known(flight(c,y),value=>M.inspect(value,y,c))
@@ -2955,15 +3428,18 @@ window.PhoenixKeep=(()=>{
     invalidate()
     return true
   }
-  function start(slot,c,y){
-    if(!M.gradeOK(y)||!M.colourOK(c)||slot.id!==flight(c,y)||slot.body&&!slot.progress.done)return null
+  function start(slot,c,y,restart=false){
+    if(!M.gradeOK(y)||!M.colourOK(c)||slot.id!==flight(c,y))return null
+    if(restart){
+      if(y!==year||!slot.body||!slot.progress.ended)return null
+    }else if(slot.body&&!slot.progress.done)return null
     let seed=Math.floor(Math.random()*4294967296)>>>0
     while(seed===slot.body?.seed||seed===slot.body?.best?.seed)seed=(seed+349)>>>0
-    const next=M.start(seed,y,c,slot.body)
-    return save(slot,next)?record(c,y):null
+    const next=M.start(seed,y,c,slot.body,restart)
+    return next&&save(slot,next)?record(c,y):null
   }
   function answer(slot,choice){
-    if(!slot?.body||slot.id!==flight(slot.body.c,slot.body.y))return null
+    if(!slot?.body||!slot.progress||slot.progress.ended||slot.id!==flight(slot.body.c,slot.body.y))return null
     const next=M.advance(slot.body,choice)
     return next&&save(slot,next)?record(next.c,next.y):null
   }
@@ -3029,11 +3505,11 @@ window.PhoenixKeep=(()=>{
         const rec=record(i,y)
         if(!rec.body)continue
         const stat=rec.progress,best=rec.body.best
-        const value={y,i,first:stat.first,best:stat.best,done:stat.done,feathers:stat.feathers,at:best?.at||0}
+        const value={y,i,first:stat.first,best:stat.best,done:stat.done,ended:stat.ended,feathers:stat.feathers,at:best?.at||0}
         grades.push(value)
-        if(!stat.done){paused.push(value);started++}
+        if(!stat.done&&!stat.ended){paused.push(value);started++}
         if(best){complete++;high+=stat.best}
-        if(M.hasCup(rec.body))wins.push(value)
+        if(stat.has)wins.push(value)
       }
       wins.sort((a,b)=>a.at-b.at||a.y-b.y)
       const best=wins.reduce((best,item)=>Math.max(best,item.best),-1)
@@ -3110,7 +3586,7 @@ window.PhoenixKeep=(()=>{
     if(e.key===null||e.key.startsWith(own('')))reload()
   })
   addEventListener('pageshow',e=>{if(e.persisted)reload()})
-  return Object.freeze({record,start,answer,river,cross,lamps,light,landscape,setLandscape,visitor,invite,count,display,notice,reload,canRetry,retry})
+  return Object.freeze({eligible,journey,skyProgress,steer,record,start,answer,river,cross,lamps,light,landscape,setLandscape,visitor,invite,count,display,notice,reload,canRetry,retry})
 })()
 ;
 // A bird returns to this arch each time the player leaves a challenge.
@@ -3121,11 +3597,11 @@ window.PhoenixPerch=(()=>{
   const name=()=>T('Phoenix Perch','鳳凰臺')
   function cue(){
     const s=K.count(),i=s.visitor
-    const grade=s.cups[i].grades.find(row=>row.y===year&&!row.done)
+    const grade=s.cups[i].grades.find(row=>row.y===year&&!row.done&&!row.ended)
     if(grade)return T('Continue · '+grade.feathers+'/10 feathers','繼續 · '+grade.feathers+'/10 根羽毛')
     if(s.full)return T('Your Rainbow Cup','你的彩虹盃')
     if(s.earned)return T(s.earned+'/7 cups · Meet a bird',s.earned+'/7 座獎盃 · 找鳳凰')
-    return T('10 in a row for a cup','10 題一次答對贏獎盃')
+    return T('9/10 or better wins a cup','答對至少 9 題贏獎盃')
   }
   const onSteps=(x,y)=>x>=1503&&x<=1626&&y>=622&&y<=698
   function install(){
@@ -3603,7 +4079,7 @@ window.VillagePhoenix=(()=>{
     return label+' · '+(prize.perfect?T('Gold star · All 10 right on the first try','金星 · 10 題全部一次答對'):
       prize.has?T('Cup earned','已得獎盃'):T('Cup to earn','尚待解鎖'))
   }
-  const countInfo=(rec)=>rec.progress&&!rec.progress.done
+  const countInfo=(rec)=>rec.progress&&!rec.progress.done&&!rec.progress.ended
     ?T('Continue · ','繼續 · ')+short(rec.body.c)+' · '+rec.progress.feathers+'/10':earnedLabel()
   const summary=()=>countInfo(K.record(activeFlight()))
   const nextColour=(i,world=K.count())=>{
@@ -3642,7 +4118,7 @@ window.VillagePhoenix=(()=>{
       const retry=control(msg,'pxSaveAgain','pxQuiet',label,()=>{
         if(!here(root)||document.getElementById('changed16'))return
         const outcome=K.retry()
-        if(outcome.conflicts)return moved(activeFlight(),homeRoute())
+        if(outcome.conflicts)return root.skyReturn191?root.skyReturn191():moved(activeFlight(),homeRoute())
         notice(root,outcome.left?spare():intent())
         const target=root.querySelector('#pxSaveAgain')
         if(target)focusHere(target)
@@ -3788,7 +4264,7 @@ window.VillagePhoenix=(()=>{
     const tabs=[]
     for(let j=0;j<(gallery?8:7);j++){
       const prize=world.cups[j]
-      const rec=gallery?null:K.record(j),busy=rec?.progress&&!rec.progress.done
+      const rec=gallery?null:K.record(j),busy=rec?.progress&&!rec.progress.done&&!rec.progress.ended
       const id='px'+(gallery?'Cup':'Bird')+j
       const pick=control(strip,id,'pxPick','',()=>{
         if(which!==j)change(j)
@@ -3853,6 +4329,7 @@ window.VillagePhoenix=(()=>{
     word(cap,'',T((s?.feathers||0)+'/10 feathers',(s?.feathers||0)+'/10 根羽毛'))
     const pick=item(root,'pxChoose')
     greeting(pick,name(i),i,again,true)
+    if(world.full)skyLink(pick,'p',again,title)
     palette(pick,i,false,j=>lobby(j,route),()=>gallery(world.cups[i].has?i:world.earned?world.latest:i,route,again,title))
     const actions=item(root,'pxActions')
     const mission=item(root,'pxMission')
@@ -3862,21 +4339,21 @@ window.VillagePhoenix=(()=>{
     icon(help,i,true,true,world.cups[i].perfect)
     const block=item(help,'pxGoalWords')
     put(block,'strong','',!world.cups[i].has?trophy(i):trophy(i)+T(' · Earned',' · 已獲得'))
-    const missed=ongoing&&slot.body.picks.some((p,k)=>p.length>1||k===s.idx&&!s.solved&&p.length>0)
-    put(block,'span','',missed?T('Finish for practice. Try a new round for 10/10.','這輪可繼續練習。再開一輪，挑戰 10/10。'):
-      world.cups[i].has?T('Get all 10 right on your first try in one round.','一輪內連續 10 題全部一次答對。'):
-      T('To win, get all 10 right on your first try in one round.','一輪內連續 10 題全部一次答對，才能贏得獎盃。'))
+    const missed=ongoing&&s.ended
+    put(block,'span','',missed?T('Two misses. Restart to try for the cup.','已答錯兩題。重新挑戰，贏取獎盃。'):
+      ongoing&&s.misses===1?T('One miss so far. Get the rest right to win.','已答錯一題。餘下全答對就能得獎。'):
+      T('Score at least 9/10 to win the cup. A second miss ends the round.','答對至少 9 題即可贏得獎盃。答錯兩題，本輪便會結束。'))
     const hint=world.cups[i].perfect?T('★ Replays keep your cup and star safe.','★ 重玩也會保留獎盃和金星。'):
-      world.cups[i].has?T('★ A perfect round adds a gold star.','★ 一輪全對可添上金星。'):
-      T('Retries earn feathers only.','重試答對可獲羽毛，但不計入得分。')
+      T('★ A perfect 10/10 adds a gold star.','★ 答對全部 10 題可添上金星。')
     put(block,'small','',s?.done?T(`Best in ${grade()} · ${s.best}/10 on the first try`,`${grade()}最佳成績 · ${s.best}/10 題一次答對`):hint)
     const action=ongoing?T('Continue','繼續'):s?.done?T('Fly again','再玩一次'):T('Start','開始')
     const position=s?.solved?s.idx+2:(s?.idx||0)+1
-    const label=action+' · '+(ongoing?T('Question '+position+'/10','第 '+position+'/10 題'):T('10 questions','10 題'))
+    const label=missed?restartLabel():action+' · '+(ongoing?T('Question '+position+'/10','第 '+position+'/10 題'):T('10 questions','10 題'))
     const go=()=>{
       if(!here(root)||slot.id!==K.record(i).id)return
       const now=K.record(i)
       if(now.raw!==slot.raw)return moved(i,route)
+      if(missed)return restartFlight(root,slot,route)
       if(ongoing){
         const resume=s.solved?K.answer(slot,null):slot
         if(resume)return question(resume,route)
@@ -3903,10 +4380,54 @@ window.VillagePhoenix=(()=>{
     lobby(i,route,T('This flight changed in another tab. Check the latest progress here.','另一個分頁更新了進度，請從這裏查看最新紀錄。'))
   }
 
+  // Ended rounds are read-only. The choice to restart is explicit and replaces
+  // only this grade and visitor, keeping the existing proof of earlier prizes.
+  const restartLabel=()=>T('Restart from Q1','從第 1 題重來')
+  const roundEnd=()=>T('Round over','本輪結束')
+  const chanceLine=(score,misses,total)=>score+'/'+total+' · '+T(misses===0?'No misses':misses===1?'1 miss':'2 misses','錯 '+misses+' 題')
+  function restartRow(parent,before,total,go,miss,answer,score,state='ended'){
+    const bar=item(parent,'freshRound192')
+    parent.insertBefore(bar,before)
+    bar.dataset.state=state
+    const summary=item(bar,'roundSummary193')
+    summary.id='roundSummary193'
+    summary.setAttribute('role','status')
+    const title=item(summary,'endTitle193')
+    put(title,'strong','',state==='miss'?T('You can still win!','還能得獎！'):state==='win'?T('Last question','最後一題'):roundEnd())
+    word(title,'',state==='miss'?T('One more miss ends the round.','再答錯一題，本輪便會結束。'):
+      state==='win'?T('You still won!','你贏了！'):T('2 misses · '+score+'/'+total+' correct','答錯 2 題 · 答對 '+score+'/'+total+' 題'))
+    for(const [ok,label,val] of [[false,T('Your answer','你的答案'),miss],[true,T('Correct answer','正確答案'),answer]]){
+      const box=item(summary,ok?'endPick193 isRight193':'endPick193')
+      put(box,'span','',label)
+      put(box,'strong','',(ok?'✓ ':'✕ ')+val)
+    }
+    if(state!=='ended')return bar
+    const restart=control(bar,'restartRound192','freshAction192','',()=>{
+      if(!bar.isConnected||!dlg.open||document.getElementById('changed16'))return
+      go()
+    })
+    restart.setAttribute('aria-describedby',summary.id)
+    const icon=document.createElementNS('http://www.w3.org/2000/svg','svg')
+    icon.setAttribute('viewBox','0 0 24 24')
+    icon.setAttribute('aria-hidden','true')
+    const curve=document.createElementNS(icon.namespaceURI,'path')
+    curve.setAttribute('d','M4 4v6h6 M4 10a8.3 8.3 0 1 1 .9 6')
+    icon.append(curve);restart.append(icon)
+    word(restart,'',restartLabel())
+    return bar
+  }
+  function restartFlight(root,slot,route){
+    if(!here(root)||slot.body?.y!==year||document.getElementById('changed16'))return
+    const {c,y}=slot.body
+    if(K.retry().conflicts||K.record(c,y).raw!==slot.raw)return moved(c,route)
+    const next=K.start(slot,c,y,true)
+    if(next)question(next,route)
+    else moved(c,route)
+  }
   function worked(box,q){
     const list=put(box,'ol','pxMethod')
     list.ariaLabel=T('Worked steps','解題步驟')
-    const rows=PhoenixGuide.explain(q,zh)
+    const rows=q.steps||(q.myth?DragonNotebook.lines(q.myth,zh).map(s=>({label:s.title,work:s.work+' = '+s.result})):PhoenixGuide.explain(q,zh))
     for(const [index,step] of rows.entries()){
       const line=put(list,'li','pxMethodRow')
       word(line,'pxDot',index+1).ariaHidden='true'
@@ -3939,22 +4460,29 @@ window.VillagePhoenix=(()=>{
     show(state.n)
   }
   function question(slot,route,helpOpen,steps=false,stepsCount={n:0},lesson=null){
-    const row=slot.body
-    if(!row||!lesson&&row.y!==year||!M.colourOK(row.c))return lobby(activeFlight(),route)
-    const i=row.c,initial=slot.progress
+    const row=slot.body,sky=lesson?.sky
+    const scored=!!sky||!lesson
+    const ended=()=>scored&&slot.progress.ended
+    const locked=()=>scored?slot.progress.locked:slot.progress.solved
+    const miss=()=>scored&&locked()&&!slot.progress.solved
+    if(sky&&(!row||row.y!==year||!K.eligible(row.k)))return route.fn()
+    if(!row||!lesson&&row.y!==year||!sky&&!M.colourOK(row.c))return lobby(activeFlight(),route)
+    const i=sky?skyInk(row.k):row.c,initial=slot.progress
+    if(sky&&initial.done)return lesson.finish(slot)
     if(initial.done&&!lesson)return result(slot,route)
     const deck=lesson?lesson.cards(zh):M.pack(row.seed,row.y,i,zh),idx=initial.idx,q=deck[idx]
     const total=deck.length
     if(helpOpen===undefined)helpOpen=row.picks[idx].length>0&&!initial.solved
     const back=lesson?route.fn:()=>lobby(i,route)
-    const root=page(gradeName(row.y)+' · '+name(i),'Question',lesson?route:{fn:back,label:()=>T('Birds','選鳳凰')},i)
-    root.dataset.mode=lesson?'practice':'flight'
+    const root=page(gradeName(row.y)+' · '+(sky?skyName(row.k):name(i)),'Question',lesson?route:{fn:back,label:()=>T('Birds','選鳳凰')},i)
+    root.dataset.mode=sky?'sky':lesson?'practice':'flight'
+    if(sky){root.dataset.sky=row.k;root.skyReturn191=lesson.changed}
     if(lesson)root.dataset.origin=lesson.source[idx]
     if(lesson?.original)root.dataset.garden='1'
     root.dataset.index=idx
     const left=item(root,'pxProblem'),right=item(root,'pxRespond')
     const top=item(left,'pxTop')
-    put(top,'strong','pxNumber',lesson?practiceName()+' · '+(idx+1)+'/'+total:T(`Question ${idx+1}/10`,`第 ${idx+1}/10 題`))
+    put(top,'strong','pxNumber',sky?T('Question '+(idx+1)+'/20','第 '+(idx+1)+'/20 題'):lesson?practiceName()+' · '+(idx+1)+'/'+total:T(`Question ${idx+1}/10`,`第 ${idx+1}/10 題`))
     const marks=word(top,'pxScore')
     language(top,()=>question(slot,route,helpOpen,steps,stepsCount,lesson))
     const statBox=item(left,'pxFeathers')
@@ -3971,10 +4499,10 @@ window.VillagePhoenix=(()=>{
     talk.setAttribute('aria-atomic','true')
     const help=item(info,'pxExtra')
     const moves=item(right,'pxMoves')
-    const forward=lesson&&idx===total-1?T('Finish practice','完成練習'):
+    const forward=scored&&idx===total-1?T('See my result','查看成績'):lesson&&!sky&&idx===total-1?T('Finish practice','完成練習'):
       idx===total-2?T('Last question →','最後一題 →'):T('Next question →','下一題 →')
     const next=control(right,'pxNext','pxGo',forward,()=>{
-      if(!safe()||!slot.progress.solved)return
+      if(!safe()||ended()||!locked())return
       if(lesson&&slot.progress.done)return lesson.exit(slot)
       const newStep=lesson?lesson.next(slot,null):K.answer(slot,null)
       if(newStep)question(newStep,route,undefined,false,{n:0},lesson)
@@ -3989,13 +4517,13 @@ window.VillagePhoenix=(()=>{
       if(helpOpen&&drawing.hidden===false&&left.getBoundingClientRect().bottom>dlg.getBoundingClientRect().bottom-8)focusHere(more)
     })
     const working=VillagePaper.add(moves,{
-      id:'pxPaper',key:[lesson?'flower':'phoenix',row.y,i,lesson?lesson.seed:row.seed,lesson?lesson.source[idx]:idx,q.code,q.model],
+      id:'pxPaper',key:[sky?'sky-'+row.k:lesson?'flower':'phoenix',row.y,i,lesson?lesson.seed:row.seed,lesson?lesson.source[idx]:idx,q.code,q.model],
       prompt:q.prompt,area:choices,
       diagram:()=>drawing.hidden?null:drawing.querySelector('svg.pxDrawing'),
-      answer:prev=>slot.progress.solved?next:prev&&!prev.disabled?prev:buttons.find(b=>!b.disabled)
+      answer:prev=>ended()?root.querySelector('#restartRound192'):locked()?next:prev&&!prev.disabled?prev:buttons.find(b=>!b.disabled)
     })
-    const pause=control(moves,'pxPause','pxQuiet',lesson?T('End practice','結束練習'):T('Pause','暫停'),back)
-    if(lesson)put(right,'small','pxPracticeOrigin',T('Like question '+(lesson.source[idx]+1)+' in your flight','和挑戰中的第 '+(lesson.source[idx]+1)+' 題相似'))
+    const pause=control(moves,'pxPause','pxQuiet',lesson&&!sky?T('End practice','結束練習'):T('Pause','暫停'),back)
+    if(lesson&&!sky)put(right,'small','pxPracticeOrigin',T('Like question '+(lesson.source[idx]+1)+' in your flight','和挑戰中的第 '+(lesson.source[idx]+1)+' 題相似'))
     const buttons=q.options.map((v,j)=>{
       const option=control(choices,'pxOption'+j,'pxAnswer','',()=>choose(v))
       option.dataset.choice=v
@@ -4007,16 +4535,19 @@ window.VillagePhoenix=(()=>{
     })
     const safe=()=>here(root)&&(lesson||slot.body.y===year)&&idx===slot.progress.idx
     function choose(v){
-      if(!safe()||slot.progress.solved||slot.body.picks[idx].includes(v))return
+      if(!safe()||ended()||locked()||slot.body.picks[idx].includes(v))return
       const before=slot,was=lesson?null:K.count().cups[i]
       const after=lesson?lesson.next(slot,v):K.answer(slot,v)
       if(!after)return lesson?undefined:moved(i,route)
       slot=after
       const right=v===q.answer,first=slot.body.picks[idx].length===1
-      const cheer=B.react(right?(first?1:2):0,buddy,!!lesson)
+      const cheer=scored&&!right?null:B.react(right?(first?1:2):0,buddy,sky?'sky':!!lesson)
       if(right)chime15(first?3:4)
+      if(scored&&right&&slot.progress.won&&!slot.progress.perfect&&cheer)
+        cheer.message=T('You kept going and got the rest right!','你沒有放棄，餘下的題目都答對了！')
+      if(sky&&slot.progress.done)return lesson.finish(slot,cheer)
       if(!lesson&&slot.progress.done){
-        const fresh=slot.progress.won&&!was.has,shine=slot.progress.won&&!was.perfect
+        const fresh=slot.progress.won&&!was.has,shine=slot.progress.perfect&&!was.perfect
         return result(slot,route,{fresh,shine,cheer,newBest:before.progress.best!==after.progress.best})
       }
       if(!right)helpOpen=true
@@ -4029,13 +4560,13 @@ window.VillagePhoenix=(()=>{
       drawing.replaceChildren()
       drawing.hidden=!needed
       if(needed){
-        if(!(show&&!win&&stepsCount.grouping&&PhoenixGroups.supports(q))){
-          const model=D.draw(q,zh,show)
+        if(!(show&&!win&&!miss()&&stepsCount.grouping&&PhoenixGroups.supports(q))){
+          const model=q.steps?skyDiagram(q,show):D.draw(q,zh,show)
           const pic=D.render(drawing,model)
           if(show&&!win)counter(drawing,pic,q,stepsCount)
           pic.svg.id='pxModel'
         }
-        if(show&&!win)groupTool(drawing,q,stepsCount,expand,()=>focusHere(buttons.find(b=>!b.disabled)))
+        if(show&&!win&&!miss())groupTool(drawing,q,stepsCount,expand,()=>focusHere(buttons.find(b=>!b.disabled)))
         prompt.setAttribute('aria-describedby','pxModel')
       }else prompt.removeAttribute('aria-describedby')
       more.textContent=show?T('Hide help','收起提示'):win?T('How it works','看看解法'):hLabel
@@ -4045,7 +4576,7 @@ window.VillagePhoenix=(()=>{
       help.replaceChildren();help.hidden=!show
       info.hidden=!show&&!any
       if(show){
-        if(!win&&!any||win||B.clue(q,turn.at(-1))!==q.hint)put(help,'p','pxClue',q.hint)
+        if(!win&&!any||win||miss()||(sky?skyClue(q,turn.at(-1)):B.clue(q,turn.at(-1)))!==q.hint)put(help,'p','pxClue',q.hint)
         if(win)worked(help,q)
         if(!win&&any){
           const explain=control(help,'pxSteps','pxSmall',steps?T('Hide steps','收起步驟'):T('Show steps','看看步驟'),()=>{
@@ -4067,7 +4598,7 @@ window.VillagePhoenix=(()=>{
             list.id='pxMethod'
             explain.setAttribute('aria-controls','pxMethod')
             const math=put(help,'p','pxMath',q.work)
-            control(help,'pxBackToOptions','pxSmall pxChooseAgain',T('Try the question','回去作答'),()=>{
+            if(!miss())control(help,'pxBackToOptions','pxSmall pxChooseAgain',T('Try the question','回去作答'),()=>{
               if(!here(root))return
               const candidate=buttons.find(b=>!b.disabled)
               focusHere(candidate)
@@ -4087,44 +4618,66 @@ window.VillagePhoenix=(()=>{
     function refresh(reaction){
       const {feathers,first,solved:ok}=slot.progress
       const turn=slot.body.picks[idx],any=turn.length>0,last=turn.at(-1)
-      marks.textContent=lesson?T('No score','不計分'):T('First try ','一次答對 ')+first+'/10'
+      marks.textContent=scored?chanceLine(first,slot.progress.misses,total):T('No score','不計分')
+      if(scored){
+        root.dataset.misses=String(slot.progress.misses)
+        marks.ariaLabel=T(first+' correct, '+slot.progress.misses+' missed', '答對 '+first+' 題，答錯 '+slot.progress.misses+' 題')
+      }
       statBox.replaceChildren()
       const began=performance.now()
       const which=ok?'right':any?'think':'rest'
-      picture(statBox,450,90,t=>{
+      if(sky)skyTrack(statBox,slot,idx)
+      else picture(statBox,450,90,t=>{
         const phase=reaction?Math.min(1,(performance.now()-began)/970):1
         if(lesson)A.training(i,feathers,total,t,phase<1?which:'rest',phase,lesson.colours)
-        else A.header(i,feathers,t,phase<1?which:'rest',phase)
-      },'pxFeatherArt',lesson?T(feathers+' of '+total+' flowers open','已開花 '+feathers+'/'+total+' 朵'):T(`${feathers} of 10 feathers collected`,`已收集 ${feathers}/10 根羽毛`),true)
+        else A.header(i,slot.progress.answered,t,phase<1?which:'rest',phase,slot.progress.hit)
+      },'pxFeatherArt',lesson?T(feathers+' of '+total+' flowers open','已開花 '+feathers+'/'+total+' 朵'):T(`${first} of 10 feathers collected`,`已收集 ${first}/10 根羽毛`),true)
       for(let j=0;j<4;j++){
         const b=buttons[j],v=q.options[j]
-        const picked=turn.includes(v),yes=v===q.answer
-        const tip=picked?(yes?T('Correct','答對了'):T('Try a different choice','再選另一個答案')):''
-        b.disabled=picked||ok
+        const yes=v===q.answer,picked=turn.includes(v)||miss()&&yes
+        const tip=miss()&&!yes&&picked?T('Your answer','你的答案'):picked?(yes?T('Correct','答對了'):T('Try a different choice','再選另一個答案')):''
+        b.disabled=locked()||picked
         b.dataset.mark=picked?yes?'yes':'no':''
         b.querySelector('.pxMark').textContent=picked?yes?'✓':'×':''
         b.ariaLabel=(j+1)+' · '+q.show(v)+(tip?' · '+tip:'')
       }
-      root.dataset.outcome=any?ok?'right':'retry':''
+      root.dataset.outcome=ended()?'ended':miss()?'miss':any?ok?'right':'retry':''
+      choices.hidden=miss()
+      if(miss()&&!right.querySelector('.freshRound192')){
+        const wrong=turn.find(v=>v!==q.answer)
+        if(ended())pause.textContent=sky?T('Back','返回'):T('Back to birds','返回選鳳凰')
+        const caption=root.querySelector('.vTop187 button')
+        if(ended()&&sky&&caption&&['Pause','暫停'].includes(caption.textContent.trim()))caption.textContent=T('Back','返回')
+        const bar=restartRow(right,info,total,()=>{
+          if(!safe())return
+          if(sky)lesson.restart(root,slot)
+          else restartFlight(root,slot,route)
+        },q.show(wrong),q.show(q.answer),first,ended()?'ended':'miss')
+        if(!ended()){
+          bar.append(next)
+          next.setAttribute('aria-describedby','roundSummary193')
+        }
+      }
       if(ok)helpOpen=false
       info.className='pxInfo '+(ok?'pxCorrect':any?'pxSupport':'pxGuide')
       talk.hidden=!any
       if(any){
-        const copy=ok?q.work:B.clue(q,last)
-        const prefix=ok?T('✓ ','✓ '):T('Try again. ','再試一次。')
-        VillageCoach.showBuddy(talk,reaction||null,prefix+copy)
-        if(!lesson&&!ok&&first===idx){
-          put(talk.querySelector('.coachCopy'),'small','pxRetryRule',T('Try again for a feather. You’ll need a new round for 10/10.','再試一次可獲羽毛。想得 10/10，要另開一輪。'))
-        }
-        if(!reaction&&ok)put(talk.querySelector('.coachCopy'),'strong','',lesson?T('A flower opened!','花開了！'):T('Feather earned!','拿到羽毛了！'))
+        const copy=miss()||ok?q.work:sky?skyClue(q,last):B.clue(q,last)
+        const prefix=miss()?'':ok?T('✓ ','✓ '):T('Try again. ','再試一次。')
+        VillageCoach.showBuddy(talk,miss()?null:reaction||null,prefix+copy)
+        if(!reaction&&ok&&!sky)put(talk.querySelector('.coachCopy'),'strong','',lesson?T('A flower opened!','花開了！'):T('Feather earned!','拿到羽毛了！'))
       }
-      next.hidden=!ok
+      if(sky&&ok&&first===idx+1&&(idx+1)%5===0)put(talk.querySelector('.coachCopy'),'strong','skyBeat191',skyBeat(row.k,Math.floor(idx/5)))
+      next.hidden=ended()||!locked()
+      next.disabled=next.hidden
       working.hidden=!!lesson&&slot.progress.done
       pause.hidden=!!lesson&&slot.progress.done
-      if(ok)right.insertBefore(next,moves)
+      if(ok&&!ended())right.insertBefore(next,moves)
       expand()
       notice(root)
-      if(ok){
+      if(ended()){
+        focusHere(root.querySelector('#restartRound192'))
+      }else if(locked()){
         focusHere(next)
       }else if(any){
         const untried=buttons.find(b=>!b.disabled)
@@ -4138,7 +4691,7 @@ window.VillagePhoenix=(()=>{
       }else prompt.focus({preventScroll:true})
     }
     root.onkeydown=e=>{
-      if(e.isComposing||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey||e.repeat||!safe()||e.defaultPrevented)return
+      if(e.isComposing||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey||e.repeat||ended()||!safe()||e.defaultPrevented)return
       if(e.target.closest('input,select,textarea,[contenteditable=true]'))return
       if(/^[1-4]$/.test(e.key)){
         e.preventDefault()
@@ -4266,7 +4819,7 @@ window.VillagePhoenix=(()=>{
   function statsFor(y=year,world=K.count()){
     const list=world.cups.slice(0,7).flatMap(cup=>cup.grades.filter(row=>row.y===y))
     const n=list.filter(row=>row.best!==null).length
-    const paused=list.filter(row=>!row.done).length
+    const paused=list.filter(row=>!row.done&&!row.ended).length
     const star=list.filter(row=>row.best===10).length
     const info=paused?flightHint(paused):n===7?T('Seven colours complete!','七色都完成了！'):n?T('Stars earned here · ','本年級金星 · ')+star+'/7':T('Meet the seven birds','認識七隻鳳凰')
     return {n,paused,star,info}
@@ -4321,7 +4874,7 @@ window.VillagePhoenix=(()=>{
     for(const ref of rows){
       const i=ref.i,grade=ref.y,key=grade+'-'+i
       const slot=K.record(i,grade),s=slot.progress
-      const done=!!s?.done,busy=!!s&&!s.done,has=!!slot.body?.best
+      const done=!!s?.done,busy=!!s&&!s.done&&!s.ended,has=!!slot.body?.best
       const row=item(list,'pxLogRow')
       row.setAttribute('role','listitem')
       row.dataset.flight=key;row.dataset.state=busy?'busy':s?.won?'won':done?'finished':'meet'
@@ -4351,7 +4904,7 @@ window.VillagePhoenix=(()=>{
       line.ariaHidden='true'
       for(let k=0;k<10;k++)word(line,k<(s?.feathers??0)?'pxLit':'')
       const n=s?.feathers??0
-      const action=busy?T('Continue','繼續'):done&&!s.won?T('Try again','再挑戰'):done?T('Visit','再訪'):T('Meet','出發')
+      const action=s&&!done&&s.ended?T('Restart','重新挑戰'):busy?T('Continue','繼續'):done&&!s.won?T('Try again','再挑戰'):done?T('Visit','再訪'):T('Meet','出發')
       const foot=word(b,'pxLogSide')
       const count=n+'/10'
       const star=has&&s.best===10?'★ ':''
@@ -4385,7 +4938,7 @@ window.VillagePhoenix=(()=>{
   function practiceButtons(root,row,again,retried){
     const panel=item(root,'pxPracticeOffer')
     if(retried.length){
-      const hints=T('Practise the ones you retried. Your score stays the same.','再練習答錯過的題型。原來的成績不變。')
+      const hints=T('Practise the ones you missed. Your score stays the same.','再練習答錯過的題型。原來的成績不變。')
       const play=control(panel,'pxPractise','pxGo',
         retried.length===1?T('Try a similar question','試一道相似題'):
           T('Try '+retried.length+' similar questions','試 '+retried.length+' 道相似題'),
@@ -4430,7 +4983,10 @@ window.VillagePhoenix=(()=>{
   function offerGarden(root,y,reload){
     const rows=gardenRows(y)
     if(!rows.length)return
-    const again=rows.some(row=>(M.status(row).done?row:row.best).picks.some(a=>a.length>1))
+    const again=rows.some(row=>{
+      const status=M.status(row)
+      return (status.done?status.first:status.best)<10
+    })
     const offer=control(root,'pxGarden','pxPlant','',()=>{
       if(!here(root)||document.getElementById('changed16'))return
       startGarden(y,reload)
@@ -6922,8 +7478,8 @@ window.VillagePhoenix=(()=>{
     if(!row||!slot.progress.done)return lobby(activeFlight(),route)
     const {best,first,won}=slot.progress
     const i=row.c,world=K.count(),award=world.cups[i],rain=won&&world.full&&news?.fresh
-    const again=()=>result(slot,route)
-    const root=page(won?T('10/10 on the first try!','10 題全部一次答對！'):T('Round complete','完成這一輪'),'Finish',{fn:()=>lobby(i,route),label:title},i)
+    const again=()=>result(slot,route,rain?{fresh:true}:undefined)
+    const root=page(won?(first===10?T('10/10 on the first try!','10 題全部一次答對！'):T('9/10 · You won!','9/10 · 你贏了！')):T('Round complete','完成這一輪'),'Finish',{fn:()=>lobby(i,route),label:title},i)
     root.dataset.result=won?'won':'practice'
     const column=item(root,'pxScene')
     if(won)picture(column,440,222,t=>A.trophyScene(i,true,award.perfect,t),'pxMural',trophy(i),true)
@@ -6934,12 +7490,12 @@ window.VillagePhoenix=(()=>{
     const story=item(root,'pxStory')
     const heading=!won?T(first+'/10 on the first try',first+'/10 題一次答對'):
       rain?T('Seven colours together!','七色齊集！'):news?.fresh?T('You won the ','你贏得了')+trophy(i)+T('!','！'):
-      news?.shine?T('Gold star added!','添上金星了！'):T('A perfect round!','這一輪滿分！')
+      news?.shine?T('Gold star added!','添上金星了！'):first===10?T('A perfect round!','這一輪滿分！'):T('You earned your cup!','你贏得了獎盃！')
     greeting(story,heading,i,again)
     put(story,'p','pxLine',colours[i][8+(+zh)])
     const score=item(root,'pxResults')
     const stats=item(score,'pxStats')
-    for(const [label,value] of [[T('Solved','已解開'),'10'],[T('First try','一次答對'),first+'/10'],[gradeName(row.y)+T(' best','最佳'),best+'/10']]){
+    for(const [label,value] of [[T('Answered','已答'),'10'],[T('Correct','答對'),first+'/10'],[gradeName(row.y)+T(' best','最佳'),best+'/10']]){
       const card=item(stats,'pxStat')
       put(card,'strong','',value)
       word(card,'',label)
@@ -6947,10 +7503,14 @@ window.VillagePhoenix=(()=>{
     const q=M.pack(row.seed,row.y,i,zh)[9]
     const comment=item(score,'pxTalk pxSuccess')
     comment.role='status'
-    VillageCoach.showBuddy(comment,news?.cheer||null,'✓ '+q.work)
-    const note=won?T('★ Ten right on the first try. Your cup has a gold star.','★ 10 題一次答對，獎盃上有金星了。'):award.has?
-      T('Your earlier prize is safe. Aim for 10 first tries in a new round.','已獲得的獎品會保留。再開一輪，挑戰連續 10 題一次答對。'):
-      T('No cup this round. To win, get all 10 right on your first try in a new round.','這輪未能獲得獎盃。再開一輪，連續 10 題全部一次答對就能贏！')
+    const finalPick=row.picks[9][0],lastMiss=won&&finalPick!==q.answer
+    if(lastMiss)restartRow(score,comment,10,null,q.show(finalPick),q.show(q.answer),first,'win')
+    VillageCoach.showBuddy(comment,lastMiss?null:news?.cheer||null,(lastMiss?'':'✓ ')+q.work)
+    const note=won?(first===10?T('★ Ten right on the first try. Your cup has a gold star.','★ 10 題一次答對，獎盃上有金星了。'):
+      award.perfect?T('Your cup and its gold star are safe.','已獲得的獎盃和金星都會保留。'):
+      T('Your cup is in the Treasure Room. Score 10/10 to add a gold star.','獎盃已放在寶藏室。答對全部 10 題可添上金星。')):
+      award.has?T('Your earlier prize is safe. Try another round.','已獲得的獎品會保留。再挑戰一輪吧！'):
+      T('Score at least 9/10 to win the cup in a new round.','再開一輪，答對至少 9 題即可贏得獎盃。')
     put(score,'p','pxFine',note)
     const actions=item(root,'pxActions')
     const checkAnswers=()=>review(slot,route,again,()=>T('My result','我的成績'))
@@ -6968,6 +7528,7 @@ window.VillagePhoenix=(()=>{
     }
     const toCup=()=>gallery(i,route,again,()=>T('My result','我的成績'))
     if(rain)control(actions,'pxRainbow','pxGo',T('See the rainbow','欣賞彩虹'),()=>rainbow(i,route,again,()=>T('My result','我的成績')))
+    if(world.full)skyLink(actions,'p',()=>year===row.y?again():lobby(i,route),()=>T('My result','我的成績'))
     control(actions,'pxSeeCup',rain?'pxQuiet':'pxGo',T('See my trophy','欣賞我的獎盃'),toCup)
     control(actions,'pxReview','pxQuiet',T('My 10 answers','我的 10 題'),checkAnswers)
     const next=nextColour(i,world)
@@ -6990,7 +7551,7 @@ window.VillagePhoenix=(()=>{
   function review(slot,route,back,label,showRetries=false,selected,best=false){
     const row=slot.body
     const i=row.c,deck=M.pack(row.seed,row.y,i,zh)
-    const retried=deck.map((q,j)=>j).filter(j=>row.picks[j].length>1)
+    const retried=deck.map((q,j)=>j).filter(j=>row.picks[j][0]!==deck[j].answer)
     const title=()=>best?T('My best flight','我的最佳飛行'):T('My 10 answers','我的 10 題')
     const redo=()=>review(slot,route,back,label,showRetries,selected,best)
     const root=page(title(),'Review',{fn:back,label},i)
@@ -7002,24 +7563,25 @@ window.VillagePhoenix=(()=>{
         focusId(id)
       }
       control(tabs,'pxAll','pxQuiet',T('All 10','全部 10 題'),()=>choose(false,'pxAll'),!showRetries)
-      control(tabs,'pxMissed','pxQuiet',T('Tried again','再試後答對')+' · '+retried.length,()=>choose(true,'pxMissed'),showRetries)
+      control(tabs,'pxMissed','pxQuiet',T('Missed','答錯')+' · '+retried.length,()=>choose(true,'pxMissed'),showRetries)
     }
     practiceButtons(root,row,redo,retried)
     const list=item(root,'pxReviewList')
     for(const [j,q] of deck.entries()){
       const guesses=row.picks[j]
-      if(showRetries&&guesses.length===1)continue
+      const hit=guesses[0]===q.answer
+      if(showRetries&&hit)continue
       const node=put(list,'details','pxStep')
       node.dataset.review=j
       const summary=put(node,'summary','')
       word(summary,'pxIndex',j+1)
       word(summary,'pxMini',q.prompt)
-      word(summary,'pxFlag',guesses.length===1?'★':'✓').ariaLabel=guesses.length===1?T('First try','一次答對'):T('Solved after a retry','再試後答對')
+      word(summary,'pxFlag',hit?'★':'✕').ariaLabel=hit?T('Correct','答對'):T('Missed','答錯')
       const detail=item(node,'pxReviewDetail')
       D.render(detail,D.draw(q,zh,true))
-      if(guesses.length>1){
-        const attempts=guesses.slice(0,-1).map(q.show).join(' → ')
-        const first=put(detail,'p','pxFirstPick',T('Tried first · ','之前的選擇 · ')+attempts)
+      if(!hit){
+        const attempts=q.show(guesses[0])
+        const first=put(detail,'p','pxFirstPick',T('Your answer · ','你的答案 · ')+attempts)
         const why=B.clue(q,guesses[0])
         if(why!==q.hint)put(first,'small','pxFirstWhy',why)
       }
@@ -7085,7 +7647,7 @@ window.VillagePhoenix=(()=>{
       const i=cup.i
       const slot=K.record(i)
       const progress=slot.progress
-      const busy=progress&&!progress.done
+      const busy=progress&&!progress.done&&!progress.ended
       const choice=control(choices,order?'pxNeed'+i:'pxVisit','pxRoute','',()=>lobby(i,route))
       choice.dataset.need=String(i)
       paint(choice,i)
@@ -7113,6 +7675,7 @@ window.VillagePhoenix=(()=>{
     cap.ariaLabel=cabinetTitle()+' · '+earnedLabel()+T(' · '+world.perfect+'/7 gold stars',' · '+world.perfect+'/7 顆金星')
     const choose=item(root,'pxChoose')
     greeting(choose,trophy(i),i,again)
+    if(i===7&&world.full)skyLink(choose,'p',again,shelfName)
     palette(choose,i,true,j=>gallery(j,route,back,label))
     const actions=item(root,'pxActions')
     const mission=item(root,'pxMission')
@@ -7122,7 +7685,7 @@ window.VillagePhoenix=(()=>{
       }else{
         put(mission,'p','pxLine',award.has?
           T('The Rainbow Cup is yours! To add its star, get all 10 right on your first try with each bird listed here.','你贏得了彩虹盃！和下方的鳳凰逐一挑戰，每輪十題都一次答對，就能為彩虹盃添上金星。'):
-          T('Get 10/10 on your first tries with each bird below to unlock the Rainbow Cup.','和下方每隻鳳凰各挑戰一輪，每輪 10 題全部一次答對，就能贏得彩虹盃。'))
+          T('Score at least 9/10 with each bird below to unlock the Rainbow Cup.','與下方每隻鳳凰各挑戰一輪，每輪答對至少 9 題，就能贏得彩虹盃。'))
         rainbowGoals(award.has?mission:actions,world,{fn:again,label:()=>trophy(7)})
       }
     }else if(award.has){
@@ -7133,7 +7696,7 @@ window.VillagePhoenix=(()=>{
       }
       put(mission,'small','pxSmallText',T('Best first tries for each year','各年級一次答對題數的最高紀錄'))
     }else{
-      put(mission,'p','pxLine',T(`To win this cup with the ${name(i)}, get all 10 right on your first try in one round.`,`與${name(i)}挑戰，一輪內連續 10 題全部一次答對，即可獲得這座獎盃。`))
+      put(mission,'p','pxLine',T(`Score at least 9/10 with the ${name(i)} to earn this cup.`,`與${name(i)}挑戰，一輪內答對至少 9 題，即可獲得這座獎盃。`))
     }
     if(award.has){
       const display=world.display===i
@@ -7166,10 +7729,576 @@ window.VillagePhoenix=(()=>{
     const again=()=>rainbow(i,route,back,label)
     picture(root,480,230,t=>A.rainbowSky(t,world.mask,world.perfect===7),'pxMural',T('Seven phoenixes soar around the Rainbow Cup.','七隻鳳凰在彩虹盃上方飛翔。'),true)
     greeting(root,T('Seven colours, one sky','七色鳳凰共飛翔'),7,again)
+    skyLink(root,'p',again,()=>trophy(7))
     put(root,'p','pxLine',T('Lanterns glow, the market opens and the tower rings. From the bamboo to the bay, friends look up. The stars and kites are shining together.','燈籠亮了，市場開了，鐘聲響了。從竹園到帆船灣，朋友們抬頭一看，星光和風箏在同一片天空閃耀。'))
     put(root,'p','pxFine',world.perfect===7?T('★ Seven gold stars! Your Rainbow Cup has a gold star too.','★ 集齊七顆金星，彩虹盃也添上了金星！'):T('Earn a star on each cup to add one to the Rainbow Cup.','每座獎盃都獲得金星後，彩虹盃也會添上金星。'))
     control(root,'pxShowRainbow','pxGo',T('See my Rainbow Cup','欣賞我的彩虹盃'),()=>gallery(7,route,back,label))
     control(root,'pxMoreBirds','pxQuiet',title(),()=>lobby(i,route))
   }
-  return Object.freeze({title,shelfName,summary,flights,statsFor,flightName,name,trophy,visitor:activeFlight,hall,portalAction,shelf,gallery,prizeEntries,standCup,standLabel,standHint,standAction,cleanShot,onWall,wallTitle,wallPicture,wallLink,release})
+  function skyClue(q,v){
+    if(q.myth){
+      const why=DragonNotebook.compare(q.myth,v,zh)
+      return why?[why.title,why.check].filter(Boolean).join(' '):q.hint
+    }
+    if(!q.steps)return B.clue(q,v)
+    if(!q.options.includes(v)||v===q.answer)return q.hint
+    const [type,a,b,c,d]=q.model
+    const check=(expression,n,goal)=>expression+' = '+n+(n<goal?' < ':' > ')+goal
+    const add=(n,m,all)=>check(n+' + '+m,n+m,all)
+    const times=(n,m,all)=>check(n+' × '+m,n*m,all)
+    switch(type){
+      case 'sky/plus':return v>=a?check(v+' − '+a,v-a,b):q.hint
+      case 'sky/gap':case 'sky/take':case 'sky/missing':return add(b,v,a)
+      case 'sky/share':return times(v,b,a-c)
+      case 'sky/sets':return v>=c?check(v+' − '+c,v-c,a*b):q.hint
+      case 'sky/mean':return times(v,3,a+b+c)
+      case 'sky/sent':return add(v,c,a*b)
+      case 'sky/rim':return check(v+' ÷ 2',v/2,a+b)
+      case 'sky/sail':return times(v,2,a*b)
+      case 'sky/cable':return add(v,c,a*100+b)
+      case 'sky/tank':return v===a*b?T('That is the area of the base. Include the depth of the water.','這是底面積。還要算水深。'):q.hint
+      case 'sky/travel':return v===a*b?T('The speed is per hour. Change minutes to hours.','速率是以每小時計算的。把分鐘換算成小時。'):q.hint
+      case 'sky/case':return v===q.answer/(c/d)?T('That is one layer. How many layers fit?','這是一層的數量，可以疊多少層？'):q.hint
+      case 'sky/percent':return v===a-q.answer?T('That counts the other colours. Find the gold group.','那是其他顏色的數量，請找出金色的數量。'):q.hint
+      case 'sky/whole':return times(v,a-b,a*c)
+      case 'sky/part':case 'sky/rest':return times(v,a,c*(type==='sky/part'?b:a-b))
+      default:return q.hint
+    }
+  }
+
+  // Each model uses its actual operands. No symbol locations are inferred from text.
+  function skyDiagram(q,help){
+    const [kind,a,b,c,d]=q.model,mode=kind.slice(4)
+    const nodes=[],ticks=[],ink='#203958',teal='#11655f',gold='#fac758',blue='#6eb5ef',soft='#dcf6f0',plum='#634483'
+    const shape=(tag,attrs,text)=>nodes.push([tag,attrs,text])
+    const path=(d,fill='none',stroke=ink,w=2.2,dash='')=>shape('path',{d,fill,stroke,'stroke-width':w,'stroke-linejoin':'round','stroke-linecap':'round','stroke-dasharray':dash||'none'})
+    const rect=(x,y,width,height,fill=soft,stroke=ink,rx=8)=>shape('rect',{x,y,width,height,fill,stroke,rx,'stroke-width':2})
+    const label=(x,y,s,size=19,fill=ink)=>shape('text',{x,y:y+size*.34,'font-size':size,'text-anchor':'middle','font-weight':800,fill},String(s))
+    const tag=(x,y,s,w=84,fill=soft,sz=19)=>{
+      rect(x-w/2,y-17,w,34,fill);label(x,y,s,sz)
+    }
+    const arrow=(x,y,x2)=>path('M'+x+' '+y+'H'+x2+'m-7 -6l7 6-7 6','none',teal,2.7)
+    const dot=(x,y,r,fill,stroke=ink)=>shape('circle',{cx:x,cy:y,r,fill,stroke,'stroke-width':1.7})
+    function symbol(x,y,fill,r=10,canCount=false){
+      if(q.kind==='p'){
+        const points=Array.from({length:10},(_,i)=>{
+          const u=(i*36-90)*Math.PI/180,l=(i%2?.49:1)*r*1.13
+          return (x+Math.cos(u)*l).toFixed(1)+' '+(y+Math.sin(u)*l).toFixed(1)
+        })
+        path('M'+points.join('L')+'Z',fill,ink,1.6)
+      }else{
+        rect(x-r*.5,y-r*1.1,r,r*.5,'#8470b1',ink,2)
+        dot(x,y+r*.12,r*.9,fill)
+        path('M'+(x-r*.5)+' '+(y-r*.05)+'l'+r*.32+' -'+r*.35,'none','#fff',1.8)
+      }
+      if(canCount)ticks.push({x,y,r:10,name:'light'})
+    }
+    let h=108,alt=q.prompt
+    const cm=n=>n+T(' cm',' 厘米')
+    const toClock=n=>Math.floor(n/60)+':'+String(n%60).padStart(2,'0')
+    const cells=(labels,ops)=>{
+      const count=labels.length,step=380/count
+      labels.forEach((s,j)=>{
+        const x=10+step*(j+.5)
+        tag(x,54,s,step-30,[soft,'#ffebc1','#e9e2ff'][j%3],String(s).length>6?16:20)
+        if(j)label(x-step/2,54,ops[j-1],23,teal)
+      })
+    }
+    if(mode==='plus'||mode==='gap'||mode==='missing'||mode==='take'){
+      const early=q.year===1
+      if(early&&mode==='plus'){
+        for(let i=0;i<a+b;i++)symbol(56+i%10*32,32+44*Math.floor(i/10),i<a?gold:blue,11,true)
+      }else if(early&&(mode==='take'||mode==='missing')){
+        h=116
+        for(let i=0;i<a;i++){
+          const x=56+i%10*32,y=36+44*Math.floor(i/10),cross=i>=a-b,bright=mode==='take'?!cross:i<b
+          symbol(x,y,bright?gold:'#eceaf3',11,mode==='take'?bright:!bright)
+          if(mode==='take'&&cross)path('M'+(x-12)+' '+(y+12)+'l24 -24','none','#ac3d39',3)
+        }
+        if(help)alt+=mode==='take'?T(' The dark ones are crossed out.','斜線劃去熄滅的數量。'):T(' Find the empty spaces.','數一數未填的空位。')
+      }else if(mode==='plus'){
+        const split=332*a/(a+b)
+        rect(34,13,split,38,'#ffe599',ink,3);rect(34+split,13,332-split,38,'#c3e3ff',ink,3)
+        label(34+split/2,32,a);label(200+split/2,32,b)
+        path('M34 62v10h332v-10');label(200,88,'?')
+      }else{
+        const end=34+332*b/a
+        rect(34,12,332,34,'#ffe599',ink,3)
+        label(200,29,a)
+        rect(34,61,end-34,34,'#c3e3ff',ink,3)
+        label((34+end)/2,78,b)
+        path('M'+end+' 61H366V95H'+end,'none',teal,2,'5 4')
+        label((end+366)/2,78,'?',19,teal)
+        if(early&&help){
+          for(let j=0;j<a;j++){
+            if(j>0)path('M'+(34+332*j/a)+' 61v6m0 22v6','none','#365d8d',1.2)
+            if(j>=b)ticks.push({x:34+332*(j+.5)/a,y:78,name:'light',r:9})
+          }
+        }
+      }
+    }else if(mode==='sets'&&q.year===2){
+      h=134
+      const dx=366/a
+      for(let i=0;i<a;i++){
+        const x=17+dx*(i+.5)
+        rect(x-22,9,44,116,i%2?soft:'#fff2cc',ink,12)
+        for(let j=0;j<b;j++)symbol(x-10+(j%2)*20,26+Math.floor(j/2)*27,i%2?blue:gold,8,true)
+      }
+    }else if(mode==='share'){
+      h=122
+      tag(109,25,a,66,'#ffe4a8')
+      if(c){label(161,25,'−',24);tag(212,25,c,62,'#fce4da')}
+      if(c){arrow(249,25,280);tag(321,25,'?',62)}
+      else{label(166,25,'÷',24);tag(219,25,b,66);arrow(260,25,285);tag(325,25,'?',62)}
+      const dx=366/b
+      for(let i=0;i<b;i++){
+        const x=17+dx*(i+.5),r=Math.min(30,dx*.44)
+        path('M'+(x-r)+' 80h'+2*r+'l-7 15h-'+(2*r-14)+'Z',i%2?gold:blue)
+        label(x,66,'?',18,teal)
+        path('M'+(x-r)+' 102q'+r/2+' -4 '+r+' 0t'+r+' 0','none','#337dba',2)
+      }
+    }else if(mode==='clock'){
+      h=105
+      const mid=Math.floor(a/60)*60+60
+      path('M52 73H348M52 62v22M348 62v22M200 63v20','none',teal,3)
+      path('M60 65Q123 12 191 65M209 65Q271 12 339 65','none',plum,2.4,'5 4')
+      tag(53,25,toClock(a),86);tag(347,25,toClock(b),86,'#ffe5ae')
+      label(200,41,help?toClock(mid):'?',19,plum)
+      label(124,89,T('? min','? 分鐘'),16);label(275,89,T('? min','? 分鐘'),16)
+    }else if(mode==='cable'){
+      // The small offcut stays to scale, even when it is narrower than its label.
+      const cut=352*c/(a*100+b),x=376-cut
+      rect(24,39,352,29,'#e0faf4',ink,0)
+      rect(x,39,cut,29,'#ffb095',ink,0)
+      path('M'+x+' 31v41','none','#a04234',2.1,'4 4')
+      const mid=(x+376)/2
+      path('M'+mid+' 70v5L355 89H348','none','#813e36',1.7)
+      label(200,20,a+T(' m ',' 米 ')+cm(b))
+      label(309,88,cm(c),17,'#813e36');label((24+x)/2,88,cm('?'))
+    }else if(mode==='rim'||mode==='sail'){
+      h=134
+      const box=mode==='rim'
+      const scale=Math.min((box?223:206)/a,85/b),width=a*scale,height=b*scale
+      const x=(box?184:215)-width/2,y=98-height
+      if(box){
+        rect(x,y,width,height,soft,ink,0)
+        if(help)path('M'+x+' '+y+'h'+width+'V98H'+x+'Z','none','#b7681b',4)
+      }else{
+        const foot=x+width*.32,mark=Math.min(9,width*.2)
+        path('M'+x+' 98L'+foot+' '+y+'L'+(x+width)+' 98Z','#ffe49b')
+        path('M'+foot+' '+y+'V98','none',teal,2,'4 3')
+        path('M'+foot+' '+(98-mark)+'h'+mark+'V98','none',teal,1.8)
+        if(help)path('M'+foot+' '+y+'h'+width+'L'+(x+width)+' 98','none',plum,2,'5 4')
+        path('M'+(x-5)+' 98h-8V'+y+'h8M'+(x-13)+' '+y+'H'+foot,'none',teal,1.2,'3 3')
+      }
+      label(x+width/2,116,cm(a),18)
+      label(box?x+width+49:x-55,(y+98)/2,cm(b),17,teal)
+    }else if(['whole','rest','part','percent'].includes(mode)){
+      const percent=mode==='percent',units=percent?20:a,part=percent?b/5:b
+      const w=340/units,x=30+w*part
+      for(let j=0;j<units;j++)rect(30+j*w,33,w,38,j<part?'#ffda72':'#c2e7f3',ink,0)
+      label(200,15,mode==='whole'?'?':percent?a:c)
+      label((30+x)/2,89,percent?b+'%':b+'/'+a,17)
+      label((x+370)/2,89,mode==='whole'?c:mode==='rest'?'?':'',17,teal)
+      if(percent)alt+=T(' The strip has twenty equal parts.','長條分成二十等份。')
+    }else if(mode==='tank'||mode==='case'){
+      h=157
+      // One scale for the front face and one consistent receding direction.
+      const cubes=mode==='case',space=cubes?234:279
+      const scale=Math.min(space/(a+.6*b),98/(c+.35*b))
+      const w=a*scale,v=c*scale,dx=.6*b*scale,dy=.35*b*scale
+      const x=73+(space-w-dx)/2,y=110-v,r=x+w
+      rect(x,y,w,v,cubes?'#ffe4ab':'#afe7fa',ink,0)
+      path('M'+x+' '+y+'l'+dx+' -'+dy+'h'+w+'l-'+dx+' '+dy+'Z',cubes?'#fff1c4':'#d5f8ff')
+      path('M'+r+' '+y+'l'+dx+' -'+dy+'v'+v+'l-'+dx+' '+dy+'Z',cubes?'#fac765':'#71b3de')
+      path('M'+(x+dx)+' '+(y-dy)+'v'+v+'l-'+dx+' '+dy+'M'+(x+dx)+' '+(110-dy)+'h'+w,'none','#537f92',1.6,'4 4')
+      label(x+w/2,137,cm(a),17)
+      label(r+dx*.6+24,120,cm(b),16)
+      label(x-36,(y+110)/2,cm(c),16)
+      if(cubes){
+        if(help){
+          const step=d*scale
+          for(let j=1;j<a/d;j++)path('M'+(x+step*j)+' 110V'+y+'l'+dx+' -'+dy,'none','#8c560d',1.15)
+          for(let j=1;j<b/d;j++)path('M'+(x+dx*j*d/b)+' '+(y-dy*j*d/b)+'h'+w+'v'+v,'none','#8c560d',1.15)
+          for(let j=1;j<c/d;j++)path('M'+x+' '+(y+step*j)+'h'+w+'l'+dx+' -'+dy,'none','#8c560d',1.15)
+        }
+        // Enlarged key for a single cube, independent of the crate view.
+        rect(326,32,36,36,'#e1d6ff',ink,0)
+        path('M326 32l16 -10h36l-16 10Z','#f4ebff')
+        path('M362 32l16-10v36l-16 10Z','#bfabf4')
+        label(352,86,cm(d),16)
+      }
+    }else if(mode==='mean'){
+      ;[a,b,c].forEach((v,j)=>{
+        const x=70+130*j
+        tag(x,30,v,68,['#ffe6ac','#cdf3f2','#e2d9ff'][j])
+        path('M'+(x-44)+' 54h88l-15 20h-58Z',j%2?blue:gold)
+        label(x,91,help?'?':'ABC'[j])
+      })
+    }else if(mode==='travel'){
+      tag(84,31,a+T(' km/h',' 公里/小時'),145,soft,17);tag(316,31,b+T(' min',' 分鐘'),134,'#ffebbc')
+      path('M25 74H375','none',teal,3,'6 4')
+      dot(25,74,7,gold);dot(375,74,7,blue);tag(200,75,T('? km','? 公里'),100,'#fff')
+    }else if(mode==='sent'||mode==='sets'){
+      if(help)cells([a,b,c],['×',mode==='sent'?'−':'+'])
+      else{
+        tag(64,54,a,88);tag(196,54,b,88,'#ffebbc');tag(336,54,c,88,'#ede1ff')
+        label(130,54,'×');label(266,54,'?')
+      }
+    }else throw Error('Unknown chapter diagram')
+    return {h,alt,kind,background:'#fffdf6',nodes,ticks}
+  }
+  // These doors are created only after a pupil completes the relevant set.
+  const skyInk=k=>k==='d'?1:5
+  const skyName=k=>k==='d'?T('Light Dragon','光龍'):T('Aurora Phoenix','極光鳳凰')
+  const skyPlace=k=>k==='d'?T('Dawn Lighthouse','晨曦燈塔'):T('Starlight Bridge','星光橋')
+  const skyMedal=k=>k==='d'?T('Sunstone','日光石'):T('Aurora Cup','極光盃')
+  const skyReveal=k=>k==='d'?T('A sixth light!','第六道光！'):T('An eighth feather!','第八根羽毛！')
+  const skyRule=()=>T('Score at least 19/20 to win. A second miss ends the round.','答對至少 19 題即可得獎。答錯兩題，本輪便會結束。')
+  const skyBeat=(k,part)=>({
+    d:[
+      T('The lamps on the quay flicker on.','碼頭的燈亮起來了！'),
+      T('The boats can see the harbour!','小船看見海港了！'),
+      T('One last turn of the lighthouse lens…','再轉動一下燈塔的透鏡……'),
+      T('The beacon is guiding every boat home.','燈塔照亮了每艘船的歸途。')
+    ],
+    p:[
+      T('The first star finds its place.','第一顆星星歸位了。'),
+      T('Starlight reaches the middle of the bridge.','星光照到橋中央了！'),
+      T('A ribbon of light curls over the bay…','一道彩光在海灣上空飄起……'),
+      T('The aurora dances above the whole village.','極光在村莊上空起舞。')
+    ]
+  })[k][part]
+  const skyPosition=s=>s.solved?s.idx+2:s.idx+1
+  const skyResume=s=>s.ended?restartLabel():T('Continue · '+skyPosition(s)+'/20','繼續 · 第 '+skyPosition(s)+'/20 題')
+  const skyGrades=ys=>ys.map(gradeName).join(T(', ','、'))
+  function skyLink(parent,k,back,label){
+    const info=K.skyProgress(k)
+    if(!info)return null
+    const s=info.slot.progress,busy=s&&!s.done
+    const button=control(parent,'skyDoor'+k,'skyDoor191','',()=>{
+      if(!parent.isConnected||document.getElementById('changed16'))return
+      if(!K.eligible(k,true))return back()
+      skyIntro(k,{fn:back,label})
+    })
+    button.dataset.visitor=k
+    button.dataset.skyPrize=info.has?'yes':'no'
+    const icon=art(button,90,90,()=>SkyArt.seal(k,info.has,info.started))
+    icon.className='skySeal191'
+    const copy=word(button,'skyWords191')
+    const title=info.has?skyMedal(k):info.started?skyName(k):skyReveal(k)
+    const hint=busy?gradeName(year)+' · '+skyResume(s):info.has?skyName(k)+' · '+T('Earned','已獲得')+' '+skyGrades(info.wins):
+      info.paused.length?T('Resume in ','繼續挑戰 ')+skyGrades(info.paused):
+      info.started?T('Try again · 20 questions','再試一次 · 20 題'):
+      k==='d'?T('Five stones glow. Who is waking up?','五顆寶石發光了，誰醒來了？'):T('Seven cups shine. Who is calling?','七座獎盃發光了，誰在呼喚？')
+    put(copy,'strong','',title)
+    put(copy,'small','',hint)
+    word(button,'skyOpen191','›').ariaHidden='true'
+    return button
+  }
+  function skyTreasures(parent,back,label,home=false){
+    if(!K.eligible('d')&&!K.eligible('p'))return
+    const box=item(parent,'skyShelf191')
+    box.setAttribute('role','group')
+    box.ariaLabel=T('Sky visitors','天空的訪客')
+    skyLink(box,'d',back,label)
+    skyLink(box,'p',back,label)
+    if(!home&&K.skyProgress('d')?.has&&K.skyProgress('p')?.has){
+      control(box,'skyPair','skyPair191',T('Picture together · Dawn and night','一起拍照 · 晨光與星夜'),()=>skyPicture('both',{fn:back,label}))
+    }
+  }
+  function skyTrack(box,slot,idx){
+    const {body,progress:s}=slot,k=body.k
+    const desc=T(s.answered+' of 20 answered, '+s.first+' correct','已答 '+s.answered+'/20 題，答對 '+s.first+' 題')
+    picture(box,450,78,t=>SkyArt.track(k,body.picks,s,t),'skyRibbon191',desc,true)
+    const stage=item(box,'skyRoute191')
+    const parts=k==='d'?[T('Quay','碼頭'),T('Boats','船隊'),T('Tower','燈塔'),T('Beacon','燈光')]:
+      [T('Stars','星星'),T('Bridge','星橋'),T('Bay','海灣'),T('Aurora','極光')]
+    const part=Math.floor(idx/5)
+    parts.forEach((s,j)=>{
+      const tag=word(stage,'',s)
+      if(j===part)tag.setAttribute('aria-current','step')
+      if(j<part)tag.dataset.past='yes'
+    })
+  }
+  function skyScene(parent,k,solved,prize=false){
+    const area=item(parent,'skyScene191')
+    const alt=k==='d'?T('A golden dragon at a lighthouse above a fishing village.','金色的光龍守護漁村上方的燈塔。'):T('A phoenix with a flowing tail flies over the bridge under the northern lights.','長尾鳳凰在極光下飛過星光橋。')
+    picture(area,480,240,t=>SkyArt.scene(k,t,solved,prize),'skyHero191',alt+(prize?' · '+skyMedal(k):''),true)
+    const caption=item(area,'skyCaption191')
+    put(caption,'strong','',skyPlace(k))
+    word(caption,'',prize?'★ '+skyMedal(k):k==='d'?T('Dragon 6','第六條龍'):T('Phoenix 8','第八隻鳳凰'))
+    return area
+  }
+  function skyChanged(k,route){
+    if(document.getElementById('changed16'))return
+    K.reload()
+    if(!K.eligible(k,true))return route.fn()
+    skyIntro(k,route,T('Your progress changed. Check the latest round here.','進度有更新，請先核對最新的一輪。'))
+  }
+  function skyPlay(slot,route){
+    const {seed,y,k}=slot.body
+    const lesson={
+      sky:true,seed,changed:()=>skyChanged(k,route),source:Array.from({length:20},(_,j)=>j),
+      cards:hk=>SkyMath.pack(seed,y,k,hk),
+      next(current,choice){
+        const now=K.steer(current,k,y,choice)
+        if(!now)skyChanged(k,route)
+        return now
+      },
+      restart:(root,current)=>skyGo(root,k,current,route,true),
+      finish:(end,cheer)=>skyFinish(end,route,cheer)
+    }
+    question(slot,{fn:()=>skyIntro(k,route),label:()=>T('Back','返回')},undefined,false,{n:0},lesson)
+  }
+  function skyGo(root,k,slot,route,restart=false){
+    if(!here(root)||document.getElementById('changed16'))return
+    if(K.retry().conflicts||!K.eligible(k,true)||slot.id!==K.journey(k).id||K.journey(k).raw!==slot.raw)return skyChanged(k,route)
+    const s=slot.progress
+    if(s?.ended)restart=true
+    const now=s&&!s.done&&!restart?(s.solved?K.steer(slot,k,year,null):slot):K.steer(slot,k,year,'start',restart)
+    if(!now)return skyChanged(k,route)
+    skyPlay(now,route)
+  }
+  function skyIntro(k,route,note=''){
+    if(document.getElementById('changed16'))return
+    if(K.retry().conflicts)note=T('Your latest answers are here.','這是你最新的作答紀錄。')
+    if(!K.eligible(k,true))return route.fn()
+    const info=K.skyProgress(k),slot=info.slot,s=slot.progress,active=s&&!s.done
+    const again=()=>skyIntro(k,route),root=page(skyName(k),'Sky',route,skyInk(k),note)
+    root.dataset.sky=k;root.skyReturn191=()=>skyChanged(k,route)
+    const left=item(root,'skySide191'),right=item(root,'skySide191')
+    skyScene(left,k,s?.feathers||0,info.has)
+    const welcome=active&&s.feathers>=5?skyBeat(k,Math.floor(s.feathers/5)-1):info.has?skyBeat(k,3):
+      k==='d'?T('“Your five stones woke me! Will you help me light the way home for the boats?”','「五顆寶石喚醒了我！一起點亮燈塔，帶小船回家吧！」'):
+      T('“I followed the glow of your seven cups. Let’s weave a bridge of stars across the bay!”','「我跟着七座獎盃的光來了！一起在海灣上架起星光橋吧！」')
+    put(left,'p','skyHello191',welcome)
+    const top=item(right,'pxTop')
+    const heading=item(top,'pxTitle')
+    put(heading,'strong','',active?(!s.ended?T('Round paused','已暫停'):roundEnd()):s?.done?T('Play again','再玩一次'):T('20 questions','20 題挑戰'))
+    grades(top,again)
+    language(top,again)
+    const goal=item(right,'skyGoal191')
+    goal.id='skyRule'
+    const stamp=art(goal,110,114,()=>at(55,63,1,()=>SkyArt.prize(k)))
+    stamp.className='skyGoalArt191'
+    const detail=item(goal,'skyWords191')
+    put(detail,'strong','',skyMedal(k)+(info.has?' ✓':''))
+    put(detail,'span','',skyRule())
+    if(info.has)put(detail,'small','',T('Won in ','已獲得 · ')+skyGrades(info.wins))
+    if(s){
+      picture(right,450,78,t=>SkyArt.track(k,slot.body.picks,s,t),'skyRibbon191',T('Your last answers','上次的作答紀錄'))
+      const line=item(right,'skyNumbers191')
+      word(line,'',chanceLine(s.first,s.misses,20))
+      word(line,'',s.best===null?T('Answered ','已答 ')+s.answered+'/20':T('Best ','最佳 ')+s.best+'/20')
+    }
+    const actions=item(right,'pxActions')
+    control(actions,'skyStart','pxGo',active?skyResume(s):s?.done?T('Try 20 new questions','再試 20 道新題目'):T('Start · 20 questions','開始 · 20 題'),()=>skyGo(root,k,slot,route)).setAttribute('aria-describedby','skyRule')
+    const side=item(right,'pxActions')
+    if(s?.done)control(side,'skyReview','pxQuiet',T('My 20 answers','我的 20 題'),()=>skyReview(slot,route,again))
+    if(s?.best!=null&&(!s.done||s.best>s.first))control(side,'skyBest','pxQuiet',T('My best round','我的最佳一輪'),()=>skyReview(slot,route,again,true))
+    if(info.has)control(side,'skyPicture','pxPrize',T('My prize picture','我的獎品紀念照'),()=>skyPicture(k,{fn:again,label:()=>skyName(k)}))
+    const others=info.paused.filter(y=>y!==year)
+    if(others.length){
+      const extra=item(right,'skySelect191')
+      word(extra,'',T('Also paused','其他暫停中的挑戰'))
+      for(const y of others)control(extra,'skyYear'+y,'pxQuiet',gradeName(y),()=>{
+        if(!here(root))return
+        year=y;loadRound();ui();again()
+        focusId('skyStart')
+      })
+    }
+    if(!side.children.length)side.remove()
+    put(right,'p','pxFine',active&&s.ended?T('Start again from question 1. Your prizes are safe.','從第 1 題重新挑戰，已獲得的獎品會保留。'):
+      info.has?T('Your prize stays in the Treasure Room, even on a replay.','重玩也會保留寶藏室裏的獎品。'):
+      T('Pause any time. Your answers and mistakes are saved.','可以隨時暫停。已選的答案和答錯的題數都會保留。'))
+    notice(root,note)
+  }
+  function skyFinish(slot,route,cheer){
+    const row=slot.body,{y,k}=row
+    if(!K.eligible(k,true)||y!==year||K.journey(k).raw!==slot.raw)return skyChanged(k,route)
+    const {first,best,won}=slot.progress
+    const again=()=>skyFinish(slot,route)
+    const back={fn:()=>skyIntro(k,route),label:()=>skyName(k)}
+    const root=page(won?(first===20?T('20/20 · Perfect!','20/20 · 滿分！'):T('19/20 · You won!','19/20 · 你贏了！')):T('Round complete','完成這一輪'),'SkyEnd',back,skyInk(k))
+    root.dataset.sky=k;root.skyReturn191=()=>skyChanged(k,route);root.dataset.result=won?'won':'practice'
+    const left=item(root,'skySide191'),right=item(root,'skySide191')
+    skyScene(left,k,20,won)
+    put(left,'p','skyHello191',won?skyBeat(k,3):T('You solved all 20. Look back at the questions you tried again.','20 題都解開了！回顧一下要再試的題目吧。'))
+    const top=item(right,'pxTop')
+    put(item(top,'pxTitle'),'strong','',won?skyMedal(k)+' · '+T('Earned','已獲得'):gradeName(y)+' · '+T('Practice','練習'))
+    language(top,again)
+    const stats=item(right,'pxStats')
+    for(const [label,value] of [[T('Answered','已答'),'20'],[T('Correct','答對'),first+'/20'],[gradeName(y)+T(' best','最佳'),best+'/20']]){
+      const cell=item(stats,'pxStat')
+      put(cell,'strong','',value)
+      word(cell,'',label)
+    }
+    const end=SkyMath.pack(row.seed,y,k,zh)[19]
+    const copy=item(right,'pxTalk pxSuccess');copy.role='status'
+    const finalPick=row.picks[19][0],lastMiss=won&&finalPick!==end.answer
+    if(lastMiss)restartRow(right,copy,20,null,end.show(finalPick),end.show(end.answer),first,'win')
+    VillageCoach.showBuddy(copy,lastMiss?null:cheer||null,(lastMiss?'':'✓ ')+end.work)
+    const saved=K.skyProgress(k).has
+    put(right,'p','pxLine',won?T('Your '+skyMedal(k)+' is in My Home. Replays keep it safe.','你的'+skyMedal(k)+'已放在「我的家」。重玩也會保留。'):
+      saved?T('Your prize is safe. You can try another round.','已獲得的獎品會保留。可以再挑戰一輪。'):skyRule())
+    const actions=item(right,'pxActions')
+    if(won){
+      control(actions,'skyShow','pxGo',T('See it in my Treasure Room','去寶藏室看看'),()=>{
+        if(!here(root))return
+        if(K.retry().conflicts||!K.eligible(k,true)||!K.skyProgress(k)?.has)return skyChanged(k,route)
+        H.display()
+        focusId('skyDoor'+k)
+      })
+      control(actions,'skyPicture','pxPrize',T('My prize picture','我的獎品紀念照'),()=>skyPicture(k,{fn:again,label:()=>T('My result','我的成績')}))
+    }
+    control(actions,'skyReplay',won?'pxQuiet':'pxGo',T('Try 20 new questions','再試 20 道新題目'),()=>skyGo(root,k,slot,route))
+    control(actions,'skyReview','pxQuiet',T('My 20 answers','我的 20 題'),()=>skyReview(slot,route,again))
+    control(actions,'skyLeave','pxQuiet',skyName(k),back.fn)
+  }
+  function skyReview(slot,route,back,best=false,missed=null,pick=-1){
+    const {k,y}=slot.body
+    if(y!==year||!K.eligible(k,true)||K.journey(k,y).raw!==slot.raw)return skyChanged(k,route)
+    const row=best?slot.body.best:slot.body
+    if(!row||!best&&!slot.progress.done)return back()
+    const deck=SkyMath.pack(row.seed,y,k,zh)
+    const retries=row.picks.map((values,j)=>values[0]!==deck[j].answer?j:-1).filter(j=>j>=0)
+    if(missed===null)missed=!!retries.length
+    if(pick<0)pick=retries[0]??0
+    const show=(only,selected)=>skyReview(slot,route,back,best,only,selected)
+    const root=page(best?T('My best round','我的最佳一輪'):T('My 20 answers','我的 20 題'),'Review',{fn:back,label:()=>T('Back','返回')},skyInk(k))
+    root.dataset.sky=k;root.skyReturn191=()=>skyChanged(k,route)
+    const top=item(root,'pxTop')
+    put(item(top,'pxTitle'),'strong','',gradeName(y)+' · '+skyName(k)+' · '+(20-retries.length)+'/20')
+    language(top,()=>show(missed,pick))
+    if(retries.length){
+      const filters=item(root,'pxToggle')
+      control(filters,'skyAll','pxQuiet',T('All 20','全部 20 題'),()=>{show(false,pick);focusId('skyAll')},!missed)
+      control(filters,'skyMiss','pxQuiet',T('Missed · ','答錯 · ')+retries.length,()=>{show(true,retries.includes(pick)?pick:retries[0]);focusId('skyMiss')},missed)
+    }
+    const list=item(root,'pxReviewList')
+    for(const [j,q] of deck.entries()){
+      const guesses=row.picks[j]
+      const hit=guesses[0]===q.answer
+      if(missed&&hit)continue
+      const node=put(list,'details','pxStep')
+      node.dataset.review=j
+      const head=put(node,'summary','')
+      word(head,'pxIndex',j+1)
+      word(head,'pxMini',q.prompt)
+      word(head,'pxFlag',hit?'★':'✕').ariaLabel=hit?T('Correct','答對'):T('Missed','答錯')
+      const detail=item(node,'pxReviewDetail')
+      D.render(detail,q.steps?skyDiagram(q,true):D.draw(q,zh,true))
+      if(!hit){
+        const attempted=put(detail,'p','pxFirstPick',T('Your answer · ','你的答案 · ')+q.show(guesses[0]))
+        const why=skyClue(q,guesses[0])
+        if(why!==q.hint)put(attempted,'small','pxFirstWhy',why)
+      }
+      put(detail,'p','pxClue',q.hint)
+      worked(detail,q)
+      put(detail,'p','pxMath','✓ '+q.work)
+      node.open=j===pick
+      // Record the pupil's selection before the native toggle is queued.
+      // An initial open event must never close the next answer they choose.
+      head.addEventListener('click',()=>{
+        if(!here(root)||node.open)return
+        pick=j
+        for(const other of list.children)if(other!==node)other.open=false
+      })
+      node.ontoggle=()=>{
+        if(!node.open||!here(root))return
+        pick=j
+        for(const other of list.children)if(other!==node)other.open=false
+      }
+    }
+    control(root,'skyReturn','pxGo',T('Back','返回'),back)
+  }
+
+  // A picture is generated on the pupil's device. It has no user ID, name or answers.
+  function skyPicture(k,route,showBuddy=true){
+    const pair=k==='both',keys=pair?['d','p']:[k]
+    if(!keys.every(code=>K.eligible(code,true)&&K.skyProgress(code).has))return route.fn()
+    const root=page(T('My prize picture','我的獎品紀念照'),'SkyCard',route,k==='d'?1:5)
+    root.dataset.sky=k;root.skyReturn191=route.fn
+    const redo=()=>skyPicture(k,route,showBuddy)
+    const top=item(root,'pxTop')
+    const heading=pair?T('Dawn and night','晨光與星夜'):skyMedal(k)
+    put(item(top,'pxTitle'),'strong','',heading)
+    language(top,redo)
+    // Use the earned score for the selected year. A replay cannot erase it.
+    const medals=Object.fromEntries(keys.map(code=>{
+      const info=K.skyProgress(code)
+      const grade=info.wins.includes(year)?year:info.wins[0]
+      const value=info.grades[grade-1].progress.best
+      return [code,{grade,score:value+'/20'}]
+    }))
+    function portrait(){
+      const night=k!=='d'
+      const mats=night?['#272255','#402677','#9b71ce']:['#633143','#ae4b39','#f3aa50']
+      const paper=g.createLinearGradient(0,0,0,414)
+      mats.forEach((m,i)=>paper.addColorStop(i/2,m))
+      g.fillStyle=paper;g.fillRect(0,0,540,414)
+      function frame(x,y,w,h,r,color,edge,width=1.8){
+        g.beginPath();g.roundRect(x,y,w,h,r)
+        if(color){g.fillStyle=color;g.fill()}
+        if(edge){g.strokeStyle=edge;g.lineWidth=width;g.stroke()}
+      }
+      frame(9,9,522,396,20,null,'#ffdd8b',2.2)
+      frame(15,15,510,384,16,null,'#ffffff52',1.2)
+      function caption(x,y,text,pt,w,color='#fffdec',bold=850){
+        g.fillStyle=color;g.font=bold+' '+pt+'px system-ui,"Microsoft JhengHei",sans-serif'
+        g.textAlign='center';g.textBaseline='middle'
+        g.fillText(text,x,y,w)
+      }
+      caption(270,44,heading,30,397)
+      for(let x of [52,488])at(x,46,.87,()=>star(0,0,11,'#ffdd75'))
+      g.save()
+      frame(30,73,480,240,14,null,null)
+      g.clip()
+      g.translate(30,73)
+      if(pair){
+        for(const [i,code] of keys.entries()){
+          g.save()
+          g.beginPath();g.rect(i*240,0,240,240);g.clip()
+          // Both landscapes already use the full 480-wide frame. Clip each half in place.
+          SkyArt.landscape(code,0,20,true)
+          g.restore()
+        }
+        g.strokeStyle='#fff0af';g.lineWidth=2.6;g.beginPath();g.moveTo(240,0);g.lineTo(240,240);g.stroke()
+        at(122,124,.86,()=>SkyArt.visitor('d',0,true))
+        at(359,123,.846,()=>SkyArt.visitor('p',0,true))
+        at(52,192,.73,()=>SkyArt.prize('d'))
+        at(426,193,.73,()=>SkyArt.prize('p'))
+      }else SkyArt.scene(k,0,20,true)
+      if(showBuddy)at(pair?240:k==='d'?415:68,237,.836,()=>bear(0,0,0,1,true,buddy))
+      g.restore()
+      frame(30,73,480,240,14,null,'#ffe297',2.7)
+      if(pair){
+        caption(150,339,skyName('d')+' · '+medals.d.score,18,219)
+        caption(390,339,skyName('p')+' · '+medals.p.score,18,219)
+      }else{
+        caption(270,339,skyName(k)+' · '+gradeName(medals[k].grade)+' · '+medals[k].score,23,450)
+      }
+      caption(270,374,'MathQuiz  ·  '+T('Adventure Mode','冒險模式'),16,360,'#fff3c3')
+    }
+    const hero=art(root,540,414,portrait)
+    hero.className='skyCard191'
+    hero.removeAttribute('aria-hidden');hero.role='img'
+    hero.ariaLabel=heading+' · '+keys.map(code=>skyName(code)+' '+medals[code].score).join(' · ')
+    const controls=item(root,'pxActions')
+    control(controls,'skyWithBuddy','pxQuiet',showBuddy?T('Just the visitors','只拍訪客'):T('Add my buddy','加入我的伙伴'),()=>{
+      if(here(root)){skyPicture(k,route,!showBuddy);focusId('skyWithBuddy')}
+    })
+    const save=put(controls,'a','skySave191',T('Save picture','儲存圖片'))
+    save.id='skyDownload'
+    try{
+      save.href=hero.toDataURL('image/png')
+      save.download='MathQuiz-'+(pair?'Dawn-and-night':k==='d'?'Sunstone':'Aurora-Cup')+(zh?'-HK':'')+'.png'
+    }catch{
+      save.remove()
+      put(root,'p','pxLine',T('Take a screenshot to keep your picture.','可以截圖保存這張紀念照。'))
+    }
+    put(root,'p','pxFine',T('The picture has no pupil name or answers.','紀念照不含學生姓名或答案。'))
+  }
+  return Object.freeze({skyLink,skyTreasures,title,shelfName,summary,restartRow,chanceLine,flights,statsFor,flightName,name,trophy,visitor:activeFlight,hall,portalAction,shelf,gallery,prizeEntries,standCup,standLabel,standHint,standAction,cleanShot,onWall,wallTitle,wallPicture,wallLink,release})
 })()
