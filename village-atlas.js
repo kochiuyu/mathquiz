@@ -28,7 +28,7 @@ window.VillageAtlas=window.VillageCraft&&window.VillageMap&&(()=>{
   function door(){
     if(target||route.length||trail12)return null
     if(PhoenixPerch.onSteps(P.x,P.y))return 'phoenix'
-    if(!entrances)entrances=groups.flat().concat('cottage','dragon','phoenix').map(destination).filter(s=>s.stop==null).map(s=>[s.id,...s.door])
+    if(!entrances)entrances=groups.flat().concat('cottage','dragon','phoenix',...(window.KitchenScene197?['restaurant']:[])).map(destination).filter(s=>s.stop==null).map(s=>[s.id,...s.door])
     for(const [id,x,y] of entrances)if((P.x-x)**2+(P.y-y)**2<=46*46)return id
     return null
   }
@@ -171,6 +171,7 @@ window.VillageAtlas=window.VillageCraft&&window.VillageMap&&(()=>{
     }
   }
   function drawSpot(id){
+    if(id==='restaurant')return at(0,0,.53,KitchenScene197.front)
     if(id==='cottage')return at(0,0,.54,VillageMythArt.cottage)
     if(id==='dragon')return at(0,-42,.47,()=>VillageMythArt.dragon(0,0))
     if(id==='phoenix')return PhoenixPerch.stamp()
@@ -309,6 +310,7 @@ window.VillageAtlas=window.VillageCraft&&window.VillageMap&&(()=>{
       jump.ariaLabel=jump.textContent+' '+s.name[+zh]
       routeButton.ariaLabel=routeButton.textContent+' · '+s.name[+zh]
       window.VillageNight?.atlas(info,s.id)
+      window.VillagePieKitchen197?.map(info,z)
     }
     function zone(i,sid){
       z=i

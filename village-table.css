@@ -1,0 +1,378 @@
+/* The restaurant only styles its own tickets, farm prompts and entry buttons. */
+dialog:has(#world:not([hidden])>.vt197) {
+  --vt-ink:#174842; --vt-tan:#f9efd7; --vt-red:#9c371f; --vt-gold:#ffdb7f;
+  background:#fffaf0; color:var(--vt-ink); width:min(95vw,736px); max-width:96vw;
+  max-height:95dvh; padding:12px 15px 15px; border-radius:24px; border:2px solid #694734;
+  box-shadow:0 5px #81523b,0 15px 54px #28291f44;
+  scrollbar-width:thin; scrollbar-color:#c5a679 transparent; overscroll-behavior:contain;
+}
+dialog:has(#world:not([hidden])>.vt197) #villageTitle {
+  font:800 22px/1.12 system-ui,sans-serif; color:var(--vt-ink); margin:0 0 5px 3px;
+  gap:9px; min-height:44px; text-align:start; justify-content:start
+}
+dialog:has(#world:not([hidden])>.vt197) #villageTitle::before {
+  content:""; width:35px; height:26px; background:
+  linear-gradient(#fff5c200 80%,#93412499),repeating-linear-gradient(90deg,#eb754b 0 7px,#ffe1a8 7px 14px);
+  border:2px solid #713f2b; border-radius:9px 9px 5px 5px;box-shadow:0 3px #a24e2d;
+}
+dialog:has(#world:not([hidden])>.vt197) #close {
+  position:relative; min-width:44px; min-height:44px; margin:0 0 0 7px; border-radius:14px;
+  border:1.5px solid #94b5a5; background:#ecf6e9; color:var(--vt-ink); z-index:2
+}
+#world.rain11 .vt197 {
+  --vt-sea:#0c6559; --vt-sand:#f9edd0;
+  display:grid; gap:0; align-items:start; isolation:isolate; width:100%; max-width:none;
+  color:#21493c; margin:0; text-align:start; font:650 16px/1.4 system-ui,sans-serif;
+  overflow-wrap:anywhere
+}
+#world.rain11 .vt197 * {box-sizing:border-box;min-width:0}
+#world.rain11 .vt197 .vtToolbar {
+  display:flex; align-items:center; justify-content:flex-end; gap:7px; flex-wrap:wrap;
+  margin:-49px 95px 5px auto; max-width:calc(100% - 276px); min-height:44px
+}
+#world.rain11 .vtToolbar .vtBadge,#world.rain11 .vtGrade {
+  color:#68441e; background:#ffebba; border:1px solid #e7cb8f;
+  padding:5px 10px; border-radius:11px; font:800 14px/1.22 system-ui,sans-serif
+}
+#world.rain11 .vtToolbar .vtGrade {
+  font-size:16px; min-height:44px; width:auto; max-width:95px; padding-inline:9px; cursor:pointer
+}
+#world.rain11 .vt197 .vtScene {
+  overflow:hidden; margin:5px 0 0; border:1.5px solid #d8c496; border-radius:17px 17px 0 0;
+  background:#f3d38a; line-height:0; aspect-ratio:680/254
+}
+#world.rain11 .vt197[data-stage="lobby"] .vtScene,#world.rain11 .vt197[data-stage="blocked"] .vtScene,
+#world.rain11 .vt197[data-stage="drop"] .vtScene {border-radius:17px}
+#world.rain11 :is(.vtScene,.vtField,.vtHintArt)>svg {
+  display:block; height:auto; width:100%; max-width:none; max-height:none;
+  pointer-events:none; margin:0; border:none; background:transparent
+}
+#world.rain11 .vtScene svg[data-classroom]{max-width:none;max-height:none;display:inline}
+#world.rain11 .vt197 .vtPhases {
+  list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr));
+  background:#e5efda; border-radius:0 0 14px 14px; overflow:hidden
+}
+#world.rain11 .vt197 .vtPhases li {
+  display:flex; align-items:center; justify-content:center; padding:9px 3px; gap:7px;
+  color:#436056; font-size:15px; font-weight:800; min-height:44px
+}
+#world.rain11 .vt197 .vtPhases span {
+  display:grid;place-items:center;background:#fffaf0;border-radius:50%;width:24px;height:24px;
+  color:#2b5852;line-height:1;font-size:15px;flex:none
+}
+#world.rain11 .vt197 .vtPhases .vtNow {background:#115246;color:white}
+#world.rain11 .vt197 .vtPhases .vtPast {background:#cee9cc;color:#194941}
+#world.rain11 .vt197 .vtPhases .vtPast span {background:#287362;color:#fbfff0}
+#world.rain11 .vt197 .vtPhases .vtNow span {background:var(--vt-gold);color:#20493f}
+#world.rain11 .vt197 .vtBody {
+  display:grid; grid-template-columns:minmax(0,43fr) minmax(0,57fr);
+  align-items:start; padding:18px 8px 3px; gap:19px; min-width:0
+}
+#world.rain11 .vt197 .vtBody.vtQuestion {grid-template-columns:minmax(0,34fr) minmax(0,66fr)}
+#world.rain11 .vt197 :is(.vtContent,.vtHeading,.vtQuiz,.vtUnlock) {
+  display:grid; gap:10px; align-content:start; width:auto
+}
+#world.rain11 .vt197 .vtContent {
+  border-left:2px dashed #dbd0ae; padding-left:19px
+}
+#world.rain11 .vt197 .vtHeading>h3 {
+  font:800 clamp(22px,3.5vw,30px)/1.12 Georgia,"Noto Serif TC",serif;
+  text-wrap:balance; margin:0; color:#174842; letter-spacing:-.018em;outline:none
+}
+#world.rain11 .vt197 p {margin:0;line-height:1.42;font-size:16px;color:#325047}
+#world.rain11 .vt197 .vtTag {
+  display:block; color:#983922; font-size:14px; line-height:1.33; font-weight:840;
+  margin:0; letter-spacing:.01em
+}
+#world.rain11 .vt197 .vtRecipe,#world.rain11 .vt197 .vtRight {
+  background:#f6e9c6; color:#593f21; border-radius:12px; padding:10px 12px;
+  font-size:15px; font-weight:750; line-height:1.37; margin:0
+}
+#world.rain11 .vt197 .vtRight {
+  color:#175338; background:#e0f1d3; font-size:17px; font-variant-numeric:tabular-nums
+}
+#world.rain11 .vt197 .vtNeed,#world.rain11 .vtFarm .vtFarmNote {
+  display:block; font-size:16px; line-height:1.34; margin:0; color:#8f361e; font-weight:810
+}
+#world.rain11 .vt197 .vtSmall {
+  font-size:14px; line-height:1.39; color:#476155; margin:0; font-weight:620
+}
+#world.rain11 .vt197 .vtUnlock {
+  padding:11px 13px; border-radius:14px; color:#354e39;
+  background:#e9f1d9; font-size:14px; gap:5px
+}
+#world.rain11 .vt197 .vtUnlock strong {font-weight:820; font-size:16px; color:#1e4d3c}
+#world.rain11 .vt197 .vtSummary {color:var(--vt-ink);font-weight:800;font-size:18px}
+#world.rain11 .vt197 .vtStock {
+  background:#ffefcf; border:1px solid #e4bf87; padding:8px 13px; border-radius:13px;
+  display:grid; gap:4px; font-size:15px; color:#573c27
+}
+#world.rain11 .vt197 :is(.vtStockTitle,.vtStockLine) {
+  display:flex; align-items:center; gap:7px; flex-wrap:wrap; font-variant-numeric:tabular-nums
+}
+#world.rain11 .vt197 .vtStockLine {justify-content:space-between}
+#world.rain11 .vt197 .vtStockLine b {color:#205949;font-weight:860}
+#world.rain11 .vt197 .vtStockLine b.vtLow {color:#983b21}
+#world.rain11 .vt197 .vtStock .vtSmall {font-size:13px;color:#6a5132}
+#world.rain11 .vt197 .vtStockTitle strong {font-weight:825}
+#world.rain11 :is(.vt197,.vtFarm) .vtRow {display:flex; align-items:stretch; gap:8px; flex-wrap:wrap}
+#world.rain11 :is(.vt197,.vtFarm) .vtRow .vtBtn {flex:1 1 82px}
+#world.rain11 :is(.vt197,.vtEntry,.vtAtlas,.vtFarm) button.vtBtn {
+  min-height:46px; padding:9px 12px; border:1.5px solid #bc9b6e; color:#5f3f23;
+  background:#fffdf6; border-radius:14px; box-shadow:0 2px #c79e6c;
+  text-align:center; margin:0; display:flex; align-items:center; justify-content:center;
+  gap:7px; cursor:pointer; width:100%; min-width:0; font:800 16px/1.22 system-ui,sans-serif;
+  white-space:normal; overflow-wrap:anywhere; text-wrap:balance; touch-action:manipulation
+}
+#world.rain11 :is(.vt197,.vtFarm,.vtAtlas) button.vtMain {
+  background:#ffda70; border-color:#8b5325; box-shadow:0 3px #9a5325; color:#503012;
+  font-size:17px; min-height:49px
+}
+#world.rain11 :is(.vt197,.vtFarm,.vtAtlas) button.vtMint {
+  background:#146050; border-color:#0b5244; box-shadow:0 2px #143d30; color:white
+}
+#world.rain11 :is(.vt197,.vtFarm,.vtAtlas) button.vtLight {
+  background:#f5fbec; border-color:#84a990; box-shadow:0 2px #90ad92; color:#1a5144;
+  font-size:15px; padding:7px
+}
+#world.rain11 .vt197 button.vtQuiet {
+  width:auto; padding:5px 8px; font-size:14px; color:#1d5c50; background:transparent;
+  border:1px solid transparent; box-shadow:none; min-height:44px
+}
+#world.rain11 .vt197 .vtToolbar button.vtQuiet {border-color:#adc7af;background:#f4f9ee}
+#world.rain11 :is(.vt197,.vtFarm,.vtAtlas,.vtEntry) button.vtBtn:active {transform:translateY(2px);box-shadow:none}
+#world.rain11 :is(.vt197,.vtFarm,.vtAtlas,.vtEntry) :is(button,input,summary,select):focus-visible {
+   outline:3px solid #3257ac; outline-offset:2px; z-index:1
+}
+@media(hover:hover){
+  #world.rain11 :is(.vt197,.vtFarm,.vtAtlas,.vtEntry) button.vtBtn:hover{filter:brightness(.953)}
+}
+#world.rain11 .vt197 .vtQuiz {
+  text-align:start; margin:0; background:transparent; border:0; padding:0; color:var(--vt-ink)
+}
+#world.rain11 .vt197 .vtQuiz p.prompt {
+  font-size:clamp(18px,3.4vw,21px); line-height:1.31; font-weight:795; color:#153f39;
+  padding:0; text-wrap:pretty; margin:0; text-align:start
+}
+#world.rain11 .vt197 .vtQuiz .mq-paper-open {margin:0;justify-self:start;min-height:44px}
+#world.rain11 .vt197 .vtAnswer {
+  margin:0; display:flex; align-items:center; justify-content:start; flex-wrap:wrap; gap:8px;
+  width:100%; max-width:none; font-size:16px
+}
+#world.rain11 .vt197 .vtAnswer button.vtOption {
+  flex:1 1 44px; font-size:23px; min-height:53px; color:#173f36; padding:7px;
+  border:1.8px solid #799e85; box-shadow:0 3px #91ae93; background:#fffff9
+}
+#world.rain11 .vt197 .vtAnswer button.vtOption.vtOff {
+  background:#ffeadc; color:#903824; box-shadow:0 3px #c4967c; border-color:#b46440
+}
+#world.rain11 .vt197 .vtAnswer button.vtMain {
+  width:auto; max-width:50%; padding:6px 15px; min-height:46px
+}
+#world.rain11 .vt197 .vtAnswer input.vtNumber {
+  background:#fffff9; padding:6px; line-height:1.24; margin:0; min-width:81px;
+  border:2px solid #237768; border-radius:12px; color:#153c37; min-height:46px;
+  flex:1 1 81px; width:25%; max-width:162px; user-select:text; -webkit-user-select:text
+}
+#world.rain11 .vt197 .vtUnit {font-size:16px; font-weight:740}
+#world.rain11 .vt197 .vtFeedback {color:#96351b; font-weight:750; font-size:15px; line-height:1.36}
+#world.rain11 .vt197 .vtFeedback:empty {display:none}
+#world.rain11 .vt197 details.vtSolution {display:block; margin:0; padding:0; color:#1b554d; font-size:15px}
+#world.rain11 .vt197 .vtSolution summary {
+  margin:0; padding:10px 3px; cursor:pointer; font-weight:820; line-height:1.4; min-height:44px
+}
+#world.rain11 .vt197 details.vtSolution[open] {background:#fcf0d5; padding:0 12px 9px; border-radius:13px}
+#world.rain11 .vt197 .vtHintArt {margin:6px 0 0;max-width:510px}
+#world.rain11 .vt197 .vtClue {font-size:15px;line-height:1.35}
+/* Small invitation attached to the existing village links. */
+#world.rain11 .vtEntry {display:block; min-width:0; grid-column:1/-1; margin:6px 0 7px}
+#world.rain11 :is(.seed63,.journey44) .vtEntry {margin:0 0 2px}
+#world.rain11 .vtEntry button.vtDoor {
+  display:flex; min-height:58px; padding:6px 12px; gap:10px; text-align:left;
+  background:repeating-linear-gradient(90deg,#da6941 0 14px,#ffe4a9 14px 28px) top/100% 5px no-repeat,
+    linear-gradient(100deg,#ffedbf 0%,#fff5d9 54%,#ffebbf 100%);
+  color:#174b42; border:1.5px solid #ab633c; border-radius:16px; box-shadow:0 2px #b57846;
+  justify-content:start; width:100%
+}
+#world.rain11 :is(.vtEntry,.vtFarm,.vt197,.vtAtlas) canvas.vtIcon {
+  display:block; width:53px; max-width:55px; border:0; height:auto; min-width:0;
+  max-height:46px; background:transparent; margin:0; padding:0; flex:none; border-radius:0; pointer-events:none
+}
+#world.rain11 .vtEntry .vtDoorCap,#world.rain11 .vtAtlas .vtMapLabel>div {
+  display:flex; flex-direction:column; flex:1; min-width:0; text-align:left; gap:1px;
+  margin:2px 0 0; color:#194d40; white-space:normal
+}
+#world.rain11 :is(.vtEntry .vtDoorCap,.vtAtlas .vtMapLabel,.vtFarmTitle) strong{
+  color:#194d40; font-size:16px; font-weight:850; line-height:1.22; margin:0
+}
+#world.rain11 :is(.vtEntry .vtDoorCap,.vtAtlas .vtMapLabel,.vtFarmTitle) span {
+  color:#754122; font-size:14px; line-height:1.22; font-weight:700; margin:0
+}
+#world.rain11 .vtEntry .vtArrow {margin-left:auto; font-size:25px; color:#994422; font-weight:900}
+#world.rain11 .vtAtlas {
+  display:flex; align-items:center; flex-wrap:wrap; gap:6px; padding:7px;
+  background:#f9ebce; border-radius:14px; margin:0 0 4px
+}
+#world.rain11 .vtMapLabel {display:flex;align-items:center;flex:1 1 165px;gap:4px}
+#world.rain11 .vtMapLabel canvas.vtIcon {width:43px}
+#world.rain11 .vtAtlas button.vtBtn {min-height:44px; flex:1 1 68px; padding:6px; font-size:14px}
+#world.rain11 .vtFarm {
+  display:grid; gap:7px; background:#fff3d8; border:1.5px solid #c09457; text-align:left;
+  padding:7px 9px 11px; border-radius:15px; margin:6px 0
+}
+#world.rain11 .vtFarm .vtFarmTitle {display:flex;align-items:center;gap:7px}
+#world.rain11 .vtFarmTitle>div {display:grid;gap:3px}
+#world.rain11 .vtFarm .vtField {display:block;overflow:hidden;border-radius:10px;line-height:0}
+#world.rain11 .vtFarm .vtFarmNote {font-size:15px; text-align:center; color:#774124}
+#world.rain11 .vtFarm .vtRow .vtBtn {font-size:15px; min-height:44px; padding:7px 6px}
+#world.rain11 .vtStockTitle canvas.vtIcon {width:34px}
+#world.farm14 button.vtTarget:not(:disabled) {
+  border-color:#a14e22; box-shadow:0 0 0 3px #ffcd55; color:#6b3216; background:#ffecb4; scroll-margin:35px
+}
+#world .vt197 .vtWave {transform-box:fill-box;transform-origin:18% 85%;transform:translateY(-16px) rotate(-9deg)}
+@media (prefers-reduced-motion:no-preference){
+ #world .vt197 .vtWave {animation:vtPaw .66s ease-in-out 3}
+ #world .vt197 .vtSteam {animation:vtMist 2.4s ease-in-out infinite alternate}
+ #world .vt197 .vtWholePie:nth-of-type(2n) .vtSteam {animation-delay:-1.3s}
+ #world .vt197 .vtCheer {animation:vtHeart 1.6s ease-in-out 2}
+ #world .vt197 .vtScene[data-view=serve] svg[data-classroom=otter] {animation:vtHappy .45s ease-in-out 2}
+ #world .vt197 .vtRight {animation:vtAppear .3s ease-out}
+}
+@keyframes vtMist{from{opacity:.42; transform:translateY(3px)}to{opacity:1;transform:translateY(-7px)}}
+@keyframes vtHeart{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes vtPaw{25%{transform:translateY(-19px) rotate(8deg)}75%{transform:translateY(-17px) rotate(-22deg)}}
+@keyframes vtHappy{50%{transform:translateY(-5px)}}
+@keyframes vtAppear{from{opacity:.3;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media(max-width:636px) {
+  dialog:has(#world:not([hidden])>.vt197) {padding:8px 10px 12px;border-radius:19px;max-height:96dvh}
+  dialog:has(#world:not([hidden])>.vt197) #villageTitle {font-size:19px;margin-bottom:2px}
+  dialog:has(#world:not([hidden])>.vt197) #villageTitle::before {width:25px;height:20px}
+  #world.rain11 .vt197 .vtToolbar {margin:0 0 2px;max-width:none;width:100%;gap:5px;justify-content:space-between}
+  #world.rain11 .vt197 .vtToolbar .vtBadge {font-size:13px;padding:5px 7px}
+  #world.rain11 .vt197 button.vtQuiet {font-size:14px;padding:4px 7px}
+  #world.rain11 .vt197 .vtGrade {padding:4px 6px;max-width:85px}
+  #world.rain11 .vt197 .vtScene {margin-top:3px;border-radius:12px 12px 0 0}
+  #world.rain11 .vt197 .vtBody,#world.rain11 .vt197 .vtBody.vtQuestion {
+    display:flex;flex-direction:column;align-items:stretch;padding:12px 2px 0;gap:10px
+  }
+  #world.rain11 .vt197 .vtContent {border-left:0;padding:0}
+  #world.rain11 .vt197 .vtHeading>h3 {font-size:23px;line-height:1.17}
+  #world.rain11 .vt197 :is(.vtHeading,.vtContent,.vtQuiz) {gap:7px}
+  #world.rain11 .vt197 .vtPhases li {font-size:14px;gap:4px;min-height:36px;padding:6px 1px}
+  #world.rain11 .vt197 .vtPhases span {font-size:13px;width:20px;height:20px}
+  #world.rain11 .vt197 p {font-size:15px}
+  #world.rain11 .vt197 .vtQuestion .vtTag {order:-1;font-size:13px}
+  #world.rain11 .vt197 .vtQuestion .vtSmall {display:none}
+  #world.rain11 .vt197 .vtQuiz p.prompt {font-size:18px}
+  #world.rain11 .vt197 .vtAnswer .vtUnit {font-size:14px}
+  #world.rain11 .vt197 .vtAnswer button.vtMain {padding:6px 11px}
+  #world.rain11 .vt197 .vtAnswer button.vtOption {min-height:47px;font-size:21px}
+  #world.rain11 .vt197 .vtRecipe {font-size:14px;padding:7px 10px}
+  #world.rain11 .vt197 .vtHeading>.vtRow {order:9}
+  #world.rain11 .vt197[data-stage=lobby] .vtHeading {display:contents}
+  #world.rain11 .vt197[data-stage=lobby] .vtHeading>.vtRow {display:flex;order:12}
+  #world.rain11 .vt197[data-stage=lobby] .vtHeading>.vtRow .vtBtn {flex:1 1 88px}
+}
+@media(max-width:364px) {
+  #world.rain11 .vt197 .vtToolbar .vtBadge {font-size:12px;padding-inline:4px}
+  #world.rain11 .vt197 .vtToolbar button.vtQuiet {padding-inline:4px;font-size:13px}
+  #world.rain11 .vt197 .vtPhases li {font-size:13px;gap:3px}
+  #world.rain11 .vt197 .vtHeading>h3 {font-size:21px}
+  #world.rain11 .vt197 .vtQuiz p.prompt {font-size:17px}
+  #world.rain11 .vt197 .vtAnswer {gap:6px}
+  #world.rain11 .vt197 .vtAnswer button.vtMain {font-size:15px;padding-inline:8px}
+  #world.rain11 .vt197 .vtAnswer input.vtNumber {min-width:66px}
+}
+@media(min-width:556px) and (max-height:540px) {
+  dialog:has(#world:not([hidden])>.vt197) {padding:6px 10px 10px; width:min(96vw,890px); max-height:97dvh}
+  dialog:has(#world:not([hidden])>.vt197) #villageTitle {font-size:18px;margin:0 0 5px}
+  #world.rain11 .vt197 {grid-template-columns:minmax(0,42fr) minmax(0,58fr);gap:7px 12px;align-items:start}
+  #world.rain11 .vt197 .vtToolbar {grid-column:1/-1;margin:-49px 88px 0 auto;max-width:calc(100% - 254px);justify-content:flex-end}
+  #world.rain11 .vt197 .vtScene {grid-column:1; grid-row:2; margin:0}
+  #world.rain11 .vt197 .vtPhases {grid-column:1;grid-row:3;margin-top:-7px;align-self:start}
+  #world.rain11 .vt197 .vtPhases li {font-size:13px;gap:3px;padding:5px 1px;min-height:38px}
+  #world.rain11 .vt197 .vtPhases span {width:18px;height:18px;font-size:13px}
+  #world.rain11 .vt197 .vtBody,#world.rain11 .vt197 .vtBody.vtQuestion {display:flex;flex-direction:column;align-items:stretch;grid-column:2;grid-row:2/5;gap:8px;padding:0 1px}
+  #world.rain11 .vt197 .vtHeading>h3 {font-size:21px}
+  #world.rain11 .vt197 .vtContent {border-left:0;padding:0}
+  #world.rain11 .vt197 :is(.vtHeading,.vtContent,.vtQuiz) {gap:6px}
+  #world.rain11 .vt197 .vtQuestion .vtSmall {display:none}
+  #world.rain11 .vt197 .vtQuestion .vtTag {font-size:13px}
+  #world.rain11 .vt197 .vtQuiz p.prompt {font-size:17px}
+  #world.rain11 .vt197 .vtToolbar button.vtQuiet {padding-inline:5px}
+  #world.rain11 .vt197 .vtToolbar .vtBadge {font-size:13px}
+}
+
+#world.rain11 .vt197 .vtGiven {margin:6px 0 7px;font-size:15px;font-weight:750}
+#world.rain11 .vt197 .vtSolution .vtRow button {font-size:15px;min-height:44px;padding-inline:5px}
+#world.rain11 .vt197 .vtSolution .vtRow button:disabled {filter:saturate(.5);opacity:.75}
+#world.rain11 .vt197 .vtHintArt:empty {display:none}
+#world.rain11 .vtFarm .vtBtn {width:100%}
+@media(prefers-reduced-motion:no-preference){
+ #world .vt197 .vtBoard {animation:vtSetDown .42s ease-out}
+ #world .vt197 .vtSlice,#world .vt197 .vtFinishedPie,#world .vtFarm .vtPicked,#world .vtFarm .vtPlant {
+   animation:vtGrow .45s ease-out; transform-box:fill-box;transform-origin:center bottom
+ }
+ @keyframes vtGrow {from{opacity:.4;scale:.6}to{opacity:1;scale:1}}
+ @keyframes vtSetDown {from{opacity:.2;translate:0 -11px}to{opacity:1;translate:0 0}}
+}
+
+#world.rain11 .vt197 .vtToolbar button.vtBtn {min-width:44px}
+#world.rain11 .vt197 .vtQuiz #vtPaper{
+  color:#195c50;border-radius:13px;background:#eef8f3;border:1px solid #76a898;
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  width:auto;min-width:44px;max-width:100%;font:750 15px/1.22 system-ui,sans-serif;
+  margin:0 0 2px;padding:6px 10px;box-shadow:0 2px #abc6af
+}
+#world.rain11 .vt197 .vtQuiz #vtPaper span {color:inherit;font:inherit;white-space:normal}
+#mq-paper[data-from189="restaurant"] .paper-question>svg {max-width:100%;max-height:118px;display:block;margin:0 auto}
+
+/* Only active orders offer these shortcuts. Every underlying farm control remains. */
+#world.rain11 .vtFarm .vtPlot {position:relative;isolation:isolate}
+#world.rain11 .vtFarm .vtFarmTap {display:block;text-align:center;margin:-4px 0 0;font-size:14px;line-height:1.24;color:#285648}
+#world.rain11 :is(.vtFarm .vtPlot button.vtPickFarm,.vt197 .vtScene button.vtGoFarm) {
+ position:absolute;top:0;bottom:0;height:100%;min-height:0;max-width:none;margin:0;
+ border:0;padding:0;border-radius:8px;outline-offset:-3px;background:transparent;
+ box-shadow:none;transform:none;z-index:1;cursor:pointer
+}
+#world.rain11 :is(.vtFarm .vtPlot button.vtPickFarm,.vt197 .vtScene button.vtGoFarm):is(:focus-visible,:active) {
+ outline:3px solid #004a41;box-shadow:inset 0 0 0 5px #fff5ba;
+ transform:none;background:#fff8ad40
+}
+#world.rain11 .vt197[data-stage=short] .vtScene {position:relative;isolation:isolate}
+#world.rain11 .vt197 .vtScene button.vtGoFarm {
+ top:auto;bottom:3%;height:49%;min-height:44px;max-height:75%;width:47%;left:1.2%
+}
+#world.rain11 .vt197 .vtScene button.vtGoFarm[data-vt=go-hen] {
+ left:auto;right:2%;width:26%;height:70%
+}
+@media(hover:hover){
+ #world.rain11 :is(.vtFarm .vtPlot button.vtPickFarm,.vt197 .vtScene button.vtGoFarm):hover {
+   box-shadow:inset 0 0 0 3px #ffde78,inset 0 0 0 4px #934821; background:#fff3b433
+ }
+}
+/* Prioritize the order and the shortage on small screens. Details are still
+   available immediately below them. Keep the second route next to the first. */
+@media (max-width:636px), (max-height:740px) {
+ #world.rain11 .vt197:is([data-stage=lobby],[data-stage=short]) .vtContent > :is(.vtStock,.vtUnlock) {order:5}
+ #world.rain11 .vt197:is([data-stage=lobby],[data-stage=short]) .vtContent > :is(.vtSmall,.vtRow) {order:4}
+ #world.rain11 .vt197[data-stage=lobby] .vtContent > [data-vt=drop] {order:6}
+}
+@media (max-width:555px), (max-width:636px) and (min-height:541px) {
+ #world.rain11 .vt197:is([data-stage=lobby],[data-stage=short]) :is(.vtContent,.vtHeading) {display:contents}
+ #world.rain11 .vt197:is([data-stage=lobby],[data-stage=short]) .vtHeading > :is(.vtRecipe,.vtStock){order:5}
+ #world.rain11 .vt197:is([data-stage=lobby],[data-stage=short]) .vtContent > .vtRow {order:7}
+ #world.rain11 .vt197:is([data-stage=lobby],[data-stage=short]) .vtBody{gap:8px}
+ #world.rain11 .vt197[data-stage=lobby] .vtContent > .vtUnlock {order:8}
+}
+@media(min-width:556px) and (max-height:540px) {
+ #world.rain11 .vt197:is([data-stage=lobby],[data-stage=short]) .vtBody {display:contents}
+ #world.rain11 .vt197:is([data-stage=lobby],[data-stage=short]) .vtHeading {
+  display:grid;grid-column:1;grid-row:3;padding-inline:1px
+ }
+ #world.rain11 .vt197[data-stage=short] .vtHeading{grid-row:4}
+ #world.rain11 .vt197:is([data-stage=lobby],[data-stage=short]) .vtContent {grid-column:2;grid-row:2/6;padding:1px}
+ #world.rain11 .vt197:is([data-stage=lobby],[data-stage=short]) .vtDesc {font-size:15px}
+ #world.rain11 .vt197:is([data-stage=lobby],[data-stage=short]) .vtRecipe {font-size:14px;order:6;padding:6px 9px}
+ #world.rain11 .vt197[data-stage=lobby] .vtHeading > .vtRow{order:8}
+}
