@@ -16,32 +16,78 @@ panel.innerHTML=`<div class="paper-top"><strong id="paper-title">${pencil}${pape
 <span>${T('Write here','在這裏書寫')}</span></div>
 <div class="paper-bottom"><small>${T('One sheet per question. Leaving or refreshing clears it.','每題一張。離開或重新載入頁面後會清除。')}</small><button type="button" data-tool="done">${T('Done','完成')} ✓</button></div>`;
 document.body.append(panel);
-// The canvas used to be the only part protected from iPad text selection.
-// Keep the question scrollable. Do not interfere with the lesson outside the sheet.
+// The prompt, the page underneath it and the Lab are separate selection surfaces.
+// Protect all of them for exactly the lifetime of this sheet. Keep native control
+// taps and finger scrolling on the question. The drawing pad owns its strokes.
+let paperListeners=null;
+const paperControl='button,a[href],select,option,input,textarea,[contenteditable="true"]';
 function clearPaperSelection(){
- if(!panel.open)return;
- const s=window.getSelection?.();
- if(s&&!s.isCollapsed&&(panel.contains(s.anchorNode)||panel.contains(s.focusNode)))s.removeAllRanges();
+ if(!paperListeners)return;
+ for(const scope of [window,paperListeners.lab]){
+  const selection=scope?.getSelection?.();
+  if(selection&&!selection.isCollapsed)selection.removeAllRanges();
+ }
 }
-function preventPaperSelection(e){
+function blockPaperDefault(e){
  if(!panel.open)return;
  if(e.cancelable)e.preventDefault();
  clearPaperSelection();
 }
-for(const type of ['selectstart','dragstart','contextmenu']){
- panel.addEventListener(type,preventPaperSelection,true);
-}
-panel.addEventListener('pointerdown',e=>{
+function paperContact(e){
+ if(!panel.open)return;
  clearPaperSelection();
- if(e.pointerType==='pen'&&!e.target.closest('button,input,textarea,select,a,[contenteditable]')&&e.cancelable)e.preventDefault();
-},true);
-document.addEventListener('selectionchange',clearPaperSelection);
-// A long stroke can cross a label or the edge of the pad. Retain pointer capture,
-// and suppress native drawing-area gestures without blocking tools or scrolling.
-const pad=panel.querySelector('.paper-pad');
-for(const type of ['touchstart','touchmove']){
- pad.addEventListener(type,e=>{if(panel.open&&e.cancelable)e.preventDefault()},{passive:false});
+ const path=e.composedPath();
+ const inLab=path.includes(paperListeners.lab);
+ // Never pass a background link or answer box through the modal backdrop.
+ if((inLab||path.includes(panel))&&path.some(el=>el.matches?.(paperControl)))return;
+ const pen=e.pointerType==='pen'||Array.from(e.changedTouches||[]).some(t=>t.touchType==='stylus');
+ if(e.type==='pointerdown'){
+  // Cancelling a pointer's mouse emulation leaves native pan gestures to touch-action.
+  if(pen||e.pointerType==='touch')blockPaperDefault(e);
+  return;
+ }
+ // Let fingers pan long questions and the scrollable Lab. Their noninteractive
+ // content cannot receive hits, select text or summon a long-press menu.
+ if(!pen&&(path.includes(question)||inLab))return;
+ blockPaperDefault(e);
 }
+function stopPaperGuard(){
+ if(!paperListeners||panel.open)return;
+ const active=paperListeners;
+ for(const [target,type,fn] of active.bound)target.removeEventListener(type,fn,true);
+ active.lab?.host.removeAttribute('data-paper-guard');
+ document.documentElement.removeAttribute('data-mq-paper-open');
+ paperListeners=null;
+}
+function showPaper(){
+ if(panel.open)return;
+ stopPaperGuard();
+ const lab=document.querySelector('[data-mq-paper-lab]')?.shadowRoot;
+ const bound=[];
+ paperListeners={lab,bound};
+ document.documentElement.setAttribute('data-mq-paper-open','');
+ lab?.host.setAttribute('data-paper-guard','');
+ const listen=(where,type,handler)=>{
+  where.addEventListener(type,handler,{capture:true,passive:false});
+  bound.push([where,type,handler]);
+ };
+ for(const scope of [window,lab].filter(Boolean)){
+  // A selection inside a shadow root may not bubble out to its host.
+  for(const type of ['selectstart','dragstart','contextmenu'])listen(scope,type,blockPaperDefault);
+  listen(scope,'selectionchange',clearPaperSelection);
+ }
+ for(const type of ['pointerdown','touchstart','touchmove'])listen(window,type,paperContact);
+ for(const type of ['pointerup','pointercancel','touchend','touchcancel'])listen(window,type,clearPaperSelection);
+ // Use an element even when the question has only a plain-text fallback.
+ for(const node of [...question.childNodes])if(node.nodeType===Node.TEXT_NODE){
+  const text=document.createElement('span');text.textContent=node.data;node.replaceWith(text);
+ }
+ clearPaperSelection();
+ try{panel.showModal()}finally{stopPaperGuard()}
+ clearPaperSelection();
+}
+new MutationObserver(stopPaperGuard).observe(panel,{attributeFilter:['open']});
+panel.addEventListener('close',stopPaperGuard);
 const canvas=panel.querySelector('canvas'),ctx=canvas.getContext('2d'),question=panel.querySelector('.paper-question');
 const bar=panel.querySelector('.paper-tools'),hint=panel.querySelector('.paper-pad span'),tools={};
 const ink={blue:'#17457e',red:'#bb364c'};
@@ -93,8 +139,11 @@ function point(e){
  return {x:Math.max(0,Math.min(r.width,e.clientX-r.left))/scale,y:Math.max(0,Math.min(r.height,e.clientY-r.top))/scale};
 }
 canvas.onpointerdown=e=>{
- if(pointer!==null||e.button!==0)return;
- e.preventDefault();canvas.setPointerCapture(e.pointerId);pointer=e.pointerId;
+ if(pointer!==null||e.button!==0||!panel.open||!sheet)return;
+ e.preventDefault();
+ // A pointer can be cancelled by the OS before capture succeeds.
+ try{canvas.setPointerCapture(e.pointerId)}catch{}
+ pointer=e.pointerId;
  const p=point(e);stroke={tool:mode,width:(mode==='erase'?22:2.6)/scale,points:[p]};
  sheet.lines.push(stroke);sheet.future=[];segment(stroke,p,p);controls();
 };
@@ -107,6 +156,13 @@ function move(e){
 canvas.onpointermove=e=>{const samples=e.getCoalescedEvents?.();if(samples?.length)samples.forEach(move);else move(e);};
 canvas.onpointerup=e=>{move(e);if(e.pointerId===pointer)pointer=null;};
 canvas.onlostpointercapture=canvas.onpointercancel=e=>{if(e.pointerId===pointer)pointer=null;};
+// Finish a contact even if the browser lost the captured pointer outside the pad.
+function releasePaperPointer(e){
+ if(e.target!==canvas&&pointer===e.pointerId)pointer=null;
+}
+window.addEventListener('pointerup',releasePaperPointer,true);
+window.addEventListener('pointercancel',releasePaperPointer,true);
+window.addEventListener('blur',()=>{pointer=null});
 function act(key){
  if(pointer!==null)return;
  if(key==='done'||key==='close'){
@@ -131,13 +187,14 @@ function act(key){
 }
 panel.onclick=e=>{const b=e.target.closest('button[data-tool]');if(b)act(b.dataset.tool);};
 panel.onkeydown=e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'){e.preventDefault();act(e.shiftKey?'redo':'undo');}};
-panel.onclose=()=>{pointer=null;opener?.focus({preventScroll:true});};
+panel.onclose=()=>{if(!panel.open){pointer=null;opener?.focus({preventScroll:true});}};
 window.addEventListener('pagehide',()=>{
  if(panel.open)panel.close();
  sheets.clear();sheet=null;stroke=null;pointer=null;opener=null;canvas.width=1;
 });
 new ResizeObserver(render).observe(canvas);
 function open(card,button){
+ if(panel.open)return;
  const i=card.dataset.focusIndex??[...document.querySelectorAll('fieldset')].indexOf(card);
  const key=[location.pathname,location.search,window.MathQuizLearnerUI?.slot,card.id,card.dataset.questionId,card.dataset.question,i,card.querySelector('.mq-question-text,.prompt,p,legend')?.textContent,document.querySelector('.practice-progress')?.textContent].join('|');
  if(!sheets.has(key))sheets.set(key,{lines:[],future:[]});
@@ -163,7 +220,7 @@ function open(card,button){
   question.append(copy);
  }
  if(!question.textContent.trim())question.append(T('Question ','第')+(+i+1)+T('','題'));
- panel.showModal();question.scrollTop=0;render();
+ showPaper();question.scrollTop=0;render();
 }
 function mount(){
  if(new URLSearchParams(location.search).get('view')==='key')return;
@@ -184,8 +241,9 @@ mount();
 
 /* Shared lesson manipulatives and village design studio. */
 ;(()=>{
-const root=document.createElement('div');document.body.append(root)
+const root=document.createElement('div');root.setAttribute('data-mq-paper-lab','');document.body.append(root)
 const shadow=root.attachShadow({mode:'open'})
+node('style',shadow,':host([data-paper-guard]) *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important;-webkit-user-drag:none!important;-webkit-tap-highlight-color:transparent}:host([data-paper-guard]) ::selection{background:transparent}:host([data-paper-guard]) .question,:host([data-paper-guard]) button *{pointer-events:none}')
 function node(tag,parent,txt='',cls=''){const e=document.createElement(tag);e.textContent=txt;e.className=cls;parent.append(e);return e}
 node('style',shadow,":host{color-scheme:light}*{box-sizing:border-box}dialog{position:fixed;inset:0;width:min(96vw,510px);max-width:100vw;height:min(92dvh,760px);max-height:100dvh;margin:auto;padding:0;border:0;border-radius:24px;background:#fffdf6;box-shadow:0 18px 80px #1634384d;color:#163e45;font:16px/1.4 system-ui,sans-serif;overflow:hidden}dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#112e37aa;backdrop-filter:blur(3px)}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:5px}header,footer{padding:9px 14px;background:#e4f3eb;flex:none}header{font-size:20px}footer{padding-bottom:max(9px,env(safe-area-inset-bottom));padding-right:max(14px,env(safe-area-inset-right))}footer button:last-child{min-width:87px}section{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;text-align:center;padding:10px 14px 24px}button,select{font:700 15px/1.2 system-ui;color:#174b51;border:1.5px solid #8eb8ad;background:white;min-height:44px;min-width:42px;padding:6px 10px;border-radius:13px;cursor:pointer;touch-action:manipulation}button:hover{background:#fff0bc}button:disabled{opacity:.42}button.active{background:#146557;color:white;border-color:#125c50}button:focus-visible{outline:3px solid #ea8c25}canvas{display:block;margin:6px auto;background:#f0f6f6;border-radius:16px;width:100%;max-width:380px}p{margin:8px 0}.row{margin:7px 0;flex-wrap:wrap}.row button{flex:1;padding:6px}.row strong{flex:3}output,.question{display:block;padding:8px;border-radius:12px;background:#ffedba;font-size:20px;font-weight:750;margin:7px 0}.question{max-height:17dvh;overflow:auto;text-align:left;font-size:15px;white-space:pre-line;overflow-wrap:anywhere}.menu,.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:9px 0}.menu span{display:block;font-size:32px;margin-bottom:4px}.menu button{padding:10px 4px}.money{grid-template-columns:repeat(3,1fr)}.tiles{gap:4px;max-width:300px;margin:8px auto}.tiles button{padding:0;min-width:0}.feedback{font-weight:bold;color:#165a54;padding:6px}.feedback:empty{display:none}.test{width:100%;margin-top:9px}.row select{max-width:38%;padding:4px}input{width:100%;height:38px;margin:0;accent-color:#146557;display:block}small{display:block;font-size:14px}label{display:block;text-align:left;font-weight:bold}\n@media(max-width:560px),(max-height:530px){dialog{width:100vw;height:100dvh;border-radius:0}section{padding:6px 10px 18px}}\n@media(max-height:495px){header,footer{padding-block:3px}header{font-size:16px}canvas{max-width:274px}.menu{grid-template-columns:repeat(4,1fr)}.menu span{font-size:24px}}\n")
 const dlg=node('dialog',shadow),bar=node('header',dlg),caption=node('strong',bar),area=node('section',dlg),foot=node('footer',dlg)

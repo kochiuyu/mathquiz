@@ -48,12 +48,22 @@
 @media(max-width:350px),(max-height:520px){#mq-paper #paper-title svg{display:none}#mq-paper strong#paper-title{font-size:14px}#mq-paper #paper-lab{padding:4px}}
 @media(orientation:landscape) and (max-height:520px){#mq-paper[open]{grid-template-columns:minmax(225px,37%) minmax(0,1fr)}#mq-paper .paper-tools button{min-width:32px}#mq-paper .paper-tools{gap:2px}}
 
-/* Limit Pencil and long-press selection protection to the open sheet. */
+/* A Pencil stroke may start over the prompt or leave the canvas. All text,
+   including the underlying lesson, is inert only while the paper is open. */
 @media screen {
- #mq-paper[open],#mq-paper[open] *{
+ html[data-mq-paper-open],html[data-mq-paper-open] body,
+ html[data-mq-paper-open] body *,#mq-paper[open],#mq-paper[open] *,
+ button.mq-paper-open,button.mq-paper-open *{
   -webkit-user-select:none!important;user-select:none!important;
-  -webkit-touch-callout:none;-webkit-user-drag:none
+  -webkit-touch-callout:none!important;-webkit-user-drag:none!important;
+  -webkit-tap-highlight-color:transparent
  }
+ html[data-mq-paper-open]{overflow:hidden;overscroll-behavior:none}
+ html[data-mq-paper-open] ::selection{background:transparent;text-shadow:none}
  #mq-paper[open] .paper-pad,#mq-paper[open] .paper-pad canvas{touch-action:none}
- #mq-paper[open] .paper-question{touch-action:pan-x pan-y pinch-zoom}
+ #mq-paper[open] .paper-question{touch-action:pan-x pan-y pinch-zoom;overscroll-behavior:contain}
+ /* Hit the scroller itself, never one of its read-only text, figure or table fragments. */
+ #mq-paper[open] .paper-question *,#mq-paper[open] .paper-pad :not(canvas),
+ #mq-paper[open] #paper-title,#mq-paper[open] #paper-title *,
+ #mq-paper[open] .paper-bottom small,#mq-paper[open] button *{pointer-events:none!important}
 }

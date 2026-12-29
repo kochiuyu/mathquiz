@@ -2,6 +2,17 @@
 // silhouette and emblem so a colour name is never the only way to recognise a flight.
 // Original drawings for the two hidden visitors. All scenes share the game's
 // canvas and reduced-motion clock. The portraits also work as small static seals.
+;(()=>{
+'use strict'
+// The same simple oval and one round catchlight for all eight birds.
+// A wink only flattens the eye. Each bird draws its eyebrows separately.
+function phoenixEye(oval,x,y,direction,ink,colour,blink){
+  if(blink){oval(x,y+1,6.6,2.9,ink);return}
+  const iris=g.createLinearGradient(0,y-3,0,y+11.6)
+  iris.addColorStop(0,ink);iris.addColorStop(.49,ink);iris.addColorStop(1,colour)
+  oval(x,y,9.7,11.6,iris)
+  oval(x-2.85*direction,y-4.4,3.5,3.5,'#fff')
+}
 window.SkyArt=(()=>{
   'use strict'
   const tau=Math.PI*2,ink='#342948',cocoa='#653447',cream='#fffbd8'
@@ -44,14 +55,14 @@ window.SkyArt=(()=>{
   function star(x,y,r,a='#ffdd53',s='#62334b'){
     place(x,y,r*.05,()=>curve('M0 -20Q2 -20 7 -8L19 -6Q22 -5 13 4L16 17Q16 20 0 12Q-16 20 -16 17L-13 4Q-22 -5 -19 -6L-7 -8Q-2 -20 0 -20Z',a,s,2.5))
   }
-  function eye(x,y,t,happy,dragon=false){
+  function dragonEye(x,y,t,happy){
     const blink=Math.cos(t*1.53+1.6)>.994
     if(blink||happy){
       curve('M13 -21Q20 -33 29 -22',null,ink,4.1)
       return
     }
     oval(x,y,9.8,13.2,'#fffefd',ink,2.15)
-    oval(x-.8,y-1,8.3,11.3,dragon?'#138c8c':'#675bc3',null)
+    oval(x-.8,y-1,8.3,11.3,'#138c8c',null)
     oval(x-1.6,y-2.6,7.1,9,ink)
     oval(x-3,y-7,3.1,3.4,'white')
     oval(x+1.5,y+4.5,1.8,2,cream)
@@ -112,7 +123,7 @@ window.SkyArt=(()=>{
       curve('M-3 -61L3 -81L9 -61Z',cream,null)
       crystal(0,-48,.69,true)
       mirror(()=>{
-        eye(23,-21,t,joy,true)
+        dragonEye(23,-21,t,joy)
         curve('M18 -39Q26 -44 34 -38',null,cocoa,2.4)
         oval(39,-6,9.8,5.8,'#fd9065')
         segment(35,-5,37,-8,'#ffcfac',1.65)
@@ -178,10 +189,10 @@ window.SkyArt=(()=>{
     })
     place(0,1.5*rise,1,()=>{
       curve('M0 -65Q-54 -62 -51 -17L-58 -12L-49 -5L-54 1Q-44 15 -25 16Q-17 18 0 27Q17 18 25 16Q44 15 54 1L49 -5L58 -12L51 -17Q54 -62 0 -65Z',fleece,dark,3.1)
-      curve('M-48 -26Q-21 -53 0 -15Q21 -53 48 -26Q41 -65 0 -64Q-41 -65 -48 -26Z',grad(0,-57,0,-14,'#91ffe6','#90c4ff','#977deb'),dark,2.3)
-      mirror(()=>{
+      curve('M-48 -26Q-28 -52 0 -22Q28 -52 48 -26Q41 -65 0 -64Q-41 -65 -48 -26Z',grad(0,-57,0,-22,'#91ffe6','#90c4ff','#977deb'),null)
+      mirror(side=>{
         plume(5,-53,.5,.63+.07*rise,rose)
-        eye(21,-19,t,joy)
+        phoenixEye(oval,21,-18,side,ink,'#7265c8',Math.cos(t*1.53+1.6)>.994)
         oval(35,-3,9.5,5,'#fca5b9')
         sparkle(37,-5,3.2)
         curve('M14 -36Q21 -42 28 -37',null,dark,2)
@@ -582,19 +593,8 @@ window.PhoenixArt=(()=>{
       const blink=t>0&&t%4.7>4.52
       both(side=>{
         oval(32,16,7.6,4.3,'#ff967e',null,0,-.15)
-        if(happy||blink||action==='wink'&&side===1){
-          path(happy?'M10 5Q20 -10 30 5':'M11 4Q20 11 29 4',null,ink,4)
-        }else{
-          oval(20,2,11.3,13.2,ink)
-          oval(19.9,6.8,8.3,6.5,shade)
-          path('M14 9Q20 14 26 9',null,light,1.8)
-          if(i===5||i===2)star(18+side*2,-3,5.5,'#fff')
-          else oval(18+side*2,-3,4.2,4.5,'#fff')
-          oval(23+side*2,4,1.85,1.85,'#fff')
-          path(looking?'M12 -13Q18 -19 28 -17':'M14 -13Q20 -17 28 -13',null,edge,2.4)
-        }
-        oval(41,-11,2.4,3,top);oval(36,-16,1.5,1.8,top)
-        if(joy)line(33,12,37,10,'#fff2cb',1.7)
+        phoenixEye(oval,20,2,side,ink,shade,blink||action==='wink'&&side===1)
+        path(looking?'M12 -13Q18 -19 28 -17':'M14 -13Q20 -17 28 -13',null,edge,2.4)
       })
       if(happy){
         path('M-9 15Q0 42 9 15Z','#b74a52',choc,2.2)
@@ -1159,6 +1159,7 @@ window.PhoenixArt=(()=>{
   }
   return Object.freeze({bird,shades,sign,spark,feather,cup,trophyScene,shelf,scene,header,training,bloom,posy,nest,visitor,rainbowSky,cloud,fruit,kite,lantern})
 })()
+})();
 ;
 // A drawing and its screen-reader description come from the same operands.
 // Keep this pure so it can also be checked without the page or a pupil profile.
