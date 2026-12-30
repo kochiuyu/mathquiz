@@ -279,6 +279,36 @@ function startSheet(job){
 // A small mark-making prompt for the wide layout. It describes an action,
  // not an equation, the value of a bar or one of the possible answers.
 function pencilTip(kind){
+ if(kind==='partyminutes')return T('Label each gap in seconds, then add them.','寫出每小段相隔的秒數，再加起來。');
+ if(kind==='partymoon')return T('Colour the pieces to give away on one cake first.','先在一個月餅上塗出要送出的份數。');
+ if(kind==='partyfraction'||kind==='partypercent')return T('Find the value of one part. Circle what is left.','先計算一份的數量，再圈出餘下的部分。');
+ if(kind?.startsWith('party'))return T('Write a number on each group or part. Mark what you need to find.','在每組或每一部分寫上數量，標示要求的答案。');
+ if(kind==="reef198")return T("Start at zero. Label the marks as you count equal jumps.", "由零開始，按相同的跳距標記每一格。");
+ if(kind==="tanks198")return T("Write each equal share. Count the blue tanks.", "寫出每一份的數量，再數藍色的水缸。");
+ if(kind==="tunnel198")return T("Mark both readings. Measure the gap between them.", "在兩個讀數之間標記相隔的距離。");
+ if(kind==="launch198")return T("Label each flight. Join both distances.", "標記每段航程，合起來是多少？");
+ if(kind==="spaceClock198")return T("Mark whole hours. Count the extra minutes.", "標記整點，再數餘下的分鐘。");
+ if(kind==="stars198")return T("Write the total and cross out the hidden part.", "寫下總數，劃去被遮住的部分。");
+ if(kind==="castleKey198")return T("Check each key against the clue.", "把每條鑰匙跟提示逐一核對。");
+ if(kind==="crowns198")return T("Cross off the same coins on both sides. Share the rest.", "兩邊劃去相同數目的金幣，再平分剩下的。");
+ if(kind==="castleCode198")return T("Start on the right. Undo one step at a time.", "從右邊開始，逐步倒推。");
+ if(kind==="stonePath198")return T("Mark the change as you step from stone to stone.", "逐步標記從一塊石頭到下一塊的變化。");
+ if(kind==="snowGrid198")return T("Read across first. Then read up.", "先向右讀，再向上讀。");
+ if(kind==="iceMeter198")return T("Start at the arrow. Go up one degree at a time.", "從箭嘴開始，每次上升一度。");
+ if(kind==="nests198")return T("Compare digits in the same place, starting on the left.", "從左邊起，比較相同數位的數字。");
+ if(kind==="fossil198")return T("Mark the two ends of the bone.", "標記骨頭的兩端。");
+ if(kind==="tracks198")return T("Cross off the matching parts. Compare what remains.", "劃去相同的部分，比較餘下的部分。");
+ if(kind==='hops198')return T('Find how much changes in one hop. Mark the same change above each jump.','算算跳一步相差多少，在每次跳步上方寫上相同的變化。');
+ if(kind==='drops198')return T('Mark the drops that should be blue. Leave the gold ones blank.','把藍色的水滴作記號，金色的留空。');
+ if(kind==='fish198')return T('Tick off each fish once. Check the value of one block first.','每數一條魚就畫一個記號。先看清楚每格代表多少條魚。');
+ if(kind==='mirror198')return T('Start beside the gold line. Copy each tile the same distance across.','由金線旁開始，按相同距離把每一格畫到另一邊。');
+ if(kind==='map198')return T('Start at the star. Mark the steps across, then the steps up.','在星星出發，先向右畫，再向上畫。');
+ if(kind==='route198')return T('Mark an equal jump for every part of the trip.','每段路程都畫一個相同大小的跳步。');
+ if(kind==='ledger198')return T('Add what you saved. Then take away what you spent.','先加上存款，再減去支出。');
+ if(kind==='bars198')return T('Mark the whole bar. Which part is missing?','標出整條長棒，還差哪一部分？');
+ if(kind==='length198')return T('Draw where you would cut each strip.','畫出每段絲帶的分界線。');
+ if(kind==='gameGrid198')return T('Mark the floor. Follow its edges to measure the outside.','畫出地面，沿着邊線量度外圍。');
+ if(kind==='oneEach198')return T('Mark the groups. Keep the same amount in each.','標出每一組。各組的數量要相同。');
  if(kind==='bars'||kind==='duo')return T('Find the end of the bar. Draw a line down to the scale.','先找出棒的末端，再向下畫線對準刻度。');
  if(kind==='line')return T('Find the night. Draw a line from its dot to the numbers on the left.','找出那一晚的圓點，向左畫線對準刻度。');
  if(kind==='missingData')return T('Circle the two known counts. Multiply the average by 3 to find the total.','圈出兩個已知數目。把平均數乘以 3，找出總數。');
@@ -394,6 +424,7 @@ window.VillagePaper=Object.freeze({
   button.setAttribute('aria-haspopup','dialog');
   button.setAttribute('aria-controls',panel.id);
   parent.append(button);
+  if(parent.matches('.learn-question'))buttons.add(parent);
   let previous=null;
   area.addEventListener('focusin',e=>{const b=e.target.closest('button');if(b&&b!==button)previous=b});
   button.onclick=()=>{
@@ -428,7 +459,7 @@ window.VillagePaper=Object.freeze({
 function mount(){
  if(new URLSearchParams(location.search).get('view')==='key')return;
  for(const card of document.querySelectorAll('.mq-focus-card:not(.learn-teaching),fieldset[data-question],#practice-form fieldset,form fieldset:has(> .prompt),.learn-question')){
-  if((buttons.has(card)&&card.querySelector(':scope > .mq-paper-open'))||card.parentElement.closest('.mq-focus-card,.learn-question')||card.closest('#mq-paper'))continue;
+  if((buttons.has(card)&&card.querySelector(':scope > .mq-paper-open,:scope > .pgPartyTools > .mq-paper-open'))||card.parentElement.closest('.mq-focus-card,.learn-question')||card.closest('#mq-paper'))continue;
   const anchor=card.querySelector(':scope > .mq-return-example,:scope > .mq-answer-help,:scope > form,:scope > label,:scope > .prompt,:scope > p,:scope > h3');
   if(!anchor&&!card.matches('fieldset:has(legend)'))continue;
   const b=document.createElement('button');b.type='button';b.className='mq-paper-open';b.innerHTML=pencil+paper;

@@ -2491,9 +2491,36 @@ window.VillageGames=(()=>{
     const hint=button(T('Hint','提示'),guide,moves)
     hint.id='gameHelp188'
     const countOn=button(T('Numbers','顯示數字'),toggle,moves,0,false)
-    countOn.id='gameNumbers188';countOn.hidden=!!game
+    countOn.id='gameNumbers188'
+    const seen198=new Set()
+    if(game){
+      countOn.textContent=T('Seen cards','已看卡牌')
+      countOn.ariaLabel=T('Mark cards you have seen with a dot','用圓點標記已翻看過的卡牌')
+    }
     const turn=button(T('Turn back','翻回背面'),fold,moves)
     turn.id='turnBack188';turn.hidden=!game
+    const earlier198=[]
+    const restore198=button(T('Undo swap','復原交換'),()=>{
+      if(!active()||peek||drag||game||!earlier198.length)return
+      const byKey=restore198.matches(':focus-visible'),last=earlier198.pop()
+      round=last.round
+      selected=-1;assist=[];miss=[]
+      saveRound()
+      tell(T('Tiles put back. Look for matching edges.','已放回原位。找找哪些邊可以拼在一起。'))
+      display()
+      showMove198(last.a,last.b)
+      if(!earlier198.length)navigate(last.a,byKey)
+    },moves)
+    restore198.id='undoSwap198';restore198.hidden=!!game;restore198.disabled=true
+    function showMove198(a,b){
+      if(!lively()||!active()||peek)return
+      for(const j of [a,b]){
+        const {b:cell,c}=items[j]
+        if(!cell.isConnected||!c.animate||c.hidden)continue
+        for(const a of c.getAnimations())if(a.id==='fit198')a.cancel()
+        c.animate([{transform:'scale(.86)',opacity:.68},{transform:'scale(1)',opacity:1}],{id:'fit198',duration:220,easing:'ease-out'})
+      }
+    }
     const choose=button(T('Choose another','選其他遊戲'),menu,right)
     choose.id='gameBack188';choose.className='vPlain187'
     const notice=el('p',right);notice.className='vMsg187';notice.role='status';notice.hidden=true
@@ -2579,14 +2606,18 @@ window.VillageGames=(()=>{
       area.canvas.ariaHidden=peek?'false':'true'
       hint.disabled=countOn.disabled=peek
       turn.disabled=peek||!miss.length&&selected<0
+      restore198.disabled=!!game||peek||!earlier198.length
       root.classList.toggle('vgPeeking188',peek)
       for(const [i,{b,c,chip,corner}] of items.entries()){
         const fixed=!free(i),picked=selected===i,guide=assist.includes(i),wrong=miss.includes(i)
-        const up=picked||wrong
+        const visited198=game&&marked&&seen198.has(i)&&!fixed&&!picked&&!wrong&&!guide
+        const up=picked||wrong,home198=!game&&marked&&selected>=0&&i===round.grid[selected]
         const source=round.grid[i]
         const state=fixed?'fixed':picked?'selected':wrong?'miss':'free'
         b.className='vgCell188 '+(guide?'vgAssist188 ':'')+(lively()?'vgAnimate188':'')
         b.dataset.state=state
+        b.classList.toggle('vgTo198',home198)
+        b.classList.toggle('vgSeen198',!!visited198)
         b.setAttribute('aria-pressed',String(picked))
         b.setAttribute('aria-disabled',String(fixed))
         b.tabIndex=i===atKey?0:-1
@@ -2607,10 +2638,12 @@ window.VillageGames=(()=>{
         }
         if(wrong)desc+=T(' · Different','・不同')
         if(guide)desc+=T(' · Hint','・提示')
+        if(visited198)desc+=T(' · Seen before','・曾經翻開')
+        if(home198)desc+=T(' · Destination for selected tile','・已選拼圖的位置')
         b.ariaLabel=desc
         chip.hidden=!!game||!marked
         chip.textContent=marked&&!game?String(source+1):''
-        corner.textContent=guide?'★':fixed?'✓':picked?'1':wrong?'×':''
+        corner.textContent=guide?'★':fixed?'✓':picked?(game?'1':'◆'):home198?'◎':wrong?'×':visited198?'•':''
         if(game&&up&&lively()&&b.dataset.wasUp!=='yes'&&typeof c.animate==='function'){
           c.animate([{transform:'scaleX(.38)'},{transform:'scaleX(1)'}],{duration:170,easing:'ease-out'})
         }
@@ -2647,6 +2680,7 @@ window.VillageGames=(()=>{
       if(assist.length&&!assist.includes(i))assist=[]
       if(game)tell(F.name(round.grid[i])+T(' · Find the other one.','・找找另一張。'))
       else if(assist.includes(i))tell(T('Swap with the other star.','和另一顆星星交換。'),2)
+      else if(marked)tell(T('Move tile '+(round.grid[i]+1)+' to '+where(round.grid[i])+'. Look for the ring.','把第 '+(round.grid[i]+1)+' 塊拼圖移到'+where(round.grid[i])+'。找找圓圈。'),2)
       else tell(T('Choose a second tile to swap.','再選一塊交換。'))
       display()
     }
@@ -2663,6 +2697,7 @@ window.VillageGames=(()=>{
         miss=[];assist=[]
         if(same){fold();return}
       }
+      if(game)seen198.add(i)
       if(selected===i){fold();return}
       if(selected<0){chooseFirst(i);return}
       place(selected,i)
@@ -2678,20 +2713,25 @@ window.VillageGames=(()=>{
         display()
         return
       }
-      const before=R.score(p,round)
+      const previous198=round,before=R.score(p,round)
       round=change
       const gain=R.score(p,round)-before
+      if(!game&&!gain){
+        earlier198.push({round:previous198,a,b})
+        if(earlier198.length>48)earlier198.shift()
+      }else earlier198.length=0
       saveRound()
       if(R.done(p,round)){finish();return}
       if(game)tell(F.name(round.grid[a])+T(' · You found both! Look at the picture underneath.','・兩張都找到了！看看下面的圖畫。'),1)
       else if(gain===2)tell(T('Two tiles fit! Check the edges of the next two.','兩塊都拼好了！看看另外兩塊的邊緣。'),1)
       else if(gain)tell(T('One more tile fits. What goes beside it?','多拼好了一塊。旁邊該放哪一塊呢？'),1)
-      else tell(T('Try matching the edges. Tap Hint to see one swap.','試試對齊邊緣。點「提示」看看怎樣交換。'),2)
+      else tell(T('No new fit. Undo the swap or try matching the edges.','還沒拼好。可以復原交換，或找找相配的邊。'),2)
       if(!free(atKey)){
         const i=round.grid.findIndex((_,j)=>free(j))
         navigate(i,grid.contains(document.activeElement)&&document.activeElement.matches(':focus-visible'))
       }
       display()
+      if(!game)showMove198(a,b)
     }
     function fold(){
       if(!active()||peek||drag)return
@@ -2718,7 +2758,8 @@ window.VillageGames=(()=>{
     function toggle(){
       if(!active()||peek||drag)return
       marked=!marked
-      tell(marked?T('Put 1 at the top left. Count across each row.','把 1 放在左上角，每行由左至右順序排列。'):intro(),2)
+      if(game)tell(marked?T('A dot marks a card you have turned over. Can you remember it?','圓點標記你翻過的卡牌，記得是哪一張嗎？'):intro(),2)
+      else tell(marked?T('Put 1 at the top left. Count across each row.','把 1 放在左上角，每行由左至右順序排列。'):intro(),2)
       display()
     }
     function see(){
@@ -3871,6 +3912,20 @@ window.VillageSnacks=(()=>{
     const picture=P.makeScene(side)
     const notes=el('div',side);notes.className='vkCounts188'
     const plateNames=[people[0],T('Tray','托盤'),people[1]]
+    const fractionBar198=el('div',side)
+    fractionBar198.className='vkWhole198'
+    fractionBar198.setAttribute('aria-hidden','true')
+    const showWhole198=(l,n,r)=>{
+      const total=l+n+r
+      if(total!==fractionBar198.children.length){
+        fractionBar198.replaceChildren()
+        for(let j=0;j<total;j++)el('i',fractionBar198)
+      }
+      for(let j=0;j<total;j++){
+        const owner=j<l?'a':j<total-r?'b':'c',cell=fractionBar198.children[j]
+        if(cell.dataset.at!==owner)cell.dataset.at=owner
+      }
+    }
     const counters=plateNames.map(name=>{
       const cell=el('div',notes)
       el('span',cell,name)
@@ -3977,6 +4032,7 @@ window.VillageSnacks=(()=>{
       prompt.textContent=text.question
       const [l,r,n]=D.counts(q,a)
       const msg=boardText(a,q.n,guest)
+      showWhole198(l,n,r)
       liveTotals.textContent=msg
       picture.canvas.ariaLabel=msg
       for(const [k,b] of counters.entries())b.textContent=String([l,n,r][k])
@@ -3987,6 +4043,9 @@ window.VillageSnacks=(()=>{
           n?T('Add one to '+people[i]+'’s plate','給'+people[i]+'多一份'):T('Move one from '+people[1-i]+' to '+people[i],'從'+people[1-i]+'移一份給'+people[i])
         const label=i===2?T(n+' on tray. ','托盤有'+U.unit(n,a.f)+'。'):whoHas(i,span()[i])
         b.ariaLabel=t.ariaLabel=label+title
+        b.textContent=i===2?(n>1?T('Both +1','各加 1'):n===1?T('1 left','剩 1 份'):T('Empty','空盤')):
+          n?people[i]+' +1':T('Move to '+people[i],'移給'+people[i])
+        b.title=title
         t.title=title
         b.disabled=!action||!ready
         // The pile may still supply a drag when it cannot accept a tap.
@@ -4459,6 +4518,10 @@ window.VillageSeek=(()=>{
         const lead=level>1?T('Look inside the yellow line.','看看黃線圈起的地方。'):level===1?extra()[target()]:behind()
         say.dataset.seek188=wrong>=0?'again':level?'hint':'clue'
         say.textContent=wrongPlace+lead
+        if(misses.size){
+          const left=labels.length-misses.size
+          say.textContent+=T(' '+left+(left===1?' spot left.':' spots left.'),' 還有 '+left+' 個地方未找過。')
+        }
       }
     }
     function setTrick(){
@@ -5620,6 +5683,28 @@ window.VillageDetective=(()=>{
     const note=el('p',right);note.className='vMsg187';note.hidden=true;note.role='status'
     let id,goal,mask,replay,won,ready,assist,misses
     const inspect=i=>C.object(card,i)
+    const pins198=Array.from({length:3},()=>{
+      const pin=el('i',frame,'✓')
+      pin.className='spyPin198'
+      pin.setAttribute('aria-hidden','true')
+      pin.hidden=true
+      return pin
+    })
+    function syncPins198(){
+      pins198.forEach((pin,j)=>{
+        const found=!!(mask&(1<<j)),key=keys.find(b=>Number(b.dataset.spy188)===j)
+        pin.hidden=!ready||!found||won&&id===j
+        if(!pin.hidden){
+          const [x,y]=C.px(...inspect(j).detail.slice(0,2))
+          pin.style.left=(100*Math.max(.05,Math.min(.95,x+(x>.78?-.044:.044))))+'%'
+          pin.style.top=(100*Math.max(.06,Math.min(.94,y+(y>.18?-.056:.056))))+'%'
+        }
+        if(key){
+          key.setAttribute('aria-label',inspect(j).name+(found?T(' · Found','・已找到'):''))
+          key.classList.toggle('spyFound198',found&&!key.dataset.pick)
+        }
+      })
+    }
     function pictureRing(x,y,style){
       ring.style.left=(Math.min(.93,Math.max(.07,x))*100)+'%'
       ring.style.top=(Math.min(.9,Math.max(.1,y))*100)+'%'
@@ -5649,6 +5734,7 @@ window.VillageDetective=(()=>{
     }
     function tallyUp(){
       const n=counts[mask]
+      syncPins198()
       name.textContent=J.name(card)
       tally.textContent=(replay?T('Replay','重玩'):T('Found','找到'))+' · '+n+'/3'
       summary.textContent=T('All pictures','所有圖畫')+' · '+total(data)+'/36'
@@ -5693,6 +5779,7 @@ window.VillageDetective=(()=>{
       chooseGoal(advance)
       picture.paint(card,{},picture.canvas.ariaLabel,()=>J.background(card),ok=>{
         ready=ok
+        syncPins198()
         frame.dataset.interactive=ok&&!won?'yes':'no'
         if(!won){
           line.textContent=ok?T('Tap the picture or choose a word.','點圖畫，或選出答案。'):T('You can play with words.','也可以直接選出答案。')
@@ -5709,6 +5796,7 @@ window.VillageDetective=(()=>{
       if(j!==id){
         misses++
         b.dataset.pick='no'
+        b.classList.remove('spyFound198')
         detail(item,'no')
         tell('miss',item.name+T(' · Try again','・再試試'),goal.hint)
         action.textContent=ready?T('See a close-up','看特寫'):T('Give me a hint','給我提示');assist=0
